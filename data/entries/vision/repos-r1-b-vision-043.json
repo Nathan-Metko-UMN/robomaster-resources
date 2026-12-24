@@ -49,7 +49,7 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "Adds a keypoint head to YOLOv5s for corners, color and class. Reports 87.5% F1 and 1.21 px median corner error on 579 validation images, about 12.3 ms on CPU with OpenVINO. Old 2023 armor plates only; no dataset or weights.",
+  "desc": "Adds a keypoint head to YOLOv5s for corners, color and class. Reports 87.5% F1 and 1.21 px median corner error on 579 validation images, about 12.3 ms on CPU with OpenVINO. Trained on old 2023 armor plates; dataset not included.",
   "season": 2027,
   "lang": "zh",
   "license": "AGPL-3.0"
@@ -91,15 +91,9 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "ESP-IDF firmware for a 2024-style large power rune with wirelessly linked parts, plus a Python Bluetooth control panel that starts runs and shows ring scores. Board design files (.eprj2) include an ESP32-C3 motor controller.",
+  "desc": "ESP-IDF firmware for a 2024-style large power rune with wirelessly linked parts, plus a Python Bluetooth control panel that starts runs and shows ring scores. Supports OTA updates and PID and brightness tuning. Has a hardware folder.",
   "season": 2027,
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Hardware folder (board projects, architecture diagram)",
-    "url": "https://github.com/LDH114514/27-VeryNoisyFans/tree/main/Hardware"
-   }
-  ]
+  "lang": "zh"
  },
  {
   "title": "White Cat 2026 infantry firmware (STM32F427, 3v3 league)",
@@ -139,17 +133,9 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "Scripts to compare YOLO11, MobileNet-SSD, Faster R-CNN and an HSV/template detector, with trackers such as SORT, under CPU core limits. One whole match is held out for validation to avoid leakage. Result tables are included.",
+  "desc": "Scripts to compare YOLO11, MobileNet-SSD, Faster R-CNN and an HSV/template detector, paired with trackers such as SORT, under CPU core limits. Splits DJI ROCO images by match to avoid leakage. Also has a driver-station GUI.",
   "lang": "en",
   "files": [
-   {
-    "name": "Detection accuracy and CPU cost table",
-    "url": "https://github.com/LaithAlneemy44/RoboMaster-Capstone-Project/blob/main/results/combined.md"
-   },
-   {
-    "name": "Tracking results report",
-    "url": "https://github.com/LaithAlneemy44/RoboMaster-Capstone-Project/blob/main/results/tracking_report.md"
-   },
    {
     "name": "DJI ROCO Central dataset (Roboflow, CC BY 4.0)",
     "url": "https://universe.roboflow.com/enterprise-9gout/dji-roco-central"
