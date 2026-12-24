@@ -17,16 +17,6 @@
    {
     "name": "GitHub tutorial (README and images only)",
     "url": "https://github.com/Len-Li/openvino-robomaster"
-   },
-   {
-    "name": "Cropped armor dataset, COCO format (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/105vjTcDs6XZHtnXAgCx86g",
-    "code": "v8yg"
-   },
-   {
-    "name": "Trained model (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1-m1ovofM_X9rh4rlQEicFg",
-    "code": "4nra"
    }
   ]
  },
@@ -40,7 +30,7 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "C++/OpenCV 3.4 code for a Manifold 2-G and Daheng MER-050 camera. Light-bar matching, SVM digits, P4P angle solving, rune detection, serial link. Team reports 98% armor detection at 1-7 m, about 340 FPS at 640x480. No Kalman filter.",
+  "desc": "C++/OpenCV 3.4 code for a Manifold 2-G and Daheng MER-050 camera. Light-bar matching, SVM digits, P4P angle solving, rune detection, serial link. Team reports 98% armor detection at 1-7 m, peak 340 FPS at 640x480. No Kalman filter.",
   "team": "TARS-GO (Jilin University)",
   "lang": "zh",
   "license": "MIT (repo); forum post says RM2020 teams only, non-commercial",
@@ -50,10 +40,6 @@
    {
     "name": "GitHub repo",
     "url": "https://github.com/QunShanHe/JLURoboVision"
-   },
-   {
-    "name": "Stand-alone module demos (Gitee)",
-    "url": "https://gitee.com/mountain123/JLUVision_Demos"
    }
   ]
  },
@@ -125,7 +111,7 @@
   "cat": "media/talks",
   "also": [
    "vision/radar",
-   "team-admin/knowledge"
+   "team-admin/project-management"
   ],
   "kind": "video",
   "desc": "Recording and slides from a 2020 vice-captain on team management, radar station, resource island alignment, spinning targets and shot spread. Written Q&A gives numbers, such as 95% of shots within 12 x 12 cm at 8 m.",
@@ -136,35 +122,6 @@
    {
     "name": "Recording (Bilibili)",
     "url": "https://www.bilibili.com/video/BV1wt4y1t7TD"
-   },
-   {
-    "name": "Recording and slides (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1cqFtX84jGPMGCusYz_xD6g",
-    "code": "O46h"
-   }
-  ]
- },
- {
-  "title": "Radar station design roundtable with RoboMaster engineers (RM2020)",
-  "orig": "【RM2020 圆桌】第五期 新兵种讨论之雷达站",
-  "url": "https://bbs.robomaster.com/wiki/697214/7149",
-  "cat": "vision/radar",
-  "kind": "article",
-  "desc": "Background notes for an official online Q&A. Covers a base camera 3 m up (Daheng MER-131-210U3C, 6 mm lens) that reads armor reliably to 9 m, motion segmentation, SVM digits, tracking, deep learning pitfalls and a stereo locating device.",
-  "lang": "zh",
-  "season": 2020,
-  "files": [
-   {
-    "name": "Stereo target locating demo (MP4)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202003/13/205447wpmv4entg85geaam.attach/基于双目检测动态目标位置的装置.mp4"
-   },
-   {
-    "name": "Kalibr camera calibration toolbox",
-    "url": "https://github.com/ethz-asl/kalibr"
-   },
-   {
-    "name": "ROS camera_calibration package",
-    "url": "http://wiki.ros.org/camera_calibration"
    }
   ]
  },
@@ -177,8 +134,9 @@
    "parts/cameras"
   ],
   "kind": "code",
-  "desc": "ROS wrapper for Daheng Galaxy cameras, written to follow the ROS image pipeline conventions. The author had tested it only on the MER-139 when it was posted in June 2020.",
-  "lang": "zh",
+  "desc": "ROS 1 (Melodic) wrapper for Daheng Galaxy cameras that follows the ROS image pipeline. Has a launch file, live parameter tuning in rqt_reconfigure and calibration steps. README says it is tested only on the MER-139.",
+  "lang": "both",
+  "license": "MIT",
   "season": 2020,
   "files": [
    {
@@ -193,7 +151,7 @@
   "url": "https://bbs.robomaster.com/article/7489",
   "cat": "mechanical/sentry",
   "kind": "cad",
-  "desc": "Full part and assembly models plus a technical document for a first-year team's sentry. The 2020 in-person event was cancelled, so the robot never played a match.",
+  "desc": "Full set of part and assembly drawings plus technical documents for the sentry from the team's first RoboMaster season. The 2020 in-person event was cancelled, so the robot never played a match.",
   "team": "GIRT (Institute of Information Technology of Guilin University of Electronic Technology)",
   "lang": "zh",
   "license": "RoboMaster teams only, non-commercial, credit required",
@@ -207,12 +165,12 @@
   ]
  },
  {
-  "title": "Label errors in the DJI ROCO dataset: list of affected files",
+  "title": "Out-of-bounds labels in the DJI ROCO dataset: partial list of affected files",
   "orig": "【交流帖】大疆数据集标注似有误",
   "url": "https://bbs.robomaster.com/article/7078",
   "cat": "vision/datasets",
   "kind": "thread",
-  "desc": "Lists annotation XML files in DJI ROCO, including the South China regional set, whose bounding boxes run outside the image (for example, a negative y value). Clip or filter these boxes before training.",
+  "desc": "Partial list of annotation XML files in DJI ROCO, including the South China regional set, whose bounding boxes run outside the image. The example shown is an 'ignore' box with a y value of -3.7.",
   "lang": "zh",
   "season": 2020
  },
