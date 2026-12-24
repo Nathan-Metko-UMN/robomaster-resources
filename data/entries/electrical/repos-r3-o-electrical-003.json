@@ -8,32 +8,26 @@
    "tools/debugging"
   ],
   "kind": "tool",
-  "desc": "Go command-line tool (Windows, Linux, macOS) that creates projects, checks config, generates code, builds and flashes firmware. The Windows GUI adds live logs, plots, variable read/write and state machine editing.",
+  "desc": "Command-line tool (Windows, Linux, macOS) that creates projects, checks config, generates code, builds, flashes and reads or writes variables. Windows GUI adds live plots and state machine editing. Works with the EGA-Forge framework.",
   "team": "RobotEGA (Fudan University)",
   "lang": "zh",
-  "license": "Apache-2.0",
-  "files": [
-   {
-    "name": "EGA-Forge firmware framework",
-    "url": "https://github.com/Fudan-RobotEGA/EGA-Forge"
-   }
-  ]
+  "license": "Apache-2.0"
  },
  {
   "title": "USB IMU module firmware with servo and laser outputs (STM32G431)",
   "orig": "负责陀螺仪与dbus转发的stm32固件",
   "url": "https://github.com/GKD-RM-Lab/ControlHardware-USBIMU",
-  "cat": "electrical/sensors",
+  "cat": "embedded/state-estimation",
   "also": [
-   "embedded/state-estimation"
+   "electrical/sensors"
   ],
   "kind": "code",
-  "desc": "Firmware for an STM32G431CBU6 board with an LSM6DSO IMU and MMC5603 magnetometer. Fuses 9 axes on the MCU and sends Euler angles to a NUC over USB serial at 1 kHz by default. Also drives 4 PWM servos and a laser. Packet format documented.",
+  "desc": "Firmware only, no board files. An STM32G431CBU6 with LSM6DSO IMU and MMC5603 magnetometer runs a 9-axis EKF and sends Euler angles to a NUC over USB serial at 1 kHz by default. Also drives 4 PWM servos and a laser. Packet format given.",
   "team": "GKD (University of Chinese Academy of Sciences)",
   "lang": "zh"
  },
  {
-  "title": "GARY ROS 2 chassis and shooter control packages",
+  "title": "ROS 2 chassis and shooter control packages (GARY)",
   "orig": "gary_chassis / gary_shoot",
   "url": "https://github.com/GMasterEmbeddedGroup/gary_chassis",
   "cat": "embedded/chassis-control",
@@ -81,30 +75,18 @@
    "learning/embedded-courses"
   ],
   "kind": "course",
-  "desc": "Staged reading list: STM32 basics with Bilibili video links, small practice projects, PCB design in JLCEDA Pro, soldering, a self-made STM32F103C8T6 board, then PID and cascade control.",
+  "desc": "Study path: STM32 basics with three Bilibili videos, practice projects, PCB design in JLCEDA Pro, soldering, building an STM32F103C8T6 board, then PID and cascade control. Ends with pointers to digital power, FPGA and embedded Linux.",
   "team": "GKD (University of Chinese Academy of Sciences)",
   "lang": "zh"
  },
  {
-  "title": "EC-BSP: C board support package",
+  "title": "EC-BSP: peripheral driver layer for the C board",
   "orig": "EC-BSP",
   "url": "https://github.com/GBU-WANDER-RM/ec-bsp",
   "cat": "embedded/drivers",
   "kind": "code",
-  "desc": "C peripheral layer kept in a C-Board folder. Covers UART, timers, SPI, CAN, flash, USB CDC, LED and microsecond delay with shared error codes. ADC and watchdog support is reserved for later use. Code comments are partly AI-generated.",
-  "team": "WANDER (GBU)",
+  "desc": "C peripheral library, apparently for the RoboMaster C board; the README names no chip. Covers UART, timers, SPI, CAN, flash, USB CDC, LED and microsecond delay. ADC and watchdogs are reserved for later use. Comments added by AI.",
+  "team": "WANDER (Great Bay University)",
   "lang": "zh"
- },
- {
-  "title": "dora-rtos: bridge between Dora on Linux and an RTOS core",
-  "url": "https://github.com/dora-rs/dora-rtos",
-  "cat": "embedded/frameworks",
-  "also": [
-   "electrical/communication"
-  ],
-  "kind": "code",
-  "desc": "no_std Rust and C99 SDK plus a Linux bridge node, for running hard real-time control on an RTOS core beside Dora. Uses shared memory or RPMsg, with a watchdog. Has an RK3588 FreeRTOS example and a no-hardware demo.",
-  "lang": "en",
-  "license": "Apache-2.0"
  }
 ]

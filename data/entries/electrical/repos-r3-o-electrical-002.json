@@ -40,7 +40,7 @@
    "learning/robotics-courses"
   ],
   "kind": "template",
-  "desc": "Docker-based ROS 2 workspace template, forked from athackst/vscode_ros2_workspace. Setup steps cover Windows (WSL2) and Linux, plus usbipd-win passthrough so industrial cameras and serial ports work inside the container.",
+  "desc": "Docker-based ROS 2 workspace template with CUDA in the image, forked from athackst/vscode_ros2_workspace. Covers Windows (WSL2) and Linux setup, plus usbipd-win passthrough for industrial cameras and serial ports on WSL.",
   "team": "Cygnomatic (Beijing University of Posts and Telecommunications)",
   "lang": "both",
   "license": "Apache-2.0",
@@ -60,9 +60,10 @@
   "url": "https://github.com/DDTRobot/diablo_ros2",
   "cat": "embedded/balance-control",
   "kind": "code",
-  "desc": "Vendor C++ interface that controls Direct Drive Technology's DIABLO robot over serial from a Raspberry Pi or Horizon X3 Pi. Targets ROS 2 Foxy and includes interface and visualization packages. Needs the commercial robot.",
+  "desc": "Vendor C++ SDK for Direct Drive's DIABLO over serial, for ROS 2 Foxy on Raspberry Pi or Horizon X3 Pi. Topics command speed, height, pitch and roll and return IMU, motor and battery data. Includes RViz and Gazebo parts.",
   "lang": "both",
   "license": "Apache-2.0",
+  "access": "Made for the commercial DIABLO robot",
   "files": [
    {
     "name": "English README",
@@ -71,10 +72,6 @@
    {
     "name": "DIABLO development manual",
     "url": "https://diablo-sdk-docs.readthedocs.io/en/latest/index.html"
-   },
-   {
-    "name": "ROS 1 SDK",
-    "url": "https://github.com/DDTRobot/diablo-sdk-v1"
    }
   ]
  },
@@ -91,7 +88,7 @@
   "files": [
    {
     "name": "English README",
-    "url": "https://github.com/DDTRobot/p10-ros2-node/blob/main/README_EN.md"
+    "url": "https://github.com/DDTRobot/p10-ros2-node/blob/ros2_control/README_EN.md"
    }
   ]
  },

@@ -5,7 +5,7 @@
   "url": "https://oshwhub.com/ltyxh/psp-zhan-dui-duo-xiang-chao-dian",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "PCB project run on a robot, with a technical report listed as an attachment and firmware on GitHub. Warns builders to match the ADC reference (REF3033 or REF3030) to dcdc.h, and recommends SMT assembly over hand soldering.",
+  "desc": "Board run on a robot and listed as 1200 W in its forum post, with a technical report attached and firmware on GitHub. Match the ADC reference (REF3033 or REF3030) to dcdc.h. The author advises SMT assembly over hand soldering.",
   "team": "Pacific Spirit (University of British Columbia)",
   "lang": "zh",
   "license": "GPL 3.0",
@@ -59,24 +59,6 @@
   ]
  },
  {
-  "title": "RM2024 7S3P supercapacitor pack with BW6103 balancing",
-  "orig": "RM2024群星战队7S3V1890J超级电容组",
-  "url": "https://oshwhub.com/rmqun-xing-zhan-dui-ying-jian-zu/chao-ji-dian-rong-zu",
-  "cat": "electrical/supercapacitors",
-  "kind": "hardware",
-  "desc": "1890 J pack of 3 V 60 F cells, 7 in series, as used in RM2024. BW6103 chips drive external MOSFETs to bleed about 3 A per cell. Explains MOSFET and resistor choice, NTC placement and an aluminum-PCB heatsink clamp.",
-  "team": "Qunxing (Guilin University of Technology)",
-  "lang": "zh",
-  "license": "CC BY 4.0",
-  "season": 2024,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/43367"
-   }
-  ]
- },
- {
   "title": "10-cell supercapacitor module with BW6101 balancing",
   "orig": "RM超级电容模组",
   "url": "https://oshwhub.com/Skyline1989/rm-chao-ji-dian-rong-mu-zu",
@@ -103,7 +85,7 @@
   "url": "https://oshwhub.com/ylllllla/chao-ji-dian-rong-jun-heng-jun-ya-ban",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "A Robocon alumnus shares a board for a 9-cell 2.7 V 60 F pack with BW6101 and AO4402. The notes cover sizing, BQ24640 charging and INA226 sensing, and compare supercap designs from several RoboMaster teams.",
+  "desc": "Balancing board from a Robocon alumnus. The long notes cover supercap basics, sizing, BW6101 balancing, BQ24640 charging and INA226 sensing, and compare designs from several RoboMaster teams, including Shenzhen University.",
   "lang": "zh",
   "license": "GPL 3.0"
  },
@@ -134,9 +116,9 @@
   "title": "Open bidirectional four-switch power supply with STM32G474",
   "orig": "基于STM32G474的数字电源",
   "url": "https://oshwhub.com/uf4over/shu-zi-dian-yuan",
-  "cat": "electrical/supercapacitors",
+  "cat": "electrical/power",
   "also": [
-   "electrical/power"
+   "electrical/supercapacitors"
   ],
   "kind": "hardware",
   "desc": "Lab supply rated 5 to 75 V in and 0.5 to 75 V out at 10 A. Power board, control firmware, STM32H743 display unit and PC tool are all open. Not a RoboMaster project, but uses the same topology as many supercap boards.",
@@ -150,74 +132,6 @@
    {
     "name": "BOM, Gerber and EDA downloads",
     "url": "https://update.hepi.ng/downloads"
-   }
-  ]
- },
- {
-  "title": "MP2980 35 mm buck-boost module for the onboard computer",
-  "orig": "MP2980超小BUCK-BOOST升降压模块",
-  "url": "https://oshwhub.com/fengl/mp2980-ultra-small-buck-boost",
-  "cat": "electrical/power",
-  "also": [
-   "parts/compute"
-  ],
-  "kind": "hardware",
-  "desc": "Four-switch converter that replaces the bulky potted bricks used to power a NUC. 6 to 36 V in, 0.5 to 28 V out, up to 10 A. Measured 98.1% peak efficiency and 77 mVpp ripple at 20 V 7 A. Holes fit a heatsink.",
-  "team": "Langya (Huazhong University of Science and Technology)",
-  "lang": "zh",
-  "license": "GPL 3.0",
-  "star": true,
-  "season": 2025,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/376777"
-   }
-  ]
- },
- {
-  "title": "MP9931 high-power buck module for drone and 12 V loads",
-  "orig": "MP9931大功率降压模块",
-  "url": "https://oshwhub.com/fengl/mp9931-power-module",
-  "cat": "electrical/power",
-  "also": [
-   "mechanical/drone"
-  ],
-  "kind": "hardware",
-  "desc": "Steps a 48 V drone battery down to 24 V, or 24 V to 12 V for hobby friction-wheel motors. 7 to 60 V in, above 15 A out, 97% peak efficiency. Explains the inductor, MOSFET and capacitor choices and lists test data.",
-  "team": "Langya (Huazhong University of Science and Technology)",
-  "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
-  "season": 2025,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/716333"
-   },
-   {
-    "name": "Copy in the MPS group",
-    "url": "https://oshwhub.com/mps-core-source-square/mp9931-power-module"
-   }
-  ]
- },
- {
-  "title": "LM5148 48 V to 24 V converter for the drone, 31 g",
-  "orig": "48V-24V降压模块",
-  "url": "https://oshwhub.com/eda_grfvilyhv/project_bqnjfxqj",
-  "cat": "electrical/power",
-  "also": [
-   "mechanical/drone"
-  ],
-  "kind": "hardware",
-  "desc": "Takes 30 to 60 V in and gives 24 V at 15 A or more. Measured 98.2% peak efficiency and 100 mVpp ripple at 15 A. With a 40 mm fan it stayed at 63.4 C after 30 minutes at 15 A. The author reports stable use on the drone.",
-  "team": "Helios (Southwest Jiaotong University)",
-  "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1884203"
    }
   ]
  },
@@ -251,52 +165,6 @@
   "license": "CC BY-SA 4.0"
  },
  {
-  "title": "MP2980 computer supply with fan header, 5x5 cm",
-  "orig": "MP2980GR_upgrade_2025",
-  "url": "https://oshwhub.com/tanjunyi/mp2980gr_upgrade_2-0_jlc_no",
-  "cat": "electrical/power",
-  "also": [
-   "parts/compute"
-  ],
-  "kind": "hardware",
-  "desc": "Smaller version of the team's earlier 6x6 cm supply, used at a regional event with no faults reported. XT30 in and out, status LEDs and a 24 V fan header. The forum post rates it at 19 V 6.8 A.",
-  "team": "HERO (Harbin Institute of Technology, Weihai)",
-  "lang": "zh",
-  "license": "GPL 3.0",
-  "season": 2025,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/716396"
-   },
-   {
-    "name": "2024 version, 19 V 8 A",
-    "url": "https://bbs.robomaster.com/article/43211"
-   }
-  ]
- },
- {
-  "title": "TMI3351 mini PC regulator, 10 g and about 8 RMB",
-  "orig": "低成本轻量化的Mini PC稳压模块",
-  "url": "https://oshwhub.com/vincent27/wen-ya-kai-yuan-ban",
-  "cat": "electrical/power",
-  "also": [
-   "parts/compute"
-  ],
-  "kind": "hardware",
-  "desc": "Buck regulator measuring 19x48 mm, 19 to 32 V in and 19 V out at up to 120 W. Good for tight robots and drones. It can only step down, so output may sag when a 6S battery is nearly empty.",
-  "team": "Dream Wing (Harbin Engineering University)",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2025,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/714423"
-   }
-  ]
- },
- {
   "title": "MP2980 computer supply, 19 V at 12.5 A, used at Robocon",
   "orig": "[已验证]MP2980电脑供电模块",
   "url": "https://oshwhub.com/roboticlib/dian-nao-gong-dian",
@@ -314,23 +182,6 @@
    {
     "name": "Forum post",
     "url": "https://bbs.robomaster.com/article/557308"
-   }
-  ]
- },
- {
-  "title": "MP5048 soft-start and power protection module",
-  "orig": "MP5048电源保护模块",
-  "url": "https://oshwhub.com/roboticlib/mp5048-mo-kuai",
-  "cat": "electrical/power",
-  "kind": "hardware",
-  "desc": "Small e-fuse board for 12 to 24 V lines up to 12 A, with soft start and overvoltage, overcurrent and overheat cutoff. Meant to stop the newer RoboMaster smart battery tripping on inrush. Gives resistor values for a 15 A limit.",
-  "team": "RobotIC Lab (South China University of Technology)",
-  "lang": "zh",
-  "license": "GPL 3.0",
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/555566"
    }
   ]
  },
@@ -357,7 +208,7 @@
   ]
  },
  {
-  "title": "LiteBMS: 6S battery protection board rated for 50 A",
+  "title": "LiteBMS: 6S battery protection board tested at 50 A",
   "orig": "【Lite Series】LiteBMS!轻量化的电池管理系统！",
   "url": "https://oshwhub.com/asuka111a/litebms_rcversion",
   "cat": "electrical/power",
@@ -384,54 +235,6 @@
   "season": 2026
  },
  {
-  "title": "USTC 1 kHz power sampling board with CAN, UART and USB",
-  "orig": "RM2026 中科大RoboMaster功率采样板",
-  "url": "https://oshwhub.com/trojan/DC24powermeter",
-  "cat": "electrical/debug-tools",
-  "also": [
-   "embedded/chassis-control"
-  ],
-  "kind": "hardware",
-  "desc": "STM32F302 and INA240 board that logs voltage, current and power at 1 kHz, including negative current. The team used it to fit a power model for the M3508 motor, which chassis power limiting needs.",
-  "team": "RoboWalker (University of Science and Technology of China)",
-  "lang": "zh",
-  "license": "CC BY-NC 4.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Firmware (GitHub)",
-    "url": "https://github.com/yssickjgd/robowalker_2025_power_sampler"
-   },
-   {
-    "name": "Video: single motor power model",
-    "url": "https://www.bilibili.com/video/BV1tyfdY4ERb"
-   }
-  ]
- },
- {
-  "title": "Wireless power switch and meter with remote e-stop",
-  "orig": "无线开关功率计ProV2",
-  "url": "https://oshwhub.com/qingmeijiupiao/project_phmzrmtz",
-  "cat": "electrical/debug-tools",
-  "also": [
-   "team-admin/safety"
-  ],
-  "kind": "hardware",
-  "desc": "Inline XT60 module that measures power and cuts it by radio when a robot runs away. ESP32-C6, CAN, web page, short-circuit check and black-box log. Holds 30 A for long runs. The first version was used at Robocon 2024.",
-  "lang": "zh",
-  "license": "MIT",
-  "files": [
-   {
-    "name": "First Pro version, no longer maintained",
-    "url": "https://oshwhub.com/qingmeijiupiao/wu-xian-kai-guan-gong-lv-ji-v6"
-   },
-   {
-    "name": "Basic version with remote switch designs",
-    "url": "https://oshwhub.com/qingmeijiupiao/wireless-switching-power-meter"
-   }
-  ]
- },
- {
   "title": "XT30 and CAN distribution board that fits C board holes",
   "orig": "XT30 CAN 分线板",
   "url": "https://oshwhub.com/alipoi/xt30can-distribution-board",
@@ -445,116 +248,6 @@
   "license": "GPL 3.0"
  },
  {
-  "title": "Gimbal center board for a 12-wire slip ring",
-  "orig": "云台中心板（12路滑环方案）",
-  "url": "https://oshwhub.com/mrobot-hardware-group/12-lu-hua-huan-_-yun-tai-zhong-xin-ban",
-  "cat": "electrical/wiring",
-  "also": [
-   "electrical/power",
-   "mechanical/gimbal"
-  ],
-  "kind": "hardware",
-  "desc": "Splits 24 V into fused outputs for the computer, C board, gimbal motors and shooter. Referee signals switch the gimbal and shooter relays. Carries one CAN and one UART line with ESD protection. Costs about 25 RMB to build.",
-  "team": "MOVE (Qingdao University of Technology)",
-  "lang": "zh",
-  "license": "GPL 3.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1315877"
-   }
-  ]
- },
- {
-  "title": "RM2026 unguided dart power module with serial color setting",
-  "orig": "RM26无控镖电源管理模块",
-  "url": "https://oshwhub.com/sun.xie/project_tbfmtvsb",
-  "cat": "mechanical/dart",
-  "also": [
-   "electrical/power"
-  ],
-  "kind": "hardware",
-  "desc": "IP5306 board that charges a 400 mAh cell, shows charge level and feeds the dart head 5 V. Includes an STM32 or CW32 serial tool design that sets the team color, with the command bytes. Lasts about 20 minutes with the head lit.",
-  "team": "Passion (Nanchang University)",
-  "lang": "zh",
-  "license": "GPL 3.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1883513"
-   }
-  ]
- },
- {
-  "title": "Unguided dart power board with TP5400 and USB serial",
-  "orig": "RoboMaster26无控镖带串口主控",
-  "url": "https://oshwhub.com/steve76427/26-wu-kong-biao-zhu-kong",
-  "cat": "mechanical/dart",
-  "also": [
-   "electrical/power"
-  ],
-  "kind": "hardware",
-  "desc": "RM2026 dart board with TP5400 battery charging, a low-battery light and USB to half-duplex serial on one PCB. Costs about 30 RMB to build. Documentation is brief, and the author says the layout could be improved.",
-  "team": "Zhuyan (Beijing University of Posts and Telecommunications)",
-  "lang": "zh",
-  "license": "CC BY-SA 4.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1428439"
-   },
-   {
-    "name": "Low-battery indicator it reuses",
-    "url": "https://oshwhub.com/micespring/li-dian-chi-di-dian-liang-zhi-sh"
-   }
-  ]
- },
- {
-  "title": "RM2025 dart power board with magnetic switch",
-  "orig": "四川大学火锅战队飞镖电源板开源",
-  "url": "https://oshwhub.com/flxi/scurm2025-hotpot-dart-power",
-  "cat": "mechanical/dart",
-  "also": [
-   "electrical/power"
-  ],
-  "kind": "hardware",
-  "desc": "24x30 mm board turned on and off by waving a magnet over a Hall sensor. Boosts to 5 V, charges over USB-C and cuts off on low battery. Runs the dart head for about 20 minutes; faults can appear after long storage uncharged.",
-  "team": "Hotpot (Sichuan University)",
-  "lang": "zh",
-  "license": "GPL 3.0",
-  "season": 2025,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/714435"
-   }
-  ]
- },
- {
-  "title": "MP2480 LED driver for glow projectile charging",
-  "orig": "RM2026-MP2480荧光充能驱动",
-  "url": "https://oshwhub.com/supervisor-jerry-bite/project_onemxqhr",
-  "cat": "electrical/power",
-  "also": [
-   "mechanical/shooter"
-  ],
-  "kind": "hardware",
-  "desc": "Cheap replacement for the official driver that lights fluorescent projectiles. 26x14 mm, up to 3 A constant current straight from a 6S battery, under 5 RMB in parts. Check polarity, since its plug wiring differs from the official lamp.",
-  "team": "VANGUARD (South China Normal University, Foshan)",
-  "lang": "zh",
-  "license": "CC BY-NC 4.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1884465"
-   }
-  ]
- },
- {
   "title": "Glow projectile charging lamp compatible with the official one",
   "orig": "RoboMaster荧光充能模块",
   "url": "https://oshwhub.com/ylj2000/bullet_charge",
@@ -566,27 +259,6 @@
   "desc": "LED board that charges fluorescent projectiles and is described as fully compatible with DJI's module. Needs a heatsink when mounted on 3D-printed parts, but not on metal parts. Little other documentation.",
   "lang": "zh",
   "license": "Public Domain"
- },
- {
-  "title": "VESC_TINY sensorless FOC driver for friction wheels",
-  "orig": "RM2026-VESC_TINY",
-  "url": "https://oshwhub.com/supervisor-jerry-bite/vesc",
-  "cat": "electrical/motor-drivers",
-  "also": [
-   "mechanical/shooter"
-  ],
-  "kind": "hardware",
-  "desc": "VESC 6 based ESC, 38.5x28.5 mm and under 30 RMB, used on infantry and drone shooters in RMUC 2026. Lists matching firmware, a setup guide, a CAN example and settings for Snail 2400KV and 2212 motors. No sensor support yet.",
-  "team": "VANGUARD (South China Normal University, Foshan)",
-  "lang": "zh",
-  "license": "CC BY-SA 4.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1884467"
-   }
-  ]
  },
  {
   "title": "Bench holder for the TB47 battery",
@@ -606,17 +278,7 @@
   "url": "https://oshwhub.com/eda_rgionugl/mps-power-48v-zhuan-12-24v-350w_copy",
   "cat": "electrical/power",
   "kind": "hardware",
-  "desc": "MPS robot challenge entry that turns 48 V into 12 V 20 A, 24 V 8 A and 5 V 5 A with MP9931 and MP4317. Pins solder straight onto a main board. Not a RoboMaster project; build cost is about 130 RMB.",
-  "lang": "zh",
-  "license": "GPL 3.0"
- },
- {
-  "title": "MP9931 360 W buck reference module",
-  "orig": "24V 48V输入，360W降压模块-MP993X",
-  "url": "https://oshwhub.com/fay_he/dcdc-mo-kuai-mp9931-48v-zhuan-24v-15a-can-kao-she-ji-fay",
-  "cat": "electrical/power",
-  "kind": "hardware",
-  "desc": "General reference design for 24 V to 12 V or 48 V to 24 V at 15 A peak, with efficiency of 97.1% and 95.9%. Includes thermal images and ripple plots. Not a RoboMaster project; costs about 55 RMB to build.",
+  "desc": "MPS robot challenge entry that turns 48 V into 12 V 20 A, 24 V 8 A and 5 V 5 A with MP9931 and MP4317. Pins solder onto a main board. Not a RoboMaster project. Only the hardware is finished, and some tests are still pending.",
   "lang": "zh",
   "license": "GPL 3.0"
  }

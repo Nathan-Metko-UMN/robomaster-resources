@@ -1,6 +1,6 @@
 [
  {
-  "title": "SCNU 2026 chassis power control for M3508 motors without a supercap",
+  "title": "SCNU 2026 chassis power limiting code for M3508 motors",
   "orig": "2026_Power_Control",
   "url": "https://github.com/SCNU-Vanguard/2026_Power_Control",
   "cat": "embedded/chassis-control",
@@ -64,7 +64,7 @@
   "url": "https://github.com/robomasterhkust/RMInfantry2018",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "C firmware for three 2018 robots on ChibiOS rather than FreeRTOS. The infantry repo is gimbal only, with branches for ADIS16470 and older ADIS16425 IMU boards. The hero repo has gimbal and chassis folders. READMEs cover ChibiStudio setup.",
+  "desc": "C firmware for three 2018 robots, built on the ChibiOS RTOS. The infantry repo is gimbal only, with branches for ADIS16470 and older ADIS16425 IMU boards. The hero repo has gimbal and chassis folders. READMEs cover ChibiStudio setup.",
   "team": "HKUST RoboMaster Team (Hong Kong University of Science and Technology)",
   "lang": "en",
   "season": 2018,
@@ -80,21 +80,15 @@
   ]
  },
  {
-  "title": "Virginia Tech 2022 infantry firmware for STM32F4",
+  "title": "Virginia Tech 2022 infantry firmware for the DJI Type C board",
   "orig": "Inf_22",
   "url": "https://github.com/RoboGrinder-at-Virginia-Tech/Inf_22",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "C firmware on STM32F4 HAL and FreeRTOS, with Keil MDK-ARM and CubeMX projects. README explains gyro, gimbal and chassis motor ID calibration by remote stick gestures, and an OLED that shows offline modules. Last push August 2024.",
+  "desc": "C firmware on STM32F407 HAL and FreeRTOS, with Keil and CubeMX projects. Chinese README explains gyro, gimbal and chassis motor ID calibration by remote stick gestures, plus OLED, buzzer and USB fault alerts. English readme is empty.",
   "team": "RoboGrinder (Virginia Tech)",
-  "lang": "both",
-  "season": 2022,
-  "files": [
-   {
-    "name": "English readme",
-    "url": "https://github.com/RoboGrinder-at-Virginia-Tech/Inf_22/blob/main/doc/en/readme.md"
-   }
-  ]
+  "lang": "zh",
+  "season": 2022
  },
  {
   "title": "Owltech FreeRTOS application template with Docker build",
@@ -112,7 +106,7 @@
   "url": "https://github.com/RobomasterOwltech/baseProjects",
   "cat": "embedded/tutorials",
   "kind": "code",
-  "desc": "Small C practice projects, mostly for the Nucleo-H745ZI board: IMU, accelerometer, ADC, I2C LCD, ultrasonic sensor, keypad and joystick chassis movement. The README is only a few lines and the repo is archived.",
+  "desc": "C templates for setting up single peripherals, mostly on the Nucleo-H745ZI board. Folders cover IMU, accelerometer, ADC, I2C LCD, ultrasonic sensor, keypad and joystick chassis movement. README is a few lines; archived in March 2025.",
   "team": "Owltech",
   "lang": "en"
  },
@@ -125,7 +119,7 @@
    "team-admin/knowledge"
   ],
   "kind": "article",
-  "desc": "One-page team standard from 2020 covering version numbers, changelog format, file and folder layout, header file sections, config files and variable naming. A usable starting point for writing your own firmware style rules.",
+  "desc": "Team standard from 2020 covering version numbers, changelog format, file layout, header sections, naming of variables, functions and macros, comments, and class rules such as no use of new. Control algorithm and git sections are empty.",
   "team": "JiaoLong (Shanghai Jiao Tong University)",
   "lang": "zh"
  },
@@ -135,7 +129,7 @@
   "url": "https://github.com/SMBU-PolarBear-Robotics-Team/teleop_gimbal_keyboard",
   "cat": "tools/debugging",
   "kind": "tool",
-  "desc": "Python node for ROS 2 Humble on Ubuntu 22.04 that turns key presses into gimbal position messages (pb_rm_interfaces GimbalCmd). The robot is chosen by namespace. Needs the team's message package, pulled in through vcstool.",
+  "desc": "Python node for ROS 2 Humble on Ubuntu 22.04 that turns key presses into gimbal pose commands, published as the team's pb_rm_interfaces GimbalCmd message. The robot is chosen by namespace; dependencies are imported with vcstool.",
   "team": "PolarBear (Shenzhen MSU-BIT University)",
   "lang": "both",
   "license": "Apache-2.0",

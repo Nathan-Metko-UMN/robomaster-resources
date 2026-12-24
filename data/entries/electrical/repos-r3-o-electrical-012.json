@@ -9,7 +9,7 @@
    "embedded/drivers"
   ],
   "kind": "tool",
-  "desc": "Rust GUI plus Embassy firmware for the DAMIAO DM-MC-02 (STM32H723). Plots bus load, packet loss and motor speed on one CAN and two CAN FD buses, and logs CSV. Covers DJI, DAMIAO and LingKong motors. Prebuilt apps for Windows, macOS, Linux.",
+  "desc": "Rust GUI plus Embassy firmware for the DAMIAO DM-MC-02 (STM32H723). Shows live bus load, packet loss and motor speed, with CSV logs. One classic CAN bus takes DJI, DAMIAO and LingKong motors; two CAN FD buses take DAMIAO only.",
   "team": "Trident RoboMaster",
   "lang": "both",
   "license": "Apache-2.0 / MIT",
@@ -49,37 +49,6 @@
   "season": 2023
  },
  {
-  "title": "Triton Robotics Zephyr RTOS firmware for infantry, hero and sentry",
-  "orig": "TR-zephyr",
-  "url": "https://github.com/Triton-Robotics/TR-zephyr",
-  "cat": "embedded/robot-code",
-  "also": [
-   "embedded/frameworks"
-  ],
-  "kind": "code",
-  "desc": "C++ firmware on Zephyr with a shared core and separate Infantry, Hero, Sentry and Testbench builds. The English README covers SDK setup on WSL, Linux and Mac, make-based build and flash, clangd, and J-Link with Ozone debugging.",
-  "team": "Triton Robotics (UC San Diego)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Mac setup guide",
-    "url": "https://github.com/Triton-Robotics/TR-zephyr/blob/main/.md/macSetUp.md"
-   },
-   {
-    "name": "Ozone debugger setup",
-    "url": "https://github.com/Triton-Robotics/TR-zephyr/blob/main/.md/OzoneSetUp.md"
-   },
-   {
-    "name": "Robot folders",
-    "url": "https://github.com/Triton-Robotics/TR-zephyr/tree/main/robots"
-   },
-   {
-    "name": "Shared core",
-    "url": "https://github.com/Triton-Robotics/TR-zephyr/tree/main/core"
-   }
-  ]
- },
- {
   "title": "Tongji SuperPower 2025 hero firmware, friction-wheel and pneumatic versions",
   "orig": "2025狗雄新仓库",
   "url": "https://github.com/TongjiSuperPower/2025_HERO_DOG",
@@ -89,13 +58,13 @@
    "mechanical/hero"
   ],
   "kind": "code",
-  "desc": "STM32 C firmware (CubeMX, Keil, FreeRTOS) for the team's 2025 hero, with a separate guide to using the friction-wheel shooter. An earlier repo and a refactor for a pneumatic hero are linked. The README only covers Git workflow.",
+  "desc": "STM32 C firmware (CubeMX, Keil, FreeRTOS) for the 2025 hero. The shooter note is short: wiring for two 3508 motors plus remote switch positions. The pneumatic repo lists its feeder, cylinder and quick-exhaust valve states.",
   "team": "SuperPower (Tongji University)",
   "lang": "zh",
   "season": 2025,
   "files": [
    {
-    "name": "Friction-wheel shooter guide",
+    "name": "Friction-wheel wiring and remote note",
     "url": "https://github.com/TongjiSuperPower/2025_HERO_DOG/blob/main/%E6%91%A9%E6%93%A6%E8%BD%AE%E5%8F%91%E5%B0%84%E6%9C%BA%E6%9E%84%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md"
    },
    {
@@ -105,6 +74,10 @@
    {
     "name": "Pneumatic hero refactor",
     "url": "https://github.com/TongjiSuperPower/2025_Reconstruct_PNEUMATIC"
+   },
+   {
+    "name": "Pneumatic shooter state notes",
+    "url": "https://github.com/TongjiSuperPower/2025_Reconstruct_PNEUMATIC/blob/main/%E9%87%8D%E6%9E%84%E6%AF%94%E5%AF%B9.md"
    }
   ]
  },
@@ -116,7 +89,7 @@
   "also": [
    "team-admin/training"
   ],
-  "kind": "course",
+  "kind": "code",
   "desc": "Example projects by chapter: GPIO, timers, FreeRTOS, USART, CAN, PID and INS, using CubeMX-generated CMake projects. Includes the DJI Development Board Type C manual (PDF). The 2024 demo has FreeRTOS LED, servo and motor tasks.",
   "team": "SuperPower (Tongji University)",
   "lang": "zh",
@@ -125,6 +98,10 @@
    {
     "name": "2024 recruit demo",
     "url": "https://github.com/TongjiSuperPower/SP_Recruit_Demo"
+   },
+   {
+    "name": "DJI Type C board manual (PDF, Chinese)",
+    "url": "https://github.com/TongjiSuperPower/2025_Basics/blob/main/RoboMaster%20%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf"
    }
   ]
  },
@@ -142,7 +119,7 @@
   "lang": "zh"
  },
  {
-  "title": "LarkAI: self-hosted team task board synced with Feishu",
+  "title": "LarkAI: self-hosted team task board synced with Feishu (Lark)",
   "orig": "RoboMaster Research Hub",
   "url": "https://github.com/trident-rm/LarkAI",
   "cat": "tools/team-software",
@@ -150,7 +127,7 @@
    "team-admin/project-management"
   ],
   "kind": "tool",
-  "desc": "Rust/Axum and React web app that pulls Feishu tasks, Bitable records and calendar events into personal task lists, a team board, a dependency graph and an overdue/blocked overview.",
+  "desc": "Rust/Axum and React web app that pulls Feishu tasks, Bitable tables and calendar events into personal lists, a team board, a dependency graph and an overdue/blocked overview. Docker and SQLite; a demo mode runs without Feishu.",
   "team": "Trident RoboMaster",
   "lang": "en",
   "access": "Live sync needs a Feishu app and credentials",

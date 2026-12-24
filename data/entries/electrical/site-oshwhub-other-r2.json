@@ -117,7 +117,7 @@
    "mechanical/field-props"
   ],
   "kind": "hardware",
-  "desc": "Hit-detection board meant to replace the official AM02 and AM12 armor modules in practice. Repo holds PCB, schematic and documents. The forum post describes a sandwich of 3 mm fiberglass panels around strain gauges.",
+  "desc": "Low-budget hit-detection board that imitates the AM02 and AM12 armor modules for practice. Repo has PCB, schematic and documents, no firmware folder; the author calls it unfinished. Strain gauges sit between 3 mm fiberglass panels.",
   "lang": "zh",
   "license": "MIT",
   "season": 2022,
@@ -203,7 +203,7 @@
   "url": "https://oshwhub.com/clickovo/mini-armor",
   "cat": "team-admin/media",
   "kind": "hardware",
-  "desc": "Giveaway board from the 2025 RMUL Fujian stop: coin cell, three-way switch and 12 LEDs in 0603. A linked MicroPython repo describes a WS2812 plate with a vibration sensor for hit detection.",
+  "desc": "Giveaway board based on the team's 2025 RMUL Fujian handout: coin cell, three-way switch, 12 LEDs and a 3D-print file. Lights only, no hit detection. A linked MicroPython repo covers a WS2812 plate with a vibration sensor.",
   "team": "District46",
   "lang": "zh",
   "license": "CC BY-NC-SA 3.0",
@@ -285,9 +285,9 @@
   "title": "MP2480 driver for fluorescent projectile charging",
   "orig": "【RM2026-MP2480小体积荧光充能驱动开源】华南师范大学（佛山）-VANGUARD战队",
   "url": "https://oshwhub.com/supervisor-jerry-bite/project_onemxqhr",
-  "cat": "mechanical/shooter",
+  "cat": "electrical/power",
   "also": [
-   "electrical/power"
+   "mechanical/shooter"
   ],
   "kind": "hardware",
   "desc": "26 x 14 mm LED driver that replaces the official projectile-charging driver for under 5 RMB. Up to 3 A constant current from a 6S battery. Add a heatsink above 2 A, and check polarity: its GH1.25 pinout differs from the official one.",
@@ -472,24 +472,6 @@
   ]
  },
  {
-  "title": "RM2020 guided dart: flight code, launcher and ground station",
-  "url": "https://github.com/Nokkxz/RM2020-Dart",
-  "cat": "embedded/dart-drone-control",
-  "also": [
-   "mechanical/dart"
-  ],
-  "kind": "code",
-  "desc": "Dart firmware with camera capture, infrared guidance and PID rudder control, launcher control code, and a Qt Windows ground station that receives flight data over Wi-Fi TCP. English README. The linked PCB page showed no content to guests.",
-  "lang": "en",
-  "season": 2020,
-  "files": [
-   {
-    "name": "PCB page (empty for guests)",
-    "url": "https://oshwhub.com/HALOx/missile_0"
-   }
-  ]
- },
- {
   "title": "RM2027 drone light board (test version)",
   "orig": "RM27吾仁基灯板-纯验证板-开源",
   "url": "https://oshwhub.com/helloworld-hardware-group-of-zhe/project_rlsslyfj",
@@ -656,12 +638,12 @@
   "season": 2025
  },
  {
-  "title": "7S3P supercapacitor bank with balancing board (Qunxing, 2024)",
+  "title": "7-cell 1890 J supercapacitor bank with balancing board (Qunxing, 2024)",
   "orig": "[开源]【RM24-25超级电容组】桂林理工大学-群星战队",
   "url": "https://oshwhub.com/rmqun-xing-zhan-dui-ying-jian-zu/chao-ji-dian-rong-zu",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "1890 J bank of 3 V 60 F cells used in the 2024 season. BW6103 passive balancing with external MOSFETs bleeds about 3 A per cell, and an NTC sits between the center cells. Notes explain MOSFET and resistor choice. About 120 RMB.",
+  "desc": "Seven 3 V 60 F cells in series, used in the 2024 season. BW6103 passive balancing with external MOSFETs bleeds about 3 A per cell, and an NTC sits between the center cells. Notes explain MOSFET and resistor choice. About 120 RMB.",
   "team": "Qunxing (Guilin University of Technology)",
   "lang": "zh",
   "license": "CC BY 4.0",
@@ -674,17 +656,6 @@
   ]
  },
  {
-  "title": "Avalon supercapacitor power manager, KiCad (NUS Calibur)",
-  "url": "https://github.com/YassineBakkali/Avalon_HW",
-  "cat": "electrical/supercapacitors",
-  "kind": "hardware",
-  "desc": "KiCad project, schematic PDF, BOM and STEP model for an STM32G474 bidirectional buck-boost board made for RMUC 2025. English README explains when it charges and discharges and how the roughly 150 kHz loop works. No firmware.",
-  "team": "Calibur Robotics (National University of Singapore)",
-  "lang": "en",
-  "license": "MIT",
-  "season": 2025
- },
- {
   "title": "ZJUI hero and infantry chassis and gimbal PCBs (Altium)",
   "url": "https://github.com/QuokeCola/RobomasterPCBs",
   "cat": "electrical/wiring",
@@ -692,7 +663,7 @@
    "electrical/power"
   ],
   "kind": "hardware",
-  "desc": "Altium schematics and boards, v1 and v2, for hero and infantry chassis and gimbals, joined through the slip ring with a 12-pin connector. Includes M8 connector models and an English README with screenshots.",
+  "desc": "Altium boards, v1 and v2, for hero and infantry chassis and gimbals, linked through the slip ring by a 12-pin connector. The v2 infantry design builds in an ST-Link and CP2102 for remote flashing. English README with screenshots.",
   "team": "ZJUI team (Zhejiang University-UIUC Institute)",
   "lang": "en",
   "season": 2021
@@ -714,15 +685,6 @@
   "season": 2026
  },
  {
-  "title": "Teardown and CAN bus study of the RoboMaster S1",
-  "url": "https://hackaday.io/project/167276-dji-robomaster-s1-hacks",
-  "cat": "s1-ep/hacks",
-  "kind": "article",
-  "desc": "Nine project logs that open the S1's battery, speaker and turret and identify chips on each board, such as the i.MX RT1021, SAME70 and MP6536. A 38 MB logic-analyzer capture of the bus is included. Written in 2019.",
-  "lang": "en",
-  "season": 2019
- },
- {
   "title": "Texas A&M Aimbots PCBWay sponsorship pitch",
   "url": "https://www.pcbway.com/project/sponsor/Texas_A_M_Aimbots_04c3e852.html",
   "cat": "team-admin/finance",
@@ -730,9 +692,10 @@
    "teams/north-america"
   ],
   "kind": "website",
-  "desc": "Public PCB sponsorship request from a US team. Introduces the competition, the team and its robots, then lists the boards it needs, starting with a supercapacitor system. Useful as a model for your own request.",
+  "desc": "Public PCB sponsorship request from October 2025. Introduces the contest, team and robots, then describes four board projects: supercapacitor system, power sensor, Jetson power bypass and breakout boards. Useful as a model.",
   "team": "Aimbots (Texas A&M University)",
-  "lang": "en"
+  "lang": "en",
+  "season": 2026
  },
  {
   "title": "NYU ARC Robotics PCBWay sponsorship pitch",
