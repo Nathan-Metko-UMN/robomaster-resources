@@ -1,0 +1,152 @@
+[
+ {
+  "title": "Triton Robotics autonomy training 3: measure auto-aim pose error in simulation",
+  "url": "https://github.com/Triton-Robotics-Training/TR-Autonomy-3",
+  "cat": "team-admin/training",
+  "also": [
+   "autonomy/simulation",
+   "learning/robotics-courses"
+  ],
+  "kind": "course",
+  "desc": "Exercise in ROS 2 Humble: broadcast tf2 frames, compare SolvePnP armor poses with simulator ground truth, plot x/y/z error in Foxglove, write a launch file. Includes the team's ManiSkill simulator with robot and arena meshes.",
+  "team": "Triton Robotics (UC San Diego)",
+  "lang": "en",
+  "access": "The HuskyBot vision submodule and the Foxglove organization need an invite from the team",
+  "files": [
+   {
+    "name": "Setup guide for Apple silicon Macs",
+    "url": "https://github.com/Triton-Robotics-Training/TR-Autonomy-3/blob/mac-arm64/docs/MAC_SETUP.md"
+   },
+   {
+    "name": "Simulator README",
+    "url": "https://github.com/Triton-Robotics-Training/TR-Autonomy-3/blob/main/src/tr-simulation-maniskill/README.md"
+   }
+  ]
+ },
+ {
+  "title": "FAST-LIO ROS 2 fork for sentry localization",
+  "url": "https://github.com/LihanChen2004/FAST_LIO/tree/ROS2",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 branch of a FAST-LIO fork that its author labels as used for RM sentry localization. Contains config, launch and RViz files. PB_RMSimulation uses it for lidar odometry.",
+  "lang": "en"
+ },
+ {
+  "title": "Gazebo models of the RoboMaster visual tags",
+  "url": "https://github.com/yizhengzhang1/robomaster_visualtag_gazebo",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "code",
+  "desc": "Ready-made Gazebo models of the RoboMaster visual tags, plus a Python script that generates tag models from images at a chosen size. Install by copying the models folder into ~/.gazebo/models.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "season": 2020
+ },
+ {
+  "title": "Venom navigation simulation with MID-360, LiDAR odometry and Nav2",
+  "url": "https://github.com/Venom-Algorithm/venom_nav_simulation",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Gazebo Classic workspace with a simulated Livox MID-360 and IMU for testing Fast-LIO or Point-LIO with Nav2 before using hardware. Includes RMUC 2024 and RMUL 2024 field meshes and a Dockerfile. Started from pb_rm_simulation.",
+  "lang": "en",
+  "license": "MIT",
+  "season": 2026
+ },
+ {
+  "title": "Qingdao University vision and sentry AI code",
+  "url": "https://gitee.com/qsheeeeen/qdu-rm-ai",
+  "cat": "vision/auto-aim",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "C++ code for the robot's onboard computer: OpenCV armor detection and a BehaviorTree.CPP sentry AI, for HIKROBOT cameras. README says only the core vision part is done. One project is meant to serve several robot types.",
+  "team": "Future (Qingdao University)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "season": 2021,
+  "files": [
+   {
+    "name": "GitHub mirror",
+    "url": "https://github.com/qsheeeeen/qdu-rm-ai"
+   }
+  ]
+ },
+ {
+  "title": "FAST-LIVO2 LiDAR-inertial-visual odometry",
+  "url": "https://github.com/hku-mars/FAST-LIVO2",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "C++ odometry and mapping that fuses LiDAR, IMU and camera data, from the hku-mars group. Code was released in January 2025 and the paper was accepted by T-RO. Upstream of the radar_fast_livo2 port.",
+  "lang": "en",
+  "license": "GPL-2.0",
+  "files": [
+   {
+    "name": "FAST-LIVO2 paper",
+    "url": "https://arxiv.org/pdf/2408.14035"
+   },
+   {
+    "name": "Paper on resource-constrained platforms",
+    "url": "https://arxiv.org/pdf/2501.13876"
+   },
+   {
+    "name": "Demo video (YouTube)",
+    "url": "https://youtu.be/6dF2DzgbtlY"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1Ezxge7EEi"
+   }
+  ]
+ },
+ {
+  "title": "Simba Connect: remote desktop tool for robot onboard computers",
+  "url": "https://github.com/simba-robotics/sr-con",
+  "cat": "tools/debugging",
+  "kind": "tool",
+  "desc": "Rust client and robot-side gateway for opening a robot computer's desktop over LAN or one USB cable. Finds robots, checks device identity, forwards RDP and video. Robot side needs systemd Linux; Windows and macOS clients untested.",
+  "team": "Simba Robotics (Heilongjiang University)",
+  "lang": "zh",
+  "license": "GPL-2.0",
+  "access": "No prebuilt releases; build from source",
+  "files": [
+   {
+    "name": "Install and first connection",
+    "url": "https://github.com/simba-robotics/sr-con/blob/main/packaging/INSTALL.md"
+   },
+   {
+    "name": "USB direct link setup",
+    "url": "https://github.com/simba-robotics/sr-con/blob/main/packaging/USB.md"
+   },
+   {
+    "name": "Troubleshooting",
+    "url": "https://github.com/simba-robotics/sr-con/blob/main/docs/troubleshooting.md"
+   },
+   {
+    "name": "Team GitHub organization",
+    "url": "https://github.com/simba-robotics"
+   }
+  ]
+ },
+ {
+  "title": "UCAS SAS RM2025 navigation walkthrough: architecture",
+  "url": "https://www.bilibili.com/video/BV1xPjXzEEUz/",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "Bilibili video in which the team explains its RM2025 navigation system. This part covers the architecture.",
+  "team": "SAS (University of Chinese Academy of Sciences)",
+  "lang": "zh",
+  "season": 2025
+ }
+]
