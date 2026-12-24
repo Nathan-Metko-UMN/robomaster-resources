@@ -45,7 +45,7 @@
    "media/video-tutorials"
   ],
   "kind": "video",
-  "desc": "A 20-minute starter video for North American teams with chapters on the embedded system and the hardware. Links DJI's RoboRTS-Firmware and a chassis fork with its startup checks turned off. Posted March 2020.",
+  "desc": "A 20-minute starter video from ARC Robotics with chapters on the embedded system and the hardware. Links DJI's RoboRTS-Firmware (STM32F427, FreeRTOS, Keil MDK) and a forked chassis branch. Posted March 2020.",
   "lang": "en",
   "files": [
    {
@@ -53,7 +53,7 @@
     "url": "https://github.com/RoboMaster/RoboRTS-Firmware/tree/icra2019"
    },
    {
-    "name": "Fork with checks turned off",
+    "name": "Forked 2019chassis branch",
     "url": "https://github.com/naRobomaster/RoboRTS-Firmware/tree/2019chassis"
    }
   ]
@@ -63,8 +63,10 @@
   "url": "https://www.youtube.com/watch?v=_RH_FfhWMMQ",
   "cat": "vision/prediction-ballistics",
   "kind": "video",
-  "desc": "A 5-minute video on smoothing and predicting solvePnP armor poses. The Python repo uses FilterPy with an 8-state constant-velocity model (position, velocity, yaw, yaw rate) and includes a synthetic test script.",
+  "desc": "A 5-minute video on smoothing and predicting solvePnP armor poses. The Python repo uses FilterPy with an 8-state constant-velocity model (position, velocity, yaw, yaw rate). Tested mostly on synthetic data, not a real robot.",
   "lang": "en",
+  "team": "Purdue RoboMaster VIP team (Purdue University)",
+  "license": "Educational use in the Purdue RoboMaster VIP team",
   "files": [
    {
     "name": "Code: robomaster-ekf-tracker",
@@ -108,9 +110,8 @@
    "media/video-tutorials"
   ],
   "kind": "video",
-  "desc": "Sets up CAN in CubeMX and HAL: bit timing, message filters, then a Nucleo and a Blue Pill exchanging data. A companion part covers loopback mode and filter banks. Project files are free. Useful before driving C620 ESCs.",
+  "desc": "Sets up CAN in CubeMX and HAL: bit timing, filters, then a Nucleo and a Blue Pill exchanging data. The article corrects a filter mask error in the video (use 0x7FF<<5). Runs at 500 kbit/s; C620 ESCs need 1 Mbit/s.",
   "lang": "en",
-  "star": true,
   "files": [
    {
     "name": "Part 1: loopback and filters",
@@ -123,20 +124,6 @@
    {
     "name": "Article and project files",
     "url": "https://controllerstech.com/can-protocol-in-stm32/"
-   }
-  ]
- },
- {
-  "title": "ROS 2 driver for the GM6020 gimbal motor on a Raspberry Pi 5: demo and code",
-  "url": "https://www.youtube.com/watch?v=UEskAxSjQE4",
-  "cat": "embedded/drivers",
-  "kind": "video",
-  "desc": "A 25-second demo of a GM6020 run by a ROS 2 driver on a Raspberry Pi 5 with a CAN hat, with joint states shown live in RViz. The linked rm_motors_ros repo holds the driver.",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Code: rm_motors_ros",
-    "url": "https://github.com/mjforan/rm_motors_ros"
    }
   ]
  },
@@ -204,12 +191,13 @@
    "mechanical/balance-infantry"
   ],
   "kind": "video",
-  "desc": "A 10-minute MATLAB talk on modeling a robot with legs and wheels in Simscape, checking whether a design is feasible, and building the closed-loop control that keeps it upright. Demo files are linked.",
+  "desc": "A 10-minute MATLAB talk on modeling a robot with legs and wheels in Simscape, checking whether a design is feasible, and building the closed-loop control that keeps it upright. Model files need Simulink and Simscape Multibody.",
   "lang": "en",
+  "access": "MathWorks login needed to download the model files",
   "files": [
    {
-    "name": "Demo model files",
-    "url": "https://bit.ly/3E2OFJX"
+    "name": "Simscape model (MATLAB File Exchange)",
+    "url": "https://www.mathworks.com/matlabcentral/fileexchange/116735-modeling-and-control-of-a-wheel-legged-robot"
    }
   ]
  },
@@ -284,8 +272,9 @@
   "url": "https://www.youtube.com/watch?v=Z0n5aLmcRHQ",
   "cat": "vision/deployment",
   "kind": "video",
-  "desc": "A 39-minute code walkthrough of the tensorrt-cpp-api repo. Shows GPU inference on CUDA devices for models with one or many inputs and outputs, plus dynamic batching.",
+  "desc": "A 39-minute code walkthrough from May 2023: GPU inference for models with one or many inputs and outputs, plus dynamic batching. The linked repo now targets TensorRT 10+, CUDA 12 and C++20, so its code may differ from the video.",
   "lang": "en",
+  "license": "MIT (code)",
   "files": [
    {
     "name": "Code: tensorrt-cpp-api",
@@ -330,7 +319,7 @@
     "url": "https://www.youtube.com/watch?v=vPrRsnVQgf4"
    },
    {
-    "name": "2026 series playlist (13 videos)",
+    "name": "2026 playlist: kit robot with swerve",
     "url": "https://www.youtube.com/playlist?list=PL6fCSvDccI_4hV5GMMZN242BE3x3ciCDh"
    }
   ]
@@ -345,14 +334,14 @@
   "kind": "video",
   "desc": "A 53-minute recorded workshop on programming a turret to track a target and fire while the robot drives. It targets FRC robots, but aiming from a moving chassis is the same problem RoboMaster gimbals face.",
   "lang": "en",
-  "access": "Code is shared only through their Discord or by email"
+  "access": "Code link is shared only in their Discord"
  },
  {
-  "title": "Sentry projectile launch simulation in Gazebo with ROS 1",
+  "title": "Sentry projectile launch simulation with ROS 1 Melodic",
   "url": "https://www.youtube.com/watch?v=1s5PBhYt6VQ",
   "cat": "autonomy/simulation",
   "kind": "video",
-  "desc": "A 9-minute video of a simplified RoboMaster sentry firing projectiles in simulation on Ubuntu 18.04 and ROS Melodic. The program files are shared on Google Drive.",
+  "desc": "A 9-minute video of a simplified RoboMaster sentry firing projectiles in simulation on Ubuntu 18.04 and ROS Melodic. The program files are a 13 MB zip on Google Drive.",
   "lang": "en",
   "files": [
    {
@@ -410,8 +399,8 @@
     "url": "https://www.youtube.com/watch?v=zM8rXjg8GGc"
    },
    {
-    "name": "Code on GitHub",
-    "url": "https://github.com/ROBOMASTER-S1"
+    "name": "S1 Python example code",
+    "url": "https://github.com/ROBOMASTER-S1/ROBOMASTER-S1-Python-Examples"
    }
   ]
  },
@@ -424,7 +413,7 @@
    "s1-ep/sdk"
   ],
   "kind": "video",
-  "desc": "A Taiwanese teacher's 2020 videos with the DJI Python SDK. Moves the mecanum chassis while streaming video to OpenCV in another thread, then reads number markers. Another part shows PID aiming in block code.",
+  "desc": "A Taiwanese teacher's 2020 videos with the DJI Python SDK. Moves the mecanum chassis while streaming video to OpenCV in another thread, then reads number markers. Another part covers PID aiming and the KP, KI and KD gains.",
   "lang": "zh",
   "files": [
    {
@@ -440,7 +429,7 @@
     "url": "https://www.youtube.com/watch?v=0Lloh-zWnto"
    },
    {
-    "name": "OpenCV display notes (blog)",
+    "name": "Camera streaming code (blog)",
     "url": "https://anwendeng.blogspot.com/2021/12/robomaster-sdkpythonopencv.html"
    }
   ]
@@ -450,7 +439,7 @@
   "url": "https://www.youtube.com/watch?v=rIiF0I7LT-g",
   "cat": "s1-ep/hacks",
   "kind": "video",
-  "desc": "A 19-minute repair of an S1 that reports no chassis, motor or gimbal connection. Finds the CAN wiring fault with a multimeter; the cause was a loose connector deep inside the gimbal. Shop links are affiliate links.",
+  "desc": "A 19-minute repair of an S1 that reports no chassis connection. Uses a multimeter to find the CAN wiring fault, which turned out to be a loose connector inside the gimbal.",
   "lang": "en"
  }
 ]
