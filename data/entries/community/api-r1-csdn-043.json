@@ -1,0 +1,132 @@
+[
+ {
+  "title": "M3508 CAN feedback parsing and wheel speed PID for a stable chassis",
+  "orig": "从报文解析到PID调参：用RoboMaster电机反馈数据打造稳定底盘控制",
+  "url": "https://blog.csdn.net/weixin_26834815/article/details/160759930",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Decodes rotor angle, speed and current from motor CAN frames, converts units and computes wheel travel, then builds an M3508 speed loop. Covers Kp/Ki/Kd tuning, loop timing, and differential-drive kinematics with measured parameters.",
+  "lang": "zh"
+ },
+ {
+  "title": "Setting the light-bar matching thresholds in armor plate detection",
+  "orig": "调参血泪史：RoboMaster装甲板识别中，灯条匹配的那些阈值到底怎么设？",
+  "url": "https://blog.csdn.net/weixin_33743703/article/details/94173879",
+  "cat": "vision/armor-detection",
+  "kind": "article",
+  "desc": "Explains seven thresholds for pairing light bars, including angle difference, length ratio, distance ratio and x/y offset, and how they interact. Suggests scene-based adjustment, sensitivity tests on data and a small verification network.",
+  "lang": "zh"
+ },
+ {
+  "title": "Engineer robot vision pipeline: calibration, YOLOv5 detection and PnP pose",
+  "orig": "RoboMaster工程机器人视觉系统实战：从标定到PNP解算全流程解析",
+  "url": "https://blog.csdn.net/weixin_33922670/article/details/92324108",
+  "cat": "vision/engineer-vision",
+  "kind": "article",
+  "desc": "Walks through manual exposure, camera calibration, undistortion, digit recognition, YOLOv5 detection, PnP pose solving, coordinate transforms and serial output. Ends with five common faults and how to trace them.",
+  "lang": "zh"
+ },
+ {
+  "title": "Mecanum chassis from kinematics to PID tuning",
+  "orig": "RoboMaster麦轮底盘实战：从运动学建模到PID调参全流程",
+  "url": "https://blog.csdn.net/weixin_34195546/article/details/90662236",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "mechanical/chassis"
+  ],
+  "kind": "article",
+  "desc": "Covers X-pattern wheel layout, assembly checks, inverse kinematics and wheel speed conversion, then speed-loop PID with filtering and integral limits.",
+  "lang": "zh"
+ },
+ {
+  "title": "Driving an M3508 over CAN with STM32CubeMX and HAL",
+  "orig": "STM32CubeMX + HAL库实战：手把手教你用CAN总线控制RoboMaster M3508电机",
+  "url": "https://blog.csdn.net/weixin_30790841/article/details/95974714",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Step-by-step CAN clock, baud rate and filter setup, current commands (-16384 to 16384 maps to ±20 A) and feedback parsing. Also covers termination resistors, CAN analyzer captures, double-buffered receive and automatic bus-off recovery.",
+  "lang": "zh"
+ },
+ {
+  "title": "Setup FAQ for SJTU's 2019 infantry vision code",
+  "orig": "上海交通大学RoboMaster 2019赛季视觉代码常见问题解决方案",
+  "url": "https://blog.csdn.net/gitblog_00023/article/details/144045019",
+  "cat": "vision/auto-aim",
+  "kind": "article",
+  "desc": "Third-party beginner guide to Shanghai Jiao Tong University's 2019 infantry vision code, written in C++ with OpenCV and including armor detection. Gives steps for environment setup, building and running, and parameter tuning.",
+  "lang": "zh",
+  "season": 2019
+ },
+ {
+  "title": "Stereo vision for sentry interception: camera choice and matching settings",
+  "orig": "别再只用单目了！RoboMaster哨兵拦截，双目视觉选型与调参避坑全记录",
+  "url": "https://blog.csdn.net/weixin_30781775/article/details/95360078",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Compares monocular and stereo ranging stability on fast targets. Lists camera criteria (fast-motion capture, matched optics, sync accuracy), BM plus SGBM matching on ROIs, and key points instead of dense clouds to cut delay.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster hardware basics for new members: modules, power and debugging",
+  "orig": "Robomaster硬件基础讲义：从模块架构到实战调试的完整指南",
+  "url": "https://blog.csdn.net/weixin_34203832/article/details/90654171",
+  "cat": "learning/getting-started",
+  "also": [
+   "electrical/design-skills"
+  ],
+  "kind": "article",
+  "desc": "Introduces controller choice, chassis drive matching, gimbal and shooter accuracy, step-down power design and CAN setup. Also covers gimbal balancing, friction wheel tuning and typical faults.",
+  "lang": "zh"
+ },
+ {
+  "title": "IST8310 magnetometer on RoboMaster boards: I2C reading and calibration",
+  "orig": "RoboMaster开发板实战：IST8310磁力计数据采集避坑指南",
+  "url": "https://blog.csdn.net/weixin_29168393/article/details/158337427",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "article",
+  "desc": "Covers I2C pull-ups, addressing and noise-aware routing, register setup, multi-byte reads and 14-bit data parsing. Then does hard- and soft-iron calibration by ellipsoid fitting, and heading from low-pass and complementary filters.",
+  "lang": "zh"
+ },
+ {
+  "title": "Training YOLOv3 on the DJI ROCO dataset, with a PC detection demo",
+  "orig": "RoboMaster 目标检测实战：从官方数据集到Demo部署全流程解析",
+  "url": "https://blog.csdn.net/terraform7cloud/article/details/155159700",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Shows how to get and filter DJI ROCO, set up YOLOv3 training with the zisan toolkit and write a light training script. Covers loss and mAP checks, saving GPU memory and resuming runs. Aimed at low-spec PCs.",
+  "lang": "zh"
+ },
+ {
+  "title": "Classical OpenCV armor detection on a Raspberry Pi 4B",
+  "orig": "RoboMaster装甲板识别：OpenCV传统视觉实战指南",
+  "url": "https://blog.csdn.net/weixin_34391445/article/details/94548684",
+  "cat": "vision/armor-detection",
+  "kind": "article",
+  "desc": "Pipeline without deep learning: dynamic HSV thresholds, a 5x1 morphology kernel, minimum-area rectangles with angle correction, light-bar pairing, camera calibration and pose solving. Targets under 50 ms on a Raspberry Pi 4B.",
+  "lang": "zh"
+ },
+ {
+  "title": "Overview of computer vision tasks across RoboMaster robots",
+  "orig": "探索CV在RoboMaster中的实战应用：从装甲板识别到战术决策",
+  "url": "https://blog.csdn.net/e3f4g5/article/details/151667514",
+  "cat": "vision/tutorials",
+  "kind": "article",
+  "desc": "Covers armor detection with anti-spin motion prediction, power rune timing, sentry and radar multi-target tracking, engineer visual servoing, and SLAM and segmentation for autonomous infantry. Weighs algorithms against embedded limits.",
+  "lang": "zh"
+ }
+]

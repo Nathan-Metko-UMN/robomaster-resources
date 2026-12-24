@@ -1,0 +1,125 @@
+[
+ {
+  "title": "Setting up a local referee system server and network from scratch",
+  "orig": "RoboMaster机甲大师：从零搭建裁判系统局域网的实战指南",
+  "url": "https://blog.csdn.net/weixin_29210759/article/details/158059674",
+  "cat": "rules/referee-system",
+  "kind": "article",
+  "desc": "Steps for a practice referee LAN: MySQL 5.6.51 install, 2.4 GHz router hotspot, static server IP and client connection. Also covers server/firmware/MySQL version matching, firewall problems and common connection faults.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster motor will not spin although CAN frames send: fault checklist",
+  "orig": "RoboMaster电机调参踩坑记：从CAN包发送成功到电机转起来，我还差了什么？（STM32/Keil环境）",
+  "url": "https://blog.csdn.net/weixin_30239339/article/details/97538580",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "STM32/Keil fault tree covering wire order, termination, scope waveforms, ID mapping, big-endian data, clocks and interrupt priority. A second article covers ID mismatch, wiring and the 60 ohm bus resistance check.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Second article: three checks for an unresponsive motor",
+    "url": "https://blog.csdn.net/weixin_30788619/article/details/99230326"
+   }
+  ]
+ },
+ {
+  "title": "STM32CubeMX setup for RoboMaster motor CAN on A and C boards",
+  "orig": "手把手教你用STM32CubeMX配置RoboMaster电机CAN通信（A/C型板避坑指南）",
+  "url": "https://blog.csdn.net/weixin_33738555/article/details/93645953",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Walks through the clock tree, 1 Mbps bit timing, dual CAN filters, interrupt priorities, motor feedback and current commands. Compares pins and pull-ups on the A board (STM32F427) and C board (STM32F407).",
+  "lang": "zh"
+ },
+ {
+  "title": "Incremental PID for RoboMaster motors: implementation and tuning (part 5)",
+  "orig": "【RoboMaster】从零开始控制RM电机（5）- 增量式PID的实战调优与性能分析",
+  "url": "https://blog.csdn.net/weixin_30617737/article/details/96370245",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Incremental PID on STM32F4: sample period, data types, anti-windup, trial-and-error and critical-gain tuning, and feedforward. Tests against positional PID report less overshoot, faster disturbance recovery and about 30% less CPU use.",
+  "lang": "zh"
+ },
+ {
+  "title": "Building referee system UI frames: graphics, custom characters and CRC-16",
+  "orig": "ROBOMASTER UI绘制避坑指南：从graphic_data_struct_t到自定义字符的完整数据帧构建",
+  "url": "https://blog.csdn.net/weixin_30240349/article/details/97681689",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Explains how to build the 60-byte UI data frame: memory alignment of graphic_data_struct_t, custom character layout with bit fields, little-endian CRC-16, a double-buffered memory pool and serial waveform debugging.",
+  "lang": "zh"
+ },
+ {
+  "title": "Beginner armor plate detection with OpenCV and a Hikvision camera",
+  "orig": "新手也能搞定的RoboMaster视觉入门：用OpenCV和海康威视摄像头实现150帧装甲板识别",
+  "url": "https://blog.csdn.net/weixin_42523543/article/details/160247558",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Classical pipeline on Ubuntu 18.04 and OpenCV 3.4.0 with an MV-CA016-10GC camera: downsampling, HSV threshold, morphology, contour filtering and light bar pairing. Covers exposure, gamma and threading; reports 150 fps.",
+  "lang": "zh"
+ },
+ {
+  "title": "Infantry robot hardware basics: power, CAN, motor drive and fault finding",
+  "orig": "Robomaster硬件基础讲义：从零构建步兵机器人硬件体系",
+  "url": "https://blog.csdn.net/weixin_30399155/article/details/97377590",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/wiring"
+  ],
+  "kind": "article",
+  "desc": "Covers STM32 F4/F7/H7 choice, power isolation, 1 Mbps CAN, C620 ESC PID tuning, BMI088 IMU, camera interfaces and wiring. A companion article adds battery C rating, harness rules, staged power-up and common faults.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Companion article: architecture to troubleshooting",
+    "url": "https://blog.csdn.net/weixin_34319817/article/details/93925507"
+   }
+  ]
+ },
+ {
+  "title": "Faster turn-off for TPCA8122 PMOS switches: gate resistor and discharge path",
+  "orig": "robomaster-TPCA8122快速关断优化：栅极电阻与泄放电路设计探析",
+  "url": "https://blog.csdn.net/weixin_29271053/article/details/157637367",
+  "cat": "electrical/motor-drivers",
+  "also": [
+   "electrical/design-skills"
+  ],
+  "kind": "article",
+  "desc": "Looks at gate resistor choice, discharge circuits, PCB parasitics and temperature for a PMOS motor driver. Suggests split gate resistors with a fast diode and a small gate loop; reports turn-off within 3 microseconds.",
+  "lang": "zh"
+ },
+ {
+  "title": "Organizing an armor plate labeling team, with Python data augmentation",
+  "orig": "EasyDate数据标注实战：从零搭建RoboMaster装甲板标注团队（附Python扩增代码）",
+  "url": "https://blog.csdn.net/weixin_30485379/article/details/97855809",
+  "cat": "vision/datasets",
+  "kind": "article",
+  "desc": "Uses the EasyDate platform to set up a labeling team, tiered labeling rules and quality checks. Includes Python code for physical-simulation and adversarial augmentation, plus shortcut and AI-assisted labeling tips.",
+  "lang": "zh"
+ },
+ {
+  "title": "Armor plate detection on a Milk-V Duo RISC-V board with OpenCV-mobile",
+  "orig": "RoboMaster装甲板识别在Milk-V Duo上的实现与优化",
+  "url": "https://blog.csdn.net/angzhan5306/article/details/102167107",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Cross-compiles OpenCV-mobile for the CV1800B dual-core RISC-V chip with 64 MB of memory. Uses HSV thresholding, morphology and contour features, with a multithreaded pipeline and dynamic ROI, to target 30 fps.",
+  "lang": "zh"
+ }
+]

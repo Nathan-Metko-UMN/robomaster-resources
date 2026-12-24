@@ -1,0 +1,106 @@
+[
+ {
+  "title": "RT-Thread firmware framework for the RoboMaster C board, part 2: IST8310 magnetometer",
+  "orig": "基于 RT-Thread 的 RoboMaster 电控框架（二）",
+  "url": "https://blog.csdn.net/m0_59551305/article/details/132996267",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Second post in a series on building robot firmware on RT-Thread for the C board. Covers I2C communication with the IST8310 magnetometer, the device driver, use through the abstract device layer, and points left to improve.",
+  "lang": "zh"
+ },
+ {
+  "title": "Dual CAN motor control on RoboMaster A and C boards with STM32CubeMX and HAL",
+  "orig": "保姆级教程：用STM32CubeMX+HAL库搞定RoboMaster电机双路CAN通信（附A/C型板配置差异）",
+  "url": "https://blog.csdn.net/weixin_30587927/article/details/97108864",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Sets up both CAN buses at 1 Mbps: pin remapping, filter groups, interrupt priorities and motor command frames. Notes pin differences between A and C boards, plus termination, oscilloscope and CAN analyzer debugging.",
+  "lang": "zh"
+ },
+ {
+  "title": "How the official RoboMaster remote receiver code works: HAL calls vs registers",
+  "orig": "HAL库函数 vs 寄存器操作：拆解RM官方遥控器代码，理解STM32底层效率与安全",
+  "url": "https://blog.csdn.net/weixin_30765505/article/details/97821947",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Walks through the official STM32 remote control code: DMA double buffering, UART idle interrupts for frame detection, bit-level SBUS parsing, and where direct register access replaces HAL calls.",
+  "lang": "zh"
+ },
+ {
+  "title": "Incremental PID speed control for the M2006 motor, with tuning steps",
+  "orig": "【RoboMaster】从零开始控制RM电机（5）- 增量式PID在电机调速中的实战与调参",
+  "url": "https://blog.csdn.net/weixin_28685287/article/details/160071590",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Part 5 of a motor control series. Implements incremental PID on STM32 over CAN, then tunes Kp, Ki and Kd by hand using step response. Also covers fixes for high-frequency oscillation and slow response.",
+  "lang": "zh"
+ },
+ {
+  "title": "Getting started with the RoboMaster C board example code",
+  "orig": "【零门槛免费】Robomaster C型开发板例程源码：从零跑通第一个例程的完整上手指南",
+  "url": "https://blog.csdn.net/gitblog_00030/article/details/153608081",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Beginner walkthrough for the C board examples: environment setup, project import, build and flash, then debugging. Explains how to pick and read the sensor, motor control and communication examples, and lists common beginner mistakes.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "Making power rune detection robust to lighting and occlusion, with 2023 season code",
+  "orig": "RoboMaster视觉避坑指南：如何让你的能量机关识别代码更鲁棒（附2023赛季实战代码）",
+  "url": "https://blog.csdn.net/weixin_30535843/article/details/97222398",
+  "cat": "vision/energy-rune",
+  "kind": "article",
+  "desc": "Combines HSV and YUV adaptive thresholds, moment-based contour checks, a state machine and a Kalman filter, with Cython-accelerated code. The author claims detection under strong light rose from 62% to 89% at 60 fps.",
+  "lang": "zh",
+  "season": 2023
+ },
+ {
+  "title": "Speeding up armor plate detection to 150+ FPS on Jetson Xavier NX",
+  "orig": "RoboMaster视觉算法优化笔记：如何将装甲板识别帧率稳定在150FPS以上？",
+  "url": "https://blog.csdn.net/weixin_27310985/article/details/160326009",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Optimization notes: Hikvision camera settings, locked CPU/GPU clocks, NEON-accelerated HSV lookup tables, a four-stage threaded pipeline with SCHED_FIFO, dynamic ROI, and a 4-byte serial protocol using DMA.",
+  "lang": "zh"
+ },
+ {
+  "title": "Beginner armor plate detection: Hikvision camera setup to OpenCV light bar matching",
+  "orig": "新手也能搞定的RM装甲板识别：从海康威视相机配置到OpenCV图像处理全流程（附避坑指南）",
+  "url": "https://blog.csdn.net/weixin_30735745/article/details/99118761",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "article",
+  "desc": "Covers Hikvision industrial camera choice, exposure and white balance, building OpenCV from source on Ubuntu, adaptive thresholding, morphology, and pairing light bars by geometry. Adds threading and troubleshooting tips.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster vision summer training: OpenCV image preprocessing",
+  "orig": "视觉暑期RM培训之图像预处理",
+  "url": "https://blog.csdn.net/m0_49928169/article/details/108077236",
+  "cat": "vision/tutorials",
+  "kind": "article",
+  "desc": "2020 training notes on basic OpenCV preprocessing for RoboMaster vision: image loading, RGB channel preprocessing and splitting, filtering, thresholding, dilation and erosion, and contour detection.",
+  "lang": "zh"
+ },
+ {
+  "title": "Calibrating the gimbal, chassis and gyroscope on a RoboMaster robot",
+  "orig": "Robomaster新手必看：云台、底盘、陀螺仪校准全流程（附常见问题排查）",
+  "url": "https://blog.csdn.net/time3/article/details/154004302",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Beginner guide to calibrating the three systems: preparation, step-by-step procedure, verification and common faults. Covers magnetic interference, mechanical checks, temperature and humidity, and stable power.",
+  "lang": "zh"
+ }
+]
