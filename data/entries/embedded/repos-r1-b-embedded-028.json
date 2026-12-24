@@ -34,10 +34,6 @@
    {
     "name": "rm_control",
     "url": "https://github.com/rm-controls/rm_control.git"
-   },
-   {
-    "name": "rm_description",
-    "url": "https://github.com/gdut-dynamic-x/rm_description"
    }
   ]
  },
@@ -88,14 +84,15 @@
   "kind": "code",
   "desc": "Port of team COD's infantry code to the A board (STM32F427) with HAL, FreeRTOS and CMake. CAN, UART, motor, remote and IMU drivers are in place, but control laws are not ported, so it cannot run a robot yet. Readme covers H7 to F4 changes.",
   "lang": "zh",
-  "license": "MIT"
+  "license": "MIT",
+  "season": 2027
  },
  {
   "title": "MA-KING 2024 CoRE robot firmware on the RoboMaster A board",
   "url": "https://github.com/CoRE-MA-KING/RoboMasterDevBoard",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "STM32CubeIDE project for the STM32F427 board that runs a whole robot in CoRE, a separate Japanese contest. Uses a state machine for safe power-up and emergency stop; the readme links the wiring overview and state table.",
+  "desc": "STM32CubeIDE project for the STM32F427 board that controls a whole robot in CoRE, a separate Japanese contest. Uses a state machine for safe power-up and emergency stop; the readme links a system diagram and a state transition table.",
   "team": "MA-KING",
   "season": 2024,
   "lang": "other",
@@ -117,10 +114,16 @@
   "url": "https://github.com/Code-Cats/IFR_Engineering_Main_YuXin",
   "cat": "embedded/engineer-control",
   "kind": "code",
-  "desc": "Keil STM32 project in C for team IFR's 2018 engineer robot, in its regional-competition version. The readme gives no explanation of the hardware or code structure, so expect to read the source.",
+  "desc": "Keil STM32 project adapted from the team's hero code. The Chinese readme.txt lists folders, motor CAN IDs and test notes on climbing the island steps; its control guide is labelled for the infantry robot.",
   "team": "IFR",
   "season": 2018,
-  "lang": "zh"
+  "lang": "zh",
+  "files": [
+   {
+    "name": "readme.txt (structure, controls, test log)",
+    "url": "https://github.com/Code-Cats/IFR_Engineering_Main_YuXin/blob/master/readme.txt"
+   }
+  ]
  },
  {
   "title": "Gravity feedforward and dual-loop PID exercise for M2006 and M3508",
@@ -131,7 +134,7 @@
    "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "Trainee homework on STM32F407: position and speed PID plus gravity feedforward at 1 ms, with debug guide and trace-to-CSV script. Current version drops most automatic stops, keeping a current limit and manual stop. No final gains given.",
+  "desc": "Trainee homework on STM32F407 with position and speed PID plus gravity feedforward at 1 ms. Default build is feedforward only, with a current limit and manual stop. Has a debug guide and trace-to-CSV script; no final gains given.",
   "team": "Jiaolong (Shanghai Jiao Tong University)",
   "season": 2027,
   "lang": "zh"
