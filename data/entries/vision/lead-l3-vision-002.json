@@ -20,12 +20,16 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Reworks Tongji's 2025 auto-aim. Adds a three-plate EKF for outposts with plates at different heights, a YOLO pose model for the power rune, multi-blade target selection and an air-drag ballistic model. Two ONNX models included.",
+  "desc": "Reworks Tongji's 2025 auto-aim with a three-plate EKF for outposts, a YOLO pose model for the power rune and an air-drag ballistic model. Has infantry, sentry and drone programs and two ONNX models. Runs OpenVINO on an Intel NUC.",
   "team": "Climber (Changzhou University)",
   "lang": "zh",
   "license": "MIT",
   "season": 2026,
   "files": [
+   {
+    "name": "Team repository this was forked from",
+    "url": "https://github.com/CCZU-Climber/Climber_Vision_26"
+   },
    {
     "name": "Rune model training code (ultralytics-climber)",
     "url": "https://github.com/Misaka21/ultralytics-climber"
@@ -42,7 +46,7 @@
   "url": "https://github.com/SZURPVision/RP-26BeamLock",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "C++20 visual servoing that takes drone positions over UDP and keeps a laser on the drone's detector. Uses a Hikrobot MV-CS016-10UC camera and has a simulator for testing. Main radar program and gimbal firmware are not included.",
+  "desc": "C++20 visual servoing that takes drone positions over UDP and keeps a laser on the drone's detector. Uses a Hikrobot MV-CS016-10UC camera. Test tools fake the radar and gimbal links. Radar program and gimbal firmware not included.",
   "team": "RobotPilots (Shenzhen University)",
   "lang": "zh",
   "license": "MIT",
@@ -51,28 +55,22 @@
    {
     "name": "Interface protocol",
     "url": "https://github.com/SZURPVision/RP-26BeamLock/blob/main/docs/PROTOCOL.md"
+   },
+   {
+    "name": "Calibration guide",
+    "url": "https://github.com/SZURPVision/RP-26BeamLock/blob/main/docs/calibration.md"
    }
   ]
  },
  {
-  "title": "RobotPilots vision group blog (site files)",
-  "orig": "深圳大学RobotPilots视觉组博客",
-  "url": "https://github.com/SZURPVision/SZURPVision.github.io",
-  "cat": "community/blogs",
-  "kind": "website",
-  "desc": "Repository holding the generated pages of the vision group's blog, with posts filed under 2024. Last updated September 2024. The README is empty, so browse the 2024 and archives folders for topics.",
-  "team": "RobotPilots (Shenzhen University)",
-  "lang": "zh"
- },
- {
-  "title": "Laser tag policy learning for multiple robots (ICRA 2026 paper code)",
+  "title": "Laser tag policy learning for robot teams (ICRA 2026 paper code)",
   "url": "https://github.com/woodyhaki/laser-tag",
   "cat": "autonomy/learning",
   "also": [
    "papers/multi-robot"
   ],
   "kind": "code",
-  "desc": "Python code for a multi-agent RL teacher policy and a vision-based student policy, on ROS Noetic. Robots run a Jetson Orin NX. The Gazebo simulation is left out, and the README says the onboard code is still being organized.",
+  "desc": "Code for robots that chase and aim a laser at an opponent: a multi-agent RL teacher and a camera-only student policy. ROS Noetic, Jetson Orin NX. Not RoboMaster-specific. No Gazebo simulation; onboard code may be incomplete.",
   "lang": "en",
   "files": [
    {
@@ -82,7 +80,7 @@
   ]
  },
  {
-  "title": "Low-cost five-bar-linkage balancing robot build for beginners",
+  "title": "Simplified five-bar-linkage balancing robot build for beginners",
   "orig": "开源 五连杆平衡机器人复刻(新手过渡期)",
   "url": "https://www.bilibili.com/video/BV16E421A7cm/",
   "cat": "embedded/balance-control",
@@ -112,7 +110,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "wiki",
-  "desc": "Explains why camera-based pose estimates are noisy and how a Kalman filter combines solvePnP measurements with a kinematic model of the target robot to get a better pose.",
+  "desc": "Outlines the team's filter: a six-state constant-velocity model that smooths solvePnP positions of a target robot. Gives matrices, starting values, C++ lines and a worked example. The author warns it is unfinished and may contain errors.",
   "team": "Purdue RoboMaster (Purdue University)",
   "lang": "en"
  }
