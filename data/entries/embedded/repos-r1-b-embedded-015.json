@@ -8,7 +8,7 @@
    "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "Separate STM32F407 HAL projects, each with a CubeMX file and CMake presets for arm-none-eabi-gcc. Covers ADC, PWM, CAN, flash, OLED, servo, BMI088, IST8310 and DBUS remote over UART DMA. Includes study notes and reference documents.",
+  "desc": "Separate STM32F407 HAL projects with CubeMX files and CMake presets. Covers ADC, PWM, CAN, flash, OLED, servo, BMI088, IST8310 and DBUS remote over UART DMA. Reference folder has the board manual, schematic and motor docs.",
   "lang": "zh"
  },
  {
@@ -77,7 +77,7 @@
   "lang": "en"
  },
  {
-  "title": "GM6020 motor exercises: IMU control and two-motor sync",
+  "title": "GM6020 gimbal motor control from an IMU under FreeRTOS",
   "orig": "GM6020_Control",
   "url": "https://github.com/StarWJack/GM6020_Control",
   "cat": "embedded/gimbal-shooter-control",
@@ -85,11 +85,11 @@
    "embedded/tutorials"
   ],
   "kind": "code",
-  "desc": "Two C training tasks for the GM6020 gimbal motor: keeping two motors in sync, and reading an IMU under FreeRTOS to control a motor. The README holds only a title, so expect to read the code.",
+  "desc": "C code for one training task: read an IMU under FreeRTOS and use it to control a GM6020 gimbal motor. A second task, two-motor sync, is listed in the repo but its link returns a 404. The README holds only a title.",
   "lang": "zh"
  },
  {
-  "title": "RMUC 2026 radio code for information and interference waves",
+  "title": "GNU Radio generators for RMUC 2026 information and interference waves",
   "orig": "RMUC2026_RF",
   "url": "https://github.com/SIANQSQ/RMUC2026_RF",
   "cat": "electrical/communication",
@@ -97,9 +97,10 @@
    "vision/radar"
   ],
   "kind": "code",
-  "desc": "Python radio-frequency code for the 2026 University Championship by LingBug, split into Info Wave and Interfere Wave folders. No README, so the radio hardware and signal settings must be worked out from the code.",
+  "desc": "GNU Radio 3.10 flowgraphs and Python blocks for a PlutoSDR. Each of the two flowgraphs sends and decodes GFSK at 432.2 MHz with a 1 MS/s sample rate, one for the information wave and one for the interference wave. No README.",
   "team": "LingBug",
   "season": 2026,
-  "lang": "en"
+  "lang": "en",
+  "license": "GPL-3.0 (stated in script headers only)"
  }
 ]
