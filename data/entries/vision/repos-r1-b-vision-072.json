@@ -27,7 +27,7 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "C++ program running a YOLO26n-pose TensorRT engine (6 classes, 4 keypoints) on a Hikvision camera, video or image, with display and recording. Targets Ubuntu 24.04, CUDA 13.4 and TensorRT 11.4. Detection only, no gimbal aiming described.",
+  "desc": "C++ program running a YOLO26n-pose TensorRT model (blue and red 1 to 3, 4 keypoints) on a Hikvision camera, video or image. About 43 FPS in a 60-frame 1080p test. Needs CUDA 13.4 and TensorRT 11.4. Detection only.",
   "lang": "zh"
  },
  {
@@ -44,24 +44,40 @@
   "license": "MIT",
   "files": [
    {
+    "name": "Planner development guide",
+    "url": "https://github.com/shaolongye7-oss/cod_vision/blob/main/PLANNER_DEVELOPMENT_GUIDE.md"
+   },
+   {
+    "name": "Camera setup and troubleshooting guide",
+    "url": "https://github.com/shaolongye7-oss/cod_vision/blob/main/CAMERA_GUIDE.md"
+   },
+   {
+    "name": "Camera and hand-eye calibration guide",
+    "url": "https://github.com/shaolongye7-oss/cod_vision/blob/main/CALIBRATION_GUIDE.md"
+   },
+   {
+    "name": "Serial IMU guide",
+    "url": "https://github.com/shaolongye7-oss/cod_vision/blob/main/SERIAL_IMU_GUIDE.md"
+   },
+   {
     "name": "Upstream sp_vision_25",
     "url": "https://github.com/TongjiSuperPower/sp_vision_25"
    }
   ]
  },
  {
-  "title": "Raspberry Pi and OpenCV control of a RoboMaster robot",
+  "title": "Face-following script for RoboMaster EP with OpenCV and Raspberry Pi",
   "orig": "Robomaster-rescue-assist",
   "url": "https://github.com/shilapi/Robomaster-openCV-scan",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Small Python project from 2021 for driving a RoboMaster robot from a Raspberry Pi with OpenCV. Has a robot connection script, a main script and a Haar cascade folder. The one-line README does not name the robot model.",
+  "desc": "Python script that finds faces with an OpenCV Haar cascade and steers a RoboMaster EP chassis toward them through DJI's SDK. Input is a hard-coded local video file, so it needs editing before use. One commit, from 2021.",
   "lang": "en",
   "license": "MPL-2.0",
   "access": "Almost no documentation"
  },
  {
-  "title": "C-board starter firmware: buzzer, LED, BMI088, DR16 and GM6020 linkage",
+  "title": "C-board starter firmware: buzzer, LED, IMU, remote and two GM6020 motors",
   "orig": "校内赛第一阶段：C 板基础功能",
   "url": "https://github.com/shitao462/campus-competition-stage-one",
   "cat": "embedded/tutorials",
@@ -69,8 +85,14 @@
    "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "Campus contest exercise for the STM32F407 Type C board using sp_middleware. Plays a tune, cycles the LED, prints BMI088 data, reads the DR16 receiver and links two GM6020 motors to board attitude. README covers wiring, pins and CMake build.",
-  "lang": "zh"
+  "desc": "Campus contest exercise for the STM32F407 Type C board using Tongji's sp_middleware. Covers buzzer, LED, BMI088 over serial, DR16 remote and two GM6020 motors that follow board rotation. README gives wiring; motor PID is untuned.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Motor linkage and PID notes",
+    "url": "https://github.com/shitao462/campus-competition-stage-one/blob/main/docs/linkage_control.md"
+   }
+  ]
  },
  {
   "title": "yunqian_vision: RM2027 auto-aim built on Tongji sp_vision_25",
@@ -108,10 +130,10 @@
   "url": "https://github.com/ssRhy/RM-Dart-Vision",
   "cat": "vision/dart-drone-vision",
   "kind": "code",
-  "desc": "C++ CMake project for dart auto-aim at the random fixed target. Includes source, config files and a Python script that mocks angle control. The README is only a heading, so expect to read the code.",
+  "desc": "C++ dart auto-aim for the random fixed target. Uses OpenVINO detection, a Hikvision camera, a serial link and One Euro filter tracking, plus a Python script that mocks angle control. README is only a heading; dart.tree lists modules.",
   "lang": "zh",
   "license": "MIT",
-  "access": "No documentation",
+  "access": "Almost no documentation",
   "season": 2026
  }
 ]

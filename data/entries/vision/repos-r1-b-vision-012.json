@@ -10,7 +10,8 @@
   "kind": "code",
   "desc": "C++20 light-bar detector with a small MLP digit classifier, 12-state Singer EKF and linear MPC aim planner. CUDA or AVX2 backends, Hikrobot camera input, offline replay and calibration tools. The dot-matrix armor detector is only a stub.",
   "lang": "zh",
-  "license": "MITNC-1.0 (MIT + NO CLAUDE), custom",
+  "license": "MITNC-1.0 (MIT + NO CLAUDE)",
+  "access": "License excludes Anthropic and Claude; read it before using AI tools on this code",
   "files": [
    {
     "name": "License text",
@@ -27,7 +28,7 @@
    "vision/camera-calibration"
   ],
   "kind": "code",
-  "desc": "C++17 fork of Tongji's sp_vision_25. Adds a DM-USB2FDCAN backend, Damiao IMU input, chessboard intrinsic and hand-eye calibration, an RViz2 bridge and a demo clip for offline replay. Mainly adapted for infantry; no hit-rate data given.",
+  "desc": "C++17 fork of Tongji's sp_vision_25. Adds a DM-USB2FDCAN backend, reworked Damiao IMU input, chessboard calibration and an RViz2 bridge. Adapted mainly for infantry; no hit-rate data. README builds from the linux branch.",
   "team": "Uprising (Zhuhai College of Science and Technology)",
   "lang": "zh",
   "license": "MIT",
@@ -79,10 +80,10 @@
   "url": "https://github.com/chaostheory-Jin/robomaster_S1framework",
   "cat": "s1-ep/projects",
   "also": [
-   "vision/tutorials"
+   "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "Python framework (robomaster, OpenCV, pygame) for driving an S1 by keyboard and toggling auto-aim. Contestants write only the armor detector in Armor.py. Debug mode runs on recorded S1 video, so no robot is needed to test.",
+  "desc": "Python framework (robomaster, OpenCV, pygame) for driving an S1 by keyboard and toggling auto-aim. Armor.py holds the vision code: it takes an image and team color and returns a target point. Debug mode runs on recorded S1 video.",
   "lang": "zh",
   "season": 2021
  },
@@ -124,21 +125,6 @@
   "desc": "C++ package where NanoDet-Plus finds the blade to hit, then classical vision in that region finds light-bar corners for PnP. Has setup guides for OpenVINO, the MindVision camera SDK and model training. You must train your own model.",
   "team": "IMCA (Wuyi University)",
   "lang": "zh",
-  "season": 2023
- },
- {
-  "title": "XJTU vision group knowledge base for Obsidian",
-  "orig": "西安交通大学笃行战队视觉组的知识库",
-  "url": "https://github.com/ezoiLZH/xjtu-rm-vision-library",
-  "cat": "vision/tutorials",
-  "also": [
-   "team-admin/knowledge"
-  ],
-  "kind": "wiki",
-  "desc": "Markdown notes for new vision members: environment setup, tools, programming tips, computer vision, extended Kalman filter and a guide to reading RoboMaster project code. Opens as an Obsidian vault. Last updated November 2023.",
-  "team": "Duxing (Xi'an Jiaotong University)",
-  "lang": "zh",
-  "license": "MIT",
   "season": 2023
  },
  {
