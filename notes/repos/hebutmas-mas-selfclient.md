@@ -2,7 +2,7 @@
 
 <!-- source: https://github.com/HebutMas/mas_selfclient -->
 <!-- section: embedded/referee-ui -->
-<!-- about: Qt6 custom operator client with a full-screen HUD and a local referee system simulator for the 2026 V2.0.0 protocol, for Linux and Windows, by MAS (Hebei University of Technology). -->
+<!-- about: Qt6 custom operator client with a full-screen HUD and a local referee system simulator for the 2026 V2.0.0 protocol, for Linux and Windows, by Mas robot (Hebei University of Technology). -->
 
 A Qt6 desktop client that shows the operator a full-screen HUD over the UDP video stream, plus a local referee system simulator for testing without official hardware. Built by MAS, Hebei University of Technology, on the official 2026 V2.0.0 protocol. The README does not say whether it has been used in a match.
 

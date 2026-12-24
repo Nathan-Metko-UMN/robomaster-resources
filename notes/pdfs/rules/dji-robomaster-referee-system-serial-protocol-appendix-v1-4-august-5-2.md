@@ -1,12 +1,12 @@
 # DJI RoboMaster Referee System Serial Protocol Appendix V1.4 (August 5, 2022)
 
-<!-- source: https://bbs.robomaster.com/article/811363 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811363 -->
 <!-- section: rules/referee-system -->
 <!-- about: DJI's 2022 referee system serial protocol V1.4: frame format, command IDs, C structs, custom UI drawing and CRC code; superseded by later versions. -->
 
 DJI's official 2022 specification of the serial link between the referee system and a robot's main controller, with packet layouts, C structs and CRC code. It is old: later seasons revised the protocol, so check IDs, lengths and rates against the current version before writing code.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7db83d5ef110498c8e1db8fc3431717c1764044320827/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E4%B8%B2%E5%8F%A3%E5%8D%8F%E8%AE%AE%E9%99%84%E5%BD%95%20V1.4%EF%BC%8820220805%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/811363) · 34 pages · DJI RoboMaster (official) · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7db83d5ef110498c8e1db8fc3431717c1764044320827/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E4%B8%B2%E5%8F%A3%E5%8D%8F%E8%AE%AE%E9%99%84%E5%BD%95%20V1.4%EF%BC%8820220805%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811363) · 34 pages · DJI RoboMaster (official) · 2022
 
 ## Key points
 

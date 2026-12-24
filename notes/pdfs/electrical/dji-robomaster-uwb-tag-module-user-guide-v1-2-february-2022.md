@@ -1,12 +1,12 @@
 # DJI RoboMaster UWB Tag Module User Guide, V1.2 (February 2022)
 
-<!-- source: https://bbs.robomaster.com/article/811028 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811028 -->
 <!-- section: electrical/sensors -->
 <!-- about: DJI manual for the robot-mounted UWB positioning tag: wiring, CAN and USB data format, status LEDs, compass calibration and mounting rules. -->
 
 DJI's short manual for the UWB tag, the mobile module of its positioning kit that rides on a robot and reports its coordinates over CAN or USB. It covers wiring, LEDs, data format, compass calibration and mounting. It dates from 2022, so check that current firmware still matches.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a5c48208eb264f3bbeed8876b2519e811760866643381/RoboMaster%E6%A0%87%E7%AD%BE%E6%A8%A1%E5%9D%97_%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/811028) · 10 pages · DJI RoboMaster (official) · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a5c48208eb264f3bbeed8876b2519e811760866643381/RoboMaster%E6%A0%87%E7%AD%BE%E6%A8%A1%E5%9D%97_%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811028) · 10 pages · DJI RoboMaster (official) · 2022
 
 ## Key points
 

@@ -1,12 +1,12 @@
 # Supercapacitor power control talk, Harbin Institute of Technology (Weihai), 2021 season
 
-<!-- source: https://bbs.robomaster.com/article/7947 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7947 -->
 <!-- section: electrical/supercapacitors -->
 <!-- about: 2021 slides on a supercapacitor module using LT3790 buck-boost converters and an STM32F103, with an efficiency-based power control loop. -->
 
 Slides from a guest talk at the RMUL 2021 Shandong regional exchange meeting by a presenter from Harbin Institute of Technology, Weihai. They explain a supercapacitor module built from off-the-shelf converters. The talk dates from February 2021, so check current power and supercapacitor rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202102/04/151529yvdhh9zj7q9vih7o.attach/%E5%93%88%E5%B7%A5%E5%A4%A7%E5%A8%81%E6%B5%B7-%E5%B2%B3%E6%99%A8%E6%98%8A%EF%BC%9A%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E5%88%86%E4%BA%AB.pdf) · [Forum post](https://bbs.robomaster.com/article/7947) · 19 pages · Harbin Institute of Technology, Weihai · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202102/04/151529yvdhh9zj7q9vih7o.attach/%E5%93%88%E5%B7%A5%E5%A4%A7%E5%A8%81%E6%B5%B7-%E5%B2%B3%E6%99%A8%E6%98%8A%EF%BC%9A%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E5%88%86%E4%BA%AB.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7947) · 19 pages · Harbin Institute of Technology, Weihai · 2021
 
 ## Key points
 

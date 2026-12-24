@@ -149,6 +149,29 @@
   ]
  },
  {
+  "id": "87d6eca3",
+  "title": "Fast collision-free planning for 40 mixed robots, including RoboMasters (npj Robotics 2026)",
+  "url": "https://proroklab.github.io/agile-mapf",
+  "cat": "papers/multi-robot",
+  "also": [
+   "papers/navigation"
+  ],
+  "kind": "paper",
+  "desc": "Combines discrete path search with learned robot dynamics and optimal control. Run on 20 aerial, 8 ground and 12 obstacle robots in one lab. The C++ solver (LaCAM) ships with a RoboMaster example motion model.",
+  "lang": "en",
+  "license": "MIT (code)",
+  "files": [
+   {
+    "name": "C++ solver code",
+    "url": "https://github.com/proroklab/agile-mapf"
+   },
+   {
+    "name": "Main video",
+    "url": "https://www.youtube.com/watch?v=41kPW6JwXtY"
+   }
+  ]
+ },
+ {
   "id": "345e022b",
   "title": "Fixed cameras that guide a robot to an unseen target (cooperative perception)",
   "url": "https://arxiv.org/abs/2208.00759",
@@ -320,6 +343,22 @@
   ]
  },
  {
+  "id": "eb9d05e7",
+  "title": "Prorok Lab (University of Cambridge): multi-robot research papers and code",
+  "url": "https://www.proroklab.org",
+  "cat": "papers/multi-robot",
+  "kind": "website",
+  "desc": "Lab site with paper PDFs, code and videos on multi-robot systems. Lists the lab's Cambridge RoboMaster research platform paper (DARS 2024), path planning run on 40 robots, and CoViS-Net for decentralized pose estimation.",
+  "lang": "en",
+  "orig": "Prorok Lab",
+  "files": [
+   {
+    "name": "The Cambridge RoboMaster paper (arXiv)",
+    "url": "https://arxiv.org/abs/2405.02198"
+   }
+  ]
+ },
+ {
   "id": "d9c6ca72",
   "title": "ReCoDe: learning extra constraints for multi-robot coordination",
   "url": "https://arxiv.org/abs/2507.19151",
@@ -420,6 +459,110 @@
    {
     "name": "Experiment videos",
     "url": "https://sites.google.com/view/llm-marl"
+   }
+  ]
+ },
+ {
+  "id": "05535e53",
+  "title": "STIGSAR: swarm search and rescue using two kinds of trail markers",
+  "url": "https://www.researchsquare.com/article/rs-11601876/latest.pdf",
+  "cat": "papers/multi-robot",
+  "kind": "paper",
+  "desc": "Preprint. Robots leave fading traces that deter repeat visits and lasting traces that draw others to a target. RoboMaster robots laid and sensed physical repulsive trails and kept searching after losing a robot, without direct messaging.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Preprint DOI",
+    "url": "https://doi.org/10.21203/rs.3.rs-11601876/v1"
+   }
+  ]
+ },
+ {
+  "id": "ff4fa83d",
+  "title": "Tactical reward shaping: deep Q-learning and A* for the ICRA RoboMaster AI Challenge",
+  "url": "https://arxiv.org/pdf/1910.03144",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/ai-challenge",
+   "autonomy/decision"
+  ],
+  "kind": "paper",
+  "desc": "Rewards two cooperating robots for reaching a geometric advantage instead of for hits or wins, so deep Q-learning converges fast. Also tests an A* variant with the same goal. Useful for sentry positioning logic.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "ROBIO 2019 publisher page",
+    "url": "https://doi.org/10.1109/robio49542.2019.8961549"
+   }
+  ]
+ },
+ {
+  "id": "c7f7ef76",
+  "title": "The Cambridge RoboMaster: customized S1 fleet for multi-robot research",
+  "url": "https://arxiv.org/pdf/2405.02198",
+  "cat": "papers/multi-robot",
+  "also": [
+   "s1-ep/ros",
+   "s1-ep/projects"
+  ],
+  "kind": "paper",
+  "desc": "Converts DJI S1 robots into autonomous platforms with onboard compute, a ROS2 estimation and control stack, and peer-to-peer networking. Runs multi-agent RL policies from simulation without retraining. A model for S1 upgrades.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Project site",
+    "url": "https://proroklab.github.io/cambridge-robomaster"
+   },
+   {
+    "name": "arXiv page",
+    "url": "https://arxiv.org/abs/2405.02198"
+   },
+   {
+    "name": "Published version",
+    "url": "https://doi.org/10.1007/978-3-032-04584-3_30"
+   }
+  ]
+ },
+ {
+  "id": "f1b8a698",
+  "title": "Two RoboMaster EP robots grasp and carry a cylinder together using vision",
+  "url": "https://doi.org/10.64589/juri/231576",
+  "cat": "papers/multi-robot",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "paper",
+  "desc": "2026 KFUPM paper. HSV color detection and proportional control align two EP robots, and event-driven sync avoids robot-to-robot messaging. All 11 lab trials succeeded; the five repeatability runs averaged 65.26 s.",
+  "lang": "en",
+  "orig": "Vision-Guided Cooperative Manipulation Framework for Synchronized Grasping and Transport of Cylindrical Objects Using Dual Mobile Manipulators",
+  "files": [
+   {
+    "name": "Paper PDF",
+    "url": "https://www.journalssystem.com/juri/pdf-231576-150134?filename=Vision-Guided-Cooperative.pdf"
+   }
+  ]
+ },
+ {
+  "id": "82172d50",
+  "title": "VMAS: fast 2D simulator for training robot teams with reinforcement learning",
+  "url": "https://arxiv.org/abs/2207.03530",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/learning",
+   "autonomy/simulation"
+  ],
+  "kind": "paper",
+  "desc": "General tool from the Cambridge lab behind the RoboMaster research fleet. PyTorch 2D physics; the paper covers twelve team scenarios and runs 30,000 parallel simulations in under 10 s, over 100 times faster than OpenAI MPE.",
+  "lang": "en",
+  "license": "GPL-3.0 (code)",
+  "files": [
+   {
+    "name": "Code",
+    "url": "https://github.com/proroklab/VectorizedMultiAgentSimulator"
+   },
+   {
+    "name": "Video",
+    "url": "https://youtu.be/aaDRYfiesAY"
    }
   ]
  },

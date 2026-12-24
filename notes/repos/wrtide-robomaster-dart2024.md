@@ -1,4 +1,4 @@
-# RoboMaster_Dart2024: dart launcher firmware, Qianli (Chongqing University), 2024
+# RoboMaster_Dart2024: dart launcher firmware, MechaX (Chongqing University), 2024
 
 <!-- source: https://github.com/WRtidE/RoboMaster_Dart2024 -->
 <!-- section: embedded/dart-drone-control -->

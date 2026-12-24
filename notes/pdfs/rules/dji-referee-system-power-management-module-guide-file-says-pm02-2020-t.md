@@ -1,12 +1,12 @@
 # DJI Referee System Power Management Module guide (file says PM02 2020, text says PM01 v1.0)
 
-<!-- source: https://bbs.robomaster.com/article/809902 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809902 -->
 <!-- section: rules/referee-system -->
 <!-- about: DJI manual for the referee system power management module: ports, current limits, mounting and indicator lights, with English pages. -->
 
 DJI's short manual for the referee system power management module, in English (pages 1-7) and Chinese (pages 8-13). The file name says PM02 2020, but the cover says PM01, v1.0, November 2018. It is old: check limits and ports against the current season's referee system manual.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/0863a12fd524467f90628467649f96411761018985887/RoboMaster%20%E7%94%B5%E6%BA%90%E6%A8%A1%E5%9D%97%20PM02%202020%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/809902) · 13 pages · DJI RoboMaster (official)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/0863a12fd524467f90628467649f96411761018985887/RoboMaster%20%E7%94%B5%E6%BA%90%E6%A8%A1%E5%9D%97%20PM02%202020%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809902) · 13 pages · DJI RoboMaster (official)
 
 ## Key points
 

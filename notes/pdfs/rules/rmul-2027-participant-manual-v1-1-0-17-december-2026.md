@@ -1,12 +1,12 @@
 # RMUL 2027 Participant Manual V1.1.0 (17 December 2026)
 
-<!-- source: https://bbs.robomaster.com/article/1969150 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/1969150 -->
 <!-- section: rules/rmul -->
 <!-- about: Official RMUL 2027 participant manual: entry rules, overseas registration, roster limits, dates, technical review and awards. -->
 
 Official RoboMaster Organizing Committee manual for the 2027 University League (RMUL): who may enter, team roles, calendar, technical review and awards. V1.1.0 revises V1.0.0 of 15 October 2026. It holds no match rules or robot build specs; those are in separate manuals.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/51ab89d1062c41a69fe8a54eefaf6d0c1797496328642/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV1.1.0%EF%BC%8820261217%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/1969150) · 28 pages · RoboMaster Organizing Committee (DJI) · 2027
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/51ab89d1062c41a69fe8a54eefaf6d0c1797496328642/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV1.1.0%EF%BC%8820261217%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/1969150) · 28 pages · RoboMaster Organizing Committee (DJI) · 2027
 
 ## Key points
 

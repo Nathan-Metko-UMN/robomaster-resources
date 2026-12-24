@@ -1,12 +1,12 @@
 # RMUC 2027 Participation Manual V1.1.0 (RoboMaster Organizing Committee, 17 Dec 2026)
 
-<!-- source: https://bbs.robomaster.com/article/1969149 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/1969149 -->
 <!-- section: rules/rmuc -->
 <!-- about: Official RMUC 2027 entry manual: eligibility, overseas registration, team roles, review deadlines, prizes, award criteria and safety terms. -->
 
 The organizer's entry manual for the RMUC 2027 season: who may enter, team roles, calendar, technical reviews, awards and safety terms. It holds no match rules or robot specs. V1.1.0 revises the member specialty descriptions and the text on overseas teams; dates may still change by later notice.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7100a691a123420ba7cb9b5545f6da741797492337585/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV1.1.0%EF%BC%8820261217%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/1969149) · 37 pages · RoboMaster Organizing Committee (DJI) · 2027
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7100a691a123420ba7cb9b5545f6da741797492337585/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV1.1.0%EF%BC%8820261217%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/1969149) · 37 pages · RoboMaster Organizing Committee (DJI) · 2027
 
 ## Key points
 

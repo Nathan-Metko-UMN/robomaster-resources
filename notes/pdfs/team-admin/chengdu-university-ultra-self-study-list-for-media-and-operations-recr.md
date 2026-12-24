@@ -1,12 +1,12 @@
 # Chengdu University Ultra: Self-Study List for Media and Operations Recruits (2025)
 
-<!-- source: https://bbs.robomaster.com/article/114669 -->
+<!-- source: https://bbs.robomaster.com/wiki/2871763/114669 -->
 <!-- section: team-admin/media -->
 <!-- about: Chengdu University Ultra's software and video course list for new publicity members, with a suggested learning order and course lengths. -->
 
 A short self-study list for new members of the operations (publicity) group, from the Chengdu University Ultra team's 2025 season training pack. It names software that RoboMaster operations groups often use, links Chinese Bilibili courses for most of it, and lists some vlog creators to learn from.
 
-[Chinese Word file](https://bbs-web-static.robomaster.com/bbs-prod/923aae1d9e8b47edbdd0534e0dc459a2/%E8%BF%90%E8%90%A5%E8%87%AA%E5%AD%A6%E6%8E%A8%E8%8D%90%E5%86%85%E5%AE%B9.docx) · [Forum post](https://bbs.robomaster.com/article/114669) · Ultra, Chengdu University · 2025
+[Chinese Word file](https://bbs-web-static.robomaster.com/bbs-prod/923aae1d9e8b47edbdd0534e0dc459a2/%E8%BF%90%E8%90%A5%E8%87%AA%E5%AD%A6%E6%8E%A8%E8%8D%90%E5%86%85%E5%AE%B9.docx) · [Forum post](https://bbs.robomaster.com/wiki/2871763/114669) · Ultra, Chengdu University · 2025
 
 ## Key points
 

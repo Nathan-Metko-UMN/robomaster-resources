@@ -4,9 +4,9 @@
 <!-- section: team-admin/recruiting -->
 <!-- about: GKD's 2026 software recruiting test: six briefs for building a handwritten digit inference framework in C++, with a demo video and no linked solution. -->
 
-Final assessment for software recruits of team GKD (University of Chinese Academy of Sciences), season 2026. Candidates build a handwritten digit inference framework in C++ in six parts. The repository holds a Markdown brief for each part, a demo video and three folders the README does not describe. The README links no solution code.
+Final assessment for software recruits of team GKD (Southwest University), season 2026. Candidates build a handwritten digit inference framework in C++ in six parts. The repository holds a Markdown brief for each part, a demo video and three folders the README does not describe. The README links no solution code.
 
-[Repository](https://github.com/GKD-RM-Lab/GKD-Software-2026-Test) · GKD (University of Chinese Academy of Sciences) · 2026 · license: not stated · last change 2025-05-09
+[Repository](https://github.com/GKD-RM-Lab/GKD-Software-2026-Test) · GKD (Southwest University) · 2026 · license: not stated · last change 2025-05-09
 
 ## What you need
 

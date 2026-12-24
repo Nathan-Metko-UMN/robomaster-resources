@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # Europe and others
 
-[Home](../README.md) › [Teams](README.md) · 4 links
+[Home](../README.md) › [Teams](README.md) · 6 links
 
 RoboMaster is DJI's student robotics sport. These links cover teams from Europe and other places outside China: who they are, which events they entered and how they present themselves. The sources name teams from Belgium, Italy, the UK and Samara, plus Australia, India and Japan. Two terms help: RMUC and RMUT are separate competitions with their own sign-ups, RMUT being the Technical Challenge, and an infantry is one of the robot types. Expect team profiles and news, not CAD or code.
 
@@ -15,7 +15,7 @@ RoboMaster is DJI's student robotics sport. These links cover teams from Europe 
 
 - Chinese search terms: 海外战队 (overseas team) · 海外赛区 (overseas region) · 国际区域赛 (International Regional) · 参赛名单 (list of participating teams) · 联队 (joint team) · 步兵机器人 (infantry robot)
 
-Jump to: [Team profiles and news](#team-profiles-and-news) (3) · [Lists of registered teams](#lists-of-registered-teams) (1)
+Jump to: [Team profiles and news](#team-profiles-and-news) (3) · [Lists of registered teams](#lists-of-registered-teams) (1) · [More links](#more-links) (2)
 
 ## Team profiles and news
 
@@ -30,3 +30,10 @@ Jump to: [Team profiles and news](#team-profiles-and-news) (3) · [Lists of regi
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [RoboMaster 2021 registration list by competition (RMUC, RMUT, RMUA)](https://www.robomaster.com/en-US/resource/pages/announcement/1228) `EN` | website | Sign-ups by event: 175 rows for RMUC, 273 for RMUT (Technical Challenge) and 75 for RMUA. Shows overseas teams such as Ausdroid (Melbourne), ERA (IIT Kanpur), RoboTO (Torino), UnitedROBOTIClub (Samara) and five Japanese teams. | 2021 |  |
+
+## More links
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [RoboTO robot showcase: 3D sentry and hero models, basic specs for four robots](https://roboto.polito.it/robots.html) `EN` | website | Past RoboMaster robots: 12 kg sentry (LiDAR, 360-degree camera, 1.5 m/s), 15 kg 42 mm hero, 12 kg standard and 10 kg balancing robot. Only sentry and hero have 3D models. The exploded view is of Demetra, an agricultural robot. | RoboTO (Politecnico di Torino) |  |
+| [RoboTO team structure and competition history](https://roboto.polito.it/team.html) `EN` | website | Describes the mechanics, software, CV/AI navigation, hardware and administrative divisions. A second page lists events from 2024 to 2026: ARC (entered since 2022), the Field Robot Event in agriculture, and public outreach fairs. | RoboTO (Politecnico di Torino) | [Competitions and events](https://roboto.polito.it/competitions.html) |

@@ -1,12 +1,12 @@
 # Harbin Engineering University: hardware and supercapacitor sharing slides, RMUL 2022
 
-<!-- source: https://bbs.robomaster.com/article/8869 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/8869 -->
 <!-- section: electrical/supercapacitors -->
 <!-- about: Slides on a low-cost supercapacitor power board driven by the RoboMaster C board, plus slip ring and wiring tips, from Harbin Engineering University. -->
 
 Slides from a hardware group member of Harbin Engineering University's Chuangmeng Zhiyi team, given at the RMUL 2022 Heilongjiang exchange session. They cover slip rings, wiring and a low-cost supercapacitor power board. Rules have changed since 2022, so check current energy and power limits.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/24/211136cnncgip1nbnqcbib.attach/RMUL%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8C%BA%E5%9F%9F%E4%BA%A4%E6%B5%81%E4%BC%9A03-%E7%A1%AC%E4%BB%B6%E8%AE%BE%E8%AE%A1%E5%88%86%E4%BA%AB%E5%8F%8A%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E6%8A%80%E6%9C%AF%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB.pdf) · [Forum post](https://bbs.robomaster.com/article/8869) · 24 pages · Chuangmeng Zhiyi, Harbin Engineering University · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/24/211136cnncgip1nbnqcbib.attach/RMUL%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8C%BA%E5%9F%9F%E4%BA%A4%E6%B5%81%E4%BC%9A03-%E7%A1%AC%E4%BB%B6%E8%AE%BE%E8%AE%A1%E5%88%86%E4%BA%AB%E5%8F%8A%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E6%8A%80%E6%9C%AF%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/8869) · 24 pages · Chuangmeng Zhiyi, Harbin Engineering University · 2022
 
 ## Key points
 

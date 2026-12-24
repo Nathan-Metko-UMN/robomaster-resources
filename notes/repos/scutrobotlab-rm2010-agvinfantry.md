@@ -4,7 +4,7 @@
 <!-- section: embedded/robot-code -->
 <!-- about: Keil C++ firmware for South China Tiger's 2021 swerve infantry: gimbal, drive wheel, steering and servo boards, with power control and client UI. -->
 
-Embedded control code for a swerve infantry robot by South China Tiger (South China University of Technology), RoboMaster 2021. Four Keil C++ projects cover the gimbal, drive wheels, steering and a servo board. It was published once, in August 2021.
+Embedded control code for a swerve infantry robot by SouthChinaTiger (South China University of Technology), RoboMaster 2021. Four Keil C++ projects cover the gimbal, drive wheels, steering and a servo board. It was published once, in August 2021.
 
 [Repository](https://github.com/scutrobotlab/RM2010_AGVinfantry) · C · SouthChinaTiger (South China University of Technology) · 2021 · license: Apache-2.0 · last change 2021-08-24 · **[Code tour](../code-tours/scutrobotlab-rm2010-agvinfantry.md)**
 

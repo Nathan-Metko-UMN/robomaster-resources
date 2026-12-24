@@ -1,12 +1,12 @@
 # DJI RoboMaster Referee System Armor Modules AM01 and AM11: User Guide V1.0 (2018)
 
-<!-- source: https://bbs.robomaster.com/article/811816 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811816 -->
 <!-- section: parts/referee-parts -->
 <!-- about: Official 2018 guide to the AM01 and AM11 armor modules: mounting, daisy-chain wiring, status lights, size, weight and hit force limits. -->
 
 DJI's official user guide, V1.0 from February 2018, for the small (AM01) and large (AM11) referee system armor modules. It covers mounting, wiring, status lights and specs. It is old, so check the current season's referee system manual before you rely on it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/298dd2fc4eb64521b26b0b578fa6601b1758941501922/RoboMaster%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E8%A3%85%E7%94%B2%E6%A8%A1%E5%9D%97AM01%E5%8F%8AAM11%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/811816) · 8 pages · DJI RoboMaster (official) · 2018
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/298dd2fc4eb64521b26b0b578fa6601b1758941501922/RoboMaster%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E8%A3%85%E7%94%B2%E6%A8%A1%E5%9D%97AM01%E5%8F%8AAM11%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811816) · 8 pages · DJI RoboMaster (official) · 2018
 
 ## Key points
 

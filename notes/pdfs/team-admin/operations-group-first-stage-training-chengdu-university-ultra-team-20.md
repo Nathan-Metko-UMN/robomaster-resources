@@ -1,12 +1,12 @@
 # Operations Group First-Stage Training, Chengdu University Ultra Team, 2025 Season
 
-<!-- source: https://bbs.robomaster.com/article/114669 -->
+<!-- source: https://bbs.robomaster.com/wiki/2871763/114669 -->
 <!-- section: team-admin/training -->
 <!-- about: Two-week onboarding plan for a RoboMaster team's publicity group, with documentaries, team media accounts and merchandise examples to study. -->
 
 A 10-page onboarding plan for new members of the operations (publicity and media) group at Chengdu University's Ultra team, for the 2025 season. It covers the first 1 to 2 weeks and is mostly an annotated list of documentaries, team accounts and merchandise to study.
 
-[Chinese PDF](https://bbs-web-static.robomaster.com/bbs-prod/a8d2bd12ea0842deae4ec9348f49e840/%E8%BF%90%E8%90%A5%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5%E5%9F%B9%E8%AE%AD.pdf) · [Forum post](https://bbs.robomaster.com/article/114669) · 10 pages · Ultra, Chengdu University · 2025
+[Chinese PDF](https://bbs-web-static.robomaster.com/bbs-prod/a8d2bd12ea0842deae4ec9348f49e840/%E8%BF%90%E8%90%A5%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5%E5%9F%B9%E8%AE%AD.pdf) · [Forum post](https://bbs.robomaster.com/wiki/2871763/114669) · 10 pages · Ultra, Chengdu University · 2025
 
 ## Key points
 

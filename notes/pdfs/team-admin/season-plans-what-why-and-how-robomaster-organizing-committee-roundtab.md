@@ -1,12 +1,12 @@
 # Season Plans: What, Why and How (RoboMaster Organizing Committee roundtable, 2024 season)
 
-<!-- source: https://bbs.robomaster.com/article/9598 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/9598 -->
 <!-- section: team-admin/season-plans -->
 <!-- about: Organizing Committee slides on writing a useful season plan: rule analysis, priority levels, resource matching and technical reserves. -->
 
 26-slide talk by the RoboMaster Organizing Committee, dated December 2023, on why technical reviews exist and how to write a good season plan. Rule examples and review stages are from the 2024 season and may have changed; the planning advice does not depend on them.
 
-[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E8%B5%9B%E5%AD%A3%E8%A7%84%E5%88%92%E5%88%86%E4%BA%AB.pptx) · [Forum post](https://bbs.robomaster.com/article/9598) · 26 slides · RoboMaster Organizing Committee · 2024
+[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E8%B5%9B%E5%AD%A3%E8%A7%84%E5%88%92%E5%88%86%E4%BA%AB.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/9598) · 26 slides · RoboMaster Organizing Committee · 2024
 
 ## Key points
 

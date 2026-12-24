@@ -6,7 +6,7 @@
 
 A Python 2D simulation of the RoboMaster University AI Challenge arena, plus code to train multi-robot combat policies with PPO, LSTM and 1D convolution. It is simulation only; the README describes no deployment to real robots. Team not named. The README still lists open TODOs and a known damage bug.
 
-[Repository](https://github.com/luo-li-ba-suo/RoboMaster-University-AI-Challenge-with-RL) · Python · I Hiter (Harbin Institute of Technology) · 2022 · license: not stated · last change 2026-12-20
+[Repository](https://github.com/luo-li-ba-suo/RoboMaster-University-AI-Challenge-with-RL) · Python · I Hiter (Harbin Institute of Technology) · 2022 · license: not stated · last change 2026-12-20 · **[Code tour](../code-tours/luo-li-ba-suo-robomaster-university-ai-challenge-with-rl.md)**
 
 ## What you need
 

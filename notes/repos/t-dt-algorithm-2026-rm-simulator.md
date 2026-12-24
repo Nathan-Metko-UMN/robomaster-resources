@@ -1,4 +1,4 @@
-# rm_simulator: 2D RMUL 2026 3v3 match simulator, T-DT (Northeastern University, China)
+# rm_simulator: 2D RMUL 2026 3v3 match simulator, TDT (Northeastern University, China)
 
 <!-- source: https://github.com/T-DT-Algorithm-2026/rm_simulator -->
 <!-- section: strategy/gameplay -->
@@ -6,7 +6,7 @@
 
 A Pygame top-down tactics simulator for the RMUL 2026 3v3 match, by T-DT. Each side has a hero, an infantry and a sentry, commanded like units in a real-time strategy game. It covers victory points, economy, revival and sentry AI, with single-player and LAN versions. It does not run on a robot.
 
-[Repository](https://github.com/T-DT-Algorithm-2026/rm_simulator) · Python · TDT (Northeastern University) · 2026 · license: MIT · last change 2026-01-17
+[Repository](https://github.com/T-DT-Algorithm-2026/rm_simulator) · Python · TDT (Northeastern University, China) · 2026 · license: MIT · last change 2026-01-17 · **[Code tour](../code-tours/t-dt-algorithm-2026-rm-simulator.md)**
 
 ## What you need
 

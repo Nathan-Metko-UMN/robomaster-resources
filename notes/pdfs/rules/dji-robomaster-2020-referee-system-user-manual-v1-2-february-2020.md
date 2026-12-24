@@ -1,12 +1,12 @@
 # DJI RoboMaster 2020 Referee System User Manual V1.2 (February 2020)
 
-<!-- source: https://bbs.robomaster.com/article/804679 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/804679 -->
 <!-- section: rules/referee-system -->
 <!-- about: Official 2020 manual for installing, configuring, testing and networking the RoboMaster referee system, including video link setup. -->
 
 Official DJI manual for setting up and testing the 2020 referee system: robot modules, menus, video link, server and client software. It is old: later seasons changed modules, software and rules, so use it mainly for 2020-era hardware (MC02, PM02, VT02/VT12).
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d65ea3fe25fc474bb69e77afc014bd231756990384576/RM2020%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8CV1.2.pdf) · [Forum post](https://bbs.robomaster.com/article/804679) · 33 pages · RoboMaster Organizing Committee (DJI) · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d65ea3fe25fc474bb69e77afc014bd231756990384576/RM2020%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8CV1.2.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/804679) · 33 pages · RoboMaster Organizing Committee (DJI) · 2020
 
 ## Key points
 

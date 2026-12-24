@@ -1,12 +1,12 @@
 # DJI RoboMaster match engine: custom client network setup manual (RMUC 2026, April 2026)
 
-<!-- source: https://bbs.robomaster.com/article/804784 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/804784 -->
 <!-- section: embedded/referee-ui -->
 <!-- about: Official DJI steps for wiring a custom client to the RoboMaster match engine: two network ports, static IPs, firewall, and video stream conditions. -->
 
 Official DJI guide, labeled 202604, for linking a team-built custom client to the player side of the RoboMaster match engine (RoboMasterServer). It covers only Windows network setup. Referee-side networking and the message protocol are in separate manuals.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/89561459842d4ee5b979ac55af1ca7781776680883135/RoboMaster%E8%B5%9B%E4%BA%8B%E5%BC%95%E6%93%8E%E8%87%AA%E5%AE%9A%E4%B9%89%E5%AE%A2%E6%88%B7%E7%AB%AF%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C%EF%BC%88202604%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/804784) · 11 pages · DJI RoboMaster Organizing Committee · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/89561459842d4ee5b979ac55af1ca7781776680883135/RoboMaster%E8%B5%9B%E4%BA%8B%E5%BC%95%E6%93%8E%E8%87%AA%E5%AE%9A%E4%B9%89%E5%AE%A2%E6%88%B7%E7%AB%AF%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C%EF%BC%88202604%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/804784) · 11 pages · DJI RoboMaster Organizing Committee · 2026
 
 ## Key points
 

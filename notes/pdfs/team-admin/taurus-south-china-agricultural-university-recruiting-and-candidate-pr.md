@@ -1,12 +1,12 @@
 # Taurus (South China Agricultural University): recruiting and candidate profiling talk, 2024
 
-<!-- source: https://bbs.robomaster.com/article/9441 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/9441 -->
 <!-- section: team-admin/recruiting -->
 <!-- about: How team Taurus plans two recruiting rounds a year, targets candidates, runs interviews and reviews the numbers, with applicant counts for each round. -->
 
 A 26-slide talk from September 2023 by the 2023-season publicity lead and project manager of team Taurus, given in a RoboMaster online salon on recruiting for the 2024 season. It covers their two yearly intakes, who they target, how they interview and how they review the results.
 
-[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2023/RMU2024%E6%8B%9B%E6%96%B0%E4%B8%93%E9%A2%98%E8%AF%BE%E7%A8%8B%E6%B2%99%E9%BE%9902-%E5%8D%8E%E5%8D%97%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6%20%E4%BA%BA%E6%89%8D%E6%A0%87%E5%AE%9A.pptx) · [Forum post](https://bbs.robomaster.com/article/9441) · 26 slides · Taurus, South China Agricultural University · 2024
+[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2023/RMU2024%E6%8B%9B%E6%96%B0%E4%B8%93%E9%A2%98%E8%AF%BE%E7%A8%8B%E6%B2%99%E9%BE%9902-%E5%8D%8E%E5%8D%97%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6%20%E4%BA%BA%E6%89%8D%E6%A0%87%E5%AE%9A.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/9441) · 26 slides · Taurus, South China Agricultural University · 2024
 
 ## Key points
 

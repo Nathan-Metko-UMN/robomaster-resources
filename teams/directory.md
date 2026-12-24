@@ -5,55 +5,55 @@
 
 Every team with a link in this library. Teams with five or more links have their own page.
 
-Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · [Hong Kong](#hong-kong) (9) · [Organizer](#organizer) (1) · [Japan](#japan) (19) · [Unknown](#unknown) (13) · [Singapore](#singapore) (8) · [UK](#uk) (1) · [Mexico](#mexico) (3) · [Australia](#australia) (1) · [Switzerland](#switzerland) (2) · [Saudi Arabia](#saudi-arabia) (3) · [South Korea](#south-korea) (4) · [India](#india) (1) · [France](#france) (2) · [Germany](#germany) (3) · [USA and Canada](#usa-and-canada) (1) · [Pakistan](#pakistan) (1) · [United Kingdom](#united-kingdom) (1) · [Ecuador](#ecuador) (1) · [Spain](#spain) (1) · [Netherlands](#netherlands) (1) · [Thailand](#thailand) (1) · [South Africa](#south-africa) (1) · [Italy](#italy) (1) · [Belgium](#belgium) (1) · [Turkey](#turkey) (1) · [Other](#other) (27)
+Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (509) · [Hong Kong](#hong-kong) (9) · [Organizer](#organizer) (1) · [Japan](#japan) (19) · [Unknown](#unknown) (12) · [Singapore](#singapore) (8) · [United Kingdom](#united-kingdom) (2) · [Mexico](#mexico) (3) · [Australia](#australia) (1) · [South Korea](#south-korea) (4) · [Switzerland](#switzerland) (2) · [Saudi Arabia](#saudi-arabia) (3) · [India](#india) (1) · [France](#france) (2) · [USA and Canada](#usa-and-canada) (1) · [Italy](#italy) (1) · [Germany](#germany) (3) · [Pakistan](#pakistan) (1) · [Ecuador](#ecuador) (1) · [Spain](#spain) (1) · [Netherlands](#netherlands) (1) · [Thailand](#thailand) (1) · [South Africa](#south-africa) (1) · [Belgium](#belgium) (1) · [Turkey](#turkey) (1) · [Other](#other) (43)
 
 ## USA
 
 | Team | Links | Mostly about |
 |---|---|---|
-| [BoilerBots (Purdue University)](by-team/boilerbots-purdue-university.md) | 61 | Embedded and control, Vision and auto-aim, Teams |
-| [ARUW (University of Washington)](by-team/aruw-university-of-washington.md) | 48 | Embedded and control, Vision and auto-aim, Teams |
-| [Triton Robotics (University of California San Diego)](by-team/triton-robotics-university-of-california-san-diego.md) | 37 | Team administration, Embedded and control, Autonomy and simulation |
-| [Texas Aimbots (Texas A&M University)](by-team/texas-aimbots-texas-a-m-university.md) | 33 | Embedded and control, Vision and auto-aim, Autonomy and simulation |
-| [Thornbots (Rose-Hulman Institute of Technology)](by-team/thornbots-rose-hulman-institute-of-technology.md) | 33 | Embedded and control, Autonomy and simulation, Community |
+| [BoilerBots (Purdue University)](by-team/boilerbots-purdue-university.md) | 68 | Embedded and control, Teams, Vision and auto-aim |
+| [ARUW (University of Washington)](by-team/aruw-university-of-washington.md) | 61 | Embedded and control, Vision and auto-aim, Teams |
+| [Triton Robotics (University of California San Diego)](by-team/triton-robotics-university-of-california-san-diego.md) | 45 | Team administration, Embedded and control, Autonomy and simulation |
+| [Texas Aimbots (Texas A&M University)](by-team/texas-aimbots-texas-a-m-university.md) | 39 | Embedded and control, Events and results, Vision and auto-aim |
+| [Thornbots (Rose-Hulman Institute of Technology)](by-team/thornbots-rose-hulman-institute-of-technology.md) | 34 | Embedded and control, Autonomy and simulation, Community |
 | [Illini RoboMaster (University of Illinois Urbana-Champaign)](by-team/illini-robomaster-university-of-illinois-urbana-champaign.md) | 29 | Embedded and control, Vision and auto-aim, Autonomy and simulation |
-| [Ultraviolet (New York University)](by-team/ultraviolet-new-york-university.md) | 24 | Embedded and control, Vision and auto-aim, Teams |
-| [CU Robotics (University of Colorado Boulder)](by-team/cu-robotics-university-of-colorado-boulder.md) | 22 | Vision and auto-aim, Embedded and control, Community |
+| [Ultraviolet (New York University)](by-team/ultraviolet-new-york-university.md) | 27 | Embedded and control, Vision and auto-aim, Team administration |
+| [CU Robotics (University of Colorado Boulder)](by-team/cu-robotics-university-of-colorado-boulder.md) | 25 | Vision and auto-aim, Embedded and control, Videos |
 | [RoboGrinder (Virginia Tech)](by-team/robogrinder-virginia-tech.md) | 22 | Embedded and control, Teams, Learning paths |
-| [Stampede (University of Texas at Austin)](by-team/stampede-university-of-texas-at-austin.md) | 21 | Electrical, Teams, Community |
+| [Stampede (University of Texas at Austin)](by-team/stampede-university-of-texas-at-austin.md) | 22 | Electrical, Teams, Community |
 | [Northstar (University of Minnesota Twin Cities)](by-team/northstar-university-of-minnesota-twin-cities.md) | 17 | Embedded and control, Vision and auto-aim, Autonomy and simulation |
 | [MechNittany (Pennsylvania State University)](by-team/mechnittany-pennsylvania-state-university.md) | 11 | Embedded and control, Vision and auto-aim, Team administration |
 | [Ursaworks (Washington University in St. Louis)](by-team/ursaworks-washington-university-in-st-louis.md) | 9 | Embedded and control, Teams, Events and results |
 | [Legacy Robotics (University of California, Irvine)](by-team/legacy-robotics-university-of-california-irvine.md) | 7 | Embedded and control, Community, Electrical |
+| [Bear Dynamics (University of California, Berkeley)](by-team/bear-dynamics-university-of-california-berkeley.md) | 6 | Autonomy and simulation, Vision and auto-aim, Team administration |
 | [UT IEEE RAS (University of Texas at Austin)](by-team/ut-ieee-ras-university-of-texas-at-austin.md) | 6 | Electrical, Autonomy and simulation, Team administration |
+| [WISCEEE (University of Wisconsin-Madison)](by-team/wisceee-university-of-wisconsin-madison.md) | 6 | Embedded and control, Teams, Mechanical |
 | [RoboRambler (Georgia Institute of Technology)](by-team/roborambler-georgia-institute-of-technology.md) | 5 | Teams, Autonomy and simulation, Community |
-| [UW-Madison RoboMaster team (University of Wisconsin-Madison)](by-team/uw-madison-robomaster-team-university-of-wisconsin-madison.md) | 5 | Embedded and control, Mechanical, Teams |
+| RoboJackets (Georgia Institute of Technology) | 4 | Learning paths, Team administration |
+| Azurebot (Duke University) | 2 | Embedded and control, Mechanical |
 | Fang Robotics (Austin Community College) | 2 | Embedded and control, Teams |
 | MARC (University of Michigan) | 2 | Embedded and control, Teams |
 | ARC Robotics (New York University) | 1 | Vision and auto-aim |
-| Azurebot (Duke University) | 1 | Embedded and control |
-| Duke University | 1 | Mechanical |
+| Error 404 (University of Texas at Arlington) | 1 | Mechanical |
 | Husky Robotics Team (University of Washington) | 1 | Team administration |
 | Johns Hopkins University | 1 | Autonomy and simulation |
 | MendotaSteamboat (University of Wisconsin-Madison) | 1 | Embedded and control |
 | Meta-Illini (University of Illinois Urbana-Champaign) | 1 | Mechanical |
 | Palo Alto City Library | 1 | RoboMaster S1 and EP |
-| RoboJackets (Georgia Institute of Technology) | 1 | Team administration |
 | Stanford Robotics Club (Stanford University) | 1 | Electrical |
 | Stevens Institute of Technology | 1 | Research papers |
 | The Ohio State University | 1 | Embedded and control |
 | TITAN (Auburn University) | 1 | Team administration |
 | University of Maryland, College Park | 1 | RoboMaster S1 and EP |
 | University of Massachusetts Boston | 1 | RoboMaster S1 and EP |
-| UTA RoboMasters (University of Texas at Arlington) | 1 | Mechanical |
 | War Eagle (Auburn University) | 1 | Rules and official documents |
 
 ## Canada
 
 | Team | Links | Mostly about |
 |---|---|---|
-| [Queen's Knights Robotics Team (Queen's University)](by-team/queen-s-knights-robotics-team-queen-s-university.md) | 27 | Embedded and control, Learning paths, Teams |
-| [MAC RoboMaster (McMaster University)](by-team/mac-robomaster-mcmaster-university.md) | 26 | Vision and auto-aim, Embedded and control, Team administration |
+| [Queen's Knights Robotics Team (Queen's University)](by-team/queen-s-knights-robotics-team-queen-s-university.md) | 29 | Embedded and control, Teams, Autonomy and simulation |
+| [MacFalcons (McMaster University)](by-team/macfalcons-mcmaster-university.md) | 26 | Vision and auto-aim, Embedded and control, Team administration |
 | [Pacific Spirit (University of British Columbia)](by-team/pacific-spirit-university-of-british-columbia.md) | 16 | Electrical, Embedded and control, Autonomy and simulation |
 | [Artemis (University of Alberta)](by-team/artemis-university-of-alberta.md) | 15 | Teams, Embedded and control, Team administration |
 | [PolySTAR (Polytechnique Montréal)](by-team/polystar-polytechnique-montr-al.md) | 12 | Vision and auto-aim, Embedded and control, Community |
@@ -70,97 +70,99 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 
 | Team | Links | Mostly about |
 |---|---|---|
-| [SouthChinaTiger (South China University of Technology)](by-team/southchinatiger-south-china-university-of-technology.md) | 145 | Mechanical, Team administration, Embedded and control |
-| [SuperPower (Tongji University)](by-team/superpower-tongji-university.md) | 124 | Team administration, Mechanical, Vision and auto-aim |
-| [Alliance (Nanjing University of Science and Technology)](by-team/alliance-nanjing-university-of-science-and-technology.md) | 122 | Embedded and control, Vision and auto-aim, Autonomy and simulation |
-| [RobotPilots (Shenzhen University)](by-team/robotpilots-shenzhen-university.md) | 103 | Team administration, Embedded and control, Mechanical |
-| [Jiaoloong (Shanghai Jiao Tong University)](by-team/jiaoloong-shanghai-jiao-tong-university.md) | 99 | Team administration, Embedded and control, Mechanical |
-| [TARS Go (Jilin University)](by-team/tars-go-jilin-university.md) | 93 | Mechanical, Team administration, Autonomy and simulation |
-| [TDT (Northeastern University)](by-team/tdt-northeastern-university.md) | 89 | Team administration, Mechanical, Vision and auto-aim |
+| [SouthChinaTiger (South China University of Technology)](by-team/southchinatiger-south-china-university-of-technology.md) | 148 | Mechanical, Team administration, Autonomy and simulation |
+| [SuperPower (Tongji University)](by-team/superpower-tongji-university.md) | 130 | Team administration, Mechanical, Vision and auto-aim |
+| [Alliance (Nanjing University of Science and Technology)](by-team/alliance-nanjing-university-of-science-and-technology.md) | 124 | Embedded and control, Vision and auto-aim, Autonomy and simulation |
+| [RobotPilots (Shenzhen University)](by-team/robotpilots-shenzhen-university.md) | 104 | Team administration, Embedded and control, Mechanical |
+| [Jiaoloong (Shanghai Jiao Tong University)](by-team/jiaoloong-shanghai-jiao-tong-university.md) | 101 | Team administration, Embedded and control, Mechanical |
+| [TARS Go (Jilin University)](by-team/tars-go-jilin-university.md) | 94 | Mechanical, Team administration, Autonomy and simulation |
+| [TDT (Northeastern University, China)](by-team/tdt-northeastern-university-china.md) | 91 | Team administration, Mechanical, Vision and auto-aim |
+| [WEILAI (Qingdao University)](by-team/weilai-qingdao-university.md) | 91 | Embedded and control, Vision and auto-aim, Autonomy and simulation |
 | [IRobot (Xidian University)](by-team/irobot-xidian-university.md) | 88 | Team administration, Embedded and control, Vision and auto-aim |
-| [WEILAI (Qingdao University)](by-team/weilai-qingdao-university.md) | 88 | Embedded and control, Vision and auto-aim, Autonomy and simulation |
 | [FYT (Central South University)](by-team/fyt-central-south-university.md) | 81 | Mechanical, Team administration, Learning paths |
 | [RCS (Xiamen University)](by-team/rcs-xiamen-university.md) | 80 | Team administration, Mechanical, Electrical |
 | [SKY Team (Hefei University of Technology)](by-team/sky-team-hefei-university-of-technology.md) | 78 | Mechanical, Team administration, Vision and auto-aim |
 | [Nautilus (Wuhan Institute of Technology)](by-team/nautilus-wuhan-institute-of-technology.md) | 73 | Mechanical, Team administration, Rules and official documents |
+| [ARTINX (Southern University of Science and Technology)](by-team/artinx-southern-university-of-science-and-technology.md) | 68 | Team administration, Mechanical, Embedded and control |
+| [COD (University of Science and Technology Liaoning)](by-team/cod-university-of-science-and-technology-liaoning.md) | 67 | Mechanical, Team administration, Embedded and control |
 | [Du Xing (Xi'an Jiaotong University)](by-team/du-xing-xi-an-jiaotong-university.md) | 67 | Mechanical, Vision and auto-aim, Team administration |
-| [ARTINX (Southern University of Science and Technology)](by-team/artinx-southern-university-of-science-and-technology.md) | 66 | Team administration, Mechanical, Embedded and control |
 | [RoboPioneers (China University of Petroleum, East China)](by-team/robopioneers-china-university-of-petroleum-east-china.md) | 66 | Mechanical, Team administration, Vision and auto-aim |
-| [COD (University of Science and Technology Liaoning)](by-team/cod-university-of-science-and-technology-liaoning.md) | 65 | Mechanical, Team administration, Embedded and control |
 | [HERO (Harbin Institute of Technology, Weihai)](by-team/hero-harbin-institute-of-technology-weihai.md) | 62 | Team administration, Mechanical, Vision and auto-aim |
+| [LANGYA (Huazhong University of Science and Technology)](by-team/langya-huazhong-university-of-science-and-technology.md) | 61 | Mechanical, Team administration, Vision and auto-aim |
 | [PIE (Capital Normal University)](by-team/pie-capital-normal-university.md) | 61 | Team administration, Mechanical, Embedded and control |
-| [LANGYA (Huazhong University of Science and Technology)](by-team/langya-huazhong-university-of-science-and-technology.md) | 60 | Mechanical, Team administration, Vision and auto-aim |
-| [Critical HIT (Harbin Institute of Technology, Shenzhen)](by-team/critical-hit-harbin-institute-of-technology-shenzhen.md) | 58 | Electrical, Mechanical, Vision and auto-aim |
-| [DreamChaser (Beijing Institute of Technology)](by-team/dreamchaser-beijing-institute-of-technology.md) | 57 | Mechanical, Embedded and control, Team administration |
+| [DreamChaser (Beijing Institute of Technology)](by-team/dreamchaser-beijing-institute-of-technology.md) | 60 | Embedded and control, Mechanical, Team administration |
+| [Critical HIT (Harbin Institute of Technology, Shenzhen)](by-team/critical-hit-harbin-institute-of-technology-shenzhen.md) | 59 | Electrical, Mechanical, Vision and auto-aim |
 | [TUP (Shenyang Aerospace University)](by-team/tup-shenyang-aerospace-university.md) | 57 | Vision and auto-aim, Team administration, Embedded and control |
 | [Horizon (North China University of Science and Technology)](by-team/horizon-north-china-university-of-science-and-technology.md) | 55 | Vision and auto-aim, Team administration, Mechanical |
+| [RoboWalker (University of Science and Technology of China)](by-team/robowalker-university-of-science-and-technology-of-china.md) | 55 | Mechanical, Embedded and control, Autonomy and simulation |
 | [Polar bear (Shenzhen MSU-BIT University)](by-team/polar-bear-shenzhen-msu-bit-university.md) | 53 | Autonomy and simulation, Vision and auto-aim, Embedded and control |
-| [RoboWalker (University of Science and Technology of China)](by-team/robowalker-university-of-science-and-technology-of-china.md) | 53 | Mechanical, Embedded and control, Autonomy and simulation |
 | [Mosasaurus (Northeastern University at Qinhuangdao)](by-team/mosasaurus-northeastern-university-at-qinhuangdao.md) | 52 | Mechanical, Team administration, Embedded and control |
 | [qiqi (Shandong University of Technology)](by-team/qiqi-shandong-university-of-technology.md) | 52 | Mechanical, Team administration, Embedded and control |
 | [GMaster (Xi'an Jiaotong-Liverpool University)](by-team/gmaster-xi-an-jiaotong-liverpool-university.md) | 50 | Embedded and control, Mechanical, Team administration |
 | [Wandering (Hefei University of Technology, Xuancheng)](by-team/wandering-hefei-university-of-technology-xuancheng.md) | 50 | Mechanical, Team administration, Rules and official documents |
 | [PIP (Beijing University of Technology)](by-team/pip-beijing-university-of-technology.md) | 49 | Mechanical, Team administration, Vision and auto-aim |
+| [3SE (Southeast University)](by-team/3se-southeast-university.md) | 48 | Team administration, Vision and auto-aim, Embedded and control |
 | [AIM (University of Nottingham Ningbo China)](by-team/aim-university-of-nottingham-ningbo-china.md) | 48 | Mechanical, Team administration, Autonomy and simulation |
-| [3SE (Southeast University)](by-team/3se-southeast-university.md) | 47 | Team administration, Vision and auto-aim, Embedded and control |
 | [I Hiter (Harbin Institute of Technology)](by-team/i-hiter-harbin-institute-of-technology.md) | 47 | Mechanical, Learning paths, Autonomy and simulation |
+| [DynamicX (Guangdong University of Technology)](by-team/dynamicx-guangdong-university-of-technology.md) | 46 | Mechanical, Embedded and control, Team administration |
 | [Hello World (Zhejiang University)](by-team/hello-world-zhejiang-university.md) | 46 | Mechanical, Embedded and control, Vision and auto-aim |
-| [DynamicX (Guangdong University of Technology)](by-team/dynamicx-guangdong-university-of-technology.md) | 45 | Mechanical, Embedded and control, Team administration |
+| [Taurus (South China Agricultural University)](by-team/taurus-south-china-agricultural-university.md) | 45 | Team administration, Mechanical, Videos |
 | [TRoMaC (Taiyuan University of Technology)](by-team/tromac-taiyuan-university-of-technology.md) | 45 | Mechanical, Team administration, Embedded and control |
 | [Changkong Yufeng (Nanjing University of Aeronautics and Astronautics)](by-team/changkong-yufeng-nanjing-university-of-aeronautics-and-astronautics.md) | 44 | Mechanical, Embedded and control, Team administration |
-| [Taurus (South China Agricultural University)](by-team/taurus-south-china-agricultural-university.md) | 44 | Team administration, Mechanical, Videos |
-| [YueLu (Hunan University)](by-team/yuelu-hunan-university.md) | 43 | Embedded and control, Vision and auto-aim, Team administration |
+| [YueLu (Hunan University)](by-team/yuelu-hunan-university.md) | 44 | Embedded and control, Vision and auto-aim, Team administration |
 | [Ambition (Shenyang Ligong University)](by-team/ambition-shenyang-ligong-university.md) | 42 | Team administration, Embedded and control, Mechanical |
 | [LingBUG (Dalian University of Technology)](by-team/lingbug-dalian-university-of-technology.md) | 42 | Mechanical, Vision and auto-aim, Team administration |
 | [PnX (Hong Kong University of Science and Technology, Guangzhou)](by-team/pnx-hong-kong-university-of-science-and-technology-guangzhou.md) | 41 | Vision and auto-aim, Embedded and control, Autonomy and simulation |
 | [EGA (Fudan University)](by-team/ega-fudan-university.md) | 40 | Team administration, Embedded and control, Mechanical |
 | [Storm (University of Emergency Management)](by-team/storm-university-of-emergency-management.md) | 39 | Mechanical, Team administration, Embedded and control |
+| [VGD (Chang'an University)](by-team/vgd-chang-an-university.md) | 39 | Team administration, Mechanical, Teams |
 | [WMJ (Northwestern Polytechnical University)](by-team/wmj-northwestern-polytechnical-university.md) | 39 | Team administration, Mechanical, Vision and auto-aim |
+| [Hot Pot (Sichuan University)](by-team/hot-pot-sichuan-university.md) | 38 | Mechanical, Team administration, Videos |
 | [WINGS OF DREAM (Harbin Engineering University)](by-team/wings-of-dream-harbin-engineering-university.md) | 38 | Mechanical, Team administration, Electrical |
-| [Hot Pot (Sichuan University)](by-team/hot-pot-sichuan-university.md) | 37 | Mechanical, Team administration, Vision and auto-aim |
-| [VGD (Chang'an University)](by-team/vgd-chang-an-university.md) | 37 | Team administration, Mechanical, Teams |
 | [CUBOT (China University of Mining and Technology)](by-team/cubot-china-university-of-mining-and-technology.md) | 36 | Team administration, Mechanical, Embedded and control |
 | [VANGUARD (South China Normal University, Foshan Campus)](by-team/vanguard-south-china-normal-university-foshan-campus.md) | 35 | Embedded and control, Electrical, Vision and auto-aim |
-| [Team Combat (Nanjing University of Science and Technology, Jiangyin Campus)](by-team/team-combat-nanjing-university-of-science-and-technology-jiangyin-camp.md) | 33 | Team administration, Mechanical, Vision and auto-aim |
+| [Team Combat (Nanjing University of Science and Technology, Jiangyin Campus)](by-team/team-combat-nanjing-university-of-science-and-technology-jiangyin-camp.md) | 34 | Mechanical, Team administration, Vision and auto-aim |
+| [TOE (Dalian Jiaotong University)](by-team/toe-dalian-jiaotong-university.md) | 33 | Vision and auto-aim, Mechanical, Team administration |
 | [Adam (Qilu University of Technology)](by-team/adam-qilu-university-of-technology.md) | 32 | Team administration, Mechanical, Research papers |
 | [PHOENIX (Hangzhou Dianzi University)](by-team/phoenix-hangzhou-dianzi-university.md) | 32 | Embedded and control, Team administration, Vision and auto-aim |
+| [Meta (ZJU-UIUC Institute, Zhejiang University)](by-team/meta-zju-uiuc-institute-zhejiang-university.md) | 31 | Embedded and control, Mechanical, Electrical |
 | [PIONEER (South China Normal University)](by-team/pioneer-south-china-normal-university.md) | 31 | Mechanical, Team administration, Electrical |
-| [wild wolf (Guangzhou City University of Technology)](by-team/wild-wolf-guangzhou-city-university-of-technology.md) | 30 | Team administration, Vision and auto-aim, Mechanical |
-| [TOE (Dalian Jiaotong University)](by-team/toe-dalian-jiaotong-university.md) | 29 | Vision and auto-aim, Mechanical, Team administration |
-| [Stellaris (Guilin University of Technology)](by-team/stellaris-guilin-university-of-technology.md) | 28 | Electrical, Team administration, Embedded and control |
-| [ACE (Dongguan University of Technology)](by-team/ace-dongguan-university-of-technology.md) | 27 | Mechanical, Team administration, Autonomy and simulation |
-| [ChongShi (Wuhan University of Science and Technology)](by-team/chongshi-wuhan-university-of-science-and-technology.md) | 27 | Team administration, Vision and auto-aim, Autonomy and simulation |
+| [wild wolf (Guangzhou City University of Technology)](by-team/wild-wolf-guangzhou-city-university-of-technology.md) | 31 | Team administration, Vision and auto-aim, Mechanical |
+| [C ONE (Dalian Minzu University)](by-team/c-one-dalian-minzu-university.md) | 28 | Embedded and control, Autonomy and simulation, Team administration |
+| [GKD (Southwest University)](by-team/gkd-southwest-university.md) | 28 | Vision and auto-aim, Embedded and control, Electrical |
 
-<details><summary>Show 448 more</summary>
+<details><summary>Show 449 more</summary>
 
 | Team | Links | Mostly about |
 |---|---|---|
+| [Origin (East China University of Science and Technology)](by-team/origin-east-china-university-of-science-and-technology.md) | 28 | Autonomy and simulation, Mechanical, Embedded and control |
+| [Stellaris (Guilin University of Technology)](by-team/stellaris-guilin-university-of-technology.md) | 28 | Electrical, Team administration, Embedded and control |
+| [ACE (Dongguan University of Technology)](by-team/ace-dongguan-university-of-technology.md) | 27 | Mechanical, Team administration, Autonomy and simulation |
+| [ChongShi (Wuhan University of Science and Technology)](by-team/chongshi-wuhan-university-of-science-and-technology.md) | 27 | Team administration, Vision and auto-aim, Autonomy and simulation |
 | [Kael Vanguard (Fujian University of Technology)](by-team/kael-vanguard-fujian-university-of-technology.md) | 27 | Team administration, Mechanical, Vision and auto-aim |
-| [Meta (ZJU-UIUC Institute, Zhejiang University)](by-team/meta-zju-uiuc-institute-zhejiang-university.md) | 27 | Embedded and control, Mechanical, Electrical |
-| [Origin (East China University of Science and Technology)](by-team/origin-east-china-university-of-science-and-technology.md) | 27 | Autonomy and simulation, Mechanical, Team administration |
+| [SRM (Shanghai University)](by-team/srm-shanghai-university.md) | 27 | Team administration, Mechanical, Electrical |
 | [Peiyang Robot (Tianjin University)](by-team/peiyang-robot-tianjin-university.md) | 26 | Team administration, Vision and auto-aim, Mechanical |
 | [SPR (China University of Petroleum, Beijing)](by-team/spr-china-university-of-petroleum-beijing.md) | 26 | Team administration, Vision and auto-aim, Autonomy and simulation |
-| [SRM (Shanghai University)](by-team/srm-shanghai-university.md) | 26 | Team administration, Mechanical, Electrical |
-| [C ONE (Dalian Minzu University)](by-team/c-one-dalian-minzu-university.md) | 25 | Embedded and control, Autonomy and simulation, Team administration |
-| [zhuxi (Xiangtan University)](by-team/zhuxi-xiangtan-university.md) | 25 | Mechanical, Team administration, Vision and auto-aim |
+| [zhuxi (Xiangtan University)](by-team/zhuxi-xiangtan-university.md) | 26 | Mechanical, Vision and auto-aim, Team administration |
 | [Ares (Northeast Forestry University)](by-team/ares-northeast-forestry-university.md) | 24 | Team administration, Embedded and control, Parts and suppliers |
 | [Evolution (Guilin University of Electronic Technology)](by-team/evolution-guilin-university-of-electronic-technology.md) | 24 | Mechanical, Team administration, Vision and auto-aim |
 | [HanJiang (Shenzhen Technology University)](by-team/hanjiang-shenzhen-technology-university.md) | 24 | Embedded and control, Vision and auto-aim, Mechanical |
+| [Magician (ShanghaiTech University)](by-team/magician-shanghaitech-university.md) | 24 | Embedded and control, Vision and auto-aim, Mechanical |
 | [Mas robot (Hebei University of Technology)](by-team/mas-robot-hebei-university-of-technology.md) | 24 | Embedded and control, Team administration, Mechanical |
 | [DragoPass (The Chinese University of Hong Kong, Shenzhen)](by-team/dragopass-the-chinese-university-of-hong-kong-shenzhen.md) | 23 | Team administration, Embedded and control, Mechanical |
-| [Magician (ShanghaiTech University)](by-team/magician-shanghaitech-university.md) | 23 | Embedded and control, Vision and auto-aim, Mechanical |
 | [NewMaker (Taiyuan University of Science and Technology)](by-team/newmaker-taiyuan-university-of-science-and-technology.md) | 23 | Mechanical, Team administration, Vision and auto-aim |
 | [Passion (Nanchang University)](by-team/passion-nanchang-university.md) | 23 | Team administration, Mechanical, Embedded and control |
 | [TCN (Liaoning Petrochemical University)](by-team/tcn-liaoning-petrochemical-university.md) | 23 | Team administration, Mechanical, Electrical |
 | [IMCA (Wuyi University)](by-team/imca-wuyi-university.md) | 22 | Mechanical, Team administration, Embedded and control |
+| [SAS (University of Chinese Academy of Sciences)](by-team/sas-university-of-chinese-academy-of-sciences.md) | 22 | Autonomy and simulation, Vision and auto-aim, Embedded and control |
 | [Actor Thinker (Hebei University of Science and Technology)](by-team/actor-thinker-hebei-university-of-science-and-technology.md) | 21 | Team administration, Vision and auto-aim, Autonomy and simulation |
 | [Astra (Beijing Information Science and Technology University)](by-team/astra-beijing-information-science-and-technology-university.md) | 21 | Mechanical, Team administration, Electrical |
 | [Birdiebot (Shanghai University of Engineering Science)](by-team/birdiebot-shanghai-university-of-engineering-science.md) | 21 | Team administration, Videos, Vision and auto-aim |
+| [Climber (Changzhou University)](by-team/climber-changzhou-university.md) | 21 | Mechanical, Team administration, Vision and auto-aim |
 | [JunLin (National University of Defense Technology)](by-team/junlin-national-university-of-defense-technology.md) | 21 | Mechanical, Team administration, Vision and auto-aim |
-| [SAS (University of Chinese Academy of Sciences)](by-team/sas-university-of-chinese-academy-of-sciences.md) | 21 | Vision and auto-aim, Autonomy and simulation, Embedded and control |
-| [Climber (Changzhou University)](by-team/climber-changzhou-university.md) | 20 | Mechanical, Team administration, Vision and auto-aim |
 | [RCIA (Shenzhen Polytechnic University)](by-team/rcia-shenzhen-polytechnic-university.md) | 20 | Team administration, Mechanical, Vision and auto-aim |
 | [ironSpirit (Southwest Petroleum University)](by-team/ironspirit-southwest-petroleum-university.md) | 19 | Team administration, Mechanical, Vision and auto-aim |
+| [PKA Team (Fujian Normal University)](by-team/pka-team-fujian-normal-university.md) | 19 | Vision and auto-aim, Mechanical, Embedded and control |
 | [Reborn (University of Science and Technology Beijing)](by-team/reborn-university-of-science-and-technology-beijing.md) | 19 | Mechanical, Embedded and control, Vision and auto-aim |
 | [Triple i (Civil Aviation University of China and Tiangong University)](by-team/triple-i-civil-aviation-university-of-china-and-tiangong-university.md) | 19 | Team administration, Mechanical, Parts and suppliers |
 | [Artisans (Anhui Institute of Information Technology)](by-team/artisans-anhui-institute-of-information-technology.md) | 18 | Team administration, Mechanical, Vision and auto-aim |
@@ -169,34 +171,31 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | [Helios (Southwest Jiaotong University)](by-team/helios-southwest-jiaotong-university.md) | 18 | Team administration, Mechanical, Embedded and control |
 | [Hyacinth (Chengdu University of Information Technology)](by-team/hyacinth-chengdu-university-of-information-technology.md) | 18 | Mechanical, Electrical, Team administration |
 | [OmniX Team (XJTLU Entrepreneur College, Taicang)](by-team/omnix-team-xjtlu-entrepreneur-college-taicang.md) | 18 | Electrical, Mechanical, Embedded and control |
-| [PKA Team (Fujian Normal University)](by-team/pka-team-fujian-normal-university.md) | 18 | Vision and auto-aim, Mechanical, Embedded and control |
 | [Born of Fire (Nanjing University of Aeronautics and Astronautics Jincheng College)](by-team/born-of-fire-nanjing-university-of-aeronautics-and-astronautics-jinche.md) | 17 | Team administration, Mechanical, Vision and auto-aim |
 | [DreamTeam (North China University of Technology)](by-team/dreamteam-north-china-university-of-technology.md) | 17 | Team administration, Mechanical, Electrical |
 | [Navigator (Beijing Normal-Hong Kong Baptist University)](by-team/navigator-beijing-normal-hong-kong-baptist-university.md) | 17 | Vision and auto-aim, Embedded and control, Autonomy and simulation |
 | [304 (Tiangong University)](by-team/304-tiangong-university.md) | 16 | Embedded and control, Autonomy and simulation, Community |
 | [606 (North University of China)](by-team/606-north-university-of-china.md) | 16 | Team administration, Learning paths, Mechanical |
 | [DragonBot (Zhejiang Sci-Tech University)](by-team/dragonbot-zhejiang-sci-tech-university.md) | 16 | Mechanical, Embedded and control, Team administration |
-| [GKD (University of Chinese Academy of Sciences)](by-team/gkd-university-of-chinese-academy-of-sciences.md) | 16 | Embedded and control, Vision and auto-aim, Electrical |
+| [Huoxian (Taiyuan Institute of Technology)](by-team/huoxian-taiyuan-institute-of-technology.md) | 16 | Team administration, Mechanical, Teams |
 | [Lichuang (Hubei University of Technology)](by-team/lichuang-hubei-university-of-technology.md) | 16 | Autonomy and simulation, Embedded and control, Mechanical |
-| [V ctim (Chengdu College of University of Electronic Science and Technology of China)](by-team/v-ctim-chengdu-college-of-university-of-electronic-science-and-technol.md) | 16 | Team administration, Mechanical, Autonomy and simulation |
 | [AURORA (Jiangsu University)](by-team/aurora-jiangsu-university.md) | 15 | Embedded and control, Vision and auto-aim, Community |
-| [Huoxian (Taiyuan Institute of Technology)](by-team/huoxian-taiyuan-institute-of-technology.md) | 15 | Team administration, Mechanical, Teams |
 | [ITL (Civil Aviation University of China)](by-team/itl-civil-aviation-university-of-china.md) | 15 | Embedded and control, Team administration, Vision and auto-aim |
 | [PoTenTial (Nanjing University of Posts and Telecommunications)](by-team/potential-nanjing-university-of-posts-and-telecommunications.md) | 15 | Electrical, Team administration, Teams |
+| [SHARK (Jiangnan University, Xiake Bay Campus)](by-team/shark-jiangnan-university-xiake-bay-campus.md) | 15 | Vision and auto-aim, Embedded and control, Mechanical |
+| [SmartRobot (Shandong University of Science and Technology)](by-team/smartrobot-shandong-university-of-science-and-technology.md) | 15 | Team administration, Mechanical, Embedded and control |
+| [V ctim (Chengdu College of University of Electronic Science and Technology of China)](by-team/v-ctim-chengdu-college-of-university-of-electronic-science-and-technol.md) | 15 | Mechanical, Team administration, Autonomy and simulation |
 | [YIHENG (Beijing Institute of Technology, Zhuhai)](by-team/yiheng-beijing-institute-of-technology-zhuhai.md) | 15 | Mechanical, Team administration, Vision and auto-aim |
+| [NEXT E (Xi'an University of Technology)](by-team/next-e-xi-an-university-of-technology.md) | 14 | Vision and auto-aim, Team administration, Autonomy and simulation |
 | [PFA (Xiamen University of Technology)](by-team/pfa-xiamen-university-of-technology.md) | 14 | Vision and auto-aim, Embedded and control, Mechanical |
 | [PLDX (Guilin University of Electronic Technology)](by-team/pldx-guilin-university-of-electronic-technology.md) | 14 | Embedded and control, Electrical |
 | [ride the wind (Jiangxi University of Science and Technology)](by-team/ride-the-wind-jiangxi-university-of-science-and-technology.md) | 14 | Mechanical, Team administration, Electrical |
-| [SHARK (Jiangnan University, Xiake Bay Campus)](by-team/shark-jiangnan-university-xiake-bay-campus.md) | 14 | Vision and auto-aim, Embedded and control, Mechanical |
-| [SmartRobot (Shandong University of Science and Technology)](by-team/smartrobot-shandong-university-of-science-and-technology.md) | 14 | Team administration, Mechanical, Embedded and control |
 | [XRobot](by-team/xrobot.md) | 14 | Embedded and control |
 | [DeusEXE (Zhejiang University of Technology)](by-team/deusexe-zhejiang-university-of-technology.md) | 13 | Mechanical, Team administration, Embedded and control |
 | [Lingye Lightning (Shanghai University of Electric Power)](by-team/lingye-lightning-shanghai-university-of-electric-power.md) | 13 | Mechanical, Team administration, Embedded and control |
-| [NEXT E (Xi'an University of Technology)](by-team/next-e-xi-an-university-of-technology.md) | 13 | Vision and auto-aim, Team administration, Autonomy and simulation |
 | [NYUSH Robotics (New York University Shanghai)](by-team/nyush-robotics-new-york-university-shanghai.md) | 13 | Embedded and control, Autonomy and simulation, Community |
 | [QiDian (Zhongkai University of Agriculture and Engineering)](by-team/qidian-zhongkai-university-of-agriculture-and-engineering.md) | 13 | Team administration, Electrical, Mechanical |
 | [TCR (Xiamen University Tan Kah Kee College)](by-team/tcr-xiamen-university-tan-kah-kee-college.md) | 13 | Mechanical, Rules and official documents, Team administration |
-| [GKD (Southwest University)](by-team/gkd-southwest-university.md) | 12 | Vision and auto-aim, Embedded and control, Mechanical |
 | [JINGANG (Hebei Normal University)](by-team/jingang-hebei-normal-university.md) | 12 | Embedded and control, Mechanical, Team administration |
 | [MSE STAR (Wenhua College)](by-team/mse-star-wenhua-college.md) | 12 | Mechanical, Team administration, Embedded and control |
 | [Polar Dragon (Shenzhen University of Information Technology; Shenzhen MSU-BIT University)](by-team/polar-dragon-shenzhen-university-of-information-technology-shenzhen-ms.md) | 12 | Mechanical, Team administration, Rules and official documents |
@@ -219,10 +218,12 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | [Haiyun Robot Team (Xiamen University)](by-team/haiyun-robot-team-xiamen-university.md) | 8 | Team administration, Electrical |
 | [HUST RoboMaster Club (Huazhong University of Science and Technology)](by-team/hust-robomaster-club-huazhong-university-of-science-and-technology.md) | 8 | Team administration, Parts and suppliers |
 | [Laplace (Chengyi College, Jimei University)](by-team/laplace-chengyi-college-jimei-university.md) | 8 | Team administration, Electrical, Mechanical |
+| [Leiting (Inner Mongolia University of Science and Technology)](by-team/leiting-inner-mongolia-university-of-science-and-technology.md) | 8 | Team administration, Mechanical, Videos |
 | [MA (University of South China)](by-team/ma-university-of-south-china.md) | 8 | Mechanical, Team administration, Autonomy and simulation |
 | [Neurons (Institute of Automation, Chinese Academy of Sciences)](by-team/neurons-institute-of-automation-chinese-academy-of-sciences.md) | 8 | Autonomy and simulation, Vision and auto-aim, Research papers |
 | [PRIME (Wuhan University of Technology)](by-team/prime-wuhan-university-of-technology.md) | 8 | Embedded and control, Autonomy and simulation, Mechanical |
 | [RoboVigor](by-team/robovigor.md) | 8 | Embedded and control, Autonomy and simulation, Vision and auto-aim |
+| [TBM (Shenyang University of Chemical Technology)](by-team/tbm-shenyang-university-of-chemical-technology.md) | 8 | Electrical, Embedded and control, Videos |
 | [DJI Club (Xi'an Jiaotong University)](by-team/dji-club-xi-an-jiaotong-university.md) | 7 | Parts and suppliers, Team administration, Rules and official documents |
 | [Foray (Zhaoqing University)](by-team/foray-zhaoqing-university.md) | 7 | Autonomy and simulation, Embedded and control, Teams |
 | [FZSD (Fuzhou University)](by-team/fzsd-fuzhou-university.md) | 7 | Embedded and control, Autonomy and simulation, Mechanical |
@@ -232,18 +233,17 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | [OVo (Lanzhou University of Technology)](by-team/ovo-lanzhou-university-of-technology.md) | 7 | Team administration, Mechanical, Rules and official documents |
 | [RoboMaster OSS (RMOSS)](by-team/robomaster-oss-rmoss.md) | 7 | Autonomy and simulation, Community, Learning paths |
 | [RoboShark (Hainan University)](by-team/roboshark-hainan-university.md) | 7 | Vision and auto-aim, Electrical, Learning paths |
-| [TBM (Shenyang University of Chemical Technology)](by-team/tbm-shenyang-university-of-chemical-technology.md) | 7 | Embedded and control, Electrical, Videos |
+| [Solaris (Southeast University Chengxian College)](by-team/solaris-southeast-university-chengxian-college.md) | 7 | Community, Vision and auto-aim, Embedded and control |
 | [Beijixing (Beijing Geely University)](by-team/beijixing-beijing-geely-university.md) | 6 | Team administration, Learning paths, Rules and official documents |
 | [BlueSpace (Nanjing Tech University)](by-team/bluespace-nanjing-tech-university.md) | 6 | Autonomy and simulation, Team administration, Vision and auto-aim |
-| [Leiting (Inner Mongolia University of Science and Technology)](by-team/leiting-inner-mongolia-university-of-science-and-technology.md) | 6 | Team administration, Mechanical, Teams |
+| [Cygnomatic (Beijing University of Posts and Telecommunications)](by-team/cygnomatic-beijing-university-of-posts-and-telecommunications.md) | 6 | Community, Embedded and control, Mechanical |
 | [Luojia Fox (Wuhan University)](by-team/luojia-fox-wuhan-university.md) | 6 | Embedded and control, Vision and auto-aim |
+| [MOVE (Qingdao University of Technology)](by-team/move-qingdao-university-of-technology.md) | 6 | Embedded and control, Autonomy and simulation, Electrical |
 | [SaltWave (Yancheng Institute of Technology)](by-team/saltwave-yancheng-institute-of-technology.md) | 6 | Mechanical, Electrical, Rules and official documents |
 | [Sixuan (Institute of Disaster Prevention)](by-team/sixuan-institute-of-disaster-prevention.md) | 6 | Embedded and control, Vision and auto-aim, Rules and official documents |
-| [Solaris (Southeast University Chengxian College)](by-team/solaris-southeast-university-chengxian-college.md) | 6 | Community, Vision and auto-aim, Team administration |
-| [Cygnomatic (Beijing University of Posts and Telecommunications)](by-team/cygnomatic-beijing-university-of-posts-and-telecommunications.md) | 5 | Community, Embedded and control, Team administration |
 | [Honglie (Anhui University of Science and Technology)](by-team/honglie-anhui-university-of-science-and-technology.md) | 5 | Team administration, Autonomy and simulation, Rules and official documents |
 | [Huaji (Huaqiao University)](by-team/huaji-huaqiao-university.md) | 5 | Team administration, Vision and auto-aim, Rules and official documents |
-| [MOVE (Qingdao University of Technology)](by-team/move-qingdao-university-of-technology.md) | 5 | Autonomy and simulation, Electrical, Embedded and control |
+| [HXC (Chongqing University of Posts and Telecommunications)](by-team/hxc-chongqing-university-of-posts-and-telecommunications.md) | 5 | Embedded and control, Electrical |
 | [SI (Northeastern University at Qinhuangdao)](by-team/si-northeastern-university-at-qinhuangdao.md) | 5 | Team administration, Autonomy and simulation |
 | [Ultra (Chengdu University)](by-team/ultra-chengdu-university.md) | 5 | Vision and auto-aim, Embedded and control, Team administration |
 | [YKT (Qingdao University of Science and Technology)](by-team/ykt-qingdao-university-of-science-and-technology.md) | 5 | Teams, Embedded and control, Learning paths |
@@ -252,10 +252,12 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | EOR (DGZX) | 4 | RoboMaster S1 and EP, Vision and auto-aim |
 | Firefly (Northwestern Polytechnical University) | 4 | Autonomy and simulation |
 | Future (Yunnan University) | 4 | Team administration, Mechanical, Teams |
+| FutureFlow (Hohai University) | 4 | Learning paths, Embedded and control, Mechanical |
 | Hertz Matrix (Shenyang University of Technology) | 4 | Mechanical, Videos, Team administration |
 | Hongliu Hunters (Lanzhou University of Technology) | 4 | Team administration, Rules and official documents |
 | HUST Robocon (Huazhong University of Science and Technology) | 4 | Learning paths, Mechanical, Videos |
 | Jianfeng (Shenyang Jianzhu University) | 4 | Team administration |
+| LIMITI (University of Electronic Science and Technology of China) | 4 | Embedded and control, Videos |
 | LionHeart (Chongqing Three Gorges University) | 4 | Vision and auto-aim, Embedded and control, Team administration |
 | Miracle (Kunming University of Science and Technology) | 4 | Team administration |
 | Nanjing University | 4 | Embedded and control, Team administration |
@@ -273,6 +275,7 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | Xinzhu (Southwest Minzu University) | 4 | Teams, Mechanical, Team administration |
 | XTYF (Nanjing University of Aeronautics and Astronautics) | 4 | Autonomy and simulation, Embedded and control, Teams |
 | 071 (Fujian Agriculture and Forestry University) | 3 | Mechanical, Team administration, Teams |
+| ACTION (Northeastern University, China) | 3 | Electrical, Embedded and control, Mechanical |
 | AJI (Southwest Minzu University) | 3 | Team administration, Vision and auto-aim |
 | Allspark (Chongqing University) | 3 | Team administration, Mechanical |
 | ATHENA (Fuzhou Polytechnic) | 3 | Team administration, Mechanical |
@@ -282,19 +285,17 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | Changshu Institute of Technology | 3 | Research papers |
 | Dingxing (Henan University of Science and Technology) | 3 | Mechanical, Team administration, Vision and auto-aim |
 | DJI Club (Anhui University of Technology) | 3 | Team administration, Videos |
+| Duang One (Hubei University of Education) | 3 | Electrical, Mechanical, Software tools |
 | Dust (Hunan University of Science and Technology) | 3 | Vision and auto-aim, Electrical |
 | EDR (Huaqiao University) | 3 | Embedded and control, Teams, Vision and auto-aim |
 | FIVE PINES (Jiangsu University) | 3 | Autonomy and simulation, Team administration, Vision and auto-aim |
-| FutureFlow (Hohai University) | 3 | Learning paths, Mechanical |
 | Guangzhou City University of Technology | 3 | Mechanical, Videos, Research papers |
 | HBAPM (Hebei University of Engineering) | 3 | Mechanical, Rules and official documents |
 | Hehuang Guren (Qinghai University) | 3 | Electrical, Learning paths, Team administration |
-| HXC (Chongqing University of Posts and Telecommunications) | 3 | Embedded and control, Electrical |
 | HYNova (Shandong Huayu University of Technology) | 3 | Autonomy and simulation, Mechanical |
 | IFR (North China University of Technology) | 3 | Embedded and control, Mechanical, Vision and auto-aim |
 | LBT (Heihe University) | 3 | Mechanical, Team administration, Vision and auto-aim |
 | Liesun (Northwest A&F University) | 3 | Mechanical, Parts and suppliers, Team administration |
-| LIMITI (University of Electronic Science and Technology of China) | 3 | Embedded and control, Videos |
 | Lingyun (Jining University) | 3 | Embedded and control, Team administration, Vision and auto-aim |
 | Longshan Feihu (Southwest University of Science and Technology) | 3 | Team administration, Parts and suppliers |
 | Ocean University of China | 3 | RoboMaster S1 and EP |
@@ -304,6 +305,7 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | Simba Robotics (Heilongjiang University) | 3 | Teams, Software tools, Vision and auto-aim |
 | Success (Chengdu Technological University) | 3 | Electrical, Embedded and control, Team administration |
 | Summit (Zaozhuang University) | 3 | Videos, Team administration, Vision and auto-aim |
+| SUT-DTS | 3 | Rules and official documents |
 | TEF Kelai (Jimei University) | 3 | Embedded and control, Videos, Teams |
 | UIDI (Fujian Agriculture and Forestry University) | 3 | Rules and official documents, Team administration |
 | WinRise (Fuzhou University) | 3 | Electrical, Learning paths, Team administration |
@@ -311,13 +313,13 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | Xinxiang University | 3 | Embedded and control |
 | Zhongwei Dongli (Fujian University of Technology) | 3 | Mechanical, Team administration |
 | Zhuyan (Beijing University of Posts and Telecommunications) | 3 | Embedded and control, Mechanical |
-| ACTION (Northeastern University) | 2 | Electrical, Embedded and control |
 | AeroBlaze (Applied Technology College of Soochow University) | 2 | Team administration |
 | AIA (Zhengzhou University) | 2 | Team administration |
 | AIC (Weifang University of Science and Technology) | 2 | Team administration |
 | Alistun (Guangdong Business and Technology University) | 2 | Mechanical, Vision and auto-aim |
 | AzureSky | 2 | Autonomy and simulation, Embedded and control |
 | AzureSpace | 2 | Learning paths |
+| BattleSwanX (Shaanxi University of Science and Technology) | 2 | Mechanical, Team administration |
 | Beijing Information Science and Technology University | 2 | Mechanical, Vision and auto-aim |
 | Beijing University of Chemical Technology | 2 | Autonomy and simulation |
 | Canghai (Xi'an University of Posts and Telecommunications) | 2 | Embedded and control |
@@ -328,7 +330,6 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | Direct Drive Technology (company) | 2 | Autonomy and simulation |
 | DJI Club (Chengdu College of University of Electronic Science and Technology of China) | 2 | Parts and suppliers, Team administration |
 | DJI Club (Chongqing College of Electronic Engineering) | 2 | Team administration |
-| Duang One (Hubei University of Education) | 2 | Mechanical, Software tools |
 | FalconAttack (Ningbo University) | 2 | Mechanical, Team administration |
 | FEver (Hebei Vocational University of Industry and Technology) | 2 | Team administration |
 | ForwardUntoDawn (Southeast University) | 2 | Team administration |
@@ -336,6 +337,7 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | Guilin University of Technology and Guilin University of Electronic Technology | 2 | Parts and suppliers |
 | Honglong (Southwest Petroleum University) | 2 | Community, Vision and auto-aim |
 | Hongying (Nanchang Hangkong University) | 2 | Mechanical, Team administration |
+| Hunters (North China Electric Power University) | 2 | Vision and auto-aim |
 | ifLab (Beijing Information Science and Technology University) | 2 | Mechanical, Team administration |
 | JTop (Jiangsu Ocean University) | 2 | Mechanical, Team administration |
 | Kinetic Robotics (Dongguan University of Technology and National Chung Cheng University) | 2 | Autonomy and simulation |
@@ -368,9 +370,11 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | VENI VIDI VICI (Chongqing University of Technology) | 2 | Team administration |
 | Walker (City College of Dongguan University of Technology) | 2 | Team administration |
 | WANDER (Great Bay University) | 2 | Embedded and control |
+| Y-Crane (Wuhan Donghu University) | 2 | Embedded and control, Vision and auto-aim |
 | Yat-sen Lion (Sun Yat-sen University) | 2 | Mechanical, Vision and auto-aim |
 | YUNJI Team (Beijing Information Science and Technology University, Zhangjiakou) | 2 | Mechanical, Teams |
 | Yunqian (Changsha University of Science and Technology) | 2 | Team administration, Software tools |
+| YZ Control | 2 | Team administration, Software tools |
 | Z-LION (Zhejiang Normal University) | 2 | Videos, Vision and auto-aim |
 | ZeroBug (Tianjin University and Institute of Automation, Chinese Academy of Sciences) | 2 | Autonomy and simulation, Research papers |
 | Zhejiang University | 2 | Videos, Research papers |
@@ -379,12 +383,11 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | A.I.R (Harbin University of Science and Technology) and Simba Robotics (Heilongjiang University) | 1 | Team administration |
 | ACE (Dongguan University of Technology) and HERO (Harbin Institute of Technology, Weihai) | 1 | Team administration |
 | AIR-DISCOVER (Tsinghua University) | 1 | Autonomy and simulation |
-| Alkaid (Northeastern University) | 1 | Autonomy and simulation |
+| Alkaid (Northeastern University, China) | 1 | Autonomy and simulation |
 | Amazing Robot (Shandong University of Science and Technology) and Hushi (Guangxi Normal University) | 1 | Mechanical |
 | ARK (Xuzhou University of Technology) | 1 | Teams |
 | ArtInnov (Guangzhou Academy of Fine Arts) | 1 | Mechanical |
 | ATS (Anhui Institute of Information Technology) | 1 | Embedded and control |
-| BattleSwanX (Shaanxi University of Science and Technology) | 1 | Team administration |
 | Beiji (Shenzhen MSU-BIT University; The Chinese University of Hong Kong, Shenzhen) | 1 | Team administration |
 | Beijing Normal University, Zhuhai | 1 | Electrical |
 | Beijing University of Posts and Telecommunications | 1 | Embedded and control |
@@ -392,6 +395,7 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | Chaoxing Wulingxia (South China University of Technology) | 1 | Vision and auto-aim |
 | China University of Petroleum | 1 | Mechanical |
 | Chongqing No. 11 Middle School | 1 | RoboMaster S1 and EP |
+| Chongshan RM (Chongqing University of Posts and Telecommunications) | 1 | Rules and official documents |
 | Chuangjie RC (Xihua University) | 1 | Autonomy and simulation |
 | CM-Robot Club (Nanchang Hangkong University) | 1 | Team administration |
 | Computer Psycho Union (University of Nottingham Ningbo China) | 1 | Software tools |
@@ -402,6 +406,7 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | Cuiya (Guangxi Vocational College of Water Resources and Electric Power) | 1 | Team administration |
 | Cuizhi Robomasters Club (Zhejiang University City College) | 1 | Team administration |
 | CVIR (Changchun University of Science and Technology) | 1 | Rules and official documents |
+| CVIR (Changsha University of Science and Technology) | 1 | Learning paths |
 | CVR (Northwestern Polytechnical University) | 1 | Autonomy and simulation |
 | CZU-Robomaster | 1 | Embedded and control |
 | Damo (Chongqing College of Electronic Engineering) | 1 | Team administration |
@@ -471,7 +476,6 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | MEI (University of Science and Technology Beijing) | 1 | Teams |
 | MEIC (Shenyang University of Technology) | 1 | Embedded and control |
 | Mengma | 1 | Mechanical |
-| Meta Team (Shanghai Jiao Tong University) | 1 | Embedded and control |
 | mimipunch (Sichuan Fine Arts Institute) | 1 | Team administration |
 | Nanjing Institute of Technology | 1 | Vision and auto-aim |
 | Nanjing University of Aeronautics and Astronautics | 1 | Vision and auto-aim |
@@ -540,13 +544,12 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | STS (North China Institute of Aerospace Engineering) | 1 | Rules and official documents |
 | Sun Yat-sen University | 1 | Embedded and control |
 | Supremacy (Anhui University) | 1 | Vision and auto-aim |
-| SUT-DTS | 1 | Rules and official documents |
 | SWIFT (Zhejiang University) | 1 | Autonomy and simulation |
-| T-DT (Northeastern University, Shenyang); HUST (Huazhong University of Science and Technology) | 1 | Rules and official documents |
 | Taigong Robotics (Taiyuan Institute of Technology) | 1 | Videos |
-| TDT (Northeastern University) and TUP (Shenyang Aerospace University) | 1 | Team administration |
 | TDT (Northeastern University, China) and Harbin Engineering University | 1 | Team administration |
+| TDT (Northeastern University, China) and TUP (Shenyang Aerospace University) | 1 | Team administration |
 | TDT (Northeastern University, China); Du Xing and Siyuan (Xi'an Jiaotong University) | 1 | Events and results |
+| TDT (Northeastern University, China); HUST (Huazhong University of Science and Technology) | 1 | Rules and official documents |
 | THOM (Hubei University of Science and Technology) | 1 | Rules and official documents |
 | Tianlu (Tongji Zhejiang College) | 1 | Team administration |
 | Tianxin (Central South University of Forestry and Technology) | 1 | Teams |
@@ -573,11 +576,9 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | Xiyou Zhiguang (Southwest Petroleum University) | 1 | Team administration |
 | XJTURC (Xi'an Jiaotong University) | 1 | Community |
 | Xueyu Xiongying (Xizang Agricultural and Animal Husbandry University) | 1 | Team administration |
-| Y-Crane (Wuhan Donghu University) | 1 | Vision and auto-aim |
 | Yongzaofang (University of Nottingham Ningbo China) | 1 | Team administration |
 | Young Dreams (Heilongjiang Institute of Technology) | 1 | Team administration |
 | YuanGO (Jiangnan University) | 1 | Embedded and control |
-| YZ Control | 1 | Software tools |
 | Z Wolf (Nantong Institute of Technology) | 1 | Team administration |
 | ZERO TO HERO (Xidian University) | 1 | Vision and auto-aim |
 | Zhengzhou University | 1 | Research papers |
@@ -590,7 +591,7 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 
 | Team | Links | Mostly about |
 |---|---|---|
-| [ENTERPRIZE (Hong Kong University of Science and Technology)](by-team/enterprize-hong-kong-university-of-science-and-technology.md) | 105 | Electrical, Mechanical, Embedded and control |
+| [ENTERPRIZE (Hong Kong University of Science and Technology)](by-team/enterprize-hong-kong-university-of-science-and-technology.md) | 107 | Electrical, Mechanical, Embedded and control |
 | [HerKules (The University of Hong Kong)](by-team/herkules-the-university-of-hong-kong.md) | 40 | Embedded and control, Teams, Learning paths |
 | [HKU ICRA (The University of Hong Kong)](by-team/hku-icra-the-university-of-hong-kong.md) | 7 | Autonomy and simulation, Events and results |
 | Navigator Beta (Hong Kong Baptist University) | 2 | Mechanical, Software tools |
@@ -634,9 +635,8 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 
 | Team | Links | Mostly about |
 |---|---|---|
-| [MechaX (Chongqing University)](by-team/mechax-chongqing-university.md) | 23 | Embedded and control, Team administration, Mechanical |
+| [MechaX (Chongqing University)](by-team/mechax-chongqing-university.md) | 25 | Embedded and control, Team administration, Community |
 | [Trident RoboMaster](by-team/trident-robomaster.md) | 9 | Embedded and control, Software tools, Autonomy and simulation |
-| [Bear Dynamics (University of California, Berkeley)](by-team/bear-dynamics-university-of-california-berkeley.md) | 6 | Autonomy and simulation, Vision and auto-aim, Team administration |
 | MohismLab | 2 | Autonomy and simulation, RoboMaster S1 and EP |
 | FHU | 1 | Embedded and control |
 | ForteFibre | 1 | Embedded and control |
@@ -661,11 +661,12 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | NYP Robotics (Nanyang Polytechnic) | 1 | RoboMaster S1 and EP |
 | welovejingyu | 1 | RoboMaster S1 and EP |
 
-## UK
+## United Kingdom
 
 | Team | Links | Mostly about |
 |---|---|---|
 | [Prorok Lab (University of Cambridge)](by-team/prorok-lab-university-of-cambridge.md) | 22 | Research papers, Autonomy and simulation, RoboMaster S1 and EP |
+| Lancet (University of Nottingham) | 1 | Autonomy and simulation |
 
 ## Mexico
 
@@ -679,7 +680,16 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 
 | Team | Links | Mostly about |
 |---|---|---|
-| [Ausdroid (University of Melbourne)](by-team/ausdroid-university-of-melbourne.md) | 7 | Autonomy and simulation, Events and results, Teams |
+| [Ausdroid (University of Melbourne)](by-team/ausdroid-university-of-melbourne.md) | 9 | Teams, Autonomy and simulation, Events and results |
+
+## South Korea
+
+| Team | Links | Mostly about |
+|---|---|---|
+| Roboin (Yonsei University) | 3 | Autonomy and simulation, Events and results, Teams |
+| Mobility Lab (Chungnam National University) | 1 | RoboMaster S1 and EP |
+| SWUFly2026 (Seoul Women's University) | 1 | Autonomy and simulation |
+| VISCAR (Chungnam National University) | 1 | RoboMaster S1 and EP |
 
 ## Switzerland
 
@@ -696,15 +706,6 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | King Fahd University of Petroleum and Minerals, SCE 672 | 2 | RoboMaster S1 and EP |
 | King Fahd University of Petroleum and Minerals, SCE 507 | 1 | RoboMaster S1 and EP |
 
-## South Korea
-
-| Team | Links | Mostly about |
-|---|---|---|
-| Roboin (Yonsei University) | 2 | Autonomy and simulation, Teams |
-| Mobility Lab (Chungnam National University) | 1 | RoboMaster S1 and EP |
-| SWUFly2026 (Seoul Women's University) | 1 | Autonomy and simulation |
-| VISCAR (Chungnam National University) | 1 | RoboMaster S1 and EP |
-
 ## India
 
 | Team | Links | Mostly about |
@@ -718,6 +719,18 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | L2S (CentraleSupelec, Universite Paris-Saclay) | 4 | RoboMaster S1 and EP |
 | Inria Paris and University of Donja Gorica | 1 | RoboMaster S1 and EP |
 
+## USA and Canada
+
+| Team | Links | Mostly about |
+|---|---|---|
+| The Great Lakes (McMaster University, University of Illinois Urbana-Champaign, Purdue University, Virginia Tech) | 4 | Mechanical, Teams |
+
+## Italy
+
+| Team | Links | Mostly about |
+|---|---|---|
+| RoboTO (Politecnico di Torino) | 4 | Teams, Videos, Team administration |
+
 ## Germany
 
 | Team | Links | Mostly about |
@@ -726,23 +739,11 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 | Fraunhofer Institute for Material Flow and Logistics | 1 | Research papers |
 | University of the Bundeswehr Munich | 1 | RoboMaster S1 and EP |
 
-## USA and Canada
-
-| Team | Links | Mostly about |
-|---|---|---|
-| The Great Lakes (McMaster University, University of Illinois Urbana-Champaign, Purdue University, Virginia Tech) | 3 | Mechanical |
-
 ## Pakistan
 
 | Team | Links | Mostly about |
 |---|---|---|
 | Lahore University of Management Sciences | 2 | RoboMaster S1 and EP |
-
-## United Kingdom
-
-| Team | Links | Mostly about |
-|---|---|---|
-| Lancet (University of Nottingham) | 1 | Autonomy and simulation |
 
 ## Ecuador
 
@@ -774,12 +775,6 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 |---|---|---|
 | Wits Robots (University of the Witwatersrand) | 1 | RoboMaster S1 and EP |
 
-## Italy
-
-| Team | Links | Mostly about |
-|---|---|---|
-| RoboTO (Politecnico di Torino) | 1 | Teams |
-
 ## Belgium
 
 | Team | Links | Mostly about |
@@ -796,30 +791,46 @@ Jump to: [USA](#usa) (36) · [Canada](#canada) (13) · [China](#china) (508) · 
 
 | Team | Links | Mostly about |
 |---|---|---|
-| Hunters (North China Electric Power University) | 2 | Vision and auto-aim |
-| Thunder (Inner Mongolia University of Science and Technology) | 2 | Videos |
-| Action Lab (Northeastern University, China) | 1 | Mechanical |
-| BATTLESWANX (Shaanxi University of Science and Technology) | 1 | Mechanical |
-| BIT Robot Team (Beijing Institute of Technology) | 1 | Learning paths |
-| Chongshan RM (Chongqing University of Posts and Telecommunications) | 1 | Rules and official documents |
-| CVIR (Changsha University of Science and Technology) | 1 | Learning paths |
+| Nagoya Shachihoko (joint team, Tokai region, Japan) | 4 | Videos, Community, Teams |
+| Citrus Circuits (FRC Team 1678) | 3 | Team administration |
+| Queen's Knights Robotics (Queen's University, Canada) | 3 | Team administration, Videos |
+| AARC (University of Alberta) | 1 | Teams |
+| Climbers (Sichuan University Jinjiang College) | 1 | Teams |
 | Deus | 1 | Vision and auto-aim |
-| DGE (Hubei University of Education) | 1 | Electrical |
-| Dream Chaser / Zhuimeng (Beijing Institute of Technology) | 1 | Learning paths |
+| FRC 1902 Exploding Bacon | 1 | Team administration |
+| FRC 2056 | 1 | Mechanical |
+| FRC 254 | 1 | Mechanical |
+| FRC 604 Quixilver | 1 | Mechanical |
+| FRC 971 Spartan Robotics | 1 | Videos |
+| Hebei University of Science and Technology and ShanghaiTech University | 1 | Vision and auto-aim |
 | Hushi | 1 | Embedded and control |
 | IST Tieren (school not stated) | 1 | Mechanical |
 | Lightning | 1 | Learning paths |
-| MAGICIAN (ShanghaiTech University) | 1 | Team administration |
+| Mechatro System Club (Tokuyama Kosen) | 1 | Electrical |
+| Meta (UM-SJTU Joint Institute, Shanghai Jiao Tong University) | 1 | Embedded and control |
+| Meta-Team | 1 | Mechanical |
+| Microcity (Chengdu College of University of Electronic Science and Technology of China) | 1 | Team administration |
 | Nanhaisha | 1 | Embedded and control |
+| NSE | 1 | Embedded and control |
+| Ontario Tech Robotics (Ontario Tech University) | 1 | Teams |
 | PPPP | 1 | Autonomy and simulation |
-| Qianli / MechaX (Chongqing University) | 1 | Learning paths |
+| PRINTK (Guizhou University) | 1 | Learning paths |
+| Purdue SIGBots (Purdue University) | 1 | Mechanical |
 | RM-Arena | 1 | Learning paths |
+| Robo X / MechNittany (Penn State University) | 1 | Team administration |
 | RoboMaster with Harbin Institute of Technology | 1 | Learning paths |
+| RoboTO | 1 | Teams |
+| Shanhai Jijia | 1 | Embedded and control |
 | Shanying (middle school team) | 1 | Mechanical |
 | Shanying Robot Team (school not stated) | 1 | RoboMaster S1 and EP |
+| SIGBots (Purdue University) | 1 | Community |
 | Singularity | 1 | Autonomy and simulation |
-| The Great Lakes (joint team) | 1 | Teams |
+| StrayedCats (Japan) | 1 | Vision and auto-aim |
+| TaiHe | 1 | Autonomy and simulation |
+| Taihe (Hubei University of Automotive Technology) | 1 | Vision and auto-aim |
+| Texas Aimbots | 1 | Teams |
 | Tianlu (school not stated) | 1 | Vision and auto-aim |
-| Tongji University | 1 | Mechanical |
+| TOA (University of Texas at Austin) | 1 | Teams |
+| Tsingyun (Tsinghua University) | 1 | Team administration |
 | Vanguard | 1 | Team administration |
-| Yelang / Wild Wolf (Guangzhou City University of Technology) | 1 | Videos |
+| Wild Wolves (Guangzhou City University of Technology) | 1 | Teams |

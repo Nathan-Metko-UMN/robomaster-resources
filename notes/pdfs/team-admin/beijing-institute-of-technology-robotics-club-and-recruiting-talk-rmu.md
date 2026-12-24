@@ -1,12 +1,12 @@
 # Beijing Institute of Technology: robotics club and recruiting talk (RMU 2024 salon 05)
 
-<!-- source: https://bbs.robomaster.com/article/9468 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/9468 -->
 <!-- section: team-admin/recruiting -->
 <!-- about: Short slide deck on how Beijing Institute of Technology uses a robotics club as a reserve pool for its RoboMaster team, with recruiting stages and publicity tips. -->
 
 A 10-slide deck from the 2023 season publicity lead of Beijing Institute of Technology's Zhuimeng team, shared in September 2023 for a recruiting salon. It outlines how the team runs a separate robotics club as a reserve pool. Slides are short outlines, with no figures or budgets.
 
-[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2023/RMU2024%E6%8B%9B%E6%96%B0%E4%B8%93%E9%A2%98%E8%AF%BE%E7%A8%8B%E6%B2%99%E9%BE%9905-%E5%8C%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%20%E4%BF%B1%E4%B9%90%E9%83%A8%E8%BF%90%E8%90%A5%E4%B8%8E%E4%BA%BA%E6%89%8D%E5%82%A8%E5%A4%87.pptx) · [Forum post](https://bbs.robomaster.com/article/9468) · 10 slides · Zhuimeng (Beijing Institute of Technology) · 2024
+[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2023/RMU2024%E6%8B%9B%E6%96%B0%E4%B8%93%E9%A2%98%E8%AF%BE%E7%A8%8B%E6%B2%99%E9%BE%9905-%E5%8C%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%20%E4%BF%B1%E4%B9%90%E9%83%A8%E8%BF%90%E8%90%A5%E4%B8%8E%E4%BA%BA%E6%89%8D%E5%82%A8%E5%A4%87.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/9468) · 10 slides · DreamChaser (Beijing Institute of Technology) · 2024
 
 ## Key points
 

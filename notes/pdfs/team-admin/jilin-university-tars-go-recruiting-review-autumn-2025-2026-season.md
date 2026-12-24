@@ -1,12 +1,12 @@
 # Jilin University TARS-Go recruiting review, autumn 2025 (2026 season)
 
-<!-- source: https://bbs.robomaster.com/article/1297516 -->
+<!-- source: https://bbs.robomaster.com/wiki/28979283/1297516 -->
 <!-- section: team-admin/recruiting -->
 <!-- about: Jilin University's review of its autumn 2025 recruiting: channels used, 821 sign-ups to 281 accepted, a new-member survey, and lessons learned. -->
 
 A 5-page internal review, dated 25 November 2025, of the autumn 2025 recruiting drive by TARS-Go, the RoboMaster team of Jilin University. It covers publicity channels, applicant numbers, a survey of new members, and what worked or went wrong.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9047af135dc142e386c8c60de6e0b5771764074381835/%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6%E6%8B%9B%E6%96%B0%E5%A4%8D%E7%9B%98.pdf) · [Forum post](https://bbs.robomaster.com/article/1297516) · 5 pages · TARS-Go, Jilin University · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9047af135dc142e386c8c60de6e0b5771764074381835/%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6%E6%8B%9B%E6%96%B0%E5%A4%8D%E7%9B%98.pdf) · [Forum post](https://bbs.robomaster.com/wiki/28979283/1297516) · 5 pages · TARS-Go, Jilin University · 2026
 
 ## Key points
 

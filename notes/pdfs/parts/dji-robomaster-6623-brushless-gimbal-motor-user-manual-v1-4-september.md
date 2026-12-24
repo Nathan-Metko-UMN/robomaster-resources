@@ -1,12 +1,12 @@
 # DJI RoboMaster 6623 Brushless Gimbal Motor: User Manual V1.4 (September 2017)
 
-<!-- source: https://bbs.robomaster.com/article/811043 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811043 -->
 <!-- section: parts/motors -->
 <!-- about: DJI's 2017 manual for the 6623 gimbal motor, with CAN cable pinout, mounting dimensions, screw depth limit and electrical ratings. -->
 
 DJI's short manual for the RoboMaster 6623, a brushless motor built for the yaw and pitch axes of robot gimbals. It covers wiring, mounting and basic ratings. The manual dates from 2017, so check that the motor is still allowed and available before designing around it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f8a393a763304ab48ad92e02cc001a101760882113524/RoboMaster%206623%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/811043) · 6 pages · DJI RoboMaster (manufacturer)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f8a393a763304ab48ad92e02cc001a101760882113524/RoboMaster%206623%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811043) · 6 pages · DJI RoboMaster (manufacturer)
 
 ## Key points
 

@@ -4,7 +4,7 @@
 <!-- section: embedded/drivers -->
 <!-- about: LibXR C++ module that reads VT13 video link remote control frames over UART and outputs stick, keyboard and mouse commands plus key events. -->
 
-A single-header C++ module by QDU-Robomaster (Qingdao University) that parses the VT13 video link's remote control frames from a UART. It passes stick, keyboard and mouse input to the team's CMD module and emits events for switches, keys, dial and mouse. The README names no specific robot type.
+A single-header C++ module by WEILAI (Qingdao University) that parses the VT13 video link's remote control frames from a UART. It passes stick, keyboard and mouse input to the team's CMD module and emits events for switches, keys, dial and mouse. The README names no specific robot type.
 
 [Repository](https://github.com/QDU-Robomaster/VT13) · C++ · WEILAI (Qingdao University) · license: Apache-2.0 · last change 2026-12-02
 

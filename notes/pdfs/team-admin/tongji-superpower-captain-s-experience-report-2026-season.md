@@ -39,4 +39,4 @@ A 41-page award application by the 2026 captain (also hero lead) of Tongji Unive
 | 35-37 | Shared test sheets and bug tracking list |
 | 37-41 | Internal review process for official documents |
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-NC-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

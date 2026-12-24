@@ -1,12 +1,12 @@
 # Radar station by LiDAR point cloud clustering, HIT Shenzhen (Nangong Xiaoying), 2024 season
 
-<!-- source: https://bbs.robomaster.com/article/19786 -->
+<!-- source: https://bbs.robomaster.com/wiki/91166/19786 -->
 <!-- section: vision/radar -->
 <!-- about: HIT Shenzhen's 2024 radar station: locating robots by DBSCAN clustering of LiDAR points, with ICP calibration, tracking, speed tests and hardware list. -->
 
 35-slide talk (August 2024) by the Harbin Institute of Technology (Shenzhen) team on its 2024 radar station. It finds robots directly in LiDAR points by clustering, instead of running a first neural network to detect robots in the camera image. The slides are marked CC BY-NC 4.0.
 
-[Chinese PowerPoint file](https://bbs-web-static.robomaster.com/bbs-prod/d54b53cb25dd4a4197f65af75313ff60/%E4%B8%80%E7%A7%8D%E5%9F%BA%E4%BA%8E%E7%82%B9%E4%BA%91%E8%81%9A%E7%B1%BB%E7%9A%84%E9%9B%B7%E8%BE%BE%E7%AE%97%E6%B3%95.pptx) · [Forum post](https://bbs.robomaster.com/article/19786) · 35 slides · Nangong Xiaoying, Harbin Institute of Technology (Shenzhen) · 2024
+[Chinese PowerPoint file](https://bbs-web-static.robomaster.com/bbs-prod/d54b53cb25dd4a4197f65af75313ff60/%E4%B8%80%E7%A7%8D%E5%9F%BA%E4%BA%8E%E7%82%B9%E4%BA%91%E8%81%9A%E7%B1%BB%E7%9A%84%E9%9B%B7%E8%BE%BE%E7%AE%97%E6%B3%95.pptx) · [Forum post](https://bbs.robomaster.com/wiki/91166/19786) · 35 slides · Nangong Xiaoying, Harbin Institute of Technology (Shenzhen) · 2024
 
 ## Key points
 

@@ -1,12 +1,12 @@
 # Taiyuan University of Technology: recruiting contest and winter training Q&A (RM2020)
 
-<!-- source: https://bbs.robomaster.com/article/7045 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7045 -->
 <!-- section: team-admin/recruiting -->
 <!-- about: Short Q&A on how Taiyuan University of Technology ran its campus contest, winter training, member cuts and retention in the 2020 season. -->
 
 Written Q&A from session 9 of the official RM2020 livestream series (captain sharing special, February 2020). A Taiyuan University of Technology speaker explains how the team selects, trains and keeps members through a campus contest and winter training.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/17/205657zprlvzk3chhilcgi.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC%E4%B9%9D%E6%9C%9F%E9%97%AE%E7%AD%94%E5%86%85%E5%AE%B9-%E5%A4%AA%E5%8E%9F%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/7045) · 4 pages · Taiyuan University of Technology · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/17/205657zprlvzk3chhilcgi.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC%E4%B9%9D%E6%9C%9F%E9%97%AE%E7%AD%94%E5%86%85%E5%AE%B9-%E5%A4%AA%E5%8E%9F%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7045) · 4 pages · Taiyuan University of Technology · 2020
 
 ## Key points
 

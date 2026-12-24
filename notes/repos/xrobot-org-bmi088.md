@@ -6,7 +6,7 @@
 
 A C++ module from xrobot-org that reads a Bosch BMI088 6-axis IMU over SPI, publishes angular velocity and acceleration as LibXR Topics, heats the chip to a set temperature and calibrates gyro offset. It is a single driver, not robot firmware, and is not tied to one robot type.
 
-[Repository](https://github.com/xrobot-org/BMI088) · C++ · XRobot · license: Apache-2.0 · last change 2026-12-13
+[Repository](https://github.com/xrobot-org/BMI088) · C++ · XRobot · license: Apache-2.0 · last change 2026-12-13 · **[Code tour](../code-tours/xrobot-org-bmi088.md)**
 
 ## What you need
 

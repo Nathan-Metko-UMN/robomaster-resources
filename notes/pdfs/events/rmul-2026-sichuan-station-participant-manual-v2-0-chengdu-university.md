@@ -1,12 +1,12 @@
 # RMUL 2026 Sichuan Station Participant Manual V2.0 (Chengdu University)
 
-<!-- source: https://bbs.robomaster.com/article/809872 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809872 -->
 <!-- section: events/rmul -->
 <!-- about: Official manual for the RMUL 2026 Sichuan stop: team lists, draw, match format, tie-breaks, awards, schedule and venue access. -->
 
 Official event manual for the Sichuan stop of the 2026 University League (RMUL), hosted by Chengdu University on 2-5 April 2026. V2.0 is dated 18 March 2026. It covers teams, draw, format, tie-breaks, awards, schedule and venue, not robot build rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3aeaf67b77dc40ad89efff4066ade1a31773836218664/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%EF%BC%88%E5%9B%9B%E5%B7%9D%E7%AB%99%EF%BC%89%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.0.pdf) · [Forum post](https://bbs.robomaster.com/article/809872) · 29 pages · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3aeaf67b77dc40ad89efff4066ade1a31773836218664/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%EF%BC%88%E5%9B%9B%E5%B7%9D%E7%AB%99%EF%BC%89%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.0.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809872) · 29 pages · 2026
 
 ## Key points
 

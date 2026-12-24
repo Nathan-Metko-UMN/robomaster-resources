@@ -6,7 +6,7 @@
 
 C++ front end for auto-aim by the GKD team. A YOLO keypoint model finds the four corners of an armor plate on an Intel integrated GPU, then PnP gives the plate's position and rotation relative to the camera. It covers detection and pose; the README describes no aiming, firing or serial link.
 
-[Repository](https://github.com/GKD-RM-Lab/RMvision_forward_gpu) · C++ · GKD (University of Chinese Academy of Sciences) · license: not stated · last change 2026-05-30
+[Repository](https://github.com/GKD-RM-Lab/RMvision_forward_gpu) · C++ · GKD (Southwest University) · license: not stated · last change 2026-05-30
 
 ## What you need
 

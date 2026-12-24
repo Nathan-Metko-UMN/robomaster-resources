@@ -1,12 +1,12 @@
 # DJI RoboMaster M3508 Motor: RC Transmitter Mixing Tutorial for Mecanum Chassis, V1.0 (Oct 2017)
 
-<!-- source: https://bbs.robomaster.com/article/809954 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809954 -->
 <!-- section: embedded/chassis-control -->
 <!-- about: DJI guide to driving an M3508/C620 mecanum chassis directly from a FrSky X9D Plus transmitter, with wiring notes and the four-channel mixing formulas. -->
 
 Short official DJI guide, dated October 2017, to driving a four-motor mecanum wheel chassis straight from a hobby RC transmitter, with no main controller. It uses M3508 motors, C620 ESCs and a FrSky Taranis X9D Plus. It is old, so check current manuals and rules before relying on it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bb41182e796649458df800c8899fa8b01760804569471/RoboMaster%20M3508%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E5%87%8F%E9%80%9F%E7%94%B5%E6%9C%BA%E6%B7%B7%E6%8E%A7%E6%95%99%E7%A8%8BV1.0.pdf) · [Forum post](https://bbs.robomaster.com/article/809954) · 6 pages · DJI RoboMaster (official)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bb41182e796649458df800c8899fa8b01760804569471/RoboMaster%20M3508%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E5%87%8F%E9%80%9F%E7%94%B5%E6%9C%BA%E6%B7%B7%E6%8E%A7%E6%95%99%E7%A8%8BV1.0.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809954) · 6 pages · DJI RoboMaster (official)
 
 ## Key points
 

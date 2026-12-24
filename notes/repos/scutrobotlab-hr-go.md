@@ -6,7 +6,7 @@
 
 Go backend of a web system that handles a RoboMaster team's yearly recruiting: applicant sign-up, interview times, scoring, room assignment, SMS and results. Built by the South China University of Technology team as its third version, started 2023-06-29. It is team administration software, not robot code.
 
-[Repository](https://github.com/scutrobotlab/HR_Go) · Go · SouthChinaTiger (South China University of Technology) · 2024 · license: GPL-3.0 · last change 2023-11-26
+[Repository](https://github.com/scutrobotlab/HR_Go) · Go · SouthChinaTiger (South China University of Technology) · 2024 · license: GPL-3.0 · last change 2023-11-26 · **[Code tour](../code-tours/scutrobotlab-hr-go.md)**
 
 ## What you need
 

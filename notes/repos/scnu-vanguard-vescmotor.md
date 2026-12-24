@@ -4,7 +4,7 @@
 <!-- section: embedded/drivers -->
 <!-- about: C++ header module for XRobot/LibXR that drives VESC brushless ESCs over extended CAN, with RPM commands, freewheel, speed/current/duty feedback and offline detection. -->
 
-Single-header C++ module by team Vanguard (South China Normal University) that controls one VESC-firmware brushless ESC over 29-bit extended CAN. It sends speed and freewheel commands and decodes speed, current and duty feedback. It is not tied to one robot type; the example instance is named `fric_0`.
+Single-header C++ module by team VANGUARD (South China Normal University, Foshan Campus) that controls one VESC-firmware brushless ESC over 29-bit extended CAN. It sends speed and freewheel commands and decodes speed, current and duty feedback. It is not tied to one robot type; the example instance is named `fric_0`.
 
 [Repository](https://github.com/SCNU-Vanguard/VescMotor) · C++ · VANGUARD (South China Normal University, Foshan Campus) · license: Apache-2.0 · last change 2026-12-06
 

@@ -4,7 +4,7 @@
 <!-- section: embedded/gimbal-shooter-control -->
 <!-- about: C++ lower-board module for SCNU Vanguard's 2027 dual-board sentry: 1 kHz DM4310 big-yaw control, board sync checks and omni wheel chassis command shaping. -->
 
-A single-header C++ module by Vanguard (South China Normal University) for the lower board of its 2027 dual-board Turtle Sentry. It controls the big-yaw motor at 1 kHz, checks the link to the upper board and shapes chassis commands. It is one module, not a complete firmware project.
+A single-header C++ module by VANGUARD (South China Normal University, Foshan Campus) for the lower board of its 2027 dual-board Turtle Sentry. It controls the big-yaw motor at 1 kHz, checks the link to the upper board and shapes chassis commands. It is one module, not a complete firmware project.
 
 [Repository](https://github.com/SCNU-Vanguard/TurtleBase) · C++ · VANGUARD (South China Normal University, Foshan Campus) · 2027 · license: Apache-2.0 · last change 2026-12-06
 

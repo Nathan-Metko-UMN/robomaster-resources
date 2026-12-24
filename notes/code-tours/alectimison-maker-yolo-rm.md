@@ -6,7 +6,7 @@
 
 Python scripts that filter a labeled image set, add brightness copies, train Ultralytics YOLO11n-pose on 14 armor plate classes with 4 corners, and export ONNX and OpenVINO models. Runs on a PC or server with an NVIDIA GPU. The training chain is complete; there is no camera, PnP or robot code.
 
-[Repository](https://github.com/alectimison-maker/Yolo_RM) · 2026 · license: not stated · commit `5d7c9eb` of 2026-03-15 · [README notes](../repos/alectimison-maker-yolo-rm.md)
+[Repository](https://github.com/alectimison-maker/Yolo_RM) · 2026 · license: license not stated · commit `5d7c9eb` of 2026-03-15 · [README notes](../repos/alectimison-maker-yolo-rm.md)
 
 ## How it runs
 

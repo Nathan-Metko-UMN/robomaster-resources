@@ -4,9 +4,9 @@
 <!-- section: vision/camera-calibration -->
 <!-- about: C++17 and OpenCV tool from team GKD that calibrates Hikvision camera intrinsics from live checkerboard images and saves the camera matrix and distortion to YAML. -->
 
-C++17 and OpenCV program that grabs live images from a Hikvision camera, finds checkerboard corners and computes the camera matrix and distortion coefficients. Made by team GKD (University of Chinese Academy of Sciences). The README does not name a specific robot type.
+C++17 and OpenCV program that grabs live images from a Hikvision camera, finds checkerboard corners and computes the camera matrix and distortion coefficients. Made by team GKD (Southwest University). The README does not name a specific robot type.
 
-[Repository](https://github.com/GKD-RM-Lab/GKD_Calibration) · C++ · GKD (University of Chinese Academy of Sciences) · license: not stated · last change 2025-09-19
+[Repository](https://github.com/GKD-RM-Lab/GKD_Calibration) · C++ · GKD (Southwest University) · license: not stated · last change 2025-09-19
 
 ## What you need
 

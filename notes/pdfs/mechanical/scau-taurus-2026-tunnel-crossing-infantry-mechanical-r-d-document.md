@@ -38,4 +38,4 @@ A 38-page mechanical design write-up by Taurus (South China Agricultural Univers
 | 31-34 | Crossed roller bearing mount, fits, thread depth, belt width, fillets |
 | 35-37 | Big-yaw quick release steps and match-day example |
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-NC-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

@@ -1,12 +1,12 @@
 # DJI RoboMaster Referee System Main Control Module MC02 User Guide v1.0 (2019 season)
 
-<!-- source: https://bbs.robomaster.com/article/804782 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/804782 -->
 <!-- section: parts/referee-parts -->
 <!-- about: DJI's 2019 bilingual guide to the MC02 referee system main control module: wiring, mounting, antenna clearance and basic specs. -->
 
 DJI's short bilingual guide (v1.0, November 2018) to the MC02, the referee system's core control unit, for the 2019 season. The first half is already in English. It is old, so check the current season's referee system manual before relying on its mounting rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8f8bf97cda80448db4840e5be47921de1761018759610/RoboMaster%20%E4%B8%BB%E6%8E%A7%E6%A8%A1%E5%9D%97%20MC02%202019%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88%E4%B8%AD%E8%8B%B1%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/804782) · 11 pages · DJI RoboMaster (official) · 2019
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8f8bf97cda80448db4840e5be47921de1761018759610/RoboMaster%20%E4%B8%BB%E6%8E%A7%E6%A8%A1%E5%9D%97%20MC02%202019%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88%E4%B8%AD%E8%8B%B1%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/804782) · 11 pages · DJI RoboMaster (official) · 2019
 
 ## Key points
 

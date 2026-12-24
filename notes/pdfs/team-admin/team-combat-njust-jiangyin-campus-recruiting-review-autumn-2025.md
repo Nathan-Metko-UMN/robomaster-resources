@@ -1,12 +1,12 @@
 # Team Combat (NJUST Jiangyin campus) recruiting review, autumn 2025
 
-<!-- source: https://bbs.robomaster.com/article/850905 -->
+<!-- source: https://bbs.robomaster.com/wiki/23121970/850905 -->
 <!-- section: team-admin/recruiting -->
 <!-- about: Recruiting review with funnel numbers, screening method, publicity results and lessons from a team whose 2025 trainees were 87% beginners. -->
 
 A 7-page review of the autumn 2025 recruiting drive by Team Combat, Nanjing University of Science and Technology, Jiangyin campus. It is dated 21 November 2025, while training was still running, so it has no final roster or retention numbers.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9b71d82a05f545bfafb2f984fe1284761764177523347/Combat%E6%8B%9B%E6%96%B0%E5%A4%8D%E7%9B%98%20.pdf) · [Forum post](https://bbs.robomaster.com/article/850905) · 7 pages · Team Combat, Nanjing University of Science and Technology (Jiangyin campus) · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9b71d82a05f545bfafb2f984fe1284761764177523347/Combat%E6%8B%9B%E6%96%B0%E5%A4%8D%E7%9B%98%20.pdf) · [Forum post](https://bbs.robomaster.com/wiki/23121970/850905) · 7 pages · Team Combat, Nanjing University of Science and Technology (Jiangyin campus) · 2026
 
 ## Key points
 

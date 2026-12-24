@@ -1,12 +1,12 @@
 # Alliance (NJUST) RM2022 infantry open-source CAD: bug fixes and extra notes
 
-<!-- source: https://bbs.robomaster.com/article/9351 -->
+<!-- source: https://bbs.robomaster.com/wiki/4571/9351 -->
 <!-- section: mechanical/infantry -->
 <!-- about: Seven known faults and suggested changes for the Alliance (NJUST) RM2022 open-source infantry CAD, covering battery fit, suspension, rails and bumpers. -->
 
 A 3-page errata sheet from Alliance, Nanjing University of Science and Technology, for its open-source RM2022 infantry mechanical design. It lists known faults and suggested changes. No corrected drawings are supplied, so you must edit the released CAD yourself.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202306/16/171604qiceoirmlriuzmzr.attach/RM2022-%E5%8D%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6-Alliance-%E6%9C%BA%E6%A2%B0%E7%BB%93%E6%9E%84%E5%BC%80%E6%BA%90-%E6%AD%A5%E5%85%B5%E6%9C%BA%E5%99%A8%E4%BA%BA-Bug%E4%BF%AE%E5%A4%8D%E4%B8%8E%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E.pdf.pdf) · [Forum post](https://bbs.robomaster.com/article/9351) · 3 pages · Alliance, Nanjing University of Science and Technology · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202306/16/171604qiceoirmlriuzmzr.attach/RM2022-%E5%8D%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6-Alliance-%E6%9C%BA%E6%A2%B0%E7%BB%93%E6%9E%84%E5%BC%80%E6%BA%90-%E6%AD%A5%E5%85%B5%E6%9C%BA%E5%99%A8%E4%BA%BA-Bug%E4%BF%AE%E5%A4%8D%E4%B8%8E%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E.pdf.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4571/9351) · 3 pages · Alliance, Nanjing University of Science and Technology · 2022
 
 ## Key points
 

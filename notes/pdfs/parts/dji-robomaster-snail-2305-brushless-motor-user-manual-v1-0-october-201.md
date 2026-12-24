@@ -1,12 +1,12 @@
 # DJI RoboMaster Snail 2305 brushless motor: user manual V1.0 (October 2019)
 
-<!-- source: https://bbs.robomaster.com/article/811032 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811032 -->
 <!-- section: parts/motors -->
 <!-- about: DJI manual for the Snail 2305 friction wheel motor, with mounting drawing, C615 performance curves and motor constants. -->
 
 DJI's 4-page user manual for the Snail 2305, a small sensorless outrunner sold for robot shooters (friction wheels) and multirotors. It gives mounting dimensions, a performance chart with the C615 ESC, and the electrical constants. Dated 2019, so check current rules and stock before designing around it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9f5037c7d87747f4954e83cbef1f06801760867122299/RoboMaster%20Snail%202305%20%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/811032) · 4 pages · DJI RoboMaster (manufacturer)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9f5037c7d87747f4954e83cbef1f06801760867122299/RoboMaster%20Snail%202305%20%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811032) · 4 pages · DJI RoboMaster (manufacturer)
 
 ## Key points
 

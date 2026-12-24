@@ -1,12 +1,12 @@
 # SolidWorks PDM for RoboMaster Teams: RM2020 Livestream Lecture 11 Slides (Zhongdian Keji)
 
-<!-- source: https://bbs.robomaster.com/article/7058 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7058 -->
 <!-- section: team-admin/project-management -->
 <!-- about: Lecture slides introducing SolidWorks PDM for RoboMaster teams: vault folders, part libraries, permissions, check-in/check-out and web review. -->
 
 Slides from an official RoboMaster 2020 online lecture (21 February 2020) by a trainer from a SolidWorks reseller. They introduce SolidWorks PDM, a shared CAD vault with version control, as a team tool. It is a feature overview with a vendor's viewpoint, not a setup guide.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/23/173753c5npl98uunsi1sg4.attach/RM2020%20%E7%9B%B4%E6%92%AD%E9%97%B4%E7%AC%AC%E5%8D%81%E4%B8%80%E6%9C%9F%20PDM%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.pdf) · [Forum post](https://bbs.robomaster.com/article/7058) · 26 pages · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/23/173753c5npl98uunsi1sg4.attach/RM2020%20%E7%9B%B4%E6%92%AD%E9%97%B4%E7%AC%AC%E5%8D%81%E4%B8%80%E6%9C%9F%20PDM%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7058) · 26 pages · 2020
 
 ## Key points
 

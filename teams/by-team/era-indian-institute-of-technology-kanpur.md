@@ -15,7 +15,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [ERA-IITK team paper: from RoboMaster AI Challenge to RoboCup](https://msl.robocup.org/wp-content/uploads/2024/03/TDP_ERA_2024.pdf) `EN` | paper | 2024 RoboCup team paper from an Indian team, founded in 2018, that first competed in the RoboMaster AI Challenge. Covers Rhino IG52 drive motors, custom power distribution boards, four Raspberry Pi cameras, YOLOv8-tiny detection and ROS2. | ERA (Indian Institute of Technology Kanpur) · 2024 | [GitHub](https://github.com/luvneesh/ERA_CV_SENTRY) · [PDF](https://msl.robocup.org/wp-content/uploads/2025/03/TDP_ERA_2025.pdf) · [PDF 2](https://msl.robocup.org/wp-content/uploads/2026/03/TDP_ERA_2026.pdf) |
+| [ERA-IITK team paper: from RoboMaster AI Challenge to RoboCup](https://msl.robocup.org/wp-content/uploads/2024/03/TDP_ERA_2024.pdf) `EN` | paper | 2024 RoboCup team paper from an Indian team, founded in 2018, that first competed in the RoboMaster AI Challenge. Covers Rhino IG52 drive motors, custom power distribution boards, four Raspberry Pi cameras, YOLOv8-tiny detection and ROS2. | ERA (Indian Institute of Technology Kanpur) · 2024 | [Sentry localisation script for the AI Challenge](https://github.com/luvneesh/ERA_CV_SENTRY) · [2025 team paper (PDF)](https://msl.robocup.org/wp-content/uploads/2025/03/TDP_ERA_2025.pdf) · [2026 team paper (PDF)](https://msl.robocup.org/wp-content/uploads/2026/03/TDP_ERA_2026.pdf) |
 
 ## Research papers
 

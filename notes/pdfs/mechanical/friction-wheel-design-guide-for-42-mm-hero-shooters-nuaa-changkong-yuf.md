@@ -1,12 +1,12 @@
 # Friction Wheel Design Guide for 42 mm Hero Shooters, NUAA Changkong Yufeng, 2024
 
-<!-- source: https://bbs.robomaster.com/article/54152 -->
+<!-- source: https://bbs.robomaster.com/wiki/91166/54152 -->
 <!-- section: mechanical/shooter -->
 <!-- about: NUAA guide to accurate 42 mm friction wheel shooters: error sources, wheel spacing, concave wheels, centering, motor choice, fits and wear. -->
 
 A 12-page guide (September 2024) from the NUAA team on what makes friction wheel shooters inaccurate and how to fix it. It is based on a single-stage 42 mm hero shooter. The author says most conclusions come from testing, not strict proof, and multi-stage designs were barely tested.
 
-[Chinese PDF](https://bbs-web-static.robomaster.com/bbs-prod/b98a53d00cb548a2a3d8346e48439cf0/%E6%91%A9%E6%93%A6%E8%BD%AE%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97.pdf) · [Forum post](https://bbs.robomaster.com/article/54152) · 12 pages · Changkong Yufeng, Nanjing University of Aeronautics and Astronautics (NUAA) · 2024
+[Chinese PDF](https://bbs-web-static.robomaster.com/bbs-prod/b98a53d00cb548a2a3d8346e48439cf0/%E6%91%A9%E6%93%A6%E8%BD%AE%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97.pdf) · [Forum post](https://bbs.robomaster.com/wiki/91166/54152) · 12 pages · Changkong Yufeng, Nanjing University of Aeronautics and Astronautics (NUAA) · 2024
 
 ## Key points
 

@@ -34,4 +34,4 @@ An 8-page mechanical design note from Wuyi University's IMCA team, released with
 | 6 | Lift drive, link reinforcement, yaw motor sizing and anti-sway bar |
 | 7 | Magazine decoupling, lead screw check, yaw plate simulation and test results |
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-NC-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

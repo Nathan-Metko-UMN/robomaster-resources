@@ -1,12 +1,12 @@
 # RMUC match tactics coaching: RoboMaster official livestream no. 13 slides (2020)
 
-<!-- source: https://bbs.robomaster.com/article/7094 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7094 -->
 <!-- section: strategy/gameplay -->
 <!-- about: Official 2020 livestream slides on RMUC tactics: operator training, coaching, team fight phases, positioning and resource play, with two match examples. -->
 
 Short slide deck from a RoboMaster Organizing Committee livestream on University Championship tactics for operators and coaches, 2020 season. The slides are an outline; most detail was spoken. Match examples are from 2018 and 2019, so check rule-dependent advice against the current manual.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202003/02/161144epofzflsppj3fp3l.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC%E5%8D%81%E4%B8%89%E6%9C%9F%20%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%88%98%E6%9C%AF%E8%BE%85%E5%AF%BC.pdf) · [Forum post](https://bbs.robomaster.com/article/7094) · 12 pages · RoboMaster Organizing Committee (DJI) · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202003/02/161144epofzflsppj3fp3l.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC%E5%8D%81%E4%B8%89%E6%9C%9F%20%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%88%98%E6%9C%AF%E8%BE%85%E5%AF%BC.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7094) · 12 pages · RoboMaster Organizing Committee (DJI) · 2020
 
 ## Key points
 

@@ -4,7 +4,7 @@
 <!-- section: embedded/tools -->
 <!-- about: Header-only C++ library by QDU-Robomaster that adds terminal commands to LibXR firmware modules for printing selected fields once or at a set interval. -->
 
-Header-only C++ library from QDU-Robomaster (Qingdao University) that gives a firmware module a terminal command for printing its internal values once or repeatedly. It is not tied to one robot type; the team's Launcher module uses it for its `launcher` command.
+Header-only C++ library from WEILAI (Qingdao University) that gives a firmware module a terminal command for printing its internal values once or repeatedly. It is not tied to one robot type; the team's Launcher module uses it for its `launcher` command.
 
 [Repository](https://github.com/QDU-Robomaster/DebugCore) · C++ · WEILAI (Qingdao University) · license: Apache-2.0 · last change 2026-10-11
 

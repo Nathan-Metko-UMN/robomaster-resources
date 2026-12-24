@@ -1,12 +1,12 @@
 # Speed module (muzzle speed sensor) mounting guide with spread test, RM Roundtable 13, 2019
 
-<!-- source: https://bbs.robomaster.com/article/5998 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/5998 -->
 <!-- section: mechanical/shooter -->
 <!-- about: 2019 guide to mounting the referee system speed module without hurting accuracy, with a barrel and module spread test and two mounting designs. -->
 
 Short 2019 Word file shared in the RM Roundtable No. 13 thread on shooting accuracy. It tests how a barrel and the referee system speed module affect spread, then shows approved ways to mount the module. It is old: check the current rules and module version before copying any mount.
 
-[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201904/30/132554y8mzemvfmga8hn1f.attach/%E6%B5%8B%E9%80%9F%E6%A8%A1%E5%9D%97%E5%AE%89%E8%A3%85%E8%A7%84%E8%8C%83.docx) · [Forum post](https://bbs.robomaster.com/article/5998) · 2019
+[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201904/30/132554y8mzemvfmga8hn1f.attach/%E6%B5%8B%E9%80%9F%E6%A8%A1%E5%9D%97%E5%AE%89%E8%A3%85%E8%A7%84%E8%8C%83.docx) · [Forum post](https://bbs.robomaster.com/wiki/697214/5998) · 2019
 
 ## Key points
 

@@ -6,7 +6,7 @@
 
 Embedded control framework in C for RoboMaster robots by team Horizon of North China University of Science and Technology. One codebase serves STM32F4 and STM32H7 boards. Presets named in the README cover a hero and a mecanum infantry with separate chassis and gimbal builds. Completeness is not stated.
 
-[Repository](https://github.com/NCST-Horizon-RM/Horizon_Control_Framework) · C · Horizon (North China University of Science and Technology) · license: not stated · last change 2026-12-24
+[Repository](https://github.com/NCST-Horizon-RM/Horizon_Control_Framework) · C · Horizon (North China University of Science and Technology) · license: not stated · last change 2026-12-24 · **[Code tour](../code-tours/ncst-horizon-rm-horizon-control-framework.md)**
 
 ## What you need
 

@@ -6,7 +6,7 @@
 
 A dataset of 57,111 images for training detectors to find RoboMaster robots and armor plates by color, released in 2020 by a team that calls the set YNU-RMOD. It extends DJI's ROCO dataset. The repository also holds a LabelImg-based tool for drawing rotated boxes.
 
-[Repository](https://github.com/Damon2019/RM-DATASET) · HTML · 2020 · license: not stated · last change 2020-08-03
+[Repository](https://github.com/Damon2019/RM-DATASET) · HTML · 2020 · license: license not stated · last change 2020-08-03
 
 ## What you need
 

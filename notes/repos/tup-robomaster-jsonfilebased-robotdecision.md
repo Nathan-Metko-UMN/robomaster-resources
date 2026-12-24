@@ -4,7 +4,7 @@
 <!-- section: autonomy/decision -->
 <!-- about: T-UP's ROS 2 Galactic decision node: JSON rules choose waypoints and robot modes, Nav2 drives the route, and a GUI and fake match data support offline tests. -->
 
-ROS 2 node by T-UP (Shenyang Aerospace University) that picks a robot's next waypoint and mode from rules in JSON files and sends the route to Nav2. The README calls it a behavior tree. Marked version 1.2a; it includes a status GUI and a fake message publisher, and some fields are untested or unused.
+ROS 2 node by TUP (Shenyang Aerospace University) that picks a robot's next waypoint and mode from rules in JSON files and sends the route to Nav2. The README calls it a behavior tree. Marked version 1.2a; it includes a status GUI and a fake message publisher, and some fields are untested or unused.
 
 [Repository](https://github.com/tup-robomaster/JsonFileBased_RobotDecision) · C++ · TUP (Shenyang Aerospace University) · 2023 · license: Apache-2.0 · last change 2023-09-24
 

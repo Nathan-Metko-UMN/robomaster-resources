@@ -6,7 +6,7 @@
 
 A C++20 framework that lets the same application code run on bare metal, FreeRTOS, ThreadX and Linux. It wraps threads, timers and peripherals, and adds a USB device stack, publish-subscribe topics and math tools. It is a library for any robot, not a finished robot program. Indexed under WEILAI, Qingdao University.
 
-[Repository](https://github.com/xrobot-org/libxr) · C++ · WEILAI (Qingdao University) · license: Apache-2.0 · last change 2026-12-23
+[Repository](https://github.com/xrobot-org/libxr) · C++ · WEILAI (Qingdao University) · license: Apache-2.0 · last change 2026-12-23 · **[Code tour](../code-tours/xrobot-org-libxr.md)**
 
 ## What you need
 

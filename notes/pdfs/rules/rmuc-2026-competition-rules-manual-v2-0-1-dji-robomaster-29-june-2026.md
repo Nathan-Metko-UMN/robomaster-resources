@@ -1,12 +1,12 @@
 # RMUC 2026 Competition Rules Manual V2.0.1 (DJI RoboMaster, 29 June 2026)
 
-<!-- source: https://bbs.robomaster.com/article/809871 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809871 -->
 <!-- section: rules/rmuc -->
 <!-- about: Official RMUC 2026 rulebook, V2.0.1: robot limits, field, damage, economy, buffs, special mechanics, match procedure and penalties. -->
 
 The official match rulebook for the 2026 University Championship, by the RoboMaster Organizing Committee. V2.0.1 adds a hero barrel heat change to the large V2.0.0 update of 26 June 2026. It covers the 2026 season only; build limits are in a separate robot specification manual.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a0dad4eaa0144a9188bbdf7f5ffb55771782719567294/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8CV2.0.1%EF%BC%8820260629%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/809871) · 158 pages · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a0dad4eaa0144a9188bbdf7f5ffb55771782719567294/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8CV2.0.1%EF%BC%8820260629%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809871) · 158 pages · 2026
 
 ## Key points
 

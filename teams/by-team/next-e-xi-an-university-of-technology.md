@@ -1,7 +1,13 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # NEXT E (Xi'an University of Technology)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 13 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 14 links · China
+
+## Electrical
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Self-built video link demo by NEXT-E (Xi'an University of Technology)](https://www.bilibili.com/video/BV19qq2Y9EqG/) | video | December 2024 video of a video transmission link the team developed itself. The title says the captain has approved open-sourcing it, but the page text shows no download link. | NEXT E (Xi'an University of Technology) |  |
 
 ## Embedded and control
 
@@ -23,21 +29,21 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [NEXT-E sentry navigation stack with Point-LIO, ROG-Map, ESDF and MPC](https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav) | code | ROS 2 Humble code for a Livox MID360. Point-LIO feeds a rolling 3D map, then height and density checks make a 2D obstacle grid. Readme covers perception only. Planner and SE2 MPC folders are included, plus a JPS planner derivation. | NEXT E (Xi'an University of Technology) · 2026 | [Repo notes](../../notes/repos/xaut-next-e-robotics-team-ne-sentry-nav.md) · [Main config (YAML)](https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/blob/main/ne_nav_config.yaml) · [Global planner](https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/tree/main/ne_global_planner) · [SE2 MPC controller](https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/tree/main/ne_se2_mpc) · [ESDF builder](https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/tree/main/ne_esdf_builder) · [GitHub](https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/blob/main/docs/jps_planner_optimization_derivation.md) · [Perception front end notes](https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/blob/main/docs/perception_frontend.md) · if the link fails, open it from the wiki menu |
+| [NEXT-E sentry navigation stack with Point-LIO, ROG-Map, ESDF and MPC](https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav) | code | ROS 2 Humble code for a Livox MID360. Point-LIO feeds a rolling 3D map, then height and density checks make a 2D obstacle grid. Readme covers perception only. Planner and SE2 MPC folders are included, plus a JPS planner derivation. | NEXT E (Xi'an University of Technology) · 2026 | [Repo notes](../../notes/repos/xaut-next-e-robotics-team-ne-sentry-nav.md) · [Main config (YAML)](https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/blob/main/ne_nav_config.yaml) · [Global planner](https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/tree/main/ne_global_planner) · [SE2 MPC controller](https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/tree/main/ne_se2_mpc) · [ESDF builder](https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/tree/main/ne_esdf_builder) · [JPS planner optimization derivation](https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/blob/main/docs/jps_planner_optimization_derivation.md) · [Perception front end notes](https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/blob/main/docs/perception_frontend.md) · if the link fails, open it from the wiki menu |
 
 ## Strategy and gameplay
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [Drone pilot safety and operation handbook by NEXT-E (April 2026)](https://github.com/0130zky/RoboMasterLuftroboter/blob/main/%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%93%8D%E4%BD%9C%E6%89%8B%E6%89%8B%E5%86%8C.docx) | manual | Word handbook for new pilots by the team's 2026 drone pilot. Covers the ET16S transmitter, preflight and battery checks, takeoff, hover, landing, control mapping, in-flight faults, safety and flight controller tuning. | NEXT E (Xi'an University of Technology) · 2026 | [DOCX](https://raw.githubusercontent.com/0130zky/RoboMasterLuftroboter/main/%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%93%8D%E4%BD%9C%E6%89%8B%E6%89%8B%E5%86%8C.docx) · [GitHub](https://github.com/0130zky/RoboMasterLuftroboter) |
+| [Drone pilot safety and operation handbook by NEXT-E (April 2026)](https://github.com/0130zky/RoboMasterLuftroboter/blob/main/%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%93%8D%E4%BD%9C%E6%89%8B%E6%89%8B%E5%86%8C.docx) | manual | Word handbook for new pilots by the team's 2026 drone pilot. Covers the ET16S transmitter, preflight and battery checks, takeoff, hover, landing, control mapping, in-flight faults, safety and flight controller tuning. | NEXT E (Xi'an University of Technology) · 2026 | [Handbook (Word, 6 MB) (DOCX)](https://raw.githubusercontent.com/0130zky/RoboMasterLuftroboter/main/%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%93%8D%E4%BD%9C%E6%89%8B%E6%89%8B%E5%86%8C.docx) · [GitHub](https://github.com/0130zky/RoboMasterLuftroboter) |
 
 ## Team administration
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [NEXT-E vision group training plan for the 2025 season](https://www.cnblogs.com/ziyulab/p/18428150) | article | One-page schedule with homework for 27 September to 1 December: Ubuntu and CMake setup by livestream, a month of C++, then a month of OpenCV ending in a detection and positioning project. ROS 2 and core vision algorithms are tentative, for winter break. | NEXT E (Xi'an University of Technology) · 2025 | [File](https://www.cnblogs.com/ziyulab/p/18323951) |
-| [Xi'an University of Technology NEXT E: RMUC 2024 season plan](https://bbs.robomaster.com/article/9573) | PDF | The team's season planning document for RMUC 2024, released as a single PDF. | NEXT E (Xi'an University of Technology) · 2024 | [English notes](../../notes/pdfs/team-admin/xi-an-university-of-technology-next-e-rmuc-2024-season-plan.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202312/11/173157ogjvazjdy1zubjqz.attach/西安理工大学NEXT%20E规划文档.pdf) |
-| [NEXT-E (Xi'an Univ. of Technology) 2023 online recruiting session, 86 min](https://www.bilibili.com/video/BV1YD4y1k7wo) | video | Recording of the team's online information session for 2023 season recruiting, posted October 2022. Also links the team's 1:26 promo video for 2024 season recruiting. | NEXT E (Xi'an University of Technology) · 2023 | [2024 recruiting promo](https://www.bilibili.com/video/BV1f14y1r7bx) |
+| [NEXT-E vision group training plan for the 2025 season](https://www.cnblogs.com/ziyulab/p/18428150) | article | One-page schedule with homework for 27 September to 1 December: Ubuntu and CMake setup by livestream, a month of C++, then a month of OpenCV ending in a detection and positioning project. ROS 2 and core vision algorithms are tentative, for winter break. | NEXT E (Xi'an University of Technology) · 2025 | [Vision group intro and summer self-study guide](https://www.cnblogs.com/ziyulab/p/18323951) |
+| [Xi'an University of Technology NEXT E: RMUC 2024 season plan](https://bbs.robomaster.com/article/9573) | PDF | The team's season planning document for RMUC 2024, released as a single PDF. | NEXT E (Xi'an University of Technology) · 2024 | [English notes](../../notes/pdfs/team-admin/xi-an-university-of-technology-next-e-rmuc-2024-season-plan.md) · [Season plan (PDF)](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202312/11/173157ogjvazjdy1zubjqz.attach/西安理工大学NEXT%20E规划文档.pdf) |
+| [NEXT-E (Xi'an Univ. of Technology) 2023 online recruiting session, 86 min](https://www.bilibili.com/video/BV1YD4y1k7wo) | video | 86-minute video of the team's online information session for 2023 season recruiting, posted October 2022. The video page has no description and links no slides or other material. | NEXT E (Xi'an University of Technology) · 2023 | [2024 recruiting promo](https://www.bilibili.com/video/BV1f14y1r7bx) |
 
 ## Software tools
 

@@ -1,12 +1,12 @@
 # DJI RoboMaster Referee System User Manual V1.4 (February 2025)
 
-<!-- source: https://bbs.robomaster.com/article/804679 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/804679 -->
 <!-- section: rules/referee-system -->
 <!-- about: Official DJI manual for setting up, calibrating, testing and updating the RoboMaster referee system, including local matches and video link channels. -->
 
 DJI's official user manual for the RoboMaster referee system: the modules on the robot, the server and client software, and setup, calibration and firmware updates. V1.4 matches the firmware of early 2025; channel tables and module lists may change, so check current notices.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f34261c0ebe04ed98d43e36bae1fa9261770390037796/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8CV1.4.pdf) · [Forum post](https://bbs.robomaster.com/article/804679) · 33 pages · DJI RoboMaster (official) · 2025
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f34261c0ebe04ed98d43e36bae1fa9261770390037796/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8CV1.4.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/804679) · 33 pages · DJI RoboMaster (official) · 2025
 
 ## Key points
 

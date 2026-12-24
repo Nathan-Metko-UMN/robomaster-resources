@@ -1,12 +1,12 @@
 # RMUC 2026 Participation Manual V1.1.0 (DJI RoboMaster Organizing Committee)
 
-<!-- source: https://bbs.robomaster.com/article/809871 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809871 -->
 <!-- section: rules/rmuc -->
 <!-- about: Official RMUC 2026 handbook covering entry rules, team roles, review deadlines, prizes and safety terms. -->
 
 Official DJI handbook for the 2026 University Championship: who may enter, team roles, season calendar, technical review gates, awards and safety terms. It holds no match or robot build rules. Dates are for the 2026 season only, and the manual says later notices override them.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a0e96a98e6a846fcb8fa8309733e8f3a1761018043235/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV1.1.0%EF%BC%8820251021%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/809871) · 35 pages · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a0e96a98e6a846fcb8fa8309733e8f3a1761018043235/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV1.1.0%EF%BC%8820251021%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809871) · 35 pages · 2026
 
 ## Key points
 

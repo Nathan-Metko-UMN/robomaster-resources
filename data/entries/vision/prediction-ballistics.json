@@ -344,7 +344,7 @@
    "vision/auto-aim"
   ],
   "kind": "video",
-  "desc": "Detects that a target is spinning, holds the gimbal on a pre-aim point and fires as a plate arrives, which eases gimbal tracking. Runs in about 10 ms at 1440x1080 on a Jetson NX with TensorRT and C++. Team claims a 90% hit rate. Demos only.",
+  "desc": "27-second test clip. The algorithm detects that a target is spinning, gives the gimbal a pre-aim point and fires as a plate nears it, which eases gimbal tracking. Runs in about 10 ms at 1440x1080 on a Jetson NX with TensorRT, Qt and C++. No code linked.",
   "team": "Hunters (North China Electric Power University)",
   "season": 2023,
   "lang": "zh",
@@ -637,6 +637,18 @@
   ]
  },
  {
+  "id": "32a77a45",
+  "title": "How to tune SJTU's rm.cv.std auto-aim: aim offset and latency",
+  "url": "https://sjtu-robomaster-team.github.io/rm-cv-std-how-to-adjust-parameters/",
+  "cat": "vision/prediction-ballistics",
+  "kind": "article",
+  "desc": "Step-by-step field procedure: connect to the robot computer, correct yaw and pitch offset on a still plate, then set three delays using a moving and a spinning target. Screenshots show what a wrong setting looks like.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "如何调节 rm.cv.std 的自瞄参数？"
+ },
+ {
   "id": "40af0015",
   "title": "Infantry gravity compensation by fitting filmed 17 mm trajectories",
   "url": "https://bbs.robomaster.com/article/8987",
@@ -710,6 +722,20 @@
   "orig": "【学习笔记】卡尔曼滤波超详细推导和理解举例（以RoboMaster目标预测为例）"
  },
  {
+  "id": "9ab734b6",
+  "title": "Kalman filter equations derived step by step, for target prediction on the controller",
+  "url": "https://zhuanlan.zhihu.com/p/550586174",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "article",
+  "desc": "Derives the Kalman filter equations with reference to the book Probabilistic Robotics. The author runs target prediction on the embedded controller because prediction on the vision side jittered and was hard to control.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "卡尔曼方程详细推导（参考概率机器人学） - 知乎"
+ },
+ {
   "id": "797c3c48",
   "title": "Kalman filter matrices explained for auto-aim tuning",
   "url": "https://blog.csdn.net/weixin_28718793/article/details/165726161",
@@ -763,6 +789,21 @@
   "desc": "Python MLP (about 108k parameters) maps target x, y, z to pitch, yaw and muzzle speed, trained on simulated flight. Readme reports 81% of 80 samples within 2 cm, a 75 cm worst error, and an estimated 0.05-0.1 ms per solve on an i5.",
   "lang": "zh",
   "orig": "弹道计算神经网络"
+ },
+ {
+  "id": "def5c79c",
+  "title": "Particle filter explained (part 5 of an introduction to RoboMaster vision)",
+  "url": "https://blog.csdn.net/neozng/article/details/123387147",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "learning/vision-courses"
+  ],
+  "kind": "article",
+  "desc": "Explains how a particle filter estimates state from weighted samples instead of a Gaussian fit, how it differs from the UKF, and how weighting and resampling work in each iteration. Part of a series introducing the vision group's work.",
+  "team": "YueLu (Hunan University)",
+  "season": 2022,
+  "lang": "zh",
+  "orig": "了解CV和RoboMaster视觉组（五）滤波器、观测器和预测方法：粒子滤波器Particle Filter"
  },
  {
   "id": "0e1cf2d5",
@@ -899,7 +940,7 @@
   "url": "https://github.com/cygnomatic/rmdecis",
   "cat": "vision/prediction-ballistics",
   "kind": "code",
-  "desc": "Takes armor corners from any detector and returns yaw and pitch corrections. Uses PnP, frame transforms, SORT tracking, a Kalman filter and a drag-free ballistic solve. README warns it is untested. Large rune aiming is unfinished.",
+  "desc": "Takes armor corners from any detector and returns gimbal target yaw and pitch. Uses PnP, frame transforms, SORT tracking, a Kalman filter and a drag-free ballistic solve. README warns it is untested. Large rune aiming is unfinished.",
   "team": "Cygnomatic (Beijing University of Posts and Telecommunications)",
   "season": 2023,
   "lang": "zh",
@@ -1072,6 +1113,25 @@
    {
     "name": "First learning repo with day-by-day log",
     "url": "https://github.com/322160/RM_Vision_Learning"
+   }
+  ]
+ },
+ {
+  "id": "0bb71a33",
+  "title": "Whole-robot EKF exercise: predict armor plate position 0.1 s ahead",
+  "url": "https://github.com/meguminohusband/hanjiang_second_homework",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Vision trainee task with C++ code and a beginner tutorial. README derives an 8-state EKF over four armor plates, with Jacobians, data association, tuning tips and a backtest method. Input videos are not in the repo and no results are given.",
+  "lang": "zh",
+  "orig": "RoboMaster 整车 EKF 建模与装甲板 0.1s 预测",
+  "files": [
+   {
+    "name": "Beginner C++ tutorial",
+    "url": "https://github.com/meguminohusband/hanjiang_second_homework/blob/main/TUTORIAL.md"
    }
   ]
  },

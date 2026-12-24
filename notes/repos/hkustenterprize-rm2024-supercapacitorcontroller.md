@@ -6,7 +6,7 @@
 
 A supercapacitor controller module from ENTERPRIZE (Hong Kong University of Science and Technology) for the 2024 season. It is a two-board four-switch buck-boost converter run by an STM32F334. The repository holds KiCad projects for both boards, C++ firmware and a calibration spreadsheet.
 
-[Repository](https://github.com/hkustenterprize/RM2024-SuperCapacitorController) · C · ENTERPRIZE (Hong Kong University of Science and Technology) · 2024 · license: GPL-3.0 · last change 2026-10-01
+[Repository](https://github.com/hkustenterprize/RM2024-SuperCapacitorController) · C · ENTERPRIZE (Hong Kong University of Science and Technology) · 2024 · license: GPL-3.0 · last change 2026-10-01 · **[Code tour](../code-tours/hkustenterprize-rm2024-supercapacitorcontroller.md)**
 
 ## What you need
 

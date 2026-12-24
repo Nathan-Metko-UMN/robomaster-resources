@@ -6,7 +6,7 @@
 
 Firmware for a USB IMU module that fuses 9-axis data on the chip and streams yaw, pitch and roll to a NUC onboard computer. It also drives 4 PWM servos and a red-dot laser. Written by team GKD for an rm-controls embedded control setup. IMU streaming is described as working; the hardware ID and version query is unfinished.
 
-[Repository](https://github.com/GKD-RM-Lab/ControlHardware-USBIMU) · C · GKD (University of Chinese Academy of Sciences) · license: not stated · last change 2026-05-30
+[Repository](https://github.com/GKD-RM-Lab/ControlHardware-USBIMU) · C · GKD (Southwest University) · license: not stated · last change 2026-05-30
 
 ## What you need
 

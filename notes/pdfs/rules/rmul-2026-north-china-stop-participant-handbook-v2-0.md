@@ -1,12 +1,12 @@
 # RMUL 2026 North China Stop: Participant Handbook V2.0
 
-<!-- source: https://bbs.robomaster.com/article/809872 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809872 -->
 <!-- section: rules/rmul -->
 <!-- about: Handbook for the RMUL 2026 North China stop: format, tie-breaks, awards, schedule, venue and staging limits. -->
 
 Site handbook from the RoboMaster organizing committee for the North China stop of the 2026 University League, held April 2-5 at Inner Mongolia University of Science and Technology. V2.0, dated 2026-03-18, is the first release. It covers event format, awards and logistics, not robot build rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7b18868a21114ded99020a392ca2cb161773836208690/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%EF%BC%88%E5%8D%8E%E5%8C%97%E7%AB%99%EF%BC%89%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.0.pdf) · [Forum post](https://bbs.robomaster.com/article/809872) · 30 pages · RoboMaster Organizing Committee · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7b18868a21114ded99020a392ca2cb161773836208690/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%EF%BC%88%E5%8D%8E%E5%8C%97%E7%AB%99%EF%BC%89%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.0.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809872) · 30 pages · RoboMaster Organizing Committee · 2026
 
 ## Key points
 

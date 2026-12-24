@@ -468,7 +468,7 @@
   "url": "https://github.com/SMBU-PolarBear-Robotics-Team/rmu_gazebo_simulator",
   "cat": "autonomy/simulation",
   "kind": "code",
-  "desc": "Runs on ROS 2 Humble and Ignition Fortress. Drive a robot with a gimbal, shooter, Mid-360, IMU and camera, or duel from browsers over LAN. Has a Docker image. Fine for navigation tests, but the team got no steady armor detection in it.",
+  "desc": "Runs on ROS 2 Humble and Ignition Fortress, from source or a Docker image. Control the chassis, gimbal and shooter by script, or duel from browsers over LAN. Includes a referee web page and pairs with the team's pb2025_sentry_nav stack.",
   "team": "Polar bear (Shenzhen MSU-BIT University)",
   "season": 2025,
   "lang": "zh",
@@ -801,6 +801,43 @@
   ]
  },
  {
+  "id": "38526999",
+  "title": "Arena-1 manual: RMUC 2026 and 2027 strategy simulator",
+  "url": "https://rm-arena.github.io/Arena-1/",
+  "cat": "autonomy/simulation",
+  "also": [
+   "strategy/gameplay",
+   "rules/rule-analysis"
+  ],
+  "kind": "manual",
+  "desc": "Guide to a simulator with a Rust engine and Python robot strategies: install, first match, illustrated 2027 rules, 2026 vs 2027 comparison, replays. Darts, radar and electronic warfare are not modeled.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "Non-commercial learning and teaching use only",
+  "orig": "Arena-1",
+  "files": [
+   {
+    "name": "GitHub repository",
+    "url": "https://github.com/RM-Arena/Arena-1"
+   }
+  ]
+ },
+ {
+  "id": "a6ebb299",
+  "title": "ARTINX A-Soul: RMUC 2026 match simulator with LAN play",
+  "url": "https://github.com/SnowStain/Simulator",
+  "cat": "autonomy/simulation",
+  "also": [
+   "strategy/operator-training"
+  ],
+  "kind": "code",
+  "desc": "C# and OpenTK match simulator with a detailed RMUC 2026 terrain map, buffs, power rune, auto-aim, projectiles, HUD, AI robots and a referee panel. Runs locally or over LAN and includes a buff editor. Windows build.",
+  "team": "ARTINX (Southern University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "ARTINX A-Soul Simulator"
+ },
+ {
   "id": "f93f98f4",
   "title": "ARTINX RMUC 2026 match simulator for sentry decisions and tactics",
   "url": "https://github.com/SnowStain/Artinx_Simulator_for_RM26UC",
@@ -1004,6 +1041,24 @@
   ]
  },
  {
+  "id": "bb56a7af",
+  "title": "CMU Autonomous Exploration Development Environment",
+  "url": "https://www.cmu-exploration.com",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "tool",
+  "desc": "Simulation worlds plus terrain traversability analysis, collision avoidance, waypoint following and visualization for ground robots. Tested on ROS Melodic and Noetic, with separate ROS 2 setup instructions for Humble, Jazzy and Lyrical.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Source repository",
+    "url": "https://github.com/HongbiaoZ/autonomous_exploration_development_environment.git"
+   }
+  ]
+ },
+ {
   "id": "597a326e",
   "title": "CoppeliaSim infantry simulation with power rune, driven by real firmware logic",
   "url": "https://bbs.robomaster.com/article/7475",
@@ -1128,6 +1183,32 @@
    {
     "name": "Upstream bevy_robomaster_simulator",
     "url": "https://github.com/Blackjack200/bevy_robomaster_simulator"
+   }
+  ]
+ },
+ {
+  "id": "ca5c95b2",
+  "title": "Daedalus: Rust/Bevy auto-aim simulator with ROS 2 output and RL training mode",
+  "url": "https://github.com/prototype956/rm_simulator_2027",
+  "cat": "autonomy/simulation",
+  "also": [
+   "vision/auto-aim",
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "Renders runes, outposts and infantry/hero robots, publishes camera images and TF to ROS 2, and takes gimbal commands back. Models heat, HP and hits. Headless RL server is unfinished and its client is not included. Author: Blackjack200.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "orig": "Daedalus - RoboMaster 视觉算法验证模拟器",
+  "files": [
+   {
+    "name": "Combat and heat rules notes",
+    "url": "https://github.com/prototype956/rm_simulator_2027/blob/master/docs/COMBAT_PHASE1.md"
+   },
+   {
+    "name": "Training spawn scenarios",
+    "url": "https://github.com/prototype956/rm_simulator_2027/blob/master/docs/TRAINING_SCENARIOS.md"
    }
   ]
  },
@@ -1426,6 +1507,20 @@
   ]
  },
  {
+  "id": "48e88b08",
+  "title": "Gestalt System simulator: hero robot first-person gameplay, RMUC 2026 5v5",
+  "url": "https://www.bilibili.com/video/BV1uo5x6cEqu",
+  "cat": "autonomy/simulation",
+  "also": [
+   "media/match-replays"
+  ],
+  "kind": "video",
+  "desc": "7-minute operator view of a hero robot built to use the low field tunnel in a 5v5 RMUC match. Video only; no design files are listed.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RMUC2026 5V5 狗洞英雄第一视角"
+ },
+ {
   "id": "36695d0d",
   "title": "Godot 4 single-player RoboMaster 2026 match simulator with camera stream",
   "url": "https://github.com/liyuze-cell/RM-task5-",
@@ -1586,6 +1681,26 @@
   "license": "MIT"
  },
  {
+  "id": "a311423a",
+  "title": "Livox LiDAR plugin for Gazebo, including Mid-360 scan pattern",
+  "url": "https://github.com/Livox-SDK/livox_laser_simulation",
+  "cat": "autonomy/simulation",
+  "kind": "code",
+  "desc": "Official Livox plugin that reproduces the scan patterns of Mid-360, HAP, Avia, Horizon, Mid-40, Mid-70 and Tele from CSV files. Targets ROS Melodic and Gazebo 9 on Ubuntu 18.04, so newer setups need a port.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "id": "1e28e3a2",
+  "title": "Livox Mid-360 LiDAR simulation in Gazebo for ROS 2 Humble",
+  "url": "https://github.com/Keith-iise/ros2_humble_mid360_simulation",
+  "cat": "autonomy/simulation",
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace that simulates a Livox Mid-360 in Gazebo 11. Has a Livox laser simulation package, a sensor mesh, build and clean scripts, and a Chinese setup guide covering Livox SDK2, ROS packages and Gazebo paths.",
+  "lang": "zh",
+  "orig": "Mid360雷达仿真搭建指南"
+ },
+ {
   "id": "98df74a9",
   "title": "Loot: Godot simulator for Lua sentry decision logic (Alliance)",
   "url": "https://github.com/Alliance-Algorithm/Loot-for-sentry-sim",
@@ -1600,6 +1715,25 @@
   "lang": "en",
   "license": "BSD-2-Clause",
   "orig": "2026哨兵Lua决策仿真"
+ },
+ {
+  "id": "87794598",
+  "title": "MARSIM: lightweight LiDAR drone simulator with Mid-360 support",
+  "url": "https://github.com/hku-mars/MARSIM",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Simulates LiDAR scans from real point cloud maps, on CPU or GPU. Has launch files for Livox Avia and Mid-360, moving obstacles and several drones. Ten maps are in the releases, and a separate branch supports ROS 2.",
+  "lang": "en",
+  "license": "GPL-2.0",
+  "files": [
+   {
+    "name": "Paper (arXiv)",
+    "url": "https://arxiv.org/abs/2211.10716"
+   }
+  ]
  },
  {
   "id": "b35d2378",
@@ -1630,7 +1764,7 @@
   ],
   "kind": "code",
   "desc": "Application task for an autonomy team: write one Python agent that maps, plans and drives to a goal on a 12 x 8 m field. Has a simulator, scorer, terminal viewer and 12 scenarios. Needs only Python 3.12+, no libraries.",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "season": 2026,
   "lang": "en"
  },
@@ -2068,8 +2202,7 @@
   "url": "https://github.com/littleVangohn/rm_mock_qianli",
   "cat": "autonomy/simulation",
   "also": [
-   "strategy/gameplay",
-   "rules/rmuc"
+   "strategy/gameplay"
   ],
   "kind": "code",
   "desc": "Unity 6 simulator for testing strategy. README rates RMUC2023 95% done, 2024 80%, 2025 in progress. Mecanum, omni and steering chassis, power use, ROS camera stream, optional MuJoCo link. Repo also holds the 2027 RMUC rulebook PDF.",
@@ -2179,6 +2312,27 @@
   "lang": "both",
   "license": "MIT",
   "orig": "RM-Cortex"
+ },
+ {
+  "id": "fbdc638a",
+  "title": "rm-simulator web page: RMUC and RMUL 2027 field simulator",
+  "url": "https://trident-rm.github.io/rm-simulator/",
+  "cat": "autonomy/simulation",
+  "also": [
+   "rules/field"
+  ],
+  "kind": "tool",
+  "desc": "Browser version of a Rust and Bevy simulator with RMUC 2027 and RMUL 3v3 and 1v1 fields. The web build has a static field viewer and a client for driving a robot on a remote server. Solo and LAN play are in the desktop download.",
+  "season": 2027,
+  "lang": "en",
+  "license": "MIT or Apache-2.0",
+  "orig": "RoboMaster simulator",
+  "files": [
+   {
+    "name": "Source repository and README",
+    "url": "https://github.com/trident-rm/rm-simulator"
+   }
+  ]
  },
  {
   "id": "ec83b110",
@@ -2513,6 +2667,21 @@
     "url": "https://github.com/CityWithoutMe/rmuc-2026-simulator/releases/tag/v2026.10.08"
    }
   ]
+ },
+ {
+  "id": "161c63e7",
+  "title": "RMUC 2027 engineer driving and tech core trainer (UE 5.7 + MuJoCo)",
+  "url": "https://github.com/o0yangsun/RM-UE5-MUJOCO",
+  "cat": "autonomy/simulation",
+  "also": [
+   "strategy/operator-training"
+  ],
+  "kind": "code",
+  "desc": "Simulates the 2027 field, an engineer with a six-axis arm and a 42 mm robot. Trains four levels of tech core assembly by keyboard or a Feetech-based arm controller. Needs Windows, Unreal Engine 5.7 and Python 3.11.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RM-UE5-MUJOCO"
  },
  {
   "id": "bdeee409",
@@ -4731,7 +4900,7 @@
   "url": "https://www.bilibili.com/video/BV1mG411y7oe/",
   "cat": "autonomy/simulation",
   "kind": "video",
-  "desc": "Preview video of the 2024 version of SimulatorX, a RoboMaster match simulator, showing its RM2024 RMUC field map.",
+  "desc": "1-minute video of the RMUC 2024 field map in SimulatorX, a RoboMaster match simulator. The description links the 2.0.1.0 Beta (22 Oct 2023) with the new resource island, exchange station, resized highlands and changed level system.",
   "team": "SCUT Robotics Lab (South China University of Technology)",
   "season": 2024,
   "lang": "zh",

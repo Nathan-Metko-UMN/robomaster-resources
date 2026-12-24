@@ -1,12 +1,12 @@
 # RMUC 2024 National Finals Rules V2.0: preview of changes (RMU 2024 Roundtable 07)
 
-<!-- source: https://bbs.robomaster.com/article/9667 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/9667 -->
 <!-- section: rules/rmuc -->
 <!-- about: Organizer slides from June 2024 previewing hero, radar, sentry and drone rule changes for the RMUC 2024 national finals. -->
 
 Slides from the RoboMaster organizing committee, June 2024, previewing rule changes for the RMUC 2024 revival round and national finals. It is a preview of one past season: some values were marked as subject to change, and later seasons have their own rules.
 
-[Chinese PDF](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E8%A7%84%E5%88%99%E9%A2%84%E5%91%8A.pdf) · [Forum post](https://bbs.robomaster.com/article/9667) · 13 pages · RoboMaster Organizing Committee · 2024
+[Chinese PDF](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E8%A7%84%E5%88%99%E9%A2%84%E5%91%8A.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/9667) · 13 pages · RoboMaster Organizing Committee · 2024
 
 ## Key points
 

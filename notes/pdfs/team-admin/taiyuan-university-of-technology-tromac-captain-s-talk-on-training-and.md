@@ -1,12 +1,12 @@
 # Taiyuan University of Technology TRoMaC: captain's talk on training and handover (RM2020)
 
-<!-- source: https://bbs.robomaster.com/article/7045 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7045 -->
 <!-- section: team-admin/training -->
 <!-- about: Captain's slides on a ten-week campus contest, winter training, team building and knowledge handover at Taiyuan University of Technology. -->
 
 Slides from the TRoMaC captain's talk on the official RoboMaster livestream, February 2020. They cover how the team recruits and trains first-year students, builds team spirit and keeps knowledge from year to year. The advice does not depend on that season's rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/16/143609f8oaxnj8ha2a27pj.attach/RM2020%20%E7%9B%B4%E6%92%AD%E9%97%B4%E7%AC%AC%E4%B9%9D%E6%9C%9F%20%E9%98%9F%E9%95%BF%E5%88%86%E4%BA%AB%E7%89%B9%E8%BE%91%E2%80%94%E5%A4%AA%E5%8E%9F%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/7045) · 56 pages · TRoMaC, Taiyuan University of Technology · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/16/143609f8oaxnj8ha2a27pj.attach/RM2020%20%E7%9B%B4%E6%92%AD%E9%97%B4%E7%AC%AC%E4%B9%9D%E6%9C%9F%20%E9%98%9F%E9%95%BF%E5%88%86%E4%BA%AB%E7%89%B9%E8%BE%91%E2%80%94%E5%A4%AA%E5%8E%9F%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7045) · 56 pages · TRoMaC, Taiyuan University of Technology · 2020
 
 ## Key points
 

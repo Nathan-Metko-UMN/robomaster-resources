@@ -6,7 +6,7 @@
 
 25 separate C firmware projects for the RoboMaster Development Board Type C (STM32F407IGH6), from lighting an LED to a full robot. Each builds with GNU Make and ARM GCC or the original Keil project. The README says all 25 compile and link, but none was run on hardware.
 
-[Repository](https://github.com/macrobomastercontrolteam/Controller_Dev_C_Demo) · MAC RoboMaster (McMaster University) · 2026 · license: not stated · commit `0e84ecc` of 2026-11-11
+[Repository](https://github.com/macrobomastercontrolteam/Controller_Dev_C_Demo) · MacFalcons (McMaster University) · 2026 · license: not stated · commit `0e84ecc` of 2026-11-11
 
 ## How it runs
 

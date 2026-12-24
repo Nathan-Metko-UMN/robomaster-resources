@@ -1,12 +1,12 @@
 # DJI RoboMaster Referee System User Manual V1.3 (February 2022)
 
-<!-- source: https://bbs.robomaster.com/article/804679 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/804679 -->
 <!-- section: rules/referee-system -->
 <!-- about: Official DJI manual (V1.3, 2022) for setting up, calibrating, updating and networking the referee system modules, video link, server and client. -->
 
 DJI's official setup manual for the robot-side referee system modules plus the Server and Client software, V1.3 from February 2022. It is old: check menus, limits, module models and channels against current season documents.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d23fe934767346c585451b2198a2beca1756990776340/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8CV1.3.pdf) · [Forum post](https://bbs.robomaster.com/article/804679) · 34 pages · DJI RoboMaster (official) · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d23fe934767346c585451b2198a2beca1756990776340/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8CV1.3.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/804679) · 34 pages · DJI RoboMaster (official) · 2022
 
 ## Key points
 

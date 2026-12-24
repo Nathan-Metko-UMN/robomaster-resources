@@ -33,4 +33,4 @@ Tactics write-up by the RPS (RoboPioneers) operator group, released with their R
 | 26-32 | Match 4 vs Dalian University of Technology: both-side analysis, blocking the engineer |
 | 32-39 | Match 5 vs Guangzhou City University of Technology: countering a lob-shot hero, starving tactic |
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

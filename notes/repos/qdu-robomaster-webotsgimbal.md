@@ -4,7 +4,7 @@
 <!-- section: autonomy/simulation -->
 <!-- about: C++ module that simulates a gimbal's embedded controller in Webots, turning auto-aim targets into pitch and yaw motor torques at 1000 Hz. -->
 
-C++ module from QDU-Robomaster (Qingdao University) that plays the role of the gimbal's embedded controller in a Webots simulation. It takes auto-aim targets and IMU feedback and drives pitch and yaw motors by torque at 1000 Hz. It is one module of a larger stack, not a complete simulator.
+C++ module from WEILAI (Qingdao University) that plays the role of the gimbal's embedded controller in a Webots simulation. It takes auto-aim targets and IMU feedback and drives pitch and yaw motors by torque at 1000 Hz. It is one module of a larger stack, not a complete simulator.
 
 [Repository](https://github.com/QDU-Robomaster/WebotsGimbal) · C++ · WEILAI (Qingdao University) · license: Apache-2.0 · last change 2026-12-02
 

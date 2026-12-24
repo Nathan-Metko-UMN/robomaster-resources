@@ -1,12 +1,12 @@
 # Drone airframe open source and N3/Guidance setup guide, NewMaker (Taiyuan UST), RM2023
 
-<!-- source: https://bbs.robomaster.com/article/9409 -->
+<!-- source: https://bbs.robomaster.com/wiki/4571/9409 -->
 <!-- section: mechanical/drone -->
 <!-- about: RM2023 quadcopter airframe design notes plus DJI N3 and Guidance setup, with tuning values, crash lessons and weight-saving choices. -->
 
 Write-up by the RM2023 drone designer and pilot of NewMaker, Taiyuan University of Science and Technology: DJI N3 and Guidance setup, then quadcopter airframe drawings. The latest gimbal is not included, only an older one. Check current size, power and inspection rules; corrected in October 2025.
 
-[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5c213fe913024b819c0a292508cde9bd1761270118088/%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%BC%80%E6%BA%90.docx) · [Forum post](https://bbs.robomaster.com/article/9409) · NewMaker, Taiyuan University of Science and Technology · 2023
+[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5c213fe913024b819c0a292508cde9bd1761270118088/%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%BC%80%E6%BA%90.docx) · [Forum post](https://bbs.robomaster.com/wiki/4571/9409) · NewMaker, Taiyuan University of Science and Technology · 2023
 
 ## Key points
 

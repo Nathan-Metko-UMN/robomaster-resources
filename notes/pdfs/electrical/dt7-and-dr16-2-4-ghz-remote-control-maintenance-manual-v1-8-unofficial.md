@@ -35,4 +35,4 @@ Unofficial guide to installing, flashing, buying used and repairing the DJI DT7 
 | 6-7 | Receiver antenna and socket replacement |
 | 7 | Parts supplier links (Taobao) |
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-NC-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

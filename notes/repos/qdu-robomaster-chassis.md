@@ -4,7 +4,7 @@
 <!-- section: embedded/chassis-control -->
 <!-- about: LibXR C++ chassis module from Qingdao University for mecanum, omni and swerve drives, with torque control, referee-based power limiting and supercapacitor boost. -->
 
-A C++ template module that runs wheel speed loops, power limiting and mode switching for mecanum, omni wheel or swerve chassis. Written by QDU RoboMaster (Qingdao University) for its LibXR-based robot code. It is one module of a larger system, not a complete firmware.
+A C++ template module that runs wheel speed loops, power limiting and mode switching for mecanum, omni wheel or swerve chassis. Written by WEILAI (Qingdao University) for its LibXR-based robot code. It is one module of a larger system, not a complete firmware.
 
 [Repository](https://github.com/QDU-Robomaster/Chassis) · C++ · WEILAI (Qingdao University) · license: Apache-2.0 · last change 2026-12-02
 

@@ -1,12 +1,12 @@
 # Northeastern University TDT: sponsorship experience talk, Liaoning exchange, 2022
 
-<!-- source: https://bbs.robomaster.com/article/8831 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/8831 -->
 <!-- section: team-admin/finance -->
 <!-- about: Slides from Northeastern University's TDT team on finding sponsors: outreach steps, brochure outline and seven short sponsor cases (2022). -->
 
 A 14-page slide deck by team TDT of Northeastern University (Shenyang) on how it finds sponsors, shown at the RMUL 2022 Liaoning regional exchange. It covers the outreach process, the outline of a sponsorship brochure and seven sponsor cases. It gives no money amounts or contract terms.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/02/164920ezdhhr61hrghmg2r.attach/%E4%B8%9C%E5%8C%97%E5%A4%A7%E5%AD%A6%E4%B8%AD%E9%B8%BFtdt%E6%88%98%E9%98%9F%E5%AE%A3%E8%AE%B2ppt%EF%BC%88%E8%BE%BD%E5%AE%81%E7%AB%99%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/8831) · 14 pages · TDT, Northeastern University (Shenyang, China) · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/02/164920ezdhhr61hrghmg2r.attach/%E4%B8%9C%E5%8C%97%E5%A4%A7%E5%AD%A6%E4%B8%AD%E9%B8%BFtdt%E6%88%98%E9%98%9F%E5%AE%A3%E8%AE%B2ppt%EF%BC%88%E8%BE%BD%E5%AE%81%E7%AB%99%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/8831) · 14 pages · TDT, Northeastern University (Shenyang, China) · 2022
 
 ## Key points
 

@@ -4,7 +4,7 @@
 <!-- section: embedded/robot-code -->
 <!-- about: STM32H723 FreeRTOS firmware by Deus for an infantry mecanum chassis and shooter, with spin mode, anti-jam and I6X remote control, but no gimbal control yet. -->
 
-Embedded control firmware for an infantry robot by team Deus (Zhejiang University of Technology). It runs a four-wheel mecanum chassis and a friction-wheel shooter from an I6X remote. Gimbal control is only planned, so it is not a complete robot program.
+Embedded control firmware for an infantry robot by team DeusEXE (Zhejiang University of Technology). It runs a four-wheel mecanum chassis and a friction-wheel shooter from an I6X remote. Gimbal control is only planned, so it is not a complete robot program.
 
 [Repository](https://github.com/ZJUT-Deus/2027_Reserve_Infantry) · C · DeusEXE (Zhejiang University of Technology) · 2027 · license: not stated · last change 2026-06-13
 

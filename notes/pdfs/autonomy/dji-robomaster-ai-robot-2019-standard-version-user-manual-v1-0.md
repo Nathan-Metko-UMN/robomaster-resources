@@ -1,12 +1,12 @@
 # DJI RoboMaster AI Robot 2019 (standard version) user manual v1.0
 
-<!-- source: https://bbs.robomaster.com/article/811014 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811014 -->
 <!-- section: autonomy/ai-challenge -->
 <!-- about: Official DJI manual for the 2019 AI Challenge robot: modules, motors, wiring links, battery, remote control modes and full specs. -->
 
 DJI's official manual, dated November 2018, for the ready-built mecanum robot used in the ICRA 2019 AI Challenge. It covers hardware, battery, remote, startup and specs. It is old: the 2019 referee system, Snail motors and download links it relies on belong to that season, so check current rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/12143da4d61848c691a351996670b6ef1761020239323/RoboMaster%20AI%E6%9C%BA%E5%99%A8%E4%BA%BA%202019%E6%A0%87%E5%87%86%E7%89%88%20%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8Cv1.0.pdf) · [Forum post](https://bbs.robomaster.com/article/811014) · 28 pages · DJI RoboMaster (official) · 2019
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/12143da4d61848c691a351996670b6ef1761020239323/RoboMaster%20AI%E6%9C%BA%E5%99%A8%E4%BA%BA%202019%E6%A0%87%E5%87%86%E7%89%88%20%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8Cv1.0.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811014) · 28 pages · DJI RoboMaster (official) · 2019
 
 ## Key points
 

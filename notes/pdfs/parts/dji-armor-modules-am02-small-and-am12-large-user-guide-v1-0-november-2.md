@@ -1,12 +1,12 @@
 # DJI Armor Modules AM02 (small) and AM12 (large) User Guide, v1.0, November 2018
 
-<!-- source: https://bbs.robomaster.com/article/811816 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811816 -->
 <!-- section: parts/referee-parts -->
 <!-- about: DJI guide to the AM02 small and AM12 large armor plates: specs, mounting, wiring and status light codes, with English on pages 1-8. -->
 
 DJI's official guide to the small (AM02) and large (AM12) referee system armor plates, with a full English half on pages 1-8. The file name says 2020, but the text is v1.0 from November 2018 and points to the 2019 referee manual, so check current rules and manuals before relying on it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/70ff834a1366481086af577476921cf41761019131997/RoboMaster%20%E8%A3%85%E7%94%B2%E6%A8%A1%E5%9D%97%20AM02&AM12%202020%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/811816) · 15 pages · DJI RoboMaster (official) · 2019
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/70ff834a1366481086af577476921cf41761019131997/RoboMaster%20%E8%A3%85%E7%94%B2%E6%A8%A1%E5%9D%97%20AM02&AM12%202020%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811816) · 15 pages · DJI RoboMaster (official) · 2019
 
 ## Key points
 

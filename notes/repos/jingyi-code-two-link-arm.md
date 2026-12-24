@@ -4,7 +4,7 @@
 <!-- section: embedded/engineer-control -->
 <!-- about: Two-joint arm control training project with full code and a fill-in student copy, for STM32F407 on the SJTU Jiaolong 2023 framework. -->
 
-Midterm training project for a two-joint arm, built on the 2023 embedded control framework of team Jiaolong (Shanghai Jiao Tong University). It holds full arm code (kinematics, trajectory planning) and a student copy with those parts left blank plus a task sheet. It is not code for a competition robot.
+Midterm training project for a two-joint arm, built on the 2023 embedded control framework of team Jiaoloong (Shanghai Jiao Tong University). It holds full arm code (kinematics, trajectory planning) and a student copy with those parts left blank plus a task sheet. It is not code for a competition robot.
 
 [Repository](https://github.com/jingyi-code/two_link_arm) · C · Jiaoloong (Shanghai Jiao Tong University) · license: not stated · last change 2026-11-11
 

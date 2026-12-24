@@ -1,12 +1,12 @@
 # I Hiter (HIT) sentry vision algorithm and dual-gimbal design, 2022 regional exchange talk
 
-<!-- source: https://bbs.robomaster.com/article/8872 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/8872 -->
 <!-- section: mechanical/sentry -->
 <!-- about: Slides on the I Hiter 2021 sentry: armor detection, Kalman prediction, spin detection, and the bearings, balance and ammo path of its two gimbals. -->
 
 Slides by team I Hiter (Harbin Institute of Technology) from the RMUL 2022 Heilongjiang exchange meeting. They cover the auto-aim code and the two-gimbal mechanics of the team's 2021 season sentry. This is an old design, so check current sentry rules before copying it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/21/235207eajytas8t6ehcjp0.attach/RMUL2022%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8C%BA%E5%9F%9F%E4%BA%A4%E6%B5%81%E4%BC%9A04-%E5%93%A8%E5%85%B5%E8%A7%86%E8%A7%89%E7%AE%97%E6%B3%95%E5%8F%8A%E5%8F%8C%E4%BA%91%E5%8F%B0%E6%96%B9%E6%A1%88%E5%88%86%E4%BA%AB.pdf) · [Forum post](https://bbs.robomaster.com/article/8872) · 21 pages · I Hiter, Harbin Institute of Technology · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/21/235207eajytas8t6ehcjp0.attach/RMUL2022%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8C%BA%E5%9F%9F%E4%BA%A4%E6%B5%81%E4%BC%9A04-%E5%93%A8%E5%85%B5%E8%A7%86%E8%A7%89%E7%AE%97%E6%B3%95%E5%8F%8A%E5%8F%8C%E4%BA%91%E5%8F%B0%E6%96%B9%E6%A1%88%E5%88%86%E4%BA%AB.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/8872) · 21 pages · I Hiter, Harbin Institute of Technology · 2021
 
 ## Key points
 

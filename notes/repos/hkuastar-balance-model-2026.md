@@ -6,7 +6,7 @@
 
 MATLAB scripts and a written Newton-Euler derivation for a wheel-legged robot with two driven wheels and two independent legs, by HKU Astar. They produce LQR gains and equilibrium offsets to paste into C code, for one leg length or fitted over a range. It is a modeling tool, not robot firmware.
 
-[Repository](https://github.com/HKUAstar/Balance-Model-2026) · MATLAB · HKU Astar (The University of Hong Kong) · 2026 · license: not stated · last change 2026-04-20
+[Repository](https://github.com/HKUAstar/Balance-Model-2026) · MATLAB · HKU Astar (The University of Hong Kong) · 2026 · license: not stated · last change 2026-04-20 · **[Code tour](../code-tours/hkuastar-balance-model-2026.md)**
 
 ## What you need
 

@@ -1,12 +1,12 @@
 # HKUST ENTERPRIZE RM2025 single-camera radar station algorithm report
 
-<!-- source: https://bbs.robomaster.com/article/761138 -->
+<!-- source: https://bbs.robomaster.com/wiki/4577/761138 -->
 <!-- section: vision/radar -->
 <!-- about: HKUST's 2025 single-camera radar station: three-stage detection, ray casting onto the field mesh, and a fixed 10-robot tracker, with pseudocode and match results. -->
 
 Open-source report (August 2025) by the ENTERPRIZE team of HKUST on its RoboMaster 2025 radar station: one high-resolution camera, a three-stage neural network, ray casting onto the field mesh, and a custom tracker. It was used in the 2025 repechage (revival) round.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/46bab51e5a444271a3f4e10fb86e8d081754315293521/HKUST_ENTERPRIZE_RM2025_Radar%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A-1.pdf) · [Forum post](https://bbs.robomaster.com/article/761138) · 32 pages · ENTERPRIZE, Hong Kong University of Science and Technology (HKUST) · 2025
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/46bab51e5a444271a3f4e10fb86e8d081754315293521/HKUST_ENTERPRIZE_RM2025_Radar%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A-1.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4577/761138) · 32 pages · ENTERPRIZE, Hong Kong University of Science and Technology (HKUST) · 2025
 
 ## Key points
 

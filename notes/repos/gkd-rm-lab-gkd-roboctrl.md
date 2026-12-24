@@ -4,9 +4,9 @@
 <!-- section: embedded/frameworks -->
 <!-- about: Single-threaded C++23 and Asio robot control program for Linux by GKD, with CAN, serial and network IO, motor drivers, and hero, infantry and sentry configs. -->
 
-Embedded control program that runs on a Linux computer and talks to motors and sensors over CAN, serial, UDP and TCP. Written by team GKD (University of Chinese Academy of Sciences) as the successor to its older threaded code. Has configs for hero, infantry and sentry; features ported from GKD_Control are untested on robots.
+Embedded control program that runs on a Linux computer and talks to motors and sensors over CAN, serial, UDP and TCP. Written by team GKD (Southwest University) as the successor to its older threaded code. Has configs for hero, infantry and sentry; features ported from GKD_Control are untested on robots.
 
-[Repository](https://github.com/GKD-RM-Lab/GKD.RoboCtrl) · C++ · GKD (University of Chinese Academy of Sciences) · license: not stated · last change 2026-09-19
+[Repository](https://github.com/GKD-RM-Lab/GKD.RoboCtrl) · C++ · GKD (Southwest University) · license: not stated · last change 2026-09-19
 
 ## What you need
 

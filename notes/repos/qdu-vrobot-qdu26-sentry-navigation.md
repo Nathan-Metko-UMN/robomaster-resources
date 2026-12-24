@@ -4,7 +4,7 @@
 <!-- section: autonomy/sentry-navigation -->
 <!-- about: ROS 2 Humble and Nav2 navigation for Qingdao University's 2026 sentry, using Odin1 for odometry and relocalization fused with a Livox MID360 lidar. -->
 
-Autonomous navigation stack for the 2026 sentry of team Future (Qingdao University), adapted from SMBU PolarBear's 2025 code. It fuses Odin1 and Livox MID360 lidar data and drives the chassis through Nav2. It ships launch scripts and maps, but the README lists three unsolved problems.
+Autonomous navigation stack for the 2026 sentry of team WEILAI (Qingdao University), adapted from SMBU PolarBear's 2025 code. It fuses Odin1 and Livox MID360 lidar data and drives the chassis through Nav2. It ships launch scripts and maps, but the README lists three unsolved problems.
 
 [Repository](https://github.com/QDU-VRobot/qdu26_sentry_navigation) · C++ · WEILAI (Qingdao University) · 2026 · license: Apache-2.0 (navigation package); CC BY-NC-SA 4.0 (post) · last change 2026-07-21
 

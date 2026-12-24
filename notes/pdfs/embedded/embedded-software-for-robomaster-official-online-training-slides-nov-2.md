@@ -1,12 +1,12 @@
 # Embedded software for RoboMaster: official online training slides (Nov 2018)
 
-<!-- source: https://bbs.robomaster.com/article/4999 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/4999 -->
 <!-- section: embedded/tutorials -->
 <!-- about: Official 2018 training slides on planning, writing and testing robot firmware, with a gyro reading case study and built-in diagnostics advice. -->
 
 Slides from an official RoboMaster live training talk dated 2018-11-07, for the 2019 season. They cover how a team should plan, write and test robot firmware. Several slides are image-only, so their content is not covered here. The process advice does not depend on that season's rules.
 
-[Chinese PowerPoint file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201811/26/165905hhr6z95j9jmo9brr.attach/%E8%90%9D%E5%8D%9C%E5%BC%80%E4%BC%9A-%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6.pptx) · [Forum post](https://bbs.robomaster.com/article/4999) · 29 slides · RoboMaster official training · 2019
+[Chinese PowerPoint file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201811/26/165905hhr6z95j9jmo9brr.attach/%E8%90%9D%E5%8D%9C%E5%BC%80%E4%BC%9A-%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/4999) · 29 slides · RoboMaster official training · 2019
 
 ## Key points
 

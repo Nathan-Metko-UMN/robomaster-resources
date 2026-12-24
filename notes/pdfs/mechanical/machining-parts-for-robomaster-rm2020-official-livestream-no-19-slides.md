@@ -1,12 +1,12 @@
 # Machining parts for RoboMaster: RM2020 official livestream no. 19 slides (Sujiawang, 2020)
 
-<!-- source: https://bbs.robomaster.com/article/7262 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7262 -->
 <!-- section: mechanical/manufacturing -->
 <!-- about: Official 2020 slides on choosing materials, processes, tolerances and finishes for machined robot parts, with a drawing checklist and common mistakes. -->
 
 Slides from an official RM2020 livestream (24 April 2020) by Sujiawang, a Shenzhen online machining platform partnered with the RoboMaster committee. About half is practical advice on materials, processes, cost and drawings; the rest is promotion. No actual prices are given; lead times date from 2020.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202004/28/002223y88bu8d61dlfofu1.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC%E5%8D%81%E4%B9%9D%E6%9C%9F%20%E9%9B%B6%E4%BB%B6%E6%9C%BA%E5%8A%A0%E5%B7%A5%E4%B8%93%E9%A2%98%E5%88%86%E4%BA%AB.pdf) · [Forum post](https://bbs.robomaster.com/article/7262) · 44 pages · Sujiawang (machining platform), with the RoboMaster Organizing Committee · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202004/28/002223y88bu8d61dlfofu1.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC%E5%8D%81%E4%B9%9D%E6%9C%9F%20%E9%9B%B6%E4%BB%B6%E6%9C%BA%E5%8A%A0%E5%B7%A5%E4%B8%93%E9%A2%98%E5%88%86%E4%BA%AB.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7262) · 44 pages · Sujiawang (machining platform), with the RoboMaster Organizing Committee · 2020
 
 ## Key points
 

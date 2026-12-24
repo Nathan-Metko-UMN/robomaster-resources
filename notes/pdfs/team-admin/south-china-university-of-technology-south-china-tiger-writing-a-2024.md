@@ -1,12 +1,12 @@
 # South China University of Technology (South China Tiger): writing a 2024 season plan, slides
 
-<!-- source: https://bbs.robomaster.com/article/9598 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/9598 -->
 <!-- section: team-admin/season-plans -->
 <!-- about: Short slides from South China University of Technology on planning a RoboMaster season: resources, goals, requirements tables, Gantt charts and task boards. -->
 
 Short slide deck by the South China Tiger team (South China University of Technology), dated December 2023, for a RoboMaster roundtable on season plans. It gives the team's planning method as brief bullets; it is not the season plan itself and has no budgets, dates or robot specifications in its text.
 
-[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E5%8D%8E%E5%8D%97%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6.pptx) · [Forum post](https://bbs.robomaster.com/article/9598) · 13 slides · South China Tiger, South China University of Technology · 2024
+[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E5%8D%8E%E5%8D%97%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/9598) · 13 slides · South China Tiger, South China University of Technology · 2024
 
 ## Key points
 

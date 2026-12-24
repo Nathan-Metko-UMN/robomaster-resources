@@ -32,4 +32,4 @@ Six-page open-source note from Dalian University of Technology's LingBUG team on
 | 5 | Guide wheel error, known faults, arm reach problem, suggested changes |
 | 6 | Chassis height (249 mm), spare internal space, credits |
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-NC-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

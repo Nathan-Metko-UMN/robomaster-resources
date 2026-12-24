@@ -1,4 +1,4 @@
-# SP25 auto-aim on Raspberry Pi 5 + Hailo-8L, Vanguard (South China Normal University)
+# SP25 auto-aim on Raspberry Pi 5 + Hailo-8L, VANGUARD (South China Normal University, Foshan Campus)
 
 <!-- source: https://github.com/SCNU-Vanguard/sp25_qdu_pi -->
 <!-- section: vision/deployment -->

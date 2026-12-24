@@ -6,7 +6,7 @@
 
 A 54-page season plan from November 2023 by LIF304, a joint team of two Tianjin universities entering RMUC for the first time. It covers every robot type, staffing, budget, publicity and sponsorship. It relies on 2024 rules, which later seasons changed, and it shows plans, not test results.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202312/06/193811p3oqp7584h0omp79.attach/%E5%A4%A9%E6%B4%A5%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%E5%A4%A9%E6%B4%A5%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6LIF304%E8%A7%84%E5%88%92%E6%96%87%E6%A1%A3.pdf) · [Forum post](https://bbs.robomaster.com/article/9551) · 54 pages · LIF304 (Tiangong University and Tianjin University of Technology) · 2024
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202312/06/193811p3oqp7584h0omp79.attach/%E5%A4%A9%E6%B4%A5%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%E5%A4%A9%E6%B4%A5%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6LIF304%E8%A7%84%E5%88%92%E6%96%87%E6%A1%A3.pdf) · [Forum post](https://bbs.robomaster.com/article/9551) · 54 pages · 304 (Tiangong University and Tianjin University of Technology) · 2024
 
 ## Key points
 

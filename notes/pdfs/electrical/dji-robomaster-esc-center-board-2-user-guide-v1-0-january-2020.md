@@ -1,12 +1,12 @@
 # DJI RoboMaster ESC Center Board 2 user guide (v1.0, January 2020)
 
-<!-- source: https://bbs.robomaster.com/article/811048 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811048 -->
 <!-- section: electrical/power -->
 <!-- about: Official DJI manual for the ESC Center Board 2: port ratings, CAN pin order, mounting dimensions and specifications, with an English section. -->
 
 DJI's official manual for the ESC Center Board 2, a small board that splits one 24 V input into seven outputs and joins eight CAN ports. It dates from January 2020 and already includes a full English section, so no translation is needed.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/039e23c3c0b44517b57c1c8215d5c5ea1760860864221/RoboMaster%20%20%E7%94%B5%E8%B0%83%E4%B8%AD%E5%BF%83%E6%9D%BF2%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/811048) · 18 pages · DJI RoboMaster · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/039e23c3c0b44517b57c1c8215d5c5ea1760860864221/RoboMaster%20%20%E7%94%B5%E8%B0%83%E4%B8%AD%E5%BF%83%E6%9D%BF2%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811048) · 18 pages · DJI RoboMaster · 2020
 
 ## Key points
 

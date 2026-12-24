@@ -1,12 +1,12 @@
 # RoboMaster 2020 official livestream 17: project management assessment explained (slides)
 
-<!-- source: https://bbs.robomaster.com/article/7212 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7212 -->
 <!-- section: team-admin/project-management -->
 <!-- about: Official 2020 slides on the project management assessment: scoring items, budget, schedule, spending log, member database and meeting record templates. -->
 
 Slides from an April 2020 livestream by the RoboMaster Organizing Committee, explaining the optional project management assessment for the 2020 season and its templates. The scoring is specific to 2020, so check current rules; the management advice still applies.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202004/07/112317ak60znh1y46x3ooh.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC17%E6%9C%9F%20%E9%A1%B9%E7%AE%A1%E8%80%83%E6%A0%B8%E8%A7%A3%E6%9E%90.pdf) · [Forum post](https://bbs.robomaster.com/article/7212) · 22 pages · RoboMaster Organizing Committee (DJI) · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202004/07/112317ak60znh1y46x3ooh.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC17%E6%9C%9F%20%E9%A1%B9%E7%AE%A1%E8%80%83%E6%A0%B8%E8%A7%A3%E6%9E%90.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7212) · 22 pages · RoboMaster Organizing Committee (DJI) · 2020
 
 ## Key points
 

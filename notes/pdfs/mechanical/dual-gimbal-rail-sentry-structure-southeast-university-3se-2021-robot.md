@@ -1,12 +1,12 @@
 # Dual-Gimbal Rail Sentry Structure, Southeast University 3SE, 2021 Robot
 
-<!-- source: https://bbs.robomaster.com/article/8880 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/8880 -->
 <!-- section: mechanical/sentry -->
 <!-- about: Slides on Southeast University 3SE's 2021 rail sentry with two gimbals: targets, chassis, ammo feed, yaw design and an honest self-review. -->
 
 Slides by Southeast University's 3SE team on the mechanical design of their 2021 dual-gimbal sentry, shared at a 2022 Jiangsu RMUL exchange. The robot ran on a rail; later seasons moved the sentry to the ground, so the chassis concept is outdated. Text is sparse and many pages have only a heading.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/24/163902gbisxyo312sn1ig8.attach/%E4%B8%9C%E5%8D%97%E5%A4%A7%E5%AD%A63SE%E5%93%A8%E5%85%B5%20%E6%80%BB%E4%BD%93%20%E7%BB%93%E6%9E%84.pdf) · [Forum post](https://bbs.robomaster.com/article/8880) · 20 pages · 3SE, Southeast University · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/24/163902gbisxyo312sn1ig8.attach/%E4%B8%9C%E5%8D%97%E5%A4%A7%E5%AD%A63SE%E5%93%A8%E5%85%B5%20%E6%80%BB%E4%BD%93%20%E7%BB%93%E6%9E%84.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/8880) · 20 pages · 3SE, Southeast University · 2021
 
 ## Key points
 

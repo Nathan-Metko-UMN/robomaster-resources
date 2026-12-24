@@ -1,4 +1,4 @@
-# Alliance (Nanjing Univ. of Science and Technology) RM2024 Engineer Robot Technical Report
+# Alliance (Nanjing University of Science and Technology) RM2024 Engineer Robot Technical Report
 
 <!-- source: https://bbs.robomaster.com/article/43607 -->
 <!-- section: mechanical/engineer -->

@@ -4,7 +4,7 @@
 <!-- section: embedded/robot-code -->
 <!-- about: Bare-metal STM32F4 firmware for a 2024 mecanum infantry, with a well-explained chassis power limiter based on buffer energy, speed gain and current caps; auto-aim is a stub. -->
 
-Embedded control code V1.0 for infantry robot no. 4 of team Shanhai Mas (Hebei University of Technology), 2024 season. It has separate gimbal and chassis parts and runs bare-metal on ST's standard library. It drove at RMUL and RMUC 2024. Auto-aim is only an unused interface.
+Embedded control code V1.0 for infantry robot no. 4 of team Mas robot (Hebei University of Technology), 2024 season. It has separate gimbal and chassis parts and runs bare-metal on ST's standard library. It drove at RMUL and RMUC 2024. Auto-aim is only an unused interface.
 
 [Repository](https://github.com/zpclyn/Mas2024_Infantry_Control) · Mas robot (Hebei University of Technology) · 2024 · license: No commercial use (stated in README) · last change 2024-11-28
 

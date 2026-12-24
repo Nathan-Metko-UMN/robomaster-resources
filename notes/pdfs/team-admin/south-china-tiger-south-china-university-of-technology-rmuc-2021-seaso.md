@@ -1,4 +1,4 @@
-# South China Tiger (South China University of Technology) RMUC 2021 season plan
+# SouthChinaTiger (South China University of Technology) RMUC 2021 season plan
 
 <!-- source: https://bbs.robomaster.com/article/7702 -->
 <!-- section: team-admin/season-plans -->

@@ -6,7 +6,7 @@
 
 STM32G474 firmware and a Chinese design report for a supercapacitor module that stores spare chassis power and releases it at peaks, to get around the chassis power limit. Made by Pacific Spirit (University of British Columbia). Version V1.2.2, tested on a robot. The PCB project is hosted on OSHWHUB.
 
-[Repository](https://github.com/wele0612/PSP_supercapacitor) · C · Pacific Spirit (University of British Columbia) · 2024 · license: GPL-3.0; documents CC BY-SA · last change 2026-03-29
+[Repository](https://github.com/wele0612/PSP_supercapacitor) · C · Pacific Spirit (University of British Columbia) · 2024 · license: GPL-3.0; documents CC BY-SA · last change 2026-03-29 · **[Code tour](../code-tours/wele0612-psp-supercapacitor.md)**
 
 ## What you need
 

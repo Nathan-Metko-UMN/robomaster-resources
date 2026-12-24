@@ -1,12 +1,12 @@
 # DJI RoboMaster Dart Trigger 2 User Guide, v1.0 (November 2025)
 
-<!-- source: https://bbs.robomaster.com/article/814725 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/814725 -->
 <!-- section: parts/referee-parts -->
 <!-- about: Official bilingual DJI manual for the Dart Trigger 2 dart head module: mounting, color setup, serial protocol, power and weight. -->
 
 Official DJI manual for Dart Trigger 2, the light and infrared module that mounts on the head of a competition dart. It covers mounting, team color setup, the serial protocol and ratings. The PDF is bilingual: the full English text is on pages 10-15.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c8cdc3d7f4474e3fa47ded376037590e1765771697479/RoboMaster%20%E9%A3%9E%E9%95%96%E8%A7%A6%E5%8F%91%E8%A3%85%E7%BD%AE%202%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/814725) · 16 pages · DJI RoboMaster (official) · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c8cdc3d7f4474e3fa47ded376037590e1765771697479/RoboMaster%20%E9%A3%9E%E9%95%96%E8%A7%A6%E5%8F%91%E8%A3%85%E7%BD%AE%202%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/814725) · 16 pages · DJI RoboMaster (official) · 2026
 
 ## Key points
 

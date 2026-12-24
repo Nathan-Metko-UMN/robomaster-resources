@@ -1,12 +1,12 @@
 # DJI RoboMaster GM6020 Brushless Motor User Manual, v1.4 (October 2023)
 
-<!-- source: https://bbs.robomaster.com/article/809953 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809953 -->
 <!-- section: parts/motors -->
 <!-- about: Official DJI manual for the GM6020 direct-drive brushless motor: CAN and PWM control, wiring, light codes, mounting dimensions and performance data. -->
 
 DJI's official manual for the GM6020, a direct-drive brushless motor with a built-in FOC driver and a hollow shaft. Version 1.4 (October 2023) covers wiring, mounting, status lights, CAN and PWM control, and performance data.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4eb9a4d2d1cc4ce682c9f2d7005e6c291760802858143/RoboMaster%20GM6020%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E20231013.pdf) · [Forum post](https://bbs.robomaster.com/article/809953) · 13 pages · DJI RoboMaster (manufacturer)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4eb9a4d2d1cc4ce682c9f2d7005e6c291760802858143/RoboMaster%20GM6020%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E20231013.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809953) · 13 pages · DJI RoboMaster (manufacturer)
 
 ## Key points
 

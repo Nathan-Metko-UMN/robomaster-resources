@@ -1,12 +1,12 @@
 # TUP vision group: training plan, hardware selection and YOLO tricks (Liaoning exchange, 2022)
 
-<!-- source: https://bbs.robomaster.com/article/8831 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/8831 -->
 <!-- section: team-admin/training -->
 <!-- about: Two-year vision training calendar, camera and computer selection advice, and YOLO training tips from team TUP's 2022 exchange talk. -->
 
 Slides from a March 2022 Liaoning regional exchange by the vision group of team TUP. They cover recruiting, a two-year training calendar, camera and computer selection, and neural network training tips. Hardware picks and competition dates are from 2022, so check them against the current season.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/02/164914hn72aldl5n5nlynl.attach/TUP2022%E8%BE%BD%E5%AE%81%E5%88%86%E4%BA%AB%281%29%281%29.pdf) · [Forum post](https://bbs.robomaster.com/article/8831) · 34 pages · TUP, Shenyang Aerospace University · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/02/164914hn72aldl5n5nlynl.attach/TUP2022%E8%BE%BD%E5%AE%81%E5%88%86%E4%BA%AB%281%29%281%29.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/8831) · 34 pages · TUP, Shenyang Aerospace University · 2022
 
 ## Key points
 

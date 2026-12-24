@@ -1,12 +1,12 @@
 # RMUC 2026 Participant Manual, Northern Regional (Shenyang), V2.0.0
 
-<!-- source: https://bbs.robomaster.com/article/809871 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809871 -->
 <!-- section: events/rmuc -->
 <!-- about: Official handbook for the RMUC 2026 northern regional in Shenyang: Swiss format, tie-breaks, prizes, robot award formulas, schedule and on-site logistics. -->
 
 The organizer's event handbook for the 32 teams at the RMUC 2026 northern regional, held at Northeastern University in Shenyang. It covers format, tie-breaks, awards, schedule, on-site services and safety. The change log dates V2.0.0 to 2026-04-30. It is not the game rulebook.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/eabc5229b45f404c8280262918cb00ca1777532326166/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8C%EF%BC%88%E5%8C%97%E9%83%A8%E8%B5%9B%E5%8C%BA%EF%BC%89V2.0.0.pdf) · [Forum post](https://bbs.robomaster.com/article/809871) · 27 pages · RoboMaster Organizing Committee (DJI) · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/eabc5229b45f404c8280262918cb00ca1777532326166/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8C%EF%BC%88%E5%8C%97%E9%83%A8%E8%B5%9B%E5%8C%BA%EF%BC%89V2.0.0.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809871) · 27 pages · RoboMaster Organizing Committee (DJI) · 2026
 
 ## Key points
 

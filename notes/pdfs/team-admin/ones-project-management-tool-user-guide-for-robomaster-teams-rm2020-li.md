@@ -1,12 +1,12 @@
 # ONES project management tool: user guide for RoboMaster teams (RM2020 live talk no. 14)
 
-<!-- source: https://bbs.robomaster.com/article/7153 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7153 -->
 <!-- section: team-admin/project-management -->
 <!-- about: Slide guide to running a RoboMaster team's tasks, hours, tests and documents in the ONES project management suite, from a 2020 official live talk. -->
 
 Slides from an official RM2020 live talk, dated 2020-03-13, showing how a team can run its season in ONES, a commercial Chinese project management suite. It is a software walkthrough with no robot engineering. Menus and plans may have changed since 2020.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202003/30/141352ur8xcmwxxjmaammx.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC%E5%8D%81%E5%9B%9B%E6%9C%9F%20ONES%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.pdf) · [Forum post](https://bbs.robomaster.com/article/7153) · 46 pages · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202003/30/141352ur8xcmwxxjmaammx.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC%E5%8D%81%E5%9B%9B%E6%9C%9F%20ONES%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7153) · 46 pages · 2020
 
 ## Key points
 

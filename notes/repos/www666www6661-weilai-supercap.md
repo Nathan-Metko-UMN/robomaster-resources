@@ -1,4 +1,4 @@
-# WEILAI_SuperCap_software: supercapacitor module firmware, Future (Qingdao University), 2026
+# WEILAI_SuperCap_software: supercapacitor module firmware, WEILAI (Qingdao University), 2026
 
 <!-- source: https://github.com/www666www6661/WEILAI_SuperCap -->
 <!-- section: electrical/supercapacitors -->

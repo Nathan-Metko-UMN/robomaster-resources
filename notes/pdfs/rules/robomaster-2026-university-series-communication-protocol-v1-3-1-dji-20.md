@@ -1,12 +1,12 @@
 # RoboMaster 2026 University Series Communication Protocol V1.3.1 (DJI, 2026-05-19)
 
-<!-- source: https://bbs.robomaster.com/article/811363 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811363 -->
 <!-- section: rules/referee-system -->
 <!-- about: Official 2026 protocol for referee system serial data, radar station wireless data and custom operator clients, version 1.3.1. -->
 
 DJI's official protocol for the 2026 season, covering RMUC and RMUL. It defines the referee system serial packets, the radar station's wireless data and the MQTT/Protobuf interface for custom operator clients. V1.3.1 (19 May 2026) follows V1.0.0 of 27 Nov 2025.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f59957ca86a144488dc4ae3d56d997091779197086036/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE%20V1.3.1%EF%BC%8820260519%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/811363) · 84 pages · DJI RoboMaster (organizer) · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f59957ca86a144488dc4ae3d56d997091779197086036/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE%20V1.3.1%EF%BC%8820260519%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811363) · 84 pages · DJI RoboMaster (organizer) · 2026
 
 ## Key points
 

@@ -1,12 +1,12 @@
 # DJI RoboMaster Mecanum Wheel User Guide v1.0 (2019)
 
-<!-- source: https://bbs.robomaster.com/article/811037 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811037 -->
 <!-- section: parts/wheels-mechanical -->
 <!-- about: Official bilingual DJI leaflet for the 152.4 mm mecanum wheel: dimensions, 660 g mass, 20 kg load rating and left/right placement. -->
 
 DJI's official 4-page leaflet for its 152.4 mm RoboMaster mecanum wheel, v1.0, November 2019. It is bilingual, so English readers can use it directly. It covers size, load, mounting holes and left/right placement, not any season's rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/402d9a55810549f0917e76fd147f0dcf1760863230479/RoboMaster%20%E9%BA%A6%E5%85%8B%E7%BA%B3%E5%A7%86%E8%BD%AE%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/811037) · 4 pages · DJI RoboMaster (manufacturer)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/402d9a55810549f0917e76fd147f0dcf1760863230479/RoboMaster%20%E9%BA%A6%E5%85%8B%E7%BA%B3%E5%A7%86%E8%BD%AE%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811037) · 4 pages · DJI RoboMaster (manufacturer)
 
 ## Key points
 

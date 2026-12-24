@@ -6,7 +6,7 @@
 
 ROS 2 Humble workspace that maps an area and drives a sentry at low speed to goals, using a Livox MID360 LiDAR. Published by GitHub user ZAHT2 and built on PolarBear's pb2025_sentry_nav. The README calls the host-side workflow stable and says it was tested on a real robot.
 
-[Repository](https://github.com/ZAHT2/sentry-mid360-navigation) · C++ · license: see repository · last change 2026-09-07
+[Repository](https://github.com/ZAHT2/sentry-mid360-navigation) · C++ · license: see repository · last change 2026-09-07 · **[Code tour](../code-tours/zaht2-sentry-mid360-navigation.md)**
 
 ## What you need
 

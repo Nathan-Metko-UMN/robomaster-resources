@@ -1,12 +1,12 @@
 # RMUA 2026 AI Challenge Participant Manual V1.0.0 (DJI RoboMaster, January 2026)
 
-<!-- source: https://bbs.robomaster.com/article/809873 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809873 -->
 <!-- section: rules/rmua -->
 <!-- about: Official 2026 RMUA AI Challenge participant manual: team eligibility, schedule, prize money, ranking rewards, open-source awards and registration steps. -->
 
 Official participant manual for the 2026 RoboMaster University AI Challenge (RMUA), released by DJI's organizing committee on 15 January 2026. It covers eligibility, schedule, prizes and sign-up, not the technical task or scoring rules. All listed 2026 dates have passed.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/39f2f028bff24ccea0830d3fdd87a2f61768459324737/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%8C%91%E6%88%98%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV1.0.0%EF%BC%8820260115%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/809873) · 18 pages · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/39f2f028bff24ccea0830d3fdd87a2f61768459324737/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%8C%91%E6%88%98%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV1.0.0%EF%BC%8820260115%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809873) · 18 pages · 2026
 
 ## Key points
 

@@ -1,12 +1,12 @@
 # DJI RoboMaster Referee System User Manual V1.5 (January 2026)
 
-<!-- source: https://bbs.robomaster.com/article/804679 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/804679 -->
 <!-- section: rules/referee-system -->
 <!-- about: Official DJI manual for setting up the referee system: modules, server and client, armor IDs, calibration, video link channels and first power-up checks. -->
 
 DJI's official user manual for the RoboMaster referee system: the modules mounted on the robot, the server and client software, and setup through the main controller menu. V1.5 is dated 2026.1 in its change log; it drops the VT02/VT12 video link and adds VT03/VT13.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6c0a36c501f04e2993974c1921fae0181770390320781/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8CV1.5.pdf) · [Forum post](https://bbs.robomaster.com/article/804679) · 29 pages · DJI RoboMaster (organizer) · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6c0a36c501f04e2993974c1921fae0181770390320781/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8CV1.5.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/804679) · 29 pages · DJI RoboMaster (organizer) · 2026
 
 ## Key points
 

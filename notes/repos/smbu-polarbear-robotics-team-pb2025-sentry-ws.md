@@ -6,7 +6,7 @@
 
 Top-level ROS 2 Humble workspace for the PolarBear team's 2025 sentry. It pulls in the serial, vision, navigation, decision and simulation modules and starts the robot modules from one launch file. This repository itself holds only the bringup package, scripts and the dependency list.
 
-[Repository](https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_ws) · Python · Polar bear (Shenzhen MSU-BIT University) · 2025 · license: not stated · last change 2025-11-24
+[Repository](https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_ws) · Python · Polar bear (Shenzhen MSU-BIT University) · 2025 · license: not stated · last change 2025-11-24 · **[Code tour](../code-tours/smbu-polarbear-robotics-team-pb2025-sentry-ws.md)**
 
 ## What you need
 

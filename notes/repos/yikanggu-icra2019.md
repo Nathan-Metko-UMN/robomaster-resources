@@ -6,7 +6,7 @@
 
 ROS workspace for the ICRA 2019 RoboMaster AI Challenge by Kinetic Robotics (Dongguan University of Technology and National Chung Cheng University). It pairs a pinned copy of DJI RoboRTS with short Python demos for navigation, base control, armor detection and shooting. The simulator is only an early prototype.
 
-[Repository](https://github.com/yikangGu/ICRA2019) · C++ · Kinetic Robotics (Dongguan University of Technology and National Chung Cheng University) · 2019 · license: not stated · last change 2019-04-18
+[Repository](https://github.com/yikangGu/ICRA2019) · C++ · Kinetic Robotics (Dongguan University of Technology and National Chung Cheng University) · 2019 · license: not stated · last change 2019-04-18 · **[Code tour](../code-tours/yikanggu-icra2019.md)**
 
 ## What you need
 

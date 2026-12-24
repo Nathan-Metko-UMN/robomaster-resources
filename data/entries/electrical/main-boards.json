@@ -418,6 +418,38 @@
   ]
  },
  {
+  "id": "389553f7",
+  "title": "3D-printed enclosure for the Damiao DM-MC02 (STM32H723) controller board",
+  "url": "https://github.com/jjh686/DM-MC02-Enclosure",
+  "cat": "electrical/main-boards",
+  "also": [
+   "mechanical/cad-parts"
+  ],
+  "kind": "cad",
+  "desc": "Snap-fit and M2-screw cases for Damiao's STM32H723 board, as STL, STEP and SolidWorks 2026 files. Adds cooling slots and wider port openings over the official shell. The screw version for matches lacks the latest clearance fixes.",
+  "lang": "zh",
+  "license": "MIT for scripts and docs; models for non-commercial use only",
+  "orig": "DM-MC02 Enclosure (达妙 H7 控制板 3D 打印硬壳改进版)",
+  "files": [
+   {
+    "name": "STL files",
+    "url": "https://github.com/jjh686/DM-MC02-Enclosure/tree/main/stl"
+   },
+   {
+    "name": "STEP assemblies",
+    "url": "https://github.com/jjh686/DM-MC02-Enclosure/tree/main/step"
+   },
+   {
+    "name": "SolidWorks 2026 models",
+    "url": "https://github.com/jjh686/DM-MC02-Enclosure/tree/main/solidworks"
+   },
+   {
+    "name": "Python rebuild scripts",
+    "url": "https://github.com/jjh686/DM-MC02-Enclosure/tree/main/scripts"
+   }
+  ]
+ },
+ {
   "id": "1ba7220f",
   "title": "C board hardware walkthrough: STM32F407 core and three-stage power supply",
   "url": "https://blog.csdn.net/weixin_42598278/article/details/158013865",
@@ -544,6 +576,36 @@
    {
     "name": "Damiao motor driver board drawings and 3D models",
     "url": "https://gitee.com/kit-miao/damao-motor-drive-board"
+   }
+  ]
+ },
+ {
+  "id": "ba70be9e",
+  "title": "Damiao DM-MC02 (STM32H723) controller board files",
+  "url": "https://github.com/dmBots/DM-MC02",
+  "cat": "electrical/main-boards",
+  "also": [
+   "parts/escs-boards"
+  ],
+  "kind": "hardware",
+  "desc": "Vendor files for the DM-MC02 board: V1.0 schematic and labeled pinout PDFs, V1.1 user manual, STEP and SolidWorks models, example projects, and datasheets for the STM32H723VG, BMI088 IMU and OV5640 camera.",
+  "lang": "both",
+  "files": [
+   {
+    "name": "Schematics and 2D drawings",
+    "url": "https://github.com/dmBots/DM-MC02/tree/master/drawings/2d"
+   },
+   {
+    "name": "Manual and datasheets",
+    "url": "https://github.com/dmBots/DM-MC02/tree/master/manual"
+   },
+   {
+    "name": "3D models",
+    "url": "https://github.com/dmBots/DM-MC02/tree/master/models/3d"
+   },
+   {
+    "name": "Example projects",
+    "url": "https://github.com/dmBots/DM-MC02/tree/master/examples"
    }
   ]
  },
@@ -814,7 +876,7 @@
    "electrical/power"
   ],
   "kind": "article",
-  "desc": "Two articles on STM32F407IGH6 infantry electronics: clock tree, 24V to 5V to 3.3V conversion (TPS54540, LM2596, AMS1117), TVS and overvoltage protection, DBUS input, IMU over SPI, and C610 ESC on CAN.",
+  "desc": "Article on STM32F407IGH6 infantry electronics: clock tree and crystal matching, multi-stage step-down power (TPS54540, LM2596, AMS1117), noise isolation, TVS and overvoltage protection, net naming, RGB LED drive, and C610 ESC control over CAN.",
   "lang": "zh",
   "orig": "RoboMaster步兵机器人硬件架构与STM32F407电源控制设计",
   "files": [
@@ -1001,7 +1063,7 @@
   "cat": "electrical/main-boards",
   "kind": "video",
   "desc": "12-minute experience-sharing video on rescuing a burnt Type C board instead of replacing it.",
-  "team": "DGE (Hubei University of Education)",
+  "team": "Duang One (Hubei University of Education)",
   "lang": "zh",
   "orig": "C板烧坏后修不修？修，你死都要修！【妙手回春之拯救C板】"
  },
@@ -1058,7 +1120,7 @@
   "url": "https://github.com/hkustenterprize/RM2024-MainControlBoard",
   "cat": "electrical/main-boards",
   "kind": "hardware",
-  "desc": "KiCad 8 projects, PDF schematics, production files and CubeMX template. 60x40x21 mm stack with STM32G473, ICM-42688P IMU, 3 FDCAN, RS485 and 2 USB-TTL ports. Used on all of the team's new 2024 robots.",
+  "desc": "KiCad 8 projects, PDF schematics, JLCPCB production files and CubeMX template; no firmware. 60x40x21 mm stack with STM32G473, ICM-42688P IMU, 3 FDCAN, RS485 and 2 USB-TTL ports. Used on all of the team's new 2024 robots.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "season": 2024,
   "lang": "zh",
@@ -1571,7 +1633,7 @@
    "electrical/power"
   ],
   "kind": "hardware",
-  "desc": "Altium files and STEP model for the STM32G473CBT6 board used across BIT's 2025 robots: 3 FDCAN, DBUS, BMI088, SPI encoder ports, 1-in 7-out power. Has an onboard J-Link V9 debugger; the zip includes its key generator, so check licensing.",
+  "desc": "Altium files and STEP model for the STM32G473CBT6 board used across BIT's 2025 robots: 3 FDCAN, DBUS, BMI088, SPI encoder ports, 1-in 7-out power. Its onboard debugger is an unlicensed J-Link clone, so replace that part.",
   "team": "DreamChaser (Beijing Institute of Technology)",
   "season": 2025,
   "lang": "zh",
@@ -1600,7 +1662,7 @@
    "electrical/communication"
   ],
   "kind": "hardware",
-  "desc": "47 x 34 mm board with STM32G473CBT6, 3 FDCAN, 3 USART (one shared with RS485, one with DBUS) and an FPC socket for a Damiao BMI088 IMU. Made after a swerve sentry needed three DJI C boards. No servo outputs. Explains part choices and costs.",
+  "desc": "47 x 34 mm board with STM32G473CBT6, 3 FDCAN, 3 USART (one shared with RS485, one with DBUS) and a socket for a Damiao BMI088 IMU. Made for a swerve sentry that needed three DJI C boards. No servo outputs, no BOM or Gerber files listed.",
   "team": "PIONEER (South China Normal University)",
   "season": 2025,
   "lang": "zh",
@@ -1752,7 +1814,7 @@
    "embedded/tutorials"
   ],
   "kind": "pdf",
-  "desc": "Circuit diagrams linked from a lesson on creating a first STM32CubeMX project. Nano_F103 is an STM32F103C8T6 teaching board with CAN, I2C and UART; DM_MC01 uses an STM32F446RCT6. The lesson also lists specs for each board.",
+  "desc": "Link opens the one-page schematic of the expansion board for the STM32F103C8T6 teaching board (CAN, I2C, UART). The lesson in the parent folder links the DM_MC01 (STM32F446RCT6), Type A and Type C schematics and lists specs for each board.",
   "lang": "both",
   "orig": "SCH_Schematic1_2023-06-02.pdf / MC_Board原理图.pdf",
   "files": [

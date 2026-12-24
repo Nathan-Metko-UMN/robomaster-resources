@@ -41,7 +41,7 @@ Chassis control firmware and MATLAB modeling for the wheel-legged balancing infa
 - Unitree A1 communication uses half-duplex serial with DMA in both directions through HAL callbacks. The reported task time is 0.32 ms. The authors say this works on the Damiao MC01 and Unitree's control board.
 - The user/ code is mainly object-oriented C++, although GitHub lists C as the main language. The project structure draws on the open-source embedded framework of Hunan University's Yuelu team.
 - Another robot will likely need new model parameters and controller gains, plus new drivers if the motors differ. The README does not list which values to change.
-- For known weaknesses and improvement ideas, the README only points to the wheel-legged section of a forum article: https://bbs.robomaster.com/article/22843
+- For known weaknesses and improvement ideas, the README only points to the wheel-legged section of a forum article: https://bbs.robomaster.com/wiki/91166/22843
 - No license is stated, so ask the authors about reuse terms. The top level shows no CAD or schematic folder, and the README mentions only MATLAB modeling and embedded code.
 - Listed references include the Ascento jumping robot paper (ICRA 2019) and Shanghai Jiao Tong University's RM2023 balancing infantry control release.
 

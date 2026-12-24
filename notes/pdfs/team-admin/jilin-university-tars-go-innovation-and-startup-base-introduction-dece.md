@@ -1,12 +1,12 @@
 # Jilin University TARS Go: Innovation and Startup Base Introduction (December 2025)
 
-<!-- source: https://bbs.robomaster.com/article/1297517 -->
+<!-- source: https://bbs.robomaster.com/wiki/28979283/1297517 -->
 <!-- section: team-admin/finance -->
 <!-- about: Pitch deck from Jilin University's TARS Go on its student-run innovation base: groups, operations, industry projects, awards and outreach. -->
 
 A 13-page slide deck dated December 2025 that presents the student innovation and startup base run by TARS Go, the RoboMaster team of Jilin University. It is filed under business plans and works as a pitch to outsiders. It holds no robot design details and no budget figures.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a2a7c9e3402e476ea1c645a9002d9ebd1764059899528/%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6%E5%90%89%E7%94%B2%E5%A4%A7%E5%B8%88%E5%88%9B%E6%96%B0%E5%88%9B%E4%B8%9A%E5%9F%BA%E5%9C%B0%E4%BB%8B%E7%BB%8D.pdf) · [Forum post](https://bbs.robomaster.com/article/1297517) · 13 pages · TARS Go, Jilin University · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a2a7c9e3402e476ea1c645a9002d9ebd1764059899528/%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6%E5%90%89%E7%94%B2%E5%A4%A7%E5%B8%88%E5%88%9B%E6%96%B0%E5%88%9B%E4%B8%9A%E5%9F%BA%E5%9C%B0%E4%BB%8B%E7%BB%8D.pdf) · [Forum post](https://bbs.robomaster.com/wiki/28979283/1297517) · 13 pages · TARS Go, Jilin University · 2026
 
 ## Key points
 

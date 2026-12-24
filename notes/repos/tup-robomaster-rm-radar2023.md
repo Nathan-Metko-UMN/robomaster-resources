@@ -4,7 +4,7 @@
 <!-- section: vision/radar -->
 <!-- about: T-UP's 2023 C++ radar station program that locates robots with a Livox Mid-70 LiDAR, one MindVision camera and two-stage YOLOv5 on TensorRT; end of life since the 2024 season. -->
 
-C++ radar station program by T-UP (Shenyang Aerospace University). It fuses one Livox Mid-70 LiDAR with one industrial camera to give field coordinates of robots. V1.2 was the match-ready release; the current V1.5 is labeled experimental and has a known-issue list. End of life: not adapted to season 2024 or later.
+C++ radar station program by TUP (Shenyang Aerospace University). It fuses one Livox Mid-70 LiDAR with one industrial camera to give field coordinates of robots. V1.2 was the match-ready release; the current V1.5 is labeled experimental and has a known-issue list. End of life: not adapted to season 2024 or later.
 
 [Repository](https://github.com/tup-robomaster/RM_Radar2023) · C++ · TUP (Shenyang Aerospace University) · 2023 · license: GPL-3.0 · last change 2024-05-21
 

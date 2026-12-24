@@ -1,4 +1,4 @@
-# SMC: five sliding mode controllers for LibXR, QDU-Robomaster (Qingdao University)
+# SMC: five sliding mode controllers for LibXR, WEILAI (Qingdao University)
 
 <!-- source: https://github.com/QDU-Robomaster/SMC -->
 <!-- section: embedded/gimbal-shooter-control -->

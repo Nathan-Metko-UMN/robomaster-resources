@@ -1,4 +1,4 @@
-# Hero gimbal (upper) board firmware for DM-MC02, Fuzhou Wetland (Fuzhou University), 2026
+# Hero gimbal (upper) board firmware for DM-MC02, FZSD (Fuzhou University), 2026
 
 <!-- source: https://github.com/QianmoNai/RM2026_hero_up_board_code -->
 <!-- section: embedded/robot-code -->

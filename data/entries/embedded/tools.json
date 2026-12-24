@@ -498,6 +498,43 @@
   "license": "MIT"
  },
  {
+  "id": "4665bdc1",
+  "title": "Cortex Kit: VS Code live plotting, flashing and debugging for Cortex-M",
+  "url": "https://github.com/CosmosMount/cortex-kit",
+  "cat": "embedded/tools",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "tool",
+  "desc": "VS Code extension with a Rust probe-rs backend for ST-Link and DAPLink. Watches variables, draws time and FFT plots, logs CSV, flashes and debugs without OpenOCD. Early version, Windows x64 only; checked on an STM32H723VG.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "Cortex Kit"
+ },
+ {
+  "id": "bfddc580",
+  "title": "Cortex-Debug: VS Code debugger for STM32 and other Cortex-M chips",
+  "url": "https://github.com/Marus/cortex-debug",
+  "cat": "embedded/tools",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "tool",
+  "desc": "Works with J-Link, OpenOCD, ST-LINK, pyOCD and Black Magic Probe. Adds live watch, SWO and RTT output with graphs, RTOS threads, and register and memory views. Needs the ARM GCC toolchain and a GDB server.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "launch.json options",
+    "url": "https://github.com/Marus/cortex-debug/blob/master/debug_attributes.md"
+   },
+   {
+    "name": "Usage wiki",
+    "url": "https://github.com/Marus/cortex-debug/wiki"
+   }
+  ]
+ },
+ {
   "id": "39611eb9",
   "title": "DebugCore (Qingdao University version): print firmware module fields from a terminal",
   "url": "https://github.com/QDU-Robomaster/DebugCore",
@@ -627,6 +664,37 @@
   "kind": "article",
   "desc": "Screenshot guide to the Embedded IDE (EIDE) extension for VS Code on Windows and macOS: Arm GCC, OpenOCD and CubeMX. A demo project lets new members check that building works before they have a board or debug probe.",
   "lang": "zh"
+ },
+ {
+  "id": "bc709a92",
+  "title": "Embedded IDE (EIDE): build and flash STM32 projects in VS Code",
+  "url": "https://em-ide.com/",
+  "cat": "embedded/tools",
+  "kind": "tool",
+  "desc": "VS Code extension for Cortex-M, RISC-V, 8051 and STM8 projects. Imports most Keil, IAR and Eclipse projects, then builds and flashes them. Has no debugger of its own; the docs suggest adding the Cortex-Debug extension.",
+  "lang": "both",
+  "files": [
+   {
+    "name": "VS Code Marketplace",
+    "url": "https://marketplace.visualstudio.com/items?itemName=CL.eide"
+   },
+   {
+    "name": "Documentation (English)",
+    "url": "https://em-ide.com/en/docs/intro"
+   },
+   {
+    "name": "Documentation (Chinese)",
+    "url": "https://em-ide.com/docs/intro"
+   },
+   {
+    "name": "Source code",
+    "url": "https://github.com/github0null/eide"
+   },
+   {
+    "name": "Project templates",
+    "url": "https://templates.em-ide.com/"
+   }
+  ]
  },
  {
   "id": "e85df88e",
@@ -836,6 +904,16 @@
   ]
  },
  {
+  "id": "6a6d422d",
+  "title": "Meta-Remote: scripts for flashing robot boards remotely with OpenOCD",
+  "url": "https://github.com/Meta-Team/Meta-Remote",
+  "cat": "embedded/tools",
+  "kind": "code",
+  "desc": "Shell scripts for flashing a board through a Jetson Nano over SSH. Includes local and remote OpenOCD scripts, an ST-Link config for the RM board, a serial-to-TCP script and a WSL batch file. No README text; last updated in 2021.",
+  "team": "Meta (UM-SJTU Joint Institute, Shanghai Jiao Tong University)",
+  "lang": "en"
+ },
+ {
   "id": "b8daf870",
   "title": "Mini Shell: embedded command line with no OS or dynamic memory",
   "url": "https://github.com/Jiu-xiao/mini_shell",
@@ -848,7 +926,7 @@
  },
  {
   "id": "95d55f19",
-  "title": "MRobot mini-class: STM32-style firmware work in VS Code, CMake, J-Link and Ozone instead of Keil",
+  "title": "MRobot mini-class: microcontroller firmware with VS Code, CMake, J-Link and Ozone",
   "url": "https://www.bilibili.com/video/BV1AbnYzNEdE/",
   "cat": "embedded/tools",
   "also": [
@@ -942,6 +1020,18 @@
     "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/pnx_studio/releases/latest"
    }
   ]
+ },
+ {
+  "id": "147d6fd0",
+  "title": "probe-rs: flashing and debugging toolkit for ARM and RISC-V chips",
+  "url": "https://probe.rs/",
+  "cat": "embedded/tools",
+  "also": [
+   "electrical/debug-tools"
+  ],
+  "kind": "tool",
+  "desc": "Flashes and debugs microcontrollers from the command line or VS Code, with breakpoints, variable view and RTT print output. Works with CMSIS-DAP, J-Link, ST-Link and FTDI probes. New chips can be added from a CMSIS-Pack.",
+  "lang": "en"
  },
  {
   "id": "2c2ad0e6",
@@ -1060,6 +1150,28 @@
    {
     "name": "GitHub repository",
     "url": "https://github.com/HystrixL/sallos"
+   }
+  ]
+ },
+ {
+  "id": "ec0de67a",
+  "title": "SEGGER Ozone: standalone debugger and live variable plots for J-Link",
+  "url": "https://www.segger.com/products/development-tools/ozone-j-link-debugger/",
+  "cat": "embedded/tools",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "tool",
+  "desc": "Graphical debugger for Arm and RISC-V firmware built with any toolchain. Offers data sampling, timelines, RTT and RTOS views on Windows, macOS and Linux. Works best with J-Link probes.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "User manual (PDF)",
+    "url": "https://www.segger.com/downloads/jlink/UM08025_Ozone.pdf"
+   },
+   {
+    "name": "Downloads",
+    "url": "https://www.segger.com/downloads/jlink/#Ozone"
    }
   ]
  },

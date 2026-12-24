@@ -733,7 +733,7 @@
    "vision/auto-aim"
   ],
   "kind": "tool",
-  "desc": "Python CLI that fetches LibXR driver and algorithm modules, locks each to a Git commit and generates the C++ main function from YAML. Began as Qingdao University's robot firmware; the team builds its hero, infantry and sentry with it.",
+  "desc": "Python 3.10+ CLI that fetches LibXR driver and algorithm modules, locks each to a Git commit and generates the C++ main function from YAML. One board project can hold several configurations, and compiler errors point to the YAML line.",
   "team": "WEILAI (Qingdao University)",
   "season": 2026,
   "lang": "both",
@@ -930,6 +930,16 @@
     "url": "https://gitee.com/hnuyuelurm/powerful_framework"
    }
   ]
+ },
+ {
+  "id": "2380ae71",
+  "title": "BetaRobot framework manual for DM-MC02, DJI A and DJI C boards",
+  "url": "https://itgz123.github.io/BetaRobot/",
+  "cat": "embedded/frameworks",
+  "kind": "manual",
+  "desc": "Documentation site for an STM32 framework split into BSP, driver and app layers with static memory only. One macro switches boards. Lists drivers for BMI088, IST8310 and MPU6500 sensors and C610, C620 and GM6020 motor control.",
+  "lang": "zh",
+  "orig": "BetaRobot 多开发板支持的嵌入式机器人控制框架"
  },
  {
   "id": "dd1b3597",
@@ -1482,7 +1492,7 @@
   ],
   "kind": "code",
   "desc": "Single-threaded async control program, the successor to GKD's older multi-threaded code. One IO layer covers SocketCAN, serial, UDP and TCP, with packet parsers, a common motor base class and offline detection. README explains each part with code.",
-  "team": "GKD (University of Chinese Academy of Sciences)",
+  "team": "GKD (Southwest University)",
   "lang": "zh",
   "orig": "GKD.RoboCtrl",
   "files": [
@@ -1930,7 +1940,7 @@
   ],
   "kind": "code",
   "desc": "Port of Hunan University's basic_framework from STM32F407 to STM32H723 with FreeRTOS. Drives DJI, DM and XM motors, and covers chassis, gimbal, shooter, supercap and referee UI. Makefile builds pick sentry or infantry.",
-  "team": "Meta Team (Shanghai Jiao Tong University)",
+  "team": "Meta (ZJU-UIUC Institute, Zhejiang University)",
   "season": 2026,
   "lang": "both",
   "license": "MIT",
@@ -1970,6 +1980,23 @@
   "lang": "zh",
   "license": "MIT",
   "orig": "NERV"
+ },
+ {
+  "id": "965d2ffd",
+  "title": "One Framework docs: Zephyr-based RoboMaster firmware",
+  "url": "https://robomaster-dlmu-cone.github.io/one-framework/",
+  "cat": "embedded/frameworks",
+  "kind": "manual",
+  "desc": "Doxygen documentation for version 0.1.0 of a RoboMaster microcontroller framework built on Zephyr. The front page says the docs are still in development.",
+  "team": "C ONE (Dalian Minzu University)",
+  "lang": "zh",
+  "orig": "One Framework: 首页",
+  "files": [
+   {
+    "name": "GitHub repository",
+    "url": "https://github.com/RoboMaster-DLMU-CONE/one-framework"
+   }
+  ]
  },
  {
   "id": "d31237f4",
@@ -2576,6 +2603,20 @@
   ]
  },
  {
+  "id": "b55e4302",
+  "title": "RPL: C++20 serialization library for RoboMaster",
+  "url": "https://registry.platformio.org/libraries/robomaster-dlmu-cone/RPL",
+  "cat": "embedded/frameworks",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "C++20 library for packing and parsing data packets, written for RoboMaster and distributed through PlatformIO. Needs a compiler with C++20 support.",
+  "team": "C ONE (Dalian Minzu University)",
+  "lang": "en",
+  "orig": "RPL"
+ },
+ {
   "id": "6f45193d",
   "title": "RT-Thread board support package for the RoboMaster Type A board (STM32F427)",
   "url": "https://github.com/reverieg/HNU_RM_SHARK_A",
@@ -2626,6 +2667,19 @@
     "url": "https://github.com/Szturin/TEF_Control_Base"
    }
   ]
+ },
+ {
+  "id": "ebdc3df4",
+  "title": "RTduino Document Center: Arduino layer for RT-Thread",
+  "url": "https://docs.rtduino.com",
+  "cat": "embedded/frameworks",
+  "also": [
+   "community/wikis"
+  ],
+  "kind": "manual",
+  "desc": "Official documentation site for RTduino, which adds Arduino API compatibility to the RT-Thread RTOS. The project supports the RoboMaster A and C boards. Pages load by script, so JavaScript must be on.",
+  "lang": "zh",
+  "orig": "RTduino Document Center"
  },
  {
   "id": "ad970c68",
@@ -2755,6 +2809,26 @@
    {
     "name": "GitHub mirror",
     "url": "https://github.com/MiSAKASiRiN/SirinEmbedOS"
+   }
+  ]
+ },
+ {
+  "id": "8d0eb7da",
+  "title": "SkyWalker architecture and interface manual",
+  "url": "https://shm-white.github.io/SkyWalker_General_Embedded_Code",
+  "cat": "embedded/frameworks",
+  "kind": "manual",
+  "desc": "Searchable online manual for SkyWalker, a Zephyr RTOS control framework for a dual-board sentry. Covers whole-robot architecture, module relations, class and function API, and end-to-end call chains. Code baseline December 2026. Chinese.",
+  "lang": "zh",
+  "orig": "SkyWalker · 架构与接口手册",
+  "files": [
+   {
+    "name": "Manual browser",
+    "url": "https://shm-white.github.io/SkyWalker_General_Embedded_Code/docs/architecture-browser/"
+   },
+   {
+    "name": "Source repository",
+    "url": "https://github.com/SHM-white/SkyWalker_General_Embedded_Code"
    }
   ]
  },
@@ -2901,6 +2975,19 @@
   "orig": "RM-EC-Demo-Robo"
  },
  {
+  "id": "bbe290f5",
+  "title": "STM32H7 general robot control framework for the Damiao MC02 board",
+  "url": "https://zhuanlan.zhihu.com/p/22679845476",
+  "cat": "embedded/frameworks",
+  "kind": "article",
+  "desc": "Introduces the COD team's 2025 general control framework for the Damiao MC02 board (STM32H723VGT6). The code is published on both GitHub and Gitee.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2025,
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "STM32H7电控通用控制系统开源"
+ },
+ {
   "id": "175ecc9a",
   "title": "STM32H723 (MC02 board) robot firmware based on the Hunan University framework",
   "url": "https://github.com/HopeNoBugs/My_Student_Time",
@@ -2948,6 +3035,16 @@
     "url": "https://gitee.com/omg22212/rtos-engineering-code-edition"
    }
   ]
+ },
+ {
+  "id": "fdaa7be3",
+  "title": "Taproot API documentation for RoboMaster control board firmware",
+  "url": "https://aruw.gitlab.io/controls/taproot/index.html",
+  "cat": "embedded/frameworks",
+  "kind": "manual",
+  "desc": "Searchable library API reference for Taproot, ARUW's embedded control code for the robot's main control board. The landing page links to a page hierarchy and full API listing; it has no getting-started guide.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en"
  },
  {
   "id": "4485ba74",
@@ -2998,6 +3095,29 @@
    {
     "name": "Project page",
     "url": "https://gitlab.com/aruw/controls/aruwlib-template-project"
+   }
+  ]
+ },
+ {
+  "id": "c4feab58",
+  "title": "Taproot wiki: command-subsystem framework, drivers and WSL setup",
+  "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/Command-Subsystem-Framework",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "wiki",
+  "desc": "English wiki pages for ARUW's Taproot firmware library: the command-subsystem framework and command mappings, the drivers architecture, and a Windows WSL setup page that Owltech's own guide points to.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Drivers architecture",
+    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/Drivers-Architecture"
+   },
+   {
+    "name": "Windows WSL setup",
+    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/Windows-WSL-Setup"
    }
   ]
  },

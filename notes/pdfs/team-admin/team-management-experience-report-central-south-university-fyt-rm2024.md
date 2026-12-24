@@ -1,12 +1,12 @@
 # Team management experience report, Central South University FYT, RM2024
 
-<!-- source: https://bbs.robomaster.com/article/18835 -->
+<!-- source: https://bbs.robomaster.com/wiki/91166/18835 -->
 <!-- section: team-admin/project-management -->
 <!-- about: How Central South University's FYT team handled member retention, progress tracking, funding, parts inventory and joint testing in the 2024 season, including what failed. -->
 
 A 19-page management report from the FYT team at Central South University, dated September 2024. A team manager describes the problems the team had before the 2024 season, what was changed (retention, progress tracking, funding, parts control, joint testing) and what still does not work.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bbs-prod/919baa84a7da42518682937f5c3486ca.pdf) · [Forum post](https://bbs.robomaster.com/article/18835) · 19 pages · FYT, Central South University · 2024
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bbs-prod/919baa84a7da42518682937f5c3486ca.pdf) · [Forum post](https://bbs.robomaster.com/wiki/91166/18835) · 19 pages · FYT, Central South University · 2024
 
 ## Key points
 

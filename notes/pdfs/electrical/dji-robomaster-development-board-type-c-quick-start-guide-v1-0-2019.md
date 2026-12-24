@@ -1,12 +1,12 @@
 # DJI RoboMaster Development Board Type C: Quick Start Guide v1.0 (2019)
 
-<!-- source: https://bbs.robomaster.com/article/809947 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809947 -->
 <!-- section: electrical/main-boards -->
 <!-- about: Official DJI leaflet for the Type C controller board, with port list, mounting dimensions and electrical limits; includes an English section. -->
 
 DJI's printed leaflet for the STM32-based Type C controller board, v1.0 dated November 2019. It already contains a full English section (pages 2-6), next to Chinese and Japanese. It covers ports, mounting size and electrical limits, not programming.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6b52f637bc4a403b8a5d3b60df114d371760799314718/RoboMaster%20%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/809947) · 14 pages · DJI RoboMaster
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6b52f637bc4a403b8a5d3b60df114d371760799314718/RoboMaster%20%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809947) · 14 pages · DJI RoboMaster
 
 ## Key points
 

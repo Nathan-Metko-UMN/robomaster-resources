@@ -1,12 +1,12 @@
 # DJI RoboMaster UWB Base Station Module user guide, V1.0 (August 2017)
 
-<!-- source: https://bbs.robomaster.com/article/811028 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811028 -->
 <!-- section: rules/referee-system -->
 <!-- about: DJI's 2017 manual for the UWB positioning base station: setup, ID configuration, status lights, tripod mounting and specifications. -->
 
 DJI's short manual for the fixed base station module of the RoboMaster UWB positioning kit, version 1.0, August 2017. It covers ports, setup, status lights, mounting and specifications. The software download link dates from 2017 and may no longer work.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/82d1b2c922404e26b796c0430648d1711760866648048/RoboMaster%20%E5%9F%BA%E7%AB%99%E6%A8%A1%E5%9D%97%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/811028) · 6 pages · DJI RoboMaster (official) · 2017
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/82d1b2c922404e26b796c0430648d1711760866648048/RoboMaster%20%E5%9F%BA%E7%AB%99%E6%A8%A1%E5%9D%97%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811028) · 6 pages · DJI RoboMaster (official) · 2017
 
 ## Key points
 

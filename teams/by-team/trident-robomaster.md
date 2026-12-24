@@ -22,7 +22,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| ⭐ [rm-simulator: RMUC and RMUL 2027 field simulator in Rust](https://github.com/trident-rm/rm-simulator) `EN` | code | First-person simulator built with Bevy from field CAD. Has combat, territory control, rune and assembly rules, local or network play, 3v3 and 1v1 league modes, and an optional ROS 2 adapter that publishes simulated Livox data. | Trident RoboMaster · 2027 · MIT OR Apache-2.0 | [Project website](https://trident-rm.github.io/rm-simulator/) · [Trident organization](https://github.com/trident-rm) · [GitHub](https://github.com/trident-rm/The-Book-of-EC) · [RM2026 radar algorithm](https://github.com/trident-rm/RM2026_Radar_Algorithm) |
+| ⭐ [rm-simulator: RMUC and RMUL 2027 field simulator in Rust](https://github.com/trident-rm/rm-simulator) `EN` | code | First-person simulator built with Bevy from field CAD. Has combat, territory control, rune and assembly rules, local or network play, 3v3 and 1v1 league modes, and an optional ROS 2 adapter that publishes simulated Livox data. | Trident RoboMaster · 2027 · MIT OR Apache-2.0 | [Project website](https://trident-rm.github.io/rm-simulator/) · [Trident organization](https://github.com/trident-rm) · [The Book of EC (embedded guide, Chinese)](https://github.com/trident-rm/The-Book-of-EC) · [RM2026 radar algorithm](https://github.com/trident-rm/RM2026_Radar_Algorithm) |
 
 ## Learning paths
 

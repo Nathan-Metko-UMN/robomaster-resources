@@ -1,12 +1,12 @@
 # Bottom-Fed Infantry Design Talk, Tongji University SuperPower, RMUL 2022 Jiangsu exchange
 
-<!-- source: https://bbs.robomaster.com/article/8879 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/8879 -->
 <!-- section: mechanical/feeder -->
 <!-- about: Tongji SuperPower's 2022 slides on a bottom-fed infantry robot: feed path through the slip ring, chassis packaging, path lengths and jam testing. -->
 
 Slides from a 2022 talk by Tongji University's SuperPower team on its infantry robot with the magazine in the chassis. They cover why the team left top feed, how projectiles pass through the yaw axis, and where jams occur. The talk is from the 2022 season, so check size and build limits against current rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/23/220723dzya4ddnwgr9zq3b.attach/%E7%AC%AC%E4%B8%89%E6%9C%9F%20%E4%B8%8B%E4%BE%9B%E5%BC%B9%E6%AD%A5%E5%85%B5%E5%88%86%E4%BA%AB.pdf) · [Forum post](https://bbs.robomaster.com/article/8879) · 20 pages · SuperPower, Tongji University · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/23/220723dzya4ddnwgr9zq3b.attach/%E7%AC%AC%E4%B8%89%E6%9C%9F%20%E4%B8%8B%E4%BE%9B%E5%BC%B9%E6%AD%A5%E5%85%B5%E5%88%86%E4%BA%AB.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/8879) · 20 pages · SuperPower, Tongji University · 2022
 
 ## Key points
 

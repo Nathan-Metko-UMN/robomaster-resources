@@ -1,12 +1,12 @@
 # Robot Wiring Standard, Triple i (Civil Aviation University of China), 2025-11
 
-<!-- source: https://bbs.robomaster.com/article/997969 -->
+<!-- source: https://bbs.robomaster.com/wiki/24969388/997969 -->
 <!-- section: electrical/wiring -->
 <!-- about: Short team wiring standard with wire gauges, heat shrink sizes, XT plug color code, PCB current assumptions and C board connector types. -->
 
 A 9-page internal wiring guide from the hardware group of Triple i, Civil Aviation University of China, dated 2025-11-27. It covers power wire, connector and PCB trace choices, plus signal connectors on the DJI C board and a DAMIAO H7 board.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7dcffe1aaea0442c9fdad4a4da2e8b951764226035127/%E8%B5%B0%E7%BA%BF%E8%A7%84%E8%8C%83.pdf) · [Forum post](https://bbs.robomaster.com/article/997969) · 9 pages · Triple i, Civil Aviation University of China · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7dcffe1aaea0442c9fdad4a4da2e8b951764226035127/%E8%B5%B0%E7%BA%BF%E8%A7%84%E8%8C%83.pdf) · [Forum post](https://bbs.robomaster.com/wiki/24969388/997969) · 9 pages · Triple i, Civil Aviation University of China · 2026
 
 ## Key points
 

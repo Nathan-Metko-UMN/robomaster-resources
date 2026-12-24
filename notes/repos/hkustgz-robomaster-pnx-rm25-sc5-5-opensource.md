@@ -6,7 +6,7 @@
 
 A 68 x 45 mm bidirectional buck-boost supercapacitor controller with schematics, PCB, firmware and test records. PnX ran the board on its hero, omni wheel infantry, parallel leg infantry and sentry at the 2025 regional. The published October 2025 firmware is a rewrite tested only on a bench.
 
-[Repository](https://github.com/HKUSTGZ-ROBOMASTER-PNX/RM25_SC5.5_OpenSource) · C · PnX (Hong Kong University of Science and Technology, Guangzhou) · 2025 · license: GPL-3.0 · last change 2026-03-04
+[Repository](https://github.com/HKUSTGZ-ROBOMASTER-PNX/RM25_SC5.5_OpenSource) · C · PnX (Hong Kong University of Science and Technology, Guangzhou) · 2025 · license: GPL-3.0 · last change 2026-03-04 · **[Code tour](../code-tours/hkustgz-robomaster-pnx-rm25-sc5-5-opensource.md)**
 
 ## What you need
 

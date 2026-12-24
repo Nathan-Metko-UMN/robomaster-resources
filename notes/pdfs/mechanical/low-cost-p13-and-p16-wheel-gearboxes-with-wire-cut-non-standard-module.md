@@ -34,4 +34,4 @@ An 8-page design note dated December 2026 for two open-source compound planetary
 | 7 | Shim thickness and tested bearing fits |
 | 8 | P16 cost and supplier contacts |
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-NC-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

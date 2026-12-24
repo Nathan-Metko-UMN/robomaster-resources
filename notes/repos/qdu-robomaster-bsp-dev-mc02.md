@@ -4,7 +4,7 @@
 <!-- section: embedded/frameworks -->
 <!-- about: LibXR / XRobot starter firmware for the STM32H723 MC02 board on FreeRTOS, with peripheral registration, a USB terminal, a heated BMI088 IMU and a buzzer alarm. -->
 
-Board support package from QDU-Robomaster (Qingdao University) for the MC02 board with an STM32H723VGTx. It registers the board's peripherals with LibXR on FreeRTOS and ships one example configuration: a buzzer alarm and a heated BMI088 IMU. It is a base to build on, not firmware for a specific robot.
+Board support package from WEILAI (Qingdao University) for the MC02 board with an STM32H723VGTx. It registers the board's peripherals with LibXR on FreeRTOS and ships one example configuration: a buzzer alarm and a heated BMI088 IMU. It is a base to build on, not firmware for a specific robot.
 
 [Repository](https://github.com/QDU-Robomaster/bsp-dev-mc02) · C · WEILAI (Qingdao University) · license: Apache-2.0 · last change 2026-12-02
 

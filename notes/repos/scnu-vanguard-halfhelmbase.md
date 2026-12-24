@@ -4,7 +4,7 @@
 <!-- section: embedded/chassis-control -->
 <!-- about: C++ LibXR module for the lower board of SCNU Vanguard's 2026 retracting-head infantry: yaw, 2-swerve 2-omni chassis with power limiting, and feeder with heat and jam handling. -->
 
-A single-header C++ LibXR module by Vanguard (South China Normal University) that runs the lower board of its 2026 infantry with a retracting head. It controls the yaw motor, a chassis with two swerve and two omni wheels, and the feeder wheel. It is one module, not a complete firmware project.
+A single-header C++ LibXR module by VANGUARD (South China Normal University, Foshan Campus) that runs the lower board of its 2026 infantry with a retracting head. It controls the yaw motor, a chassis with two swerve and two omni wheels, and the feeder wheel. It is one module, not a complete firmware project.
 
 [Repository](https://github.com/SCNU-Vanguard/HalfHelmBase) · C++ · VANGUARD (South China Normal University, Foshan Campus) · 2026 · license: Apache-2.0 · last change 2026-12-22
 

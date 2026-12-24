@@ -1,12 +1,12 @@
 # Referee System Acceptance Check Notes, RMUL 2026 Referee System (Basics) Assessment
 
-<!-- source: https://bbs.robomaster.com/article/812035 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/812035 -->
 <!-- section: rules/referee-system -->
 <!-- about: One-page checklist for testing newly delivered referee system modules and reporting faults within 7 days, from the RMUL 2026 basics assessment. -->
 
 One-page checklist for teams that have just received referee system modules: how to test each one on arrival and how to report faults. It is distributed with the RMUL 2026 Referee System (Basics) Assessment and dated 2025-09-27. No author is named.
 
-[Chinese PDF](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E5%BC%80%E7%AE%B1%E9%AA%8C%E6%94%B6%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9V1.3_20251209.pdf) · [Forum post](https://bbs.robomaster.com/article/812035) · 1 page · 2026
+[Chinese PDF](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E5%BC%80%E7%AE%B1%E9%AA%8C%E6%94%B6%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9V1.3_20251209.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/812035) · 1 page · 2026
 
 ## Key points
 

@@ -4,9 +4,9 @@
 <!-- section: embedded/frameworks -->
 <!-- about: Sentry and infantry firmware for the DaMiao DM-MC02 (STM32H723) board, ported by Meta Team from Hunan University's basic_framework. -->
 
-Embedded control firmware for sentry and infantry robots by Meta Team (Shanghai Jiao Tong University, UM-SJTU Joint Institute). It ports Hunan University's basic_framework from the STM32F407 DJI C-board to the STM32H723 DaMiao DM-MC02. It covers chassis, gimbal, shooter, supercapacitor and referee system.
+Embedded control firmware for sentry and infantry robots by Meta (ZJU-UIUC Institute, Zhejiang University). It ports Hunan University's basic_framework from the STM32F407 DJI C-board to the STM32H723 DaMiao DM-MC02. It covers chassis, gimbal, shooter, supercapacitor and referee system.
 
-[Repository](https://github.com/Meta-Team/Meta-Embedded-NG) · C · Meta Team (Shanghai Jiao Tong University) · 2026 · license: MIT · last change 2026-07-14
+[Repository](https://github.com/Meta-Team/Meta-Embedded-NG) · C · Meta (ZJU-UIUC Institute, Zhejiang University) · 2026 · license: MIT · last change 2026-07-14
 
 ## What you need
 

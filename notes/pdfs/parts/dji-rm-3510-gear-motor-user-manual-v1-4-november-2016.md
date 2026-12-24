@@ -1,12 +1,12 @@
 # DJI RM 3510 Gear Motor user manual, V1.4 (November 2016)
 
-<!-- source: https://bbs.robomaster.com/article/811040 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811040 -->
 <!-- section: parts/motors -->
 <!-- about: Official DJI manual for the RM 3510 chassis gear motor: gear ratios, Hall pinout, mounting dimensions and 24 V performance data. -->
 
 DJI's short official manual for the RM 3510 three-phase chassis gear motor, version 1.4 from November 2016. It covers wiring, mounting holes and bare-motor performance at 24 V. It is old, so check current season rules before using the motor in competition.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/13736c42f7694902bf6c148dae909ef11760869592202/RoboMaster%203510%E5%87%8F%E9%80%9F%E7%94%B5%E6%9C%BA%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/811040) · 6 pages · DJI
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/13736c42f7694902bf6c148dae909ef11760869592202/RoboMaster%203510%E5%87%8F%E9%80%9F%E7%94%B5%E6%9C%BA%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811040) · 6 pages · DJI
 
 ## Key points
 

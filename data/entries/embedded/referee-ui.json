@@ -699,6 +699,20 @@
   "orig": "ROBOMASTER UI绘制避坑指南：从graphic_data_struct_t到自定义字符的完整数据帧构建"
  },
  {
+  "id": "50e8c5f0",
+  "title": "Custom client demo from Guangdong University of Technology",
+  "url": "https://www.bilibili.com/video/BV1h2Lz6uESV/",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "media/robot-showcases"
+  ],
+  "kind": "video",
+  "desc": "May 2026 video showing the university's custom operator client in use. Demo only: the page text shows no code or download link.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "广东工业大学自定义客户端效果展示"
+ },
+ {
   "id": "4c99725a",
   "title": "Custom client design talk by Fudan University EGA",
   "url": "https://www.bilibili.com/video/BV1ayYt6QEUs/",
@@ -1108,6 +1122,23 @@
   "orig": "图传链路通信架构说明"
  },
  {
+  "id": "1c779cac",
+  "title": "Hero Deploy Client: two-feed video client for hero long-range shots",
+  "url": "https://github.com/logwhy/RM_selfdefine_client",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Windows-oriented Tauri 2, Rust and Vue 3 app. Shows the normal HEVC feed (UDP 3334) or H.264 sent through CustomByteBlock (0x0310) over MQTT. Adds crosshair and HUD editing, keyboard/mouse control and Python test senders.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "Hero Deploy Client（给英雄盲吊用的）",
+  "files": [
+   {
+    "name": "Second copy of the repo (pzghhh)",
+    "url": "https://github.com/pzghhh/RM_selfdefine_client"
+   }
+  ]
+ },
+ {
   "id": "156c0e74",
   "title": "Hero deployment-mode video link over the RM2026 custom data stream",
   "url": "https://github.com/2500123/RM-customization",
@@ -1155,6 +1186,17 @@
   "orig": "minimal_hik_gimbal_bridge"
  },
  {
+  "id": "05d3ed54",
+  "title": "HJ Client: C++ custom client for the RM2027 protocol",
+  "url": "https://github.com/YueTsai2007/hj_client",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Ubuntu Qt client that subscribes to all 23 downlink message types, with combat and data views, field map, module status and a demo server. README lists message rates and timeouts. Video and real-hardware tests are still pending.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "悍匠战场终端"
+ },
+ {
   "id": "00d447ec",
   "title": "How to send custom client UI graphics through the referee system",
   "url": "https://bbs.robomaster.com/article/8182",
@@ -1168,6 +1210,28 @@
    {
     "name": "Original CSDN article",
     "url": "https://blog.csdn.net/dbqwcl/article/details/115518917"
+   }
+  ]
+ },
+ {
+  "id": "c6845d41",
+  "title": "IMCA Client: SharkClient fork with Intel, AMD and NVIDIA video decoding",
+  "url": "https://github.com/Ironjhin/IMCA-CustomClient",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Tauri 2, Vue 3 and Rust operator client based on JNU-Shark's SharkClient. Adds Intel, AMD and NVIDIA GPU video paths, decoder failover and MQTT auto-reconnect. Claims 1080p60 at about 50 ms. Includes an ONNX detection server zip.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Unclear: LICENSE file is MIT, README says GPL-3.0",
+  "orig": "IMCA Client v1.6",
+  "files": [
+   {
+    "name": "Video pipeline guide",
+    "url": "https://github.com/Ironjhin/IMCA-CustomClient/blob/main/VIDEO-PIPELINE.md"
+   },
+   {
+    "name": "AI detection server source (zip)",
+    "url": "https://github.com/Ironjhin/IMCA-CustomClient/blob/main/SharkVisionLiteServer-open-source-v1.0.0-20260519.zip"
    }
   ]
  },
@@ -1218,6 +1282,21 @@
     "url": "https://github.com/trident-rm/rm_mobile_vt/blob/main/docs/REMOTE_MACHINE_USAGE.md"
    }
   ]
+ },
+ {
+  "id": "3a6cd5bb",
+  "title": "Low-bandwidth base-armor video stream for hero lob shots (RM2027)",
+  "url": "https://github.com/littleVangohn/fumiao_diaoshe",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 C++ package that finds the base neck armor by HSV and geometry, tracks it with a Kalman filter, crops to 320x240 and encodes in 300-byte packets. Offline demo ran at about 76 kbps. Includes report, tests, STL and sample video.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RM2027 基地图传算法稳定基线"
  },
  {
   "id": "81a35734",
@@ -1313,6 +1392,29 @@
   "lang": "zh",
   "license": "GPL-3.0",
   "orig": "RoboMaster 一键操作控制器"
+ },
+ {
+  "id": "e57a9db5",
+  "title": "OriginClient: Tauri and Rust custom operator client with HUD editor",
+  "url": "https://github.com/Origin-Algorithm-2027/OriginClient",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Vue 3 and Rust client for Windows and Ubuntu: UDP H.265 video, MQTT/protobuf referee data, XML-defined HUD. Optional Python armor/car detection, but the detector zip named in the README is missing from the file list.",
+  "team": "Origin (East China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "华东理工大学-Rust重构版本自定义客户端",
+  "files": [
+   {
+    "name": "Ubuntu 24.04 setup guide",
+    "url": "https://github.com/Origin-Algorithm-2027/OriginClient/blob/2026/OriginClient_Ubuntu24.04_%E5%AE%89%E8%A3%85%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B.md"
+   },
+   {
+    "name": "Design docs",
+    "url": "https://github.com/Origin-Algorithm-2027/OriginClient/tree/2026/docs"
+   }
+  ]
  },
  {
   "id": "0a3c68ce",
@@ -1535,6 +1637,17 @@
   ]
  },
  {
+  "id": "32c63c3d",
+  "title": "RM2026 custom client demo from the official RoboMaster channel",
+  "url": "https://www.bilibili.com/video/BV1DmS5BnEQT/",
+  "cat": "embedded/referee-ui",
+  "kind": "video",
+  "desc": "Official demo of a custom client for the RM2026 season, posted 28 November 2025 and tagged VR and client. The video description has no code or document links.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RM 2026｜自定义客户端Demo"
+ },
+ {
   "id": "0d50dcf3",
   "title": "RM2026 custom client for Windows with local match simulator",
   "url": "https://github.com/xieyunyan-123/RM-Custom-Terminal",
@@ -1744,6 +1857,20 @@
     "url": "https://github.com/BUAA-Transistor-alg/RM2027-CustomTerminal-CommunicationBackend"
    }
   ]
+ },
+ {
+  "id": "817fccb8",
+  "title": "RM27 CustomTerminal: custom operator client for RMUC and RMUL 2027",
+  "url": "https://github.com/abing-coder/RM27_CustomTerminal",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "C++/Qt 6 client for the 2027 protocol V1.0.0, with a 2026 V2.0.0 mode. HUDs for the 42 mm robot, infantry and commander, UDP video, mock referee server, test video streamer. Matches need Linux; Windows is for lab testing.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "RM27_CustomTerminal"
  },
  {
   "id": "c12cd970",
@@ -2287,6 +2414,26 @@
   "season": 2026,
   "lang": "zh",
   "orig": "RoboMaster 自定义客户端 超低带宽图传技术展示"
+ },
+ {
+  "id": "d37d78d7",
+  "title": "Video: sending an image over a RoboMaster link with 150 data bits",
+  "url": "https://www.bilibili.com/video/BV118UZBZEAo/",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "video",
+  "desc": "Demo by P1ne4pp1e-, posted 29 November 2025, of sending an image with 150 data bits. MicDZ's 60 kbps custom client video credits it as inspiration. The description has no code or explanation.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RM教会你用150个数据位传输图像",
+  "files": [
+   {
+    "name": "MicDZ 60 kbps custom client image demo",
+    "url": "https://www.bilibili.com/video/BV1J1SeBWE8f/"
+   }
+  ]
  },
  {
   "id": "25b9502c",

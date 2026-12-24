@@ -404,6 +404,49 @@
   "orig": "RCS Sentry Vision 2026"
  },
  {
+  "id": "08db479f",
+  "title": "RoboPioneers swerve-drive sentry navigation on ROS 2 Nav2",
+  "url": "https://github.com/xiix666/sentry26",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble stack fusing two Livox MID-360 lidars: lightened Point-LIO, small_gicp relocalization, Theta* planner and own path tracker. Navigation alone uses under 10% CPU on a 13th-gen i7 NUC. Technical PDF included; decision package is not.",
+  "team": "RoboPioneers (China University of Petroleum, East China)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "RPS舵轮哨兵导航系统",
+  "files": [
+   {
+    "name": "Technical document (Markdown)",
+    "url": "https://github.com/xiix666/sentry26/blob/main/docs/technical_document.md"
+   },
+   {
+    "name": "Technical document (PDF)",
+    "url": "https://github.com/xiix666/sentry26/blob/main/docs/technical_document.pdf"
+   },
+   {
+    "name": "Terrain crossing video",
+    "url": "https://www.bilibili.com/video/BV1HQ8c6HE2r/"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1942060"
+   },
+   {
+    "name": "Technical document (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e026fac99b154027b0f3dad4055671171787487658436/technical_document.pdf"
+   },
+   {
+    "name": "Team auto-aim repo (GitHub)",
+    "url": "https://github.com/aiyo472/auto_aim_rps26"
+   }
+  ]
+ },
+ {
   "id": "e3b978ab",
   "title": "RoboWalker 2025 sentry technical report: odometry, planning, MPC and auto-aim",
   "url": "https://bbs.robomaster.com/article/803727",
@@ -456,49 +499,6 @@
    {
     "name": "中科大哨兵2025技术报告.html",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c615a1053da64d7baa1b87758a35ffc21756104609032/中科大哨兵2025技术报告.html"
-   }
-  ]
- },
- {
-  "id": "08db479f",
-  "title": "RPS swerve-drive sentry navigation on ROS 2 Nav2",
-  "url": "https://github.com/xiix666/sentry26",
-  "cat": "autonomy/sentry-navigation",
-  "also": [
-   "autonomy/planning-control"
-  ],
-  "kind": "code",
-  "desc": "ROS 2 Humble stack fusing two Livox MID-360 lidars: lightened Point-LIO, small_gicp relocalization, Theta* planner and own path tracker. Navigation alone uses under 10% CPU on a 13th-gen i7 NUC. Technical PDF included; decision package is not.",
-  "team": "RoboPioneers (China University of Petroleum, East China)",
-  "season": 2026,
-  "lang": "zh",
-  "license": "Apache-2.0",
-  "best": true,
-  "orig": "RPS舵轮哨兵导航系统",
-  "files": [
-   {
-    "name": "Technical document (Markdown)",
-    "url": "https://github.com/xiix666/sentry26/blob/main/docs/technical_document.md"
-   },
-   {
-    "name": "Technical document (PDF)",
-    "url": "https://github.com/xiix666/sentry26/blob/main/docs/technical_document.pdf"
-   },
-   {
-    "name": "Terrain crossing video",
-    "url": "https://www.bilibili.com/video/BV1HQ8c6HE2r/"
-   },
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1942060"
-   },
-   {
-    "name": "Technical document (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e026fac99b154027b0f3dad4055671171787487658436/technical_document.pdf"
-   },
-   {
-    "name": "Team auto-aim repo (GitHub)",
-    "url": "https://github.com/aiyo472/auto_aim_rps26"
    }
   ]
  },
@@ -1052,8 +1052,26 @@
   ],
   "kind": "code",
   "desc": "Matches Livox Mid-360 scans to a saved map with NDT, then plans with A* around live obstacles. Includes RMUL point cloud and grid map. Mapping runs in a separate Docker image that is not included. README paths are team-specific.",
-  "team": "GKD (University of Chinese Academy of Sciences)",
+  "team": "GKD (Southwest University)",
   "lang": "zh"
+ },
+ {
+  "id": "f6951901",
+  "title": "Goose-Eyes docs: Texas A&M autonomy code base for 2026-27",
+  "url": "https://tamu-robomasters.github.io/Goose-Eyes/",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "manual",
+  "desc": "Docs for a dora-rs dataflow on Jetson Orin: pixi setup, architecture graph, node inputs and outputs, Python API reference. Early stage: only a camera publish/subscribe demo runs. ROS 2 Jazzy is installed for later navigation work.",
+  "team": "Texas Aimbots (Texas A&M University)",
+  "season": 2027,
+  "lang": "en",
+  "orig": "Goose-Eyes",
+  "files": [
+   {
+    "name": "Source repository",
+    "url": "https://github.com/TAMU-Robomasters/Goose-Eyes"
+   }
+  ]
  },
  {
   "id": "915d8b9e",
@@ -1282,7 +1300,7 @@
   "cat": "autonomy/sentry-navigation",
   "kind": "code",
   "desc": "ROS 2 Humble packages for a Jetson Orin sentry with a Livox Mid-360 and Hikvision camera: FAST_LIO, point cloud to laser scan, a Nav2 publisher, a command bridge and a camera node with trained weights (best.pt).",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "season": 2024,
   "lang": "en",
   "orig": "2024MacFalcon_Sentry"
@@ -1328,6 +1346,20 @@
   "desc": "ROS Noetic walkthrough: Livox MID360 driver, FAST-LIO2 point cloud mapping, conversion to a 2D PGM map, move_base navigation and serial link to the robot. Also discusses moving obstacles in matches.",
   "lang": "zh",
   "orig": "RoboMaster备赛实战：用MID360+FAST-LIO2在Ubuntu 20.04上快速搭建SLAM导航系统（附完整代码与避坑清单）"
+ },
+ {
+  "id": "3ed2ff22",
+  "title": "Nav2 and SLAM on a 4-omni-wheel car with RoboMaster C board and Mid-360",
+  "url": "https://github.com/X2024-AI/ROS2_Nav_fullOrientatinoCar",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble packages for Nav2 (MPPI), slam_toolbox and AMCL on an Intel NUC with a Livox Mid-360, plus RoboMaster C board firmware that drives four M3508 motors over CAN and talks to the NUC by USB.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "orig": "ROS 2 Nav2 + SLAM on the real 4-omni-wheel car"
  },
  {
   "id": "34ae99ee",
@@ -1652,6 +1684,30 @@
   "orig": "prior_traversability_analysis"
  },
  {
+  "id": "d4158fea",
+  "title": "Purdue wiki: starting the sentry navigation stack (ROS 2 Nav2)",
+  "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/algorithm/operations/documentation/nav.html",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "wiki",
+  "desc": "Launch commands for mapping an arena with slam_toolbox, saving the map and running Nav2 on an Orin, using ROS 2 Foxy paths. Notes a launch bug where LiDAR and costmap data go missing. The section on mapping in simulation is still TBD.",
+  "team": "BoilerBots (Purdue University)",
+  "lang": "en",
+  "orig": "Sentry Auto-Navigation"
+ },
+ {
+  "id": "126e04d6",
+  "title": "Pure Nav guide: theory and use of a ROS-free sentry navigation stack",
+  "url": "https://lemperord.github.io/pure-nav/",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "manual",
+  "desc": "Searchable guide to a C++17 sentry project that runs without ROS. Sections cover quick start, navigation, auto-aim, modeling and validation, and developer reference.",
+  "lang": "zh",
+  "orig": "Pure Nav · 使用与原理指南"
+ },
+ {
   "id": "8135d100",
   "title": "pure-nav: ROS-free C++17 sentry navigation and auto-aim",
   "url": "https://github.com/LemperorD/pure-nav",
@@ -1783,6 +1839,45 @@
   "team": "Queen's Knights Robotics Team (Queen's University)",
   "season": 2026,
   "lang": "en"
+ },
+ {
+  "id": "e0eaf7ab",
+  "title": "QKRT sentry navigation wiki: full ROS 2 stack overview",
+  "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/Full-Stack-Overview",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "wiki",
+  "desc": "Traces sentry data from serial odometry and IMU through an EKF, two merged lidars, SLAM Toolbox or AMCL, and Nav2 to wheel commands. Sibling pages teach ROS 2, costmaps, behavior trees and setup. A simulation launch command is given.",
+  "team": "Queen's Knights Robotics Team (Queen's University)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Wiki home",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki"
+   },
+   {
+    "name": "Code repository",
+    "url": "https://github.com/qkrt-rm/qkrt-nav"
+   },
+   {
+    "name": "System architecture",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/System-Architecture"
+   },
+   {
+    "name": "Setup and operation",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/Setup-and-Operation"
+   },
+   {
+    "name": "Nav2 architecture",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/Nav2-Architecture"
+   },
+   {
+    "name": "Omni pursuit controller",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/omni_pursuit_controller"
+   }
+  ]
  },
  {
   "id": "66ccb06d",
@@ -2381,6 +2476,29 @@
   ]
  },
  {
+  "id": "bd9b3dfd",
+  "title": "Sentry navigation simulation package for Jetson Orin NX",
+  "url": "https://github.com/lishen3/sentry-navigation-jetson",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Gazebo Fortress simulation with maps, Point-LIO, relocalization and Nav2 on ROS 2 Humble. Get the full workspace from the release, not the repo. A separate auto-aim vision module is in phone_autoaim/. Not yet built or run on a Jetson.",
+  "lang": "zh",
+  "orig": "哨兵导航定位 0.6.0 · Jetson Orin NX 16GB 仿真包",
+  "files": [
+   {
+    "name": "Release v0.6.0-jetson.1",
+    "url": "https://github.com/lishen3/sentry-navigation-jetson/releases/tag/v0.6.0-jetson.1"
+   },
+   {
+    "name": "Full workspace archive (406 MiB)",
+    "url": "https://github.com/lishen3/sentry-navigation-jetson/releases/download/v0.6.0-jetson.1/sentry-navigation-0.6.0-jetson-orin-nx16g.tar.gz"
+   }
+  ]
+ },
+ {
   "id": "b5a78c6a",
   "title": "Sentry navigation with Point-LIO and Livox Mid-360 on a NUC",
   "url": "https://github.com/HaoqinHong/RoboMaster-SLAM",
@@ -2460,6 +2578,19 @@
   "desc": "Test of the Unitree L1 as a stopgap before buying a Livox Mid-360. It has no relocalization, and the author reports large errors and severe drift over time. Useful as a data point when choosing a LiDAR.",
   "lang": "zh",
   "orig": "使用宇树l1廉价雷达做的简单哨兵导航"
+ },
+ {
+  "id": "e7a74809",
+  "title": "Source bundle: BehaviorTree.CPP and pb2025 sentry navigation for Humble",
+  "url": "https://github.com/orionleg/behaviortree-cpp-ros2-humble-ubuntu",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Snapshot of existing packages: BehaviorTree.CPP, its ROS 2 wrapper, tf2, SDFormat tools and pb2025_sentry_nav. No full-robot control or deployment files, and the author does not claim it was verified on a robot.",
+  "lang": "zh",
+  "orig": "BehaviorTree.CPP 与 ROS 2 Humble 导航组件"
  },
  {
   "id": "fbae3f7f",
@@ -2608,6 +2739,21 @@
   ]
  },
  {
+  "id": "edd71bca",
+  "title": "Team TaiHe sentry perception and path-planning prototype (ROS 2 Jazzy)",
+  "url": "https://github.com/xkddyl/Team-TaiHe-Sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Turns point clouds and TF into an occupancy grid, then plans a path in a separate node; tested on synthetic scenes. Includes KISS-ICP LiDAR odometry trials on KITTI. Robot drivers, live localization and closed-loop motion remain unproven.",
+  "team": "TaiHe",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "太和哨兵 · 感知与导航"
+ },
+ {
   "id": "6e93af25",
   "title": "Texas Aimbots sentry navigation on ROS 2 Nav2",
   "url": "https://github.com/TAMU-Robomasters/sentry-nav",
@@ -2700,6 +2846,26 @@
   ]
  },
  {
+  "id": "8fde6a01",
+  "title": "Triton Robotics autonomy stack overview: ROS2, OpenCV and simulation",
+  "url": "https://tritonrobotics.org/teams-autonomy/",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "website",
+  "desc": "Outlines the team's C++ stack: ROS2, OpenCV, neural-network armor detection and a custom dataset in progress. GIFs show pose estimation, route planning and closed-loop aiming in simulation. Links training notes; no code.",
+  "team": "Triton Robotics (University of California San Diego)",
+  "season": 2026,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Autonomy training resources (Notion)",
+    "url": "https://far-pull-c10.notion.site/Recruit-trainings-onboarding-277a78a0c9f4800491e5fbdb21ae67b2"
+   }
+  ]
+ },
+ {
   "id": "920f3450",
   "title": "TUP 2023 sentry framework: ROS 2 navigation, auto-aim, perception and decision",
   "url": "https://github.com/tup-robomaster/TUP2023-Sentry-Framework",
@@ -2735,6 +2901,17 @@
     "url": "https://space.bilibili.com/3546890259925351/channel/collectiondetail?sid=6497873&spm_id_from=333.788.0.0"
    }
   ]
+ },
+ {
+  "id": "f557ae98",
+  "title": "UCAS SAS RM2026 navigation system video, part 1",
+  "url": "https://www.bilibili.com/video/BV1UPNzzDE2D/",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "video",
+  "desc": "First part of a team video on the new navigation system it built for the 2026 season. In Chinese.",
+  "team": "SAS (University of Chinese Academy of Sciences)",
+  "season": 2026,
+  "lang": "zh"
  },
  {
   "id": "009793c2",
@@ -2838,6 +3015,42 @@
    {
     "name": "Launch command cheat sheet (start.sh)",
     "url": "https://github.com/SCNU-Vanguard/2027_VANGUARD_NAV/blob/main/start.sh"
+   }
+  ]
+ },
+ {
+  "id": "5a4d1249",
+  "title": "Venom Algorithm on GitHub: ROS 2 navigation, auto-aim and PX4 workspace",
+  "url": "https://github.com/Venom-Algorithm",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/drone-autonomy",
+   "team-admin/training"
+  ],
+  "kind": "code",
+  "desc": "Venom_VNV is a ROS 2 Humble workspace for ground robots, drones and boats: Point-LIO, a Nav2 TEB controller, infantry auto-aim, a PX4 bridge and Mid-360 Gazebo simulation. A separate repo holds training homework.",
+  "lang": "both",
+  "orig": "Venom Algorithm",
+  "files": [
+   {
+    "name": "Venom_VNV",
+    "url": "https://github.com/Venom-Algorithm/Venom_VNV"
+   },
+   {
+    "name": "Venom_VNV docs (English)",
+    "url": "https://venom-algorithm.github.io/Venom_VNV/en/"
+   },
+   {
+    "name": "TEB controller for Nav2",
+    "url": "https://github.com/Venom-Algorithm/venom_teb_controller"
+   },
+   {
+    "name": "PX4 and Mid-360 simulation",
+    "url": "https://github.com/Venom-Algorithm/venom_px4_simulation"
+   },
+   {
+    "name": "Training homework",
+    "url": "https://github.com/Venom-Algorithm/training"
    }
   ]
  },

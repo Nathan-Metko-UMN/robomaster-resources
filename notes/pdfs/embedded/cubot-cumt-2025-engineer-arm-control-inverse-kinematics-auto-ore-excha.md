@@ -1,12 +1,12 @@
 # CUBOT (CUMT) 2025 engineer arm control: inverse kinematics, auto ore exchange, gravity comp
 
-<!-- source: https://bbs.robomaster.com/article/814277 -->
+<!-- source: https://bbs.robomaster.com/wiki/91166/814277 -->
 <!-- section: embedded/engineer-control -->
 <!-- about: How CUBOT's 2025 engineer solves 6-axis arm kinematics on an STM32H750, automates ore exchange with a D435i, and compensates gravity in its custom controller. -->
 
 Partial technical report by team CUBOT, China University of Mining and Technology, shared for RM Award 2025. It covers the 6-axis engineer arm: analytic inverse kinematics, vision-guided ore exchange, and custom controller gravity compensation. The post title also names wheel-legged robots; this file has none.
 
-[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/13cddcce06d744be8fee969af3b5a4391762344502417/%E5%B7%A5%E7%A8%8B%E6%8E%A7%E5%88%B6%E5%BC%80%E6%BA%90.docx) · [Forum post](https://bbs.robomaster.com/article/814277) · CUBOT, China University of Mining and Technology · 2025
+[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/13cddcce06d744be8fee969af3b5a4391762344502417/%E5%B7%A5%E7%A8%8B%E6%8E%A7%E5%88%B6%E5%BC%80%E6%BA%90.docx) · [Forum post](https://bbs.robomaster.com/wiki/91166/814277) · CUBOT, China University of Mining and Technology · 2025
 
 ## Key points
 

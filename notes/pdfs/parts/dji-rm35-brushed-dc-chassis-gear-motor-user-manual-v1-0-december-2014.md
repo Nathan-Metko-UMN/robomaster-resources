@@ -1,12 +1,12 @@
 # DJI RM35 Brushed DC Chassis Gear Motor: User Manual V1.0 (December 2014)
 
-<!-- source: https://bbs.robomaster.com/article/811034 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811034 -->
 <!-- section: parts/motors -->
 <!-- about: DJI manual for the 2014 RM35 24 V brushed chassis gear motor, with pinout, mounting holes, performance data and motor constants. -->
 
 DJI's 6-page user manual for the RM35, a 24 V brushed DC gear motor with encoder, sold as a chassis drive for 5 to 20 kg wheeled robots. It dates from December 2014, so check the current rules before using this motor on a competition robot.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b6bc87965279452ba141598dd2cf5c1e1760867921726/RoboMaster%20RM35%E7%9B%B4%E6%B5%81%E6%9C%89%E5%88%B7%E5%87%8F%E9%80%9F%E7%94%B5%E6%9C%BA.pdf) · [Forum post](https://bbs.robomaster.com/article/811034) · 6 pages · DJI (manufacturer)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b6bc87965279452ba141598dd2cf5c1e1760867921726/RoboMaster%20RM35%E7%9B%B4%E6%B5%81%E6%9C%89%E5%88%B7%E5%87%8F%E9%80%9F%E7%94%B5%E6%9C%BA.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811034) · 6 pages · DJI (manufacturer)
 
 ## Key points
 

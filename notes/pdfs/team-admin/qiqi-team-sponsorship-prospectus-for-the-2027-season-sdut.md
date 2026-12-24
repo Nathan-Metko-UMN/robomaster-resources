@@ -1,12 +1,12 @@
 # Qiqi team sponsorship prospectus for the 2027 season (SDUT)
 
-<!-- source: https://bbs.robomaster.com/article/1975138 -->
+<!-- source: https://bbs.robomaster.com/wiki/78984133/1975138 -->
 <!-- section: team-admin/finance -->
 <!-- about: Sponsorship brochure for the 2027 season with five priced tiers, graded benefit lists and robot ad placement limits. -->
 
 A 19-page sponsorship brochure by team Qiqi of Shandong University of Technology, dated November 2026 and aimed at companies for the RoboMaster 2027 season. It covers the competition, the team's record, sponsor tiers with prices, and advertising rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3cba3b1f5cd54bb0a2b2f0fa22b874361794721287751/%E5%B1%B1%E4%B8%9C%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%E9%BD%90%E5%A5%87%E6%88%98%E9%98%9F%E8%B5%9E%E5%8A%A9%E6%8B%9B%E5%95%86%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/article/1975138) · 19 pages · Qiqi, Shandong University of Technology · 2027
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3cba3b1f5cd54bb0a2b2f0fa22b874361794721287751/%E5%B1%B1%E4%B8%9C%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%E9%BD%90%E5%A5%87%E6%88%98%E9%98%9F%E8%B5%9E%E5%8A%A9%E6%8B%9B%E5%95%86%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/wiki/78984133/1975138) · 19 pages · Qiqi, Shandong University of Technology · 2027
 
 ## Key points
 

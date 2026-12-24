@@ -1,12 +1,12 @@
 # TARS Go workshop cleanliness and visitor tour standards, 2025-2026 season
 
-<!-- source: https://bbs.robomaster.com/article/1297508 -->
+<!-- source: https://bbs.robomaster.com/wiki/28979283/1297508 -->
 <!-- section: team-admin/safety -->
 <!-- about: Short TARS Go slide deck on weekly cleaning, storage rules, accountability and robot demos for workshop visits. -->
 
 Short internal slide deck by the TARS Go team (Jilin University), dated 23 October 2025, written after a visit to the workshop was poorly prepared. It covers why the room must stay clean, who cleans what, and how tours are staffed.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/62fb59206eb949c79e0bf6df9e9288031764137815396/2025-2026%E5%8F%82%E8%A7%82%EF%BC%88%E5%8D%AB%E7%94%9F%EF%BC%89%E6%A0%87%E5%87%86%E4%B8%8E%E6%89%A7%E8%A1%8C.pdf) · [Forum post](https://bbs.robomaster.com/article/1297508) · 12 pages · TARS Go, Jilin University · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/62fb59206eb949c79e0bf6df9e9288031764137815396/2025-2026%E5%8F%82%E8%A7%82%EF%BC%88%E5%8D%AB%E7%94%9F%EF%BC%89%E6%A0%87%E5%87%86%E4%B8%8E%E6%89%A7%E8%A1%8C.pdf) · [Forum post](https://bbs.robomaster.com/wiki/28979283/1297508) · 12 pages · TARS Go, Jilin University · 2026
 
 ## Key points
 

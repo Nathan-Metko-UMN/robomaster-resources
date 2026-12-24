@@ -1,12 +1,12 @@
 # DJI RoboMaster C610 Brushless Motor Speed Controller User Guide v1.0 (November 2025)
 
-<!-- source: https://bbs.robomaster.com/article/817325 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/817325 -->
 <!-- section: parts/escs-boards -->
 <!-- about: Official bilingual DJI manual for the C610 ESC used with the M2006 motor: wiring, ID setup, calibration, LED codes, CAN protocol and ratings. -->
 
 DJI's official manual for the C610 ESC, the 24 V, 10 A FOC controller made to drive the M2006 P36 gear motor. The PDF is bilingual: pages 11-19 hold a complete English version, so no translation is needed. DJI calls the ESC "MSC" in the English text.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4b5abc61b5c34025994bfe6c0725ffd61772693020023/RoboMaster%20%20C610%20%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E8%B0%83%E9%80%9F%E5%99%A8%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/817325) · 20 pages · DJI RoboMaster (manufacturer)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4b5abc61b5c34025994bfe6c0725ffd61772693020023/RoboMaster%20%20C610%20%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E8%B0%83%E9%80%9F%E5%99%A8%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/817325) · 20 pages · DJI RoboMaster (manufacturer)
 
 ## Key points
 

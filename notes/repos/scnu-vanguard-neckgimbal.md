@@ -4,7 +4,7 @@
 <!-- section: embedded/gimbal-shooter-control -->
 <!-- about: XRobot C++ module that controls a yaw and pitch gimbal on a J4310 lifting neck, with PID or model-based control and a safety interlock for retracting. -->
 
-C++ control module by Vanguard (South China Normal University) that runs the yaw, pitch and lifting neck motors of a robot in one 1 ms thread. It handles motor enabling, gimbal control and a safety interlock for retracting the neck. It is one module, not full robot firmware, and the robot type is not stated.
+C++ control module by VANGUARD (South China Normal University, Foshan Campus) that runs the yaw, pitch and lifting neck motors of a robot in one 1 ms thread. It handles motor enabling, gimbal control and a safety interlock for retracting the neck. It is one module, not full robot firmware, and the robot type is not stated.
 
 [Repository](https://github.com/SCNU-Vanguard/NeckGimbal) · C++ · VANGUARD (South China Normal University, Foshan Campus) · license: Apache-2.0 · last change 2026-12-22
 

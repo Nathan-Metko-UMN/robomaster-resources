@@ -1,4 +1,4 @@
-# Alliance (Nanjing Univ. of Science and Technology) sponsorship brochure v3.0, RoboMaster 2018
+# Alliance (Nanjing University of Science and Technology) sponsorship brochure v3.0, RoboMaster 2018
 
 <!-- source: https://bbs.robomaster.com/article/4663 -->
 <!-- section: team-admin/finance -->

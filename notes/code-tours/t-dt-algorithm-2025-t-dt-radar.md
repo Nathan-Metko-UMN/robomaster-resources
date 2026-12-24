@@ -6,7 +6,7 @@
 
 ROS 2 Jazzy C++ nodes for an Ubuntu 24.04 PC with an NVIDIA GPU. They locate robots on the 28 x 15 m field with a Livox Avia and one camera, then publish enemy coordinates. The perception chain is complete; the camera driver, serial link to the referee system and training code are not included.
 
-[Repository](https://github.com/T-DT-Algorithm-2025/T-DT_Radar) · TDT (Northeastern University) · 2025 · license: MIT · commit `eae6d99` of 2025-09-02 · [README notes](../repos/t-dt-algorithm-2025-t-dt-radar.md)
+[Repository](https://github.com/T-DT-Algorithm-2025/T-DT_Radar) · TDT (Northeastern University, China) · 2025 · license: MIT · commit `eae6d99` of 2025-09-02 · [README notes](../repos/t-dt-algorithm-2025-t-dt-radar.md)
 
 ## How it runs
 

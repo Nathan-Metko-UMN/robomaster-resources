@@ -4,7 +4,7 @@
 <!-- section: vision/engineer-vision -->
 <!-- about: SCUT's 2023 engineer project for automatic ore pickup and exchange, with 6D pose dataset tools, a vision PDF and arm-planning code linked as submodules. -->
 
-Vision and arm-planning code that lets an engineer robot pick up gold ore and place ore in the exchange station without manual arm control. Made by South China Tiger (South China University of Technology) for the 2023 season. The team says the method works, but deploying the ore recognition model is still an open problem.
+Vision and arm-planning code that lets an engineer robot pick up gold ore and place ore in the exchange station without manual arm control. Made by SouthChinaTiger (South China University of Technology) for the 2023 season. The team says the method works, but deploying the ore recognition model is still an open problem.
 
 [Repository](https://github.com/scutrobotlab/23AutoEngineer) · Python · SouthChinaTiger (South China University of Technology) · 2023 · license: Technical exchange only; no commercial use without the authors' permission · last change 2023-10-21
 

@@ -64,7 +64,7 @@
   "team": "DreamChaser (Beijing Institute of Technology)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-SA 4.0 (post)",
+  "license": "MIT (code)",
   "access": "if the link fails, open it from the wiki menu",
   "best": true,
   "orig": "【RM2026 开源】北京理工大学的ZeroShot自动标注系统",
@@ -109,11 +109,11 @@
    "vision/armor-detection"
   ],
   "kind": "dataset",
-  "desc": "21,156 images with matching YOLO Pose labels from the 2025 season, about 13 GB in 78 folders. Each plate has four corner keypoints, ordered top-left, bottom-left, bottom-right, top-right.",
+  "desc": "21,156 images with YOLO Pose labels from the 2025 season, about 13 GB. Each plate has four corners, ordered top-left, bottom-left, bottom-right, top-right. No commercial use or redistribution.",
   "team": "I Hiter (Harbin Institute of Technology)",
   "season": 2025,
   "lang": "en",
-  "license": "Research and education only; no commercial use or redistribution",
+  "license": "Research/education only",
   "access": "login may be needed",
   "best": true,
   "orig": "I Hiter Armor Plate Detection Dataset (2025)"
@@ -125,7 +125,7 @@
   "cat": "vision/datasets",
   "kind": "tool",
   "desc": "Flutter desktop app for boxes, boxes with keypoints, and polygons in YOLO format. Pre-labels images with YOLOv8 detection or pose models through ONNX Runtime on CPU or CUDA. Has batch rename, label repair and class remapping tools.",
-  "team": "TDT (Northeastern University)",
+  "team": "TDT (Northeastern University, China)",
   "season": 2026,
   "lang": "both",
   "license": "MIT",
@@ -246,10 +246,10 @@
    "vision/armor-detection"
   ],
   "kind": "dataset",
-  "desc": "WebDataset with armor corners, color, size and sticker. The mixed_armor part has 5,635 images from 2021-2025 and 7,634 labeled objects; corners were corrected by 4-model consensus, 288 frames checked by hand. Exports YOLO pose, COCO or SJTU text.",
+  "desc": "About 9,100 armor images with corners, color, size and sticker. 3,488 from Qingdao University are auto-labeled. The other 5,635 have unknown origins, research use only; labels fixed by model consensus, 288 frames reviewed by hand.",
   "season": 2026,
   "lang": "zh",
-  "license": "Per source (sources.csv); mixed_armor CC BY 4.0 for annotations only, image copyright unkn",
+  "license": "CC BY 4.0 with limits",
   "best": true,
   "orig": "RoboMaster 装甲板数据集 (rmcv/armor)",
   "files": [
@@ -275,6 +275,7 @@
   "desc": "Raw set of 16,753 images in 14 armor classes, mixing box-only and four-corner labels; the prep script keeps only images with corners. Has augmentation and training scripts. Reported box mAP50 0.970, pose mAP50 0.925.",
   "season": 2026,
   "lang": "zh",
+  "license": "license not stated",
   "best": true,
   "orig": "RM YOLO11n-pose 装甲板关键点检测",
   "files": [
@@ -420,7 +421,28 @@
   "cat": "vision/datasets",
   "kind": "code",
   "desc": "Meta AI and Oxford model that tracks any chosen pixel through a video. Xidian University's IRobot team used it to label armor plate footage. Includes a demo notebook, an online demo script and training code.",
-  "lang": "en"
+  "lang": "en",
+  "license": "CC BY-NC (majority); portions MIT and Apache 2.0"
+ },
+ {
+  "id": "6db1481e",
+  "title": "CVAT: self-hosted labeling server for teams",
+  "url": "https://github.com/cvat-ai/cvat",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Web-based labeling of images, video and point clouds, with user roles, task assignment and review. Installs with Docker Compose. Exports 20+ formats, including YOLO and COCO. A hosted version has a free plan.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Documentation",
+    "url": "https://docs.cvat.ai/docs/"
+   },
+   {
+    "name": "Installation guide",
+    "url": "https://docs.cvat.ai/docs/administration/community/basics/installation/"
+   }
+  ]
  },
  {
   "id": "a30c77eb",
@@ -500,6 +522,7 @@
   "team": "GKD (Southwest University)",
   "season": 2023,
   "lang": "en",
+  "license": "license not stated",
   "orig": "GKD-RoboMaster-Five-Point-Dataset",
   "files": [
    {
@@ -518,6 +541,37 @@
    {
     "name": "Same-size copy with label converter",
     "url": "https://github.com/StudyingLover/robomaster-dataset-face"
+   }
+  ]
+ },
+ {
+  "id": "ec82e295",
+  "title": "Hazards&Robots: anomaly detection dataset filmed with a RoboMaster S1 camera",
+  "url": "https://github.com/idsia-robotics/hazard-detection",
+  "cat": "vision/datasets",
+  "also": [
+   "papers/vision"
+  ],
+  "kind": "dataset",
+  "desc": "324,408 corridor frames from an S1 front camera: 145,470 normal and 178,938 anomalous in 20 classes such as people, cables, boxes and robot defects. Includes CLIP features, code and three related papers. Full download is 21.2 GB.",
+  "lang": "en",
+  "license": "CC BY 4.0 (Zenodo dataset)",
+  "files": [
+   {
+    "name": "Dataset v3.1 (Zenodo)",
+    "url": "https://zenodo.org/record/7859211"
+   },
+   {
+    "name": "Data in Brief paper (open access)",
+    "url": "https://doi.org/10.1016/j.dib.2023.109264"
+   },
+   {
+    "name": "Outlier exposure paper (arXiv)",
+    "url": "https://arxiv.org/abs/2209.09786"
+   },
+   {
+    "name": "First dataset paper (arXiv)",
+    "url": "https://arxiv.org/abs/2110.14706"
    }
   ]
  },
@@ -589,27 +643,6 @@
    {
     "name": "LabelMaster source named in the build guide",
     "url": "https://github.com/MonthMoonBird/LabelRoboMaster"
-   },
-   {
-    "name": "Original SJTU labeling tool",
-    "url": "https://github.com/xinyang-go/LabelRoboMaster"
-   }
-  ]
- },
- {
-  "id": "ad300db1",
-  "title": "LabelMaster labeling tool for armor plates, power runes and ore (GitHub fork)",
-  "url": "https://github.com/tff345/label-robomaster",
-  "cat": "vision/datasets",
-  "kind": "tool",
-  "desc": "Qt and OpenCV desktop tool with auto-labeling and modes for armor plates, power runes and engineer ore. Guide gives keypoint rules for motion blur, small and side-on targets. Built on SJTU's LabelRoboMaster; Linux build steps.",
-  "lang": "zh",
-  "license": "MIT",
-  "orig": "LabelMaster数据集标注工具 / LabelMaster指南 v1.0 南工骁鹰",
-  "files": [
-   {
-    "name": "Upstream repo this was forked from",
-    "url": "https://github.com/Astropiper/LabelRoboMaster"
    },
    {
     "name": "Original SJTU labeling tool",
@@ -930,6 +963,7 @@
   "team": "Taurus (South China Agricultural University)",
   "season": 2023,
   "lang": "zh",
+  "license": "license not stated",
   "orig": "RM2023_Radar_Dataset",
   "files": [
    {
@@ -1023,7 +1057,7 @@
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY 4.0 (dataset); AGPL-3.0 (models)",
+  "license": "CC BY 4.0; models AGPL-3.0",
   "orig": "RM26 Engineer Pillar & Exchange Keypoints",
   "files": [
    {
@@ -1248,6 +1282,19 @@
   "orig": "RoboMaster数据集实战：从解包清理到目标检测训练全流程"
  },
  {
+  "id": "e48632e9",
+  "title": "RoboMaster Lock-On: interactive charts of robot positions in the training dataset",
+  "url": "https://javiersaguar.github.io/RoboMaster-LockOn/",
+  "cat": "vision/datasets",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "report",
+  "desc": "Interactive heatmaps of labeled robot positions in each video of an EP detection dataset. 92% of box centers sit in the middle third by height, which supports horizontal but not vertical flips. Exports PNG, SVG and PDF. In Spanish.",
+  "lang": "other",
+  "orig": "Espacio y tiempo · PIDS"
+ },
+ {
   "id": "26478c11",
   "title": "Robot and armor detection dataset from CASIA (19,883 images)",
   "url": "https://github.com/DRL-CASIA/Detection-Datasets-for-ABCP",
@@ -1432,6 +1479,30 @@
   ]
  },
  {
+  "id": "95ba6a99",
+  "title": "X-AnyLabeling: desktop labeling tool with built-in AI models",
+  "url": "https://github.com/CVHub520/X-AnyLabeling",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Labels boxes, rotated boxes, keypoints, masks and 3D point clouds, with YOLO and Segment Anything models for auto-labeling. Imports and exports YOLO, COCO, VOC and DOTA. Runs on Windows, Linux and macOS.",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Install and quickstart",
+    "url": "https://github.com/CVHub520/X-AnyLabeling/blob/main/docs/en/get_started.md"
+   },
+   {
+    "name": "User guide",
+    "url": "https://github.com/CVHub520/X-AnyLabeling/blob/main/docs/en/user_guide.md"
+   },
+   {
+    "name": "Custom model guide",
+    "url": "https://github.com/CVHub520/X-AnyLabeling/blob/main/docs/en/custom_model.md"
+   }
+  ]
+ },
+ {
   "id": "662932f3",
   "title": "YNU-RMOD: 57,111 robot and armor images, plus a rotated-box labeling tool",
   "url": "https://github.com/Damon2019/RM-DATASET",
@@ -1440,6 +1511,7 @@
   "desc": "57,111 images at 416x416: 25,795 from DJI ROCO, 31,316 from match video, venues, the web and a lab field. Labels cover cars, sentries and armor by color. Baidu Netdisk download. Includes a LabelImg-based rotated-box tool that saves JSON.",
   "season": 2020,
   "lang": "zh",
+  "license": "license not stated",
   "orig": "YNU-RMOD(RoboMaster Object Detection) Dataset",
   "files": [
    {
@@ -1469,7 +1541,7 @@
   "kind": "tool",
   "desc": "App for Windows, macOS and Linux that reads and writes YOLO .txt labels directly, with no import or export step. Handles detection boxes and pose keypoints. Pre-labels one image or a batch with your own ONNX model on CPU, OpenCL, OpenVINO or CUDA.",
   "lang": "zh",
-  "license": "CC BY-NC 4.0",
+  "license": "MIT (code)",
   "access": "Menus are in Chinese.",
   "orig": "YOLO数据集自动标注工具",
   "files": [
@@ -1773,6 +1845,28 @@
    {
     "name": "Radar view, part 1",
     "url": "https://www.bilibili.com/video/BV1YY4y1n7kF/"
+   }
+  ]
+ },
+ {
+  "id": "ad300db1",
+  "title": "LabelMaster labeling tool for armor plates, power runes and ore (GitHub fork)",
+  "url": "https://github.com/tff345/label-robomaster",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Qt and OpenCV desktop tool with auto-labeling and modes for armor plates, power runes and engineer ore. Guide gives keypoint rules for motion blur, small and side-on targets. Built on SJTU's LabelRoboMaster; Linux build steps.",
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "LabelMaster数据集标注工具 / LabelMaster指南 v1.0 南工骁鹰",
+  "files": [
+   {
+    "name": "Upstream repo this was forked from",
+    "url": "https://github.com/Astropiper/LabelRoboMaster"
+   },
+   {
+    "name": "Original SJTU labeling tool",
+    "url": "https://github.com/xinyang-go/LabelRoboMaster"
    }
   ]
  },

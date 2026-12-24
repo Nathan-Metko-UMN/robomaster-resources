@@ -5,7 +5,9 @@
 
 ## AI Challenge (RMUA / ICRA) code
 
+- [I Hiter lidar localization and path planning, ICRA 2020 AI Challenge (Harbin IT)](mengxiangbo-icra2020-rm-ihiter-planning.md): ROS Kinetic waypoint planner (D* Lite), path follower and Gazebo demo for the ICRA 2020 AI Challenge, with a separate 2D lidar localization program.
 - [ICRA 2024 Sim2Real baseline: RoboMaster EP block-sorting client, AIR-DISCOVER](air-discover-icra2024-sim2real-rm.md): ROS Noetic baseline for a RoboMaster EP that reads three digits, navigates with Cartographer and TEB, and grasps and places marked blocks in simulation or on the real robot.
+- [ICRA2019: DJI RoboRTS stack with Python demos, Kinetic Robotics, 2019](yikanggu-icra2019.md): ROS Kinetic workspace for the 2019 ICRA AI Challenge: DJI RoboRTS navigation, armor plate detection and behavior tree, with a YDLIDAR driver and short team Python demos.
 - [IntelligentUAVChampionshipBase: RMUA 2026 drone racing starter kit, by RoboMaster](robomaster-intelligentuavchampionshipbase.md): Official ROS Noetic starter code for the RMUA 2026 simulated drone race, with IMU/GPS fusion, a PD motor controller, stereo visual odometry and Docker packaging.
 - [RMUA 2022 AI Challenge perception and decision ROS code, Critical HIT (HIT Shenzhen)](critical-hit-hitsz-rmua2022.md): ROS code for RMUA 2022 autonomous robots: armor plate auto-aim, four-camera robot detection, behavior-tree decisions, and arena sentry-post tracking with TensorRT.
 
@@ -26,12 +28,14 @@
 ## Reinforcement learning
 
 - [RMUC-Perceptive-Locomotion: RL driving policy for a wheel-legged robot, RMUC 2027](liuskywalkerjskd-rmuc-perceptive-locomotion.md): Python code to train, test and drive a simulated wheel-legged robot over RMUC 2027 terrain using MID-360 and ToF data. Includes ONNX export and test scripts for Isaac Sim and MotrixSim.
+- [RoboMaster AI Challenge with RL: 2D simulator and self-play PPO, I Hiter, 2022](luo-li-ba-suo-robomaster-university-ai-challenge-with-rl.md): 2D AI Challenge match simulator with self-play PPO training (LSTM, 1D convolution), a store of past opponents and a C++ path planner for scripted enemies.
 - [SE3 wheel-legged RL training in MJLab (PPO), 3SE Competitive Robotics Team, season 2027](3se-competitive-robotics-team-se3-rl.md): PPO training code in MJLab for a 6-DOF wheel-legged robot with serial legs, with flat, rough, jump and crawl tasks, ONNX export and MuJoCo checks.
 - [Wheel-Legged-Gym: RL training for wheel-legged robots (SUSTech CLEAR Lab, 2024)](clearlab-sustech-wheel-legged-gym.md): Isaac Gym and PPO training code for wheel-legged balancing robots, with end-to-end and leg-length/leg-angle (VMC) tasks, playback and actor export; no real-robot code.
 
 ## Localization and mapping
 
 - [sentry_localization: ROS 2 map, AMCL, SLAM and EKF localization, Thornbots sentry 2026](thornbots-sentry-localization.md): ROS 2 package that locates a sentry on the field from wheel odometry and a 2D lidar, using rf2o, an EKF and AMCL or slam_toolbox, with map saving and a CAD-to-map tool.
+- [small_gicp_relocalization: ROS 2 map-to-odom correction from lidar, Polar Bear (SMBU)](smbu-polarbear-robotics-team-small-gicp-relocalization.md): ROS 2 Humble C++ node that matches live registered lidar clouds to a prior PCD map with small_gicp and publishes the map-to-odom transform.
 
 ## Path planning and motion control
 
@@ -44,10 +48,13 @@
 - [NEXTE_Sentry_Nav: 2D sentry navigation with Livox Mid-360 on ROS Noetic, season 2024](66lau-nexte-sentry-nav.md): ROS Noetic 2D navigation for a sentry with a Livox Mid-360: FAST-LIO mapping, relocalization, grid map conversion, move_base planning and serial velocity output.
 - [NYU Shanghai sentry LiDAR navigation: SLAM, Nav2 and serial chassis link, 2026](alanzhu2006-nyu-robotics-sentry-lidar.md): ROS 2 Humble sentry navigation from NYU Shanghai: Livox or Unitree LiDAR SLAM, Nav2 settings, a dual-LiDAR merge node and a serial link to an STM32 chassis.
 - [nyush_rm_sentry: ROS 2 sentry navigation, decision, auto-aim; NYU Shanghai, 2026](nyush-robotics-club-nyush-rm-sentry.md): NYU Shanghai's 2026 sentry stack in ROS 2 Humble: Mid-360 localization, Nav2, behavior tree strategy, auto-aim and a Gazebo RMUL 2026 field.
+- [pb2025_sentry_ws: ROS 2 sentry bringup workspace, PolarBear (Shenzhen MSU-BIT), 2025](smbu-polarbear-robotics-team-pb2025-sentry-ws.md): ROS 2 Humble workspace that fetches PolarBear's 2025 sentry modules and starts serial, vision, navigation, behavior tree and rosbag recording from one launch file.
 - [RCS 2026 sentry: Nav2 navigation, auto-aim and behavior tree (Xiamen University)](rcs-sentry-rcs-sentry-vision2026.md): ROS 2 Humble sentry code from RCS (Xiamen University), 2026: YOLO auto-aim, PB2025/Nav2 navigation, scripted missions and a behavior tree with a simulator.
 - [rm2023_auto_sentry_ws: Taurus 2023 sentry navigation with 2D LiDAR ICP localization](scau-rm-nav-rm2023-auto-sentry-ws.md): ROS Noetic sentry navigation from Taurus (2023): 2D LiDAR ICP localization with an EKF, a path follower that works while the chassis spins, and a Gazebo RMUC field.
+- [SCURM_Nav_Tutorial: ROS 2 sentry navigation, Hot Pot (Sichuan University), 2024](polarisxq-scurm-nav-tutorial.md): ROS 2 sentry navigation workspace with FAST-LIO mapping, ICP relocalization, terrain analysis, Nav2, behavior tree decisions and a Gazebo simulation of the 2024 RMUC and RMUL fields.
 - [SCURM_SentryNavigation: ROS 2 sentry navigation, SCURM (Sichuan University), 2025](polarisxq-scurm-sentrynavigation.md): ROS 2 sentry navigation with a modified FAST-LIO2, ICP start-up relocalization, terrain analysis, Nav2 MPPI control and a behavior-tree decision package.
 - [Sentry Nav 26: ROS 2 sentry navigation stack, Aurora (Jiangsu University), season 2026](aurora-ujs-sentry-nav-26.md): ROS 2 Jazzy sentry navigation: live distance-field mapping, JPS and kinodynamic A* planning, quintic trajectory optimization, 50 Hz MPC tracking and an RMUC 2025 simulation.
+- [sentry-mid360-navigation: MID360 mapping and low-speed Nav2 navigation for a sentry](zaht2-sentry-mid360-navigation.md): ROS 2 Humble workspace for a sentry with a MID360 LiDAR: Point-LIO odometry, small_gicp relocalization, Nav2 planning and a serial bridge to an A-board chassis.
 - [sentry26: ROS 2 Nav2 navigation for a swerve sentry, RPS team, season 2026](xiix666-sentry26.md): ROS 2 Humble navigation stack for a swerve sentry with two MID-360 lidars: Point-LIO, small_gicp relocalization, Theta* planning, and PID or MPC path tracking.
 - [sentry_navgation_RM27: sentry navigation on Nav2 and Point-LIO, PnX, season 2027](pnx-hkustgz-sentry-navgation-rm27.md): PnX's 2027 sentry navigation workspace for ROS 2 Humble: Livox Mid360, Point-LIO, small_gicp relocalization, terrain maps and Nav2, with a Gazebo Classic simulation of the RMUC 2026 field.
 - [sentry_navigation: ROS 1 lidar navigation for the IRobot (Xidian) sentry, 2024 season](irobot-algorithm-sentry-navigation.md): ROS Noetic navigation for IRobot's 2024 sentry: Faster-LIO on a Livox MID360, GICP map matching, FAR Planner, CMU local planner and a USB link to the embedded controller.
@@ -64,6 +71,7 @@
 - [rm_aim_benchmark_sim: closed-loop auto-aim simulator, Origin (ECUST), season 2026](ecust-origin-vision-rm-aim-benchmark-sim.md): Rust simulator that tests an external auto-aim program against a spinning, moving 4-plate target and exports hit rate, DPS and kill time to CSV.
 - [RMLAB Studio: MuJoCo test bench for C robot controllers, with the RMUC 2027 map](aurorathorne-rmlab.md): Windows MuJoCo test bench that runs and hot reloads C controllers for a wheel-legged robot and a tunnel-crossing sentry, with the RMUC 2027 map.
 - [rmuc-mujoco: RMUC 2026 and 2027 field builder and robot test runs for MuJoCo](ling37luo-rmuc-mujoco.md): Python tool that builds the RMUC 2026 or 2027 field from DJI's STEP file and runs your robot model and controller on it in MuJoCo.
+- [rmuc2027_mjarena: RMUC 2027 field in MuJoCo with browser viewer (team not known)](cosmosmount-rmuc2027-mjarena.md): Python library with the RMUC 2027 field for MuJoCo: attach your own robot MJCF, step physics, view and send input in a browser, and read camera images.
 - [RoboMaster Aim Lab (rm_aim_sim): closed-loop auto-aim simulator in Godot](dengzhihang520-rm-aim-sim.md): Godot simulator for Linux that sends camera frames and gimbal state to your own C++ or Python auto-aim through shared memory, then scores the shots.
 - [SimulatorX: multiplayer RMUC 2023 match simulator in Unity, South China Tiger (SCUT)](scutrobotlab-simulatorx.md): Unity multiplayer game that simulates RoboMaster 2023 matches, with server-run rules, robot driving, auto-aim and replay, by South China Tiger.
 - [TR-Simulation-ARCTIC-2026: ROS 2 ManiSkill simulator, Triton Robotics (UCSD), 2026](triton-robotics-tr-simulation-arctic-2026.md): ROS 2 Humble simulator on ManiSkill with one infantry (camera and lidar), three target robots and the 2026 ARC 3v3 field, for testing auto-aim and navigation.

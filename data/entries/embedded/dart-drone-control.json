@@ -596,16 +596,17 @@
   "orig": "空中机器人云台系统"
  },
  {
-  "id": "768bb63b",
-  "title": "Fengxinzi 2027 drone trade-offs: flight controller, motor layout, motor size",
-  "url": "https://bbs.robomaster.com/wiki/80217595/2003346",
+  "id": "a730b016",
+  "title": "Drone PID simulator that runs in the browser",
+  "url": "https://github.com/iamhade2/Drone-PID-Dashboard",
   "cat": "embedded/dart-drone-control",
-  "kind": "article",
-  "desc": "Trade-off tables for the team's 2027 drone: PX4 over MAVLink against custom flight code, offset against parallel motor mounting, and 1103 against 1504 motors. PX4 and 1504 motors were chosen. Circuit and software sections are still blank placeholders.",
-  "team": "Hyacinth (Chengdu University of Information Technology)",
-  "season": 2027,
-  "lang": "zh",
-  "orig": "3.2.4.5 方案选型设计"
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "tool",
+  "desc": "Offline web page for learning PID on roll, pitch and yaw. Change gains, replay the response on a 3D drone, inspect P, I and D contributions and save setups. Parameters are illustrative; the gains are not for real aircraft.",
+  "lang": "en",
+  "orig": "RoboMaster PID Simulator"
  },
  {
   "id": "365cdcaa",
@@ -731,6 +732,18 @@
   ]
  },
  {
+  "id": "768bb63b",
+  "title": "Hyacinth 2027 drone trade-offs: flight controller, motor layout, motor size",
+  "url": "https://bbs.robomaster.com/wiki/80217595/2003346",
+  "cat": "embedded/dart-drone-control",
+  "kind": "article",
+  "desc": "Trade-off tables for the team's 2027 drone: PX4 over MAVLink against custom flight code, offset against parallel motor mounting, and 1103 against 1504 motors. PX4 and 1504 motors were chosen. Circuit and software sections are still blank placeholders.",
+  "team": "Hyacinth (Chengdu University of Information Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.4.5 方案选型设计"
+ },
+ {
   "id": "15ee0d02",
   "title": "Indoor position hold for N3 drones without DJI Guidance (STM32 Onboard SDK code)",
   "url": "https://bbs.robomaster.com/article/6355",
@@ -837,6 +850,29 @@
    {
     "name": "Robot Specification Manual cited by the project (PDF)",
     "url": "http://rm-static.djicdn.com/documents/13194/b4177a18f71e31577802511685160062.pdf"
+   }
+  ]
+ },
+ {
+  "id": "57b50fc7",
+  "title": "PX4 controller diagrams for multicopter and fixed-wing flight",
+  "url": "https://docs.px4.io/main/en/flight_stack/controller_diagrams.html",
+  "cat": "embedded/dart-drone-control",
+  "kind": "manual",
+  "desc": "Block diagrams and explanations of the PX4 cascade: rate, attitude, velocity and position loops for multicopters, plus fixed-wing attitude and energy control. A reference for RoboMaster drone tuning. Also available in Chinese.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Chinese version",
+    "url": "https://docs.px4.io/main/zh/flight_stack/controller_diagrams"
+   },
+   {
+    "name": "Basic multicopter PID tuning",
+    "url": "https://docs.px4.io/main/en/config_mc/pid_tuning_guide_multicopter_basic.html"
+   },
+   {
+    "name": "Filter and latency tuning",
+    "url": "https://docs.px4.io/main/en/config_mc/filter_tuning.html"
    }
   ]
  },
@@ -1117,6 +1153,18 @@
     "url": "https://bbs.robomaster.com/wiki/36213326/1699757"
    }
   ]
+ },
+ {
+  "id": "52c4792c",
+  "title": "RV32IM RISC-V softcore on Artix-7, built for a 2027 dart guidance system",
+  "url": "https://github.com/MichaelZhang830/Simple_RV32IM_MCU",
+  "cat": "embedded/dart-drone-control",
+  "kind": "code",
+  "desc": "Verilog for a 50 MHz five-stage core on the MicroPhase A7-LITE (XC7A35T): SD-card boot, UART, GPIO and HDMI framebuffer. Vivado 2023.1 project. The dart guidance code (ISP + CNN) is not here; the author plans to release it before RMUC 2027.",
+  "season": 2027,
+  "lang": "en",
+  "license": "MIT",
+  "orig": "Simple RV32IM MCU"
  },
  {
   "id": "6f1151e6",

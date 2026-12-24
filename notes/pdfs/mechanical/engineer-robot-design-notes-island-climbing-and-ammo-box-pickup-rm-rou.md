@@ -1,12 +1,12 @@
 # Engineer robot design notes: island climbing and ammo box pickup (RM Roundtable, 2019)
 
-<!-- source: https://bbs.robomaster.com/article/5725 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/5725 -->
 <!-- section: mechanical/engineer -->
 <!-- about: Short 2019 design notes on an engineer robot's pneumatic island-climbing legs and H-bot ammo box picker, with drawbacks and build advice. -->
 
 Five-page mechanical write-up of a 2019 engineer robot shared in an RM Roundtable forum special; the team is not named. It covers the resource island climbing legs and the ammo box picker. The ammo box task belongs to the 2019-era game, so check current rules before reusing the picker.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201903/28/195611n0a593x5i55igii0.attach/%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3.pdf) · [Forum post](https://bbs.robomaster.com/article/5725) · 5 pages · 2019
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201903/28/195611n0a593x5i55igii0.attach/%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/5725) · 5 pages · 2019
 
 ## Key points
 

@@ -6,7 +6,7 @@
 
 STM32F405 firmware and board design files for a CAN adapter between a main controller and C620 ESCs. It closes speed and position loops for RM3508 motors on the board. By ACTION Lab, Northeastern University (China); the authors offer the code and schematic for reference only.
 
-[Repository](https://github.com/NEUACTION/rm3508_can_opensource) · C · ACTION (Northeastern University) · license: Apache-2.0 · last change 2019-08-18
+[Repository](https://github.com/NEUACTION/rm3508_can_opensource) · C · ACTION (Northeastern University, China) · license: Apache-2.0 · last change 2019-08-18
 
 ## What you need
 

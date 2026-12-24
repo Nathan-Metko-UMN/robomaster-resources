@@ -6,7 +6,7 @@
 
 Embedded control base code for the Damiao DM-MC02 (STM32H723) board by GitHub user yssickjgd. It has math, communication, onboard-module, RoboMaster motor and Damiao motor libraries with test routines. It is a board library with examples, not a complete robot program.
 
-[Repository](https://github.com/yssickjgd/damiao_mc02_bsp) · C · license: not stated · last change 2026-08-17
+[Repository](https://github.com/yssickjgd/damiao_mc02_bsp) · C · license: not stated · last change 2026-08-17 · **[Code tour](../code-tours/yssickjgd-damiao-mc02-bsp.md)**
 
 ## What you need
 

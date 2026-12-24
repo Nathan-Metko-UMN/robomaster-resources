@@ -121,7 +121,7 @@
   ],
   "kind": "article",
   "desc": "Written recap and Q&A from a Liaoning regional meetup. Covers PCB design rules and version marking, teaching new members through real board tasks, swappable CAN modules, and agreeing board sizes with the mechanical group.",
-  "team": "TDT (Northeastern University)",
+  "team": "TDT (Northeastern University, China)",
   "season": 2021,
   "lang": "zh",
   "best": true,
@@ -426,6 +426,44 @@
   "orig": "RoboMaster硬件实战：从冒烟故障到稳定运行的硬核调试指南"
  },
  {
+  "id": "7b964e07",
+  "title": "Breakdown of hardware basics handout V0.2.1: 24 V power, STM32 and CAN",
+  "url": "https://blog.csdn.net/weixin_29164185/article/details/165134559",
+  "cat": "electrical/design-skills",
+  "also": [
+   "learning/electrical-courses"
+  ],
+  "kind": "article",
+  "desc": "Article on handout V0.2.1: 24 V input with DC-DC/LDO stages, STM32 minimum system (decoupling, reset/BOOT, crystal), 1 Mbps CAN with termination, motor current and speed loops, and fault finding for power-on shorts, silent CAN and voltage drops.",
+  "lang": "zh",
+  "orig": "RoboMaster硬件基础讲义V0.2.1核心拆解：从电源到CAN总线",
+  "files": [
+   {
+    "name": "Energy flow and information flow guide",
+    "url": "https://blog.csdn.net/weixin_29175469/article/details/165699659"
+   },
+   {
+    "name": "Power system and bus debugging",
+    "url": "https://blog.csdn.net/weixin_29168813/article/details/165305012"
+   },
+   {
+    "name": "Power tree and signal integrity",
+    "url": "https://blog.csdn.net/weixin_30036289/article/details/165724048"
+   }
+  ]
+ },
+ {
+  "id": "cb136db4",
+  "title": "DC-DC converter PCB layout: minimizing the current loops",
+  "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NjIxODM3Mg==&mid=2247486981&idx=1&sn=7c368ec4534d8cba274c87449b004df3&chksm=c3083aeef47fb3f8aabb70e9d3c80bc2ab2fb4048dc59122cff8a0271a592dc6aea1585850c0&scene=178&cur_album_id=1766290515576061954#rd",
+  "cat": "electrical/design-skills",
+  "kind": "article",
+  "desc": "Explains why buck converter layout rules exist: radiation grows with loop area, current and frequency squared. Splits the path into input and output loops to judge which rules matter most when a chip's pinout forces a compromise.",
+  "lang": "zh",
+  "access": "WeChat may ask for browser verification",
+  "orig": "DCDC的Layout终极奥义"
+ },
+ {
   "id": "9142a82f",
   "title": "Debugging a misplaced diode between an optocoupler and an ESC",
   "url": "https://bbs.robomaster.com/article/98",
@@ -462,33 +500,6 @@
   "desc": "Works back from three symptoms: lost drive power, lost sensors and lost communication. Covers supply ripple, MOSFET avalanche rating, CAN eye diagrams, a five-step first power-up, and Keil Pack and USB VID/PID problems.",
   "lang": "zh",
   "orig": "RoboMaster电控硬件调试实战讲义：故障树驱动的嵌入式硬件排障指南"
- },
- {
-  "id": "7b964e07",
-  "title": "Four write-ups of one hardware basics handout: 24 V power, STM32 and CAN",
-  "url": "https://blog.csdn.net/weixin_29164185/article/details/165134559",
-  "cat": "electrical/design-skills",
-  "also": [
-   "learning/electrical-courses"
-  ],
-  "kind": "article",
-  "desc": "Four write-ups by different authors on one hardware handout: 24 V input and DC-DC/LDO stages, STM32 minimum system, 1 Mbps CAN wiring and termination, signal integrity, and multimeter, scope and logic analyzer use.",
-  "lang": "zh",
-  "orig": "RoboMaster硬件基础讲义V0.2.1核心拆解：从电源到CAN总线",
-  "files": [
-   {
-    "name": "Energy flow and information flow guide",
-    "url": "https://blog.csdn.net/weixin_29175469/article/details/165699659"
-   },
-   {
-    "name": "Power system and bus debugging",
-    "url": "https://blog.csdn.net/weixin_29168813/article/details/165305012"
-   },
-   {
-    "name": "Power tree and signal integrity",
-    "url": "https://blog.csdn.net/weixin_30036289/article/details/165724048"
-   }
-  ]
  },
  {
   "id": "0337293d",
@@ -964,6 +975,29 @@
   "orig": "RoboMaster硬件基础讲义V0.2.1：从电源链路到实战排查的系统化设计指南"
  },
  {
+  "id": "8403cdb8",
+  "title": "RoboMaster hardware basics V0.2.1: from power tree to motor drive",
+  "url": "https://blog.csdn.net/weixin_33991418/article/details/93160838",
+  "cat": "electrical/design-skills",
+  "also": [
+   "learning/electrical-courses"
+  ],
+  "kind": "article",
+  "desc": "Beginner lecture notes on power trees and budgets, MOSFET and H-bridge choice, minimal controller boards, CAN and serial topology, termination and ripple. Includes LED, PWM and perfboard soldering exercises, common faults and burned-board case reviews.",
+  "lang": "zh",
+  "orig": "RoboMaster硬件基础讲义V0.2.1：从电源树到电机驱动的实战指南",
+  "files": [
+   {
+    "name": "Hardware notes: power architecture to full-robot testing",
+    "url": "https://blog.csdn.net/weixin_34161083/article/details/93142353"
+   },
+   {
+    "name": "Hardware beginner guide: block diagram to debugging",
+    "url": "https://blog.csdn.net/weixin_34195364/article/details/92501781"
+   }
+  ]
+ },
+ {
   "id": "6d795f9a",
   "title": "RoboMaster hardware basics: motor and ESC matching, power sequencing and CAN wiring",
   "url": "https://blog.csdn.net/weixin_28292761/article/details/172107630",
@@ -1062,29 +1096,6 @@
   "desc": "For first- and second-year students. Covers reset, clock and boot pin pitfalls, SWD ports, power tree planning, encoder and IMU noise-resistant wiring, a bidirectional buck-boost circuit, safety interlocks and field debugging.",
   "lang": "zh",
   "orig": "RoboMaster硬件基础：从STM32最小系统到电源与电机调试实战"
- },
- {
-  "id": "8403cdb8",
-  "title": "RoboMaster hardware basics: three beginner articles on power, CAN and bring-up",
-  "url": "https://blog.csdn.net/weixin_33991418/article/details/93160838",
-  "cat": "electrical/design-skills",
-  "also": [
-   "learning/electrical-courses"
-  ],
-  "kind": "article",
-  "desc": "Primers for new electrical members: power trees and budgets, MOSFET and H-bridge choice, CAN termination, fuses and wiring, PCB layout, staged power-up and fault finding. The three articles overlap.",
-  "lang": "zh",
-  "orig": "RoboMaster硬件基础讲义V0.2.1：从电源树到电机驱动的实战指南",
-  "files": [
-   {
-    "name": "Hardware notes: power architecture to full-robot testing",
-    "url": "https://blog.csdn.net/weixin_34161083/article/details/93142353"
-   },
-   {
-    "name": "Hardware beginner guide: block diagram to debugging",
-    "url": "https://blog.csdn.net/weixin_34195364/article/details/92501781"
-   }
-  ]
  },
  {
   "id": "5944a7f9",
@@ -1234,7 +1245,7 @@
   "url": "https://blog.csdn.net/weixin_29188997/article/details/165230513",
   "cat": "electrical/design-skills",
   "kind": "article",
-  "desc": "Covers schematic and PCB layout in EasyEDA (JLCEDA), power integrity, EMI, impedance, ADC noise and CAN termination, with oscilloscope FFT. A related article covers 12 test tools and an OV9281 camera fault.",
+  "desc": "Covers schematic and PCB layout in EasyEDA (JLCEDA), power integrity, EMI, impedance matching, trace crosstalk, ADC noise and CAN termination. Traces faults with thermal imaging, oscilloscope FFT and S-parameter measurements, using real match failures.",
   "lang": "zh",
   "orig": "RoboMaster硬件实战指南：从嘉立创EDA到信号完整性调试",
   "files": [

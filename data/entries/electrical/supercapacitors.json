@@ -40,7 +40,7 @@
   "url": "https://github.com/hkustenterprize/RM2024-SuperCapacitorController",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "KiCad control and power boards, STM32F334 firmware, a calibration spreadsheet and a report (in GitHub Releases). Builds with arm-none-eabi-gcc and make, flashes over J-Link. HAL-based for porting, but HRTIM and ADC setup must be redone by hand.",
+  "desc": "KiCad control and power boards, STM32F334 firmware, calibration sheet and a 48-page report in Chinese. The English PDFs cover HKUST's 2025 board. Builds with make, flashes over J-Link. Porting needs new HRTIM and ADC setup.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "season": 2024,
   "lang": "zh",
@@ -241,7 +241,7 @@
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
   "desc": "STM32F334 firmware and calibration spreadsheet plus KiCad boards that keep HKUST's RM2024 file names. GKD's own part is the README: power-up order, calibration, power-loop tests, VS Code and Ozone setup, gate-driver waveforms.",
-  "team": "GKD (University of Chinese Academy of Sciences)",
+  "team": "GKD (Southwest University)",
   "season": 2025,
   "lang": "zh",
   "license": "GPL-3.0",
@@ -1176,7 +1176,8 @@
    "electrical/wireless-charging"
   ],
   "kind": "video",
-  "desc": "Talk by an RM AWARD 2025 candidate from HKUST on the team's supercapacitor and wireless charging system. Listed from its title only; the video was not reviewed.",
+  "desc": "25-minute talk by an RM AWARD 2025 candidate from HKUST on its supercapacitor and wireless charging system. Recorded at the RMUC 2025 young engineers conference, posted by RoboMaster's event account in September 2025. No design files are linked.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "season": 2025,
   "lang": "zh"
  },
@@ -2559,7 +2560,7 @@
   "cat": "electrical/supercapacitors",
   "kind": "thread",
   "desc": "Written design guide plus about 40 answered questions: power-path switching, buck and boost stages, capacitor and MOSFET choice, current sensing and overcharge protection. Based on 2018 power rules; its diagrams no longer show.",
-  "team": "TDT (Northeastern University)",
+  "team": "TDT (Northeastern University, China)",
   "season": 2019,
   "lang": "zh",
   "orig": "超级电容哪家强？"
@@ -2665,6 +2666,37 @@
   "orig": "3.2.10 硬件项目规划"
  },
  {
+  "id": "83d52f11",
+  "title": "TI LM51770 bidirectional 4-switch buck-boost controller (78 V)",
+  "url": "https://www.ti.com/product/LM51770",
+  "cat": "electrical/supercapacitors",
+  "kind": "product",
+  "desc": "General TI power IC, not RoboMaster-specific. 3.5-78 V input, 3.3-78 V output, up to 1.8 MHz, with current limiting and CC/CV charging of capacitors. Page has the datasheet, app notes, an evaluation board and a design calculator.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Datasheet (PDF)",
+    "url": "https://www.ti.com/lit/gpn/LM51770"
+   },
+   {
+    "name": "4-switch buck-boost layout app note",
+    "url": "https://www.ti.com/lit/pdf/SLVAFJ3"
+   },
+   {
+    "name": "LM5177 reverse current operation app note",
+    "url": "https://www.ti.com/lit/pdf/SNVAA80"
+   },
+   {
+    "name": "Evaluation board user guide",
+    "url": "https://www.ti.com/lit/pdf/SNVU948"
+   },
+   {
+    "name": "Quickstart calculator",
+    "url": "https://www.ti.com/tool/download/LM51770-QUICKSTART-CALC"
+   }
+  ]
+ },
+ {
   "id": "dd5203c2",
   "title": "Two-board supercapacitor controller with OLED tuning screen",
   "url": "https://github.com/Rodeson/SuperCapControl",
@@ -2745,7 +2777,7 @@
    "rules/referee-system"
   ],
   "kind": "thread",
-  "desc": "Answers a new team's questions on the referee system's CM01 module: it does not charge or discharge the capacitors, so teams must design their own power control board. Links the CM01 user guide and the 2021 build manual.",
+  "desc": "Answers a team's questions on the referee system's CM01 module: it does not control capacitor charging or discharging, so teams must design their own power control board. Links the CM01 user guide and the 2021 robot building specifications manual.",
   "season": 2021,
   "lang": "en",
   "orig": "Setting up the Supercapacitor Management Module CM01 as part of the referree system",
@@ -3070,7 +3102,7 @@
   "cat": "electrical/supercapacitors",
   "kind": "code",
   "desc": "C firmware project with two parts lists and Word notes titled pitfalls and improvements. The repo has no README, schematic or PCB files, so the hardware cannot be rebuilt from it alone.",
-  "team": "GKD (University of Chinese Academy of Sciences)",
+  "team": "GKD (Southwest University)",
   "season": 2024,
   "lang": "zh",
   "minor": true,

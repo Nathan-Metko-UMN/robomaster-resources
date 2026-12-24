@@ -21,7 +21,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [UT Austin RAS rover: ROS 2 mapping with RealSense D435IF and RTAB-Map](https://github.com/ut-ras/rosbot) `EN` | code | Not a RoboMaster robot. ROS 2 Humble RTAB-Map launch files for RGB-D or infrared stereo, with IMU filtering. Includes a long guide to running the camera on Windows through WSL 2. LiDAR and wheel odometry are still on the roadmap. | UT IEEE RAS (University of Texas at Austin) · GPL-3.0 | [GitHub](https://github.com/ut-ras/rosbot/blob/main/docs/d435if_wsl_ros2_setup.md) · [ROS 2 packages](https://github.com/ut-ras/rosbot/tree/main/src) |
+| [UT Austin RAS rover: ROS 2 mapping with RealSense D435IF and RTAB-Map](https://github.com/ut-ras/rosbot) `EN` | code | Not a RoboMaster robot. ROS 2 Humble RTAB-Map launch files for RGB-D or infrared stereo, with IMU filtering. Includes a long guide to running the camera on Windows through WSL 2. LiDAR and wheel odometry are still on the roadmap. | UT IEEE RAS (University of Texas at Austin) · GPL-3.0 | [D435IF on ROS 2 Humble and WSL 2 guide](https://github.com/ut-ras/rosbot/blob/main/docs/d435if_wsl_ros2_setup.md) · [ROS 2 packages](https://github.com/ut-ras/rosbot/tree/main/src) |
 
 ## Team administration
 

@@ -1,12 +1,12 @@
 # Training Video Recording and Editing Guide, Tongji University SuperPower, 2025 Season
 
-<!-- source: https://bbs.robomaster.com/article/110598 -->
+<!-- source: https://bbs.robomaster.com/wiki/2871763/110598 -->
 <!-- section: team-admin/training -->
 <!-- about: Tongji SuperPower's short guide to filming, recording and editing team training lectures, with camera settings, mic setup and Premiere syncing steps. -->
 
 A 5-page internal guide from Tongji University's SuperPower team, dated December 2024 and shared with its 2025 season new-member training material. It tells the media group how to film, record and edit technical lectures for handover and for the team's Bilibili channel.
 
-[Chinese PDF](https://bbs-web-static.robomaster.com/bbs-prod/d08890148ced45a593d4b3c84c91f125/%E5%9F%B9%E8%AE%AD%E5%BD%95%E5%88%B6%26%E5%88%B6%E4%BD%9C%E6%95%99%E7%A8%8B%E4%B8%8E%E8%A7%84%E8%8C%83.pdf) · [Forum post](https://bbs.robomaster.com/article/110598) · 5 pages · SuperPower, Tongji University · 2025
+[Chinese PDF](https://bbs-web-static.robomaster.com/bbs-prod/d08890148ced45a593d4b3c84c91f125/%E5%9F%B9%E8%AE%AD%E5%BD%95%E5%88%B6%26%E5%88%B6%E4%BD%9C%E6%95%99%E7%A8%8B%E4%B8%8E%E8%A7%84%E8%8C%83.pdf) · [Forum post](https://bbs.robomaster.com/wiki/2871763/110598) · 5 pages · SuperPower, Tongji University · 2025
 
 ## Key points
 

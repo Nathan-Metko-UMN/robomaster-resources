@@ -37,4 +37,4 @@ A 15-page mechanical design write-up from June 2025 by team Ambition (Shenyang L
 | 13-14 | Ammo feed path and muzzle speed module placement |
 | 15 | Gimbal feel and links to reference designs |
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-NC-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

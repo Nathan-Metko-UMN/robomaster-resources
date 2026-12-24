@@ -1,12 +1,12 @@
 # Mechanical transmission basics: belts, chains and gears (South China University of Technology)
 
-<!-- source: https://bbs.robomaster.com/article/5848 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/5848 -->
 <!-- section: mechanical/design-skills -->
 <!-- about: Beginner comparison of timing belt, chain and gear drives for RoboMaster robots, with tradeoffs and photos of 2017 hero robots. -->
 
 Illustrated beginner article on belt, chain and gear drives, written by South China University of Technology's team for RoboMaster's official channel. File dated April 2019, but the text seems to be from 2018 and its photos show 2017 hero robots. The hero size limit it cites is from that era.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201904/22/144641zdsq9e82jybezyhl.attach/%E6%8B%B3%E5%A4%B4%E5%A4%A7%E7%9A%84%E7%94%B5%E6%9C%BA%E8%83%BD%E6%8B%89%E5%8A%A8%E5%8D%A1%E8%BD%A6%EF%BC%9F%E4%BD%A0%E5%AF%B9%E6%9C%BA%E6%A2%B0%E4%BC%A0%E5%8A%A8%E7%9A%84%E5%8A%9B%E9%87%8F%E4%B8%80%E6%97%A0%E6%89%80%E7%9F%A5%EF%BC%81.pdf) · [Forum post](https://bbs.robomaster.com/article/5848) · 26 pages · South China Tiger (Huananhu), South China University of Technology
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201904/22/144641zdsq9e82jybezyhl.attach/%E6%8B%B3%E5%A4%B4%E5%A4%A7%E7%9A%84%E7%94%B5%E6%9C%BA%E8%83%BD%E6%8B%89%E5%8A%A8%E5%8D%A1%E8%BD%A6%EF%BC%9F%E4%BD%A0%E5%AF%B9%E6%9C%BA%E6%A2%B0%E4%BC%A0%E5%8A%A8%E7%9A%84%E5%8A%9B%E9%87%8F%E4%B8%80%E6%97%A0%E6%89%80%E7%9F%A5%EF%BC%81.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/5848) · 26 pages · South China Tiger (Huananhu), South China University of Technology
 
 ## Key points
 

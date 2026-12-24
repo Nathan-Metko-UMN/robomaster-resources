@@ -31,4 +31,4 @@ A 4-page design note from the IMCA team at Wuyi University, dated 2026-03-21, on
 | 3 | Milled screw clamp for the DM3507, nut holder, PLA versus TPU |
 | 4 | Bushings that remove joint play, slotted finger shape |
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-NC-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

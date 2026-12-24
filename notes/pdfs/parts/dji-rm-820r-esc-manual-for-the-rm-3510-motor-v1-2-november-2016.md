@@ -1,12 +1,12 @@
 # DJI RM 820R ESC manual for the RM 3510 motor (V1.2, November 2016)
 
-<!-- source: https://bbs.robomaster.com/article/811039 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811039 -->
 <!-- section: parts/escs-boards -->
 <!-- about: DJI manual for the 2016 RM 820R ESC and RM 3510 motor: wiring, calibration, DIP switch IDs, LED codes and CAN frames. -->
 
 DJI's two-page manual for the RM 820R, the FOC ESC paired with the RM 3510 gearmotor for chassis drive. It covers wiring, calibration, DIP switch IDs and the CAN protocol. It dates from November 2016, so check current parts rules before using this ESC in a match.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/decc260c14ef4c25921e88a7e2fee29a1760869175731/RoboMaster%20820R%20%E7%94%B5%E8%B0%83%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/811039) · 2 pages · DJI RoboMaster (manufacturer)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/decc260c14ef4c25921e88a7e2fee29a1760869175731/RoboMaster%20820R%20%E7%94%B5%E8%B0%83%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811039) · 2 pages · DJI RoboMaster (manufacturer)
 
 ## Key points
 

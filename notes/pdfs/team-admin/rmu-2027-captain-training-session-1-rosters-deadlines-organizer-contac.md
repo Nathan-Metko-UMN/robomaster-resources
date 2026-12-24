@@ -1,12 +1,12 @@
 # RMU 2027 Captain Training, Session 1: rosters, deadlines, organizer contacts
 
-<!-- source: https://bbs.robomaster.com/article/2257267 -->
+<!-- source: https://bbs.robomaster.com/wiki/103459077/2257267 -->
 <!-- section: team-admin/training -->
 <!-- about: Official 2027 captain briefing on rosters, awards, review deadlines, referee system loans, organizer platforms and handover. -->
 
 Slide deck from the RoboMaster university competition staff (DJI), November 2026, first session of the 2027 captain training. It explains member identities, awards, certificates, the season timeline, organizer platforms, venue areas and captain handover.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3eb68acf492e4a9784041d5c89ee6f831795164148550/RMU%202027%20%E9%98%9F%E9%95%BF%E5%9F%B9%E8%AE%AD%E8%AE%A1%E5%88%92%EF%BC%88%E7%AC%AC%E4%B8%80%E6%9C%9F%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/2257267) · 24 pages · 2027
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3eb68acf492e4a9784041d5c89ee6f831795164148550/RMU%202027%20%E9%98%9F%E9%95%BF%E5%9F%B9%E8%AE%AD%E8%AE%A1%E5%88%92%EF%BC%88%E7%AC%AC%E4%B8%80%E6%9C%9F%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/103459077/2257267) · 24 pages · 2027
 
 ## Key points
 

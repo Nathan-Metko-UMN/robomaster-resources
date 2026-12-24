@@ -163,7 +163,7 @@
   ],
   "kind": "code",
   "desc": "LiDAR-inertial odometry front end plus a factor-graph back end that fuses prior-map registration and UWB. Can start while moving and recover a lost position. Uses about 15% of one CPU core in normal tracking, more during recovery.",
-  "team": "TDT (Northeastern University)",
+  "team": "TDT (Northeastern University, China)",
   "season": 2026,
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
@@ -223,8 +223,9 @@
   "url": "https://tobrightmoon.github.io/2026/12/12/fast-lio/01.%20%E7%94%A8%E8%BD%AE%E9%80%9F%E9%87%8C%E7%A8%8B%E8%AE%A1%E5%A2%9E%E5%BC%BA%20Fast-LIO%EF%BC%9A%E9%80%80%E5%8C%96%E6%A3%80%E9%AA%8C%E3%80%81%E9%80%9F%E5%BA%A6%E8%9E%8D%E5%90%88%E4%B8%8E%E4%BD%8D%E5%A7%BF%E8%BD%AF%E7%BA%A6%E6%9D%9F/",
   "cat": "autonomy/localization-mapping",
   "kind": "article",
-  "desc": "General robotics post, useful for sentries. Limits lidar odometry drift by detecting poor geometry, gating wheel speed updates and adding a relative pose constraint. The blog also covers FAST-LIO2, Nav2 AMCL and EKF.",
+  "desc": "Adds wheel speed to FAST-LIO in three steps: lidar degeneracy check, chi-square gated speed updates, relative pose constraint. Author reports losses falling from about 2 a day to 1 a week, then almost none. Formulas, no code. General robotics.",
   "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
   "orig": "用轮速里程计增强 Fast-LIO：退化检验、速度融合与位姿软约束",
   "files": [
    {
@@ -740,6 +741,29 @@
   ]
  },
  {
+  "id": "faaba105",
+  "title": "LI-Init: LiDAR to IMU time offset and extrinsic calibration",
+  "url": "https://github.com/hku-mars/LiDAR_IMU_Init",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "Calibrates time offset, mounting transform, gravity and IMU bias without a target or starting guess, then switches into FAST-LIO. Supports Livox Avia and Mid-360 plus spinning LiDARs. ROS 1, with a Docker option.",
+  "lang": "en",
+  "license": "GPL-2.0",
+  "files": [
+   {
+    "name": "Docker guide",
+    "url": "https://github.com/hku-mars/LiDAR_IMU_Init/blob/main/docker/docker_start.md"
+   },
+   {
+    "name": "Test bags (Google Drive)",
+    "url": "https://drive.google.com/drive/folders/1PVbJ7Tj5FOFE0pkVJ_k3_ata-5j9UwR3?usp=sharing"
+   }
+  ]
+ },
+ {
   "id": "b9b88f9f",
   "title": "LiDAR and camera localization lectures from Critical HIT (HIT Shenzhen)",
   "url": "https://www.bilibili.com/video/BV1Nv411C7Qw",
@@ -826,6 +850,28 @@
   "season": 2025,
   "lang": "zh",
   "orig": "2.2 里程计系统设计"
+ },
+ {
+  "id": "e058a0a1",
+  "title": "Point-LIO: LiDAR-inertial odometry that survives IMU saturation and vibration",
+  "url": "https://github.com/hku-mars/Point-LIO",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "papers/navigation"
+  ],
+  "kind": "code",
+  "desc": "General SLAM code and paper, not RoboMaster-specific. Processes each LiDAR point at its own timestamp for 4-8 kHz odometry with no motion distortion. Tested at 75 rad/s. ROS 1 Noetic; supports Livox, Velodyne and Ouster.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Paper (Advanced Intelligent Systems)",
+    "url": "https://onlinelibrary.wiley.com/doi/epdf/10.1002/aisy.202200459"
+   },
+   {
+    "name": "Video",
+    "url": "https://youtu.be/oS83xUs42Uw"
+   }
+  ]
  },
  {
   "id": "f48f9b91",

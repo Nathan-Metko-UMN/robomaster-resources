@@ -1,12 +1,12 @@
 # DJI RoboMaster VT01 Camera Video Link Module User Manual (V1.0, Feb 2018)
 
-<!-- source: https://bbs.robomaster.com/article/817329 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/817329 -->
 <!-- section: parts/referee-parts -->
 <!-- about: Official 2018 manual for the VT01 referee system video link: mounting, pairing, indicator lights and specifications. -->
 
 DJI's official manual for the VT01 referee system camera and video link set: a transmitter on the robot and an HDMI receiver on the operator side. It is version 1.0 from February 2018, so check the current season's rules and manuals before relying on it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8e802a332358470ebd12a01b092ea52a1762411363042/RoboMaster%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%9B%B8%E6%9C%BA%E5%9B%BE%E4%BC%A0%E6%A8%A1%E5%9D%97VT01%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/817329) · 9 pages · DJI RoboMaster (official) · 2018
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8e802a332358470ebd12a01b092ea52a1762411363042/RoboMaster%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%9B%B8%E6%9C%BA%E5%9B%BE%E4%BC%A0%E6%A8%A1%E5%9D%97VT01%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/817329) · 9 pages · DJI RoboMaster (official) · 2018
 
 ## Key points
 

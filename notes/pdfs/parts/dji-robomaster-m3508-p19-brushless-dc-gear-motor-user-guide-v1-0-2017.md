@@ -1,12 +1,12 @@
 # DJI RoboMaster M3508 P19 Brushless DC Gear Motor User Guide V1.0 (2017)
 
-<!-- source: https://bbs.robomaster.com/article/809954 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809954 -->
 <!-- section: parts/motors -->
 <!-- about: Official DJI manual for the M3508 gear motor, with an English section covering wiring, mounting dimensions, load curves and motor constants. -->
 
 DJI's official manual for the M3508 gear motor, dated August 2017 (V1.0). It is trilingual, and pages 2-7 are already in English, so no translation is needed. It covers wiring, mounting dimensions, load curves and motor constants.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1197bf4e49044f459f76cd672aab81811760804500171/RoboMaster%20M3508%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E5%87%8F%E9%80%9F%E7%94%B5%E6%9C%BA%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8EV1.0%EF%BC%88%E4%B8%AD%E8%8B%B1%E6%97%A5%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/809954) · 21 pages · DJI RoboMaster (manufacturer)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1197bf4e49044f459f76cd672aab81811760804500171/RoboMaster%20M3508%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E5%87%8F%E9%80%9F%E7%94%B5%E6%9C%BA%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8EV1.0%EF%BC%88%E4%B8%AD%E8%8B%B1%E6%97%A5%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809954) · 21 pages · DJI RoboMaster (manufacturer)
 
 ## Key points
 

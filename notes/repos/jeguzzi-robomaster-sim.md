@@ -6,7 +6,7 @@
 
 Emulates the S1 and EP firmware and remote API, so DJI's Python SDK controls simulated robots like real ones. Supports CoppeliaSim 4.0 to 4.10, with prebuilt plugins to download. Adds a Lua API, a distance sensor model and a dummy-physics test tool.
 
-[Repository](https://github.com/jeguzzi/robomaster_sim) · C++ · license: MIT · last change 2026-03-11
+[Repository](https://github.com/jeguzzi/robomaster_sim) · C++ · license: MIT · last change 2026-03-11 · **[Code tour](../code-tours/jeguzzi-robomaster-sim.md)**
 
 ## Known problems and fixes
 

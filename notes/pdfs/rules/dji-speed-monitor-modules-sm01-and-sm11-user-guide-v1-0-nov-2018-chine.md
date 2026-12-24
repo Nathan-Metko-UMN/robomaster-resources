@@ -1,12 +1,12 @@
 # DJI Speed Monitor Modules SM01 and SM11 user guide, v1.0 (Nov 2018, Chinese and English)
 
-<!-- source: https://bbs.robomaster.com/article/811827 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811827 -->
 <!-- section: rules/referee-system -->
 <!-- about: DJI manual for the SM01 and SM11 speed monitor modules: dimensions, barrel fit, wiring, LED fault codes, calibration and specs, with full English text. -->
 
 DJI's official manual for the referee system modules that clamp on the barrel and measure muzzle speed and fire rate. It has a full English half. It dates from November 2018 and points to the 2019 referee system manual, so check current rules and hardware before relying on it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/59b247b53bf748ecb642a61fb750be341758942137649/RoboMaster%20%E6%B5%8B%E9%80%9F%E6%A8%A1%E5%9D%97%20SM01&SM11%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6-CN&EN.pdf) · [Forum post](https://bbs.robomaster.com/article/811827) · 17 pages · DJI RoboMaster (official) · 2019
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/59b247b53bf748ecb642a61fb750be341758942137649/RoboMaster%20%E6%B5%8B%E9%80%9F%E6%A8%A1%E5%9D%97%20SM01&SM11%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6-CN&EN.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811827) · 17 pages · DJI RoboMaster (official) · 2019
 
 ## Key points
 

@@ -1,12 +1,12 @@
 # RMUL 2026 Shandong Station Participant Manual V2.0 (RoboMaster Organizing Committee)
 
-<!-- source: https://bbs.robomaster.com/article/809872 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809872 -->
 <!-- section: rules/rmul -->
 <!-- about: Handbook for the RMUL 2026 Shandong stop: team lists, group and knockout format, tiebreaks, awards, schedule and venue. -->
 
 Event handbook for the Shandong stop of the 2026 University League, held 19-22 March 2026 at Qilu University of Technology in Jinan. It covers teams, draw, format, tiebreaks, awards, schedule and venue. It is not the game rulebook, and the event is over.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e8b0049be10a45b68408077f227bad591772621782400/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%EF%BC%88%E5%B1%B1%E4%B8%9C%E7%AB%99%EF%BC%89%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.0.pdf) · [Forum post](https://bbs.robomaster.com/article/809872) · 29 pages · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e8b0049be10a45b68408077f227bad591772621782400/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%EF%BC%88%E5%B1%B1%E4%B8%9C%E7%AB%99%EF%BC%89%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.0.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809872) · 29 pages · 2026
 
 ## Key points
 

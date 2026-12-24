@@ -5,6 +5,7 @@
 
 ## Balancing robot control
 
+- [Balance-Model-2026: wheel-legged robot dynamics and LQR gains in MATLAB (HKU Astar, 2026)](hkuastar-balance-model-2026.md): MATLAB scripts from HKU Astar that model a wheel-legged robot, solve its balance angles and print LQR gains as C arrays, with optional fits over leg length.
 - [PinyCore: firmware for wheel-legged infantry, SCNU-PIONEER code, RMUC 2026](minhyuin-2026rmuc-zzwheellegged-no1-infantry.md): C++ and FreeRTOS firmware for a two-board wheel-legged infantry (RMUC 2026): balancing chassis, gimbal, shooter, auto-aim link, referee data and operator UI.
 - [Purdue wlb: wheel-legged balancing infantry firmware, BoilerBots, season 2025](purduerm-wlb.md): C firmware for Purdue's wheel-legged balancing infantry: LQR balance, five-bar leg control, gimbal, shooter, referee system and a two-board CAN link.
 - [Reborn (USTB) RM2024 wheel-legged infantry: balancing chassis firmware and LQR model](jerrygong0911-rm2024-reborn-legwheel-chassis.md): STM32F446 firmware and MATLAB LQR model for Reborn's RM2024 wheel-legged infantry chassis, with balancing, yaw follow, speed fusion and jumping.
@@ -13,6 +14,7 @@
 ## Chassis and power control
 
 - [26_Hero_Chassis: RoboMaster 2026 hero chassis board firmware, STM32H723 (team unknown)](tummmmmmy-26-hero-chassis.md): STM32H723 FreeRTOS firmware for a 2026 hero chassis: mecanum drive, power limiting, supercapacitor control and pneumatic step climbing; all rights reserved.
+- [Chassis: STM32F405 firmware for a four-wheel omni wheel chassis (team unknown)](destine16-chassis.md): STM32F405 firmware that drives a four omni wheel M3508 chassis by remote, streams wheel and IMU data over USB, and includes Python tuning tools.
 - [Omni-wheel test car: C-board chassis firmware with measured feedforward (season 2027)](stupid-lemon-2026-omni-wheel-test-car.md): STM32F407 C-board firmware for a four-wheel X-layout omni chassis with measured friction and inertia feedforward, plus Python tools for wheel identification and power calibration.
 - [RM-Tihu-Sentinel: sentry swerve chassis firmware, Tihu (Pelican), 2027 season](kanyuuuu-rm-tihu-sentinel.md): STM32F407 FreeRTOS firmware in C++20 for a 2027 sentry swerve chassis, with odometry, slip detection, drive power limiting, and separate gimbal and shooter test apps.
 - [RM2024-PowerModule: chassis power limiting code, ENTERPRIZE (HKUST), season 2024](hkustenterprize-rm2024-powermodule.md): C++ chassis power limiting for mecanum, omni, swerve and wheel-legged robots, with online motor loss fitting and supercapacitor energy control.
@@ -27,11 +29,17 @@
 
 ## Motor, sensor and remote drivers
 
+- [damiao_mc02_bsp: DM-MC02 (STM32H7) board support package, drivers and examples](yssickjgd-damiao-mc02-bsp.md): STM32H7 board support package for the Damiao DM-MC02 with drivers, filters, DJI and Damiao motor classes, a full test, an empty starter project and a gyro mouse demo.
+- [DJIMotorCtrlESP: ESP32 driver for DJI M3508, M2006 and GM6020 motors (HXC, CQUPT)](cqupthxc-djimotorctrlesp.md): ESP32 Arduino library that controls DJI M3508, M2006 and GM6020 motors over CAN with position and speed PID, from team HXC.
 - [DM_Control_Python: Python library to drive Damiao motors from a computer over serial](cmjang-dm-control-python.md): Single-file Python library that controls Damiao motors from a computer over a serial port, with four control modes, register access and a two-motor test script.
 - [IMU: raw BMI088 and IST8310 reading on an STM32F407, by Yujie Zang (November 2024)](zangyujie2004-imu.md): STM32F407 HAL demo that polls the BMI088 accelerometer and gyro over SPI and the IST8310 magnetometer over I2C, storing scaled values with no fusion or output.
+- [rm_motors_can: SocketCAN driver for GM6020, M3508 and M2006 motors in Rust, C and C++](mjforan-rm-motors-can.md): Rust library with C and C++ bindings that commands GM6020, M3508 and M2006 motors and reads their feedback from a Linux computer over SocketCAN.
+- [rm_motors_ros: ros2_control driver for GM6020, M3508 and M2006 motors over CAN](mjforan-rm-motors-ros.md): ROS 2 `ros2_control` plugin that drives GM6020, M3508 and M2006 motors over Linux SocketCAN, with a one-motor GM6020 demo and a simulation mode.
 - [RoboMaster Development Board Examples: seven STM32F427 peripheral demos (DJI, 2018)](robomaster-developmentboard-examples.md): Seven small official STM32F427 demos: IMU, PWM, remote receiver, OLED, SD card, USB virtual serial port and UWB over CAN, each a separate Keil project.
 - [underlying_driver: C++ CAN motor drivers for the RoboMaster Type C board, 2024](tessia-gabriel-underlying-driver.md): C++ CAN motor drivers for DJI, DAMIAO, LK and Haitai motors on the Type C board, with one shared base class, a PID class and test tasks.
+- [unitree_actuator_sdk: Unitree SDK to drive GO-M8010-6, A1 and B1 motors over serial](unitreerobotics-unitree-actuator-sdk.md): Unitree's Linux SDK for driving GO-M8010-6, A1 and B1 motors over a serial port, with C++ and Python examples, packet layouts and motor ID tools.
 - [venom_serial_driver: ROS 2 to DJI C board serial bridge (Venom-Algorithm, 2026)](venom-algorithm-venom-serial-driver.md): ROS 2 Humble Python driver that sends chassis and auto-aim commands to a DJI C board over serial and publishes robot and game status.
+- [XRobot BMI088: LibXR driver for the Bosch BMI088 IMU with heater and gyro calibration](xrobot-org-bmi088.md): Single-header C++ LibXR driver for the Bosch BMI088 IMU over SPI, with timestamped gyro and accelerometer Topics, PID heater control and shell-based gyro calibration.
 
 ## Engineer arm control
 
@@ -48,7 +56,9 @@
 
 - [CAT_BSP (H7_BSP): STM32H7 FreeRTOS firmware base for the Damiao DM-MC02 board](mermaidfar-h7-bsp.md): STM32H723 FreeRTOS firmware base for the Damiao DM-MC02 board with CAN, IMU, health monitoring and DJI, Damiao and QD4310 motor drivers; the robot control task is left empty.
 - [H7-Framework: STM32H723 robot control framework with a catapult hero app (2026)](ckq1115-h7-framework.md): STM32H723 FreeRTOS framework in C with CAN device tables, pub/sub topics, IMU filters, swerve math and power limiting; the catapult hero and sentry apps are unfinished.
+- [Horizon Control Framework: multi-robot STM32 firmware, Horizon (NCST), season not stated](ncst-horizon-rm-horizon-control-framework.md): STM32 F407 and H723 firmware with shared drivers and separate apps for a catapult hero, mecanum, omni and wheel-legged infantry, and a dart launcher.
 - [librm: C++17 driver and control library for STM32 and Linux, IRobot (Xidian), 2026](xdu-irobot-librm.md): C++17 library from Xidian's IRobot team with CAN, serial, motor, IMU and referee drivers plus chassis math and power limiting for STM32 and Linux.
+- [LibXR: C++20 hardware and OS abstraction library, WEILAI (Qingdao University)](xrobot-org-libxr.md): C++20 library that lets the same embedded code run on STM32, CH32, ESP32, HPMicro, MSPM0, Linux and Webots, with common driver, thread, timer and messaging classes.
 - [Mambo: Zephyr RTOS motor, chassis and IMU module for RoboMaster boards](ttwards-mambo.md): Zephyr RTOS module with motor, chassis, IMU and communication drivers, samples and simulator tests for RoboMaster boards A and C and the Damiao DM MC02.
 - [Proteus: shared STM32F407 Type C firmware for Artemis (University of Alberta) robots, 2026](uarm-artemis-official-proteus.md): Shared C++ FreeRTOS firmware for the Type C board that runs Artemis hero, infantry and sentry robots, with per-robot config headers and PC unit tests.
 - [rm_controllers: ROS 1 ros_control controllers for RoboMaster robots (rm-controls)](rm-controls-rm-controllers.md): ROS 1 ros_control plugins in C++ for RoboMaster chassis (omni, mecanum, swerve, balancing, wheel-legged), gimbal with trajectory solvers, and shooter.
@@ -59,6 +69,7 @@
 ## Gimbal and shooter control
 
 - [gimbal-tool-suite: gimbal dynamics identification and feedforward, IRobot (Xidian), 2026](xdu-irobot-gimbal-tool-suite.md): Python and C++ tools that log yaw-pitch gimbal motion, fit 9 inertia, mass-offset and friction parameters, and compute feedforward torque on an STM32.
+- [Gimbal: two-axis gimbal control module for LibXR, WEILAI (Qingdao University)](qdu-robomaster-gimbal.md): Single-header LibXR module that controls a pitch and yaw gimbal with IMU angle and rate loops, torque output, feedforward, gravity compensation and patrol mode.
 - [Mid_Infantry: infantry gimbal and shooter board firmware (STM32F407), RM2026](actorthinker-mid-infantry.md): STM32F407 gimbal-board firmware for a two-board RM2026 infantry: IMU attitude, yaw/pitch control, shooter with jam reversal and heat limit, USB vision link and CAN link to the chassis.
 - [YAW_Auto_Controller: gimbal yaw LQR + ESO torque controller (NJUST, 2026)](lamdaday-yaw-auto-controller.md): Standalone C yaw torque controller for auto-aim with LQR, feedforward and a disturbance observer (ESO), plus a MATLAB gain script, from NJUST's 2026 infantry.
 
@@ -88,12 +99,14 @@
 - [Meta-ROS: ROS 2 control stack for hero, sentry, infantry and engineer, Team Meta](meta-team-meta-ros.md): ROS 2 robot control code from Team Meta with ros2_control chassis, gimbal and shooter controllers, a hero launch file, Gazebo simulation, and an older topic-based stack for other robots.
 - [NYU Spectre: STM32H7 firmware that configures itself per robot (Ultraviolet, 2026)](wafleem-nyu-ultraviolet-controls-spectre-mirror-runtimeconfigs.md): FreeRTOS firmware for a custom STM32H743 board that loads hero or infantry motor, PID, shooter and power settings from the referee system's robot ID.
 - [nyush_rm_control: infantry, hero and sentry firmware, NYUSH Robotics Club, 2026](alanzhu2006-nyush-rm-control.md): STM32F407 FreeRTOS firmware for infantry, hero and sentry from NYU Shanghai, with a two-module swerve sentry chassis, USB velocity input and English setup guides.
+- [Origin 2026 sentry firmware: swerve chassis board and gimbal board (ECUST)](shiki0311-origin-2026-autosentry-control.md): Two-board STM32F407 firmware in C for Origin's season 2026 sentry: swerve chassis with power limiting and speed estimation, plus a two-stage yaw gimbal.
 - [QKRT qkrt-mcb: infantry, hero and sentry firmware on Taproot, 2026 season](qkrt-rm-qkrt-mcb.md): QKRT's 2026 Type C board firmware for infantry, hero and sentry, built on Taproot, with gimbal-relative chassis drive and navigation input from an onboard computer.
 - [reATRM: ROS 2 robot control on RMCS, JinGang (Hebei Normal University), 2026](jingangrobo-reatrm.md): ROS 2 C++ control stack based on RMCS that runs infantry, sentry and hero gimbal, chassis, shooter and referee UI at 1 kHz on the onboard computer.
 - [RM2025 hero robot firmware: STM32 gimbal board and HPM6750 swerve chassis board (2025)](starliliko-rm2025-hero-robot.md): RM2025 hero firmware: an STM32F407 C board runs operator input, gimbal and shooter, and an HPM6750 runs an 8-motor swerve chassis with power limiting and a supercapacitor link.
-- [RM2026 hero gimbal board firmware for DM-MC02, Fuzhou Wetland (Fuzhou University)](qianmonai-rm2026-hero-up-board-code.md): STM32H723 FreeRTOS firmware for a 2026 hero gimbal board: dual-yaw Damiao gimbal, M3508 friction wheels, video link remote, USB vision and a CAN link to the chassis board.
+- [RM2026 hero gimbal board firmware for DM-MC02, FZSD (Fuzhou University)](qianmonai-rm2026-hero-up-board-code.md): STM32H723 FreeRTOS firmware for a 2026 hero gimbal board: dual-yaw Damiao gimbal, M3508 friction wheels, video link remote, USB vision and a CAN link to the chassis board.
 - [RM2026: STM32 firmware for infantry, hero, drone and dart, 2026 season, team not known](kunkunwei-rm2026.md): STM32 FreeRTOS projects for a wheel-legged infantry, two heroes, a drone gimbal and a dart, with MATLAB wheel-leg simulations and motor PC tools.
 - [RM25_firmware: STM32H7 firmware for four robot types, UBC PacificSpirit, 2026](wele0612-rm25-firmware.md): C firmware from UBC PacificSpirit for STM32H7 gimbal and chassis boards, covering hero, sentry, omni wheel infantry and a balancing infantry whose legs are disabled.
+- [RMPP: C++ robot firmware for sentries, a wheel-legged robot and a target car (NJUPT)](njupt-robomasters-rmpp.md): C++ firmware from NJUPT for STM32F407 and STM32H7 boards, with apps for two sentries, a wheel-legged robot and a target car over shared control libraries.
 - [RP_HERO: two-board mecanum hero firmware, RobotPilots (Shenzhen University), RM2023](williamgwok-rp-hero.md): Two-board STM32F4 firmware for RobotPilots' RM2023 mecanum hero: chassis, gimbal and shooter control, referee data relay, operator UI, and a practice outpost prop.
 - [sentry26: two-board STM32F407 sentry firmware, HAL and FreeRTOS (team unknown, 2026)](da-zhexue-sentry26.md): 2026 sentry firmware in C for two STM32F407 boards: omni wheel chassis with large yaw axis, and small gimbal with shooter. Power limiting is disabled.
 - [Swerve-drive infantry firmware for four boards, South China Tiger (SCUT), RM2021](scutrobotlab-rm2010-agvinfantry.md): Code tour of the RM2021 swerve infantry firmware from South China Tiger: gimbal, wheel and power, steering, and servo boards, with CAN IDs, tasks, gains and porting notes.
@@ -112,7 +125,10 @@
 
 ## Embedded dev tools
 
+- [Controlry: GM6020 motor control trainer with Unity simulator, DreamChaser (BIT)](santerc-controlry.md): Windows motor control trainer: a Unity GM6020 simulator linked by TCP or UART, plus a C++ backend with a speed PID and a live tuning window.
+- [HAJIMI: browser IDE to build, flash and debug Zephyr firmware on RoboMaster boards](captainkaz-hajimi.md): Browser-based IDE that builds, flashes and debugs Mambo and Zephyr firmware on RoboMaster boards A and C and the dm_mc02, with tools for AI agents.
 - [RP_Log / TF_Log: robot-side UART logger and SD card recorder, SZU RobotPilots, 2026](20141228-ec-rp-log.md): C log library that queues robot messages and sends them over UART to an STM32F103 board that records them on a microSD card.
+- [Tuning Studio: read, watch and tune running firmware over SWD (Rust CLI and VS Code)](hxyulin-tuning-studio.md): Rust command-line tool, VS Code extension and firmware crate to read, plot and tune variables of a running microcontroller by name over SWD, on macOS or Linux.
 
 ## Embedded tutorials
 

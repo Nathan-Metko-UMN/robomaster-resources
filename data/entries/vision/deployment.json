@@ -463,6 +463,15 @@
   "lang": "en"
  },
  {
+  "id": "ed2e0aea",
+  "title": "Install PyTorch on Jetson Nano (Q-engineering guide)",
+  "url": "https://qengineering.eu/install-pytorch-on-jetson-nano.html",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Third-party guide to installing PyTorch on a Jetson Nano, linked from McMaster's TX2 setup page. The same site has Jetson Nano guides for OpenCV, ncnn and TensorFlow. Not RoboMaster-specific.",
+  "lang": "en"
+ },
+ {
   "id": "6a69d500",
   "title": "Jetson NX Ubuntu 18.04 setup for RoboMaster vision",
   "url": "https://blog.csdn.net/qq_68271367/article/details/126475605",
@@ -499,7 +508,7 @@
   ],
   "kind": "wiki",
   "desc": "Shows how to set up a Jetson TX2 from Windows using WSL2, SDK Manager and usbipd, then install ONNX Runtime 1.10, PyTorch 1.10 and TorchVision 0.11 on Ubuntu 18.04. Also has a short YOLO primer and an ONNX export command.",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "lang": "en",
   "files": [
    {
@@ -527,7 +536,7 @@
   "cat": "vision/deployment",
   "kind": "code",
   "desc": "YOLOv7 fork with a CUDA fix, custom training configs, and camera scripts with a Kalman filter. README covers Windows and Conda setup, dataset split and training commands. Uploaded weights have YOLOv5-style file names (v5n, v5_s).",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "lang": "en",
   "license": "GPL-3.0",
   "orig": "cv-yolov7",
@@ -685,6 +694,29 @@
   "orig": "RoboMaster嵌入式视觉系统：ONNX+TensorRT实时推理与EKF闭环控制"
  },
  {
+  "id": "abf0c1c7",
+  "title": "OpenVINO Notebooks: official Jupyter tutorials",
+  "url": "https://github.com/openvinotoolkit/openvino_notebooks",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "course",
+  "desc": "Runnable notebooks from OpenVINO basics to model optimization, with install guides for Windows, Ubuntu and macOS. Some run free in Binder or Colab. The main branch targets OpenVINO 2026.5.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Notebook browser",
+    "url": "https://openvinotoolkit.github.io/openvino_notebooks/"
+   },
+   {
+    "name": "YOLO26 optimization notebook",
+    "url": "https://github.com/openvinotoolkit/openvino_notebooks/tree/latest/notebooks/yolov26-optimization"
+   }
+  ]
+ },
+ {
   "id": "9bd44961",
   "title": "Porting an energy rune detector from Jetson Orin NX to RDK X5",
   "url": "https://blog.csdn.net/weixin_29047545/article/details/158754573",
@@ -696,6 +728,46 @@
   "desc": "Moves a power rune model from TensorRT to the Horizon toolchain on RDK X5. Covers quantization, operator support, memory copies, multithreaded inference and BPU overclocking, then compares latency, stability, efficiency and accuracy.",
   "lang": "zh",
   "orig": "从Jetson到RDK X5：能量机关识别方案迁移全记录（含性能对比）"
+ },
+ {
+  "id": "a5548ae0",
+  "title": "RKNN Model Zoo: deployment examples for Rockchip NPUs",
+  "url": "https://github.com/airockchip/rknn_model_zoo",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Rockchip examples for converting YOLOv5 through YOLO26 and other models to RKNN and running them from Python or C. Has an FPS table for RK3588, RK3576, RK3568 and other chips. Conversion needs RKNN-Toolkit2.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/airockchip/rknn_model_zoo/blob/main/README.md"
+   },
+   {
+    "name": "RKNN-Toolkit2 docs",
+    "url": "https://github.com/airockchip/rknn-toolkit2/tree/master/doc"
+   }
+  ]
+ },
+ {
+  "id": "f7b1a73e",
+  "title": "RKNN-Toolkit2: run models on Rockchip NPUs such as the RK3588",
+  "url": "https://github.com/airockchip/rknn-toolkit2",
+  "cat": "vision/deployment",
+  "kind": "tool",
+  "desc": "Rockchip's official SDK. Converts trained models to RKNN on a PC, then runs them on the board through C or Python APIs. Covers RK3588, RK3576, RK3566/3568 and others. Version 2.5.0 supports Python 3.6 to 3.12.",
+  "lang": "both",
+  "files": [
+   {
+    "name": "Model zoo with examples",
+    "url": "https://github.com/airockchip/rknn_model_zoo"
+   },
+   {
+    "name": "Full SDK download",
+    "url": "https://console.zbox.filez.com/l/I00fc3",
+    "code": "rknn"
+   }
+  ]
  },
  {
   "id": "db0071f4",
@@ -844,6 +916,19 @@
   "orig": "AMD不语，只是一味faker我的yolo"
  },
  {
+  "id": "561e0d64",
+  "title": "Setting up Qt5 and OpenCV 3.4.5 on the DJI Manifold 2-G",
+  "url": "https://blog.csdn.net/xiaowuhaolihai/article/details/121906147",
+  "cat": "vision/deployment",
+  "also": [
+   "parts/compute"
+  ],
+  "kind": "article",
+  "desc": "Environment setup log for the Manifold 2-G onboard computer: changing package sources, installing and configuring Qt5, a full OpenCV 3.4.5 install, and a V4L2 driver update, with common beginner mistakes noted.",
+  "lang": "zh",
+  "orig": "ROBOMASTER之妙算2-G 配置QT5＋opencv"
+ },
+ {
   "id": "2899a158",
   "title": "Starting vision nodes at boot on Ubuntu and Jetson with systemd and udev",
   "url": "https://blog.csdn.net/weixin_32349093/article/details/167889087",
@@ -902,6 +987,22 @@
    {
     "name": "Code: tensorrt-cpp-api",
     "url": "https://github.com/cyrusbehr/tensorrt-cpp-api"
+   }
+  ]
+ },
+ {
+  "id": "7b70636f",
+  "title": "TensorRT-YOLO project site with throughput benchmarks",
+  "url": "https://trtyolo.laugh12321.cn",
+  "cat": "vision/deployment",
+  "kind": "website",
+  "desc": "Bilingual site for a C++ and Python YOLO inference toolkit using CUDA and TensorRT. Its own YOLO11n test on an RTX 4090 lists 1160 QPS, against 664 for Ultralytics on TensorRT. Also promotes a separate Pro edition.",
+  "lang": "both",
+  "orig": "TensorRT-YOLO: Easier & Faster YOLO Deployment Toolkit for NVIDIA",
+  "files": [
+   {
+    "name": "GitHub repository",
+    "url": "https://github.com/laugh12321/TensorRT-YOLO"
    }
   ]
  },
@@ -967,7 +1068,7 @@
   "url": "https://blog.csdn.net/xgboost6farmer/article/details/155045783",
   "cat": "vision/deployment",
   "kind": "article",
-  "desc": "Trains an 8.85M-parameter YOLOv3-tiny on a 2 GB MX150 using a trimmed dataset, lower resolution, gradient checkpointing and mixed precision. Reports 30 epochs in 3 minutes and 45 FPS at 640x360 with mAP@0.5 of 0.72.",
+  "desc": "Trains an 8.85M-parameter YOLOv3-tiny on a 2 GB MX150 using a trimmed dataset, lower resolution, gradient checkpointing and mixed precision. Reports 30 epochs in 3 minutes at mAP 0.634; deployed, 45 FPS at 640x360 and mAP@0.5 of 0.72.",
   "lang": "zh",
   "orig": "用Yolov3-tiny在低配笔记本上训练RoboMaster目标检测模型（附完整代码）"
  },
@@ -1117,6 +1218,42 @@
   "desc": "Walks through a watchdog.sh script for Ubuntu 16.04 that monitors a named process, such as the vision main program, and restarts it if it is killed. Also deals with starting it at boot.",
   "lang": "zh",
   "orig": "RoboMaster机甲大师——视觉组——ubuntu开机自启动脚本分析"
+ },
+ {
+  "id": "5cdd032d",
+  "title": "Ultralytics guide: export YOLO models to Intel OpenVINO",
+  "url": "https://docs.ultralytics.com/integrations/openvino/",
+  "cat": "vision/deployment",
+  "kind": "manual",
+  "desc": "Export commands, FP16 and INT8 settings, running on Intel CPU, integrated GPU or NPU, and sample code without the Ultralytics package. Includes YOLO26 speed tables for three Intel Core Ultra chips.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Latency vs throughput guide",
+    "url": "https://docs.ultralytics.com/guides/optimizing-openvino-latency-vs-throughput-modes/"
+   }
+  ]
+ },
+ {
+  "id": "60d0b7ca",
+  "title": "Ultralytics guide: export YOLO models to NVIDIA TensorRT",
+  "url": "https://docs.ultralytics.com/integrations/tensorrt/",
+  "cat": "vision/deployment",
+  "kind": "manual",
+  "desc": "Export commands, FP16 versus INT8 trade-offs, calibration data, dynamic shapes and common errors. Shows how to strip the metadata header so an .engine file loads in your own TensorRT code.",
+  "lang": "en"
+ },
+ {
+  "id": "4b738c99",
+  "title": "Ultralytics guide: set up YOLO on NVIDIA Jetson",
+  "url": "https://docs.ultralytics.com/guides/nvidia-jetson/",
+  "cat": "vision/deployment",
+  "also": [
+   "parts/compute"
+  ],
+  "kind": "manual",
+  "desc": "Flashing JetPack, Docker images, native installs for JetPack 7.2, 6.1 and 5.1.2, TensorRT export and power settings. Compares Jetson boards and lists YOLO26 speeds on Orin Nano Super, Orin NX, AGX Orin and Thor.",
+  "lang": "en"
  },
  {
   "id": "812eee48",

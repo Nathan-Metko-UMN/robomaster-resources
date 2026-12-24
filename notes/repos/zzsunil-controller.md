@@ -4,9 +4,9 @@
 <!-- section: embedded/robot-code -->
 <!-- about: GKD's 2023 infantry firmware for the DJI C board, based on DJI's standard robot code, with FreeRTOS, CMake and Make builds, and notes on gimbal and chassis control. -->
 
-Embedded control firmware for the 2023 infantry robot of team GKD (University of Chinese Academy of Sciences). It extends DJI's standard robot code and runs chassis, gimbal, shooter, referee link and vision input on one DJI C board. Supercapacitor support is only planned.
+Embedded control firmware for the 2023 infantry robot of team GKD (Southwest University). It extends DJI's standard robot code and runs chassis, gimbal, shooter, referee link and vision input on one DJI C board. Supercapacitor support is only planned.
 
-[Repository](https://github.com/zzSunil/controller) · C · GKD (University of Chinese Academy of Sciences) · 2023 · license: not stated · last change 2023-12-01
+[Repository](https://github.com/zzSunil/controller) · C · GKD (Southwest University) · 2023 · license: not stated · last change 2023-12-01
 
 ## What you need
 

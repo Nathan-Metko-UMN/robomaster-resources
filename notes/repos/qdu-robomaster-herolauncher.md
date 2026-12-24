@@ -4,7 +4,7 @@
 <!-- section: embedded/gimbal-shooter-control -->
 <!-- about: LibXR C++ module for a hero shooter with four friction wheels and a feeder wheel, with soft start, first-shot calibration, torque-based shot detection, heat limiting and referee UI. -->
 
-A LibXR/XRobot C++ module by QDU-Robomaster (Qingdao University) that runs a hero robot's shooter: four friction wheels in two stages plus one feeder wheel, with firing limited by barrel heat. It is one header to add to a larger XRobot project, not complete robot firmware.
+A LibXR/XRobot C++ module by WEILAI (Qingdao University) that runs a hero robot's shooter: four friction wheels in two stages plus one feeder wheel, with firing limited by barrel heat. It is one header to add to a larger XRobot project, not complete robot firmware.
 
 [Repository](https://github.com/QDU-Robomaster/HeroLauncher) · C++ · WEILAI (Qingdao University) · license: Apache-2.0 · last change 2026-11-20
 

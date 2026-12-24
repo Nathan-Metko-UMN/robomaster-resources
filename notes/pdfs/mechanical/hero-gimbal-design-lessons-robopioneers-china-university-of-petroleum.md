@@ -1,12 +1,12 @@
 # Hero gimbal design lessons, RoboPioneers (China University of Petroleum, East China), 2021
 
-<!-- source: https://bbs.robomaster.com/article/7947 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7947 -->
 <!-- section: mechanical/hero -->
 <!-- about: Short 2021 slide deck on hero gimbal design: constant-length ammo path, lighter yaw bearings, a lower yaw axis with a PCB slip ring, and balance tips. -->
 
 Short slide deck by Zhao Hongya of RoboPioneers for an online RMUL Shandong regional sharing session, February 2021. It covers problems met on a hero gimbal's pitch axis and yaw axis, plus balance, vibration and slip ring choice. It is old, so check current rules before reusing its size or weight choices.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202102/04/151531n0ocrcqsp3uyrg0c.attach/%E4%B8%AD%E7%9F%B3%E6%B2%B9%28%E5%8D%8E%E4%B8%9C%29-%E8%B5%B5%E7%BA%A2%E4%BA%9A%EF%BC%9A%E8%8B%B1%E9%9B%84%E4%BA%91%E5%8F%B0%E5%88%86%E4%BA%ABPPT.pdf) · [Forum post](https://bbs.robomaster.com/article/7947) · 15 pages · RoboPioneers, China University of Petroleum (East China) · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202102/04/151531n0ocrcqsp3uyrg0c.attach/%E4%B8%AD%E7%9F%B3%E6%B2%B9%28%E5%8D%8E%E4%B8%9C%29-%E8%B5%B5%E7%BA%A2%E4%BA%9A%EF%BC%9A%E8%8B%B1%E9%9B%84%E4%BA%91%E5%8F%B0%E5%88%86%E4%BA%ABPPT.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7947) · 15 pages · RoboPioneers, China University of Petroleum (East China) · 2021
 
 ## Key points
 

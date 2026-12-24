@@ -210,6 +210,40 @@
   ]
  },
  {
+  "id": "0b2f69fa",
+  "title": "ARC FPGA Referee: referee system stand-in for ARCC 2026 testing",
+  "url": "https://github.com/Tasnemo/ARC-FPGA-Ref",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "tool",
+  "desc": "Verilog referee core for Zybo Z7-10 (wired) or Kria KR260 (WiFi, ESP32 receivers), run from a browser console. Follows ARCC 2026 1v1 and 3v3 rules and sends protocol V1.3.0 frames to the robot over UART.",
+  "season": 2026,
+  "lang": "en",
+  "orig": "ARC FPGA Referee"
+ },
+ {
+  "id": "06afafe8",
+  "title": "ARCC Match Sim: play 3v3 matches in the browser",
+  "url": "https://arcc-match-sim.vercel.app",
+  "cat": "tools/referee-sim",
+  "also": [
+   "strategy/operator-training"
+  ],
+  "kind": "tool",
+  "desc": "Unofficial simulator for ARCC Season 2 (2026-27): Hero, Engineer and Sentry per side, with scoring, penalties and an autonomous Sentry. Split-screen or online rooms. Robot sizes and speeds are estimates; hits are by probability.",
+  "season": 2027,
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "GitHub source",
+    "url": "https://github.com/raymond-feng26/ARCC-match-simulator-2026"
+   }
+  ]
+ },
+ {
   "id": "c1ec4a60",
   "title": "Campus contest scoring and score display system (HUST)",
   "url": "https://github.com/baolq01/robot-judging-system",
@@ -312,6 +346,20 @@
   "orig": "从零到一：基于RM Referee Aid的RoboMaster赛事局域网快速部署指南"
  },
  {
+  "id": "4b890646",
+  "title": "Origin 2027: custom operator client and local referee protocol simulator",
+  "url": "https://github.com/shines12s/-Origin2027-",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "Tauri 2 + Vue 3 client showing HEVC video (UDP 3334) and MQTT telemetry (port 3333), plus a Node.js simulator of match flow, XP, runes and 42 mm rules. Built to the 2027 V1.0.0 rules and protocol. Client setup targets Windows.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "起源 2027（Origin 2027）"
+ },
+ {
   "id": "c9df91cd",
   "title": "Referee system serial simulator for testing dart launcher firmware",
   "url": "https://bbs.robomaster.com/article/716299",
@@ -336,6 +384,31 @@
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/0cf85892f7b74a35a8fe24f56157574c1749035609001/judge_send.hpp"
    }
   ]
+ },
+ {
+  "id": "922f2671",
+  "title": "RMGuide: one-click PC setup checker for the RoboMaster match engine",
+  "url": "https://github.com/zhanwuzhijing/RMQuickTune",
+  "cat": "tools/referee-sim",
+  "kind": "tool",
+  "desc": "Windows tool (C#, .NET 8) that checks whether the referee and player programs are running and sets the static IP the match engine needs. Saves a restore point before changes. README describes building the exe from source.",
+  "lang": "zh",
+  "orig": "赛事引擎向导 · RMGuide"
+ },
+ {
+  "id": "eea8bf08",
+  "title": "RMMock: fake match server for testing RM2026 custom clients (protocol V1.3.0)",
+  "url": "https://github.com/logwhy/mock",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "Go MQTT server that publishes mock game status, robot status, position and events, plus H264 video in 300-byte CustomByteBlock messages. Decodes and prints keyboard, mouse and custom controller input.",
+  "season": 2026,
+  "lang": "en",
+  "license": "AGPL-3.0",
+  "orig": "logwhy/mock"
  },
  {
   "id": "4174056f",
@@ -683,6 +756,54 @@
    {
     "name": "Tutorials (zip, 474 MB)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f8ff0b3c12ca4fdfa6cf7efc6b8b56671765359750149/软件使用教程.zip"
+   }
+  ]
+ },
+ {
+  "id": "15900ac3",
+  "title": "RMUL 2026 match software for practice (RoboMaster Champion, student edition)",
+  "url": "https://rm.mimihuka.space/pages/rules/804785.html",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "tool",
+  "desc": "Server, referee and player clients for running 3v3, infantry duel and engineer challenge practice with automatic judging. Builds from Feb and Mar 2026. Not compatible with VT02 video modules. Manuals in Chinese only; unofficial mirror.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RMUL 2026 赛事引擎学生版 RoboMaster Champion",
+  "files": [
+   {
+    "name": "3v3 server and referee client 12.0.0.34",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6347b2348a65412f92e85861166f8beb1770377485634/RoboMasterEngine%2012.0.0.34_3v3_Student.7z"
+   },
+   {
+    "name": "3v3 player client 12.0.0.30",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9bb86d5dbe1b4805954c9b407dd0e82a1770377441867/RoboMasterClient%2012.0.0.30_3v3_Student.7z"
+   },
+   {
+    "name": "Infantry duel server and referee client 12.0.0.29",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6ecaf7676faf4c9f889d612cf6c0088f1770377550975/RoboMasterEngine%2012.0.0.29_1v1_Student.7z"
+   },
+   {
+    "name": "Infantry duel player client 12.0.0.30",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c814c4a7b76245b49558a2b0baac782b1770377516608/RoboMasterClient%2012.0.0.30_1v1_Student.7z"
+   },
+   {
+    "name": "Engineer challenge server and referee client 12.0.0.47",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7db45a8942b84183901d5fa2256d88a41773123390392/RoboMasterEngine%2012.0.0.47_Engineer_Student.7z"
+   },
+   {
+    "name": "Engineer challenge player client 12.0.0.30",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f0980ce6161942349e89f4a99ed32b781770377575328/RoboMasterClient%2012.0.0.30_Engineer_Student.7z"
+   },
+   {
+    "name": "Referee client manual, student edition (Chinese)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a163c89c5f884fd8b4d94d5062cba5a41773123441484/RoboMaster%202026%20机甲大师高校联盟赛裁判端界面说明手册-学生版（20260227）.pdf"
+   },
+   {
+    "name": "Official source page",
+    "url": "https://bbs.robomaster.com/wiki/20204847/804785"
    }
   ]
  },

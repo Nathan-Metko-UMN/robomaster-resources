@@ -1,12 +1,12 @@
 # DJI RoboMaster M3508 P19 Gear Motor Maintenance Manual, V1.0 (July 2018)
 
-<!-- source: https://bbs.robomaster.com/article/809954 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809954 -->
 <!-- section: parts/motors -->
 <!-- about: DJI's 2018 maintenance manual for the M3508 gear motor: service intervals, grease type and amounts, play limits, bearing data and fault checks. -->
 
 DJI's official 6-page maintenance manual for the M3508 P19 brushless gear motor and its 19:1 planetary gearbox. It covers when to service the gearbox, which grease to use and how much, and how to judge noise, play and loose screws. Dated 2018, so check DJI's current warranty terms.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c46a0021529e4d57ad39f5725dd2aff91760804589762/RoboMaster%20M3508%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E5%87%8F%E9%80%9F%E7%94%B5%E6%9C%BA%E4%BF%9D%E5%85%BB%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/article/809954) · 6 pages · DJI RoboMaster · 2018
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c46a0021529e4d57ad39f5725dd2aff91760804589762/RoboMaster%20M3508%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E5%87%8F%E9%80%9F%E7%94%B5%E6%9C%BA%E4%BF%9D%E5%85%BB%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809954) · 6 pages · DJI RoboMaster · 2018
 
 ## Key points
 

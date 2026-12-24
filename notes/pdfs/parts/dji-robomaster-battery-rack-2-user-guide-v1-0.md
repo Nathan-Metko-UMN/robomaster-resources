@@ -1,12 +1,12 @@
 # DJI RoboMaster Battery Rack 2 User Guide (v1.0)
 
-<!-- source: https://bbs.robomaster.com/article/811049 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811049 -->
 <!-- section: parts/batteries -->
 <!-- about: Official DJI manual, with full English text, for the Battery Rack 2: mounting, status light codes, 35 A limit and I2C battery data registers. -->
 
 DJI's official v1.0 manual for the Battery Rack 2, the holder that locks a RoboMaster battery to a robot and passes out its power. The PDF is bilingual: a complete English version starts on page 10. Copyright is 2024; no season is stated.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ef88d5d219b44015ad4bfcd90f7a4bfc1760861514819/RoboMaster%20%E7%94%B5%E6%B1%A0%E6%9E%B6%202%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/811049) · 17 pages · DJI RoboMaster (manufacturer)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ef88d5d219b44015ad4bfcd90f7a4bfc1760861514819/RoboMaster%20%E7%94%B5%E6%B1%A0%E6%9E%B6%202%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811049) · 17 pages · DJI RoboMaster (manufacturer)
 
 ## Key points
 

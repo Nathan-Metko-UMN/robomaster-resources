@@ -1,12 +1,12 @@
 # RMU 2026 Embedded Roundtable: Meeting Summary
 
-<!-- source: https://bbs.robomaster.com/article/1634359 -->
+<!-- source: https://bbs.robomaster.com/wiki/8348066/1634359 -->
 <!-- section: embedded/tutorials -->
 <!-- about: Short summary of a 2026 roundtable with a DJI embedded engineer and a second guest on season workflow, training new members, testing and careers. -->
 
 A 2-page summary, dated 2026-02-05, of an RMU 2026 roundtable with two guests, one a DJI embedded engineer who used to compete. It covers season preparation, training new members and careers. The file says parts may be AI-generated, some wording is garbled, and it has no code, figures or test data.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/fd725a62e5ac483ca08831a046e037851770304424268/RMU%202026%20%E6%8A%80%E6%9C%AF%E5%9C%86%E6%A1%8C%EF%BC%9A%E5%B5%8C%E5%85%A5%E5%BC%8F-%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81.pdf) · [Forum post](https://bbs.robomaster.com/article/1634359) · 2 pages · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/fd725a62e5ac483ca08831a046e037851770304424268/RMU%202026%20%E6%8A%80%E6%9C%AF%E5%9C%86%E6%A1%8C%EF%BC%9A%E5%B5%8C%E5%85%A5%E5%BC%8F-%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81.pdf) · [Forum post](https://bbs.robomaster.com/wiki/8348066/1634359) · 2 pages · 2026
 
 ## Key points
 

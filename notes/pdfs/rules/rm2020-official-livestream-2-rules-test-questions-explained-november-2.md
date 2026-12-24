@@ -1,12 +1,12 @@
 # RM2020 official livestream 2: rules test questions explained (November 2019)
 
-<!-- source: https://bbs.robomaster.com/article/6651 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/6651 -->
 <!-- section: rules/rule-analysis -->
 <!-- about: Official RM2020 livestream slides explaining the most-missed rules test questions: appeals, penalties, experience, sentry power and module faults. -->
 
 Slides from an official RoboMaster livestream for the 2020 season, in which the two question writers explain the most-missed questions of the rules test. It is old: later seasons changed many of these rules, so check every number against the current manual.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201911/29/204435xvpdr1zu0dq39s98.attach/%E7%AC%AC%E4%BA%8C%E6%9C%9F%E7%9B%B4%E6%92%AD%20%E8%A7%84%E5%88%99%E6%B5%8B%E8%AF%84%E4%BE%8B%E9%A2%98%E8%AE%B2%E8%A7%A3%20%E7%9B%B4%E6%92%AD%E5%86%85%E5%AE%B9.pdf) · [Forum post](https://bbs.robomaster.com/article/6651) · 17 pages · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201911/29/204435xvpdr1zu0dq39s98.attach/%E7%AC%AC%E4%BA%8C%E6%9C%9F%E7%9B%B4%E6%92%AD%20%E8%A7%84%E5%88%99%E6%B5%8B%E8%AF%84%E4%BE%8B%E9%A2%98%E8%AE%B2%E8%A7%A3%20%E7%9B%B4%E6%92%AD%E5%86%85%E5%AE%B9.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/6651) · 17 pages · 2020
 
 ## Key points
 

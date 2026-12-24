@@ -1,12 +1,12 @@
 # RMUL 2026 South China Station Participant Manual V2.0
 
-<!-- source: https://bbs.robomaster.com/article/809872 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809872 -->
 <!-- section: rules/rmul -->
 <!-- about: Handbook for the RMUL 2026 South China stop: format, tie-breaks, award counts, schedule, team list and venue rules. -->
 
 Organizer handbook for one RMUL 2026 stop, hosted by Beijing Institute of Technology (Zhuhai) on 19-22 March 2026. It covers the team list, draw, match format, tie-breaks, awards, schedule and venue. It contains no robot build specs.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f7202aedc6204692ad5a791eb23403f21772621790334/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%EF%BC%88%E5%8D%8E%E5%8D%97%E7%AB%99%EF%BC%89%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.0.pdf) · [Forum post](https://bbs.robomaster.com/article/809872) · 28 pages · RoboMaster Organizing Committee; host Beijing Institute of Technology (Zhuhai) · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f7202aedc6204692ad5a791eb23403f21772621790334/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%EF%BC%88%E5%8D%8E%E5%8D%97%E7%AB%99%EF%BC%89%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.0.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809872) · 28 pages · RoboMaster Organizing Committee; host Beijing Institute of Technology (Zhuhai) · 2026
 
 ## Key points
 

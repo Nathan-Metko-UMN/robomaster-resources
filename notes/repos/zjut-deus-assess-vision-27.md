@@ -4,7 +4,7 @@
 <!-- section: team-admin/recruiting -->
 <!-- about: C++ template for the Deus 2027 vision recruiting test: recruits run their own ONNX armor plate detector and get automatic accuracy and speed scores. -->
 
-Template repository for stage 2 of the Deus (Zhejiang University of Technology) vision group recruiting test. Recruits fill in C++ code that runs their own ONNX armor plate model from stage 1 and outputs center coordinates. Logging and scoring modules are included; the detection code is left for the recruit to write.
+Template repository for stage 2 of the DeusEXE (Zhejiang University of Technology) vision group recruiting test. Recruits fill in C++ code that runs their own ONNX armor plate model from stage 1 and outputs center coordinates. Logging and scoring modules are included; the detection code is left for the recruit to write.
 
 [Repository](https://github.com/ZJUT-Deus/Assess_Vision_27) · C++ · DeusEXE (Zhejiang University of Technology) · 2027 · license: not stated · last change 2026-05-21
 

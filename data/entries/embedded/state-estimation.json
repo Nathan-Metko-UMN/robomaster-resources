@@ -179,6 +179,21 @@
   ]
  },
  {
+  "id": "edf2744e",
+  "title": "AHRS: Python toolbox of attitude estimation algorithms",
+  "url": "https://ahrs.readthedocs.io/en/latest/",
+  "cat": "embedded/state-estimation",
+  "kind": "manual",
+  "desc": "Documentation for a Python package with 19 attitude methods, including Madgwick, Mahony, EKF, UKF and complementary filters. A table shows which sensors each one needs. Useful for comparing filters on logged IMU data.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Changelog on GitHub",
+    "url": "https://github.com/Mayitzin/ahrs/blob/master/CHANGELOG.md"
+   }
+  ]
+ },
+ {
   "id": "79041502",
   "title": "Attitude estimation collection: Mahony, Madgwick, PSINS and RoboMaster EKF",
   "url": "https://github.com/wxr-npu/AHRS_collect",
@@ -371,6 +386,26 @@
   "desc": "Blames failed calibration on mounting error and mismatched axes. Covers mapping sensor orientation, building the rotation matrix, damping material, cable strain relief, screw torque and checking drift with static samples.",
   "lang": "zh",
   "orig": "别再只调参数了！搞定大疆RoboMaster C板IMU零漂，你得先懂传感器安装与坐标系"
+ },
+ {
+  "id": "d4faf150",
+  "title": "Fusion: C library for IMU attitude estimation by x-io Technologies",
+  "url": "https://github.com/xioTechnologies/Fusion",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "Embedded C AHRS library based on the revised algorithm in Madgwick's PhD thesis. Works without a magnetometer, rejects acceleration errors, recovers from gyro overrange and estimates gyro bias at run time. Python package included.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Madgwick PhD thesis (PDF)",
+    "url": "https://x-io.co.uk/downloads/madgwick-phd-thesis.pdf"
+   },
+   {
+    "name": "Python package",
+    "url": "https://pypi.org/project/imufusion/"
+   }
+  ]
  },
  {
   "id": "ccc15e93",
@@ -745,6 +780,20 @@
   "orig": "从高斯分布到协方差矩阵：RoboMaster电控卡尔曼滤波概率基础"
  },
  {
+  "id": "00082013",
+  "title": "QDU coordinate system standard for vision and control data",
+  "url": "https://qdu-robomaster.github.io/coordinate-system-standard",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "Team standard for frames shared by vision and firmware: X forward, Y left, Z up. Gives BMI088 mounting matrices and quaternions for four C board orientations, and defines roll, pitch and yaw in the host/target_euler gimbal topic.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "zh",
+  "orig": "坐标系规范"
+ },
+ {
   "id": "db57ffed",
   "title": "Quaternion derivation notes for attitude estimation (PDF)",
   "url": "https://krasjet.github.io/quaternion/quaternion.pdf",
@@ -752,6 +801,25 @@
   "kind": "pdf",
   "desc": "Derivation of quaternion math, cited as attitude estimation reading in the PnX team's training README. General math background, not RoboMaster code.",
   "lang": "zh"
+ },
+ {
+  "id": "24b1d049",
+  "title": "Quaternion kinematics for the error-state Kalman filter (Sola)",
+  "url": "https://arxiv.org/abs/1711.02508",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "papers/control"
+  ],
+  "kind": "paper",
+  "desc": "Reference paper on quaternions, rotation matrices and their perturbations, derivatives and integrals. Applies them to error-state Kalman filter formulas for integrating IMU signals. Helpful when writing or checking an attitude EKF.",
+  "lang": "en",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "PDF",
+    "url": "https://arxiv.org/pdf/1711.02508"
+   }
+  ]
  },
  {
   "id": "1c29a4b2",
@@ -762,6 +830,17 @@
   "desc": "Math notes on three ways to describe orientation. Covers unit quaternions as axis-angle rotations, the 12 Euler and Tait-Bryan orders, yaw-pitch-roll conversion to and from quaternions, and the 3x3 rotation matrix.",
   "lang": "zh",
   "orig": "【分享帖】机器人运动基础：四元数，欧拉角和旋转矩阵"
+ },
+ {
+  "id": "17c1eaa7",
+  "title": "Six-axis quaternion EKF for attitude: Python, C and MATLAB simulation",
+  "url": "https://zhuanlan.zhihu.com/p/649812960",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Simple quaternion extended Kalman filter for a six-axis IMU, with Python and C versions and a MATLAB simulation. The C version targets a microcontroller with a 1 ms sample period. Not specific to RoboMaster.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "基于EKF的四元数姿态解算的简易实现(六轴)-python-C代码-matlab仿真"
  },
  {
   "id": "c674303d",
@@ -783,9 +862,72 @@
   ],
   "kind": "code",
   "desc": "Firmware only, no board files. An STM32G431CBU6 with LSM6DSO IMU and MMC5603 magnetometer runs a 9-axis EKF and sends Euler angles to a NUC over USB serial at 1 kHz by default. Also drives 4 PWM servos and a laser. Packet format given.",
-  "team": "GKD (University of Chinese Academy of Sciences)",
+  "team": "GKD (Southwest University)",
   "lang": "zh",
   "orig": "负责陀螺仪与dbus转发的stm32固件"
+ },
+ {
+  "id": "f8d6c30f",
+  "title": "USTC RoboMaster embedded course: matrix basics for Kalman filtering",
+  "url": "https://www.bilibili.com/video/BV1prYm6xEox/",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "video",
+  "desc": "31-minute lesson 3.3 by TrojanGeneric in a University of Science and Technology of China (USTC) series of 88 videos. Covers matrix operations and inverses, pseudo-inverses, and derivatives of vector and matrix functions.",
+  "lang": "zh",
+  "orig": "【中科大RM电控合集】卡尔曼滤波前瞻-矩阵分析基础",
+  "files": [
+   {
+    "name": "Full RoboMaster embedded course (collection)",
+    "url": "https://space.bilibili.com/337732684/channel/collectiondetail?sid=1043942"
+   },
+   {
+    "name": "Observer introduction",
+    "url": "https://www.bilibili.com/video/BV12BPLzjENf/"
+   },
+   {
+    "name": "Luenberger observer",
+    "url": "https://www.bilibili.com/video/BV1V9AZzVE8c/"
+   },
+   {
+    "name": "Probability basics for Kalman filtering",
+    "url": "https://www.bilibili.com/video/BV18xYm6iErG/"
+   },
+   {
+    "name": "Kalman filter derivation",
+    "url": "https://www.bilibili.com/video/BV1Ayey6DEh8/"
+   },
+   {
+    "name": "Kalman filter in practice",
+    "url": "https://www.bilibili.com/video/BV1HwYi6WESV/"
+   }
+  ]
+ },
+ {
+  "id": "b2c7a8b3",
+  "title": "VQF: quaternion IMU orientation filter with gyro bias estimation",
+  "url": "https://github.com/dlaidig/vqf",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "Orientation filter from a 2023 Information Fusion paper, in C++, Python and MATLAB, with an unofficial C port linked. Runs with or without a magnetometer and has two tuning parameters.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Documentation",
+    "url": "https://vqf.readthedocs.io/"
+   },
+   {
+    "name": "Paper on arXiv",
+    "url": "https://arxiv.org/abs/2203.17024"
+   },
+   {
+    "name": "Unofficial C port",
+    "url": "https://github.com/DusKing1/vqf-c"
+   }
+  ]
  },
  {
   "id": "89bd52ac",

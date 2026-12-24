@@ -1,12 +1,12 @@
 # RMUL 2026 Northeast China Regional Stop: Participant Manual V2.0
 
-<!-- source: https://bbs.robomaster.com/article/809872 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809872 -->
 <!-- section: events/rmul -->
 <!-- about: Official handbook for the RMUL 2026 Northeast China stop, with match format, tiebreakers, awards, schedule, team lists and venue rules. -->
 
 Event handbook from the RoboMaster organizing committee for the Northeast stop of the 2026 University League, held 26-29 March at Shenyang Ligong University. It covers entries, format, awards, schedule and venue, not robot build rules. The change log dates V2.0 to 11 March 2026.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ac509f8b772949e191e736c47d6f25571773232930722/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%EF%BC%88%E4%B8%9C%E5%8C%97%E7%AB%99%EF%BC%89%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.0.pdf) · [Forum post](https://bbs.robomaster.com/article/809872) · 29 pages · RoboMaster Organizing Committee · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ac509f8b772949e191e736c47d6f25571773232930722/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%EF%BC%88%E4%B8%9C%E5%8C%97%E7%AB%99%EF%BC%89%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.0.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809872) · 29 pages · RoboMaster Organizing Committee · 2026
 
 ## Key points
 

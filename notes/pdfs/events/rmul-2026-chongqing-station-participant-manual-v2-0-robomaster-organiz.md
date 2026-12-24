@@ -1,12 +1,12 @@
 # RMUL 2026 Chongqing Station Participant Manual V2.0 (RoboMaster Organizing Committee)
 
-<!-- source: https://bbs.robomaster.com/article/809872 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809872 -->
 <!-- section: events/rmul -->
 <!-- about: Organizer handbook for the RMUL 2026 Chongqing stop, with match format, tie-break rules, awards, schedule, staging limits and safety terms. -->
 
 Organizer's handbook for the Chongqing stop of the 2026 University League (RMUL), held 26-29 March 2026 at Chongqing University. It covers entry lists, format, tie-breaks, awards, schedule, venue and safety terms. It is an event guide, not the game rules or robot build specs.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/250bcff7b9fa40c39fe4d3dcf03b9c4d1773228470534/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%EF%BC%88%E9%87%8D%E5%BA%86%E7%AB%99%EF%BC%89%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.0.pdf) · [Forum post](https://bbs.robomaster.com/article/809872) · 30 pages · RoboMaster Organizing Committee · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/250bcff7b9fa40c39fe4d3dcf03b9c4d1773228470534/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%EF%BC%88%E9%87%8D%E5%BA%86%E7%AB%99%EF%BC%89%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.0.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809872) · 30 pages · RoboMaster Organizing Committee · 2026
 
 ## Key points
 

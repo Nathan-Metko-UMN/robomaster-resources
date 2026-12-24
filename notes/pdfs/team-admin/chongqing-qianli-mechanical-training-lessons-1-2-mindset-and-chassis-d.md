@@ -6,7 +6,7 @@
 
 Slides from two sessions (30 Nov and 14 Dec 2025) for trainee members of the Qianli mechanical group, by a retired member who is now an adviser. The first covers how the group works and learns; the second studies two open-source robots from Shanghai Jiao Tong University (SJTU).
 
-[Chinese PDF](https://raw.githubusercontent.com/peiyuwang1018/cquqianli-team/main/assets/documents/training/mechanical/qianli-mechanical-lesson-01-watermarked.pdf) · [Repo](https://github.com/peiyuwang1018/cquqianli-team) · 39 pages · Qianli (Chongqing University) · 2026
+[Chinese PDF](https://raw.githubusercontent.com/peiyuwang1018/cquqianli-team/main/assets/documents/training/mechanical/qianli-mechanical-lesson-01-watermarked.pdf) · [Repo](https://github.com/peiyuwang1018/cquqianli-team) · 39 pages · MechaX (Chongqing University) · 2026
 
 ## Key points
 

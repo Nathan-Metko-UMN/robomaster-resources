@@ -1,12 +1,12 @@
 # DJI Manifold 2 onboard computer: product information leaflet v1.0 (2019)
 
-<!-- source: https://bbs.robomaster.com/article/814506 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/814506 -->
 <!-- section: parts/compute -->
 <!-- about: DJI leaflet with specs, ports, power input and box contents for the Manifold 2-G (Jetson TX2) and 2-C (Core i7) onboard computers. -->
 
 DJI's printed leaflet, dated May 2019, for the Manifold 2-G and 2-C onboard computers. It repeats a box list, warnings and one spec table in nine languages, English included. It is a 2019 product, so compare it with current onboard computers before buying.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d5625c4c214f45cd93ef30ace91ba4e81760865942095/Manifold_2_%E4%BA%A7%E5%93%81%E4%BF%A1%E6%81%AF_v1.0_Multi.pdf) · [Forum post](https://bbs.robomaster.com/article/814506) · 27 pages · DJI
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d5625c4c214f45cd93ef30ace91ba4e81760865942095/Manifold_2_%E4%BA%A7%E5%93%81%E4%BF%A1%E6%81%AF_v1.0_Multi.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/814506) · 27 pages · DJI
 
 ## Key points
 

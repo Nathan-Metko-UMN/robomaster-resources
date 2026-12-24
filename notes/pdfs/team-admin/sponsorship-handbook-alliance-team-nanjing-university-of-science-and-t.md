@@ -1,12 +1,12 @@
 # Sponsorship Handbook, Alliance Team, Nanjing University of Science and Technology (2025)
 
-<!-- source: https://bbs.robomaster.com/article/813999 -->
+<!-- source: https://bbs.robomaster.com/wiki/684887/813999 -->
 <!-- section: team-admin/finance -->
 <!-- about: Sponsorship handbook from the Alliance team (Nanjing University of Science and Technology) with sponsor tiers, naming rights and 2025 logo rules for robots and clothing. -->
 
 A 6-page handbook that guides sponsorship work for the Alliance team of Nanjing University of Science and Technology, shared as a good example from the 2025 season. It covers who can sponsor, what they get and the logo rules. The logo rules are for 2025, so check the current season's version.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7dd44a5415e544fbac4a450148c898071760524552835/%E5%8D%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%E6%8B%9B%E5%95%86%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/article/813999) · 6 pages · Alliance, Nanjing University of Science and Technology · 2025
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7dd44a5415e544fbac4a450148c898071760524552835/%E5%8D%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%E6%8B%9B%E5%95%86%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/wiki/684887/813999) · 6 pages · Alliance, Nanjing University of Science and Technology · 2025
 
 ## Key points
 

@@ -1,4 +1,4 @@
-# RPS (China University of Petroleum, East China) 2024 engineer robot: mechanical design notes
+# RoboPioneers (China University of Petroleum, East China) 2024 engineer robot: mechanical design notes
 
 <!-- source: https://bbs.robomaster.com/wiki//636995 -->
 <!-- section: mechanical/engineer -->

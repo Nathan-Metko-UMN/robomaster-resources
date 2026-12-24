@@ -1,12 +1,12 @@
 # DJI RoboMaster Referee System User Manual V1.0 (January 2019)
 
-<!-- source: https://bbs.robomaster.com/article/804679 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/804679 -->
 <!-- section: rules/referee-system -->
 <!-- about: DJI's 2019 referee system manual: modules, menus, armor IDs, video link pairing, firmware updates and local match server setup. -->
 
 DJI's official user manual for the 2019 referee system: robot-side modules, on-screen menus, video link pairing, firmware updates, and the server and client PC programs. It is the first release, written for the 2019 season, so check any limit or step against the current manuals.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/282d44a454754614ac4f484846c7ae5d1756990187669/2019%20RM%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C%20V1.0%20%E5%8F%91%E5%B8%83%E7%89%88.pdf) · [Forum post](https://bbs.robomaster.com/article/804679) · 31 pages · DJI RoboMaster Organizing Committee · 2019
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/282d44a454754614ac4f484846c7ae5d1756990187669/2019%20RM%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C%20V1.0%20%E5%8F%91%E5%B8%83%E7%89%88.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/804679) · 31 pages · DJI RoboMaster Organizing Committee · 2019
 
 ## Key points
 

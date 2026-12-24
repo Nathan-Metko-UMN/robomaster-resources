@@ -10,7 +10,7 @@ What each repository does, what it needs, how to build it and where things are, 
 | [Rules and official documents](rules.md) | 5 |
 | [Mechanical](mechanical.md) | 26 |
 | [Electrical](electrical.md) | 48 |
-| [Embedded and control](embedded.md) | 473 |
+| [Embedded and control](embedded.md) | 472 |
 | [Vision and auto-aim](vision.md) | 336 |
 | [Autonomy and simulation](autonomy.md) | 209 |
 | [Strategy and gameplay](strategy.md) | 8 |

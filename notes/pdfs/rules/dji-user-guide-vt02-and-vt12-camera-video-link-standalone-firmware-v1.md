@@ -1,12 +1,12 @@
 # DJI user guide: VT02 and VT12 camera video link, standalone firmware (V1.0, Nov 2025)
 
-<!-- source: https://bbs.robomaster.com/article/817329 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/817329 -->
 <!-- section: rules/referee-system -->
 <!-- about: DJI guide to running the VT02/VT12 video link without the referee system: firmware switch, serial channel commands and client setup. -->
 
 Official DJI guide, V1.0 from November 2025, to the standalone firmware for the VT02/VT12 video link. With it the transmitter gives video without the rest of the referee system, which helps when testing a robot on the bench. The steps themselves name only the VT02.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/65a1ac326d1741e6bc79bbd173fba7ce1764577885074/RoboMaster%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%9B%B8%E6%9C%BA%E5%9B%BE%E4%BC%A0%E6%A8%A1%E5%9D%97VT02&VT12%EF%BC%88%E5%8D%95%E6%9C%BA%E7%89%88%EF%BC%89%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/817329) · 8 pages · DJI RoboMaster (official) · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/65a1ac326d1741e6bc79bbd173fba7ce1764577885074/RoboMaster%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%9B%B8%E6%9C%BA%E5%9B%BE%E4%BC%A0%E6%A8%A1%E5%9D%97VT02&VT12%EF%BC%88%E5%8D%95%E6%9C%BA%E7%89%88%EF%BC%89%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/817329) · 8 pages · DJI RoboMaster (official) · 2026
 
 ## Key points
 

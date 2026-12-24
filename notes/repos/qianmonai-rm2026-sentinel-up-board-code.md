@@ -1,4 +1,4 @@
-# Sentry gimbal-board firmware on STM32H723, Fuzhou Wetland (Fuzhou University), 2026
+# Sentry gimbal-board firmware on STM32H723, FZSD (Fuzhou University), 2026
 
 <!-- source: https://github.com/QianmoNai/RM2026_sentinel_up_board_code -->
 <!-- section: embedded/robot-code -->

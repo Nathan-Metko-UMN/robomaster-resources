@@ -1,12 +1,12 @@
 # RoboBraver (UESTC Zhongshan) embedded engineer portfolio, 2024-2025 seasons
 
-<!-- source: https://bbs.robomaster.com/article/814308 -->
+<!-- source: https://bbs.robomaster.com/wiki/91166/814308 -->
 <!-- section: embedded/robot-code -->
 <!-- about: Embedded engineer's portfolio on swerve control, quaternion attitude, dart tension control, a digital supercapacitor controller and IMU-based fire control. -->
 
 Personal portfolio by an embedded control member of RoboBraver, shared for RM Award 2025. It covers five projects from the 2024 and 2025 seasons: infantry chassis and attitude, dart launcher, digital supercapacitor controller, swerve rewrite, and IMU-based fire control. Mostly narrative, with videos.
 
-[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/afd8bf0318c34ef6bf14384dba1280e71762239855302/%E8%AE%B8%E5%8D%9A-%E4%BD%9C%E5%93%81%E9%9B%86.docx) · [Forum post](https://bbs.robomaster.com/article/814308) · RoboBraver, University of Electronic Science and Technology of China, Zhongshan Institute · 2025
+[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/afd8bf0318c34ef6bf14384dba1280e71762239855302/%E8%AE%B8%E5%8D%9A-%E4%BD%9C%E5%93%81%E9%9B%86.docx) · [Forum post](https://bbs.robomaster.com/wiki/91166/814308) · RoboBraver, University of Electronic Science and Technology of China, Zhongshan Institute · 2025
 
 ## Key points
 

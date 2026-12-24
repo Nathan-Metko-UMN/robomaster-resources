@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # Bear Dynamics (University of California, Berkeley)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 6 links · Unknown
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 6 links · USA
 
 ## Vision and auto-aim
 

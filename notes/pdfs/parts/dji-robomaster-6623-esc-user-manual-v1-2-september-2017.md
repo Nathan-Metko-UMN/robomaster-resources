@@ -1,12 +1,12 @@
 # DJI RoboMaster 6623 ESC User Manual, V1.2 (September 2017)
 
-<!-- source: https://bbs.robomaster.com/article/811044 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811044 -->
 <!-- section: parts/escs-boards -->
 <!-- about: Official DJI manual for the 6623 gimbal motor ESC, with wiring, DIP switch IDs, CAN command and feedback frames, and calibration. -->
 
 DJI's official short manual for the 6623 ESC, the driver board that mounts on the 6623 brushless gimbal motor. It covers ports, ID switches, CAN messages and calibration. The document dates from 2017, so check current season rules and parts lists before planning a robot around it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b12a47e445be413a9c2fd3ff8863376c1760882344836/RoboMaster%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%206623%20%E7%94%B5%E8%B0%83%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/article/811044) · 10 pages · DJI RoboMaster (official)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b12a47e445be413a9c2fd3ff8863376c1760882344836/RoboMaster%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%206623%20%E7%94%B5%E8%B0%83%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811044) · 10 pages · DJI RoboMaster (official)
 
 ## Key points
 

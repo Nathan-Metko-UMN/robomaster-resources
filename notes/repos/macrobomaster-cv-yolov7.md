@@ -6,7 +6,7 @@
 
 YOLOv7 fork with a CUDA fix, custom training configs, and camera scripts with a Kalman filter. README covers Windows and Conda setup, dataset split and training commands. Uploaded weights have YOLOv5-style file names (v5n, v5_s).
 
-[Repository](https://github.com/macrobomaster/cv-yolov7) · Jupyter Notebook · MAC RoboMaster (McMaster University) · license: GPL-3.0 · last change 2023-12-01
+[Repository](https://github.com/macrobomaster/cv-yolov7) · Jupyter Notebook · MacFalcons (McMaster University) · license: GPL-3.0 · last change 2023-12-01
 
 ## Known problems and fixes
 

@@ -1,12 +1,12 @@
 # RMUL 2021 Jiangsu Roundtable No. 3: Getting Started in Mechanical Design, Q&A Notes
 
-<!-- source: https://bbs.robomaster.com/article/7833 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7833 -->
 <!-- section: mechanical/design-skills -->
 <!-- about: Short Q&A notes from a 2020 Jiangsu exchange session on starting mechanical design: core skills, CAD versioning, self-review and team habits. -->
 
 Two-page Q&A excerpt from the third Jiangsu regional exchange session for the 2021 University League, dated 2020-12-23. The topic is how beginners start in mechanical design. Answers are one or two lines each, with no drawings or robot data.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202012/23/184443ozi4pefrfnffffy8.attach/RMUL2021%E6%B1%9F%E8%8B%8F%E5%9C%86%E6%A1%8C%E4%BC%9A%E8%AE%AE%E7%AC%AC%E4%B8%89%E6%9C%9F%E9%97%AE%E7%AD%94%E6%91%98%E5%BD%95.pdf) · [Forum post](https://bbs.robomaster.com/article/7833) · 2 pages · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202012/23/184443ozi4pefrfnffffy8.attach/RMUL2021%E6%B1%9F%E8%8B%8F%E5%9C%86%E6%A1%8C%E4%BC%9A%E8%AE%AE%E7%AC%AC%E4%B8%89%E6%9C%9F%E9%97%AE%E7%AD%94%E6%91%98%E5%BD%95.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7833) · 2 pages · 2021
 
 ## Key points
 

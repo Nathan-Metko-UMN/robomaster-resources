@@ -1,12 +1,12 @@
 # RMUL 2026 University League Competition Rules Manual V1.2.0 (9 January 2026)
 
-<!-- source: https://bbs.robomaster.com/article/809872 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809872 -->
 <!-- section: rules/rmul -->
 <!-- about: Official RMUL 2026 rulebook V1.2.0 covering the 3V3, 1V1 infantry and Engineer Challenge events, with robot stats, fields, scoring, penalties and appeals. -->
 
 Official DJI RoboMaster Organizing Committee rulebook for the 2026 University League. It covers three events: 3V3 match, 1V1 infantry match and Engineer Challenge. V1.2.0 mainly corrects errors, adds tech core and energy unit data, and changes the R32 penalty for badly mounted referee modules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b7160ccc6a6c47eb98cac2e10ca375631767932801094/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8C%20V1.2.0%EF%BC%8820260109%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/809872) · 82 pages · RoboMaster Organizing Committee (DJI) · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b7160ccc6a6c47eb98cac2e10ca375631767932801094/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8C%20V1.2.0%EF%BC%8820260109%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809872) · 82 pages · RoboMaster Organizing Committee (DJI) · 2026
 
 ## Key points
 

@@ -6,7 +6,7 @@
 
 C++ source modules from T-DT for sentry navigation on 2D grid maps: A* and kinodynamic A* path search, then minimum-snap trajectory optimization (closed form, or OSQP with square safe corridors). It covers planning only, with one demo program that plans on a map image.
 
-[Repository](https://github.com/T-DT-Algorithm-2026/tdt-nav-kit) · C++ · TDT (Northeastern University) · 2026 · license: MIT · last change 2026-12-04 · **[Code tour](../code-tours/t-dt-algorithm-2026-tdt-nav-kit.md)**
+[Repository](https://github.com/T-DT-Algorithm-2026/tdt-nav-kit) · C++ · TDT (Northeastern University, China) · 2026 · license: MIT · last change 2026-12-04 · **[Code tour](../code-tours/t-dt-algorithm-2026-tdt-nav-kit.md)**
 
 ## What you need
 

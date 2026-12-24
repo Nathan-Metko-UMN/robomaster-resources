@@ -1,12 +1,12 @@
 # RobotPilots (Shenzhen University) growth plan for new publicity members, 2021 season
 
-<!-- source: https://bbs.robomaster.com/article/8564 -->
+<!-- source: https://bbs.robomaster.com/wiki/684887/8564 -->
 <!-- section: team-admin/media -->
 <!-- about: Season-long guide for new publicity members: channels, post ideas, booths, lab tours, match coverage and interviews. -->
 
 A 14-page onboarding guide by the 2021 publicity group of RobotPilots, Shenzhen University. It walks a new media member through one season of work: posts, booths, lab tours, merchandise, match coverage and interviews. The calendar follows the 2021 Chinese season, so later dates may differ.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202108/31/233849ydkl2dhwk2kisiwi.attach/RobotPilots%E5%AE%A3%E4%BC%A0%E6%96%B0%E6%89%8B%E6%88%90%E9%95%BF%E8%AE%A1%E5%88%92.pdf) · [Forum post](https://bbs.robomaster.com/article/8564) · 14 pages · RobotPilots, Shenzhen University · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202108/31/233849ydkl2dhwk2kisiwi.attach/RobotPilots%E5%AE%A3%E4%BC%A0%E6%96%B0%E6%89%8B%E6%88%90%E9%95%BF%E8%AE%A1%E5%88%92.pdf) · [Forum post](https://bbs.robomaster.com/wiki/684887/8564) · 14 pages · RobotPilots, Shenzhen University · 2021
 
 ## Key points
 

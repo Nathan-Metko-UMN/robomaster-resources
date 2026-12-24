@@ -6,7 +6,7 @@
 
 Four-switch buck-boost supercapacitor controller board by team IMCA of Wuyi University for the 2025 season: hardware design, STM32G4 firmware and a Matlab tuning method. Rated by design for 200 W continuous and 400 W peak. No specific robot type is named. Two current loop versions exist; the op-amp version is not fully optimized.
 
-[Repository](https://github.com/wuhuzzk/RM2025_SuperCapController_G4_FMAC) · C · IMCA (Wuyi University) · 2025 · license: GPL-3.0 · last change 2026-03-31
+[Repository](https://github.com/wuhuzzk/RM2025_SuperCapController_G4_FMAC) · C · IMCA (Wuyi University) · 2025 · license: GPL-3.0 · last change 2026-03-31 · **[Code tour](../code-tours/wuhuzzk-rm2025-supercapcontroller-g4-fmac.md)**
 
 ## What you need
 

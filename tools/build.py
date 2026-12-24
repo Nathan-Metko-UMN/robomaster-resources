@@ -1,6 +1,7 @@
 """Build every readable page from data/. Run from the repo root: python tools/build.py"""
 import csv, html, io, json, pathlib, re, sys
 from collections import Counter, OrderedDict, defaultdict
+from urllib.parse import unquote
 R = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else '.').resolve()
 def J(p, d=None): return json.loads((R / p).read_text(encoding='utf8')) if (R / p).exists() else d
 TAX, TOP, TEAMS, GUIDES = J('data/taxonomy.json'), J('data/topics.json', {}), J('data/teams.json', {}), J('data/guides.json', {})
@@ -26,14 +27,20 @@ def year(e): m = re.match(r'(20\d\d)', str(e.get('season') or '')); return int(m
 def label(x):
     n, u = x['name'], x['url'].lower(); m = re.search(EXT + '$', n.lower()) or re.search(EXT + r'(?:$|\?)', u)
     if 'pan.baidu.com' in u: return 'Baidu Pan' + (f" (code {x['code']})" if x.get('code') else '')
-    if m: return m.group(1).upper()
-    if re.fullmatch(r'[\x20-\x7e]{3,34}', n) and not n.lower().startswith('http'): return n
-    return next((t for h, t in HOSTS if h in u), 'File')
-def own(e, up):
-    """Links to our own English material about this entry."""
+    k = m.group(1).upper() if m else ''; t = re.sub(EXT + '$', '', n, flags=re.I).strip()
+    if re.fullmatch(r'[\x20-\x7e]{3,}', t) and not t.lower().startswith('http'):     # a readable name: show it, with the file type
+        t = short(t, 52); return t if not k or k.lower() in t.lower() else f'{t} ({k})'
+    return f'{k} (Chinese)' if k and re.search('[\u3400-\u9fff]', n) else k or next((t for h, t in HOSTS if h in u), 'File')
+NAME = {}     # our own page or PDF -> its title
+def short(t, n=60): t = esc(t); return t if len(t) <= n else t[:n].rsplit(' ', 1)[0].rstrip(' ,:;(-') + '...'
+def own(e, up, n=4):
+    """Links to our own English material: about this link itself (plain label), or about a file or project that it points to (label with a title)."""
     o = []
     for k, t in (('_pdf', '**English PDF**'), ('_card', 'English notes'), ('_repo', 'Repo notes'), ('_tour', 'Code tour')):
-        P = e.get(k) or []; o += [link(t + (f' {i + 1}' if i else ''), up + p) for i, p in enumerate(P[:6])]
+        A, B = e.get(k) or [], e.get(k + '2') or []
+        if len(A) == 1: o.append(link(t, up + A[0]))
+        else: o += [link(f'{t}: {short(NAME[p])}', up + p) for p in A[:n]] + ([f"{len(A) - n} more in {link('translations' if k == '_pdf' else 'notes', up + ('translations/README.md' if k == '_pdf' else 'notes/pdfs/README.md'))}"] if len(A) > n else [])
+        o += [link(f'{t}: {short(NAME[p])}', up + p) for p in B[:n - 1]]
     return o
 def more(e, up):
     used, F = defaultdict(int), []
@@ -46,7 +53,7 @@ def row(e, up):
     who = ' · '.join(str(x) for x in (e.get('team'), e.get('season'), lic) if x)
     return f"| {'⭐ ' if e.get('best') else ''}{link(e['title'], e['url'])}{tag(e)} | {KIND.get(e['kind'], e['kind'])} | {esc(e['desc'])} | {esc(who)} | {more(e, up)} |"
 HEAD = '| Resource | Type | What you get | Team · season · license | More |\n|---|---|---|---|---|\n'
-def rank(e): return (not e.get('best'), not e.get('_pdf'), bool(e.get('minor')), -year(e), e['title'].lower())
+def rank(e): return (not e.get('best'), not (e.get('_pdf') or e.get('_pdf2')), bool(e.get('minor')), -year(e), e['title'].lower())
 def table(L, up, show=SHOW):
     s = HEAD + '\n'.join(row(e, up) for e in L[:show])
     if len(L) > show: s += f"\n\n<details><summary>Show {len(L) - show} more</summary>\n\n{HEAD}" + '\n'.join(row(e, up) for e in L[show:]) + '\n\n</details>'
@@ -59,18 +66,17 @@ def sources(E):
     """Attach our translations, notes and tours to the entries they belong to."""
     src = defaultdict(lambda: defaultdict(list)); docs, cards = [], []
     for f in sorted((R / 'translations').rglob('meta.json')) if (R / 'translations').exists() else []:
-        m = json.loads(f.read_text(encoding='utf8')); m['_d'] = f.parent.relative_to(R).as_posix(); docs.append(m)
+        m = json.loads(f.read_text(encoding='utf8')); m['_d'] = f.parent.relative_to(R).as_posix(); docs.append(m); NAME[f"{m['_d']}/{m['pdf']}"] = m['title']
         for u in {norm(x) for x in (m.get('page'), m.get('source')) if x}: src[u]['_pdf'].append(f"{m['_d']}/{m['pdf']}")
     for folder, key in (('notes/pdfs', '_card'), ('notes/repos', '_repo'), ('notes/code-tours', '_tour')):
         for f in sorted((R / folder).rglob('*.md')) if (R / folder).exists() else []:
             s = f.read_text(encoding='utf8'); g = lambda k: (re.search(rf'<!-- {k}: (.+?) -->', s) or [0, ''])[1]
             if not g('source'): continue
-            p = f.relative_to(R).as_posix(); cards.append({'p': p, 'k': key, 't': s.split('\n')[0].lstrip('# ').removeprefix('Code tour: '), 'cat': g('section'), 'about': g('about')}); src[norm(g('source'))][key].append(p)
+            p = f.relative_to(R).as_posix(); NAME[p] = s.split('\n')[0].lstrip('# ') if key == '_card' else unquote(g('source').rstrip('/').split('/')[-1]); cards.append({'p': p, 'k': key, 't': s.split('\n')[0].lstrip('# ').removeprefix('Code tour: '), 'cat': g('section'), 'about': g('about')}); src[norm(g('source'))][key].append(p)
     for e in E:
         for u in dict.fromkeys(norm(x) for x in [e['url']] + [x['url'] for x in e.get('files') or []]):
             for k, v in src.get(u, {}).items():
-                if k in ('_repo', '_tour') and u != norm(e['url']) and e.get(k): continue
-                e[k] = list(dict.fromkeys(e.get(k, []) + v))
+                q = k if u == norm(e['url']) else k + '2'; e[q] = [p for p in dict.fromkeys(e.get(q, []) + v) if q == k or p not in e.get(k, [])]
     return docs, cards
 def name(c): s, _, t = c.partition('/'); return TAX[s]['subs'].get(t, c) if s in TAX else c
 
@@ -85,8 +91,12 @@ def topic_page(c, L, ID):
         for k, (e, w) in enumerate(P): o = own(e, up); b.append(f"{k + 1}. **{link(e['title'], e['url'])}**{tag(e)}: {esc(w)}" + (f" ({' · '.join(o)})" if o else ''))
         b.append('')
     rd = [f"- {what}: " + ' · '.join(link(g['title'], up + g['path']) for g in M) for what, M in ((w, [g for g in GUIDES.get(c, []) if g['type'] == k]) for k, w in (('guide', 'Guide'), ('compare', 'Compare open designs'), ('faq', 'Common problems and fixes'))) if M]
-    pdfs = [e for e in L if e.get('_pdf')]
-    if pdfs: rd.append(f'- Translated to English: ' + ' · '.join(link(e['title'], up + e['_pdf'][0]) for e in sorted(pdfs, key=rank)[:8]) + (f' and {len(pdfs) - 8} more below' if len(pdfs) > 8 else ''))
+    pdfs = list(dict.fromkeys(p for e in sorted(L, key=rank) for p in e.get('_pdf', []) + e.get('_pdf2', []))); pdfs.sort(key=lambda p: not p.startswith(f'translations/{c}/'))
+    n, q = Counter(), []
+    for p in pdfs:                       # at most two parts of one series, so that a series does not fill the line
+        n[NAME[p][:24]] += 1
+        if n[NAME[p][:24]] < 3: q.append(p)
+    if pdfs: rd.append(f'- Translated to English: ' + ' · '.join(link(short(NAME[p], 90), up + p) for p in q[:8]) + (f' and {len(pdfs) - len(q[:8])} more in the tables below' if len(pdfs) > len(q[:8]) else ''))
     if X.get('terms'): rd.append('- Chinese search terms: ' + ' · '.join(f'{esc(z)} ({esc(x)})' for z, x in X['terms']))
     if rd: b += ['## Read and compare', ''] + rd + ['']
     big = [e for e in L if not e.get('minor')] if len(L) >= 12 else list(L); small = [e for e in L if e not in big]; G = OrderedDict(); left = {e['id']: e for e in big}
@@ -159,6 +169,11 @@ def main():
         tot = len({e['id'] for s in v['subs'] for e in by[f'{c}/{s}']}); rows.append((c, v, tot))
         o = [NOTE + f"# {v['title']}", '', '[Home](../README.md)', '', v['blurb'], '']
         if c == 'teams': o += ['**[Team directory](directory.md)**: all teams by country, with a page for each team that shares a lot.', '']
+        if c == 'learning': o += ['Just joined a team? Go to **[the table for your group](../guides/member-training.md#what-to-learn-first-in-each-group)**. It says what to learn in your first month and links English homework.', '']
+        G = OrderedDict((g['path'], g) for s in v['subs'] for g in GUIDES.get(f'{c}/{s}', []))
+        for k, w in (('guide', 'Guides'), ('compare', 'Compare open designs'), ('faq', 'Common problems and fixes')):
+            M = [link(g['title'], '../' + p) for p, g in G.items() if g['type'] == k]
+            if M: o += [f'**{w}:** ' + ' · '.join(M), '']
         o += ['| Topic | Links | Open first |', '|---|---|---|']
         for s, t in v['subs'].items():
             if by[f'{c}/{s}']: P = topic_page(f'{c}/{s}', by[f'{c}/{s}'], ID); o.append(f"| [{t}]({s}.md) | {len(by[f'{c}/{s}'])} | {'<br>'.join(link(e['title'], e['url']) for e, _ in P[:3])} |")
@@ -178,10 +193,10 @@ def main():
     for c, X in TOP.items():
         for z, x in X.get('terms', []): T[c.split('/')[0]].setdefault(esc(z), (esc(x), c))
     if T:
-        o = [NOTE + '# Chinese terms', '', '[Home](README.md)', '', 'Words Chinese teams use. Copy the Chinese term into Bilibili, the RoboMaster forum, Gitee or GitHub search.', '']; seen = set()
+        o = [NOTE + '# Chinese terms', '', '[Home](README.md)', '', 'Words Chinese teams use. Copy the Chinese term into Bilibili, the RoboMaster forum, Gitee or GitHub search. What the words mean: [Words you will hear](guides/words.md).', '']; seen = set()
         for c, v in TAX.items():
             M = [(z, x, p) for z, (x, p) in T.get(c, {}).items() if z not in seen]; seen |= {z for z, _, _ in M}
-            if M: o += [f"## {v['title']}", '', '| Chinese | English | Topic |', '|---|---|---|'] + [f'| {z} | {x} | {link(name(p), p + ".md")} |' for z, x, p in M] + ['']
+            if M: o += [f"## {v['title']}", '', '| Chinese | English | Topic |', '|---|---|---|'] + [f'| {z} | {x} | {link(name(p), p + ".md")} |' for z, x, p in sorted(M, key=lambda m: m[1].lower())] + ['']
         write('glossary.md', '\n'.join(o))
     f = io.StringIO(); w = csv.writer(f, lineterminator='\n'); w.writerow(['title', 'url', 'section', 'topic', 'kind', 'team', 'season', 'language', 'license', 'description', 'original title', 'access', 'best'])
     for e in sorted(E, key=lambda e: (e['cat'], e['title'].lower())): w.writerow([e['title'], e['url'], TAX[e['cat'].split('/')[0]]['title'], name(e['cat']), e['kind'], e.get('team', ''), e.get('season', ''), e['lang'], e.get('license', ''), e['desc'], e.get('orig', ''), e.get('access', ''), 'yes' if e.get('best') else ''])

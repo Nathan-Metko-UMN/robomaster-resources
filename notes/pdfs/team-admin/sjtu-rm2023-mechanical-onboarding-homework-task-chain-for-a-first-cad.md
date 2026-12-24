@@ -1,12 +1,12 @@
 # SJTU RM2023 mechanical onboarding homework: task chain for a first CAD and build project
 
-<!-- source: https://bbs.robomaster.com/article/9486 -->
+<!-- source: https://bbs.robomaster.com/wiki/4571/9486 -->
 <!-- section: team-admin/training -->
 <!-- about: One-page task list that takes new mechanical members from SolidWorks part drawing to a finished laser-cut and 3D-printed linkage model. -->
 
 One-page assignment list for new mechanical group members at Shanghai Jiao Tong University, from its RM2023 onboarding homework release. It orders 11 steps from drawing single parts in SolidWorks to building a small moving model. It has questions only, no answers or drawings.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/22/175236c0u41zc7mzl8kmsu.attach/%E4%BD%9C%E4%B8%9A%E4%BB%BB%E5%8A%A1%E9%93%BE.pdf) · [Forum post](https://bbs.robomaster.com/article/9486) · 1 page · Shanghai Jiao Tong University · 2023
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/22/175236c0u41zc7mzl8kmsu.attach/%E4%BD%9C%E4%B8%9A%E4%BB%BB%E5%8A%A1%E9%93%BE.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4571/9486) · 1 page · Shanghai Jiao Tong University · 2023
 
 ## Key points
 

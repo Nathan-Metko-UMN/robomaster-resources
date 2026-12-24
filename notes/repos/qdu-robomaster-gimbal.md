@@ -6,7 +6,7 @@
 
 Single-header C++ module that closes angle and angular-velocity loops on the pitch and yaw axes of a robot gimbal and sends torque commands to the motors. Written by QDU RoboMaster for its LibXR-based module system. The README's sample configuration comes from an omni wheel infantry.
 
-[Repository](https://github.com/QDU-Robomaster/Gimbal) · C++ · WEILAI (Qingdao University) · license: Apache-2.0 · last change 2026-12-23
+[Repository](https://github.com/QDU-Robomaster/Gimbal) · C++ · WEILAI (Qingdao University) · license: Apache-2.0 · last change 2026-12-23 · **[Code tour](../code-tours/qdu-robomaster-gimbal.md)**
 
 ## What you need
 

@@ -1,12 +1,12 @@
 # RoboMaster 2025 University Series Robot Build Specifications Manual V1.1.0 (RMOC)
 
-<!-- source: https://bbs.robomaster.com/article/555609 -->
+<!-- source: https://bbs.robomaster.com/wiki/8337157/555609 -->
 <!-- section: rules/robot-spec -->
 <!-- about: Official 2025 robot build rules: size, weight, power and battery limits for every robot type, plus how to mount each referee system module. -->
 
 Official 2025 build and inspection rulebook from the RoboMaster Organizing Committee, V1.1.0 effective 2024-12-25, covering RMUC and RMUL. It has 172 numbered rules (S1-S172). It applies to the 2025 season only, so check the current manual before designing to these limits.
 
-[Chinese PDF](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RoboMaster%202025%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%88%B6%E4%BD%9C%E8%A7%84%E8%8C%83%E6%89%8B%E5%86%8CV1.1.0%EF%BC%8820241025%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/555609) · 102 pages · RoboMaster Organizing Committee (DJI) · 2025
+[Chinese PDF](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RoboMaster%202025%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%88%B6%E4%BD%9C%E8%A7%84%E8%8C%83%E6%89%8B%E5%86%8CV1.1.0%EF%BC%8820241025%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/8337157/555609) · 102 pages · RoboMaster Organizing Committee (DJI) · 2025
 
 ## Key points
 

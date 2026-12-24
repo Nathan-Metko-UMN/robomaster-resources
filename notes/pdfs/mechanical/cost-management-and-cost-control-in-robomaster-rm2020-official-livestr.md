@@ -1,12 +1,12 @@
 # Cost Management and Cost Control in RoboMaster (RM2020 official livestream, session 12)
 
-<!-- source: https://bbs.robomaster.com/article/7058 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7058 -->
 <!-- section: mechanical/manufacturing -->
 <!-- about: Official RM2020 livestream slides on controlling robot cost, with CNC design limits, priced part redesigns and a feeder wheel simulation. -->
 
 Slides from session 12 of the official RM2020 online preparation streams, dated February 2020. A short part covers team budgeting and review processes; most of it is about designing cheaper machined and sheet metal parts. Prices are from 2020, but the design advice does not depend on that season's rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/24/173544wtjw3hithc0hm3mt.attach/RM2020%20%E7%9B%B4%E6%92%AD%E9%97%B4%E7%AC%AC%E5%8D%81%E4%BA%8C%E6%9C%9F%20%E6%88%90%E6%9C%AC%E7%AE%A1%E7%90%86%E4%B8%8E%E6%8E%A7%E5%88%B6.pdf) · [Forum post](https://bbs.robomaster.com/article/7058) · 55 pages · RoboMaster official livestream · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/24/173544wtjw3hithc0hm3mt.attach/RM2020%20%E7%9B%B4%E6%92%AD%E9%97%B4%E7%AC%AC%E5%8D%81%E4%BA%8C%E6%9C%9F%20%E6%88%90%E6%9C%AC%E7%AE%A1%E7%90%86%E4%B8%8E%E6%8E%A7%E5%88%B6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7058) · 55 pages · RoboMaster official livestream · 2020
 
 ## Key points
 

@@ -1,12 +1,12 @@
 # Guangdong University of Technology DynamicX: 2022 infantry technical report (center-feed, omni)
 
-<!-- source: https://bbs.robomaster.com/article/9449 -->
+<!-- source: https://bbs.robomaster.com/wiki/4571/9449 -->
 <!-- section: mechanical/infantry -->
 <!-- about: Full 2022 infantry report from DynamicX: center feed, omni chassis, custom slip ring and pitch motor, supercapacitor, rm-controls software and vision. -->
 
 Full technical report by team DynamicX (Guangdong University of Technology) on its RM2022 infantry: mechanics, circuits, ROS-based control and vision. Written April 2022, posted 2023. Power, muzzle speed and power rune details follow 2022 rules, so check them against the current manual.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/15/000721u4euqvq7vsijvgpk.attach/%E5%B9%BF%E4%B8%9C%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%E4%B8%8B%E4%BE%9B%E5%BC%B9%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88.pdf) · [Forum post](https://bbs.robomaster.com/article/9449) · 81 pages · DynamicX, Guangdong University of Technology · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/15/000721u4euqvq7vsijvgpk.attach/%E5%B9%BF%E4%B8%9C%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%E4%B8%8B%E4%BE%9B%E5%BC%B9%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4571/9449) · 81 pages · DynamicX, Guangdong University of Technology · 2022
 
 ## Key points
 

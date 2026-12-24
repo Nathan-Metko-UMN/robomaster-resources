@@ -1,12 +1,12 @@
 # DJI RoboMaster Development Board OLED User Guide, V1.2 (June 2018)
 
-<!-- source: https://bbs.robomaster.com/article/814345 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/814345 -->
 <!-- section: electrical/main-boards -->
 <!-- about: Official 2018 DJI guide, with an English section, to the OLED and 5-way button module for Type A and B boards: pinout, dimensions and button voltages. -->
 
 DJI's official guide to the small OLED screen and 5-way button module made for the RoboMaster Development Board Type A and Type B. It dates from June 2018 and already contains a full English section, alongside Chinese and Japanese.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f11c94e4c810413bb1c40140d5e8868b1760801855957/RoboMaster%20%E5%BC%80%E5%8F%91%E6%9D%BFOLED%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/814345) · 20 pages · DJI RoboMaster (official) · 2018
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f11c94e4c810413bb1c40140d5e8868b1760801855957/RoboMaster%20%E5%BC%80%E5%8F%91%E6%9D%BFOLED%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/814345) · 20 pages · DJI RoboMaster (official) · 2018
 
 ## Key points
 

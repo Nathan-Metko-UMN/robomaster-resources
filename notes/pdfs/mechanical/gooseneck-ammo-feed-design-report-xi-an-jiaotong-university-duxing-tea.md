@@ -1,12 +1,12 @@
 # Gooseneck Ammo Feed Design Report, Xi'an Jiaotong University Duxing Team, RM2025
 
-<!-- source: https://bbs.robomaster.com/article/767135 -->
+<!-- source: https://bbs.robomaster.com/wiki/4571/767135 -->
 <!-- section: mechanical/feeder -->
 <!-- about: Tutorial on designing a double-link gooseneck ammo feed across the pitch axis, with sketch steps, key dimensions and a 75 mm low-profile hero version. -->
 
 A 17-page design tutorial from Xi'an Jiaotong University's Duxing team, dated August 2025. It covers the flexible "gooseneck" ammo feed channel that carries projectiles across the pitch axis, based on the team's 2024 hero and 2025 sentry, for both projectile sizes.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/72cba221012d4f8683a41c449e2fa6911755157536072/RM2025-%E8%A5%BF%E5%AE%89%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6-%E7%AC%83%E8%A1%8C%E6%88%98%E9%98%9F-%E9%B9%85%E9%A2%88%E5%BC%B9%E9%93%BE%E8%AE%BE%E8%AE%A1%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.pdf) · [Forum post](https://bbs.robomaster.com/article/767135) · 17 pages · Duxing, Xi'an Jiaotong University · 2025
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/72cba221012d4f8683a41c449e2fa6911755157536072/RM2025-%E8%A5%BF%E5%AE%89%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6-%E7%AC%83%E8%A1%8C%E6%88%98%E9%98%9F-%E9%B9%85%E9%A2%88%E5%BC%B9%E9%93%BE%E8%AE%BE%E8%AE%A1%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4571/767135) · 17 pages · Duxing, Xi'an Jiaotong University · 2025
 
 ## Key points
 

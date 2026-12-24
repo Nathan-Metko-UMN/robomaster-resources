@@ -1,12 +1,12 @@
 # DJI RoboMaster 2020 Self-Assembly Robot Type A: User Manual V2.0 (Nov 2020)
 
-<!-- source: https://bbs.robomaster.com/article/811010 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811010 -->
 <!-- section: mechanical/infantry -->
 <!-- about: DJI's official manual for the 2020 Type A kit robot: controls, fault beep codes, calibration steps, and motor and ESC list. -->
 
 DJI's official manual for its 2020 kit robot, a mecanum-wheel, 17 mm infantry-style robot with a two-axis gimbal. It covers start-up, operation, fault codes and calibration, not assembly or CAD. It is a 2020 document; check speed and heat limits and referee system details against current rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f9461964600a45feb032b38eb680a7621758958249815/RoboMaster%20%E7%AB%9E%E8%B5%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%202020%E8%87%AA%E7%BB%84%E8%A3%85%E7%89%88%20A%E5%9E%8B-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/article/811010) · 26 pages · DJI RoboMaster (official) · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f9461964600a45feb032b38eb680a7621758958249815/RoboMaster%20%E7%AB%9E%E8%B5%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%202020%E8%87%AA%E7%BB%84%E8%A3%85%E7%89%88%20A%E5%9E%8B-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811010) · 26 pages · DJI RoboMaster (official) · 2020
 
 ## Key points
 

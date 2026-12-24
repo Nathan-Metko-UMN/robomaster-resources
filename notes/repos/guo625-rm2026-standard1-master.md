@@ -6,7 +6,7 @@
 
 Embedded control firmware for an infantry robot by team GKD, built by modifying DJI's official infantry code. It runs the chassis, gimbal, shooter and auto-aim control under FreeRTOS. The change log covers January 12 to March 29; supercapacitor support and custom operator UI are still listed as planned.
 
-[Repository](https://github.com/guo625/rm2026-standard1-master) · C · GKD (University of Chinese Academy of Sciences) · 2022 · license: not stated · last change 2026-08-17
+[Repository](https://github.com/guo625/rm2026-standard1-master) · C · GKD (Southwest University) · 2022 · license: not stated · last change 2026-08-17
 
 ## What you need
 
