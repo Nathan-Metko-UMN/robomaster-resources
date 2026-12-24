@@ -1,0 +1,165 @@
+[
+ {
+  "title": "RMMock: mock match server for building RoboMaster custom clients",
+  "orig": "RMMock-自定义客户端协议的第三方后端实现",
+  "url": "https://github.com/stydxm/RMMock",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "Go stand-in for the RM2026 match server, so client work needs no Windows PC or video-link hardware. Sends webcam or file video as HEVC over UDP, plus MQTT. Follows protocol V1.0.0: 33 messages are defined, but only GameStatus is sent.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "files": [
+   {
+    "name": "Forum post by the author",
+    "url": "https://bbs.robomaster.com/article/1296451"
+   },
+   {
+    "name": "Protobuf message definitions",
+    "url": "https://github.com/stydxm/RMMock/blob/main/pkg/rmcp/rmcp.proto"
+   },
+   {
+    "name": "Official protocol manual (forum wiki)",
+    "url": "https://bbs.robomaster.com/wiki/20204847/811363"
+   }
+  ],
+  "src": "github:stydxm/RMMock"
+ },
+ {
+  "title": "Shot-grouping analyzer for paper targets (web and desktop)",
+  "orig": "RoboMaster 弹道分析工具——红外靶的零成本平替",
+  "url": "https://github.com/MicDZ/RM-Ballistic-Analysis",
+  "cat": "tools/calculators",
+  "also": [
+   "mechanical/shooter"
+  ],
+  "kind": "tool",
+  "desc": "Click the hits on a photo of a paper target to get average ring score, spread, and hit rates for small armor, large armor and dart-target sizes. The web version handles A3 to A5, Letter and Legal paper; a Python desktop app is included.",
+  "team": "Langya (Huazhong University of Science and Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Web app",
+    "url": "https://micdz.github.io/RM-Ballistic-Analysis/"
+   },
+   {
+    "name": "Windows build (v0.0.1 alpha)",
+    "url": "https://github.com/MicDZ/RM-Ballistic-Analysis/releases/tag/v0.0.1-alpha"
+   }
+  ],
+  "src": "github:MicDZ/RM-Ballistic-Analysis"
+ },
+ {
+  "title": "ROS Noetic driver for the RoboMaster TT (Tello Talent) drone",
+  "url": "https://github.com/tianbot/rmtt_ros",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Publishes camera, IMU, mission-pad pose, range and battery topics; takes velocity, takeoff, flip and LED commands. Adds AprilTag and face following, keyboard and joystick control and per-drone namespaces. Its driver core is a closed binary.",
+  "lang": "en",
+  "license": "Driver proprietary; other packages BSD-3-Clause",
+  "access": "Only works with drones licensed by Tianbot",
+  "src": "github:tianbot/rmtt_ros"
+ },
+ {
+  "title": "RoboRTS-Base: official ROS driver for the RoboMaster AI Robot 2019/2020",
+  "url": "https://github.com/RoboMaster/RoboRTS-Base",
+  "cat": "autonomy/ai-challenge",
+  "kind": "code",
+  "desc": "DJI's C++ driver for the AI Challenge robot over USB serial. Covers chassis velocity, odometry, UWB pose, gimbal angle, friction wheels, firing and referee data, with node API docs and a ROS Noetic Docker setup. Last commit December 2021.",
+  "season": 2022,
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Node API reference",
+    "url": "https://github.com/RoboMaster/RoboRTS-Base/blob/icra2022/docs/node_api.md"
+   },
+   {
+    "name": "ICRA 2021 branch",
+    "url": "https://github.com/RoboMaster/RoboRTS-Base/tree/icra2021"
+   },
+   {
+    "name": "RoboRTS perception, navigation and decision stack",
+    "url": "https://github.com/RoboMaster/RoboRTS"
+   },
+   {
+    "name": "RoboRTS-Firmware (STM32 code)",
+    "url": "https://github.com/RoboMaster/RoboRTS-Firmware"
+   }
+  ],
+  "src": "github:RoboMaster/RoboRTS-Base"
+ },
+ {
+  "title": "Anti-drone laser tracking for the radar station (camera, YOLO, two-axis gimbal)",
+  "orig": "ROBOMASTER-2026-华北理工大学HORIZON战队-反无人机激光追踪方案",
+  "url": "https://github.com/BreCaspian/LaserTracking-2026",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets",
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "C++ code that holds a laser on a drone: Hikvision camera, TensorRT YOLO, GM6020 gimbal, boresight calibration tool. Sample models track a ping-pong ball; drone weights are a separate release. The team reports lag from its 19 fps camera.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "files": [
+   {
+    "name": "Forum write-up: control math and model scores",
+    "url": "https://bbs.robomaster.com/article/1883301"
+   },
+   {
+    "name": "Drone detection weights (April 2026)",
+    "url": "https://github.com/BreCaspian/LaserTracking-2026/releases/tag/2026.04.05"
+   },
+   {
+    "name": "Drone image dataset, about 50 GB (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1S1_69TW8DKxkilbdVH6cXg?pwd=rmer",
+    "code": "rmer"
+   },
+   {
+    "name": "Gimbal firmware (STM32F103)",
+    "url": "https://github.com/NCST-Horizon-RM/Horizon_frame_f1"
+   },
+   {
+    "name": "TRTInferX TensorRT engine",
+    "url": "https://github.com/BreCaspian/TRTInferX"
+   },
+   {
+    "name": "Hikvision camera driver",
+    "url": "https://github.com/BreCaspian/Hikrobot-Industrial-Camera-Driver"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1ud6mBQE5d"
+   }
+  ],
+  "src": "github:BreCaspian/LaserTracking-2026"
+ },
+ {
+  "title": "awesome-robomaster: short bilingual list of open-source projects",
+  "orig": "关于机甲大师RoboMaster大赛，以及机器人开发相关开源项目汇总合集",
+  "url": "https://github.com/robomaster-oss/awesome-robomaster",
+  "cat": "community/lists",
+  "kind": "article",
+  "desc": "Nine links with one-line notes: vision, radar, engineer vision, embedded frameworks and a beginner vision tutorial, most dated 2021 to 2024. The mechanical, hardware and dataset sections are still empty. Last updated August 2024.",
+  "lang": "both",
+  "license": "CC0-1.0",
+  "files": [
+   {
+    "name": "English version",
+    "url": "https://github.com/robomaster-oss/awesome-robomaster/blob/main/README_EN.md"
+   }
+  ],
+  "src": "github:robomaster-oss/awesome-robomaster"
+ }
+]
