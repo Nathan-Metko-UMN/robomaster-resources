@@ -35,16 +35,10 @@
    "vision/auto-aim"
   ],
   "kind": "code",
-  "desc": "C++ system that steers a laser galvo onto a moving target. ONNX or TensorRT detection, EKF tracking, Ceres rotation calibration and FT4222H USB-to-SPI output.",
+  "desc": "C++ system that steers a laser galvo onto a moving target. ONNX or TensorRT detection, EKF tracking, Ceres rotation calibration and FT4222H USB-to-SPI output. Tracks hit progress under the 2026 rules; has a mock referee tool and Docker.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "lang": "zh",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Docker image page",
-    "url": "https://github.com/Yukikaze2233/laser_guidance/pkgs/container/laser-guidance"
-   }
-  ]
+  "season": 2026
  },
  {
   "title": "FAST-LIVO2 port to ROS 2 Jazzy for solid-state LiDAR",
@@ -54,7 +48,7 @@
    "vision/radar"
   ],
   "kind": "code",
-  "desc": "C++ rewrite of FAST-LIVO2 LiDAR-inertial-visual odometry. The LiDAR-IMU part closed a 40 m walking loop with 19.4 mm error on real hardware. The visual part is written but not yet tested with a real camera.",
+  "desc": "C++ port of FAST-LIVO2 LiDAR-inertial-visual odometry. LiDAR-IMU mode closed a 40 m loop with 19.4 mm error on real hardware; the visual part is untested with a real camera. README explains the timing, filter and map fixes made.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "lang": "zh",
   "season": 2026,
@@ -66,7 +60,7 @@
   ]
  },
  {
-  "title": "RMCS auto-aim plugin for armor and power rune",
+  "title": "Alliance auto-aim plugin for armor and power rune (RMCS framework)",
   "url": "https://github.com/Alliance-Algorithm/rmcs_auto_aim",
   "cat": "vision/auto-aim",
   "also": [
@@ -83,7 +77,7 @@
   "url": "https://github.com/Alliance-Algorithm/alliance_auto_aim",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Auto-aim library with swappable interfaces, such as the armor PnP solver, usable as a CMake subproject or system install. Includes models, configs, tests and setup scripts. ROS bindings are in a separate repo.",
+  "desc": "Auto-aim library with swappable interfaces, such as the armor PnP solver. Builds as a CMake subproject or system install. Has models, configs, tests and setup scripts; ROS bindings are separate. Archived, and the usage section is a TODO.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "lang": "zh",
   "license": "MIT",
@@ -117,10 +111,6 @@
   "lang": "zh",
   "license": "GPL-3.0",
   "files": [
-   {
-    "name": "Capture loop example",
-    "url": "https://github.com/Alliance-Algorithm/rmcs_auto_aim_v2/blob/main/test/hikcamera.cpp"
-   },
    {
     "name": "Video streaming example",
     "url": "https://github.com/Alliance-Algorithm/rmcs_auto_aim_v2/blob/main/test/streaming.cpp"
@@ -157,11 +147,15 @@
   "url": "https://github.com/Alliance-Algorithm/librmcspy",
   "cat": "embedded/frameworks",
   "kind": "code",
-  "desc": "Python bindings (pybind11) for librmcs, a cut-down RMCS that keeps only the communication layer. Lets mechanical or vision members write test scripts on Windows or Linux without STM32 work, such as logging gimbal data to CSV for tuning.",
+  "desc": "Python bindings (pybind11) for librmcs, the communication core of Alliance's PC-based control system RMCS. Lets non-firmware members write test scripts on Windows or Linux without STM32 code, such as logging gimbal data to CSV.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "lang": "both",
   "license": "GPL-3.0",
   "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/Alliance-Algorithm/librmcspy/blob/main/README.en-us.md"
+   },
    {
     "name": "RMCS (full control system)",
     "url": "https://github.com/Alliance-Algorithm/RMCS"

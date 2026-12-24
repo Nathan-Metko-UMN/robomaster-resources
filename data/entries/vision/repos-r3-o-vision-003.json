@@ -45,7 +45,7 @@
   "url": "https://github.com/Alliance-Algorithm/ARPS",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "Locates robots with one camera and no LiDAR by ray casting into a Unity field model. ROS 2 Humble, two-stage YOLOv5 on TensorRT, 40 FPS on an RTX 3070 laptop. Camera pose is aligned by hand. Archived; ARPS-unity replaces it.",
+  "desc": "Locates robots with one camera and no LiDAR by ray casting into a Unity field model. ROS 2 Humble, two-stage YOLOv5 on TensorRT, about 40 FPS on an RTX 3070 laptop. Camera is aligned by hand; you supply the trained models. Archived.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "lang": "zh",
   "files": [
@@ -60,7 +60,7 @@
   ]
  },
  {
-  "title": "2024 auto-aim stack with armor, rune and Docker deployment",
+  "title": "2024 ROS 2 auto-aim stack with technical report and Docker image",
   "orig": "2024自瞄算法",
   "url": "https://github.com/AovoT/2024_rm_auto_aim",
   "cat": "vision/auto-aim",
@@ -68,9 +68,20 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Packages for armor detection, tracking, rune detection, Hikvision camera and serial link, plus a technical report file. README covers only running the Docker image and starting it at boot through systemd. This is a fork.",
+  "desc": "ROS 2 packages for armor detection (OpenVINO), EKF whole-robot tracking, rune detection, Hikvision camera and serial. Technical report covers frames, delay sources, 2024 problems and 2025 advice. Ships as a Docker image.",
   "lang": "zh",
-  "season": 2024
+  "team": "Taiyuan Institute of Technology",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Technical report",
+    "url": "https://github.com/AovoT/2024_rm_auto_aim/blob/master/TechnicalReport.md"
+   },
+   {
+    "name": "Upstream repo",
+    "url": "https://github.com/yxSakana/rm_auto_aim"
+   }
+  ]
  },
  {
   "title": "Dart guide-light vision in C++20 without ROS",
@@ -112,12 +123,12 @@
   "lang": "zh"
  },
  {
-  "title": "Transistor unified auto-aim pipeline",
+  "title": "C++ auto-aim pipeline from Beihang's Transistor team (no README)",
   "orig": "UnifiedAutoAimPipeline",
   "url": "https://github.com/BUAA-Transistor-alg/UnifiedAutoAimPipeline",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "C++ auto-aim project with model, config, Python, test and auto-launch folders plus Git submodules. Updated through December 2026. The README is empty, so expect to read the source. Forked from huhu23333's repo of the same name.",
+  "desc": "C++ auto-aim project with model, config, Python, test and auto-launch folders plus Git submodules. No README or setup guide, so expect to read the source. Active in December 2026. Forked from huhu23333's repo of the same name.",
   "team": "Transistor (Beihang University)",
   "lang": "zh",
   "files": [
@@ -133,12 +144,12 @@
   "url": "https://github.com/BUAA-Transistor-alg/TorqueController",
   "cat": "embedded/gimbal-shooter-control",
   "kind": "code",
-  "desc": "Runs on the onboard Linux computer: fuses a separate fast IMU with slower MCU data over USB serial, solves yaw torque by MPC and sends it at 100 Hz by default. C++17 with Ceres, C and Python APIs, and an MCU code demo folder.",
+  "desc": "Onboard Linux computer fuses a fast IMU with slower MCU data over USB serial and solves yaw torque by MPC at 100 Hz in the example. C++17 with Ceres, plus PyTorch parameter identification and MCU demo code. Yaw lags target 0.2 s by design.",
   "team": "Transistor (Beihang University)",
   "lang": "zh"
  },
  {
-  "title": "Combat team 2026 vision repo based on CSU FYT2024",
+  "title": "Combat team 2026 vision repo with Central South University's FYT 2024 manual",
   "orig": "Combat_vision2026",
   "url": "https://github.com/Combat-Algorithm-Team/Combat_vision2026",
   "cat": "vision/auto-aim",
@@ -146,9 +157,9 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Its manual is the Central South University FYT 2024 vision guide: ROS 2 Humble, Daheng camera, G2O yaw optimization, OpenVINO rune detection, Ceres curve fitting. Changes made by the Combat team are not documented.",
+  "desc": "Manual is the Central South University FYT 2024 guide: ROS 2 Humble, Daheng camera, G2O armor yaw optimization, OpenVINO rune detection, Ceres curve fitting. Navigation modules live in another repo. Combat's own changes are undocumented.",
   "lang": "zh",
-  "license": "MIT",
+  "license": "MIT license file; manual states Apache-2.0",
   "season": 2026,
   "files": [
    {
@@ -156,7 +167,7 @@
     "url": "https://github.com/Combat-Algorithm-Team/Combat_vision2026/blob/main/manual.md"
    },
    {
-    "name": "CSU-RM-Sentry navigation modules",
+    "name": "CSU-RM-Sentry (navigation modules, separate repo)",
     "url": "https://github.com/baiyeweiguang/CSU-RM-Sentry"
    }
   ]

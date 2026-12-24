@@ -4,7 +4,7 @@
   "url": "https://github.com/PnX-HKUSTGZ/vision_bringup",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Launch package, Dockerfile, WSL2 install script and bundled Hikvision MVS installer. The README is still the upstream rm_vision text and its source-build section is TBD. PnX's message package covers armor, target and rune data.",
+  "desc": "Launch package, Dockerfile, WSL setup script and Hikvision MVS installer. README is upstream rm_vision text: it warns against production use and marks source builds TBD. PnX's armor, target and rune messages are linked.",
   "team": "PnX (HKUST Guangzhou)",
   "lang": "zh",
   "license": "MIT",
@@ -50,19 +50,6 @@
   "season": 2025
  },
  {
-  "title": "Stereo camera module to resolve PnP armor pose ambiguity",
-  "url": "https://github.com/PurdueRM/vip-stereo-vision",
-  "cat": "vision/armor-detection",
-  "also": [
-   "vision/camera-calibration"
-  ],
-  "kind": "code",
-  "desc": "Records stereo video from two Basler Ace 2 cameras, replays it in ROS 2 and builds disparity and depth maps with OpenCV StereoSGBM. Calibration, rectification and PnP integration are not done yet; planned for spring 2027.",
-  "team": "BoilerBots (Purdue University)",
-  "lang": "en",
-  "season": 2027
- },
- {
   "title": "Qingdao University vision group training notes, 2021 and 2024",
   "url": "https://github.com/qdu-rm-cv/cv_note",
   "cat": "team-admin/training",
@@ -71,13 +58,13 @@
   ],
   "kind": "course",
   "desc": "2024 material covers Git, CMake, Linux, C++, VS Code and vision, with sample CMake projects and model export and inference demos. The 2021 notes come as Markdown, PDF, slides and draw.io files.",
-  "team": "Qingdao University RoboMaster team",
+  "team": "QDU Future (Qingdao University)",
   "lang": "zh",
   "license": "GPL-3.0",
   "season": 2024,
   "files": [
    {
-    "name": "2021 vision code on Gitee",
+    "name": "qdu-rm-ai repository on Gitee",
     "url": "https://gitee.com/qsheeeeen/qdu-rm-ai"
    },
    {
@@ -103,28 +90,12 @@
     "url": "https://qdu-robomaster.github.io/qdu-future-modules/index.yaml"
    },
    {
-    "name": "Armor detector",
-    "url": "https://github.com/QDU-Robomaster/ArmorDetector"
-   },
-   {
-    "name": "Aimer",
-    "url": "https://github.com/QDU-Robomaster/Aimer"
-   },
-   {
     "name": "Wheel-leg control",
     "url": "https://github.com/QDU-Robomaster/Wheelleg"
    },
    {
     "name": "Power control",
     "url": "https://github.com/QDU-Robomaster/PowerControl"
-   },
-   {
-    "name": "Linux auto-aim platform package",
-    "url": "https://github.com/QDU-Robomaster/bsp-linux-autoaim"
-   },
-   {
-    "name": "Webots auto-aim platform package",
-    "url": "https://github.com/QDU-Robomaster/bsp-webots-autoaim"
    }
   ]
  },
@@ -133,7 +104,7 @@
   "url": "https://github.com/QDU-Robomaster/Lift",
   "cat": "embedded/chassis-control",
   "kind": "code",
-  "desc": "C++ XRobot module for two front lift motors and one rear. Levels the chassis from IMU pitch and detects a blocked rear axle by speed and torque. The README lists gaps: no final output limit and no testing on a real robot.",
+  "desc": "C++ XRobot module for two front DM4340 lift motors and one rear RM3508. Levels the chassis from IMU pitch and detects a blocked rear axle by speed and torque. Not yet tested on a real robot; axis output limits are unfinished.",
   "team": "QDU Future (Qingdao University)",
   "lang": "both",
   "season": 2027
@@ -143,8 +114,8 @@
   "url": "https://github.com/QDU-VRobot/test_assets",
   "cat": "vision/datasets",
   "kind": "dataset",
-  "desc": "Three AVI clips for offline detector and tracker tests: a blue armor target spinning in place, a static blue target, and a test video credited to Tongji. No labels are mentioned.",
-  "team": "VRobot (Qingdao University)",
+  "desc": "Three AVI clips: a blue armor plate spinning in place, a static blue armor plate, and a test video credited to Tongji. The README mentions no labels, and the repo has no gyro data file.",
+  "team": "QDU Future (Qingdao University)",
   "lang": "zh",
   "season": 2026
  }
