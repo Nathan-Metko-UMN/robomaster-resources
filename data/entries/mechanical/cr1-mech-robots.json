@@ -1,0 +1,311 @@
+[
+ {
+  "title": "USTC RoboWalker 2024 engineer custom controller: STM32F446 firmware and technical document",
+  "orig": "Engineer2024_Custom_Contoller: 2024赛季工程机器人自定义控制器嵌入式代码开源",
+  "url": "https://github.com/RoboWalker/Engineer2024_Custom_Contoller",
+  "cat": "mechanical/custom-controller",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "Firmware for the operator-side arm controller, on a Damiao F4 board with CubeMX, CMake and OpenOCD. Uses Eigen for matrix math, so it must be built with optimization on. A PDF covers the controller math; arm code is in two linked repos.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2024,
+  "files": [
+   {
+    "name": "2024 engineer robot technical document (PDF)",
+    "url": "https://github.com/RoboWalker/Engineer2024_Custom_Contoller/blob/main/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E5%A4%A7%E5%AD%A6RoboWalker_2024%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3.pdf"
+   },
+   {
+    "name": "ROS 2 arm controller repo",
+    "url": "https://github.com/RoboWalker/Engineer2024_ROS2_Controller"
+   },
+   {
+    "name": "Engineer robot firmware repo",
+    "url": "https://github.com/RoboWalker/Engineer_2024_Embedding"
+   }
+  ]
+ },
+ {
+  "title": "Meta 2019 hero robot SolidWorks files with PDF drawing and BOM",
+  "orig": "Meta-Team/Hero_SW",
+  "url": "https://github.com/Meta-Team/Hero_SW",
+  "cat": "mechanical/hero",
+  "kind": "cad",
+  "desc": "Top-level SolidWorks assembly plus folders for the base, wheels, gimbal, ammo box, Jetson TX2 mount, and referee and battery parts. Includes a PDF, a BOM spreadsheet and images. No README, so expect to explore.",
+  "team": "Meta (ZJU-UIUC Institute)",
+  "lang": "en",
+  "season": 2019,
+  "files": [
+   {
+    "name": "Main assembly (SLDASM)",
+    "url": "https://github.com/Meta-Team/Hero_SW/blob/master/Hero.SLDASM"
+   },
+   {
+    "name": "Hero PDF",
+    "url": "https://github.com/Meta-Team/Hero_SW/blob/master/Hero.PDF"
+   },
+   {
+    "name": "BOM spreadsheet",
+    "url": "https://github.com/Meta-Team/Hero_SW/blob/master/HeroBom.xlsx"
+   }
+  ]
+ },
+ {
+  "title": "Meta 42 mm bottom-feed gimbal and shooter: SolidWorks parts",
+  "orig": "Meta-Team/42mmUpwardAmmunitionFeeding",
+  "url": "https://github.com/Meta-Team/42mmUpwardAmmunitionFeeding",
+  "cat": "mechanical/feeder",
+  "also": [
+   "mechanical/hero",
+   "mechanical/shooter"
+  ],
+  "kind": "cad",
+  "desc": "SolidWorks model of a 42 mm gimbal fed upward through an ammo tube. Parts include friction wheels, 40T and 50T belt pulleys, GM6020 and M3508 mounts, an RU85 crossed roller bearing and a slip ring, plus a performance log. No README.",
+  "team": "Meta (ZJU-UIUC Institute)",
+  "lang": "en",
+  "season": 2020,
+  "files": [
+   {
+    "name": "Final assembly (SLDASM)",
+    "url": "https://github.com/Meta-Team/42mmUpwardAmmunitionFeeding/blob/master/FinalAssem.SLDASM"
+   },
+   {
+    "name": "Gimbal assembly (SLDASM)",
+    "url": "https://github.com/Meta-Team/42mmUpwardAmmunitionFeeding/blob/master/PTZAssem.SLDASM"
+   },
+   {
+    "name": "Ammo tube assembly (SLDASM)",
+    "url": "https://github.com/Meta-Team/42mmUpwardAmmunitionFeeding/blob/master/AmmunitionTubeAssem.SLDASM"
+   },
+   {
+    "name": "Performance log",
+    "url": "https://github.com/Meta-Team/42mmUpwardAmmunitionFeeding/blob/master/PerformanceLog.txt"
+   }
+  ]
+ },
+ {
+  "title": "RM2027 step-climbing chassis firmware: mecanum wheels, front tracks and rear legs",
+  "orig": "RoboMaster 2027 重装底盘 · 八电机控制与上阶仿真",
+  "url": "https://github.com/czself/RM2027-Heavy",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "mechanical/chassis"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 code for eight motors: four mecanum wheels, two front tracks and two four-bar rear legs. Offline simulation covers 100, 150 and 200 mm steps. Low-speed wheel tests are done; climbing under load is not yet proven on the robot.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Wiring and build guide",
+    "url": "https://github.com/czself/RM2027-Heavy/blob/main/YZ_Chassis/README.md"
+   },
+   {
+    "name": "Rear leg four-bar geometry (C)",
+    "url": "https://github.com/czself/RM2027-Heavy/blob/main/YZ_Chassis/yz_geometry.c"
+   },
+   {
+    "name": "Step-climbing simulation",
+    "url": "https://github.com/czself/RM2027-Heavy/blob/main/YZ_Chassis/sim"
+   },
+   {
+    "name": "200 mm step test kit",
+    "url": "https://github.com/czself/RM2027-Heavy/blob/main/YZ_Chassis/tools/step200/README.md"
+   }
+  ]
+ },
+ {
+  "title": "Vision-guided dart flight controller: STM32F103 firmware and OpenMV scripts",
+  "orig": "rm_dart：视觉引导小型飞行器",
+  "url": "https://github.com/Panorama-me/rm-dart-flight-control",
+  "cat": "embedded/dart-drone-control",
+  "also": [
+   "vision/dart-drone-vision",
+   "mechanical/dart"
+  ],
+  "kind": "code",
+  "desc": "Keil firmware with BMI088 attitude EKF, launch detection and four-servo X-tail mixing, plus OpenMV green-target tracking and onboard recording.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Technical manual",
+    "url": "https://github.com/Panorama-me/rm-dart-flight-control/blob/main/docs/%E6%8A%80%E6%9C%AF%E6%89%8B%E5%86%8C.md"
+   },
+   {
+    "name": "OpenMV main script",
+    "url": "https://github.com/Panorama-me/rm-dart-flight-control/blob/main/main.py"
+   }
+  ]
+ },
+ {
+  "title": "CNC design-for-manufacture rules, calculator and STEP checker for robot parts",
+  "orig": "quanzhou-cnc-dfm-skill",
+  "url": "https://github.com/yaohuihu2222/quanzhou-cnc-dfm-skill",
+  "cat": "mechanical/manufacturing",
+  "also": [
+   "tools/calculators"
+  ],
+  "kind": "tool",
+  "desc": "72 machining rules for the Quanzhou online CNC service, plus Python scripts that size threads, pockets and slots and check STEP files before upload. Works alone or as an AI agent skill. Community project, not from the vendor.",
+  "lang": "both",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/yaohuihu2222/quanzhou-cnc-dfm-skill/blob/main/README.en.md"
+   },
+   {
+    "name": "Full rule list",
+    "url": "https://github.com/yaohuihu2222/quanzhou-cnc-dfm-skill/blob/main/skills/quanzhou-cnc-dfm/references/rules.md"
+   },
+   {
+    "name": "Design calculator (Python)",
+    "url": "https://github.com/yaohuihu2222/quanzhou-cnc-dfm-skill/blob/main/skills/quanzhou-cnc-dfm/scripts/qz_design_calc.py"
+   },
+   {
+    "name": "STEP checker (Python)",
+    "url": "https://github.com/yaohuihu2222/quanzhou-cnc-dfm-skill/blob/main/skills/quanzhou-cnc-dfm/scripts/qz_cnc_check.py"
+   }
+  ]
+ },
+ {
+  "title": "AI agent skill for SolidWorks design and drawing review of RoboMaster parts",
+  "orig": "RM机械失业指南大全 ｜ 给 RoboMaster 机械组的 SOLIDWORKS 设计与审图 Skill",
+  "url": "https://github.com/dongnewman/RoboMaster-Mechanical-Skill",
+  "cat": "mechanical/design-skills",
+  "kind": "tool",
+  "desc": "Written rules for a Codex agent that draws RoboMaster parts: weight reduction, screw choice, referee system mounting and machinability. Has an editable team-habits file and a referee model index.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Quick start",
+    "url": "https://github.com/dongnewman/RoboMaster-Mechanical-Skill/blob/main/%E5%BF%AB%E9%80%9F%E4%BD%BF%E7%94%A8.md"
+   },
+   {
+    "name": "Team habits template",
+    "url": "https://github.com/dongnewman/RoboMaster-Mechanical-Skill/blob/main/rm-mechanical-design/references/team.md"
+   },
+   {
+    "name": "Referee system model index",
+    "url": "https://github.com/dongnewman/RoboMaster-Mechanical-Skill/blob/main/rm-mechanical-design/references/models.md"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/2295649?source=8"
+   }
+  ]
+ },
+ {
+  "title": "RoboPioneer youth-league robot arm: Arduino servo code and EP programs",
+  "orig": "Robopioneer-机械臂开源项目",
+  "url": "https://github.com/Robo-pioneer/RMYC-Arm-opensource",
+  "cat": "s1-ep/projects",
+  "also": [
+   "mechanical/engineer"
+  ],
+  "kind": "code",
+  "desc": "An Arduino drives the arm servos and talks to a RoboMaster EP over UART; the driver triggers moves through EP custom skills. Contains one .ino sketch and three .dsp programs for gripping and storing ammo. No CAD or wiring diagram.",
+  "team": "RoboPioneer",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Arduino arm sketch",
+    "url": "https://github.com/Robo-pioneer/RMYC-Arm-opensource/blob/main/%E6%9C%BA%E6%A2%B0%E8%87%82arduino%E7%A8%8B%E5%BA%8F.ino"
+   },
+   {
+    "name": "Ammo bay program (.dsp)",
+    "url": "https://github.com/Robo-pioneer/RMYC-Arm-opensource/blob/main/%E5%BC%B9%E8%8D%AF%E8%88%B1.dsp"
+   }
+  ]
+ },
+ {
+  "title": "ARUW archive of Chinese open-source robot files, 2020 to 2024 (Google Drive)",
+  "orig": "Open Source Resources Archive",
+  "url": "https://forums.arc-robotics.org/t/open-source-resources-archive/211",
+  "cat": "community/lists",
+  "also": [
+   "mechanical/cad-parts"
+  ],
+  "kind": "thread",
+  "desc": "ARUW re-hosts files it downloaded from the Chinese RoboMaster forum, for teams without a Chinese account. The Drive opens without login and is sorted into folders by year, 2020 to 2024. A Notion database indexes it. Selected files only.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "star": true,
+  "files": [
+   {
+    "name": "Google Drive archive",
+    "url": "https://drive.google.com/drive/folders/1-59DsBB9jf01aV79r5kXulcwrBSj-ucp"
+   },
+   {
+    "name": "Notion index",
+    "url": "https://aruw.notion.site/Open-Source-Resources-d902a3430e564688a02888999b33f357"
+   }
+  ]
+ },
+ {
+  "title": "RMNA 2025 technical conference submissions and materials",
+  "orig": "RMNA 25 Technical Conference Materials",
+  "url": "https://forums.arc-robotics.org/t/rmna-25-technical-conference-materials/231",
+  "cat": "events/arc",
+  "also": [
+   "media/talks"
+  ],
+  "kind": "thread",
+  "desc": "Points to the public Drive holding final submissions from the 2025 North American technical conference (RMTC). Use the newer link in the second post, then open Competition Information, 2025 RMNA Information, RMTC.",
+  "lang": "en",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Public Drive (current link)",
+    "url": "https://drive.google.com/drive/folders/1MIIjD8AYsJbn0oZ-7s6lJqRVi40NBqZO?usp=drive_link"
+   }
+  ]
+ },
+ {
+  "title": "Directory of RoboMaster open-source repos and forum posts, sorted by school",
+  "orig": "机甲大师（RoboMaster）开源资源目录",
+  "url": "https://github.com/SEU-CX-RM-Solaris/rm-open-source-leaderboard",
+  "cat": "community/lists",
+  "kind": "website",
+  "desc": "Lists 387 repositories from 82 teams and 25 individuals across GitHub and Gitee, plus forum posts, grouped by topic and school with difficulty tags. Data is a September 2026 snapshot. Also available as a web page and one Markdown file.",
+  "team": "Solaris (Southeast University Chengxian College)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Web directory",
+    "url": "https://seu-cx-rm-solaris.github.io/rm-open-source-leaderboard/"
+   },
+   {
+    "name": "Full list (Markdown)",
+    "url": "https://github.com/SEU-CX-RM-Solaris/rm-open-source-leaderboard/blob/main/open-source-solutions.md"
+   }
+  ]
+ },
+ {
+  "title": "HKUST ENTERPRIZE open-source archive: 42 forum posts mirrored on one site",
+  "orig": "ENTERPRIZE · 开源档案库 | HKUST RoboMaster",
+  "url": "https://opensource.hkustenterprize.com/",
+  "cat": "community/lists",
+  "also": [
+   "teams/hk-mo-tw"
+  ],
+  "kind": "website",
+  "desc": "Mirror of the team's forum releases from RM2018 to RM2026 in nine categories, including mechanics, main boards, power control, algorithms, field props and training. Each page keeps the original text, images, attachments and comments.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "New member tutorials",
+    "url": "https://tutorial.hkustenterprize.com/"
+   }
+  ]
+ }
+]
