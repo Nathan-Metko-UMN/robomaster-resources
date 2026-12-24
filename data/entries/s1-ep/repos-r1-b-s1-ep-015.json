@@ -1,0 +1,137 @@
+[
+ {
+  "title": "RoboMaster S1 reverse engineering notes: root access, firmware and DUML protocol",
+  "url": "https://github.com/markwinap/dji_robomaster_re",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Notes and tools for the S1 core controller, a Leadcore LC1860 running headless Android 4.4.4. Covers enabling ADB through the app's Python runner, debug gating, device details and a raw DUML protocol spec.",
+  "lang": "en",
+  "star": true
+ },
+ {
+  "title": "Web portal for the RoboMaster S1 over the raw DUML protocol",
+  "url": "https://github.com/markwinap/robomaster_web",
+  "cat": "s1-ep/projects",
+  "also": [
+   "s1-ep/hacks"
+  ],
+  "kind": "code",
+  "desc": "TypeScript browser app and Node gateway with live H.264 video, chassis, gimbal, shooter and LED control, and telemetry. No DJI app needed. Runs over WiFi or USB; recent firmware needs a bridge script for WiFi. Includes a mock robot.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Protocol research repo",
+    "url": "https://github.com/markwinap/dji_robomaster_re"
+   }
+  ]
+ },
+ {
+  "title": "Nintendo 3DS homebrew controller for the RoboMaster S1",
+  "url": "https://github.com/markwinap/robomaster_3ds",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "C app for a modded 3DS that drives a stock S1 over UDP 10607 with 50 Hz stick frames and nothing installed on the robot. A fallback mode uses a Python bridge on the robot to add gimbal yaw and full telemetry.",
+  "lang": "en"
+ },
+ {
+  "title": "ROS 2 platform for the RoboMaster S1 with Jetson Orin Nano and direct CAN",
+  "url": "https://github.com/maoztamir/robomaster-s1-jetson",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Python CAN driver with command watchdog, gamepad driving, RPLIDAR A1 obstacle avoidance, IMX219 stereo streams, RTAB-Map mapping and an Isaac Sim setup. Chassis control was tested on a real S1; mapping is experimental.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Upstream CAN library (proroklab)",
+    "url": "https://github.com/proroklab/robomaster_sdk_can"
+   },
+   {
+    "name": "DJI RoboMaster SDK",
+    "url": "https://github.com/dji-sdk/RoboMaster-SDK"
+   }
+  ]
+ },
+ {
+  "title": "Hand gesture driving for RoboMaster EP and S1 with Ultraleap tracking",
+  "url": "https://github.com/jojungwhan/robomaster-gesture-control",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Turns one pinched hand into a virtual joystick. EP uses the official Python SDK; a stock S1 is driven by W/A/S/D keys in DJI's Windows app. Stops on lost tracking or a 200 ms stale input, and runs dry unless set to live.",
+  "lang": "en"
+ },
+ {
+  "title": "RoboMaster S1 demo with YOLO11 detection and a local llama.cpp model",
+  "url": "https://github.com/lgp2013/RoboMaster-S1-YOLO11-llama",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "PC-side Python that reads the S1 camera, runs YOLO11 and asks a local LLM to choose from a whitelist of safe actions. Also has gimbal follow, gesture detection and a web debug page. Speeds are fixed in config; no firing.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster S1 and EP development notes, project survey and demo scripts",
+  "url": "https://github.com/lgp2013/robomaster-dev-collection",
+  "cat": "s1-ep/projects",
+  "also": [
+   "community/lists"
+  ],
+  "kind": "code",
+  "desc": "Survey of 10 open-source projects, notes on custom audio, and SDK connection diagnostics, plus scripts for the app's Python editor and the PC SDK. The author's S1 did not open the PC SDK control port in STA mode.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "Scan and follow script for the RoboMaster S1",
+  "url": "https://github.com/marcelldls/RoboMasterScanFollow",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Single Python script to paste into the app's DIY Programming editor. The S1 scans until its vision system spots another S1, follows at a constant distance, and goes back to scanning when it loses sight.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "RoboMaster EP grid maze navigation with PID wall centering and gripper",
+  "url": "https://github.com/nathon-aie/robomaster-assignment1-PhaiPiBud_Thang_Si",
+  "cat": "s1-ep/projects",
+  "also": [
+   "s1-ep/teaching"
+  ],
+  "kind": "code",
+  "desc": "Student project for a 60 x 60 cm grid. Two-thread Python code with Sharp IR and ToF calibration, PID centering for 8 wall cases, A* planning in a Pygame map, and gripper pick and drop. Step-by-step docs in Thai.",
+  "lang": "other",
+  "files": [
+   {
+    "name": "Earlier version of the project",
+    "url": "https://github.com/nathon-aie/robomaster-assignment1_old"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster EP grid exploration, mapping and target shooting with a GUI",
+  "url": "https://github.com/nathon-aie/robomaster-assignment2-4x4_Dhai_8",
+  "cat": "s1-ep/projects",
+  "also": [
+   "s1-ep/teaching"
+  ],
+  "kind": "code",
+  "desc": "Student Python 3.8 project. The robot explores a grid, builds a map, detects targets by color and shape, then plans a route to a chosen target and checks it by camera before firing. Includes calibration and log tools. Thai docs.",
+  "lang": "other"
+ },
+ {
+  "title": "RoboMaster EP tabletop sorting with YOLO11 and ROS 2",
+  "url": "https://github.com/natiisilva438-byte/robomaster-ep-task3-yolo",
+  "cat": "s1-ep/projects",
+  "also": [
+   "s1-ep/ros"
+  ],
+  "kind": "code",
+  "desc": "Sorts yogurt, chips and blocks with the EP arm and gripper. Includes trained YOLO11s weights, sample camera frames, a pick-and-place state machine, ROS 2 detection and action nodes, offline tests and an experiment report.",
+  "lang": "zh"
+ }
+]
