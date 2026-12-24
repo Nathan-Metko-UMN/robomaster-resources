@@ -5,7 +5,7 @@
   "url": "https://gitee.com/kaqi-sama/rm-capacitor-controller",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "Hardware files and STM32CubeMX firmware for a single two-layer supercap board, about 180 RMB per set. Reports 94% efficiency on a robot. Current sensing on this version is untested and the firmware does not fully work yet.",
+  "desc": "Hardware files and CubeMX firmware for a one-PCB, two-layer supercap board, about 180 RMB per set. Current sensing is untested and firmware is unfinished. 94% efficiency was reported on a robot using a variant with LM5050 diodes.",
   "lang": "zh",
   "license": "MIT",
   "season": 2023,
@@ -25,47 +25,6 @@
   ]
  },
  {
-  "title": "Learning path for RoboMaster hardware (electronics) group members",
-  "orig": "RoboMaster硬件组学习路线指南",
-  "url": "https://github.com/DonotFreeze/RoboMaster-hardware-group-learning-guide",
-  "cat": "electrical/design-skills",
-  "also": [
-   "learning/electrical-courses",
-   "team-admin/training"
-  ],
-  "kind": "article",
-  "desc": "Explains what a hardware group does, then orders the study: C, soldering, STM32 with CubeMX/HAL, basic circuits, and PCB design in JLCPCB's EDA tool. Links a video for most circuit topics and lists what a supercap board requires.",
-  "lang": "zh",
-  "license": "CC0-1.0",
-  "season": 2024,
-  "files": [
-   {
-    "name": "GY-H1 6-axis IMU",
-    "url": "https://github.com/Q1anWan/GY-H1"
-   },
-   {
-    "name": "WCH32 + LoRa wireless DAPLink",
-    "url": "https://oshwhub.com/ylj2000/dap_hs_wl_v0-4"
-   },
-   {
-    "name": "ESP32 wireless DAPLink",
-    "url": "https://oshwhub.com/ylj2000/dap_hs_esp_open"
-   },
-   {
-    "name": "Temporary battery holder",
-    "url": "https://oshwhub.com/rmqun-xing-zhan-dui-ying-jian-zu/dian-chi-jia-jin-shou-zhi-lian-jie-qi"
-   },
-   {
-    "name": "Mini CH343P USB-to-serial adapter",
-    "url": "https://oshwhub.com/dontfreeze/mi-ni-ch340"
-   },
-   {
-    "name": "Soldering tutorial video",
-    "url": "https://www.bilibili.com/video/BV1fP4y1Q7aX"
-   }
-  ]
- },
- {
   "title": "sMDU brushless motor driver PCB (KiCad 7)",
   "orig": "sMDU(smart motor driver)のpcbデータ　kicad7",
   "url": "https://github.com/sabanekko3/sMDU_PCB",
@@ -73,7 +32,6 @@
   "kind": "hardware",
   "desc": "KiCad 7 schematics, 4-layer board layout, production files and a PDF for a BLDC driver with CAN and current sensing, used in a blog post on the M2006 motor. The author says the main branch has many mistakes; use ver2_dev.",
   "lang": "other",
-  "season": 2023,
   "files": [
    {
     "name": "ver2_dev branch (recommended by the author)",
@@ -90,7 +48,7 @@
   ]
  },
  {
-  "title": "Hyun: small ESP32 wheel-legged robot with SimpleFOC drivers",
+  "title": "Hyun: ESP32 wheel-legged robot with SimpleFOC motor drivers",
   "orig": "轮腿机器人——Hyun",
   "url": "https://github.com/HuGuoXuang/Hyun",
   "cat": "mechanical/balance-infantry",
@@ -98,7 +56,7 @@
    "embedded/balance-control"
   ],
   "kind": "hardware",
-  "desc": "Hobby-scale wheel-legged robot, not a competition robot. Has source code, 14 STL parts, and board files with PDF schematics for the main, FOC driver and magnetic encoder boards. Uses an ESP32, MPU6050 and 3510 brushless motors.",
+  "desc": "ESP32 wheel-legged robot with an MPU6050 and PM3510 brushless motors. Has source code, 14 STL parts, and PDF schematics plus board files for the main, FOC driver and encoder boards. The README does not mention RoboMaster.",
   "lang": "zh",
   "license": "MIT",
   "files": [
@@ -155,8 +113,12 @@
   "lang": "zh",
   "files": [
    {
-    "name": "Baud Dance docs site",
+    "name": "Older docs site (STM32 tutorial)",
     "url": "https://docs.baud-dance.com"
+   },
+   {
+    "name": "Online serial tool",
+    "url": "https://serial.baud-dance.com/"
    }
   ]
  },
@@ -175,9 +137,8 @@
   "url": "https://oshwhub.com/jic-h/shu-ju-xian-ce-shi-qi",
   "cat": "electrical/debug-tools",
   "kind": "hardware",
-  "desc": "LED tester for USB-A, Micro, Type-C and Lightning cables that also checks the shield. Runs from a coin cell, lithium cell or charger. Inspired a GH125 cable tester already found for this index. Build V1.1; V1.0 failed.",
+  "desc": "LED tester for USB-A, Micro, Type-C and Lightning cables; also checks the shield. Runs from a coin cell, lithium cell or charger. Cannot check wire order on cables with chips. Build V1.1, as V1.0 failed. The page has no BOM.",
   "lang": "zh",
-  "license": "CC BY-NC 3.0",
-  "season": 2023
+  "license": "CC BY-NC 3.0"
  }
 ]
