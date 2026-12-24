@@ -1,0 +1,58 @@
+# Helios 2020 auto-aim and power rune vision code (Southwest Jiaotong University)
+
+<!-- source: https://github.com/luojunhui1/robomaster -->
+<!-- section: vision/auto-aim -->
+<!-- about: Helios 2020 C++ vision code for sentry, hero and infantry: light-bar armor detection, PnP pose, Kalman prediction, power rune aiming and one interface for several cameras. -->
+
+C++ multithreaded vision program for the sentry, hero and infantry of team Helios, season 2020. It finds armor plates by light bars, solves pose with PnP, predicts with a Kalman filter and computes aim points for the power rune. The neural network part is only a rough trial.
+
+[Repository](https://github.com/luojunhui1/robomaster) · C++ · Helios (Southwest Jiaotong University) · 2020 · license: not stated · last change 2021-09-01
+
+## What you need
+
+- NVIDIA Xavier NX, NVIDIA Jetson Nano or DJI Manifold 1
+- Dahua industrial camera (README gives both A5121CU210 and A5131CU210)
+- Intel RealSense D435
+- UVC USB cameras: KS2A543, KS1A522
+- OpenCV, installed separately (README links the 4.4.0 docs but states no required version)
+- C++11 or later (uses the standard thread header)
+
+## Build and run
+
+1. Install OpenCV. The README says all other required libraries and headers are inside the project folder.
+2. If you use the Dahua or D435 camera, replace the bundled link libraries with versions that match your platform.
+3. Build from the top-level `CMakeLists.txt`. The README gives no build commands.
+4. Start the executable with a robot type: `-hero`, `-melee`, `-track`, `-sentry`, `-UAV`, or `-video` to run on recorded video.
+5. Add the target color, `-blue` or `-red`, and debug options such as `-origin`, `-box` or `-l`.
+6. Set the camera with `-cameraIndex = ` or the video file with `-path= `. Run with `-help` to see all options.
+
+## Where things are
+
+| Path | What is there |
+|---|---|
+| [`main.cpp`](https://github.com/luojunhui1/robomaster/blob/master/main.cpp) | Program entry point |
+| [`Armor/`](https://github.com/luojunhui1/robomaster/tree/master/Armor) | Armor plate detection: include, src and resource folders |
+| [`Energy/`](https://github.com/luojunhui1/robomaster/tree/master/Energy) | Power rune code; the README names `EnergyTask(Mat& src)` as the entry function |
+| [`Pose/`](https://github.com/luojunhui1/robomaster/tree/master/Pose) | Pose calculation with PnP (SolveAngle module) and `camera.xml` |
+| [`Drivers/`](https://github.com/luojunhui1/robomaster/tree/master/Drivers) | Common camera interface `Driver.h`, with folders DAHUA, RealSense, V4L2KAS and VideoDriver |
+| [`Filter/`](https://github.com/luojunhui1/robomaster/tree/master/Filter) | Filter code, include and src |
+| [`Thread/`](https://github.com/luojunhui1/robomaster/tree/master/Thread) | Thread code, include and src |
+| [`Serials/`](https://github.com/luojunhui1/robomaster/tree/master/Serials) | Serial communication code, include and src |
+| [`Other/`](https://github.com/luojunhui1/robomaster/tree/master/Other) | Other code, include and src; not explained in the README |
+| [`Log/`](https://github.com/luojunhui1/robomaster/tree/master/Log) | `log.txt` and `video_count_file.txt` |
+| [`RMSelfStart.sh`](https://github.com/luojunhui1/robomaster/blob/master/RMSelfStart.sh) | Self-start script, not explained in the README |
+| [`CMakeLists.txt`](https://github.com/luojunhui1/robomaster/blob/master/CMakeLists.txt) | Build file |
+
+## Good to know
+
+- Light bars are extracted by grayscale threshold first, then colored by the mean red minus blue value: about +/-60 for red and blue bars, near 0 for white objects. This keeps the bar shape accurate and does not depend on distance.
+- Armor candidates are ranked by a priority formula. Because false matches often share one real light bar, candidates using the top candidate's bars are moved forward, then the best K go to digit recognition or the neural network.
+- Matching limits are listed in the README, e.g. max armor tilt 45 deg, max angle difference between bars 6 deg, bar area 100 to 2500 px. They were tuned by testing, so expect to retune for another camera or resolution.
+- The search region follows the last detected plate and returns to the full image within 2 to 3 detection cycles after a loss. The team says skipping this greatly slows CPU-only code or large images such as 1920x1240.
+- Large power rune: speed follows the official sine curve (1.305 offset, 0.785 amplitude). Measured speeds outside 0.52 to 2.09 are replaced by the predicted speed. Small rune: constant speed times shot time. Check values against current rules.
+- Five threads: image capture, armor detection, power rune, neural network and feedback receiving. Motion control adds anti-jitter smoothing and pitch compensation to the Kalman prediction.
+- YOLOv4 and YOLOv4-Tiny were tried, but the team reports poor results, citing rough use and a lack of suitable training data. CUDA gave the classical detection almost no speedup.
+- The README has no build steps, camera calibration guide, serial protocol description, frame rates or hit rates. The team also notes that its thread diagram does not fully match the code.
+- No license is stated, so reuse terms are unclear. Last change was 2021-09-01.
+
+*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
