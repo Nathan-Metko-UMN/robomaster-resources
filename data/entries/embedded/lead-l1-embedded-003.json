@@ -8,7 +8,7 @@
    "embedded/engineer-control"
   ],
   "kind": "cad",
-  "desc": "Full-robot SolidWorks models, DXF plate files, a parts list, and separate STM32F407 FreeRTOS firmware for arm and chassis. Clone with Git LFS to get the CAD. The authors call it development material, not a finished product.",
+  "desc": "Full-robot SolidWorks models, DXF plate files, a BOM and separate STM32F407 FreeRTOS firmware for arm and chassis. CAD needs Git LFS. Marked as development material; the team won a national third prize at RMUC 2026.",
   "lang": "zh",
   "license": "Apache-2.0 (team firmware), CERN-OHL-P-2.0 (team mechanical); third-party parts keep their own terms",
   "star": true,
@@ -27,20 +27,6 @@
     "url": "https://horacech.github.io/projects/robomaster-2026-engineering-robot/"
    }
   ]
- },
- {
-  "title": "UBC Pacific Spirit robot firmware for STM32H733",
-  "orig": "RM25_firmware",
-  "url": "https://github.com/wele0612/RM25_firmware",
-  "cat": "embedded/robot-code",
-  "also": [
-   "embedded/balance-control"
-  ],
-  "kind": "code",
-  "desc": "C firmware with a Makefile build and CubeMX project for an STM32H733 board. A WBR_LQR tools folder holds 2026 leg parameter spreadsheets. The README is empty, so expect to read the code.",
-  "team": "Pacific Spirit (University of British Columbia)",
-  "lang": "both",
-  "season": 2026
  },
  {
   "title": "STM32H723 robot control framework with a catapult hero application",
@@ -80,24 +66,6 @@
   "lang": "zh"
  },
  {
-  "title": "DM-Tools: DAMIAO USB-to-CAN FD software, firmware and SDK",
-  "orig": "DM-Tools 上位机工具",
-  "url": "https://gitee.com/kit-miao/dm-tools",
-  "cat": "electrical/communication",
-  "also": [
-   "embedded/tools"
-  ],
-  "kind": "tool",
-  "desc": "Downloads for DAMIAO single and dual USB2CANFD adapters: PC software, adapter firmware including slcan, SDKs and Linux gs_usb drivers. The README has an English version.",
-  "lang": "both",
-  "files": [
-   {
-    "name": "DM Device SDK",
-    "url": "https://gitee.com/kit-miao/dm-device-sdk"
-   }
-  ]
- },
- {
   "title": "M3508 gearmotor and C620 ESC official product page",
   "orig": "M3508减速电机套装",
   "url": "https://www.robomaster.com/zh-CN/products/components/general/M3508",
@@ -119,19 +87,6 @@
   "lang": "en"
  },
  {
-  "title": "Tongji SuperPower 2025 control training, lesson 7: PID motor control",
-  "url": "https://www.bilibili.com/video/BV1ypsfebEDP/",
-  "cat": "embedded/tutorials",
-  "also": [
-   "media/video-tutorials"
-  ],
-  "kind": "video",
-  "desc": "Lesson from the team's 2025 embedded control training series, covering PID control of motors. Listed from its title; the video itself was not reviewed.",
-  "team": "SuperPower (Tongji University)",
-  "lang": "zh",
-  "season": 2025
- },
- {
   "title": "TIANBOT infantry-from-scratch series, part 19: CAN motor control",
   "url": "https://www.bilibili.com/video/BV14g411i7PW",
   "cat": "embedded/tutorials",
@@ -139,16 +94,32 @@
    "media/video-tutorials"
   ],
   "kind": "video",
-  "desc": "Part of a series on building an infantry robot from scratch. Covers driving M2006, M3508 and GM6020 motors over CAN from the Type C board. Listed from its title; the video itself was not reviewed.",
-  "lang": "zh"
+  "desc": "21-minute lesson on the Type C board: voltage control of the GM6020 and current control of the M3508 and M2006 over CAN, using a C610 ESC and M2006 as hardware. Part of a 29-video series that uses VS Code and STM32CubeMX on Linux.",
+  "lang": "zh",
+  "orig": "从零开始制作RoboMaster步兵机器人-19.STM32中使用CAN总线通信方式控制RoboMaster电机M2006 M3508 GM6020开发板C型",
+  "files": [
+   {
+    "name": "Full 29-video series",
+    "url": "https://space.bilibili.com/451561151/channel/collectiondetail?sid=793479"
+   },
+   {
+    "name": "Parts list and course outline",
+    "url": "https://www.kdocs.cn/l/csr9OVmjzrsl"
+   }
+  ]
  },
  {
-  "title": "Custom controller for the 2027 season's new heavy robot",
+  "title": "PRIME custom controller for the 2027 heavy robot, with six joint motors",
   "url": "https://www.bilibili.com/video/BV1YWsr6NEaf/",
   "cat": "mechanical/custom-controller",
   "kind": "video",
-  "desc": "Video of a custom controller that uses six small joint motors, made for the heavy robot new in the 2027 season. Listed from a short description; the video itself was not reviewed.",
+  "desc": "November 2026 video of a custom controller for the team's heavy robot, built with six small Daran joint motors. The uploader says gravity compensation works well and motion is smooth. Showcase only: the page links no CAD or code.",
   "lang": "zh",
+  "orig": "盼到了，重装机器人自定义控制器",
+  "also": [
+   "media/robot-showcases"
+  ],
+  "team": "PRIME (Wuhan University of Technology)",
   "season": 2027
  }
 ]
