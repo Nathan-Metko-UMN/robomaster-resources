@@ -59,7 +59,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "C++17 training project: light bar matching, ONNX digit classifier, PnP, 12-state EKF, ballistics, serial output and a web debug page. The README maps each stage to its source file and admits gaps, such as no live gimbal pose correction.",
+  "desc": "C++17 training project: light bar matching, ONNX digit classifier, PnP, 12-state EKF, ballistics, MPC rate feedforward, web debug page. README maps stages to source files and lists gaps, such as no live gimbal pose correction.",
   "lang": "zh"
  },
  {
@@ -140,12 +140,12 @@
   ]
  },
  {
-  "title": "RM2022 power rune detector and predictor code (vgd)",
+  "title": "RM2022 power rune detector and predictor in C++",
   "orig": "vgd-rm2022-Buff",
   "url": "https://github.com/JYSimilar/vgd-rm2022-Buff",
   "cat": "vision/energy-rune",
   "kind": "code",
-  "desc": "Small C++ CMake project with separate rune and predictor source files, two template folders and a test video folder. It has no documentation, so expect to read the source.",
+  "desc": "OpenCV code that finds the target blade by template matching, tracks it in a small image region, fits the large rune's sine speed curve with Gauss-Newton and predicts the hit point. Includes templates and a test video folder.",
   "lang": "zh",
   "access": "No README or license",
   "season": 2022
@@ -159,9 +159,9 @@
    "teams/north-america"
   ],
   "kind": "code",
-  "desc": "Code from a US team with folders for Python armor detection, a C++ PnP solver, camera calibration and OpenCV tutorials, plus a YOLOv1 notebook. The README only links to a Google Docs notes file.",
+  "desc": "Python OpenCV armor detection based on light bar geometry, with test images and video. Separate folders hold a C++ PnP solver, camera calibration and OpenCV tutorials, plus a YOLOv1 notebook. The main README only links to a notes file.",
   "team": "UW Madison RoboMaster team (University of Wisconsin-Madison)",
-  "lang": "en",
+  "lang": "both",
   "files": [
    {
     "name": "Team notes (Google Docs)",
@@ -186,12 +186,12 @@
   ]
  },
  {
-  "title": "RMLive: watch 11 RoboMaster match streams at once",
+  "title": "RMLive: watch a live RoboMaster match from 11 camera feeds at once",
   "orig": "rm-multiview · RoboMaster 多视角直播间",
   "url": "https://rmlive.cn",
-  "cat": "media/match-replays",
+  "cat": "tools/other",
   "also": [
-   "tools/other"
+   "media/match-replays"
   ],
   "kind": "tool",
   "desc": "Unofficial web viewer that plays the main view and 5 camera feeds per side together, with live chat. An optional Tampermonkey script adds official voting and watch-time credit. Source is React 19, TypeScript and hls.js.",
