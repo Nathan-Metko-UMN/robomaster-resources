@@ -21,15 +21,18 @@
   ]
  },
  {
-  "title": "RM2021 dual-barrel infantry firmware (T-DT)",
+  "title": "RM2021 swerve-drive infantry firmware, dual-barrel robot (T-DT)",
   "orig": "【RM2021-双枪步兵电控开源】东北大学T-DT",
   "url": "https://bbs.robomaster.com/article/8529",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "Control code for T-DT's 2021 infantry robot with two barrels, hosted on Gitee. The post itself gives no technical detail and refers to the repo README for usage.",
+  "desc": "Keil code for two STM32F405 boards, gimbal and swerve chassis (four GM6020 steering, four M3508 drive). README derives the swerve math. Friction wheel, referee and supercap functions are left as interfaces to fill in.",
   "team": "T-DT (Northeastern University, China)",
   "lang": "zh",
-  "license": "Exchange between RoboMaster teams only, no commercial use",
+  "license": "MulanPSL-2.0 in the repo; the post says RoboMaster teams only, no commercial use",
+  "also": [
+   "embedded/chassis-control"
+  ],
   "season": 2021,
   "files": [
    {
@@ -65,11 +68,10 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "STM32F407 Keil projects for the gimbal and chassis controllers, with data-flow and layer diagrams. The README explains a low-cost method for hitting spinning robots, and notes it is weak when the target also moves.",
+  "desc": "Keil projects for two STM32F407 boards, gimbal and chassis, with data-flow and layer diagrams. README explains a light anti-spin method that limits aim prediction to where armor plates appear; hit rate drops if the target also moves.",
   "team": "RobotPilots (Shenzhen University)",
   "lang": "zh",
   "license": "Non-commercial, technical exchange only",
-  "star": true,
   "season": 2021,
   "files": [
    {
@@ -102,10 +104,6 @@
    {
     "name": "Code documentation",
     "url": "https://zhuyanzhen1.github.io/miniFOC/"
-   },
-   {
-    "name": "Gitee mirror",
-    "url": "https://gitee.com/zhuyanzhen1/mini-foc"
    }
   ]
  },
@@ -115,7 +113,7 @@
   "url": "https://bbs.robomaster.com/article/8569",
   "cat": "embedded/tools",
   "kind": "tool",
-  "desc": "A global.prop file that changes the Keil uVision 5 editor colors. Install it by replacing the file of the same name in the UV4 folder; back up the original first.",
+  "desc": "A global.prop file that changes the Keil uVision 5 editor colors. To install it, find the UV4 folder on your PC and replace the file of the same name there.",
   "lang": "zh",
   "files": [
    {
@@ -182,7 +180,7 @@
   "url": "https://bbs.robomaster.com/article/8641",
   "cat": "electrical/communication",
   "also": [
-   "vision/auto-aim"
+   "embedded/drivers"
   ],
   "kind": "code",
   "desc": "Small C++ serial port test program that follows the protocol in TUP's earlier firmware release. Set the port name in main.cpp and serialport.h before use. The authors call it basic.",
@@ -225,7 +223,7 @@
   "url": "https://bbs.robomaster.com/article/8714",
   "cat": "electrical/communication",
   "also": [
-   "vision/tutorials"
+   "embedded/drivers"
   ],
   "kind": "code",
   "desc": "Small Python module for teams that write vision in Python. Once you add your own protocol encoder and decoder, it exposes one read and one write call. A FIFO buffers received data to limit lost frames.",
@@ -293,35 +291,7 @@
   "desc": "RTOS test project for the DJI A board running ADRC angle control on an unloaded GM6020, with response plots against PID. ADRC rose slightly faster late in the step but was hard to tune; the author advises beginners to use PID.",
   "team": "Ambition (Shenyang Ligong University)",
   "lang": "zh",
-  "season": 2022,
-  "files": [
-   {
-    "name": "Baidu Pan",
-    "url": "https://pan.baidu.com/s/12RizmgLLBXD8uhtuAnPv7w",
-    "code": "1234"
-   }
-  ]
- },
- {
-  "title": "RM2021 firmware for infantry, hero, sentry and engineer (A.I.R.)",
-  "orig": "【RM2021-大部分兵种电控代码开源】哈尔滨理工大学A.I.R.战队",
-  "url": "https://bbs.robomaster.com/article/8840",
-  "cat": "embedded/robot-code",
-  "also": [
-   "embedded/engineer-control"
-  ],
-  "kind": "code",
-  "desc": "Final regional-competition code for four robot types, written mostly by one person on the DJI A board with FreeRTOS. Each robot is built around one main struct, so start with the .h files. The post says there is no README.",
-  "team": "A.I.R. (Harbin University of Science and Technology)",
-  "lang": "zh",
-  "license": "Non-commercial, technical exchange only",
-  "season": 2021,
-  "files": [
-   {
-    "name": "Gitee repo",
-    "url": "https://gitee.com/airclub_electric/AIR2021_Robot_Embedded_Code"
-   }
-  ]
+  "season": 2022
  },
  {
   "title": "RMYC 2022 code for the 24-point number task",

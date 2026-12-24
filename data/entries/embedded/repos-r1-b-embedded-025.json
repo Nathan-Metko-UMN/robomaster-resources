@@ -3,9 +3,9 @@
   "title": "DJI manuals for the 2020 AI Robot (standard) and 2020 self-assembly robot type A",
   "orig": "RM技术手册",
   "url": "https://github.com/6Fanjing/RoboMaster",
-  "cat": "mechanical/infantry",
+  "cat": "autonomy/ai-challenge",
   "also": [
-   "autonomy/ai-challenge"
+   "mechanical/infantry"
   ],
   "kind": "manual",
   "desc": "Repost of DJI PDFs: AI Robot 2020 user manual v2, parts list, hardware block diagrams (one for the Manifold computer), and the assembly manual for the 2020 self-assembly robot type A. Also has a zip of the AI Robot attachments.",
@@ -47,7 +47,7 @@
   ]
  },
  {
-  "title": "FJNU moving target robot firmware with follow and spin modes",
+  "title": "STM32 firmware for a target car with follow and spin modes",
   "orig": "PKA靶车代码",
   "url": "https://github.com/AFAKEPRO/FJNU_robomaster_pka-target",
   "cat": "embedded/chassis-control",
@@ -55,7 +55,7 @@
    "embedded/robot-code"
   ],
   "kind": "code",
-  "desc": "STM32 C firmware for a target car, built on the YueLu framework. The remote selects no-force, follow or spin mode and changes spin speed in steps of 20. README notes unsolved PID mapping, poor straight-line driving and garbled comments.",
+  "desc": "STM32 C firmware for a target car, based on the YueLu framework. Remote switch picks motors-off, follow or spin; dial sets spin speed in steps of 20. README admits PID faults, poor straight-line driving and garbled comments.",
   "team": "Fujian Normal University (FJNU)",
   "lang": "zh"
  },
@@ -69,8 +69,7 @@
   ],
   "kind": "article",
   "desc": "Walks through keeping one shared base repo as the upstream of each robot's repo: issues, feature branches, pull requests, code review, squash merges and rebasing on base. Examples use HKU training repos. Also holds C application code.",
-  "lang": "en",
-  "season": 2019
+  "lang": "en"
  },
  {
   "title": "STM32 HAL box-carrying cart code using M3508 and M2006 motors",
@@ -81,9 +80,15 @@
    "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "CubeMX and Keil project for a handling cart, not a match robot. Parts list: four M3508/C620 on omni wheels, one M2006/C610, a servo, ranging and line sensors, and an STM32F407 board. Repo is labelled for RoboMaster board A.",
+  "desc": "CubeMX and Keil project. Its readme describes Motor_can, a box-carrying cart rather than a match robot: four M3508/C620, omni wheels, one M2006/C610, a servo, ranging and line sensors, STM32F407. Repo label says RoboMaster board A.",
   "lang": "en",
-  "license": "GPL-3.0"
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Motor_can repo named in the readme",
+    "url": "https://github.com/csbebetter/Motor_can"
+   }
+  ]
  },
  {
   "title": "Low-level hardware port for RoboMaster development board A (2021)",
