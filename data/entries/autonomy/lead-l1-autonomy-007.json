@@ -1,0 +1,187 @@
+[
+ {
+  "title": "Official RMUA 2026 autonomous drone racing simulator",
+  "orig": "自主无人机竞速模拟器使用说明",
+  "url": "https://github.com/RoboMaster/IntelligentUAVChampionshipSimulator/tree/RMUA2026-01",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/ai-challenge",
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "tool",
+  "desc": "AirSim-based simulator run natively or in Docker, tested on Ubuntu 20.04 with ROS Noetic. Publishes stereo camera, IMU, LiDAR and GPS topics; accepts velocity or motor PWM commands. README lists drone mass, inertia and motor constants.",
+  "lang": "zh",
+  "access": "NVIDIA GPU needed",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "Simulator build 12.0.0.5 (zip)",
+    "url": "https://sz-rm-rmua-dispatch-prod.oss-cn-shenzhen.aliyuncs.com/b39a0194e982f0d987153c6016feb325/simulator_12.0.0.5.zip"
+   },
+   {
+    "name": "Official development examples (RMUA2026 branch)",
+    "url": "https://github.com/RoboMaster/IntelligentUAVChampionshipBase/tree/RMUA2026"
+   }
+  ]
+ },
+ {
+  "title": "Vanguard 2027 sentry and infantry navigation workspace (ROS 2 Humble)",
+  "orig": "27赛季哨兵导航代码",
+  "url": "https://github.com/SCNU-Vanguard/2027_VANGUARD_NAV",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation",
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Nav2, Point-LIO, terrain analysis and relocalization, plus a ZLIO localization option and Gazebo models of RMUC 2024-2026 fields. Merges SMBU PolarBear and rmoss packages with local changes. Point cloud maps are not included.",
+  "team": "Vanguard (South China Normal University)",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Docs: localization comparison and debugging notes",
+    "url": "https://github.com/SCNU-Vanguard/2027_VANGUARD_NAV/tree/main/docs"
+   },
+   {
+    "name": "Launch command cheat sheet (start.sh)",
+    "url": "https://github.com/SCNU-Vanguard/2027_VANGUARD_NAV/blob/main/start.sh"
+   }
+  ]
+ },
+ {
+  "title": "COD RM2026 sentry auto-aim code (ROS 2 Humble)",
+  "orig": "SentryAutoAim: 2026 RMU 哨兵自瞄",
+  "url": "https://gitee.com/ustl-cod/sentry-auto-aim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Extends the 2024 FYT vision project (Central South University) with sentry plate selection. README covers auto-aim, rune, camera and serial packages on Ubuntu 22.04, and warns that the rune program crashed twice in matches.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "tmp branch (cited by other teams for plate selection)",
+    "url": "https://gitee.com/ustl-cod/sentry-auto-aim/tree/tmp/"
+   },
+   {
+    "name": "CSU-RM-Sentry (localization and navigation modules)",
+    "url": "https://github.com/baiyeweiguang/CSU-RM-Sentry"
+   }
+  ]
+ },
+ {
+  "title": "COD RM2026 swerve-drive sentry firmware (STM32H723)",
+  "orig": "RMCOD2026_Sentry: COD26 赛季哨兵电控代码",
+  "url": "https://gitee.com/cod_-control/rmcod2026_-sentry/tree/dev/",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/chassis-control",
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "Chassis and gimbal code for the DAMIAO H7 board (Keil). README explains swerve kinematics, wheel homing with proximity switches, a motor power model with RLS fitting, heat limiting, supercap switching and fire gating on gimbal angle.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "H7 document (PDF)",
+    "url": "https://gitee.com/cod_-control/rmcod2026_-sentry/blob/dev/H7%E6%96%87%E6%A1%A3.pdf"
+   },
+   {
+    "name": "Schematics folder",
+    "url": "https://gitee.com/cod_-control/rmcod2026_-sentry/tree/dev/%E5%8E%9F%E7%90%86%E5%9B%BE"
+   },
+   {
+    "name": "Motor documents folder",
+    "url": "https://gitee.com/cod_-control/rmcod2026_-sentry/tree/dev/%E7%94%B5%E6%9C%BA%E8%AF%B4%E6%98%8E"
+   }
+  ]
+ },
+ {
+  "title": "Sentry chassis firmware with power control, 2026 (GSRL library)",
+  "url": "https://github.com/aliuexa/26sentry_chassis-public",
+  "cat": "embedded/chassis-control",
+  "kind": "code",
+  "desc": "STM32 chassis project built with CMake or EIDE, with CubeMX board files, a Task folder and the GSRL library. The README is only a heading and there is a single commit, so expect to read the source.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Taproot template project for new robot firmware",
+  "url": "https://gitlab.com/aruw/controls/taproot-template-project",
+  "cat": "embedded/frameworks",
+  "kind": "template",
+  "desc": "Blank starter project already set up for Taproot, the embedded framework from ARUW. This is the original; several GitHub templates and tutorial repos are copies of it.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "GPL-3.0-or-later"
+ },
+ {
+  "title": "YueLu team code on Gitee: basic_framework and robot firmware",
+  "orig": "HNUYueLuRM",
+  "url": "https://gitee.com/hnuyuelurm",
+  "cat": "embedded/frameworks",
+  "also": [
+   "teams/china-central"
+  ],
+  "kind": "code",
+  "desc": "Organization page with 17 public repos, mostly C and C++. The pinned one is basic_framework, a firmware framework for standard infantry robots. The page says the organization is now used only for the team's open-source releases.",
+  "team": "YueLu (Hunan University)",
+  "lang": "zh"
+ },
+ {
+  "title": "Illini RoboMaster (UIUC) GitHub organization",
+  "url": "https://github.com/illini-robomaster",
+  "cat": "teams/north-america",
+  "also": [
+   "embedded/robot-code",
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "29 repositories from a US team, including 2026 embedded code in C (GPL-3.0), 2026 vision code in C++ (MIT) and the 2023 Python perception stack. The 2026 repos were updated in December 2026.",
+  "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "iRM_Embedded_2026",
+    "url": "https://github.com/illini-robomaster/iRM_Embedded_2026"
+   },
+   {
+    "name": "iRM_Vision_2026",
+    "url": "https://github.com/illini-robomaster/iRM_Vision_2026"
+   },
+   {
+    "name": "iRM_Vision_2023",
+    "url": "https://github.com/illini-robomaster/iRM_Vision_2023"
+   }
+  ]
+ },
+ {
+  "title": "TITA wheel-legged robot reinforcement learning code",
+  "url": "https://github.com/DDTRobot/tita_rl?tab=readme-ov-file",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Official training code from Direct Drive Tech for its TITA robot, which RoboMaster teams cite as a reference for wheel-legged RL. Includes training and playback scripts, an example checkpoint and ONNX policy export.",
+  "lang": "both",
+  "license": "MIT"
+ },
+ {
+  "title": "small_gicp: fast point cloud registration library",
+  "url": "https://github.com/koide3/small_gicp",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "Header-only C++ library with Python bindings for ICP, point-to-plane ICP, GICP and VGICP, parallelized with OpenMP or TBB. Needs only Eigen, with optional PCL support. The PolarBear sentry navigation workspace depends on it.",
+  "lang": "en",
+  "license": "MIT"
+ }
+]
