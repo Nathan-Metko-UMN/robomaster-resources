@@ -2,7 +2,7 @@
 
 [Home](../README.md)
 
-Open designs side by side, so you can pick one before you start reading. Every page names three to open first.
+Open designs side by side, so you can pick one to learn from. ARC bans fielding copies: see [Using open designs and code at ARC](../guides/arc-open-designs.md). Every page names three to open first.
 
 | Page | Covers | Designs |
 |---|---|---|
