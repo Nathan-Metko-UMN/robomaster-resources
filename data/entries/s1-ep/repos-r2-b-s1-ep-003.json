@@ -1,0 +1,177 @@
+[
+ {
+  "title": "Vega: RoboMaster S1 controller replaced with a Raspberry Pi 4 and CAN HAT",
+  "url": "https://github.com/BaptisteCarbillet/Vega",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Photo-by-photo wiring guide, parts list and code to run an S1 from a Pi 4 with a Waveshare RS485 CAN HAT. C++ wheel and gimbal commands over CAN, MQTT keyboard control and a USB webcam stream. Reuses the proroklab CAN SDK.",
+  "lang": "en",
+  "star": true,
+  "files": [
+   {
+    "name": "Wiring diagram",
+    "url": "https://github.com/BaptisteCarbillet/Vega/blob/main/img/wiringSchema.png"
+   },
+   {
+    "name": "CAN SDK code folder",
+    "url": "https://github.com/BaptisteCarbillet/Vega/tree/main/robomaster_sdk_can"
+   },
+   {
+    "name": "Original proroklab CAN SDK",
+    "url": "https://github.com/proroklab/robomaster_sdk_can/tree/main"
+   }
+  ]
+ },
+ {
+  "title": "RM-Hunter: auto-aim for RoboMaster EP on a Huawei Atlas 200I DK A2",
+  "orig": "RM-Hunter: 基于昇腾 Atlas 200I DK 的 RoboMaster 智能自瞄系统",
+  "url": "https://github.com/BlueDarkUP/AIRS-RM-2025",
+  "cat": "s1-ep/projects",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Python armor plate auto-aim for EP or EP Core with a USB camera. YOLO model in Ascend .om format, Kalman tracking, HSV color check, target scoring, PID plus feedforward gimbal. Serial command picks red or blue. No ballistic drop model.",
+  "lang": "zh",
+  "license": "MIT",
+  "access": "Repo archived (read-only) since February 2026",
+  "files": [
+   {
+    "name": "Detection model (16.om)",
+    "url": "https://github.com/BlueDarkUP/AIRS-RM-2025/blob/main/16.om"
+   },
+   {
+    "name": "Auto-aim main module",
+    "url": "https://github.com/BlueDarkUP/AIRS-RM-2025/blob/main/autoaim.py"
+   },
+   {
+    "name": "Tuning and path settings",
+    "url": "https://github.com/BlueDarkUP/AIRS-RM-2025/blob/main/config.py"
+   }
+  ]
+ },
+ {
+  "title": "MARC: RoboMaster EP rover and Crazyflie drone that find and pick up objects",
+  "url": "https://github.com/IamHetPatel/marc",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Hackathon project with a mission planner, web dashboard, EP HTTP server and simulator. Both robots share one Lighthouse map; Gemini planning is optional. Runs end to end in simulation; on the real floor the rover drove to marked spots.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Hardware setup and calibration",
+    "url": "https://github.com/IamHetPatel/marc/blob/main/docs/hardware.md"
+   },
+   {
+    "name": "Architecture",
+    "url": "https://github.com/IamHetPatel/marc/blob/main/docs/architecture.md"
+   },
+   {
+    "name": "API and robot actions",
+    "url": "https://github.com/IamHetPatel/marc/blob/main/docs/reference.md"
+   },
+   {
+    "name": "EP rover server",
+    "url": "https://github.com/IamHetPatel/marc/blob/main/rover"
+   },
+   {
+    "name": "Build log",
+    "url": "https://github.com/IamHetPatel/marc/blob/main/docs/history/README.md"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster EP arm bottle pick-and-place simulation in Gazebo and MoveIt 2",
+  "url": "https://github.com/Htm13filwm/2-LEARN",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Gazebo 11, ROS 2 Foxy and MoveIt 2 on a Jetson Orin. The EP's two-axis arm moves an upright bottle from A to B with the chassis fixed. Adds SDK scripts to teach positions and check the link; the full real-robot run is not validated.",
+  "lang": "both",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Model limitations (Chinese)",
+    "url": "https://github.com/Htm13filwm/2-LEARN/blob/main/docs/model.md"
+   },
+   {
+    "name": "Bottle validation (Chinese)",
+    "url": "https://github.com/Htm13filwm/2-LEARN/blob/main/docs/bottle-validation.md"
+   },
+   {
+    "name": "Real robot workflow (Chinese)",
+    "url": "https://github.com/Htm13filwm/2-LEARN/blob/main/docs/real-pick.md"
+   }
+  ]
+ },
+ {
+  "title": "Pose_UWB: ROS 2 localization of RoboMaster S1/EP and a user's wrist with UWB",
+  "url": "https://github.com/GaianiAndrea/pose_uwb",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Master's thesis package for ROS 2 Foxy or Galactic. Launch files localize the robot, the user's wrist, or both for pointing-based control, with an optional filter node. Needs robomaster_ros and several other repos.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Launch files",
+    "url": "https://github.com/GaianiAndrea/pose_uwb/tree/main/launch"
+   },
+   {
+    "name": "Filter parameters",
+    "url": "https://github.com/GaianiAndrea/pose_uwb/tree/main/params_filter"
+   }
+  ]
+ },
+ {
+  "title": "Line following on RoboMaster EP Core with Canny edges and Hough transform",
+  "url": "https://github.com/Hussain004/Line-Following",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Python scripts using OpenCV and the RoboMaster SDK, one per line color (yellow, red, orange, green, blue). Color mask, Canny and Hough find the line, and a PID loop sets the turn rate. Includes a demo video.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Demo video",
+    "url": "https://github.com/Hussain004/Line-Following/blob/main/demo.mp4"
+   }
+  ]
+ },
+ {
+  "title": "Cyber Warriors RoboMaster S1 camp activities, days 3 to 5",
+  "url": "https://github.com/Cyber-Warriors-Robomaster-S1-Camp/Day-4-Activities",
+  "cat": "s1-ep/teaching",
+  "kind": "course",
+  "desc": "Short outlines for a 2022 student camp moving from block code to Python on the S1. Day 3 covers basics, day 4 marker detection and shooting, day 5 line following. Days 3 and 4 include a .dsp program file; day 5 is text only.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Day 3 activities",
+    "url": "https://github.com/Cyber-Warriors-Robomaster-S1-Camp/Day-3-Activities"
+   },
+   {
+    "name": "Day 5 activities",
+    "url": "https://github.com/Cyber-Warriors-Robomaster-S1-Camp/Day-5-Activities"
+   }
+  ]
+ },
+ {
+  "title": "NDDrone-SDK: brain-signal control of a RoboMaster TT drone",
+  "orig": "NDDrone-SDK：早期项目，ND8->RMTT脑控无人机飞控终端",
+  "url": "https://github.com/FallingShrimp/NDDrone-SDK",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Early school project that flies a RoboMaster TT from EEG signals. PsychoPy shows flickering targets, a NeuroDance ND8 headset records, and FB-CCA picks one of 9 commands sent through the RoboMaster SDK. Windows 10 or later.",
+  "lang": "zh",
+  "license": "MIT (stated in README)",
+  "access": "Needs a NeuroDance ND8 EEG headset"
+ }
+]
