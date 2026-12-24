@@ -28,7 +28,7 @@
 - **Control period:** 2 to 4 ms<sup>[8](https://bbs.robomaster.com/wiki/86858058/2009420) [17](https://github.com/GgbNnD/Engineer-Components) [18](https://github.com/RoboMaster-DLMU-CONE/yandy-arm)</sup>.
 - **Settling after a 45° step:** about 0.51 s at HIT Shenzhen, down from 0.89 s, using a tracking differentiator (a target smoother)<sup>[1](https://bbs.robomaster.com/wiki/36756457/1645626)</sup>.
 - **Homing speed:** 0.3 rad/s, the default at Illini RoboMaster (UIUC)<sup>[14](https://github.com/illini-robomaster/Engineer2026_Control)</sup>.
-- **Full assembly path (RMUC 2026):** insert 100 mm, lift 100 mm, rotate 90° up, then rotate to the target angle<sup>[19](https://bbs.robomaster.com/article/809871)</sup>. Check the current manual before coding it.
+- **Full assembly path (RMUC 2026):** insert 100 mm, lift 100 mm, rotate 90° up, then rotate to the target angle<sup>[19](https://bbs.robomaster.com/wiki/20204847/809871)</sup>. Check the current manual before coding it.
 
 ## Fix common problems
 
@@ -62,14 +62,14 @@ Leave MoveIt (robot-arm planning software) for later. RobotPilots (Shenzhen Univ
 
 <details><summary>Sources (28)</summary>
 
-1. [Engineer robot arm control and firmware design](https://bbs.robomaster.com/wiki/36756457/1645626), Nangong Xiaoying (Harbin Institute of Technology, Shenzhen), 2026
+1. [Engineer robot arm control and firmware design](https://bbs.robomaster.com/wiki/36756457/1645626), Critical HIT (Harbin Institute of Technology, Shenzhen), 2026
 2. [Engineer firmware functions: swerve chassis, 120 W power limit and dual-arm control](https://bbs.robomaster.com/wiki/36259839/1694648), FYT (Central South University), 2026
 3. [RM2026 engineer firmware architecture on STM32 and FreeRTOS (Tongji SuperPower)](https://bbs.robomaster.com/wiki/36312070/1638380), SuperPower (Tongji University), 2026
 4. [Engineer Robot Embedded Control, South China Agricultural University Taurus (RM2026)](../translations/embedded/engineer-control/scau-taurus-engineer-control-2026/scau-taurus-engineer-control-2026.pdf), Taurus, 2026
 5. [RM2026 Engineer Robot Assembly Algorithm (HKUST, ENTERPRIZE)](../translations/vision/engineer-vision/hkust-enterprize-engineer-assembly-2026/hkust-enterprize-engineer-assembly-2026.pdf), ENTERPRIZE, 2026
 6. [RM2026 engineer arm control: dual-loop PID, feedforward and tuning](https://bbs.robomaster.com/wiki/36312070/1638379), SuperPower (Tongji University), 2026
 7. [Team Knowledge Handover Analysis, Beijing Institute of Technology DreamChaser (RM2026)](../translations/team-admin/knowledge/bit-dreamchaser-team-handover-2026/bit-dreamchaser-team-handover-2026.pdf), DreamChaser, 2026
-8. [WDR 2027 heavy robot design (combined engineer and hero)](https://bbs.robomaster.com/wiki/86858058/2009420), WDR (Hefei University of Technology, Xuancheng), 2027
+8. [WDR 2027 heavy robot design (combined engineer and hero)](https://bbs.robomaster.com/wiki/86858058/2009420), Wandering (Hefei University of Technology, Xuancheng), 2027
 9. [GDUT DynamicX RM2022 Engineer Robot Technical Report](https://bbs.robomaster.com/article/9121), 2022
 10. [Active Rocker-Arm Suspension Engineer Robot Technical Report, NJUST Alliance (2025)](../translations/mechanical/engineer/njust-alliance-rocker-arm-engineer-2025/njust-alliance-rocker-arm-engineer-2025.pdf), Alliance, 2025
 11. [STM32 matrix and robotics library used on a 2023 engineer arm](https://github.com/SJTU-RoboMaster-Team/Matrix_and_Robotics_on_STM32), Jiaoloong (Shanghai Jiao Tong University), 2023
@@ -80,7 +80,7 @@ Leave MoveIt (robot-arm planning software) for later. RobotPilots (Shenzhen Univ
 16. [Model-based gravity feedforward for an engineer robot arm](https://bbs.robomaster.com/wiki/8628672/573085), I Hiter (Harbin Institute of Technology), 2025
 17. [Engineer-Components: C++ arm control library for engineer robots](https://github.com/GgbNnD/Engineer-Components), 2026
 18. [Yandy-Arm: automatic ore handling for a 2026 engineer robot arm](https://github.com/RoboMaster-DLMU-CONE/yandy-arm), CONE (Dalian Maritime University), 2026
-19. [RMUC 2026 Competition Rules Manual V2.1.0 (16 Jul 2026, latest)](https://bbs.robomaster.com/article/809871), 2025
+19. [RMUC 2026 Competition Rules Manual V2.1.0 (16 Jul 2026, latest)](https://bbs.robomaster.com/wiki/20204847/809871), 2025
 20. [Model-based control of a 6-axis engineer arm (Xidian 2025)](https://bbs.robomaster.com/wiki/9044052/581788), IRobot (Xidian University), 2025
 21. [Dongguan University of Technology ACE: 2025 Engineer Robot Technical Report](https://bbs.robomaster.com/article/761042), 2025
 22. [Engineer robot design choices for 2026 energy units (Triple i)](https://bbs.robomaster.com/wiki/24969388/874074), Triple i (Civil Aviation University of China and Tiangong University), 2026

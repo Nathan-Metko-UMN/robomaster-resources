@@ -26,8 +26,8 @@
 ## Numbers to aim for
 
 - **Tracking error:** AIM (University of Nottingham Ningbo China) targets under 10 cm RMS (a typical error) at up to 3 m/s<sup>[16](https://bbs.robomaster.com/wiki/24232688/862209)</sup>.
-- **Map cell:** 0.05 m at T-DT (Northeastern University, China), 0.1 m at RoboWalker<sup>[17](https://github.com/T-DT-Algorithm-2026/tdt-nav-kit) [7](https://bbs.robomaster.com/article/803727)</sup>.
-- **A\* time:** T-DT averaged 5.4 ms, 14.8 ms worst, on the 2026 RMUC (university championship) map<sup>[17](https://github.com/T-DT-Algorithm-2026/tdt-nav-kit)</sup>.
+- **Map cell:** 0.05 m at TDT (Northeastern University, China), 0.1 m at RoboWalker<sup>[17](https://github.com/T-DT-Algorithm-2026/tdt-nav-kit) [7](https://bbs.robomaster.com/article/803727)</sup>.
+- **A\* time:** TDT averaged 5.4 ms, 14.8 ms worst, on the 2026 RMUC (university championship) map<sup>[17](https://github.com/T-DT-Algorithm-2026/tdt-nav-kit)</sup>.
 - **Rates:** Aurora checks for replanning at 10 Hz and controls at 50 Hz<sup>[12](https://github.com/Aurora-UJS/sentry_nav_26)</sup>.
 - **Acceleration limit:** Aurora's sentry tipped over at 3.0 while spinning at 3 rad/s, so the limit is now 2.0<sup>[12](https://github.com/Aurora-UJS/sentry_nav_26)</sup>.
 - **Clearance:** Aurora slows at 0.20 m and brakes at 0.15 m, after two violations in a row<sup>[12](https://github.com/Aurora-UJS/sentry_nav_26)</sup>.
@@ -54,7 +54,7 @@ Field layouts change each season, so check the current manual.
 - **[China University of Petroleum RoboPioneers Swerve Sentry Navigation Document (RM2026)](../translations/autonomy/sentry-navigation/upc-swerve-sentry-navigation-2026/upc-swerve-sentry-navigation-2026.pdf)** `EN`: Read first. English translation of the simple design to start with: Theta* search, PID tracking, curvature speed limits, and stable path switching.
 - **[Beginner's guide to sentry navigation design (Zhejiang University, RM2026)](https://github.com/Polyacetone/HWSentryNav26/blob/main/TUTORIAL.md)**: Beginner's guide that explains why optimizers fail, why MPC commands jump, and how to cross steps.
 - **[Sentry Nav 26: ROS 2 Jazzy sentry navigation stack with MINCO and MPC](https://github.com/Aurora-UJS/sentry_nav_26)**: MINCO and MPC sentry code with a parameter table that gives the reason for each limit.
-- **[T-DT 2026 sentry path planner in plain C++ (A* and minimum snap)](https://github.com/T-DT-Algorithm-2026/tdt-nav-kit)**: Plain C++ planner to reuse, with settings and average and worst-case times on the RMUC 2026 map.
+- **[TDT 2026 sentry path planner in plain C++ (A* and minimum snap)](https://github.com/T-DT-Algorithm-2026/tdt-nav-kit)**: Plain C++ planner to reuse, with settings and average and worst-case times on the RMUC 2026 map.
 - **[Harbin Institute of Technology Sentry Navigation and Planning Technical Document, 2024 Season](../translations/autonomy/planning-control/hit-sentry-planning-2024/hit-sentry-planning-2024.pdf)** `EN`: English translation of HIT's 2024 planning document, including the anti-stuck mode.
 - **[USTC RoboWalker Sentry Navigation Technical Report (RM2025)](https://bbs.robomaster.com/article/803727)**: Chinese report for teams that need tunnels: why ESDF replaced corridors, plus MPC design, delay handling, and solve time.
 
@@ -63,7 +63,7 @@ Field layouts change each season, so check the current manual.
 1. [China University of Petroleum RoboPioneers Swerve Sentry Navigation Document (RM2026)](../translations/autonomy/sentry-navigation/upc-swerve-sentry-navigation-2026/upc-swerve-sentry-navigation-2026.pdf), RoboPioneers, 2026
 2. [HERO 2026 sentry navigation and decision code (MINCO + MPC)](https://github.com/LiuJinbo1027/HERO_2026_Sentry_NAV), HERO (Harbin Institute of Technology, Weihai), 2026
 3. [RM2026 sentry navigation: Point-LIO, A* with MINCO, and MPC (Yiheng)](https://github.com/normaldreammaker/YH_Sentry_nav_2026), Yiheng (Beijing Institute of Technology, Zhuhai), 2026
-4. [Sentry behavior-tree pursuit and algorithm design (NEUQ, RM2025)](https://bbs.robomaster.com/wiki/8552994/648413), Zhenglong Lingcang (Northeastern University at Qinhuangdao), 2025
+4. [Sentry behavior-tree pursuit and algorithm design (NEUQ, RM2025)](https://bbs.robomaster.com/wiki/8552994/648413), Mosasaurus (Northeastern University at Qinhuangdao), 2025
 5. [FJUT RM2026 sentry navigation with mapless exploration (Nav2)](https://github.com/loong55/sentry_nav), Fujian University of Technology (FJUT), 2026
 6. [Complete sentry code for RMUL 2026: navigation, decisions, auto-aim and firmware](https://bbs.robomaster.com/article/1882897), COD (University of Science and Technology Liaoning), 2026
 7. [USTC RoboWalker Sentry Navigation Technical Report (RM2025)](https://bbs.robomaster.com/article/803727), 2025
@@ -76,7 +76,7 @@ Field layouts change each season, so check the current manual.
 14. [Harbin Institute of Technology I Hiter RMUC 2023 Sentry Technical Report](https://bbs.robomaster.com/article/9461), 2023
 15. [HIT Weihai 2026 sentry: friction wheel gap and hardness test data](https://bbs.robomaster.com/wiki/36827278/1647279), HERO (Harbin Institute of Technology, Weihai), 2026
 16. [Infantry reliability test plan with EtherCAT and slip ring checks](https://bbs.robomaster.com/wiki/24232688/862209), AIM (University of Nottingham Ningbo China), 2026
-17. [T-DT 2026 sentry path planner in plain C++ (A* and minimum snap)](https://github.com/T-DT-Algorithm-2026/tdt-nav-kit), T-DT (Northeastern University, China), 2026
+17. [TDT 2026 sentry path planner in plain C++ (A* and minimum snap)](https://github.com/T-DT-Algorithm-2026/tdt-nav-kit), TDT (Northeastern University, China), 2026
 18. [Sichuan University SCURM: Sentry Navigation Technical Solution (2025)](https://github.com/PolarisXQ/SCURM_SentryNavigation), 2025
 19. [NJUST Alliance: ALPlanner Sentry Pathfinding System Technical Details (2024)](https://bbs.robomaster.com/article/716360), 2025
 20. [HIT Weihai 2026 sentry: LiDAR-inertial localization and algorithms](https://bbs.robomaster.com/wiki/36827278/1647281), HERO (Harbin Institute of Technology, Weihai), 2026

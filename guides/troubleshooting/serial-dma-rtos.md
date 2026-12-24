@@ -32,7 +32,7 @@ Suspect your serial code before the board. Disable the UART interrupt and test a
 Add offline detection for every CAN and serial device, check that received values are plausible, and stop motor output when a device goes offline. Add a watchdog for program crashes and secure the wiring. Usual causes are an offline gyro, bad remote values, loose wires or crashed code. For tests, use an emergency stop, a wireless relay that cuts the power, or a tether. <sub>2019 · thread [1](https://bbs.robomaster.com/article/5866)</sub>
 
 **One FreeRTOS task keeps getting preempted. How should we set priorities?**  
-Give the important tasks higher priority. Then look for tasks that use a lot of CPU time and optimize them: a DJI engineer said most RoboMaster robot tasks need little CPU time, so a starved task points to a heavy one elsewhere. <sub>staff; 2020 · thread [1](https://bbs.robomaster.com/article/6909)</sub>
+Give the important tasks higher priority. Then look for tasks that use a lot of CPU time and optimize them: a DJI engineer said most RoboMaster robot tasks need little CPU time, so a starved task points to a heavy one elsewhere. <sub>staff; 2020 · thread [1](https://bbs.robomaster.com/wiki/697214/6909)</sub>
 
 ## Live plotting and tuning
 

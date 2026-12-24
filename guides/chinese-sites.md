@@ -7,7 +7,7 @@
 ## Get a release in seven steps
 
 1. **Test your accounts first.** Forum posts open without an account, but some downloads may ask for a DJI login. Baidu Pan, Bilibili and WeChat usually want a Chinese phone number.
-2. **Search by season.** Mainland teams tag 2027 releases for RMUC (the main contest) with RM2027, school and team name<sup>[6](https://bbs.robomaster.com/article/1969149)</sup>.
+2. **Search by season.** Mainland teams tag 2027 releases for RMUC (the main contest) with RM2027, school and team name<sup>[6](https://bbs.robomaster.com/wiki/20204847/1969149)</sup>.
 3. **Read the whole post for codes.** RMSearch copies Baidu codes in one click<sup>[1](https://github.com/gavinhiggins/rmsearch)</sup>. Magician (ShanghaiTech) sends its hardware file password on QQ, a chat app, after you give your school and team<sup>[7](https://bbs.robomaster.com/article/1883967)</sup>.
 4. **Save the files to your own Baidu Pan, then download.** BaiduPCS-Go, a command-line tool, does both and resumes broken downloads, but is no faster than the official app<sup>[8](https://github.com/qjfoidnh/BaiduPCS-Go)</sup>.
 5. **Log in to that tool with browser cookies.** Copy them from the Baidu Pan home page and run `BaiduPCS-Go login -cookies=<Cookies>`<sup>[8](https://github.com/qjfoidnh/BaiduPCS-Go)</sup>. Keep them private, because they give access to the account.
@@ -32,7 +32,7 @@ Literal translations can mislead: the "energy mechanism" is officially the Power
 |---|---|---|
 | RMSearch | Forum posts, filtered by season, school or file type<sup>[1](https://github.com/gavinhiggins/rmsearch)</sup> | Adds new posts weekly<sup>[1](https://github.com/gavinhiggins/rmsearch)</sup> |
 | RM Search (search.scutbot.cn) | Text inside PDFs, official notices<sup>[4](https://github.com/scutrobotlab/rm-search)</sup> | A different tool; try Chinese keywords too<sup>[16](https://bbs.robomaster.com/article/810113)</sup> |
-| Forum (bbs.robomaster.com) | Original release posts<sup>[17](https://bbs.robomaster.com/article/16546)</sup> | Reviewed posts can appear late with older dates<sup>[18](https://github.com/asterShining/astrbot_plugin_Robomaster_Information)</sup> |
+| Forum (bbs.robomaster.com) | Original release posts<sup>[17](https://bbs.robomaster.com/wiki/6723/16546)</sup> | Reviewed posts can appear late with older dates<sup>[18](https://github.com/asterShining/astrbot_plugin_Robomaster_Information)</sup> |
 | SUT-DTS archive (GitHub) | Official rules, manuals and CAD, 2024 to 2027 | In Chinese and English<sup>[19](https://github.com/SUT-DTS/DJI-database)</sup> |
 | Gitee (Chinese code host) | Team code | Look for a newer GitHub copy; RoboWalker (USTC) moved in 2023<sup>[20](https://bbs.robomaster.com/wiki/4574/18267)</sup> |
 | Bilibili (video site) | Training and tuning videos<sup>[21](https://bbs.robomaster.com/article/814729) [16](https://bbs.robomaster.com/article/810113)</sup> | A Chrome extension puts basic menus in English<sup>[22](https://github.com/XilkyTofu/bilibili_translate_chrome_extension)</sup> |
@@ -63,9 +63,9 @@ Check the forum each August and September, when new releases follow the national
 1. [RMSearch: search the RoboMaster forum in English, with a 120-term dictionary](https://github.com/gavinhiggins/rmsearch), 2026
 2. [RM2026 infantry gimbal: SolidWorks source and design report](https://bbs.robomaster.com/article/1937989), Hello World (Zhejiang University), 2026
 3. [RM Forum Atlas: index and statistics of all public RoboMaster forum posts](https://neomelt.github.io/rm-forum-atlas/)
-4. [RM Search: search engine for RoboMaster forum posts, notices and PDFs](https://github.com/scutrobotlab/rm-search), South China Tiger (South China University of Technology), 2025
+4. [RM Search: search engine for RoboMaster forum posts, notices and PDFs](https://github.com/scutrobotlab/rm-search), SouthChinaTiger (South China University of Technology), 2025
 5. [robomaster-monitor: Feishu (Lark) alerts for new RoboMaster forum posts](https://github.com/Aurora-UJS/robomaster-monitor), Aurora (Jiangsu University), 2026
-6. [RMUC 2027 Participant Manual V1.1.0 (December 2026)](https://bbs.robomaster.com/article/1969149), 2026
+6. [RMUC 2027 Participant Manual V1.1.0 (December 2026)](https://bbs.robomaster.com/wiki/20204847/1969149), 2026
 7. [Compact AX650 computer for auto-aim (carrier board design)](https://bbs.robomaster.com/article/1883967), Magician (ShanghaiTech University), 2026
 8. [BaiduPCS-Go: command-line client for Baidu Pan](https://github.com/qjfoidnh/BaiduPCS-Go), 2026
 9. [Little Penguin's Experience Notes v1.2.0, Shenzhen MSU-BIT Polar Bear Team (2025)](../translations/mechanical/design-skills/smbu-polar-bear-experience-notes-2025/smbu-polar-bear-experience-notes-2025.pdf), Polar bear, 2025
@@ -76,7 +76,7 @@ Check the forum each August and September, when new releases follow the national
 14. [Comment Translate: read Chinese code comments in VS Code](https://github.com/intellism/vscode-comment-translate), 2026
 15. [Translation skill for AI agents with a RoboMaster term glossary (CSV)](https://github.com/CompPsyUnion/translate-skill), Computer Psycho Union (University of Nottingham Ningbo China), 2027
 16. [How to find and check RoboMaster information online: a beginner guide](https://bbs.robomaster.com/article/810113), 2025
-17. [Overview of official RoboMaster channels and where to ask questions](https://bbs.robomaster.com/article/16546), 2024
+17. [Overview of official RoboMaster channels and where to ask questions](https://bbs.robomaster.com/wiki/6723/16546), 2024
 18. [AstrBot plugin that sends RoboMaster forum posts to QQ with AI summaries](https://github.com/asterShining/astrbot_plugin_Robomaster_Information), 2026
 19. [SUT-DTS archive of official RoboMaster documents, 2024 to 2027, both languages](https://github.com/SUT-DTS/DJI-database), SUT-DTS, 2027
 20. [STM32 control course: motors, chassis power, gimbal, shooter and referee link](https://bbs.robomaster.com/wiki/4574/18267), RoboWalker (University of Science and Technology of China), 2027

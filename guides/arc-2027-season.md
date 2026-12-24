@@ -2,11 +2,11 @@
 
 [Home](../README.md) › [Guides](README.md)
 
-**In short:** Finish Team Registration by December 31, 2026, 23:00 PST, then register and pay for each event by March 14, 2027<sup>[P5] [P6]</sup>. In 3v3, give the Engineer priority: each donut (a 100 mm ring) lying flat in your Scoring Area earns 5 Victory Points per second, and 300 points win at once<sup>[E19] [E22] [E32]</sup>. Send an intent for the free technical conference by March 28<sup>[P5] [P6]</sup>. Do not copy open-source robots or code as they are<sup>[R16]</sup>, and watch for version 1.1 of the robot specifications<sup>[Q4]</sup>.
+**In short:** Finish Team Registration by December 31, 2026, 23:00 PST, then register and pay for each event by March 14, 2027<sup>[P5] [P6]</sup>. With one robot, enter 1v1 ($150), the only event for an Infantry<sup>[E34] [P6]</sup>. The Sentry event ($100) needs a robot that runs without a pilot, and 3v3 ($450) needs at least two of Hero, Engineer and Sentry<sup>[E11] [E40] [P6]</sup>. Send an intent for the free technical conference by March 28<sup>[P5] [P6]</sup>. Do not copy open-source robots or code as they are<sup>[R16]</sup>, and watch for version 1.1 of the robot specifications<sup>[Q4]</sup>.
 
 ## The events
 
-The championship runs June 13 to 20, 2027<sup>[P5]</sup>.
+The championship runs June 13 to 20, 2027<sup>[P5]</sup>, at the [Maverick Activities Center, University of Texas at Arlington](https://arc-robotics.org/events/season-2/). The 3v3 field model is on [Onshape](https://cad.onshape.com/documents/1f7e045a8f2904789d7ddbf9/w/9ac60576ff185e7b74b8250f/e/eda3c670dd33159dacc6ef5c) (free account needed).
 
 | Event | Robots and pilots | Length | How to win |
 |---|---|---|---|
@@ -33,7 +33,7 @@ The overall champion is chosen from results across all events; no formula is giv
 
 - Every member must be an active post-secondary student pursuing a degree at registration. A team from several schools must say so at Team Registration<sup>[P6]</sup>.
 - In each match, one pit crew member wears the Captain badge. Only the Captain can request timeouts and appeals<sup>[E54] [E57] [E74]</sup>.
-- The manuals set no overall team size and name no venue.
+- The manuals set no overall team size.
 
 ## Dates and deadlines
 
@@ -41,7 +41,7 @@ Every deadline is at 23:00 Pacific time. ARC calls the schedule "for reference o
 
 | Step | Dates<sup>[P5]</sup> | Hand in | If you miss it |
 |---|---|---|---|
-| Team Registration | Nov 8 to Dec 31, 2026 | Web form<sup>[P5]</sup> | Not eligible<sup>[P6]</sup> |
+| Team Registration | Nov 8 to Dec 31, 2026 | [Web form](https://arc-robotics.org/register/)<sup>[P5]</sup>. Remember the Google account you used: you can edit the answers until the period ends | Not eligible<sup>[P6]</sup> |
 | Event Registration | Jan 1 to Mar 14, 2027 | Web form and fees<sup>[P5] [P6]</sup> | Ask for Late Registration; without registration you are not eligible<sup>[P5] [P6]</sup> |
 | Late Registration | Mar 14 to May 30 | Email request to operations@arc-robotics.org<sup>[P5]</sup> | Conditions are not stated |
 | ARCTIC intent | Jan 1 to Mar 28 | Author list and a paragraph of 200 to 500 words<sup>[E79]</sup> | No late rule given |
@@ -57,13 +57,13 @@ Every deadline is at 23:00 Pacific time. ARC calls the schedule "for reference o
 
 | Action | Victory Points<sup>[E32]</sup> | Notes |
 |---|---|---|
-| Donut in your Scoring Area | 5 per second each | 2 on the field<sup>[E22]</sup> |
+| Donut (a 100 mm ring) in your Scoring Area | 5 per second each | 2 on the field<sup>[E22]</sup> |
 | Cube in your Scoring Area | 1 per second | 1 on the field<sup>[E20]</sup> |
 | Pipe of your color through a Pipe Chute (a hole in the wall behind each Scoring Area) | 30 each | 5 per team, either chute counts<sup>[E21]</sup>; the pipe then leaves play<sup>[E19]</sup> |
 | Opponent robot defeated | 20 | Being disconnected or ejected also fits the definition of defeated<sup>[E7]</sup> |
 
-- One donut wins in 60 seconds and two in 30, if nobody removes them. ARC says this value is intended and plans no change. It still does not expect Engineers to earn most points between evenly matched teams<sup>[Q25]</sup>.
-- Cubes and donuts must lie flat directly on the platform<sup>[E19]</sup>. Never move an objective into a Resupply Zone<sup>[Q18]</sup>, the corner where a team's robots start, heal, and buy shots<sup>[E16]</sup>.
+- One donut wins in 60 seconds and two in 30, if nobody removes them, so give the Engineer priority. ARC says this value is intended and plans no change. It still does not expect Engineers to earn most points between evenly matched teams<sup>[Q25]</sup>.
+- Cubes and donuts must lie flat directly on the platform<sup>[E19]</sup>. Never move an objective into a Resupply Zone<sup>[Q18]</sup>, the corner where a team's robots start, heal, and buy shots<sup>[E16]</sup>. The [2027 field model](https://cad.onshape.com/documents/1f7e045a8f2904789d7ddbf9/w/9ac60576ff185e7b74b8250f/e/eda3c670dd33159dacc6ef5c) is on Onshape; a free account is needed.
 - Only Engineers may control objectives. A defeated Engineer must let go within 1 second, so the gripper must open by itself when power is cut<sup>[E22]</sup>.
 
 | Damage and respawn | Value |
@@ -96,8 +96,11 @@ A Yellow Card costs the robot 15% of its maximum HP and each living teammate 5%.
 | 42 mm speed limit | 15 m/s<sup>[E11]</sup> | 16.5 m/s<sup>[L18]</sup> |
 | Sentry chassis power | 80 W<sup>[E13]</sup>; 120 W in the Sentry event<sup>[E40]</sup> | 100 W<sup>[L21]</sup> |
 | Coins per game, without catch-up bonus (our sum) | 440<sup>[E31]</sup> | 1200<sup>[L38]</sup> |
+| Catch-up coins for the trailing team | 80 each when the gap first reaches 100 and 200 points ([Thornbots summary](https://github.com/Thornbots/thornbots_workspace/blob/main/docs/ARCC_2026_SENTRY_CONTEXT.md)) | 200 each at gaps of 200 and 400 points ([Thornbots translation](https://github.com/Thornbots/thornbots_workspace/blob/main/docs/rules/rm2027/rmul-rules-manual.md)) |
+| Maximum HP | Hero 350, Engineer 600, Sentry 400<sup>[E11] [E12] [E13]</sup> | Heavy Engineer 100, or 450 with its launcher installed<sup>[L18]</sup>; Sentry 400<sup>[L21]</sup> |
+| Invincible after a respawn | Up to 10 seconds<sup>[E31]</sup> | 30 seconds ([Thornbots translation](https://github.com/Thornbots/thornbots_workspace/blob/main/docs/rules/rm2027/rmul-rules-manual.md)) |
 
-RMUC, DJI's full championship, is further away: its 7-minute rounds are about destroying a Base<sup>[U13]</sup>.
+RMUC, DJI's full championship, is further away: its 7-minute rounds are about destroying a Base<sup>[U13]</sup>. ARC 2026 plans are outdated too: moving objectives replaced holding a zone, a race to 300 points replaced the countdown from 200, and invincibility after a respawn fell from 30 to 10 seconds ([Thornbots' list of changes](https://github.com/Thornbots/thornbots_workspace/blob/main/docs/ARCC_2026_SENTRY_CONTEXT.md)).
 
 ## The technical conference (ARCTIC)
 
@@ -111,7 +114,7 @@ Each team may send up to three submissions. The intent and initial stages are pa
 | Manufacturing | Written procedure (PDF) for a real part<sup>[E48] [E49]</sup> |
 | Design method | Example design file<sup>[E49]</sup> |
 
-**Licenses:** everything except code must be CC-BY-4.0 or CC0. Code needs a permissive license approved by the Open Source Initiative (OSI); use MIT if it has none yet. Code based on Taproot or HuskyBot must be GPLv3 or AGPLv3<sup>[E48]</sup>.
+**Licenses:** everything except code must be CC-BY-4.0 or CC0. Code needs a permissive license approved by the Open Source Initiative (OSI); use MIT if it has none yet. Code based on [Taproot](https://gitlab.com/aruw/controls/taproot) or [HuskyBot](https://gitlab.com/aruw/controls/huskybot) must be GPLv3 or AGPLv3<sup>[E48]</sup>.
 
 **Judging:** three outside experts score only the final submission<sup>[E47]</sup>. They rate technical soundness, presentation quality, and contribution to the community from 1 to 4 points each<sup>[E50] [E51]</sup>.
 
@@ -136,14 +139,14 @@ Each team may send up to three submissions. The intent and initial stages are pa
 | Final Assessment | Details come in a later release<sup>[P7]</sup> |
 | Robot specifications 1.1 | Will rework the open-source rules<sup>[Q4]</sup> and the rules on what may block the Engineer's armor<sup>[Q19] [Q30] [Q31]</sup>. The open-source update is promised "soon", with no date<sup>[Q27]</sup> |
 | Zig-zag pole that holds each donut | The exact curve is left undefined on purpose; only the outer dimensions are guaranteed<sup>[Q14] [Q37]</sup> |
-| Field 3D model | Promised soon<sup>[Q14]</sup>. A later question already mentions a field CAD<sup>[Q37]</sup>, so check ARC's website |
+| Official DJI robot kits | We found no ruling on whether you may field one. Ask through ARC's [Q&A form](https://forms.gle/a5sTr9pz3bcybqNP9) |
 | Objective materials | Not final. ARC does not plan to sell objectives, but wants to publish how to build them<sup>[Q13] [Q18]</sup> |
 | Sentry reading light signals from teammates | The official answer contradicts itself: allowed, but also counted as breaking the Sentry's limits<sup>[Q11]</sup>. Ask ARC first |
 | Pipe bucket CAD, controller modifications | Asked but not answered<sup>[Q28] [Q38]</sup>. The bucket's outer size is known: 200 mm wide, 250 mm tall<sup>[E21]</sup> |
 
 Until version 1.1 arrives, keep the Engineer's arm and gripper easy to change.
 
-**Next:** [Using open designs and code at ARC](arc-open-designs.md) · [ARC and DJI limits side by side](arc-dji-limits.md) · [ARC rules links](../rules/arc.md)
+**Next:** [Using open designs and code at ARC](arc-open-designs.md) · [ARC and DJI limits side by side](arc-dji-limits.md) · [ARC rules links](../rules/arc.md) · [ARC events and links](../events/arc.md)
 
 **Sources.** A letter and a number mark the source: R = [ARC Robot Building Specifications 1.0](https://files.arc-robotics.org/rules/2027/v1.0/2027_ARCC_Robot_Building_Specifications.pdf), E = [ARC Events Manual 1.0](https://files.arc-robotics.org/rules/2027/v1.0/2027_ARCC_Events_Manual.pdf), P = [ARC Participant Manual 1.0](https://files.arc-robotics.org/rules/2027/v1.0/2027_ARCC_Participant_Manual.pdf), Q = [official ARC Q&A sheet (question number)](https://docs.google.com/spreadsheets/d/e/2PACX-1vSs4GiIhq2d259VWLSBI5EBmx3HQpX_QMh2yYZs21ygkvznMiPOgpa0M6S1P7yGiI6EpY1ovGUGba46/pubhtml?gid=2031279298&single=true), C = [DJI 2027 Robot Specification Manual](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5a3aab722e6444a4baaaa5d4d3eb87cb1793168309354/RoboMaster%202027%20University%20Series%20Robot%20Specification%20Manual%20V1.0.0%EF%BC%8820261028%EF%BC%89.pdf), L = [DJI RMUL 2027 Rule Manual](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/02affc0688544a36809f1f92b965ee531793168284712/RoboMaster%202027%20University%20League%20Rule%20Manual%20V1.0.0%EF%BC%8820261028%EF%BC%89.pdf), U = [DJI RMUC 2027 Rule Manual](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7923150e030c44848d7ae6911521706d1793167825149/RoboMaster%202027%20University%20Championship%20Rule%20Manual%20V1.0.0%EF%BC%8820261028%EF%BC%89.pdf). The number is the page of the PDF, or the question number for Q.
 

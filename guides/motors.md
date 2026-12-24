@@ -11,7 +11,7 @@ Torque is rated / peak in N·m. DJI prices come from one 2025 team budget<sup>[3
 | Job | Start with | Numbers | Watch out for |
 |---|---|---|---|
 | Wheels | M3508 + C620 controller | 3 rated at 469 rpm, 365 g; 299 + 239 yuan<sup>[5](https://bbs.robomaster.com/wiki/20204847/809954) [3](https://bbs.robomaster.com/wiki/990876/66587)</sup> | Stock gearbox is easy but bulky; open-source hub ones fail often<sup>[1](https://bbs.robomaster.com/wiki/79252748/1990235)</sup> |
-| Friction wheels (launch the balls) | M3508 without gearbox | 120 g, 390 rpm/V<sup>[6](https://bbs.robomaster.com/wiki/20204847/817322)</sup> | One team held speed only within 10-15 rpm<sup>[7](https://bbs.robomaster.com/article/54152)</sup> |
+| Friction wheels (launch the balls) | M3508 without gearbox | 120 g, 390 rpm/V<sup>[6](https://bbs.robomaster.com/wiki/20204847/817322)</sup> | One team held speed only within 10-15 rpm<sup>[7](https://bbs.robomaster.com/wiki/91166/54152)</sup> |
 | Feeder (pushes balls to the launcher) | M2006 + C610 controller | 1 rated at 416 rpm, 90 g; 165 + 95 yuan<sup>[8](https://bbs.robomaster.com/wiki/20204847/809956) [3](https://bbs.robomaster.com/wiki/990876/66587)</sup> | One team saw gear play after 2 days<sup>[9](https://bbs.robomaster.com/article/1937989)</sup> |
 | Yaw (turning), light gimbal | GM6020 | 1.2 rated, 468 g, no gears; 539 yuan<sup>[10](https://bbs.robomaster.com/wiki/87269098/2000256) [3](https://bbs.robomaster.com/wiki/990876/66587)</sup> | Too weak for one heavy twin-shooter gimbal<sup>[11](https://bbs.robomaster.com/article/9444)</sup> |
 | Pitch (tilt), heavier yaw, arm wrist | DM4310 | 3 / 7, about 300 g; 539 yuan<sup>[10](https://bbs.robomaster.com/wiki/87269098/2000256) [4](https://bbs.robomaster.com/article/1972997)</sup> | Overheated after about 10 minutes of spinning a heavy sentry yaw<sup>[12](https://bbs.robomaster.com/article/2018237)</sup> |
@@ -42,8 +42,8 @@ COD (University of Science and Technology Liaoning) designed its 2027 arm around
 - **Heat:** Log temperature under load. The C610 reports none, so check the M2006 with a separate sensor<sup>[27](https://github.com/ffx128/-c-M3508-M2006-GM6020-)</sup>.
 - **ID clash on CAN (the motor data bus):** Do not put GM6020 IDs 1-4 and C610/C620 IDs 5-8 on one bus. They share feedback addresses<sup>[28](https://github.com/Suzu-Gears/RoboMaster_Control_Arduino)</sup>.
 - **DAMIAO start-up:** Have the code check the status flag and enable the motor again if needed<sup>[29](https://bbs.robomaster.com/article/1882732)</sup>. Re-zero joints that turn more than once, because the turn count is lost at power-off<sup>[29](https://bbs.robomaster.com/article/1882732)</sup>.
-- **Screws:** Draw a line across M3508 gearbox bolts, so you can see when one loosens<sup>[30](https://bbs.robomaster.com/article/809954)</sup>. Check screw length too, because long ones can touch the windings<sup>[21](https://bbs.robomaster.com/article/1970259)</sup>.
-- **Grease:** With heavy daily use, regrease M3508 gearboxes at 3 months. Inspect them after more than 2 idle months<sup>[30](https://bbs.robomaster.com/article/809954)</sup>.
+- **Screws:** Draw a line across M3508 gearbox bolts, so you can see when one loosens<sup>[30](https://bbs.robomaster.com/wiki/20204847/809954)</sup>. Check screw length too, because long ones can touch the windings<sup>[21](https://bbs.robomaster.com/article/1970259)</sup>.
+- **Grease:** With heavy daily use, regrease M3508 gearboxes at 3 months. Inspect them after more than 2 idle months<sup>[30](https://bbs.robomaster.com/wiki/20204847/809954)</sup>.
 - **Spares:** Keep extra motors and controllers. RCS lists faults in 7 of 35 M3508s and 12 of 38 C620s<sup>[31](https://bbs.robomaster.com/wiki/79252748/1977024)</sup>.
 
 ## Other brands: test one before you commit
@@ -69,14 +69,14 @@ COD (University of Science and Technology Liaoning) designed its 2027 arm around
 4. [DAMIAO joint motor prices for RoboMaster 2027 teams](https://bbs.robomaster.com/article/1972997), 2027
 5. [Official M3508, M2006 and GM6020 motor manuals and demo code](https://bbs.robomaster.com/wiki/20204847/809954), RoboMaster Organizing Committee, 2025
 6. [M3508 motor without gearbox: official electrical constants, manual and CAD](https://bbs.robomaster.com/wiki/20204847/817322), 2025
-7. [Friction Wheel Design Guide, NUAA (RM Award 2024)](https://bbs.robomaster.com/article/54152), 2024
+7. [Friction Wheel Design Guide, NUAA (RM Award 2024)](https://bbs.robomaster.com/wiki/91166/54152), 2024
 8. [M2006 gear motor and C610 speed controller: official specs, manuals, CAD and demo code](https://bbs.robomaster.com/wiki/20204847/809956), 2025
 9. [Zhejiang University Hello World: Universal Gooseneck Infantry Gimbal Report (RM2026)](https://bbs.robomaster.com/article/1937989), Hello World, 2026
 10. [Omni-wheel infantry design options for 2027](https://bbs.robomaster.com/wiki/87269098/2000256), COD (University of Science and Technology Liaoning), 2027
 11. [Xidian University IRobot: Technical Report (2023)](https://bbs.robomaster.com/article/9444), 2023
 12. [RM2026 low-profile tunnel sentry with dual yaw, 248 mm tall](https://bbs.robomaster.com/article/2018237), ENTERPRIZE (Hong Kong University of Science and Technology), 2026
 13. [Central South University FYT Engineer Robot Mechanical Design (RM2026)](../translations/mechanical/engineer/csu-fyt-engineer-mechanical-2026/csu-fyt-engineer-mechanical-2026.pdf), FYT, 2026
-14. [SCUT South China Tiger: Yingxing Engineer Robot Mechanical Design Report (2025)](https://bbs.robomaster.com/article/803707), 2025
+14. [SCUT SouthChinaTiger: Yingxing Engineer Robot Mechanical Design Report (2025)](https://bbs.robomaster.com/article/803707), 2025
 15. [RM2026 engineer mechanical design: low chassis, z-axis lift, 6-axis arm](https://bbs.robomaster.com/wiki/36312070/1638382), SuperPower (Tongji University), 2026
 16. [Zhejiang University Hello World Team RM2026 Buffer Capacitor Control Design](https://bbs.robomaster.com/article/1936347), Hello World, 2026
 17. [BIT DreamChaser Single- and Dual-Arm Step-Climbing Engineer Robots, Mechanical (RM2026)](../translations/mechanical/engineer/bit-step-climbing-engineer-2026/bit-step-climbing-engineer-2026.pdf), DreamChaser, 2026
@@ -92,7 +92,7 @@ COD (University of Science and Technology Liaoning) designed its 2027 arm around
 27. [C board speed control for M3508, M2006 and GM6020 on one CAN bus, with PC tool](https://github.com/ffx128/-c-M3508-M2006-GM6020-), 2026
 28. [Arduino library for M2006, M3508 and GM6020 motors over CAN](https://github.com/Suzu-Gears/RoboMaster_Control_Arduino), 2026
 29. [Engineer arm firmware and bug notes from the 2026 Engineer Challenge](https://bbs.robomaster.com/article/1882732), NOTOS (Nanfang College Guangzhou), 2026
-30. [RoboMaster M3508 P19 Gear Motor Maintenance Manual V1.0](https://bbs.robomaster.com/article/809954), 2025
+30. [RoboMaster M3508 P19 Gear Motor Maintenance Manual V1.0](https://bbs.robomaster.com/wiki/20204847/809954), 2025
 31. [RCS team budget: 2026 planned versus actual spending by robot](https://bbs.robomaster.com/wiki/79252748/1977024), RCS (Xiamen University), 2027
 32. [Engineer, Dart System and Catapult Hero Mechanical Design, HKUST ENTERPRIZE (RM2026)](../translations/mechanical/engineer/hkust-engineer-dart-catapult-hero-2026/hkust-engineer-dart-catapult-hero-2026.pdf), ENTERPRIZE, 2026
 33. [Heavy robot design for RMUC 2027 (merged hero and engineer)](https://bbs.robomaster.com/wiki/79795306/1991696), VGD (Chang'an University), 2027

@@ -4,12 +4,13 @@
 
 Short how-to pages, about 700 words each. Every claim links to the team report, post or manual it comes from.
 
-New to RoboMaster? Read **[Your first season](first-season.md)**, then **[Which competition is which](events-overview.md)**. For a fault, go to **[Troubleshooting](troubleshooting/README.md)**.
+Just joined a team? Go to **[the table for your group](member-training.md#what-to-learn-first-in-each-group)**. Starting a team? Read **[Your first season](first-season.md)**, then **[Which competition is which](events-overview.md)**. For a fault, go to **[Troubleshooting](troubleshooting/README.md)**.
 
 ## Start here
 
 | Guide | What it answers |
 |---|---|
+| [Words you will hear](words.md) | What gimbal, sentry, rune, heat and 40 other words mean |
 | [Your first season](first-season.md) | Which event and robot to start with, people, money, common first-year mistakes |
 | [Which competition is which](events-overview.md) | RMUC, RMUL, the US events and AI Challenge compared, with entry rules |
 | [What changed in the rules each season](rules-by-season.md) | 2027 numbers to design to, and which old advice no longer holds |
@@ -53,7 +54,7 @@ New to RoboMaster? Read **[Your first season](first-season.md)**, then **[Which 
 | [Choosing a controller board](controller-boards.md) | DJI, Damiao or your own board, and CAN needs |
 | [Wiring and reliability](wiring-reliability.md) | Connectors, slip rings, strain relief, faults by symptom |
 | [CAN, EtherCAT and wireless links](can-ethercat.md) | Bus load, link choice, bringing up a bus, faults |
-| [Designing your own boards](pcb-design.md) | Checks before ordering, circuits to copy, layout numbers |
+| [Designing your own boards](pcb-design.md) | Checks before ordering, circuits to start from, layout numbers |
 
 ## Control code
 
@@ -86,7 +87,7 @@ New to RoboMaster? Read **[Your first season](first-season.md)**, then **[Which 
 
 | Guide | What it answers |
 |---|---|
-| [Sentry navigation stack](sentry-navigation.md) | The stack to copy, bring-up order, tests, failures |
+| [Sentry navigation stack](sentry-navigation.md) | The stack to start from, bring-up order, tests, failures |
 | [LiDAR odometry, mapping and relocalization](lidar-localization.md) | Calibration, mapping, matching to the map, fixes |
 | [Path planning and tracking](planning-control.md) | PID first, then better trackers, slopes and narrow gaps |
 | [Sentry decision making](decision-making.md) | First rules to write, behavior trees, testing without a match |

@@ -72,9 +72,9 @@ Check the current rules manual before you add sensors or modules.
 
 1. [Apollo-kernel/CtrBoard_H7_IMU_BMI088: ](https://github.com/Apollo-kernel/CtrBoard_H7_IMU_BMI088), 2024
 2. [NJUST Alliance RMCS_Slave Custom Controller Board Slides by Li Guijia (RM2026)](../translations/electrical/main-boards/njust-rmcs-slave-boards-2026/njust-rmcs-slave-boards-2026.pdf), Alliance, 2026
-3. [LibXR / XRobot board support package for the MC02 board (STM32H723)](https://github.com/QDU-Robomaster/bsp-dev-mc02), QDU-Robomaster (Qingdao University), 2026
+3. [LibXR / XRobot board support package for the MC02 board (STM32H723)](https://github.com/QDU-Robomaster/bsp-dev-mc02), WEILAI (Qingdao University), 2026
 4. [Quaternion EKF attitude estimation example for the RoboMaster Type C board](https://github.com/WangHongxi2001/RoboMaster-C-Board-INS-Example), Wings of Dream (Harbin Engineering University), 2022
-5. [Auto-Aim System Design (Chuangmeng Zhiyi, Harbin Engineering University, 2021)](https://github.com/QHaoooLG/Robomaster_QIQI), 2024
+5. [Auto-Aim System Design (WINGS OF DREAM, Harbin Engineering University, 2021)](https://github.com/QHaoooLG/Robomaster_QIQI), 2024
 6. [Gyroscope Q&A: drift, update rate and gimbal stability (RM Roundtable 17)](https://bbs.robomaster.com/wiki/697214/6229), 2019
 7. [Mechanical beginner tutorial 02: control basics and why hardware limits tuning](https://bbs.robomaster.com/article/1944677), AIM (University of Nottingham Ningbo China), 2026
 8. [XRobot BMI088 IMU driver with heater control and gyro calibration](https://github.com/xrobot-org/BMI088), XRobot, 2026
@@ -88,13 +88,13 @@ Check the current rules manual before you add sensors or modules.
 16. [Drone development lessons: flight testing, friction wheel balancing and fault log](https://bbs.robomaster.com/wiki/162719/22689), Hello World (Zhejiang University), 2024
 17. [COD Team General Control System for DM-MC02 (STM32H723), Liaoning Univ. of Sci. and Tech., 2025](../translations/embedded/frameworks/ustl-cod-h7-control-template-2025/ustl-cod-h7-control-template-2025.pdf), 2026
 18. [Why friction wheel vibration corrupts IMU pitch, and how to fix it](https://bbs.robomaster.com/article/1972619), 2026
-19. [Folding sentry design for the RMUC 2027 tunnel (Cangqiong)](https://bbs.robomaster.com/wiki/104016864/2150611), Cangqiong (Hefei University of Technology), 2027
+19. [Folding sentry design for the RMUC 2027 tunnel (Cangqiong)](https://bbs.robomaster.com/wiki/104016864/2150611), SKY Team (Hefei University of Technology), 2027
 20. [Purdue RoboMaster firmware for all robots (STM32, FreeRTOS)](https://github.com/PurdueRM/Embedded-Control), Purdue RoboMaster (Purdue University), 2026
 21. [2027 sentry firmware for two DM-MC02 boards](https://github.com/Bayekq/WHURM2027_sentry_mc02), Wuhan University RoboMaster team, 2027
-22. [ZLLC RM2027 firmware framework on STM32H723 with FreeRTOS](https://github.com/ZLLC-NEUQ/ZLLC_2027), ZLLC (Northeastern University at Qinhuangdao), 2027
+22. [ZLLC RM2027 firmware framework on STM32H723 with FreeRTOS](https://github.com/ZLLC-NEUQ/ZLLC_2027), Mosasaurus (Northeastern University at Qinhuangdao), 2027
 23. [Hunan University Yuelu 2022: introduction to computer vision and the RoboMaster vision group](https://github.com/pym96/MA_training), 2024
 24. [Wheel-Legged Robot Control Theory Handbook: LQR and VMC (unverified draft)](https://github.com/jeffrey070318/infantry_balance_test), 2026
-25. [Shanhai Jijia: Motion Compensation for a Spinning Omni-Wheel Chassis (RM2025)](https://bbs.robomaster.com/article/810719), 2025
+25. [Mas robot: Motion Compensation for a Spinning Omni-Wheel Chassis (RM2025)](https://bbs.robomaster.com/article/810719), 2025
 26. [Offset Parallel Wheel-Legged Balancing Inspection Robot, Hebei Univ. of Tech. Thesis (2026)](../translations/mechanical/balance-infantry/hebut-wheel-legged-balance-thesis-2026/hebut-wheel-legged-balance-thesis-2026.pdf), 2026
 27. [Sentry Technical Report, South China Agricultural University Taurus (RM2023)](https://bbs.robomaster.com/article/9453), 2023
 28. [Serial-Leg Infantry Chassis Control Design, Tongji University SuperPower (RM2026)](../translations/embedded/balance-control/tongji-superpower-serial-leg-control-2026/tongji-superpower-serial-leg-control-2026.pdf), SuperPower, 2026

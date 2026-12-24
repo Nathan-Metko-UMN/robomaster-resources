@@ -24,7 +24,7 @@ All costs are for sentries (autonomous robots). *COD (University of Science and 
 | M3508 with gears | Weight matters most | 130 g rotor, before gears<sup>[12](https://bbs.robomaster.com/article/1970152)</sup> | Needs a sensor to find zero; high current when changing direction<sup>[13](../translations/mechanical/chassis/cqu-conqu-r1-swerve-module-2026/cqu-conqu-r1-swerve-module-2026.pdf) [12](https://bbs.robomaster.com/article/1970152)</sup> |
 | LK 4005 with gears | The module must be lower | About 280 g less than a GM6020<sup>[14](https://bbs.robomaster.com/wiki/21484196/1186956)</sup> | Gears wear and need careful assembly<sup>[14](https://bbs.robomaster.com/wiki/21484196/1186956)</sup> |
 
-For the drive motor, keep the stock M3508 gearbox. Cangqiong (Hefei University of Technology) built its own in 2026 and measured almost no difference<sup>[15](https://bbs.robomaster.com/wiki/29877349/1358175)</sup>.
+For the drive motor, keep the stock M3508 gearbox. SKY Team (Hefei University of Technology) built its own in 2026 and measured almost no difference<sup>[15](https://bbs.robomaster.com/wiki/29877349/1358175)</sup>.
 
 ## Set your design targets
 
@@ -67,13 +67,13 @@ For the drive motor, keep the stock M3508 gearbox. Cangqiong (Hefei University o
 
 <details><summary>Sources (28)</summary>
 
-1. [Swerve (steered wheel) module design history](https://bbs.robomaster.com/wiki/20735577/812531), South China Tiger (South China University of Technology), 2025
+1. [Swerve (steered wheel) module design history](https://bbs.robomaster.com/wiki/20735577/812531), SouthChinaTiger (South China University of Technology), 2025
 2. [RCS 2027 heavy robot design: swerve chassis and robot arm choices](https://bbs.robomaster.com/wiki/79252748/1985878), RCS (Xiamen University), 2027
 3. [Central South University FYT Engineer Robot Full Technical Report (RM2026)](../translations/mechanical/engineer/csu-fyt-engineer-report-2026/csu-fyt-engineer-report-2026.pdf), FYT, 2026
 4. [Low-cost swerve drive module with no custom CNC metal parts](https://bbs.robomaster.com/article/54153), ENTERPRIZE (Hong Kong University of Science and Technology), 2024
 5. [Sentry design options for RM2026: swerve vs omni-wheel chassis](https://bbs.robomaster.com/wiki/29208610/1313226), Born of Fire (Nanjing University of Aeronautics and Astronautics Jincheng College), 2026
 6. [Sentry design options for 2027: swerve, half-swerve or omni](https://bbs.robomaster.com/wiki/87269098/1995948), COD (University of Science and Technology Liaoning), 2027
-7. [Tunnel-crossing infantry design for RMUC 2027 (Cangqiong)](https://bbs.robomaster.com/wiki/104016864/2146876), Cangqiong (Hefei University of Technology), 2027
+7. [Tunnel-crossing infantry design for RMUC 2027 (Cangqiong)](https://bbs.robomaster.com/wiki/104016864/2146876), SKY Team (Hefei University of Technology), 2027
 8. [RMUC 2027 sentry and infantry design with two steered wheels and a folding gimbal](https://bbs.robomaster.com/wiki/103325896/2017409), Combat (Nanjing University of Science and Technology, Jiangyin Campus), 2027
 9. [RM2027 tunnel-capable infantry design: omni vs steering-wheel chassis](https://bbs.robomaster.com/wiki/78919082/1974226), TARS Go (Jilin University), 2027
 10. [RMUC 2027 key rule changes and their impact](https://bbs.robomaster.com/wiki/78919082/2000924), TARS Go (Jilin University), 2027
@@ -81,7 +81,7 @@ For the drive motor, keep the stock M3508 gearbox. Cangqiong (Hefei University o
 12. [SCAU Taurus Tunnel-Crossing Infantry Development Report (RM2026)](https://bbs.robomaster.com/article/1970152), Taurus, 2026
 13. [R1 Swerve Module Mechanical Design, Chongqing University ConQU (ROBOCON 2026)](../translations/mechanical/chassis/cqu-conqu-r1-swerve-module-2026/cqu-conqu-r1-swerve-module-2026.pdf), 2026
 14. [RCIA RM2026 swerve-drive infantry design choices](https://bbs.robomaster.com/wiki/21484196/1186956), RCIA (Shenzhen Polytechnic University), 2026
-15. [Swerve infantry design and test results, RMUC 2026 mid-season](https://bbs.robomaster.com/wiki/29877349/1358175), Cangqiong (Hefei University of Technology), 2026
+15. [Swerve infantry design and test results, RMUC 2026 mid-season](https://bbs.robomaster.com/wiki/29877349/1358175), SKY Team (Hefei University of Technology), 2026
 16. [RM2026 Swerve Sentry/Infantry Mechanical Design (Univ. of Science and Technology Liaoning, COD)](../translations/mechanical/sentry/ustl-cod-swerve-sentry-2026/ustl-cod-swerve-sentry-2026.pdf), COD, 2026
 17. [South China Univ. of Technology: Ciqian Sentry Mechanical Design (RM2025)](https://bbs.robomaster.com/article/803637), 2025
 18. [Low-Cost Swerve Wheel Module Without CNC Parts: R&D Report, HKUST ENTERPRIZE RM2024](https://bbs.robomaster.com/article/54153), 2024
@@ -91,10 +91,10 @@ For the drive motor, keep the stock M3508 gearbox. Cangqiong (Hefei University o
 22. [Four-wheel swerve chassis control layer for STM32F407](https://github.com/LYHrmer/Rudder-Swerve-Control), Qiqi (Shandong University of Technology), 2026
 23. [Infantry reliability test plan with EtherCAT and slip ring checks](https://bbs.robomaster.com/wiki/24232688/862209), AIM (University of Nottingham Ningbo China), 2026
 24. [China University of Petroleum (East China) RPS Team Season Summary (2023)](https://bbs.robomaster.com/article/9423), 2023
-25. [RM2026 steered-wheel infantry: design validation and drop tests](https://bbs.robomaster.com/wiki/39659128/1682445), Cangqiong (Hefei University of Technology), 2026
+25. [RM2026 steered-wheel infantry: design validation and drop tests](https://bbs.robomaster.com/wiki/39659128/1682445), SKY Team (Hefei University of Technology), 2026
 26. [RM2025 all-CNC swerve module and M3508 gearbox](https://bbs.robomaster.com/article/760969), ENTERPRIZE (Hong Kong University of Science and Technology), 2025
-27. [RPS 2024 engineer: mechanical design with swerve chassis](https://bbs.robomaster.com/wiki/460455/43545), RPS (China University of Petroleum, East China), 2024
-28. [Northeastern University T-DT: Season Summary Document (2021)](https://bbs.robomaster.com/article/8531), 2021
+27. [RPS 2024 engineer: mechanical design with swerve chassis](https://bbs.robomaster.com/wiki/460455/43545), RoboPioneers (China University of Petroleum, East China), 2024
+28. [Northeastern University TDT: Season Summary Document (2021)](https://bbs.robomaster.com/article/8531), 2021
 
 </details>
 

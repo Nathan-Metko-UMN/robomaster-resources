@@ -50,18 +50,19 @@ Shanghai Jiao Tong's 2020 plan suggests about twice as many trainees as final co
 
 | Team, season | Start | Kept |
 |---|---|---|
-| South China Tiger (SCUT), mechanical, 2026 | 495 sign-ups | 36 trainees, then 4 interns<sup>[28](https://bbs.robomaster.com/wiki/50467823/1969860)</sup> |
+| SouthChinaTiger (SCUT), mechanical, 2026 | 495 sign-ups | 36 trainees, then 4 interns<sup>[28](https://bbs.robomaster.com/wiki/50467823/1969860)</sup> |
 | CUBOT (China University of Mining and Technology), 2024 | 71 recruits | 27 after assessment<sup>[29](https://bbs.robomaster.com/article/9587)</sup> |
 | IMCA technical groups, 2026 | 20 screened recruits | 18 at season end<sup>[3](../translations/team-admin/knowledge/wyu-imca-team-handover-2026/wyu-imca-team-handover-2026.pdf)</sup> |
 
 ## Read next
 
-- **[Info session plan that drew 146 applications at McMaster University](https://bbs.robomaster.com/article/5362)**: Timed info session plan and promotion checklist from a North American team, with application results.
+- **[Info session plan that drew 146 applications at McMaster University](https://bbs.robomaster.com/article/5362)**: In Chinese: timed info session plan and promotion checklist from a Canadian team, with application results.
 - **[Team Knowledge Handover Analysis, Wuyi University IMCA (RM2026)](../translations/team-admin/knowledge/wyu-imca-team-handover-2026/wyu-imca-team-handover-2026.pdf)** `EN`: English review with 2026 retention numbers, minimum targets and recruiting preparation fixes.
 - **[McMaster 2026-2027 coding challenge: discrete low-pass filter in C](https://github.com/macrobomastercontrolteam/2026_2027_Coding_Challenge)** `EN`: English control coding task in C with a supplied 11-case testbench.
 - **[Vision Group Recruiting Project, 2027 Season (Muir-Ashes Repository)](../translations/team-admin/recruiting/vision-group-recruiting-project-2027/vision-group-recruiting-project-2027.pdf)** `EN`: English vision test with point values for each task and for code standards.
 - **[Outstanding Captain Experience: HKUST ENTERPRIZE Team (2025)](https://bbs.robomaster.com/article/813318)**: Dated recruiting pipeline from preparation to probation, with the logic behind its interview questions.
-- **[Combat Team Recruiting Review Report (NJUST Jiangyin, 2025)](https://bbs.robomaster.com/article/850905)**: 2025 recruiting review with workshop tour results and a profile of the ideal recruit.
+- **[Combat Team Recruiting Review Report (NJUST Jiangyin, 2025)](https://bbs.robomaster.com/wiki/23121970/850905)**: 2025 recruiting review with workshop tour results and a profile of the ideal recruit.
+- **[How to start a North American RoboMaster team](https://forums.arc-robotics.org/t/how-to-start-a-north-american-robomaster-team/162)** `EN`: Advice from the founder of CU Boulder's team, including why a new team should build only one robot.
 
 <details><summary>Sources (29)</summary>
 
@@ -71,28 +72,28 @@ Shanghai Jiao Tong's 2020 plan suggests about twice as many trainees as final co
 4. [DragoPass 2026 recruiting review](https://bbs.robomaster.com/wiki/21515027/1148984), DragoPass (CUHK-Shenzhen and CUHK joint team), 2026
 5. [North University of China 606: 2023 recruiting review (sign-up and info session)](https://bbs.robomaster.com/article/9243), 2023
 6. [Xidian University IRobot 2023 RMUC season plan](https://bbs.robomaster.com/article/9235), 2022
-7. [South China Tiger mechanical lead on recruiting, training and managing members (RM AWARD 2025)](https://bbs.robomaster.com/wiki/91166/815698), South China Tiger (South China University of Technology), 2025
+7. [SouthChinaTiger mechanical lead on recruiting, training and managing members (RM AWARD 2025)](https://bbs.robomaster.com/wiki/91166/815698), SouthChinaTiger (South China University of Technology), 2025
 8. [Outstanding Captain Experience: HKUST ENTERPRIZE Team (2025)](https://bbs.robomaster.com/article/813318), 2025
-9. [WDR fall 2024 recruiting review](https://bbs.robomaster.com/wiki/5322089/346311), WDR (Hefei University of Technology, Xuancheng), 2025
-10. [WDR 2027 recruiting review and yearly publicity projects](https://bbs.robomaster.com/wiki/86858058/1988771), WDR (Hefei University of Technology, Xuancheng), 2027
+9. [WDR fall 2024 recruiting review](https://bbs.robomaster.com/wiki/5322089/346311), Wandering (Hefei University of Technology, Xuancheng), 2025
+10. [WDR 2027 recruiting review and yearly publicity projects](https://bbs.robomaster.com/wiki/86858058/1988771), Wandering (Hefei University of Technology, Xuancheng), 2027
 11. [Team Publicity from Scratch: Event Planning (North University of China 606, 2023)](https://bbs.robomaster.com/article/9474), 2023
 12. [Zhejiang University ZJUI META: RMUC 2024 Season Plan](https://bbs.robomaster.com/article/9545), 2023
-13. [Info session plan that drew 146 applications at McMaster University](https://bbs.robomaster.com/article/5362), MAC RoboMaster (McMaster University), 2019
+13. [Info session plan that drew 146 applications at McMaster University](https://bbs.robomaster.com/article/5362), MacFalcons (McMaster University), 2019
 14. [Triple i recruiting review for the 2025 season](https://bbs.robomaster.com/wiki/4557148/237343), Triple i (Civil Aviation University of China and Tiangong University), 2025
 15. [Jiangsu University FIVE PINES: RoboMaster 2020 Season Plan](https://bbs.robomaster.com/article/6842), 2019
 16. [Team Knowledge Handover Analysis, ECUST Origin (RM2026)](../translations/team-admin/knowledge/ecust-origin-team-handover-2026/ecust-origin-team-handover-2026.pdf), Origin, 2026
 17. [Tongji University SuperPower: 2026 season captain's experience report (Ye Xindi)](https://bbs.robomaster.com/article/1970332), SuperPower, 2026
-18. [McMaster 2026-2027 coding challenge: discrete low-pass filter in C](https://github.com/macrobomastercontrolteam/2026_2027_Coding_Challenge), McMaster RoboMaster Control Team (McMaster University), 2027
+18. [McMaster 2026-2027 coding challenge: discrete low-pass filter in C](https://github.com/macrobomastercontrolteam/2026_2027_Coding_Challenge), MacFalcons (McMaster University), 2027
 19. [Vision Group Recruiting Project, 2027 Season (Muir-Ashes Repository)](../translations/team-admin/recruiting/vision-group-recruiting-project-2027/vision-group-recruiting-project-2027.pdf), 2026
 20. [Zhengzhou University REBOOT Team Season Plan (RMUC 2023)](https://bbs.robomaster.com/article/9233), 2022
-21. [TDT captain's review of the RM2024 season: structure, recruiting, planning, progress](https://bbs.robomaster.com/article/56174), TDT (Northeastern University, Shenyang), 2024
+21. [TDT captain's review of the RM2024 season: structure, recruiting, planning, progress](https://bbs.robomaster.com/article/56174), TDT (Northeastern University, China), 2024
 22. [RM2026 team succession case studies: retention, recruiting and training](https://bbs.robomaster.com/article/1969888), SuperPower (Tongji University), 2026
 23. [V-CTIM recruiting article with reusable Markdown template](https://bbs.robomaster.com/article/1936385), V-CTIM (Chengdu College of University of Electronic Science and Technology of China), 2026
 24. [RobotPilots handover review: people, technology and process](https://bbs.robomaster.com/article/1970326), RobotPilots (Shenzhen University), 2026
 25. [RM Award 2024 management report: Central South's FYT methods, reused at USTC](https://bbs.robomaster.com/wiki/91166/22147), RoboWalker (University of Science and Technology of China), 2024
 26. [TUP lab rules, workflow and mechanical design standards](https://bbs.robomaster.com/wiki/21459839/1100130), TUP (Shenyang Aerospace University), 2026
 27. [Shanghai Jiao Tong University Jiaolong: Season Plan (RMUC 2020)](https://bbs.robomaster.com/article/6686), 2019
-28. [South China Tiger new-member training: 2026 results and problems](https://bbs.robomaster.com/wiki/50467823/1969860), South China Tiger (South China University of Technology), 2026
+28. [SouthChinaTiger new-member training: 2026 results and problems](https://bbs.robomaster.com/wiki/50467823/1969860), SouthChinaTiger (South China University of Technology), 2026
 29. [RMUC 2024 Season Plan (China University of Mining and Technology CUBOT)](https://bbs.robomaster.com/article/9587), 2023
 
 </details>

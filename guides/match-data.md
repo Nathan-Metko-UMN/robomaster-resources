@@ -2,7 +2,7 @@
 
 [Home](../README.md) › [Guides](README.md)
 
-**In short:** Scout to choose your line-up (which robots you bring) and your plan for the first minute. RPS (China University of Petroleum, East China) did this before each 2026 national match, using recordings and match data<sup>[1](https://bbs.robomaster.com/article/1970691)</sup>. Start with the free RM Schedule website and match replays, and record your own matches from your first event. For auto-aim (computer-aided aiming), aim for a 30% hit rate: established teams report roughly 20-40%<sup>[2](https://bbs.robomaster.com/article/1938357) [3](https://github.com/TongjiSuperPower/sp_vision_25)</sup>.
+**In short:** Scout to choose your line-up (which robots you bring) and your plan for the first minute. RoboPioneers (China University of Petroleum, East China) did this before each 2026 national match, using recordings and match data<sup>[1](https://bbs.robomaster.com/article/1970691)</sup>. Start with the free RM Schedule website and match replays, and record your own matches from your first event. For auto-aim (computer-aided aiming), aim for a 30% hit rate: established teams report roughly 20-40%<sup>[2](https://bbs.robomaster.com/article/1938357) [3](https://github.com/TongjiSuperPower/sp_vision_25)</sup>.
 
 ## Scout an opponent in five steps
 
@@ -27,11 +27,11 @@ Hit rate is hits divided by balls fired. These are the teams' own figures for 17
 - **Balls fired, standard robot:** 167 per match on average at the 2026 regionals<sup>[7](https://github.com/Harkerbest/RMUC-OfflineRL)</sup>.
 - **Balls fired, sentry:** 186 on average, but the median (middle value) was only 118. Compare yourself with the median<sup>[7](https://github.com/Harkerbest/RMUC-OfflineRL)</sup>.
 - **Fixed targets:** count them separately. The RPS sentry hit 82.2% in one 2026 attack on an outpost, a fixed structure<sup>[8](https://bbs.robomaster.com/article/1941762)</sup>.
-- **What decides games:** base health decided 90% of knockout games and 54% of group games at the 2026 regionals. Total team damage decided another 26% of group games<sup>[9](https://bbs.robomaster.com/article/1889487)</sup>.
+- **What decides games:** at the 2026 regionals, the base health left at the end decided about 90% of knockout matches and 54% of group matches, and total team damage another 26% of group matches. These values are our reading of a chart<sup>[9](https://bbs.robomaster.com/wiki/39853612/1889487)</sup>. The base itself almost never fell ([RMUC match strategy](match-strategy.md)), and in 2027 control score decides first.
 
 ## Choose a data source
 
-RMUC is the full-size championship and RMUL is the smaller league. These sources cover mainly RMUC, so RMUL teams depend more on their own footage.
+RMUC is the full-size championship and RMUL is the smaller league. These sources cover mainly RMUC, so ARC and RMUL teams depend more on their own footage.
 
 | Source | Use it for | Coverage | Watch out for |
 |---|---|---|---|
@@ -43,9 +43,9 @@ RMUC is the full-size championship and RMUL is the smaller league. These sources
 
 ## Record and review your own matches
 
-- **Save the video.** The RMUL 2026 player client stores screen recordings in `D:\video`<sup>[14](https://bbs.robomaster.com/article/804785)</sup>.
+- **Save the video.** The RMUL 2026 player client stores screen recordings in `D:\video`<sup>[14](https://bbs.robomaster.com/wiki/20204847/804785)</sup>.
 - **Save the match data.** WOD Client, an RMUC 2026 tool, records it, replays it on a timeline and merges several robots into one team record<sup>[15](https://github.com/Zsdhak1/robomaster-custom-client)</sup>.
-- **Compare your standard robots.** If balls fired or hit rates differ widely, ask whether that was planned or poor coordination<sup>[16](https://bbs.robomaster.com/article/7191)</sup>.
+- **Compare your standard robots.** If balls fired or hit rates differ widely, ask whether that was planned or poor coordination<sup>[16](https://bbs.robomaster.com/wiki/697214/7191)</sup>.
 - **Set targets early.** Climber (Changzhou University) studied the top 32 teams of the 2024 nationals before the next rules came out<sup>[17](https://bbs.robomaster.com/wiki/1215716/203726)</sup>.
 
 ## Avoid these mistakes
@@ -69,21 +69,21 @@ RMUC is the full-size championship and RMUL is the smaller league. These sources
 1. [China Univ. of Petroleum (East China) RPS: Tactics and Operators (RM2026 Best Tactics Award)](https://bbs.robomaster.com/article/1970691), RoboPioneers, 2026
 2. [RM2026 QD_Vision auto-aim with a tuning guide and knowledge base](https://bbs.robomaster.com/article/1938357), QiDian (Zhongkai University of Agriculture and Engineering), 2026
 3. [Tongji SuperPower 2025 auto-aim: full C++ framework with MPC trajectory planner](https://github.com/TongjiSuperPower/sp_vision_25), SuperPower (Tongji University), 2025
-4. [RM Schedule: live RoboMaster bracket and team analysis site](https://github.com/scutrobotlab/rm-schedule-ui), South China Tiger (South China University of Technology), 2026
+4. [RM Schedule: live RoboMaster bracket and team analysis site](https://github.com/scutrobotlab/rm-schedule-ui), SouthChinaTiger (South China University of Technology), 2026
 5. [Strategy, tactics and scouting in RoboMaster matches (2019)](https://bbs.robomaster.com/article/6321), 2019
 6. [RM2026 auto-aim for ground robots, outpost and power rune (rmcs_auto_aim_v2)](https://bbs.robomaster.com/article/1942651), Alliance (Nanjing University of Science and Technology), 2026
 7. [Offline reinforcement learning for match decisions from RMUC 2026 referee logs](https://github.com/Harkerbest/RMUC-OfflineRL), Navigator (Beijing Normal-Hong Kong Baptist University), 2026
-8. [RM2026 RPS auto-aim: outpost model, ballistics and target selection](https://bbs.robomaster.com/article/1941762), RPS (China University of Petroleum, East China), 2026
-9. [RMUC 2026 Regionals Young Engineers Conference: Match Review and Statistics](https://bbs.robomaster.com/article/1889487), 2026
-10. [RM Schedule: live RMUC brackets, pairing predictions and team analysis](https://bbs.robomaster.com/article/1942690), South China Tiger (South China University of Technology), 2026
+8. [RM2026 RPS auto-aim: outpost model, ballistics and target selection](https://bbs.robomaster.com/article/1941762), RoboPioneers (China University of Petroleum, East China), 2026
+9. [RMUC 2026 Regionals Young Engineers Conference: Match Review and Statistics](https://bbs.robomaster.com/wiki/39853612/1889487), 2026
+10. [RM Schedule: live RMUC brackets, pairing predictions and team analysis](https://bbs.robomaster.com/article/1942690), SouthChinaTiger (South China University of Technology), 2026
 11. [RM Ladder: RMUC team rankings and robot statistics site](https://github.com/MicDZ/RM_LADDER), 2026
 12. [RM BattleScope: replay and study RMUC 2026 matches from the public dataset](https://github.com/ezthor/rm-battlescope), 2026
 13. [RoboMaster match results database, 2015 to 2026 (unofficial)](https://bbs.robomaster.com/article/1883355), TDT, 2026
-14. [RMUL 2026 Player Client Interface Manual (2026-02-06)](https://bbs.robomaster.com/article/804785), 2025
+14. [RMUL 2026 Player Client Interface Manual (2026-02-06)](https://bbs.robomaster.com/wiki/20204847/804785), 2025
 15. [WOD Client: Flutter match monitor and custom client for RMUC 2026](https://github.com/Zsdhak1/robomaster-custom-client), 2026
-16. [RM2020 Livestream Lecture 16: Using Match Data to Plan Tactics](https://bbs.robomaster.com/article/7191), 2020
+16. [RM2020 Livestream Lecture 16: Using Match Data to Plan Tactics](https://bbs.robomaster.com/wiki/697214/7191), 2020
 17. [Climber RM2025 progress management with Feishu Gantt charts](https://bbs.robomaster.com/wiki/1215716/203726), Climber (Changzhou University), 2025
-18. [rm-monitor: automatic RoboMaster match recording and highlights](https://github.com/scutrobotlab/rm-monitor), SCUTRobotLab (South China University of Technology), 2026
+18. [rm-monitor: automatic RoboMaster match recording and highlights](https://github.com/scutrobotlab/rm-monitor), SouthChinaTiger (South China University of Technology), 2026
 
 </details>
 

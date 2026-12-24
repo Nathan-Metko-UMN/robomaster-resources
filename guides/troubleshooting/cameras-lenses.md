@@ -25,7 +25,7 @@ Use a global shutter camera with a fixed, manually set exposure. Most USB webcam
 An area-scan CMOS industrial camera with global shutter, high frame rate, small body and USB 3.0. Teams named Daheng, Hikvision and Dahua (Huaray), for example a Dahua USB3 model of about 1.3 MP with a separate lens. Low budget: a clear UVC camera with a fairly high frame rate can do basic detection if the image processing is good, but one team found industrial cameras more stable. <sub>2018 to 2020 · threads [1](https://bbs.robomaster.com/article/7165), [2](https://bbs.robomaster.com/article/6492), [3](https://bbs.robomaster.com/article/6144), [4](https://bbs.robomaster.com/article/6147)</sub>
 
 **How do we choose the lens and focal length?**  
-Work in this order: high frame rate and a large image sensor first, then a lens with as large an aperture as you can find, then the focal length for the task. The power rune is seen from a longer distance than armor plates, so choose a lens to suit that distance. <sub>2018 to 2019 · threads [1](https://bbs.robomaster.com/article/6367), [2](https://bbs.robomaster.com/article/4908)</sub>
+Work in this order: high frame rate and a large image sensor first, then a lens with as large an aperture as you can find, then the focal length for the task. The power rune is seen from a longer distance than armor plates, so choose a lens to suit that distance. <sub>2018 to 2019 · threads [1](https://bbs.robomaster.com/wiki/4577/6367), [2](https://bbs.robomaster.com/article/4908)</sub>
 
 ## Mounting and cables
 
@@ -38,10 +38,10 @@ Replies lean towards yaw-only: one less moving axis means less relative motion b
 ## Calibration and distance
 
 **Calibration gives fx and fy values that differ by hundreds between runs. Which do we use?**  
-Use a proper standard calibration board and repeat the calibration many times. Then take one complete run whose result lies near the median, not the median of each matrix entry. Use the result to undistort the image as well: every lens distorts, and correction matters most with cheap cameras. The OpenCV site has a tutorial on calibration and undistortion. <sub>2018 to 2019 · threads [1](https://bbs.robomaster.com/article/5640), [2](https://bbs.robomaster.com/article/5240)</sub>
+Use a proper standard calibration board and repeat the calibration many times. Then take one complete run whose result lies near the median, not the median of each matrix entry. Use the result to undistort the image as well: every lens distorts, and correction matters most with cheap cameras. The OpenCV site has a tutorial on calibration and undistortion. <sub>2018 to 2019 · threads [1](https://bbs.robomaster.com/wiki/697214/5640), [2](https://bbs.robomaster.com/article/5240)</sub>
 
 **Single-camera distance to the target is wrong by tens of centimeters. Why?**  
-Check how many pixels the target covers, because that limits accuracy. In one power rune setup, an error of one pixel gave about 16 cm of distance error. A higher-resolution camera should in theory reduce this. If the error is several tens of centimeters, look for a separate cause too. <sub>2019 · thread [1](https://bbs.robomaster.com/article/5640)</sub>
+Check how many pixels the target covers, because that limits accuracy. In one power rune setup, an error of one pixel gave about 16 cm of distance error. A higher-resolution camera should in theory reduce this. If the error is several tens of centimeters, look for a separate cause too. <sub>2019 · thread [1](https://bbs.robomaster.com/wiki/697214/5640)</sub>
 
 **How do we make two cameras capture at the same moment for stereo ranging?**  
 Use industrial cameras with an external trigger input and fire both from the same trigger signal. Two separate cameras, or two cameras sharing one USB cable, gave unsynchronized images. Multithreaded capture was suggested but not tested. <sub>2019 · thread [1](https://bbs.robomaster.com/article/6482)</sub>

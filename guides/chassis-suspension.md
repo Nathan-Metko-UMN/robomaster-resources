@@ -2,7 +2,7 @@
 
 [Home](../README.md) › [Guides](README.md)
 
-**In short:** Build your first chassis with mecanum wheels (rollers set at 45 degrees), because they are cheaper and easier to tune<sup>[1](https://bbs.robomaster.com/article/555578) [2](https://bbs.robomaster.com/wiki/697214/8814)</sup>. Mecanum also suits a hero (42 mm shooter) or an engineer (arm robot)<sup>[3](https://bbs.robomaster.com/wiki/21484196/1184734) [4](https://bbs.robomaster.com/wiki/21484196/1185762)</sup>. Move your standard (17 mm shooter) to omni wheels (free rollers around the rim) once the team has experience: almost no top-16 team at the 2024 finals used mecanum standards<sup>[1](https://bbs.robomaster.com/article/555578) [2](https://bbs.robomaster.com/wiki/697214/8814)</sup>. For both, start with independent suspension, where each wheel moves on its own<sup>[5](https://bbs.robomaster.com/wiki/8552994/564559) [2](https://bbs.robomaster.com/wiki/697214/8814)</sup>.
+**In short:** Nobody on the team has built and tuned a chassis yet: start with mecanum wheels (rollers set at 45 degrees), which are cheaper and easier to tune<sup>[1](https://bbs.robomaster.com/article/555578) [2](https://bbs.robomaster.com/wiki/697214/8814)</sup>. Mecanum also suits a hero (42 mm shooter) or an engineer (arm robot)<sup>[3](https://bbs.robomaster.com/wiki/21484196/1184734) [4](https://bbs.robomaster.com/wiki/21484196/1185762)</sup>. If someone has built and tuned one, omni wheels (free rollers around the rim) are the common choice today for a standard (17 mm shooter): almost no top-16 team at the 2024 finals used mecanum standards<sup>[1](https://bbs.robomaster.com/article/555578) [2](https://bbs.robomaster.com/wiki/697214/8814)</sup>. For both, start with independent suspension, where each wheel moves on its own<sup>[5](https://bbs.robomaster.com/wiki/8552994/564559) [2](https://bbs.robomaster.com/wiki/697214/8814)</sup>.
 
 ## Start with mecanum, then move standards to omni
 
@@ -28,7 +28,7 @@ Choose linked suspension only if you have time for trial and error, and build a 
 
 Terrain changes by season, so check the current manual.
 
-- **Slopes:** The 2027 field has road ramps of 11 and 15 degrees, a 20 degree fortress ramp and a 23 degree highland ramp<sup>[21](https://bbs.robomaster.com/article/1969149)</sup>.
+- **Slopes:** The 2027 field has road ramps of 11 and 15 degrees, a 20 degree fortress ramp and a 23 degree highland ramp<sup>[21](https://bbs.robomaster.com/wiki/20204847/1969149)</sup>.
 - **Clearance:** Keep about 60 mm under an engineer's frame<sup>[13](https://bbs.robomaster.com/wiki/36259839/1637758) [22](https://bbs.robomaster.com/article/22148)</sup>. One 2026 omni chassis has 70 mm<sup>[23](https://bbs.robomaster.com/article/1937999)</sup>.
 - **Springs:** Estimate full robot mass before you choose them<sup>[24](https://bbs.robomaster.com/article/9219)</sup>. At rest, leave more compression than extension; one 35 kg engineer was designed to sit 13 mm into 30 mm of travel<sup>[25](https://bbs.robomaster.com/wiki/697214/5354) [26](https://bbs.robomaster.com/article/9342)</sup>.
 - **Frame:** Choose taller tube with a thinner wall. HERO calculated 0.233 mm of sag for 20x30x1 mm tube and 0.441 mm for heavier 20x20x1.5 mm tube<sup>[17](https://bbs.robomaster.com/wiki/36827278/1647284)</sup>.
@@ -57,7 +57,7 @@ Terrain changes by season, so check the current manual.
 
 ## Read next
 
-- **[BIT Zhuimeng Mecanum Infantry with Semi-Bottom Feed (RM2024)](https://bbs.robomaster.com/article/555578)**: Closest match to a first build: a mecanum standard over several seasons, with key dimensions and suspension changes explained (Chinese).
+- **[BIT DreamChaser Mecanum Infantry with Semi-Bottom Feed (RM2024)](https://bbs.robomaster.com/article/555578)**: Closest match to a first build: a mecanum standard over several seasons, with key dimensions and suspension changes explained (Chinese).
 - **[RM Roundtable 3 (2019): chassis and suspension design Q&A](https://bbs.robomaster.com/wiki/697214/5354)**: Answers basic suspension questions: drop test, spring position, wheel load balancing and armor placement (2019).
 - **[Low-cost omni wheel rollers, 150 mm wheel design and QQ group](https://github.com/Dadingdang/OpenTpuOmniWheel)**: For the move to omni: a buildable 150 mm wheel with plate stack-up, fasteners and a roller material comparison.
 - **[BIT DreamChaser Single- and Dual-Arm Step-Climbing Engineer Robots, Mechanical (RM2026)](../translations/mechanical/engineer/bit-step-climbing-engineer-2026/bit-step-climbing-engineer-2026.pdf)** `EN`: For step climbing: link design, test order, weights and match success counts (English).
@@ -66,27 +66,27 @@ Terrain changes by season, so check the current manual.
 
 <details><summary>Sources (46)</summary>
 
-1. [BIT Zhuimeng Mecanum Infantry with Semi-Bottom Feed (RM2024)](https://bbs.robomaster.com/article/555578), DreamChaser, 2025
-2. [Infantry chassis choices: mecanum vs swerve vs omni (2022 regional talk)](https://bbs.robomaster.com/wiki/697214/8814), Nooploop Chuangmeng Zhiyi (Harbin Engineering University), 2022
+1. [BIT DreamChaser Mecanum Infantry with Semi-Bottom Feed (RM2024)](https://bbs.robomaster.com/article/555578), DreamChaser, 2025
+2. [Infantry chassis choices: mecanum vs swerve vs omni (2022 regional talk)](https://bbs.robomaster.com/wiki/697214/8814), WINGS OF DREAM (Harbin Engineering University), 2022
 3. [RCIA RM2026 engineer: 7-DoF arm versus gantry](https://bbs.robomaster.com/wiki/21484196/1184734), RCIA (Shenzhen Polytechnic University), 2026
 4. [RCIA RM2026 hero robot design choices](https://bbs.robomaster.com/wiki/21484196/1185762), RCIA (Shenzhen Polytechnic University), 2026
-5. [Comparison of open-source infantry suspensions and ammo feeds (NEUQ, RM2025)](https://bbs.robomaster.com/wiki/8552994/564559), Zhenglong Lingcang (Northeastern University at Qinhuangdao), 2025
+5. [Comparison of open-source infantry suspensions and ammo feeds (NEUQ, RM2025)](https://bbs.robomaster.com/wiki/8552994/564559), Mosasaurus (Northeastern University at Qinhuangdao), 2025
 6. [Omni-wheel infantry design options for 2027](https://bbs.robomaster.com/wiki/87269098/2000256), COD (University of Science and Technology Liaoning), 2027
-7. [Tunnel-crossing infantry design for RMUC 2027 (Cangqiong)](https://bbs.robomaster.com/wiki/104016864/2146876), Cangqiong (Hefei University of Technology), 2027
+7. [Tunnel-crossing infantry design for RMUC 2027 (Cangqiong)](https://bbs.robomaster.com/wiki/104016864/2146876), SKY Team (Hefei University of Technology), 2027
 8. [Southwest University GKD Season Plan (RMUC 2022)](https://bbs.robomaster.com/article/8735), 2021
-9. [WDR reading of the RMUC 2026 rule changes](https://bbs.robomaster.com/wiki/22675807/972654), WDR (Hefei University of Technology, Xuancheng), 2026
+9. [WDR reading of the RMUC 2026 rule changes](https://bbs.robomaster.com/wiki/22675807/972654), Wandering (Hefei University of Technology, Xuancheng), 2026
 10. [RCIA RM2026 sentry: omni versus swerve chassis](https://bbs.robomaster.com/wiki/21484196/1184476), RCIA (Shenzhen Polytechnic University), 2026
-11. [Delta-arm custom controller design for an engineer robot](https://bbs.robomaster.com/wiki/36756457/1645628), Nangong Xiaoying (Harbin Institute of Technology, Shenzhen), 2026
+11. [Delta-arm custom controller design for an engineer robot](https://bbs.robomaster.com/wiki/36756457/1645628), Critical HIT (Harbin Institute of Technology, Shenzhen), 2026
 12. [Infantry plan for RMUC 2026: rule changes, specs and parts](https://bbs.robomaster.com/wiki/21518048/824531), MSE STAR (Wenhua College), 2026
 13. [Survey of RM2025 engineer robot designs from top teams](https://bbs.robomaster.com/wiki/36259839/1637758), FYT (Central South University), 2026
 14. [Hunan University Yuelu: RMUC 2023 Season Plan](https://bbs.robomaster.com/article/9425), 2023
 15. [RM2026 Omni Wheel Infantry Technical Report (Qingdao University, WEILAI)](../translations/mechanical/infantry/qingdao-weilai-omni-infantry-2026/qingdao-weilai-omni-infantry-2026.pdf), WEILAI, 2026
 16. [Sentry design options for 2027: swerve, half-swerve or omni](https://bbs.robomaster.com/wiki/87269098/1995948), COD (University of Science and Technology Liaoning), 2027
 17. [HIT Weihai 2026 sentry: mechanical design and omni wheel sizing](https://bbs.robomaster.com/wiki/36827278/1647284), HERO (Harbin Institute of Technology, Weihai), 2026
-18. [Omni-wheel infantry mechanical design with adaptive suspension (NEUQ, RM2025)](https://bbs.robomaster.com/wiki/8552994/564555), Zhenglong Lingcang (Northeastern University at Qinhuangdao), 2025
+18. [Omni-wheel infantry mechanical design with adaptive suspension (NEUQ, RM2025)](https://bbs.robomaster.com/wiki/8552994/564555), Mosasaurus (Northeastern University at Qinhuangdao), 2025
 19. [Central South University FYT Infantry Technical Report (RM2024)](https://bbs.robomaster.com/article/43412), 2024
 20. [Triple i review of past-season failures and planned fixes](https://bbs.robomaster.com/wiki/4557148/237644), Triple i (Civil Aviation University of China and Tiangong University), 2025
-21. [RMUC 2027 Competition Rules Manual V1.0.0 (October 2026)](https://bbs.robomaster.com/article/1969149), 2026
+21. [RMUC 2027 Competition Rules Manual V1.0.0 (October 2026)](https://bbs.robomaster.com/wiki/20204847/1969149), 2026
 22. [Engineer robot design guide: the "frame first" method with a USTC RM2024 case study](https://bbs.robomaster.com/article/22148), RoboWalker (University of Science and Technology of China), 2024
 23. [Budget omni-wheel chassis for bottom-feed infantry and sentry robots](https://bbs.robomaster.com/article/1937999), WGSPARK (Zhengzhou University), 2026
 24. [Guilin University of Technology Qunxing (Stars) 2023 RMUC season plan](https://bbs.robomaster.com/article/9219), 2022
@@ -105,12 +105,12 @@ Terrain changes by season, so check the current manual.
 37. [Pneumatic Step-Climbing Lob-Shot Hero, Guangzhou City Univ. of Tech. Wild Wolf (RM2026)](../translations/mechanical/hero/gcu-wild-wolf-pneumatic-hero-2026/gcu-wild-wolf-pneumatic-hero-2026.pdf), wild wolf, 2026
 38. [Wuyi University IMCA: Tunnel Infantry with Scissor-Lift Gimbal (RM2026)](https://bbs.robomaster.com/article/1970482), IMCA, 2026
 39. [Ramp jump analysis: center of mass, wheelbase and power split](https://bbs.robomaster.com/article/714486), 2025
-40. [Robot mechanical design process, from requirements to iteration (RM Award 2025)](https://bbs.robomaster.com/wiki/91166/816172), South China Tiger (South China University of Technology), 2025
+40. [Robot mechanical design process, from requirements to iteration (RM Award 2025)](https://bbs.robomaster.com/wiki/91166/816172), SouthChinaTiger (South China University of Technology), 2025
 41. [RCS 2026 season review: root causes and fixes for team problems](https://bbs.robomaster.com/wiki/79252748/1977037), RCS (Xiamen University), 2027
 42. [RM2026 Sentry Robot Mechanical Report (Hefei University of Technology Xuancheng, WDR)](../translations/mechanical/sentry/hfut-xuancheng-wdr-sentry-2026/hfut-xuancheng-wdr-sentry-2026.pdf), Wandering, 2026
 43. [Hero Robot with External 3508 Six-Arc Friction Wheels, Wuyi University IMCA (RM2026)](../translations/mechanical/hero/wyu-imca-external-3508-hero-2026/wyu-imca-external-3508-hero-2026.pdf), IMCA, 2026
 44. [Low-cost practice bumpy road from 3D-printed molds filled with cement](https://bbs.robomaster.com/article/815693), Shenzhen Technology University, 2026
-45. [RM2025 engineer robot test log: arm joints and wrist differential](https://bbs.robomaster.com/wiki/13136008/636999), South China Tiger (South China University of Technology), 2025
+45. [RM2025 engineer robot test log: arm joints and wrist differential](https://bbs.robomaster.com/wiki/13136008/636999), SouthChinaTiger (South China University of Technology), 2025
 46. [RMUC 2026 infantry assessment tests](https://bbs.robomaster.com/wiki/36240299/1637654), 2026
 
 </details>

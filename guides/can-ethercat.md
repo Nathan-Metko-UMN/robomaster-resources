@@ -30,7 +30,7 @@ Test setups differ, so do not rank links by these delays.
 
 EtherCAT has survived a season: one PnX (HKUST Guangzhou) module ran up to 12 DAMIAO and 4 M3508 motors at 1 kHz<sup>[24](https://bbs.robomaster.com/article/1345989)</sup>.
 
-The 2025 rules banned wireless devices on robots except the remote control, referee system and wireless charging<sup>[25](https://bbs.robomaster.com/article/714992)</sup>. Check the current manual before fitting any radio.
+The 2025 rules banned wireless devices on robots except the remote control, referee system and wireless charging<sup>[25](https://bbs.robomaster.com/wiki/8337157/714992)</sup>. Check the current manual before fitting any radio.
 
 ## Bring up a new CAN bus in seven steps
 
@@ -69,7 +69,7 @@ The 2025 rules banned wireless devices on robots except the remote control, refe
 6. [C board speed control for M3508, M2006 and GM6020 on one CAN bus, with PC tool](https://github.com/ffx128/-c-M3508-M2006-GM6020-), 2026
 7. [COD Team General Control System for DM-MC02 (STM32H723), Liaoning Univ. of Sci. and Tech., 2025](../translations/embedded/frameworks/ustl-cod-h7-control-template-2025/ustl-cod-h7-control-template-2025.pdf), 2026
 8. [RM2026 engineer firmware architecture on STM32 and FreeRTOS (Tongji SuperPower)](https://bbs.robomaster.com/wiki/36312070/1638380), SuperPower (Tongji University), 2026
-9. [ThornBots MCBV3: Taproot firmware for infantry, hero, sentry and engineer](https://github.com/Thornbots/MCBV3), ThornBots (Rose-Hulman Institute of Technology), 2026
+9. [ThornBots MCBV3: Taproot firmware for infantry, hero, sentry and engineer](https://github.com/Thornbots/MCBV3), Thornbots (Rose-Hulman Institute of Technology), 2026
 10. [Linux control framework for a 7-axis engineer arm, with no main MCU](https://bbs.robomaster.com/article/1892262), WEILAI (Qingdao University), 2026
 11. [SUSTech ARTINX Technical Report (RM2024)](https://bbs.robomaster.com/article/55220), 2024
 12. [Storm RM2026 sentry: design trade-offs for a tunnel-capable folding robot](https://bbs.robomaster.com/wiki/36418838/1670911), Storm (University of Emergency Management), 2026
@@ -85,14 +85,14 @@ The 2025 rules banned wireless devices on robots except the remote control, refe
 22. [ESP32-S3 wireless UART link over ESP-NOW](https://bbs.robomaster.com/article/716388), TARS_Go (Jilin University), 2025
 23. [Wireless practice power rune that scores hits with keyboard switches (PowerRune24)](https://bbs.robomaster.com/wiki/91166/21094), 3SE (Southeast University), 2024
 24. [PnX EtherCAT to four-channel CAN module, hardware and firmware](https://bbs.robomaster.com/article/1345989), PnX (Hong Kong University of Science and Technology, Guangzhou), 2026
-25. [RoboMaster 2025 University Series Robot Building Specifications Manual V1.2.0](https://bbs.robomaster.com/article/714992), 2025
+25. [RoboMaster 2025 University Series Robot Building Specifications Manual V1.2.0](https://bbs.robomaster.com/wiki/8337157/714992), 2025
 26. [RM-MotorBench: motor test bench for DJI A/C boards and Damiao MC02](https://github.com/wbz2006/RM-MotorBench), 2026
 27. [Multimeter basics for robot wiring, CAN termination and slip ring checks](https://bbs.robomaster.com/article/713537), Stellaris (Guilin University of Technology), 2025
 28. [CAN and FDCAN bit-timing calculator for STM32CubeMX](https://bbs.robomaster.com/article/1459388), 2026
-29. [ZLLC RM2027 firmware framework on STM32H723 with FreeRTOS](https://github.com/ZLLC-NEUQ/ZLLC_2027), ZLLC (Northeastern University at Qinhuangdao), 2027
+29. [ZLLC RM2027 firmware framework on STM32H723 with FreeRTOS](https://github.com/ZLLC-NEUQ/ZLLC_2027), Mosasaurus (Northeastern University at Qinhuangdao), 2027
 30. [Two-board gimbal and chassis training project on STM32F103](https://github.com/lee888-88/Summer-Task-1), 2026
 31. [RM2026 inline power meter with CAN and serial output](https://bbs.robomaster.com/article/1451143), Horizon (North China University of Science and Technology), 2026
-32. [RM2025 engineer firmware design: hierarchical state machine and arm control](https://bbs.robomaster.com/wiki/13136008/637003), South China Tiger (South China University of Technology), 2025
+32. [RM2025 engineer firmware design: hierarchical state machine and arm control](https://bbs.robomaster.com/wiki/13136008/637003), SouthChinaTiger (South China University of Technology), 2025
 33. [Engineer robot test log and problem-fix record](https://bbs.robomaster.com/wiki/20260548/809856), ARTINX (Southern University of Science and Technology), 2025
 34. [QYG auto-aim based on Tongji's 2025 code](https://github.com/wlc2452282501/QYG_vision), QYG (Guangzhou University), 2026
 35. [ROS 2 CAN driver for RoboMaster C610/C620, VESC and DCLab boards](https://github.com/DCLab-ITC/dclab_can_driver), 2026

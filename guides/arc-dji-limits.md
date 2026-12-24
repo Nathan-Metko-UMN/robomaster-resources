@@ -11,7 +11,7 @@ RMUC is DJI's full championship. RMUL is its smaller league. All sizes are in mm
 
 ## Hero and engineer
 
-DJI has no separate hero. Its Heavy Engineer mounts a removable 42 mm launcher during the match<sup>[U117] [L41]</sup>.
+DJI has no separate hero. Its Heavy Engineer (also called heavy robot in this library) mounts a removable 42 mm launcher during the match<sup>[U117] [L41]</sup>.
 
 | Limit | ARC hero | ARC engineer | RMUC Heavy Engineer | RMUL Heavy Engineer |
 |---|---|---|---|---|
@@ -79,7 +79,7 @@ ARC uses the infantry only in the 1v1 event<sup>[E11] [E34]</sup>.
 | Launcher battery | 300 Wh, 30 V<sup>[R25]</sup> | Same<sup>[C47]</sup> | None |
 | Launch speed | No limit. Above 25 m/s detection may fail<sup>[R25]</sup> | Same<sup>[C47] [C48]</sup> | None |
 
-**Next:** [What to change in a Chinese design](arc-open-designs.md#what-to-change-in-a-chinese-design) · [Build limits and inspection at DJI events](robot-limits.md)
+**Next:** [Health, respawn and coins at ARC and RMUL](arc-2027-season.md#how-3v3-is-scored) · [What to change in a Chinese design](arc-open-designs.md#what-to-change-in-a-chinese-design) · [Build limits and inspection at DJI events](robot-limits.md)
 
 **Sources.** A letter and a number mark the source: R = [ARC Robot Building Specifications 1.0](https://files.arc-robotics.org/rules/2027/v1.0/2027_ARCC_Robot_Building_Specifications.pdf), E = [ARC Events Manual 1.0](https://files.arc-robotics.org/rules/2027/v1.0/2027_ARCC_Events_Manual.pdf), Q = [official ARC Q&A sheet (question number)](https://docs.google.com/spreadsheets/d/e/2PACX-1vSs4GiIhq2d259VWLSBI5EBmx3HQpX_QMh2yYZs21ygkvznMiPOgpa0M6S1P7yGiI6EpY1ovGUGba46/pubhtml?gid=2031279298&single=true), C = [DJI 2027 Robot Specification Manual](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5a3aab722e6444a4baaaa5d4d3eb87cb1793168309354/RoboMaster%202027%20University%20Series%20Robot%20Specification%20Manual%20V1.0.0%EF%BC%8820261028%EF%BC%89.pdf), L = [DJI RMUL 2027 Rule Manual](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/02affc0688544a36809f1f92b965ee531793168284712/RoboMaster%202027%20University%20League%20Rule%20Manual%20V1.0.0%EF%BC%8820261028%EF%BC%89.pdf), U = [DJI RMUC 2027 Rule Manual](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7923150e030c44848d7ae6911521706d1793167825149/RoboMaster%202027%20University%20Championship%20Rule%20Manual%20V1.0.0%EF%BC%8820261028%EF%BC%89.pdf). The number is the page of the PDF, or the question number for Q.
 

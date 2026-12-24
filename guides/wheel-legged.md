@@ -2,7 +2,7 @@
 
 [Home](../README.md) › [Guides](README.md)
 
-**In short:** Many teams in our sources now choose a serial leg: a thigh and shank in a chain that can turn 360 degrees at the hip. It climbs steps and can right itself after most falls<sup>[1](https://bbs.robomaster.com/wiki/24969388/1133568) [2](https://bbs.robomaster.com/wiki/21898602/837437)</sup>. The common drive is four DAMIAO 8009 hip motors plus two DJI M3508 wheel motors geared near 16:1<sup>[2](https://bbs.robomaster.com/wiki/21898602/837437) [3](https://github.com/chushanxiaodaoshi/XYEGA_RM2026_WheelLeg_Infatry_RLdeploy) [4](https://bbs.robomaster.com/wiki/29877349/1358175)</sup>. A new team should practice on a desktop robot, adapt a proven open design, and keep a four-wheel robot as the fallback<sup>[5](https://bbs.robomaster.com/article/815703) [6](https://bbs.robomaster.com/article/1969879) [7](https://bbs.robomaster.com/wiki/29210720/1314208)</sup>.
+**In short:** Many teams in our sources now choose a serial leg: a thigh and shank in a chain that can turn 360 degrees at the hip. It climbs steps and can right itself after most falls<sup>[1](https://bbs.robomaster.com/wiki/24969388/1133568) [2](https://bbs.robomaster.com/wiki/21898602/837437)</sup>. The common drive is four DAMIAO 8009 hip motors plus two DJI M3508 wheel motors geared near 16:1<sup>[2](https://bbs.robomaster.com/wiki/21898602/837437) [3](https://github.com/chushanxiaodaoshi/XYEGA_RM2026_WheelLeg_Infatry_RLdeploy) [4](https://bbs.robomaster.com/wiki/29877349/1358175)</sup>. A new team should practice on a desktop robot, learn from a proven open design (ARC [bans copies](arc-open-designs.md)), and keep a four-wheel robot as the fallback<sup>[5](https://bbs.robomaster.com/article/815703) [6](https://bbs.robomaster.com/article/1969879) [7](https://bbs.robomaster.com/wiki/29210720/1314208)</sup>.
 
 ## Choose the leg type
 
@@ -13,7 +13,7 @@
 | One motor per leg | It is your first learning build<sup>[12](https://github.com/jeffrey070318/infantry_balance_test)</sup> | No figure | Struggles to jump<sup>[13](https://bbs.robomaster.com/wiki/28708500/1263733)</sup> |
 | Two large wheels, no legs | You need control working fast<sup>[14](https://bbs.robomaster.com/wiki/24232688/862211)</sup> | 6000<sup>[14](https://bbs.robomaster.com/wiki/24232688/862211)</sup> | Poor on rough ground<sup>[14](https://bbs.robomaster.com/wiki/24232688/862211)</sup> |
 
-- **Budget extra:** RPS (China University of Petroleum, East China) spent about twice its hero robot's cost on its 2025 serial-leg robot<sup>[15](https://bbs.robomaster.com/wiki/91166/1884426)</sup>.
+- **Budget extra:** RoboPioneers (China University of Petroleum, East China) spent about twice its hero robot's cost on its 2025 serial-leg robot<sup>[15](https://bbs.robomaster.com/wiki/91166/1884426)</sup>.
 - **Do not rely on jumping:** a serial leg can drive its body onto a step, then retract its legs<sup>[16](https://bbs.robomaster.com/wiki/49406239/1942867) [2](https://bbs.robomaster.com/wiki/21898602/837437)</sup>.
 
 ## Build in this order
@@ -68,7 +68,7 @@ Check the current manual for size, weight and power limits before fixing any dim
 
 - **[HKUST ENTERPRIZE Serial-Leg Wheel-Legged Infantry Design (RM2026)](../translations/mechanical/balance-infantry/hkust-serial-leg-infantry-2026/hkust-serial-leg-infantry-2026.pdf)** `EN`: Start here: in English, a full serial-leg design with real failures, fixes and materials.
 - **[RM2026 desktop wheel-legged robot for control practice](https://bbs.robomaster.com/article/815703)**: Low-cost desktop leg robot for practicing control before a full build.
-- **[SCUT South China Tiger Wheel-Legged Infantry Mechanical Design Report (RM2025)](https://bbs.robomaster.com/article/803656)**: Link lengths, chain tensioning and gas spring test results from a 2025 serial-leg robot.
+- **[SCUT SouthChinaTiger Wheel-Legged Infantry Mechanical Design Report (RM2025)](https://bbs.robomaster.com/article/803656)**: Link lengths, chain tensioning and gas spring test results from a 2025 serial-leg robot.
 - **[SJTU Jiaolong: Serial-Leg Balancing Infantry Mechanical Design (RM2025)](https://bbs.robomaster.com/article/803691)**: Full serial-leg reasoning, with failures and fixes across several versions of SJTU's robot.
 - **[Wheel-legged knee joint built from a bicycle headset](https://bbs.robomaster.com/article/54960)**: How to build a stiff, cheap knee joint from a bicycle headset.
 - **[Xi'an Jiaotong University Duxing: RM2026 joint motor buffer capacitor and controller](https://bbs.robomaster.com/article/1884440)**: Explains hip motor voltage dropouts, with a tested capacitor buffer and the cutoff board it needs.
@@ -77,8 +77,8 @@ Check the current manual for size, weight and power limits before fixing any dim
 
 1. [Wheel-legged infantry design choices: serial vs parallel leg (Triple i, 2026)](https://bbs.robomaster.com/wiki/24969388/1133568), Triple i (Civil Aviation University of China and Tiangong University), 2026
 2. [Infantry design options: serial-leg vs parallel-leg wheel-legged chassis](https://bbs.robomaster.com/wiki/21898602/837437), Born of Fire (Nanjing University of Aeronautics and Astronautics Jincheng College), 2026
-3. [RM2026 wheel-legged infantry: reinforcement learning policy deployment on STM32](https://github.com/chushanxiaodaoshi/XYEGA_RM2026_WheelLeg_Infatry_RLdeploy), Xingyun EGA (Fudan University), 2026
-4. [Swerve infantry design and test results, RMUC 2026 mid-season](https://bbs.robomaster.com/wiki/29877349/1358175), Cangqiong (Hefei University of Technology), 2026
+3. [RM2026 wheel-legged infantry: reinforcement learning policy deployment on STM32](https://github.com/chushanxiaodaoshi/XYEGA_RM2026_WheelLeg_Infatry_RLdeploy), EGA (Fudan University), 2026
+4. [Swerve infantry design and test results, RMUC 2026 mid-season](https://bbs.robomaster.com/wiki/29877349/1358175), SKY Team (Hefei University of Technology), 2026
 5. [RM2026 desktop wheel-legged robot for control practice](https://bbs.robomaster.com/article/815703), SKY Team (Hefei University of Technology), 2026
 6. [Taurus RM2026 handover report from a top-16 team](https://bbs.robomaster.com/article/1969879), Taurus (South China Agricultural University), 2026
 7. [RM2026 infantry design options: four-wheel vs serial wheel-legged chassis](https://bbs.robomaster.com/wiki/29210720/1314208), IMCA (Wuyi University, Guangdong), 2026
@@ -87,22 +87,22 @@ Check the current manual for size, weight and power limits before fixing any dim
 10. [HERO 2027 infantry technical design and parts selection](https://bbs.robomaster.com/wiki/86243714/1988277), HERO (Harbin Institute of Technology, Weihai), 2027
 11. [HERO 2026 infantry design choices: serial-leg versus parallel-leg balancing chassis](https://bbs.robomaster.com/wiki/29222608/1315531), HERO (Harbin Institute of Technology, Weihai), 2026
 12. [Wheel-Legged Robot Control Theory Handbook: LQR and VMC (unverified draft)](https://github.com/jeffrey070318/infantry_balance_test), 2026
-13. [Fudan EGA wheel-legged infantry design comparison, RMUC 2026](https://bbs.robomaster.com/wiki/28708500/1263733), Xingyun (Nebula) EGA (Fudan University), 2026
+13. [Fudan EGA wheel-legged infantry design comparison, RMUC 2026](https://bbs.robomaster.com/wiki/28708500/1263733), EGA (Fudan University), 2026
 14. [Infantry design comparison: wheel-legged vs large two-wheel balancing chassis](https://bbs.robomaster.com/wiki/24232688/862211), AIM (University of Nottingham Ningbo China), 2026
-15. [RPS captain's management case study: goals, planning, quality, people, cost (RM AWARD 2025)](https://bbs.robomaster.com/wiki/91166/1884426), RPS / RoboPioneers (China University of Petroleum, East China), 2025
-16. [Survey of stair-climbing and wheel-legged designs for a 2026 hero](https://bbs.robomaster.com/wiki/49406239/1942867), RPS (China University of Petroleum, East China), 2026
+15. [RPS captain's management case study: goals, planning, quality, people, cost (RM AWARD 2025)](https://bbs.robomaster.com/wiki/91166/1884426), RoboPioneers (China University of Petroleum, East China), 2025
+16. [Survey of stair-climbing and wheel-legged designs for a 2026 hero](https://bbs.robomaster.com/wiki/49406239/1942867), RoboPioneers (China University of Petroleum, East China), 2026
 17. [Small team survival handbook: season timeline on a low budget](https://bbs.robomaster.com/article/759789), 2025
-18. [Planned vs achieved technical goals for the 2025 season](https://bbs.robomaster.com/wiki/20735577/812585), South China Tiger (South China University of Technology), 2025
+18. [Planned vs achieved technical goals for the 2025 season](https://bbs.robomaster.com/wiki/20735577/812585), SouthChinaTiger (South China University of Technology), 2025
 19. [SJTU Jiaolong: Serial-Leg Balancing Infantry Mechanical Design (RM2025)](https://bbs.robomaster.com/article/803691), 2025
-20. [RMUC 2027 rule changes and what they mean for robot priorities](https://bbs.robomaster.com/wiki/104148053/2155910), Beijilong joint team (Shenzhen University of Information Technology; Shenzhen MSU-BIT University), 2027
-21. [RPS serial-leg mechanical design with chain drive](https://bbs.robomaster.com/wiki/20223328/804663), RPS (China University of Petroleum, East China), 2025
+20. [RMUC 2027 rule changes and what they mean for robot priorities](https://bbs.robomaster.com/wiki/104148053/2155910), Polar Dragon (Shenzhen University of Information Technology; Shenzhen MSU-BIT University), 2027
+21. [RPS serial-leg mechanical design with chain drive](https://bbs.robomaster.com/wiki/20223328/804663), RoboPioneers (China University of Petroleum, East China), 2025
 22. [SPR wheel-legged infantry firmware with MATLAB files and working notes](https://bbs.robomaster.com/article/1884251), SPR (China University of Petroleum, Beijing), 2026
 23. [HKUST ENTERPRIZE Serial-Leg Wheel-Legged Infantry Design (RM2026)](../translations/mechanical/balance-infantry/hkust-serial-leg-infantry-2026/hkust-serial-leg-infantry-2026.pdf), ENTERPRIZE, 2026
-24. [SCUT South China Tiger Wheel-Legged Infantry Mechanical Design Report (RM2025)](https://bbs.robomaster.com/article/803656), 2025
+24. [SCUT SouthChinaTiger Wheel-Legged Infantry Mechanical Design Report (RM2025)](https://bbs.robomaster.com/article/803656), 2025
 25. [HKUST ENTERPRIZE Wheel-Legged Balancing Infantry Technical Report (RM2024)](https://bbs.robomaster.com/article/20424), 2024
 26. [SUSTech ARTINX Technical Report (RM2024)](https://bbs.robomaster.com/article/55220), 2024
 27. [RM2026 one board design for supercapacitor and joint-motor buffer capacitor control](https://bbs.robomaster.com/article/1936347), Hello World (Zhejiang University), 2026
-28. [Tunnel-crossing infantry design for RMUC 2027 (Cangqiong)](https://bbs.robomaster.com/wiki/104016864/2146876), Cangqiong (Hefei University of Technology), 2027
+28. [Tunnel-crossing infantry design for RMUC 2027 (Cangqiong)](https://bbs.robomaster.com/wiki/104016864/2146876), SKY Team (Hefei University of Technology), 2027
 29. [Xi'an Jiaotong University Duxing: RM2026 joint motor buffer capacitor and controller](https://bbs.robomaster.com/article/1884440), 2026
 30. [Supercapacitor buffering for leg joint motors: three topologies compared](https://bbs.robomaster.com/article/1889614), ENTERPRIZE (Hong Kong University of Science and Technology), 2026
 31. [HKUST ENTERPRIZE Serial-Leg Balance Infantry Mechanical Design (RM2025)](https://bbs.robomaster.com/article/764738), 2025
@@ -110,7 +110,7 @@ Check the current manual for size, weight and power limits before fixing any dim
 33. [RM2026 team succession case studies: retention, recruiting and training](https://bbs.robomaster.com/article/1969888), SuperPower (Tongji University), 2026
 34. [Wheel-legged knee joint built from a bicycle headset](https://bbs.robomaster.com/article/54960), ACE (Dongguan University of Technology), 2025
 35. [SJTU Jiaolong: Structural Part Design Workflow and Lessons (RM2025)](https://bbs.robomaster.com/article/803691), 2025
-36. [RM2026 hero test log: feeder, chassis strength and gas springs](https://bbs.robomaster.com/wiki/49406239/1942858), RPS (China University of Petroleum, East China), 2026
+36. [RM2026 hero test log: feeder, chassis strength and gas springs](https://bbs.robomaster.com/wiki/49406239/1942858), RoboPioneers (China University of Petroleum, East China), 2026
 37. [Zhejiang University Hello World Team RM2026 Buffer Capacitor Control Design](https://bbs.robomaster.com/article/1936347), Hello World, 2026
 38. [2026 Season Review and 2027 Season Kickoff Meeting (Cangqiong)](https://bbs.robomaster.com/article/1894635), SKY Team, 2026
 39. [RM2026 offset parallel wheel-legged robot firmware (hero and sentry)](https://bbs.robomaster.com/article/1883510), Born of Fire (Nanjing University of Aeronautics and Astronautics Jincheng College), 2026

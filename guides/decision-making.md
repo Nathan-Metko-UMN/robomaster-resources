@@ -13,15 +13,15 @@ Add and test one rule at a time. In the tree, going home outranks fighting, and 
 3. **Fight when healthy.** RCS cancels its driving goal, spins in place and lets auto-aim shoot. It keeps spinning for 5 s after a target or hit<sup>[8](https://github.com/RCS-SENTRY/RCS_SENTRY_VISION2026)</sup>.
 4. **Take the objective.** COD goes to the central bonus zone, pushes forward if its side owns it, and otherwise patrols there<sup>[4](https://bbs.robomaster.com/article/1882897)</sup>.
 5. **Give up on blocked goals.** RCS fails a goal after 10 s, holds briefly while scanning, then tries a backup point<sup>[8](https://github.com/RCS-SENTRY/RCS_SENTRY_VISION2026)</sup>.
-6. **Add chasing last.** Hotpot (Sichuan University, 2025) drives to the nearest clear point on a 3 m circle around the enemy<sup>[9](https://github.com/PolarisXQ/SCURM_SentryNavigation)</sup>.
+6. **Add chasing last.** Hot Pot (Sichuan University, 2025) drives to the nearest clear point on a 3 m circle around the enemy<sup>[9](https://github.com/PolarisXQ/SCURM_SentryNavigation)</sup>.
 
 ## Use a behavior tree unless one of these cases fits
 
 | Option | When to choose it | What teams report | Watch out for |
 |---|---|---|---|
 | Behavior tree | Many tasks with priorities and fallbacks<sup>[10](https://github.com/Polyacetone/HWSentryNav26/blob/main/TUTORIAL.md)</sup> | Alliance (Nanjing) ticks 10 times per second<sup>[11](https://github.com/Alliance-Algorithm/rmcs-navigation)</sup> | Fast ticking loaded NEUQ's CPU; add a delay<sup>[12](https://bbs.robomaster.com/wiki/8552994/648413)</sup> |
-| State machine (one step at a time) | Timed steps that must not be interrupted<sup>[10](https://github.com/Polyacetone/HWSentryNav26/blob/main/TUTORIAL.md)</sup> | Beijilong (Shenzhen) uses one for tunnels inside its 2027 tree<sup>[13](https://bbs.robomaster.com/wiki/104148053/2158238)</sup> | Give each state a normal exit, a failure exit and a timeout<sup>[10](https://github.com/Polyacetone/HWSentryNav26/blob/main/TUTORIAL.md)</sup> |
-| Position scoring | Several firing spots compete | I Hiter (HIT, 2023) scores 1 to 3 m from the target highest<sup>[14](https://bbs.robomaster.com/article/9461)</sup> | Flipping between choices; Fengxinzi (Chengdu) plans switch cooldowns<sup>[15](https://bbs.robomaster.com/article/2002763)</sup> |
+| State machine (one step at a time) | Timed steps that must not be interrupted<sup>[10](https://github.com/Polyacetone/HWSentryNav26/blob/main/TUTORIAL.md)</sup> | Polar Dragon (Shenzhen) uses one for tunnels inside its 2027 tree<sup>[13](https://bbs.robomaster.com/wiki/104148053/2158238)</sup> | Give each state a normal exit, a failure exit and a timeout<sup>[10](https://github.com/Polyacetone/HWSentryNav26/blob/main/TUTORIAL.md)</sup> |
+| Position scoring | Several firing spots compete | I Hiter (HIT, 2023) scores 1 to 3 m from the target highest<sup>[14](https://bbs.robomaster.com/article/9461)</sup> | Flipping between choices; Hyacinth (Chengdu) plans switch cooldowns<sup>[15](https://bbs.robomaster.com/wiki/80217595/2002763)</sup> |
 | Learned policy (trained in simulation) | Rules, simulator and auto-aim already work | One 2027 project claims 57.5% simulated wins; rules got 40.0%<sup>[16](https://github.com/biqibao112212-bot/rmuc2027-sentry-rl)</sup> | Only 4.0% simulated wins with 30% own aim against 65%<sup>[16](https://github.com/biqibao112212-bot/rmuc2027-sentry-rl)</sup> |
 
 ## Test without a match
@@ -29,7 +29,7 @@ Add and test one rule at a time. In the tree, going home outranks fighting, and 
 1. Start by hand. TARS_Go (Jilin University, 2025) shares simple_rf, a fake referee window. Set match progress to 4 to start, then change any value<sup>[5](https://github.com/TARS-Go-Nav/tars_sentry_decision)</sup>.
 2. Move to the Gazebo simulator. FJUT (Fujian) and RoboVigor run their trees there with fake referee data<sup>[6](https://github.com/loong55/sentry_nav) [17](https://github.com/no-more-human/robovigor-2027-sentry)</sup>.
 3. Inject low health and hits<sup>[17](https://github.com/no-more-human/robovigor-2027-sentry)</sup>. Also cut the referee and position data.
-4. Log inputs, scores and decisions so you can replay bad choices, as Fengxinzi plans<sup>[15](https://bbs.robomaster.com/article/2002763)</sup>.
+4. Log inputs, scores and decisions so you can replay bad choices, as Hyacinth plans<sup>[15](https://bbs.robomaster.com/wiki/80217595/2002763)</sup>.
 5. Run long sessions. For 2027, RCS plans at least 5 rounds of 30 minutes<sup>[18](https://bbs.robomaster.com/wiki/79252748/1990235)</sup>.
 
 ## Handle referee data safely
@@ -62,8 +62,8 @@ The referee system sends health, ammo and match state. Details change by season,
 <details><summary>Sources (28)</summary>
 
 1. [RM2024 sentry algorithms: localization, Nav2 navigation, decisions, auto-aim](https://bbs.robomaster.com/wiki/431158/43238), FYT (Central South University), 2024
-2. [Sentry robot plan: mapping, localization and terrain analysis choices](https://bbs.robomaster.com/wiki/2555052/115523), Hotpot / Huoguo (Sichuan University), 2025
-3. [ICBK sentry navigation: Nav2, TEB and behavior tree for RM2026](https://github.com/Juice-cpu/ICBK_navigation), ICBK Icebreaker (Guangzhou Maritime University), 2026
+2. [Sentry robot plan: mapping, localization and terrain analysis choices](https://bbs.robomaster.com/wiki/2555052/115523), Hot Pot (Sichuan University), 2025
+3. [ICBK sentry navigation: Nav2, TEB and behavior tree for RM2026](https://github.com/Juice-cpu/ICBK_navigation), IceBreaker (Guangzhou Maritime University), 2026
 4. [Complete sentry code for RMUL 2026: navigation, decisions, auto-aim and firmware](https://bbs.robomaster.com/article/1882897), COD (University of Science and Technology Liaoning), 2026
 5. [TARS_Go 2025 sentry decision code (ROS 2 behavior tree)](https://github.com/TARS-Go-Nav/tars_sentry_decision), TARS_Go (Jilin University), 2025
 6. [FJUT RM2026 sentry navigation with mapless exploration (Nav2)](https://github.com/loong55/sentry_nav), Fujian University of Technology (FJUT), 2026
@@ -72,15 +72,15 @@ The referee system sends health, ammo and match state. Details change by season,
 9. [Sichuan University SCURM: Sentry Navigation Technical Solution (2025)](https://github.com/PolarisXQ/SCURM_SentryNavigation), 2025
 10. [Beginner's guide to sentry navigation design (Zhejiang University, RM2026)](https://github.com/Polyacetone/HWSentryNav26/blob/main/TUTORIAL.md), Hello World (Zhejiang University), 2026
 11. [rmcs-navigation: sentry navigation and decision system in C++ and Lua](https://github.com/Alliance-Algorithm/rmcs-navigation), Alliance (Nanjing University of Science and Technology), 2026
-12. [Sentry behavior-tree pursuit and algorithm design (NEUQ, RM2025)](https://bbs.robomaster.com/wiki/8552994/648413), Zhenglong Lingcang (Northeastern University at Qinhuangdao), 2025
-13. [RM2027 sentry plan: swerve chassis, dual-yaw gimbal, stance switching](https://bbs.robomaster.com/wiki/104148053/2158238), Beijilong joint team (Shenzhen University of Information Technology; Shenzhen MSU-BIT University), 2027
+12. [Sentry behavior-tree pursuit and algorithm design (NEUQ, RM2025)](https://bbs.robomaster.com/wiki/8552994/648413), Mosasaurus (Northeastern University at Qinhuangdao), 2025
+13. [RM2027 sentry plan: swerve chassis, dual-yaw gimbal, stance switching](https://bbs.robomaster.com/wiki/104148053/2158238), Polar Dragon (Shenzhen University of Information Technology; Shenzhen MSU-BIT University), 2027
 14. [Harbin Institute of Technology I Hiter RMUC 2023 Sentry Technical Report](https://bbs.robomaster.com/article/9461), 2023
-15. [Fengxinzi 2027 sentry design: dual-yaw omni chassis with Mid-360 and Z-LIO](https://bbs.robomaster.com/article/2002763), Fengxinzi (Chengdu University of Information Technology), 2027
+15. [Hyacinth 2027 sentry design: dual-yaw omni chassis with Mid-360 and Z-LIO](https://bbs.robomaster.com/wiki/80217595/2002763), Hyacinth (Chengdu University of Information Technology), 2027
 16. [RMUC 2027 sentry decision system trained with reinforcement learning](https://github.com/biqibao112212-bot/rmuc2027-sentry-rl), 2027
 17. [RoboVigor RMUL 2027 sentry stack on two Jetson Orin Nanos](https://github.com/no-more-human/robovigor-2027-sentry), 2027
 18. [RCS 2027 sentry design: gimbal and chassis options for tunnel passage](https://bbs.robomaster.com/wiki/79252748/1990235), RCS (Xiamen University), 2027
 19. [SentryWeave: sentry decision making with offline RL in NumPy](https://bbs.robomaster.com/article/2257379), WEILAI (Qingdao University), 2027
-20. [RoboMaster 2026 University Series Communication Protocol V1.3.1 (May 19, 2026)](https://github.com/Zsdhak1/robomaster-custom-client), 2026
+20. [WOD Client repository, which holds the official 2026 protocol V1.3.1 as a Chinese PDF](https://github.com/Zsdhak1/robomaster-custom-client), 2026
 21. [RMUC 2026 rule change analysis by PIP](https://bbs.robomaster.com/wiki/21739808/834898), PIP (Beijing University of Technology), 2026
 22. [RM2027 sentry plan with review of 2026 navigation failures](https://bbs.robomaster.com/wiki/103309542/2018340), IRobot (Xidian University), 2027
 23. [SuperPower review of 2024 season problems, root causes and fixes](https://bbs.robomaster.com/wiki/5433786/352903), SuperPower (Tongji University), 2025

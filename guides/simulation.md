@@ -2,13 +2,13 @@
 
 [Home](../README.md) › [Guides](README.md)
 
-**In short:** Pick the simulator by the job: Gazebo for navigation, Daedalus for auto-aim, MuJoCo or Isaac Sim for legs. If you are new, install WUST's ready-made Gazebo simulator for the sentry (autonomous robot) first. Add another tool only when a job needs it. Run the same code in simulation and on the robot: DynamicX (GDUT) did, and its 2022 omni-wheel robot needed under one day of testing after assembly<sup>[1](https://bbs.robomaster.com/article/9449)</sup>.
+**In short:** Pick the simulator by the job: Gazebo for navigation, Daedalus for auto-aim, MuJoCo or Isaac Sim for legs. If you are new, install PolarBear's Gazebo simulator for the sentry (autonomous robot) first, because the team's open navigation stack is made to run in it. Use WUST's if you need the 2027 fields. Add another tool only when a job needs it. Run the same code in simulation and on the robot: DynamicX (GDUT) did, and its 2022 omni-wheel robot needed under one day of testing after assembly<sup>[1](https://bbs.robomaster.com/wiki/4571/9449)</sup>.
 
 ## Which simulator for which job
 
 | Tool | Choose it for | Setup | Watch out for |
 |---|---|---|---|
-| Gazebo | Sentry navigation | WUST (Wuhan) simulator: Ubuntu 22.04, ROS 2 Humble, Gazebo Fortress<sup>[2](https://github.com/WUST-RM/wust_nav_sim)</sup> | Weak for vision: glowing armor plates render poorly and two detectors lost track<sup>[3](https://bbs.robomaster.com/wiki/4577/714072)</sup> |
+| Gazebo | Sentry navigation | [PolarBear's](https://github.com/SMBU-PolarBear-Robotics-Team/rmu_gazebo_simulator) (2024 and 2025 fields) or WUST's (Wuhan; also 2027 fields). Both: Ubuntu 22.04, ROS 2 Humble, Gazebo Fortress<sup>[2](https://github.com/WUST-RM/wust_nav_sim)</sup> | Weak for vision: glowing armor plates render poorly and two detectors lost track<sup>[3](https://bbs.robomaster.com/wiki/4577/714072)</sup> |
 | Daedalus | Auto-aim code | Connects through ROS 2 or, for C++, shared memory<sup>[4](https://github.com/Blackjack200/bevy_robomaster_simulator)</sup> | Exposure, distortion and varied lighting are only planned<sup>[4](https://github.com/Blackjack200/bevy_robomaster_simulator)</sup> |
 | MuJoCo | Wheel-legs, arms | rmuc-mujoco field: 1.25 GB download, 5 GiB free disk<sup>[5](https://github.com/ling37luo/rmuc-mujoco)</sup> | Do not load the 2027 field as one collision body; openings get filled in<sup>[6](https://github.com/keilking66/RMUC2027-map)</sup> |
 | Isaac Sim | Training leg controllers | Load `field.usdc` (104 MB), not `field.usda` (726 MB)<sup>[6](https://github.com/keilking66/RMUC2027-map)</sup> | On a 6 GB GPU, use CPU physics and the performance preset<sup>[6](https://github.com/keilking66/RMUC2027-map)</sup> |
@@ -19,7 +19,7 @@ PolarBear (Shenzhen MSU-BIT) compared Gazebo, Webots, MuJoCo and Isaac, then cho
 
 ## First steps, in order
 
-1. Install the WUST simulator with the exact versions above. It opens the 2027 RMUC field by default; `world:=` selects another<sup>[2](https://github.com/WUST-RM/wust_nav_sim)</sup>.
+1. Install the simulator with the exact versions above. In PolarBear's, `world` in `gz_world.yaml` selects the field. WUST's opens the 2027 RMUC field by default; `world:=` selects another<sup>[2](https://github.com/WUST-RM/wust_nav_sim)</sup>.
 2. Before mapping, check that the robot, controllers, LiDAR (laser scanner), odometry (motion estimate) and coordinate frames all work<sup>[11](https://github.com/tianbot/tianracer)</sup>.
 3. Test a new path planner in the Nav2 loopback simulator first. It has no physics, so any failure comes from the algorithm<sup>[12](https://github.com/qza36/COD_loopback_sim)</sup>.
 4. Let your code see only camera feedback, joint feedback and motor commands. ENTERPRIZE (HKUST) then runs the same code in MuJoCo and on hardware<sup>[13](../translations/vision/engineer-vision/hkust-enterprize-engineer-assembly-2026/hkust-enterprize-engineer-assembly-2026.pdf)</sup>.
@@ -51,7 +51,8 @@ Fields change by season, so check the current manual before trusting a model's d
 
 ## Read next
 
-- **[WUST sentry simulator with RMUC and RMUL 2027 fields](https://github.com/WUST-RM/wust_nav_sim)**: Best first install: Gazebo sentry simulator with 2024, 2025 and 2027 fields, launch options and fixes.
+- **[WUST sentry simulator with RMUC and RMUL 2027 fields](https://github.com/WUST-RM/wust_nav_sim)**: Gazebo sentry simulator with 2024, 2025 and 2027 fields, launch options and fixes (Chinese README).
+- **[Sentry navigation workspace with RMUL 2026 and 2027 Gazebo fields](https://github.com/ZhuoruiYUN/Sentry-Navigation)** `EN`: English workspace for a Mid-360 with mapping, localization and Nav2. No license is stated, so ask before reuse.
 - **[Closed-loop auto-aim simulator for ROS 2 with FYT2024 and sp_vision_25](https://github.com/Adam-algorithm/simulator)**: Closed-loop auto-aim simulator for two open vision stacks, with hardware needs and a list of what it omits.
 - **[RMUC 2026 and 2027 field builder for the MuJoCo simulator](https://github.com/ling37luo/rmuc-mujoco)** `EN`: English guide to building RMUC 2026 or 2027 fields in MuJoCo, with clearly stated limits.
 - **[RM2026 Engineer Robot Assembly Algorithm (HKUST, ENTERPRIZE)](../translations/vision/engineer-vision/hkust-enterprize-engineer-assembly-2026/hkust-enterprize-engineer-assembly-2026.pdf)** `EN`: English report on running the same engineer robot planning code in MuJoCo and on hardware.
@@ -60,8 +61,8 @@ Fields change by season, so check the current manual before trusting a model's d
 
 <details><summary>Sources (26)</summary>
 
-1. [GDUT DynamicX: Infantry Robot Technical Report with Bottom-Feed Design (RM2022)](https://bbs.robomaster.com/article/9449), 2023
-2. [WUST sentry simulator with RMUC and RMUL 2027 fields](https://github.com/WUST-RM/wust_nav_sim), WUST-RM (Wuhan University of Science and Technology), 2027
+1. [GDUT DynamicX: Infantry Robot Technical Report with Bottom-Feed Design (RM2022)](https://bbs.robomaster.com/wiki/4571/9449), 2023
+2. [WUST sentry simulator with RMUC and RMUL 2027 fields](https://github.com/WUST-RM/wust_nav_sim), ChongShi (Wuhan University of Science and Technology), 2027
 3. [PolarBear 2025 sentry navigation stack with Gazebo simulation (ROS 2, Nav2)](https://bbs.robomaster.com/wiki/4577/714072), PolarBear (Shenzhen MSU-BIT University), 2025
 4. [Daedalus: simulator for testing auto-aim and other vision code](https://github.com/Blackjack200/bevy_robomaster_simulator), Actor&Thinker (Hebei University of Science and Technology), 2026
 5. [RMUC 2026 and 2027 field builder for the MuJoCo simulator](https://github.com/ling37luo/rmuc-mujoco), 2027
@@ -81,7 +82,7 @@ Fields change by season, so check the current manual before trusting a model's d
 19. [RMUL 2027 3V3 field map for Gazebo Harmonic](https://bbs.robomaster.com/article/1971078), Courage (Oxbridge College, Kunming University of Science and Technology), 2027
 20. [RM Sim 2027: multiplayer RoboMaster match simulator (MuJoCo + browser)](https://github.com/NYUSH-Robotics-Club/field_RL), NYUSH Robotics Club (NYU Shanghai), 2027
 21. [Foray prior-map LiDAR localization for sentry and infantry](https://github.com/ZQU-Foray/diesel_localization), Foray (Zhaoqing University), 2027
-22. [RM2026 wheel-legged infantry reinforcement learning: training and deployment code](https://bbs.robomaster.com/article/1942489), South China Tiger (South China University of Technology), 2026
+22. [RM2026 wheel-legged infantry reinforcement learning: training and deployment code](https://bbs.robomaster.com/article/1942489), SouthChinaTiger (South China University of Technology), 2026
 23. [MuJoCo and ROS2 auto-aim simulator with gimbal, camera and projectiles](https://github.com/LC-RoboMaster/RM_auto_aim_sim), 2026
 24. [RMUC 2026 sentry navigation with elevation map and slope costs](https://github.com/jiedong01/26_rmuc_nav), 2026
 25. [Auto-aim and power rune pipeline tested in the Daedalus simulator](https://github.com/Yakap168/rm-vision-autoaim), 2026

@@ -2,11 +2,11 @@
 
 [Home](../README.md) › [Guides](README.md)
 
-**In short:** Many teams train a small YOLO (a fast object detector) to find the four corners of an armor plate, because plain boxes make distance hard to estimate<sup>[1](https://github.com/SZURPVision/26_NNDeployment_Lib_and_Detection_Models) [2](https://bbs.robomaster.com/wiki/34959/18496) [3](https://github.com/xinyang-go/LabelRoboMaster)</sup>. Start with YOLOv8n-pose or YOLO11n-pose, an open dataset, and images from your own robot's camera<sup>[4](https://github.com/alectimison-maker/Yolo_RM) [5](https://bbs.robomaster.com/article/9097)</sup>. Run the model with OpenVINO on Intel computers or TensorRT on NVIDIA ones<sup>[6](https://bbs.robomaster.com/article/1942761)</sup>. Spend most of your time on data: teams blame narrow datasets for weak results at venues and on real video<sup>[7](https://bbs.robomaster.com/article/1980723) [8](https://github.com/Yangyoung2019/FLY316-customYOLOV8-26RM)</sup>.
+**In short:** Many teams train a small YOLO (a fast object detector) to find the four corners of an armor plate, because plain boxes make distance hard to estimate<sup>[1](https://github.com/SZURPVision/26_NNDeployment_Lib_and_Detection_Models) [2](https://bbs.robomaster.com/wiki/34959/18496) [3](https://github.com/xinyang-go/LabelRoboMaster)</sup>. Start with YOLOv8n-pose or YOLO11n-pose, an open dataset, and images from your own robot's camera<sup>[4](https://github.com/alectimison-maker/Yolo_RM) [5](https://bbs.robomaster.com/article/9097)</sup>. Run the model with OpenVINO on Intel computers or TensorRT on NVIDIA ones<sup>[6](https://bbs.robomaster.com/article/1942761)</sup>. Spend most of your time on data: teams blame narrow datasets for weak results at venues and on real video<sup>[7](https://bbs.robomaster.com/wiki/80217595/1980723) [8](https://github.com/Yangyoung2019/FLY316-customYOLOV8-26RM)</sup>.
 
 ## Build the dataset first
 
-1. **Download open data.** One project offers 16,753 raw armor images. Only some have corner labels, and its script drops the rest<sup>[4](https://github.com/alectimison-maker/Yolo_RM)</sup>.
+1. **Download open data.** Start with the [rmcv armor set](https://huggingface.co/datasets/rmcv/armor): about 9,100 images with four corners per plate, 5,635 of them for research use only. Yolo_RM has 16,753 raw images, only some with corner labels, but states no license, so ask the author first<sup>[4](https://github.com/alectimison-maker/Yolo_RM)</sup>. More sets: [Datasets and trained models](../compare/datasets-models.md).
 2. **Record your own.** Use your robot's camera, match exposure, and field-like backgrounds<sup>[9](https://bbs.robomaster.com/wiki/4577/8823)</sup>.
 3. **Set labeling rules.** Mark the four corners in the same order in every image<sup>[9](https://bbs.robomaster.com/wiki/4577/8823)</sup>. One standard skips plates that are 30% or more hidden<sup>[10](https://github.com/Astropiper/LabelRoboMaster)</sup>.
 4. **Let a model label first, then correct by hand.** Use an open model, or train one on 100 to 200 hand-labeled images<sup>[11](https://github.com/zz17360039377-sys/armor-ulm) [12](https://github.com/elevenjiang1/RoboMaster2020-OnePointFive)</sup>.
@@ -16,15 +16,15 @@
 
 **How many images?** HERO (HIT Weihai) used 2,000 to 3,000 in 2022. Larger armor sets hold 15,000 to 20,500<sup>[9](https://bbs.robomaster.com/wiki/4577/8823) [18](https://github.com/broalantaps/RobotDetectionModel) [19](https://github.com/zRzRzRzRzRzRzR/YOLO-of-RoboMaster-Keypoints-Detection-2023)</sup>.
 
-**New for 2027:** the plate art changes, so older photos will not match. Beihang's converter pastes new art onto old photos, but it shipped with placeholder art, and its authors still advise adding real labeled images<sup>[20](https://bbs.robomaster.com/article/1985797)</sup>. Check the current manual before labeling.
+**New for 2027:** the hit face of the armor is a dot-matrix screen, so older photos will not match; its patterns will be published later ([ARC specification, page 10](https://files.arc-robotics.org/rules/2027/v1.0/2027_ARCC_Robot_Building_Specifications.pdf#page=10)). Beihang's converter pastes new art onto old photos, but it shipped with placeholder art, and its authors still advise adding real labeled images<sup>[20](https://bbs.robomaster.com/article/1985797)</sup>. Check the current manual before labeling.
 
 ## Train with these settings
 
 - **First run:** 640 input, batch 16, AdamW optimizer, 250 epochs (passes through the data). RobotPilots used these in 2026<sup>[1](https://github.com/SZURPVision/26_NNDeployment_Lib_and_Detection_Models)</sup>.
 - **Which version to keep:** the one with the best validation result, not the last. RobotPilots released epoch 127<sup>[1](https://github.com/SZURPVision/26_NNDeployment_Lib_and_Detection_Models)</sup>.
 - **Random changes to images:** vary brightness, blur, and noise<sup>[14](https://github.com/Kielas520/K-Vision)</sup>.
-- **Mirroring:** turn it off, because mirrored text does not match reality<sup>[21](https://bbs.robomaster.com/article/8831) [19](https://github.com/zRzRzRzRzRzRzR/YOLO-of-RoboMaster-Keypoints-Detection-2023)</sup>. If you keep horizontal flips, set `flip_idx` so the corner order stays correct<sup>[4](https://github.com/alectimison-maker/Yolo_RM)</sup>.
-- **Partly hidden targets:** collect real examples. They beat random masks for HKUST's radar and Huanan Tiger's (SCUT) drone detector<sup>[22](https://bbs.robomaster.com/article/761138) [15](../translations/vision/dart-drone-vision/scut-anti-drone-algorithm-2026/scut-anti-drone-algorithm-2026.pdf)</sup>.
+- **Mirroring:** turn it off, because mirrored text does not match reality<sup>[21](https://bbs.robomaster.com/wiki/697214/8831) [19](https://github.com/zRzRzRzRzRzRzR/YOLO-of-RoboMaster-Keypoints-Detection-2023)</sup>. If you keep horizontal flips, set `flip_idx` so the corner order stays correct<sup>[4](https://github.com/alectimison-maker/Yolo_RM)</sup>.
+- **Partly hidden targets:** collect real examples. They beat random masks for HKUST's radar and Huanan Tiger's (SCUT) drone detector<sup>[22](https://bbs.robomaster.com/wiki/4577/761138) [15](../translations/vision/dart-drone-vision/scut-anti-drone-algorithm-2026/scut-anti-drone-algorithm-2026.pdf)</sup>.
 
 ## Match the software to your computer
 
@@ -51,7 +51,7 @@ FP16 stores numbers in 16 bits to run faster.
 ## Read next
 
 - **[Northstar CV course: armor plate detection from scratch in seven exercises](https://github.com/Northstar-Advanced-Robotics/Northstar-CV-Learning)** `EN`: English: beginner course in seven exercises, including building and loading a TensorRT engine on a Jetson. Best first stop for new members.
-- **[YOLO11n-pose armor keypoint trainer with a 16,753-image raw dataset](https://github.com/alectimison-maker/Yolo_RM)**: Downloadable armor dataset with a full YOLO11n-pose corner training pipeline and settings.
+- **[YOLO11n-pose armor keypoint trainer with a 16,753-image raw dataset](https://github.com/alectimison-maker/Yolo_RM)**: Downloadable armor dataset (no license stated) with a full YOLO11n-pose corner training pipeline and settings.
 - **[RobotPilots RM2026 vision model deployment library and detection models](https://github.com/SZURPVision/26_NNDeployment_Lib_and_Detection_Models)**: Ready armor and rune models, a C++ deployment library, test videos and measured NUC speeds.
 - **[irmv_detection: GPU-accelerated armor detection node for ROS 2](https://github.com/illini-robomaster/irmv_detection)** `EN`: English: fast TensorRT armor detection for ROS 2, with Jetson and laptop timings and acceleration steps.
 - **[LabelMaster 1.3.6 armor, power rune and ore keypoint labeling tool](https://github.com/Astropiper/LabelRoboMaster)**: Detailed armor labeling standard with examples, plus the labeling tool.
@@ -65,30 +65,30 @@ FP16 stores numbers in 16 bits to run faster.
 4. [YOLO11n-pose armor keypoint trainer with a 16,753-image raw dataset](https://github.com/alectimison-maker/Yolo_RM), 2026
 5. [Balance Infantry Technical Report, Xi'an Jiaotong-Liverpool University GMaster (RM2022)](https://bbs.robomaster.com/article/9097), 2022
 6. [NNdeployment: C++ inference library and armor plate models](https://bbs.robomaster.com/article/1942761), RobotPilots (Shenzhen University), 2026
-7. [Fengxinzi 2027 plan: root causes and fixes for last season's failures](https://bbs.robomaster.com/article/1980723), Fengxinzi (Chengdu University of Information Technology), 2027
+7. [Hyacinth 2027 plan: root causes and fixes for last season's failures](https://bbs.robomaster.com/wiki/80217595/1980723), Hyacinth (Chengdu University of Information Technology), 2027
 8. [FLY316 custom YOLOv8 armor detector with corner, color and pattern outputs](https://github.com/Yangyoung2019/FLY316-customYOLOV8-26RM), 2026
 9. [Talk: shrinking neural networks and predicting target motion (2022)](https://bbs.robomaster.com/wiki/4577/8823), HERO (Harbin Institute of Technology, Weihai), 2022
 10. [LabelMaster 1.3.6 armor, power rune and ore keypoint labeling tool](https://github.com/Astropiper/LabelRoboMaster), 2023
-11. [armor-ulm: YOLO26-based armor plate detector with four corner points](https://github.com/zz17360039377-sys/armor-ulm), Dream Chaser (Beijing Institute of Technology), 2026
+11. [armor-ulm: YOLO26-based armor plate detector with four corner points](https://github.com/zz17360039377-sys/armor-ulm), DreamChaser (Beijing Institute of Technology), 2026
 12. [UESTC 2020 auto-labeling tool for radar maps and engineer docking](https://github.com/elevenjiang1/RoboMaster2020-OnePointFive), University of Electronic Science and Technology of China, 2020
 13. [RobotPilots 5-keypoint power rune model with OpenVINO C++ inference](https://github.com/SZURPVision/RuneDetectionModel), RobotPilots (Shenzhen University), 2026
 14. [K-Vision: armor plate keypoint detection training pipeline](https://github.com/Kielas520/K-Vision), 2026
-15. [SCUT South China Tiger Anti-Drone Detection and Gimbal Control Report (RM2026)](../translations/vision/dart-drone-vision/scut-anti-drone-algorithm-2026/scut-anti-drone-algorithm-2026.pdf), SouthChinaTiger, 2026
+15. [SCUT SouthChinaTiger Anti-Drone Detection and Gimbal Control Report (RM2026)](../translations/vision/dart-drone-vision/scut-anti-drone-algorithm-2026/scut-anti-drone-algorithm-2026.pdf), SouthChinaTiger, 2026
 16. [RoboMark: web labeling tool with vision-model pre-labeling](https://bbs.robomaster.com/article/1972431), AIM (University of Nottingham Ningbo China), 2026
-17. [WDR recruit assessment: auto-aim pipeline tested in Daedalus](https://github.com/ShiinaMahiur/rm_evaluation_cjl), WDR (Hefei University of Technology), 2027
+17. [WDR recruit assessment: auto-aim pipeline tested in Daedalus](https://github.com/ShiinaMahiur/rm_evaluation_cjl), Wandering (Hefei University of Technology, Xuancheng), 2027
 18. [RobotPilots armor plate detection model (YOLOv5 keypoints, ONNX)](https://github.com/broalantaps/RobotDetectionModel), RobotPilots (Shenzhen University), 2024
 19. [GMaster 2023 YOLOv7 keypoint training code for armor plates and power rune](https://github.com/zRzRzRzRzRzRzR/YOLO-of-RoboMaster-Keypoints-Detection-2023), GMaster (Xi'an Jiaotong-Liverpool University), 2023
 20. [RM2027 armor plate dataset converter (old photos to new plate art)](https://bbs.robomaster.com/article/1985797), Transistor (Beihang University), 2027
-21. [TUP Vision Training and Hardware Selection Slides (Liaoning RMUL 2022)](https://bbs.robomaster.com/article/8831), 2022
-22. [HKUST ENTERPRIZE: Monocular Radar Station Algorithm Report (2025)](https://bbs.robomaster.com/article/761138), 2025
-23. [RM2027 sentry plan: swerve chassis, dual-yaw gimbal, stance switching](https://bbs.robomaster.com/wiki/104148053/2158238), Beijilong joint team (Shenzhen University of Information Technology; Shenzhen MSU-BIT University), 2027
+21. [TUP Vision Training and Hardware Selection Slides (Liaoning RMUL 2022)](https://bbs.robomaster.com/wiki/697214/8831), 2022
+22. [HKUST ENTERPRIZE: Monocular Radar Station Algorithm Report (2025)](https://bbs.robomaster.com/wiki/4577/761138), 2025
+23. [RM2027 sentry plan: swerve chassis, dual-yaw gimbal, stance switching](https://bbs.robomaster.com/wiki/104148053/2158238), Polar Dragon (Shenzhen University of Information Technology; Shenzhen MSU-BIT University), 2027
 24. [Transistor RM2027 infantry auto-aim in C++17 without ROS 2](https://github.com/zsj2007/transistor_rm2027_algorithm_visual_ws), 2027
 25. [irmv_detection: GPU-accelerated armor detection node for ROS 2](https://github.com/illini-robomaster/irmv_detection), Illini RoboMaster (University of Illinois Urbana-Champaign), 2024
 26. [YOLOv8-TensorRT-CPP: YOLOv8 inference in C++ on NVIDIA GPUs](https://github.com/cyrusbehr/YOLOv8-TensorRT-CPP), 2026
 27. [VISCAR: vision-based swarm control for multiple RoboMaster S1 robots](https://github.com/jiwan1230/2025_Capstone_Design), 2026
 28. [RoboMaster aimbot tutorial: ten lessons from Python basics to ROS 2](https://github.com/Hudou0420/Aimbot_tutorial), 2026
 29. [TRTInferX: TensorRT inference engine for YOLOv11](https://github.com/BreCaspian/TRTInferX), HORIZON (North China University of Science and Technology), 2026
-30. [T-UP 2023 radar station: Livox Mid-70 plus one industrial camera](https://github.com/tup-robomaster/RM_Radar2023), T-UP (Shenyang Aerospace University), 2023
+30. [T-UP 2023 radar station: Livox Mid-70 plus one industrial camera](https://github.com/tup-robomaster/RM_Radar2023), TUP (Shenyang Aerospace University), 2023
 31. [Closed-loop auto-aim simulator for ROS 2 with FYT2024 and sp_vision_25](https://github.com/Adam-algorithm/simulator), 2026
 32. [Restar 2025 sentry auto-aim with YOLO, EKF and TinyMPC](https://github.com/Ze-CHEN1/restar-25), 2025
 33. [YOLOv8 ONNX Runtime node for ROS 2, built for a RoboMaster EP project](https://github.com/Nawfal-AI/yolov8-onnx-infer), 2026

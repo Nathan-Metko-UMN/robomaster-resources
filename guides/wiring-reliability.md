@@ -10,14 +10,16 @@ CAN is the data bus that links motors and controllers.
 
 | Connector | Use it for | Numbers | Watch out for |
 |---|---|---|---|
-| XT30 | Normal power leads | 18 AWG wire<sup>[8](https://bbs.robomaster.com/article/931709)</sup>; about 200 matings, 80 if wiggled<sup>[9](https://bbs.robomaster.com/wiki/26543070/1132686)</sup> | Reversed polarity burns hardware<sup>[10](https://github.com/wbz2006/RM-MotorBench)</sup> |
-| XT60 | Thicker power leads | 14 AWG wire<sup>[8](https://bbs.robomaster.com/article/931709)</sup> | Impacts loosen it; tie the cable to the board<sup>[11](https://bbs.robomaster.com/wiki/36312070/1638381)</sup> |
-| GH1.25 | CAN and serial signals<sup>[12](https://bbs.robomaster.com/article/8354)</sup> | 26 AWG in DJI's kit<sup>[13](https://bbs.robomaster.com/wiki/20204847/814345)</sup> | Deforms and cracks with use<sup>[14](https://bbs.robomaster.com/wiki/8628672/573087) [9](https://bbs.robomaster.com/wiki/26543070/1132686)</sup> |
+| XT30 | Referee power module outputs ([ARC manual, page 38](https://files.arc-robotics.org/rules/2027/v1.0/2027_ARCC_Robot_Building_Specifications.pdf#page=38)), [C620](../notes/pdfs/parts/dji-robomaster-c620-brushless-esc-user-guide-v1-0-november-2025.md) and [GM6020](https://bbs.robomaster.com/article/1639001) power | 18 AWG wire<sup>[8](https://bbs.robomaster.com/wiki/24969388/931709)</sup>; about 200 matings, 80 if wiggled<sup>[9](https://bbs.robomaster.com/wiki/26543070/1132686)</sup> | Reversed polarity burns hardware<sup>[10](https://github.com/wbz2006/RM-MotorBench)</sup> |
+| XT60 | Referee power module input, thicker power leads | 14 AWG wire<sup>[8](https://bbs.robomaster.com/wiki/24969388/931709)</sup> | Impacts loosen it; tie the cable to the board<sup>[11](https://bbs.robomaster.com/wiki/36312070/1638381)</sup> |
+| GH1.25 | Referee power module: 6-pin armor, 4-pin RFID and capacitor module, 3-pin serial. GM6020: 2-pin CAN, 3-pin PWM. Other CAN and serial signals<sup>[12](https://bbs.robomaster.com/article/8354)</sup> | 26 AWG in DJI's kit<sup>[13](https://bbs.robomaster.com/wiki/20204847/814345)</sup> | Deforms and cracks with use<sup>[14](https://bbs.robomaster.com/wiki/8628672/573087) [9](https://bbs.robomaster.com/wiki/26543070/1132686)</sup> |
 | XT30 (2+2) | Power and signal in one plug<sup>[9](https://bbs.robomaster.com/wiki/26543070/1132686)</sup> | None reported | One break affects the whole cable<sup>[15](https://bbs.robomaster.com/wiki/26543070/1131695)</sup> |
-| GX16 (round, screws shut) | Slip ring ends<sup>[16](https://bbs.robomaster.com/article/811243)</sup> | Rated 5 A per pin<sup>[16](https://bbs.robomaster.com/article/811243)</sup> | Some are too wide for a GM6020 motor's hollow shaft<sup>[16](https://bbs.robomaster.com/article/811243)</sup> |
+| GX16 (round, screws shut) | Slip ring ends<sup>[16](https://bbs.robomaster.com/article/811243)</sup> | Rated 5 A per pin<sup>[16](https://bbs.robomaster.com/article/811243)</sup> | Some are too wide for a GM6020 motor's hollow shaft (18 mm); measure before you order<sup>[16](https://bbs.robomaster.com/article/811243)</sup> |
 
 - **GH1.25 or XT30 (2+2)?** Xiangtan University left GH after worn plugs caused uncontrolled motors, but found 2+2 cables slow to repair<sup>[9](https://bbs.robomaster.com/wiki/26543070/1132686) [15](https://bbs.robomaster.com/wiki/26543070/1131695)</sup>. Choose by which problem hurts you more.
 - **Mixing Damiao and DJI motors?** Their 4-pin XT30 plugs have opposite wire orders. Match the CAN_H and CAN_L labels, not the pin positions<sup>[17](https://github.com/benny1232123/dexterous-hand)</sup>.
+- **Wiring motors to controllers?** Both use three phase leads plus a sensor cable: 7-pin from [M3508](../notes/pdfs/parts/dji-robomaster-m3508-brushless-dc-motor-user-guide-v1-0-october-2025.md) to C620, 4-pin from [M2006](../notes/pdfs/parts/dji-robomaster-m2006-p36-brushless-gearmotor-user-manual-v1-0-march-20.md) to C610.
+- **Linking a board on the Chassis port to a board on another port?** Use only signal cable of 24 AWG or thinner, with 50 mA at most in total ([ARC and DJI rule](arc-open-designs.md#what-carries-over-unchanged)).
 
 ## Size the slip ring before you buy it
 
@@ -30,10 +32,10 @@ CAN is the data bus that links motors and controllers.
 
 - Tie cables along the whole run, and zip-tie or glue XT30 plugs<sup>[5](https://bbs.robomaster.com/wiki/36312070/1638382)</sup>.
 - Clamp the computer's USB plug. One loose port dropped the camera, at worst after every shot<sup>[20](https://bbs.robomaster.com/article/1937989)</sup>.
-- Mount boards on glass fiber or insulating printed plates. At RPS (China University of Petroleum), component leads pierced tape, touched carbon plate and burned a supercapacitor<sup>[21](https://bbs.robomaster.com/wiki/49406239/1942864)</sup>.
+- Mount boards on glass fiber or insulating printed plates. At RoboPioneers (China University of Petroleum, East China), component leads pierced tape, touched carbon plate and burned a supercapacitor<sup>[21](https://bbs.robomaster.com/wiki/49406239/1942864)</sup>.
 - Use twisted pair for CAN, with a 120 ohm resistor (terminator) at each end of the bus<sup>[22](https://bbs.robomaster.com/article/1644)</sup>.
-- Keep the back of the field interaction module (RFID reader) at least 30 mm from metal or carbon<sup>[23](https://bbs.robomaster.com/article/1969149)</sup>.
-- On foam mats, hang a conductive chain from chassis to floor. PIP (Beijing University of Technology) blamed static for a fire<sup>[24](https://bbs.robomaster.com/article/1458370)</sup>.
+- Keep the back of the field interaction module (RFID reader) at least 30 mm from metal or carbon<sup>[23](https://bbs.robomaster.com/wiki/20204847/1969149)</sup>.
+- On foam mats, hang a conductive chain from chassis to floor. PIP (Beijing University of Technology) blamed static for a fire<sup>[24](https://bbs.robomaster.com/wiki/30807504/1458370)</sup>.
 
 ## Check before every match
 
@@ -41,7 +43,7 @@ Rules and test procedures change, so check the current manual.
 
 **Power off**
 
-1. Push in every plug, strap the battery and check referee system wiring<sup>[1](https://bbs.robomaster.com/article/1942083) [25](https://bbs.robomaster.com/article/1683766)</sup>.
+1. Push in every plug, strap the battery and check referee system wiring<sup>[1](https://bbs.robomaster.com/article/1942083) [25](https://bbs.robomaster.com/wiki/39853612/1683766)</sup>.
 2. Move each joint through its full travel. Look for pulling, pinching and wear<sup>[26](https://bbs.robomaster.com/article/1970326)</sup>.
 3. Measure resistance from CAN_H to CAN_L. Aim for 60 ohms; below 40, CAN is unstable at high load<sup>[27](https://github.com/CHAOSvoid1/CBoard_Motor_ESC_Tester) [28](https://bbs.robomaster.com/article/557395)</sup>.
 4. Set the multimeter to buzzer and touch ground and each supply port. A beep means a short: do not power on<sup>[29](https://bbs.robomaster.com/article/713537)</sup>.
@@ -61,7 +63,7 @@ Rules and test procedures change, so check the current manual.
 
 ## Read next
 
-- **[Hardware Wiring Standard: Wire Gauges, XT Connectors, Soldering (Tiangong University, 2025)](https://bbs.robomaster.com/article/931709)**: Start here: a full wiring standard to copy, with wire gauges, XT plug roles, soldering steps and short checks.
+- **[Hardware Wiring Standard: Wire Gauges, XT Connectors, Soldering (Tiangong University, 2025)](https://bbs.robomaster.com/wiki/24969388/931709)**: Start here: a full wiring standard to adapt, with wire gauges, XT plug roles, soldering steps and short checks. Its 22 AWG signal wire is too thick between chassis boards and other boards. If the link fails, use [our English notes](../notes/pdfs/electrical/hardware-wiring-standard-tiangong-university-triple-i-2026-season.md), which link the PDF.
 - **[Multimeter basics for robot wiring, CAN termination and slip ring checks](https://bbs.robomaster.com/article/713537)**: Multimeter steps for finding shorts, checking CAN termination and spotting broken slip ring links.
 - **[Slip ring hub board with GX16 quick connectors for infantry and sentry gimbals](https://bbs.robomaster.com/article/811243)**: Slip ring wire allocation, GX16 plug choice, soldering tips, and connector heat and wear tests.
 - **[Infantry reliability test plan with EtherCAT and slip ring checks](https://bbs.robomaster.com/wiki/24232688/862209)**: Reliability test plan with pass limits, including communication tests while the chassis spins.
@@ -77,7 +79,7 @@ Rules and test procedures change, so check the current manual.
 5. [RM2026 engineer mechanical design: low chassis, z-axis lift, 6-axis arm](https://bbs.robomaster.com/wiki/36312070/1638382), SuperPower (Tongji University), 2026
 6. [Infantry reliability test plan with EtherCAT and slip ring checks](https://bbs.robomaster.com/wiki/24232688/862209), AIM (University of Nottingham Ningbo China), 2026
 7. [RMUC 2026 pre-match self-check guide](https://bbs.robomaster.com/wiki/8337157/1883859), RoboMaster Organizing Committee, 2026
-8. [Hardware Wiring Standard: Wire Gauges, XT Connectors, Soldering (Tiangong University, 2025)](https://bbs.robomaster.com/article/931709), Triple i, 2025
+8. [Hardware Wiring Standard: Wire Gauges, XT Connectors, Soldering (Tiangong University, 2025)](https://bbs.robomaster.com/wiki/24969388/931709), Triple i, 2025
 9. [RM2026 infantry chassis options: mecanum, omni with struts, wheel-legged, tracked](https://bbs.robomaster.com/wiki/26543070/1132686), Zhuxi (Xiangtan University), 2026
 10. [RM-MotorBench: motor test bench for DJI A/C boards and Damiao MC02](https://github.com/wbz2006/RM-MotorBench), 2026
 11. [RM2026 engineer wiring and power distribution (Tongji SuperPower)](https://bbs.robomaster.com/wiki/36312070/1638381), SuperPower (Tongji University), 2026
@@ -90,11 +92,11 @@ Rules and test procedures change, so check the current manual.
 18. [SCAU Taurus Tunnel-Crossing Infantry Development Report (RM2026)](https://bbs.robomaster.com/article/1970152), Taurus, 2026
 19. [XJTLU and Liverpool GMaster dual-barrel infantry technical report (RM2021)](https://bbs.robomaster.com/article/8555), 2021
 20. [Zhejiang University Hello World: Universal Gooseneck Infantry Gimbal Report (RM2026)](https://bbs.robomaster.com/article/1937989), Hello World, 2026
-21. [RM2026 hero mechanical design: serial-leg hip joint and tube-carbon frame](https://bbs.robomaster.com/wiki/49406239/1942864), RPS (China University of Petroleum, East China), 2026
+21. [RM2026 hero mechanical design: serial-leg hip joint and tube-carbon frame](https://bbs.robomaster.com/wiki/49406239/1942864), RoboPioneers (China University of Petroleum, East China), 2026
 22. [CAN bus wiring guide: cable choice, topology and termination](https://bbs.robomaster.com/article/1644), 2015
-23. [RoboMaster 2027 University Series Robot Building Specifications V1.0.0 (October 2026)](https://bbs.robomaster.com/article/1969149), 2026
-24. [Static buildup on foam floor mats: sentry power adapter fire analysis](https://bbs.robomaster.com/article/1458370), PIP (Beijing University of Technology), 2026
-25. [RMUL 2026 team leader meeting slides (online session)](https://bbs.robomaster.com/article/1683766), 2026
+23. [RoboMaster 2027 University Series Robot Building Specifications V1.0.0 (October 2026)](https://bbs.robomaster.com/wiki/20204847/1969149), 2026
+24. [Static buildup on foam floor mats: sentry power adapter fire analysis](https://bbs.robomaster.com/wiki/30807504/1458370), PIP (Beijing University of Technology), 2026
+25. [RMUL 2026 team leader meeting slides (online session)](https://bbs.robomaster.com/wiki/39853612/1683766), 2026
 26. [RobotPilots handover review: people, technology and process](https://bbs.robomaster.com/article/1970326), RobotPilots (Shenzhen University), 2026
 27. [C Board tester for a single M2006/C610, M3508/C620 or GM6020](https://github.com/CHAOSvoid1/CBoard_Motor_ESC_Tester), 2026
 28. [CAN and CAN FD bus load calculator with wiring notes](https://bbs.robomaster.com/article/557395), ironSpirit (Southwest Petroleum University), 2025
@@ -102,7 +104,7 @@ Rules and test procedures change, so check the current manual.
 30. [RMUL 2026 pre-match self-check guide](https://bbs.robomaster.com/wiki/8337157/1670344), RoboMaster Organizing Committee, 2026
 31. [RM2026 engineer problem and fix log with version history (Tongji SuperPower)](https://bbs.robomaster.com/wiki/36312070/1638374), SuperPower (Tongji University), 2026
 32. [Wild Wolf quality management: design for repair, modules and self-checks](https://bbs.robomaster.com/wiki/50569081/1970188), Wild Wolf (Guangzhou City University of Technology), 2026
-33. [South China Tiger quality management process and fault severity levels](https://bbs.robomaster.com/wiki/50467823/1969858), South China Tiger (South China University of Technology), 2026
+33. [SouthChinaTiger quality management process and fault severity levels](https://bbs.robomaster.com/wiki/50467823/1969858), SouthChinaTiger (South China University of Technology), 2026
 
 </details>
 

@@ -20,7 +20,7 @@ Check the current manual for mapping access. HERO (HIT Weihai) says it is tighte
 
 - **Start pose:** start close to where mapping started, or matching may never recover<sup>[13](https://github.com/crabxia/nbut2025_sentery_nav)</sup>.
 - **Input:** collect 0.5 s of points, because single Mid-360 frames are sparse<sup>[4](https://bbs.robomaster.com/wiki/4577/714072)</sup>.
-- **First settings:** copy Foray (Zhaoqing, 2027): 0.10 m live and 0.25 m map voxels (grid cells), 10 iterations, 0.5 m match distance<sup>[2](https://github.com/ZQU-Foray/diesel_localization)</sup>.
+- **First settings:** start from Foray's values (Zhaoqing, 2027): 0.10 m live and 0.25 m map voxels (grid cells), 10 iterations, 0.5 m match distance<sup>[2](https://github.com/ZQU-Foray/diesel_localization)</sup>.
 - **Rate:** match at 1 to 5 Hz<sup>[3](https://github.com/Polyacetone/HWSentryNav26/blob/main/TUTORIAL.md) [11](https://github.com/LC-RoboMaster/LCRM_Navigation) [2](https://github.com/ZQU-Foray/diesel_localization)</sup>. Matching only at startup saves computing power but leaves drift<sup>[14](../translations/autonomy/sentry-navigation/upc-swerve-sentry-navigation-2026/upc-swerve-sentry-navigation-2026.pdf)</sup>.
 - **Accept a match if:** the mean error is at most 0.15 m and at least 0.55 of the points fit (Foray's limits)<sup>[2](https://github.com/ZQU-Foray/diesel_localization)</sup>.
 - **Reject jumps:** compare each result with the last pose; a wrong update is worse than a slow one<sup>[3](https://github.com/Polyacetone/HWSentryNav26/blob/main/TUTORIAL.md)</sup>.
@@ -60,7 +60,7 @@ Aim for HIT's 2023 targets: position error under 10 cm, yaw error under 0.2 rad,
 - **[Beginner's guide to sentry navigation design (Zhejiang University, RM2026)](https://github.com/Polyacetone/HWSentryNav26/blob/main/TUTORIAL.md)**: Read this first: a beginner's guide that explains odometry, global localization, update checks and timing problems step by step.
 - **[PolarBear 2025 sentry navigation stack (ROS 2 Nav2), QQ group 932119307](https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav)**: Complete 2025 ROS 2 sentry stack with the recommended Point-LIO and small_gicp setup.
 - **[small_gicp relocalization node for ROS 2 sentry navigation](https://github.com/SMBU-PolarBear-Robotics-Team/small_gicp_relocalization)** `EN`: Small English relocalization node for ROS 2 to run next to your odometry.
-- **[Foray prior-map LiDAR localization for sentry and infantry](https://github.com/ZQU-Foray/diesel_localization)**: Match localization code with parameters, health states, a map format and acceptance limits to copy.
+- **[Foray prior-map LiDAR localization for sentry and infantry](https://github.com/ZQU-Foray/diesel_localization)**: Match localization code with parameters, health states, a map format and acceptance limits to learn from ([ARC rule on open code](arc-open-designs.md)).
 - **[FAST-LIO2: LiDAR-inertial odometry package](https://github.com/hku-mars/FAST_LIO)** `EN`: English FAST-LIO2 package, useful for mapping and for modest computers.
 - **[TDT sentry localization: LiDAR-inertial odometry with map and UWB fusion](https://bbs.robomaster.com/article/1971759)**: Open-source split design with map matching, UWB and clear recovery states, for when the basic setup works.
 
@@ -74,7 +74,7 @@ Aim for HIT's 2023 targets: position error under 10 cm, yaw error under 0.2 rad,
 6. [Lucifer sentry navigation: Mid-360, GTSAM, MINCO and OSQP MPC](https://github.com/colacondition/Lucifer_nav), 2026
 7. [ROS 2 sentry navigation workspace with JPS and MINCO planning, sim and real robot](https://github.com/xiaoqi371317/rm2026), 2026
 8. [NYU Shanghai radar station: Mid-360 LiDAR and camera fusion in ROS 2](https://github.com/AlanZhu2006/LIDAR_Station), NYU Robotics (NYU Shanghai), 2026
-9. [SCURM 2025 sentry navigation stack with FAST-LIO2 relocalization](https://github.com/PolarisXQ/SCURM_SentryNavigation), SCURM Huoguo (Sichuan University), 2025
+9. [SCURM 2025 sentry navigation stack with FAST-LIO2 relocalization](https://github.com/PolarisXQ/SCURM_SentryNavigation), Hot Pot (Sichuan University), 2025
 10. [pcd2pgm: convert PCD point clouds to 2D grid maps for navigation](https://github.com/LihanChen2004/pcd2pgm), Polar Bear (Shenzhen MSU-BIT University), 2026
 11. [RM2027 sentry and infantry navigation workspace (ROS 2 Humble, Nav2)](https://github.com/LC-RoboMaster/LCRM_Navigation), Lichuang / LCRM (Hubei University of Technology), 2027
 12. [HERO RM2026 sentry: technical report, navigation code and CAD](https://bbs.robomaster.com/article/1942944), HERO (Harbin Institute of Technology, Weihai), 2026
@@ -82,9 +82,9 @@ Aim for HIT's 2023 targets: position error under 10 cm, yaw error under 0.2 rad,
 14. [China University of Petroleum RoboPioneers Swerve Sentry Navigation Document (RM2026)](../translations/autonomy/sentry-navigation/upc-swerve-sentry-navigation-2026/upc-swerve-sentry-navigation-2026.pdf), RoboPioneers, 2026
 15. [Sentry navigation in Gazebo and on real robots (PnX fork of PB_RMSimulation)](https://github.com/PnX-HKUSTGZ/sentry-navigation), PnX (HKUST Guangzhou), 2026
 16. [HIT Weihai 2026 sentry: LiDAR-inertial localization and algorithms](https://bbs.robomaster.com/wiki/36827278/1647281), HERO (Harbin Institute of Technology, Weihai), 2026
-17. [Qingdao University 2025 sentry navigation and perception stack (ROS 2)](https://github.com/QDU-VRobot/rm_navigation), Weilai (Qingdao University), 2025
+17. [Qingdao University 2025 sentry navigation and perception stack (ROS 2)](https://github.com/QDU-VRobot/rm_navigation), WEILAI (Qingdao University), 2025
 18. [TARS Go 2026 sentry design options: swerve, omni-wheel or mecanum chassis](https://bbs.robomaster.com/wiki/28979283/1297175), TARS Go (Jilin University), 2026
-19. [Sentry behavior-tree pursuit and algorithm design (NEUQ, RM2025)](https://bbs.robomaster.com/wiki/8552994/648413), Zhenglong Lingcang (Northeastern University at Qinhuangdao), 2025
+19. [Sentry behavior-tree pursuit and algorithm design (NEUQ, RM2025)](https://bbs.robomaster.com/wiki/8552994/648413), Mosasaurus (Northeastern University at Qinhuangdao), 2025
 20. [Small Point-LIO: faster Point-LIO lidar-inertial odometry for ROS 2](https://github.com/Yancey2023/small_point_lio), 2026
 21. [Point-LIO odometry with wheel speed fusion for a sentry](https://bbs.robomaster.com/wiki/8562105/566833), RoboWalker (University of Science and Technology of China), 2025
 22. [Batch-LIWO: High-Bandwidth Lidar-Inertial-Wheel Odometry Thesis (USTC RoboWalker, 2025)](https://bbs.robomaster.com/article/803727), 2025
@@ -96,7 +96,7 @@ Aim for HIT's 2023 targets: position error under 10 cm, yaw error under 0.2 rad,
 28. [Sichuan University SCURM: Sentry Navigation Technical Solution (2025)](https://github.com/PolarisXQ/SCURM_SentryNavigation), 2025
 29. [Harbin Institute of Technology I Hiter RMUC 2023 Sentry Technical Report](https://bbs.robomaster.com/article/9461), 2023
 30. [PnX RM2027 sentry navigation stack on Nav2 and Point-LIO](https://github.com/PnX-HKUSTGZ/sentry_navgation_RM27), PnX (Hong Kong University of Science and Technology, Guangzhou), 2027
-31. [WDR 2026 sentry design choices: chassis comparison and dual-yaw gimbal](https://bbs.robomaster.com/wiki/22675807/972948), WDR (Hefei University of Technology, Xuancheng), 2026
+31. [WDR 2026 sentry design choices: chassis comparison and dual-yaw gimbal](https://bbs.robomaster.com/wiki/22675807/972948), Wandering (Hefei University of Technology, Xuancheng), 2026
 32. [GUGANAV: RM2027 sentry navigation workspace on ROS 2 Humble](https://github.com/LemperorD/guganav), Transistor (Beihang University), 2027
 
 </details>

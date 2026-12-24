@@ -12,7 +12,7 @@
 - **Sentry only:** a Livox Mid-360, or the newer Mid-360S if you cannot get one. Order early in the season to leave time for testing<sup>[3](https://bbs.robomaster.com/article/43608) [4](https://bbs.robomaster.com/article/9423)</sup>.
 - **Budget clue:** in 2023, PIONEER (South China Normal) reported 3,100 yuan for a NUC and 1,500 yuan for a sentry LiDAR<sup>[5](https://bbs.robomaster.com/article/9558)</sup>.
 
-**2027 rules:** the computer must be a general-market product. It must also either cost at most 8000 RMB, or stay within 160 TOPS (AI speed rating) and 25 GHz summed base clock<sup>[6](https://bbs.robomaster.com/article/1969149)</sup>. Windows and macOS are banned on robots, so use Linux<sup>[6](https://bbs.robomaster.com/article/1969149)</sup>. Check the current manual before buying.
+**2027 rules:** the computer must be a general-market product. It must also either cost at most 8000 RMB, or stay within 160 TOPS (AI speed rating) and 25 GHz summed base clock<sup>[6](https://bbs.robomaster.com/wiki/20204847/1969149)</sup>. Windows and macOS are banned on robots, so use Linux<sup>[6](https://bbs.robomaster.com/wiki/20204847/1969149)</sup>. Check the current manual before buying.
 
 ## Pick another computer only for a clear reason
 
@@ -22,7 +22,7 @@
 | Jetson Orin NX | You need CSI (ribbon cable) cameras<sup>[9](https://bbs.robomaster.com/wiki/36827278/1647279)</sup> | SuperPower: CPU too weak for navigation plus auto-aim<sup>[10](https://bbs.robomaster.com/wiki/79476243/2198835)</sup> | Laptop code, CUDA and camera drivers need separate checks<sup>[11](../translations/vision/tutorials/aurora-ujs-rmcv-vision-textbook-2026/aurora-ujs-rmcv-vision-textbook-2026.pdf)</sup> |
 | Jetson Orin Nano | Space is very tight | Smallest and lightest of one team's four types<sup>[12](https://github.com/hhhhhhhmer/sp_vision_25_rbclone)</sup> | Same software checks as Orin NX<sup>[11](../translations/vision/tutorials/aurora-ujs-rmcv-vision-textbook-2026/aurora-ujs-rmcv-vision-textbook-2026.pdf)</sup> |
 | RK3588-class board | You build a small drone | Orange Pi CM5: 12 g<sup>[13](https://bbs.robomaster.com/wiki/103325896/2017390)</sup> | The weaker RK3566 was judged too slow for camera-based positioning<sup>[14](https://bbs.robomaster.com/wiki/79476243/2198823)</sup> |
-| Self-built AX650 board | You have electronics experience | About 60 g; team claims over 300 fps<sup>[15](https://bbs.robomaster.com/article/1883967)</sup> | Ask if it meets the 2027 market-product rule<sup>[6](https://bbs.robomaster.com/article/1969149)</sup> |
+| Self-built AX650 board | You have electronics experience | About 60 g; team claims over 300 fps<sup>[15](https://bbs.robomaster.com/article/1883967)</sup> | Ask if it meets the 2027 market-product rule<sup>[6](https://bbs.robomaster.com/wiki/20204847/1969149)</sup> |
 | Intel N4100, Jetson Nano, TX2 | Avoid | N4100: 10-12 fps neural detection<sup>[16](https://github.com/pym96/MA_training)</sup> | Hunan University advises against Nano and TX2<sup>[16](https://github.com/pym96/MA_training)</sup> |
 
 - **One or two PCs in the sentry?** One is simpler: VGD (Chang'an) selected a single Ultra 5 255H PC for 2027<sup>[17](https://bbs.robomaster.com/wiki/79795306/1995016)</sup>. Two keep one function alive if a computer fails, as IRobot (Xidian) planned for 2024<sup>[18](https://bbs.robomaster.com/article/9577)</sup>.
@@ -84,7 +84,7 @@
 3. [Taiyuan University of Technology TRoMaC Team Cost Report (RMUC 2024)](https://bbs.robomaster.com/article/43608), 2024
 4. [China University of Petroleum (East China) RPS Team Season Summary (2023)](https://bbs.robomaster.com/article/9423), 2023
 5. [South China Normal University PIONEER RMUC 2024 Season Plan](https://bbs.robomaster.com/article/9558), 2023
-6. [RoboMaster 2027 University Series Robot Building Specifications V1.0.0 (October 2026)](https://bbs.robomaster.com/article/1969149), 2026
+6. [RoboMaster 2027 University Series Robot Building Specifications V1.0.0 (October 2026)](https://bbs.robomaster.com/wiki/20204847/1969149), 2026
 7. [PolarBear 2025 sentry navigation stack with Gazebo simulation (ROS 2, Nav2)](https://bbs.robomaster.com/wiki/4577/714072), PolarBear (Shenzhen MSU-BIT University), 2025
 8. [Storm RM2026 hero: mecanum chassis and six-friction-wheel shooter](https://bbs.robomaster.com/wiki/36418838/1665541), Storm (University of Emergency Management), 2026
 9. [HIT Weihai 2026 sentry: friction wheel gap and hardness test data](https://bbs.robomaster.com/wiki/36827278/1647279), HERO (Harbin Institute of Technology, Weihai), 2026
@@ -98,13 +98,13 @@
 17. [Shape-changing sentry design for RMUC 2027](https://bbs.robomaster.com/wiki/79795306/1995016), VGD (Chang'an University), 2027
 18. [Xidian University IRobot Season Plan (RMUC 2024)](https://bbs.robomaster.com/article/9577), 2023
 19. [Tianjin University Beiyang Jijia RMUC 2024 Season Plan](https://bbs.robomaster.com/article/9562), 2023
-20. [Sentry power layout and TL431 supercapacitor balancing board](https://bbs.robomaster.com/wiki/8563640/567210), Xingchen (Beijing Information Science and Technology University), 2025
+20. [Sentry power layout and TL431 supercapacitor balancing board](https://bbs.robomaster.com/wiki/8563640/567210), Astra (Beijing Information Science and Technology University), 2025
 21. [Tunnel-crossing sentry design for RMUC 2027: folding head, control and vision](https://bbs.robomaster.com/wiki/78938361/2012706), PHOENIX (Hangzhou Dianzi University), 2027
 22. [USTC RoboWalker Sentry Navigation Technical Report (RM2025)](https://bbs.robomaster.com/article/803727), 2025
 23. [RM2027 tunnel-capable infantry design: omni vs steering-wheel chassis](https://bbs.robomaster.com/wiki/78919082/1974226), TARS Go (Jilin University), 2027
 24. [Custom client for hero lob shots: 24 fps video in 560 bytes a frame](https://bbs.robomaster.com/article/1884179), 3SE (Southeast University), 2026
 25. [Batch-LIWO: High-Bandwidth Lidar-Inertial-Wheel Odometry Thesis (USTC RoboWalker, 2025)](https://bbs.robomaster.com/article/803727), 2025
-26. [Dual-yaw folding sentry design for RMUC 2027](https://bbs.robomaster.com/wiki/104157318/2166014), Chengfeng (Jiangxi University of Science and Technology), 2027
+26. [Dual-yaw folding sentry design for RMUC 2027](https://bbs.robomaster.com/wiki/104157318/2166014), ride the wind (Jiangxi University of Science and Technology), 2027
 27. [Sentry design options for 2027: swerve, half-swerve or omni](https://bbs.robomaster.com/wiki/87269098/1995948), COD (University of Science and Technology Liaoning), 2027
 28. [Odin1 sensor guard and MID-360 point cloud fusion for sentry](https://bbs.robomaster.com/article/1939247), RobotPilots (Shenzhen University), 2026
 29. [Engineer robot vision: Tech Core pose from keypoints and PnP, or point clouds](https://bbs.robomaster.com/article/1940784), DreamChaser (Beijing Institute of Technology), 2026

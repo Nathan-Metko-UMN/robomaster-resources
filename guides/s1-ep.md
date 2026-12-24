@@ -18,7 +18,7 @@
 ## Set up an EP in six steps
 
 1. Install Python 3.8. SDK 0.1.1.68 was verified on 64-bit Windows with Python 3.8.9<sup>[10](https://github.com/faajmid/DJI-RoboMaster-AI-Rust-Inspection)</sup>.
-2. If you need newer Python, try the fork `robomaster-sdk-modern` or `tiry/RoboMaster-SDK` (3.10+)<sup>[11](https://github.com/danizvoyager/Trajectory-Tracking-Control-of-Differential-Drive-Mobile-Robot) [12](https://github.com/tiry/RoboMaster-Playground)</sup>.
+2. If you need newer Python, choose the fork by version: [`robomaster-sdk-modern`](https://github.com/MrDaviesKellett/RoboMaster-SDK) for 3.14 and newer, or [`tiry/RoboMaster-SDK`](https://github.com/tiry/RoboMaster-SDK) for 3.9 to 3.12<sup>[11](https://github.com/danizvoyager/Trajectory-Tracking-Control-of-Differential-Drive-Mobile-Robot) [12](https://github.com/tiry/RoboMaster-Playground)</sup>.
 3. Download everything before you join the robot's own Wi-Fi, which has no internet<sup>[5](https://github.com/PierreOlivier-28/robomaster-projet_EP)</sup>.
 4. To use a Raspberry Pi 5, run a USB data cable to the intelligent controller's Micro-USB port. Set `conn_type` to `rndis` (network over USB) and ping 192.168.42.2<sup>[13](https://github.com/srigan-s/SchemParserBotHTN2026)</sup>.
 5. If you use ROS, flip the signs of y and yaw (turning) in both commands and position data. The SDK counts right and clockwise as positive<sup>[14](https://github.com/UEM-Embodied-AI-Lab/EP_navigation_Ros1)</sup>.

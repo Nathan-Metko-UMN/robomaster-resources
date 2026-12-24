@@ -12,7 +12,7 @@ A longer lens sees farther but covers a narrower view. If you buy another camera
 |---|---|---|---|
 | 5 mm | Close fights | HERO (HIT Weihai), 2027<sup>[6](https://bbs.robomaster.com/wiki/86243714/1988277)</sup>; RoboWalker (USTC) claims 0.4-10 m<sup>[7](https://bbs.robomaster.com/wiki/19000946/780418)</sup> | Fewer pixels on far targets |
 | 6 mm | First build, standard robots | COD (USTL), 2027<sup>[2](https://bbs.robomaster.com/wiki/87269098/1999512)</sup>; view about 45 x 35 degrees<sup>[3](https://github.com/Gungnir-01/YC_vision)</sup> | HERO's one-camera sentry often missed targets while scanning<sup>[8](https://bbs.robomaster.com/wiki/29222608/1315461)</sup> |
-| 8 mm | Sentry (autonomous robot), longer range | HERO, 2027<sup>[9](https://bbs.robomaster.com/wiki/86243714/1988347)</sup>; T-UP (Shenyang Aerospace), 2022: 0-7 m<sup>[10](https://github.com/tup-robomaster/TUP-InfantryVision-2022)</sup> | Poor view of the distant base<sup>[11](https://bbs.robomaster.com/article/1936344)</sup> |
+| 8 mm | Sentry (autonomous robot), longer range | HERO, 2027<sup>[9](https://bbs.robomaster.com/wiki/86243714/1988347)</sup>; TUP (Shenyang Aerospace), 2022: 0-7 m<sup>[10](https://github.com/tup-robomaster/TUP-InfantryVision-2022)</sup> | Poor view of the distant base<sup>[11](https://bbs.robomaster.com/article/1936344)</sup> |
 | 12 mm | Power rune (rotating target) | FYT (Central South) uses 8 or 12 mm<sup>[12](https://github.com/CSU-FYT-Vision/Vision-Tutorial)</sup> | WDR (HFUT Xuancheng) planned 8 mm for 2026 to keep close targets in view<sup>[13](https://bbs.robomaster.com/wiki/22675807/972948)</sup> |
 | 25 mm | Hero (large-ball robot) at range | TRoMaC (Taiyuan), 2024: clear armor plates at 3-11 m<sup>[14](https://bbs.robomaster.com/wiki/469355/43605)</sup> | Narrow view |
 | 35 mm or more | Video for hero lob shots | The Great Lakes, 2026: 60 fps, 10 ms or more<sup>[15](../translations/embedded/referee-ui/great-lakes-hero-video-link-2026/great-lakes-hero-video-link-2026.pdf)</sup> | Not auto-aim settings |
@@ -73,17 +73,17 @@ Get one camera working before adding a second for another range, as QiDian (Zhon
 7. [Sentry chassis control with two swerve and two omni wheels](https://bbs.robomaster.com/wiki/19000946/780418), RoboWalker (University of Science and Technology of China), 2025
 8. [HERO 2026 sentry development plan: LiDAR and wheel odometry localization](https://bbs.robomaster.com/wiki/29222608/1315461), HERO (Harbin Institute of Technology, Weihai), 2026
 9. [HERO 2027 tunnel-passing sentry technical design](https://bbs.robomaster.com/wiki/86243714/1988347), HERO (Harbin Institute of Technology, Weihai), 2027
-10. [T-UP 2022 infantry vision: auto-aim, anti-spin and power rune](https://github.com/tup-robomaster/TUP-InfantryVision-2022), T-UP (Shenyang Aerospace University), 2022
+10. [T-UP 2022 infantry vision: auto-aim, anti-spin and power rune](https://github.com/tup-robomaster/TUP-InfantryVision-2022), TUP (Shenyang Aerospace University), 2022
 11. [Aurora RM2026 hero custom client with dual video feeds](https://bbs.robomaster.com/article/1936344), Aurora (Jiangsu University), 2026
 12. [CSU FYT Vision Training 7: Computer Vision for RoboMaster (2024 season)](https://github.com/CSU-FYT-Vision/Vision-Tutorial), 2023
-13. [WDR 2026 sentry design choices: chassis comparison and dual-yaw gimbal](https://bbs.robomaster.com/wiki/22675807/972948), WDR (Hefei University of Technology, Xuancheng), 2026
+13. [WDR 2026 sentry design choices: chassis comparison and dual-yaw gimbal](https://bbs.robomaster.com/wiki/22675807/972948), Wandering (Hefei University of Technology, Xuancheng), 2026
 14. [TRoMaC RM2024 hero design chapter: shooter, feed, gimbal and chassis](https://bbs.robomaster.com/wiki/469355/43605), TRoMaC (Taiyuan University of Technology), 2024
 15. [RM2026 Hero Deployment Mode Video Link (The Great Lakes)](../translations/embedded/referee-ui/great-lakes-hero-video-link-2026/great-lakes-hero-video-link-2026.pdf), The Great Lakes, 2026
 16. [RM2026 QD_Vision auto-aim with a tuning guide and knowledge base](https://bbs.robomaster.com/article/1938357), QiDian (Zhongkai University of Agriculture and Engineering), 2026
 17. [Classical OpenCV armor plate detector with measured thresholds and pose solving](https://github.com/3TDOVE/week5), 2026
 18. [Hikvision industrial camera driver for ROS 2 Humble](https://github.com/Finlenco/XJTU-RMV-Task04), 2025
 19. [Vernier: auto-aim without YOLO or ROS for Jetson NX and Intel NUC](https://github.com/Zerius486/vernier), 2026
-20. [RM2026 hero auto-aim: classic vision plus YOLO with yaw refinement](https://bbs.robomaster.com/wiki/49406239/1942860), RPS (China University of Petroleum, East China), 2026
+20. [RM2026 hero auto-aim: classic vision plus YOLO with yaw refinement](https://bbs.robomaster.com/wiki/49406239/1942860), RoboPioneers (China University of Petroleum, East China), 2026
 21. [2018 warm-up match review and regional preparation advice](https://bbs.robomaster.com/article/4470), 2018
 22. [Multithreaded YOLO pipeline for auto-aim](https://bbs.robomaster.com/wiki/9302731/643710), SuperPower (Tongji University), 2025
 23. [Python and C++ wrapper for Hikrobot industrial cameras](https://github.com/not-Coo/hikrobot_mvs_ws), Nova-Tech (Linyi University), 2027

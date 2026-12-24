@@ -2,7 +2,7 @@
 
 [Home](../README.md) › [Guides](README.md)
 
-**In short:** In RMUA 2026, the latest AI Challenge covered here, you submit a program that flies a simulated drone; you do not build a robot<sup>[1](https://bbs.robomaster.com/article/809873)</sup>. Teams rank by gates passed in order, then by time, and hitting any rigid object ends the run<sup>[1](https://bbs.robomaster.com/article/809873)</sup>. Start with a planner (chooses the path) plus a controller (follows it), because you can test each part alone. First goal: a slow, clean flight through segment 1, the minimum for awards<sup>[2](https://bbs.robomaster.com/article/809873)</sup>.
+**In short:** In RMUA 2026, the latest AI Challenge covered here, you submit a program that flies a simulated drone; you do not build a robot<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup>. Teams rank by gates passed in order, then by time, and hitting any rigid object ends the run<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup>. Start with a planner (chooses the path) plus a controller (follows it), because you can test each part alone. First goal: a slow, clean flight through segment 1, the minimum for awards<sup>[2](https://bbs.robomaster.com/wiki/20204847/809873)</sup>.
 
 ## What to do, in order
 
@@ -11,10 +11,10 @@ The steps follow the 2026 rules. Check the current manual first, because the tas
 1. **Install the official simulator.** It was tested on Ubuntu 20.04, ROS Noetic (software that passes data between programs) and an RTX 3090 Ti<sup>[3](https://github.com/RoboMaster/IntelligentUAVChampionshipSimulator)</sup>.
 2. **Submit a minimal Docker image early.** This is your program packed with everything it needs. It must start by itself, keep running and open no windows<sup>[4](https://github.com/HNUYueLuRM/RMUA-livo-ego) [5](https://github.com/RoboMaster/IntelligentUAVChampionshipBase)</sup>.
 3. **Write velocity control.** The sample code has none, so build it with the simulator's `VelCmd` message files<sup>[6](https://github.com/cliche71/rmua2026)</sup>.
-4. **Pass segment 1, then segment 3.** Segment 3 earned RMB 2,000 before tax in 2026<sup>[2](https://bbs.robomaster.com/article/809873)</sup>.
-5. **Add flight without GPS.** Factory sections have no GPS signal<sup>[1](https://bbs.robomaster.com/article/809873)</sup>.
-6. **Add gauge reading.** In the factory, find the one device of 20 with three red lights and report its value, 0 to 50<sup>[1](https://bbs.robomaster.com/article/809873)</sup>.
-7. **Cut time last.** Gates rank before time<sup>[1](https://bbs.robomaster.com/article/809873)</sup>.
+4. **Pass segment 1, then segment 3.** Segment 3 earned RMB 2,000 before tax in 2026<sup>[2](https://bbs.robomaster.com/wiki/20204847/809873)</sup>.
+5. **Add flight without GPS.** Factory sections have no GPS signal<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup>.
+6. **Add gauge reading.** In the factory, find the one device of 20 with three red lights and report its value, 0 to 50<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup>.
+7. **Cut time last.** Gates rank before time<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup>.
 
 ## Which code to study first
 
@@ -27,14 +27,14 @@ We found no measured comparison of the two.
 
 | Item | Value |
 |---|---|
-| Time per segment, 1 to 6 | 180, 180, 180, 200, 220, 200 s<sup>[1](https://bbs.robomaster.com/article/809873)</sup> |
-| Start | Leave the start zone within 30 s<sup>[1](https://bbs.robomaster.com/article/809873)</sup> |
-| Leaving the road | Over 2 s total in the force field outside it fails the run<sup>[1](https://bbs.robomaster.com/article/809873)</sup> |
-| GPS | 10 Hz; errors up to 0.1 m and 0.2 rad<sup>[1](https://bbs.robomaster.com/article/809873)</sup> |
-| Stereo cameras (measure depth) | Front and rear, 960x720, 20 Hz<sup>[1](https://bbs.robomaster.com/article/809873)</sup> |
-| Other sensors | LiDAR (laser scanner) 10 Hz, 30 m; IMU (motion sensor) 100 Hz<sup>[1](https://bbs.robomaster.com/article/809873)</sup> |
-| Commands | Motor or velocity, up to 100 Hz<sup>[1](https://bbs.robomaster.com/article/809873)</sup> |
-| Submission | Image under 15 GB, ten per day<sup>[1](https://bbs.robomaster.com/article/809873)</sup> |
+| Time per segment, 1 to 6 | 180, 180, 180, 200, 220, 200 s<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup> |
+| Start | Leave the start zone within 30 s<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup> |
+| Leaving the road | Over 2 s total in the force field outside it fails the run<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup> |
+| GPS | 10 Hz; errors up to 0.1 m and 0.2 rad<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup> |
+| Stereo cameras (measure depth) | Front and rear, 960x720, 20 Hz<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup> |
+| Other sensors | LiDAR (laser scanner) 10 Hz, 30 m; IMU (motion sensor) 100 Hz<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup> |
+| Commands | Motor or velocity, up to 100 Hz<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup> |
+| Submission | Image under 15 GB, ten per day<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup> |
 
 ## How to test and fix common failures
 
@@ -43,10 +43,10 @@ Change the random seed, the number passed to the start script, to get a differen
 - **Crashes end every debug run:** set `IgnoreAllHitCollision` and `IgnoreOverTime` to true in `GameConfig.json`<sup>[3](https://github.com/RoboMaster/IntelligentUAVChampionshipSimulator)</sup>. Set both back to false before you judge a run.
 - **Image cannot connect:** remove `ROS_IP` and `ROS_MASTER_URI` from its startup files<sup>[5](https://github.com/RoboMaster/IntelligentUAVChampionshipBase)</sup>.
 - **Works only at home:** use only the topics (ROS data streams) named in the manual; the server opens no others<sup>[5](https://github.com/RoboMaster/IntelligentUAVChampionshipBase)</sup>.
-- **Commands ignored:** send only motor or only velocity commands. The first type received is fixed for the match<sup>[1](https://bbs.robomaster.com/article/809873)</sup>.
+- **Commands ignored:** send only motor or only velocity commands. The first type received is fixed for the match<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup>.
 - **Drone flips under motor control:** check the motor order: 0 front right, 1 rear left, 2 front left, 3 rear right<sup>[6](https://github.com/cliche71/rmua2026)</sup>.
 - **Timing drifts:** use IMU timestamps, because simulator and computer clocks differ<sup>[3](https://github.com/RoboMaster/IntelligentUAVChampionshipSimulator)</sup>.
-- **Gauge report fails:** a wrong reading ends the run<sup>[1](https://bbs.robomaster.com/article/809873)</sup>. The rules name a ROS topic but the simulator guide names a service (request and reply), so confirm which applies<sup>[1](https://bbs.robomaster.com/article/809873) [3](https://github.com/RoboMaster/IntelligentUAVChampionshipSimulator)</sup>.
+- **Gauge report fails:** a wrong reading ends the run<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873)</sup>. The rules name a ROS topic but the simulator guide names a service (request and reply), so confirm which applies<sup>[1](https://bbs.robomaster.com/wiki/20204847/809873) [3](https://github.com/RoboMaster/IntelligentUAVChampionshipSimulator)</sup>.
 
 ## Older events: do not mix up their advice
 
@@ -58,7 +58,7 @@ Change the random seed, the number passed to the start script, to get a differen
 
 ## Read next
 
-- **[RMUA 2026 University AI Challenge Competition Rules V1.0.0](https://bbs.robomaster.com/article/809873)**: Read first: full RMUA 2026 rules with course, sensors, scoring, failure conditions and submission limits.
+- **[RMUA 2026 University AI Challenge Competition Rules V1.0.0](https://bbs.robomaster.com/wiki/20204847/809873)**: Read first: full RMUA 2026 rules with course, sensors, scoring, failure conditions and submission limits.
 - **[Official RMUA 2026 autonomous drone racing simulator](https://github.com/RoboMaster/IntelligentUAVChampionshipSimulator)**: Official 2026 simulator for step 1: setup, topics, drone parameters and debugging settings.
 - **[Official starter kit for the RMUA autonomous drone racing contest](https://github.com/RoboMaster/IntelligentUAVChampionshipBase)**: Official starter kit for step 2: sample code and the steps to build and export a submission image.
 - **[Autonomous drone racing stack for RMUA 2025 and 2026](https://github.com/BIT-Fly-me2the-Moon/IntelligentUAVChampionship2025_FLM)**: Racing code with a controller, planner and state machine to study as a first architecture.
@@ -67,8 +67,8 @@ Change the random seed, the number passed to the start script, to get a differen
 
 <details><summary>Sources (14)</summary>
 
-1. [RMUA 2026 University AI Challenge Competition Rules V1.0.0](https://bbs.robomaster.com/article/809873), 2025
-2. [RMUA 2026 University AI Challenge Participant Manual V1.0.0](https://bbs.robomaster.com/article/809873), 2025
+1. [RMUA 2026 University AI Challenge Competition Rules V1.0.0](https://bbs.robomaster.com/wiki/20204847/809873), 2025
+2. [RMUA 2026 University AI Challenge Participant Manual V1.0.0](https://bbs.robomaster.com/wiki/20204847/809873), 2025
 3. [Official RMUA 2026 autonomous drone racing simulator](https://github.com/RoboMaster/IntelligentUAVChampionshipSimulator), 2026
 4. [RMUA 2026 drone simulator in Docker, with setup guide](https://github.com/HNUYueLuRM/RMUA-livo-ego), YueLu (Hunan University), 2026
 5. [Official starter kit for the RMUA autonomous drone racing contest](https://github.com/RoboMaster/IntelligentUAVChampionshipBase), RoboMaster (official), 2026

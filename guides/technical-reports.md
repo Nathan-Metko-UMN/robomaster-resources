@@ -10,19 +10,19 @@ RMUC is the full championship and RMUL is the smaller league. Grades run from S 
 
 | Stage | Hand in | To pass |
 |---|---|---|
-| RMUC 2027 season plan | Forum report, Excel schedule, Excel budget<sup>[6](https://bbs.robomaster.com/article/1969149)</sup> | Grade C, one try<sup>[6](https://bbs.robomaster.com/article/1969149)</sup> |
-| RMUC 2026 mid-term | Updated schedule, project analysis<sup>[7](https://bbs.robomaster.com/article/809871)</sup> | Grade C, one try<sup>[7](https://bbs.robomaster.com/article/809871)</sup> |
-| RMUC 2027 finished-robot ("complete-form") review | Video, technical proposal, project analysis, cost report, expense ledger, parts lists<sup>[6](https://bbs.robomaster.com/article/1969149)</sup> | Documents at C, then top 96 by video score<sup>[6](https://bbs.robomaster.com/article/1969149)</sup> |
-| RMUC 2026 season summary | Forum report<sup>[7](https://bbs.robomaster.com/article/809871)</sup> | Grade C, one try<sup>[7](https://bbs.robomaster.com/article/809871)</sup> |
-| RMUL 2027 robot review | Video of every robot, plus a group photo<sup>[8](https://bbs.robomaster.com/article/1969150)</sup> | Top 288 by score, one try<sup>[8](https://bbs.robomaster.com/article/1969150)</sup> |
+| RMUC 2027 season plan | Forum report, Excel schedule, Excel budget<sup>[6](https://bbs.robomaster.com/wiki/20204847/1969149)</sup> | Grade C, one try<sup>[6](https://bbs.robomaster.com/wiki/20204847/1969149)</sup> |
+| RMUC 2026 mid-term | Updated schedule, project analysis<sup>[7](https://bbs.robomaster.com/wiki/20204847/809871)</sup> | Grade C, one try<sup>[7](https://bbs.robomaster.com/wiki/20204847/809871)</sup> |
+| RMUC 2027 finished-robot ("complete-form") review | Video, technical proposal, project analysis, cost report, expense ledger, parts lists<sup>[6](https://bbs.robomaster.com/wiki/20204847/1969149)</sup> | Documents at C, then top 96 by video score<sup>[6](https://bbs.robomaster.com/wiki/20204847/1969149)</sup> |
+| RMUC 2026 season summary | Forum report<sup>[7](https://bbs.robomaster.com/wiki/20204847/809871)</sup> | Grade C, one try<sup>[7](https://bbs.robomaster.com/wiki/20204847/809871)</sup> |
+| RMUL 2027 robot review | Video of every robot, plus a group photo<sup>[8](https://bbs.robomaster.com/wiki/20204847/1969150)</sup> | Top 288 by score, one try<sup>[8](https://bbs.robomaster.com/wiki/20204847/1969150)</sup> |
 
 - **Finish before the window opens.** The RMUC 2027 plan window lasted only 24 hours<sup>[3](https://bbs.robomaster.com/wiki/20204847/1970971)</sup>.
 - **Overseas teams:** For that plan, you translate the forum template yourself and email a PDF<sup>[3](https://bbs.robomaster.com/wiki/20204847/1970971)</sup>.
 
 ## How to write the documents, step by step
 
-1. Summarize the rule changes and what each means for your choices and budget<sup>[9](https://bbs.robomaster.com/article/9292)</sup>.
-2. Give each need a target, people and time. The organizers' 2023 example is a hero (42 mm robot) speed of 2 m/s, two members, one month<sup>[9](https://bbs.robomaster.com/article/9292)</sup>.
+1. Summarize the rule changes and what each means for your choices and budget<sup>[9](https://bbs.robomaster.com/wiki/697214/9292)</sup>.
+2. Give each need a target, people and time. The organizers' 2023 example is a hero (42 mm robot) speed of 2 m/s, two members, one month<sup>[9](https://bbs.robomaster.com/wiki/697214/9292)</sup>.
 3. For each subsystem, list the solution, what you already have, what is unproven, and a fallback with its cost. WMJ (Northwestern Polytechnical) uses this layout<sup>[10](https://bbs.robomaster.com/wiki/78896461/2005762)</sup>.
 4. Explain why you chose the final design and how you verified it<sup>[1](https://bbs.robomaster.com/article/1970332)</sup>.
 5. For each test, state the environment, method, metrics and results<sup>[1](https://bbs.robomaster.com/article/1970332)</sup>.
@@ -35,7 +35,7 @@ RMUC is the full championship and RMUL is the smaller league. Grades run from S 
 - **Project analysis (2026):** A needs root causes for gaps against the season plan and a clear, feasible new plan<sup>[5](https://bbs.robomaster.com/wiki/20204847/839183)</sup>.
 - **Cost report (2026):** Show budget, spending and remaining plans, and explain over- or underspending<sup>[5](https://bbs.robomaster.com/wiki/20204847/839183)</sup>.
 
-Grades can also change your starting gold, the in-match currency. QiDian (Zhongkai) reported 75 extra coins for a 2026 drone document, while IRobot (Xidian) started 75 down after a poor 2023 report<sup>[11](https://bbs.robomaster.com/article/1889187) [12](https://bbs.robomaster.com/article/9577)</sup>. The 2026 rule covers mainland teams, so overseas teams should ask whether it applies<sup>[7](https://bbs.robomaster.com/article/809871)</sup>.
+Grades can also change your starting gold, the in-match currency. QiDian (Zhongkai) reported 75 extra coins for a 2026 drone document, while IRobot (Xidian) started 75 down after a poor 2023 report<sup>[11](https://bbs.robomaster.com/article/1889187) [12](https://bbs.robomaster.com/article/9577)</sup>. The 2026 rule covers mainland teams, so overseas teams should ask whether it applies<sup>[7](https://bbs.robomaster.com/wiki/20204847/809871)</sup>.
 
 ## Common mistakes and fixes
 
@@ -50,12 +50,12 @@ Grades can also change your starting gold, the in-match currency. QiDian (Zhongk
 ## Checklist for the review video
 
 - Assign roles, rehearse, and have leads check the footage<sup>[16](https://bbs.robomaster.com/article/1667244)</sup>.
-- Film required items first and risky ones, such as ramp jumps, last<sup>[17](https://bbs.robomaster.com/article/567283)</sup>.
+- Film required items first and risky ones, such as ramp jumps, last<sup>[17](https://bbs.robomaster.com/wiki/8563833/567283)</sup>.
 - Check build rules twice. In RMUL 2027, one missing mandatory item zeroes that robot's function demos<sup>[4](https://bbs.robomaster.com/wiki/20204847/1970940)</sup>.
 - Show a measurement for every numeric requirement, in one uncut take (RMUL 2027)<sup>[18](https://bbs.robomaster.com/wiki/105883057/2290260)</sup>.
 - Prove hits with carbon paper or the target's health loss (RMUL 2027 heavy robot)<sup>[19](https://bbs.robomaster.com/wiki/105883057/2290279)</sup>.
 - Keep the official armor (hit sensor plate) images or backdrop in shot. Without them, an RMUC 2026 item earned at most 50%<sup>[20](https://bbs.robomaster.com/wiki/20204847/812045?source=7)</sup>.
-- Record above 720P, with captions explaining each step (2027)<sup>[6](https://bbs.robomaster.com/article/1969149) [8](https://bbs.robomaster.com/article/1969150)</sup>.
+- Record above 720P, with captions explaining each step (2027)<sup>[6](https://bbs.robomaster.com/wiki/20204847/1969149) [8](https://bbs.robomaster.com/wiki/20204847/1969150)</sup>.
 
 ## Read next
 
@@ -73,10 +73,10 @@ Grades can also change your starting gold, the in-match currency. QiDian (Zhongk
 3. [RMUC 2027 season plan submission rules and grading rubric](https://bbs.robomaster.com/wiki/20204847/1970971), 2027
 4. [RMUL 2027 final robot assessment: required demo videos and scoring](https://bbs.robomaster.com/wiki/20204847/1970940), 2027
 5. [RMUC 2026 document grading criteria: mid-term, final and season summary](https://bbs.robomaster.com/wiki/20204847/839183), 2026
-6. [RMUC 2027 Participant Manual V1.1.0 (December 2026)](https://bbs.robomaster.com/article/1969149), 2026
-7. [RMUC 2026 Participant Manual V1.1.0: Team Roles, Schedule and Awards (25 Dec 2025)](https://bbs.robomaster.com/article/809871), 2025
-8. [RMUL 2027 Participant Manual V1.1.0 (December 2026)](https://bbs.robomaster.com/article/1969150), 2026
-9. [RMU 2023 course salon 06: the technical review system explained](https://bbs.robomaster.com/article/9292), 2023
+6. [RMUC 2027 Participant Manual V1.1.0 (December 2026)](https://bbs.robomaster.com/wiki/20204847/1969149), 2026
+7. [RMUC 2026 Participant Manual V1.1.0: Team Roles, Schedule and Awards (25 Dec 2025)](https://bbs.robomaster.com/wiki/20204847/809871), 2025
+8. [RMUL 2027 Participant Manual V1.1.0 (December 2026)](https://bbs.robomaster.com/wiki/20204847/1969150), 2026
+9. [RMU 2023 course salon 06: the technical review system explained](https://bbs.robomaster.com/wiki/697214/9292), 2023
 10. [WMJ 2027 heavy robot (merged hero and engineer) technical design](https://bbs.robomaster.com/wiki/78896461/2005762), WMJ (Northwestern Polytechnical University), 2027
 11. [Folding RM2026 drone with 8110 motors and auto-aim: full CAD and report](https://bbs.robomaster.com/article/1889187), QiDian (Zhongkai University of Agriculture and Engineering), 2026
 12. [Xidian University IRobot Season Plan (RMUC 2024)](https://bbs.robomaster.com/article/9577), 2023
@@ -84,7 +84,7 @@ Grades can also change your starting gold, the in-match currency. QiDian (Zhongk
 14. [South China Normal University PIONEER: outstanding captain's experience report (2022)](https://bbs.robomaster.com/article/9252), 2023
 15. [FIVE PINES RM2020 season plan and first-year recruiting notes](https://bbs.robomaster.com/article/6842), FIVE PINES (Jiangsu University), 2020
 16. [RMUC 2026 Final Robot Assessment: what changed and common pitfalls](https://bbs.robomaster.com/article/1667244), 2026
-17. [Xingchen team 2025 complete-form assessment: document checklist and notes](https://bbs.robomaster.com/article/567283), Astra, 2025
+17. [Xingchen team 2025 complete-form assessment: document checklist and notes](https://bbs.robomaster.com/wiki/8563833/567283), Astra, 2025
 18. [RMUL 2027 review: video filming requirements](https://bbs.robomaster.com/wiki/105883057/2290260), 2027
 19. [RMUL 2027 review tests: heavy robot with modular 42 mm launcher](https://bbs.robomaster.com/wiki/105883057/2290279), 2027
 20. [RMUC 2026 Final Robot Assessment requirements](https://bbs.robomaster.com/wiki/20204847/812045?source=7), 2026
