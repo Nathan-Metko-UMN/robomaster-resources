@@ -12,66 +12,6 @@
   "lang": "zh"
  },
  {
-  "title": "HKUST ENTERPRIZE RM2027 new-member tutorial site",
-  "orig": "HKUST ENTERPRIZE RM2027 Tutorial",
-  "url": "https://tutorial.hkustenterprize.com/",
-  "cat": "learning/embedded-courses",
-  "also": [
-   "team-admin/training"
-  ],
-  "kind": "course",
-  "desc": "Recruit training pages split into mechanical, hardware and embedded. The embedded part covers toolchain setup on Windows, macOS and Linux, UART, interrupt and DMA receive, and two assignments. Mechanical has a Bambu Studio setup guide.",
-  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2027,
-  "files": [
-   {
-    "name": "Site source on GitHub",
-    "url": "https://github.com/hkustenterprize/RM2027-Tutorial-Pages"
-   }
-  ]
- },
- {
-  "title": "ESP32-S3 controller board that replaces the RoboMaster Type A board",
-  "orig": "ESP32开发板套件",
-  "url": "https://oshwhub.com/qingmeijiupiao/esp32robo",
-  "cat": "electrical/main-boards",
-  "also": [
-   "embedded/drivers"
-  ],
-  "kind": "hardware",
-  "desc": "Open board under 50 RMB with the Type A board's size and hole pattern. One CAN channel (expandable), up to 26 V input, 6 motor ports, SBUS/DBUS. Arduino-based C++ drivers cover M3508 and M2006 motors. Page lists known fuse and boot issues.",
-  "team": "HXC (Chongqing University of Posts and Telecommunications)",
-  "lang": "zh",
-  "license": "GPL 3.0",
-  "files": [
-   {
-    "name": "Example code and driver library",
-    "url": "https://github.com/CQUPTIMTA/BoardA"
-   }
-  ]
- },
- {
-  "title": "RM2024 multiphase supercapacitor controller board, Pacific Spirit",
-  "orig": "【RM24】超级电容控制器 - Pacific Spirit战队",
-  "url": "https://oshwhub.com/ltyxh/psp-zhan-dui-duo-xiang-chao-dian",
-  "cat": "electrical/supercapacitors",
-  "kind": "hardware",
-  "desc": "PCB project for a 1200 W multiphase supercap controller tested on a robot, with a technical report attached. Check whether your board has a REF3033 or REF3030 and match it in dcdc.h; several teams got this wrong. SMT assembly advised.",
-  "team": "Pacific Spirit (University of British Columbia)",
-  "lang": "zh",
-  "license": "GPL 3.0",
-  "star": true,
-  "season": 2024,
-  "files": [
-   {
-    "name": "Firmware on GitHub",
-    "url": "https://github.com/wele0612/PSP_supercapacitor"
-   }
-  ]
- },
- {
   "title": "MOSFET and gate driver selection notes for supercapacitor converters",
   "orig": "浅谈RoboMaster超级电容模块物料选型",
   "url": "https://github.com/DonotFreeze/DCDC-switching-converter-material-selection-guide",
@@ -103,33 +43,12 @@
   ]
  },
  {
-  "title": "RM2023 bidirectional buck-boost supercapacitor control board",
-  "orig": "超级电容控制板",
-  "url": "https://gitee.com/SenLinks/super-capacitor-control-board",
-  "cat": "electrical/supercapacitors",
-  "also": [
-   "embedded/chassis-control"
-  ],
-  "kind": "hardware",
-  "desc": "PCB files for Altium and LCEDA Pro, C firmware, and a packaged buck-boost switching algorithm. Uses a 50 kHz HRTIM loop with voltage outer and current inner PI, chassis power limiting, CAN control and an on-board display.",
-  "team": "Zhongkai University of Agriculture and Engineering",
-  "lang": "zh",
-  "license": "GPL-3.0",
-  "season": 2023,
-  "files": [
-   {
-    "name": "Demo video",
-    "url": "https://www.bilibili.com/video/av352676273"
-   }
-  ]
- },
- {
   "title": "RM2023 supercapacitor module write-up with known faults, Stellaris",
   "orig": "RM2023超级电容模组",
   "url": "https://donotfreeze.github.io/robomaster/rm2023-supercap-module/",
   "cat": "electrical/supercapacitors",
   "kind": "article",
-  "desc": "Half-bridge STM32F334 design with KiCad board, code and a bring-up test sequence. Gave only about 70 W in matches. The author lists its mistakes and advises against copying it; use the later Lite and Plus versions for a new build.",
+  "desc": "Half-bridge STM32F334 board in KiCad, code and a bring-up test sequence. Gave about 70 W in matches. Known faults: R12/R14 swapped, D8/D9 reversed, ADC sampling not synced to PWM. Do not copy as is; use the later Lite or Plus.",
   "team": "Stellaris (Guilin University of Technology)",
   "lang": "zh",
   "season": 2023,

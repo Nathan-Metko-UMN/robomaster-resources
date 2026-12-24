@@ -31,25 +31,6 @@
   ]
  },
  {
-  "title": "RMU 2025 roundtable 03: wireless charging and hardware careers (replay)",
-  "orig": "【已完结】RMU 2025 圆桌分享 03：无线充电技术与硬件组职业发展规划分享",
-  "url": "https://bbs.robomaster.com/wiki/8348066/379476",
-  "cat": "media/talks",
-  "also": [
-   "electrical/wireless-charging"
-  ],
-  "kind": "video",
-  "desc": "Recorded livestream in Chinese on wireless charging technology and career planning for hardware group members. The post holds only the Bilibili replay, with no slides or notes.",
-  "lang": "zh",
-  "season": 2025,
-  "files": [
-   {
-    "name": "Replay (Bilibili)",
-    "url": "https://player.bilibili.com/player.html?isOutside=true&aid=114063963067835&bvid=BV1uyPee1ELK&cid=28570878690&p=1"
-   }
-  ]
- },
- {
   "title": "7S 3 V 60 F supercapacitor bank with plug-in balancing board",
   "orig": "[开源]【RM24-25超级电容组】桂林理工大学-群星战队",
   "url": "https://bbs.robomaster.com/article/43367",
@@ -93,7 +74,7 @@
   "url": "https://bbs.robomaster.com/article/451324",
   "cat": "electrical/power",
   "kind": "article",
-  "desc": "Tests an older soft-start module, built for 9025 motors, on the new battery. It kept the battery out of overcurrent protection with about 1500 uF of electrolytic capacitors downstream. Shows waveforms for the TB48S and the new battery.",
+  "desc": "A fast fuse and 24 V relay disconnect a failed supercap board and power the chassis directly, before the referee power module trips. Schematic and scope traces are images only. The 10 A fuse may blow as the robot pulls away.",
   "lang": "zh",
   "season": 2025,
   "files": [
@@ -108,19 +89,15 @@
   ]
  },
  {
-  "title": "Referee system setup guide: server, client and video link activation",
+  "title": "Soft-start module to stop the newer RoboMaster battery tripping at power-up",
   "orig": "RoboMaster 裁判系统使用心得",
   "url": "https://bbs.robomaster.com/article/555706",
   "cat": "rules/referee-system",
   "kind": "article",
-  "desc": "Unofficial RMUL 2025 walkthrough: minimal robot wiring, a hotspot setup that keeps the server online, firmware updates in RoboMaster Tool 2, and VT02/VT12 activation and pairing. Lists fixes for common faults. Newer version is on the blog.",
+  "desc": "Reuses a soft-start module built for 9025 motors. With about 1500 uF of capacitance downstream, the new battery (model not named) did not enter overcurrent protection. Shows waveforms for it and the TB48S; larger loads are untested.",
   "lang": "zh",
   "season": 2025,
   "files": [
-   {
-    "name": "Latest version (author's blog)",
-    "url": "https://kekkj123.github.io/posts/Referee_System_Using_Tutorial/"
-   },
    {
     "name": "RM-Referee-Aid toolbox (GitHub)",
     "url": "https://github.com/Inetgeek/RM-Referee-Aid"
@@ -177,7 +154,7 @@
    "mechanical/drone"
   ],
   "kind": "article",
-  "desc": "Warns that the PMU Lite rectifier diode is rated 50 V, below a full 12S pack at 52.2 V, and lists 100 V replacements. Also covers wrong cell-count detection with the TB48S and two ways to calibrate ESC throttle range under PX4.",
+  "desc": "Powers the STM32H723 core at 1.38 V from a TLV62569A instead of the internal LDO. Chip temperature fell from over 60 C to about 40 C. Covers VCAP wiring, the CubeMX setting and a reset trick that may rescue an unflashable chip.",
   "lang": "zh",
   "season": 2025
  },
@@ -207,7 +184,7 @@
   ]
  },
  {
-  "title": "Running STM32H7 cooler with an external Vcore supply",
+  "title": "Talk replay: wireless charging and hardware career planning (RMU 2025 roundtable 3)",
   "orig": "STM32H7芯片使用外部Vcore供电的方法",
   "url": "https://bbs.robomaster.com/article/714071",
   "cat": "electrical/main-boards",

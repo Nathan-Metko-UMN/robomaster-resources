@@ -1,40 +1,5 @@
 [
  {
-  "title": "Purdue electrical system: power distribution, supercap charger and controller boards",
-  "url": "https://github.com/PurdueRM/Electrical-System",
-  "cat": "electrical/power",
-  "also": [
-   "electrical/supercapacitors",
-   "electrical/main-boards"
-  ],
-  "kind": "hardware",
-  "desc": "PCB files for chassis, slip-ring and gimbal power boards, controller boards and an STM32F334 supercap charger (5-50 V in, 1-40 V out, 10 A). README has a slip-ring wire table.",
-  "team": "Purdue RoboMaster (Purdue University)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Power distribution boards V3.0",
-    "url": "https://github.com/PurdueRM/Electrical-System/tree/master/Power-Distribution-Board-V3.0"
-   },
-   {
-    "name": "Supercap charger board v2.0",
-    "url": "https://github.com/PurdueRM/Electrical-System/tree/master/SuperCapacitorChargerBoard-v2.0"
-   },
-   {
-    "name": "Controller board v4.0",
-    "url": "https://github.com/PurdueRM/Electrical-System/tree/master/Robomaster-Controller-Board-v4.0"
-   },
-   {
-    "name": "Low-ammo detector",
-    "url": "https://github.com/PurdueRM/Electrical-System/tree/master/Low-Ammo%20Detector"
-   },
-   {
-    "name": "Heads-up display",
-    "url": "https://github.com/PurdueRM/Electrical-System/tree/master/Heads-Up-Display-ToF"
-   }
-  ]
- },
- {
   "title": "RP_Log: SD card error logger for robots, with STM32 log library and board files",
   "orig": "RP日志系统，含主机端移植代码、TF卡日志模块烧录文件、硬件工程文件",
   "url": "https://github.com/20141228-EC/RP_Log",
@@ -55,14 +20,14 @@
   ]
  },
  {
-  "title": "ESP32 drivers and PCB for AS5600, AS5600L and MT6701 magnetic encoders",
+  "title": "ESP32 driver for the AS5600 magnetic encoder",
   "url": "https://github.com/woquchonglang/Sensor",
-  "cat": "electrical/sensors",
+  "cat": "embedded/drivers",
   "also": [
-   "embedded/drivers"
+   "electrical/sensors"
   ],
   "kind": "code",
-  "desc": "C++ I2C encoder driver project for ESP-IDF 5.3.1, listing the ESP32, S2, S3, C3, C6, H2 and P4 among its targets, plus a hardware folder. By the author of the PIONEER 2026 custom controller. The README is short and covers only the AS5600.",
+  "desc": "C++ I2C driver project for ESP-IDF 5.3.1, covering ESP32, S2, S3, C2, C3, C5, C6, H2 and P4. The hardware folder holds only two images, no PCB source. AS5600L and MT6701 are named in the repo summary, but the README covers only the AS5600.",
   "lang": "en",
   "license": "GPL-3.0",
   "season": 2026
@@ -86,11 +51,8 @@
   "title": "OSHWHub project listing for the RoboMaster tag",
   "url": "https://oshwhub.com/explore?tag=6d944bd3cc6c432abe781eabe166db4e",
   "cat": "community/lists",
-  "also": [
-   "electrical/design-skills"
-  ],
   "kind": "website",
-  "desc": "Tag filter on JLCPCB's open hardware site for finding RoboMaster circuit boards. Use it to browse shared EasyEDA projects.",
+  "desc": "Tag filter on JLCPCB's open hardware site for finding RoboMaster circuit boards. The projects behind the tag were not checked.",
   "lang": "zh",
   "access": "Filtered list loads only in a real browser"
  },
@@ -108,7 +70,7 @@
   "license": "GPL 3.0"
  },
  {
-  "title": "Mini NRF24 receiver with DBUS output to replace the DJI DR16",
+  "title": "Outdated mini NRF24 receiver with DBUS output for self-built remotes",
   "orig": "迷你接收机V1-可替换大疆DR16遥控套装",
   "url": "https://oshwhub.com/phantom001/shou-v1",
   "cat": "electrical/communication",
@@ -126,50 +88,13 @@
    "electrical/supercapacitors"
   ],
   "kind": "hardware",
-  "desc": "Graduation project with schematic, PCB, source code and 3D case. PID control of a synchronous buck-boost stage, USB-C PD input, and voltage, current and heat protection.",
+  "desc": "Graduation project with schematic, PCB, source code and 3D case. PID control of a synchronous buck-boost stage, USB-C PD input, OLED display, and voltage, current and heat protection. A general bench supply, not made for RoboMaster.",
   "lang": "zh",
   "license": "CC BY-SA 4.0",
   "files": [
    {
     "name": "Demo video",
     "url": "https://www.bilibili.com/video/BV1Ui421y7ip/"
-   }
-  ]
- },
- {
-  "title": "SenLinks compact bidirectional buck-boost supercapacitor controller",
-  "orig": "超级电容控制板",
-  "url": "https://gitee.com/SenLinks/super-capacitor-control-board",
-  "cat": "electrical/supercapacitors",
-  "also": [
-   "embedded/chassis-control"
-  ],
-  "kind": "hardware",
-  "desc": "Altium and EasyEDA files, firmware, CAN driver and PDF report. 50 kHz voltage/current loop with a power limit corrected by referee data.",
-  "lang": "zh",
-  "license": "GPL-3.0",
-  "star": true,
-  "season": 2023,
-  "files": [
-   {
-    "name": "Design report (PDF)",
-    "url": "https://gitee.com/SenLinks/super-capacitor-control-board/blob/master/%E5%9F%BA%E4%BA%8E%E5%8F%8C%E5%90%91Buck-Boost%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E6%8E%A7%E5%88%B6%E5%99%A8%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.pdf"
-   },
-   {
-    "name": "PCB files",
-    "url": "https://gitee.com/SenLinks/super-capacitor-control-board/tree/master/PCB%E8%AE%BE%E8%AE%A1"
-   },
-   {
-    "name": "Firmware",
-    "url": "https://gitee.com/SenLinks/super-capacitor-control-board/tree/master/code"
-   },
-   {
-    "name": "Demo video",
-    "url": "https://www.bilibili.com/video/av352676273"
-   },
-   {
-    "name": "Forum thread",
-    "url": "https://bbs.robomaster.com/forum.php?mod=viewthread&tid=22732"
    }
   ]
  },
