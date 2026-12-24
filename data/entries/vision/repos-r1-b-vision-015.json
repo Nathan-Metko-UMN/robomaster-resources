@@ -1,6 +1,6 @@
 [
  {
-  "title": "NJIT second-generation auto-aim (Tongji sp_vision fork) with sentry changes",
+  "title": "Nanjing Institute of Technology auto-aim, second generation (Tongji 2025 base)",
   "orig": "南京工程学院自瞄系统二代",
   "url": "https://github.com/ALwtg/NJIT_Vision_Gen2",
   "cat": "vision/auto-aim",
@@ -8,7 +8,7 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "C++ fork of Tongji's 2025 ROS-free auto-aim. Adds a YOLO11-pose armor detector for the sentry, brightness-based red/blue check, armor size set in YAML and Python camera tuning tools.",
+  "desc": "Builds on Tongji's 2025 ROS-free C++ auto-aim. Adds a YOLO11-pose armor detector for the sentry, a pixel-color red/blue check, armor size in YAML and Python camera tuning tools. A dated log explains each fix; the README is Tongji's.",
   "team": "Nanjing Institute of Technology",
   "lang": "zh",
   "license": "MIT",
@@ -20,16 +20,25 @@
   ]
  },
  {
-  "title": "QYG auto-aim based on Tongji's 2025 code",
+  "title": "Guangzhou University QYG auto-aim based on Tongji's 2025 code",
   "orig": "广州大学庆园阁战队自瞄算法--基于同济大学2025的自瞄算法",
   "url": "https://github.com/wlc2452282501/QYG_vision",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Fork of Tongji SuperPower's 2025 C++ auto-aim: neural four-point armor detection, EKF whole-robot tracking, trajectory-planned aiming, calibration tools and module tests. README and its hit-rate figures are Tongji's.",
+  "desc": "Copy of Tongji SuperPower's 2025 C++ code: neural armor detection, EKF tracking, trajectory-planned aiming and power rune modules. README and hit-rate figures are Tongji's. CODE_OVERVIEW.md explains each folder and gives a learning path.",
   "team": "QYG (Guangzhou University)",
   "lang": "zh",
   "license": "MIT",
-  "season": 2026
+  "also": [
+   "vision/energy-rune"
+  ],
+  "season": 2026,
+  "files": [
+   {
+    "name": "Code overview and learning path",
+    "url": "https://github.com/wlc2452282501/QYG_vision/blob/main/CODE_OVERVIEW.md"
+   }
+  ]
  },
  {
   "title": "RoboMaster vision group onboarding wiki",
@@ -40,7 +49,7 @@
    "vision/tutorials"
   ],
   "kind": "wiki",
-  "desc": "GitBook source for training new vision members. Pages cover Python, C/C++, Git, CMake, ROS 2, camera parameters, coordinate transforms, OpenCV, PyTorch and CUDA setup, model quantization and deployment, target tracking and SLAM basics.",
+  "desc": "GitBook source for training new vision members. Has short intro pages on ROS 2, CMake, OpenCV, coordinate transforms and model quantization. The camera parameter, target tracking and SLAM pages only say Coming Soon.",
   "lang": "zh",
   "files": [
    {
@@ -75,7 +84,7 @@
   "url": "https://github.com/typical-motion/sagitari",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Core C++ source of one team's 2021 auto-aim, laid out as a ROS-style package with CMakeLists.txt and package.xml. There is no README, so expect to read the code to learn how it works.",
+  "desc": "C++ source for the RM2021 auto-aim published by the typical-motion GitHub account. Laid out as a ROS-style package with CMakeLists.txt and package.xml. There is no README, so the code is the only guide.",
   "lang": "zh",
   "season": 2021
  },
@@ -120,7 +129,7 @@
   "url": "https://github.com/14Doruk14/IZTECHRobotic",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Staged plan for a Python and OpenCV auto-aim, with a measurement for each step and a later comparison to YOLOv8-pose. The status table lists only the threshold tuning tool as ready; detection, PnP and Kalman tracking are marked planned.",
+  "desc": "Early Python and OpenCV auto-aim. The README marks only the threshold tuner as ready, but the repo also has a script that finds armor plates in match video and estimates distance and yaw with PnP. Kalman tracking is still planned.",
   "team": "IZTECH Robotics (Izmir Institute of Technology)",
   "lang": "en",
   "access": "Detailed plan (PLAN.md) is in Turkish"

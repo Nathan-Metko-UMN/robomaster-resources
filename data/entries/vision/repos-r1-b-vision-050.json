@@ -11,7 +11,7 @@
   "season": 2024
  },
  {
-  "title": "Armor detection onboarding project in C++, ROS and OpenCV (Purdue)",
+  "title": "Armor detection onboarding project in C++, ROS 2 and OpenCV (Purdue)",
   "orig": "Algorithm Onboarding Project: Armor Detection",
   "url": "https://github.com/Sarcasticsquadd/Robomaster-onboarding",
   "cat": "vision/tutorials",
@@ -19,7 +19,7 @@
    "team-admin/training"
   ],
   "kind": "course",
-  "desc": "Starter exercise for new algorithm members: write a robot detector in C++, ROS and OpenCV that finds a robot's 2D position in video frames. Explains ROS nodes and topics first and includes a detection_pipeline folder.",
+  "desc": "Exercise for new members: complete a C++ ROS 2 Foxy node that finds the red light bars on an armor plate with OpenCV. README gives hints and a pass mark (90% of frames detected). The autograder runs on Purdue's own server.",
   "team": "Purdue RoboMaster club (Purdue University)",
   "lang": "en"
  },
@@ -32,31 +32,8 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "C++17 and OpenCV 4 tool that reads a 120 fps outpost video, finds armor plates, solves IPPE PnP and estimates 3D rotation with online LM updates. Includes a median plus EMA distance filter, a masked-frame test, CSVs and plots.",
+  "desc": "C++17 and OpenCV 4 tool that tracks the spinning outpost in a 120 fps video: armor detection, IPPE PnP, Levenberg-Marquardt rotation fit, and a median plus EMA distance filter. Valid state in 79.7% of frames. Input video not included.",
   "lang": "zh"
- },
- {
-  "title": "Auto-aim pipeline tested in the Daedalus simulator (WDR recruit project)",
-  "orig": "RoboMaster 视觉自瞄系统 · 26 秋考核",
-  "url": "https://github.com/ShiinaMahiur/rm_evaluation_cjl",
-  "cat": "vision/auto-aim",
-  "also": [
-   "autonomy/simulation"
-  ],
-  "kind": "code",
-  "desc": "ROS 2 Humble pipeline run in the Daedalus simulator: HSV light-bar detection (7.4 ms) vs YOLOv8n (mAP50 0.845), IPPE PnP, 8-state EKF and ballistic planner. Logs tuning, metrics and failure cases. Simulation only, short range.",
-  "team": "WDR (Hefei University of Technology, Xuancheng)",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Auto-aim demo video",
-    "url": "https://github.com/ShiinaMahiur/rm_evaluation_cjl/blob/main/media/demo_aim.mp4"
-   },
-   {
-    "name": "Five test scenes video",
-    "url": "https://github.com/ShiinaMahiur/rm_evaluation_cjl/blob/main/media/demo_A-E.mp4"
-   }
-  ]
  },
  {
   "title": "AI Challenge robot workspace with YOLOv5 aiming",
@@ -67,7 +44,7 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "ROS workspace for the AI Challenge: YOLOv5 armor detection, PID gimbal aiming and ballistic correction. Includes trained weights (best_mm.pt), a point cloud map and device rules files. README has no build steps.",
+  "desc": "ROS workspace for the AI Challenge: YOLOv5 armor detection with weights (best_mm.pt), PID gimbal aiming, ballistic correction. Also holds RoboRTS, Cartographer, obstacle detection and strategy packages. README has no build steps.",
   "lang": "en"
  },
  {
@@ -102,21 +79,9 @@
    "tools/other"
   ],
   "kind": "code",
-  "desc": "Flutter app for Android, iOS, web and desktop that drives an ESP32 target robot over BLE: spin speed, side-to-side motion up to 3 m/s, armor color and battery readout. Documents the JSON protocol; updates STM32 firmware over WiFi.",
+  "desc": "Flutter app for phones, web and desktop that drives an ESP32 target robot over BLE: spin, side-to-side motion up to 3 m/s, armor color, battery level. Documents the JSON protocol and STM32 update over WiFi. Robot firmware not included.",
   "lang": "zh",
   "season": 2026
- },
- {
-  "title": "Study links for new vision team members",
-  "orig": "RM视觉组学习与安装教程资源",
-  "url": "https://github.com/Spaaaace-yyj/lc_robomaster_Vision_Team_Training",
-  "cat": "learning/vision-courses",
-  "also": [
-   "team-admin/training"
-  ],
-  "kind": "course",
-  "desc": "Link list for new vision members: 2025 rules video, C++ course, Ubuntu dual boot, terminal basics and Git. Several sections are still empty, and the intro PDF it links to is not in the repo.",
-  "lang": "zh"
  },
  {
   "title": "Wheel-legged hero chassis control code (RobotPilots, 2026)",

@@ -20,7 +20,7 @@
    "rules/referee-system"
   ],
   "kind": "code",
-  "desc": "Python radar being moved from the 2026 to the 2027 protocol: Qt vision, ROS2 radio receive and fusion, referee serial, dashboard, calibration tools. Includes a 2026-to-2027 change analysis and the V1.0.0 rule and protocol PDFs.",
+  "desc": "Python radar moving from the 2026 to the 2027 protocol: Qt vision, ROS2 radio receive, referee serial, dashboard, calibration tools. Adds a rule-change analysis and the V1.0.0 rule and protocol PDFs. No live referee test yet.",
   "lang": "zh",
   "license": "MIT",
   "season": 2027
@@ -34,12 +34,12 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "Moves an Intel NUC/OpenVINO pipeline to CUDA and TensorRT FP16 on JetPack 6: Hikvision capture, YOLOv8/YOLO11s-Pose, digit classifier, PnP, EKF, fire gating. Weights are not included, and the Jetson debug window sends no gimbal commands.",
+  "desc": "Moves an Intel NUC/OpenVINO pipeline to TensorRT FP16 on JetPack 6: Hikvision capture, YOLO11s-Pose, digit classifier, PnP, EKF. README reports 80-93 FPS for the full loop. No weights; debug window sends no gimbal commands.",
   "lang": "zh",
   "license": "MIT"
  },
  {
-  "title": "Jetson auto-aim workspace based on sp_vision_25, with Daheng camera and TensorRT",
+  "title": "Jetson auto-aim workspace modeled on sp_vision_25, with Daheng camera and TensorRT",
   "orig": "rm_vision (AHUjetsonNXXiver)",
   "url": "https://github.com/Xinyu159/rm_vision",
   "cat": "vision/auto-aim",
@@ -47,7 +47,7 @@
    "vision/camera-calibration"
   ],
   "kind": "code",
-  "desc": "C++ for JetPack 5.1.4: Daheng MER-139 driver, TensorRT detector using Shenzhen University's 0526.onnx, PnP with yaw search, serial link, hand-eye calibration and browser debug views.",
+  "desc": "C++ for JetPack 5.1.4: Daheng MER-139 driver, TensorRT detector using Shenzhen University's 0526.onnx, PnP with yaw search, serial link, hand-eye calibration and browser debug views. Main program only grabs frames; no tracking yet.",
   "lang": "zh"
  },
  {
@@ -56,51 +56,10 @@
   "url": "https://github.com/XDU-IRobot/infantry_aimbot",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "C++ ROS2 (Humble or newer) auto-aim package for infantry robots, using OpenCV, Eigen and TBB. Has a camera calibration script and a launch file. The README covers only dependencies, build and run steps, and marks the rewrite as unfinished.",
+  "desc": "C++ ROS2 (Humble or newer) auto-aim package for infantry robots, using OpenCV, Eigen and TBB. The README gives only dependencies, camera calibration, build and run commands, and marks the rewrite as unfinished.",
   "team": "IRobot (Xidian University)",
   "lang": "zh",
   "season": 2026
- },
- {
-  "title": "BlenderProc generator for synthetic armor plate and energy unit images",
-  "orig": "基于blenderproc的robomaster装甲板渲染数据集生成python脚本",
-  "url": "https://github.com/XDU-IRobot/blenderproc_armors",
-  "cat": "vision/datasets",
-  "kind": "tool",
-  "desc": "Python scripts for BlenderProc 2.7.2 that render targets with random distractors, HDR backgrounds and lights, and write BOP, COCO and custom labels for detection, keypoints or 6D pose.",
-  "team": "IRobot (Xidian University)",
-  "lang": "zh"
- },
- {
-  "title": "Guide to running sp_vision auto-aim inside the Gestalt System simulator on Windows",
-  "orig": "sp_vision 与 Gestalt System 部署集成 GitBook 文档",
-  "url": "https://github.com/YJsnz/gestalt-autoaim-guide",
-  "cat": "autonomy/simulation",
-  "also": [
-   "vision/auto-aim"
-  ],
-  "kind": "wiki",
-  "desc": "GitBook pages on setup, first test, a one-click script, connecting other vision projects, and an infantry high-ground versus rotating outpost test. A separate Q&A covers path, CMake build and config errors.",
-  "lang": "zh",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Troubleshooting Q&A",
-    "url": "https://github.com/YJsnz/Q-A"
-   },
-   {
-    "name": "Author's modified bridge (use branch feature/infantry-highground-bridge)",
-    "url": "https://github.com/YJsnz/sp_vision_25_gestalt_system_bridge"
-   },
-   {
-    "name": "Original bridge code",
-    "url": "https://github.com/ChangeClock/sp_vision_25_gestalt_system_bridge"
-   },
-   {
-    "name": "Bilibili video",
-    "url": "https://www.bilibili.com/video/BV1YhN26KEUe/?share_source=copy_web&vd_source=6873ba87206d963ea5eb2f8113c3674f"
-   }
-  ]
  },
  {
   "title": "Beginner armor plate detection exercise in C++ and OpenCV with hit effects",
@@ -143,7 +102,7 @@
   ]
  },
  {
-  "title": "RMUA 2025 AirSim ROS workspace from XMURCSVision",
+  "title": "RMUA 2025 AirSim ROS starter workspace from Xiamen University",
   "orig": "2025机甲大师高校人工智能挑战赛（RMUA）",
   "url": "https://github.com/XMURCSVision/RMUA2025",
   "cat": "autonomy/ai-challenge",
@@ -154,6 +113,7 @@
   "desc": "Catkin workspace with airsim_ros and basic_dev packages, a Dockerfile and run scripts for the 2025 AI Challenge. Created and last pushed on the same day in December 2024; the README is only a title, so expect a starting point.",
   "lang": "zh",
   "license": "MIT",
+  "team": "RCS (Xiamen University)",
   "season": 2025
  }
 ]

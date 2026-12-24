@@ -1,28 +1,5 @@
 [
  {
-  "title": "Armor27: Blender add-on that renders synthetic RM2027 armor plate datasets",
-  "orig": "Robomaster 2027赛季装甲板数据集生成工作流",
-  "url": "https://github.com/Hikos666/armor27-dataset-exporter",
-  "cat": "vision/datasets",
-  "also": [
-   "vision/armor-detection"
-  ],
-  "kind": "tool",
-  "desc": "Batch-renders armor plates in the RMUC 2027 field with varied pose, range, occlusion, glare and blur. Writes boxes plus 4 corner keypoints, splits and quality stats. Needs Blender 5.2+, tested on Linux only. Skips purple plates.",
-  "lang": "zh",
-  "season": 2027,
-  "files": [
-   {
-    "name": "Releases page (README places the add-on zip and 140 MB field model here)",
-    "url": "https://github.com/Hikos666/armor27-dataset-exporter/releases"
-   },
-   {
-    "name": "Add-on source, armor scene and ID textures",
-    "url": "https://github.com/Hikos666/armor27-dataset-exporter/tree/main/src/armor27_dataset_exporter"
-   }
-  ]
- },
- {
   "title": "RM2027 engineer arm: vision-guided planning with ROS 2 and MoveIt 2",
   "orig": "RM2027 工程机器人视觉辅助机械臂控制系统",
   "url": "https://github.com/Daisy2048/RM2027-Engineering-Vision-MoveIt2",
@@ -54,11 +31,8 @@
   "orig": "RoboMaster 2025 飞镖系统嵌入式控制代码",
   "url": "https://github.com/J-R-Young/2025RobMaster-Flying-Dart-Embedded",
   "cat": "embedded/dart-drone-control",
-  "also": [
-   "mechanical/dart"
-  ],
   "kind": "code",
-  "desc": "Keil/CubeMX project running 9 motors (M3508, M2006, GM6020) on two CAN buses. Covers auto-loading of 4 darts, self-homing, vision aiming and firing interlocks. Author reports about 110 shots in 11 matches with no misfires.",
+  "desc": "Keil project running 9 motors (M3508, M2006, GM6020) over two CAN buses. Covers 4-dart auto-loading, self-homing, vision aiming and firing interlocks. Author reports about 110 shots in 11 matches, no accidental launches or jams.",
   "team": "TRoMaC (Taiyuan University of Technology)",
   "lang": "zh",
   "license": "Conflicting: LICENSE file is MIT, README says all rights reserved",
@@ -66,7 +40,7 @@
   "season": 2025
  },
  {
-  "title": "GKD GPU-accelerated armor detection front end (OpenCL and OpenVINO)",
+  "title": "GKD GPU-accelerated armor plate detector (OpenCL and OpenVINO)",
   "orig": "使用GPU加速的自瞄前端，依赖opencl和openvino接口",
   "url": "https://github.com/GKD-RM-Lab/RMvision_forward_gpu",
   "cat": "vision/armor-detection",
@@ -74,7 +48,7 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "C++ YOLO keypoint detector that finds 4 armor corners and solves PnP on an Intel integrated GPU. About 23 ms per frame on an older NUC. Includes models, camera calibration, config notes and GPU driver setup for OpenVINO 2024.6.",
+  "desc": "C++ YOLO keypoint detector on an Intel integrated GPU. Finds 4 armor corners, then solves PnP. About 23 ms per frame on an older NUC. Includes model files, camera calibration, and GPU driver, OpenCV and OpenVINO 2024.6 setup.",
   "team": "GKD (University of Chinese Academy of Sciences)",
   "lang": "zh"
  },
@@ -96,7 +70,7 @@
   ]
  },
  {
-  "title": "Yanshan University deep-learning vision module with OpenVINO setup guide",
+  "title": "Yanshan University YOLOv5 inference module with OpenVINO 2022.3 setup guide",
   "orig": "deep-robomaster",
   "url": "https://github.com/FOPluto/deep-robomaster",
   "cat": "vision/deployment",
@@ -104,9 +78,15 @@
    "vision/tutorials"
   ],
   "kind": "code",
-  "desc": "C++ inference demo with test videos. The README walks through building OpenVINO 2022.3 from source with OpenCV 3.4.9, pybind11 and Conda on Ubuntu 18.04. Useful mainly for teams on that older software stack.",
+  "desc": "C++ YOLOv5 inference demo with ONNX and OpenVINO model files and a test video. README covers building OpenVINO 2022.3 from source with OpenCV 3.4.9, pybind11 and Conda on Ubuntu 18.04. It does not say what the model detects.",
   "team": "Ysu-Robomaster (Yanshan University)",
-  "lang": "zh"
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Model files (ONNX, XML, BIN)",
+    "url": "https://github.com/FOPluto/deep-robomaster/tree/main/best"
+   }
+  ]
  },
  {
   "title": "STM32H723 (MC02 board) robot firmware based on the Hunan University framework",
@@ -132,7 +112,7 @@
   ]
  },
  {
-  "title": "RM2026 C/C++ vision project skeleton (rm_xz_vision26)",
+  "title": "RM2026 C/C++ vision project (rm_xz_vision26)",
   "orig": "rm_xz_vision26",
   "url": "https://github.com/Chaichai438/rm_xz_vision26",
   "cat": "vision/auto-aim",
@@ -140,7 +120,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Layered CMake project split into hardware, function, config and test folders. Planned scope is power rune, neural detection, pose solving and EKF prediction. The README is an early plan with no build steps or results.",
+  "desc": "CMake project with hardware, function, config and test folders. Planned scope: power rune, neural detection, pose solving and EKF prediction.",
   "lang": "zh",
   "season": 2026
  },
@@ -155,12 +135,12 @@
   "season": 2019
  },
  {
-  "title": "SJTU 2020 campus contest vision: color detection on a 3x3 grid",
+  "title": "Shanghai Jiao Tong University 2020 campus contest: color detection on a sudoku board",
   "orig": "SJTU RM Campus Competition 2020 CV",
   "url": "https://github.com/Hideousmon/sjtu-rm-campus-competition-2020-cv",
   "cat": "vision/tutorials",
   "kind": "code",
-  "desc": "Small OpenCV 4 program in C++ that identifies the three primary colors on a sudoku-style board and sends the result over UART with WiringPi. A compact example for a new-member contest task.",
+  "desc": "Small C++ and OpenCV 4 program that identifies the three primary colors on a sudoku-style board and sends output over UART with WiringPi. The README is a few lines plus a demo GIF.",
   "lang": "en",
   "season": 2020
  }
