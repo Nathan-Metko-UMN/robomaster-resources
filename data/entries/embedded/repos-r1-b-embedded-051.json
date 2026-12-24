@@ -28,8 +28,8 @@
   ]
  },
  {
-  "title": "RoboRTS infantry firmware for the Type C board (ICRA 2021 branch)",
-  "url": "https://github.com/RoboMaster/RoboRTS-Firmware",
+  "title": "Official AI Challenge robot firmware for the Type C board (RoboRTS, ICRA 2021)",
+  "url": "https://github.com/RoboMaster/RoboRTS-Firmware/tree/icra2021",
   "cat": "autonomy/ai-challenge",
   "also": [
    "embedded/robot-code"
@@ -63,13 +63,13 @@
    "embedded/state-estimation"
   ],
   "kind": "code",
-  "desc": "Campus contest firmware base built with CMake and Arm GNU Toolchain. Has BMI088 and DM-IMU attitude with an ESKF and heater control, a referee parser, client UI, motor, remote and RFID modules. One JSON file sets board resources.",
+  "desc": "Campus contest firmware on ThreadX, built with CMake. Core code comes from HKUST(GZ) PnX submodules: BMI088/DM-IMU attitude with ESKF, referee parser, client UI, motor, remote and RFID code. One JSON file sets board resources.",
   "lang": "zh",
   "license": "MIT",
   "files": [
    {
     "name": "User configuration JSON",
-    "url": "https://github.com/hcyhappy/Robomaster/blob/HEAD/configs/user_config.json"
+    "url": "https://github.com/hcyhappy/Robomaster/blob/main/configs/user_config.json"
    }
   ]
  },
@@ -82,7 +82,7 @@
    "team-admin/training"
   ],
   "kind": "code",
-  "desc": "C++ library that contestants use to talk to the referee system of the team's own internal contest, with client and server example programs. Not the official DJI referee protocol; useful as a model for running a training contest.",
+  "desc": "C++ library for talking to the referee system of the team's own internal contest, with client and server example programs. Contestants may also write their own client in any language. Made for that contest, not for official matches.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "season": 2027,
   "lang": "zh",
@@ -94,7 +94,7 @@
   "url": "https://github.com/hjlonglong/test-GM6020",
   "cat": "embedded/gimbal-shooter-control",
   "also": [
-   "embedded/tutorials"
+   "embedded/drivers"
   ],
   "kind": "code",
   "desc": "STM32F407 test project that swings a GM6020 along a sine path over CAN1 at 1 kHz. Uses position and speed loops, speed feedforward, low-pass filtered speed feedback, output limits and protection. Tuning values sit in ControlTask.cpp.",
@@ -105,9 +105,6 @@
   "orig": "C板+C620+M3508 速度环与位置速度串级控制（DR16 拨杆切模式，VOFA 调试）",
   "url": "https://github.com/hrt0620/stm32f407-m3508-pid",
   "cat": "embedded/drivers",
-  "also": [
-   "embedded/tutorials"
-  ],
   "kind": "code",
   "desc": "Recruit exercise with Keil and CubeMX project files. Drives an M3508 through a C620 ESC with a speed loop or cascaded position and speed loops, picked by a DR16 switch and tuned in VOFA. No readme.",
   "season": 2027,
@@ -125,17 +122,28 @@
   "url": "https://github.com/huaibancaieryu/M3508_C620",
   "cat": "embedded/drivers",
   "kind": "code",
-  "desc": "Small C project with CubeMX and Keil files that runs a DJI M3508 through a C620 ESC from the Damiao MC02 controller board. A starting point for teams moving from the Type C board. No readme.",
+  "desc": "C project with CubeMX and Keil files that runs a DJI M3508 motor through a C620 ESC from the Damiao MC02 controller board. No readme.",
   "lang": "zh"
  },
  {
-  "title": "Referee system C source files for the 2026 season",
+  "title": "FreeRTOS parser for the 2026 referee system serial protocol (V1.1.0)",
   "orig": "rm裁判系统26赛季代码",
   "url": "https://github.com/happyjie-rm/game",
   "cat": "embedded/referee-ui",
   "kind": "code",
-  "desc": "One C source file and one header (game.c, game.h) described by the author as 2026 season referee system code. No usage notes, so check it against the current official protocol before use.",
+  "desc": "C parser for the 2026 referee serial protocol V1.1.0, credited to team FHU. Structs for commands 0x0001-0x020E and 0x0301-0x0304, UART DMA receive with a FIFO and split-frame handling. Needs the author's own BSP headers.",
   "season": 2026,
-  "lang": "zh"
+  "lang": "zh",
+  "team": "FHU",
+  "files": [
+   {
+    "name": "game.h (protocol structs and API)",
+    "url": "https://github.com/happyjie-rm/game/blob/main/game.h"
+   },
+   {
+    "name": "game.c (parser source)",
+    "url": "https://github.com/happyjie-rm/game/blob/main/game.c"
+   }
+  ]
  }
 ]
