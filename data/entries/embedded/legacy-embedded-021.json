@@ -24,7 +24,7 @@
    "embedded/referee-ui"
   ],
   "kind": "article",
-  "desc": "Parts list for a hero with 7 M3508, 2 GM6020, a Board C and a laser rangefinder. Covers 18-wire slip ring wiring, chassis motors driven through the supercap board to save CAN bandwidth, the full key map, and a client UI held at 24 FPS.",
+  "desc": "Parts list for a hero with 7 M3508, 2 GM6020, a Board C and a laser rangefinder. Covers 18-wire slip ring wiring, chassis motors driven through the supercap board to save CAN bandwidth, the key map, and a client UI held at 24 FPS. No code.",
   "team": "Dalian University of Technology",
   "lang": "zh",
   "season": 2021,
@@ -40,12 +40,12 @@
   ]
  },
  {
-  "title": "RM2021 infantry firmware from CUIT, a first-year team",
+  "title": "RM2021 infantry firmware on RT-Thread Nano from a first-year team (STM32F4)",
   "orig": "【RM2021-步兵机器人电控代码开源】成都信息工程大学",
   "url": "https://bbs.robomaster.com/article/8425",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "GitHub repo with the 2021 infantry control code from a team competing for the first time. The authors say it still has many weak points and invite pull requests. The post gives no hardware or architecture details.",
+  "desc": "Keil and CubeMX project on RT-Thread Nano. Timers run the closed-loop control while logic threads only set targets. README has system architecture and hardware block diagrams.",
   "team": "Fengxinzi (Chengdu University of Information Technology)",
   "lang": "zh",
   "license": "Apache-2.0 (post adds: RoboMaster teams only, no commercial use)",
@@ -88,7 +88,7 @@
    "embedded/referee-ui"
   ],
   "kind": "tool",
-  "desc": "Pygame program that sends PC keyboard and mouse input over a USB-TTL adapter in the video link remote-control format, so no spare video link is needed.",
+  "desc": "Pygame program that sends PC keyboard and mouse input over a USB-TTL adapter in the video link remote-control format, so no spare video link is needed. Scroll wheel is not supported, mouse scaling may differ, and it is untested on a robot.",
   "team": "Hangzhou Dianzi University",
   "lang": "zh",
   "season": 2021,
@@ -117,55 +117,6 @@
    {
     "name": "GitHub repo",
     "url": "https://github.com/scutrobotlab/RM2021_Hero.git"
-   }
-  ]
- },
- {
-  "title": "RM2021 pure-Python vision stack: auto-aim, ballistics, radar and dart",
-  "orig": "【RM2021-视觉算法代码开源】四川大学RMUC-磁海火锅战队",
-  "url": "https://bbs.robomaster.com/article/8465",
-  "cat": "vision/auto-aim",
-  "also": [
-   "vision/radar"
-  ],
-  "kind": "code",
-  "desc": "Multi-process Python framework with OpenCV and YOLO detection, Kalman filter, ballistics, camera and serial modules. Supports MindVision and ZED cameras.",
-  "team": "Hot Pot (Sichuan University)",
-  "lang": "zh",
-  "license": "CC BY-NC-SA 4.0 and GPL v3",
-  "season": 2021,
-  "files": [
-   {
-    "name": "Vision group wiki",
-    "url": "https://scurm.coding.net/s/b2b521bf-b138-4054-bfd2-a62f487049a3/1"
-   },
-   {
-    "name": "Master: process scheduling core",
-    "url": "https://scurm.coding.net/public/scurm-2021-vision-master/Master/git/files"
-   },
-   {
-    "name": "Module: camera, serial, debug",
-    "url": "https://scurm.coding.net/public/scurm-2021-vision-master/Module/git/files"
-   },
-   {
-    "name": "Armors: detection and tracking",
-    "url": "https://scurm.coding.net/public/scurm-2021-vision-master/Armors/git/files"
-   },
-   {
-    "name": "BulletModel: ballistics",
-    "url": "https://scurm.coding.net/public/scurm-2021-vision-master/BulletModel/git/files"
-   },
-   {
-    "name": "KalmanFilter: prediction",
-    "url": "https://scurm.coding.net/public/scurm-2021-vision-master/KalmanFilter/git/files"
-   },
-   {
-    "name": "Radar",
-    "url": "https://scurm.coding.net/public/scurm-2021-vision-master/Radar/git/files"
-   },
-   {
-    "name": "Planes: dart vision and control",
-    "url": "https://scurm.coding.net/public/scurm-2021-vision-master/Planes/git/files"
    }
   ]
  },
@@ -227,15 +178,12 @@
    "rules/tech-review"
   ],
   "kind": "report",
-  "desc": "Technical report for the team's 2021 hero robot, as a PDF and a read-only Overleaf project with the LaTeX source. The post itself does not summarize the design.",
+  "desc": "Technical report for the team's 2021 hero robot, shared as an Overleaf project with the LaTeX source. The post also links a PDF, but that file no longer downloads. The post itself does not summarize the design.",
   "team": "DynamicX (Guangdong University of Technology)",
   "lang": "zh",
+  "access": "PDF link in the post returns 404; use the Overleaf link",
   "season": 2021,
   "files": [
-   {
-    "name": "Hero technical report (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202108/29/163917pp1aj44kk4ffzeoj.attach/英雄机器人技术报告.pdf"
-   },
    {
     "name": "LaTeX source on Overleaf",
     "url": "https://www.overleaf.com/read/trvbgjhqtkmc"
@@ -255,14 +203,7 @@
   "team": "WMJ (Northwestern Polytechnical University)",
   "lang": "zh",
   "license": "RoboMaster teams only, no commercial use",
-  "season": 2021,
-  "files": [
-   {
-    "name": "Baidu Pan",
-    "url": "https://pan.baidu.com/s/1PnGohYKRI0A1CGaoHeBr3A",
-    "code": "02dy"
-   }
-  ]
+  "season": 2021
  },
  {
   "title": "RM2021 dual-barrel swerve-drive infantry firmware (STM32F407)",
@@ -314,7 +255,7 @@
   "url": "https://bbs.robomaster.com/article/8514",
   "cat": "embedded/engineer-control",
   "kind": "code",
-  "desc": "Trimmed-down engineer control code used in the 2021 engineer single event. Unneeded parts were removed, so the structure is simpler to follow than full match code. The authors say the logic and data structures still need work.",
+  "desc": "Keil project with FreeRTOS, used in the 2021 engineer single event. Code not needed for that event was removed, so the structure is simpler to follow. The authors say the logic and data structures still need work.",
   "team": "Horizon (North China University of Science and Technology)",
   "lang": "zh",
   "license": "No commercial use without permission",
