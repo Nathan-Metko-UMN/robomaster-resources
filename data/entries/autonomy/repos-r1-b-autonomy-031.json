@@ -1,0 +1,167 @@
+[
+ {
+  "title": "RMUC 2026 sentry navigation with elevation map and slope costs",
+  "orig": "26_rmuc_nav",
+  "url": "https://github.com/jiedong01/26_rmuc_nav",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Nav2 stack built on pb2025_sentry_nav. Adds a grid_map elevation and slope layer, terrain analysis beyond 4 m, and an RViz view of six obstacle sectors. Uses Point-LIO and small_gicp. Author says it still needs work.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Base project: pb2025_sentry_nav",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav"
+   }
+  ]
+ },
+ {
+  "title": "ROS 1 sentry workspace with LiDAR navigation, auto-aim and 3v3 decision code",
+  "orig": "RoboMaster 群星战队哨兵 ROS1 代码",
+  "url": "https://github.com/junyu-code/0glut1",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision",
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic code for a real sentry with Livox MID-360 and Hikvision camera. Has FAST-LIO-SAM, Point-LIO, FAR Planner, armor tracking, serial link, maps and models. Paths are hard-coded to the robot; large files need Git LFS.",
+  "lang": "zh"
+ },
+ {
+  "title": "Browser-based sentry robot simulation in JavaScript",
+  "orig": "sentry-simulator",
+  "url": "https://github.com/kdcrafter/sentry-simulator",
+  "cat": "autonomy/simulation",
+  "kind": "code",
+  "desc": "Small simulation of the RoboMaster sentry made of one HTML page and one JavaScript file. There are no usage notes, and the last update was in June 2020.",
+  "lang": "en",
+  "season": 2020
+ },
+ {
+  "title": "RMUL navigation with point-cloud map, replanning and MID-360 denoising",
+  "orig": "RMUL-Nav-2027",
+  "url": "https://github.com/kekekelezzz/RMUL-Nav-2027",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble planner, MPC controller and Point-LIO with a neighbor filter for MID-360 noise. Includes an RMUL 2026 map and an RViz demo for placing obstacles. Tested only on synthetic data, not on a real robot.",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Navigation and simulation guide",
+    "url": "https://github.com/kekekelezzz/RMUL-Nav-2027/blob/main/RMUL_nav_2027/README.md"
+   }
+  ]
+ },
+ {
+  "title": "Sentry auto-aim, ballistics and navigation workspace for ROS 2 Humble",
+  "orig": "RoboMaster哨兵自瞄系统 - 自适应EKF + 迭代弹道 + 旋转中心补偿",
+  "url": "https://github.com/kinghonglee/sentry_autoaim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Light-bar armor detection with an ONNX digit classifier, 9-state EKF tracker, 100 Hz ballistic solver and fire decision. Also has Nav2 with Point-LIO, HP-based goals and a CRC16 serial link. No README; see the architecture notes.",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Architecture analysis",
+    "url": "https://github.com/kinghonglee/sentry_autoaim/blob/main/项目架构分析.md"
+   }
+  ]
+ },
+ {
+  "title": "2D LiDAR mapping and navigation on a RoboMaster chassis with YDLIDAR X3",
+  "orig": "ydlidar_robomaster",
+  "url": "https://github.com/kongbai55/ydlidar_robomaster",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS workspace that builds a 2D occupancy grid with a YDLIDAR X3, localizes with AMCL and drives a RoboMaster chassis along planned paths. Meant for indoor mobile robot research. The README has no setup steps.",
+  "lang": "both"
+ },
+ {
+  "title": "Drone Harness: natural-language flight control for the RoboMaster TT",
+  "orig": "drone-harness",
+  "url": "https://github.com/kongesque/drone-harness",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Turns typed requests into flight plans for the DJI RoboMaster TT or its simulator. DeepSeek drafts a plan in a small command language, code dry-runs it against flight limits, and real flights need approval by default.",
+  "lang": "both"
+ },
+ {
+  "title": "Sentry MuJoCo simulation with LQR balance control and vision prototypes",
+  "orig": "robomaster-sentry-robotics",
+  "url": "https://github.com/ks3500449/robomaster-sentry-robotics",
+  "cat": "autonomy/simulation",
+  "also": [
+   "embedded/balance-control",
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Python MuJoCo model of a legged balancing sentry with LQR, VMC, inertia and motor damping scripts plus STL parts. A second folder has OpenCV armor detection, PnP, EKF tracking, STM32 serial and ROS 2 node prototypes.",
+  "lang": "en"
+ },
+ {
+  "title": "Wheel-legged balancing infantry URDF for Isaac Lab reinforcement learning",
+  "orig": "轮腿平衡步兵机器人的强化学习训练",
+  "url": "https://github.com/kunkunwei/IsaacLab",
+  "cat": "autonomy/learning",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "Zipped URDF model of a wheel-legged infantry robot for RL training. The README also mentions USD files, but the top level shows only the URDF archive and no training code. Assumes you know RL and Isaac Sim setup.",
+  "lang": "zh",
+  "license": "GPL-3.0"
+ },
+ {
+  "title": "D* Lite path planner for the ICRA 2020 RoboMaster AI Challenge",
+  "orig": "ICRA-Robomaster-2020-Motion-Planning",
+  "url": "https://github.com/lcpdeb/ICRA-Robomaster-2020-Motion-Planning",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "MATLAB and C++ versions of the D* Lite replanning algorithm (Koenig and Likhachev, 2002), written for the 2020 AI Challenge. Also holds a ROS quick-start PDF. The README only cites the paper.",
+  "lang": "en",
+  "season": 2020
+ },
+ {
+  "title": "Dart launcher firmware, MuJoCo simulation and test logs",
+  "orig": "RoboMaster 飞镖发射系统（feibiao）",
+  "url": "https://github.com/li718peizhe/feibiao",
+  "cat": "embedded/dart-drone-control",
+  "also": [
+   "mechanical/dart",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 (DJI C board) firmware on LibXR for a rubber-band dart launcher: state machine, tension sensors, referee-driven firing and host unit tests. Adds MuJoCo simulation and real-robot logs. The reload arm is currently disabled.",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Project handoff and calibration notes",
+    "url": "https://github.com/li718peizhe/feibiao/blob/main/handoff.md"
+   },
+   {
+    "name": "Dart launcher module README",
+    "url": "https://github.com/li718peizhe/feibiao/blob/main/dart-fw/Modules/local/DartLauncher/README.md"
+   }
+  ]
+ }
+]

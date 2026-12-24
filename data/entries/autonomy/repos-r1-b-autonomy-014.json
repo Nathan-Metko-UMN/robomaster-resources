@@ -1,0 +1,151 @@
+[
+ {
+  "title": "Playable RMUC 2025 infantry simulator in Godot with camera output for auto-aim",
+  "orig": "robomaster-fifth-homework",
+  "url": "https://github.com/southe96/robomaster-fifth-homework",
+  "cat": "autonomy/simulation",
+  "also": [
+   "vision/auto-aim",
+   "tools/referee-sim"
+  ],
+  "kind": "tool",
+  "desc": "Godot 4.7.2 sim built on RMUC 2025 V2.1.0 rules, with outpost, base, power rune and ore exchange. Streams 1440x1080 frames over TCP; author reports rm_auto_aim found 17/17 armor plates. Only infantry and engineer; no lens distortion.",
+  "lang": "zh",
+  "star": true,
+  "season": 2025,
+  "files": [
+   {
+    "name": "Docs folder (rule tables, vision protocol)",
+    "url": "https://github.com/southe96/robomaster-fifth-homework/tree/master/docs"
+   },
+   {
+    "name": "Rule values and sources",
+    "url": "https://github.com/southe96/robomaster-fifth-homework/tree/master/config"
+   },
+   {
+    "name": "Test scripts and vision receivers",
+    "url": "https://github.com/southe96/robomaster-fifth-homework/tree/master/tools"
+   },
+   {
+    "name": "Third-party notices",
+    "url": "https://github.com/southe96/robomaster-fifth-homework/blob/master/NOTICE.md"
+   }
+  ]
+ },
+ {
+  "title": "PB2025 sentry ROS 2 workspace: auto-aim, Point-LIO navigation and behavior tree",
+  "orig": "pb2025_sentry_robot",
+  "url": "https://github.com/tonggeshuaiqiwudizuijunlang/pb2025_sentry_robot",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim",
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace for a 2025 sentry, adapted from Polar Bear and FYT team code: YOLO armor detection, EKF tracking, Point-LIO, Nav2 patrol, behavior tree, serial link and a Gazebo field sim. Includes an auto-aim debugging guide.",
+  "lang": "zh",
+  "license": "Apache-2.0 (README badge says MIT)",
+  "season": 2025
+ },
+ {
+  "title": "STM32H7 sentry communication board firmware with UART DMA bug log",
+  "orig": "Communication_H7: RoboMaster哨兵通信板工程",
+  "url": "https://github.com/unrealmanchen/Communication_H7",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Firmware for a sentry board linking 8 serial ports. The log traces up to 70% packet loss to DMA double-buffer and idle-interrupt handling, then moves to ring buffers and a state machine parser. Includes a serial stress-test tool.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboRTS ported to ROS Noetic with the RMUA 2022 map",
+  "orig": "RoboRTS For ROS Noetic",
+  "url": "https://github.com/wzw1105/RoboRTS-Noetic",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Port of DJI's RoboRTS stack to Ubuntu 20.04 and ROS Noetic. Updates the map, Stage world, roborts_msgs and roborts_base for RMUA 2022, fixes localization startup, and adapts camera and tracking to OpenCV 4. No team match code.",
+  "lang": "zh",
+  "season": 2022,
+  "files": [
+   {
+    "name": "Original RoboRTS",
+    "url": "https://github.com/RoboMaster/RoboRTS"
+   }
+  ]
+ },
+ {
+  "title": "ZSTU 2023 RMUL sentry firmware (STM32F4, FreeRTOS)",
+  "orig": "浙江理工大学钱塘蛟机甲大师2023赛季哨兵电控程序",
+  "url": "https://github.com/wu-shidong/ZSTU_RoboMaster2023_Auto-Sentry_Program",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Control code for a sentry in the 2023 University League 3v3, adapted from the team's infantry code. Keil MDK-ARM V5 project using STM32Cube F4 V1.21.1 and FreeRTOS 10.0.1. The README covers only the software versions.",
+  "team": "Qiantangjiao (Zhejiang Sci-Tech University)",
+  "lang": "zh",
+  "season": 2023
+ },
+ {
+  "title": "RoboMaster EP position estimation and torque control simulator (2020 summer camp task)",
+  "orig": "RoboMaster 夏令营嵌入式任务",
+  "url": "https://github.com/shockley6668/robomaster_summer_camp_2020",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "autonomy/simulation",
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Python 3.8 simulator of a mecanum-wheel EP with noisy encoder, gyro and accelerometer data at 100 Hz. Tasks: fit sensor models from CSV logs, estimate position, then drive a set path by wheel torque. The extra scripts are undocumented.",
+  "lang": "zh",
+  "season": 2020
+ },
+ {
+  "title": "RoboMaster simulator with a referee system (ROS Noetic)",
+  "orig": "具有裁判系统的UC、US仿真器",
+  "url": "https://github.com/xi-cn/RM_simulator",
+  "cat": "autonomy/simulation",
+  "also": [
+   "tools/referee-sim",
+   "autonomy/ai-challenge"
+  ],
+  "kind": "code",
+  "desc": "C++ catkin workspace with folders named ua_simulator, referee_system, robot_pose_ekf, tele_control and operate_robot. README has only install and build commands; its clone link points to emoPointer/RM_simulator, so check that repo too.",
+  "lang": "zh"
+ },
+ {
+  "title": "Auto-aim target prediction and decision classes (C++)",
+  "orig": "rm自瞄预测决策类",
+  "url": "https://github.com/wren-z/rm-26",
+  "cat": "vision/prediction-ballistics",
+  "kind": "code",
+  "desc": "Small set of C++ source files for the stage after armor detection: an extended Kalman filter, a target model, an aiming class and a DecisionMaker class. No README, build file or detector, so it is reference code only.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Maze rescue mission panel for the DJI RoboMaster SDK, with macOS setup script",
+  "orig": "RoboFinal",
+  "url": "https://github.com/remin-dot/Final_Robomaster",
+  "cat": "s1-ep/projects",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "code",
+  "desc": "Python course project: camera viewer, red card detection and a pygame panel for a 6x6 maze shooting mission. Its macOS script sets up the DJI SDK with a PyAV video decoder, since DJI ships no Mac build. Webcam and demo modes need no robot.",
+  "lang": "en"
+ },
+ {
+  "title": "MindVision industrial camera capture class (C++)",
+  "orig": "MindVisionCapture",
+  "url": "https://github.com/scientificRat/MindVisionCapture",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "One C++ class with a header, a main.cpp and a CMake file for grabbing images from MindVision cameras, written for the SCU RoboMaster team in 2018. No README.",
+  "lang": "en",
+  "season": 2018
+ }
+]
