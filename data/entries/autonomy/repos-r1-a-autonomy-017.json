@@ -8,16 +8,16 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "ROS Noetic simulation on the main branch, ROS Melodic real-robot code on the nuc branch. Scripts cover 3D mapping, 3D to 2D map conversion, localization, navigation and strategy. Map from HBUT, robot model from NEUQ.",
+  "desc": "ROS Noetic simulation on the main branch, ROS Melodic real-robot code on the nuc branch. Scripts cover 3D mapping, 3D to 2D map conversion, localization, navigation and strategy. Map and robot model come from other teams' repos.",
   "lang": "zh",
   "season": 2023,
   "files": [
    {
-    "name": "HBUT sentry repo (map source)",
+    "name": "Hubei University of Technology sentry repo (map source)",
     "url": "https://github.com/HBUTHUANGPX/Hbut_LC_sentry"
    },
    {
-    "name": "NEUQ Gazebo repo (robot model source)",
+    "name": "NEUQ SI team Gazebo repo (robot model source)",
     "url": "https://github.com/bkxcyu/neuq_gazebo_rm"
    }
   ]
@@ -68,7 +68,21 @@
   "kind": "code",
   "desc": "ROS 2 Humble stack with dual Livox fusion, FAST-LIO and Point-LIO, ICP/GICP relocalization, terrain analysis and modified Nav2 plugins. README has tuning notes and known issues. Its behavior tree package is not in the top-level folders.",
   "lang": "zh",
-  "season": 2025
+  "season": 2025,
+  "files": [
+   {
+    "name": "PolarBear 2025 sentry navigation (upstream)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav.git"
+   },
+   {
+    "name": "Sichuan University sentry navigation (upstream)",
+    "url": "https://github.com/PolarisXQ/SCURM_SentryNavigation.git"
+   },
+   {
+    "name": "Hunan University ROS 2 navigation (upstream)",
+    "url": "https://gitee.com/hnuyuelurm/hnunavigation_-ros2"
+   }
+  ]
  },
  {
   "title": "RM2027 drone navigation simulation with PX4, Gazebo and stereo VIO",
@@ -95,25 +109,6 @@
    {
     "name": "Verification records",
     "url": "https://github.com/MalzaharGeng/RM27_drone_sim/blob/HEAD/docs/verification/README.md"
-   }
-  ]
- },
- {
-  "title": "Gazebo Harmonic sentry simulator with CAD-derived mass and inertia (2026)",
-  "orig": "Neomelt/rm_sim_26",
-  "url": "https://github.com/Neomelt/rm_sim_26",
-  "cat": "autonomy/simulation",
-  "also": [
-   "autonomy/sentry-navigation"
-  ],
-  "kind": "code",
-  "desc": "ROS 2 Jazzy model of an omni-wheel sentry with dual yaw, pitch and a tilted Mid-360 on the RMUC 2025 field. LiDAR runs through RGL (NVIDIA) or gpu_lidar. README explains inertia checks and fixes for wrong CAD part masses.",
-  "lang": "zh",
-  "season": 2026,
-  "files": [
-   {
-    "name": "RGL Gazebo plugin",
-    "url": "https://github.com/RobotecAI/RGLGazeboPlugin"
    }
   ]
  }
