@@ -1,0 +1,300 @@
+[
+ {
+  "title": "RS485 protocol, C driver and adapter board for the DJI M3508I motor (S1 and EP)",
+  "orig": "M3508I RS485 Protocol",
+  "url": "https://github.com/ChenYehuiCN/m3508i",
+  "cat": "embedded/drivers",
+  "also": [
+   "s1-ep/hacks",
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Sets the speed of up to four M3508I motors over RS485 at 921600 baud and reads back speed, angle and voltage, using a reverse-engineered protocol. Has an STM32F407 example and adapter PCB. The parser skips current and temperature.",
+  "lang": "both",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Driver source (m3508i.c)",
+    "url": "https://github.com/ChenYehuiCN/m3508i/blob/main/m3508i.c"
+   },
+   {
+    "name": "STM32F407 example project",
+    "url": "https://github.com/ChenYehuiCN/m3508i/tree/main/m3508i-test"
+   },
+   {
+    "name": "RS485 adapter board (EasyEDA project and BOM)",
+    "url": "https://github.com/ChenYehuiCN/m3508i/tree/main/rs485-converter"
+   },
+   {
+    "name": "Chinese README",
+    "url": "https://github.com/ChenYehuiCN/m3508i/blob/main/README_zh-CN.md"
+   }
+  ],
+  "src": "gh:ChenYehuiCN/m3508i"
+ },
+ {
+  "title": "VGD wheel-legged infantry firmware for RMUC 2026",
+  "orig": "Wheel-Legged Infantry RMUC2026-0",
+  "url": "https://github.com/Serialist/wheel-legged-infantry",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C++ code for two DM-MC02 (STM32H723) boards, four AK10-9 joint motors and M3508 wheels, using VMC with LQR gains fitted to leg length, plus the MATLAB scripts. Never fielded: jumping was unfinished and driving was not stable enough.",
+  "team": "VGD (Chang'an University)",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "robo-lib: required VMC, LQR and motor protocol library",
+    "url": "https://github.com/Serialist/robo-lib"
+   },
+   {
+    "name": "Chassis controller source",
+    "url": "https://github.com/Serialist/wheel-legged-infantry/blob/main/ch/application/chassis.cpp"
+   },
+   {
+    "name": "MATLAB LQR and leg kinematics scripts",
+    "url": "https://github.com/Serialist/wheel-legged-infantry/tree/main/matlab"
+   }
+  ],
+  "src": "gh:Serialist/wheel-legged-infantry"
+ },
+ {
+  "title": "reATRM: ROS 2 robot control stack derived from RMCS",
+  "orig": "reATRM",
+  "url": "https://github.com/JinGangRobo/reATRM",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "Gimbal, chassis, shooter and referee UI control in C++, looping at 1 kHz on the onboard PC while C boards bridge CAN over USB. Has configs for two infantry (one dual-yaw), a dual-yaw sentry and a hero. Still marked as under construction.",
+  "team": "JinGang (Hebei Normal University)",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Matching C board firmware",
+    "url": "https://github.com/JinGangRobo/rmcs_slave"
+   },
+   {
+    "name": "Engineer branch with arm URDF",
+    "url": "https://github.com/JinGangRobo/reATRM/tree/engineer"
+   },
+   {
+    "name": "Wheel-legged infantry branch",
+    "url": "https://github.com/JinGangRobo/reATRM/tree/wheeleg-infantry"
+   },
+   {
+    "name": "MuJoCo simulation branch",
+    "url": "https://github.com/JinGangRobo/reATRM/tree/simulation"
+   },
+   {
+    "name": "Original RMCS by Alliance",
+    "url": "https://github.com/Alliance-Algorithm/RMCS"
+   },
+   {
+    "name": "Same team's newer RMCS fork",
+    "url": "https://github.com/JinGangRobo/jRMCS"
+   }
+  ],
+  "src": "gh:JinGangRobo/reATRM"
+ },
+ {
+  "title": "Zhuyan infantry chassis and gimbal firmware for RMUL 2026",
+  "orig": "北京邮电大学逐雁战队鹅颈供弹步兵机器人底盘和云台代码",
+  "url": "https://github.com/SYi777/Bubing_RMUL",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Keil and FreeRTOS projects for two STM32F407 boards on a gooseneck-feed infantry: motor-model power limiting, EKF attitude, vision link over CAN or UART, referee UI. Power cap is fixed at 113 W and barrel heat is not limited. No setup docs.",
+  "team": "Zhuyan (Beijing University of Posts and Telecommunications)",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Chassis project",
+    "url": "https://github.com/SYi777/Bubing_RMUL/tree/main/BubinChassis-new"
+   },
+   {
+    "name": "Gimbal project for the VT13-type remote",
+    "url": "https://github.com/SYi777/Bubing_RMUL/tree/main/BubinGimbal-new"
+   },
+   {
+    "name": "Gimbal project for the DT7 remote",
+    "url": "https://github.com/SYi777/Bubing_RMUL/tree/main/BubinGimbal_whitectrl"
+   },
+   {
+    "name": "Chassis power limiter source",
+    "url": "https://github.com/SYi777/Bubing_RMUL/blob/main/BubinChassis-new/Applications/chassis_power_control.c"
+   }
+  ],
+  "src": "gh:SYi777/Bubing_RMUL"
+ },
+ {
+  "title": "DJI Development Board Type C manuals in English, schematics and STEP model",
+  "orig": "DJI-Development-Board-C-Examples",
+  "url": "https://github.com/PennState-RoboX/DJI-Development-Board-C-Examples-",
+  "cat": "electrical/main-boards",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "manual",
+  "desc": "DJI's 21-page English user manual, a three-language quick start guide, schematics and a STEP mounting model, plus the 296-page Chinese software tutorial. The Code Examples folder is a dead link, so take the code from DJI's own repo.",
+  "team": "RoboX (Pennsylvania State University)",
+  "lang": "both",
+  "files": [
+   {
+    "name": "C board user manual (English PDF)",
+    "url": "https://github.com/PennState-RoboX/DJI-Development-Board-C-Examples-/blob/main/DB-C%20doc_eng/RoboMaster%20Development%20Board%20Type%20C%20User%20Manual.pdf"
+   },
+   {
+    "name": "Quick start guide (English, Chinese, Japanese PDF)",
+    "url": "https://github.com/PennState-RoboX/DJI-Development-Board-C-Examples-/blob/main/DB-C%20doc_eng/RoboMaster%20Development%20Board%20Type%20C%20User%20Guide.pdf"
+   },
+   {
+    "name": "C board schematic (PDF)",
+    "url": "https://github.com/PennState-RoboX/DJI-Development-Board-C-Examples-/blob/main/DB-C%20doc_eng/RoboMaster%20Development%20Board%20Type%20C%20Schematic%20Diagram%20%26%20Symbol%20Diagram/RoBoMaster%20Development%20Board%20Type%20C%20Schematic%20Diagram.pdf"
+   },
+   {
+    "name": "Mounting model (STEP)",
+    "url": "https://github.com/PennState-RoboX/DJI-Development-Board-C-Examples-/blob/main/DB-C%20doc_eng/mounting_the_board_type_c_asm(202001072134).stp"
+   },
+   {
+    "name": "C board software tutorial (Chinese PDF)",
+    "url": "https://github.com/PennState-RoboX/DJI-Development-Board-C-Examples-/blob/main/DB-C%20doc_cn/tutorial_cn.pdf"
+   },
+   {
+    "name": "DJI's example code for the C board",
+    "url": "https://github.com/RoboMaster/Development-Board-C-Examples"
+   }
+  ],
+  "src": "gh:PennState-RoboX/DJI-Development-Board-C-Examples-"
+ },
+ {
+  "title": "C++ library to control a RoboMaster S1 or EP over its CAN bus",
+  "orig": "Robomaster",
+  "url": "https://github.com/Vinx7a/robomaster",
+  "cat": "s1-ep/sdk",
+  "also": [
+   "s1-ep/hacks"
+  ],
+  "kind": "code",
+  "desc": "Drives the chassis, gimbal, blaster and LEDs from a Jetson or Raspberry Pi over CAN, so the Intelligent Controller is not needed. Reads battery, IMU, odometry and hit data. C++23, extended from Fraunhofer IML's chassis-and-LED library.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Original Fraunhofer IML library (with Python bindings)",
+    "url": "https://github.com/iml130/robomaster_can_controller"
+   },
+   {
+    "name": "Example program",
+    "url": "https://github.com/Vinx7a/robomaster/blob/main/examples/main.cpp"
+   }
+  ],
+  "src": "gh:Vinx7a/robomaster"
+ },
+ {
+  "title": "Quadruped with CyberGear motors on the RoboMaster A board: firmware and CAD",
+  "orig": "小米电机8自由度四足机器人，主控STM32F427（robomaster A板）",
+  "url": "https://github.com/83417291HLF/Cybergear-Mechanical-DOG",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Keil firmware for the STM32F427 A board: eight CyberGear motors on two CAN buses, SBUS input, five-bar leg IK, IMU height correction. SolidWorks parts included. Built for ROBOCON 2026. Known open bugs include a faulty signal-loss stop.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "CyberGear CAN driver source",
+    "url": "https://github.com/83417291HLF/Cybergear-Mechanical-DOG/blob/main/software/sizujixgou1123/MDK-ARM/CyberGear/cybergear.c"
+   },
+   {
+    "name": "Code walkthrough and bug list (Chinese)",
+    "url": "https://github.com/83417291HLF/Cybergear-Mechanical-DOG/blob/main/docs/CODE_WALKTHROUGH.md"
+   },
+   {
+    "name": "Short English README",
+    "url": "https://github.com/83417291HLF/Cybergear-Mechanical-DOG/blob/main/README.en.md"
+   },
+   {
+    "name": "SolidWorks leg and body parts",
+    "url": "https://github.com/83417291HLF/Cybergear-Mechanical-DOG/tree/main/%E4%B8%89%E7%BB%B4%E6%A8%A1%E5%9E%8B"
+   },
+   {
+    "name": "Demo video 1 (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1reieB9EtH/"
+   },
+   {
+    "name": "Demo video 2 (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1BcrGBvEEG/"
+   },
+   {
+    "name": "Design gallery (Feishu)",
+    "url": "https://kcnfo2tfrrb7.feishu.cn/wiki/U4KuwxTH0iZ5T7kToc3cJodHn8d"
+   }
+  ],
+  "src": "gh:83417291HLF/Cybergear-Mechanical-DOG",
+  "also": [
+   "embedded/robot-code"
+  ]
+ },
+ {
+  "title": "BMI088 attitude estimation on RT-Thread for the DJI C board",
+  "orig": "在 RT-Thread 下实现互补滤波与Madgwick姿态解算",
+  "url": "https://github.com/Fredie06/RM_IMU_BMI088",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "Drop-in main.c for the RT-Thread C board BSP: reads the BMI088 over SPI, runs a Mahony filter (the README calls it Madgwick) or a complementary filter, and streams angles to VOFA+. The 200 Hz filter only gets new samples about every 50 ms.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "main.c with the Mahony filter",
+    "url": "https://github.com/Fredie06/RM_IMU_BMI088/blob/main/main.c"
+   },
+   {
+    "name": "Complementary filter version",
+    "url": "https://github.com/Fredie06/RM_IMU_BMI088/blob/main/Complementary_Filter_Algorithm.c"
+   },
+   {
+    "name": "Zhihu write-up (Chinese)",
+    "url": "https://zhuanlan.zhihu.com/p/1999886285305835642"
+   }
+  ],
+  "src": "gh:Fredie06/RM_IMU_BMI088"
+ },
+ {
+  "title": "Early RoboMaster A board robot firmware on RT-Thread 4.0.2",
+  "orig": "Robomaster2021-Firmware",
+  "url": "https://github.com/TUT-Robomaster/Robomaster2021-Firmware",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "RT-Thread support for the STM32F427 A board plus DBUS remote input, CAN motor feedback, and PID for a mecanum chassis and gimbal. Keil and IAR projects. No IMU, referee or firing code; the team's later FreeRTOS code adds the last two.",
+  "season": 2021,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Team's later FreeRTOS infantry firmware (April 2021)",
+    "url": "https://github.com/TUT-Robomaster/TUT-Robomaster-ElectronicControl"
+   },
+   {
+    "name": "RT-Thread's own A board BSP",
+    "url": "https://github.com/RT-Thread/rt-thread/tree/master/bsp/stm32/stm32f427-robomaster-a"
+   }
+  ],
+  "src": "gh:TUT-Robomaster/Robomaster2021-Firmware"
+ },
+ {
+  "title": "Penn State RoboX primer on embedded control basics",
+  "orig": "RoboMaster 电控系统上手指南",
+  "url": "https://github.com/PennState-RoboX/RobomasterControlHandbook",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Short Chinese notes for new members on the STM32F427 A board, PID, PWM, brushless motors, GPIO, DMA, interrupts and RTOS, UART, CAN and parity checks. Left unfinished in 2022: the I2C and code style sections are empty.",
+  "team": "RoboX (Pennsylvania State University)",
+  "lang": "zh",
+  "src": "gh:PennState-RoboX/RobomasterControlHandbook"
+ }
+]
