@@ -1,36 +1,5 @@
 [
  {
-  "title": "Control system design for a wheel-legged balancing infantry robot",
-  "orig": "RoboMaster平衡步兵机器人控制系统设计",
-  "url": "https://zhuanlan.zhihu.com/p/563048952",
-  "cat": "embedded/balance-control",
-  "also": [
-   "papers/control"
-  ],
-  "kind": "article",
-  "desc": "Models a five-bar wheel-legged robot as an inverted pendulum on a wheel. Solves LQR every 10 mm of leg length, fits the gains with polynomials, maps force to joint torque with VMC, and detects lift-off from estimated support force.",
-  "team": "Harbin Engineering University",
-  "lang": "zh",
-  "access": "login may be needed",
-  "star": true,
-  "season": 2022
- },
- {
-  "title": "What an embedded control member learned over three RoboMaster seasons (2020 to 2022)",
-  "orig": "RoboMaster电控组工作总结与基本思路",
-  "url": "https://zhuanlan.zhihu.com/p/569160065",
-  "cat": "embedded/tutorials",
-  "also": [
-   "embedded/balance-control"
-  ],
-  "kind": "article",
-  "desc": "Moves from hand-tuned PID to model-based work: M3508 speed feedforward, a disturbance observer in the gimbal speed loop, Kalman target prediction, and slip and lift-off estimation on a wheel-legged robot. Ends with a five-step method.",
-  "team": "Harbin Engineering University",
-  "lang": "zh",
-  "access": "login may be needed",
-  "season": 2022
- },
- {
   "title": "STM32H7 firmware template for the DAMIAO MC-02 board (COD-H7-Template)",
   "orig": "2025RoboMaster辽宁科技大学COD战队电控通用控制系统(达妙MC02 STM32H723VGT6)",
   "url": "https://github.com/GrassFanWang/COD-H7-Template",
@@ -82,23 +51,6 @@
   ]
  },
  {
-  "title": "RM Roundtable 6: chassis power limiting without breaking the buffer",
-  "orig": "「2019」「RM圆桌」第六期 功率控制飞驰人生",
-  "url": "https://bbs.robomaster.com/wiki/697214/5561",
-  "cat": "embedded/chassis-control",
-  "kind": "thread",
-  "desc": "Q&A on staying under the 80 W chassis limit. Covers a power cap that follows the remaining buffer energy, why cutting power abruptly causes jitter, slopes, using M3508 torque current, and measured start-up power below 400 W for infantry.",
-  "lang": "zh",
-  "star": true,
-  "season": 2019,
-  "files": [
-   {
-    "name": "Zhihu copy",
-    "url": "https://zhuanlan.zhihu.com/p/58330586"
-   }
-  ]
- },
- {
   "title": "RM Roundtable 9: PID control questions and answers",
   "orig": "「2019」「RM圆桌」第九期 PID控制深透析",
   "url": "https://bbs.robomaster.com/wiki/697214/5682",
@@ -120,53 +72,6 @@
     "url": "https://bbs.robomaster.com/article/3653"
    }
   ]
- },
- {
-  "title": "RM Roundtable 2: how to test a robot before a match",
-  "orig": "「2019」「RM圆桌」第二期 我们要搞测试",
-  "url": "https://bbs.robomaster.com/wiki/697214/5301",
-  "cat": "team-admin/project-management",
-  "also": [
-   "tools/debugging"
-  ],
-  "kind": "thread",
-  "desc": "Q&A on running a test group: what it does in each project phase, how to write test cases with conditions, steps and expected results, and fault cases such as gimbal shake traced to a loose screw resonating with the friction wheels.",
-  "lang": "zh",
-  "season": 2019,
-  "files": [
-   {
-    "name": "Zhihu copy",
-    "url": "https://zhuanlan.zhihu.com/p/55153558"
-   }
-  ]
- },
- {
-  "title": "Kalman filter for gimbal angle commands and target lead",
-  "orig": "卡尔曼滤波器及其在云台控制中的应用",
-  "url": "https://zhuanlan.zhihu.com/p/38745950",
-  "cat": "vision/prediction-ballistics",
-  "also": [
-   "embedded/gimbal-shooter-control"
-  ],
-  "kind": "article",
-  "desc": "Smooths 50 Hz vision angle commands with a constant-velocity Kalman filter, compares it with a low-pass filter, and adds lead from estimated speed times delay. Ends with C code for STM32 using the CMSIS DSP matrix library.",
-  "lang": "zh",
-  "access": "login may be needed"
- },
- {
-  "title": "System identification of an infantry yaw gimbal in MATLAB and Simulink",
-  "orig": "开源 | RoboMaster步兵云台参数辨识",
-  "url": "https://zhuanlan.zhihu.com/p/254889446",
-  "cat": "embedded/gimbal-shooter-control",
-  "also": [
-   "autonomy/simulation"
-  ],
-  "kind": "article",
-  "desc": "Grey-box identification of the yaw axis with MATLAB's System Identification tool, then a Simulink model for offline PID tuning, checked in CoppeliaSim and on real robot data. Discusses torque uncertainty and start-up dead zone.",
-  "team": "South China Tiger (South China University of Technology)",
-  "lang": "zh",
-  "access": "login may be needed",
-  "season": 2020
  },
  {
   "title": "Identifying hero gimbal dynamics: grey-box pitch and black-box yaw",
@@ -214,19 +119,6 @@
   ],
   "kind": "article",
   "desc": "Angle and speed loops for a GM6020 with static friction and back-EMF feedforward. Compares two ways to handle the 0 to 360 degree jump: correcting the error by 360 degrees, or rejecting samples that jump between cycles.",
-  "lang": "zh",
-  "access": "login may be needed"
- },
- {
-  "title": "How to drive M3508, M2006 and GM6020 motors over CAN",
-  "orig": "大疆 RoboMaster 3508/2006/GM6020 电机使用教程",
-  "url": "https://zhuanlan.zhihu.com/p/572827288",
-  "cat": "embedded/drivers",
-  "also": [
-   "parts/motors"
-  ],
-  "kind": "article",
-  "desc": "Beginner guide to DJI motors: which ESC fits which motor, CAN or PWM support, motor IDs, M3508 frames 0x200 and 0x1FF, the -16384 to 16384 current range, feedback fields, and 120 ohm bus termination.",
   "lang": "zh",
   "access": "login may be needed"
  },
@@ -280,40 +172,6 @@
   "access": "login may be needed"
  },
  {
-  "title": "Designing robot electronics: from first soldering to full boards",
-  "orig": "技术干货｜从焊板到「眼瞎」，如何设计牛X的机器人硬件？",
-  "url": "https://zhuanlan.zhihu.com/p/52578032",
-  "cat": "electrical/design-skills",
-  "kind": "article",
-  "desc": "Learning path for new hardware members: soldering, test instruments, Altium Designer, then signal and power integrity. Describes the steps from requirements to debugging, with a case where SPI high level reached only 2.6 V.",
-  "lang": "zh",
-  "access": "login may be needed"
- },
- {
-  "title": "STM32G474 bidirectional supercapacitor controller",
-  "orig": "项目分享| STM32G474双向超级电容控制器",
-  "url": "https://zhuanlan.zhihu.com/p/518009100",
-  "cat": "electrical/supercapacitors",
-  "kind": "article",
-  "desc": "Notes on an 80 x 55 x 25 mm controller that claims over 95% efficiency at 200 W. Uses UCC27211 drivers and CSD19536 MOSFETs on an aluminum board, and lists faults such as swapped ADC inputs and an LM5050 issue that burned ESCs.",
-  "team": "Guangsuyi (Dalian University of Technology)",
-  "lang": "zh",
-  "access": "login may be needed; files are sent through a WeChat public account"
- },
- {
-  "title": "Five-bar leg kinematics with MATLAB code for wheel-legged robots",
-  "orig": "【超详解】五连杆轮腿机器人运动学正逆解算数学推导及matlab代码实现",
-  "url": "https://zhuanlan.zhihu.com/p/1949868086950854786",
-  "cat": "embedded/balance-control",
-  "also": [
-   "mechanical/balance-infantry"
-  ],
-  "kind": "article",
-  "desc": "Derives forward and inverse kinematics of a five-bar leg from two motor angles, then gives a MATLAB class with forward and backward functions. A script follows a sine path and animates the linkage to check the result.",
-  "lang": "zh",
-  "access": "login may be needed"
- },
- {
   "title": "Learning path for two-wheel-legged robots, from PID to VMC and LQR",
   "orig": "双轮足机器人的学习路径是啥呀？",
   "url": "https://www.zhihu.com/question/4361891019/answer/93146537862",
@@ -322,7 +180,7 @@
    "learning/robotics-courses"
   ],
   "kind": "thread",
-  "desc": "An answer that orders the topics: cascaded PID on a balancing car, inverted pendulum model with LQR, gains fitted to leg length, then VMC with leg-assisted balance. Also covers legs splitting in turns and attitude control in the air.",
+  "desc": "An answer that orders the topics: cascaded PID on a balancing car, a six-state inverted pendulum model with LQR, gains stored or fitted over leg length, then VMC. Also covers the legs splitting apart in turns.",
   "lang": "zh",
   "access": "login may be needed"
  },
@@ -340,20 +198,6 @@
   "access": "login may be needed"
  },
  {
-  "title": "How gimbals that shoot work: axes, ammo feed and friction wheels",
-  "orig": "技术干货｜队长让我做能打子弹的云台，到底是个啥？",
-  "url": "https://zhuanlan.zhihu.com/p/52294196",
-  "cat": "mechanical/gimbal",
-  "also": [
-   "learning/getting-started"
-  ],
-  "kind": "article",
-  "desc": "Primer by a team's mechanical group on what a shooting gimbal does. Covers yaw and pitch axes, keeping the moving part light, top feed against bottom feed, friction wheel firing and PID control. Dates from about 2018.",
-  "team": "Duxing (Xi'an Jiaotong University)",
-  "lang": "zh",
-  "access": "login may be needed"
- },
- {
   "title": "How should a new embedded control member start? Answers and code to read",
   "orig": "robomaster电控组应该如何学习？",
   "url": "https://www.zhihu.com/question/510705073",
@@ -362,7 +206,7 @@
    "embedded/tutorials"
   ],
   "kind": "thread",
-  "desc": "Answers suggest C, circuits, microcontrollers and control theory first, then reading team code. One names 2019 to 2021 releases from Taiyuan University of Technology, Shenzhen, Shanghai Jiao Tong, Northeastern and South China universities.",
+  "desc": "Answers suggest C, circuits, microcontrollers and control theory first, then reading team code and rewriting it instead of copying. One answer lists team code releases from 2019 to 2021.",
   "lang": "zh",
   "access": "login may be needed",
   "files": [
@@ -371,21 +215,5 @@
     "url": "https://www.zhihu.com/question/510705073/answer/2304807493"
    }
   ]
- },
- {
-  "title": "Engineer robot open-source release from Shanghai Jiao Tong University, RM2023",
-  "orig": "RM2023上海交通大学交龙战队工程开源",
-  "url": "https://zhuanlan.zhihu.com/p/655238109",
-  "cat": "mechanical/engineer",
-  "also": [
-   "embedded/engineer-control"
-  ],
-  "kind": "article",
-  "desc": "Release notice for the team's 2023 engineer robot, posted on Zhihu because the mechanical and control authors could not use their forum accounts. Links the matching forum post and gives a public QQ group, 701432637, for questions.",
-  "team": "Jiaolong (Shanghai Jiao Tong University)",
-  "lang": "zh",
-  "license": "For exchange between RoboMaster teams only, no commercial use",
-  "access": "login may be needed",
-  "season": 2023
  }
 ]

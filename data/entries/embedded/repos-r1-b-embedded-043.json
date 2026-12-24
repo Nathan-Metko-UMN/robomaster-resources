@@ -61,25 +61,16 @@
    "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "FreeRTOS and HAL firmware split over two STM32F407 boards linked by CAN. Chassis board: 4x M3508, RLS power limiting, shooter, referee UI. Gimbal board: Damiao motors in MIT mode, IMU attitude, ballistic compensation. Keil projects.",
+  "desc": "FreeRTOS and HAL firmware on two STM32F407 boards linked by CAN. Chassis: 4x M3508, RLS power limiting, shooter, referee UI. Gimbal: Damiao motors in MIT mode, IMU, ballistics. README says omni wheels but lists mecanum kinematics.",
   "lang": "zh"
  },
  {
-  "title": "Wheel-legged balancing robot learning code for STM32H7",
-  "orig": "Robomater_Wheeled-legged_Aiv: 关于学习robomaster轮腿机器人的仓库",
-  "url": "https://github.com/Waw-wd/Robomater_Wheeled-legged_Aiv",
-  "cat": "embedded/balance-control",
-  "kind": "code",
-  "desc": "C source from one author's study of RoboMaster wheel-legged robots, kept as a single CubeMX project folder named for the H7. The README is one line, so expect to read the code without guidance.",
-  "lang": "zh"
- },
- {
-  "title": "Two-motor GM6020 gimbal project on STM32F407 with design notes",
+  "title": "Vision-tracking gimbal with two GM6020 motors on STM32F407",
   "orig": "JGDB01: gm6020 x2",
   "url": "https://github.com/Water194910/JGDB01",
   "cat": "embedded/gimbal-shooter-control",
   "kind": "code",
-  "desc": "CMake firmware for a gimbal with two GM6020 motors, plus a Python script. Separate Chinese notes cover the gimbal, chassis and vision plans and the serial tuning commands. The README itself has no instructions.",
+  "desc": "CMake firmware for a yaw/pitch gimbal over CAN, with a BNO085 IMU and MaixCam2 target tracking. The gimbal plan covers control loops, pinout, tuning and faults. Some notes still describe an older servo pitch axis.",
   "lang": "zh",
   "files": [
    {
@@ -119,12 +110,12 @@
   "lang": "other"
  },
  {
-  "title": "RoboMaster .dsp programs for attack and move-to-base routines",
+  "title": "RoboMaster robot program files (.dsp) for attacking and driving to the base",
   "orig": "XiaoYao333/Robomaster",
   "url": "https://github.com/XiaoYao333/Robomaster",
   "cat": "s1-ep/projects",
   "kind": "code",
   "desc": "Six .dsp program files from 2022: one for attacking robots and five variants for driving to the base, including retreat and compensation versions. The author warns they may not suit every setup and gives no usage notes.",
-  "lang": "zh"
+  "lang": "both"
  }
 ]

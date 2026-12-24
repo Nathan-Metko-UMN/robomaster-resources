@@ -29,7 +29,7 @@
   "url": "https://github.com/Galaxies99/SJTU-RM2019",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "Archived C robot code from a Shanghai Jiao Tong University group named RMGoGo, kept in one RM_frame folder. The README gives only the team name, with no robot type, hardware list or build steps.",
+  "desc": "Archived C firmware from a Shanghai Jiao Tong University group named RMGoGo. One STM32CubeMX and Keil MDK project with a separate Tasks folder. The README gives only the team name, with no robot type, hardware list or build steps.",
   "team": "RMGoGo (Shanghai Jiao Tong University)",
   "lang": "zh",
   "season": 2019
@@ -43,7 +43,7 @@
    "embedded/dart-drone-control"
   ],
   "kind": "hardware",
-  "desc": "Dart system release meant to cover the mechanical design and electronic control. Holds a DART_2026.zip archive and an item named 3D models, with no list of contents. The dart guidance algorithm is promised for later and not included.",
+  "desc": "One 23 MB archive, DART_2026.zip, described as the team's dart mechanical design and electronic control, with no list of contents. The repo's \"3D models\" item is an empty placeholder file. The dart guidance algorithm is promised for later.",
   "team": "DIODE",
   "lang": "en",
   "season": 2026,
@@ -63,7 +63,7 @@
    "electrical/communication"
   ],
   "kind": "hardware",
-  "desc": "Boards that split 24 V power and CAN to several RoboMaster motors. The 3-motor version has KiCad schematic, PCB and Gerber/drill folder; its 5 V pin on the 4-pin connector needs an added wire. A separate repo holds the 4-motor version.",
+  "desc": "Boards that split 24 V power and CAN to RoboMaster motors. The 3-motor version has KiCad files and a Gerber folder, uses the back side only, and needs an added wire for 5 V on the 4-pin connector. The 4-motor board has its own repo.",
   "lang": "other",
   "season": 2024,
   "files": [
@@ -111,10 +111,16 @@
   "url": "https://github.com/HDU-PHOENIX/RM25_Engineer",
   "cat": "embedded/engineer-control",
   "kind": "code",
-  "desc": "C control code for the team's 2025 season engineer robot, uploaded in July 2025 as a single project folder. No README, so expect to read the source to find the hardware and arm control details.",
+  "desc": "C code for the 2025 engineer robot, split into seven folders. Folder names point to a mecanum chassis, an air pump on an A board, and 4310 and 6020 motor code. No README, but a Word file of notes is included.",
   "team": "PHOENIX (Hangzhou Dianzi University)",
   "lang": "zh",
-  "season": 2025
+  "season": 2025,
+  "files": [
+   {
+    "name": "Notes (Word document)",
+    "url": "https://github.com/HDU-PHOENIX/RM25_Engineer/blob/main/25%E5%B1%8A%E5%B7%A5%E7%A8%8B/%E8%AF%B4%E6%98%8E.doc"
+   }
+  ]
  },
  {
   "title": "Embassy Rust examples for the RoboMaster Type C board",
@@ -125,7 +131,7 @@
    "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "25 async Rust lessons mirroring DJI's official C examples on the STM32F407IG: LEDs, DR16, BMI088, IST8310, CAN motors, mecanum chassis, GM6020 gimbal and a simplified standard robot. The author says none has been run on hardware.",
+  "desc": "25 async Rust lessons matching DJI's official C examples for the STM32F407IG board: LEDs, DR16, BMI088, IST8310 and CAN motors. The chassis, INS, gimbal and full-robot lessons are simplified. The author says none has been run on hardware.",
   "lang": "en",
   "license": "MIT OR Apache-2.0",
   "files": [
