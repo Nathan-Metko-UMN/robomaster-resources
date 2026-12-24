@@ -1,27 +1,5 @@
 [
  {
-  "title": "PB_RM_Simulation: sentry navigation in Gazebo and on real robots",
-  "orig": "PB_RM_Simulation 深圳北理莫斯科大学 北极熊战队 哨兵导航仿真/实车包",
-  "url": "https://github.com/LihanChen2004/pb_rm_simulation",
-  "cat": "autonomy/simulation",
-  "also": [
-   "autonomy/sentry-navigation"
-  ],
-  "kind": "code",
-  "desc": "ROS 2 Humble and Gazebo Classic package: mecanum robot with a simulated Livox Mid-360 on RMUC/RMUL 2024 maps. Runs FAST_LIO or Point_LIO with Nav2, including dynamic obstacle avoidance. Repo is archived.",
-  "team": "PolarBear (Shenzhen MSU-BIT University)",
-  "lang": "zh",
-  "license": "MIT",
-  "star": true,
-  "season": 2024,
-  "files": [
-   {
-    "name": "Demo video (Bilibili)",
-    "url": "https://b23.tv/xSNQGmb"
-   }
-  ]
- },
- {
   "title": "sentry_sim: Gazebo sentry exploration and planning simulator",
   "url": "https://github.com/66Lau/sentry_sim",
   "cat": "autonomy/simulation",
@@ -29,7 +7,7 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "code",
-  "desc": "ROS Noetic and Gazebo test platform for the 2023/2024 sentry, with an RMUC launch file. Bundles modified copies of far_planner and the CMU autonomous exploration environment. Tested on Ubuntu 20.04.",
+  "desc": "ROS Noetic and Gazebo test platform for the 2023/2024 sentry, with an RMUC launch file. Bundles modified copies of far_planner and autonomous_exploration_development_environment. Developed on Ubuntu 20.04.",
   "lang": "en",
   "license": "MIT",
   "season": 2024,
@@ -78,7 +56,7 @@
    "autonomy/localization-mapping"
   ],
   "kind": "code",
-  "desc": "C++ sentry navigation using FAST_LIO, NDT and A*, with sample RMUL point cloud and grid map files. README covers indoor mapping commands and Livox Mid-360 network setup, but assumes the team's own computer.",
+  "desc": "Matches Livox Mid-360 scans to a saved map with NDT, then plans with A* around live obstacles. Includes RMUL point cloud and grid map. Mapping runs in a separate Docker image that is not included. README paths are team-specific.",
   "team": "GKD",
   "lang": "zh"
  },
@@ -90,10 +68,10 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "Vendor patrol navigation stack for ground robots with the Odin1 mapping sensor. A* global planning, NeuPAN local avoidance, web console and Docker files. Supports ROS 1 Noetic and ROS 2 Jazzy.",
+  "desc": "Vendor patrol stack for ground robots with the Odin1 sensor: A* planning, NeuPAN local avoidance, web console. ROS 1 Noetic and ROS 2 Jazzy. SLAM runs closed-source inside Odin1. Its Isaac Sim simulator has a RoboMaster arena.",
   "lang": "both",
   "license": "GPL-3.0",
-  "access": "Built around the Odin1 sensor",
+  "access": "Needs an Odin1 sensor, or the companion Isaac Sim simulator",
   "files": [
    {
     "name": "Project page",
@@ -173,7 +151,7 @@
    "tools/referee-sim"
   ],
   "kind": "tool",
-  "desc": "PyQt6 GUI that publishes fake referee, camera and navigation topics at 10 Hz to a ROS 2 decision node, then plots its goal points on an RMUC map. Place enemies by clicking, edit values live and replay rosbags.",
+  "desc": "PyQt6 GUI that sends fake referee, camera and navigation topics at 10 Hz to a ROS 2 decision node and plots its goal points on an RMUC map. Also replays rosbags. Uses the author's own rm_interfaces messages, so expect to adapt topics.",
   "lang": "zh",
   "license": "MIT"
  },

@@ -5,13 +5,19 @@
   "cat": "autonomy/planning-control",
   "also": [
    "autonomy/decision",
-   "vision/engineer-vision"
+   "embedded/engineer-control"
   ],
   "kind": "code",
   "desc": "Top-level sentry controller on ROS 2 Humble and .NET 8. Hybrid A*, safe corridors and B-splines, plus engineer arm planning. Includes maps, ONNX models and a planner PDF. Authors advise under about 300 Hz; README has no usage tutorial.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "lang": "en",
-  "season": 2024
+  "season": 2024,
+  "files": [
+   {
+    "name": "Planner PDF",
+    "url": "https://github.com/Alliance-Algorithm/TLARC/blob/main/docs/ALPlanner.pdf"
+   }
+  ]
  },
  {
   "title": "Alray Doc: Alliance auto-aim build guide and theory notes",
@@ -21,7 +27,7 @@
    "vision/tutorials"
   ],
   "kind": "website",
-  "desc": "Shows how to build the Alliance auto-aim code, add it to a project or run it as a ROS package. Theory pages cover whole-robot prediction, the detector and the PnP solver. The site's navigation section is only a short overview.",
+  "desc": "Build steps for the Alliance auto-aim code, as a library or a ROS package. Theory pages cover whole-robot prediction, the detector and the PnP solver. Also has gimbal yaw system identification. The navigation page is a stub.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "lang": "zh",
   "files": [
@@ -34,6 +40,14 @@
     "url": "https://github.com/alliance-algorithm/alliance_ros_auto_aim"
    },
    {
+    "name": "System identification toolkit docs",
+    "url": "https://alrayqiu.github.io/toolkits/"
+   },
+   {
+    "name": "System identification toolkit repo",
+    "url": "https://github.com/AlrayQiu/Toolkits"
+   },
+   {
     "name": "Docs site home",
     "url": "https://alrayqiu.github.io/"
    }
@@ -44,35 +58,19 @@
   "url": "https://github.com/qza36/waypoint_editor",
   "cat": "autonomy/sentry-navigation",
   "kind": "tool",
-  "desc": "Edit navigation waypoints on a 2D map in RViz and save them as CSV. This fork adds nodes that pass waypoints to Nav2, with English and Chinese guides. For Ubuntu 22.04 and ROS 2 Humble. Used by COD for RMUL 2026.",
+  "desc": "Edit waypoints on a 2D map in RViz and save them as CSV. Two added nodes send them to Nav2, stopping at each point or passing through. ROS 2 Humble. Used by COD for RMUL 2026. The README clones upstream, not this fork.",
   "team": "COD (University of Science and Technology Liaoning)",
   "lang": "both",
   "license": "Apache-2.0",
   "season": 2026,
   "files": [
    {
-    "name": "Upstream project",
-    "url": "https://github.com/kzm784/waypoint_editor"
-   }
-  ]
- },
- {
-  "title": "Livox lidar plugin for Gazebo Classic in ROS 2",
-  "url": "https://github.com/stm32f303ret6/livox_laser_simulation_RO2",
-  "cat": "autonomy/simulation",
-  "kind": "code",
-  "desc": "Simulates Livox lidars such as the Mid-70 and publishes both CustomMsg and PointCloud2, so FAST-LIO can run in simulation. Tested on ROS 2 Foxy and Humble. PolarBear's RoboMaster simulator builds on it. Last updated in 2023.",
-  "lang": "en",
-  "license": "MIT",
-  "star": true,
-  "files": [
-   {
-    "name": "Fork named in the install steps",
-    "url": "https://github.com/LihanChen2004/livox_laser_simulation_ros2"
+    "name": "Nav2 usage guide (English)",
+    "url": "https://github.com/qza36/waypoint_editor/blob/feature/adaptToNav2/USAGE_WITH_NAV2.md"
    },
    {
-    "name": "Original Livox version",
-    "url": "https://github.com/Livox-SDK/livox_laser_simulation"
+    "name": "Upstream project",
+    "url": "https://github.com/kzm784/waypoint_editor"
    }
   ]
  },
@@ -116,101 +114,6 @@
   ]
  },
  {
-  "title": "Dalian Minzu University C.ONE firmware and algorithm repos",
-  "url": "https://github.com/RoboMaster-DLMU-CONE",
-  "cat": "teams/china-northeast",
-  "also": [
-   "embedded/frameworks"
-  ],
-  "kind": "code",
-  "desc": "GitHub organization of a team that competes in RMUL. Repos include an MCU framework, a CAN library, the OneMotor motor driver and packet tools. The profile lists team groups and RMUL results from 2021 to 2026.",
-  "team": "C.ONE (Dalian Minzu University)",
-  "lang": "zh"
- },
- {
-  "title": "HKUST ENTERPRIZE hardware and algorithm repos",
-  "url": "https://github.com/hkustenterprize",
-  "cat": "teams/hk-mo-tw",
-  "also": [
-   "electrical/supercapacitors",
-   "electrical/power"
-  ],
-  "kind": "code",
-  "desc": "GitHub organization with 35 public repos. Covers the 2023 and 2024 supercapacitors, 2024 power module, 2025 radar algorithm, a wireless J-Link on the Allwinner V3S and the 2026 engineer assembly algorithm.",
-  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
-  "lang": "en",
-  "star": true,
-  "files": [
-   {
-    "name": "2024 supercapacitor controller",
-    "url": "https://github.com/hkustenterprize/RM2024-SuperCapacitorController"
-   },
-   {
-    "name": "2024 power module",
-    "url": "https://github.com/hkustenterprize/RM2024-PowerModule"
-   },
-   {
-    "name": "2025 radar algorithm",
-    "url": "https://github.com/hkustenterprize/RM2025-Radar-Algorithm"
-   },
-   {
-    "name": "2026 engineer assembly algorithm",
-    "url": "https://github.com/hkustenterprize/RM2026-Engineer-Assembly-Algorithm"
-   },
-   {
-    "name": "2025 wireless J-Link",
-    "url": "https://github.com/hkustenterprize/RM2025-Wireless-JLink"
-   },
-   {
-    "name": "2023 supercapacitor",
-    "url": "https://github.com/hkustenterprize/RM2023-SuperCapacitor"
-   },
-   {
-    "name": "Team website",
-    "url": "https://hkustenterprize.com"
-   }
-  ]
- },
- {
-  "title": "SCUT Robotlab simulators, firmware library and team tools",
-  "url": "https://github.com/scutrobotlab",
-  "cat": "teams/china-south",
-  "also": [
-   "autonomy/simulation",
-   "tools/team-software"
-  ],
-  "kind": "code",
-  "desc": "GitHub organization with 40 public repos. Includes the SimulatorX match simulator for RMUC 2023, the RMUC 2021 simulator, the srml firmware library in C, the asuwave web-based debugging tool in Go and a CoppeliaSim infantry model.",
-  "team": "South China Tiger (South China University of Technology)",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "SimulatorX",
-    "url": "https://github.com/scutrobotlab/SimulatorX"
-   },
-   {
-    "name": "RMUC 2021 simulator",
-    "url": "https://github.com/scutrobotlab/RM2021_simulation"
-   },
-   {
-    "name": "srml firmware library",
-    "url": "https://github.com/scutrobotlab/srml"
-   },
-   {
-    "name": "asuwave",
-    "url": "https://github.com/scutrobotlab/asuwave"
-   },
-   {
-    "name": "CoppeliaSim infantry",
-    "url": "https://github.com/scutrobotlab/coppeliasim_infantry"
-   },
-   {
-    "name": "Team website",
-    "url": "https://www.scutbot.cn/"
-   }
-  ]
- },
- {
   "title": "RMUC 2023 technical defense talks (26 videos)",
   "url": "https://space.bilibili.com/1672842853/channel/collectiondetail?sid=1636459",
   "cat": "media/talks",
@@ -220,23 +123,14 @@
   "season": 2023
  },
  {
-  "title": "RMUC 2024 Young Engineers Conference replays (15 videos)",
-  "url": "https://space.bilibili.com/1672842853/channel/collectiondetail?sid=3627778",
-  "cat": "media/talks",
-  "kind": "video",
-  "desc": "Talk recordings on the official event organizer's Bilibili channel. Topics include darts, sentry navigation, engineer robots, infantry ammo feed and hero friction wheels, plus a talk from Shanghai Jiao Tong University.",
-  "lang": "zh",
-  "season": 2024
- },
- {
-  "title": "Lihan Chen's Bilibili channel: sentry navigation simulation demos",
+  "title": "PolarBear developer's Bilibili channel: navigation simulation demos",
   "url": "https://space.bilibili.com/170786212",
   "cat": "media/channels",
   "also": [
    "autonomy/simulation"
   ],
   "kind": "video",
-  "desc": "Channel of the author of pb_rm_simulation, a RoboMaster navigation simulator. It has 27 videos, including demos of navigation running in simulation. It is a personal channel, so expect other topics too.",
+  "desc": "Channel of the PolarBear member who wrote pb_rm_simulation, a RoboMaster navigation simulator. Its 27 videos include demos of navigation running in simulation.",
   "team": "PolarBear (Shenzhen MSU-BIT University)",
   "lang": "zh"
  },

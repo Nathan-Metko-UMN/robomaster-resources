@@ -1,6 +1,6 @@
 [
  {
-  "title": "TUP 2024 sentry software framework",
+  "title": "TUP 2024 sentry workspace: navigation and decision modules",
   "orig": "TUP2024-Sentry-Framework",
   "url": "https://github.com/tup-robomaster/TUP2024-Sentry-Framework",
   "cat": "autonomy/sentry-navigation",
@@ -8,7 +8,7 @@
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "C++ workspace that joins four submodules: IG_LIO SLAM, sentry decision V2, 2024 vision and shared-memory video transfer. The README only covers a Hikrobot camera SDK fix, so expect to read the code. Last push May 2024.",
+  "desc": "ROS2 C++ workspace tying together iG-LIO SLAM with Nav2 for the Livox Mid-360, a waypoint-based decision node and shared-memory video transfer. The 2024 vision submodule is not public (404). README is minimal; last push May 2024.",
   "team": "TUP (Shenyang Aerospace University)",
   "lang": "zh",
   "license": "GPL-3.0",
@@ -19,11 +19,7 @@
     "url": "https://github.com/tup-robomaster/TUP-Sentry-Decision-V2"
    },
    {
-    "name": "TUP Vision 2024",
-    "url": "https://github.com/tup-robomaster/TUP-Vision-2024"
-   },
-   {
-    "name": "IG_LIO SLAM",
+    "name": "iG-LIO SLAM and navigation (ROS2)",
     "url": "https://github.com/INIF-FISH/IG_LIO_SLAM"
    },
    {
@@ -54,7 +50,7 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "C++ occupancy grid library from the HKU MaRS Lab (IROS 2024) for large scenes at high resolution, with examples. The USTC RoboMaster sentry perception module builds on it. The ROS2 version ships in the lab's SUPER repo.",
+  "desc": "C++ occupancy grid library for ROS1 Noetic from the HKU MaRS Lab (IROS 2024), with sliding ESDF maps and A* and RRT* planning examples. The USTC RoboMaster sentry perception module builds on it. The ROS2 version is in the lab's SUPER repo.",
   "lang": "en",
   "license": "GPL-3.0",
   "files": [
@@ -85,11 +81,27 @@
    "embedded/tutorials"
   ],
   "kind": "community",
-  "desc": "GitHub organization of the team's firmware group. Links beginner tutorials, a coding standard, electrical structure notes, an EIDE + STM32CubeMX demo and 2026 training tasks. Some robot code it links is not public.",
+  "desc": "GitHub organization of the firmware group, with a beginner tutorial, coding standard, electrical and program structure notes, an EIDE + STM32CubeMX demo and 2026 training tasks.",
   "team": "DragoPass (CUHK-Shenzhen)",
   "lang": "zh",
   "season": 2026,
   "files": [
+   {
+    "name": "Beginner tutorial repo",
+    "url": "https://github.com/RM-DragoPass-EC-Group/EC-Group-Tutorial"
+   },
+   {
+    "name": "Coding standard",
+    "url": "https://github.com/RM-DragoPass-EC-Group/.github/blob/main/profile/Development%20Standard/Development%20Standard.md"
+   },
+   {
+    "name": "Electrical structure notes",
+    "url": "https://github.com/RM-DragoPass-EC-Group/.github/blob/main/profile/Electrical%20Structure/Electrical%20Structure.md"
+   },
+   {
+    "name": "Program structure notes",
+    "url": "https://github.com/RM-DragoPass-EC-Group/.github/blob/main/profile/Project%20Structure/Project%20Structure.md"
+   },
    {
     "name": "EIDE + CubeMX demo project",
     "url": "https://github.com/RM-DragoPass-EC-Group/EIDE-CubeMX-Toolchain-Demo"
@@ -99,8 +111,8 @@
     "url": "https://github.com/RM-DragoPass-EC-Group/RM-Training-2026-Summer-Project"
    },
    {
-    "name": "Group website",
-    "url": "https://rm-dragopass-ec-group.github.io/"
+    "name": "2026 training wiki (Feishu)",
+    "url": "https://pcnn22do1hxs.feishu.cn/wiki/RO2gwjUreiF2pdkWmUCc2BQ7ngf?from=from_copylink"
    }
   ]
  },
@@ -146,6 +158,10 @@
    {
     "name": "TUP 2023 vision code, tuned by JLU",
     "url": "https://github.com/TARSGO/2023-TUP-Vision-JLU-Fix"
+   },
+   {
+    "name": "Image labeling tool for RoboMaster",
+    "url": "https://github.com/TARSGO/Jilin_University_ImageLabel_SoftWare"
    }
   ]
  },
@@ -162,7 +178,7 @@
   "title": "NEC ROBOCON team docs: chassis, embedded and contest preparation",
   "orig": "NEC 新能源开发者社区",
   "url": "https://docs.newenergycoder.club",
-  "cat": "learning/getting-started",
+  "cat": "community/wikis",
   "also": [
    "mechanical/chassis"
   ],
@@ -177,17 +193,37 @@
   "url": "https://github.com/program-in-chinese/overview/wiki/%E5%A4%A7%E7%96%86Python-API%E5%88%97%E8%A1%A8",
   "cat": "s1-ep/sdk",
   "kind": "wiki",
-  "desc": "Wiki tables of S1 Python calls with parameters, enum values and return types, covering system, LED and chassis functions. Based on a forum post. Some sections are marked unfinished; last edited October 2019.",
-  "lang": "zh"
+  "desc": "Wiki tables of S1 Python calls with parameters, enum values and return types for system, LED, chassis, gimbal and vision functions. The shooter section is empty and most others are marked unfinished. Last edited October 2019.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Source thread on the DJI forum",
+    "url": "https://bbs.dji.com/thread-227127-1-1.html"
+   }
+  ]
  },
  {
   "title": "RoboMaster San Diego 2025 event site",
   "url": "https://www.rmsandiego.com/",
   "cat": "events/history",
   "kind": "website",
-  "desc": "Site for the North American event at Price Center, UC San Diego, June 23-28, 2025. Has pages for teams, schedule, competition, travel, volunteering and campus housing. Useful as a record or as a model for hosting.",
+  "desc": "Site for the RoboMaster North America event at Price Center, UC San Diego, June 23-28, 2025. The menu has pages for teams, schedule, competition, travel, volunteering and on-campus housing.",
   "lang": "en",
-  "season": 2025
+  "season": 2025,
+  "files": [
+   {
+    "name": "Teams",
+    "url": "https://www.rmsandiego.com/teams"
+   },
+   {
+    "name": "Schedule",
+    "url": "https://www.rmsandiego.com/schedule"
+   },
+   {
+    "name": "Competition info",
+    "url": "https://www.rmsandiego.com/rmna-info/competition"
+   }
+  ]
  },
  {
   "title": "GPU particle filters for tracking RoboMaster armor plates",
@@ -201,47 +237,12 @@
   "license": "GPL-3.0",
   "files": [
    {
+    "name": "Original RoboMaster particle filters (upstream)",
+    "url": "https://github.com/connormcmonigle/robomaster-particle-filters"
+   },
+   {
     "name": "Base particle filter library",
     "url": "https://github.com/connormcmonigle/particle-filter"
-   }
-  ]
- },
- {
-  "title": "PolySTAR GitHub: Taproot firmware and computer vision repos",
-  "orig": "PolySTAR-mtl",
-  "url": "https://github.com/PolySTAR-mtl",
-  "cat": "teams/north-america",
-  "also": [
-   "embedded/robot-code"
-  ],
-  "kind": "code",
-  "desc": "Organization of a Montreal team with 13 public repos, including Taproot-based C++ firmware, a new Rust control repo, older Board A code and computer vision code from 2022 to 2026. Some text is in French.",
-  "team": "PolySTAR (Polytechnique Montréal)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "PolySTAR-Taproot (GPL-3.0)",
-    "url": "https://github.com/PolySTAR-mtl/PolySTAR-Taproot"
-   },
-   {
-    "name": "new-cs (Rust)",
-    "url": "https://github.com/PolySTAR-mtl/new-cs"
-   },
-   {
-    "name": "CV-2026",
-    "url": "https://github.com/PolySTAR-mtl/CV-2026"
-   },
-   {
-    "name": "robomaster-cv",
-    "url": "https://github.com/PolySTAR-mtl/robomaster-cv"
-   },
-   {
-    "name": "robomaster-2023-cv",
-    "url": "https://github.com/PolySTAR-mtl/robomaster-2023-cv"
-   },
-   {
-    "name": "CS-allRobots (Board A, archived)",
-    "url": "https://github.com/PolySTAR-mtl/CS-allRobots"
    }
   ]
  }

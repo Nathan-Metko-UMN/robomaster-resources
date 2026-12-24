@@ -1,47 +1,5 @@
 [
  {
-  "title": "Official RoboMaster development board example code",
-  "orig": "RoboMaster 开发板例程",
-  "url": "https://github.com/RoboMaster/DevelopmentBoard-Examples",
-  "cat": "embedded/drivers",
-  "also": [
-   "embedded/tutorials"
-  ],
-  "kind": "code",
-  "desc": "Seven small example projects from RoboMaster: IMU reading, PWM output, remote receiver decoding, OLED, SD card with file system, USB virtual serial port and UWB module. The remote control example ships CubeMX and Keil MDK project files.",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Remote control receiver example",
-    "url": "https://github.com/RoboMaster/DevelopmentBoard-Examples/tree/master/RemoteControl"
-   },
-   {
-    "name": "IMU example",
-    "url": "https://github.com/RoboMaster/DevelopmentBoard-Examples/tree/master/Imu"
-   },
-   {
-    "name": "PWM example",
-    "url": "https://github.com/RoboMaster/DevelopmentBoard-Examples/tree/master/PWM"
-   },
-   {
-    "name": "OLED example",
-    "url": "https://github.com/RoboMaster/DevelopmentBoard-Examples/tree/master/RM_OLED"
-   },
-   {
-    "name": "SD card example",
-    "url": "https://github.com/RoboMaster/DevelopmentBoard-Examples/tree/master/SDCard"
-   },
-   {
-    "name": "USB virtual serial example",
-    "url": "https://github.com/RoboMaster/DevelopmentBoard-Examples/tree/master/USB"
-   },
-   {
-    "name": "UWB example",
-    "url": "https://github.com/RoboMaster/DevelopmentBoard-Examples/tree/master/UWB"
-   }
-  ]
- },
- {
   "title": "SCUT infantry and power rune simulation in CoppeliaSim",
   "url": "https://github.com/scutrobotlab/coppeliasim_infantry",
   "cat": "autonomy/simulation",
@@ -68,22 +26,6 @@
   "lang": "zh"
  },
  {
-  "title": "SharkDataServer: RM2026 custom client data simulator (UDP video and MQTT)",
-  "orig": "SharkDataServer - RoboMaster 2026 模拟服务器",
-  "url": "https://github.com/JNU-SHARK/SharkDataSever",
-  "cat": "tools/referee-sim",
-  "also": [
-   "embedded/referee-ui"
-  ],
-  "kind": "tool",
-  "desc": "Node.js server for testing a custom client without match hardware. Streams HEVC video over UDP and sends 20+ uplink and downlink MQTT message types defined in Protocol Buffers v3, with a web page to view and send messages.",
-  "team": "JNU-SHARK (Jiangnan University, Xiake Bay campus)",
-  "lang": "zh",
-  "license": "ISC (README badge; no license file in the repo)",
-  "star": true,
-  "season": 2026
- },
- {
   "title": "UNNC AIM 2027 RMUL sentry workspace and behavior tree code",
   "url": "https://github.com/unnc-aim/27UL_Sentry_ws",
   "cat": "autonomy/sentry-navigation",
@@ -91,10 +33,10 @@
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "ROS 2 sentry workspace with Makefile, service config and submodules, plus a C++ behavior tree package for ROS 2 Humble with a simulated referee test script. Navigation is a fork of PolarBear's 2025 package. READMEs are brief.",
+  "desc": "ROS 2 workspace whose submodules cover PolarBear-based navigation, auto-aim, referee protocol, chassis control and Gazebo simulation. The C++ behavior tree package targets Humble and has a simulated referee test script. Thin READMEs.",
   "team": "UNNC AIM (University of Nottingham Ningbo China)",
   "lang": "zh",
-  "access": "Some submodules are not public",
+  "access": "Some submodules are not public; several use SSH URLs, so cloning needs a GitHub key",
   "season": 2027,
   "files": [
    {
@@ -126,49 +68,6 @@
   ]
  },
  {
-  "title": "HDU-PHOENIX team GitHub organization",
-  "url": "https://github.com/HDU-PHOENIX",
-  "cat": "teams/china-east",
-  "kind": "community",
-  "desc": "25 public repositories, including embedded training code and documentation, 2025 and 2027 infantry firmware, and auto-aim code for the 2024, 2026 and 2027 seasons.",
-  "team": "PHOENIX (Hangzhou Dianzi University)",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "2026 auto-aim (MIT)",
-    "url": "https://github.com/HDU-PHOENIX/Sc_vision"
-   },
-   {
-    "name": "2027 auto-aim",
-    "url": "https://github.com/HDU-PHOENIX/Sc_vision_27mix"
-   },
-   {
-    "name": "2024 auto-aim (archived)",
-    "url": "https://github.com/HDU-PHOENIX/rm_auto_aim"
-   },
-   {
-    "name": "Embedded training code",
-    "url": "https://github.com/HDU-PHOENIX/PHOENIX_embedded_train"
-   },
-   {
-    "name": "Embedded documentation (MIT)",
-    "url": "https://github.com/HDU-PHOENIX/PHOENIX_Embedded_Document"
-   },
-   {
-    "name": "2025 infantry firmware",
-    "url": "https://github.com/HDU-PHOENIX/PHOENIX_2025_Infantry_DaTou"
-   },
-   {
-    "name": "2027 folding infantry firmware",
-    "url": "https://github.com/HDU-PHOENIX/PHOENIX_2027_Infantry_jelly"
-   },
-   {
-    "name": "Drone aiming code",
-    "url": "https://github.com/HDU-PHOENIX/Quadrotor_aim"
-   }
-  ]
- },
- {
   "title": "iG-LIO SLAM and navigation for ROS 2 with Livox Mid-360",
   "orig": "ROS2版本iG-LIO",
   "url": "https://github.com/INIF-FISH/IG_LIO_SLAM",
@@ -190,7 +89,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "PPO training in mjlab with flat, rough and crawl tasks for a four-legged wheeled robot. Includes the MJCF model, STL meshes, two sample policies and MuJoCo sim-to-sim checks.",
+  "desc": "PPO training in mjlab with flat, rough and crawl tasks for a four-legged wheeled robot. Includes the MJCF model, STL meshes, two sample policies and MuJoCo sim-to-sim checks. Built for RC2026, a different contest from RoboMaster.",
   "team": "HYNova (Shandong Huayu University of Technology)",
   "lang": "zh",
   "license": "MIT",

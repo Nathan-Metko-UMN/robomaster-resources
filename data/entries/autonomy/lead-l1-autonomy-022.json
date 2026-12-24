@@ -1,42 +1,5 @@
 [
  {
-  "title": "rm_vision: ROS 2 auto-aim framework with camera drivers and simulator",
-  "orig": "rm_vision: RoboMaster 视觉 ROS2 框架",
-  "url": "https://github.com/chenjunnn/rm_vision",
-  "cat": "vision/auto-aim",
-  "kind": "code",
-  "desc": "Entry repo for a modular ROS 2 vision stack: armor auto-aim, MindVision and HikVision camera nodes, gimbal description, serial driver and simulator, each in its own repo. Runs from a Docker image; the source build guide is still marked TBD.",
-  "lang": "zh",
-  "license": "MIT",
-  "star": true,
-  "files": [
-   {
-    "name": "Armor auto-aim module",
-    "url": "https://github.com/chenjunnn/rm_auto_aim"
-   },
-   {
-    "name": "Vision simulator",
-    "url": "https://github.com/chenjunnn/rm_vision_simulator"
-   },
-   {
-    "name": "Serial driver",
-    "url": "https://github.com/chenjunnn/rm_serial_driver"
-   },
-   {
-    "name": "HikVision camera node",
-    "url": "https://github.com/chenjunnn/ros2_hik_camera"
-   },
-   {
-    "name": "MindVision camera node",
-    "url": "https://github.com/chenjunnn/ros2_mindvision_camera"
-   },
-   {
-    "name": "Gimbal description",
-    "url": "https://github.com/chenjunnn/rm_gimbal_description"
-   }
-  ]
- },
- {
   "title": "Wiki: how the South China Tiger RMUC 2021 match simulator was built",
   "orig": "如何模拟一场 RM 比赛",
   "url": "https://github.com/scutrobotlab/RM2021_simulation/wiki",
@@ -45,20 +8,28 @@
    "strategy/operator-training"
   ],
   "kind": "wiki",
-  "desc": "Development notes for a match simulator with solo and online play for up to 15 people, made for driver practice and tactics. Chapters cover networking, UI, referee system, vehicle controllers, level model, field and art.",
+  "desc": "Development notes for a simulator with solo and online play for up to 15 people, used for driver practice. Covers networking, UI, referee system, vehicle control and field. Runnable builds and a setup handbook are in the repo releases.",
   "team": "South China Tiger (South China University of Technology)",
   "lang": "zh",
-  "license": "No commercial use without the authors' permission; credit required",
+  "license": "Wiki: no commercial use without the authors' permission; repository: Apache-2.0",
   "season": 2021,
   "files": [
    {
     "name": "Simulator repository",
     "url": "https://github.com/scutrobotlab/RM2021_simulation"
+   },
+   {
+    "name": "Final simulator build (v1.1)",
+    "url": "https://github.com/scutrobotlab/RM2021_simulation/releases/tag/v1.1"
+   },
+   {
+    "name": "Stable simulator build (v1.0)",
+    "url": "https://github.com/scutrobotlab/RM2021_simulation/releases/tag/v1.0"
    }
   ]
  },
  {
-  "title": "STM32 robot firmware framework from a 2026 sentry, robovolley26 branch",
+  "title": "Layered STM32F407 firmware framework from a BUPT 2026 sentry robot",
   "orig": "26赛季哨兵代码（赛季后重构版）",
   "url": "https://github.com/da-zhexue/sentry26/tree/robovolley26",
   "cat": "embedded/frameworks",
@@ -66,37 +37,10 @@
    "embedded/robot-code"
   ],
   "kind": "code",
-  "desc": "C firmware for STM32F407 on HAL and FreeRTOS, split into BSP, Module and APP layers so chassis and gimbal code can move between robots. Builds with CMake, Ninja and GCC in CLion. Post-season rewrite; the author calls it unfinished.",
+  "desc": "STM32F407 C firmware (HAL, FreeRTOS) in BSP, Module and APP layers. Moving to another robot mostly means changing the APP layer. Builds with CMake, Ninja and GCC in CLion. Rewritten after the 2026 league; author calls it unfinished.",
   "team": "Zhuyan (Beijing University of Posts and Telecommunications)",
   "lang": "zh",
   "season": 2026
- },
- {
-  "title": "TARS_Go AI Lab training site: Linux, CMake, ROS and SLAM basics",
-  "orig": "TARS_Go | AI Lab",
-  "url": "https://tars-cat.github.io/docs/welcome",
-  "cat": "team-admin/training",
-  "also": [
-   "learning/robotics-courses"
-  ],
-  "kind": "website",
-  "desc": "Onboarding site for the team's algorithm group. Has a learning path, tutorials on Linux, Ubuntu install, CMake and ROS, an intro to SLAM, a Q&A page, and C++ and ROS practice tasks and tests that can be reused for new members.",
-  "team": "TARS_Go (Jilin University)",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Learning path",
-    "url": "https://tars-cat.github.io/docs/learning_path"
-   },
-   {
-    "name": "C++ practice",
-    "url": "https://tars-cat.github.io/docs/exam/cpp_prac"
-   },
-   {
-    "name": "Q&A",
-    "url": "https://tars-cat.github.io/docs/q_and_a"
-   }
-  ]
  },
  {
   "title": "KISS-Matcher: fast global point cloud registration with ROS 2 SLAM examples",
@@ -156,10 +100,7 @@
   "title": "FishROS one-line installer for ROS, Docker and Chinese mirrors",
   "orig": "一键安装",
   "url": "https://github.com/fishros/install",
-  "cat": "embedded/tools",
-  "also": [
-   "learning/robotics-courses"
-  ],
+  "cat": "tools/other",
   "kind": "tool",
   "desc": "Menu-driven script that installs ROS 1 or ROS 2 on PC, Raspberry Pi or Jetson, plus rosdepc, Nav2, Cartographer, VS Code and Docker. Can switch apt and pip to mirrors in China. Recommended by the Zhejiang University sentry repo.",
   "lang": "zh",
@@ -169,5 +110,17 @@
     "url": "https://fishros.github.io/install/"
    }
   ]
+ },
+ {
+  "title": "Video: set up CLion for STM32 development, step by step",
+  "orig": "爽！手把手教你用CLion开发STM32【大人，时代变啦！！！】",
+  "url": "https://www.bilibili.com/video/BV1pnjizYEAk",
+  "cat": "embedded/tools",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "May 2025 Bilibili tutorial by keysking on using CLion for STM32 work in place of Keil or STM32CubeIDE. General STM32 material, not RoboMaster-specific; the sentry27-jelly firmware README links to it for toolchain setup.",
+  "lang": "zh"
  }
 ]

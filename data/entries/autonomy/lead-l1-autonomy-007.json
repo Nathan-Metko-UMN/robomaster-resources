@@ -59,14 +59,14 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Extends the 2024 FYT vision project (Central South University) with sentry plate selection. README covers auto-aim, rune, camera and serial packages on Ubuntu 22.04, and warns that the rune program crashed twice in matches.",
+  "desc": "Built on the 2024 FYT vision project (Central South University). Packages cover auto-aim with plate selection, rune, camera and serial. README warns of two rune program crashes in matches; navigation is not included.",
   "team": "COD (University of Science and Technology Liaoning)",
   "lang": "zh",
   "license": "Apache-2.0",
   "season": 2026,
   "files": [
    {
-    "name": "tmp branch (cited by other teams for plate selection)",
+    "name": "tmp branch (cited for plate selection and fire gating)",
     "url": "https://gitee.com/ustl-cod/sentry-auto-aim/tree/tmp/"
    },
    {
@@ -105,20 +105,26 @@
   ]
  },
  {
-  "title": "Sentry chassis firmware with power control, 2026 (GSRL library)",
+  "title": "2026 sentry swerve chassis firmware with power control (STM32F4)",
   "url": "https://github.com/aliuexa/26sentry_chassis-public",
   "cat": "embedded/chassis-control",
   "kind": "code",
-  "desc": "STM32 chassis project built with CMake or EIDE, with CubeMX board files, a Task folder and the GSRL library. The README is only a heading and there is a single commit, so expect to read the source.",
+  "desc": "Swerve chassis code with GM6020 steering and M3508 drive motors, two supercaps, power limiting with RLS fitting, and sentry posture commands to the referee system. Copyright GMaster. No documentation; single commit.",
   "lang": "zh",
-  "season": 2026
+  "season": 2026,
+  "files": [
+   {
+    "name": "Main chassis controller (crt_chassis.cpp)",
+    "url": "https://github.com/aliuexa/26sentry_chassis-public/blob/main/chariot/src/crt_chassis.cpp"
+   }
+  ]
  },
  {
   "title": "Taproot template project for new robot firmware",
   "url": "https://gitlab.com/aruw/controls/taproot-template-project",
   "cat": "embedded/frameworks",
   "kind": "template",
-  "desc": "Blank starter project already set up for Taproot, the embedded framework from ARUW. This is the original; several GitHub templates and tutorial repos are copies of it.",
+  "desc": "Blank starter project already set up for Taproot, the embedded framework from ARUW. This is the original; the GitHub repos TaprootTutorial and taproot_template appear to be copies of it.",
   "team": "ARUW (University of Washington)",
   "lang": "en",
   "license": "GPL-3.0-or-later"
@@ -127,9 +133,10 @@
   "title": "YueLu team code on Gitee: basic_framework and robot firmware",
   "orig": "HNUYueLuRM",
   "url": "https://gitee.com/hnuyuelurm",
-  "cat": "embedded/frameworks",
+  "cat": "teams/china-central",
   "also": [
-   "teams/china-central"
+   "embedded/frameworks",
+   "embedded/robot-code"
   ],
   "kind": "code",
   "desc": "Organization page with 17 public repos, mostly C and C++. The pinned one is basic_framework, a firmware framework for standard infantry robots. The page says the organization is now used only for the team's open-source releases.",
@@ -137,43 +144,22 @@
   "lang": "zh"
  },
  {
-  "title": "Illini RoboMaster (UIUC) GitHub organization",
-  "url": "https://github.com/illini-robomaster",
-  "cat": "teams/north-america",
-  "also": [
-   "embedded/robot-code",
-   "vision/auto-aim"
-  ],
-  "kind": "code",
-  "desc": "29 repositories from a US team, including 2026 embedded code in C (GPL-3.0), 2026 vision code in C++ (MIT) and the 2023 Python perception stack. The 2026 repos were updated in December 2026.",
-  "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "iRM_Embedded_2026",
-    "url": "https://github.com/illini-robomaster/iRM_Embedded_2026"
-   },
-   {
-    "name": "iRM_Vision_2026",
-    "url": "https://github.com/illini-robomaster/iRM_Vision_2026"
-   },
-   {
-    "name": "iRM_Vision_2023",
-    "url": "https://github.com/illini-robomaster/iRM_Vision_2023"
-   }
-  ]
- },
- {
   "title": "TITA wheel-legged robot reinforcement learning code",
-  "url": "https://github.com/DDTRobot/tita_rl?tab=readme-ov-file",
+  "url": "https://github.com/DDTRobot/tita_rl",
   "cat": "autonomy/learning",
   "also": [
    "embedded/balance-control"
   ],
   "kind": "code",
-  "desc": "Official training code from Direct Drive Tech for its TITA robot, which RoboMaster teams cite as a reference for wheel-legged RL. Includes training and playback scripts, an example checkpoint and ONNX policy export.",
-  "lang": "both",
-  "license": "MIT"
+  "desc": "Isaac Gym training code from Direct Drive Tech for its wheel-legged TITA robot, cited in a RoboMaster forum post. Has training and playback scripts, an example checkpoint and ONNX export. A linked repo adds Webots tests.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "tita_rl_sim2sim2real (Webots simulation and real robot deployment)",
+    "url": "https://github.com/DDTRobot/tita_rl_sim2sim2real"
+   }
+  ]
  },
  {
   "title": "small_gicp: fast point cloud registration library",

@@ -7,17 +7,31 @@
    "teams/north-america"
   ],
   "kind": "wiki",
-  "desc": "GitHub wiki for the UT Austin team's robomaster_cv repo. The short home page sends developers to the repo readme for setup and new members to an onboarding page. Home page last edited September 2024.",
+  "desc": "Three-page GitHub wiki for the UT Austin team's robomaster_cv repo: home, new-member onboarding and repo principles. Developer setup is in the repo readme. Home page last edited September 2024.",
   "team": "UT RoboMaster (University of Texas at Austin)",
-  "lang": "en"
+  "lang": "en",
+  "files": [
+   {
+    "name": "Onboarding page",
+    "url": "https://github.com/ut-ras/robomaster_cv/wiki/Onboarding"
+   },
+   {
+    "name": "Repo principles page",
+    "url": "https://github.com/ut-ras/robomaster_cv/wiki/Repo-Principles"
+   },
+   {
+    "name": "robomaster_cv repo",
+    "url": "https://github.com/ut-ras/robomaster_cv"
+   }
+  ]
  },
  {
-  "title": "YOLOv5 setup notes for Jetson Nano (JetPack 4.6)",
+  "title": "PyTorch and torchvision setup on Jetson Nano for YOLOv5 (JetPack 4.6)",
   "orig": "nano 的yolov5环境配置",
   "url": "https://github.com/Robo-pioneer/RMYC/issues/2",
   "cat": "vision/deployment",
   "kind": "thread",
-  "desc": "GitHub issue recording a YOLOv5 environment install on a Jetson Nano: the Python 3.6 PyTorch 1.10.0 wheel that matches JetPack 4.4 to 4.6, plus the apt packages for building torchvision from source. Written in April 2023.",
+  "desc": "GitHub issue listing PyTorch steps for running YOLOv5 on a Jetson Nano: the Python 3.6 torch 1.10.0 wheel for JetPack 4.4 to 4.6, then commands to build torchvision 0.11 from source. Installing YOLOv5 itself is not covered.",
   "lang": "en",
   "season": 2023
  },
@@ -64,7 +78,7 @@
    "parts/escs-boards"
   ],
   "kind": "pdf",
-  "desc": "Folder with two PDFs for the 2017 RoboMaster development board: the user manual and the hardware schematic. Useful if you still run or repair this older board. Hosted in Meta-Team's datasheet repo.",
+  "desc": "Two PDFs for the 2017 RoboMaster development board: the user manual and the hardware schematic. Hosted in Meta-Team's datasheet repo.",
   "lang": "zh",
   "season": 2017
  },
@@ -83,7 +97,7 @@
   "url": "https://github.com/LIJ9/NorthEastern-University-T-DT_ICRA2020-Code",
   "cat": "autonomy/ai-challenge",
   "kind": "code",
-  "desc": "Two C++ projects for the 2020 AI Challenge: a robot stack in a RoboRTS folder, with STL meshes of the robot, and a separate sentry post program. Won a grade B open-source award in the 2020 AI Challenge.",
+  "desc": "Two C++ projects, both in RoboRTS folders: one for the robot, with STL meshes, and one for the sentry post. Won a grade B open-source award in the 2020 AI Challenge. The readme states GPL v3, but there is no license file at the top level.",
   "team": "T-DT (Northeastern University, China)",
   "lang": "zh",
   "license": "GPL-3.0",
@@ -92,19 +106,12 @@
    {
     "name": "Robot project (RoboRTS folder)",
     "url": "https://github.com/LIJ9/NorthEastern-University-T-DT_ICRA2020-Code/tree/master/1%E5%8F%B7%E8%BD%A6/RoboRTS"
+   },
+   {
+    "name": "Sentry post project (RoboRTS-ros folder)",
+    "url": "https://github.com/LIJ9/NorthEastern-University-T-DT_ICRA2020-Code/tree/master/%E5%93%A8%E5%B2%97/RoboRTS-ros"
    }
   ]
- },
- {
-  "title": "PowerManager: chassis power model and per-motor power allocation",
-  "orig": "天津工业大学 304 战队功率控制算法",
-  "url": "https://github.com/TGURM304/PowerManager/tree/9577f344d09740b6bc3db4dbbdd178026038725f",
-  "cat": "embedded/chassis-control",
-  "kind": "code",
-  "desc": "C++ module that predicts and limits motor power, then splits the chassis budget by each motor's control error with a reserved base share. Covers omni, mecanum and swerve drives, has a supercap hook, and includes a Python fitting script.",
-  "team": "304 (Tiangong University)",
-  "lang": "zh",
-  "license": "MIT"
  },
  {
   "title": "Beginner's guide to sentry navigation design (Zhejiang University, RM2026)",
@@ -115,7 +122,7 @@
    "learning/robotics-courses"
   ],
   "kind": "article",
-  "desc": "Explains why a wheel-legged sentry's ROS 2 navigation is built as it is: localization, maps, planning, control, robustness, crossing terrain. No formulas or code.",
+  "desc": "Explains the reasoning behind a wheel-legged sentry's ROS 2 navigation, from localization to terrain crossing. No formulas or code; LLM-drafted, human-checked. Repo has the stack: GLIM odometry, kinodynamic A*, MINCO, FDDP MPC.",
   "team": "Hello World (Zhejiang University)",
   "lang": "zh",
   "license": "MIT",
@@ -153,10 +160,11 @@
    "embedded/engineer-control"
   ],
   "kind": "code",
-  "desc": "Locates the assembly station with YOLO and LiteHRNet, then plans the arm's approach, constrained moves and recovery while the operator does the insertion.",
+  "desc": "Finds the assembly station with YOLO and LiteHRNet, plans the arm's approach, constrained moves and recovery; the operator inserts. Has a report, 45,400 synthetic samples, weights and a ROS 2 + MuJoCo runtime. Runtime is simulation only.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "lang": "zh",
   "star": true,
+  "license": "MIT",
   "season": 2026,
   "files": [
    {
@@ -191,7 +199,7 @@
   "url": "https://opensource.hkustenterprize.com/post-2018237",
   "cat": "mechanical/sentry",
   "kind": "cad",
-  "desc": "Mechanical files for a swerve-drive, dual-yaw sentry about 248 mm tall, with two MID360 LiDARs and room for about 650 projectiles. Suspension travel is cut to 10 mm. Author notes the big yaw motor overheats after about 10 min of spinning.",
+  "desc": "Mechanical files for a swerve-drive, dual-yaw sentry about 248 mm tall, with two MID360 LiDARs and ~650 projectiles. Suspension travel cut to 10 mm. The gun cannot pitch down; the big yaw motor overheats after ~10 min of spinning.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "lang": "zh",
   "season": 2026,
