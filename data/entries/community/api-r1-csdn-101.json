@@ -8,11 +8,11 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "article",
-  "desc": "Covers 1 Mbps CAN setup on the STM32F407, GM6020 control and feedback frames, a single PD angle loop (kp about 4.2, kd about 0.15), encoder zero-crossing and filtering. Check the CAN IDs against the DJI motor manual.",
+  "desc": "Covers 1 Mbps CAN setup on the STM32F407, GM6020 command and feedback frames, a single PD angle loop (kp about 4.2, kd about 0.15), encoder zero-crossing and filtering. It lists feedback IDs as 0x201-0x208; check these in the DJI manual.",
   "lang": "zh"
  },
  {
-  "title": "BMI088 IMU on the RoboMaster C board: SPI pitfalls and Mahony attitude",
+  "title": "BMI088 IMU on the RoboMaster C board: SPI pitfalls and Mahony attitude estimation",
   "orig": "大疆C板与BMI088实战避坑指南：SPI通信与姿态解算",
   "url": "https://blog.csdn.net/weixin_31476015/article/details/166555209",
   "cat": "embedded/state-estimation",
@@ -57,7 +57,7 @@
   "lang": "zh"
  },
  {
-  "title": "Preparing armor plate data and tuning YOLOv8 training",
+  "title": "Preparing RoboMaster armor plate data and tuning YOLOv8 training",
   "orig": "Robomaster比赛数据集实战指南：从硬件约束到YOLOv8鲁棒训练",
   "url": "https://blog.csdn.net/weixin_28721917/article/details/169354486",
   "cat": "vision/datasets",
@@ -65,7 +65,7 @@
    "vision/armor-detection"
   ],
   "kind": "article",
-  "desc": "Walks through cleaning, converting to YOLOv8 format, splitting by recording session and YAML setup. Suggests halving the learning rate, scale jitter of 0.3 to 1.2 and an IoU threshold of 0.3, with tips on motion blur and small targets.",
+  "desc": "How-to for cleaning labels, converting to YOLOv8 format, splitting by recording session and YAML setup. Suggests halving the learning rate, scale range of 0.3 to 1.2 and an IoU threshold of 0.3, with tips on motion blur and small targets.",
   "lang": "zh"
  },
  {
@@ -86,7 +86,19 @@
   "url": "https://blog.csdn.net/weixin_29363791/article/details/158988724",
   "cat": "s1-ep/projects",
   "kind": "article",
-  "desc": "Small home-built robot using the GD32 Liangshan Pi board and LCEDA. Describes DRV8833 mecanum drive with encoder PID, a two-servo gimbal, PS2 wireless remote, 7.4/5/3.3 V supply, WS2812 lights and a laser. Not a competition robot.",
+  "desc": "Small home-built robot using the GD32 Liangshan Pi board and LCEDA. Describes DRV8833 mecanum drive with encoder PID, a two-servo gimbal, PS2 wireless remote, 7.4/5/3.3 V supply, WS2812 lights, a laser and modular firmware.",
+  "lang": "zh"
+ },
+ {
+  "title": "Using the MPU6500 IMU from the RoboMaster A board in your own project",
+  "orig": "从RoboMaster A板到你的项目：手把手教你玩转MPU6500六轴传感器（附完整接线图）",
+  "url": "https://blog.csdn.net/weixin_42629671/article/details/160271485",
+  "cat": "electrical/sensors",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "article",
+  "desc": "Covers power filtering, I2C versus SPI, adding a magnetometer, Mahony and Kalman attitude estimation, six-position and ellipse-fit calibration, and tracing power noise. The title says a full wiring diagram is included.",
   "lang": "zh"
  }
 ]

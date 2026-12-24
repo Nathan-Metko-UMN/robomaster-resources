@@ -4,13 +4,9 @@
   "orig": "RoboMaster机甲大师：从零搭建裁判系统服务器的避坑指南",
   "url": "https://blog.csdn.net/7z8x2c4v6b9/article/details/150835302",
   "cat": "rules/referee-system",
-  "also": [
-   "tools/debugging"
-  ],
   "kind": "article",
-  "desc": "Steps for running the DJI referee server at a practice field: router setup with DHCP off, static IP 172.16.1.100, Windows firewall ports, MySQL 8.0. Also covers connection failures, crashes and database errors.",
-  "lang": "zh",
-  "star": true
+  "desc": "Steps for deploying the DJI referee system server: router with DHCP off and WPA2, static IP 172.16.1.100, Windows firewall off or ports opened, MySQL 8.0. Also covers failed connections, crashes and database errors.",
+  "lang": "zh"
  },
  {
   "title": "RoboMasterPy: Python SDK and framework for RoboMaster robots",
@@ -49,13 +45,13 @@
   "title": "Custom controller data link over the video transmission system",
   "orig": "Robomaster自定义控制器图传链路说明",
   "url": "https://blog.csdn.net/2401_86684687/article/details/157775124",
-  "cat": "embedded/engineer-control",
+  "cat": "mechanical/custom-controller",
   "also": [
-   "mechanical/custom-controller",
+   "electrical/communication",
    "rules/referee-system"
   ],
   "kind": "article",
-  "desc": "Explains how custom controller data reaches the robot: TTL, RS232 and USB conversion, wiring to a C board serial port, building packets by direct array writes, and double-buffered receiving. Defers to the official protocol for details.",
+  "desc": "Explains how custom controller data reaches the robot: TTL, RS232 and USB conversion, wiring to a C board serial port, building packets by direct array writes, and double-buffered receiving. Tells readers to follow the official protocol.",
   "lang": "zh"
  },
  {
@@ -92,7 +88,7 @@
    "learning/vision-courses"
   ],
   "kind": "article",
-  "desc": "First part of a vision tutorial. Lists the C++ and OpenCV topics new vision members should learn, including language standards, commenting style, data types and object-oriented code, with notes on common problems.",
+  "desc": "First part of a vision tutorial. Summarizes basic and more advanced C++ and OpenCV topics for vision work, including language standards, commenting style, data types and object-oriented code, with advice on common problems.",
   "lang": "zh"
  },
  {
@@ -136,7 +132,7 @@
   "lang": "zh"
  },
  {
-  "title": "STM32 course for the RoboMaster C board with 29 example projects",
+  "title": "STM32 guide for the RoboMaster Type C board with 29 example projects",
   "orig": "STM32嵌入式开发终极指南：从零构建RoboMaster机器人控制系统",
   "url": "https://blog.csdn.net/gitblog_00284/article/details/160133927",
   "cat": "embedded/tutorials",
@@ -145,6 +141,15 @@
   ],
   "kind": "article",
   "desc": "Guide to a set of 29 graded C examples for the RoboMaster Type C board. Topics run from GPIO, timers, PWM, UART, SPI, I2C and CAN to FreeRTOS tasks, motor control and IMU attitude estimation.",
+  "lang": "zh"
+ },
+ {
+  "title": "STM32 clock tree setup for RoboMaster motor control and stability",
+  "orig": "STM32时钟树配置实战：RoboMaster电机控制与系统稳定性的底层优化",
+  "url": "https://blog.csdn.net/weixin_33755649/article/details/92227249",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Uses CubeMX to set a 180 MHz system clock plus bus, timer, ADC and 48 MHz USB clocks. Links clock faults to motor jitter, hangs, USB detection failures and jumping ADC readings, with hardware checks for each.",
   "lang": "zh"
  }
 ]
