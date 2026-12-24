@@ -1,0 +1,132 @@
+[
+ {
+  "title": "SPR 2026 auto-aim and power rune vision code",
+  "orig": "中国石油大学（北京）SPR战队26赛季自瞄算法",
+  "url": "https://github.com/SPR-Algorithm/spr_vision_26",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++17 stack based on Tongji's sp_vision_25: YOLO v5/v8/v11 detection, EKF tracking, TinyMPC planner, sentry multi-camera code, Docker, calibration. The rewritten power rune module cannot aim or fire yet; its decision stage is a TODO.",
+  "team": "SPR (China University of Petroleum, Beijing)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Setup and calibration wiki",
+    "url": "https://github.com/SPR-Algorithm/spr_vision_26/wiki"
+   },
+   {
+    "name": "Earlier SPR-Vision-2026 repo",
+    "url": "https://github.com/SPR-Algorithm/SPR-Vision-2026"
+   }
+  ]
+ },
+ {
+  "title": "RM2027 sentry and infantry auto-aim with MPC gimbal control",
+  "orig": "RM2027-AutoAim",
+  "url": "https://github.com/SHM-white/RM2027-AutoAim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ auto-aim for sentry and infantry plus a power rune debug program, with Jetson CUDA build notes. Uses a Unix socket to the decision process and serial to the gimbal. Has a live MPC debug GUI, calibration tools and autostart scripts.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Upstream algorithm guide",
+    "url": "https://github.com/SHM-white/RM2027-AutoAim/blob/main/docs/upstream-guide.md"
+   },
+   {
+    "name": "Jetson CUDA build notes",
+    "url": "https://github.com/SHM-white/RM2027-AutoAim/blob/main/docs/jetson-cuda-build.md"
+   },
+   {
+    "name": "Vision-decision socket interface",
+    "url": "https://github.com/SHM-white/RM2027-AutoAim/blob/main/docs/vision-nav-decision-interface.md"
+   },
+   {
+    "name": "Gimbal serial protocol",
+    "url": "https://github.com/SHM-white/RM2027-AutoAim/blob/main/docs/protocols/gimbal-ab.md"
+   },
+   {
+    "name": "MPC debug GUI guide",
+    "url": "https://github.com/SHM-white/RM2027-AutoAim/blob/main/docs/debugging/auto-aim-mpc-gui.md"
+   },
+   {
+    "name": "2027 vision migration notes",
+    "url": "https://github.com/SHM-white/RM2027-AutoAim/blob/main/docs/2027-vision-migration.md"
+   }
+  ]
+ },
+ {
+  "title": "T-DT 2025 radar station code (copy on a personal account)",
+  "orig": "T-DT 2025 Radar",
+  "url": "https://github.com/RchenHuang/radar_success",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Fuses Livox Avia LiDAR tracks with single-camera detections using a Kalman filter. YOLOv8s and ResNet18 on TensorRT, ROS 2 Jazzy. Includes ONNX models and an RM2025 field map; leaves out serial, camera driver and training code.",
+  "team": "T-DT (Northeastern University, China)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "RM2025 radar technical report",
+    "url": "https://bbs.robomaster.com/article/803954"
+   },
+   {
+    "name": "Test rosbag (Google Drive)",
+    "url": "https://drive.google.com/file/d/1hBJER_jnCrIQ21ojHj7HG4pWShSiCSPD/view?usp=sharing"
+   },
+   {
+    "name": "T-DT 2024 radar repo",
+    "url": "https://github.com/T-DT-Algorithm-2024/T-DT-2024-Radar"
+   }
+  ]
+ },
+ {
+  "title": "PentaRune: Bluetooth control app for a practice power rune",
+  "orig": "PentaRune",
+  "url": "https://github.com/SUT-HzMi/PentaRune",
+  "cat": "mechanical/field-props",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "tool",
+  "desc": "Flutter app that drives a team's power rune over BLE: red or blue side, small or big rune, spin direction, LED brightness, motor PID and score history. A simulated device lets you try the interface without the hardware.",
+  "lang": "zh"
+ },
+ {
+  "title": "RMYC infantry auto-aim using an add-on NUC",
+  "orig": "基于外挂 nuc 主机的 RMYC 步兵方案",
+  "url": "https://github.com/RMYC-Lab/Auto-Aim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Python auto-aim for a youth-league (RMYC) infantry robot, run on an external NUC through the RoboMaster SDK and OpenCV. Tested only on Python 3.8. The README covers dependencies only, so expect to read the code.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "RoboMaster SDK install guide",
+    "url": "https://robomaster-dev.readthedocs.io/zh-cn/latest/python_sdk/installs.html#sdk-windows"
+   }
+  ]
+ },
+ {
+  "title": "Firedrone: indoor search and rescue with a RoboMaster TT drone",
+  "orig": "Firedrone · SI Frontier",
+  "url": "https://github.com/SWUFly2026/Firedrone-SI_Frontier",
+  "cat": "autonomy/drone-autonomy",
+  "kind": "code",
+  "desc": "Python mission code that flies a RoboMaster TT without GPS: finds an open door, enters, locates a person, shows EXIT on its LEDs and returns. Uses YOLO, Depth Anything V2 Small and the front ToF sensor. README is in Korean.",
+  "lang": "other"
+ }
+]

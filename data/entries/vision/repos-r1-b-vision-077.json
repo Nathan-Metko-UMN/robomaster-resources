@@ -1,22 +1,16 @@
 [
  {
-  "title": "Ore exchange vision for engineer robots, with 6D pose dataset tools (RM2024)",
+  "title": "Automatic ore pickup and exchange vision for engineer robots (RM2024)",
   "orig": "智能矿石交互系统",
   "url": "https://github.com/wjc123751/RoboMaster-Mineral-Collection-Project",
   "cat": "vision/engineer-vision",
   "also": [
-   "vision/datasets"
+   "embedded/engineer-control"
   ],
   "kind": "code",
-  "desc": "Python tools for building 6D pose datasets from an RGB-D camera (ArUco markers, ICP, mask and label scripts), plus a ROS Astra camera package. README claims exchanges in 3.5 s or less; no arm control folder is present.",
+  "desc": "Undergraduate course project in Python with Linemod real and rendered data folders, a ROS Astra depth camera package and video. README describes 6D pose plus PnP and ICP, and claims exchanges in 3.5 s or less.",
   "season": 2024,
-  "lang": "both",
-  "files": [
-   {
-    "name": "South China Tiger engineer vision document (PDF, Chinese)",
-    "url": "https://github.com/wjc123751/RoboMaster-Mineral-Collection-Project/blob/eda40b6b9798495423d965047f7c7e478ea2b21c/Linemod-Real/%E5%8D%8E%E5%8D%97%E8%99%8E%E5%B7%A5%E7%A8%8B%E8%A7%86%E8%A7%89%E5%BC%80%E6%BA%90%E6%96%87%E6%A1%A3.pdf"
-   }
-  ]
+  "lang": "zh"
  },
  {
   "title": "TianAim gimbal auto-aim: ROS 2 vision on RDK X5 plus STM32 firmware",
@@ -68,6 +62,9 @@
   "title": "RMUL custom client with operator and command screens (Qt/QML)",
   "url": "https://github.com/xinghaod/RMUL",
   "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
   "kind": "code",
   "desc": "C++/QML client with 1v1 and 3v3 launch scripts for demo and real-robot use. Reads MQTT data, decodes H.264/H.265 or MJPEG video, and shows latency and dropped frames. Python tools test link delay and simulate a camera feed.",
   "lang": "zh"
@@ -81,10 +78,11 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "C++ chain from Hikvision camera to armor detection, PnP, tracking, ballistics and gimbal planning on the AX650. Includes models and a test video for offline runs. TensorRT and MIGraphX backends are lightly tested.",
+  "desc": "C++ chain from Hikvision camera input to armor detection, corner refinement, PnP, tracking, ballistics and gimbal planning. Backends: AXCL (AX650), TensorRT, MIGraphX. The setup script targets ShanghaiTech's custom AX650 image.",
   "season": 2026,
   "lang": "zh",
-  "license": "MIT (code only; bundled models and video excluded)",
+  "license": "MIT",
+  "star": true,
   "files": [
    {
     "name": "AX650 environment setup repo",
@@ -97,10 +95,6 @@
    {
     "name": "Project demo post (RoboMaster forum)",
     "url": "https://bbs.robomaster.com/article/1883871?source=8"
-   },
-   {
-    "name": "RMCVSerial serial port library",
-    "url": "https://gitlab.rmshtech.com/computer-vision/tools/rmcv_serial"
    }
   ]
  },
@@ -122,17 +116,5 @@
     "url": "https://github.com/TongjiSuperPower/sp_vision_25"
    }
   ]
- },
- {
-  "title": "YOLO armor plate detection scripts with PnP, EKF and tracking",
-  "orig": "基于yolo的装甲板识别",
-  "url": "https://github.com/xu1625/identify",
-  "cat": "vision/armor-detection",
-  "also": [
-   "vision/prediction-ballistics"
-  ],
-  "kind": "code",
-  "desc": "Small Python set for YOLO armor plate detection: train_armor.py and yolo.py, plus separate PnP, EKF and tracking scripts. A zip of the Ultralytics source is bundled. No README, so expect to read the code.",
-  "lang": "zh"
  }
 ]
