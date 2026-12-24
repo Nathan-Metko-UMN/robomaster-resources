@@ -1,23 +1,11 @@
 [
  {
-  "title": "HAJIMI Web IDE: build, flash and debug Zephyr firmware in the browser",
-  "orig": "HAJIMI Web IDE",
-  "url": "https://captainkaz.github.io/hajimi/",
-  "cat": "embedded/tools",
-  "also": [
-   "tools/debugging"
-  ],
-  "kind": "tool",
-  "desc": "Live web app of the HAJIMI project. Loads a VS Code Web workbench in the browser for building, flashing and debugging Zephyr firmware on RoboMaster boards.",
-  "lang": "en"
- },
- {
   "title": "KenEasy BiliCC Exporter: Chrome extension for Bilibili subtitles",
   "orig": "KenEasy BiliCC Exporter - Chrome 应用商店",
   "url": "https://chromewebstore.google.com/detail/keneasy-bilicc-exporter/nifdbandikjjmgkagghonjjckmpccgng",
   "cat": "tools/translation",
   "kind": "tool",
-  "desc": "Chrome Web Store install page. Exports a Bilibili video's CC subtitles as TXT, SRT, VTT or JSON, ready for a translator, and saves the video or audio. Interface in English, Chinese, Japanese and Korean.",
+  "desc": "Chrome Web Store install page. Exports a Bilibili video's official CC subtitles as TXT, SRT, VTT or JSON, and can also save the video or audio. Subtitle export needs a CC track. Interface in English, Chinese, Japanese and Korean.",
   "lang": "both",
   "license": "MIT",
   "files": [
@@ -37,7 +25,17 @@
   ],
   "kind": "manual",
   "desc": "Documentation site for RMVL, a C++ vision and control library that began in RoboMaster. Has a project overview, a quick start for deploying it, and Doxygen reference manuals for each version.",
-  "lang": "zh"
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Build and install guide (2.x)",
+    "url": "https://cv-rmvl.github.io/docs/2.x/d1/db4/tutorial_install.html"
+   },
+   {
+    "name": "Main module tutorials (2.x)",
+    "url": "https://cv-rmvl.github.io/docs/2.x/d6/d6e/tutorial_table_of_content_modules.html"
+   }
+  ]
  },
  {
   "title": "YZ Control team website with group overview and recruiting",
@@ -48,7 +46,7 @@
    "team-admin/media"
   ],
   "kind": "website",
-  "desc": "Public site of a team founded in 2025. Describes its mechanical, embedded, vision, algorithm and operations groups, lists infantry specs (4x M3508, 2x GM6020, STM32F407), and shows awards and photos. A usable model for a team site.",
+  "desc": "Public site of a team founded in 2025. Introduces its mechanical, embedded, vision, algorithm and operations groups, lists infantry specs (4x M3508, 2x GM6020, STM32F407), and shows photos and national second and third prizes.",
   "team": "YZ Control",
   "lang": "zh",
   "season": 2026
@@ -101,23 +99,13 @@
   "title": "RTduino Document Center: Arduino layer for RT-Thread",
   "orig": "RTduino Document Center",
   "url": "https://docs.rtduino.com",
-  "cat": "embedded/drivers",
+  "cat": "embedded/frameworks",
   "also": [
    "community/wikis"
   ],
   "kind": "manual",
   "desc": "Official documentation site for RTduino, which adds Arduino API compatibility to the RT-Thread RTOS. The project supports the RoboMaster A and C boards. Pages load by script, so JavaScript must be on.",
   "lang": "zh"
- },
- {
-  "title": "Hanppie: control and Python scripting app for the RoboMaster S1",
-  "orig": "憨皮 Hanppie | RoboMaster 开源工作台",
-  "url": "https://elonzh.cn/toys/hanppie",
-  "cat": "s1-ep/projects",
-  "kind": "tool",
-  "desc": "Product page for the v1.0.0 app on desktop, Android and iOS. Shows driving with live camera view, on-robot Python scripts with logs, and AI-assisted scripting. Tested on a real S1. The iOS build must be signed by the user in Xcode.",
-  "lang": "zh",
-  "license": "Apache 2.0"
  },
  {
   "title": "rm-map-tools docs and 2027 arena viewer: field CAD, GLB and simulator exports",
@@ -131,7 +119,30 @@
   "desc": "Guides for splitting RoboMaster arena STEP files, simplifying meshes and exporting GLB, SDF, URDF, MJCF and USD.",
   "lang": "both",
   "star": true,
-  "season": 2027
+  "license": "MIT / Apache-2.0 (code and docs); CAD geometry belongs to DJI / RoboMaster",
+  "season": 2027,
+  "files": [
+   {
+    "name": "2027 arena viewer",
+    "url": "https://hxyulin.github.io/rm-map-tools/viewer-2027.html"
+   },
+   {
+    "name": "2026 mechanisms viewer",
+    "url": "https://hxyulin.github.io/rm-map-tools/viewer.html"
+   },
+   {
+    "name": "Downloads (STEP, GLB, simulator)",
+    "url": "https://hxyulin.github.io/rm-map-tools/releases.html"
+   },
+   {
+    "name": "Getting started",
+    "url": "https://hxyulin.github.io/rm-map-tools/getting-started.html"
+   },
+   {
+    "name": "Chinese version",
+    "url": "https://hxyulin.github.io/rm-map-tools/zh/"
+   }
+  ]
  },
  {
   "title": "BetaRobot framework manual for DM-MC02, DJI A and DJI C boards",
@@ -151,7 +162,7 @@
    "s1-ep/projects"
   ],
   "kind": "report",
-  "desc": "Interactive heatmaps of where labeled robots appear in each video of an EP detection dataset. Finds 92% of box centers in the middle third of the image, which supports horizontal but not vertical flips. Charts export as PNG, SVG or PDF.",
+  "desc": "Interactive heatmaps of labeled robot positions in each video of an EP detection dataset. 92% of box centers sit in the middle third by height, which supports horizontal but not vertical flips. Exports PNG, SVG and PDF. In Spanish.",
   "lang": "other"
  },
  {
@@ -163,7 +174,7 @@
    "strategy/data"
   ],
   "kind": "tool",
-  "desc": "Browser dashboard with Swiss-round simulation, regional strength, team rankings and sign-up choices for RMUC 2026, with CSV and JSON export. Shows a saved data snapshot. The authors say the model is unofficial and for reference only.",
+  "desc": "Browser dashboard with Swiss-round simulation, regional strength, team rankings and region-choice advice for RMUC 2026, with CSV and JSON data files. Shows the last generated snapshot.",
   "team": "JNU-SHARK",
   "lang": "zh",
   "season": 2026
