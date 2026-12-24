@@ -34,7 +34,7 @@
    "learning/getting-started"
   ],
   "kind": "course",
-  "desc": "First firmware exercise for new members: write a subsystem and a command that turn one GM6020 motor over CAN. Explains the command scheduler on a stripped-down C++ codebase. The toolchain comes in a Docker dev container.",
+  "desc": "Fill in four TODO blocks (RPM conversion, velocity PID, stick command, gains) to make a GM6020 hold a stick-set speed over CAN. Includes unit tests and a Docker toolchain; flashing uses SEGGER Ozone. Needs a control board and motor.",
   "team": "Northstar (University of Minnesota)",
   "lang": "en",
   "license": "GPL-3.0",
@@ -43,6 +43,10 @@
    {
     "name": "Docker setup guide",
     "url": "https://github.com/Northstar-Advanced-Robotics/resources/blob/main/setup/docker_setup.md"
+   },
+   {
+    "name": "Flashing and debugging with Ozone",
+    "url": "https://github.com/Northstar-Advanced-Robotics/northstar-intro/blob/main/docs/ozone-debugging.md"
    }
   ]
  },
@@ -80,7 +84,7 @@
    "tools/calculators"
   ],
   "kind": "code",
-  "desc": "Python tool that precomputes 281,101 drag trajectories (10-30 m/s, -10 to 60 deg) and returns pitch for a distance, height and muzzle speed. Author claims 1 mm error and 2000+ Hz. Defaults are 8.5 mm radius and 5.0 g; set your own mass.",
+  "desc": "Python tool that precomputes 281,101 drag trajectories (10-30 m/s, -10 to 60 deg) and returns pitch for a distance, height and muzzle speed. Author claims 1 mm error at 2000 Hz. Default mass is 5.0 g; edit config.yaml to change it.",
   "lang": "zh",
   "license": "MIT"
  },
@@ -162,9 +166,15 @@
   "url": "https://github.com/QuackingBob/Robot-Arm-Engineer",
   "cat": "embedded/frameworks",
   "kind": "template",
-  "desc": "C starter project with chassis, gimbal, launch, motor and debug task files on a control-base submodule. README covers Arm GCC, OpenOCD and VS Code setup on Windows, macOS and Linux. Despite the name, app/src has no arm-specific file.",
+  "desc": "C starter project generated from PurdueRM/Control-Template: chassis, gimbal, launch, motor and debug tasks on a control-base submodule. README covers Arm GCC, OpenOCD and VS Code setup. No arm-specific file despite the repo name.",
   "team": "Purdue RoboMaster (Purdue University)",
-  "lang": "en"
+  "lang": "en",
+  "files": [
+   {
+    "name": "Original Purdue template",
+    "url": "https://github.com/PurdueRM/Control-Template"
+   }
+  ]
  },
  {
   "title": "Drone-guided path planning for a RoboMaster S1",
@@ -184,7 +194,7 @@
   "files": [
    {
     "name": "Protocol doc",
-    "url": "https://github.com/RuitaoShu/standard-robot-CBoard/blob/main/doc/ch/protocol.md"
+    "url": "https://github.com/RuitaoShu/standard-robot-CBoard/blob/He-Yingmeng/doc/ch/protocol.md"
    },
    {
     "name": "DJI original: 20.standard_robot",

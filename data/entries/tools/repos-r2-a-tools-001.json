@@ -5,7 +5,7 @@
   "url": "https://github.com/JNU-SHARK/SharkClient",
   "cat": "embedded/referee-ui",
   "kind": "code",
-  "desc": "Desktop client v1.0.0 for Windows and Linux: UDP H.265 video, MQTT/protobuf referee data, HUD layouts in XML. Optional Python AI server ships with armor and car ONNX models. The messages.proto source is not included, only generated JSON.",
+  "desc": "Desktop operator client v1.0.0 for Windows and Linux: UDP H.265 video, MQTT/protobuf referee data, HUD layouts in XML. Includes messages.proto and an optional Python AI detection server with armor and car ONNX models.",
   "season": 2026,
   "lang": "zh",
   "license": "GPL-3.0",
@@ -13,6 +13,10 @@
    {
     "name": "AI detection server source and models (zip)",
     "url": "https://github.com/JNU-SHARK/SharkClient/blob/main/SharkVisionLiteServer-open-source-v1.0.0-20260519.zip"
+   },
+   {
+    "name": "MQTT protocol definition (messages.proto)",
+    "url": "https://github.com/JNU-SHARK/SharkClient/blob/main/UDP-MQTT%20Server/proto/messages.proto"
    },
    {
     "name": "HUD, map and robot config resources",
@@ -33,7 +37,7 @@
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "Entry repo that pulls separate ROS 2 modules: classic CV and YOLOv5 armor detection, 2019-2022 rune detection, aiming, FSM decisions, MCU link, and USB, Hikrobot and Daheng camera drivers. Has a Docker image for NVIDIA Jetson (L4T 32.7.1).",
+  "desc": "Entry repo for separate ROS 2 modules: classic CV and YOLOv5 armor detection (YOLOv5 part adapted from SJTU), 2019-2022 rune detection, aiming, FSM decisions, MCU link, and USB, Hikrobot and Daheng cameras. Docker image for Jetson.",
   "team": "Birdiebot (Shanghai University of Engineering Science)",
   "season": 2022,
   "lang": "both",
@@ -107,7 +111,7 @@
    "papers/multi-robot"
   ],
   "kind": "code",
-  "desc": "C++17 solver that plans collision-free paths for many robots under execution constraints, from an npj Robotics 2026 paper. Bundles a learned RoboMaster uncertainty model that runs without Python or libtorch, plus an optional visualizer.",
+  "desc": "C++17 solver that plans paths for many robots under execution constraints, from an npj Robotics 2026 paper. Bundles a learned RoboMaster uncertainty model that needs no Python or libtorch. The 2D viewer is documented for macOS only.",
   "team": "Prorok Lab (University of Cambridge)",
   "lang": "en",
   "license": "MIT",
@@ -142,7 +146,7 @@
    "learning/books"
   ],
   "kind": "website",
-  "desc": "Short link list with three YouTube ROS tutorial series, about 20 ROS books tagged by date and language (some in Chinese), and open-source robot projects. Not updated since September 2019, so most of it covers ROS 1.",
+  "desc": "Short link list: three YouTube ROS tutorial series, over 20 ROS books (some in Chinese), and open-source robots such as JetBot and openDog, plus RoboMaster S1 links. Not updated since September 2019, so mostly ROS 1.",
   "lang": "en"
  }
 ]

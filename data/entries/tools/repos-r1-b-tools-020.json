@@ -21,12 +21,16 @@
   "url": "https://github.com/ugo257/2027_Heavy",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "C firmware for a robot named Heavy, aimed at RMUL/RMUC 2027. STM32F407 CMake project with a CubeMX file, split into bsp, modules and application layers, plus a separate chassis_mc02 folder and a docs folder. No README.",
+  "desc": "FreeRTOS and CMake firmware for STM32F407 with pub-sub apps for chassis, gimbal and shooter, plus DJI and DM motor drivers. No README. English CLAUDE.md explains the layout but still calls it 2026 infantry code; docs/ is in Chinese.",
   "season": 2027,
-  "lang": "en",
+  "lang": "both",
   "files": [
    {
-    "name": "docs folder",
+    "name": "CLAUDE.md (English architecture and build guide)",
+    "url": "https://github.com/ugo257/2027_Heavy/blob/main/CLAUDE.md"
+   },
+   {
+    "name": "docs folder (Chinese)",
     "url": "https://github.com/ugo257/2027_Heavy/tree/main/docs"
    },
    {
@@ -84,11 +88,17 @@
   "url": "https://github.com/wenchen996/RobomastersClub",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Small Python script that takes one image and returns the center of the detected armor plate. Includes a Jupyter notebook for running tests, an images folder and output pictures. From June 2018, with no accuracy figures in the README.",
-  "lang": "en"
+  "desc": "OpenCV script that finds red light bars by threshold and ellipse fitting, pairs them by angle and spacing, and returns the armor plate center. Falls back to a single light bar. Has a Jupyter notebook and test images; from June 2018.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "imageProcess.py",
+    "url": "https://github.com/wenchen996/RobomastersClub/blob/master/imageProcess.py"
+   }
+  ]
  },
  {
-  "title": "rm_flatness_nav: Python navigation package for a RoboMaster robot",
+  "title": "ROS 2 node that drives a RoboMaster robot to AprilTags (rm_flatness_nav)",
   "orig": "RoboMaster_AdvanceRobotics_ByWaleed",
   "url": "https://github.com/waleedafzaal03-lab/RoboMaster",
   "cat": "s1-ep/projects",
@@ -96,12 +106,16 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "Python ROS-style package whose name points to flatness-based navigation, with a motor voltage log (CSV) and a videos folder. No README, so the robot model and method have to be read from the code.",
+  "desc": "Python ROS 2 node that searches for a chosen AprilTag, drives up to it, and returns home by odometry before the next target. Uses a camera and a ToF range sensor, and logs motor voltage to CSV. Has a videos folder but no README.",
   "lang": "en",
   "files": [
    {
     "name": "rm_flatness_nav package",
     "url": "https://github.com/waleedafzaal03-lab/RoboMaster/tree/main/rm_flatness_nav"
+   },
+   {
+    "name": "planner.py (main node)",
+    "url": "https://github.com/waleedafzaal03-lab/RoboMaster/blob/main/rm_flatness_nav/rm_flatness_nav/planner.py"
    }
   ]
  }
