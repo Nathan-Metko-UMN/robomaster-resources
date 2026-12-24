@@ -4,34 +4,28 @@
   "url": "https://github.com/Adan-Wang/UARM-Sentry",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "Test-version C code for a rail-running sentry. FreeRTOS tasks drive M2006 rail motors, a gimbal that takes pitch/yaw and fire commands from a mini PC over UART6, and the shooter. Vision code is not included; README calls it buggy.",
+  "desc": "Test-version C code for a rail-running sentry. FreeRTOS tasks drive M2006 rail motors, a gimbal that takes pitch/yaw and fire commands from a mini PC over UART6, and the shooter. No vision code; README says the robot is unfinished.",
   "team": "UARM (University of Alberta)",
   "lang": "en"
  },
  {
-  "title": "NYU radar station: Mid-360 LiDAR and camera fusion in ROS 2",
+  "title": "NYU Shanghai radar station: Mid-360 LiDAR and camera fusion in ROS 2",
   "url": "https://github.com/AlanZhu2006/LIDAR_Station",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "ROS 2 Humble stack that locates opponent robots with a Livox Mid-360 and a Hikvision camera. Uses FAST-LIO mapping, camera detection, LiDAR-camera alignment and Kalman tracking. Builds on T-DT's 2024 radar; has setup and mapping guides.",
-  "team": "NYU Robotics (New York University)",
+  "desc": "ROS 2 Humble stack that tracks opponent robots with a Livox Mid-360 and a Hikvision camera: FAST-LIO field map, camera detection, Kalman fusion. Built on T-DT's 2024 radar. Camera calibration needs a separate NYUSH repo.",
+  "team": "NYU Robotics (NYU Shanghai)",
   "season": 2026,
   "lang": "en",
-  "license": "MIT",
-  "files": [
-   {
-    "name": "T-DT 2024 radar (upstream, as linked in README)",
-    "url": "https://github.com/TDTsolutions/Radar_2024"
-   }
-  ]
+  "license": "MIT"
  },
  {
-  "title": "NYU sentry navigation with FAST-LIO2 / Point-LIO and Nav2",
+  "title": "NYU Shanghai sentry navigation with FAST-LIO2 / Point-LIO and Nav2",
   "url": "https://github.com/AlanZhu2006/nyu_robotics_sentry_LIDAR",
   "cat": "autonomy/sentry-navigation",
   "kind": "code",
-  "desc": "ROS 2 Humble sentry navigation: LiDAR odometry, 3D point cloud to 2D map conversion, Nav2 with the DWB controller, and serial output to an STM32 C-board. Includes single and dual LiDAR test scripts and a bilingual setup guide.",
-  "team": "NYU Robotics (New York University)",
+  "desc": "ROS 2 Humble stack with a Livox Mid-360 (Unitree L2 is experimental), point cloud to 2D map conversion, Nav2 with DWB, and serial to an STM32 C-board. Reports 90%+ success over 20 runs on a 5x5 m indoor area at up to 0.26 m/s.",
+  "team": "NYU Robotics (NYU Shanghai)",
   "season": 2026,
   "lang": "both",
   "license": "MIT per README badge; no license file"
@@ -67,10 +61,6 @@
   "lang": "zh",
   "files": [
    {
-    "name": "Alliance 2024 framework base repo",
-    "url": "https://github.com/Alliance-EC/2024_Control_New_Framework_Base/tree/dev-all"
-   },
-   {
     "name": "VSCode + Ozone setup guide",
     "url": "https://github.com/Alliance-EC/AIR-pump-hero/blob/AIR-PUMP_hero/.Doc/VSCode+Ozone%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95.md"
    },
@@ -86,7 +76,7 @@
   "url": "https://github.com/AovoT/2025_sentry_vision",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "ROS 2 Humble armor-plate auto-aim for a dual-gimbal sentry, with Hikvision camera driver, serial driver, gimbal URDF and Foxglove viewing. Credits PolarBear's vision code and rm_vision. The repo is archived.",
+  "desc": "ROS 2 Humble armor-plate auto-aim for a dual-gimbal sentry, with Hikvision and serial drivers, gimbal URDF and Foxglove viewing. Credits PolarBear's vision code and rm_vision. Archived; README clone step fetches PolarBear's repo.",
   "team": "AT (Hebei University of Science and Technology)",
   "season": 2025,
   "lang": "zh",
@@ -143,9 +133,9 @@
    "autonomy/ai-challenge"
   ],
   "kind": "code",
-  "desc": "ROS Melodic simulator with a full-scale 2019 AI robot, turret camera, four-robot navigation, referee logic and an OpenAI Gym link for reinforcement learning. Works with RoboRTS. README points to Privilger's simulator as the origin.",
+  "desc": "Gazebo simulator on ROS Melodic: full-scale 2019 AI robot, turret camera, four-robot navigation, referee logic, OpenAI Gym link. Works with RoboRTS. Looks like a copy of Privilger's simulator; README names Privilger as maintainer.",
   "lang": "en",
-  "license": "LGPL-3.0",
+  "license": "LGPL-3.0 license file; README says GPL-v3",
   "files": [
    {
     "name": "Privilger RoboMaster-Simulator (apparent original)",
@@ -155,10 +145,11 @@
     "name": "RoboRTS",
     "url": "https://github.com/RoboMaster/RoboRTS"
    }
-  ]
+  ],
+  "season": 2022
  },
  {
-  "title": "rm_kf_sim: target motion simulator and Kalman filter tuning lab",
+  "title": "rm_kf_sim: auto-aim target motion simulator and Kalman filter tuning lab",
   "orig": "rm_kf_sim —— RM 机器人 3D 运动仿真器 + 滤波器评估与可视化平台",
   "url": "https://github.com/BWAG325/basicKF",
   "cat": "vision/prediction-ballistics",
@@ -166,7 +157,7 @@
    "autonomy/simulation"
   ],
   "kind": "tool",
-  "desc": "C++20 simulator of enemy robot motion with PnP projection and noise, 29 test scenarios, and CV, CA, YPD and IMM filters to compare. A web page tunes parameters live and exports YAML. Its main runner needs a sibling auto_aim_ folder.",
+  "desc": "C++20 simulator of enemy robot motion with PnP projection and noise, 29 scenarios, and CV, CA, YPD and IMM filters to compare. A web page tunes parameters and exports YAML, but its runner needs an auto_aim_ folder not in the repo.",
   "lang": "zh"
  },
  {
@@ -180,5 +171,24 @@
   "desc": "TU Dresden seminar project: ROS 2 Kilted and Nav2 drive an S1 using only a RealSense D455 and a Jetson Orin Nano, turning depth images into a laser scan. Reached the goal without touching the obstacle in about 75% of 20+ runs.",
   "lang": "en",
   "license": "Apache-2.0"
+ },
+ {
+  "title": "RoboRTS code walkthrough for the ICRA AI Challenge",
+  "url": "https://github.com/Artinx-Algorithm-Group/ICRA_related",
+  "cat": "autonomy/ai-challenge",
+  "kind": "article",
+  "desc": "Short Chinese notes on DJI's RoboRTS code: a table of each ROS package and its dependencies, then the camera, armor detection, gimbal ballistics and localization code with comments. Has no original robot code; some points are left open.",
+  "team": "Artinx (Southern University of Science and Technology)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "RoboRTS code analysis (Markdown)",
+    "url": "https://github.com/Artinx-Algorithm-Group/ICRA_related/blob/main/Document/ICRA_original_code_analysis.md"
+   },
+   {
+    "name": "RoboRTS (code being explained)",
+    "url": "https://github.com/RoboMaster/RoboRTS"
+   }
+  ]
  }
 ]
