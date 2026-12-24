@@ -1,0 +1,151 @@
+[
+ {
+  "title": "PolarBear 2025 sentry workspace with sp_vision_25 auto-aim and Nav2",
+  "orig": "PB2025 哨兵机器人开发手册",
+  "url": "https://github.com/happywosabi/pb2025_sentry_ws",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim",
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble sentry code on a personal account, with a Chinese manual. Uses Point-LIO, small_gicp relocalization, Nav2 and BehaviorTree.CPP. sp_vision_25 (YOLO, EKF, MPC) replaces the older armor detector. Has install scripts.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "lang": "zh",
+  "season": 2025
+ },
+ {
+  "title": "PolarBear 2025 infantry auto-aim workspace with beginner manual",
+  "orig": "PB2025步兵机器人视觉系统开发手册",
+  "url": "https://github.com/happywosabi/SMBU_pb2025_infantry_ws",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "ROS 2 Humble infantry vision on a personal account: OpenCV and OpenVINO armor detectors, EKF tracker, ballistics with drag, Hikvision camera driver, serial link. Long Chinese manual covers nodes, topics, setup, debugging and FAQ.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "lang": "zh",
+  "season": 2025
+ },
+ {
+  "title": "Sentry vision build from a mid-season video, based on FYT 2024 auto-aim code",
+  "orig": "哨兵中期视频版本，跑通，效果不佳",
+  "url": "https://github.com/WAN-37/fyt_sentry_old",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "FYT 2024 ROS 2 Humble vision code (Central South University), reused for a sentry: auto-aim with G2O yaw optimization, rune detection with OpenVINO and Ceres. Navigation is in a separate repo. Author says it runs but performs poorly.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "CSU-RM-Sentry (navigation, localization and decision modules)",
+    "url": "https://github.com/baiyeweiguang/CSU-RM-Sentry"
+   }
+  ]
+ },
+ {
+  "title": "2026 mecanum infantry firmware with extending legs, gimbal and chassis boards",
+  "orig": "AT Infantry",
+  "url": "https://github.com/Yroly/Infantry_Flex",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS Keil firmware for two boards: gimbal on STM32F407 (three folders), chassis on STM32H723. Covers BMI088 attitude, USB auto-aim link, two-board link, DM and Unitree motor drivers. Leg control is basic; no wiring or tuning notes.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "RMUC 2026 hero robot firmware built on Hunan University's basic_framework",
+  "orig": "new Hero code for RMUC2026",
+  "url": "https://github.com/lcy-998/RM2026-Hero",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 C firmware in bsp, module and app layers with publish/subscribe messaging and a CMake build. One commit. README is copied from NJUST Alliance's 2024 omni infantry and explains the framework, not the hero.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "NYU Ultraviolet robot code for the Type A board, based on Taproot",
+  "orig": "Main-Repository-Type-A",
+  "url": "https://github.com/NYU-Robomaster-Ultraviolet/Main-Repository-Type-A",
+  "cat": "embedded/robot-code",
+  "also": [
+   "teams/north-america"
+  ],
+  "kind": "code",
+  "desc": "C++ project started from ARUW's Taproot template for the RoboMaster Type A board. Has build targets for hardware, simulator and unit tests. The README is still the stock template guide and does not describe NYU's own code.",
+  "team": "Ultraviolet (New York University)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Taproot library",
+    "url": "https://gitlab.com/aruw/controls/taproot"
+   },
+   {
+    "name": "Taproot wiki",
+    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/home"
+   }
+  ]
+ },
+ {
+  "title": "SJTU Jiao Loong LaTeX template for technical reports",
+  "orig": "交龙技术报告Latex示例模板",
+  "url": "https://github.com/SJTU-RoboMaster-Team/JiaoLoong-Latex-Template",
+  "cat": "rules/tech-review",
+  "also": [
+   "team-admin/knowledge"
+  ],
+  "kind": "template",
+  "desc": "LaTeX template adapted from SJTUThesis, with modes for project, technical and lessons-learned reports. Title, robot group and member lists are set in one file. Supports XeTeX and LuaTeX; the sample settings are for a 2023 sentry report.",
+  "team": "Jiao Loong (Shanghai Jiao Tong University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2023,
+  "files": [
+   {
+    "name": "SJTUThesis (upstream template)",
+    "url": "https://github.com/sjtug/SJTUThesis"
+   }
+  ]
+ },
+ {
+  "title": "LLM-driven object attribute detection on a RoboMaster EP (ICRA 2025 code)",
+  "orig": "Discovering Object Attributes by Prompting Large Language Models with Perception-Action APIs",
+  "url": "https://github.com/angmavrogiannis/Embodied-Attribute-Detection",
+  "cat": "s1-ep/projects",
+  "also": [
+   "papers/multi-robot"
+  ],
+  "kind": "code",
+  "desc": "Python code in which an LLM writes programs that mix vision-model calls with robot actions. The EP demo wraps the RoboMaster SDK, tracks objects with KLT and uses PID control plus the infrared distance sensor to approach them.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Paper (arXiv)",
+    "url": "https://arxiv.org/abs/2409.15505"
+   },
+   {
+    "name": "Project website",
+    "url": "https://prg.cs.umd.edu/EmbodiedAttributeDetection"
+   }
+  ]
+ },
+ {
+  "title": "FirosBot: ROS 2 mapping car with a RoboMaster Type A board and RDK X5",
+  "orig": "RDK-X5-ROS2-SLAM-Car",
+  "url": "https://github.com/chencheng-debug/RDK-X5-ROS2-SLAM-Car",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "Two-wheel hobby robot, not a competition robot. Includes STM32F427 FreeRTOS firmware, ROS 2 Humble workspace, Android Bluetooth app, parts list and wiring. Builds 2D maps with SLAM Toolbox from a YDLIDAR X2 and IMU-assisted odometry.",
+  "lang": "both"
+ }
+]
