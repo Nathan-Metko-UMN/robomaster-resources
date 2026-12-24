@@ -1,0 +1,259 @@
+[
+ {
+  "title": "RMUC 2025 wheel-legged infantry technical report (Tongji SuperPower)",
+  "orig": "RMUC 2025 同济大学 SuperPower战队 技术方案",
+  "url": "https://bbs.robomaster.com/wiki/9302731",
+  "cat": "mechanical/balance-infantry",
+  "also": [
+   "embedded/balance-control",
+   "vision/auto-aim"
+  ],
+  "kind": "wiki",
+  "desc": "Full design report for a wheel-legged infantry robot built to cross 200/300 mm steps and tunnels: chassis, gimbal, supercap, LQR control, auto-aim, test logs and a fault list. 22 kg, DM-J10010 joint motors, MF9025 wheel motors.",
+  "team": "SuperPower (Tongji University)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "star": true,
+  "season": 2025,
+  "files": [
+   {
+    "name": "Robot requirements and functions",
+    "url": "https://bbs.robomaster.com/wiki/9302731/583952"
+   },
+   {
+    "name": "Core parameters",
+    "url": "https://bbs.robomaster.com/wiki/9302731/583951"
+   },
+   {
+    "name": "Review of other teams' balancing robots",
+    "url": "https://bbs.robomaster.com/wiki/9302731/583953"
+   },
+   {
+    "name": "Chassis frame design",
+    "url": "https://bbs.robomaster.com/wiki/9302731/645111"
+   },
+   {
+    "name": "Fault and fix log",
+    "url": "https://bbs.robomaster.com/wiki/9302731/583941"
+   },
+   {
+    "name": "Version history",
+    "url": "https://bbs.robomaster.com/wiki/9302731/583942"
+   },
+   {
+    "name": "PnP accuracy test",
+    "url": "https://bbs.robomaster.com/wiki/9302731/643793"
+   }
+  ]
+ },
+ {
+  "title": "Four-bar leg design and sizing for a wheel-legged infantry robot",
+  "orig": "2.1.3.2 腿部设计及尺寸优化",
+  "url": "https://bbs.robomaster.com/wiki/9302731/644290",
+  "cat": "mechanical/balance-infantry",
+  "kind": "article",
+  "desc": "Models an Ascento-style leg as a four-bar linkage with one degree of freedom, driven only by the joint motor, and works through its kinematics to size the links. Linked pages give the leg length targets and motor selection criteria.",
+  "team": "SuperPower (Tongji University)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Overall dimensions and leg length targets",
+    "url": "https://bbs.robomaster.com/wiki/9302731/637027"
+   },
+   {
+    "name": "Chassis motor selection",
+    "url": "https://bbs.robomaster.com/wiki/9302731/643367"
+   }
+  ]
+ },
+ {
+  "title": "17 mm feeder wheel design with a Ruby script for the drum curve",
+  "orig": "2.1.4.2 拨盘设计",
+  "url": "https://bbs.robomaster.com/wiki/9302731/645460",
+  "cat": "mechanical/feeder",
+  "kind": "article",
+  "desc": "Single-layer feeder wheel with radial exit that holds 7 projectiles per turn. Includes the Ruby script that computes the drum curve as a CAD spline. A linked page covers the 18 mm feed path, its bearings at bends and the shooter.",
+  "team": "SuperPower (Tongji University)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Feed path and shooter design",
+    "url": "https://bbs.robomaster.com/wiki/9302731/645550"
+   }
+  ]
+ },
+ {
+  "title": "Geared DM4310 yaw drive with anti-backlash gears",
+  "orig": "2.1.4.4 YAW&PITCH轴设计",
+  "url": "https://bbs.robomaster.com/wiki/9302731/645603",
+  "cat": "mechanical/gimbal",
+  "kind": "article",
+  "desc": "Replaces a direct-drive 6020 yaw motor that took about 160 ms on a 5-degree step. Compares belt and gear drives, then picks gears. Linked notes report worn fiberglass teeth, a switch to aluminum and about 0.5 degree of backlash.",
+  "team": "SuperPower (Tongji University)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Gimbal motor selection and step response",
+    "url": "https://bbs.robomaster.com/wiki/9302731/645412"
+   },
+   {
+    "name": "Yaw drive changes after testing",
+    "url": "https://bbs.robomaster.com/wiki/9302731/643557"
+   }
+  ]
+ },
+ {
+  "title": "LT8708 supercapacitor board: control logic, layout and load tests",
+  "orig": "2.2.1 超级电容 / 2.2.1.3 电容控制逻辑讲解",
+  "url": "https://bbs.robomaster.com/wiki/9302731/645218",
+  "cat": "electrical/supercapacitors",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "article",
+  "desc": "Explains current control for a parallel four-switch buck-boost board with STM32F103C8T6 and an 11S 50 F bank (about 1931 J). Linked pages cover the power loop, 240 W discharge, 0.5-12 A step test and a buffer bank for joint motors.",
+  "team": "SuperPower (Tongji University)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Main chips",
+    "url": "https://bbs.robomaster.com/wiki/9302731/644946"
+   },
+   {
+    "name": "Circuit topology",
+    "url": "https://bbs.robomaster.com/wiki/9302731/644969"
+   },
+   {
+    "name": "Why there is no ideal diode",
+    "url": "https://bbs.robomaster.com/wiki/9302731/645034"
+   },
+   {
+    "name": "PCB zones and ground planes",
+    "url": "https://bbs.robomaster.com/wiki/9302731/645331"
+   },
+   {
+    "name": "Power and buffer energy loop",
+    "url": "https://bbs.robomaster.com/wiki/9302731/645451"
+   },
+   {
+    "name": "Constant 240 W discharge test",
+    "url": "https://bbs.robomaster.com/wiki/9302731/646268"
+   },
+   {
+    "name": "Step load test",
+    "url": "https://bbs.robomaster.com/wiki/9302731/646281"
+   },
+   {
+    "name": "Buffer capacitor bank for joint motors",
+    "url": "https://bbs.robomaster.com/wiki/9302731/646290"
+   }
+  ]
+ },
+ {
+  "title": "Wheel-legged robot model, LQR controller and slip detection",
+  "orig": "2.3.1 机器人数学模型建立与控制器设计",
+  "url": "https://bbs.robomaster.com/wiki/9302731/646127",
+  "cat": "embedded/balance-control",
+  "kind": "article",
+  "desc": "Derives a fixed-leg-length inverted pendulum model, linearizes it and applies LQR. Linked pages cover slip detection, which fuses wheel speed and gyro data in a Kalman filter, plus off-ground detection from wheel force and a jump test.",
+  "team": "SuperPower (Tongji University)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Slip detection",
+    "url": "https://bbs.robomaster.com/wiki/9302731/647337"
+   },
+   {
+    "name": "Off-ground detection",
+    "url": "https://bbs.robomaster.com/wiki/9302731/647561"
+   },
+   {
+    "name": "Jump test",
+    "url": "https://bbs.robomaster.com/wiki/9302731/643265"
+   }
+  ]
+ },
+ {
+  "title": "Multithreaded YOLO pipeline for auto-aim",
+  "orig": "3.2.3.1 多线程迭代过程",
+  "url": "https://bbs.robomaster.com/wiki/9302731/643710",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Moves YOLO inference (about 20 ms) into a thread pool so it no longer blocks camera reads (about 4 ms apart). A linked page gives C++ code for an ordered queue that puts results back in frame order. Built on the team's sp_vision framework.",
+  "team": "SuperPower (Tongji University)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Ordered queue for frame order",
+    "url": "https://bbs.robomaster.com/wiki/9302731/645516"
+   },
+   {
+    "name": "Thread and resource shutdown",
+    "url": "https://bbs.robomaster.com/wiki/9302731/645538"
+   },
+   {
+    "name": "Auto-aim system overview",
+    "url": "https://bbs.robomaster.com/wiki/9302731/645375"
+   },
+   {
+    "name": "sp_vision architecture",
+    "url": "https://bbs.robomaster.com/wiki/9302731/583946"
+   }
+  ]
+ },
+ {
+  "title": "EKF noise tuning and aiming latency compensation for auto-aim",
+  "orig": "3.2.3.3 EKF调参",
+  "url": "https://bbs.robomaster.com/wiki/9302731/644221",
+  "cat": "vision/prediction-ballistics",
+  "kind": "article",
+  "desc": "Derives the EKF process noise Q for a constant-velocity target model from white-noise acceleration. The linked Aimer page breaks down system delay (about 100 ms from command to shot) and solves yaw and pitch by iterating the trajectory.",
+  "team": "SuperPower (Tongji University)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Aimer: delay and trajectory solver",
+    "url": "https://bbs.robomaster.com/wiki/9302731/646610"
+   }
+  ]
+ },
+ {
+  "title": "Power rune detector: from YOLO keypoints to template matching",
+  "orig": "3.2.3.4 能量机关识别器",
+  "url": "https://bbs.robomaster.com/wiki/9302731/644667",
+  "cat": "vision/energy-rune",
+  "kind": "article",
+  "desc": "Explains why the team dropped YOLO keypoints for template matching on the fan blade head and body: pixel-level accuracy and a higher frame rate. Linked pages log YOLOv8 (28-32 FPS, 43.8 MB) and the move to YOLOv11 (10.4 MB).",
+  "team": "SuperPower (Tongji University)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Stage 1: YOLOv8",
+    "url": "https://bbs.robomaster.com/wiki/9302731/644691"
+   },
+   {
+    "name": "Stage 2: YOLOv11 and quantization",
+    "url": "https://bbs.robomaster.com/wiki/9302731/644709"
+   }
+  ]
+ }
+]
