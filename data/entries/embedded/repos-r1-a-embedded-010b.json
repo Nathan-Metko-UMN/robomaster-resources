@@ -1,0 +1,58 @@
+[
+ {
+  "title": "M3508 motor position loop based on DJI's CAN example",
+  "orig": "m3508_position_loop-",
+  "url": "https://github.com/mxyxbb/m3508_position_loop-",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Simple closed-loop position control for the M3508 motor, made by modifying DJI's CAN example code. Cascaded PID with a current inner loop; the author calls the outer loop a voltage loop. CubeMX and Keil MDK projects, no README.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster projectile trajectory models with derivations and C++ code",
+  "orig": "RoboMaster弹道解算",
+  "url": "https://github.com/yuanluochen/solve_trajectory",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "Derives four ballistic models (parabola, horizontal drag, two-axis drag, Runge-Kutta) and says when to use each. C++ solver plus a Python script that computes the 42 mm drag coefficient and lists reference values for 17 and 42 mm.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "solve_k1.py script",
+    "url": "https://github.com/yuanluochen/solve_trajectory/blob/main/solve_k1.py"
+   },
+   {
+    "name": "C++ code folder",
+    "url": "https://github.com/yuanluochen/solve_trajectory/tree/main/code"
+   }
+  ]
+ },
+ {
+  "title": "RM2023 custom controller code using a RealSense pose camera",
+  "orig": "长空御风RM2023自定义控制器源代码",
+  "url": "https://github.com/AbabalaT/robomaster_custom_controller",
+  "cat": "mechanical/custom-controller",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "Raspberry Pi script reads pose from a RealSense tracking camera and GPIO buttons, and packs velocity, roll, pitch and yaw into a 30-byte payload (command 0x0302). A C++ program adds the CRCs and sends the 39-byte frame over UART.",
+  "team": "Changkong Yufeng (Nanjing University of Aeronautics and Astronautics)",
+  "season": 2023,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "main.py",
+    "url": "https://raw.githubusercontent.com/AbabalaT/robomaster_custom_controller/HEAD/main.py"
+   },
+   {
+    "name": "udp2uart.cpp",
+    "url": "https://github.com/AbabalaT/robomaster_custom_controller/blob/main/udp2uart.cpp"
+   }
+  ]
+ }
+]
