@@ -1,0 +1,129 @@
+[
+ {
+  "title": "DebugCore: header-only once/monitor debug command helper for firmware modules",
+  "orig": "QDU-Robomaster/DebugCore",
+  "url": "https://github.com/QDU-Robomaster/DebugCore",
+  "cat": "embedded/tools",
+  "kind": "code",
+  "desc": "C++ header that parses terminal commands such as 'launcher monitor 5000 100 pid' and prints chosen module fields by view. A module only supplies a view table and a field table. Used by the team's Launcher module.",
+  "team": "QDU-Robomaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "EventBinder: link events between firmware modules from configuration",
+  "orig": "QDU-Robomaster/EventBinder",
+  "url": "https://github.com/QDU-Robomaster/EventBinder",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "LibXR C++ module that maps one module's events to another's at construction, for example remote switches to gimbal, chassis or friction wheel modes. Keeps these mappings in configuration, out of the robot code.",
+  "team": "QDU-Robomaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "HeroLauncher: four-friction-wheel hero shooter control module",
+  "orig": "QDU-Robomaster/HeroLauncher",
+  "url": "https://github.com/QDU-Robomaster/HeroLauncher",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "LibXR C++ module for four friction wheels and a feeder wheel. Covers soft start, first-shot feeder calibration, shot detection from friction wheel torque, heat limiting that counts 100 heat per shot, and referee UI drawing.",
+  "team": "QDU-Robomaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "HostData: feed onboard computer gimbal, chassis and fire commands into firmware",
+  "orig": "QDU-Robomaster/HostData",
+  "url": "https://github.com/QDU-Robomaster/HostData",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "LibXR C++ module that merges three topics (gimbal target with rates and accelerations, chassis velocity, fire command) into one AI control frame. Zero pitch and yaw marks the gimbal offline; zero velocity marks the chassis offline.",
+  "team": "QDU-Robomaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "InfantryLauncher: 17 mm shooter control with heat limiting and jam recovery",
+  "orig": "QDU-Robomaster/InfantryLauncher",
+  "url": "https://github.com/QDU-Robomaster/InfantryLauncher",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "LibXR C++ module for two friction wheels and a feeder. Single, 3-round and continuous fire, wheel speed trimmed from referee bullet speed, up to 15 Hz fire rate reduced near the heat limit, and back-and-forth jam clearing.",
+  "team": "QDU-Robomaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "Launcher: templated shooter module with hero and infantry implementations",
+  "orig": "QDU-Robomaster/Launcher",
+  "url": "https://github.com/QDU-Robomaster/Launcher",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C++ template shell that runs the control thread, lost-control handling and friction wheel mode events, with hero or infantry logic chosen by template parameter. Reads referee heat limits and has a debug terminal command.",
+  "team": "QDU-Robomaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "MiniGimbal: small pitch and scope motor control for lob shots",
+  "orig": "QDU-Robomaster/MiniGimbal",
+  "url": "https://github.com/QDU-Robomaster/MiniGimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "LibXR C++ module that moves a small pitch motor and a scope motor to adjust the view for lob shots. Uses cascaded angle and speed loops, a pitch target taken from the gimbal IMU, a re-zero routine and referee UI lines.",
+  "team": "QDU-Robomaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "Motor: abstract C++ interface shared by different motor drivers",
+  "orig": "QDU-Robomaster/Motor",
+  "url": "https://github.com/QDU-Robomaster/Motor",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "Header-only base class with common command and feedback structures for position, velocity, torque, current and MIT modes. Lets control code hold a Motor reference and swap drivers such as RMMotor or DMMotor.",
+  "team": "QDU-Robomaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "RMMotor: CAN driver for M2006, M3508 and GM6020 motors",
+  "orig": "QDU-Robomaster/RMMotor",
+  "url": "https://github.com/QDU-Robomaster/RMMotor",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "LibXR C++ driver that groups motors into shared CAN frames, decodes feedback and accepts torque or normalized current commands. Cuts output above 75 C and reports lost feedback. README tabulates CAN IDs and torque constants.",
+  "team": "QDU-Robomaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "VT13: UART parser for VT13 link remote control data",
+  "orig": "QDU-Robomaster/VT13",
+  "url": "https://github.com/QDU-Robomaster/VT13",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "LibXR C++ module that reads 21-byte frames at 921600 baud, checks CRC16 and outputs stick, keyboard and mouse control. Goes offline after 100 ms without a valid frame. README documents the frame checks and key mapping.",
+  "team": "QDU-Robomaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "WebotsGimbal: torque-level gimbal controller for Webots auto-aim simulation",
+  "orig": "QDU-Robomaster/WebotsGimbal",
+  "url": "https://github.com/QDU-Robomaster/WebotsGimbal",
+  "cat": "autonomy/simulation",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "C++ module that stands in for the gimbal MCU in Webots. Takes aim targets in the same layout as the real robot and drives pitch and yaw torque at 1 kHz with angle and rate loops plus velocity and inertia feedforward.",
+  "team": "QDU-Robomaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0"
+ }
+]

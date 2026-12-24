@@ -1,0 +1,96 @@
+[
+ {
+  "title": "RM2024 wheel-legged infantry chassis firmware and MATLAB model",
+  "orig": "Robomaster 2024赛季北京科技大学Reborn战队轮腿步兵底盘控制代码开源",
+  "url": "https://github.com/JerryGong0911/RM2024_Reborn_LegWheel_Chassis",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C++ firmware for an STM32F446 (Damiao MC01) with four Unitree A1 hip motors and two LK MF9025 wheel motors. Uses LQR, VMC and Kalman speed fusion, supports jumping, and runs core tasks at 1 kHz. CubeMX, CMake and GCC build.",
+  "team": "Reborn (University of Science and Technology Beijing)",
+  "lang": "zh",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Suggested improvements: wheel-legged notes (RM forum)",
+    "url": "https://bbs.robomaster.com/wiki/91166/22843"
+   },
+   {
+    "name": "Reference: SJTU RM2023 balancing infantry control",
+    "url": "https://bbs.robomaster.com/wiki/4574/9430"
+   }
+  ]
+ },
+ {
+  "title": "rm_controllers: ros_control controllers for RoboMaster robots",
+  "url": "https://github.com/rm-controls/rm_controllers",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/gimbal-shooter-control",
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 1 (Noetic) C++ controllers for chassis, gimbal, shooter, calibration and orientation, run on an onboard PC. Pairs with rm_control for hardware and simulation interfaces. RM3508 and Gazebo chassis tutorials are marked unfinished.",
+  "lang": "en",
+  "license": "BSD-3-Clause",
+  "files": [
+   {
+    "name": "Documentation (English)",
+    "url": "https://rm-control-docs.netlify.app/en/"
+   },
+   {
+    "name": "Companion repo: rm_control",
+    "url": "https://github.com/rm-controls/rm_control"
+   },
+   {
+    "name": "Tutorial: simulation and a real RM3508",
+    "url": "https://rm-control-docs.netlify.app/en/quick_start/rm-controls_101"
+   },
+   {
+    "name": "Tutorial: chassis control in Gazebo",
+    "url": "https://rm-control-docs.netlify.app/en/quick_start/gazebo_chassis"
+   }
+  ]
+ },
+ {
+  "title": "RoboRTS-Firmware: official STM32 firmware for the AI Challenge infantry",
+  "url": "https://github.com/RoboMaster/RoboRTS-Firmware",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS firmware for the RoboMaster C board (STM32F407) running a mecanum chassis, gimbal and shooter. Works by remote or under full PC control over USB serial, with a documented protocol. A build macro supports the 2019 robot.",
+  "lang": "both",
+  "season": 2021,
+  "files": [
+   {
+    "name": "English readme",
+    "url": "https://github.com/RoboMaster/RoboRTS-Firmware/blob/icra2021/doc/en/readme.md"
+   },
+   {
+    "name": "Serial protocol (English)",
+    "url": "https://github.com/RoboMaster/RoboRTS-Firmware/blob/icra2021/doc/en/protocol.md"
+   },
+   {
+    "name": "User manual.xlsx",
+    "url": "https://github.com/RoboMaster/RoboRTS-Firmware/blob/icra2021/user%20manual.xlsx"
+   },
+   {
+    "name": "License text",
+    "url": "https://github.com/RoboMaster/RoboRTS-Firmware/blob/icra2021/license.txt"
+   }
+  ]
+ },
+ {
+  "title": "Gimbal system identification and PID tuning in MATLAB",
+  "orig": "系统辨识及PID参数调节",
+  "url": "https://github.com/Skylark0924/System_Identification",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "6623 motor example. Yaw: 0-10 Hz current sweep logged in J-Scope, state-space fit, then speed and position PID tuning in Simulink. Pitch: closed-loop identification and a sisotool compensator. Includes scripts and sweep data.",
+  "lang": "zh"
+ }
+]
