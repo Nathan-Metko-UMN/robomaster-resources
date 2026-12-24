@@ -1,0 +1,174 @@
+[
+ {
+  "title": "Awakening: multi-task vision stack for auto-aim, power rune, sentry and radar",
+  "orig": "AWAKENING 武汉科技大学 RoboMaster 崇实战队视觉算法代码仓库",
+  "url": "https://github.com/WUST-RM/awakening",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/radar",
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++23 code with OpenVINO and TensorRT backends, sentry decision logic, a hero video link and browser-based debugging. Team reports 2-6 ms per frame on Orin NX 8G and 6-8 ms on an Intel 1240P NUC, at 250 Hz. ROS 2 is optional.",
+  "team": "Chongshi (Wuhan University of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "files": [
+   {
+    "name": "Whole-robot state estimation notes",
+    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/estimation.md"
+   },
+   {
+    "name": "Trajectory optimization notes",
+    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/traj_opt.md"
+   },
+   {
+    "name": "Detection notes",
+    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/detect.md"
+   },
+   {
+    "name": "Concurrent inference notes",
+    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/concurrent_inference.md"
+   },
+   {
+    "name": "Predecessor: wust_vision",
+    "url": "https://github.com/WUST-RM/wust_vision"
+   }
+  ]
+ },
+ {
+  "title": "Talos: C++23 auto-aim with a five-stage fire-control pipeline",
+  "orig": "Talos RoboMaster 上位机自瞄",
+  "url": "https://github.com/Blackjack200/talos26",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Splits aiming into sensor, perception, estimation, planning and firing stages, run by a data-driven scheduler. Uses ONNX Runtime or TensorRT, Ceres and Foxglove. Tested on x86, Orin NX, AX650N and Mac; can link to the Daedalus simulator.",
+  "team": "Actor&Thinker (Hebei University of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT (README badge; no license file in the repo listing)",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Daedalus simulator",
+    "url": "https://github.com/Blackjack200/bevy_robomaster_simulator"
+   },
+   {
+    "name": "omni: another team's adaptation, adds learning and deployment guides",
+    "url": "https://github.com/dan-qu/omni"
+   }
+  ]
+ },
+ {
+  "title": "XRobot: module manager and main-function generator for LibXR firmware",
+  "orig": "XRobot: LibXR 模块管理与主函数生成工具",
+  "url": "https://github.com/xrobot-org/XRobot",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "tool",
+  "desc": "Python command-line tool that fetches driver and algorithm modules (BMI088, Madgwick AHRS and others), locks versions and generates C++ startup code from YAML. Includes CI for STM32 projects. The 2024 copy is the older C/C++ framework.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Documentation",
+    "url": "https://xrobot.work/"
+   },
+   {
+    "name": "LibXR library",
+    "url": "https://github.com/xrobot-org/libxr"
+   },
+   {
+    "name": "March 2024 copy of the older framework",
+    "url": "https://github.com/ceilyx/xr"
+   }
+  ]
+ },
+ {
+  "title": "RM 3D Camera Simulator for a mecanum robot with a 4-DOF arm",
+  "orig": "RM 3D Camera Simulator (RM2026-ARMTest)",
+  "url": "https://github.com/cjy20080109/RM2026-ARMTest",
+  "cat": "autonomy/simulation",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "code",
+  "desc": "Windows OpenGL simulator for testing vision code on a 12 x 5 m campus contest field. Has four body cameras, one gripper camera, depth queries, 26 ore cubes, collisions and ramps. Includes the field STEP file and robot CAD.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "RM2026 sentry firmware in C for STM32F407",
+  "orig": "26赛季哨兵代码（赛季后重构版）",
+  "url": "https://github.com/da-zhexue/sentry26",
+  "cat": "embedded/robot-code",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "code",
+  "desc": "Post-season rewrite on STM32 HAL and FreeRTOS with BSP, module and app layers. Builds with CMake in CLion and has beginner guides. The README lists open problems, including a slow MS9025 gimbal motor, feeder jams and gimbal friction.",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Same author's wheel-legged robot code",
+    "url": "https://github.com/da-zhexue/wheelleg_dm"
+   }
+  ]
+ },
+ {
+  "title": "Auto-aim in C++ with light-bar and YOLO detection, EKF and ByteTrack",
+  "orig": "RoboMaster 自瞄视觉：灯条/YOLO 检测 + PnP 位姿解算 + EKF + ByteTrack 跟踪",
+  "url": "https://github.com/cpolarc/rm",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Personal project set up for macOS. Runs classical light-bar detection alongside a neural network, then PnP pose solving, EKF prediction and multi-target tracking. Repo has model and video folders, but the README is empty.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Earlier armor detector (light-bar pairing, Kalman, PnP)",
+    "url": "https://github.com/cpolarc/Armor_detect"
+   }
+  ]
+ },
+ {
+  "title": "Embedded training plan for 2023-intake team members",
+  "orig": "23级培训计划",
+  "url": "https://github.com/daidaicong/traning-project",
+  "cat": "team-admin/training",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "article",
+  "desc": "One-page syllabus covering C, STM32 peripherals, FreeRTOS, PID, Kalman filters and arm kinematics. Trainees rewrite one robot's code and draw its wiring; optional tasks are 6-axis arm and swerve chassis control. Links video courses.",
+  "lang": "zh",
+  "season": 2024
+ },
+ {
+  "title": "Awesome Cloudhouse: embedded and hardware resource list",
+  "orig": "Awesome Cloudhouse",
+  "url": "https://github.com/cloudhouse-org/awesome-cloudhouse",
+  "cat": "community/lists",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "wiki",
+  "desc": "Link list kept by the hardware group of a Guangdong University of Technology makerspace. Covers STM32 and FreeRTOS video courses, RTOSes, HAL libraries such as LibXR, and sections on motor control, robotics, EDA and debugging tools.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster app maze-solving program from OneArena 2024 (Singapore)",
+  "orig": "DJI Robomaster Maze Coding (OneArena 2024)",
+  "url": "https://github.com/cky09002/OneArena-2024",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Maze program (.dsp file) for the DJI RoboMaster app, made for a Singapore secondary school contest. README describes PID movement, A* path planning, easy and hard maze routes, and an Arduino-driven sliding door built from toy car motors.",
+  "lang": "en",
+  "season": 2024
+ }
+]
