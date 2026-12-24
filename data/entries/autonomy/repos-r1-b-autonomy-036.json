@@ -1,0 +1,140 @@
+[
+ {
+  "title": "RM26 custom operator client and match simulator",
+  "orig": "RM26 Custom Client — RoboMaster 自定义客户端与模拟器",
+  "url": "https://github.com/xinghaod/RMUC",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Qt/C++ and QML client with a tactical map, alerts and H.264/H.265 video over MQTT, UDP and Protobuf. A separate FastAPI web simulator fakes match state, commands and video. Used in 2026 training and matches.",
+  "team": "Nebula EGA (Fudan University)",
+  "season": 2026,
+  "lang": "both",
+  "license": "MIT",
+  "star": true
+ },
+ {
+  "title": "PlugYourRM: auto-aim tracker training simulator",
+  "orig": "培训阶段3 | TJURM2027 自瞄仿真 (M0-M3)",
+  "url": "https://github.com/violett11/PlugYourRM-training-stage3",
+  "cat": "vision/tutorials",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Python simulator where new members write their own PnP pose solver, EKF tracker and ballistics. It handles physics, camera, gimbal and rendering. The scheme folder is left empty on purpose, with no reference answer.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "Auto-aim simulator kit with ROS 2 camera and gimbal interface",
+  "orig": "RoboMaster视觉自瞄仿真接入工具包，包含ROS2接口、两套示例和新手说明",
+  "url": "https://github.com/wendy712dot/robomaster-auto-aim-sim-kit",
+  "cat": "autonomy/simulation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Bevy (Rust) simulator that publishes camera images over ROS 2 and takes gimbal angle commands from your own auto-aim code. Has two examples and a beginner setup guide for Ubuntu 22.04, ROS 2 Humble and a Vulkan GPU.",
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "files": [
+   {
+    "name": "Earlier version of the kit (robomaster-sim-kit)",
+    "url": "https://github.com/wendy712dot/robomaster-sim-kit"
+   }
+  ]
+ },
+ {
+  "title": "Power rune shooting simulator in Unity with ROS 2 bridge",
+  "orig": "能量机关击打仿真",
+  "url": "https://github.com/xiix666/RM-Energy-Hit-Simulator",
+  "cat": "vision/energy-rune",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Unity 2021.3 project with projectiles, gimbal control and hit statistics. A ROS 2 Humble relay gives compressed images, camera intrinsics, corner labels and yaw/pitch/fire commands. No reference auto-aim code included.",
+  "lang": "zh",
+  "access": "Needs Git LFS; a plain ZIP download may lack the field model",
+  "files": [
+   {
+    "name": "RM_Labeling_Tool (project it references)",
+    "url": "https://github.com/Myshrimp/RM_Labeling_Tool"
+   }
+  ]
+ },
+ {
+  "title": "Nav2 task package for the SMBU RMUL simulation",
+  "orig": "SMBU RMUL 仿真导航任务（单点导航 / 非核心 TF 停发 / 路点导航）",
+  "url": "https://github.com/wangpengyun-alt/smbu-nav-tasks",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble package on top of pb_rm_simulation (Fast-LIO, slam_toolbox, Nav2, TEB). Adds single-goal runs, wheel TF filtering and routes of 4 or more waypoints on the RMUL 2024 map, with scripts and logged results.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Upstream simulator pb_rm_simulation (Gitee)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/pb_rm_simulation"
+   }
+  ]
+ },
+ {
+  "title": "Unity match simulator with multiplayer and ROS link (unfinished)",
+  "orig": "Robomaster 模拟器",
+  "url": "https://github.com/wudidadaqiuqiu/robomaster_game",
+  "cat": "autonomy/simulation",
+  "kind": "code",
+  "desc": "Unity 2022.3 simulator using Netcode for GameObjects and ROS-TCP-Connector, with most art taken from SimulatorX. Projectile firing, collisions and network sync work; full robots, referee logic and the ROS 2 side are still to do.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "SimulatorX (source of the art assets)",
+    "url": "https://github.com/scutrobotlab/SimulatorX"
+   }
+  ]
+ },
+ {
+  "title": "RMUL 2022 3v3 sentry robot SolidWorks model",
+  "orig": "浙江理工大学钱塘蛟战队22赛季3V3（高校联盟赛）哨兵机械结构开源",
+  "url": "https://github.com/wu-shidong/ZSTU_RoboMaster2022_Sentry_Mechanism",
+  "cat": "mechanical/sentry",
+  "kind": "cad",
+  "desc": "SolidWorks files for a 2022 University League sentry, version 2.5.2. Has the top assembly plus folders for the gimbal, ammo feed, drive unit, referee system mounts and parts. No written design notes.",
+  "team": "Qiantangjiao (Zhejiang Sci-Tech University)",
+  "season": 2022,
+  "lang": "zh"
+ },
+ {
+  "title": "Robomini 2027 power rune vision and Gazebo test",
+  "orig": "Robomini 2027 机甲杯算法组中期考核 · 能量机关视觉识别、位姿解算与 Gazebo 仿真",
+  "url": "https://github.com/wydae198/robomini_vision_2027",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "Small Python and OpenCV solution to a campus contest task: finds rune lights, solves pose and aims in Gazebo Harmonic with ROS 2 Jazzy. Includes unit tests, a sample image and a log checker. Simulation only, not tied to robot firmware.",
+  "season": 2027,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "robomini_sim platform (pinned commit)",
+    "url": "https://github.com/tianze-dev/robomini_sim/tree/7cb65610682e4e8ed74bf958864138d2b225c704"
+   }
+  ]
+ },
+ {
+  "title": "STM32H723 sentry firmware with FreeRTOS",
+  "orig": "Sentry_H723",
+  "url": "https://github.com/wjforest/Sentry_H723",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "C firmware project for an STM32H723VG board, with CubeMX file, CMake build and a balancing infantry course folder. Almost no documentation: the repo is labeled sentry, but its README names engineer and hero robots.",
+  "lang": "zh"
+ }
+]
