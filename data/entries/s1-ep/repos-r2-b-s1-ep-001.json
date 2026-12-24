@@ -1,38 +1,5 @@
 [
  {
-  "title": "RM-Hunter: EP auto-aim on a Huawei Atlas 200I DK A2",
-  "orig": "RM-Hunter: 基于昇腾 Atlas 200I DK 的 RoboMaster 智能自瞄系统",
-  "url": "https://github.com/BlueDarkUP/AIRS-RM-2025",
-  "cat": "s1-ep/projects",
-  "also": [
-   "vision/auto-aim"
-  ],
-  "kind": "code",
-  "desc": "Python auto-aim for RoboMaster EP on an Ascend NPU. YOLO-based .om model, Kalman tracking, HSV red/blue check, target scoring, and PID plus feedforward gimbal control. Attack color is set over serial. Model file included; repo archived.",
-  "lang": "zh",
-  "license": "MIT"
- },
- {
-  "title": "RoboMaster Python SDK fork with codec wheels for newer Python versions",
-  "url": "https://github.com/jeguzzi/RoboMaster-SDK",
-  "cat": "s1-ep/sdk",
-  "kind": "code",
-  "desc": "Fork of DJI's EP Python SDK with a few fixes and prebuilt libmedia_codec wheels for modern Python versions. Installs with two pip commands. Includes the SDK source, docs and example scripts.",
-  "lang": "en",
-  "license": "Apache-2.0",
-  "star": true,
-  "files": [
-   {
-    "name": "RoboMaster Developer Guide",
-    "url": "https://robomaster-dev.rtfd.io/"
-   },
-   {
-    "name": "Gitee download of the SDK",
-    "url": "https://gitee.com/xitinglin/RoboMaster-SDK"
-   }
-  ]
- },
- {
   "title": "BrickPick: autonomous brick picking with a RoboMaster EP arm",
   "url": "https://github.com/KunLiangChen/BrickPick",
   "cat": "s1-ep/projects",
@@ -40,7 +7,7 @@
    "s1-ep/ros"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble stack for an EP mobile manipulator. YOLO11 finds bricks, a state machine aligns and approaches, and preset arm moves pick them up under a BehaviorTree.CPP tree. Includes dataset, model, map, simulation and robot description.",
+  "desc": "ROS 2 Humble stack for an EP with arm and added YDLidar. Nav2 visits map regions, YOLO finds bricks, and a BehaviorTree.CPP tree runs approach and preset arm grabs. Includes dataset, maps, configs and robot description.",
   "lang": "both",
   "license": "Apache-2.0"
  },
@@ -49,8 +16,11 @@
   "url": "https://github.com/eddii1/seek",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Hackathon project where Grok picks each move for a toy drone and an EP rover from live camera frames and a map. A safety layer checks moves first. The rover brakes using its ToF sensor and a depth check. Python backend with web interface.",
-  "lang": "en"
+  "desc": "Hackathon project where Grok picks each move for a RoboMaster TT/Tello drone and an EP rover from camera frames and a map. Code checks drone moves first; the rover brakes on ToF and has no path planning. Runs on recorded video too.",
+  "lang": "en",
+  "also": [
+   "autonomy/drone-autonomy"
+  ]
  },
  {
   "title": "Android app that reads RoboMaster S1/EP Wi-Fi QR codes",
@@ -80,8 +50,19 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "Korean capstone project. Each S1 carries a Raspberry Pi 5 and camera, runs YOLOv8 (ONNX) to estimate object distance and bearing, and shares minimal data by UDP broadcast to agree on a heading without a server or GPS.",
-  "lang": "other"
+  "desc": "Capstone project. Each S1 uses a Raspberry Pi 5 and its own camera. YOLOv8n (ONNX) runs at 10-15 FPS with 20-30 cm distance error. Robots broadcast object counts over UDP to agree on a direction, with no server or GPS. README in Korean.",
+  "lang": "other",
+  "team": "VISCAR (Chungnam National University)",
+  "files": [
+   {
+    "name": "Project poster (PDF)",
+    "url": "https://github.com/jiwan1230/2025_Capstone_Design/blob/main/assets/poster.pdf"
+   },
+   {
+    "name": "Demo video (MP4)",
+    "url": "https://github.com/jiwan1230/2025_Capstone_Design/blob/main/assets/demo_compressed.mp4"
+   }
+  ]
  },
  {
   "title": "OneArena 2025 competition scripts for the RoboMaster app",
@@ -108,6 +89,7 @@
   "kind": "code",
   "desc": "Research code for training agents that follow natural-language instructions, using BenchMARL (MAPPO by default) or TorchRL. Includes ROS 2 Humble launch files to run trained policies on real EP robots.",
   "lang": "en",
+  "license": "MIT",
   "files": [
    {
     "name": "ROS 2 RoboMaster messages (dependency)",
@@ -124,14 +106,14 @@
   "lang": "other"
  },
  {
-  "title": "RoboMaster EP exploration template with SLAM and a web dashboard",
+  "title": "RoboMaster EP grid exploration with ToF mapping and a web dashboard",
   "url": "https://github.com/YABYABuwu/Final_Assignment",
   "cat": "s1-ep/projects",
   "also": [
    "autonomy/localization-mapping"
   ],
   "kind": "code",
-  "desc": "Python 3.8 course project for EP: PID waypoint driving, occupancy-grid SLAM with scan matching, and depth-first exploration using ToF. Includes sensor logging, live dashboard, run replay page and tests that need no robot. README in Thai.",
+  "desc": "Python 3.8 code for EP: maps a walled grid with one gimbal-mounted ToF sensor and odometry, explores depth-first with A* returns, and fires infrared at color targets. Has live dashboard, run replay and ROS map export. README in Thai.",
   "lang": "other"
  }
 ]
