@@ -1,0 +1,456 @@
+[
+ {
+  "title": "DJI engineer lectures: robot history, mecanum wheels, gimbals and PID (English)",
+  "url": "https://www.youtube.com/playlist?list=PL3lIzDgbIUMIFJrMEwj_rWxgCx7JXAYve",
+  "cat": "media/video-tutorials",
+  "also": [
+   "s1-ep/teaching"
+  ],
+  "kind": "course",
+  "desc": "Four talks on the official RoboMaster channel. The mecanum, gimbal and PID ones run 10 to 12 minutes; each explains the theory (wheel force analysis, open and closed loops), then programs an S1 to show it.",
+  "lang": "en",
+  "star": true,
+  "files": [
+   {
+    "name": "Mechanics of mecanum wheels",
+    "url": "https://www.youtube.com/watch?v=Xrc0l4TDnyw"
+   },
+   {
+    "name": "S1 gimbal",
+    "url": "https://www.youtube.com/watch?v=_he2krbfCCo"
+   },
+   {
+    "name": "PID control",
+    "url": "https://www.youtube.com/watch?v=JJf4035hmkA"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster OpenCV tutorial from the Berkeley team",
+  "url": "https://www.youtube.com/watch?v=5mnmiESkgIc",
+  "cat": "vision/tutorials",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "An 11-minute English introduction to OpenCV made for RoboMaster members and posted in December 2019. The page links no code or slides.",
+  "team": "Bear Dynamics (University of California, Berkeley)",
+  "lang": "en"
+ },
+ {
+  "title": "RoboMaster 101, episode one: embedded system and hardware basics",
+  "url": "https://www.youtube.com/watch?v=AK2_9peyW9c",
+  "cat": "learning/getting-started",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "A 20-minute starter video for North American teams with chapters on the embedded system and the hardware. Links DJI's RoboRTS-Firmware and a chassis fork with its startup checks turned off. Posted March 2020.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "RoboRTS-Firmware, icra2019 branch",
+    "url": "https://github.com/RoboMaster/RoboRTS-Firmware/tree/icra2019"
+   },
+   {
+    "name": "Fork with checks turned off",
+    "url": "https://github.com/naRobomaster/RoboRTS-Firmware/tree/2019chassis"
+   }
+  ]
+ },
+ {
+  "title": "Extended Kalman filter for armor plate pose tracking: demo video and Python code",
+  "url": "https://www.youtube.com/watch?v=_RH_FfhWMMQ",
+  "cat": "vision/prediction-ballistics",
+  "kind": "video",
+  "desc": "A 5-minute video on smoothing and predicting solvePnP armor poses. The Python repo uses FilterPy with an 8-state constant-velocity model (position, velocity, yaw, yaw rate) and includes a synthetic test script.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Code: robomaster-ekf-tracker",
+    "url": "https://github.com/HusseinHanafy207/robomaster-ekf-tracker"
+   }
+  ]
+ },
+ {
+  "title": "Arduino Uno driving two M3508 motors through C620 ESCs over CAN",
+  "orig": "Arduino通过MCP2515和C620电调CAN通信控制RoboMaster M3508无刷直流电机 支持多台电机同时控制",
+  "url": "https://www.youtube.com/watch?v=nmwGJkbgjQo",
+  "cat": "embedded/drivers",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "Bench demo with an MCP2515 CAN module on SPI and an ultrasonic sensor that stops both motors under 25 cm. The description gives the parts list, wiring order and key settings: 1 Mbit/s CAN and an 8 MHz crystal.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "MCP2515 Arduino library used",
+    "url": "https://github.com/autowp/arduino-mcp2515"
+   }
+  ]
+ },
+ {
+  "title": "M3508 and C620: PWM control compared with CAN control",
+  "orig": "M3508电机PWM 和 CAN控制",
+  "url": "https://www.youtube.com/watch?v=675lkgwje7c",
+  "cat": "embedded/drivers",
+  "kind": "video",
+  "desc": "A 3-minute comparison. PWM needs two wires and the servo library, but also pulse calibration, PC software to change direction, and gives no feedback. CAN needs an MCP2515 module and returns motor status.",
+  "lang": "zh"
+ },
+ {
+  "title": "STM32 CAN bus tutorials: filters, loopback and board-to-board messages",
+  "url": "https://www.youtube.com/watch?v=KHNRftBa1Vc",
+  "cat": "embedded/tutorials",
+  "also": [
+   "electrical/communication",
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "Sets up CAN in CubeMX and HAL: bit timing, message filters, then a Nucleo and a Blue Pill exchanging data. A companion part covers loopback mode and filter banks. Project files are free. Useful before driving C620 ESCs.",
+  "lang": "en",
+  "star": true,
+  "files": [
+   {
+    "name": "Part 1: loopback and filters",
+    "url": "https://www.youtube.com/watch?v=JfWlIY0zAIc"
+   },
+   {
+    "name": "Part 3: several devices",
+    "url": "https://youtu.be/-lcrrRrKdFg"
+   },
+   {
+    "name": "Article and project files",
+    "url": "https://controllerstech.com/can-protocol-in-stm32/"
+   }
+  ]
+ },
+ {
+  "title": "ROS 2 driver for the GM6020 gimbal motor on a Raspberry Pi 5: demo and code",
+  "url": "https://www.youtube.com/watch?v=UEskAxSjQE4",
+  "cat": "embedded/drivers",
+  "kind": "video",
+  "desc": "A 25-second demo of a GM6020 run by a ROS 2 driver on a Raspberry Pi 5 with a CAN hat, with joint states shown live in RViz. The linked rm_motors_ros repo holds the driver.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Code: rm_motors_ros",
+    "url": "https://github.com/mjforan/rm_motors_ros"
+   }
+  ]
+ },
+ {
+  "title": "Introduction to RTOS: 12-part FreeRTOS video series",
+  "url": "https://www.youtube.com/playlist?list=PLEBQazB0HUyQ4hAPU1cJED6t3DU0h34bz",
+  "cat": "learning/embedded-courses",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "course",
+  "desc": "DigiKey series on tasks, scheduling, memory, queues, mutexes, semaphores, software timers, interrupts, deadlock, priority inversion and multicore. These are the ideas behind FreeRTOS-based robot firmware.",
+  "lang": "en"
+ },
+ {
+  "title": "Phil's Lab hardware design videos: PCB layout, power and manufacturing",
+  "url": "https://www.youtube.com/playlist?list=PLXSyc11qLa1YhVCZ5xWPuPsE5MkgEy5TF",
+  "cat": "electrical/design-skills",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "course",
+  "desc": "85 videos for people designing their own boards. Topics include capacitor choice, boost converters, LDOs, trace sizing, thermal layout, TVS diode selection, differential pairs and ordering assembled PCBs.",
+  "lang": "en"
+ },
+ {
+  "title": "Understanding PID Control: 7-part MATLAB video series",
+  "url": "https://www.youtube.com/playlist?list=PLn8PRpmsu08pQBgjxYFXSsODEF3Jqmm-y",
+  "cat": "learning/robotics-courses",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "course",
+  "desc": "Goes past the basic formula to the parts that matter on real motors: anti-windup, derivative noise filtering, building a plant model, and manual and automatic tuning.",
+  "lang": "en"
+ },
+ {
+  "title": "Understanding Kalman Filters: 7-part MATLAB video series",
+  "url": "https://www.youtube.com/playlist?list=PLn8PRpmsu08pzi6EMiYnR-076Mh-q3tWr",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "course",
+  "desc": "Explains state observers, optimal estimation and the filter algorithm, then nonlinear estimators. The last two parts build a Kalman filter and an extended Kalman filter in Simulink.",
+  "lang": "en"
+ },
+ {
+  "title": "Control Bootcamp: state space, LQR and Kalman filters by Steve Brunton",
+  "url": "https://www.youtube.com/playlist?list=PLMrJAkhIeNNR20Mz-VpzgfQs5zrYi085m",
+  "cat": "learning/robotics-courses",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "course",
+  "desc": "39 lectures on controllability, pole placement, LQR, observers, Kalman filters, LQG and robust control. An inverted pendulum on a cart is the worked example, close to the math behind balancing infantry.",
+  "lang": "en",
+  "star": true
+ },
+ {
+  "title": "Modeling and controlling wheel-legged robots in Simulink",
+  "url": "https://www.youtube.com/watch?v=JcpSCtFSsfo",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "video",
+  "desc": "A 10-minute MATLAB talk on modeling a robot with legs and wheels in Simscape, checking whether a design is feasible, and building the closed-loop control that keeps it upright. Demo files are linked.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Demo model files",
+    "url": "https://bit.ly/3E2OFJX"
+   }
+  ]
+ },
+ {
+  "title": "Building a mobile robot with ROS 2: Articulated Robotics video series",
+  "url": "https://www.youtube.com/playlist?list=PLunhqkrRNRhYAffV8JDiFOatQXuU-NnxT",
+  "cat": "learning/robotics-courses",
+  "also": [
+   "media/video-tutorials",
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "course",
+  "desc": "23 videos that build one robot from URDF model to working navigation: motors and power, lidar and depth cameras, ros2_control, slam_toolbox and Nav2. A good first step before reading a sentry navigation stack.",
+  "lang": "en",
+  "star": true,
+  "files": [
+   {
+    "name": "Earlier series: getting ready to build with ROS",
+    "url": "https://www.youtube.com/playlist?list=PLunhqkrRNRhYYCaSTVP-qJnyUPkTxJnBt"
+   }
+  ]
+ },
+ {
+  "title": "ROS 2 Humble for beginners: 11 short videos",
+  "url": "https://www.youtube.com/playlist?list=PLLSegLrePWgJudpPUof4-nVFHGkB62Izy",
+  "cat": "learning/robotics-courses",
+  "kind": "course",
+  "desc": "Starts with installing Humble, then makes a workspace and a Python package and writes nodes, publishers, subscribers and service clients. All code is in Python.",
+  "lang": "en"
+ },
+ {
+  "title": "FAST-LIO with a Livox Mid-360 and Nav2 on a tracked robot",
+  "url": "https://www.youtube.com/watch?v=0oBHPxRycTk",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "video",
+  "desc": "A 14-minute setup walkthrough on the ATCrawler robot: Mid-360 review and printed mount, installing FAST-LIO, odometry tests, a 2D map from slam_toolbox, then Nav2 driving and outdoor mapping. Sponsored by PCBWay.",
+  "lang": "en"
+ },
+ {
+  "title": "SLAM course by Cyrill Stachniss: 22 lecture recordings",
+  "url": "https://www.youtube.com/playlist?list=PLgnQpQtFTOGQrZ4O5QzbIHgl3b1JHimN_",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "course",
+  "desc": "Full university course from winter 2013/14 in Freiburg. Covers Bayes, extended and unscented Kalman filters, grid maps, particle filters, FastSLAM and least-squares graph SLAM.",
+  "lang": "en"
+ },
+ {
+  "title": "Computer vision with OpenCV in C++: 52-video series",
+  "url": "https://www.youtube.com/playlist?list=PLkmvobsnE0GHMmTF7GTzJnCISue1L9fJn",
+  "cat": "learning/vision-courses",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "course",
+  "desc": "Nicolai Nielsen's series starts with installing OpenCV and CMake, then covers thresholding, edges, Hough lines, camera calibration, stereo depth and CUDA builds. Most examples are in C++, with some Python.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "C++ camera calibration video",
+    "url": "https://www.youtube.com/watch?v=E5kHUs4npX4"
+   }
+  ]
+ },
+ {
+  "title": "TensorRT C++ API walkthrough",
+  "url": "https://www.youtube.com/watch?v=Z0n5aLmcRHQ",
+  "cat": "vision/deployment",
+  "kind": "video",
+  "desc": "A 39-minute code walkthrough of the tensorrt-cpp-api repo. Shows GPU inference on CUDA devices for models with one or many inputs and outputs, plus dynamic batching.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Code: tensorrt-cpp-api",
+    "url": "https://github.com/cyrusbehr/tensorrt-cpp-api"
+   }
+  ]
+ },
+ {
+  "title": "Exporting YOLOv8 to OpenVINO for faster inference on Intel hardware",
+  "url": "https://www.youtube.com/watch?v=kONm9nE5_Fk",
+  "cat": "vision/deployment",
+  "kind": "video",
+  "desc": "A 7-minute Ultralytics video that exports a PyTorch model to ONNX and OpenVINO, runs it on an Intel CPU and compares speed. It claims up to 3x over PyTorch. Relevant to auto-aim on an Intel mini PC.",
+  "lang": "en"
+ },
+ {
+  "title": "Swerve drive build and programming series from FIRST in Michigan",
+  "url": "https://www.youtube.com/watch?v=nzBvexWcplE",
+  "cat": "mechanical/chassis",
+  "also": [
+   "embedded/chassis-control",
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "Five long FRC videos: module assembly, frame mounting, wiring, programming and path following. Parts and code are FRC-specific, but gear ratios, encoder calibration and tuning carry over to swerve infantry.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Part 2: mounting to the frame",
+    "url": "https://www.youtube.com/watch?v=EdNGJSCS4Lk"
+   },
+   {
+    "name": "Part 3: wiring",
+    "url": "https://www.youtube.com/watch?v=7NSSYVa8Nek"
+   },
+   {
+    "name": "Part 4: programming",
+    "url": "https://www.youtube.com/watch?v=SUVb1SF249M"
+   },
+   {
+    "name": "Part 5: PathPlanner",
+    "url": "https://www.youtube.com/watch?v=vPrRsnVQgf4"
+   },
+   {
+    "name": "2026 series playlist (13 videos)",
+    "url": "https://www.youtube.com/playlist?list=PL6fCSvDccI_4hV5GMMZN242BE3x3ciCDh"
+   }
+  ]
+ },
+ {
+  "title": "Turret tracking and shooting on the move: FRC programming workshop",
+  "url": "https://www.youtube.com/watch?v=pa-HMLTHYvo",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "video",
+  "desc": "A 53-minute recorded workshop on programming a turret to track a target and fire while the robot drives. It targets FRC robots, but aiming from a moving chassis is the same problem RoboMaster gimbals face.",
+  "lang": "en",
+  "access": "Code is shared only through their Discord or by email"
+ },
+ {
+  "title": "Sentry projectile launch simulation in Gazebo with ROS 1",
+  "url": "https://www.youtube.com/watch?v=1s5PBhYt6VQ",
+  "cat": "autonomy/simulation",
+  "kind": "video",
+  "desc": "A 9-minute video of a simplified RoboMaster sentry firing projectiles in simulation on Ubuntu 18.04 and ROS Melodic. The program files are shared on Google Drive.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Program files (Google Drive)",
+    "url": "https://drive.google.com/drive/folders/18IgGqiG_dxaDwEbifMLFO75QT8amXX_R?usp=sharing"
+   }
+  ]
+ },
+ {
+  "title": "Official DJI how-to videos for the S1 and EP Core",
+  "url": "https://www.youtube.com/playlist?list=PL65kukZorPdNOxhkBYg9JH_F-9w9Xbp1D",
+  "cat": "s1-ep/sdk",
+  "also": [
+   "s1-ep/teaching"
+  ],
+  "kind": "course",
+  "desc": "13 short DJI videos on assembly, app connection, firmware updates, Scratch programming and driving modes. Separate EP videos cover the Python SDK, sensor adapters, distance sensor and robotic arm.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "EP: program with the SDK",
+    "url": "https://www.youtube.com/watch?v=QTYdSH69hVc"
+   },
+   {
+    "name": "EP: sensor adapters",
+    "url": "https://www.youtube.com/watch?v=-8Ep6wBaWfY"
+   },
+   {
+    "name": "EP: infrared distance sensor",
+    "url": "https://www.youtube.com/watch?v=zkFVO-bCfaY"
+   },
+   {
+    "name": "EP: arm and gripper",
+    "url": "https://www.youtube.com/watch?v=G_xVNRPWtr4"
+   },
+   {
+    "name": "EP: assembly guide",
+    "url": "https://www.youtube.com/watch?v=J2-EiRKzMuQ"
+   }
+  ]
+ },
+ {
+  "title": "S1 Python examples and Scratch-to-Python conversions",
+  "url": "https://www.youtube.com/playlist?list=PL-Jc1Yxezi_ShdaaEPE3mSawOt79ewUPZ",
+  "cat": "s1-ep/teaching",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "course",
+  "desc": "11 videos on programming the S1 in its Python mode: command sets, sample programs, LED effects and a 30-minute lesson on turning Scratch blocks into Python. Code is on GitHub.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Scratch blocks to Python",
+    "url": "https://www.youtube.com/watch?v=zM8rXjg8GGc"
+   },
+   {
+    "name": "Code on GitHub",
+    "url": "https://github.com/ROBOMASTER-S1"
+   }
+  ]
+ },
+ {
+  "title": "EP Python SDK lessons: driving, live OpenCV video and marker detection",
+  "orig": "Robomaster-SDK小車行走python程式與openCV傳影像",
+  "url": "https://www.youtube.com/watch?v=goeXROaHnKg",
+  "cat": "s1-ep/teaching",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "video",
+  "desc": "A Taiwanese teacher's 2020 videos with the DJI Python SDK. Moves the mecanum chassis while streaming video to OpenCV in another thread, then reads number markers. Another part shows PID aiming in block code.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "First driving program",
+    "url": "https://www.youtube.com/watch?v=hj3OQxuaO34"
+   },
+   {
+    "name": "Sideways driving and number markers",
+    "url": "https://www.youtube.com/watch?v=x3MkyQ-R2Bs"
+   },
+   {
+    "name": "PID aiming at other robots",
+    "url": "https://www.youtube.com/watch?v=0Lloh-zWnto"
+   },
+   {
+    "name": "OpenCV display notes (blog)",
+    "url": "https://anwendeng.blogspot.com/2021/12/robomaster-sdkpythonopencv.html"
+   }
+  ]
+ },
+ {
+  "title": "S1 repair: tracing a 'no chassis connection' CAN wiring fault",
+  "url": "https://www.youtube.com/watch?v=rIiF0I7LT-g",
+  "cat": "s1-ep/hacks",
+  "kind": "video",
+  "desc": "A 19-minute repair of an S1 that reports no chassis, motor or gimbal connection. Finds the CAN wiring fault with a multimeter; the cause was a loose connector deep inside the gimbal. Shop links are affiliate links.",
+  "lang": "en"
+ }
+]
