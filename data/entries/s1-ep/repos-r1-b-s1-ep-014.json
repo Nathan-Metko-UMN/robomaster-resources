@@ -1,0 +1,134 @@
+[
+ {
+  "title": "C++ library to control the RoboMaster S1 over its internal CAN bus",
+  "orig": "robomaster_sdk_can",
+  "url": "https://github.com/janblumenkamp/robomaster_sdk_can",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "code",
+  "desc": "Reverse-engineered CAN protocol: sends chassis wheel speeds and subscribes to IMU, attitude, wheel encoder, battery and velocity data. Tested on Raspberry Pi with a CAN hat and on Jetson Orin NX.",
+  "lang": "en",
+  "license": "MIT",
+  "star": true,
+  "files": [
+   {
+    "name": "RoboMaster SDK (protocol reference)",
+    "url": "https://github.com/dji-sdk/RoboMaster-SDK"
+   },
+   {
+    "name": "CAN hat used for testing",
+    "url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster Lock-On: EP that detects rival robots and aims its gimbal to fire",
+  "orig": "RoboMaster-LockOn",
+  "url": "https://github.com/javiersaguar/RoboMaster-LockOn",
+  "cat": "s1-ep/projects",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Faster R-CNN v2 trained on 808 self-labeled frames (AP@0.5 0.952), with odometry and IMU route following. About 0.1 s per image on a laptop GPU. In the live demo it detected 4 of 4 rivals and hit 3. Full report is in Spanish.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Interactive results",
+    "url": "https://javiersaguar.github.io/RoboMaster-LockOn/"
+   }
+  ]
+ },
+ {
+  "title": "Turret Control: Windows mouse-aim app and 3D simulator for the S1 gimbal",
+  "orig": "turret-control",
+  "url": "https://github.com/garkling/turret-control",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "C++20 and Qt 6 app with Raw Input mouse capture, trapezoidal motion profile, arm/fire state machine and Qt Quick 3D view with shot tracing. Runs against a built-in turret simulator; the link to a real S1 is still in progress.",
+  "lang": "en",
+  "license": "GPL-3.0"
+ },
+ {
+  "title": "Formation driving program for six RoboMaster EP robots",
+  "orig": "基于Robomaster SDK的编队程序",
+  "url": "https://github.com/hqy1433/Robot_formation-base_on-Robomaster-SDK",
+  "cat": "s1-ep/projects",
+  "also": [
+   "papers/multi-robot"
+  ],
+  "kind": "code",
+  "desc": "Python scripts on the RoboMaster SDK: make the Wi-Fi QR code, scan for robot serial numbers, then run the formation. Needs six EPs in infantry form, one PC and a strong router; the readme covers setup and network problems.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Robot placement video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1PH4y1L79d/?share_source=copy_web&vd_source=f061840d46a938a2d997b4efc7084d82"
+   },
+   {
+    "name": "SDK multi-robot guide",
+    "url": "https://robomaster-dev.readthedocs.io/zh-cn/latest/python_sdk/multi_robot_ep.html"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster EP desktop object sorting in CoppeliaSim",
+  "orig": "实验三：桌面物体自动分类整理（RoboMaster EP × CoppeliaSim 仿真）",
+  "url": "https://github.com/hbyhby123/Experiment3-Desktop-Object-Auto-Sorting",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Simulated EP recognizes objects by color and shape, grasps them and drops them in the matching bin. Includes Python source, scene file, one-click demo scripts, logs and videos. Reports 5 of 5 grasps with 2-8 mm placement error.",
+  "lang": "zh"
+ },
+ {
+  "title": "Vigilante: RoboMaster EP patrol rover that detects people and fires gel beads",
+  "orig": "Vigilante: RoboMaster Autonomous Security Rover",
+  "url": "https://github.com/joaco05/robomaster-ep-controller",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Hackathon project in Python. A state machine patrols, uses the EP's built-in person detection and ToF sensors, then aims and fires. OpenCV on the PC draws a live HUD with telemetry. Readme is in Spanish.",
+  "lang": "other"
+ },
+ {
+  "title": "RoboMaster Python scripts for markers, line laps and traffic lights",
+  "orig": "jiashenggu152/robomaster",
+  "url": "https://github.com/jiashenggu152/robomaster",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Separate scripts for marker recognition, stopping and taking a photo at a marker, centering a target, obstacle and traffic-light behavior, and timed laps on blue or purple lines. Uses the robomaster SDK, OpenCV and NumPy.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "RoboMaster EP cube finding and object tracking scripts",
+  "orig": "UGV_mayhem",
+  "url": "https://github.com/ironmann250/UGV_mayhem",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Two Python 3.8 scripts, one for finding a cube and one for object tracking with an EP, plus the project report as PDF and DOCX. The readme has almost no setup detail.",
+  "lang": "en"
+ },
+ {
+  "title": "ESP32 robot modeled on the RoboMaster S1",
+  "orig": "RoboMaster-S1 (ESP32)",
+  "url": "https://github.com/heylisten64/robomasters1",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "C firmware for a low-cost 4WD S1 lookalike: ESP32, L298N drivers, laser gun, ultrasonic obstacle sensing, hit sensor, OLED, web dashboard, ESP32 joystick and ESP32-CAM video. Course project; readme is in Portuguese.",
+  "lang": "other"
+ },
+ {
+  "title": "DualSense controller script for the RoboMaster EP",
+  "orig": "igoefi/Robomaster",
+  "url": "https://github.com/igoefi/Robomaster",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Small Python project (Robot.py) for driving an EP with a PlayStation DualSense gamepad. It has no readme or setup notes.",
+  "lang": "en"
+ }
+]
