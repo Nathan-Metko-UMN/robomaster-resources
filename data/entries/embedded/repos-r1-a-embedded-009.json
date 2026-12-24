@@ -27,7 +27,7 @@
    "learning/embedded-courses"
   ],
   "kind": "code",
-  "desc": "Example code for the DJI Type C board in separate Windows and Ubuntu versions, using VSCode, GCC 10.3, OpenOCD 0.12 and STM32CubeMX 6.6.1 instead of Keil. Goes with a Bilibili video series and a written setup guide.",
+  "desc": "Example code for the DJI Type C board in separate Windows and Ubuntu versions, using VSCode, GCC 10.3, OpenOCD 0.12 and STM32CubeMX 6.6.1. Goes with a Bilibili video series on building an infantry robot and a written setup guide.",
   "team": "Tianbot (company)",
   "lang": "zh",
   "files": [
@@ -51,7 +51,7 @@
   "url": "https://github.com/vseasky/robomaster-board",
   "cat": "electrical/main-boards",
   "kind": "hardware",
-  "desc": "Two custom main controller boards on BGA STM32F4 chips. The F407 folder has Altium schematics, PCB layout, a PDF and a design notes folder. The repo README gives no feature list or test results.",
+  "desc": "Altium schematics, PCB layouts and PDFs for two BGA STM32F4 main controller boards. The F427 folder also has a software.zip, and the F407 folder has design notes. The repo gives no feature list or test results.",
   "lang": "zh",
   "license": "GPL-3.0",
   "files": [
@@ -62,6 +62,18 @@
    {
     "name": "F407 board PDF",
     "url": "https://github.com/vseasky/robomaster-board/blob/main/STM32F407IGH6BGA/STM32F407IGH6BGA.pdf"
+   },
+   {
+    "name": "F427 board folder",
+    "url": "https://github.com/vseasky/robomaster-board/tree/main/STM32F427IIH6/STM32F427IIH6"
+   },
+   {
+    "name": "F427 board PDF",
+    "url": "https://github.com/vseasky/robomaster-board/blob/main/STM32F427IIH6/STM32F427IIH6/STM32F427IIH6.pdf"
+   },
+   {
+    "name": "F427 software.zip",
+    "url": "https://github.com/vseasky/robomaster-board/blob/main/STM32F427IIH6/software.zip"
    }
   ]
  },
@@ -71,14 +83,15 @@
   "url": "https://github.com/BAOXI11/CBoard_Omni_Chassis",
   "cat": "embedded/chassis-control",
   "kind": "code",
-  "desc": "Keil project for M3508/C620 omni chassis, 120-degree three-wheel or X four-wheel. Extends DJI's chassis_task example with separate kinematics, 500 Hz speed PID, wheel speed scaling, offline protection and a debug current limit.",
+  "desc": "Keil project for M3508/C620 omni chassis, 120-degree three-wheel or X four-wheel. Extends DJI's chassis_task with separate kinematics, 500 Hz speed PID and offline protection. README says it has not been compiled or run on a robot.",
   "lang": "zh",
   "files": [
    {
     "name": "DJI chassis_task example it builds on",
     "url": "https://github.com/RoboMaster/Development-Board-C-Examples/tree/master/17.chassis_task"
    }
-  ]
+  ],
+  "license": "GPL-3.0-or-later"
  },
  {
   "title": "Meta-Embedded-NG: sentry and infantry firmware for the DaMiao DM-MC02 board",
@@ -94,7 +107,6 @@
   "season": 2026,
   "lang": "both",
   "license": "MIT",
-  "star": true,
   "files": [
    {
     "name": "basic_framework (upstream)",
