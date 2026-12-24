@@ -8,9 +8,8 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "LOAM-based SLAM, terrain analysis, collision avoidance, waypoint following, FAR route planner and TARE exploration planner. Has Unity simulation and sample bags.",
+  "desc": "LOAM-based SLAM, terrain analysis, collision avoidance, FAR route planner and TARE exploration planner, with Unity simulation and sample bags. Not a RoboMaster project; SMBU PolarBear's terrain_analysis package derives from it.",
   "lang": "en",
-  "star": true,
   "files": [
    {
     "name": "Unity models and sample bag files",
@@ -31,13 +30,13 @@
   ]
  },
  {
-  "title": "GSRL_H7: GMaster embedded library and project template, H7 version",
+  "title": "GSRL_H7: GMaster STM32H723 firmware base for RoboMaster robots",
   "url": "https://github.com/GMasterEmbeddedGroup/GSRL_H7",
   "cat": "embedded/frameworks",
   "kind": "code",
-  "desc": "C project with a CubeMX board-support folder, the GSRL library, a Task folder, CMake presets, clang configs and a project-rename script. No README or description, so expect to read the source. Last push December 2026.",
+  "desc": "Firmware project for the STM32H723, built on FreeRTOS and GSRL. Provides peripheral drivers, device interfaces and control algorithms. Builds with CMake and ARM GCC. No README; last push December 2026.",
   "team": "GMaster",
-  "lang": "other"
+  "lang": "zh"
  },
  {
   "title": "KalmanHyLib: header-only C++ library of iterated Kalman filters",
@@ -47,8 +46,14 @@
    "embedded/state-estimation"
   ],
   "kind": "code",
-  "desc": "Iterated extended, error-state, adaptive and unscented Kalman filters behind similar interfaces. Uses Eigen3 and ceres::Jet for automatic Jacobians. Used as a submodule in WUST's dart launcher code.",
-  "lang": "en"
+  "desc": "Iterated extended, error-state, adaptive and unscented Kalman filters with one interface, using Eigen3 and ceres::Jet for automatic Jacobians. README includes an armor-tracking example from WUST-RM's wust_vision project.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "wust_vision (project that uses it)",
+    "url": "https://github.com/WUST-RM/wust_vision"
+   }
+  ]
  },
  {
   "title": "RAMEN: single-header C++20 message-passing library for real-time firmware",
@@ -67,7 +72,7 @@
    "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "Native libdmcan library plus wrappers for USB2CANFD_S (1 channel), USB2CANFD_D (2) and LinkX4C (4). Covers classic CAN and CAN FD, periodic and batch sending, bus statistics, UART passthrough and hot-plug. Windows, Linux and macOS.",
+  "desc": "Native libdmcan library plus wrappers for USB2CANFD_S (1 channel), USB2CANFD_D (2) and LinkX4C (4). Classic CAN and CAN FD, hot-plug; UART passthrough except on LinkX4C. Needs firmware V2.0.0 or later. Windows, Linux, macOS.",
   "lang": "both",
   "files": [
    {
@@ -94,11 +99,11 @@
   "season": 2024
  },
  {
-  "title": "RoboMaster ROS documentation: ROS 2 driver for DJI's educational robots",
+  "title": "ROS 2 driver documentation for DJI RoboMaster S1, EP and EP Core robots",
   "url": "https://jeguzzi.github.io/robomaster_ros",
   "cat": "s1-ep/ros",
   "kind": "manual",
-  "desc": "Installation, launch files, robot models, message definitions and per-module topics, actions and parameters. Modules include chassis, gimbal, arm, gripper, camera, blaster, armor, ToF, UART and vision. Built on the RoboMaster SDK.",
+  "desc": "Installation, launch files, URDF models, message definitions and per-module topics, actions and parameters for a driver that wraps DJI's Python SDK. Covers chassis, gimbal, arm, gripper, camera, blaster, armor, ToF, UART and vision.",
   "lang": "en"
  }
 ]
