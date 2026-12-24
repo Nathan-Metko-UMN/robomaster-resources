@@ -72,7 +72,7 @@
   "url": "https://github.com/MohismLab/webots_ros2_robomaster",
   "cat": "autonomy/simulation",
   "kind": "code",
-  "desc": "ROS 2 package that runs RoboMaster robots in Webots. Includes world files, a launch file, a script that downloads the robot models, and keyboard driving through a cmd_vel topic. Builds with colcon next to webots_ros2.",
+  "desc": "ROS 2 package that runs RoboMaster robots in Webots. Includes world files, a launch file and keyboard driving through a cmd_vel topic. A script fetches the simulator model files from Google Drive. Needs webots_ros2.",
   "team": "MohismLab",
   "lang": "en",
   "files": [
@@ -80,18 +80,23 @@
     "name": "Dependency: webots_ros2",
     "url": "https://github.com/cyberbotics/webots_ros2"
    }
-  ]
+  ],
+  "access": "Model files are in a separate Google Drive folder, not in the repo"
  },
  {
-  "title": "YOLO on a Jetson Nano with ONNX Runtime (Ontario Tech 2024, second attempt)",
+  "title": "YOLO robot and armor detection on a Jetson Nano with ONNX Runtime (Ontario Tech 2024)",
   "url": "https://github.com/OTRobotics-ARC/robomaster2024-cv-v2",
   "cat": "vision/deployment",
   "kind": "code",
-  "desc": "Python code, Dockerfile and trained model.pt. Converts the PyTorch model to ONNX because Ultralytics needs Python 3.7+ and the Nano is stuck on 3.6. README also explains why ROS and the RealSense node were dropped for speed.",
+  "desc": "Python code, Dockerfile, model.pt and a nine-class config (armor, car, base, rune, watcher). Converts YOLO to ONNX because Ultralytics needs Python 3.7+ and the Nano has 3.6. README gives no speed or accuracy results.",
   "team": "OTRobotics (Ontario Tech University)",
   "season": 2024,
   "lang": "en",
   "files": [
+   {
+    "name": "Training dataset named in data.yaml (Roboflow, CC BY 4.0)",
+    "url": "https://universe.roboflow.com/roboflow-100/robomasters-285km/dataset/2"
+   },
    {
     "name": "NVIDIA: ONNX Runtime for Jetson",
     "url": "https://developer.nvidia.com/blog/announcing-onnx-runtime-for-jetson/"
@@ -103,7 +108,7 @@
   "url": "https://github.com/OTRobotics-ARC/otu-mcb-2024",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "C++ project for the RoboMaster Development Board, started from the Taproot template, with 29 commits up to April 2025. README is still the template's guide to SCons builds, unit tests and ST-Link debugging, and does not list robot features.",
+  "desc": "C++ project for the RoboMaster Development Board, built from the Taproot template. Commits from June 13-17, 2024 tune drive, feeder and shooter, and several report turret faults. README is still the template build guide.",
   "team": "OTRobotics (Ontario Tech University)",
   "season": 2024,
   "lang": "en",
@@ -115,6 +120,12 @@
   "cat": "embedded/robot-code",
   "kind": "code",
   "desc": "Single RAR archive described as DJI RoboMaster's standard robot code, uploaded in September 2019. No README, version number or license, so use it only as a backup copy.",
-  "lang": "en"
+  "lang": "en",
+  "files": [
+   {
+    "name": "RM Standard Robot Open Source Code.rar",
+    "url": "https://github.com/PSU-Robo-X/RM-Standard-Robot-Open-Source-Code/blob/master/RM%20Standard%20Robot%20Open%20Source%20Code.rar"
+   }
+  ]
  }
 ]
