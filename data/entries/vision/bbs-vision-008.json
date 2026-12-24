@@ -8,7 +8,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "Classical OpenCV and Ceres code with a sample video; outputs aim pitch and yaw. About 4 ms per 1280x1024 frame on a NUC 10. README claims a 2023 RMUC record of 44 rings. No camera or serial code; needs changes for the RM2025 rune.",
+  "desc": "Classical-vision C++ code using OpenCV and Ceres, with a sample video. Outputs pitch and yaw; about 4 ms per 1280x1024 frame on a NUC 10. No camera or serial code. Armor module detection needs changes for the RM2025 rune.",
   "team": "I Hiter (Harbin Institute of Technology)",
   "season": 2023,
   "lang": "zh",
@@ -38,12 +38,8 @@
   "team": "TUP (Shenyang Aerospace University)",
   "season": 2024,
   "lang": "zh",
-  "access": "Post text has no direct link to the training repo; TUP-NN-Train-2 is the likely match, not confirmed",
+  "access": "The post links the authors' GitHub profiles, not the training repo itself",
   "files": [
-   {
-    "name": "TUP-NN-Train-2 (likely the training repo)",
-    "url": "https://github.com/tup-robomaster/TUP-NN-Train-2"
-   },
    {
     "name": "AutoLabel dataset toolchain",
     "url": "https://github.com/tup-robomaster/AutoLabel"
@@ -106,8 +102,8 @@
     "url": "https://github.com/robomaster-oss/rmoss_contrib"
    },
    {
-    "name": "rmoss_gazebo: Gazebo simulation",
-    "url": "https://github.com/robomaster-oss/rmoss_gazebo"
+    "name": "rmoss_ign: Ignition Gazebo simulation",
+    "url": "https://github.com/robomaster-oss/rmoss_ign"
    },
    {
     "name": "MindVision camera driver",
@@ -118,10 +114,6 @@
     "url": "https://github.com/robomaster-oss/rmoss_daheng_driver"
    },
    {
-    "name": "Tutorials site",
-    "url": "https://robomaster-oss.github.io/rmoss_tutorials/"
-   },
-   {
     "name": "RMUA 2022 simulator (deprecated)",
     "url": "https://github.com/robomaster-oss/rmua22_ignition_simulator"
    },
@@ -129,8 +121,7 @@
     "name": "Forum post",
     "url": "https://bbs.robomaster.com/article/23156"
    }
-  ],
-  "license": "Apache-2.0 (main repos)"
+  ]
  },
  {
   "title": "WMJ RM2024 algorithm simulator built on Isaac Sim",
@@ -167,7 +158,7 @@
    "electrical/debug-tools"
   ],
   "kind": "hardware",
-  "desc": "Carry case holding a display, keyboard and mouse for plug-in debugging at the field. A power bank runs the display, and HDMI and USB-A adapters sit in the side wall. The post does not say what the zip contains and has no photos.",
+  "desc": "Carry case holding a display, keyboard and mouse for plug-in debugging at the field. A power bank runs the display, and HDMI and USB-A adapters sit in the side wall. A zip is attached; the post has no photos.",
   "team": "Capital Normal University",
   "lang": "zh",
   "files": [
@@ -182,7 +173,7 @@
   ]
  },
  {
-  "title": "HKUST RM2024 high-speed serial link between STM32 and ROS 2",
+  "title": "HKUST RM2024 high-speed serial link between STM32 and ROS",
   "orig": "【香港科技大学】-RM2024赛季上下位机高速（收发各2M）通讯方案开源",
   "url": "https://bbs.robomaster.com/article/54198",
   "cat": "electrical/communication",
@@ -190,7 +181,7 @@
    "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "Lock-free UART driver pair for STM32 (FreeRTOS) and ROS 2 Humble over a CH343 USB chip. Runs 2 Mbit/s each way without CTS/RTS; tests show CRC errors of 0.001% on MCU receive, 0.035% on send. Used on all the team's 2024 robots.",
+  "desc": "Lock-free UART driver pair for the MCU and onboard computer: 2M each way, CRC error rate under 0.01%, no CTS/RTS pins. Custom frames sit in a separate protocol layer. MCU side needs FreeRTOS. Used on all the team's 2024 robots.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "season": 2024,
   "lang": "zh",

@@ -84,7 +84,7 @@
   ]
  },
  {
-  "title": "RMUC-OfflineRL: tactical decision training on official RMUC 2026 game logs",
+  "title": "RMUC-OfflineRL: tactical decision training on official RMUC 2026 match logs",
   "orig": "【RMUC2026-全兵种自主决策离线强化学习框架】北师香港浸会大学算法组",
   "url": "https://bbs.robomaster.com/article/1936370",
   "cat": "autonomy/learning",
@@ -92,7 +92,7 @@
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "Trains IQL, behavior cloning and Decision Transformer on logs of 613 games to pick where to go, whom to target and when to fire at 1 Hz. Matches human infantry targets 74.6% of the time (chance 16.7%); IQL and DT did not beat cloning.",
+  "desc": "Trains IQL, behavior cloning and Decision Transformer on logs of 613 matches to pick where to go, whom to target and when to fire at 1 Hz. Matches human infantry target choice 74.6% of the time; IQL and DT showed no gain over cloning.",
   "team": "Navigator (Beijing Normal-Hong Kong Baptist University)",
   "season": 2026,
   "lang": "zh",
@@ -118,7 +118,7 @@
    "mechanical/dart"
   ],
   "kind": "code",
-  "desc": "Four motorized lead screws level the launcher in pitch and roll, like a 3D printer bed, replacing the old pitch axis. Has the leveling controller, full RMCS (ROS2) launcher code and an algorithm PDF. 24.8 kg with referee system. No CAD.",
+  "desc": "Four motorized lead screws level the launcher in pitch and roll, like a 3D printer bed, replacing the old pitch axis. Includes the standalone leveling controller, full RMCS (ROS2) launcher code and an algorithm PDF. Launcher weighs 24.8 kg.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "season": 2026,
   "lang": "zh",
@@ -209,42 +209,6 @@
    {
     "name": "GitHub: client-side receiver",
     "url": "https://github.com/Alliance-Algorithm/Alliance-Client/tree/main/src/Alliance.Client/Features/RmcsImage"
-   }
-  ]
- },
- {
-  "title": "Hero lob-shot tracks shown as one long-exposure image",
-  "url": "https://github.com/Alliance-Algorithm/rmcs-hero-lob",
-  "cat": "vision/prediction-ballistics",
-  "kind": "code",
-  "desc": "Aligns 120 fps video with ORB, extracts moving shots and stacks their tracks into one 288x216 image after each lob. The C++ and OpenCV core runs at about 128 fps in the author's test; an RMCS (ROS2) component is included.",
-  "team": "Alliance (Nanjing University of Science and Technology)",
-  "season": 2026,
-  "lang": "zh",
-  "files": [
-   {
-    "name": "GitHub: core algorithm and debug tools",
-    "url": "https://github.com/floatpigeon/Meteor-Long-Exposure"
-   },
-   {
-    "name": "Forum post that introduces it",
-    "url": "https://bbs.robomaster.com/article/1938302"
-   }
-  ]
- },
- {
-  "title": "Alliance-Client: custom operator client for RoboMaster 2026",
-  "url": "https://github.com/Alliance-Algorithm/Alliance-Client",
-  "cat": "embedded/referee-ui",
-  "kind": "code",
-  "desc": "Desktop HUD built with Avalonia and .NET 10 that reads match telemetry over MQTT and Protobuf and shows robot and match status. Also rebuilds hero lob-shot images sent with FEC. Sending commands to robots is still a stub.",
-  "team": "Alliance (Nanjing University of Science and Technology)",
-  "season": 2026,
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Forum post on the image packet format",
-    "url": "https://bbs.robomaster.com/article/1939677"
    }
   ]
  }
