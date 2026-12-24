@@ -65,28 +65,6 @@
   ]
  },
  {
-  "title": "RoboMaster open-source resource directory by the Solaris team",
-  "orig": "机甲大师开源资源目录",
-  "url": "https://seu-cx-rm-solaris.github.io/rm-open-source-leaderboard/",
-  "cat": "community/lists",
-  "kind": "website",
-  "desc": "Directory of 387 repositories from 82 teams and 25 individuals across GitHub, Gitee and the forum. Sorted by field and by school, with beginner-friendly and mature tags. Also available as one Markdown file.",
-  "team": "Solaris (Southeast University Chengxian College)",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Same data as Markdown",
-    "url": "https://seu-cx-rm-solaris.github.io/rm-open-source-leaderboard/open-source-solutions.md"
-   },
-   {
-    "name": "Source repo",
-    "url": "https://github.com/SEU-CX-RM-Solaris/rm-open-source-leaderboard"
-   }
-  ]
- },
- {
   "title": "Solaris team website: a first-year team's scope, status and recruiting page",
   "orig": "天钺 SOLARIS · 东南大学成贤学院 RoboMaster 战队",
   "url": "https://seu-cx-rm-solaris.github.io/solaris-rm/",
@@ -141,15 +119,20 @@
   "cat": "embedded/frameworks",
   "kind": "wiki",
   "desc": "C++20 layer that runs the same code on bare metal, FreeRTOS, ThreadX or Linux. Has drivers, a pub/sub Topic, a USB stack and code generation from STM32CubeMX .ioc files. XRobot fetches and version-locks modules such as IMU drivers.",
-  "lang": "zh",
+  "lang": "both",
   "license": "Apache-2.0",
+  "team": "Future (Qingdao University)",
   "files": [
    {
-    "name": "Docs introduction",
+    "name": "Docs introduction (English)",
+    "url": "https://xrobot.work/en/docs/intro"
+   },
+   {
+    "name": "Docs introduction (Chinese)",
     "url": "https://xrobot.work/docs/intro"
    },
    {
-    "name": "Quick start",
+    "name": "Quick start (Chinese)",
     "url": "https://xrobot.work/docs/quick_start"
    },
    {
@@ -167,9 +150,10 @@
    "autonomy/simulation"
   ],
   "kind": "wiki",
-  "desc": "English and Chinese docs for a ros-control based stack that runs robot control on a PC. Tutorials cover driving an RM3508 in simulation and hardware, and mecanum and swerve chassis in Gazebo. Robots are set up through YAML files.",
+  "desc": "English and Chinese docs for a ros-control stack that runs robot control on a PC. Covers driving an RM3508 in simulation and hardware, and chassis in Gazebo. Robots are set up in YAML files. Uses ROS Noetic; intro last updated in 2022.",
   "team": "DynamicX (Guangdong University of Technology)",
   "lang": "both",
+  "license": "BSD-3-Clause",
   "files": [
    {
     "name": "English introduction",
@@ -202,7 +186,7 @@
    "embedded/frameworks"
   ],
   "kind": "slides",
-  "desc": "2021 RMUL talk explaining why the team dropped the microcontroller. Compares ANYmal and MIT Cheetah, then covers Jetson, NUC and UP Board hardware options with CAN, PREEMPT_RT timing tests, the ROS package layout and an infantry example.",
+  "desc": "2021 RMUL talk on dropping the microcontroller, citing ANYmal and MIT Cheetah. Covers Jetson, NUC and UP Board options with CAN, PREEMPT_RT timing tests, ROS packages and an infantry example. Predates the ros_control rewrite.",
   "team": "DynamicX (Guangdong University of Technology)",
   "lang": "zh",
   "season": 2021,
@@ -254,7 +238,7 @@
    "vision/tutorials"
   ],
   "kind": "course",
-  "desc": "Weekly tasks with acceptance criteria for first-year students: systemd, C++, Git, CMake, OpenCV, camera model and PnP, then a MiniAutoAim project in week 10 and work on the team's real code. Includes grading rules for mentors.",
+  "desc": "Weekly tasks with acceptance criteria for first-year students: systemd, C++, Git, CMake, OpenCV, camera model and PnP. A MiniAutoAim project is graded in week 10, then weeks 11-14 move to the team's ROS2 code. Includes a scoring rubric.",
   "lang": "zh",
   "access": "First version from Nov 2026; sample videos are not included",
   "season": 2027,
@@ -275,7 +259,7 @@
   "url": "https://github.com/YuhangNie/seg-label",
   "cat": "vision/datasets",
   "kind": "tool",
-  "desc": "FastAPI web app that pre-segments images with BiRefNet_HR at 2048x2048, then trims light bloom using a half-peak edge method. Supports batch labeling, several users, video checks and export to Ultralytics YOLO-seg format.",
+  "desc": "FastAPI web app, built for RoboMaster, that pre-segments images with BiRefNet_HR at 2048x2048, then trims light bloom with a half-peak edge method. Supports batch labeling, several users, video checks and YOLO-seg export.",
   "lang": "zh",
   "files": [
    {
@@ -297,7 +281,7 @@
    "mechanical/cad-parts"
   ],
   "kind": "manual",
-  "desc": "Team handbook with design tips, a 3D printing tutorial and design rules, a custom machined part standard and a SolidWorks 2021 guide. Parts library has SLDPRT models of armor plates, referee modules, speed monitors and friction wheels.",
+  "desc": "Team handbook with design tips, an unfinished 3D printing tutorial, 3D printing rules, a custom machined part standard and a SolidWorks 2021 guide. Parts library has SLDPRT models of armor plates, referee modules and friction wheels.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "lang": "zh",
   "access": "Shared for use inside RoboMaster teams only; no commercial use",
@@ -410,31 +394,6 @@
   ]
  },
  {
-  "title": "SimulatorX source adapted for RMUC 2026",
-  "orig": "SimulatorX-RMUC2026",
-  "url": "https://github.com/liu31415926535/SimulatorX-RMUC2026",
-  "cat": "autonomy/simulation",
-  "also": [
-   "strategy/operator-training"
-  ],
-  "kind": "code",
-  "desc": "Unity project based on South China University of Technology's 2023 SimulatorX, modified for RMUC 2026 by another GitHub user. Has assets, tests, validation files and dated progress notes. The README is still the 2023 original.",
-  "lang": "zh",
-  "license": "GPL-3.0",
-  "access": "Personal copy with 0 stars; how complete it is was not checked",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Progress notes",
-    "url": "https://github.com/liu31415926535/SimulatorX-RMUC2026/blob/HEAD/PROGRESS-RMUC2026.md"
-   },
-   {
-    "name": "Original RM2022 SimulatorX repo",
-    "url": "https://github.com/scutrobotlab/RM2022_SimulatorX"
-   }
-  ]
- },
- {
   "title": "CAN bus wiring guide: cable choice, topology and stub length",
   "orig": "CAN总线布线规范",
   "url": "https://www.eepw.com.cn/article/280911.htm",
@@ -443,7 +402,7 @@
    "electrical/wiring"
   ],
   "kind": "article",
-  "desc": "ZLG article shared on the RoboMaster forum. Advises 120 ohm twisted pair, a 120 ohm resistor at both ends, daisy-chain layout and stubs under 0.3 m at 1 Mbps. Also covers star layouts and stub length by baud rate.",
+  "desc": "ZLG article from 2015. Advises 120 ohm twisted pair, a 120 ohm resistor at both ends, daisy-chain layout and stubs under 0.3 m at 1 Mbps. Also covers star layouts and stub length by baud rate.",
   "lang": "zh"
  },
  {
@@ -471,6 +430,16 @@
   "desc": "Public library guide for flying several RoboMaster TT drones with the Mind+ visual language. Covers adding the drone extensions, joining drones to Wi-Fi and example programs. Made under a Pacific Library Partnership grant.",
   "team": "Palo Alto Library",
   "lang": "en",
-  "license": "MIT"
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Example projects",
+    "url": "https://github.com/PaloAltoLibrary/RobomasterDrones/blob/main/Examples"
+   },
+   {
+    "name": "Workshop slides",
+    "url": "https://docs.google.com/presentation/d/1_yUmbULR4DpxTb8WeIwXGxjvMfRv5GhnTFeGf1cdFYE/edit?usp=sharing"
+   }
+  ]
  }
 ]

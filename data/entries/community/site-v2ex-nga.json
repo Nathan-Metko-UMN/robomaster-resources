@@ -8,9 +8,9 @@
    "embedded/drivers"
   ],
   "kind": "thread",
-  "desc": "Pinouts for the S1 CAN and M-bus connectors, plus captured TX and RX frames for all four M3508i motors. Finds the motor bus is RS-485 serial, not CAN. The 16-bit checksum was not solved here.",
+  "desc": "Lists the S1 CAN bus settings (1 Mbaud, IDs 0x205 and 0x208), the connector pin order (CAN L, CAN H, 12 V, GND) and captured hex frames. A follow-up thread finds that the motor bus is RS-485 serial, not CAN.",
   "lang": "zh",
-  "star": true,
+  "access": "login may be needed",
   "season": 2019,
   "files": [
    {
@@ -32,8 +32,9 @@
    "electrical/main-boards"
   ],
   "kind": "thread",
-  "desc": "Photo teardown. The chassis board uses an NXP i.MX RT1021; its PWM ports work, but S-Bus and UART gave no response in 2019 tests. The central board uses a Leadcore LC1160 with shielding over the main chips.",
+  "desc": "Photo teardown. The chassis board uses an NXP i.MX RT1021; its PWM ports worked in tests, but S-Bus and UART gave no response. The central board carries a Leadcore LC1160, Micron DDR3, and Atheros and SKY85809 parts.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2019,
   "files": [
    {
@@ -51,8 +52,9 @@
    "s1-ep/projects"
   ],
   "kind": "thread",
-  "desc": "Two photo guides from DJI's S1 community series. One wires a hobby servo claw to the PWM ports and gives test values of 7.5 and 12.5. The other removes the gimbal and mounts Lego on the chassis. Needs firmware 00.05.0100 or later.",
+  "desc": "Two photo guides. One wires a servo claw to the PWM ports, with a parts list and PWM values of 7.5 and 12.5. The other builds a Lego truck on the S1 and swaps the gimbal and front armor cables. Lists app 1.1.0 and firmware 00.05.0100.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2020,
   "files": [
    {
@@ -72,6 +74,7 @@
   "kind": "video",
   "desc": "Six embedded videos: building the EP engineer robot, connecting the arm and gripper, the sensor adapter, the infrared distance sensor, basic gripper control, and first steps with the SDK.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2020
  },
  {
@@ -83,8 +86,9 @@
    "media/video-tutorials"
   ],
   "kind": "course",
-  "desc": "Episode lists and links for S1 lessons on friction and mecanum wheels, neural networks, programming and communication, Scratch, and control theory. The high school robotics part by DJI engineers is in English.",
+  "desc": "Episode lists and links for S1 lessons: six parts for primary and middle school, plus a separate high school section taught in English by DJI engineers. Topics include mecanum wheels and gimbals.",
   "lang": "both",
+  "access": "login may be needed",
   "season": 2020,
   "files": [
    {
@@ -99,8 +103,9 @@
   "url": "https://bbs.dji.com/thread-245022-1-1.html",
   "cat": "s1-ep/sdk",
   "kind": "article",
-  "desc": "Lists what each app version added: note playback in 1.0.6, conquest mode in 1.0.8, multi-robot messaging and gimbal-free running in 1.1.0, custom audio and battery readout in 1.1.2 (firmware 00.06.0100). Has a person-detection example.",
+  "desc": "Lists what changed in app versions 1.0.6, 1.0.8, 1.1.0 and 1.1.2 (firmware 00.06.0100). Version 1.1.2 adds custom audio playback, shown in a demo that plays recorded speech when the S1 recognizes a pedestrian.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2020
  },
  {
@@ -112,8 +117,9 @@
    "community/forums"
   ],
   "kind": "thread",
-  "desc": "Short answer: no official upgrade. One reply says EP firmware is S1 firmware with some network APIs opened, so neither robot runs offline without an added Jetson Nano or Raspberry Pi, and points to S-Bus for driving an S1.",
+  "desc": "Short answer from the replies: no, an S1 cannot be upgraded to an EP. Another reply explains that the EP API works over the network from a PC, and mentions S-Bus as a way to connect a Jetson Nano.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2020
  },
  {
@@ -125,8 +131,9 @@
    "s1-ep/teaching"
   ],
   "kind": "article",
-  "desc": "Assembly tips that also suit new team members: tighten mecanum wheel screws in a symmetric cross pattern over at least two passes, back out and inspect threads if a screw goes in crooked, and check joints for gaps by hand.",
+  "desc": "Assembly tips that also suit new team members: tighten mecanum wheel screws in a symmetric cross pattern over at least two rounds, take care with the long front-axle screws, and remove screws to check the threads if one goes in crooked.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2019
  },
  {
@@ -138,8 +145,9 @@
    "events/rmyc"
   ],
   "kind": "thread",
-  "desc": "DJI's public 3v3 S1 contest, first held in Shanghai. A team wins by holding all four capture points, with youth, adult and family groups. A second thread covers the 16-team Zhenjiang stop in June 2020.",
+  "desc": "Public S1 contest for teams of three, held in Shanghai. A team wins by scanning four points; there are three entry groups and 60 finalist teams. A second thread covers the 16-team Zhenjiang stop on June 20-21, 2020.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2020,
   "files": [
    {
@@ -159,6 +167,7 @@
   "kind": "thread",
   "desc": "DJI's June 12, 2019 announcement of its first educational robot, covering its custom brushless motors, omnidirectional chassis and gimbal. More than 300 replies show the first questions from Chinese users.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2019
  },
  {
@@ -170,7 +179,7 @@
    "vision/tutorials"
   ],
   "kind": "article",
-  "desc": "Worked example with a three-state machine, HSV ball detection, polygon circle test and PID on sideways speed. Gives the actual color range, kick distance and odometry tolerances. An English version, code and two V2EX threads are linked.",
+  "desc": "Worked example with three states (watch, chase, kick), HSV ball detection, a polygon circle test and PID on sideways speed. Gives the HSV range, 0.3 m kick distance and 1 cm / 2 degree tolerances. Python code is MIT licensed.",
   "lang": "both",
   "season": 2020,
   "files": [
@@ -179,7 +188,7 @@
     "url": "https://nanmu.me/en/posts/2020/build-a-goalkeeper-robomaster/"
    },
    {
-    "name": "Example code (robo-playground)",
+    "name": "Example code (robo-playground, MIT)",
     "url": "https://github.com/nanmu42/robo-playground"
    },
    {
@@ -209,7 +218,7 @@
    "learning/mechanical-courses"
   ],
   "kind": "thread",
-  "desc": "A former competitor's timeline and questions from a 90-minute written test and two interviews. About 20 minutes went on sizing and design choices in the RoboMaster robot. Two similar mechanical interview posts are linked.",
+  "desc": "A former competitor's timeline for a 90-minute written test and two interviews in 2024. More than 20 minutes went on sizing and design choices in their RoboMaster project. Two other mechanical interview posts are in the files.",
   "lang": "zh",
   "season": 2024,
   "files": [
@@ -218,26 +227,8 @@
     "url": "https://www.nowcoder.com/discuss/607567271224963072"
    },
    {
-    "name": "SKG interview: mecanum wheels, belt and screw sizing",
+    "name": "SKG interview: mecanum wheels, timing belt and lead screw sizing",
     "url": "https://www.nowcoder.com/feed/main/detail/f7c606598ba8457ba0779936b72935b6"
-   }
-  ]
- },
- {
-  "title": "DJI embedded software interview questions collected from candidates",
-  "orig": "【投稿】大疆DJI嵌入式软件开发面经汇总",
-  "url": "https://www.nowcoder.com/discuss/512032397542633472",
-  "cat": "community/forums",
-  "also": [
-   "learning/embedded-courses"
-  ],
-  "kind": "thread",
-  "desc": "Several candidates' question lists on STM32 startup and interrupts, RTOS scheduling and priority inversion, DMA cache consistency and SPI. One was asked why they joined RoboMaster. Usable as a study checklist for control members.",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Embedded job diary by a RoboMaster member (2025)",
-    "url": "https://www.nowcoder.com/discuss/799593340701265920"
    }
   ]
  },
@@ -254,25 +245,6 @@
   "team": "TDT (Northeastern University, Shenyang)",
   "lang": "zh",
   "season": 2019
- },
- {
-  "title": "RoboMaster S1 CAN bus investigation thread",
-  "url": "https://forum.dji.com/thread-197642-1-1.html",
-  "cat": "s1-ep/hacks",
-  "also": [
-   "electrical/communication"
-  ],
-  "kind": "thread",
-  "desc": "DJI forum users work out the S1's internal CAN traffic. Replies point to the robomaster_s1_can_hack project, which decodes the packets and drives the robot from an STM32 board and Raspberry Pi through ROS.",
-  "lang": "en",
-  "access": "login may be needed",
-  "season": 2019,
-  "files": [
-   {
-    "name": "robomaster_s1_can_hack code (MIT)",
-    "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_can_hack"
-   }
-  ]
  },
  {
   "title": "Open-source MicroPython CAN controller for the RoboMaster S1",
@@ -329,7 +301,7 @@
   "url": "https://movie.douban.com/subject/27005308/",
   "cat": "media/documentaries",
   "kind": "website",
-  "desc": "Chinese viewer ratings, comments and episode facts for the six-episode 2017 anime, the 23-episode season 2 documentary (2019) and the six-episode season 3 (2022). Handy for finding exact Chinese titles.",
+  "desc": "Chinese viewer pages for the six-episode 2017 anime, the 23-episode documentary season 2 (2019) and the six-episode season 3 (2022). They give the exact Chinese titles.",
   "lang": "zh",
   "access": "login may be needed",
   "files": [
@@ -340,10 +312,6 @@
    {
     "name": "Documentary season 3 (2022)",
     "url": "https://movie.douban.com/subject/35798799/"
-   },
-   {
-    "name": "Season 3 reviews",
-    "url": "https://movie.douban.com/subject/35798799/reviews"
    }
   ]
  }
