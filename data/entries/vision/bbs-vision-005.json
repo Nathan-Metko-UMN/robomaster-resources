@@ -1,0 +1,235 @@
+[
+ {
+  "title": "PolarBear 2025 sentry navigation stack with Gazebo simulation (ROS 2, Nav2)",
+  "orig": "【RM2025-深圳北理莫斯科大学-北极熊战队】Sim2Real 导航及整车建模开源分享",
+  "url": "https://bbs.robomaster.com/article/714072",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation",
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Nav2 on ROS 2 Humble with a tilted Livox Mid-360, Point-LIO odometry, small_gicp relocalization and a custom omni path follower. Runs in Gazebo and on the robot; has a Docker image and English README. The post explains the shared TF tree.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "Apache-2.0 (navigation code); CC BY-NC-SA 4.0 (post)",
+  "files": [
+   {
+    "name": "Navigation code (pb2025_sentry_nav)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav"
+   },
+   {
+    "name": "English README",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav/blob/main/README_en.md"
+   },
+   {
+    "name": "Full sentry workspace: serial, vision, navigation, decision",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_ws"
+   },
+   {
+    "name": "Gazebo simulator with 2024 and 2025 fields",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/rmu_gazebo_simulator"
+   },
+   {
+    "name": "Simulation video for beginners (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV12qcXeHETR"
+   },
+   {
+    "name": "Omni path follower (Nav2 controller plugin)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb_omni_pid_pursuit_controller"
+   },
+   {
+    "name": "Robot joint and sensor model",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_robot_description"
+   }
+  ],
+  "star": true,
+  "src": "bbs:714072"
+ },
+ {
+  "title": "RoboWalker 2025 sentry technical report: odometry, planning, MPC and auto-aim",
+  "orig": "【RM2025-哨兵机器人算法及技术报告开源】中国科学技术大学 RoboWalker",
+  "url": "https://bbs.robomaster.com/article/803727",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control",
+   "vision/auto-aim"
+  ],
+  "kind": "report",
+  "desc": "Report on wheel-aided Point-LIO odometry, ROG-Map, a MINCO planner, qpOASES MPC tracking and MPC gimbal aiming. Judges gave an earlier version top marks. Claims a 32.2% hit rate at nationals. No code: repos held only READMEs in Dec 2026.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "season": 2025,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Sentry technical report (PDF, 16 MB)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a8c6049af2e54634badc54c41affa0481756104610028/%E4%B8%AD%E7%A7%91%E5%A4%A7%E5%93%A8%E5%85%B52025%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Sentry technical report (web page)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c615a1053da64d7baa1b87758a35ffc21756104609032/%E4%B8%AD%E7%A7%91%E5%A4%A7%E5%93%A8%E5%85%B52025%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.html"
+   },
+   {
+    "name": "Batch-LIWO odometry document (PDF, 13 MB)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f1836e9857fd4b289033b8d927308b751756104901825/Batch-LIWO.pdf"
+   },
+   {
+    "name": "Earlier version submitted for tech review (forum wiki)",
+    "url": "https://bbs.robomaster.com/wiki/8562105"
+   },
+   {
+    "name": "Companion post on the earlier version",
+    "url": "https://bbs.robomaster.com/article/803740"
+   },
+   {
+    "name": "Batch-LIWO repo (README only)",
+    "url": "https://github.com/ZhangHaopeng-Dino/Batch-LIWO"
+   },
+   {
+    "name": "MINCO-Omni-Planner repo (README only)",
+    "url": "https://github.com/ZhangHaopeng-Dino/MINCO-Omni-Planner"
+   }
+  ],
+  "src": "bbs:803727"
+ },
+ {
+  "title": "I Hiter 2024 sentry planner: topological search, spline smoothing and NMPC (ROS 1)",
+  "orig": "【RM2025-哨兵导航算法开源】哈尔滨工业大学I Hiter战队 哨兵导航代码及其仿真 2024ver 开源",
+  "url": "https://bbs.robomaster.com/article/810080",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Planner code, a Gazebo demo and a 10-page design PDF. A 2.5D height map handles steps, ramps and tunnels; topological search, L-BFGS spline smoothing and an OCS2 NMPC tracker plan and follow the path. ROS 1 Noetic only; ran on an i7 NUC11.",
+  "team": "I Hiter (Harbin Institute of Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT (repo); the post bars commercial use without permission",
+  "files": [
+   {
+    "name": "Code (sentry_planning)",
+    "url": "https://github.com/zzt-180/sentry_planning"
+   },
+   {
+    "name": "Design document (PDF)",
+    "url": "https://github.com/zzt-180/sentry_planning/blob/master/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%E5%93%A8%E5%85%B5%E5%BC%80%E6%BA%90%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3.pdf"
+   },
+   {
+    "name": "Navigation release video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1dkaqzcEaQ"
+   },
+   {
+    "name": "Sentry robot video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1LJHjeDEtM"
+   }
+  ],
+  "src": "bbs:810080"
+ },
+ {
+  "title": "Alliance sentry path planner notes: Hybrid A*, safe corridors and B-splines",
+  "orig": "【RM2025 哨兵开源】 基于安全走廊和4阶BSpline优化的规划方法",
+  "url": "https://bbs.robomaster.com/article/716494",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "pdf",
+  "desc": "Two PDFs by one author. 2025 (13 pages): A* search, safe corridors and B-spline optimization, timed at 11 ms for 30 boxes with loose constraints. 2024 (47 pages): Hybrid A*, distance maps, B-spline math. Code is in TLARC, a C# ROS 2 repo.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "2025 safe corridor and B-spline planner (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7c307dfbdc314898be50da04d1c033081749804475584/Navigation-Alray.pdf"
+   },
+   {
+    "name": "2024 ALPlanner document (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7f528cd557e0486784a1cc88e8a61b111749337921032/ALPlanner.pdf"
+   },
+   {
+    "name": "Planner code (TLARC)",
+    "url": "https://github.com/Alliance-Algorithm/TLARC"
+   },
+   {
+    "name": "Planning time measurements (XLSX)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/41c62905ae5c4e70b52ed70b75af717f1749804525371/%E8%A7%84%E5%88%92%E6%95%88%E7%8E%87%E5%88%86%E6%9E%90.xlsx"
+   },
+   {
+    "name": "2025 planner demo video (MP4)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1007814263d34ce1807b4f39436632e31749804458536/2025-06-13%2016-45-34.mp4"
+   },
+   {
+    "name": "Forum post for the 2024 document",
+    "url": "https://bbs.robomaster.com/article/716360"
+   }
+  ],
+  "src": "bbs:716494"
+ },
+ {
+  "title": "ACE sentry planner: kinodynamic A*, ESDF map and MPC tracking (ROS 2)",
+  "orig": "【RM2025赛季-哨兵导航算法开源】东莞理工学院 ACE战队",
+  "url": "https://bbs.robomaster.com/article/714451",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Fast-Planner, a 3D drone planner, reworked for 2D ground use: kinodynamic A*, ESDF map and ACADO MPC path tracking on ROS 2 Humble. The post shows simulation tests only, and the author calls it a messy, unfinished test version.",
+  "team": "ACE (Dongguan University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Planner code (Kinodynamic_esdf_mpc)",
+    "url": "https://github.com/865749/Kinodynamic_esdf_mpc"
+   },
+   {
+    "name": "Simulation test video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1D66bYzEjL"
+   },
+   {
+    "name": "Gazebo simulator used for the tests",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/rmu_gazebo_simulator"
+   }
+  ],
+  "src": "bbs:714451"
+ },
+ {
+  "title": "NetDebugToolkit: wireless UART and remote shell through an ESP32-C3",
+  "orig": "NetDebugToolkit：上位机+多硬件串口无线调试方案（软件开源）",
+  "url": "https://bbs.robomaster.com/article/716345",
+  "cat": "embedded/tools",
+  "also": [
+   "electrical/debug-tools",
+   "tools/debugging"
+  ],
+  "kind": "tool",
+  "desc": "An ESP32-C3 module (10 RMB or less) carries two UARTs and a shell on the robot's Linux PC over WiFi. Includes ESP32 firmware you can flash from a browser, a Linux service for AMD64 and ARM64, and a desktop client for Windows and Linux.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT (code); CC BY-NC-SA 4.0 (post)",
+  "files": [
+   {
+    "name": "Main repo and user guide",
+    "url": "https://github.com/Jiu-xiao/NetDebugToolkit"
+   },
+   {
+    "name": "NetDebugLink: ESP32-C3 firmware and pinout",
+    "url": "https://github.com/Jiu-xiao/NetDebugLink"
+   },
+   {
+    "name": "NetDebugHost: Linux service",
+    "url": "https://github.com/Jiu-xiao/NetDebugHost"
+   },
+   {
+    "name": "NetDebugClient: desktop client",
+    "url": "https://github.com/Jiu-xiao/NetDebugClient"
+   }
+  ],
+  "src": "bbs:716345"
+ }
+]
