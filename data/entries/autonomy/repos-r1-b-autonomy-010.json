@@ -12,7 +12,13 @@
   "desc": "OpenAI Gym environment around a Gazebo simulation of the ICRA AI Challenge. Has reinforcement learning scripts and a few non-RL baseline strategies. Needs ROS and the separate RoboRTS-Berkeley-Perception repo.",
   "team": "Bear Dynamics",
   "season": 2020,
-  "lang": "en"
+  "lang": "en",
+  "files": [
+   {
+    "name": "Required Gazebo simulation (melodic-devel branch)",
+    "url": "https://github.com/alexzhou0/RoboRTS-Berkeley-Perception"
+   }
+  ]
  },
  {
   "title": "Python Gym simulator for the 2019 AI Challenge",
@@ -28,7 +34,7 @@
   "lang": "en"
  },
  {
-  "title": "2D RoboMaster strategy simulator in Java (libGDX)",
+  "title": "2D AI Challenge strategy simulator in Java (libGDX)",
   "orig": "RoboMaster Simulator 基于Java liGDX的RoboMaster模拟器",
   "url": "https://github.com/KristoffLiu/RoboMaster-Strategy-Analyzer-2D",
   "cat": "autonomy/simulation",
@@ -41,7 +47,7 @@
   "lang": "zh"
  },
  {
-  "title": "2D match simulator for ROS Melodic (Python, pygame)",
+  "title": "Lightweight 2D match simulator for ROS Melodic (pygame)",
   "orig": "RoboMaster2022-simulator2D",
   "url": "https://github.com/LanternW/RoboMaster2022-simulator2D",
   "cat": "autonomy/simulation",
@@ -107,10 +113,32 @@
   "desc": "STEP files of the 2022 infantry shooter with normal and reversed muzzle, plus F3Z files of the shooter and full gimbal. The README also links balancing infantry, omni-wheel and sentry designs from other schools.",
   "team": "META",
   "season": 2022,
-  "lang": "zh"
+  "lang": "zh",
+  "files": [
+   {
+    "name": "2023 Shanghai Jiao Tong balancing infantry CAD (forum)",
+    "url": "https://bbs.robomaster.com/forum.php?mod=viewthread&tid=22803"
+   },
+   {
+    "name": "2024 Wuhan balancing infantry CAD, top ammo feed (forum)",
+    "url": "https://bbs.robomaster.com/forum.php?mod=viewthread&tid=23007"
+   },
+   {
+    "name": "2022 Guangdong Univ. of Technology omni infantry PDF (forum)",
+    "url": "https://bbs.robomaster.com/forum.php?mod=viewthread&tid=22775"
+   },
+   {
+    "name": "2023 Nanjing Univ. of Science and Technology omni wheel CAD",
+    "url": "https://github.com/DingdangDa/OpenTpuOmniWheel"
+   },
+   {
+    "name": "2023 Shenzhen University dual-head sentry CAD (forum)",
+    "url": "https://bbs.robomaster.com/forum.php?mod=viewthread&tid=22791"
+   }
+  ]
  },
  {
-  "title": "Auto-aim test simulator: Windows renderer, Linux aiming over ROS 2",
+  "title": "Combat auto-aim simulator: Windows renderer, Linux aiming over ROS 2",
   "orig": "RM Rune Simulator · Combat 战队自瞄仿真",
   "url": "https://github.com/MalzaharGeng/RM_rune_simulator",
   "cat": "autonomy/simulation",
@@ -119,22 +147,14 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Rust/Bevy simulator adapted from Daedalus. Default scene: infantry 4 m away spinning at 7.5 rad/s; rune scene kept. Five spin modes, ground truth over UDP, hit logs, ROS 2 Jazzy. Prebuilt Windows release; aiming code not included.",
+  "desc": "Rust/Bevy simulator adapted from Daedalus. Default scene is an infantry 4 m away spinning at 7.5 rad/s; the rune scene is kept. Adds five spin modes, ground truth over UDP and hit logs. ROS 2 Jazzy. Aiming code not included.",
   "team": "Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
   "lang": "zh",
   "license": "AGPL-3.0",
   "files": [
    {
-    "name": "Prebuilt Windows release v2026.10.23",
-    "url": "https://github.com/MalzaharGeng/RM_rune_simulator/releases/tag/v2026.10.23"
-   },
-   {
     "name": "Upstream simulator (Daedalus)",
     "url": "https://github.com/Blackjack200/bevy_robomaster_simulator"
-   },
-   {
-    "name": "Upstream forum post (Actor&Thinker, RM2026)",
-    "url": "https://bbs.robomaster.com/article/1887395?source=4"
    }
   ]
  },
@@ -154,6 +174,9 @@
   "orig": "BNBU 2027 Auto-Aim",
   "url": "https://github.com/Navigator-Vision-Algorithm-Team/RM_Vision_2027",
   "cat": "vision/auto-aim",
+  "also": [
+   "tools/debugging"
+  ],
   "kind": "code",
   "desc": "C++ auto-aim for sentry, infantry and hero in 3v3, on x86 or ARM with bundled OpenVINO and camera SDKs. Fake and replay camera/serial sources with fault injection allow tests without hardware. Rune and MPC code is not built.",
   "team": "Navigator (Beijing Normal-Hong Kong Baptist University)",
