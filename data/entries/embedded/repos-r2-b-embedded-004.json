@@ -1,0 +1,196 @@
+[
+ {
+  "title": "ZLLC RM2027 firmware framework on STM32H723 with FreeRTOS",
+  "orig": "征龙凌沧27赛季嵌入式代码框架",
+  "url": "https://github.com/ZLLC-NEUQ/ZLLC_2027",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Chassis and gimbal firmware moved from a bare-metal 2026 base to FreeRTOS tasks. Adds VQF attitude filter, hot code in TCM, comms recovery, timing stats and the 2027 referee protocol. Keil and EIDE builds; long README.",
+  "team": "ZLLC (Northeastern University at Qinhuangdao)",
+  "season": 2027,
+  "lang": "zh",
+  "star": true,
+  "files": [
+   {
+    "name": "2026 bare-metal version (M65 branch)",
+    "url": "https://github.com/ZLLC-NEUQ/ZLLC_2026/tree/M65"
+   }
+  ]
+ },
+ {
+  "title": "Sentry Ethernet switch board for Livox MID-360 (KiCad)",
+  "orig": "RM2025-Ethernet-Switch",
+  "url": "https://github.com/hkustenterprize/RM2025-Ethernet-Switch",
+  "cat": "electrical/communication",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "hardware",
+  "desc": "KiCad schematic, PCB layout, interactive BOM and a production folder for a small Ethernet switch board, named for the sentry's MID-360 LiDAR. The README holds only a link to the forum write-up.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2025,
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "PCB layout (KiCad)",
+    "url": "https://github.com/hkustenterprize/RM2025-Ethernet-Switch/blob/main/Sentry_MID360_Switcher.kicad_pcb"
+   },
+   {
+    "name": "Schematic (KiCad)",
+    "url": "https://github.com/hkustenterprize/RM2025-Ethernet-Switch/blob/main/Sentry_MID360_Switcher.kicad_sch"
+   },
+   {
+    "name": "Interactive BOM",
+    "url": "https://github.com/hkustenterprize/RM2025-Ethernet-Switch/blob/main/ibom.html"
+   },
+   {
+    "name": "Production files",
+    "url": "https://github.com/hkustenterprize/RM2025-Ethernet-Switch/tree/main/production"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/760947?source=8"
+   }
+  ]
+ },
+ {
+  "title": "Trajectory following on a RoboMaster EP with PID, pure pursuit and MPC",
+  "orig": "PID-Car: 利用PID控制小车沿轨迹行驶",
+  "url": "https://github.com/lrf23/PID-Car",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Python code that drives an EP infantry robot along a set path. Combines PID with PP (pure pursuit) and MPC to improve tracking accuracy. Has separate folders for real-robot code, simulation and Mworks analysis; very short README.",
+  "lang": "zh"
+ },
+ {
+  "title": "Python serial monitor and hex logger for a two-wheeled robot",
+  "orig": "minipc_2025 - RoboMaster 机器人通信工具",
+  "url": "https://github.com/tanjiong233/minipc_2025",
+  "cat": "tools/debugging",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "tool",
+  "desc": "Two pyserial scripts for the mini PC link: a live terminal view of IMU, left/right wheel odometry, system status and CRC errors that can also send motion commands, and a raw hex logger for protocol debugging.",
+  "season": 2025,
+  "lang": "zh"
+ },
+ {
+  "title": "RM2017 infantry robot firmware (Keil project)",
+  "orig": "RM2017_Infantry",
+  "url": "https://github.com/thomaszhouan/RM2017_Infantry",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Part of the C control code for a 2017 infantry robot, split into bsp, driver and user folders, with a Keil project and J-Link download script. Almost no documentation; mainly of historical interest.",
+  "season": 2017,
+  "lang": "en"
+ },
+ {
+  "title": "rbms_lib: Mbed OS 6 driver for M3508 and M2006 motors",
+  "orig": "rbms_lib",
+  "url": "https://github.com/yakitori515/rbms_lib",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "C++ library that runs up to 8 M3508 or M2006 motors over CAN with torque, speed and position modes. PID runs in a background thread, with speed and acceleration limits. Needs a CANManager class. Japanese README with sample code.",
+  "lang": "other"
+ },
+ {
+  "title": "BMI088 and IST8310 sensor reading on the DJI C board, with notes",
+  "orig": "IMU: RM25:using BMI088 imu and SPI communication",
+  "url": "https://github.com/zangyujie2004/IMU",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 HAL project that reads accelerometer and gyro data over SPI and magnetometer data over I2C. The README explains how IMUs, SPI and I2C work, and shows no attitude fusion. It says MPU6500 in places, but the code is for BMI088.",
+  "season": 2025,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Notes (PDF)",
+    "url": "https://github.com/zangyujie2004/IMU/blob/main/IMU.pdf"
+   },
+   {
+    "name": "CubeMX project",
+    "url": "https://github.com/zangyujie2004/IMU/blob/main/IMU.ioc"
+   }
+  ]
+ },
+ {
+  "title": "2023 omni-wheel infantry gimbal firmware for the DJI C board",
+  "orig": "2023赛季全向轮步兵云台代码",
+  "url": "https://github.com/Alipay1/RM_304_2023_Standard_Gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Gimbal code in C with FreeRTOS that reuses the WangHongxi C-board INS example and DJI's C-board samples. Includes an AHRS PDF. Run CubeMX (6.8.1) code generation and a port-replacement script before building in Keil 5.38.",
+  "team": "Team 304 (Tiangong University)",
+  "season": 2023,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "INS example it reuses",
+    "url": "https://github.com/WangHongxi2001/RoboMaster-C-Board-INS-Example"
+   },
+   {
+    "name": "DJI C board examples",
+    "url": "https://github.com/RoboMaster/Development-Board-C-Examples"
+   }
+  ]
+ },
+ {
+  "title": "Alliance 2024 omni-wheel infantry firmware",
+  "orig": "南京理工大学Alliance战队2024全向轮步兵下位机代码",
+  "url": "https://github.com/Alliance-EC/2024_Omni-Infantry",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 firmware built on Hunan University's Yuelu framework, with bsp, module and app layers and pub-sub messaging on FreeRTOS. The README derives the four-wheel omni inverse kinematics, including a rotated chassis frame.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2024,
+  "lang": "zh"
+ },
+ {
+  "title": "Embedded group starter guide and recruit tasks (2022)",
+  "orig": "电控组招新任务",
+  "url": "https://github.com/AzureSpace531/EC_Group",
+  "cat": "learning/getting-started",
+  "also": [
+   "team-admin/recruiting"
+  ],
+  "kind": "article",
+  "desc": "Reading list and study order for new embedded members: what the group does, C language topics to master, number systems, and links to 8051, STM32 and RoboMaster beginner tutorials. The repo also has a PDF guide.",
+  "season": 2023,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "RoboMaster embedded beginner handbook (CSDN)",
+    "url": "https://blog.csdn.net/chenhongyi_0108/article/details/109233107"
+   },
+   {
+    "name": "RoboMaster embedded intro series (cnblogs)",
+    "url": "https://www.cnblogs.com/sasasatori/p/11582006.html"
+   },
+   {
+    "name": "STM32 video course (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1th411z7sn?spm_id_from=333.999.0.0"
+   },
+   {
+    "name": "C language course, Zhejiang University (MOOC)",
+    "url": "https://www.icourse163.org/course/ZJU-199001?from=searchPage"
+   }
+  ]
+ }
+]
