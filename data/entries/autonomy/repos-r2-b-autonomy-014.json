@@ -1,0 +1,194 @@
+[
+ {
+  "title": "University of Alberta rail sentry firmware (STM32F427, FreeRTOS)",
+  "url": "https://github.com/Adan-Wang/UARM-Sentry",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Test-version C code for a rail-running sentry. FreeRTOS tasks drive M2006 rail motors, a gimbal that takes pitch/yaw and fire commands from a mini PC over UART6, and the shooter. No vision code; README says the robot is unfinished.",
+  "team": "UARM (University of Alberta)",
+  "lang": "en"
+ },
+ {
+  "title": "NYU Shanghai radar station: Mid-360 LiDAR and camera fusion in ROS 2",
+  "url": "https://github.com/AlanZhu2006/LIDAR_Station",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "ROS 2 Humble stack that tracks opponent robots with a Livox Mid-360 and a Hikvision camera: FAST-LIO field map, camera detection, Kalman fusion. Built on T-DT's 2024 radar. Camera calibration needs a separate NYUSH repo.",
+  "team": "NYU Robotics (NYU Shanghai)",
+  "season": 2026,
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "NYU Shanghai sentry navigation with FAST-LIO2 / Point-LIO and Nav2",
+  "url": "https://github.com/AlanZhu2006/nyu_robotics_sentry_LIDAR",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble stack with a Livox Mid-360 (Unitree L2 is experimental), point cloud to 2D map conversion, Nav2 with DWB, and serial to an STM32 C-board. Reports 90%+ success over 20 runs on a 5x5 m indoor area at up to 0.26 m/s.",
+  "team": "NYU Robotics (NYU Shanghai)",
+  "season": 2026,
+  "lang": "both",
+  "license": "MIT per README badge; no license file"
+ },
+ {
+  "title": "NYU Shanghai robot firmware based on basic_framework, English docs",
+  "url": "https://github.com/AlanZhu2006/nyush_rm_control",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 (Type C board) FreeRTOS firmware for infantry, hero and sentry, chosen by compile-time config. Chassis code covers mecanum and sentry swerve. English guides cover setup on Mac, Windows and Linux, flashing, and GM6020/C620 CAN.",
+  "team": "NYUSH Robotics Club (NYU Shanghai)",
+  "season": 2026,
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Original framework: HNU YueLu basic_framework",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   }
+  ]
+ },
+ {
+  "title": "Alliance 2024 hero firmware, air-pump version (basic_framework)",
+  "url": "https://github.com/Alliance-EC/AIR-pump-hero",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "STM32F407 C firmware on a fork of Hunan University's basic_framework. The README covers only the general framework, so the air-pump hero logic must be read from the code. Chinese docs cover VSCode + Ozone, PID tuning and architecture.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "VSCode + Ozone setup guide",
+    "url": "https://github.com/Alliance-EC/AIR-pump-hero/blob/AIR-PUMP_hero/.Doc/VSCode+Ozone%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95.md"
+   },
+   {
+    "name": "PID tuning guide",
+    "url": "https://github.com/Alliance-EC/AIR-pump-hero/blob/AIR-PUMP_hero/.Doc/%E5%90%88%E7%90%86%E5%9C%B0%E8%BF%9B%E8%A1%8CPID%E5%8F%82%E6%95%B0%E6%95%B4%E5%AE%9A.md"
+   }
+  ]
+ },
+ {
+  "title": "Hebei UST 2025 sentry vision with two gimbals (ROS 2)",
+  "orig": "河北科大 AT 视觉系统",
+  "url": "https://github.com/AovoT/2025_sentry_vision",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "ROS 2 Humble armor-plate auto-aim for a dual-gimbal sentry, with Hikvision and serial drivers, gimbal URDF and Foxglove viewing. Credits PolarBear's vision code and rm_vision. Archived; README clone step fetches PolarBear's repo.",
+  "team": "AT (Hebei University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "PolarBear vision code (credited source)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/PB_RM_Vision"
+   },
+   {
+    "name": "rm_vision deployment guide",
+    "url": "https://flowus.cn/lihanchen/share/0d472992-f136-4e0e-856f-89328e99c684"
+   },
+   {
+    "name": "Camera calibration guide",
+    "url": "https://flowus.cn/lihanchen/share/02a518a0-f1bb-47a5-8313-55f75bab21b5"
+   }
+  ]
+ },
+ {
+  "title": "T-DT 2025 radar station code (third-party re-upload)",
+  "orig": "T-DT 2025 Radar",
+  "url": "https://github.com/Aurovora/SRM_laser",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Copy of T-DT's radar code. Livox Avia plus one Hikvision camera, GICP map alignment, YOLOv8s and ResNet18 detection, Kalman late fusion. Has models and an RM2025 field point cloud; omits serial, camera driver and training. ROS 2 Jazzy.",
+  "team": "T-DT (Northeastern University, China)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT per README badge; no license file",
+  "files": [
+   {
+    "name": "T-DT radar technical report 2025 (forum)",
+    "url": "https://bbs.robomaster.com/article/803954"
+   },
+   {
+    "name": "T-DT 2024 radar repo",
+    "url": "https://github.com/T-DT-Algorithm-2024/T-DT-2024-Radar"
+   },
+   {
+    "name": "Test rosbag (Google Drive)",
+    "url": "https://drive.google.com/file/d/1hBJER_jnCrIQ21ojHj7HG4pWShSiCSPD/view?usp=sharing"
+   },
+   {
+    "name": "Livox SDK port for Ubuntu 24.04",
+    "url": "https://github.com/mozihe/Livox-SDK-24.04"
+   }
+  ]
+ },
+ {
+  "title": "Gazebo simulator for the ICRA RoboMaster AI Challenge",
+  "url": "https://github.com/Ayush-Ranjan/RMAI-2022",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "code",
+  "desc": "Gazebo simulator on ROS Melodic: full-scale 2019 AI robot, turret camera, four-robot navigation, referee logic, OpenAI Gym link. Works with RoboRTS. Looks like a copy of Privilger's simulator; README names Privilger as maintainer.",
+  "lang": "en",
+  "license": "LGPL-3.0 license file; README says GPL-v3",
+  "files": [
+   {
+    "name": "Privilger RoboMaster-Simulator (apparent original)",
+    "url": "https://github.com/Privilger/RoboMaster-Simulator"
+   },
+   {
+    "name": "RoboRTS",
+    "url": "https://github.com/RoboMaster/RoboRTS"
+   }
+  ],
+  "season": 2022
+ },
+ {
+  "title": "rm_kf_sim: auto-aim target motion simulator and Kalman filter tuning lab",
+  "orig": "rm_kf_sim —— RM 机器人 3D 运动仿真器 + 滤波器评估与可视化平台",
+  "url": "https://github.com/BWAG325/basicKF",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "tool",
+  "desc": "C++20 simulator of enemy robot motion with PnP projection and noise, 29 scenarios, and CV, CA, YPD and IMM filters to compare. A web page tunes parameters and exports YAML, but its runner needs an auto_aim_ folder not in the repo.",
+  "lang": "zh"
+ },
+ {
+  "title": "Depth-camera-only Nav2 navigation on a RoboMaster S1 chassis",
+  "url": "https://github.com/Bertanos/ros2-depth-navigation",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "TU Dresden seminar project: ROS 2 Kilted and Nav2 drive an S1 using only a RealSense D455 and a Jetson Orin Nano, turning depth images into a laser scan. Reached the goal without touching the obstacle in about 75% of 20+ runs.",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "RoboRTS code walkthrough for the ICRA AI Challenge",
+  "url": "https://github.com/Artinx-Algorithm-Group/ICRA_related",
+  "cat": "autonomy/ai-challenge",
+  "kind": "article",
+  "desc": "Short Chinese notes on DJI's RoboRTS code: a table of each ROS package and its dependencies, then the camera, armor detection, gimbal ballistics and localization code with comments. Has no original robot code; some points are left open.",
+  "team": "Artinx (Southern University of Science and Technology)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "RoboRTS code analysis (Markdown)",
+    "url": "https://github.com/Artinx-Algorithm-Group/ICRA_related/blob/main/Document/ICRA_original_code_analysis.md"
+   },
+   {
+    "name": "RoboRTS (code being explained)",
+    "url": "https://github.com/RoboMaster/RoboRTS"
+   }
+  ]
+ }
+]
