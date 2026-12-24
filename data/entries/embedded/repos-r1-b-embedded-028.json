@@ -1,0 +1,139 @@
+[
+ {
+  "title": "ROBOCON 2021 robot firmware on RoboMaster C and A boards",
+  "orig": "ROBOCON 2021 DR based on RoboMaster C Board",
+  "url": "https://github.com/CQUT-NGU/rc2021-dr",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "C firmware for two ROBOCON (not RoboMaster) robots: DR on the C board (STM32F407) with IMU driving, arrow pickup and arrow shooting modes, and DOG on the A board. The DR readme lists remote controls; the DOG repo has no readme.",
+  "team": "NGU (Chongqing University of Technology)",
+  "season": 2021,
+  "lang": "zh",
+  "license": "GPL-3.0 (DR), MIT (DOG)",
+  "files": [
+   {
+    "name": "DOG robot code (A board)",
+    "url": "https://github.com/CQUT-NGU/rc2021-dog"
+   }
+  ]
+ },
+ {
+  "title": "Hero mecanum chassis controller for ros_control",
+  "url": "https://github.com/CQin-Cat/hero_chassis_controller",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic C++ controller plugin for a mecanum hero chassis, with tunable PID, TF and odometry, plus a launch file for simulation. Written for the DynamicX 2025 trainee assessment; needs rm_description and the rm-controls packages.",
+  "team": "DynamicX (Guangdong University of Technology)",
+  "season": 2025,
+  "lang": "en",
+  "license": "BSD 3-Clause",
+  "files": [
+   {
+    "name": "rm_control",
+    "url": "https://github.com/rm-controls/rm_control.git"
+   },
+   {
+    "name": "rm_description",
+    "url": "https://github.com/gdut-dynamic-x/rm_description"
+   }
+  ]
+ },
+ {
+  "title": "Interactive elimination games for DJI RoboMaster robots (uOttawa)",
+  "url": "https://github.com/CRAiEDL-UOttawa/blue-team-robomaster",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Two student projects using DJI's rm_define Python API. Blue is a Simon Says game with clap and pose recognition and PID gimbal tracking of vision markers; red drives along a line of players and picks markers at random.",
+  "team": "CRAiEDL (University of Ottawa)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Blue team game_v2.py",
+    "url": "https://github.com/CRAiEDL-UOttawa/blue-team-robomaster/blob/main/game_v2.py"
+   },
+   {
+    "name": "Red team repo",
+    "url": "https://github.com/CRAiEDL-UOttawa/red-team-robomaster"
+   },
+   {
+    "name": "Red team game2.py",
+    "url": "https://github.com/CRAiEDL-UOttawa/red-team-robomaster/blob/main/game2.py"
+   }
+  ]
+ },
+ {
+  "title": "Omni-wheel M3508 chassis firmware with PC serial protocol",
+  "orig": "M3508电机组成的全向轮底盘与上位机通信代码",
+  "url": "https://github.com/Changes-zz/WheelChassis_Protocol",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "STM32F4 and FreeRTOS Keil project that takes vx, vy and wz from a host computer over UART, ramps the speeds and drives M3508 motors over CAN. Frames use a 0xA5 header with CRC8/CRC16; a protocol design document is included.",
+  "season": 2026,
+  "lang": "zh"
+ },
+ {
+  "title": "Infantry firmware port from STM32H723 to the RoboMaster A board (WIP)",
+  "orig": "基于大疆 RoboMaster A 型开发板（STM32F427IIH6）的步兵机器人电控固件",
+  "url": "https://github.com/Chenpengrong/rm-aboard-firmware",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Port of team COD's infantry code to the A board (STM32F427) with HAL, FreeRTOS and CMake. CAN, UART, motor, remote and IMU drivers are in place, but control laws are not ported, so it cannot run a robot yet. Readme covers H7 to F4 changes.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "MA-KING 2024 CoRE robot firmware on the RoboMaster A board",
+  "url": "https://github.com/CoRE-MA-KING/RoboMasterDevBoard",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "STM32CubeIDE project for the STM32F427 board that runs a whole robot in CoRE, a separate Japanese contest. Uses a state machine for safe power-up and emergency stop; the readme links the wiring overview and state table.",
+  "team": "MA-KING",
+  "season": 2024,
+  "lang": "other",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "System diagram 2024 (Google Slides)",
+    "url": "https://docs.google.com/presentation/d/1eR794-9jqVosRKfE0CcXBSBUsUJoafKqGmErZREfjJ0/edit#slide=id.g2bb39b48996_0_0"
+   },
+   {
+    "name": "State transition table (Google Sheets)",
+    "url": "https://docs.google.com/spreadsheets/d/1AIjrZKWpJJIB-wpEFrhM0KQYBgimbxxPHuG_HNjsfw8/edit#gid=1679235275"
+   }
+  ]
+ },
+ {
+  "title": "IFR 2018 engineer robot main controller code",
+  "orig": "IFR_RoboMaster_Engineering_Main_YuXin_2018",
+  "url": "https://github.com/Code-Cats/IFR_Engineering_Main_YuXin",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "Keil STM32 project in C for team IFR's 2018 engineer robot, in its regional-competition version. The readme gives no explanation of the hardware or code structure, so expect to read the source.",
+  "team": "IFR",
+  "season": 2018,
+  "lang": "zh"
+ },
+ {
+  "title": "Gravity feedforward and dual-loop PID exercise for M2006 and M3508",
+  "orig": "交龙电控培训，2026年10月11的PID作业",
+  "url": "https://github.com/Cone-2540/RMJiaoLoong-20261011HW",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Trainee homework on STM32F407: position and speed PID plus gravity feedforward at 1 ms, with debug guide and trace-to-CSV script. Current version drops most automatic stops, keeping a current limit and manual stop. No final gains given.",
+  "team": "Jiaolong (Shanghai Jiao Tong University)",
+  "season": 2027,
+  "lang": "zh"
+ }
+]

@@ -1,0 +1,141 @@
+[
+ {
+  "title": "Official RoboMaster Development Board Type C example projects and tutorial",
+  "orig": "RoboMaster开发板C型嵌入式软件教程文档",
+  "url": "https://github.com/RoboMaster/Development-Board-C-Examples",
+  "cat": "embedded/tutorials",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "code",
+  "desc": "Numbered Keil and STM32CubeMX projects for the Type C board with a Chinese PDF tutorial. Runs from LED, PWM, UART and CAN motor control to BMI088 attitude, chassis and gimbal tasks, ending in a full standard robot.",
+  "team": "RoboMaster (DJI)",
+  "lang": "zh",
+  "star": true,
+  "files": [
+   {
+    "name": "Type C embedded software tutorial (PDF)",
+    "url": "https://github.com/RoboMaster/Development-Board-C-Examples/blob/master/RoboMaster%E5%BC%80%E5%8F%91%E6%9D%BFC%E5%9E%8B%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E6%95%99%E7%A8%8B%E6%96%87%E6%A1%A3.pdf"
+   },
+   {
+    "name": "Full standard robot example",
+    "url": "https://github.com/RoboMaster/Development-Board-C-Examples/tree/master/20.standard_robot"
+   },
+   {
+    "name": "Personal copy (huayonghong)",
+    "url": "https://github.com/huayonghong/robomaster-board-c-examples"
+   }
+  ]
+ },
+ {
+  "title": "RoboRTS infantry firmware for the Type C board (ICRA 2021 branch)",
+  "url": "https://github.com/RoboMaster/RoboRTS-Firmware",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Official STM32F407 and FreeRTOS firmware for the AI Challenge robot. Covers chassis, gimbal and shooter tasks, calibration, offline alarms and a USB serial protocol for full control from an onboard PC. Builds with Keil or CMake.",
+  "team": "RoboMaster (DJI)",
+  "season": 2021,
+  "lang": "both",
+  "files": [
+   {
+    "name": "English readme",
+    "url": "https://github.com/RoboMaster/RoboRTS-Firmware/blob/icra2021/doc/en/readme.md"
+   },
+   {
+    "name": "Protocol document (English)",
+    "url": "https://github.com/RoboMaster/RoboRTS-Firmware/blob/icra2021/doc/en/protocol.md"
+   },
+   {
+    "name": "Personal copy with later commits (huayonghong)",
+    "url": "https://github.com/huayonghong/RoboRTS-Firmware"
+   }
+  ]
+ },
+ {
+  "title": "CMake C++ firmware framework for DM-MC02 (H723) and Type C (F407) boards",
+  "orig": "校内赛 Embedded Framework",
+  "url": "https://github.com/hcyhappy/Robomaster",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "code",
+  "desc": "Campus contest firmware base built with CMake and Arm GNU Toolchain. Has BMI088 and DM-IMU attitude with an ESKF and heater control, a referee parser, client UI, motor, remote and RFID modules. One JSON file sets board resources.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "User configuration JSON",
+    "url": "https://github.com/hcyhappy/Robomaster/blob/HEAD/configs/user_config.json"
+   }
+  ]
+ },
+ {
+  "title": "ENTERPRIZE internal contest referee system library (2027 season)",
+  "orig": "ENTERPRIZE 战队27赛季内部赛裁判系统",
+  "url": "https://github.com/hkustenterprize-algo/internal27-referee",
+  "cat": "tools/referee-sim",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "code",
+  "desc": "C++ library that contestants use to talk to the referee system of the team's own internal contest, with client and server example programs. Not the official DJI referee protocol; useful as a model for running a training contest.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "GM6020 sine-wave angle tracking with cascaded PID on the Type C board",
+  "orig": "GM6020 正弦角度跟踪",
+  "url": "https://github.com/hjlonglong/test-GM6020",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 test project that swings a GM6020 along a sine path over CAN1 at 1 kHz. Uses position and speed loops, speed feedforward, low-pass filtered speed feedback, output limits and protection. Tuning values sit in ControlTask.cpp.",
+  "lang": "zh"
+ },
+ {
+  "title": "M3508 speed and position PID with DR16 mode switching on the Type C board",
+  "orig": "C板+C620+M3508 速度环与位置速度串级控制（DR16 拨杆切模式，VOFA 调试）",
+  "url": "https://github.com/hrt0620/stm32f407-m3508-pid",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Recruit exercise with Keil and CubeMX project files. Drives an M3508 through a C620 ESC with a speed loop or cascaded position and speed loops, picked by a DR16 switch and tuned in VOFA. No readme.",
+  "season": 2027,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Another author's version of the same task",
+    "url": "https://github.com/heidan474747/c-board-m3508-pid-dr16"
+   }
+  ]
+ },
+ {
+  "title": "M3508 motor control through a C620 ESC on the DM-MC02 board",
+  "orig": "达妙mc02通过C620控制M3508电机",
+  "url": "https://github.com/huaibancaieryu/M3508_C620",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Small C project with CubeMX and Keil files that runs a DJI M3508 through a C620 ESC from the Damiao MC02 controller board. A starting point for teams moving from the Type C board. No readme.",
+  "lang": "zh"
+ },
+ {
+  "title": "Referee system C source files for the 2026 season",
+  "orig": "rm裁判系统26赛季代码",
+  "url": "https://github.com/happyjie-rm/game",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "One C source file and one header (game.c, game.h) described by the author as 2026 season referee system code. No usage notes, so check it against the current official protocol before use.",
+  "season": 2026,
+  "lang": "zh"
+ }
+]
