@@ -1,0 +1,216 @@
+[
+ {
+  "title": "HKUST radar station code adapted for the 2026 field",
+  "orig": "HKUST ENTERPRIZE RoboMaster 2025 Radar Algorithm",
+  "url": "https://github.com/Myrmecos/RM2026_Radar_Algorithm",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Modified copy of HKUST ENTERPRIZE's 2025 radar code. YOLOv12 car and armor detection, MobileNetV2 classifier, ray casting onto a field mesh and Hungarian tracking. English notes cover training, setup and swapping the field model.",
+  "lang": "both",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "English adaptation notes",
+    "url": "https://github.com/Myrmecos/RM2026_Radar_Algorithm/blob/master/ReadMe_adapted.md"
+   },
+   {
+    "name": "HKUST 2025 radar report (PDF)",
+    "url": "https://github.com/Myrmecos/RM2026_Radar_Algorithm/blob/master/docs/HKUST_ENTERPRIZE_RM2025_Radar%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Environment setup guide",
+    "url": "https://github.com/Myrmecos/RM2026_Radar_Algorithm/blob/master/docs/env.md"
+   },
+   {
+    "name": "HKUST 2025 labeled dataset (SharePoint)",
+    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/EvYDNGry-DBBjr9eSzpacGcBPlSS7KpMZmSE3KGzeJMJKw",
+    "code": "987654321"
+   },
+   {
+    "name": "HKUST 2025 radar first-person videos (SharePoint)",
+    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/Em-C9pLwhhtJnkbOREwY9C0B37jB_n-zCewAGKSgpXGVSQ?e=MwoMSc",
+    "code": "987654321"
+   }
+  ]
+ },
+ {
+  "title": "MuJoCo and ROS2 auto-aim simulator with gimbal, camera and projectiles",
+  "orig": "RoboMaster 自瞄视觉仿真器（MuJoCo + ROS2 Humble）",
+  "url": "https://github.com/LC-RoboMaster/RM_auto_aim_sim",
+  "cat": "autonomy/simulation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "C++17 simulator for Ubuntu 22.04, ROS2 Humble and MuJoCo 3.3.7. Two-axis gimbal, 640x480 RGB camera set to 120 FPS, full TF, and 17 mm projectiles at 22 m/s and 15 Hz. The first version has no spinning armor target yet.",
+  "lang": "zh",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "Classical armor plate auto-aim pipeline with EKF and MPC, documented step by step",
+  "orig": "RMVTraining 装甲板自瞄项目汇报",
+  "url": "https://github.com/KrazyKavier123/RM_AA_TEST",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "C++17 training project: light bar matching, ONNX digit classifier, PnP, 12-state EKF, ballistics, serial output and a web debug page. The README maps each stage to its source file and admits gaps, such as no live gimbal pose correction.",
+  "lang": "zh"
+ },
+ {
+  "title": "TensorRT armor detection node for ROS2 on Jetson",
+  "orig": "meta_solais_detection",
+  "url": "https://github.com/Meta-Team/meta_solais_detection",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "ROS2 Humble node running YOLOv8n at 640x640 with FP16 TensorRT and GPU pre- and postprocessing. About 5 ms per image on a Jetson Orin Nano 8GB in its own benchmark. Uses unified memory for zero-copy; needs JetPack 6 and CUDA 12.",
+  "team": "Meta Team",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "Python ONNX Runtime inference for the T-UP 2022 armor plate model",
+  "orig": "装甲板识别-----onnxruntime推理",
+  "url": "https://github.com/Liang-mt/armor_infer",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Small script that runs Shenyang Aerospace University's open 2022 YOLOX-based armor model on video. Outputs 4 corner points, 8 classes and 4 colors. Set up for CPU; the author did not test GPU. Test videos are on Baidu Pan.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Armor and power rune test videos (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1QykXf3QvKQdGDIeRvCxdzw?pwd=0000",
+    "code": "0000"
+   },
+   {
+    "name": "T-UP training code (TUP-NN-Train)",
+    "url": "https://github.com/RangerOnMars/TUP-NN-Train"
+   },
+   {
+    "name": "T-UP 2022 infantry vision code",
+    "url": "https://github.com/tup-robomaster/TUP-InfantryVision-2022"
+   }
+  ]
+ },
+ {
+  "title": "YOLOv5-face changed from 5 to 4 keypoints for armor plates",
+  "orig": "对yolov5-face的代码进行修改，5点改为4点。",
+  "url": "https://github.com/Liang-mt/yolov5-face2",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Training code for a 4-corner armor plate detector, updated for PyTorch 2.7.0, with the changed lines marked for learning. Includes checkpoint slimming and ONNX export with optional onnx-sim and 3 or 4 detect layers.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Reference 4-point model (RM_4-points_yolov5)",
+    "url": "https://github.com/TAber-W/RM_4-points_yolov5"
+   }
+  ]
+ },
+ {
+  "title": "Power rune detection with contours and Hu moments",
+  "orig": "Robomaster 能量机关识别算法",
+  "url": "https://github.com/MUC-RM-CV/windmill-detect",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "C++17 and OpenCV 4.5.1 detector that picks out the blade to hit by comparing Hu moments of its contour. Comes with a design write-up, including notes on OpenCV rotated rectangles, and a simulator for the sine-speed rune.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Algorithm design notes",
+    "url": "https://github.com/MUC-RM-CV/windmill-detect/blob/main/doc/design.md"
+   }
+  ]
+ },
+ {
+  "title": "RM2022 power rune detector and predictor code (vgd)",
+  "orig": "vgd-rm2022-Buff",
+  "url": "https://github.com/JYSimilar/vgd-rm2022-Buff",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "Small C++ CMake project with separate rune and predictor source files, two template folders and a test video folder. It has no documentation, so expect to read the source.",
+  "lang": "zh",
+  "access": "No README or license",
+  "season": 2022
+ },
+ {
+  "title": "UW-Madison armor detection and auto-aim work",
+  "orig": "RM_AutoAim",
+  "url": "https://github.com/IIXIIII/RM_AutoAim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "teams/north-america"
+  ],
+  "kind": "code",
+  "desc": "Code from a US team with folders for Python armor detection, a C++ PnP solver, camera calibration and OpenCV tutorials, plus a YOLOv1 notebook. The README only links to a Google Docs notes file.",
+  "team": "UW Madison RoboMaster team (University of Wisconsin-Madison)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Team notes (Google Docs)",
+    "url": "https://docs.google.com/document/d/16d5Sbj_Najk3hY6Lmx9cZG9mCIz0y9WC4GIChDtAZrM/edit?usp=sharing"
+   }
+  ]
+ },
+ {
+  "title": "ROS1 driver package for the RoboMaster EP",
+  "orig": "rmep_base",
+  "url": "https://github.com/LebinLiang/rmep_base",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Python wrapper around the official EP SDK. Publishes camera, IMU, odometry, TF and gimbal pose; takes cmd_vel and gimbal commands; offers services for the arm, gripper and six PWM outputs. Connects over Wi-Fi AP, LAN or USB.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "RoboMaster SDK documentation",
+    "url": "https://robomaster-dev.readthedocs.io/zh_CN/latest/introduction.html"
+   }
+  ]
+ },
+ {
+  "title": "RMLive: watch 11 RoboMaster match streams at once",
+  "orig": "rm-multiview · RoboMaster 多视角直播间",
+  "url": "https://rmlive.cn",
+  "cat": "media/match-replays",
+  "also": [
+   "tools/other"
+  ],
+  "kind": "tool",
+  "desc": "Unofficial web viewer that plays the main view and 5 camera feeds per side together, with live chat. An optional Tampermonkey script adds official voting and watch-time credit. Source is React 19, TypeScript and hls.js.",
+  "lang": "zh",
+  "access": "Streams load only while an event is live; needs a large screen",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Source code (GitHub)",
+    "url": "https://github.com/IceyWalterWhite/rm-multiview"
+   },
+   {
+    "name": "Mirror site (Vercel)",
+    "url": "https://rm-multiview.vercel.app/"
+   },
+   {
+    "name": "Companion userscript",
+    "url": "https://rmlive.cn/rmlive-companion.user.js"
+   }
+  ]
+ }
+]
