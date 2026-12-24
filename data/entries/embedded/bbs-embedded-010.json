@@ -5,7 +5,7 @@
   "url": "https://bbs.robomaster.com/article/1448924",
   "cat": "embedded/balance-control",
   "kind": "code",
-  "desc": "MATLAB scripts and a written derivation that add leg and body center-of-mass offset to Shanghai Jiao Tong University's 2023 model, solve the balance point and fit LQR gains over leg length. An early framework, not fully tested.",
+  "desc": "MATLAB scripts and a written derivation that add leg and body center-of-mass offset to the SJTU 2023 model, solve the balance point and fit LQR gains over leg length. The authors call it an early framework, not fully tested.",
   "team": "HerKules (University of Hong Kong)",
   "season": 2026,
   "lang": "zh",
@@ -74,7 +74,7 @@
    "embedded/robot-code"
   ],
   "kind": "code",
-  "desc": "CubeMX and Keil code for a DM-02 (H723) chassis and C-board (F407) gimbal with 8009P joints and modified 3508 wheels. Covers slip handling, KNN lift-off detection, self-righting and 280 mm jumps. The author warns the code is untidy.",
+  "desc": "CubeMX and Keil code for a DM-02 (H723) chassis and C-board (F407) gimbal with 8009P joints and modified 3508 wheels. Covers slip handling, KNN lift-off detection, self-righting and 280 mm jumps. Not cleaned up after the season.",
   "team": "SPR (China University of Petroleum, Beijing)",
   "season": 2026,
   "lang": "zh",
@@ -95,7 +95,7 @@
   "url": "https://bbs.robomaster.com/article/1938235",
   "cat": "embedded/balance-control",
   "kind": "code",
-  "desc": "Write-up of a lightweight leg-length model under MPC; the authors suggest LQR instead on a microcontroller. A MATLAB script computes LQR and LESO gains for 0.10 to 0.35 m legs and fits them as cubic functions of leg length.",
+  "desc": "Design files for a lightweight leg-length model under MPC, which can be swapped for LQR on a microcontroller. The MATLAB script computes LQR and LESO gains for 0.10 to 0.35 m legs and fits them as cubic functions of leg length.",
   "team": "Qiqi (Shandong University of Technology)",
   "season": 2026,
   "lang": "zh",
@@ -120,7 +120,7 @@
    "autonomy/learning"
   ],
   "kind": "code",
-  "desc": "Mostly pseudocode plus source excerpts that do not build on their own, and the four ONNX policies used at nationals. Covers kinematics, moving from a Raspberry Pi to on-board STM32 inference (0.6 ms), and sim-to-real fixes.",
+  "desc": "Kinematics and Cube AI inference code plus the ONNX policies used at nationals. Explains the move from a Raspberry Pi to on-board inference at 0.6 ms, and sim-to-real fixes. Unrelated modules are stubs with notes.",
   "team": "Xingyun EGA (Fudan University)",
   "season": 2026,
   "lang": "zh",
@@ -136,17 +136,17 @@
     "url": "https://bbs.robomaster.com/article/1940342"
    },
    {
-    "name": "Robot at 2026 nationals (Bilibili)",
+    "name": "Video 1 (Bilibili)",
     "url": "https://www.bilibili.com/video/BV1kwuY6pEAd"
    },
    {
-    "name": "Cube AI tutorial (Bilibili)",
+    "name": "Video 2 (Bilibili)",
     "url": "https://www.bilibili.com/video/BV14f8C62Eb8"
    }
   ]
  },
  {
-  "title": "Non-transforming omni-wheel infantry that fits the tunnel: CAD, report and firmware",
+  "title": "Fixed-height omni-wheel infantry that fits the tunnel: CAD, report and firmware",
   "orig": "【RM2026-非变形过洞全向步兵机械结构&电控代码开源】常州大学 Climber战队",
   "url": "https://bbs.robomaster.com/article/1941943",
   "cat": "mechanical/infantry",
@@ -184,11 +184,11 @@
    "autonomy/learning"
   ],
   "kind": "code",
-  "desc": "RTL, driver library, ONNX exporter and examples for a ZYNQ-7010 INT16 inference core. Runs a policy with Fudan's open wheel-leg network structure in 45 us per frame at about 1.5 W. The network layout is hand-coded in software.",
+  "desc": "RTL, driver library, ONNX exporter and examples for a ZYNQ-7010 INT16 inference core. Runs Fudan's open wheel-leg policy in 45 us per frame at about 1.5 W. Network layout is set in software, but must be written by hand.",
   "team": "DreamChaser (Beijing Institute of Technology)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-SA 4.0 (post); MIT (Gitee repo)",
+  "license": "CC BY-NC-SA 4.0",
   "files": [
    {
     "name": "Gitee: rl_on_fpga",
@@ -209,8 +209,8 @@
    "electrical/wiring"
   ],
   "kind": "hardware",
-  "desc": "LCEDA project for an H723 core board on a passive two-layer carrier you adapt per robot. 80 V input, ICM42688P IMU, 3 FDCAN, RS485 (untested), DR16 port. Pinout close to the DM-MC02. About 220 RMB per core board; swaps in 60 s.",
-  "team": "The Great Lakes (McMaster, UIUC, Purdue, Virginia Tech) with UBC Pacific Spirit",
+  "desc": "LCEDA project for an H723 core board on a passive two-layer carrier you adapt per robot. 80 V input rating, ICM42688P IMU, 3 FDCAN, RS485, DR16 port. Pinout is close to the DM-MC02. Core swaps in under 60 s.",
+  "team": "The Great Lakes (joint North American university team) with UBC",
   "season": 2026,
   "lang": "zh",
   "license": "CC BY-SA 4.0",
@@ -222,10 +222,6 @@
    {
     "name": "LCEDA project backup (epro2)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/fe8e6410d9384bd3859523aa5cce6d6f1787499485327/ProPrj_【RM26】易维护H7主控解决方案 - 五大湖_UBC_2026-08-23.epro2"
-   },
-   {
-    "name": "GitHub: UBC firmware for this board",
-    "url": "https://github.com/wele0612/RM25_firmware"
    }
   ]
  }
