@@ -24,15 +24,18 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "code",
-  "desc": "Gimbal and chassis firmware for two RoboMaster C boards (STM32F407, FreeRTOS) on the RM2022 Alliance V3 four-omni-wheel platform. Documents the CAN2 board-to-board frames and adds web pages for serial tuning and keyboard/mouse driving.",
+  "desc": "Gimbal and chassis firmware for two C boards (STM32F407, FreeRTOS, Keil MDK 5) on the RM2022 Alliance V3 four-omni-wheel platform. Documents the CAN2 board-to-board frames; web pages cover tuning and mouse/keyboard driving.",
   "team": "Infinity (Shantou University)",
   "lang": "zh",
   "license": "GPL-3.0",
-  "star": true,
   "files": [
    {
     "name": "Architecture diagram (PNG)",
     "url": "https://raw.githubusercontent.com/Neikos096/STU-Infinity-RM-Infantry-Control/main/docs/architecture.png"
+   },
+   {
+    "name": "CAN2 protocol and shared drivers README",
+    "url": "https://github.com/Neikos096/STU-Infinity-RM-Infantry-Control/blob/main/common/README.md"
    }
   ]
  },
@@ -47,7 +50,25 @@
   "desc": "Prototype STM32F407 firmware in application, module and hardware layers with publish-subscribe messaging. English docs cover setup, CAN motor communication and the Seasky vision protocol. Builds with CMake and Ninja. Archived in 2026.",
   "team": "NYUSH Robotics Club (NYU Shanghai)",
   "lang": "en",
-  "season": 2026
+  "season": 2026,
+  "files": [
+   {
+    "name": "Setup guide",
+    "url": "https://github.com/NYUSH-Robotics-Club/robomaster-control/blob/main/docs/tutorials/setup-guide.md"
+   },
+   {
+    "name": "Architecture overview",
+    "url": "https://github.com/NYUSH-Robotics-Club/robomaster-control/blob/main/docs/architecture.md"
+   },
+   {
+    "name": "Vision protocol (Seasky)",
+    "url": "https://github.com/NYUSH-Robotics-Club/robomaster-control/blob/main/docs/vision-protocol.md"
+   },
+   {
+    "name": "CAN communication tutorial",
+    "url": "https://github.com/NYUSH-Robotics-Club/robomaster-control/blob/main/docs/tutorials/can.md"
+   }
+  ]
  },
  {
   "title": "Purdue control template for new robot firmware projects",
@@ -73,7 +94,7 @@
   ]
  },
  {
-  "title": "HFUT 2026 campus contest robot firmware (STM32F407)",
+  "title": "Hefei University of Technology 2026 campus contest robot firmware (STM32F407)",
   "orig": "HFUT Robomaster 迷途之子 2026赛季校内赛",
   "url": "https://github.com/MirikoHi/RM_Campus",
   "cat": "embedded/robot-code",
@@ -88,18 +109,21 @@
   "cat": "vision/prediction-ballistics",
   "kind": "code",
   "desc": "One 55-line Python file with a generic linear Kalman filter (predict and update) and a plotted position-velocity-acceleration demo at 60 Hz, plus a PDF document. A learning example; it has no camera or robot code.",
-  "lang": "en"
+  "lang": "en",
+  "files": [
+   {
+    "name": "Kalman Filters Documentation.pdf",
+    "url": "https://github.com/NickelReadE/KalmanFilter/blob/main/Kalman%20Filters%20Documentation.pdf"
+   }
+  ]
  },
  {
   "title": "RoboMaster 2019 WeChat vote raw database dump",
   "orig": "RM2019投票爬虫数据库原始数据.zip",
   "url": "https://github.com/OpenRoboMaster/2019vote",
   "cat": "events/history",
-  "also": [
-   "strategy/data"
-  ],
   "kind": "dataset",
-  "desc": "Single zip holding the raw database from a crawler that recorded the RoboMaster 2019 WeChat vote. There is no README or schema, so expect to work out the tables yourself.",
+  "desc": "Single zip that its file name describes as the raw database from a crawler of the RoboMaster 2019 WeChat vote. The repo has no README, so the table layout and what was voted on are not explained.",
   "lang": "zh",
   "season": 2019
  }
