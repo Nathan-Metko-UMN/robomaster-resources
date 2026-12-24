@@ -21,17 +21,25 @@
   "season": 2027
  },
  {
-  "title": "NSE RMUL 2027 heavy robot firmware on RoboMaster Board A (STM32F427)",
+  "title": "Firmware and docking plan for an RMUL 2027 heavy robot (Board A, STM32F427)",
   "orig": "NSE战队27赛季重装",
   "url": "https://github.com/ZONTIX6/NSE_onlu_A-Heavy-Engineer",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "Port of Hunan University YueLu's basic_framework to Board A, with MPU6500 replacing BMI088/IST8310. Has notes on CAN scheduling, ESC IDs, gimbal blind-mate docking and gantry code. Not all peripherals are tested on hardware yet.",
+  "desc": "Port of YueLu's basic_framework (Hunan University) with MPU6500 as the IMU. Notes cover CAN load, ESC IDs and docking the detachable 42 mm launcher it picks up at the workbench. Docking is a design only; Board A tests are incomplete.",
   "team": "NSE",
   "lang": "zh",
   "license": "MIT",
   "season": 2027,
   "files": [
+   {
+    "name": "ESC ID and gimbal docking plan",
+    "url": "https://github.com/ZONTIX6/NSE_onlu_A-Heavy-Engineer/blob/main/RMUL2027%E9%87%8D%E8%A3%85_%E7%94%B5%E8%B0%83ID%E4%B8%8E%E4%BA%91%E5%8F%B0%E7%9B%B2%E6%8F%92%E5%AF%B9%E6%8E%A5%E6%96%B9%E6%A1%88.md"
+   },
+   {
+    "name": "CAN scheduling plan",
+    "url": "https://github.com/ZONTIX6/NSE_onlu_A-Heavy-Engineer/blob/main/RMUL2027%E9%87%8D%E8%A3%85_CAN%E5%88%86%E9%98%B6%E6%AE%B5%E8%B0%83%E5%BA%A6%E4%B8%8E%E5%9B%9B%E8%BD%AE%E5%90%8C%E6%80%BB%E7%BA%BF%E6%96%B9%E6%A1%88.md"
+   },
    {
     "name": "Original Board A framework (Gitee)",
     "url": "https://gitee.com/hnuyuelurm/basic_framework_atype"
@@ -44,33 +52,31 @@
   "url": "https://github.com/mindu101/-",
   "cat": "vision/camera-calibration",
   "kind": "tool",
-  "desc": "Python scripts for chessboard capture with live preview, intrinsics, single-run hand-eye and multi-run joint solving, plus a 3D mount view.",
-  "lang": "zh"
+  "desc": "Python scripts for chessboard capture, intrinsics, hand-eye and multi-run joint solving, plus a 3D view. Solving runs on a PC. Capture needs a Radxa board and Hikvision SDK; hand-eye recording also needs auto-aim code not included here.",
+  "lang": "zh",
+  "team": "QDU-Robomaster (Qingdao University)"
  },
  {
-  "title": "Modular 12 x 8 m 3V3 practice field: SolidWorks model and cut lists",
+  "title": "Modular 12 x 8 m RMUL 3V3 practice field: SolidWorks model and cut lists",
   "orig": "逐雁 · RoboMaster 3V3 模块化训练场",
   "url": "https://github.com/Bupt-cygnomatic/3V3-site",
   "cat": "mechanical/field-props",
   "kind": "cad",
-  "desc": "SolidWorks 2024 assemblies for a no-weld field in 3030 aluminum profile and plywood; longest profile is 995 mm. CSV files cover the parts list, profile cuts, panel sizes, hole positions and weights.",
+  "desc": "SolidWorks 2024 assemblies for a no-weld field in 3030 aluminum profile and multilayer board, from the RMUL 2027 rules V1.0.0. CSVs list parts, cuts, panels and hole positions. Not load-tested; perimeter boards are placeholders.",
   "team": "Cygnomatic (Beijing University of Posts and Telecommunications)",
   "lang": "zh",
-  "star": true
- },
- {
-  "title": "HerKules control training: two-axis gimbal exercise in Rust on the DM-MC02",
-  "orig": "lyf 的第二次求助",
-  "url": "https://github.com/HKUAstar/control-training-template",
-  "cat": "team-admin/training",
-  "also": [
-   "embedded/gimbal-shooter-control",
-   "learning/embedded-courses"
-  ],
-  "kind": "course",
-  "desc": "Embassy template for STM32H723 with CAN, DR16 and watchdog code supplied. Trainees write GM6020 CAN decoding, cascaded PID, homing, a state machine and stall/oscillation checks. Text covers tuning steps and live plots in Tuning Studio.",
-  "team": "HerKules (University of Hong Kong)",
-  "lang": "zh"
+  "star": true,
+  "season": 2027,
+  "files": [
+   {
+    "name": "Structure and assembly guide",
+    "url": "https://github.com/Bupt-cygnomatic/3V3-site/blob/main/%E6%96%87%E6%A1%A3/README.md"
+   },
+   {
+    "name": "Full parts list (CSV)",
+    "url": "https://github.com/Bupt-cygnomatic/3V3-site/blob/main/%E6%B8%85%E5%8D%95/%E5%85%A8%E5%9C%BA%E9%9B%B6%E4%BB%B6%E6%98%8E%E7%BB%86.csv"
+   }
+  ]
  },
  {
   "title": "FutureFlow wheel-legged robot firmware for two RoboMaster C boards",
@@ -81,9 +87,10 @@
    "embedded/robot-code"
   ],
   "kind": "code",
-  "desc": "STM32F407 firmware for a serial-leg balancing robot. The chassis board runs ten-state balance control (1 kHz target) on four joint and two wheel motors; the gimbal board reads SBUS and links over CAN.",
+  "desc": "STM32F407 code for a serial-leg robot: ten-state LQR with gains for six leg lengths, LESO, VMC, gas-spring compensation and self-righting. Chassis and gimbal boards link over CAN. The 2026-12-23 version has not run on a robot.",
   "team": "FutureFlow (Hohai University)",
-  "lang": "zh"
+  "lang": "zh",
+  "license": "MIT"
  },
  {
   "title": "ARPS: Unity radar station that locates robots with a single camera",
@@ -91,7 +98,8 @@
   "url": "https://github.com/HarryPotter1tech/radar-2025",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "Finds robot positions by ray collision with the field model in Unity, with no LiDAR. Runs YOLOv8 ONNX, multiple cameras and referee serial.",
-  "lang": "zh"
+  "desc": "Locates robots by collision checks against the field model in Unity, without LiDAR. Runs YOLOv8 ONNX, several cameras and referee serial. README cites an RMUC 2024 radar first prize and says to avoid the latest version (memory leak).",
+  "lang": "zh",
+  "season": 2025
  }
 ]
