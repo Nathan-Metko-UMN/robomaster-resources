@@ -1,0 +1,255 @@
+[
+ {
+  "title": "RM2026 dart system technical report: rubber-band launcher and guided darts",
+  "orig": "RM2026 西安交通大学 笃行战队 完整形态考核 技术方案",
+  "url": "https://bbs.robomaster.com/wiki/36213326",
+  "cat": "mechanical/dart",
+  "also": [
+   "embedded/dart-drone-control",
+   "vision/dart-drone-vision"
+  ],
+  "kind": "wiki",
+  "desc": "Report split over 74 wiki pages: a 23.8 kg rubber-band dart launcher plus unguided and guided darts. Covers rule analysis, other schools' designs, mechanics, STM32/OpenMV boards, vision, autopilot, guidance laws and tests.",
+  "team": "Duxing (Xi'an Jiaotong University)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "Launcher guide-light aiming (75 mm lens, HSV filter)",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699760"
+   },
+   {
+    "name": "Dart landing-spot detection",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699758"
+   },
+   {
+    "name": "Live vision parameter tuning UI",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699759"
+   },
+   {
+    "name": "Launcher software architecture",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699784"
+   },
+   {
+    "name": "Launcher software test results",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699780"
+   },
+   {
+    "name": "Test log",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1636495"
+   },
+   {
+    "name": "Problems and fixes log",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1636492"
+   }
+  ]
+ },
+ {
+  "title": "Rubber-band aging compensation model for dart launchers",
+  "orig": "2.4.2.2 皮筋衰老补偿模型",
+  "url": "https://bbs.robomaster.com/wiki/36213326/1699755",
+  "cat": "embedded/dart-drone-control",
+  "also": [
+   "mechanical/dart"
+  ],
+  "kind": "article",
+  "desc": "Derives dart exit speed before and after the rubber bands age, using band length, cross-section, stroke, draw force, slide friction and launch angle. Works through estimated example values to correct launch force.",
+  "team": "Duxing (Xi'an Jiaotong University)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Companion page: rubber-band launch model",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699757"
+   }
+  ]
+ },
+ {
+  "title": "Guided dart flight control: 6-DOF model and three-loop autopilots",
+  "orig": "2.4.4.1 制导镖动力学建模",
+  "url": "https://bbs.robomaster.com/wiki/36213326/1699749",
+  "cat": "embedded/dart-drone-control",
+  "also": [
+   "mechanical/dart"
+  ],
+  "kind": "article",
+  "desc": "Derives the 6-DOF dart dynamics. Linked pages design a three-loop roll autopilot and pseudo-angle-of-attack pitch/yaw autopilots, tune them by pole placement with CFD-based parameters, and simulate stability margins and step response.",
+  "team": "Duxing (Xi'an Jiaotong University)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Roll channel autopilot",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699747"
+   },
+   {
+    "name": "Pitch and yaw channel autopilot",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699746"
+   },
+   {
+    "name": "Controller design and simulation",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699745"
+   },
+   {
+    "name": "Guidance law overview",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699743"
+   },
+   {
+    "name": "Adaptive sliding-mode guidance",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699742"
+   }
+  ]
+ },
+ {
+  "title": "OpenMV guide-light detection for guided darts with targets under 5 pixels",
+  "orig": "2.4.3.2 视觉识别优化",
+  "url": "https://bbs.robomaster.com/wiki/36213326/1699750",
+  "cat": "vision/dart-drone-vision",
+  "kind": "article",
+  "desc": "Optimizes guide-light detection on a slow OpenMV camera, where the light is under 5 px at about 15 m. Uses a sliding-window median filter to protect frame rate. Handheld tests on a linked page: 91% average recognition with an OV5640.",
+  "team": "Duxing (Xi'an Jiaotong University)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Problem analysis",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699751"
+   },
+   {
+    "name": "Dart software test results",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699785"
+   }
+  ]
+ },
+ {
+  "title": "Guided dart control board: STM32F103 flight controller plus STM32H750 OpenMV",
+  "orig": "2.2.1.2 镖体硬件详细设计",
+  "url": "https://bbs.robomaster.com/wiki/36213326/1699796",
+  "cat": "electrical/main-boards",
+  "also": [
+   "mechanical/dart"
+  ],
+  "kind": "article",
+  "desc": "Design notes for a guided-dart control board with an STM32F103C8T6, an STM32H750 running OpenMV firmware, a BMI088 IMU, TF card slot and camera connector. Parts cost under 40 RMB without the TF card. Part selection is on a linked page.",
+  "team": "Duxing (Xi'an Jiaotong University)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Key component selection",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699791"
+   },
+   {
+    "name": "Modular hardware overview",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699790"
+   },
+   {
+    "name": "Hardware version history",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699731"
+   }
+  ]
+ },
+ {
+  "title": "Guided dart airframes: flying-wing glider, X-tail and ducted-fan designs",
+  "orig": "2.1.2.2.1 无动力制导飞镖",
+  "url": "https://bbs.robomaster.com/wiki/36213326/1699901",
+  "cat": "mechanical/dart",
+  "kind": "article",
+  "desc": "Airframe design of unpowered guided darts, including a 221 g flying-wing glider with a 178 mm span. A linked page covers a 298 g ducted-fan X-tail dart whose prototype measured 28 g of thrust against a 50 g target.",
+  "team": "Duxing (Xi'an Jiaotong University)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Guided dart design requirements",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699843"
+   },
+   {
+    "name": "Powered (ducted-fan) guided dart",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699889"
+   },
+   {
+    "name": "Unguided dart design",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699870"
+   }
+  ]
+ },
+ {
+  "title": "Rubber-band dart launcher mechanical design, RM2026",
+  "orig": "2.1.1 飞镖发射架机械设计",
+  "url": "https://bbs.robomaster.com/wiki/36213326/1699806",
+  "cat": "mechanical/dart",
+  "kind": "article",
+  "desc": "Explains why the team kept rubber bands over a compound bow, then details the 2026 launcher. Changes include 40x20 aluminum tube in place of 40x40, printed inserts at compressed spots, and more magnetic feet to stop the base shifting.",
+  "team": "Duxing (Xi'an Jiaotong University)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Mechanical version history",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699733"
+   },
+   {
+    "name": "Core parameters",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1636502"
+   }
+  ]
+ },
+ {
+  "title": "Comparison of dart launch mechanisms used by RoboMaster teams",
+  "orig": "1.2.1.1 发射机构",
+  "url": "https://bbs.robomaster.com/wiki/36213326/1699978",
+  "cat": "mechanical/dart",
+  "kind": "article",
+  "desc": "Splits dart launchers into two classes, judged on exit speed consistency. Friction wheels are simple but wear and drift with temperature and humidity. Linked pages compare loaders, bases, aiming axes and guided darts by school.",
+  "team": "Duxing (Xi'an Jiaotong University)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Loading mechanisms compared",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699966"
+   },
+   {
+    "name": "Launcher bases and recoil",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699946"
+   },
+   {
+    "name": "Pitch, yaw and roll adjustment",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699944"
+   },
+   {
+    "name": "Guided dart designs compared",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699934"
+   },
+   {
+    "name": "Dart electronics and vision options",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699914"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 dart rule changes and moving-target analysis",
+  "orig": "1.1.1.2 规则解读",
+  "url": "https://bbs.robomaster.com/wiki/36213326/1669307",
+  "cat": "rules/rule-analysis",
+  "also": [
+   "mechanical/dart"
+  ],
+  "kind": "article",
+  "desc": "Reviews 2026 dart rule changes: a new terminal moving target, lower damage and a 30 s gate opening. Compares the target's 1.2 to 1.8 s slowdown with a theoretical 1.5 to 2.2 s flight time to show what guidance must handle.",
+  "team": "Duxing (Xi'an Jiaotong University)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "season": 2026
+ }
+]
