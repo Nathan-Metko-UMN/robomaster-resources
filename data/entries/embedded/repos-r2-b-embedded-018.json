@@ -1,0 +1,135 @@
+[
+ {
+  "title": "NYU Spectre firmware: one STM32H7 binary for hero, standard and sentry",
+  "url": "https://github.com/Wafleem/nyu-ultraviolet-controls-spectre-mirror-runtimeconfigs",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS firmware for a custom STM32H743 board. Reads the robot ID from the referee system, then reloads motors, PID gains, shooter, HUD and supercap limits without reflashing. Includes Jetson link code and porting notes.",
+  "team": "Team Ultraviolet (New York University)",
+  "season": 2026,
+  "lang": "en",
+  "license": "MIT",
+  "star": true,
+  "files": [
+   {
+    "name": "Robot config folder",
+    "url": "https://github.com/Wafleem/nyu-ultraviolet-controls-spectre-mirror-runtimeconfigs/tree/main/config"
+   },
+   {
+    "name": "Docs folder",
+    "url": "https://github.com/Wafleem/nyu-ultraviolet-controls-spectre-mirror-runtimeconfigs/tree/main/docs"
+   },
+   {
+    "name": "Referee parsing and HUD code",
+    "url": "https://github.com/Wafleem/nyu-ultraviolet-controls-spectre-mirror-runtimeconfigs/blob/main/modules/referee/ref_structs.c"
+   }
+  ]
+ },
+ {
+  "title": "UIC RoboMaster embedded codebase (zzy copy, 2026)",
+  "orig": "UICRM-Embedded-zzy",
+  "url": "https://github.com/UIC-RoboMaster/UICRM-Embedded-zzy",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Separate copy of the team's CMake firmware project, with board support, example programs and robot programs. English README covers the ARM toolchain, CLion, OpenOCD, clang-format checks and Doxygen.",
+  "team": "UIC RoboMaster (BNU-HKBU United International College)",
+  "season": 2026,
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Examples folder",
+    "url": "https://github.com/UIC-RoboMaster/UICRM-Embedded-zzy/tree/main/examples"
+   },
+   {
+    "name": "Robot programs folder",
+    "url": "https://github.com/UIC-RoboMaster/UICRM-Embedded-zzy/tree/main/programs"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster Type C board examples and tutorial PDF (University of Macau copy)",
+  "orig": "RoboMaster开发板C型嵌入式软件教程文档",
+  "url": "https://github.com/UmacRobomaster/Development_board_C",
+  "cat": "embedded/tutorials",
+  "kind": "code",
+  "desc": "Numbered Keil and STM32CubeMX projects for the Type C board, from LED blink to CAN motors, BMI088 IMU, FreeRTOS, chassis, attitude and gimbal tasks, ending in a full robot. The Chinese tutorial PDF is in the repo.",
+  "team": "University of Macau",
+  "lang": "zh"
+ },
+ {
+  "title": "rm_pid_tuner: LLM-based PID tuning for ROS robots",
+  "url": "https://github.com/Whathelp233/rm_pid_tuner",
+  "cat": "tools/debugging",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "tool",
+  "desc": "ROS Noetic package that sends gimbal or chassis response data to an LLM (MiniMax M2.5 or others) for PID suggestions, with a rule-based fallback and change limits. Works with rm_controllers; has web and rqt views.",
+  "season": 2026,
+  "lang": "both",
+  "access": "LLM tuning needs your own API key"
+ },
+ {
+  "title": "ZT_RM2022: STM32 code for sentry, engineer, hero and infantry",
+  "url": "https://github.com/Yzhifan/ZT_RM2022",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Separate C projects for four 2022 robots; the engineer project is labeled RTOS. The infantry project uses STM32CubeMX and Keil MDK. The README is an unfilled template, so expect to read the source.",
+  "season": 2022,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Infantry project",
+    "url": "https://github.com/Yzhifan/ZT_RM2022/tree/master/Infantry_Robot"
+   }
+  ]
+ },
+ {
+  "title": "SJTU 2017 drone ROS package with vision and state machine",
+  "orig": "tpp-uav",
+  "url": "https://github.com/ZbyLGsc/tpp-uav",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "vision/dart-drone-vision"
+  ],
+  "kind": "code",
+  "desc": "Small C++ ROS package from a 2017 UAV group, with separate camera, vision, state machine and UAV control source files. The README has no build or usage notes.",
+  "team": "Shanghai Jiao Tong University",
+  "season": 2017,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Source folder",
+    "url": "https://github.com/ZbyLGsc/tpp-uav/tree/master/src"
+   }
+  ]
+ },
+ {
+  "title": "PID gimbal lab: aim and fire at numbered markers with a DJI RoboMaster",
+  "url": "https://github.com/YABYABuwu/Gimballs_Lab",
+  "cat": "s1-ep/teaching",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Python 3.8 scripts that use PID to aim the gimbal and fire at markers 1, 2, 3 in order. Includes a lab sheet PDF, a Word report, listed gains, and time-response data with a plot. README is in Thai.",
+  "season": 2026,
+  "lang": "other"
+ },
+ {
+  "title": "Q-learning GridWorld lab for DJI RoboMaster (simulation only)",
+  "url": "https://github.com/YABYABuwu/QLearning_Lab",
+  "cat": "s1-ep/teaching",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "Jupyter notebook, Python agent and worksheet PDF. Compares decaying and fixed low epsilon over 60 training episodes; evaluation success was 100% and 95%. No real-robot results are included. README is in Thai.",
+  "season": 2026,
+  "lang": "other"
+ }
+]
