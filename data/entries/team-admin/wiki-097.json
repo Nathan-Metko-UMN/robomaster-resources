@@ -1,0 +1,351 @@
+[
+ {
+  "title": "RM2024 drone technical report: coaxial six-rotor design and the quadcopter that competed",
+  "orig": "技术报告-浙江大学 Hello World战队-RM2024空中机器人开源",
+  "url": "https://bbs.robomaster.com/wiki/162719",
+  "cat": "mechanical/drone",
+  "also": [
+   "embedded/dart-drone-control"
+  ],
+  "kind": "wiki",
+  "desc": "55-page report on frame, ammo feed, 3-axis gimbal, prop guards, control and auto-aim. Covers a 15.60 kg coaxial Y6 that never competed and the 15.82 kg X-quad that replaced it, with specs, test logs and causes of failure.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "star": true,
+  "files": [
+   {
+    "name": "Overall specifications",
+    "url": "https://bbs.robomaster.com/wiki/162719/23015"
+   },
+   {
+    "name": "Arm and motor mount design (octagonal carbon tube)",
+    "url": "https://bbs.robomaster.com/wiki/162719/23032"
+   },
+   {
+    "name": "Magazine design and problems",
+    "url": "https://bbs.robomaster.com/wiki/162719/23035"
+   },
+   {
+    "name": "Prop guard design",
+    "url": "https://bbs.robomaster.com/wiki/162719/23256"
+   },
+   {
+    "name": "Hardware and A3 Pro/Guidance fault",
+    "url": "https://bbs.robomaster.com/wiki/162719/22868"
+   },
+   {
+    "name": "Gimbal firmware structure",
+    "url": "https://bbs.robomaster.com/wiki/162719/22876"
+   },
+   {
+    "name": "Auto-aim libraries and interfaces",
+    "url": "https://bbs.robomaster.com/wiki/162719/22881"
+   },
+   {
+    "name": "Match performance review",
+    "url": "https://bbs.robomaster.com/wiki/162719/22691"
+   }
+  ]
+ },
+ {
+  "title": "Coaxial twin-rotor propulsion choice for a RoboMaster drone",
+  "orig": "2.1.1.1 动力配置",
+  "url": "https://bbs.robomaster.com/wiki/162719/23028",
+  "cat": "mechanical/drone",
+  "kind": "article",
+  "desc": "Explains why the team tried a coaxial six-rotor frame: larger props in a smaller envelope and half the arms, at some cost in lift. Cites a CFD study that puts the best rotor spacing at 0.46 of rotor radius.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0"
+ },
+ {
+  "title": "Three-axis drone gimbal with belt-driven DM4310 yaw joint",
+  "orig": "2.1.3.1 Yaw轴",
+  "url": "https://bbs.robomaster.com/wiki/162719/23038",
+  "cat": "mechanical/gimbal",
+  "also": [
+   "mechanical/drone"
+  ],
+  "kind": "article",
+  "desc": "Swaps the usual GM6020 yaw motor for a DM4310 on a timing belt, giving about 3 N·m while keeping the ammo path clear. Reports hard assembly and damping that varies with angle. Linked pages cover the roll and pitch axes.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "files": [
+   {
+    "name": "Roll axis with gooseneck ammo path",
+    "url": "https://bbs.robomaster.com/wiki/162719/23039"
+   },
+   {
+    "name": "Pitch axis with side feed",
+    "url": "https://bbs.robomaster.com/wiki/162719/23040"
+   },
+   {
+    "name": "Joint ranges and cable limits",
+    "url": "https://bbs.robomaster.com/wiki/162719/23018"
+   }
+  ]
+ },
+ {
+  "title": "17 mm drone shooter with machined barrel and V-bearing projectile stop",
+  "orig": "2.1.3.4 发射机构",
+  "url": "https://bbs.robomaster.com/wiki/162719/23255",
+  "cat": "mechanical/shooter",
+  "also": [
+   "mechanical/drone"
+  ],
+  "kind": "article",
+  "desc": "Two 60 mm friction wheels on M3508 motors at 73.25 mm spacing. To tighten shot spread, the resin-printed barrel became a machined aluminum one, V-groove bearings replaced the spring stop, and foam pads now guide the ball.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0"
+ },
+ {
+  "title": "Gimbal PID tuning with MATLAB System Identification and Simulink",
+  "orig": "2.3.1 上位机",
+  "url": "https://bbs.robomaster.com/wiki/162719/22870",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Fits a transfer function to the loaded yaw and pitch motors (91.61% fit after 20 iterations), then tunes single- and multi-loop PID in Simulink with gravity compensation feedforward and added noise.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0"
+ },
+ {
+  "title": "Drone development lessons: flight testing, friction wheel balancing and fault log",
+  "orig": "5.3 经验总结",
+  "url": "https://bbs.robomaster.com/wiki/162719/22689",
+  "cat": "mechanical/drone",
+  "also": [
+   "team-admin/knowledge"
+  ],
+  "kind": "article",
+  "desc": "Advises early flight tests at 17-18 kg, developing the gimbal on an old airframe, and balancing friction wheels with foil tape. The linked fault log covers uncontrolled spin from motor mounts tilted 1-2 degrees, and IMU drift.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "files": [
+   {
+    "name": "Problem and fix log",
+    "url": "https://bbs.robomaster.com/wiki/162719/22888"
+   },
+   {
+    "name": "Flight and shooting test records",
+    "url": "https://bbs.robomaster.com/wiki/162719/22886"
+   },
+   {
+    "name": "Planned versus actual performance",
+    "url": "https://bbs.robomaster.com/wiki/162719/22690"
+   }
+  ]
+ },
+ {
+  "title": "RMUC 2026 dual-arm engineer robot technical report",
+  "orig": "RMUC2026 FYT战队完整形态考核 技术方案",
+  "url": "https://bbs.robomaster.com/wiki/36259839",
+  "cat": "mechanical/engineer",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "wiki",
+  "desc": "30-page report on a 33 kg engineer with two 6-axis arms, a four-wheel swerve chassis and a dual-arm custom controller. Covers mechanics, wiring, STM32H723 firmware, 6D pose vision, tests and version history.",
+  "team": "FYT (Central South University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "star": true,
+  "files": [
+   {
+    "name": "Function requirements",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1637755"
+   },
+   {
+    "name": "Core specifications and motor list",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1637754"
+   },
+   {
+    "name": "Overall concept and route choice",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1672388"
+   },
+   {
+    "name": "Software architecture",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1694619"
+   },
+   {
+    "name": "Program flow and communication",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1694630"
+   },
+   {
+    "name": "Version history",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1637745"
+   }
+  ]
+ },
+ {
+  "title": "Engineer robot rule changes from RM2023 to RM2026",
+  "orig": "1.1 背景&目标",
+  "url": "https://bbs.robomaster.com/wiki/36259839/1637759",
+  "cat": "rules/rule-analysis",
+  "also": [
+   "strategy/robot-roles"
+  ],
+  "kind": "article",
+  "desc": "Traces how ore exchange difficulty levels and time limits changed each season and pushed teams toward 6-axis arms, then analyzes the 2026 energy unit and tech core mechanism and what it asks of an engineer robot.",
+  "team": "FYT (Central South University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0"
+ },
+ {
+  "title": "Survey of RM2025 engineer robot designs from top teams",
+  "orig": "1.2 其他学校机器人分析综述",
+  "url": "https://bbs.robomaster.com/wiki/36259839/1637758",
+  "cat": "mechanical/engineer",
+  "kind": "article",
+  "desc": "Compares designs using match video and open-source files. Focus: the 7-axis arm on a two-stage gimbal used by SJTU, NEU (Shenyang), SCUT, HKUST and NJUST, which lets the chassis spin while carrying ore. HKUST did level 4 in 6.8 s.",
+  "team": "FYT (Central South University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0"
+ },
+ {
+  "title": "Dual-arm engineer mechanical design walkthrough, from swerve modules up",
+  "orig": "2.1.2 结构设计",
+  "url": "https://bbs.robomaster.com/wiki/36259839/1672391",
+  "cat": "mechanical/engineer",
+  "also": [
+   "mechanical/chassis"
+  ],
+  "kind": "article",
+  "desc": "Long module-by-module design record in build order, meant as a route for designing an engineer from zero. Opens with swerve wheels: compares four schools' drive and suspension layouts and weighs polyurethane against rubber tires.",
+  "team": "FYT (Central South University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0"
+ },
+ {
+  "title": "Engineer robot wiring and chassis power distribution board",
+  "orig": "2.2.2 硬件详细设计",
+  "url": "https://bbs.robomaster.com/wiki/36259839/1680069",
+  "cat": "electrical/power",
+  "also": [
+   "electrical/wiring"
+  ],
+  "kind": "article",
+  "desc": "Custom board joins power and CAN for four GM6020 and four M3508 motors and ties two battery grounds together. Notes a layout flaw where XT30 leads block the CAN plugs. A linked page has robot and controller wiring diagrams.",
+  "team": "FYT (Central South University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Robot and custom controller wiring diagrams",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1678790"
+   }
+  ]
+ },
+ {
+  "title": "Engineer firmware functions: swerve chassis, 120 W power limit and dual-arm control",
+  "orig": "2.3.4 重点功能",
+  "url": "https://bbs.robomaster.com/wiki/36259839/1694648",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "article",
+  "desc": "Long write-up on driving a swerve chassis (M3508 drive, GM6020 steering) over bumpy terrain within 120 W at close to 35 kg, plus arm control, two-arm coordination logic and the custom controller.",
+  "team": "FYT (Central South University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Development environment (Keil MDK 6, CubeMX)",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1694586"
+   }
+  ]
+ },
+ {
+  "title": "FoundationPose 6D pose estimation on a CPU-only NUC for energy unit pickup",
+  "orig": "2.4.3 优化方案",
+  "url": "https://bbs.robomaster.com/wiki/36259839/1695105",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Ports NVIDIA's FoundationPose to CPU with OpenVINO and a rewritten renderer, going from 1 fps to about 20 fps on a NUC. Needs only a CAD model and RealSense D415 depth data, no training set. Linked pages cover theory and limits.",
+  "team": "FYT (Central South University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Requirements and setup",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1678955"
+   },
+   {
+    "name": "Algorithm analysis",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1695063"
+   },
+   {
+    "name": "Strengths and limits",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1695217"
+   }
+  ]
+ },
+ {
+  "title": "Engineer robot test records and problem log, RMUC 2026",
+  "orig": "3.1 测试记录",
+  "url": "https://bbs.robomaster.com/wiki/36259839/1637747",
+  "cat": "mechanical/engineer",
+  "also": [
+   "team-admin/project-management"
+  ],
+  "kind": "article",
+  "desc": "Timed runs for collecting five energy units, cut from 61-65 s to about 45 s with one-key pickup, plus assembly tests. The linked log covers loose bolts on printed parts, steering stalls on bumps and gripper coupling failures.",
+  "team": "FYT (Central South University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Problem and fix log",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1637744"
+   }
+  ]
+ },
+ {
+  "title": "Survey of RoboMaster drone designs: NEU 2019 and 2020, TYUST 2023",
+  "orig": "1.2 其它学校机器人分析综述",
+  "url": "https://bbs.robomaster.com/wiki/162719/22705",
+  "cat": "mechanical/drone",
+  "kind": "article",
+  "desc": "Compares three drones: NEU (Shenyang) 2019 quad and 2020 hexacopter, and TYUST 2023 quad. Lists motors, batteries, gimbal and shooter parts, and discusses yaw load from rotating magazines, weight saving and one-piece prop guards.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "files": [
+   {
+    "name": "Northeastern University (Shenyang) 2019 drone",
+    "url": "https://bbs.robomaster.com/wiki/162719/23006"
+   },
+   {
+    "name": "Northeastern University (Shenyang) 2020 drone",
+    "url": "https://bbs.robomaster.com/wiki/162719/23011"
+   },
+   {
+    "name": "Taiyuan University of Science and Technology 2023 drone",
+    "url": "https://bbs.robomaster.com/wiki/162719/23012"
+   }
+  ]
+ }
+]
