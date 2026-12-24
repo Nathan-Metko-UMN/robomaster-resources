@@ -1,0 +1,151 @@
+[
+ {
+  "title": "PURE Gen3 leg stability and balancing firmware on RoboMaster Board C",
+  "orig": "PURE Gen3 Stability and Test",
+  "url": "https://github.com/Human-Dynamics-and-Controls-Lab/PURE-Gen3-Stability-and-Test",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "University lab code, not a competition robot. ChibiOS C/C++ for Board C: four linkage legs on 8 M2006 motors with stall homing, inverse kinematics and SPI host link, plus a single-axis GM6020 balancing rig. Built on Meta-Embedded.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Upstream Meta-Embedded repo",
+    "url": "https://github.com/tyh4n/Meta-Embedded"
+   }
+  ]
+ },
+ {
+  "title": "SuperPower RM2027 campus contest, embedded stage 1: IMU and GM6020 linkage",
+  "orig": "同济大学 SuperPower 战队 27 赛季校内赛 · 嵌入式方向第一阶段",
+  "url": "https://github.com/IMhuantian/sp-27-embedded-stage1",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "One entrant's Board C (STM32F407) FreeRTOS project. Reads the IMU at 1 kHz with a Mahony filter, takes DT7 remote input, and makes two GM6020 motors follow board yaw at set ratios. README covers the task table, math and safety steps.",
+  "team": "SuperPower (Tongji University)",
+  "lang": "zh",
+  "season": 2027
+ },
+ {
+  "title": "RM2021 trainee final project template for STM32 Blue Pill",
+  "orig": "RM2021-Final-Proj-Template",
+  "url": "https://github.com/Ikemura-kei/RM2021-Final-Proj-Template",
+  "cat": "embedded/tutorials",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "template",
+  "desc": "Starter firmware project in C for the STM32F103 Blue Pill board, with a short tutorial slide deck and reference folders for FreeRTOS, the HAL library, motors and the remote control. No README.",
+  "lang": "en",
+  "season": 2021,
+  "files": [
+   {
+    "name": "Firmware project folder",
+    "url": "https://github.com/Ikemura-kei/RM2021-Final-Proj-Template/tree/master/RM-2020-BluePill-5.6.1"
+   },
+   {
+    "name": "Datasheets and references",
+    "url": "https://github.com/Ikemura-kei/RM2021-Final-Proj-Template/tree/master/datasheet_and_reference"
+   },
+   {
+    "name": "Tutorial slides (PPTX)",
+    "url": "https://github.com/Ikemura-kei/RM2021-Final-Proj-Template/blob/master/datasheet_and_reference/Tutorial_breif.pptx"
+   }
+  ]
+ },
+ {
+  "title": "HNU Embedded Framework: RT-Thread firmware for Board C (personal copy)",
+  "orig": "HNU_Embedded_Framework",
+  "url": "https://github.com/ImCompass/HNU_Embedded_Framework",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "RT-Thread 4.1.1 board support and robot code for Board C (STM32F407), with Keil MDK5, IAR and GCC builds. README covers wiring, flashing and menuconfig setup. Credits Hunan University's basic_framework as its main reference.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Robot code folder (src)",
+    "url": "https://github.com/ImCompass/HNU_Embedded_Framework/tree/111/src"
+   },
+   {
+    "name": "Board C user manual (PDF)",
+    "url": "https://rm-static.djicdn.com/tem/35228/RoboMaster%20%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf"
+   },
+   {
+    "name": "basic_framework (Hunan University)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   }
+  ]
+ },
+ {
+  "title": "RM2023 hero gimbal firmware with lead-screw pitch and four friction wheels",
+  "orig": "RM2023赛季丝杆英雄云台工程框架",
+  "url": "https://github.com/JerryGong0911/HAL_Hero_Gimbal_Cpp",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "STM32 HAL and FreeRTOS gimbal code for the Type A board. Pitch is an M3508 on a lead screw, yaw a GM6020 with 1:2 reduction, shooter four M3508 friction wheels plus an M2006 preload wheel. Uses an HI226 IMU; DT7 or keyboard control.",
+  "lang": "zh",
+  "season": 2023
+ },
+ {
+  "title": "Bare-metal M3508 and C620 motor test for Board C",
+  "orig": "RoboMaster 电机测试（C 板）",
+  "url": "https://github.com/Jesse-Derry/CJZ_motor_test_",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Trainee project that ports the HNU framework's DJI motor driver from RT-Thread to plain STM32 HAL. Runs one M3508 over CAN with speed PI, multi-turn position moves, and stop-on-fault for lost feedback or overspeed. UART commands not done.",
+  "lang": "zh"
+ },
+ {
+  "title": "DJI official RM2016 infantry robot firmware V1.6.4 (mirror)",
+  "orig": "大疆官方步兵车程序",
+  "url": "https://github.com/JianXingChen/RM2016",
+  "cat": "embedded/robot-code",
+  "also": [
+   "events/history"
+  ],
+  "kind": "code",
+  "desc": "Personal re-upload of the C source the uploader labels as DJI's official 2016 infantry program. Also holds the main board calibration software V2.1.0 and its V1.0 manual. Mainly of historical interest.",
+  "lang": "zh",
+  "season": 2016,
+  "files": [
+   {
+    "name": "Infantry source V1.6.4",
+    "url": "https://github.com/JianXingChen/RM2016/tree/master/RM2016_INFANTRY_OPEN_SOURCEV.1.6.4"
+   },
+   {
+    "name": "Board calibration software V2.1.0 (RAR)",
+    "url": "https://github.com/JianXingChen/RM2016/blob/master/%E6%88%98%E8%BD%A6%E4%B8%BB%E6%8E%A7%E6%9D%BF%E6%A0%A1%E5%87%86%E8%BD%AF%E4%BB%B6V2.1.0.rar"
+   },
+   {
+    "name": "Calibration manual V1.0 (DOC)",
+    "url": "https://github.com/JianXingChen/RM2016/blob/master/%E6%AD%A5%E5%85%B5%E8%BD%A6%E6%A0%A1%E5%87%86%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6V1.0.doc"
+   }
+  ]
+ },
+ {
+  "title": "ESP32 robot controller driving C620 ESCs over CAN (Robocon 2025)",
+  "orig": "Robocon Natsu 2025 — ESP32 Robot Controller",
+  "url": "https://github.com/KUAS-Robotics-Team/kansai-natsu-2025",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Robocon robot, not RoboMaster, but shows C620-style ESCs run from an ESP32 with Arduino and PlatformIO through an MCP2515 CAN chip. Has per-wheel speed PID, PS4 input, odometry, and an Arduino Nano PWM bridge for a REV Spark MAX.",
+  "team": "KUAS Robotics Team",
+  "lang": "en",
+  "license": "MIT",
+  "season": 2025
+ }
+]
