@@ -1,0 +1,489 @@
+[
+ {
+  "title": "Taproot: C++ control framework for RoboMaster robots",
+  "url": "https://gitlab.com/aruw/controls/taproot",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C++20 library on modm for Type A and Type C boards. Drivers for CAN motors, DR16 and the referee UART, a command scheduler, power limiting, jam detection and unit tests that need no hardware. Used by several North American teams.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "GPL-3.0-or-later",
+  "star": true,
+  "files": [
+   {
+    "name": "API documentation",
+    "url": "https://aruw.gitlab.io/controls/taproot/"
+   },
+   {
+    "name": "Wiki",
+    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/home"
+   },
+   {
+    "name": "Blank template project",
+    "url": "https://gitlab.com/aruw/controls/taproot-template-project"
+   },
+   {
+    "name": "GitHub mirror",
+    "url": "https://github.com/uw-advanced-robotics/taproot"
+   }
+  ]
+ },
+ {
+  "title": "aruw-edu: hands-on Taproot tutorials for new robot programmers",
+  "url": "https://gitlab.com/aruw/controls/aruw-edu",
+  "cat": "embedded/tutorials",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "Fill-in-the-code lessons on the Taproot framework: tank drive chassis, agitator control with a PID you write, and adding a new robot type. README calls lessons 1, 2 and 4 done but in beta. A Docker setup works without hardware.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "GPL-3.0-or-later",
+  "files": [
+   {
+    "name": "Tutorial site",
+    "url": "https://aruw.gitlab.io/controls/aruw-edu/"
+   },
+   {
+    "name": "Tank drive tutorial",
+    "url": "https://aruw.gitlab.io/controls/aruw-edu/tutorials/1_tank_drive.html"
+   },
+   {
+    "name": "Agitator control tutorial",
+    "url": "https://aruw.gitlab.io/controls/aruw-edu/tutorials/2_agitator_control.html"
+   },
+   {
+    "name": "New robot type tutorial",
+    "url": "https://aruw.gitlab.io/controls/aruw-edu/tutorials/4_new_robot_type.html"
+   }
+  ]
+ },
+ {
+  "title": "Project Otto: ARUW auto-aim and auto-navigation system",
+  "url": "https://gitlab.com/aruw/vision/project-otto",
+  "cat": "vision/auto-aim",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Vision stack in Python and C++ with separate config files for hero, sentry and two standard robots, plus tests and deployment scripts. Dependencies use uv. Setup guides and architecture notes live in the team's Notion, not in the repo.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "GPL-3.0-or-later",
+  "files": [
+   {
+    "name": "Detector training code",
+    "url": "https://gitlab.com/aruw/vision/detector/aruw-lightning-models"
+   }
+  ]
+ },
+ {
+  "title": "ARUW armor detector training code and image labels",
+  "url": "https://gitlab.com/aruw/vision/detector/aruw-lightning-models",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "PyTorch Lightning training code for the team's target detector, with TensorBoard logging and a small local test set. Labels sit in a linked repo with plate and rune image folders, and a Python module reads their custom label format.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Image label database",
+    "url": "https://gitlab.com/aruw/vision/detector/cv-labels-master"
+   },
+   {
+    "name": "Label file reader (label-api)",
+    "url": "https://gitlab.com/aruw/vision/detector/label-api"
+   },
+   {
+    "name": "Local test data",
+    "url": "https://gitlab.com/aruw/vision/detector-local-test-data/-/archive/main/detector-local-test-data-main.zip"
+   }
+  ]
+ },
+ {
+  "title": "Project Mahjong: synthetic armor plate image generator",
+  "url": "https://gitlab.com/aruw/vision/project-mahjong",
+  "cat": "vision/datasets",
+  "kind": "code",
+  "desc": "Early-stage Python tool for synthetic training images. Bakes plate keypoints from geometry, renders previews and fetches background photos. Stated detector targets are 960x540 input, under 5 ms inference and 8 m range.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "season": 2027
+ },
+ {
+  "title": "ARUW turret controller firmware for IMU fusion",
+  "url": "https://gitlab.com/aruw/controls/aruw-turret-mcb",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "code",
+  "desc": "Taproot firmware for a second board on the turret. It reads the IMU, runs fusion and sends the result to the chassis controller over CAN. It also switches the laser and hopper cover, which are not on the chassis CAN bus.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "GPL-3.0-or-later"
+ },
+ {
+  "title": "ARUW CAN sensor board firmware in Rust",
+  "url": "https://gitlab.com/aruw/public-firmware/can-encoder-firmware",
+  "cat": "electrical/sensors",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Embassy-based firmware for small CAN boards: an A1333 magnetic encoder at 600 Hz with DIP-switch IDs, a voltage and current sensor at 500 Hz, and an analog input board at 5 Hz. READMEs give CAN IDs and frame layout. No PCB files seen.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "GPL-3.0-or-later (encoder and voltage/current repos)",
+  "files": [
+   {
+    "name": "Voltage and current sensor",
+    "url": "https://gitlab.com/aruw/public-firmware/aruw-current-voltage-sensor"
+   },
+   {
+    "name": "Analog to CAN board",
+    "url": "https://gitlab.com/aruw/public-firmware/aruw-analog-can-board"
+   }
+  ]
+ },
+ {
+  "title": "ARUW sentry pathfinding library in Rust with Python bindings",
+  "url": "https://gitlab.com/aruw/vision/pathfinding",
+  "cat": "autonomy/planning-control",
+  "kind": "code",
+  "desc": "Grid A* planner for the sentry, written in Rust and called from Python. The recommended second version keeps static obstacles separate and takes both the old and new occupied squares. Includes a timing notebook.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "Magician team public GitLab: training, vision and firmware repos",
+  "url": "https://gitlab.magician.team/explore/projects",
+  "cat": "community/wikis",
+  "also": [
+   "teams/china-east"
+  ],
+  "kind": "website",
+  "desc": "The team's own GitLab lists over 50 projects to guests: training courses, C board frameworks, auto-aim, calibration tools, balance and dart firmware. Some repos are member homework or have template READMEs.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "zh"
+ },
+ {
+  "title": "Magician embedded training handbook in 13 PDFs",
+  "orig": "Tutorial 文档说明",
+  "url": "https://gitlab.magician.team/teaching-project/tutorial",
+  "cat": "embedded/tutorials",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "Second-stage course for control recruits: Keil setup, advanced C, code structure, hardware, a first task, remote controller, motors, CubeMonitor, PID, mecanum kinematics and Git. Readers need basic C. Source folders are included.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "zh",
+  "star": true
+ },
+ {
+  "title": "Magician computer vision basics course with slides and simulator",
+  "orig": "Magician 战队 视觉基础培训",
+  "url": "https://gitlab.magician.team/teaching-project/cv100",
+  "cat": "vision/tutorials",
+  "also": [
+   "learning/vision-courses"
+  ],
+  "kind": "course",
+  "desc": "Two-week intro course: PDF slides on intensity transforms, filtering, color spaces, morphology, segmentation, coordinates and PnP. Comes with notebooks, a conda environment and Python playground scripts with a 3D scene file.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "zh"
+ },
+ {
+  "title": "Magician deep learning basics course with notebooks",
+  "orig": "Magician 战队 深度学习基础培训",
+  "url": "https://gitlab.magician.team/teaching-project/deepl",
+  "cat": "learning/vision-courses",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "course",
+  "desc": "Three lessons with PowerPoint slides and Jupyter notebooks. Lesson one covers gradient descent, MLPs, overfitting, classification and image recognition. The later two add data loaders and training scripts. Setup scripts for GPU and CPU.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "zh"
+ },
+ {
+  "title": "RM2022CBF: FreeRTOS starter framework for the RoboMaster C board",
+  "url": "https://gitlab.magician.team/teaching-project/rm2022cbf_empty_code",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Keil and CubeMX project with ready components for the C board: FreeRTOS thread wrapper, LED, PWM, PID, DJI CAN motors, USB serial, BMI088 IMU attitude, laser and battery monitoring. English README. An F103 board version is linked.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "2026 demo version",
+    "url": "https://gitlab.magician.team/teaching-project/2026rmcbf_demo"
+   },
+   {
+    "name": "STM32F103C8T6 version (RM2023MBF)",
+    "url": "https://gitlab.magician.team/teaching-project/rm2023mbf"
+   }
+  ]
+ },
+ {
+  "title": "RM2027 swerve chassis firmware on the C board",
+  "orig": "RM2027CB-Swerve",
+  "url": "https://gitlab.magician.team/ZihanZhong/rm2027cb-swerve",
+  "cat": "embedded/chassis-control",
+  "kind": "code",
+  "desc": "Training project for a four-module swerve chassis with M3508 drive and GM6020 steering. Docs cover kinematics, the 90-degree flip rule, starting PID gains, wheel layout and a lab checklist. Built and simulated, not yet proven on a robot.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Swerve tuning notes",
+    "url": "https://gitlab.magician.team/ZihanZhong/rm2027cb-swerve/-/blob/develop/docs/remote-chassis.md"
+   },
+   {
+    "name": "Lab checklist",
+    "url": "https://gitlab.magician.team/ZihanZhong/rm2027cb-swerve/-/blob/develop/docs/lab-checklist.md"
+   }
+  ]
+ },
+ {
+  "title": "Akari-ROS: ROS code for a wheel-legged balancing infantry",
+  "url": "https://gitlab.magician.team/zhengzy/akari-ros",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "ROS packages for motion control, control board communication, Unitree motors and Livox LiDAR point cloud correction. Knee motor serial must run at 4.8 Mbaud. README is only a few lines. The team's 2023 balance firmware is linked.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "2023 balance chassis firmware",
+    "url": "https://gitlab.magician.team/yangzm/2023_balance"
+   },
+   {
+    "name": "2023 balance gimbal firmware",
+    "url": "https://gitlab.magician.team/yangzm/2023_balance_gimbal"
+   }
+  ]
+ },
+ {
+  "title": "RMCVSerial: tested serial link library between vision PC and MCU",
+  "url": "https://gitlab.magician.team/computer-vision/tools/rmcv_serial",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C++ library with a Boost.Asio port layer and a frame layer using 0xA5 start byte, CRC8 header and CRC16 tail. README documents the byte layout, check values for firmware authors, threading rules and usage. Protocol tests are included.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "en"
+ },
+ {
+  "title": "Gimbal hand-eye calibration tool for camera and IMU",
+  "orig": "Handeye Calibration For Gimbal",
+  "url": "https://gitlab.magician.team/computer-vision/tools/handeye_calibration",
+  "cat": "vision/camera-calibration",
+  "kind": "tool",
+  "desc": "C++ and OpenCV tool that solves the camera-to-IMU transform on a gimbal. Show a chessboard, press P to save about 20 image and IMU pairs, then Q to solve. Supports Hikvision cameras and depends on the team's RMCVSerial library.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "RMCVSerial dependency",
+    "url": "https://gitlab.magician.team/computer-vision/tools/rmcv_serial"
+   }
+  ]
+ },
+ {
+  "title": "Magician 2021-22 auto-aim code for Jetson NX",
+  "orig": "Auto-aim",
+  "url": "https://gitlab.magician.team/gushq/auto-aim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ multi-threaded pipeline with TensorRT armor corner detection based on SJTU's open-source method, Hikvision input, IMU reading, ballistic compensation and linear target prediction. Has a power rune folder. README maps out the modules.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "zh",
+  "season": 2022
+ },
+ {
+  "title": "IESEKF armor target tracking filter in Python",
+  "url": "https://gitlab.magician.team/computer-vision/iesekf",
+  "cat": "vision/prediction-ballistics",
+  "kind": "code",
+  "desc": "Offline filter test bench. Reads armor plate positions from JSON, writes the target state vector and plots the results. Sample inputs include a version with an added sine offset on x and y. README is a few lines long.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "zh"
+ },
+ {
+  "title": "SirinEmbedOS: robot firmware SDK for the OmniCtrl 2 Pro board",
+  "url": "https://git.omni-x.net/software/sirinembedos/sirinembedos",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS SDK for the STM32H723VGH6 board: four CAN FD ports, referee system, VT03/VT13 and DR16 remotes, Ethernet, flash logging and motor drivers. The author says AI wrote most of the code and suggests using it as reference.",
+  "team": "OmniX (Xi'an Jiaotong-Liverpool University, Taicang)",
+  "lang": "zh",
+  "license": "MPL-2.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/2018070"
+   },
+   {
+    "name": "OmniCtrl 2 Pro board design",
+    "url": "https://bbs.robomaster.com/article/1914397"
+   }
+  ]
+ },
+ {
+  "title": "OmniX STM32H723 dev board bring-up and self-test firmware",
+  "orig": "OmniX STM32H723 开发板初始程序",
+  "url": "https://git.omni-x.net/pub/H723VG-DevBoard-A/h723vg-init",
+  "cat": "electrical/main-boards",
+  "kind": "code",
+  "desc": "CubeMX, CMake and Keil project that checks a freshly built H723 board: flash and EEPROM tests, IMU detection, 1 Mbit/s frames on three FDCAN ports, RGB LED and buzzer. Self-test wipes the flash. Known issues are listed.",
+  "team": "OmniX (Xi'an Jiaotong-Liverpool University, Taicang)",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Board version B CubeMX file",
+    "url": "https://git.omni-x.net/pub/H723VG-DevBoard-B/h723vg-v2-init"
+   },
+   {
+    "name": "IMU, DBUS and CAN mini board code",
+    "url": "https://git.omni-x.net/pub/imu-can-dbus"
+   }
+  ]
+ },
+ {
+  "title": "SCU Hot-Pot 2021 vision code in pure Python",
+  "orig": "【RM2021-视觉算法代码开源】四川大学RMUC-磁海火锅战队",
+  "url": "https://bbs.robomaster.com/article/8465",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "code",
+  "desc": "Multi-process Python framework with OpenCV and YOLO armor detection, ballistics, Kalman filter, radar and dart modules. Claims 80 to 100 fps at 1280x1024 on an i5-8259U with OpenCV. Supports MindVision and ZED cameras. Code is on CODING.",
+  "team": "Hot-Pot (Sichuan University)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 and GPL v3",
+  "season": 2021,
+  "files": [
+   {
+    "name": "Vision group handbook",
+    "url": "https://scurm.coding.net/s/b2b521bf-b138-4054-bfd2-a62f487049a3/1"
+   },
+   {
+    "name": "Master (scheduler)",
+    "url": "https://scurm.coding.net/public/scurm-2021-vision-master/Master/git/files"
+   },
+   {
+    "name": "Module (camera, serial, debug)",
+    "url": "https://scurm.coding.net/public/scurm-2021-vision-master/Module/git/files"
+   },
+   {
+    "name": "Armors (detection)",
+    "url": "https://scurm.coding.net/public/scurm-2021-vision-master/Armors/git/files"
+   },
+   {
+    "name": "BulletModel (ballistics)",
+    "url": "https://scurm.coding.net/public/scurm-2021-vision-master/BulletModel/git/files"
+   },
+   {
+    "name": "KalmanFilter",
+    "url": "https://scurm.coding.net/public/scurm-2021-vision-master/KalmanFilter/git/files"
+   },
+   {
+    "name": "Radar",
+    "url": "https://scurm.coding.net/public/scurm-2021-vision-master/Radar/git/files"
+   },
+   {
+    "name": "Planes (dart)",
+    "url": "https://scurm.coding.net/public/scurm-2021-vision-master/Planes/git/files"
+   }
+  ]
+ },
+ {
+  "title": "rm_vision armor number classifier training scripts",
+  "url": "https://github.com/rm-vision-archive/rm_classifier_training",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Python scripts to train the armor plate pattern classifier in rm_vision. Shows how to record number images as a ROS 2 bag, extract them, lay out class folders and use CIFAR-100 as negative samples.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "GitLab copy",
+    "url": "https://gitlab.com/rm_vision/rm_classifier_training"
+   },
+   {
+    "name": "rm_vision GitLab group",
+    "url": "https://gitlab.com/rm_vision"
+   }
+  ]
+ },
+ {
+  "title": "Solaris team tech blog: sp_vision_25 source walkthrough and STM32 notes",
+  "orig": "天钺 Solaris · RoboMaster 技术博客",
+  "url": "https://seu-cx-rm-solaris.github.io/solaris-blog-rm-seu-cxxy/",
+  "cat": "community/blogs",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "README lists 31 posts taking apart Tongji's sp_vision_25 auto-aim code module by module (detection, tracking, whole-robot EKF, TinyMPC), 9 STM32 starter posts and 5 posts of Tongji recruit training notes.",
+  "team": "Solaris (Southeast University Chengxian College)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (content)",
+  "files": [
+   {
+    "name": "Auto-aim series start",
+    "url": "https://seu-cx-rm-solaris.github.io/solaris-blog-rm-seu-cxxy/posts/autoaim-00-overview/"
+   },
+   {
+    "name": "STM32 series start",
+    "url": "https://seu-cx-rm-solaris.github.io/solaris-blog-rm-seu-cxxy/posts/stm32-00-overview/"
+   },
+   {
+    "name": "Blog source",
+    "url": "https://github.com/SEU-CX-RM-Solaris/solaris-blog-rm-seu-cxxy"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster open-source directory by Solaris",
+  "orig": "机甲大师（RoboMaster）开源资源目录",
+  "url": "https://github.com/SEU-CX-RM-Solaris/rm-open-source-leaderboard",
+  "cat": "community/lists",
+  "kind": "website",
+  "desc": "Directory of team, personal, DJI and third-party code, drawings and forum posts from GitHub, Gitee and the RoboMaster forum. Teams are grouped by school. Available as a web page and one Markdown file. Data snapshot from 2026-09-18.",
+  "team": "Solaris (Southeast University Chengxian College)",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Web directory",
+    "url": "https://seu-cx-rm-solaris.github.io/rm-open-source-leaderboard/"
+   }
+  ]
+ }
+]

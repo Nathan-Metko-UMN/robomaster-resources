@@ -1,0 +1,465 @@
+[
+ {
+  "title": "Controlling RoboMaster motors from scratch: CAN protocol, ESC link and PID (series)",
+  "orig": "【RoboMaster】从零开始控制RM电机（2）-CAN通信原理及电调通信协议",
+  "url": "https://blog.csdn.net/weixin_54448108/article/details/125881138",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Part 2 covers CAN frames and the M3508, M2006 and GM6020 control and feedback formats. Part 3 sets up CAN in CubeMX with filter and parsing code. Part 4 gives positional and incremental PID code for closed-loop control.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract",
+  "files": [
+   {
+    "name": "Part 3: talking to the ESC over CAN",
+    "url": "https://blog.csdn.net/weixin_54448108/article/details/128570593"
+   },
+   {
+    "name": "Part 4: single-loop PID",
+    "url": "https://blog.csdn.net/weixin_54448108/article/details/128596671"
+   },
+   {
+    "name": "Series column",
+    "url": "https://blog.csdn.net/weixin_54448108/category_11929090.html"
+   }
+  ]
+ },
+ {
+  "title": "How to use DJI M3508, M2006 and GM6020 motors",
+  "orig": "大疆 RoboMaster 3508/2006/GM6020 电机使用教程",
+  "url": "https://blog.csdn.net/weixin_43903002/article/details/107609603",
+  "cat": "embedded/tutorials",
+  "also": [
+   "parts/motors"
+  ],
+  "kind": "article",
+  "desc": "Written after about a year of using the motors. Covers which ESC goes with which motor, wiring, CAN configuration and the PID control flow for the M2006, M3508 and GM6020.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "GM6020 angle control on the RoboMaster C board with dual-loop PID",
+  "orig": "Robomaster电控组小白的学习经验分享（一）——用大疆C型开发板控制GM6020电机转动到既定角度",
+  "url": "https://blog.csdn.net/weixin_73037889/article/details/130696750",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "article",
+  "desc": "Beginner walk-through with example code: CubeMX setup, CAN filter, changing the motor ID, and a nested angle and speed PID that turns a GM6020 to a set angle from a DJI C board.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Swerve chassis code for GM6020 steering and M3508 drive",
+  "orig": "RoboMaster舵轮底盘代码分享",
+  "url": "https://blog.csdn.net/weixin_73037889/article/details/131052481",
+  "cat": "embedded/chassis-control",
+  "kind": "article",
+  "desc": "Explains the kinematics and code for a four-module swerve chassis with GM6020 steering motors and M3508 drive motors. Includes PID, CAN interrupt handling of encoder data, steering offset setup and mode logic.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "M2006 motor on the C board: fixing the CubeMX CAN1 pin mismatch",
+  "orig": "从零开始，用CubeMX让M2006电机转起来，大疆C板控制M2006电机",
+  "url": "https://blog.csdn.net/asdashhv/article/details/124350747",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Log of getting an M2006 and C610 ESC running from a C board. Points out that CubeMX's default CAN1 pins do not match the board (PD0/PD1), which stops the motor from starting, and which init functions are needed.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Mahony attitude estimation with the C board's BMI088 IMU",
+  "orig": "大疆C板利用BMI088传感器进行姿态解算",
+  "url": "https://blog.csdn.net/asdashhv/article/details/125022506",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Reads the BMI088 over SPI on a DJI C board, samples at 1 kHz from TIM1 and runs the Mahony AHRS filter to get Euler angles. Notes the sampleFreq value that must be corrected and DMA or FreeRTOS alternatives.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "BMI088 and IST8310 sensor drivers for the RoboMaster C board",
+  "orig": "【超详细】基于大疆RoboMaster开发板C型的BMI088数据读取",
+  "url": "https://blog.csdn.net/lmh_12138/article/details/128080929",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Two step-by-step posts for the STM32F407IGH6 C board: reading the BMI088 accelerometer and gyro over SPI, and the IST8310 magnetometer over I2C. Both cover CubeMX setup and the core driver functions.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract",
+  "files": [
+   {
+    "name": "IST8310 magnetometer post",
+    "url": "https://blog.csdn.net/lmh_12138/article/details/128163948"
+   }
+  ]
+ },
+ {
+  "title": "Porting the 9-axis IMU drivers (IST8310 and BMI088) to a C board project",
+  "orig": "RM专用赛事c型板IMU9轴解算(1)（对于IST8310和BMI088的直接使用）",
+  "url": "https://blog.csdn.net/lys_0618/article/details/157211389",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Shows how to move the IST8310 (I2C3) and BMI088 (SPI1) drivers into your own Keil project: CubeMX pins such as PG3 interrupt and PG6 reset, header files, type fixes and interrupt handlers. Stops at raw sensor data.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "DT7 remote and DR16 receiver with the C board: DBUS decoding tutorial",
+  "orig": "Robomaster大疆遥控器DT7&DR16介绍与C型开发板通信教程",
+  "url": "https://blog.csdn.net/2302_80641606/article/details/141711957",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Introduces the DT7 remote and DR16 receiver, how to connect them and the DBUS protocol. Then sets up serial DMA receive in CubeMX, decodes the frame and shows the result for different switch and stick positions.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "DR16 DBUS receive on the C board with one circular DMA buffer",
+  "orig": "RoboMasterC型开发板接收大疆DT7遥控器＆DR16接收机DBUS通信协议：一种环形单缓冲区方案",
+  "url": "https://blog.csdn.net/daoshizym/article/details/163273980",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Receives remote data without ever stopping DMA. DMA writes into a ring of five 18-byte frames, and the UART idle interrupt plus the NDTR register locate the latest full frame, which is then copied out.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "RoboMaster A board with HAL: M3508 PID control and DR16 remote input",
+  "orig": "大疆开发板A型基于HAL库驱动M3508直流无刷电机及PID控制",
+  "url": "https://blog.csdn.net/weixin_45502838/article/details/128584925",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Two CubeMX posts for the A board. The first sets up CAN for an M3508, turns on the 24 V output and runs PID, with tuning in STM32CubeMonitor or STMStudio. The second receives DT7/DR16 data on USART1 with DMA.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract",
+  "files": [
+   {
+    "name": "DT7/DR16 remote on the A board",
+    "url": "https://blog.csdn.net/weixin_45502838/article/details/128602677"
+   }
+  ]
+ },
+ {
+  "title": "Turning on the switched 24 V outputs of the RoboMaster A board",
+  "orig": "RoboMaster开发板A型24V输出电压开启",
+  "url": "https://blog.csdn.net/weixin_45850927/article/details/121391969",
+  "cat": "embedded/tutorials",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "article",
+  "desc": "Explains why the four outer power outputs on the A board read 0 V by default. Uses the schematic and source code to show how firmware switches them on.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "C610 ESC and M2006 as a servo: three-loop control on STM32F407",
+  "orig": "如何用Robomaster C610/820R电调组成伺服电机控制系统（附STM32F407源码实现及分析）",
+  "url": "https://blog.csdn.net/introver_t/article/details/80103041",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Builds a servo system from the C610 ESC and M2006 P36 gearmotor. Explains three-loop servo control and walks through an STM32F407 source implementation.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "HAL CAN driver files for M3508 and M2006 motors",
+  "orig": "分享一个大疆RoboMaster电机的CAN驱动库文件",
+  "url": "https://blog.csdn.net/2302_81255349/article/details/152140104",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Shares a small HAL driver for CAN1 and CAN2 that sends current commands and parses feedback. Tracks accumulated angle, calibrates the zero point and exposes PID control functions for chassis or gimbal use.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "RoboMaster firmware framework on RT-Thread, built module by module (6 parts)",
+  "orig": "基于 RT-Thread 的 RoboMaster 电控框架（一）",
+  "url": "https://blog.csdn.net/m0_59551305/article/details/132703224",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Six posts on building C board firmware with RT-Thread: motor objects with offline detection, IST8310 and BMI088 drivers, Kalman attitude with IMU heating, SBUS over double-buffered DMA, and message passing between threads.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract",
+  "files": [
+   {
+    "name": "Part 2: IST8310 over I2C",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/132996267"
+   },
+   {
+    "name": "Part 3: BMI088 driver",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/132997800"
+   },
+   {
+    "name": "Part 4: attitude and IMU heating",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/132998963"
+   },
+   {
+    "name": "Part 5: SBUS with double-buffered DMA",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/134088948"
+   },
+   {
+    "name": "Part 6: messages between threads",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/134091572"
+   }
+  ]
+ },
+ {
+  "title": "RT-Thread board support notes for the RoboMaster C and A boards",
+  "orig": "RT-Thread STM32F407 Robomaster开发板C型BSP说明",
+  "url": "https://blog.csdn.net/kingpower2018/article/details/134805564",
+  "cat": "embedded/frameworks",
+  "kind": "article",
+  "desc": "Explains the RT-Thread board support packages for the C board (STM32F407) and A board (STM32F427): board resources, supported peripherals, quick start and advanced use.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract",
+  "files": [
+   {
+    "name": "A board (STM32F427) notes",
+    "url": "https://blog.csdn.net/kingpower2018/article/details/134810187"
+   }
+  ]
+ },
+ {
+  "title": "Drawing a custom client UI through the referee system",
+  "orig": "Robomaster 画客户端UI",
+  "url": "https://blog.csdn.net/monster5782/article/details/115406667",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Beginner guide to the operator UI: reading the protocol, the drawing steps, packing and sending data, checking that the UI arrives, and how the client connects to the referee main controller. Also lists UI limits and the author's code.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Custom client UI: packet building, CRC checks and testing order",
+  "orig": "Robomatser 画自定义UI界面",
+  "url": "https://blog.csdn.net/dbqwcl/article/details/115518917",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Notes on sending UI graphics: header and tail CRC, content ID, sender and receiver IDs, and the drawing rate limit. Covers lost packets and graphics that do not show, and says to confirm the referee server link before testing the client.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Referee system robot-interaction data: frame format and UI text structs",
+  "orig": "ROBOMASTER裁判系统数据交互",
+  "url": "https://blog.csdn.net/weixin_45624682/article/details/124078534",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Documents the serial frame for robot interaction data: header, command code, data section, tail and CRC. Shows C structs such as frame_header and graphic_data_struct_t and the full frame for drawing text on the client.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "How referee system data reaches the robot: wiring and frame format",
+  "orig": "robomaster裁判系统个人整理",
+  "url": "https://blog.csdn.net/dreamer_xc/article/details/122715821",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Personal notes on the link between the referee system and the robot's controller: physical connection, frame header, command IDs, data section and tail, and how each part is implemented.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Referee system problems and fixes from the 2021 season",
+  "orig": "Robomaster2021赛季裁判系统问题总结",
+  "url": "https://blog.csdn.net/m0_46549040/article/details/120155260",
+  "cat": "rules/referee-system",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "article",
+  "desc": "Troubleshooting list: local network setup, server and client matching, firmware updates, video link channel interference and remote upgrade traps. Also covers armor modules, sentry readings, UI and radar communication.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract",
+  "season": 2021
+ },
+ {
+  "title": "Setting up a practice referee server, with the RMServer Aid installer",
+  "orig": "RoboMaster机甲大师：裁判系统服务器搭建（完全版）",
+  "url": "https://blog.csdn.net/qq_34532102/article/details/114552566",
+  "cat": "rules/referee-system",
+  "also": [
+   "tools/other"
+  ],
+  "kind": "article",
+  "desc": "Guide to running the referee server on your own PC: MySQL 5.6, router and server settings, and common faults. A 2022 update points to RMServer Aid, a closed-source installer by the same author that bundles MySQL 8.0.28.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its abstract and the GitHub README",
+  "files": [
+   {
+    "name": "RMServer-Aid README (GitHub)",
+    "url": "https://github.com/Inetgeek/RMServer-Aid"
+   },
+   {
+    "name": "How to use RMServer Aid",
+    "url": "https://blog.csdn.net/qq_34532102/article/details/123690768"
+   },
+   {
+    "name": "RMServer Aid v1.0 download page",
+    "url": "https://download.csdn.net/download/qq_34532102/85024761"
+   }
+  ]
+ },
+ {
+  "title": "Referee server on one Windows PC without a router",
+  "orig": "RoboMaster机甲大师裁判系统搭建——无路由器单设备方案",
+  "url": "https://blog.csdn.net/dsafkjskjfl/article/details/158778813",
+  "cat": "rules/referee-system",
+  "kind": "article",
+  "desc": "Uses MyPublicWiFi to make a 2.4 GHz hotspot with its own DHCP range, because the Windows 11 hotspot does not hand out 192.168.1.x addresses and the referee main controller link becomes unstable. Also covers firewall and database setup.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Custom controller over the video link: wiring, sending and receiving",
+  "orig": "Robomaster自定义控制器图传链路说明",
+  "url": "https://blog.csdn.net/2401_86684687/article/details/157775124",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "article",
+  "desc": "Explains the data path from a custom controller to the robot through the video link: TTL, RS232 and USB wiring, the C board serial port, packing data by direct array writes, and double-buffered receiving.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Chassis control report: mecanum, swerve and omni kinematics with force and power control",
+  "orig": "底盘控制技术报告",
+  "url": "https://blog.csdn.net/2503_94100463/article/details/161659576",
+  "cat": "embedded/chassis-control",
+  "kind": "article",
+  "desc": "Derives forward and inverse velocity and torque equations for mecanum, swerve and omni chassis. Also covers body and world frames, force compensation on slopes, power control and ramp planning, written for C firmware.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Omni-wheel chassis kinematics and moving while spinning",
+  "orig": "关于RoboMaster全向轮底盘的解算和小陀螺行进",
+  "url": "https://blog.csdn.net/2503_93951427/article/details/161053520",
+  "cat": "embedded/chassis-control",
+  "kind": "article",
+  "desc": "Derives omni-wheel kinematics with C code, then shows how to drive while spinning. Uses a WT901C-TTL IMU over serial DMA, GM6020 closed-loop PID and rotation matrices between gimbal and chassis frames, with HAL and Keil5.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Gimbal-frame driving: chassis follow and spinning on a mecanum robot",
+  "orig": "Robomaster小陀螺",
+  "url": "https://blog.csdn.net/qq_38972634/article/details/117171454",
+  "cat": "embedded/chassis-control",
+  "kind": "article",
+  "desc": "Two short posts on motion relative to the gimbal. One splits the commanded speed into chassis axes using the yaw motor angle so the robot can spin while driving. The other makes a mecanum chassis follow the gimbal heading.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract",
+  "files": [
+   {
+    "name": "Mecanum chassis following the gimbal",
+    "url": "https://blog.csdn.net/qq_38972634/article/details/117049542"
+   }
+  ]
+ },
+ {
+  "title": "Tanh feedforward for gimbal control: strong on large errors, gentle on small ones",
+  "orig": "Tanh非线性前馈：大误差猛推小误差微调",
+  "url": "https://blog.csdn.net/2401_88236922/article/details/160155105",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Adds aF * tanh(aK * error) to a gimbal controller. The term saturates for large errors and acts like extra proportional gain near zero to beat static friction. Explains what aF and aK mean and how to tune them.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Damiao motors over CAN: message formats and MIT mode code",
+  "orig": "达妙电机CAN通信及实验",
+  "url": "https://blog.csdn.net/doudou2weiwei/article/details/147439518",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Collects the Damiao CAN message formats (standard frames at 1 Mbps) and shows the code to enable a motor, send MIT-mode commands and read feedback, followed by control experiments.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Power rune practice lights: WS2812B on the A board with PWM and DMA",
+  "orig": "能量机关 STM32HAL库开发大疆A板WS2812B彩灯（PWM+DMA）",
+  "url": "https://blog.csdn.net/m0_51756449/article/details/135067915",
+  "cat": "mechanical/field-props",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Drives the light strips of a home-built power rune from a RoboMaster A board (STM32F427) with HAL, PWM and DMA. Covers part choice, CubeMX setup and code for flowing and steady colours on the five blades.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Constant-power control with supercapacitors directly across the motor load",
+  "orig": "Robomaster 法拉电容恒功率 控制的一种方案",
+  "url": "https://blog.csdn.net/az19940414/article/details/88700240",
+  "cat": "electrical/supercapacitors",
+  "kind": "article",
+  "desc": "Puts the supercapacitor straight across the motor load and controls a synchronous buck stage so battery input power stays constant. Argues this beats a boost design and reports simulation and measured results.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Bring-up notes for HKUST's 2025 open-source supercapacitor board",
+  "orig": "港科25年开源超电方案调试文档",
+  "url": "https://blog.csdn.net/lzq198299/article/details/161493620",
+  "cat": "electrical/supercapacitors",
+  "kind": "article",
+  "desc": "Explains hardware and firmware of the four-switch buck-boost board: peak-current control with STM32G4 DAC, comparator and HRTIM, competing PID loops, current and voltage sensing, gate drive and joint debugging.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract",
+  "season": 2025
+ },
+ {
+  "title": "RoboMaster embedded group learning path",
+  "orig": "RoboMaster电控组学习路线",
+  "url": "https://blog.csdn.net/kevin3389179304/article/details/148404420",
+  "cat": "learning/embedded-courses",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "article",
+  "desc": "Suggested order for new embedded members: 8051, STM32, C board basics and advanced topics, then FreeRTOS and a first set of robot code. Adds practical tips on CAN wire order, bus resistance, tool setup and git.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Project management lessons from Xi'an Jiaotong University's 2019 season",
+  "orig": "【RoboMaster项目管理经验总结一】",
+  "url": "https://blog.csdn.net/shikamarulyc/article/details/100105296",
+  "cat": "team-admin/project-management",
+  "kind": "article",
+  "desc": "Goes through starting, planning, running, monitoring and closing a season. Topics include setting scope, resource analysis, record keeping, scope changes, quality measures, risk response and acceptance.",
+  "team": "Duxing (Xi'an Jiaotong University)",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract",
+  "season": 2019
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "title": "JLUI: C library for drawing the RoboMaster operator client UI",
+  "orig": "【分享贴】吉大电控UI库开源",
+  "url": "https://github.com/RigoLigoRLC/rmuc2024_jlui",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Create and edit UI elements by handle; the library builds and schedules the referee serial packets. You supply mutex and serial send functions. Written for protocol V1.6.3. No clear-all packet or automatic resend of lost elements.",
+  "team": "TARS_Go (Jilin University)",
+  "lang": "both",
+  "license": "MIT",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/55235"
+   }
+  ]
+ },
+ {
+  "title": "Can a quadruped robot work in RoboMaster? Feasibility discussion",
+  "orig": "关于在ROBOMASTER赛场上进行四足机器人构型的机器人设计的讨论",
+  "url": "https://bbs.robomaster.com/article/56166",
+  "cat": "mechanical/infantry",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "article",
+  "desc": "Argues against four-legged infantry for the 2025 rules with 200 mm steps: 8 to 12 motors, heavy MPC computation, and an estimated 400 W average draw, or about 20 minutes on a TB48 battery. Opinion and estimates, no built robot.",
+  "lang": "zh",
+  "season": 2025
+ },
+ {
+  "title": "Sliding mode controller for the gimbal yaw axis",
+  "orig": "【RM2025-复旦大学-星云EGA】云台yaw轴滑模控制器设计过程及算法开源",
+  "url": "https://bbs.robomaster.com/article/714439",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C++ class with three main tuning parameters, plus a design PDF. Used on infantry, hero and sentry yaw with GM6020 motors. Team reports tracking error under 4 deg and steady-state error under 0.1 deg. Not meant for pitch.",
+  "team": "Nebula EGA (Fudan University)",
+  "lang": "zh",
+  "season": 2025,
+  "files": [
+   {
+    "name": "GitHub repo (code, design PDF, video)",
+    "url": "https://github.com/SadMei/SMC_Controller"
+   }
+  ]
+ },
+ {
+  "title": "Sliding mode controllers for yaw, pitch, feeder and friction wheels",
+  "orig": "【RM2025-云台各部件滑模控制器开源】四川大学-火锅战队",
+  "url": "https://bbs.robomaster.com/article/715171",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "One C++ class with four position controllers and one speed controller, plus Simulink models (MATLAB R2024a) and tuning notes. Says which type suits each axis. Smooths output on parameter changes; tested on robots over two seasons.",
+  "team": "Huoguo (Sichuan University)",
+  "lang": "zh",
+  "season": 2025,
+  "files": [
+   {
+    "name": "GitHub repo (code, simulation, documentation)",
+    "url": "https://github.com/GreenHand314/Sliding"
+   },
+   {
+    "name": "Demo video 1",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8d5cd629f2eb4939b62e4b8bf6ceb0571746068089219/video_1.mp4"
+   },
+   {
+    "name": "Demo video 2",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9e0dd67ddb1342089d3cc0f5f322652f1746068106492/video_2.mp4"
+   },
+   {
+    "name": "Demo video 3",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/09baecf2cf4547ad9777258feafdb3bd1746068113512/video_3.mp4"
+   }
+  ]
+ },
+ {
+  "title": "RM2025 supercapacitor controller with energy recovery and active balancing",
+  "orig": "[RM2025-动能回收超级电容控制器-主动均衡电容组-软硬件全套开源]-吉林大学TARS_Go",
+  "url": "https://bbs.robomaster.com/article/716372",
+  "cat": "electrical/supercapacitors",
+  "kind": "hardware",
+  "desc": "Schematics, PCBs, firmware and capacitor case model. Two-switch buck/boost board on STM32G474 with a type 2 current loop, and a 7-series, 1939 J bank. Recovers braking energy. The June 27, 2025 update fixed wrong part values.",
+  "team": "TARS_Go (Jilin University)",
+  "lang": "zh",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Design files (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d249ee9f98e94bb6967be046cd3b984b1751119053761/2025电容.zip"
+   },
+   {
+    "name": "Energy recovery demo (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/375409d95a8340d2b70b02c85f7107691751119198167/动能回收效果展示 .zip"
+   },
+   {
+    "name": "Screen recording, June 8, 2025",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/70a4162a664d4ef5926da910bff8a7d01749371502750/屏幕录制 2025-06-08 163125.mp4"
+   }
+  ]
+ },
+ {
+  "title": "RM2025 wireless charging transmitter and receiver",
+  "orig": "【RM2025-无线充电装置软硬件开源】北京理工大学DreamChaser战队",
+  "url": "https://bbs.robomaster.com/article/716312",
+  "cat": "electrical/wireless-charging",
+  "kind": "hardware",
+  "desc": "Altium PCBs, firmware, MATLAB coil calculator, transmitter case and report. Set for the 120 W limit, tested to 200 W, under 200 RMB per set. Detects foreign objects and coils. Passed inspection at a 2025 regional.",
+  "team": "DreamChaser (Beijing Institute of Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2025,
+  "files": [
+   {
+    "name": "Design report (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/01c3b9364e394c3c9d4a74f8f98b0c5d1749056085989/北京理工大学追梦战队无线充电装置开源报告.pdf"
+   },
+   {
+    "name": "Baidu Pan: full project (July 10, 2025 fixes)",
+    "url": "https://pan.baidu.com/s/1pYscOcroJf1veuEJJRzwkg?pwd=bqi2",
+    "code": "bqi2"
+   },
+   {
+    "name": "Test video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8856d1e8cba44014a74ab0e6874b18af1755855269833/20250822-173402.mp4"
+   }
+  ]
+ },
+ {
+  "title": "User manual for the RM2025 Supercapacitor Module Plus",
+  "orig": "【RM2025超级电容模组Plus使用手册】桂林理工大学-群星战队",
+  "url": "https://bbs.robomaster.com/article/715177",
+  "cat": "electrical/supercapacitors",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "manual",
+  "desc": "Wiring, status lights, protections and power terms for an STM32G431 board rated 150 W at 24 V, with a 7-series 60 F bank (1890 J) and 1 Mbps CAN. Includes a power control and CAN library. Hardware files are in a separate post.",
+  "team": "Stellaris (Guilin University of Technology)",
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Power control and CAN library (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ca226f77de2e46a9a2d6de5e55b5c6201746166119562/功率控制与超电通信库.zip"
+   },
+   {
+    "name": "Manual on the author's site",
+    "url": "https://donotfreeze.github.io/robomaster/supercap-module-plus-user-manual/"
+   },
+   {
+    "name": "FAQ for the Lite and Plus modules",
+    "url": "https://donotfreeze.github.io/robomaster/supercap-module-faq/"
+   },
+   {
+    "name": "Plus control board hardware post",
+    "url": "https://bbs.robomaster.com/article/714505?source=8"
+   },
+   {
+    "name": "RM2024 capacitor bank post",
+    "url": "https://bbs.robomaster.com/article/43367?source=8"
+   }
+  ]
+ }
+]
