@@ -1,0 +1,280 @@
+[
+ {
+  "title": "Indoor position hold for N3 drones without DJI Guidance (STM32 Onboard SDK code)",
+  "orig": "【RM2019-官方开源】空中机器人Guidance室内定位替代方案",
+  "url": "https://bbs.robomaster.com/article/6355",
+  "cat": "embedded/dart-drone-control",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 code that replaces the discontinued Guidance module with an optical flow sensor and a laser height sensor. Covers SDK activation, wiring, simulator tests, and PID loops for height and position hold.",
+  "season": 2019,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "RM2019 Onboard-SDK.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201908/13/121401r770spnxh1waxac1.zip/RM2019 Onboard-SDK.zip"
+   },
+   {
+    "name": "DJI developer site (SDK docs and downloads)",
+    "url": "https://developer.dji.com/"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster Type A board beginner video course",
+  "orig": "【分享帖】A型开发板实验源码，适配官方视频课程",
+  "url": "https://bbs.robomaster.com/article/6772",
+  "cat": "learning/embedded-courses",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "course",
+  "desc": "Videos for beginners on the DJI Type A board. The post lists matching Keil 5 experiments (GPIO, PWM, UART, CAN, IMU, Hall sensors, servos, motors, PID, driving a chassis by remote), but their GitHub repo is gone.",
+  "season": 2020,
+  "lang": "zh",
+  "access": "The linked GitHub code repo returns 404; the video links were not checked",
+  "files": [
+   {
+    "name": "Video course on Bilibili",
+    "url": "https://www.bilibili.com/video/av66802974?p=1"
+   }
+  ]
+ },
+ {
+  "title": "Type B board UART fails without ST-Link: fixing the debug power problem",
+  "orig": "【RM2020 心得分享】青海大学河湟谷人 B板调试供电冲突处理",
+  "url": "https://bbs.robomaster.com/article/6846",
+  "cat": "electrical/main-boards",
+  "also": [
+   "electrical/debug-tools"
+  ],
+  "kind": "article",
+  "desc": "UART output from a CubeMX/HAL project breaks once the ST-Link is unplugged, because a USB-TTL adapter alone underpowers the chip. The fix is to feed 6S battery power into the board input while debugging.",
+  "team": "Hehuang Guren (Qinghai University)",
+  "season": 2020,
+  "lang": "zh"
+ },
+ {
+  "title": "Supercapacitor development notes from Central South University's FYT team",
+  "orig": "【分享帖】解决超级电容 中南大学FYT机器人战队超级电容",
+  "url": "https://bbs.robomaster.com/article/6993",
+  "cat": "electrical/supercapacitors",
+  "kind": "article",
+  "desc": "Short forum post linking to a CSDN blog article where the team records its experience developing a RoboMaster supercapacitor module. The post itself has no schematics or files.",
+  "team": "FYT (Central South University)",
+  "season": 2020,
+  "lang": "zh",
+  "access": "The CSDN article did not load when checked (HTTP 521)",
+  "files": [
+   {
+    "name": "CSDN article",
+    "url": "https://blog.csdn.net/weixin_42583985/article/details/104072195"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster souvenir circuit board design",
+  "orig": "【RM2020-电路板纪念品开源】",
+  "url": "https://bbs.robomaster.com/article/7473",
+  "cat": "team-admin/culture",
+  "kind": "hardware",
+  "desc": "Small commemorative PCB made as a keepsake of RoboMaster, drawn in LCEDA (EasyEDA). It is under 10 x 10 (the post gives no unit) and free for anyone to use.",
+  "season": 2020,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "LCEDA project",
+    "url": "https://lceda.cn/AKER/logo_copy_copy"
+   }
+  ]
+ },
+ {
+  "title": "120 W digital power management board with STM32G4",
+  "orig": "【RM2020-电源管理原理图&PCB&程序开源】大连理工大学-凌BUG",
+  "url": "https://bbs.robomaster.com/article/7488",
+  "cat": "electrical/power",
+  "kind": "hardware",
+  "desc": "Schematic, PCB and firmware for a fully digital power management board built on an STM32G4. The authors state 120 W output and over 93% efficiency. The post has little explanation beyond the download.",
+  "team": "Ling BUG (Dalian University of Technology)",
+  "season": 2020,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Baidu Pan (schematic, PCB, code)",
+    "url": "https://pan.baidu.com/s/1_E83NAnveUowuFsAK8IgBA",
+    "code": "awx3"
+   }
+  ]
+ },
+ {
+  "title": "Web-based robot monitor for live plotting and tuning of MCU variables",
+  "orig": "【RM2020-机器人上位机-项目简介开源】华南理工大学 华南虎",
+  "url": "https://bbs.robomaster.com/article/7496",
+  "cat": "tools/debugging",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "tool",
+  "desc": "Browser front end and Go back end that plot and edit STM32 variables over serial, using an address file exported from Keil. Charts use the team's WebGL library, TimeChart. Archived in 2021 and replaced by asuwave.",
+  "team": "South China Tiger (South China University of Technology)",
+  "season": 2020,
+  "lang": "zh",
+  "license": "GPL-3.0 (monitor), MIT (TimeChart)",
+  "files": [
+   {
+    "name": "Robot_Monitor_Web (archived)",
+    "url": "https://github.com/scutrobotlab/Robot_Monitor_Web"
+   },
+   {
+    "name": "asuwave (replacement)",
+    "url": "https://github.com/scutrobotlab/asuwave"
+   },
+   {
+    "name": "TimeChart WebGL chart library",
+    "url": "https://github.com/huww98/TimeChart"
+   },
+   {
+    "name": "TimeChart live demo",
+    "url": "https://huww98.github.io/TimeChart/demo/"
+   }
+  ]
+ },
+ {
+  "title": "Compact low-cost infantry main control board",
+  "orig": "【RM2020-主控板原理图及PCB硬件开源】太原理工大学-TRoMaC战队",
+  "url": "https://bbs.robomaster.com/article/7497",
+  "cat": "electrical/main-boards",
+  "kind": "hardware",
+  "desc": "Schematic and PCB for a small infantry controller board, designed for quick inspection, repair and swapping. It can also serve as a mini dev board. The authors say it still has some shortcomings.",
+  "team": "TRoMaC (Taiyuan University of Technology)",
+  "season": 2020,
+  "lang": "zh",
+  "license": "Non-commercial use only, credit required (author's terms)",
+  "files": [
+   {
+    "name": "Baidu Pan (schematic and PCB)",
+    "url": "https://pan.baidu.com/s/1V6_uLOipBNBIOuYHrnBq7g",
+    "code": "tyut"
+   }
+  ]
+ },
+ {
+  "title": "DJI E2000 Pro throttle-to-thrust curve fit for open-source flight controllers",
+  "orig": "【RM2020-供开源飞控】E2000动力系统部分性能曲线函数拟合",
+  "url": "https://bbs.robomaster.com/article/7721",
+  "cat": "embedded/dart-drone-control",
+  "also": [
+   "parts/motors"
+  ],
+  "kind": "article",
+  "desc": "Explains why a drone wobbles with E2000 Pro motors: their ESCs close the loop on speed, so thrust is quadratic in throttle. Gives measured thrust data (scale resolution 50 g), a compensation function and where to apply it.",
+  "season": 2020,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Video of the wobble (Youku)",
+    "url": "https://v.youku.com/v_show/id_XNDk2NjQ0Mjg2OA=="
+   }
+  ]
+ },
+ {
+  "title": "TIG welding basics and safety: official RM2021 talk and slides",
+  "orig": "【RM2021 官方直播】第四期 焊接安全知识介绍",
+  "url": "https://bbs.robomaster.com/wiki/697214/7800",
+  "cat": "mechanical/manufacturing",
+  "also": [
+   "team-admin/safety"
+  ],
+  "kind": "video",
+  "desc": "Recorded talk by a working robotics engineer, scheduled for 90 minutes. Covers TIG welding theory, hazards and protection, and practical technique. The post also links the slides.",
+  "team": "RoboMaster Organizing Committee",
+  "season": 2021,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Recording on Bilibili",
+    "url": "https://www.bilibili.com/video/BV1EW4y1m7RW/"
+   }
+  ],
+  "access": "The slides link returned 404 when checked; the recording was not checked"
+ },
+ {
+  "title": "Large hollow slip ring that fits around a GM6020 motor",
+  "orig": "【RM2020-中空大滑环开源】南航长空御风",
+  "url": "https://bbs.robomaster.com/article/7804",
+  "cat": "electrical/wiring",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "cad",
+  "desc": "Design files for the first version of a homemade slip ring that makes a sentry thinner. The team reports 20 A on power lines, 5 A on signal lines, and working CAN, USART and RS-485. USB 2.0 is untested; USB 3.0 will not work.",
+  "team": "Changkong Yufeng (Nanjing University of Aeronautics and Astronautics)",
+  "season": 2020,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Slip ring, first version (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202012/17/121255ckp8zluplpv8wwz2.zip/滑环-最初版.zip"
+   }
+  ],
+  "access": "Only the first version is shared; the final version the team tested is not"
+ },
+ {
+  "title": "How T-DT runs its hardware group: PCB rules, training, modular boards",
+  "orig": "RMUL辽宁区域交流会02-硬件交流会",
+  "url": "https://bbs.robomaster.com/wiki/697214/7838",
+  "cat": "electrical/design-skills",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "article",
+  "desc": "Written recap and Q&A from a Liaoning regional meetup. Covers PCB design rules and version marking, teaching new members through real board tasks, swappable CAN modules, and agreeing board sizes with the mechanical group.",
+  "team": "T-DT (Northeastern University, China)",
+  "season": 2021,
+  "lang": "zh"
+ },
+ {
+  "title": "Analog chassis power limiter with supercapacitor boost: design notes",
+  "orig": "【RM2021-超级电容+功率管理原理图PCB硬件开源】北师大珠海",
+  "url": "https://bbs.robomaster.com/article/8145",
+  "cat": "electrical/supercapacitors",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "article",
+  "desc": "Design reasoning and block diagrams for a hardware-only PWM chopper that caps battery power and adds supercap energy. Cost about 300 RMB without capacitors. Warns that voltage sag disrupted CAN. Write-up is unfinished.",
+  "team": "Beijing Normal University, Zhuhai",
+  "season": 2021,
+  "lang": "zh",
+  "access": "Images only; no schematic or PCB files are attached"
+ },
+ {
+  "title": "Supercapacitor talk slides from the RMUL 2021 Northwest meetup",
+  "orig": "RMUL西北区域交流会05-西北站赛后线下交流会",
+  "url": "https://bbs.robomaster.com/wiki/697214/8177",
+  "cat": "electrical/supercapacitors",
+  "kind": "slides",
+  "desc": "Downloadable slides on supercapacitor design from an April 2021 post-match meetup, with a guest speaker from Xi'an Jiaotong University. The post itself gives only the event details, not the technical content.",
+  "team": "Xi'an Jiaotong University",
+  "season": 2021,
+  "lang": "zh"
+ },
+ {
+  "title": "Type C board schematic: power tree lists a CAN chip as a regulator",
+  "orig": "【分享帖】C型开发板原理图",
+  "url": "https://bbs.robomaster.com/article/8345",
+  "cat": "electrical/main-boards",
+  "kind": "thread",
+  "desc": "Points out a likely error in the official Type C schematic: the power tree shows the TJA1044, a CAN transceiver, as a 5 V to 3.3 V regulator for sensors. The SY8089 supplies the MCU. Links to the official downloads.",
+  "season": 2021,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Official Type C board downloads",
+    "url": "https://www.robomaster.com/zh-CN/products/components/general/development-board-type-c#downloads"
+   }
+  ]
+ }
+]
