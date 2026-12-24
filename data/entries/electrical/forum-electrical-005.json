@@ -1,6 +1,6 @@
 [
  {
-  "title": "Strain-gauge armor plate module for home builds, with hit detection firmware",
+  "title": "DIY armor plate module: sheet-metal housing, load-cell board and firmware",
   "orig": "更适合手搓的装甲板模块开源|抗干扰的击打检测|定量分析用途",
   "url": "https://bbs.robomaster.com/article/2290096",
   "cat": "mechanical/field-props",
@@ -9,7 +9,7 @@
    "parts/referee-parts"
   ],
   "kind": "hardware",
-  "desc": "Board, firmware, Windows tool and sheet-metal housing for a homemade armor plate. Four load cells, INA826 amps, 24-bit ADS131M04, STM32L432, CAN. Waveform matching sorted 19 of 20 held-out hits and disturbances correctly.",
+  "desc": "Electronics modeled on DJI's official plate: four load cells, INA826 amps, 24-bit ADS131M04 ADC, STM32L432, CAN. Counts up to about 19 hits/s; its waveform check got 19 of 20 test samples right. A Windows tool estimates hit position.",
   "team": "Wings of Dream (Harbin Engineering University)",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
@@ -47,7 +47,7 @@
   "url": "https://bbs.robomaster.com/article/53682",
   "cat": "electrical/main-boards",
   "kind": "hardware",
-  "desc": "KiCad 8 core board with standard, engineer and debugger add-ons, plus PDF schematics, BOMs and JLCPCB files. ICM-42688P IMU, RS-485, two USB-serial ports, logging flash, 60 x 40 x 21 mm. Used on the team's new 2024 robots.",
+  "desc": "KiCad 8 core board plus general, engineer-robot and display/SWD add-on boards, with BOMs and JLCPCB files. About the size of DJI's Type C; under 50 RMB if partly hand-soldered. Heated ICM-42688P IMU, RS-485, two USB-serial ports, flash.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "season": 2024,
   "lang": "zh",
@@ -58,55 +58,27 @@
     "url": "https://github.com/hkustenterprize/RM2024-MainControlBoard"
    },
    {
+    "name": "Core board schematic (PDF)",
+    "url": "https://github.com/hkustenterprize/RM2024-MainControlBoard/blob/main/PDF%20Schematic/RM2024_G473_MCB_Sch.pdf"
+   },
+   {
     "name": "Project zip (45 MB)",
     "url": "https://bbs-web-static.robomaster.com/bbs-prod/d34c6bf3b6984839bd4a9a5305168898/RM2024-MainControlBoard.zip"
    },
    {
-    "name": "Successor: V2 board from 2025",
+    "name": "Newer V2 board from 2025 (forum post)",
     "url": "https://bbs.robomaster.com/article/760965"
    }
   ],
   "src": "bbs:53682"
  },
  {
-  "title": "Digital supercapacitor controller and 1931 J capacitor bank in KiCad",
-  "orig": "【RM2023-数控超级电容方案开源】香港科技大学-ENTERPRIZE战队",
-  "url": "https://bbs.robomaster.com/article/9452",
-  "cat": "electrical/supercapacitors",
-  "kind": "hardware",
-  "desc": "STM32F334 four-switch buck-boost controller, 15 A, 97.8% peak efficiency, and an 11-cell bank. KiCad files, controller BOM and Gerbers. README explains the power stage, HRTIM setup and fault handling; firmware is not included.",
-  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
-  "season": 2023,
-  "lang": "zh",
-  "license": "GPL-3.0; post asks for non-commercial use only",
-  "files": [
-   {
-    "name": "GitHub repo with design notes",
-    "url": "https://github.com/hkustenterprize/RM2023-SuperCapacitor"
-   },
-   {
-    "name": "Baidu Pan (unzip password: enterprize)",
-    "url": "https://pan.baidu.com/s/1ixONRa8OF0LFozSjw3_CFw?pwd=ust1",
-    "code": "ust1"
-   },
-   {
-    "name": "Successor: RM2024 controller post",
-    "url": "https://bbs.robomaster.com/article/54127"
-   },
-   {
-    "name": "Successor: RM2024 repo, with firmware",
-    "url": "https://github.com/hkustenterprize/RM2024-SuperCapacitorController"
-   }
-  ],
-  "src": "bbs:9452"
- },
- {
-  "title": "Bench tests of the Lite and Plus supercapacitor control boards",
+  "title": "Bench test data for the Stellaris Lite and Plus supercapacitor controllers",
   "orig": "[分享]【RM24-25超级电容控制板Lite & Plus「测试篇」】桂林理工大学-群星战队",
   "url": "https://bbs.robomaster.com/article/344980",
   "cat": "electrical/supercapacitors",
   "kind": "report",
-  "desc": "Scope traces and charts (39 images) for two STM32G431 boards: efficiency, temperature rise at 13 A, hot-plug, power-up, supply ripple, ADC accuracy and load steps. Traces 3 kHz output noise to the 10 V gate-drive supply.",
+  "desc": "Charts and scope traces for two STM32G431 half-bridge boards: 98.3% peak efficiency (24 to 20 V, 8 A), MOSFET near 77 °C at 13 A, hot-plug, power-up, ripple, ADC accuracy. Ties 3 kHz noise to the gate supply. Traces do not name the board.",
   "team": "Stellaris (Guilin University of Technology)",
   "season": 2025,
   "lang": "zh",
@@ -128,16 +100,15 @@
   "src": "bbs:344980"
  },
  {
-  "title": "Wheel-legged balancing infantry technical report, RM2024",
+  "title": "ARTINX 2024 wheel-legged balancing infantry: 121-page technical report",
   "orig": "【RM2024-技术报告开源】南方科技大学ARTINX战队",
   "url": "https://bbs.robomaster.com/article/55220",
   "cat": "mechanical/balance-infantry",
   "also": [
-   "embedded/balance-control",
-   "electrical/supercapacitors"
+   "embedded/balance-control"
   ],
   "kind": "report",
-  "desc": "121-page PDF on one robot: HT8115-J9 and MF9025 motors, LQR and VMC control, Webots simulation, a GaN supercap board at 98.8% peak efficiency, EKF auto-aim. Has slip, lift-off and self-righting tests and a fault log.",
+  "desc": "Covers one 21 kg robot: HT8115-J9 and MF9025 motors, LQR and VMC control, Webots simulation, EKF auto-aim, test results and a fault log. The authors say the GaN supercap, energy recovery and vision loss sections contain errors.",
   "team": "ARTINX (Southern University of Science and Technology)",
   "season": 2024,
   "lang": "zh",
@@ -145,6 +116,34 @@
    {
     "name": "Technical report (PDF, 5.7 MB)",
     "url": "https://bbs-web-static.robomaster.com/bbs-prod/d8c98124159745feb14746465f2929cf/%E5%8D%97%E6%96%B9%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6_ARTINX_%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88.pdf"
+   },
+   {
+    "name": "Robot practicing at the 2024 regional (video)",
+    "url": "https://www.bilibili.com/video/BV1wD421G7vK/"
+   },
+   {
+    "name": "Parts list (Youdao sheet)",
+    "url": "https://note.youdao.com/s/DcI2o3E2"
+   },
+   {
+    "name": "Motion test checklist with metrics (Youdao note)",
+    "url": "https://note.youdao.com/s/An0PftAM"
+   },
+   {
+    "name": "Acceptance targets before nationals (Youdao sheet)",
+    "url": "https://note.youdao.com/s/9sCVzmB2"
+   },
+   {
+    "name": "Reading list and notes on other teams' balancing robots",
+    "url": "https://note.youdao.com/s/hpFwERH"
+   },
+   {
+    "name": "Shaft design notes (Youdao note)",
+    "url": "https://note.youdao.com/s/2NrtcOyu"
+   },
+   {
+    "name": "Gimbal redesign notes after the regional (Youdao note)",
+    "url": "https://note.youdao.com/s/WBkTR6xK"
    }
   ],
   "src": "bbs:55220"
@@ -158,7 +157,7 @@
    "team-admin/training"
   ],
   "kind": "article",
-  "desc": "Order and time budget for first-year training: C, soldering, STM32 with CubeMX and HAL, power and op-amp circuits, then PCB layout. Links Chinese tutorials and small DIY boards. The author's circuit basics lesson is linked too.",
+  "desc": "First-year plan: C (1 month), soldering (1 week), STM32 with CubeMX and HAL (2 months), then MOSFET, buck and op-amp circuits over winter break. The PCB chapter is brief. Prefers a self-made 10 RMB practice board to starter kits.",
   "team": "Stellaris (Guilin University of Technology)",
   "lang": "zh",
   "license": "CC BY 4.0",
@@ -207,8 +206,8 @@
    "team-admin/training"
   ],
   "kind": "pdf",
-  "desc": "24-page PDF from a team lab. Screenshots show staging, commits, resets, branches, merge conflicts and Gitee push/pull, all from VS Code with the Git Graph plugin. VS Code's own English guide is linked as an alternative.",
-  "team": "ICEBREAKER (Guangzhou Maritime University)",
+  "desc": "24-page training PDF: commits, resets, branches, merge conflicts and Gitee push/pull in VS Code with the Git Graph plugin. Wrongly says Rebase Branch jumps to another branch. It cites VS Code's own Git guide, linked here in English.",
+  "team": "IceBreaker (Guangzhou Maritime University)",
   "lang": "zh",
   "files": [
    {
@@ -216,7 +215,7 @@
     "url": "https://bbs-web-static.robomaster.com/bbs-prod/76aff917c08142e988d23415d5cc3854/vscode_git%E6%9C%AC%E5%9C%B0%E4%BB%A3%E7%A0%81%E7%89%88%E6%9C%AC%E7%AE%A1%E7%90%86%E5%8F%8A%E8%BF%9C%E7%A8%8B%E4%BB%93%E5%BA%93%E4%BF%9D%E5%AD%98.pdf"
    },
    {
-    "name": "VS Code Git quickstart (English)",
+    "name": "VS Code's Git guide in English (cited by the handout)",
     "url": "https://code.visualstudio.com/docs/sourcecontrol/quickstart"
    }
   ],
