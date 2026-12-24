@@ -54,7 +54,7 @@
   "url": "https://github.com/UoN-Lancet/InfantryRobotSimulator",
   "cat": "autonomy/simulation",
   "also": [
-   "autonomy/planning-control"
+   "autonomy/localization-mapping"
   ],
   "kind": "code",
   "desc": "ROS 1 catkin packages with an infantry robot model, a 1v1 arena, motion control including chassis spin, Cartographer SLAM and 2D navigation. A serial node allows tests on a real robot. Smoother spin while moving is still on the to-do list.",
@@ -67,10 +67,27 @@
   "url": "https://github.com/Bayekq/WHURM2027_sentry_mc02",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "Chassis and gimbal each run on a DM-MC02 (STM32H723VG) from one shared code base, built per role with Make. Uses STM32 HAL, FreeRTOS and C++14. Includes board manuals, a wiring table and a Codex skill for finding and debugging code.",
+  "desc": "Chassis and gimbal each use a DM-MC02 (STM32H723VG) with shared FreeRTOS C++14 code. Has quaternion EKF attitude, a chassis safety state machine, jerk-limited speed planning, host tests, board manuals and a Codex skill for debugging.",
   "team": "Wuhan University RoboMaster team",
   "season": 2027,
-  "lang": "zh"
+  "lang": "zh",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "files": [
+   {
+    "name": "DM-MC02 wiring table",
+    "url": "https://github.com/Bayekq/WHURM2027_sentry_mc02/blob/main/skills/LuojiaFox/references/dm-mc02-wiring.md"
+   },
+   {
+    "name": "Chassis safety state machine notes",
+    "url": "https://github.com/Bayekq/WHURM2027_sentry_mc02/blob/main/RM2027-LFTemplate/RM2027-LFCore/3_LuojiaFox/Safety/README.md"
+   },
+   {
+    "name": "Chassis speed planning notes",
+    "url": "https://github.com/Bayekq/WHURM2027_sentry_mc02/blob/main/RM2027-LFTemplate/RM2027-LFCore/4_Application/Chassis/velocity_planning.md"
+   }
+  ]
  },
  {
   "title": "2027 infantry firmware for two STM32F407 C boards",
@@ -81,7 +98,7 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "code",
-  "desc": "Two C boards linked over CAN1 run a four-wheel chassis with spin, a gimbal with lifting neck and folding, friction wheels and an M2006 feeder. Docs cover data flow, flashing and field problems. Has a separate DM-MC02 (STM32H723) port.",
+  "desc": "Two C boards linked over CAN1 run a four-wheel M3508 chassis with spin, a folding DM-J4310 gimbal, friction wheels and an M2006 feeder. Docs cover data flow and flashing. The DM-MC02 (STM32H723) project is only a chassis skeleton.",
   "season": 2027,
   "lang": "zh",
   "license": "Apache-2.0"
@@ -161,8 +178,9 @@
   "url": "https://github.com/Udian-Semir/Auto_Paper",
   "cat": "tools/other",
   "kind": "tool",
-  "desc": "GitHub Actions job that picks up to 6 new papers a day on topics such as SLAM, pose estimation and RL, then posts DeepSeek summaries in Chinese as GitHub Issues. Each notes possible use in auto-aim, radar or sentry. Topics are configurable.",
+  "desc": "GitHub Actions job that picks up to 6 arXiv papers a day on topics such as SLAM, pose estimation and RL, and posts DeepSeek summaries as GitHub Issues with notes on auto-aim, radar and sentry use. Summaries can be Chinese or English.",
   "lang": "zh",
-  "access": "Needs your own DeepSeek API key"
+  "access": "Needs your own DeepSeek API key",
+  "license": "MIT"
  }
 ]

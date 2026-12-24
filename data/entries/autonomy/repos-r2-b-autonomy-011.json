@@ -9,7 +9,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "C++ auto-aim derived from Tongji's sp_vision_25, whose readme it keeps unchanged. Neural armor detector, EKF whole-robot tracker, TinyMPC aim planner, rune code, calibration and per-module tests. Runs without ROS on Ubuntu 22.04.",
+  "desc": "C++ auto-aim derived from Tongji's sp_vision_25; readme and results are still Tongji's. Neural armor detector, EKF whole-robot tracker, TinyMPC aim planner, rune code, calibration and per-module tests. No ROS needed; Ubuntu 22.04.",
   "season": 2026,
   "lang": "zh",
   "license": "MIT",
@@ -29,7 +29,7 @@
   "url": "https://github.com/huangzihan16/robot2019",
   "cat": "autonomy/ai-challenge",
   "kind": "code",
-  "desc": "Entrant's modified copy of DJI's RoboRTS ROS stack: localization, costmap, planning, detection, tracking and decision packages, plus added back-camera, initial-pose and RPLIDAR packages. Readme is the stock RoboRTS one.",
+  "desc": "Modified copy of DJI's RoboRTS ROS stack: localization, costmap, planning, detection, tracking and decision packages, plus added back-camera, initial-pose and RPLIDAR packages. Readme is the stock RoboRTS one.",
   "season": 2019,
   "lang": "en",
   "license": "GPL-3.0 (per readme)",
@@ -65,7 +65,7 @@
   "url": "https://github.com/joyful-jogo/wolfweb",
   "cat": "teams/china-south",
   "kind": "website",
-  "desc": "Single-page HTML/CSS/JS site for a team founded in June 2017. Covers team history, goals, photos, social links and awards in RoboMaster, RMUA and Robocon. The source could serve as a simple team-site example.",
+  "desc": "Single-page HTML/CSS/JS site for a team founded in June 2017. Covers team history, goals, photos, social links and awards in Robocon, RMUA and RoboMaster, including a 2022 first-place award and several national second places.",
   "team": "GCURobot Wild Wolves (Guangzhou City University of Technology)",
   "lang": "zh",
   "files": [
@@ -83,15 +83,9 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "code",
-  "desc": "C firmware on FreeRTOS with separate bsp, module and app layers. Built from NJUST Alliance's 2024 omni infantry code, itself based on Hunan University's framework. Readme still describes the infantry, so read the code and changelog.",
+  "desc": "C firmware on FreeRTOS in bsp, module and app layers, built on NJUST Alliance's 2024 omni infantry code and Hunan University's framework. Readme and changelog still describe the 2024 infantry, so read the code for sentry changes.",
   "season": 2026,
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Changelog (Chinese)",
-    "url": "https://github.com/jyd2333/Sentry_DoubleYaw/blob/main/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97.md"
-   }
-  ]
+  "lang": "zh"
  },
  {
   "title": "RM2026 multi-robot firmware: wheel-legged infantry, hero, drone, dart, sentry",
@@ -103,7 +97,7 @@
    "embedded/dart-drone-control"
   ],
   "kind": "code",
-  "desc": "One season's STM32 projects plus MATLAB wheel-leg simulations and motor PC tools. The wheel-legged infantry balances, jumps and compensates for slip; moving while spinning is unfinished. Author calls hero and dart code barely tested.",
+  "desc": "One season's STM32 projects plus MATLAB wheel-leg simulations and motor PC tools. The wheel-legged infantry balances, jumps and compensates for slip; moving while spinning is unfinished. Hero is not fully tested; dart is likely buggy.",
   "season": 2026,
   "lang": "zh"
  },
@@ -115,7 +109,7 @@
    "embedded/robot-code"
   ],
   "kind": "code",
-  "desc": "Student portfolio with both halves of a sentry: STM32F4 uC/OS-III chassis and gimbal control (Keil), and a ROS2 Humble workspace using Livox, Point-LIO, small_gicp relocalization, Nav2 and an omni pursuit controller.",
+  "desc": "Student portfolio with both halves of a sentry: STM32F4 uC/OS-III chassis and gimbal control (Keil), and a ROS2 Humble workspace based on PolarBear's pb2025_sentry_nav with Livox, Point-LIO, small_gicp relocalization and Nav2.",
   "lang": "both",
   "files": [
    {
@@ -125,7 +119,7 @@
   ]
  },
  {
-  "title": "2DSimulation: RMAICS 2D AI Challenge simulator with Transformer model",
+  "title": "2DSimulation: copy of the RMAICS 2D simulator for the 2019 AI Challenge",
   "url": "https://github.com/macrobomaster/2DSimulation",
   "cat": "autonomy/simulation",
   "also": [
@@ -155,7 +149,7 @@
   "url": "https://github.com/nobody0know/sentry_ros",
   "cat": "autonomy/sentry-navigation",
   "kind": "code",
-  "desc": "ROS1 workspace for a sentry with Cartographer configs, a saved map and TF and node graphs. Talks to a RoboMaster C board over USB virtual serial; readme lists the vision message fields (team color, fire control, angles, shot speed).",
+  "desc": "ROS1 workspace with Cartographer configs, navigation, behavior and robot detection packages, Lakibeam and LSN10 LiDAR drivers and a saved map. Talks to a RoboMaster C board by virtual serial. Readme covers only the vision message.",
   "season": 2023,
   "lang": "zh"
  },
@@ -168,9 +162,9 @@
    "autonomy/localization-mapping"
   ],
   "kind": "code",
-  "desc": "Nav2 stack with swappable LiDAR-inertial odometry and global localization behind fixed TF and topic contracts. Includes Docker, tests and Chinese docs on mapping, match bringup, field debugging and dynamic obstacle avoidance.",
+  "desc": "ROS2 Humble stack for a gimbal-mounted MID360: FAST-LIO odometry, AMCL or GICP localization, Nav2 with MPPI control. Includes Docker, tests, mapping and field-debug docs. Dynamic obstacle avoidance is experimental, marked failed.",
   "season": 2027,
-  "lang": "zh",
+  "lang": "both",
   "files": [
    {
     "name": "Documentation map",

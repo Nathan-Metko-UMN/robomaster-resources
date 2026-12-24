@@ -38,7 +38,7 @@
    "autonomy/ai-challenge"
   ],
   "kind": "tool",
-  "desc": "ROS Noetic simulator with front and rear camera pairs, LiDAR, IMU and GPS topics, plus velocity or motor PWM control. Lists drone mass, inertia and motor constants. Needs Ubuntu 20.04 and an NVIDIA GPU; Docker mode is headless.",
+  "desc": "ROS Noetic simulator with front and rear camera pairs, LiDAR, IMU and GPS topics, plus velocity or motor PWM control. Lists drone mass, inertia and motor constants. Tested on Ubuntu 20.04 with an RTX 3090 Ti; Docker mode is headless.",
   "season": 2026,
   "lang": "zh",
   "files": [
@@ -58,7 +58,7 @@
    "parts/lidar-imu"
   ],
   "kind": "hardware",
-  "desc": "Spins a Hesai XT-16 LiDAR with a GM6020 motor for a panoramic view and corrects motion distortion. Has STEP parts, EasyEDA boards, STM32F103 firmware hex, ROS 1 code and test bags. Lists Livox MID360 as an option.",
+  "desc": "Spins a Hesai XT-16 LiDAR with a GM6020 motor for a panoramic view and corrects motion distortion. Has STEP parts, EasyEDA boards, STM32F103 firmware hex, ROS 1 code and test bags. Livox MID360 is an option, but has no mount file.",
   "lang": "en",
   "license": "MIT",
   "files": [
@@ -109,10 +109,16 @@
   "desc": "Navigation for a Livox MID-360 sentry: Point-LIO or FAST-LIO2 odometry, ICP relocalization at start-up, linefit ground segmentation and Nav2 with TEB. Has rm_vision-based auto-aim and porting steps. No loop closure.",
   "team": "FYT (Central South University)",
   "season": 2024,
-  "lang": "zh"
+  "lang": "zh",
+  "files": [
+   {
+    "name": "SMBU Polar Bear simulation that reuses some of this code (Gitee)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/pb_rmsimulation"
+   }
+  ]
  },
  {
-  "title": "Critical HIT RMUA 2022 perception and decision code",
+  "title": "Critical HIT RMUA 2022 AI Challenge perception and decision code",
   "orig": "哈尔滨工业大学（深圳）Critical HIT战队RMUA2022开源仓库",
   "url": "https://github.com/Critical-HIT-hitsz/RMUA2022",
   "cat": "autonomy/ai-challenge",
@@ -121,7 +127,7 @@
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "ROS modules for field sentry-post camera detection, armor plate detection, onboard omnidirectional perception and decision making, plus shared message types. Each module has its own README with build steps.",
+  "desc": "Modules for arena sentry-post detection (built on its own), armor plate detection, onboard omnidirectional perception and decision making. The last three share a ROS message package. Each module's README has build steps.",
   "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
   "season": 2022,
   "lang": "zh",
