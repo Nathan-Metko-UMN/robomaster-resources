@@ -1,0 +1,289 @@
+[
+ {
+  "title": "RMUC 2026 and 2027 field builder for MuJoCo",
+  "orig": "ling37luo/rmuc-mujoco",
+  "url": "https://github.com/ling37luo/rmuc-mujoco",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "tool",
+  "desc": "Builds the RMUC field from DJI's official STEP file, then loads your robot MJCF and controller into it. Has slope, ramp, stair and tunnel tests, headless batch runs and an Isaac export. Whole-field contact accuracy is not validated.",
+  "season": 2027,
+  "lang": "both",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Training and evaluation guide",
+    "url": "https://github.com/ling37luo/rmuc-mujoco/blob/main/docs/TRAINING.md"
+   },
+   {
+    "name": "Controller template",
+    "url": "https://github.com/ling37luo/rmuc-mujoco/blob/main/examples/controller_template.py"
+   },
+   {
+    "name": "Isaac adapter",
+    "url": "https://github.com/ling37luo/rmuc-mujoco/blob/main/adapters/isaac/README.md"
+   },
+   {
+    "name": "Official RMUC 2026 field STEP (1.25 GB)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f637e13eadfc4602a76c7a05c54f71271782803452461/RMUC2026_V2.0.0.stp"
+   },
+   {
+    "name": "Official RMUC 2027 field STEP (653 MB)",
+    "url": "https://bbs-web-static.robomaster.com/080ae7230f6c469c9bec9d2c892797b61791994813953/RMUC2027_V1.0.0.stp"
+   }
+  ],
+  "star": true,
+  "src": "gh:ling37luo/rmuc-mujoco"
+ },
+ {
+  "title": "MC-02 (STM32H723) firmware framework with sentry branches",
+  "orig": "la-defense/mc-02_framework",
+  "url": "https://github.com/la-defense/mc-02_framework",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Port of Hunan University's basic_framework to the Damiao MC-02 board, with host tests and study notes. Main has no flashable build; the sentry branches add a three-axis gimbal setup with USB auto-aim. Live firing is not yet accepted.",
+  "team": "Restar (Suzhou University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Sentry auto-aim branch",
+    "url": "https://github.com/la-defense/mc-02_framework/tree/sentry-vision"
+   },
+   {
+    "name": "Sentry navigation branch",
+    "url": "https://github.com/la-defense/mc-02_framework/tree/sentry-%E5%AF%BC%E8%88%AA%E5%88%86%E6%94%AF"
+   },
+   {
+    "name": "Study notes index",
+    "url": "https://github.com/la-defense/mc-02_framework/blob/main/docs/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/README.md"
+   },
+   {
+    "name": "Porting notes",
+    "url": "https://github.com/la-defense/mc-02_framework/blob/main/docs/README-legacy.md"
+   },
+   {
+    "name": "Upstream basic_framework",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "MC-02 board documents",
+    "url": "https://gitee.com/kit-miao/dm-mc02"
+   }
+  ],
+  "src": "gh:la-defense/mc-02_framework"
+ },
+ {
+  "title": "Autonomous drone racing stack for RMUA 2025 and 2026",
+  "orig": "BIT-Fly-me2the-Moon/IntelligentUAVChampionship2025_FLM",
+  "url": "https://github.com/BIT-Fly-me2the-Moon/IntelligentUAVChampionship2025_FLM",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic workspace for the drone race in DJI's official AirSim simulator. Uses ROG-Map, the SUPER planner and an acados MPC that outputs rotor PWM, plus FAST-LIO and YOLOv8 gauge and button detection. Has a step-by-step startup guide.",
+  "team": "Fly me2the Moon (Beijing Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Startup guide",
+    "url": "https://github.com/BIT-Fly-me2the-Moon/IntelligentUAVChampionship2025_FLM/blob/with_SUPER/startup_flow.md"
+   },
+   {
+    "name": "Official race simulator",
+    "url": "https://github.com/RoboMaster/IntelligentUAVChampionshipSimulator"
+   },
+   {
+    "name": "Official starter workspace",
+    "url": "https://github.com/RoboMaster/IntelligentUAVChampionshipBase"
+   }
+  ],
+  "src": "gh:BIT-Fly-me2the-Moon/IntelligentUAVChampionship2025_FLM"
+ },
+ {
+  "title": "2024 sentry navigation stack with FAST-LIO and CMU planner",
+  "orig": "David23B/RCS_Sentry",
+  "url": "https://github.com/David23B/RCS_Sentry",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS Noetic workspace for a sentry with an inverted Livox Mid-360. FAST-LIO maps and localizes, move_base plans global paths, and CMU's local planner avoids obstacles. README documents the topics. A later ROS 2 version adds A* and ICP.",
+  "team": "RCS (Xiamen University)",
+  "season": 2024,
+  "lang": "both",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "rm_nav, later ROS 2 version",
+    "url": "https://github.com/XMURCSVision/rm_nav"
+   }
+  ],
+  "src": "gh:David23B/RCS_Sentry"
+ },
+ {
+  "title": "ROS navigation and Gazebo model for a 2021 automatic standard robot",
+  "orig": "hwenwur/SlamRobot 2021 年 RoboMaster 自动步兵机器人",
+  "url": "https://github.com/hwenwur/SlamRobot",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS Melodic workspace with Cartographer mapping, move_base planning, wheel odometry, 2D LiDAR, UWB and STM32 serial drivers. Mapping and navigation worked in Gazebo; match decision code is a stub. Field mesh must be exported from STEP.",
+  "team": "SRM (Shanghai University)",
+  "season": 2021,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Setup and simulation manual",
+    "url": "https://github.com/hwenwur/SlamRobot/blob/main/docs/manual.md"
+   },
+   {
+    "name": "Gazebo modeling notes",
+    "url": "https://github.com/hwenwur/SlamRobot/blob/main/docs/gazebo.md"
+   },
+   {
+    "name": "Serial protocol",
+    "url": "https://github.com/hwenwur/SlamRobot/blob/main/docs/serial.md"
+   }
+  ],
+  "src": "gh:hwenwur/SlamRobot"
+ },
+ {
+  "title": "2D simulator for the 2021 RoboMaster AI Challenge",
+  "orig": "ubcrm/sim-2d",
+  "url": "https://github.com/ubcrm/sim-2d",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "tool",
+  "desc": "Python and pygame model of the 2v2 match with barriers, bullets, HP, and buff and penalty zones that reshuffle every minute. Drive robots by keyboard or call step() from your own agent. The bundled AI agent is unfinished.",
+  "team": "UBC RoboMaster (University of British Columbia)",
+  "season": 2021,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Earlier version with demo GIF",
+    "url": "https://github.com/ubcrm/sim-2d-old"
+   },
+   {
+    "name": "Game step code",
+    "url": "https://github.com/ubcrm/sim-2d/blob/main/source/game.py"
+   }
+  ],
+  "src": "gh:ubcrm/sim-2d"
+ },
+ {
+  "title": "ICRA 2019 AI Challenge code and technical proposal",
+  "orig": "yikangGu/ICRA2019",
+  "url": "https://github.com/yikangGu/ICRA2019",
+  "cat": "autonomy/ai-challenge",
+  "kind": "code",
+  "desc": "DJI RoboRTS on ROS Kinetic with short Python demos for navigation, base control, armor detection and shooting, plus beginner ROS notes in Chinese. The English proposal covers parts, control and software. The technical report is a draft.",
+  "team": "Kinetic Robotics (Dongguan University of Technology)",
+  "season": 2019,
+  "lang": "both",
+  "files": [
+   {
+    "name": "Technical proposal (English PDF)",
+    "url": "https://github.com/yikangGu/ICRA2019/blob/master/Technical%20Proposal/Technical%20Proposal.pdf"
+   },
+   {
+    "name": "Draft technical report",
+    "url": "https://github.com/yikangGu/ICRA2019/blob/master/Technical%20Report/Technical%20Report.docx"
+   },
+   {
+    "name": "Beginner tutorial (Chinese)",
+    "url": "https://github.com/yikangGu/ICRA2019/blob/master/Docs/README.md"
+   }
+  ],
+  "src": "gh:yikangGu/ICRA2019"
+ },
+ {
+  "title": "Unity packages with a simulated Livox Mid-360 LiDAR",
+  "orig": "AlrayQiu/RmUniSim",
+  "url": "https://github.com/AlrayQiu/RmUniSim",
+  "cat": "autonomy/simulation",
+  "kind": "code",
+  "desc": "Early (v0.1.0) Unity packages that ray-cast a Mid-360 point cloud, send it to ROS with pose and TF through ROS-TCP-Connector, and draw grid maps. Chassis control is not connected yet. No usage docs, robot model or field.",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Mid-360 LiDAR model",
+    "url": "https://github.com/AlrayQiu/RmUniSim/blob/main/RmUniSim/Strategies/Lidar/MID_360.cs"
+   }
+  ],
+  "src": "gh:AlrayQiu/RmUniSim"
+ },
+ {
+  "title": "ROS 2 message definitions for RoboMaster OSS packages",
+  "orig": "robomaster-oss/rmoss_interfaces",
+  "url": "https://github.com/robomaster-oss/rmoss_interfaces",
+  "cat": "autonomy/simulation",
+  "kind": "code",
+  "desc": "Message and service files for gimbal, chassis and shooting commands, game and robot status, camera info, and team color. The RMOSS Gazebo simulator and auto-aim packages depend on it. Branches for ROS 2 Galactic, Humble and Jazzy.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "RMOSS Gazebo simulator",
+    "url": "https://github.com/robomaster-oss/rmoss_gazebo"
+   },
+   {
+    "name": "RMOSS core packages",
+    "url": "https://github.com/robomaster-oss/rmoss_core"
+   }
+  ],
+  "src": "gh:robomaster-oss/rmoss_interfaces"
+ },
+ {
+  "title": "Rail sentry firmware for STM32F407",
+  "orig": "DoveOutland/RoboMasterSentry",
+  "url": "https://github.com/DoveOutland/RoboMasterSentry",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Keil project for a rail-mounted sentry. Two M3508 motors patrol the rail, a GM6020 gimbal scans and then follows vision offsets sent over UART, and chassis output drops with the referee power buffer. Timer-driven, no RTOS, no setup docs.",
+  "season": 2022,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Gimbal scan and aim code",
+    "url": "https://github.com/DoveOutland/RoboMasterSentry/blob/main/MyApplication/Src/Gimbal_task.c"
+   },
+   {
+    "name": "Referee protocol structs",
+    "url": "https://github.com/DoveOutland/RoboMasterSentry/blob/main/MyApplication/Inc/judge_potocol.h"
+   }
+  ],
+  "src": "gh:DoveOutland/RoboMasterSentry"
+ },
+ {
+  "title": "Simulator for Kaka, the two-rotor drone from the RoboMaster anime",
+  "orig": "tianbot/yy_drone",
+  "url": "https://github.com/tianbot/yy_drone",
+  "cat": "autonomy/simulation",
+  "kind": "code",
+  "desc": "ROS Kinetic teaching demo with C++ rigid-body dynamics and height, velocity and attitude control. Fly the two-rotor Kaka or a plain quadrotor with a gamepad and watch in RViz. Has no RoboMaster field and is not a match drone.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Original toy_code repo by Shuo Yang",
+    "url": "https://github.com/ShuoYangRobotics/toy_code"
+   },
+   {
+    "name": "Kaka controller source",
+    "url": "https://github.com/tianbot/yy_drone/blob/master/sim_drone/src/KAKADrone.cpp"
+   }
+  ],
+  "src": "gh:tianbot/yy_drone"
+ }
+]
