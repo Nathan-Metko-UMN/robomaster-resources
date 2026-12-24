@@ -1,0 +1,133 @@
+[
+ {
+  "title": "Hikvision industrial camera driver for ROS 2 (SMBU PolarBear)",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/hik_camera_ros2_driver",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 node that publishes image and camera_info from Hikvision cameras. The SDK ships in the repo. Exposure, gain, frame rate (165 Hz default), pixel format, ADC bit depth and QoS are all parameters.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "Daheng Galaxy camera driver for ROS 2 Humble (BreCaspian)",
+  "url": "https://github.com/BreCaspian/Galaxy-Camera-ROS2",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "code",
+  "desc": "Sets up a Daheng camera through the official Galaxy SDK, converts the Bayer stream to color, and publishes synchronized image_raw and camera_info. Settings and the calibration file live in YAML. Shown with a MER-139-210U3C.",
+  "lang": "en",
+  "license": "GPL-3.0"
+ },
+ {
+  "title": "HNU Yuelu vision operations manual: mini PC setup to auto-aim in ROS 2",
+  "orig": "湖南大学robomaster跃鹿战队视觉运维手册",
+  "url": "https://gitee.com/kai-waang/hnurm_vision",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Member's fork of the team repo. README covers ROS 2 Humble and Hikvision MVS setup scripts, NoMachine, autostart, calibration and a tuning order. Six ROS 2 packages; separate hero, sentry and drone branches.",
+  "team": "Yuelu (Hunan University)",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Upstream team repo",
+    "url": "https://gitee.com/hnuyuelurm/hnuvision_ros2"
+   }
+  ]
+ },
+ {
+  "title": "rm_vision Docker images, including an Arm64 build for Jetson Xavier",
+  "url": "https://hub.docker.com/r/lihanchen2004/rm_vision",
+  "cat": "vision/deployment",
+  "kind": "tool",
+  "desc": "Arm64 image of SMBU PolarBear's modified rm_vision on ROS 2 Humble, tested on an Nvidia Xavier, with its Dockerfile. A second image documents development and auto-restart run containers. Last updated about 2023-24.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "lang": "both",
+  "files": [
+   {
+    "name": "Second rm_vision image (fateryu)",
+    "url": "https://hub.docker.com/r/fateryu/rm_vision"
+   },
+   {
+    "name": "Upstream rm_vision archive",
+    "url": "https://github.com/rm-vision-archive/rm_vision"
+   }
+  ]
+ },
+ {
+  "title": "Comparing onboard computers: NUC, mini PC, industrial PC and Jetson TX2",
+  "orig": "RoboMaster机甲大师——视觉组——计算平台的选型与感想（主流几款）",
+  "url": "https://blog.csdn.net/whl970831/article/details/103152735",
+  "cat": "parts/compute",
+  "kind": "article",
+  "desc": "A vision member's notes from November 2019 on the onboard computers common in RoboMaster: Intel NUC, mini PCs, industrial PCs and Jetson TX2. The hardware is dated.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed"
+ },
+ {
+  "title": "CLion and STM32CubeMX setup for the RoboMaster Type C board",
+  "orig": "RoboMaster——配置C型开发板的CLion+STM32CubeMX开发环境",
+  "url": "https://blog.csdn.net/weixin_68190597/article/details/143009084",
+  "cat": "embedded/tools",
+  "kind": "article",
+  "desc": "Installs and configures CLion and STM32CubeMX for DJI's Type C development board, then creates a first project that lights an LED.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed"
+ },
+ {
+  "title": "DJI Manifold 2-G reflash guide, including the move to Ubuntu 18.04",
+  "orig": "妙算2G刷Ubuntu18.04系统",
+  "url": "https://blog.csdn.net/qq_44847636/article/details/115383473",
+  "cat": "parts/compute",
+  "kind": "article",
+  "desc": "Steps for reflashing a Manifold 2-G and moving it from the stock Ubuntu 16.04 to 18.04, with common problems and where to get the beta image. Useful only if you still have this board.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed",
+  "files": [
+   {
+    "name": "Standard reflash steps",
+    "url": "https://blog.csdn.net/qq_44847636/article/details/114707787"
+   },
+   {
+    "name": "RoboMaster vision setup on Manifold 2 (other author)",
+    "url": "https://blog.csdn.net/goretzka/article/details/114125691"
+   },
+   {
+    "name": "Full setup with Hikvision camera (other author)",
+    "url": "https://blog.csdn.net/qq_41834692/article/details/129015910"
+   }
+  ]
+ },
+ {
+  "title": "Running the pb_rm navigation stack in simulation and on a real robot",
+  "orig": "启动pb_rm",
+  "url": "https://blog.csdn.net/april_aa/article/details/146165084",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "article",
+  "desc": "Notes on getting the pb_rm ROS 2 stack going: Livox SDK2 install, mapping while navigating, navigating on a known map, saving point clouds, and which parameters to change for a real robot, such as the LiDAR IP.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed",
+  "files": [
+   {
+    "name": "Launch command notes",
+    "url": "https://blog.csdn.net/april_aa/article/details/146385758"
+   },
+   {
+    "name": "Adding a simulated MID-360 to your own robot (other author)",
+    "url": "https://blog.csdn.net/hbutneymar/article/details/147891293"
+   }
+  ]
+ }
+]
