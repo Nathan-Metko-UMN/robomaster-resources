@@ -6,7 +6,7 @@
 
 Simulation training project for auto-aim fire control. A learned policy picks which armor plate of the tracked target to aim at and when to shoot; the team's C++ vision code still does PnP, prediction, trajectory and TinyMPC. Training and evaluation are present; model export and real-robot inference are not.
 
-[Repository](https://github.com/prototype956/rm_vision_rl) · Python · Beijing Forestry University · 2027 · license: not stated · last change 2026-11-01
+[Repository](https://github.com/prototype956/rm_vision_rl) · Python · Forestry Wolves (Beijing Forestry University) · 2027 · license: not stated · last change 2026-11-01
 
 ## What you need
 

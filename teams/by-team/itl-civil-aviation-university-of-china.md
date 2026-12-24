@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # ITL (Civil Aviation University of China)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 16 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 15 links · China
 
 ## Mechanical
 
@@ -28,7 +28,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [Auto-aim training notes, from detection to the ROS2 node pipeline](https://github.com/RM-ITL/aim-training-system) | course | Study notes in a set reading order: project overview, detection, corner points, PnP solving, target tracking, planner and shooter, hardware I/O, then the ROS2 node pipeline and the auto-aim parameter file. One folder per stage. | ITL (Civil Aviation University of China) · 2026 |  |
+| [Auto-aim training notes by stage, from detection to nodes (RM-ITL)](https://github.com/RM-ITL/aim-training-system) | course | Study notes in a set reading order, one folder per stage: project overview, detection, points, PnP solving, target tracking, planner and shooter, hardware I/O, then nodes. The README itself only shows this order. | ITL (Civil Aviation University of China) · 2026 |  |
 | [ITL_Vision: shared ROS2 vision framework for all robot types](https://github.com/qwq9966qwq/ITL_Auto_aim_2026) | code | ROS2 Humble nodes over C++ modules adapted from Tongji SuperPower's 2025 auto-aim. Covers armor, power rune and dart guide-light aiming, with YOLO detectors on OpenVINO and configs for infantry, hero, sentry, dart and drone. | ITL (Civil Aviation University of China) · 2026 | [Repo notes](../../notes/repos/qwq9966qwq-itl-auto-aim-2026.md) |
 | [RM2026 LiDAR-assisted hero lob-shot aiming (simulation only)](https://bbs.robomaster.com/article/1883342) | code | LiDAR relocalization (Point-LIO, small_gicp) gives the hero pose, then yaw and pitch are solved for lob shots at a known target. Tested only in Gazebo, not on a robot. Lists failure cases such as yaw error after hard motion. | ITL (Civil Aviation University of China) · 2026 · CC BY-NC-SA 4.0 | [GitHub code](https://github.com/qwq9966qwq/ITL_Hero_Shoot) · [Demo video (Bilibili)](https://www.bilibili.com/video/BV1spDeBAEHx/?spm_id_from=333.1387.upload.video_card.click) · [Bilibili video](https://www.bilibili.com/video/BV1spDeBAEHx/) |
 
@@ -42,7 +42,6 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [Civil Aviation University of China team rules: mechanical, naming and wiring standards](https://bbs.robomaster.com/wiki/24969388/997969) | article | Explains the switch from fixed clock-in hours to progress-based review. Four PDFs attached: mechanical group work standard, file and part naming rules, wiring standard, and training and assessment of trainee members. | ITL (Civil Aviation University of China) · 2026 · CC BY-NC-ND 4.0 | [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8573db964e3747758e8333015820bc701764226011860/1_机械组工作规范.pdf) · [PDF 2](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ba1c3cd015e04d8d82082d363c1b925f1764226032093/机械组文件及其零件命名规范.pdf) · [PDF 3](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7dcffe1aaea0442c9fdad4a4da2e8b951764226035127/走线规范.pdf) · [PDF 4](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/67f944f0ec3841c68104343c77e0580e1764226100376/2025年中国民航大学ITL战队机械组预备队员培训及其考核方法.pdf) |
 | [Civil Aviation University of China (ITL team): 5 mechanical training videos](https://bbs.robomaster.com/wiki/2871763/119304) | course | Bilibili playlist of 5 mechanical training videos, posted on the team's own channel. | ITL (Civil Aviation University of China) · 2025 | [Bilibili](https://www.bilibili.com/video/BV1qtqWYaERe) · [Bilibili 2](https://www.bilibili.com/video/BV16K6FYgEVU) · [Bilibili 3](https://www.bilibili.com/video/BV1zK6FYgE4B) · [Bilibili 4](https://www.bilibili.com/video/BV1Ebz4YjEHD) · [Bilibili 5](https://www.bilibili.com/video/BV1oxzoYfEKe) · [Bilibili video](https://space.bilibili.com/2075522539/channel/collectiondetail?sid=4269209) |
 | [Civil Aviation University of China infantry racing and smart shooting plan, RMUT 2022](https://bbs.robomaster.com/article/8787) | PDF | PDF season plan for the infantry racing and smart shooting event in the 2022 single-event contests (RMUT). | ITL (Civil Aviation University of China) · 2022 | [English notes](../../notes/pdfs/team-admin/civil-aviation-university-of-china-itl-team-infantry-season-plan-2022.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202201/10/120024xcas1low4871lluc.attach/中国民航大学%2B%20因特雷%2B步兵竞速与智能射击%2B赛季规划.pdf) |
 | [ITL embedded group assessment: answer code](https://github.com/RM-ITL/ITL_ElectronicControl_Examine) | code | Answer code for the team's embedded control assessment, with folders for assessments 1 and 2 in an STM32 CubeMX and Keil project. The project file name points to CAN, PWM and key input exercises. No README and no task text at the top level. | ITL (Civil Aviation University of China) |  |

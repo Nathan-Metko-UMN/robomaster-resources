@@ -253,6 +253,28 @@
   "orig": "RoboMaster视觉进阶：从边线到目标点的前瞻与误差补偿"
  },
  {
+  "id": "56b87d5d",
+  "title": "Aiming at fast-spinning robots without predicting plate position",
+  "url": "https://www.bilibili.com/video/BV1Zu4y1C7AN",
+  "cat": "vision/prediction-ballistics",
+  "kind": "video",
+  "desc": "Demo and short argument for skipping plate prediction on fast spinners: the gimbal stops oscillating, the operator's view stays steady and fire rate stays high. The author says slow spinners still need prediction. No code linked.",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "[RM 视觉][robomaster]反-快速小陀螺"
+ },
+ {
+  "id": "4a18f7de",
+  "title": "Anti-spin auto-aim using whole-robot state estimation (2022 season)",
+  "url": "https://www.bilibili.com/video/BV1ha4y1M7Jy",
+  "cat": "vision/prediction-ballistics",
+  "kind": "video",
+  "desc": "90-second development record of an aiming method that models the whole enemy robot with state estimation. The author credits exchanges with the Shanghai Jiao Tong and Xi'an Jiaotong University teams. No code linked.",
+  "season": 2022,
+  "lang": "zh",
+  "orig": "【反陀螺/整车建模】亮剑哩"
+ },
+ {
   "id": "1e3c3cca",
   "title": "Armor auto-aim demo with whole-robot EKF from recorded video",
   "url": "https://github.com/Loyeskii/rm-auto-aim-ekf",
@@ -261,7 +283,7 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "OpenCV-only C++ pipeline: YOLOv8-pose corners, solvePnP and IMU sync feed a 9-state EKF for one infantry robot's motion and spin. Includes the ONNX model, IMU log and camera calibration. README covers armor swaps and known limits.",
+  "desc": "OpenCV-only C++ pipeline: YOLOv8-pose corners, solvePnP and IMU sync feed a 9-state EKF for one infantry robot's motion and spin. Includes the ONNX model, IMU log and camera calibration, but not the 64 MB input video. Camera-IMU extrinsics are assumed.",
   "lang": "zh",
   "orig": "RM 装甲板自瞄：检测 + PnP + 整车状态 EKF"
  },
@@ -310,6 +332,31 @@
    {
     "name": "Prediction code demo (video)",
     "url": "https://www.bilibili.com/video/BV1B3411u7gh?spm_id_from=333.999.list.card_archive.click"
+   }
+  ]
+ },
+ {
+  "id": "7cbfa16a",
+  "title": "Auto-aim against moving, spinning robots with pre-aim point firing (2023)",
+  "url": "https://www.bilibili.com/video/BV1w24y1j7KW",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "video",
+  "desc": "Detects that a target is spinning, holds the gimbal on a pre-aim point and fires as a plate arrives, which eases gimbal tracking. Runs in about 10 ms at 1440x1080 on a Jetson NX with TensorRT and C++. Team claims a 90% hit rate. Demos only.",
+  "team": "Hunters (North China Electric Power University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "Robomaster2023反移动小陀螺算法测试",
+  "files": [
+   {
+    "name": "Live firing at a moving, spinning target",
+    "url": "https://www.bilibili.com/video/BV1Ev4y1n7ep"
+   },
+   {
+    "name": "Pre-competition anti-spin test",
+    "url": "https://www.bilibili.com/video/BV1Ja4y1N7xS"
    }
   ]
  },
@@ -410,7 +457,7 @@
   "url": "https://bbs.robomaster.com/wiki/21739808/860511",
   "cat": "vision/prediction-ballistics",
   "kind": "article",
-  "desc": "Solves launch pitch from target distance, height and muzzle speed, and explains why no closed-form solution is used. A companion page lists error sources (barrel wear, feed jitter, projectile mass) and corrects aim using vision.",
+  "desc": "Derives the 17 mm drag model, RK4 integration and a 281,101-trajectory lookup table that returns launch pitch in under 1 ms, with Python code. A companion page lists error sources (barrel wear, feed jitter, projectile mass) and corrects aim using vision.",
   "team": "PIP (Beijing University of Technology)",
   "season": 2026,
   "lang": "zh",
@@ -574,7 +621,7 @@
   "url": "https://github.com/Alliance-Algorithm/rmcs-hero-lob",
   "cat": "vision/prediction-ballistics",
   "kind": "code",
-  "desc": "Aligns 120 fps video with ORB, extracts moving shots and stacks their tracks into one 288x216 image after each lob. The C++ and OpenCV core runs at about 128 fps in the author's test; an RMCS (ROS2) component is included.",
+  "desc": "C++ RMCS component. On a fire signal it builds a median background, aligns 120 fps frames with ORB and RANSAC, finds moving shots by frame differencing and stacks their tracks into one 288x216 image. README gives every step and threshold.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "season": 2026,
   "lang": "zh",
@@ -726,7 +773,7 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "article",
-  "desc": "Post on PID and Kalman filtering for auto-aim gimbal control, linked with the team's RM2019 open-source index. Cites a Zhihu article on Kalman filters as background.",
+  "desc": "Unfinished post by the 2019 team captain. PID on a 330 fps camera hit spinning robots well at mid range but cannot lead a target. Kalman prediction ran at 1 kHz on an STM32F405 (FreeRTOS, DSP library). No code or filter equations.",
   "team": "WINGS OF DREAM (Harbin Engineering University)",
   "season": 2019,
   "lang": "zh",
@@ -822,7 +869,7 @@
    "autonomy/simulation"
   ],
   "kind": "tool",
-  "desc": "C++20 simulator of enemy robot motion with PnP projection and noise, 29 scenarios and four filter models to compare. A web page tunes parameters and exports YAML; its runner needs an auto_aim_ folder not in the repo.",
+  "desc": "C++20 simulator of enemy robot motion with PnP projection and noise, 29 scenarios and five filter types to compare. A web page tunes parameters and exports YAML; its runner needs an auto_aim_ folder not in the repo.",
   "lang": "zh",
   "orig": "rm_kf_sim —— RM 机器人 3D 运动仿真器 + 滤波器评估与可视化平台"
  },
@@ -835,7 +882,7 @@
    "media/robot-showcases"
   ],
   "kind": "video",
-  "desc": "Test of the open rm_vision tracker with automatic fire. Reported hit rates: 80.59% on a spinning target, 60.07% on a moving one, 65.31% on both. A second clip shows it tracking balancing infantry and uneven plate heights.",
+  "desc": "Real-robot test of the rm_vision state estimator with automatic fire, which the author says is not fully optimized. Reported hit rates: 80.59% on a spinning target, 60.07% on a translating one, 65.31% on both combined.",
   "season": 2023,
   "lang": "zh",
   "orig": "【RV】rm_vision 状态估计器+实车效果，旋转、平移、旋转+平移，自动开火命中率均超60%！",
@@ -931,11 +978,11 @@
  },
  {
   "id": "4a128014",
-  "title": "Timing shots at spinning robots and the rail sentry (hero, RM2019)",
+  "title": "Timing hero shots at spinning robots (RM2019)",
   "url": "https://jachinshen.github.io/robomaster/2019/09/10/RoboMaster-2019-%E5%8F%8D%E5%B0%8F%E9%99%80%E8%9E%BA.html",
   "cat": "vision/prediction-ballistics",
   "kind": "article",
-  "desc": "Early anti-spin method for the slow-firing 42 mm hero: find the spin period from past plate positions and fire when the plate will be back in line. The sentry post uses linear regression. Both show that firing delay sets the limit.",
+  "desc": "Early anti-spin method for the slow-firing 42 mm hero: get the spin period from peaks in plate position, fire when the plate will be back in line. Firing delay varies by 100 ms or more, 10 cm off at 1 m/s. A separate sentry post uses linear regression.",
   "team": "Jiaoloong (Shanghai Jiao Tong University)",
   "season": 2019,
   "lang": "zh",

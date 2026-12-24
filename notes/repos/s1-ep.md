@@ -7,7 +7,7 @@
 
 - [DankDroneDownloader: DJI firmware archive covering RoboMaster S1 and EP](cs2000-dankdronedownloader.md): Known problems and fixes from the issue threads of cs2000/DankDroneDownloader.
 - [MicroPython CAN bus controller for the RoboMaster S1 on STM32](johniebraaf-robomaster-micropython.md): Known problems and fixes from the issue threads of JohnieBraaf/Robomaster-Micropython.
-- [RoboMaster S1 control over CAN with STM32 and ROS 1: code and protocol articles](robomasters1challenge-robomaster-s1-can-hack.md): Known problems and fixes from the issue threads of RoboMasterS1Challenge/robomaster_s1_can_hack.
+- [RoboMaster S1 control over CAN with STM32 and ROS 1](robomasters1challenge-robomaster-s1-can-hack.md): Known problems and fixes from the issue threads of RoboMasterS1Challenge/robomaster_s1_can_hack.
 - [RoboMaster S1 root guide and unofficial EP SDK patch](collabnix-robomaster.md): Known problems and fixes from the issue threads of collabnix/robomaster.
 
 ## Projects
@@ -21,11 +21,11 @@
 - [EPCare: home floor inspection and tidying robot built on the RoboMaster EP](as1m0v124-epcare.md): Graduation project that makes a RoboMaster EP patrol a home, detect trip hazards and grasp small items; sorting items into zones was not yet proven on the robot in December 2026.
 - [Experiment 3: RoboMaster EP desktop object sorting in CoppeliaSim (team not known)](hbyhby123-experiment3-desktop-object-auto-sorting.md): CoppeliaSim simulation in Python where a RoboMaster EP sorts blue prisms and red cylinders into two bins using color and shape detection, with demo scripts, logs and videos.
 - [Green ball tracker for RoboMaster robots in Go](brunoga-robomaster-tracker.md): Known problems and fixes from the issue threads of brunoga/robomaster-tracker.
-- [Hogwarts: web dashboard for remote-controlled robot studies with children](frovaaa-hogwarts.md): Known problems and fixes from the issue threads of frovaaa/hogwarts.
+- [Hogwarts: web GUI for remote operation of a RoboMaster EP over ROS 2](frovaaa-hogwarts.md): Known problems and fixes from the issue threads of frovaaa/hogwarts.
 - [LLM-Assisted Mobile Robot Task Planning: language-driven RoboMaster simulation in Webots](jianqu0817-llm-assisted-mobile-robot-task-planning.md): LLM task planner for a simulated RoboMaster in Webots and ROS 2 Humble, with three validated skills, optional A* navigation and limited retries.
 - [MAS S1 System: closed-loop multi-robot lab framework for RoboMaster S1 with OptiTrack](qiubinquan-mas-public.md): Python 3.11 lab framework that controls several RoboMaster S1 robots in closed loop from OptiTrack poses, with three controllers, safety stops, CSV logging and mock tests.
 - [NMPC_IN_RMTT: nonlinear MPC waypoint flight for the RoboMaster TT drone](jasonzzhu0514-nmpc-in-rmtt.md): Python workspace that flies a RoboMaster TT drone through XYZ waypoints with nonlinear MPC and VRPN positioning, including identification flights and model fitting.
-- [NUS web remote control for RoboMaster robots over WebRTC](nusrobomaster-nus-robomaster-interactive-showcase.md): Known problems and fixes from the issue threads of nusrobomaster/NUS_RoboMaster_Interactive_Showcase.
+- [NUS website frontend for driving RoboMaster robots remotely over WebRTC](nusrobomaster-nus-robomaster-interactive-showcase.md): Known problems and fixes from the issue threads of nusrobomaster/NUS_RoboMaster_Interactive_Showcase.
 - [OpenWiFi-Robomaster: Tkinter GUI controller for RoboMaster EP/S1 (plaintext SDK, TCP)](zrmmin-openwifi-robomaster.md): Python Tkinter app to drive a RoboMaster EP/S1 over the plaintext SDK (TCP), with live video, chassis, gimbal and arm panels, and gamepad control.
 - [PingpongPickRobot: ping-pong ball pickup and color sorting on a RoboMaster EP](ryankreys-pingpongpickrobot.md): RoboMaster EP robot that maps a closed field, patrols it, and picks up and sorts yellow and white ping-pong balls using ROS 2 Humble and YOLO; grasping is not yet calibrated.
 - [RM-Hunter: armor plate auto-aim for RoboMaster EP on a Huawei Atlas 200I DK A2](bluedarkup-airs-rm-2025.md): Python armor plate auto-aim for RoboMaster EP on a Huawei Atlas 200I DK A2, with YOLO detection, Kalman tracking and PID plus feedforward gimbal control, but no projectile drop compensation.

@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # PFA (Xiamen University of Technology)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 13 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 14 links · China
 
 ## Mechanical
 
@@ -32,6 +32,12 @@
 | ⭐ [PFA 2025 single-camera radar station with trained models](https://github.com/Y-Tomorrow/PFA_radar-2025) | code | Python radar station using one Hikrobot or USB camera. Includes car and armor models (ONNX, PT), 2025 map, blind-spot prediction, optional Kalman filter, referee serial link and two PDFs on the design. RTX 3060 or better advised. | PFA (Xiamen University of Technology) · 2025 · GPL-2.0 | [Code tour](../../notes/code-tours/y-tomorrow-pfa-radar-2025.md) · [Radar design talk (Bilibili)](https://www.bilibili.com/video/BV1jD421g7ab/) · [Bilibili](https://www.bilibili.com/video/BV1uJ4m137uh/) · [Forum post](https://bbs.robomaster.com/article/715022) · [PDF](https://github.com/Y-Tomorrow/PFA_radar-2025/blob/main/%E5%8E%A6%E9%97%A8%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2-%E5%BC%A0%E5%87%AF%E7%91%9C-%E9%9B%B7%E8%BE%BE%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3.pdf) · [PDF 2](https://github.com/Y-Tomorrow/PFA_radar-2025/blob/main/%E5%8E%A6%E9%97%A8%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%E9%9B%B7%E8%BE%BE%E3%80%81%E5%B7%A5%E7%A8%8B%E8%A7%86%E8%A7%89%E9%9D%92%E5%B7%A5%E4%BC%9A%E5%88%86%E4%BA%AB.pdf) |
 | [PFA 2024 single-camera radar station: code, models and talk](https://bbs.robomaster.com/article/43538) | code | Locates robots with one USB or Hikvision camera and YOLOv5, no LiDAR. Has robot and armor models, blind-spot prediction, double-vulnerability trigger, referee link, PDF notes and a 12-minute talk. RTX 3060 advised. | PFA (Xiamen University of Technology) · 2024 · GPL-2.0 | [**English PDF**](../../translations/vision/radar/xmut-pfa-radar-engineer-vision-talk/xmut-pfa-radar-engineer-vision-talk.pdf) · [**English PDF** 2](../../translations/vision/radar/xmut-pfa-single-camera-radar/xmut-pfa-single-camera-radar.pdf) · [GitHub: pfa_vision_radar](https://github.com/CarryzhangZKY/pfa_vision_radar) · [Gitee: pfa_vision_radar](https://gitee.com/Carryzhangzky/pfa_vision_radar) · [PDF](https://github.com/CarryzhangZKY/pfa_vision_radar/blob/master/%E5%8E%A6%E9%97%A8%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2-%E5%BC%A0%E5%87%AF%E7%91%9C-%E9%9B%B7%E8%BE%BE%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3.pdf) · [Video: radar development overview](https://www.bilibili.com/video/BV1jD421g7ab/) · [Bilibili](https://www.bilibili.com/video/BV1uJ4m137uh/) |
 | [PFA single-camera radar station with robot and armor models](https://github.com/CarryzhangZKY/pfa_vision_radar) | code | Python radar station needing one camera and no LiDAR. Includes YOLOv5-based robot and armor ONNX models, manual calibration tool, blind-spot prediction, referee serial link and an algorithm PDF. Supports Hikrobot and USB cameras. | PFA (Xiamen University of Technology) · 2024 · GPL-2.0 | [**English PDF**](../../translations/vision/radar/xmut-pfa-radar-engineer-vision-talk/xmut-pfa-radar-engineer-vision-talk.pdf) · [**English PDF** 2](../../translations/vision/radar/xmut-pfa-single-camera-radar/xmut-pfa-single-camera-radar.pdf) · [PDF](https://github.com/CarryzhangZKY/pfa_vision_radar/blob/master/%E5%8E%A6%E9%97%A8%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2-%E5%BC%A0%E5%87%AF%E7%91%9C-%E9%9B%B7%E8%BE%BE%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3.pdf) · [PDF 2](https://github.com/CarryzhangZKY/pfa_vision_radar/blob/master/%E5%8E%A6%E9%97%A8%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%E9%9B%B7%E8%BE%BE%E3%80%81%E5%B7%A5%E7%A8%8B%E8%A7%86%E8%A7%89%E9%9D%92%E5%B7%A5%E4%BC%9A%E5%88%86%E4%BA%AB.pdf) · [Radar development overview (video)](https://www.bilibili.com/video/BV1jD421g7ab/) · [Bilibili](https://www.bilibili.com/video/BV1uJ4m137uh/) |
+
+## Learning paths
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [PFA embedded control training, episode 1: basic concepts](https://www.bilibili.com/video/BV1BEtozyENM) | video | 10 min first episode from the team's embedded control group, covering general background knowledge. Published August 2025. No topic list or files are given. | PFA (Xiamen University of Technology) |  |
 
 ## Teams
 

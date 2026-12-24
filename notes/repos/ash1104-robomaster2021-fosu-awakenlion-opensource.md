@@ -6,7 +6,7 @@
 
 C++ and OpenCV vision program for infantry robots by the Awakenlion team of Foshan University. It detects armor plates, aims at spinning robots and shoots the small and large power rune, all with classical image processing. The README explains the method but not the build.
 
-[Repository](https://github.com/Ash1104/RoboMaster2021-FOSU-AWAKENLION-OpenSource) · C++ · Awakening Lion (Foshan University) · 2021 · license: Non-commercial use only (stated in README) · last change 2024-06-02
+[Repository](https://github.com/Ash1104/RoboMaster2021-FOSU-AWAKENLION-OpenSource) · C++ · Awakening Lion (Foshan University) · 2021 · license: Technical exchange between teams only; no commercial use (stated in README) · last change 2024-06-02
 
 ## What you need
 

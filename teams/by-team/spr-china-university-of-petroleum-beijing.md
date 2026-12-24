@@ -1,7 +1,9 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # SPR (China University of Petroleum, Beijing)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 24 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 26 links · China
+
+Shares auto-aim code from the 2021, 2023, 2025 and 2026 seasons, a 2027 custom operator client, 2026 wheel-legged infantry firmware, and 2023 CAD for six robot types. The team reached the 2016 RoboMasters final and took silver after losing to UESTC. Most material is in Chinese, and many items state no license.
 
 ## Mechanical
 
@@ -24,8 +26,9 @@
 |---|---|---|---|---|
 | [SPR 2026 auto-aim and power rune vision code](https://github.com/SPR-Algorithm/spr_vision_26) | code | C++17 stack based on Tongji's sp_vision_25: YOLO v5/v8/v11 detection, EKF tracking, TinyMPC planner, sentry multi-camera code, Docker, calibration. The rewritten power rune module cannot aim or fire yet; its decision stage is a TODO. | SPR (China University of Petroleum, Beijing) · 2026 · MIT | [Repo notes](../../notes/repos/spr-algorithm-spr-vision-26.md) · [Setup and calibration wiki](https://github.com/SPR-Algorithm/spr_vision_26/wiki) · [Earlier SPR-Vision-2026 repo](https://github.com/SPR-Algorithm/SPR-Vision-2026) · [Project page](https://sam0619tj.github.io/projects/spr-vision-26/) · [SPR 2027 training route](https://sam0619tj.github.io/notes/spr-training-route/) · [RM2027 task list](https://sam0619tj.github.io/notes/rm2027-tasks/) |
 | [SPR 2026 auto-aim for Jetson Orin NX with TensorRT](https://github.com/SPR-Algorithm/SPR_Vision_26_OrinNX) | code | C++17 pipeline: camera capture, armor detection, PnP, tracking, aiming and fire decision. Uses TensorRT, with OpenVINO, ROS 2 and power rune modules optional. Includes camera and hand-eye calibration, test programs and a web debug view. | SPR (China University of Petroleum, Beijing) · 2026 | [Repo notes](../../notes/repos/spr-algorithm-spr-vision-26-orinnx.md) |
-| [SPR 2025 ROS 2 vision stack with full setup guide](https://github.com/SPR-Algorithm/SPR-Vision-2024) | code | Archived fork of Central South University's 2024 vision code, with few changes beyond local adaptation. Covers armor selection, power rune prediction and sentry navigation. README details Ubuntu 22.04, ROS 2 Humble and CH341 serial setup. | SPR (China University of Petroleum, Beijing) · 2025 · Apache-2.0 | [Repo notes](../../notes/repos/spr-algorithm-spr-vision-2024.md) |
+| [SPR 2025 vision wiki: deploying the Central South University auto-aim stack](https://github.com/SPR-Algorithm/SPR-Vision-2024/wiki) | wiki | Setup on Ubuntu 22.04 and ROS 2 Humble: CH341 driver, MindVision camera, calibration, detector tuning, g2o, Ceres and OpenVINO installs, serial packet format, autostart service and fixes for build errors. Based on CSU's 2024 code. | SPR (China University of Petroleum, Beijing) · 2025 · Apache-2.0 | [Setup guide (Home page)](https://github.com/SPR-Algorithm/SPR-Vision-2024/wiki/Home) · [GitHub](https://github.com/baiyeweiguang/CSU-RM-Sentry) · [Fix for old CMake versions](https://blog.csdn.net/tanmx219/article/details/123495065) · [File](https://elixir.bootlin.com/linux/v6.8/source/drivers/usb/serial/ch341.c) |
 | [Dart vision: simple detector for the base guide light](https://github.com/SPR-Algorithm/easy-base-detector) | code | Small Python program that finds the guide light on the base, for dart aiming. Uses a MindVision industrial camera; the Linux SDK archive, a YAML config and an example image are in the repo. The README is only two lines. | SPR (China University of Petroleum, Beijing) · 2025 |  |
+| [SPR 2025 ROS 2 vision stack with full setup guide](https://github.com/SPR-Algorithm/SPR-Vision-2024) | code | Archived fork of Central South University's 2024 vision code with only local adaptation. Auto-aim and power rune code; navigation and decision modules are not in this repo. README covers Ubuntu 22.04, ROS 2 Humble, CH341 and camera calibration. | SPR (China University of Petroleum, Beijing) · 2025 · Apache-2.0 | [Repo notes](../../notes/repos/spr-algorithm-spr-vision-2024.md) |
 | [SPR 2023 infantry auto-aim code with classifier training](https://github.com/SPR-Algorithm/SPR-Vision-2023) | code | ROS 2 workspace with rm_auto_aim, classifier training, gimbal description, serial driver and MindVision camera driver. Very short README notes a yaw offset and the gimbal angle range. Archived; the README heading says 2024 season. | SPR (China University of Petroleum, Beijing) · 2023 |  |
 | [SPR 2021 auto-aim: armor detection and distance with MindVision cameras](https://github.com/White8848/RM_AIM_2021) | code | Visual Studio project that detects small and large armor plates, measures distance with one or two cameras and sends coordinates to the MCU by serial. Drop compensation and motion prediction are left to the firmware, not included here. | SPR (China University of Petroleum, Beijing) · 2021 |  |
 
@@ -60,6 +63,12 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | ⭐ [SPR 2027 vision training course: from Linux basics to auto-aim in simulation](https://github.com/SPR-Algorithm/SPR_Vision_Tutorial_27) | course | Three stages for beginners: Git and CMake, OpenCV armor detection with C++ classes, then ROS 2, PnP and EKF. Each stage has homework; the final exam is auto-aim in the Daedalus simulator. The ballistics lesson is not written yet. | SPR (China University of Petroleum, Beijing) · 2027 | [Repo notes](../../notes/repos/blackjack200-bevy-robomaster-simulator.md) · [Code tour](../../notes/code-tours/blackjack200-bevy-robomaster-simulator.md) · [Lesson 1: toolchain](https://github.com/SPR-Algorithm/SPR_Vision_Tutorial_27/blob/main/tutorial_1/tutorial_1.md) · [Lesson 2: OpenCV and OOP](https://github.com/SPR-Algorithm/SPR_Vision_Tutorial_27/blob/main/tutorial_2/tutotial_2.md) · [Lesson 3: ROS 2 and aiming math](https://github.com/SPR-Algorithm/SPR_Vision_Tutorial_27/blob/main/tutorial_3/tutorial_3.md) · [GitHub](https://github.com/SPR-Algorithm/SPR_Vision_Tutorial_27/blob/main/tutorial_3/homework_3.md) · [Daedalus simulator](https://github.com/Blackjack200/bevy_robomaster_simulator) · [Previous year's homework repo](https://github.com/SPR-Algorithm/vision_tutorial_26) |
+
+## Videos
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [China University of Petroleum (Beijing) SPR team robots, RoboMaster 2019](https://www.bilibili.com/video/BV1X4411K7L9) | video | 3-minute team film of the 2019 robots, all designed in-house. Also linked: a 2025 pit-area vlog interviewing members as the team returned to the national competition after four years. | SPR (China University of Petroleum, Beijing) · 2019 | [2025 pit-area interview vlog](https://www.bilibili.com/video/BV1Uq7mz5E1A) |
 
 ## Community
 

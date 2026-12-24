@@ -296,7 +296,7 @@
  },
  {
   "id": "4884cf5c",
-  "title": "2018 referee system manuals and STEP models (link list)",
+  "title": "2018-era referee system manuals and structure drawings (link list)",
   "url": "https://openrobomaster.github.io/awesome-robomaster/README-CN.html",
   "cat": "rules/referee-system",
   "also": [
@@ -304,7 +304,7 @@
    "mechanical/cad-parts"
   ],
   "kind": "website",
-  "desc": "Direct links to official PDF manuals and STEP models for 2018-era referee parts: main controllers MC01 and MC11, armor AM01 and AM11, speed monitors SM01 and SM11, video sender VT01, armor mounts. Also DT7 driver and dev board manuals.",
+  "desc": "Links to user manuals and structure drawings for referee parts: main controllers MC01 and MC11, armor AM01 and AM11, speed monitors SM01 (17 mm) and SM11 (42 mm), video sender VT01, field module FI01. Also 2018 dev board manual and Windows DT7 driver.",
   "season": 2018,
   "lang": "zh",
   "orig": "Awesome RoboMaster 有关 机甲大师 RoboMaster 资源整理合集",
@@ -395,7 +395,7 @@
    "community/chat"
   ],
   "kind": "article",
-  "desc": "Step-by-step setup of the older referee video link, with or without the main controller: driver, firmware change, channel settings and serial commands (115200 baud). Covers a common firmware mistake.",
+  "desc": "Step-by-step setup of the older referee video link, with or without the main controller: driver, firmware 12.0.0.2, PC IP 192.168.42.105, channel setting over serial at 115200 baud. Standalone firmware is not recognized by the main controller.",
   "team": "SaltWave (Yancheng Institute of Technology)",
   "season": 2026,
   "lang": "zh",
@@ -485,7 +485,7 @@
   "url": "https://bbs.robomaster.com/article/8902",
   "cat": "rules/referee-system",
   "kind": "article",
-  "desc": "Short guide using one cheap dedicated 2.4 GHz router: router at 192.168.1.1, server PC given a fixed 192.168.1.2 in the router page, so PC adapter settings stay untouched. The author found MySQL unnecessary for common functions.",
+  "desc": "Forum post that only links to the author's short guide on Gitee: one dedicated 2.4 GHz router at 192.168.1.1, server PC fixed at 192.168.1.2 in the router page, PC adapter settings untouched. The author found MySQL unnecessary for common functions.",
   "season": 2022,
   "lang": "zh",
   "orig": "【分享帖】裁判系统最简化搭建",
@@ -523,14 +523,14 @@
  },
  {
   "id": "cd7a4e59",
-  "title": "Referee module firmware files for 2026 and 2025",
+  "title": "Referee module firmware files, 2026 season",
   "url": "https://drive.google.com/drive/folders/15i68MFIGZYNOf0zGPjdEpcsAxsoLJt51",
   "cat": "rules/referee-system",
   "also": [
    "parts/referee-parts"
   ],
   "kind": "tool",
-  "desc": "DJI firmware from ARC's 2026 event folder: main controller (MC02), power management (PM01), small armor module (AM03), 17 mm speed monitor (SM01), RFID (FI02), video transmitter (VT03), CM02 and LB01. A 2025 ZIP holds 21 files.",
+  "desc": "Drive folder with eight referee module files: main controller (MC02), power management (PM01), small armor (AM03), 17 mm speed monitor (SM01), RFID (FI02), video transmitter (VT03), CM02 and LB01. FI02 and LB01 are v11 from 2024, the rest v12 from 2026.",
   "season": 2026,
   "lang": "en",
   "files": [
@@ -579,7 +579,7 @@
    "team-admin/training"
   ],
   "kind": "dataset",
-  "desc": "Answers to 49 questions from the online referee system test teams must pass, 42 with official explanations. Searchable HTML page, XLSX, JSON and DOCX.",
+  "desc": "Answers to 49 questions from the online referee system test teams must pass, 42 with official explanations, as searchable HTML, XLSX, JSON and DOCX. Author estimates it covers 26 to 30 of the 35 test questions and flags one wrong official answer.",
   "season": 2027,
   "lang": "zh",
   "orig": "RM 裁判系统基础测评 · 题库",
@@ -770,6 +770,54 @@
   ]
  },
  {
+  "id": "1eff70e4",
+  "title": "Referee system walkthrough: 14-part video series",
+  "url": "https://www.bilibili.com/video/BV1Un4y1d7Se",
+  "cat": "rules/referee-system",
+  "also": [
+   "parts/referee-parts"
+  ],
+  "kind": "video",
+  "desc": "Short lessons on referee system hardware (main controller, power, video link, armor, speed sensing, supercap management), player client, RMtools, local network setup, serial protocol and inspection.",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "RoboMaster裁判系统串讲-硬件-图传",
+  "files": [
+   {
+    "name": "Main controller",
+    "url": "https://www.bilibili.com/video/BV1ob421i7f3/"
+   },
+   {
+    "name": "Power management module",
+    "url": "https://www.bilibili.com/video/BV1Hb421q7ge/"
+   },
+   {
+    "name": "Armor plates and light bar",
+    "url": "https://www.bilibili.com/video/BV1tz421Y7g3/"
+   },
+   {
+    "name": "Supercapacitor management",
+    "url": "https://www.bilibili.com/video/BV1Cx4y1H7Xw/"
+   },
+   {
+    "name": "Local network setup and referee client",
+    "url": "https://www.bilibili.com/video/BV18U411o7K5/"
+   },
+   {
+    "name": "RMtools usage",
+    "url": "https://www.bilibili.com/video/BV1Fb421q7uA/"
+   },
+   {
+    "name": "Serial protocol and code",
+    "url": "https://www.bilibili.com/video/BV1Kb421z7D3/"
+   },
+   {
+    "name": "Inspection overview",
+    "url": "https://www.bilibili.com/video/BV1ym421K7zx/"
+   }
+  ]
+ },
+ {
   "id": "647b6290",
   "title": "RM Referee Aid: Windows setup helper for the local referee system server",
   "url": "https://github.com/Inetgeek/RM-Referee-Aid",
@@ -778,7 +826,7 @@
    "tools/referee-sim"
   ],
   "kind": "tool",
-  "desc": "Free Windows 10/11 tool (v1.0.18, March 2022). Installs MySQL 8.0.28, prepares a PC to run the RMUC, RMUL or RMUA referee server, sets video-link IPs and controls the PC firewall. Replaces RMServer Aid; a wiki explains each button.",
+  "desc": "Free Windows 10/11 tool (v1.0.18, March 2022). Installs MySQL 8.0.28, prepares a PC to run the RMUC, RMUL or RMUA referee server, sets video-link IPs and controls the PC firewall. Replaces RMServer Aid; wiki covers usage and basic networking.",
   "season": 2022,
   "lang": "zh",
   "license": "Freeware, no source code; README cites Creative Commons without naming a variant",
@@ -839,6 +887,17 @@
   "orig": "Robomaster2021赛季裁判系统问题总结"
  },
  {
+  "id": "98b3d095",
+  "title": "RM2025 event engine software tutorial: referee-side system",
+  "url": "https://www.bilibili.com/video/BV1ExdUY1EMy",
+  "cat": "rules/referee-system",
+  "kind": "video",
+  "desc": "6-minute introduction to the referee-side interface of the 2025 event engine software, from the RoboMaster event operations account. Relevant to anyone running or refereeing matches.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "RM 2025 赛事引擎软件教学｜裁判端系统介绍"
+ },
+ {
   "id": "e530dd87",
   "title": "RMServer Aid: one-click setup for the RoboMaster referee system server",
   "url": "https://blog.csdn.net/qq_34532102/article/details/123690768",
@@ -881,7 +940,7 @@
    "parts/referee-parts"
   ],
   "kind": "article",
-  "desc": "Official replies to team complaints: video link reboots from unstable gimbal power, client resolution (1920x1080), barrel heat tests that need a server, charging board insulation, M3508 motor gears and dart heads.",
+  "desc": "Official replies to team complaints: hero video link reboot traced to faulty gimbal power, referee client works at 1920x1080, heat tests need a server, fluorescent charger boards are not insulated, M3508 sun gears came loose, dart heads fail early.",
   "season": 2025,
   "lang": "zh",
   "orig": "关于 RoboMaster 2025 机甲大师超级对抗赛·全国总决赛赛事调研—研发产品板块反馈说明",

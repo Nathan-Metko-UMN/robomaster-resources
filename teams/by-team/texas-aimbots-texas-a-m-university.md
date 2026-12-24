@@ -3,6 +3,8 @@
 
 [Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 33 links · USA
 
+Shares 2027 season code in English: Taproot C++ firmware (GPL-3.0) for standard, hero, sentry, engineer, aerial and dart robots, Jetson auto-aim, and ROS 2 Nav2 sentry navigation. A 2025 hero CAD model in Onshape comes with tips on jam points and ball path friction. At the 2023 North American regional, the team won 1v1 and placed third in 3v3.
+
 ## Mechanical
 
 | Resource | Type | What you get | Team · season · license | More |
@@ -43,9 +45,9 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [Texas Aimbots sentry navigation on ROS 2 Nav2](https://github.com/TAMU-Robomasters/sentry-nav) `EN` | code | ROS 2 Humble stack for a swerve-drive sentry with two LD19 lidars on a Jetson Orin: SLAM, AMCL, Nav2, keepout masks and a 3v3 field map. CLAUDE.md documents launch modes, frames and the UART link to auto-aim. | Texas Aimbots (Texas A&M University) · 2027 | [Architecture notes](https://github.com/TAMU-Robomasters/sentry-nav/blob/main/CLAUDE.md) |
-| [Texas A&M 2D LiDAR Monte Carlo localization in NumPy](https://github.com/TAMU-Robomasters/localization_python) `EN` | code | Python and NumPy version of Monte Carlo localization (MCL) for a 2D LiDAR, based on the textbook Probabilistic Robotics. The README is a single sentence, with no usage steps or robot test results. | Texas Aimbots (Texas A&M University) |  |
 | [Texas Aimbots localization and pathfinding simulator](https://github.com/TAMU-Robomasters/localization_sim) `EN` | code | 2D pygame simulator of a robot, its sensors and the field for testing Monte Carlo localization and A* path finding. Drive with the keyboard or click to set a goal. Linked repos hold the NumPy localization code and planner bindings. | Texas Aimbots (Texas A&M University) | [NumPy lidar localization](https://github.com/TAMU-Robomasters/localization_python) · [Pathfinding Python bindings](https://github.com/TAMU-Robomasters/pathfinding_python) |
 | [Texas A&M Unity arena simulation (2022)](https://github.com/TAMU-Robomasters/Simulation) `EN` | code | Unity 2020.3.26f1 project with an Arena scene and illustrated setup steps. CSV logging for localization, enemy AI and a gameplay loop are listed as plans for branches not yet created. Last updated April 2022. | Texas Aimbots (Texas A&M University) · 2022 |  |
+| [Texas A&M 2D LiDAR Monte Carlo localization in NumPy](https://github.com/TAMU-Robomasters/localization_python) `EN` | code | Python and NumPy version of Monte Carlo localization (MCL) for a 2D LiDAR, based on the textbook Probabilistic Robotics. The README is a single sentence, with no usage steps or robot test results. | Texas Aimbots (Texas A&M University) |  |
 
 ## Strategy and gameplay
 
@@ -65,7 +67,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [Goose-Eyes: Texas A&M autonomy code base for 2026-27](https://github.com/TAMU-Robomasters/Goose-Eyes) `EN` | code | Early-stage project for Jetson Orin (JetPack 7) built on dora-rs, a robotics dataflow framework. Only a camera publish/subscribe demo runs so far; ROS 2 Jazzy is installed for later navigation work. | Texas Aimbots (Texas A&M University) · 2027 | [Docs site](https://tamu-robomasters.github.io/Goose-Eyes/) |
+| [Goose-Eyes: Texas A&M autonomy code base for 2026-27](https://github.com/TAMU-Robomasters/Goose-Eyes) `EN` | code | Early-stage Python code for Jetson Orin (JetPack 7), built as dora nodes and dataflow graphs. The README lists only a camera publisher and subscriber so far. Uses a pixi environment with partial macOS and x86_64 Linux support, plus a MkDocs site. | Texas Aimbots (Texas A&M University) · 2027 | [Docs site](https://tamu-robomasters.github.io/Goose-Eyes/) |
 | [Texas Aimbots (Texas A&M) team site and social accounts](https://www.texasaimbots.com/) `EN` | website | Site of the Texas A&M team, set up in fall 2018. Covers all six robot types, the subteams, results by year and posts on the 2023 standard, hero and sentry builds. Instagram and LinkedIn are in the links. | Texas Aimbots (Texas A&M University) · 2026 | [Subteams](https://www.texasaimbots.com/overview) · [History](https://www.texasaimbots.com/history) · [Build news](https://www.texasaimbots.com/news) · [GitHub](https://github.com/TAMU-Robomasters) · [YouTube (match POV videos)](https://www.youtube.com/channel/UCsIyDAdrtFghQYCQ0ALalTA) · [Project page](https://www.instagram.com/texasaimbots/) |
 
 ## Events and results

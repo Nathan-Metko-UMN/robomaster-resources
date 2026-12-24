@@ -1,7 +1,9 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # Stampede (University of Texas at Austin)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 20 links · USA
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 21 links · USA
+
+Shares KiCad projects for a 2027 season supercapacitor converter with calculations and a bring-up guide, chassis and turret boards, and a boost converter for new members to build. Its Taproot firmware is public under GPL-3.0 with an onboarding wiki. ROS 2 vision code for the Jetson Orin Nano is also public, but its README says build_all is likely broken.
 
 ## Mechanical
 
@@ -39,6 +41,7 @@
 |---|---|---|---|---|
 | ⭐ [UT RoboMaster software onboarding guide and dev container](https://github.com/Jath-Alison/robomaster_onboarding_cv) `EN` | code | English README for new software members. Explains RMUL 1v1 and 3v3, software versus firmware, Git, ROS 2, Linux and C++, then Docker setup and package builds. The clone steps point to a separate robomaster_cv repo. | Stampede (University of Texas at Austin) | [Team software wiki (GitHub)](https://github.com/ut-ras/robomaster_cv/wiki) |
 | [Daily Texan profile of Stampede's 2023-24 season preparation (UT Austin)](https://thedailytexan.com/2023/09/20/ut-robomaster-team-stampede-gears-up-for-annual-robotics-competition/) `EN` | article | Student newspaper interview, September 2023. Covers the fall design and spring build cycle, a parts delay that turned a two-month lead into a two-month lag the season before, and plans to reuse designs and code. | Stampede (University of Texas at Austin) · 2024 |  |
+| [UT Austin electrical team wiki: new member onboarding](https://github.com/ut-ras/robomaster_electrical/wiki/New-Members) `EN` | wiki | Onboarding steps for electrical recruits: install KiCad 10 and Git, read the Bash, Git and electrical system pages, then design a boost converter PCB from requirements to Gerber files (3-4 hours). Page last edited August 2026. | Stampede (University of Texas at Austin) | [Onboarding PCB project](https://github.com/ut-ras/rm_electrical_onboarding.git) · [Electrical Systems Overview](https://github.com/ut-ras/robomaster_electrical/wiki/Electrical-Systems-Overview) · [Git Usage](https://github.com/ut-ras/robomaster_electrical/wiki/Git-Usage) · [Bash Tutorial](https://github.com/ut-ras/robomaster_electrical/wiki/Bash-Tutorial) · Discord account needed |
 
 ## Learning paths
 

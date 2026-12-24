@@ -6,7 +6,7 @@
 
 ROS 2 Humble auto-aim code in C++ from Hubei University of Technology (HBUT). It has detector, solver, gimbal control and MindVision camera nodes, and rebuilds target yaw by reprojection for long range. The README does not name a target robot, but a sentry communication command and `SENTRY_PLAN.md` point to sentry use.
 
-[Repository](https://github.com/Spaaaace-yyj/RM_vision_HBUT) · C++ · Lichuang (Hubei University of Technology) · 2026 · license: not stated · last change 2026-12-18
+[Repository](https://github.com/Spaaaace-yyj/RM_vision_HBUT) · C++ · Lichuang (Hubei University of Technology) · 2025 · license: not stated · last change 2026-12-18
 
 ## What you need
 

@@ -6,7 +6,7 @@
 
 Unity program for the radar station that detects robots and armor plates in camera images and finds field positions using the official 3D field model, without LiDAR. One person wrote it; the team is not named. The author calls it incomplete and offers it mainly as a new idea. Config files, camera auto-calibration and UI polish were left undone.
 
-[Repository](https://github.com/Lisiiii/ARPS-unity) · C# · license: not stated · last change 2026-07-31
+[Repository](https://github.com/Lisiiii/ARPS-unity) · C# · Alliance (Nanjing University of Science and Technology) · license: not stated · last change 2026-07-31
 
 ## What you need
 

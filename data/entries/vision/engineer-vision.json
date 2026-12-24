@@ -266,7 +266,7 @@
   "url": "https://github.com/Daisy2048/RM2027-Engineering-Vision-MoveIt2/tree/main/BIT_RM_eng_vision",
   "cat": "vision/engineer-vision",
   "kind": "code",
-  "desc": "ROS 2 Humble pipeline: YOLO11-Pose keypoints, RANSAC PnP, IMU world transform, UART output. Includes camera and mount calibration tools. Model weights are a separate HKUST download. Copy inside another user's MoveIt 2 repo.",
+  "desc": "ROS 2 Humble pipeline: YOLO11-Pose with 12 keypoints, RANSAC PnP, IMU world transform, UART output. Includes camera and mount calibration tools. Weights are a separate HKUST download. A folder in Daisy2048's RM2027 MoveIt 2 repo.",
   "team": "DreamChaser (Beijing Institute of Technology)",
   "season": 2026,
   "lang": "zh",
@@ -292,19 +292,6 @@
   ]
  },
  {
-  "id": "9f87b0fb",
-  "title": "Defining the pose of the RM2026 Tech Core for engineer robots",
-  "url": "https://bbs.robomaster.com/wiki/36756457/1699912",
-  "cat": "vision/engineer-vision",
-  "kind": "article",
-  "desc": "Defines the assembly target's pose with six parameters (position, normal direction and roll) in a ROS frame, including level 4 where both teams' cores take part, and sets up the estimation problem for the arm's camera.",
-  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
-  "season": 2026,
-  "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
-  "orig": "2.4 算法设计"
- },
- {
   "id": "ffe83130",
   "title": "Engineer auto-alignment and automatic image labeling tool (RM2020)",
   "url": "https://bbs.robomaster.com/article/7592",
@@ -314,7 +301,7 @@
    "vision/radar"
   ],
   "kind": "code",
-  "desc": "Python code that finds the resource island in RealSense D435 depth images and drives the engineer to it with PID. Also a labeling GUI using CenterNet and tracking that exports COCO, XML or YOLO, plus notes on radar station detection.",
+  "desc": "Short post linking a GitHub repo and a demo video. Two parts: the engineer robot finding the resource island automatically, and an image labeling tool based on neural network object tracking. 6D pose recognition was planned, not included.",
   "team": "One Point Five (University of Electronic Science and Technology of China)",
   "season": 2020,
   "lang": "zh",
@@ -422,16 +409,27 @@
   "orig": "DetectionforRM2022 工程机器人视觉程序开发"
  },
  {
+  "id": "9f87b0fb",
+  "title": "Engineer Tech Core 6-DoF pose from one RGB image with frozen DINOv2 (RM2026)",
+  "url": "https://bbs.robomaster.com/wiki/36756457/1699912",
+  "cat": "vision/engineer-vision",
+  "kind": "article",
+  "desc": "Defines the Tech Core pose with six parameters, then regresses it from one RGB image. A frozen DINOv2 backbone feeds a trainable adapter with an Act Token; an MLP outputs translation and 6D rotation. Aimed at small datasets and new markers.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2.4 算法设计"
+ },
+ {
   "id": "c9c047ed",
   "title": "Exchange station pose detection for engineer robots",
   "url": "https://bbs.robomaster.com/wiki/20260548/809642",
   "cat": "vision/engineer-vision",
   "kind": "article",
-  "desc": "Weighs methods for finding the ore exchange slot, including contour extraction. The results page reports 140 fps on an Intel NUC, about 0.5 cm position error and under 2 degrees yaw error; on-robot tests were still to do.",
+  "desc": "Compares OpenCV contour extraction with YOLO-style networks for finding the four slot corners before PnP. ARTINX chose contours because networks cost more to label, train and deploy. Side arrow corners are the fallback for steep angles or partial occlusion.",
   "team": "ARTINX (Southern University of Science and Technology)",
   "season": 2025,
   "lang": "zh",
-  "license": "CC BY 4.0",
   "orig": "2.4.1.2 方案选择",
   "files": [
    {
@@ -457,7 +455,7 @@
    "papers/vision"
   ],
   "kind": "code",
-  "desc": "Official NVIDIA code for the CVPR 2024 paper. Estimates and tracks 6D pose from a CAD model or a few reference images, with no fine-tuning. RoboMaster teams have tried it for locating RM2026 energy units.",
+  "desc": "Official code for the CVPR 2024 paper. Estimates and tracks 6D pose from a CAD model or a few reference images, with no fine-tuning. Weights, demo data and a Docker image are linked. No. 1 on the BOP model-based novel-object leaderboard as of March 2024.",
   "lang": "en",
   "files": [
    {
@@ -529,27 +527,15 @@
   "orig": "viam-natural-lang-pick-place"
  },
  {
-  "id": "8ac2080c",
-  "title": "Ore (resource block) detection and sideways offset measurement with OpenCV",
-  "url": "https://github.com/njtech-robomaster/resource_block",
-  "cat": "vision/engineer-vision",
-  "kind": "code",
-  "desc": "C++ OpenCV code that finds an ore block face from its 4- and 6-sided corner marks (brightness threshold, Canny, polygon fit) and gives its sideways offset from image center in mm. Reads a video file; sending the result is a stub.",
-  "team": "BlueSpace (Nanjing Tech University)",
-  "season": 2022,
-  "lang": "both"
- },
- {
   "id": "6f3fef0d",
   "title": "Ore 6D pose estimation with EfficientPose",
   "url": "https://bbs.robomaster.com/wiki/20260548/809628",
   "cat": "vision/engineer-vision",
   "kind": "article",
-  "desc": "Estimates ore position and rotation from an RGB industrial camera with EfficientPose, on an i7-1165G7 NUC with no discrete GPU. Linked pages compare PVNet, DenseFusion and FoundationPose and describe the software.",
+  "desc": "Gets ore position and rotation from one industrial camera frame with EfficientPose, no PnP step. Covers BlenderProc synthetic data (10,000+ images per ore), label conversion, 6D augmentation and training settings. About 80 ms per inference on a NUC.",
   "team": "ARTINX (Southern University of Science and Technology)",
   "season": 2025,
   "lang": "zh",
-  "license": "CC BY 4.0",
   "orig": "2.4.2.4 关键技术与算法流程",
   "files": [
    {
@@ -620,11 +606,10 @@
    "autonomy/planning-control"
   ],
   "kind": "article",
-  "desc": "Describes the ROS1 Noetic system on Ubuntu 20.04: OpenCV recognition nodes, MoveIt motion planning and ros_control to the hardware layer, with a PREEMPT-RT kernel and Docker for deployment.",
+  "desc": "ROS1 Noetic engineer stack on Ubuntu 20.04: OpenCV exchange-slot corner detection with C++ snippets and filter thresholds, then PnP, MoveIt planning and ros_control. PREEMPT-RT kernel for real-time control, Docker for deployment.",
   "team": "SouthChinaTiger (South China University of Technology)",
   "season": 2025,
   "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
   "orig": "2.4 算法设计"
  },
  {
@@ -667,7 +652,7 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "Ultralytics pose training workspace for locating the Tech Core: configs, Conda environment, grayscale preprocessing, tests and optional Weights & Biases logging. Workflow guide in English and Chinese.",
+  "desc": "Ultralytics YOLO11/YOLO26 pose training workspace for the Tech Core: configs, Conda environment, grayscale preprocessing, dataset balancing scripts and tests. Raw images, labels and trained weights are not included. Workflow guide in English and Chinese.",
   "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
   "season": 2026,
   "lang": "both",
@@ -682,7 +667,7 @@
    "embedded/engineer-control"
   ],
   "kind": "code",
-  "desc": "Links Beijing Institute of Technology's YOLO-Pose and PnP exchange-station detection to a Panthera arm in ROS 2 Humble, MoveIt 2 and Gazebo. Planning to a simulated target works; no real camera or arm yet.",
+  "desc": "Feeds BIT's YOLO-Pose and PnP exchange-station poses to a Panthera arm model in ROS 2 Humble and MoveIt 2. Stages pass separately on recorded video and FakeSystem; the full vision-triggered plan and execute is unfinished. No real camera or arm yet.",
   "season": 2027,
   "lang": "zh",
   "orig": "RM2027 工程机器人视觉辅助机械臂控制系统",
@@ -984,6 +969,18 @@
   "lang": "en",
   "minor": true,
   "orig": "EngineerRobotCVcode"
+ },
+ {
+  "id": "8ac2080c",
+  "title": "Ore (resource block) detection and sideways offset measurement with OpenCV",
+  "url": "https://github.com/njtech-robomaster/resource_block",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "C++ OpenCV code that finds an ore block face from its 4- and 6-sided corner marks (brightness threshold, Canny, polygon fit) and gives its sideways offset from image center in mm. Reads a video file; sending the result is a stub.",
+  "team": "BlueSpace (Nanjing Tech University)",
+  "season": 2022,
+  "lang": "both",
+  "minor": true
  },
  {
   "id": "fc75aaca",

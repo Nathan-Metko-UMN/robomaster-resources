@@ -1,7 +1,9 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # MechaX (Chongqing University)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 22 links · Unknown
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 23 links · Unknown
+
+Shares dart launcher firmware from the 2023 and 2024 seasons, 2023 infantry firmware and test platform CAD, and 2024 hero firmware. Beginner training covers mechanical design, hardware and STM32 control, with a nine-session course for the 2026 season. Nearly all material is in Chinese, and most items state no license.
 
 ## Mechanical
 
@@ -27,6 +29,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
+| [QianLi team ROS 2 auto-aim with OpenVINO four-point detection](https://github.com/zyicome/qianli_auto_aim) | code | ROS 2 workspace using a 640x640 OpenVINO network that outputs light bar corners, a projection method to fix PnP yaw, and two-model prediction. | MechaX (Chongqing University) | [Repo notes](../../notes/repos/zyicome-qianli-auto-aim.md) |
 | [Two Qianli copies of the Tongji 2025 auto-aim code](https://github.com/Ylris/qianli_vision) | code | Two copies of Tongji SuperPower's 2025 C++ auto-aim project on personal accounts. One adds a py_tests folder; the other records robot tuning for a member assessment and adds a backend folder. Neither README explains the changes. | MechaX (Chongqing University) · 2026 · MIT | [GitHub](https://github.com/Yo11-cqu/qianli_vision_sp) |
 
 ## Team administration

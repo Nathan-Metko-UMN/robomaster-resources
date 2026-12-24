@@ -455,26 +455,6 @@
   "orig": "RoboMaster C 板单电机 / 电调测试工程"
  },
  {
-  "id": "4a31b58d",
-  "title": "C/C++ clang-format config and bulk formatting script",
-  "url": "https://github.com/whvcse-robot-lab/style-team",
-  "cat": "embedded/tools",
-  "kind": "tool",
-  "desc": "A .clang-format file plus a bash script that formats the C/C++ files in a folder recursively on Linux. Credits eklitzke/clang-format-all and the SJTU RoboMaster team's style-team repo. Windows and clang-tidy support are still on the to-do list.",
-  "lang": "en",
-  "orig": "style-team: RFCs for code formatting",
-  "files": [
-   {
-    "name": "C++ style guide (wiki)",
-    "url": "https://whvcse-robot-lab.github.io/wiki/Standard/CodeStyles/Cpp/"
-   },
-   {
-    "name": "SJTU style-team repo",
-    "url": "https://github.com/SJTU-RoboMaster-Team/style-team/tree/main"
-   }
-  ]
- },
- {
   "id": "8e48e3bb",
   "title": "C620 ESC development setup on STM32F427: matching Keil and CubeMX versions",
   "url": "https://blog.csdn.net/weixin_28285943/article/details/171007313",
@@ -516,17 +496,6 @@
   "desc": "C library that diagnoses hard, bus, memory and usage faults on Cortex-M0/M3/M4/M7 and prints the call stack. STM32 demos for bare metal, RT-Thread, uC/OS-II and FreeRTOS (needs FreeRTOS source edits). Cygnomatic plans to port it.",
   "lang": "both",
   "license": "MIT"
- },
- {
-  "id": "6e9f314a",
-  "title": "DebugCore (PLDX version): add terminal debug commands to firmware modules",
-  "url": "https://github.com/GUET-PLDX/DebugCore",
-  "cat": "embedded/tools",
-  "kind": "code",
-  "desc": "C++ header that gives modules such as gimbal, launcher or chassis shared 'once' and 'monitor' terminal commands with selectable views (state, PID, heat). Reads fields live or from a snapshot, with optional locking.",
-  "team": "PLDX (Guilin University of Electronic Technology)",
-  "lang": "zh",
-  "orig": "DebugCore"
  },
  {
   "id": "39611eb9",
@@ -766,6 +735,30 @@
   ]
  },
  {
+  "id": "c7f4e04d",
+  "title": "Flashing STM32 boards from WSL with J-Link LAN mode",
+  "url": "https://github.com/RobotPilots-SZU/breeze/wiki/JLink-for-WSL",
+  "cat": "embedded/tools",
+  "also": [
+   "electrical/debug-tools"
+  ],
+  "kind": "wiki",
+  "desc": "Compares JFlash, usbipd and J-Link Remote Server for flashing from WSL. Gives the LAN mode setup, JLinkExe commands for an STM32F407IG, a flash script and VS Code build and flash tasks, while Ozone keeps running on Windows over USB.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "orig": "JLink for WSL",
+  "files": [
+   {
+    "name": "SEGGER WSL reference",
+    "url": "https://kb.segger.com/WSL"
+   },
+   {
+    "name": "J-Link software download",
+    "url": "https://www.segger.com/downloads/jlink/"
+   }
+  ]
+ },
+ {
   "id": "29f61adf",
   "title": "Git version control in VS Code, a step-by-step training handout",
   "url": "https://bbs.robomaster.com/article/55660",
@@ -820,6 +813,25 @@
    {
     "name": "Documentation",
     "url": "https://xrobot.work/docs/code_gen"
+   }
+  ]
+ },
+ {
+  "id": "bcda1268",
+  "title": "LicheeRV Nano system image builds with updated camera sensor support",
+  "url": "https://github.com/scpcom/LicheeSG-Nano-Build",
+  "cat": "embedded/tools",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "tool",
+  "desc": "SD card images and build scripts for Sophgo cv181x/sg200x boards such as LicheeRV Nano and Milk-V Duo256/DuoS. Updates Sophgo's middleware and sensor list, and Linux to 5.10.272. Building needs 30 GB of disk. Not RoboMaster-specific.",
+  "lang": "en",
+  "orig": "scpcom/LicheeSG-Nano-Build",
+  "files": [
+   {
+    "name": "Image downloads",
+    "url": "https://github.com/scpcom/LicheeSG-Nano-Build/releases/"
    }
   ]
  },
@@ -928,28 +940,6 @@
    {
     "name": "Latest release",
     "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/pnx_studio/releases/latest"
-   }
-  ]
- },
- {
-  "id": "1123e80a",
-  "title": "Prebuilt tycmd binary for flashing and monitoring Teensy boards on macOS",
-  "url": "https://github.com/CU-Robotics/tycmd",
-  "cat": "embedded/tools",
-  "kind": "tool",
-  "desc": "Universal macOS 11+ binary (Apple Silicon and Intel) of the TyTools command-line Teensy flasher and monitor, used by the team's firmware setup script. README gives the source commit and rebuild steps.",
-  "team": "CU Robotics (University of Colorado Boulder)",
-  "lang": "en",
-  "license": "Unlicense",
-  "orig": "tycmd",
-  "files": [
-   {
-    "name": "TyTools setup script (firmware repo)",
-    "url": "https://github.com/CU-Robotics/firmware/blob/main/tools/install_tytools.sh"
-   },
-   {
-    "name": "Upstream source (Koromix/rygel)",
-    "url": "https://github.com/Koromix/rygel"
    }
   ]
  },
@@ -1359,6 +1349,27 @@
   ]
  },
  {
+  "id": "4a31b58d",
+  "title": "C/C++ clang-format config and bulk formatting script",
+  "url": "https://github.com/whvcse-robot-lab/style-team",
+  "cat": "embedded/tools",
+  "kind": "tool",
+  "desc": "A .clang-format file plus a bash script that formats the C/C++ files in a folder recursively on Linux. Credits eklitzke/clang-format-all and the SJTU RoboMaster team's style-team repo. Windows and clang-tidy support are still on the to-do list.",
+  "lang": "en",
+  "minor": true,
+  "orig": "style-team: RFCs for code formatting",
+  "files": [
+   {
+    "name": "C++ style guide (wiki)",
+    "url": "https://whvcse-robot-lab.github.io/wiki/Standard/CodeStyles/Cpp/"
+   },
+   {
+    "name": "SJTU style-team repo",
+    "url": "https://github.com/SJTU-RoboMaster-Team/style-team/tree/main"
+   }
+  ]
+ },
+ {
   "id": "2dfc8546",
   "title": "Calibration steps for the infantry robot issued to RM2017 teams",
   "url": "https://bbs.robomaster.com/article/4260",
@@ -1434,6 +1445,18 @@
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201809/24/195325x1ippin99fczpcp1.rar/keil配色.rar"
    }
   ]
+ },
+ {
+  "id": "6e9f314a",
+  "title": "DebugCore (PLDX version): add terminal debug commands to firmware modules",
+  "url": "https://github.com/GUET-PLDX/DebugCore",
+  "cat": "embedded/tools",
+  "kind": "code",
+  "desc": "C++ header that gives modules such as gimbal, launcher or chassis shared 'once' and 'monitor' terminal commands with selectable views (state, PID, heat). Reads fields live or from a snapshot, with optional locking.",
+  "team": "PLDX (Guilin University of Electronic Technology)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "DebugCore"
  },
  {
   "id": "9e6afabb",
@@ -1623,6 +1646,29 @@
   "lang": "en",
   "license": "MIT",
   "minor": true
+ },
+ {
+  "id": "1123e80a",
+  "title": "Prebuilt tycmd binary for flashing and monitoring Teensy boards on macOS",
+  "url": "https://github.com/CU-Robotics/tycmd",
+  "cat": "embedded/tools",
+  "kind": "tool",
+  "desc": "Universal macOS 11+ binary (Apple Silicon and Intel) of the TyTools command-line Teensy flasher and monitor, used by the team's firmware setup script. README gives the source commit and rebuild steps.",
+  "team": "CU Robotics (University of Colorado Boulder)",
+  "lang": "en",
+  "license": "Unlicense",
+  "minor": true,
+  "orig": "tycmd",
+  "files": [
+   {
+    "name": "TyTools setup script (firmware repo)",
+    "url": "https://github.com/CU-Robotics/firmware/blob/main/tools/install_tytools.sh"
+   },
+   {
+    "name": "Upstream source (Koromix/rygel)",
+    "url": "https://github.com/Koromix/rygel"
+   }
+  ]
  },
  {
   "id": "7b2b8afe",

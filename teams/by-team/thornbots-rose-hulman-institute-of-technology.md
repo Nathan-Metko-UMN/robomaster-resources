@@ -1,7 +1,9 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # Thornbots (Rose-Hulman Institute of Technology)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 32 links · USA
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 33 links · USA
+
+Shares Taproot C++ firmware for sentry, infantry, hero and engineer (2027 season), a ROS 2 sentry stack for Jetson with localization and armor tracking, a Gazebo simulator, KiCad boards, Taproot and Nav2 guides, and unofficial English RM2027 rule translations. Placed 4th in 2022 in an alliance with Purdue and UT Austin, and tied 5th in 3v3 at ARC 2026.
 
 ## Rules and official documents
 
@@ -64,6 +66,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
+| [Rose-Hulman team heads to the ICRA 2018 RoboMaster AI Challenge](https://rhit.edu/news/2018/You-Better-Take-Cover-Robot-Tank-Squad-Headed-Down-Under.html) `EN` | article | February 2018 news story on an eight-member US team preparing for its first RoboMaster contest, in Brisbane. Describes sub-teams for imaging, decision-making, drivetrain and shooting, and plans to secure budget, recruits and sponsors. | Thornbots (Rose-Hulman Institute of Technology) · 2018 |  |
 | [Thornbots (Rose-Hulman) team site and code](https://robomasters-website.web.app/) `EN` | website | Rose-Hulman team open to any student without an application. Placed 4th in 2022 in an alliance with Purdue and UT Austin, and tied 5th in 3v3 at ARC 2026. Small site; GitHub has firmware, sentry code, a pilot simulator and PCBs. | Thornbots (Rose-Hulman Institute of Technology) | [GitHub account](https://github.com/Thornbots) · [GitHub](https://github.com/Thornbots/RM_Simulator) · [GitHub 2](https://github.com/Thornbots/Supa-Cap) · [Engineer robot URDF](https://github.com/Thornbots/engineer_description) · [GitHub 3](https://github.com/Ben-McDaniel/thornbots.net) · [YouTube channel](https://www.youtube.com/channel/UCGW1ZwIHp_8FW-VaD9GT_aw) |
 
 ## Videos

@@ -384,22 +384,6 @@
   ]
  },
  {
-  "id": "ebb9c782",
-  "title": "Armor plate number classifier training scripts (from rm_vision)",
-  "url": "https://github.com/PnX-HKUSTGZ/num_classifier_train",
-  "cat": "vision/deployment",
-  "also": [
-   "vision/datasets"
-  ],
-  "kind": "code",
-  "desc": "Python scripts to train an MLP on armor plate icons: record a ROS 2 bag of number images, extract them into 9 class folders, add CIFAR-100 images as negatives, then train. No dataset is included.",
-  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
-  "season": 2024,
-  "lang": "zh",
-  "license": "Apache-2.0",
-  "orig": "rm_classifier_training"
- },
- {
   "id": "c6f119c1",
   "title": "ARUW armor detector training code and image labels",
   "url": "https://gitlab.com/aruw/vision/detector/aruw-lightning-models",
@@ -591,11 +575,10 @@
   "url": "https://bbs.robomaster.com/wiki/9302731/643710",
   "cat": "vision/deployment",
   "kind": "article",
-  "desc": "Moves YOLO inference (about 20 ms) into a thread pool so it no longer blocks camera reads (about 4 ms apart). A linked page gives C++ code for an ordered queue that puts results back in frame order. Built on the team's sp_vision framework.",
+  "desc": "Three-stage pipeline: camera thread, YOLO thread pool (about 20 ms per run) and one aiming thread. Gives C++ for an ordered queue that restores frame order, and an OpenCV Bayer conversion that lifted the frame rate from about 120 to 250 fps.",
   "team": "SuperPower (Tongji University)",
   "season": 2025,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.3.1 多线程迭代过程",
   "files": [
    {
@@ -723,7 +706,7 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "PyTorch training for an armor number and class CNN. Extracts binarized 20x28 crops from ROS 2 bags, uses CIFAR-100 as negatives, balances and augments data, and exports ONNX for C++. You record your own armor data.",
+  "desc": "PyTorch training for an armor number and class CNN. Extracts binarized armor crops from ROS 2 bags, uses CIFAR-100 images (binarized, 20x28) as negatives, balances and augments data, and exports ONNX for C++. You record your own armor data.",
   "season": 2026,
   "lang": "zh",
   "license": "MIT",
@@ -731,11 +714,11 @@
  },
  {
   "id": "1d10bf81",
-  "title": "rm_vision Docker images, including an Arm64 build for Jetson Xavier",
+  "title": "rm_vision Docker image for Arm64, tested on Nvidia Xavier",
   "url": "https://hub.docker.com/r/lihanchen2004/rm_vision",
   "cat": "vision/deployment",
   "kind": "tool",
-  "desc": "Arm64 image of SMBU PolarBear's modified rm_vision on ROS 2 Humble, tested on an Nvidia Xavier, with its Dockerfile. A second image documents development and auto-restart run containers. Last updated about 2023-24.",
+  "desc": "One Arm64 image (731.5 MB, tag 1.0.0) with SMBU PolarBear's modified rm_vision prebuilt on Ubuntu 22.04 and ROS 2 Humble. Tested on an Nvidia Xavier. Includes the Dockerfile; the code can be replaced with your own. Last updated about early 2024.",
   "team": "Polar bear (Shenzhen MSU-BIT University)",
   "lang": "both",
   "files": [
@@ -774,7 +757,7 @@
   "desc": "Work-in-progress guide and code: label data, train YOLOv8, export ONNX, convert to RKNN for the RK3588 NPU, and read the EP video stream. The author got only about 2 fps before NPU acceleration.",
   "season": 2024,
   "lang": "zh",
-  "license": "AGPL-3.0"
+  "license": "AGPL-3.0 (README says GPLv3)"
  },
  {
   "id": "d1ff940f",
@@ -1048,7 +1031,7 @@
    "vision/datasets"
   ],
   "kind": "code",
-  "desc": "Training code for YOLO-head detectors with an adjustable keypoint count, for armor, runes or exchange stations. Backbones: ShuffleNetV2, MobileNetV3, CSPDarkNet, RepVGG16. AutoLabel scripts label, de-duplicate and review images.",
+  "desc": "Post on TUP's training code for YOLO-head detectors with an adjustable corner count, extendable to energy runes and exchange stations. Backbones: ShuffleNetV2, MobileNetV3, CSPDarkNet, RepVGG16. Links AutoLabel tools to label and clean images.",
   "team": "TUP (Shenyang Aerospace University)",
   "season": 2024,
   "lang": "zh",
@@ -1303,7 +1286,7 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "Standalone Python project based on the D-Robotics YOLOv5 sample, set up for red and blue armor targets. Trims preprocessing, BPU inference and postprocessing. The author measured 12.24 ms per image, about 82 FPS, on one test image.",
+  "desc": "Standalone Python project based on the D-Robotics YOLOv5 sample, with a red and blue armor model included. Speeds up CPU pre- and postprocessing; the BPU kernel is unchanged. Author measured 12.24 ms per image, about 82 FPS, on one test image.",
   "lang": "zh",
   "orig": "RDK X5 YOLOv5 加速推理（预处理 / BPU / 后处理)",
   "files": [
@@ -1379,6 +1362,23 @@
     "url": "https://github.com/Nawfal-AI/forward_clear_ep"
    }
   ]
+ },
+ {
+  "id": "ebb9c782",
+  "title": "Armor plate number classifier training scripts (from rm_vision)",
+  "url": "https://github.com/PnX-HKUSTGZ/num_classifier_train",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Python scripts to train an MLP on armor plate icons: record a ROS 2 bag of number images, extract them into 9 class folders, add CIFAR-100 images as negatives, then train. No dataset is included.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "rm_classifier_training"
  },
  {
   "id": "7148cfee",

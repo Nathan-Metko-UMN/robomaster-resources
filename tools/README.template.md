@@ -1,8 +1,10 @@
 # RoboMaster resources in English
 
-{{TOTAL}} links for RoboMaster teams, sorted by topic and described in English. Most sources are Chinese, so this repository adds English material of its own: {{PDFS}} translated documents, {{CARDS}} notes on Chinese documents, {{REPOS}} notes on Chinese code repositories, {{TOURS}} code tours, 69 guides and 20 comparison pages.
+{{TOTAL}} links for RoboMaster teams, sorted by topic and described in English. Most sources are Chinese, so this repository adds English material of its own: {{PDFS}} translated documents, {{CARDS}} notes on Chinese documents, {{REPOS}} notes on Chinese code repositories, {{TOURS}} code tours, 72 guides and 20 comparison pages.
 
 **New here?** Read [Your first season](guides/first-season.md), then [Using Chinese sites](guides/chinese-sites.md).
+
+**Competing at ARC?** The 2027 rules ban copied open designs and code, and teams must disclose what they use. Read [Using open designs and code at ARC](guides/arc-open-designs.md) before you reuse anything.
 
 ## What are you working on?
 
@@ -20,8 +22,8 @@
 | Testing | [Simulation](guides/simulation.md) | [Simulators](compare/simulators.md) · [Test rigs and field parts](compare/test-rigs-field.md) | [Simulation](autonomy/simulation.md) |
 | Operator screen, referee system | [Referee client and UI](guides/referee-client-ui.md) | [Referee tools](compare/referee-tools.md) | [Referee system](rules/referee-system.md) |
 | Rules and strategy | [Rules by season](guides/rules-by-season.md) · [Match strategy](guides/match-strategy.md) | | [Rules](rules/README.md) · [Strategy](strategy/README.md) |
-| Running the team | [Structure](guides/team-structure.md) · [Budget](guides/budget.md) · [Sponsors](guides/sponsorship.md) | | [Team administration](team-admin/README.md) |
-| Competing in North America | [Events](guides/events-overview.md) · [Buying parts](guides/buying-parts.md) | | [ARC rules](rules/arc.md) · [ARC events](events/arc.md) · [Teams](teams/north-america.md) |
+| Running the team | [Structure](guides/team-structure.md) · [Budget](guides/budget.md) · [Sponsors](guides/sponsorship.md) · [Buying parts](guides/buying-parts.md) | | [Team administration](team-admin/README.md) |
+| Competing in North America | [ARC 2027 season](guides/arc-2027-season.md) · [Which competition is which](guides/events-overview.md) | [ARC and DJI limits](guides/arc-dji-limits.md) | [ARC rules](rules/arc.md) · [ARC events](events/arc.md) · [Teams](teams/north-america.md) |
 
 Something broken? See the [common problems and fixes](guides/troubleshooting/README.md).
 

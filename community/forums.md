@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # Forums
 
-[Home](../README.md) › [Community](README.md) · 18 links, 3 marked ⭐ as the best
+[Home](../README.md) › [Community](README.md) · 19 links, 3 marked ⭐ as the best
 
 Forums are where RoboMaster teams publish designs, ask rules questions and compare notes. The main one is the official Chinese forum, bbs.robomaster.com, where teams post their original releases. Posts open without an account, but some downloads may ask for a DJI login. RMSearch lets you search it in English; the separate RM Search tool works far better with Chinese keywords. North American teams also talk in English on the ARC Robotics forum and Chief Delphi. S1 and EP boards cover DJI's ready-made educational robots, not team-designed ones.
 
@@ -18,7 +18,7 @@ Forums are where RoboMaster teams publish designs, ask rules questions and compa
 - Guide: [Getting files from Chinese sites](../guides/chinese-sites.md)
 - Chinese search terms: 开源 (open source (release)) · RoboMaster论坛 (RoboMaster forum) · 技术报告 (technical report) · 规则答疑 (rules Q&A) · 机甲大师 (RoboMaster (Chinese name)) · 百度网盘 (Baidu Pan (cloud drive)) · 提取码 (download code for a shared file) · 飞书文档 (Feishu (Lark) document)
 
-Jump to: [English forums and threads](#english-forums-and-threads) (6) · [Search and tools for the Chinese forum](#search-and-tools-for-the-chinese-forum) (5) · [Official channels and history](#official-channels-and-history) (3) · [Small or older items](#small-or-older-items) (4)
+Jump to: [English forums and threads](#english-forums-and-threads) (6) · [Search and tools for the Chinese forum](#search-and-tools-for-the-chinese-forum) (5) · [Official channels and history](#official-channels-and-history) (3) · [More links](#more-links) (1) · [Small or older items](#small-or-older-items) (4)
 
 ## English forums and threads
 
@@ -38,7 +38,7 @@ Jump to: [English forums and threads](#english-forums-and-threads) (6) · [Searc
 | ⭐ [RM Search: search engine for the RoboMaster forum and official notices](https://bbs.robomaster.com/article/777337) | website | Searches forum articles, Q&A and columns, plus official announcements and the text inside PDFs, at search.scutbot.cn. The forum's own search results point to it. Passed 100,000 searches by August 2025. Code is public: Go, MySQL and Elasticsearch. | SouthChinaTiger (South China University of Technology) · 2025 | [RM Search (live site)](https://search.scutbot.cn/) · [Backend source (Go)](https://github.com/scutrobotlab/rm-search) · [Frontend source (TypeScript)](https://github.com/scutrobotlab/rm-search-heroui) · [Launch post](https://bbs.robomaster.com/article/558064) · [Version history](https://search.scutbot.cn/milestone) · [Launch article (WeChat)](https://mp.weixin.qq.com/s/hE9bwNWO0XdwbaMTxsrSzQ) |
 | [RM Library: searchable mirror of RoboMaster forum articles and rules Q&A](https://bbs.herkules.dev) | website | About 1,100 forum articles with full-text search, plus official documents, rules answers and a knowledge base. Most articles have AI summaries. A forum post's number works here too, for example /article/1970326. | Trident (The University of Hong Kong) · MIT or Apache-2.0 (code) | [Source code (GitHub)](https://github.com/trident-rm/herkules) · login may be needed |
 | [How to find older open-source posts on the RoboMaster forum](https://bbs.robomaster.com/article/16390) | article | Posts moved from the old forum carry a historical-data tag: they show up in keyword search but not in the article list, and some files may not load. Links the four selected lists for algorithms, mechanics, control and hardware. |  | [Forum post](https://bbs.robomaster.com/wiki/4577) · [Mechanical list](https://bbs.robomaster.com/wiki/4571) · [Control and firmware list](https://bbs.robomaster.com/wiki/4574) · [Hardware list](https://bbs.robomaster.com/wiki/4580) · [Forum post 2](https://bbs.robomaster.com/article/16385) · [Forum post 3](https://bbs.robomaster.com/faq/16386) |
-| [RM Extension: import Feishu (Lark) documents into RoboMaster forum posts](https://bbs.robomaster.com/article/814495) | tool | Chrome and Edge extension that turns a Feishu document or whole wiki into forum posts, with images and files. Needs your own Feishu app; sheets and boards are not converted. Also adds an optional stream viewer. | SouthChinaTiger (South China University of Technology) · 2026 · Apache-2.0 | [Forum post](https://bbs.robomaster.com/article/1942219) · [Chrome Web Store](https://chromewebstore.google.com/detail/jafkadlicnfkoknijigmpckamemkdpki) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gijjamcbbihnmmihpifeloolebhboife) · [Source code](https://github.com/scutrobotlab/rm-extension) · [Demo video (Bilibili)](https://www.bilibili.com/video/BV1W6sFzpEbT/) · [RMLive viewer (web page)](https://rmlive.scutrobot.com/) · login may be needed |
+| [RM Extension: import Feishu (Lark) documents into RoboMaster forum posts](https://bbs.robomaster.com/article/814495) | tool | Chrome and Edge extension that imports Feishu documents or wikis into the RoboMaster forum. Needs your own Feishu enterprise app with a bot, four read-only permissions and admin approval. The post gives the setup steps and store links. | SouthChinaTiger (South China University of Technology) · 2026 | [Forum post](https://bbs.robomaster.com/article/1942219) · [Chrome Web Store](https://chromewebstore.google.com/detail/jafkadlicnfkoknijigmpckamemkdpki) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gijjamcbbihnmmihpifeloolebhboife) · [Source code](https://github.com/scutrobotlab/rm-extension) · [Demo video (Bilibili)](https://www.bilibili.com/video/BV1W6sFzpEbT/) · [RMLive viewer (web page)](https://rmlive.scutrobot.com/) · login may be needed |
 | [Chat bot plugin that posts new RoboMaster forum articles to QQ (AstrBot)](https://github.com/asterShining/astrbot_plugin_Robomaster_Information) | code | Python plugin that checks the official forum every 10 minutes, summarizes new articles with the language model set in AstrBot, pulls out repo and download links, and sends them to QQ chats. Supports OneBot v11 only. | AGPL-3.0 | [Repo notes](../notes/repos/astershining-astrbot-plugin-robomaster-information.md) |
 
 ## Official channels and history
@@ -48,6 +48,12 @@ Jump to: [English forums and threads](#english-forums-and-threads) (6) · [Searc
 | [RoboMaster official Weibo account](https://weibo.com/u/5139757331) | community | Organizer's Weibo account, linked from the footer of robomaster.com. The address weibo.com/robomasters appears in a 2015 official notice. |  | [File](https://www.robomaster.com/zh-CN/contact) · [Older short address](http://weibo.com/robomasters) · login may be needed |
 | [How the new RoboMaster forum came about](https://bbs.robomaster.com/article/17477) | article | Background on the relaunched official forum, by a competitor who pushed for it. Starts with a 2021 algorithm chat group, then a shared vision dataset site, a test forum and nearly two years of work with organizers. | 2024 |  |
 | [RoboMaster S1 launch post on the DJI community forum](https://bbs.dji.com/thread-220730-1-1.html) | discussion | DJI's June 12, 2019 announcement of its first educational robot, covering its custom brushless motors, omnidirectional chassis and gimbal. More than 300 replies show the first questions from Chinese users. | 2019 | login may be needed |
+
+## More links
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [How to use the RoboMaster website and forum](https://www.bilibili.com/video/BV1JqfRYVE5v) | video | 21-minute training video for new mechanical members on finding their way around the official RoboMaster site and forum. Made by the Zhuochuang studio at North University of China. | 2025 |  |
 
 ## Small or older items
 

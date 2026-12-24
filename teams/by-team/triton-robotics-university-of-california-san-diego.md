@@ -3,6 +3,8 @@
 
 [Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 37 links · USA
 
+Shares C++ firmware for hero, infantry, sentry and engineer robots, a ROS 2 autonomy stack with YOLOX detection, simulators built on ManiSkill and PyBullet, and embedded and autonomy training exercises, mostly from the 2025 to 2027 seasons. Also offers RMUC and RMUT season plans from 2022. Nearly everything is in English, but most items list no license.
+
 ## Mechanical
 
 | Resource | Type | What you get | Team · season · license | More |

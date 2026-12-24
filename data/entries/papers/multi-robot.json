@@ -100,15 +100,40 @@
   ]
  },
  {
+  "id": "7458900a",
+  "title": "Decentralized robot formation control with a vision transformer (code)",
+  "url": "https://github.com/xinchihuang/vit_formation_control",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic code for decentralized formation control with a transformer. A pretrained model runs 7 simulated RoboMasters in Gazebo for 50 s; the robot count can be changed. Includes a training script, a training data link and real-robot notes.",
+  "team": "Stevens Institute of Technology",
+  "season": 2024,
+  "lang": "en",
+  "orig": "Learning Decentralized Formation Using Transformer codes",
+  "files": [
+   {
+    "name": "Training data (Google Drive)",
+    "url": "https://drive.google.com/file/d/1W7qcYFSZWF3qwU3ZK7PjQT3_lXx_Qk4P/view?usp=sharing"
+   },
+   {
+    "name": "Project page",
+    "url": "https://doi.org/10.1109/icra57385.2026.11697469"
+   }
+  ]
+ },
+ {
   "id": "9138dada",
-  "title": "D4ORM: diffusion-based trajectory planning for robot teams",
+  "title": "Denoising Multirobot Trajectories: D4orm diffusion-based planning for robot teams",
   "url": "https://arxiv.org/abs/2609.35651",
   "cat": "papers/multi-robot",
   "also": [
    "autonomy/planning-control"
   ],
   "kind": "paper",
-  "desc": "GPU sampling planner that refines team trajectories to obey robot dynamics and avoid collisions. The distributed version runs on six RoboMasters with Jetson Orin that keep getting new random goals. Accepted by IEEE T-RO, with code.",
+  "desc": "GPU sampling planner that refines team trajectories to obey robot dynamics and avoid collisions. The distributed version runs onboard six RoboMasters with Jetson Orin that keep getting new random goals. Published in IEEE T-RO 42 (2026), with code.",
   "team": "Prorok Lab (University of Cambridge)",
   "season": 2026,
   "lang": "en",
@@ -132,7 +157,7 @@
    "papers/navigation"
   ],
   "kind": "paper",
-  "desc": "Camera nodes in a room learn to send viewpoint hints to a mobile robot through a graph neural network, with no global positioning. Trained in simulation and moved without retraining to a DJI RoboMaster with a camera node on top.",
+  "desc": "Camera nodes send viewpoint hints to a mobile robot through a graph neural network, with no map or global positioning. Success weighted by path length rises up to 2.0x over no communication. Runs on a DJI RoboMaster without retraining. With code and dataset.",
   "team": "Prorok Lab (University of Cambridge)",
   "season": 2022,
   "lang": "en",
@@ -196,7 +221,7 @@
    "autonomy/planning-control"
   ],
   "kind": "paper",
-  "desc": "Pairs the LaCAM multi-agent planner with Freyja on-robot controllers and replans at up to 20 Hz on a laptop CPU. Shown on 5 Cambridge RoboMaster ground robots and up to 15 drones with moving obstacles.",
+  "desc": "Pairs the LaCAM multi-agent planner with Freyja on-robot controllers, replanning at up to 20 Hz on a laptop CPU. Shown on 5 Cambridge RoboMaster ground robots and up to 15 drones. The repo holds only a README and media; code is still in review.",
   "team": "Prorok Lab (University of Cambridge)",
   "lang": "en",
   "access": "Project page only; code is marked as in review",
@@ -274,9 +299,9 @@
    "autonomy/learning"
   ],
   "kind": "code",
-  "desc": "Turns language-model task plans into a small neural network that runs on each robot. Includes VMAS simulations and a ROS 2 node for RoboMaster EP with Jetson Orin. No trained weights. RA-L 2026 paper.",
+  "desc": "Distills language-model task plans into a small neural network that runs on each robot. Includes VMAS simulations and a ROS 2 node for RoboMaster EP with Jetson Orin, which needs motion capture. No trained weights. RA-L 2026 paper.",
   "team": "Prorok Lab (University of Cambridge)",
-  "season": 2025,
+  "season": 2026,
   "lang": "en",
   "license": "MIT",
   "files": [
@@ -296,7 +321,7 @@
  },
  {
   "id": "d9c6ca72",
-  "title": "ReCoDe: learning extra safety constraints for multi-robot coordination",
+  "title": "ReCoDe: learning extra constraints for multi-robot coordination",
   "url": "https://arxiv.org/abs/2507.19151",
   "cat": "papers/multi-robot",
   "also": [
@@ -327,7 +352,7 @@
    "autonomy/learning"
   ],
   "kind": "paper",
-  "desc": "Rewards two cooperating robots for holding a better geometric position instead of for hits or wins. Compares Deep Q Learning paths with a modified A* that uses the same goal; the search method often did better.",
+  "desc": "Rewards two cooperating robots for a better geometric position instead of for hits or wins. Compares Deep Q Learning paths with a modified A* that uses the same goal; the authors report that the search wins by many orders of magnitude.",
   "season": 2019,
   "lang": "en",
   "orig": "Tactical Reward Shaping: Bypassing Reinforcement Learning with Strategy-Based Goals",
@@ -335,31 +360,6 @@
    {
     "name": "PDF",
     "url": "https://arxiv.org/pdf/1910.03144"
-   }
-  ]
- },
- {
-  "id": "7458900a",
-  "title": "Robot formations with a vision transformer, no communication (code and paper)",
-  "url": "https://github.com/xinchihuang/vit_formation_control",
-  "cat": "papers/multi-robot",
-  "also": [
-   "autonomy/learning"
-  ],
-  "kind": "code",
-  "desc": "ROS Noetic code with a pretrained model that runs 7 simulated RoboMasters in Gazebo, plus training script and data link. In the paper, robots hold a triangular formation from LiDAR maps alone.",
-  "team": "Stevens Institute of Technology",
-  "season": 2026,
-  "lang": "en",
-  "orig": "Learning Decentralized Formation Using Transformer codes",
-  "files": [
-   {
-    "name": "Training data (Google Drive)",
-    "url": "https://drive.google.com/file/d/1W7qcYFSZWF3qwU3ZK7PjQT3_lXx_Qk4P/view?usp=sharing"
-   },
-   {
-    "name": "Project page",
-    "url": "https://doi.org/10.1109/icra57385.2026.11697469"
    }
   ]
  },
@@ -411,7 +411,7 @@
    "autonomy/learning"
   ],
   "kind": "paper",
-  "desc": "Navigation policies that follow plain-language commands, trained offline from randomly collected robot data without a simulator. Tested on five customized RoboMaster S1 robots with mecanum wheels.",
+  "desc": "Navigation policies that follow plain-language commands, trained offline on as little as 20 minutes of randomly collected data, without a simulator. Tested on five customized RoboMaster S1 robots with mecanum wheels, including on unseen commands.",
   "team": "Prorok Lab (University of Cambridge)",
   "season": 2024,
   "lang": "en",

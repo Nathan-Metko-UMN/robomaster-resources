@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # PoTenTial (Nanjing University of Posts and Telecommunications)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 14 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 15 links · China
 
 ## Rules and official documents
 
@@ -43,6 +43,7 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [NJUPT Potential channel with 31-video campus contest archive](https://space.bilibili.com/3546863781283927) | community | Official channel. A 31-video playlist holds matches of the November 2025 campus contest, useful as a picture of a small in-house RM event. Also has a league season review and wheel-legged robot clips. | PoTenTial (Nanjing University of Posts and Telecommunications) · 2026 | [Campus contest playlist](https://space.bilibili.com/3546863781283927/channel/collectiondetail?sid=6774346) · [Campus contest highlights](https://www.bilibili.com/video/BV1rbUkBVELW) · [2026 league season review](https://www.bilibili.com/video/BV1dPSDBxEPS) |
+| [NJUPT's Potential team: visit vlog and league season review](https://www.bilibili.com/video/BV1XvnizoE6o) | video | Visit to a young team (5:52), covering its campus contest through to its self-made ESCs. A second video (5:25) reviews the league season the team calls its first milestone. | PoTenTial (Nanjing University of Posts and Telecommunications) | [League season review](https://www.bilibili.com/video/BV1dPSDBxEPS) |
 | [NJUPT Potential team takes third at the RMUL 2026 Jiangsu station](https://news.njupt.edu.cn/2026/0331/c7822a298860/page.htm) | article | The school's best league result, at a 30-team stop in Jiangyin that ended March 29, 2026. Notes that the engineering lab teaching department founded the team and supplies its space, equipment and technical support. | PoTenTial (Nanjing University of Posts and Telecommunications) · 2026 |  |
 
 ## Software tools

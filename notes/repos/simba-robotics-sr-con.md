@@ -6,7 +6,7 @@
 
 A Rust desktop client and robot-side gateway by Simba Robotics that find a robot's onboard computer over a LAN or USB cable, verify its identity and show its desktop. It also forwards video and manages boot services. It is not tied to one robot type. Source and packaging scripts are provided, but no prebuilt packages.
 
-[Repository](https://github.com/simba-robotics/sr-con) · Rust · Simba Robotics (Heilongjiang University) · license: GPL-2.0 · last change 2026-12-11
+[Repository](https://github.com/simba-robotics/sr-con) · Rust · Simba Robotics (Heilongjiang University) · license: GPL-2.0-only · last change 2026-12-11
 
 ## What you need
 

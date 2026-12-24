@@ -25,7 +25,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [ROBOT-Z auto-aim, newer gxu_robotz_27 repo, based on Tongji sp_vision_25](https://github.com/Justin186/gxu_robotz_27_auto_aim) | code | C++ auto-aim for an Intel NUC12 (i7-1260P), Hikrobot MV-CS016-10UC camera and DJI C board over USB serial. Uses OpenVINO and Ceres. README covers build, autostart, Intel GPU inference and udev setup, but not what changed from Tongji's code. | ROBOTZ (Guangxi University) · 2026 · MIT | [GitHub](https://github.com/TongjiSuperPower/sp_vision_25) |
+| [ROBOT-Z 2026 season auto-aim, based on Tongji sp_vision_25 (gxu_robotz_27 repo)](https://github.com/Justin186/gxu_robotz_27_auto_aim) | code | C++ auto-aim for an Intel NUC12 (i7-1260P), Hikrobot MV-CS016-10UC camera and DJI C board over USB serial. Uses OpenVINO and Ceres. README covers build, autostart, Intel GPU inference and udev setup, but not what changed from Tongji's code. | ROBOTZ (Guangxi University) · 2026 · MIT | [GitHub](https://github.com/TongjiSuperPower/sp_vision_25) |
 | [ROBOT-Z RM2026 auto-aim, based on Tongji sp_vision_25](https://github.com/Justin186/gxu_robotz_26_auto_aim) | code | Adapts Tongji's 2025 framework to a NUC12 (i7-1260P), Hikrobot MV-CS016-10UC camera and DJI C board over USB serial. Uses OpenVINO and Ceres. README covers build, autostart, GPU inference and udev setup, but not what was changed. | ROBOTZ (Guangxi University) · 2026 · MIT | [Upstream: Tongji sp_vision_25](https://github.com/TongjiSuperPower/sp_vision_25) |
 
 ## Teams

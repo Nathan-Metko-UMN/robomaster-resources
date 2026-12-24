@@ -6,7 +6,7 @@
 
 Web dashboard for a big screen in a RoboMaster lab. A Flask backend reads tasks from a Feishu (Lark) table and a React page shows countdowns, late and blocked tasks, an hours ranking and a duty roster. It is team management software, not robot code. Originally built for a team called Adam.
 
-[Repository](https://github.com/kswlt/Open_Lark_vision) · Python · license: PolyForm Noncommercial 1.0.0 · last change 2026-09-17
+[Repository](https://github.com/kswlt/Open_Lark_vision) · Python · Adam (Qilu University of Technology) · license: PolyForm Noncommercial 1.0.0 · last change 2026-09-17
 
 ## What you need
 

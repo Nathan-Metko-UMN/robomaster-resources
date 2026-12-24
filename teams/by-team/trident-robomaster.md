@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # Trident RoboMaster
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 8 links · Unknown
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 9 links · Unknown
 
 ## Electrical
 
@@ -24,9 +24,15 @@
 |---|---|---|---|---|
 | ⭐ [rm-simulator: RMUC and RMUL 2027 field simulator in Rust](https://github.com/trident-rm/rm-simulator) `EN` | code | First-person simulator built with Bevy from field CAD. Has combat, territory control, rune and assembly rules, local or network play, 3v3 and 1v1 league modes, and an optional ROS 2 adapter that publishes simulated Livox data. | Trident RoboMaster · 2027 · MIT OR Apache-2.0 | [Project website](https://trident-rm.github.io/rm-simulator/) · [Trident organization](https://github.com/trident-rm) · [GitHub](https://github.com/trident-rm/The-Book-of-EC) · [RM2026 radar algorithm](https://github.com/trident-rm/RM2026_Radar_Algorithm) |
 
+## Learning paths
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Trident navigation training assignment: local obstacle map in ROS 2 and Gazebo](https://github.com/DEANX-max/control-navigation-assignment) | course | Trainees write point cloud projection and grid inflation so a robot avoids 120 pillars, 60 of them missing from the prior map. Uses ROS 2 Humble and Gazebo Fortress in Docker. D* Lite planner, PID controller and self-check scripts supplied. | Trident RoboMaster | [Repo notes](../../notes/repos/deanx-max-control-navigation-assignment.md) · README says the repo is for in-team teaching only |
+
 ## Software tools
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | ⭐ [LarkAI: self-hosted team task board synced with Feishu (Lark)](https://github.com/trident-rm/LarkAI) `EN` | tool | Rust/Axum and React web app that pulls Feishu tasks, tables and calendar events into personal lists, a team board, a dependency graph and an overdue/blocked overview. Docker and SQLite; a demo mode runs without Feishu. | Trident RoboMaster | [Feishu setup](https://github.com/trident-rm/LarkAI/blob/main/docs/FEISHU_SETUP.md) · [Deployment guide](https://github.com/trident-rm/LarkAI/blob/main/docs/DEPLOYMENT.md) · [Architecture](https://github.com/trident-rm/LarkAI/blob/main/docs/ARCHITECTURE.md) · Live sync needs a Feishu app and credentials |
-| [Engineer arm reach and link-length calculator that runs in a browser](https://github.com/trident-rm/Mathmatic-Robotic-Arm-Fast-Iterators) | tool | Offline HTML tool that models an arm as joints and links, plots the reachable space within joint limits, and checks it against the rulebook's three assembly levels and size limits. No collision or dynamics checks. MATLAB code included. | Trident RoboMaster | [Repo notes](../../notes/repos/trident-rm-mathmatic-robotic-arm-fast-iterators.md) · [Built HTML tool folder](https://github.com/trident-rm/Mathmatic-Robotic-Arm-Fast-Iterators/tree/main/build) · [MATLAB code](https://github.com/trident-rm/Mathmatic-Robotic-Arm-Fast-Iterators/tree/main/matlab) |
+| [Engineer arm reach calculator that runs in a browser](https://github.com/trident-rm/Mathmatic-Robotic-Arm-Fast-Iterators) | tool | Offline HTML tool that models an arm as joints and links, plots the reachable space within joint limits, and checks it against the rulebook's three assembly levels. Link-length search runs only in Node.js, not the page. No collision or dynamics checks. | Trident RoboMaster | [Repo notes](../../notes/repos/trident-rm-mathmatic-robotic-arm-fast-iterators.md) · [Built HTML tool folder](https://github.com/trident-rm/Mathmatic-Robotic-Arm-Fast-Iterators/tree/main/build) · [MATLAB code](https://github.com/trident-rm/Mathmatic-Robotic-Arm-Fast-Iterators/tree/main/matlab) |

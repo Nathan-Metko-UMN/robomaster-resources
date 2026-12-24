@@ -6,7 +6,7 @@
 
 Robot vision program from Beijing Forestry University that finds armor plates with a YOLO model on an Intel or NVIDIA GPU, using a MindVision camera or a simulator. It is mid-redesign: the README says there is no serial link, PnP, target selection or prediction. No specific robot type is named.
 
-[Repository](https://github.com/prototype956/rm_vision_2027) · C++ · Beijing Forestry University · 2027 · license: Apache-2.0 · last change 2026-11-01
+[Repository](https://github.com/prototype956/rm_vision_2027) · C++ · Forestry Wolves (Beijing Forestry University) · 2027 · license: Apache-2.0 · last change 2026-11-01
 
 ## What you need
 

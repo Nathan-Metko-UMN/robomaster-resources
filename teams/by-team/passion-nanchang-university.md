@@ -1,7 +1,9 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # Passion (Nanchang University)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 22 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 23 links · China
+
+Shares 2019 CAD, drawings and technical PDFs for its infantry, sentry, hero and engineer robots, and a 2021 STM32 firmware framework with a written guide. Its 2026 releases are a power allocation algorithm for omni and mecanum chassis and a dart power board. Everything is in Chinese, season plans cover 2019 through 2023, and the CAD is non-commercial.
 
 ## Mechanical
 
@@ -51,6 +53,12 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [Nanchang University robot team channel: Passion season films and training](https://space.bilibili.com/480643172) | community | Shared channel for the school's RoboMaster and Robocon teams. Has Passion films for 2021, 2022 and 2023 (24 min), graduate interviews, and mechanical training on standard parts, transmissions and chassis types. | Passion (Nanchang University) | [2023 recap](https://www.bilibili.com/video/BV1Lz4y1e7X5) · [2022 film](https://www.bilibili.com/video/BV1gr4y1x78r) · [2021 recap](https://www.bilibili.com/video/BV1eu411f7Ae) · [Mechanical basics lecture](https://www.bilibili.com/video/BV1944y1M7cG) · [2026 new-member course](https://www.bilibili.com/video/BV1KvWH6AEMv) |
+
+## Videos
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Nanchang University Passion team: season films, 2021 to 2023](https://www.bilibili.com/video/BV1Lz4y1e7X5) | video | 23-minute 2023 season memoir from a team that reached the top four of the Central regional and qualified for the finals. Shorter 2021 and 2022 films are linked; the team won a first prize at the RMUC 2021 finals. | Passion (Nanchang University) · 2023 | [2022 season documentary](https://www.bilibili.com/video/BV1gr4y1x78r) · [2021 season memoir](https://www.bilibili.com/video/BV1eu411f7Ae) · [Bilibili](https://www.bilibili.com/video/BV1cf4y1u7yL) |
 
 ## Parts and suppliers
 

@@ -6,7 +6,7 @@
 
 ROS 2 Humble package that finds armor plates in camera or video frames, computes yaw, pitch and distance with PnP, smooths yaw with a Kalman filter and sends angles to the gimbal over serial. Maintainer is listed as hzy; no team or robot type is named. The README describes no trajectory compensation or firing logic.
 
-[Repository](https://github.com/hxfhxy/RoboMaster_vision_Armor) · C · license: not stated · last change 2026-09-28
+[Repository](https://github.com/hxfhxy/RoboMaster_vision_Armor) · C · license: Apache-2.0 · last change 2026-09-28
 
 ## What you need
 

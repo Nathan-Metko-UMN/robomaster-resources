@@ -3,6 +3,8 @@
 
 [Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 26 links · Canada
 
+Shares Type C board firmware for mecanum, swerve and biped infantry and a 2023 mecanum sentry, plus 25 STM32F407 demo projects from 2026 that compile but are untested on hardware. Vision work includes a 2025 armor plate keypoint network trained on synthetic images. A 2023 capstone covers wheel-legged infantry with SolidWorks parts, C++ controllers and LQR tuning.
+
 ## Rules and official documents
 
 | Resource | Type | What you get | Team · season · license | More |
@@ -61,7 +63,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [MAC RoboMaster team website: robot fleet, season calendar and site source](https://macrobomaster.com/) `EN` | website | Site of the McMaster team (MacFalcons on the ARC list) with its 2026-27 hero, sentry, engineer and two standards, older robots back to 2022, and key RMUC and ARC dates. Site source is on GitHub. | MAC RoboMaster (McMaster University) · 2027 | [Robots page](https://macrobomaster.com/Robots.html) · [Infantry code (GitHub)](https://github.com/macrobomastercontrolteam/Infantry_Common) · [Home page](http://macrobomaster.com/index.html) · [GitHub](https://github.com/macrobomaster/macrobomaster.github.io) · [Project page](https://www.linkedin.com/company/mac-robomaster) · [YouTube](https://www.youtube.com/channel/UCUXVhB4hOqwW6mYe6Jd7yig) |
+| [MAC RoboMaster team website: robot fleet and 2026-27 season calendar](https://macrobomaster.com/) `EN` | website | Site of the McMaster student team (Mac Falcons, est. 2017). Short profiles of its hero, sentry, engineer and two standards, one omnidirectional, plus a 2026-27 calendar: RMUC reviews from December, ARC in June 2027, RMUC finals in August. | MAC RoboMaster (McMaster University) · 2027 | [Robots page](https://macrobomaster.com/Robots.html) · [Infantry code (GitHub)](https://github.com/macrobomastercontrolteam/Infantry_Common) · [Home page](http://macrobomaster.com/index.html) · [GitHub](https://github.com/macrobomaster/macrobomaster.github.io) · [Project page](https://www.linkedin.com/company/mac-robomaster) · [YouTube](https://www.youtube.com/channel/UCUXVhB4hOqwW6mYe6Jd7yig) |
 
 ## Community
 

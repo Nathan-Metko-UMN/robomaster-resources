@@ -321,7 +321,7 @@
    "embedded/tools"
   ],
   "kind": "tool",
-  "desc": "PC program in Go and Vue that plots and edits STM32 global variables over UART in a browser. Add asuwave.c/.h to the firmware and call it from a periodic task. Plots up to 10 variables at once. Replaces the archived Robot Monitor.",
+  "desc": "PC program in Go and Vue that plots and edits STM32 global variables over UART in a browser. Add asuwave.c/.h to the firmware and call it from a periodic task. Plots up to 10 variables at once; any global variable can be edited.",
   "team": "SouthChinaTiger (South China University of Technology)",
   "lang": "zh",
   "license": "GPL-3.0",
@@ -445,7 +445,7 @@
    "embedded/tools"
   ],
   "kind": "tool",
-  "desc": "Python app that finds variables in the ELF file, reads them from a running STM32 through OpenOCD, plots them live and exports CSV. It can also flash the ELF. Made because Ozone read variables at only 5 Hz. Mostly written with ChatGPT.",
+  "desc": "Python 3.10+ app that finds variables in the ELF file, reads them from a running STM32 through OpenOCD, plots them live and exports CSV. It can also flash the ELF. Made with AI help because Ozone read variables at only 5 Hz.",
   "season": 2026,
   "lang": "zh",
   "license": "CC BY-NC-ND 4.0 (post)",
@@ -612,7 +612,7 @@
   "cat": "tools/debugging",
   "kind": "tool",
   "desc": "Plots live data from motor control firmware and analyzes recordings, including FFT. Reads VOFA+ JustFloat, FireWater and raw data, so existing VOFA+ output works. Rust and Tauri app for Windows, macOS and Linux. Not RoboMaster-specific.",
-  "lang": "both",
+  "lang": "zh",
   "license": "MIT",
   "orig": "FluxScope 电控高速实时示波与静态分析平台",
   "files": [
@@ -659,7 +659,7 @@
   "kind": "tool",
   "desc": "Python and Qt5 program that monitors a Damiao motor live, finds its Coulomb and static friction torque automatically and plots the results. Built for research and teaching use.",
   "lang": "both",
-  "license": "Apache-2.0",
+  "license": "Apache-2.0 (README says non-commercial use only)",
   "orig": "基于 Qt5 的达妙电机摩擦力参数识别与可视化工具"
  },
  {
@@ -685,9 +685,8 @@
    "embedded/tools"
   ],
   "kind": "tool",
-  "desc": "Windows alternative to J-Scope that plots global variables with no firmware changes, edits them live and exports CSV. The HSS edition needs a J-Link; the UNI edition also takes ST-Link, DAP-Link and WCH-Link. Standard is free, Pro is paid.",
+  "desc": "J-Scope alternative that plots global variables through a J-Link with no firmware changes, edits them live and exports CSV. Reads AXF, ELF and OUT files. The author measured 65,000 samples/s with a J-Trace PRO V2 and 24,000 with a J-Link Ultra+.",
   "lang": "zh",
-  "license": "All rights reserved (free Standard edition)",
   "orig": "非侵入式变量高速采样可视化实时示波工具 HSS DataVisualizer，替代 JScope、VOFA+",
   "files": [
    {
@@ -862,7 +861,7 @@
    "embedded/tools"
   ],
   "kind": "tool",
-  "desc": "Desktop app that plots target and actual values, estimates starting PID gains from a step response, then improves them by staged tuning or particle swarm search. Your firmware must add its serial protocol; STM32 and ESP32 examples exist.",
+  "desc": "Desktop app that plots target and actual values, estimates starting PID gains, then refines them by staged tuning or particle swarm search. Tunes one speed or position loop. Firmware must add its binary serial protocol. Includes a mock port for trials.",
   "lang": "zh",
   "license": "GPL-3.0",
   "orig": "PID_Helper 串口自动调参助手",
@@ -1060,6 +1059,30 @@
   "orig": "RTelemetry"
  },
  {
+  "id": "92ca57fb",
+  "title": "Sailor Project: Qt multi-function debugging assistant (RM2021)",
+  "url": "https://bbs.robomaster.com/article/8627",
+  "cat": "tools/debugging",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "tool",
+  "desc": "2021 post that links the docs page and GitHub repository (vSailorProject) of an open-source, multi-function debugging assistant built with Qt. The post has five images but no written feature list, build steps or license.",
+  "season": 2021,
+  "lang": "zh",
+  "orig": "【RM2021-一个高质量QT多功能调试助手开源】",
+  "files": [
+   {
+    "name": "GitHub: VersaAssistant (current)",
+    "url": "https://github.com/vseasky/VersaAssistant"
+   },
+   {
+    "name": "GitHub: original link in the post",
+    "url": "https://github.com/SEASKY-Master/vSailorProject"
+   }
+  ]
+ },
+ {
   "id": "c43ca063",
   "title": "SEGGER Ozone with non-J-Link probes through a GDB server",
   "url": "https://www.segger.com/products/development-tools/ozone-j-link-debugger/technology/ozone-gdb-server-support/",
@@ -1083,7 +1106,7 @@
   "desc": "Rust client and robot-side gateway that find a robot over LAN or a USB cable and open its RDP desktop. Also forwards video and manages boot services. Robot needs Linux with systemd. Source only; Windows and macOS clients are untested.",
   "team": "Simba Robotics (Heilongjiang University)",
   "lang": "zh",
-  "license": "GPL-2.0",
+  "license": "GPL-2.0-only",
   "orig": "适用于机器人算力单元的本地网络/单线连接远程桌面调试工具",
   "files": [
    {
@@ -1111,6 +1134,17 @@
   "orig": "RM视觉上位机简易开发(Cmake + VsCode + QtCreater)"
  },
  {
+  "id": "90b58f2c",
+  "title": "SirinDiag iOS app: closed-chain solving and wireless telemetry",
+  "url": "https://www.bilibili.com/video/BV1EMCLzNEWa",
+  "cat": "tools/debugging",
+  "kind": "video",
+  "desc": "90-second demo of a robot diagnostics app for iOS. The new version solves closed-chain linkages on the device and receives telemetry wirelessly over Bonjour. The author offers it through TestFlight.",
+  "lang": "zh",
+  "access": "TestFlight beta; the post text gives no download link",
+  "orig": "SirinDiag App现已支持本地闭链解算和无线遥测"
+ },
+ {
   "id": "02782fb3",
   "title": "SkyWalker diagnostic console: Qt 6 serial plotting and parameter tool",
   "url": "https://github.com/SHM-white/skywalker_diag",
@@ -1125,7 +1159,7 @@
  },
  {
   "id": "6d582f6d",
-  "title": "StandardRobot++ Tool: PC debugging app for robot state and parameters",
+  "title": "StandardRobot++ Tool: PC debugging app for StandardRobot++ firmware",
   "url": "https://gitee.com/SMBU-POLARBEAR/Serial_Port_Assistant",
   "cat": "tools/debugging",
   "also": [
@@ -1180,31 +1214,6 @@
   "lang": "en"
  },
  {
-  "id": "92ca57fb",
-  "title": "VersaAssistant (formerly Sailor Project) Qt debugging assistant",
-  "url": "https://bbs.robomaster.com/article/8627",
-  "cat": "tools/debugging",
-  "also": [
-   "embedded/tools"
-  ],
-  "kind": "tool",
-  "desc": "Multi-function desktop debugging assistant with source code. Builds on Windows with Qt 5.14.2, MinGW and CMake, and includes its own VersaProtocol. The Sailor Project link in the 2021 post now redirects to VersaAssistant.",
-  "season": 2021,
-  "lang": "zh",
-  "license": "GPL-3.0",
-  "orig": "【RM2021-一个高质量QT多功能调试助手开源】",
-  "files": [
-   {
-    "name": "GitHub: VersaAssistant (current)",
-    "url": "https://github.com/vseasky/VersaAssistant"
-   },
-   {
-    "name": "GitHub: original link in the post",
-    "url": "https://github.com/SEASKY-Master/vSailorProject"
-   }
-  ]
- },
- {
   "id": "27f5cef4",
   "title": "Virtual DJI motor: CAN feedback simulator for STM32",
   "url": "https://bbs.robomaster.com/article/7129",
@@ -1213,7 +1222,7 @@
    "embedded/tools"
   ],
   "kind": "code",
-  "desc": "One C file and header that fake DJI motor feedback (GM6020 and others) over CAN loopback, so FreeRTOS firmware can be debugged without motors. Commands act as speed or acceleration, not torque current. Tested only in the author's project.",
+  "desc": "One source file and one header that fake DJI motor feedback (GM6020 and others) over CAN loopback, so STM32 FreeRTOS firmware can be debugged without motors. Simulates speed and rotor position at a set rate. Tested only in the author's team code.",
   "season": 2020,
   "lang": "zh",
   "orig": "【分享帖】自制简单模拟官方电机反馈的程序",
@@ -1272,7 +1281,7 @@
   "url": "https://github.com/CU-Robotics/waggle",
   "cat": "tools/debugging",
   "kind": "tool",
-  "desc": "Rust server and React page for watching robot data live. Programs send JSON batches over HTTP and viewers get updates over WebSocket. Mentions replay and export scripts for recorded data.",
+  "desc": "Rust server and React page for watching robot data live. Programs POST JSON batches over HTTP; viewers get plots, images and poses over WebSocket at up to 100 Hz. Repo is archived, and the replay and export scripts in the README are missing from it.",
   "team": "CU Robotics (University of Colorado Boulder)",
   "season": 2026,
   "lang": "en",

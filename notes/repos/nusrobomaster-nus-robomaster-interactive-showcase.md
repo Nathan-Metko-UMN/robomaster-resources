@@ -1,10 +1,10 @@
-# NUS web remote control for RoboMaster robots over WebRTC
+# NUS website frontend for driving RoboMaster robots remotely over WebRTC
 
 <!-- source: https://github.com/nusrobomaster/NUS_RoboMaster_Interactive_Showcase -->
 <!-- section: s1-ep/projects -->
 <!-- about: Known problems and fixes from the issue threads of nusrobomaster/NUS_RoboMaster_Interactive_Showcase. -->
 
-Lets visitors queue on a website and drive a robot from home. React frontend plus a Node.js signalling server that handles WebRTC offers, robot logins and the user queue. Full setup also needs a coTURN server.
+React frontend where users log in with a nickname, queue for a free robot and drive it from home over WebRTC. This repo is only the website: the signalling server and the RoboMaster S1 robot control code are in two separate linked repos.
 
 [Repository](https://github.com/nusrobomaster/NUS_RoboMaster_Interactive_Showcase) · CSS · Calibur Robotics (National University of Singapore) · license: not stated · last change 2022-02-21
 

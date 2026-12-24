@@ -3,6 +3,8 @@
 
 [Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 29 links · China
 
+Shares 2023 season STM32 firmware for its hero and dart launcher, C++ radar station code, and a supercapacitor controller costing about 180 RMB with unfinished firmware. Its 2021 STEP models and design reports cover infantry, engineer, sentry and dart robots, for non-commercial use with credit. Nearly all is in Chinese; the dart firmware, radar and supercapacitor projects use MIT.
+
 ## Rules and official documents
 
 | Resource | Type | What you get | Team · season · license | More |
@@ -55,7 +57,7 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [Talk: daily work of a team publicity group (Liaoning regional meetup, 2021)](https://bbs.robomaster.com/wiki/697214/7904) | video | Slides and replay of a January 2021 online talk by two publicity members of the TOE team. Covers the group's routine work, which channels to use, and a beginner tutorial on producing publicity content. | TOE (Dalian Jiaotong University) · 2021 | [Baidu Pan (code p27f)](https://pan.baidu.com/s/1Plt7qoTicLGSYwMNXeVqWg) · [Baidu Pan (code hkin)](https://pan.baidu.com/s/1ccmZaSjPwlnnxb2k_XYhdQ) · [Replay (Bilibili)](https://www.bilibili.com/video/BV1Ta411D73y/) |
-| [How team TOE kept robot development on schedule: robot leads and review meetings](https://bbs.robomaster.com/article/5455) | article | One lead per robot, a printed master schedule, and full-team reviews every two weeks with a leads-only meeting in between. | TOE (Dalian Jiaotong University) · 2019 |  |
+| [How team TOE kept robot development on schedule: robot leads and review meetings](https://bbs.robomaster.com/article/5455) | article | One lead per robot, a printed master schedule, and full-team reviews every two weeks with a leads-only meeting in between. Explains why biweekly reviews alone and weekly full-team meetings both failed, and why to drop idle members early. | TOE (Dalian Jiaotong University) · 2019 |  |
 | [Visual identity guide for a team's WeChat account](https://bbs.robomaster.com/article/5296) | PDF | PDF guide by TOE's publicity adviser, based on three years of running WeChat accounts. Covers positioning the account, choosing a visual style, improving how posts look and setting consistent layout rules. | TOE (Dalian Jiaotong University) · 2019 | [English notes](../../notes/pdfs/team-admin/visual-identity-guide-for-a-team-wechat-account-toe-team-dalian-jiaoto.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201901/08/004800j8avcuaeebea8e66.attach/公众号VI设计指南.pdf) · [Earlier copy of the post](https://bbs.robomaster.com/article/5295) · login may be needed |
 | [Technical and management experience talk by Dalian Jiaotong University](https://bbs.robomaster.com/wiki/697214/8832) | video | Replay of a 100-minute online session in which five TOE members share technical and management experience. A PDF titled "exchange session questions" is attached. The post does not list the topics covered. | TOE (Dalian Jiaotong University) · 2022 | [Talk replay (Bilibili)](https://www.bilibili.com/video/BV1MN4y1M7g6) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/02/170254vawup7fzppun7q8i.attach/交流会问题%281%29%282%29.pdf) |
 
@@ -63,7 +65,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [TOE team GitHub and repo index (Dalian Jiaotong University)](https://github.com/DJTU-RM-TOE) | code | 25 public repos, including a C++ radar station and forks for an IMU board and A1 motor control. An index repo links the 2022-2023 Gitee projects: engineer, hero, dart, supercapacitor and vision. | TOE (Dalian Jiaotong University) · 2023 · MIT | [TOE-rm-radar](https://github.com/DJTU-RM-TOE/TOE-rm-radar) · [BMI088 CAN IMU board (fork)](https://github.com/DJTU-RM-TOE/ins_-can_-f4) · [Unitree A1 motor control (fork)](https://github.com/DJTU-RM-TOE/unitreeA1) · [TOE_control (docs only)](https://github.com/DJTU-RM-TOE/TOE_control) · [TOE_control_OSS (README only)](https://github.com/DJTU-RM-TOE/TOE_control_OSS) · [Team docs site](https://djtu-rm-toe.github.io/#/) |
+| [TOE team GitHub: ROS 2 robot control and radar station (Dalian Jiaotong University)](https://github.com/DJTU-RM-TOE) | code | 25 public repos. Lists TOE_control (MIT), a ROS 2 Humble control scheme without a separate low-level controller. Also a C++ radar station, a camera interface library, and forks for a BMI088 IMU board on CAN and Unitree A1 motor control. | TOE (Dalian Jiaotong University) · 2023 | [TOE-rm-radar](https://github.com/DJTU-RM-TOE/TOE-rm-radar) · [BMI088 CAN IMU board (fork)](https://github.com/DJTU-RM-TOE/ins_-can_-f4) · [Unitree A1 motor control (fork)](https://github.com/DJTU-RM-TOE/unitreeA1) · [TOE_control (docs only)](https://github.com/DJTU-RM-TOE/TOE_control) · [TOE_control_OSS (README only)](https://github.com/DJTU-RM-TOE/TOE_control_OSS) · [Team docs site](https://djtu-rm-toe.github.io/#/) |
 
 ## Videos
 

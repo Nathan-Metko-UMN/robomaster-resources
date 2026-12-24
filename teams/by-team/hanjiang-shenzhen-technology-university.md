@@ -3,6 +3,8 @@
 
 [Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 24 links · China
 
+The team shares STM32 firmware for wheel-legged robots from 2024 and 2026, a layered C++ framework, and VarScope, a desktop tool that plots microcontroller variables through a debug probe. It also shares low-cost practice field props and STEP files for its 2026 drone airframe. Documentation is in Chinese, several projects lack a README, and most links state no license.
+
 ## Mechanical
 
 | Resource | Type | What you get | Team · season · license | More |
@@ -48,7 +50,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [RM2025 season plan in LaTeX (Hanjiang, Shenzhen Technology University)](https://github.com/Burppp/RM2025_HJ_Plan) | report | Filled-in season plan with LaTeX source: goals, review of past seasons, rule analysis, plan per robot type, tech reserves, team management and publicity. States about 80 members and 300,000 RMB in funding. No README. | HanJiang (Shenzhen Technology University) · 2025 | [main.tex (document structure)](https://github.com/Burppp/RM2025_HJ_Plan/blob/main/main.tex) · [Team goals and resources section](https://github.com/Burppp/RM2025_HJ_Plan/blob/main/section/1.1_teamObject_overview.tex) |
+| [RM2025 season plan in LaTeX (Hanjiang, Shenzhen Technology University)](https://github.com/Burppp/RM2025_HJ_Plan) | report | Filled-in season plan as LaTeX source, with no compiled PDF and no README: goals, review of past seasons, rule analysis, plan per robot type, tech reserves, team management and publicity. States about 80 members and 300,000 RMB in funding. | HanJiang (Shenzhen Technology University) · 2025 | [main.tex (document structure)](https://github.com/Burppp/RM2025_HJ_Plan/blob/main/main.tex) · [Team goals and resources section](https://github.com/Burppp/RM2025_HJ_Plan/blob/main/section/1.1_teamObject_overview.tex) |
 | [RMUC 2022 season plan: Shenzhen Technology University Hanjiang](https://bbs.robomaster.com/article/8688) | PDF | Season planning PDF for the 2022 University Championship from a self-described new team. The post itself gives no detail on the contents. | HanJiang (Shenzhen Technology University) · 2022 | [English notes](../../notes/pdfs/team-admin/shenzhen-technology-university-hanjiang-team-rmuc-2022-season-plan.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202112/01/212503dbzc3ubfffp1ube8.attach/深圳技术大学-悍匠战队-超级对抗赛赛季规划.pdf) |
 
 ## Community

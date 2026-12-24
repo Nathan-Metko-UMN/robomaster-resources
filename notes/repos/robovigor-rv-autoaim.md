@@ -1,12 +1,12 @@
-# RoboVigor Python auto-aim library with armor plate image sets
+# RoboVigor Python auto-aim library (RV-AutoAim)
 
 <!-- source: https://github.com/RoboVigor/RV-AutoAim -->
 <!-- section: vision/auto-aim -->
 <!-- about: Known problems and fixes from the issue threads of RoboVigor/RV-AutoAim. -->
 
-Python 3.7 library using OpenCV 3.4 and PyTorch to find light bars and armor plates, with weights, tests and Daheng camera support. A companion repo holds armor images, partly labeled, with occlusion and targets at 1.5 to 8 m.
+Python 3.7 library on OpenCV 3.4.2 and PyTorch with a predictor and contour drawing helpers. Includes weights, lamp and pair train/test CSVs, tests and a dataset download script. Daheng cameras work through gxipy. Last push 2021.
 
-[Repository](https://github.com/RoboVigor/RV-AutoAim) · Jupyter Notebook · RoboVigor · license: MIT (code repo only) · last change 2021-04-15
+[Repository](https://github.com/RoboVigor/RV-AutoAim) · Jupyter Notebook · RoboVigor · license: MIT · last change 2021-04-15
 
 ## Known problems and fixes
 

@@ -6,7 +6,7 @@
 
 Task sheets the Vanguard team's vision group used to test new recruits in summer 2023. Five warm-up exercises lead to a three-week test: detect armor plates and their color in supplied footage. It holds assignments and footage only, with no solution code.
 
-[Repository](https://github.com/CodeAlanqian/vision-recruit-task-2023-7) · 2023 · license: not stated · last change 2023-07-30
+[Repository](https://github.com/CodeAlanqian/vision-recruit-task-2023-7) · Vanguard · 2023 · license: not stated · last change 2023-07-30
 
 ## What you need
 

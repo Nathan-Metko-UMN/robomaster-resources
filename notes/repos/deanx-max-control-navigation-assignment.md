@@ -6,7 +6,7 @@
 
 A training assignment from the Trident control group. Trainees write two Python functions that turn simulated LiDAR points into a local obstacle map, so an omnidirectional robot can cross a field of 120 pillars. Planner, controller, simulation and checks are supplied. The README describes the two functions as TODOs to fill in.
 
-[Repository](https://github.com/DEANX-max/control-navigation-assignment) · Python · Trident · license: not stated · last change 2026-11-12
+[Repository](https://github.com/DEANX-max/control-navigation-assignment) · Python · Trident RoboMaster · license: not stated · last change 2026-11-12
 
 ## What you need
 

@@ -214,6 +214,7 @@
   "desc": "Python and OpenCV tool that finds a glowing red dart head by HSV color, draws its flight path and records MP4. Uses a MindVision MV-SUA133GC USB 3.0 camera; about 40 FPS at 640x480. Includes a headless version and a green LED tuner.",
   "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
   "lang": "zh",
+  "license": "MIT",
   "orig": "dart_2025_trajectory"
  },
  {
@@ -275,21 +276,24 @@
   "orig": "【RM2022-飞镖视觉1.0开源】基于FPGA和传统视觉的光点追踪"
  },
  {
-  "id": "bcda1268",
-  "title": "LicheeRV Nano system image builds with updated camera sensor support",
-  "url": "https://github.com/scpcom/LicheeSG-Nano-Build",
+  "id": "31d5efc6",
+  "title": "Guided dart vision: median filter, EKF prediction and multi-frame fusion",
+  "url": "https://bbs.robomaster.com/wiki/36213326/1699750",
   "cat": "vision/dart-drone-vision",
-  "also": [
-   "vision/deployment"
-  ],
-  "kind": "tool",
-  "desc": "Third-party SD card images and build scripts for small Sophgo cv181x/sg200x boards such as LicheeRV Nano and Milk-V Duo256/DuoS. Adds camera sensor configs. Team HERO's dart vision code is built on it.",
-  "lang": "en",
-  "orig": "scpcom/LicheeSG-Nano-Build",
+  "kind": "article",
+  "desc": "Methods for spotting the guide light from a guided dart: sliding-window median filter, an EKF with inverse distance as a state and light area as a measurement, and multi-frame accumulation in a predicted ROI. Gives equations; no code or test results.",
+  "team": "Du Xing (Xi'an Jiaotong University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2.4.3.2 视觉识别优化",
   "files": [
    {
-    "name": "Image downloads",
-    "url": "https://github.com/scpcom/LicheeSG-Nano-Build/releases/"
+    "name": "Problem analysis",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699751"
+   },
+   {
+    "name": "Dart software test results",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699785"
    }
   ]
  },
@@ -305,29 +309,6 @@
   "lang": "zh",
   "license": "AGPL-3.0",
   "orig": "ROBOMASTER-2026-华北理工大学HORIZON战队-激光测距方案"
- },
- {
-  "id": "31d5efc6",
-  "title": "OpenMV guide-light detection for guided darts with targets under 5 pixels",
-  "url": "https://bbs.robomaster.com/wiki/36213326/1699750",
-  "cat": "vision/dart-drone-vision",
-  "kind": "article",
-  "desc": "Optimizes guide-light detection on a slow OpenMV camera, where the light is under 5 px at about 15 m. Uses a sliding-window median filter to protect frame rate. Handheld tests on a linked page: 91% average recognition with an OV5640.",
-  "team": "Du Xing (Xi'an Jiaotong University)",
-  "season": 2026,
-  "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
-  "orig": "2.4.3.2 视觉识别优化",
-  "files": [
-   {
-    "name": "Problem analysis",
-    "url": "https://bbs.robomaster.com/wiki/36213326/1699751"
-   },
-   {
-    "name": "Dart software test results",
-    "url": "https://bbs.robomaster.com/wiki/36213326/1699785"
-   }
-  ]
  },
  {
   "id": "f1a32c96",
@@ -379,7 +360,7 @@
   "team": "Evolution (Guilin University of Electronic Technology)",
   "season": 2021,
   "lang": "zh",
-  "license": "MIT per README; forum post says non-commercial, credit required",
+  "license": "MIT",
   "orig": "飞镖视觉 RMDartsVision",
   "files": [
    {
@@ -432,7 +413,6 @@
   "team": "PIP (Beijing University of Technology)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.3.2.1 基于视觉感知的飞镖镖架制导方案",
   "files": [
    {
@@ -447,7 +427,7 @@
   "url": "https://github.com/ChenYouYuan0413/yq_drone_vision",
   "cat": "vision/dart-drone-vision",
   "kind": "code",
-  "desc": "ROS 2 packages for a competition drone: auto-aim, Hikrobot camera, serial driver, gimbal description, recording and classifier training. Based mainly on FaterYU's rm_vision. README has no build steps or algorithm notes.",
+  "desc": "ROS 2 packages for a competition drone: auto-aim, Hikrobot camera, serial driver, gimbal description, recording and classifier training. README names FaterYU's rm_vision as the main reference but has no build steps or algorithm notes.",
   "season": 2026,
   "lang": "zh",
   "orig": "ROBOMASTER 2026云嵌战队视觉组无人机自瞄仓库",

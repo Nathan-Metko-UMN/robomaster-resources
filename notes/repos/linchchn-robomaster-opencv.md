@@ -6,7 +6,7 @@
 
 Teaching code by the Tianlu team that finds red and blue armor plates with basic classical image processing and a MindVision camera. Written for new vision group members. Detection only: trajectory compensation, armor type recognition, spinning-target prediction and power rune aiming were planned, not included.
 
-[Repository](https://github.com/LinchCHN/RoboMaster_OpenCV) · Python · 2024 · license: not stated · last change 2024-04-02
+[Repository](https://github.com/LinchCHN/RoboMaster_OpenCV) · Python · Tianlu (school not stated) · 2024 · license: not stated · last change 2024-04-02
 
 ## What you need
 

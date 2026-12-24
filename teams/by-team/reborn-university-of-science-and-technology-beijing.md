@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # Reborn (University of Science and Technology Beijing)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 18 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 19 links · China
 
 ## Mechanical
 
@@ -11,7 +11,7 @@
 | [RM2022 hero robot with adaptive chassis CAD (USTB Reborn)](https://bbs.robomaster.com/article/9133) | CAD | Full hero assembly in SolidWorks 2022 and STEP, plus a technical PDF and photos. Videos show ramp jumps, one-button turnaround, and hitting the sentry from 5 m while spinning on the bumpy road. | Reborn (University of Science and Technology Beijing) · 2022 | [Baidu Pan (code ustb)](https://pan.baidu.com/s/1RF4e-Uo_tnnO5lPoUJ-Rjw?pwd=ustb) |
 | [RM2021 dart launcher with three-stage friction wheels](https://bbs.robomaster.com/article/8439) | CAD | Mechanical files, drag and center-of-mass simulations, and test videos. Ratcheted rotary reloader, ball-screw pitch and yaw. Best four-dart hit rate was about 75% in tests, 50% in matches. Explains why rubber-band launch was dropped. | Reborn (University of Science and Technology Beijing) · 2021 | [Baidu Pan (code rkxt)](https://pan.baidu.com/s/1O3kDFlBL8nb8sNghQ3h8jw) |
 | [RM2021 gear-driven hero robot and shell painting method](https://bbs.robomaster.com/article/8428) | CAD | Models of two gimbal-shooter versions (spatial linkage, then gear drive), a direct-drive feeder and trailing-arm chassis, plus a technical document. Also explains painting polycarbonate shells using laser-cut film. | Reborn (University of Science and Technology Beijing) · 2021 |  |
-| [USTB Reborn 2021 engineer robot models and requirements analysis](https://bbs.robomaster.com/article/8440) `EN` | CAD | CAD for two full engineer robots, from the northern regional and the later internal exchange event, with a requirements table, technical document and ore pickup videos. The post explains why simple and reliable came before features. | Reborn (University of Science and Technology Beijing) · 2021 | [Baidu Pan (code BORN)](https://pan.baidu.com/s/10vPcu2RL95XZ5PzaWahpow) · [Project page](https://grabcad.com/library/rm2021-beijing-university-of-science-and-technology-engineering-robot-open-source-1) · Baidu account needed |
+| [USTB Reborn 2021 engineer robot models and requirements analysis](https://bbs.robomaster.com/article/8440) | CAD | CAD for two full engineer robots, from the northern regional and the later internal exchange event, with a requirements table, technical document and ore pickup videos. The post explains why simple and reliable came before features. | Reborn (University of Science and Technology Beijing) · 2021 | [Baidu Pan (code BORN)](https://pan.baidu.com/s/10vPcu2RL95XZ5PzaWahpow) · [Project page](https://grabcad.com/library/rm2021-beijing-university-of-science-and-technology-engineering-robot-open-source-1) · Baidu account needed |
 | [USTB Reborn RM2019 hero with spinning chassis: CAD and 42 mm accuracy notes](https://bbs.robomaster.com/article/6371) | CAD | STEP model and DXF drawings for the 26.5 kg top-fed hero that won the 2019 hero solo event. 42 mm accuracy notes cover friction wheel hardness (Shore 60A), gap, worn balls, and speed drift from 13.5 to 16.6 m/s as wheels warm up. | Reborn (University of Science and Technology Beijing) · 2019 | [RAR](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201908/20/105425h1vndrhh17d91n9r.rar/北京科技大学Reborn机器人队大陀螺英雄机器人.rar) · [RAR 2](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201908/20/105425m0nd5amrza89hfmn.rar/英雄轮组轴承座加工件加工图.rar) |
 
 ## Electrical
@@ -45,3 +45,9 @@
 |---|---|---|---|---|
 | [How the Reborn team grew with little money, space or people (talk replay)](https://bbs.robomaster.com/wiki/697214/8929) | video | Three members of the University of Science and Technology Beijing team tell how it developed while short of funds, workspace and members, and how it prepared for the season. Session 7 of the RMUL 2022 Shanxi online series. Replay only. | Reborn (University of Science and Technology Beijing) · 2022 | [Talk replay (Bilibili)](https://www.bilibili.com/video/BV1N44y1V77N) |
 | [USTB Reborn team comic, second version (2019)](https://bbs.robomaster.com/article/6151) | article | Six comic images from the Reborn team, posted June 2019. The one-line post says this second version has a reworked art style and content, and a new series name. The story itself is only in the images. | Reborn (University of Science and Technology Beijing) · 2019 |  |
+
+## Videos
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Perception: documentary on USTB Reborn at RMUL 2025](https://www.bilibili.com/video/BV1RV5XzsETq) | video | 22-minute documentary about the team's trip to the RoboMaster University League, published by the university's own channel in April 2025. | Reborn (University of Science and Technology Beijing) · 2025 |  |

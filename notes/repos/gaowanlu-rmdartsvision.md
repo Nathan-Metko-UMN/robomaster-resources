@@ -6,7 +6,7 @@
 
 C++ and OpenCV 3 program that runs inside a dart, finds the round green light above the base or outpost, and sends its bounding rectangle to embedded control over serial. By Guilin University of Electronic Technology for season 2021. Abandoned in-season because no working vision-based dart control was found.
 
-[Repository](https://github.com/gaowanlu/RMDartsVision) · C++ · Evolution (Guilin University of Electronic Technology) · 2021 · license: MIT per README; forum post says non-commercial, credit required · last change 2022-04-22
+[Repository](https://github.com/gaowanlu/RMDartsVision) · C++ · Evolution (Guilin University of Electronic Technology) · 2021 · license: MIT · last change 2022-04-22
 
 ## What you need
 

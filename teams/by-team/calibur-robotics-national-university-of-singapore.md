@@ -3,6 +3,8 @@
 
 [Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 32 links · Singapore
 
+Shares a KiCad supercapacitor board and its STM32 firmware from 2025, both under MIT, plus 2026 dart launcher firmware, C++ auto-aim code and a 6-DOF engineer arm write-up. Took second in the Engineering Challenge at RMUL 2026 in Chongqing and third in 1v1 at RMUL 2024 North America. Nearly everything is in English, but most items list no license.
+
 ## Mechanical
 
 | Resource | Type | What you get | Team · season · license | More |
@@ -56,7 +58,7 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [NUS Calibur Robotics at RMUL 2026 Chongqing](https://cde.nus.edu.sg/?p=64199) `EN` | article | National University of Singapore news item dated 16 April 2026 about its team at the RMUL 2026 Chongqing event, where a search summary calls it the only international team. The page itself could not be read by script. | Calibur Robotics (National University of Singapore) · 2026 | site blocks some visitors |
-| [NUS Calibur Robotics (Singapore): team website and social accounts](https://www.linkedin.com/company/nuscaliburrobotics) `EN` | community | National University of Singapore team working to qualify for RMUC in Shenzhen, also on the ARC team list. A recent post covers DarkNUS 2026, where 34 trainees fought 1v1 with infantry robots they built in four months. | Calibur Robotics (National University of Singapore) | [YouTube](https://www.youtube.com/@nusrobomasterteam6796) · [TikTok](https://www.tiktok.com/@nuscaliburrobotics) · [Instagram](https://www.instagram.com/nuscaliburrobotics/) · [Team website](https://nuscalibur.com/) · [Link hub](https://linktr.ee/nusrobomaster) · [Official website](https://nusrobomaster.com/) · login may be needed |
+| [NUS Calibur Robotics (Singapore): LinkedIn page](https://www.linkedin.com/company/nuscaliburrobotics) `EN` | community | LinkedIn page of a team founded in 2019 with over 100 members, aiming to qualify for RMUC. Posts cover DarkNUS 2026, where 34 trainees fought 1v1 with infantry robots they built in four months, and showing Hero and Sentry robots at RobotX 2026. | Calibur Robotics (National University of Singapore) | [YouTube](https://www.youtube.com/@nusrobomasterteam6796) · [TikTok](https://www.tiktok.com/@nuscaliburrobotics) · [Instagram](https://www.instagram.com/nuscaliburrobotics/) · [Team website](https://nuscalibur.com/) · [Link hub](https://linktr.ee/nusrobomaster) · [Official website](https://nusrobomaster.com/) · login may be needed |
 | [NUS Calibur Robotics RMUL 2025 team video](https://www.youtube.com/watch?v=HaO4eoaOfGw) `EN` | video | Video about the National University of Singapore team's RMUL 2025 (University League) season, from the team's own YouTube channel. | Calibur Robotics (National University of Singapore) · 2025 | [Team YouTube channel](https://www.youtube.com/@nusrobomasterteam6796) |
 
 ## Events and results
@@ -70,7 +72,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [NUS Calibur match replays: RMUL 2026 Chongqing and RMUL 2024 North America](https://www.bilibili.com/video/BV1gkXMB3E4Q) | video | Official recordings of Singapore's team: two 2026 league matches in Chongqing, against Hunan University of Science and Technology and the GIRT team, and a 2024 North America match against Virginia Tech's RoboGrinder. | Calibur Robotics (National University of Singapore) · 2026 | [2026 Chongqing match 23 vs GIRT](https://www.bilibili.com/video/BV1WpXGBrEDy) · [Bilibili](https://www.bilibili.com/video/BV1WS411N7UZ) |
+| [NUS Calibur match replays: RMUL 2026 Chongqing and RMUL 2024 North America](https://www.bilibili.com/video/BV1gkXMB3E4Q) | video | Official recordings of Singapore's team: three 2026 league matches in Chongqing (15, 23, 47) against Hunan University of Science and Technology, GIRT and Southwest University's GKD, and a 2024 North America match against Virginia Tech's RoboGrinder. | Calibur Robotics (National University of Singapore) · 2026 | [2026 Chongqing match 23 vs GIRT](https://www.bilibili.com/video/BV1WpXGBrEDy) · [Bilibili](https://www.bilibili.com/video/BV1WS411N7UZ) |
 | [NUS Calibur Robotics YouTube channel](https://www.youtube.com/@nusrobomasterteam6796) `EN` | video | Singapore team's channel: 2026 team introduction, RMUL 2025 video, recruitment and sponsorship videos, 2023 competition highlights, and hours of streams from its internal contests in 2024 and 2025. | Calibur Robotics (National University of Singapore) | [RMUL 2025 video](https://www.youtube.com/watch?v=HaO4eoaOfGw) · [Meet the team 2026](https://www.youtube.com/watch?v=6Akb9thsG-s) · [2023 competition highlights part 1](https://www.youtube.com/watch?v=wrELqqC42eM) · [2024 sponsorship video](https://www.youtube.com/watch?v=rf6OkZoSsfo) · [Internal competition 2024 (5.4 h)](https://www.youtube.com/watch?v=bBq_QOrMPLA) · [YouTube](https://www.youtube.com/@nusrobomasterteam6796/streams) |
 
 ## Research papers
@@ -84,8 +86,8 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [NUS web remote control for RoboMaster robots over WebRTC](https://github.com/nusrobomaster/NUS_RoboMaster_Interactive_Showcase) `EN` | code | Lets visitors queue on a website and drive a robot from home. React frontend plus a Node.js signalling server that handles WebRTC offers, robot logins and the user queue. Full setup also needs a coTURN server. | Calibur Robotics (National University of Singapore) | [Repo notes](../../notes/repos/nusrobomaster-nus-robomaster-interactive-showcase.md) · [Signalling server](https://github.com/nusrobomaster/NUS_RoboMaster_Signalling_Server) · [Robot control (S1)](https://github.com/nusrobomaster/RoboMaster_S1_Web_Remote) |
 | [NUS web remote control for the RoboMaster S1 over WebRTC](https://github.com/nusrobomaster/RoboMaster_S1_Web_Remote) `EN` | code | Python scripts that pull video from a modified RoboMaster Unity app, stream it to a site with aioRTC and send commands back as key presses via pyautogui. Includes the modified app files and a webcam feed for queued users. Docs unfinished. | Calibur Robotics (National University of Singapore) | [Repo notes](../../notes/repos/nusrobomaster-nus-robomaster-interactive-showcase.md) · [Web frontend](https://github.com/nusrobomaster/NUS_RoboMaster_Interactive_Showcase) · [Signalling server](https://github.com/nusrobomaster/NUS_RoboMaster_Signalling_Server) · [File](https://forum.dji.com/forum.php?mod=viewthread&tid=202649) |
+| [NUS website frontend for driving RoboMaster robots remotely over WebRTC](https://github.com/nusrobomaster/NUS_RoboMaster_Interactive_Showcase) `EN` | code | React frontend where users log in with a nickname, queue for a free robot and drive it from home over WebRTC. This repo is only the website: the signalling server and the RoboMaster S1 robot control code are in two separate linked repos. | Calibur Robotics (National University of Singapore) | [Repo notes](../../notes/repos/nusrobomaster-nus-robomaster-interactive-showcase.md) · [Signalling server](https://github.com/nusrobomaster/NUS_RoboMaster_Signalling_Server) · [Robot control (S1)](https://github.com/nusrobomaster/RoboMaster_S1_Web_Remote) |
 
 ## Software tools
 

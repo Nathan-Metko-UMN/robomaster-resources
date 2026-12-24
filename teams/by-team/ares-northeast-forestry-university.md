@@ -3,6 +3,8 @@
 
 [Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 24 links · China
 
+Shares robot firmware for the 2018 hero, engineer and sentry, the 2022 drone gimbal (unfinished, Apache-2.0) and the 2023 sentry, plus 2018 CAD files, circuit boards and infantry vision code. The team reached the national top 8 in 2015, and its 2023 sentry reportedly won a national first prize. Everything is in Chinese, and most links state no license.
+
 ## Rules and official documents
 
 | Resource | Type | What you get | Team · season · license | More |

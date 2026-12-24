@@ -6,7 +6,7 @@
 
 C++ program for a RoboMaster radar station by team RPS, China University of Petroleum (East China), 2023 season. One industrial camera and YOLOv5 on TensorRT locate robots on the field and show them on a minimap. The ONNX model is not usable as shipped, so you must supply your own.
 
-[Repository](https://github.com/AliceInOcean/RMRPSradar2023) · C++ · RoboPioneers (China University of Petroleum, East China) · 2023 · license: For RoboMaster teams only; no commercial use · last change 2024-01-27
+[Repository](https://github.com/AliceInOcean/RMRPSradar2023) · C++ · RoboPioneers (China University of Petroleum, East China) · 2023 · license: not stated · last change 2024-01-27
 
 ## What you need
 

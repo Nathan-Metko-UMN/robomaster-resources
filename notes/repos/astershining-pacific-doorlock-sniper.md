@@ -6,7 +6,7 @@
 
 A C++17 program that captures Daheng USB3 camera frames, crops and x264-encodes them, and sends rate-limited H.264 over USB CDC to the gimbal board, which passes it on to the operator's PC. It is a modified version of a ROS 2 project by a team the README calls the Great Lakes joint university. No robot type is named.
 
-[Repository](https://github.com/asterShining/Pacific_doorlock_sniper) · C · not stated · 2026 · license: MIT · last change 2026-07-15
+[Repository](https://github.com/asterShining/Pacific_doorlock_sniper) · C · 2026 · license: MIT · last change 2026-07-15
 
 ## What you need
 

@@ -91,7 +91,7 @@
   "url": "https://github.com/funstory-ai/BabelDOC",
   "cat": "tools/translation",
   "kind": "tool",
-  "desc": "Command-line tool and Python API that translate PDFs, keep the layout and build a bilingual copy. Pulls out a term glossary automatically, and has an OCR mode for scans with black text on white. An online version offers a free quota.",
+  "desc": "Translates PDFs and builds a bilingual copy (command line, Python API). Made mainly for English to Chinese; English output has only basic support, so set -li zh -lo en. Has an OCR mode for scans. Online version: 1,000 free pages a month.",
   "lang": "both",
   "license": "AGPL-3.0",
   "access": "Source language defaults to English, so set it to Chinese",
@@ -114,7 +114,7 @@
   "cat": "tools/translation",
   "kind": "tool",
   "desc": "Runs Baidu's own Linux client (v4.17.7) on Ubuntu 24.04 and shows it through VNC or a web page. Useful for a lab server, or to keep the client off a personal PC. Supports amd64 and arm64.",
-  "lang": "en",
+  "lang": "both",
   "access": "Baidu account needed"
  },
  {
@@ -154,7 +154,7 @@
    "learning/terms"
   ],
   "kind": "tool",
-  "desc": "Agent skill for Claude Code, Cursor and similar tools that translates technical documents both ways while keeping code and links intact.",
+  "desc": "Agent skill for Claude Code or Cursor, plus a copy-paste prompt for other chatbots. Translates both ways and keeps code and links intact. glossary_aim.csv maps RoboMaster terms: robot classes, field elements, referee system, match stages.",
   "team": "Computer Psycho Union (University of Nottingham Ningbo China)",
   "lang": "both",
   "license": "MIT",
@@ -231,11 +231,11 @@
  },
  {
   "id": "32e55be3",
-  "title": "DeepL help: translating PDFs, scans and Office files",
+  "title": "DeepL help: translating PDF files",
   "url": "https://support.deepl.com/hc/en-us/articles/4411308018450-Translate-PDF-files",
   "cat": "tools/translation",
   "kind": "manual",
-  "desc": "Official rules for DeepL file translation. An account is needed and monthly file counts depend on the plan. Scans work but quality depends on the scan. PDFs exported from CAD, such as drawings, are not supported.",
+  "desc": "Official rules for translating PDFs with DeepL on the web and desktop apps. Needs an account; monthly file count depends on the plan. Poor scans can lower quality. PDFs exported from CAD are not supported. Download as .docx needs certain Pro plans.",
   "lang": "en",
   "access": "login may be needed",
   "files": [
@@ -274,7 +274,7 @@
   "url": "https://github.com/Wsine/feishu2md",
   "cat": "tools/translation",
   "kind": "tool",
-  "desc": "Go command-line tool that downloads Feishu documents to Markdown, ready for translation. Many Chinese teams keep notes in Feishu. Needs an app ID and secret from the Feishu developer console with read permissions.",
+  "desc": "Go command-line tool that downloads Feishu/Lark documents to Markdown: single files, whole folders or whole wikis. Needs an app ID and secret from the Feishu developer console with read permissions. Old-format docs need v1.4.0.",
   "lang": "zh",
   "license": "MIT",
   "access": "login may be needed",
@@ -291,7 +291,7 @@
   "url": "https://kongying-tavern.github.io/docs/en/manual/faq/cloudsave/verificationissueforoverseasuser",
   "cat": "tools/translation",
   "kind": "article",
-  "desc": "Illustrated steps for an email-only account on Gitee, a Chinese code host like GitHub. Needs a non-China IP, Edge, and a non-Chinese email new to Gitee. Written by a game-map community, not by Gitee; undated.",
+  "desc": "Illustrated steps for signing up on Gitee, a Chinese code host like GitHub, by email. Needs a non-China IP and an email new to Gitee, not from a Chinese provider. Edge is advised; other browsers are not fully tested. Not written by Gitee; undated.",
   "lang": "en",
   "orig": "Cloud Save Verification Issue for Overseas Users",
   "files": [
@@ -307,7 +307,7 @@
   "url": "https://support.google.com/translate/answer/2534559?hl=en",
   "cat": "tools/translation",
   "kind": "manual",
-  "desc": "Shows how to paste a site address and browse it in English, and how to upload files. Takes docx, pdf, pptx and xlsx up to 10 MB, with PDFs limited to 300 pages, so long manuals must be split first.",
+  "desc": "Shows how to open a website in translation by pasting its address, and how to upload files. Takes docx, pdf, pptx and xlsx up to 10 MB, PDFs up to 300 pages. Text in images and scanned PDF pages is not translated. File upload does not work on phones.",
   "lang": "en",
   "files": [
    {
@@ -341,7 +341,7 @@
   "url": "https://github.com/ngiken/KenEasy-BiliCC-Exporter",
   "cat": "tools/translation",
   "kind": "tool",
-  "desc": "Chrome extension with an English README that exports the subtitle tracks of the open Bilibili video as TXT, SRT, VTT or JSON. The file can then go into a translator. Only works when the video already has a subtitle track.",
+  "desc": "Chrome extension that exports the subtitle tracks of the open Bilibili video as TXT, SRT, VTT or JSON, ready for a translator. Also saves the video as MP4 (1080P, 720P) or audio only. Subtitle export needs an existing CC track. English README.",
   "lang": "both",
   "license": "MIT",
   "files": [
@@ -377,8 +377,8 @@
    "mechanical/cad-parts"
   ],
   "kind": "tool",
-  "desc": "Converts whole folders, including subfolders, between DWG and DXF versions, so drawings can be opened without AutoCAD or fed to a text-replacing script. Runs on Windows 10 or later, macOS 13 or later, and Linux.",
-  "lang": "en",
+  "desc": "Converts whole folders between DWG and DXF versions, with subfolders if you choose. Has a graphical and a command-line interface and an optional audit and repair step. Runs on Windows 10, macOS 13 and Linux (Ubuntu 20.10 x64), or later.",
+  "lang": "both",
   "orig": "ODA DWG-DXF Converter"
  },
  {
@@ -418,7 +418,7 @@
   "url": "https://github.com/PDFMathTranslate/PDFMathTranslate",
   "cat": "tools/translation",
   "kind": "tool",
-  "desc": "Translates whole PDFs and writes a translated and a side-by-side file. Uses Google by default, with DeepL, Ollama and OpenAI as options. Runs as a CLI, local GUI, Docker image or Windows EXE. Set source and target with -li and -lo.",
+  "desc": "Translates whole PDFs and writes a translated and a side-by-side file. Google by default; DeepL, Ollama and OpenAI optional. CLI (-li source, -lo target), local GUI, Docker or Windows EXE. Version 2.0 has its own repo, PDFMathTranslate-next.",
   "lang": "both",
   "license": "AGPL-3.0",
   "orig": "PDFMathTranslate",
@@ -479,7 +479,7 @@
   "url": "https://marketplace.autodesk.com/apps/0505e7cc-57d2-422f-8950-3e7e629d75cb",
   "cat": "tools/translation",
   "kind": "product",
-  "desc": "Select a text object in the drawing, see the translation in a form and write it back. Uses the free Google Translate API, detects the source language, and lists Chinese and English. Tested on AutoCAD 2019-2025; needs internet.",
+  "desc": "Select a text object, run GTAJS, see the translation in a form and write it back. Uses the free Google Translate API, detects the source language, lists Chinese and English. Tested on AutoCAD 2019-2025; needs internet. Free trial offered.",
   "lang": "en",
   "access": "free trial; price not shown on the page"
  },
@@ -538,7 +538,7 @@
   "url": "https://github.com/Huanshere/VideoLingo",
   "cat": "tools/translation",
   "kind": "tool",
-  "desc": "App that runs in the browser and does speech recognition, subtitle splitting, translation and optional dubbing. Takes a custom term sheet (custom_terms.xlsx) to keep RoboMaster words consistent. Accepts Chinese input.",
+  "desc": "Streamlit app (Windows, macOS, Linux) for speech recognition, subtitle splitting, translation and optional dubbing. A custom term sheet (custom_terms.xlsx) can keep RoboMaster words consistent. Accepts Chinese input. Needs your own LLM API key.",
   "lang": "both",
   "license": "Apache-2.0",
   "files": [
@@ -612,7 +612,7 @@
   "url": "https://support.microsoft.com/en-us/accessibility/windows/use-live-captions-to-better-understand-audio",
   "cat": "tools/translation",
   "kind": "manual",
-  "desc": "Built-in Windows feature that captions speech from any app or video site. Copilot+ PCs on version 24H2 or later also translate over 40 languages, including Mandarin and Cantonese, into English. Other Windows 11 PCs get captions only.",
+  "desc": "Built-in Windows feature that captions speech from any app or video site. Copilot+ PCs on version 24H2 or later also translate over 40 languages, including Mandarin and Cantonese, into English. Other PCs with Windows 11 22H2 or later get captions only.",
   "lang": "en",
   "access": "Translation works only on Copilot+ PCs"
  },

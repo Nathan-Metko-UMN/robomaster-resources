@@ -1,13 +1,14 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # DreamTeam (North China University of Technology)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 14 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 17 links · China
 
 ## Mechanical
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [RM2026 low-cost tunnel-passing engineer robot CAD and report](https://bbs.robomaster.com/article/1889312) | CAD | Full STEP model and a Word design report for an engineer robot that passes through the field tunnel. Keywords listed by the team: low build cost, self-locking gripper, level 3 and five ores. The post itself gives no dimensions or test results. | DreamTeam (North China University of Technology) · 2026 · CC BY-NC-SA 4.0 | [**English PDF**](../../translations/mechanical/engineer/ncut-dreamteam-tunnel-engineer-2026/ncut-dreamteam-tunnel-engineer-2026.pdf) · [DOCX](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5b6ddb673cea451087de4a969d2a264b1781189816840/RM26赛季北方工业大学过洞工程结构开源报告.docx) · [STEP](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4e03282ae7944b5788c929773bc59a911781189827739/RM26-北方工-工程.step) |
+| [DreamTeam engineer robot: development approach (RM2025)](https://www.bilibili.com/video/BV1PMEyzhE3u) | video | 88-second official RoboMaster clip in which the team shares its engineer robot development plan. No design files are linked. | DreamTeam (North China University of Technology) · 2025 |  |
 | [DreamTeam small infantry mechanical design (2025, reused in 2026)](https://bbs.robomaster.com/article/1885662) | CAD | STEP model (from Fusion 360) and design document for a compact infantry finalized in March 2025. It played the 2025 league, regional and national events and the 2026 regional. Feeder wheel adapted from a Shenzhen University design. | DreamTeam (North China University of Technology) · 2025 · CC BY-NC 4.0 | [Baidu Pan (code 4150)](https://pan.baidu.com/s/16b4DW5Mwopxka5izLnVPDQ) |
 | [RM2025 catapult-launch hero robot CAD (no friction wheels)](https://bbs.robomaster.com/article/803770) | CAD | STEP model of a hero that catapults 42 mm rounds at up to about 3 Hz. The team found it complex and less reliable than its later six-friction-wheel hero, so it served as a backup at nationals. | DreamTeam (North China University of Technology) · 2025 | [Baidu Pan (code tsyx)](https://pan.baidu.com/s/1eenEMNSwzKTk6Ulr9ruuxw) · [Lob shot video](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/14da1bb5f6ab4b5a87fceac8510cfe401756147048750/弹射吊射.mp4) |
 | [RM2024 mini infantry, 11.55 kg (North China University of Technology)](https://bbs.robomaster.com/article/9642) | CAD | STEP model, designed in Fusion 360, of a low-cost 400 x 400 x 390 mm infantry robot. Weighs 11.55 kg with the referee system and holds about 500 small projectiles in the chassis. The team warns it may not suit the RMUC field. | DreamTeam (North China University of Technology) · 2024 | [Baidu Pan (code 4000)](https://pan.baidu.com/s/1R33MP9lCzRn3sgfDl5o7Xg) |
@@ -36,3 +37,15 @@
 | [DreamTeam RM2017 season memoir](https://bbs.robomaster.com/article/3470) | article | Photo diary with short reflections from members, from the warm-up event to the Shenzhen finals. After a difficult regional the team won the last ticket to the play-in round, then finished in the national top eight. | DreamTeam (North China University of Technology) · 2017 |  |
 | [Making low-poly artwork with the Triangulator tool](https://bbs.robomaster.com/article/3103) | article | Beginner walkthrough for turning a photo into low-poly artwork: open the tool's HTML file, drag in an image, add and move points, set opacity, export. Tool download included. Notes that such tools are quicker but give lower quality. | DreamTeam (North China University of Technology) · 2017 | [RAR](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201703/28/190559fgoe9o8xofw9we9w.rar/triangulator.rar) |
 | [Triangulate: software that turns photos into low-poly art](https://bbs.robomaster.com/article/3019) | tool | Small program that turns a photo into low-poly art: open an image, click to place points, preview and save. A team publicity manager shares the download with a screenshot walkthrough. Posted twice with the same text. | DreamTeam (North China University of Technology) · 2017 | [RAR](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201702/20/210856ou51z5899z1mru8d.rar/低多边形.rar) · [Repost of the same guide](https://bbs.robomaster.com/article/3038) · [RAR 2](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201702/26/155905nrityjrejt5wuizy.rar/低多边形.rar) |
+
+## Events and results
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [RM AWARD 2025: highest individual honor, DreamTeam](https://www.bilibili.com/video/BV1sTEM6LEL6) | video | Official RoboMaster video (4:22) for the top individual honor in the 2025 RM AWARD, which went to a member of DreamTeam. | DreamTeam (North China University of Technology) · 2025 |  |
+
+## Videos
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [DreamTeam documentaries: team origins and passing the team on](https://www.bilibili.com/video/BV198JtzNE7Y) | video | Official RoboMaster short (4:54) from the 2025 Southern Regional about handing a team down between student generations, plus the team's own 7-minute film on how it was founded. | DreamTeam (North China University of Technology) · 2025 | [Team origins film (team upload)](https://www.bilibili.com/video/BV1gw41157V3) · [Team origins film (2018 upload)](https://www.bilibili.com/video/BV1mW41157MZ) |

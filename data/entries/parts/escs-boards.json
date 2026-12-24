@@ -40,14 +40,14 @@
  },
  {
   "id": "a69ad476",
-  "title": "C610 Speed Controller 2: official specs, bilingual manual and what changed from the first C610",
+  "title": "C610 Speed Controller 2: official specs, bilingual manual and changes from the first C610",
   "url": "https://bbs.robomaster.com/wiki/20204847/817325",
   "cat": "parts/escs-boards",
   "also": [
    "embedded/drivers"
   ],
   "kind": "manual",
-  "desc": "Second version of the 10 A controller for the M2006. Adds motor error codes in byte 7 of the CAN feedback frame. Size changes to 48.8 x 22.0 x 8.3 mm and weight to 21 g. Manual covers wiring, CAN and the SET button in English.",
+  "desc": "Second version of the 10 A FOC controller for the M2006 motor. CAN feedback DATA[7] now carries motor error codes such as stall or missing phase wires. Now 48.8 x 22.0 x 8.3 mm and 21 g (was 50.0 x 22.0 x 7.3 mm, 17 g). PDF manual in Chinese and English.",
   "lang": "both",
   "orig": "C610 无刷电机调速器 2 Brushless DC Motor Speed Controller 2",
   "files": [
@@ -121,6 +121,16 @@
   "orig": "RoboMaster C620电调ID设置全攻略：独立设置、快速编号与电机校准实操"
  },
  {
+  "id": "d5b7f9f2",
+  "title": "Damiao STM32 development board for wheel-legged and four-wheel robots",
+  "url": "https://www.bilibili.com/video/BV1Ug4y157UL",
+  "cat": "parts/escs-boards",
+  "kind": "product",
+  "desc": "21-second vendor clip from 2023 for a Damiao (DMBOT) STM32 controller board. The video description links a vendor forum thread for the board's documents.",
+  "lang": "zh",
+  "orig": "自制高性价比 开发板 轮足 四轮开发者福音"
+ },
+ {
   "id": "b419d04c",
   "title": "Development Board A, B and OLED guides in English, with cables and Center Board 2",
   "url": "https://rm-static.djicdn.com/tem/17348/RoboMaster%20Development%20Board%20Type%20A%20User%20Guide.pdf",
@@ -192,7 +202,7 @@
    "electrical/power"
   ],
   "kind": "manual",
-  "desc": "Power and CAN splitter for up to seven motor controllers: one XT60 input at 30 A, seven XT30 outputs at 15 A each and eight CAN ports in 41 x 41 x 14 mm, 28 g. The older 40 A, four-output board is linked too.",
+  "desc": "Power and CAN splitter for up to seven motor controllers: one XT60 input rated 30 A, seven XT30 outputs rated 15 A each and eight CAN ports in 41 x 41 x 14 mm, 28 g, with a silicone case. Manual in Chinese, English and Japanese, plus a STEP model.",
   "lang": "both",
   "orig": "电调中心板 2 ESC Center Board 2",
   "files": [
@@ -220,14 +230,14 @@
  },
  {
   "id": "971df8cd",
-  "title": "ODrive documentation: Pro, S1 and Micro setup, tuning and CAN protocol",
+  "title": "ODrive documentation: Pro, S1 and Micro setup, tuning and CAN guide",
   "url": "https://docs.odriverobotics.com/v/latest/index.html",
   "cat": "parts/escs-boards",
   "also": [
    "electrical/motor-drivers"
   ],
   "kind": "manual",
-  "desc": "Official docs for ODrive motor controllers: getting started, tuning, datasheets, supported motors and encoders, a ROS 2 CAN package, Arduino guides, and the CANSimple protocol with 11-bit IDs. Meant only for units bought from ODrive.",
+  "desc": "Official docs (0.6.12) for ODrive motor controllers: getting started, tuning, CAN bus guide, datasheets, supported motors and encoders, ROS 2 CAN package, Arduino UART and CAN guides, error codes. Meant only for units bought from odriverobotics.com.",
   "lang": "en",
   "files": [
    {
@@ -372,7 +382,7 @@
    "electrical/motor-drivers"
   ],
   "kind": "website",
-  "desc": "Home of the VESC open-source motor control platform. VESC Tool sets up, tunes and monitors controllers on Windows, macOS, Linux, Android and iOS. Firmware source and the CAN communication document are on GitHub.",
+  "desc": "Home of the VESC open-source motor control platform. VESC Tool sets up, tunes and monitors controllers on Windows, macOS, Linux, Android and iOS. Firmware supports sensored and sensorless FOC, CAN, and LispBM scripts that run on the controller.",
   "lang": "en",
   "files": [
    {

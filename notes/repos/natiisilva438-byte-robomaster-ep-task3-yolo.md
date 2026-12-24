@@ -6,7 +6,7 @@
 
 Course project for the DJI RoboMaster EP, not a competition robot. The EP finds yogurt, chips and wooden blocks with YOLO11s, grips them from white paper and places them by matching markers on black paper. Code and weights are included, but no complete real-robot run with YOLO is documented.
 
-[Repository](https://github.com/natiisilva438-byte/robomaster-ep-task3-yolo) · Python · license: see repository · last change 2026-09-27
+[Repository](https://github.com/natiisilva438-byte/robomaster-ep-task3-yolo) · Python · license: MIT · last change 2026-09-27
 
 ## What you need
 

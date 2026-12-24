@@ -3,6 +3,8 @@
 
 [Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 22 links · USA
 
+Shares STM32 infantry firmware from the 2022 and 2024 seasons for the DJI Type C board, plus English guides on starting, funding and recruiting for a US team. Won the RMUL North America 3v3 title in 2025 and placed second in 3v3 at ARC 2026. Most items are in English, but the 2022 firmware README is in Chinese.
+
 ## Mechanical
 
 | Resource | Type | What you get | Team · season · license | More |

@@ -6,7 +6,7 @@
 
 C++ auto-aim program for the hero robot, written by the Langya team of Huazhong University of Science and Technology for the 2023 season. It covers fixed-point shooting, motion prediction and a timed-shot mode for the rotating outpost. The code is kept simple for reading; build and setup steps are missing.
 
-[Repository](https://github.com/HUSTLYRM/HUST_HeroAim_2023) · C++ · LANGYA (Huazhong University of Science and Technology) · 2023 · license: Technical exchange only; no commercial use without permission · last change 2024-03-04
+[Repository](https://github.com/HUSTLYRM/HUST_HeroAim_2023) · C++ · LANGYA (Huazhong University of Science and Technology) · 2023 · license: not stated · last change 2024-03-04
 
 ## What you need
 

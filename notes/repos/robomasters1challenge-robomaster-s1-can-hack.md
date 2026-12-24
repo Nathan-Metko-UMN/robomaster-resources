@@ -1,10 +1,10 @@
-# RoboMaster S1 control over CAN with STM32 and ROS 1: code and protocol articles
+# RoboMaster S1 control over CAN with STM32 and ROS 1
 
 <!-- source: https://github.com/RoboMasterS1Challenge/robomaster_s1_can_hack -->
 <!-- section: s1-ep/hacks -->
 <!-- about: Known problems and fixes from the issue threads of RoboMasterS1Challenge/robomaster_s1_can_hack. -->
 
-STM32 firmware and a ROS node that stand in for the S1's Intelligent Controller on its CAN bus. The author's Japanese articles explain the protocol: 1 Mbps, 0x55 frames, CRC8/CRC16. README wiring section is blank.
+STM32 (MINI-M4) firmware and a ROS 1 node for a Raspberry Pi 4B that together emulate the S1's Intelligent Controller. Controls motion, LEDs and blaster, with a PS4 pad key map. Lists the parts needed, but the board build section is blank.
 
 [Repository](https://github.com/RoboMasterS1Challenge/robomaster_s1_can_hack) · C · 2019 · license: MIT · last change 2020-06-27
 

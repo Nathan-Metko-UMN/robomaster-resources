@@ -1,8 +1,10 @@
 # RoboMaster resources in English
 
-13,257 links for RoboMaster teams, sorted by topic and described in English. Most sources are Chinese, so this repository adds English material of its own: 215 translated documents, 1,571 notes on Chinese documents, 1,310 notes on Chinese code repositories, 185 code tours, 69 guides and 20 comparison pages.
+13,593 links for RoboMaster teams, sorted by topic and described in English. Most sources are Chinese, so this repository adds English material of its own: 215 translated documents, 1,571 notes on Chinese documents, 1,310 notes on Chinese code repositories, 185 code tours, 72 guides and 20 comparison pages.
 
 **New here?** Read [Your first season](guides/first-season.md), then [Using Chinese sites](guides/chinese-sites.md).
+
+**Competing at ARC?** The 2027 rules ban copied open designs and code, and teams must disclose what they use. Read [Using open designs and code at ARC](guides/arc-open-designs.md) before you reuse anything.
 
 ## What are you working on?
 
@@ -20,8 +22,8 @@
 | Testing | [Simulation](guides/simulation.md) | [Simulators](compare/simulators.md) · [Test rigs and field parts](compare/test-rigs-field.md) | [Simulation](autonomy/simulation.md) |
 | Operator screen, referee system | [Referee client and UI](guides/referee-client-ui.md) | [Referee tools](compare/referee-tools.md) | [Referee system](rules/referee-system.md) |
 | Rules and strategy | [Rules by season](guides/rules-by-season.md) · [Match strategy](guides/match-strategy.md) | | [Rules](rules/README.md) · [Strategy](strategy/README.md) |
-| Running the team | [Structure](guides/team-structure.md) · [Budget](guides/budget.md) · [Sponsors](guides/sponsorship.md) | | [Team administration](team-admin/README.md) |
-| Competing in North America | [Events](guides/events-overview.md) · [Buying parts](guides/buying-parts.md) | | [ARC rules](rules/arc.md) · [ARC events](events/arc.md) · [Teams](teams/north-america.md) |
+| Running the team | [Structure](guides/team-structure.md) · [Budget](guides/budget.md) · [Sponsors](guides/sponsorship.md) · [Buying parts](guides/buying-parts.md) | | [Team administration](team-admin/README.md) |
+| Competing in North America | [ARC 2027 season](guides/arc-2027-season.md) · [Which competition is which](guides/events-overview.md) | [ARC and DJI limits](guides/arc-dji-limits.md) | [ARC rules](rules/arc.md) · [ARC events](events/arc.md) · [Teams](teams/north-america.md) |
 
 Something broken? See the [common problems and fixes](guides/troubleshooting/README.md).
 
@@ -29,23 +31,23 @@ Something broken? See the [common problems and fixes](guides/troubleshooting/REA
 
 | Section | What is inside | Links |
 |---|---|---|
-| [Rules and official documents](rules/README.md) | Rulebooks, build specs, referee system and field files. | 888 |
-| [Mechanical](mechanical/README.md) | Robot designs, modules, CAD and build know-how. | 2,286 |
-| [Electrical](electrical/README.md) | Boards, supercapacitors, power and wiring. | 1,325 |
-| [Embedded and control](embedded/README.md) | STM32 firmware, control algorithms and drivers. | 3,151 |
-| [Vision and auto-aim](vision/README.md) | Detection, tracking, radar and datasets. | 2,189 |
-| [Autonomy and simulation](autonomy/README.md) | Sentry navigation, decision making and simulators. | 1,322 |
-| [Strategy and gameplay](strategy/README.md) | How matches are won. | 260 |
-| [Team administration](team-admin/README.md) | Season plans, money, people and publicity. | 2,168 |
-| [Learning paths](learning/README.md) | Start here if you are new. | 791 |
-| [Teams](teams/README.md) | Who builds what, and where they publish. | 620 |
-| [Events and results](events/README.md) | Competitions, brackets and history. | 695 |
-| [Videos](media/README.md) | Match replays, build videos and channels. | 706 |
-| [Parts and suppliers](parts/README.md) | Motors, boards, sensors, shops and manuals. | 526 |
+| [Rules and official documents](rules/README.md) | Rulebooks, build specs, referee system and field files. | 928 |
+| [Mechanical](mechanical/README.md) | Robot designs, modules, CAD and build know-how. | 2,359 |
+| [Electrical](electrical/README.md) | Boards, supercapacitors, power and wiring. | 1,343 |
+| [Embedded and control](embedded/README.md) | STM32 firmware, control algorithms and drivers. | 3,185 |
+| [Vision and auto-aim](vision/README.md) | Detection, tracking, radar and datasets. | 2,207 |
+| [Autonomy and simulation](autonomy/README.md) | Sentry navigation, decision making and simulators. | 1,335 |
+| [Strategy and gameplay](strategy/README.md) | How matches are won. | 270 |
+| [Team administration](team-admin/README.md) | Season plans, money, people and publicity. | 2,214 |
+| [Learning paths](learning/README.md) | Start here if you are new. | 841 |
+| [Teams](teams/README.md) | Who builds what, and where they publish. | 637 |
+| [Events and results](events/README.md) | Competitions, brackets and history. | 729 |
+| [Videos](media/README.md) | Match replays, build videos and channels. | 822 |
+| [Parts and suppliers](parts/README.md) | Motors, boards, sensors, shops and manuals. | 538 |
 | [Research papers](papers/README.md) | Papers and theses that use RoboMaster robots or rules. | 183 |
-| [RoboMaster S1 and EP](s1-ep/README.md) | DJI's educational robots. | 740 |
-| [Software tools](tools/README.md) | Utilities made for RoboMaster teams. | 525 |
-| [Community](community/README.md) | Forums, chats, wikis and blogs. | 289 |
+| [RoboMaster S1 and EP](s1-ep/README.md) | DJI's educational robots. | 765 |
+| [Software tools](tools/README.md) | Utilities made for RoboMaster teams. | 527 |
+| [Community](community/README.md) | Forums, chats, wikis and blogs. | 290 |
 
 ## Our English material
 
@@ -56,7 +58,7 @@ Something broken? See the [common problems and fixes](guides/troubleshooting/REA
 | Notes on documents that may not be translated in full | [notes/pdfs/](notes/pdfs/README.md) |
 | Notes on Chinese code repositories, with known problems | [notes/repos/](notes/repos/README.md) |
 | Code tours: how the best open code works | [notes/code-tours/](notes/code-tours/README.md) |
-| 688 teams and what each one shares | [Team directory](teams/directory.md) |
+| 665 teams and what each one shares | [Team directory](teams/directory.md) |
 | Chinese search terms | [glossary.md](glossary.md) |
 
 ## Search

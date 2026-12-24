@@ -6,7 +6,7 @@
 
 A Python command-line program that flies the small RoboMaster TT (Tello) education drone over Wi-Fi, handles video and photos, and logs sensor data at 50 Hz to CSV. It includes a scripted height control experiment. The author's team is not stated, and it is not code for a competition drone.
 
-[Repository](https://github.com/Nathanielneil/rmtt_base) · Python · license: not stated · last change 2025-08-27
+[Repository](https://github.com/Nathanielneil/rmtt_base) · Python · license: MIT · last change 2025-08-27
 
 ## What you need
 

@@ -1428,31 +1428,6 @@
   "orig": "深入解析RoboMaster电机CAN通信：从配置到实战控制"
  },
  {
-  "id": "55a13d24",
-  "title": "CAN motor control example for the RoboMaster C board (M3508, M2006, GM6020)",
-  "url": "https://github.com/li718peizhe/can_pid_control_3508",
-  "cat": "embedded/drivers",
-  "kind": "code",
-  "desc": "CubeMX project that drives an M2006 over CAN from the C board; the author says M3508 and GM6020 also work. Ports DJI's official example from firmware library 1.18.0 to 1.25.0, replacing deprecated functions. Uses interrupt receive.",
-  "lang": "zh",
-  "license": "MIT",
-  "orig": "STM32-CAN-M3508-M2006-GM6020",
-  "files": [
-   {
-    "name": "C board downloads (DJI)",
-    "url": "https://www.robomaster.com/zh-CN/products/components/general/development-board-type-c#downloads"
-   },
-   {
-    "name": "M2006 product page (DJI)",
-    "url": "https://www.robomaster.com/zh-CN/products/components/general/M2006"
-   },
-   {
-    "name": "GitHub",
-    "url": "https://github.com/zzSunil/3508"
-   }
-  ]
- },
- {
   "id": "4c87dfde",
   "title": "CAN-FD bridge for sharing LibXR topics between two boards",
   "url": "https://github.com/SCNU-Vanguard/SharedTopicFDCAN",
@@ -2122,6 +2097,20 @@
   "orig": "RoboMaster电控入门：DT7遥控器与DR16接收机DBUS通信协议详解"
  },
  {
+  "id": "736a1ee9",
+  "title": "DT7 remote control lesson for new control members",
+  "url": "https://www.bilibili.com/video/BV1cw411r7Tb",
+  "cat": "embedded/drivers",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "video",
+  "desc": "36-minute beginner lecture on using the DJI DT7 remote with a microcontroller, recorded for a team's new recruits. The speaker notes it was a first attempt at teaching and invites corrections.",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "电控组培训—DT7遥控器"
+ },
+ {
   "id": "fbe9bfd9",
   "title": "DT7 remote DBUS decoding with DMA on the STM32 Type C board",
   "url": "https://blog.csdn.net/weixin_29174385/article/details/159679604",
@@ -2770,6 +2759,53 @@
   "desc": "Covers I2C pull-ups, addressing and noise-aware routing, register setup, multi-byte reads and 14-bit data parsing. Then does hard- and soft-iron calibration by ellipsoid fitting, and heading from low-pass and complementary filters.",
   "lang": "zh",
   "orig": "RoboMaster开发板实战：IST8310磁力计数据采集避坑指南"
+ },
+ {
+  "id": "efe45245",
+  "title": "Jonas Atelier catalog of ESP32 and STM32 drivers and control libraries",
+  "url": "https://github.com/JonasAtelier/jonas-atelier-libraries",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "Index of separate driver repos: DJI C610/C620 ESCs and GM6020 motor, DR16 receiver, BMI088 and IST8310 sensors, CAN. Also C libraries for PID, Kalman and LQR. Links only; check each repo's license. Some items are untested or not public.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "mcu-esc (DJI motor controllers)",
+    "url": "https://github.com/JonasAtelier/mcu-esc"
+   },
+   {
+    "name": "mcu-rc (DR16, SBUS, CRSF)",
+    "url": "https://github.com/JonasAtelier/mcu-rc"
+   },
+   {
+    "name": "mcu-imu (BMI088 and others)",
+    "url": "https://github.com/JonasAtelier/mcu-imu"
+   },
+   {
+    "name": "mcu-compass (IST8310 and others)",
+    "url": "https://github.com/JonasAtelier/mcu-compass"
+   },
+   {
+    "name": "mcu-can (bxCAN, FDCAN, TWAI)",
+    "url": "https://github.com/JonasAtelier/mcu-can"
+   },
+   {
+    "name": "UPID (PID in C99)",
+    "url": "https://github.com/JonasAtelier/upid"
+   },
+   {
+    "name": "algo-filter (Kalman, Madgwick)",
+    "url": "https://github.com/JonasAtelier/algo-filter"
+   },
+   {
+    "name": "algo-control (LQR, ADRC, FOC)",
+    "url": "https://github.com/JonasAtelier/algo-control"
+   }
+  ]
  },
  {
   "id": "b1757d4a",
@@ -4031,20 +4067,6 @@
   "orig": "Robomaster C610+M2007+stm32组成伺服系统"
  },
  {
-  "id": "bf9739a3",
-  "title": "Snail motor PWM setup notes and STM32 driver",
-  "url": "https://github.com/Azuresword/Robomaster_Sztu",
-  "cat": "embedded/drivers",
-  "also": [
-   "embedded/gimbal-shooter-control"
-  ],
-  "kind": "code",
-  "desc": "Driver archive plus notes for running Snail motors from TIM1 PWM (PE9, PE11, PE13, PE14). Lists prescaler 167, period 19999 and usable compare values of about 1250 to 2200. Swap any two phase wires to reverse a motor.",
-  "season": 2021,
-  "lang": "zh",
-  "orig": "Snail 电机驱动操作说明"
- },
- {
   "id": "d025bd60",
   "title": "STM32 CubeMX CAN setup and open-loop control of the M2006 motor",
   "url": "https://blog.csdn.net/dhychange/article/details/135041426",
@@ -4320,6 +4342,30 @@
   "orig": "TPA Arm Controller Firmware (Teensy 4.1)"
  },
  {
+  "id": "ba6e8a95",
+  "title": "Three-loop CAN, FOC and PID control of a GM6020 motor with the Type A board",
+  "url": "https://www.bilibili.com/video/BV1h14y1H7xs",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "video",
+  "desc": "41-minute lesson on driving a GM6020 brushless motor from the Type A board over CAN, covering FOC and cascaded PID loops including current and speed. Written lecture notes and code are linked.",
+  "lang": "zh",
+  "orig": "【CAN-FOC-PID】三闭环驱动控制：RoboMaster A型开发板+GM6020无刷直流电机",
+  "files": [
+   {
+    "name": "Lecture notes (Wolai)",
+    "url": "https://www.wolai.com/tx-leo/bHqqJmEp7MZc7fyTzCxsf3"
+   },
+   {
+    "name": "Code (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1hXbxl0AOJo-g1MpjYjYeyQ?pwd=2131",
+    "code": "2131"
+   }
+  ]
+ },
+ {
   "id": "6b1c9dc3",
   "title": "Type A board notes: driving an M3508 over CAN with CubeMX",
   "url": "https://szturin.github.io/posts/31666/index.html",
@@ -4468,6 +4514,21 @@
   "desc": "Schedules gimbal and chassis motor commands across the three CAN mailboxes with FreeRTOS, using priority mapping and non-blocking selection. The author reports lost commands falling from 3.2% to 0.07% at a 10 ms control period.",
   "lang": "zh",
   "orig": "STM32 CAN总线性能优化：如何利用三个发送邮箱提升RoboMaster电机控制实时性"
+ },
+ {
+  "id": "a1299072",
+  "title": "USTC control series: DJI DR16 receiver and DT7 remote explained",
+  "url": "https://www.bilibili.com/video/BV1a3WRetEb1",
+  "cat": "embedded/drivers",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "video",
+  "desc": "31-minute STM32 lesson with timestamps: environment setup, remote-control hardware care, tuning software demo, pairing, protocol breakdown, wiring and writing the receiver code. Materials are in the uploader's pinned post.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "【中科大RM电控合集】大疆DR16与DT7遥控器模块解读"
  },
  {
   "id": "eb7d24bf",
@@ -5169,6 +5230,32 @@
   "lang": "zh",
   "minor": true,
   "orig": "【分享帖】步兵的can传输数据协议"
+ },
+ {
+  "id": "55a13d24",
+  "title": "CAN motor control example for the RoboMaster C board (M3508, M2006, GM6020)",
+  "url": "https://github.com/li718peizhe/can_pid_control_3508",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "CubeMX project that drives an M2006 over CAN from the C board; the author says M3508 and GM6020 also work. Ports DJI's official example from firmware library 1.18.0 to 1.25.0, replacing deprecated functions. Uses interrupt receive.",
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "STM32-CAN-M3508-M2006-GM6020",
+  "files": [
+   {
+    "name": "C board downloads (DJI)",
+    "url": "https://www.robomaster.com/zh-CN/products/components/general/development-board-type-c#downloads"
+   },
+   {
+    "name": "M2006 product page (DJI)",
+    "url": "https://www.robomaster.com/zh-CN/products/components/general/M2006"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/zzSunil/3508"
+   }
+  ]
  },
  {
   "id": "83d83ed8",
@@ -6492,6 +6579,21 @@
     "url": "https://github.com/SZTU-RoboMaster/Robomaster_Sentery_Snail_motor/blob/master/Applications/Softward/FIRE.c"
    }
   ]
+ },
+ {
+  "id": "bf9739a3",
+  "title": "Snail motor PWM setup notes and STM32 driver",
+  "url": "https://github.com/Azuresword/Robomaster_Sztu",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "Driver archive plus notes for running Snail motors from TIM1 PWM (PE9, PE11, PE13, PE14). Lists prescaler 167, period 19999 and usable compare values of about 1250 to 2200. Swap any two phase wires to reverse a motor.",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Snail 电机驱动操作说明"
  },
  {
   "id": "485e4f5a",

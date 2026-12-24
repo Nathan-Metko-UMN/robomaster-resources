@@ -25,7 +25,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [Hubei University of Technology ROS 2 auto-aim with reprojection-based yaw refinement](https://github.com/Spaaaace-yyj/RM_vision_HBUT) | code | ROS 2 Humble C++ stack with detector, solver, gimbal control and MindVision camera nodes. Rebuilds yaw by reprojection, after Tongji's 2024 code, because PnP is noisy at 4-5 m with an 8 mm lens; yaw improved in 5 m tests. Updated in 2026. | Lichuang (Hubei University of Technology) · 2026 | [Repo notes](../../notes/repos/spaaaace-yyj-rm-vision-hbut.md) |
+| [Hubei University of Technology ROS 2 auto-aim with reprojection-based yaw refinement](https://github.com/Spaaaace-yyj/RM_vision_HBUT) | code | ROS 2 Humble C++ stack with detector, solver, gimbal control and MindVision camera nodes. Rebuilds yaw by reprojection, after Tongji's 2024 code, because PnP is noisy at 4-5 m with an 8 mm lens; yaw improved in 5 m tests. Updated in 2026. | Lichuang (Hubei University of Technology) · 2025 | [Repo notes](../../notes/repos/spaaaace-yyj-rm-vision-hbut.md) |
 | [Lichuang auto-aim setup and tuning guide (ROS 2, NUC and Jetson NX)](https://github.com/Muzi1205/HBUT-lichuang-robomaster-team.github.io/blob/main/调车文档.md) | article | Notes for a classical-vision auto-aim: checks before handover from the embedded group, ROS 2, OpenVINO and Ceres setup, MindVision camera calibration, and annotated detector, tracker and ballistic parameters. Many images are broken. | Lichuang (Hubei University of Technology) · 2024 | [Team website repo](https://github.com/Muzi1205/HBUT-lichuang-robomaster-team.github.io) |
 
 ## Autonomy and simulation

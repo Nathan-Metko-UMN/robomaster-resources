@@ -575,7 +575,7 @@
   "url": "https://github.com/changshanzhao/JLU-wind",
   "cat": "vision/energy-rune",
   "kind": "code",
-  "desc": "Working repo that turns a YOLOv5-6.0 armor keypoint network into a 5-point rune detector. Has training and export scripts, 4- and 5-point data folders, an OpenVINO model and test videos. About 2 GB, and the author says much of it is unused.",
+  "desc": "Working repo that turns a YOLOv5-6.0 armor keypoint network into a 5-point rune detector. Has training and export scripts, 4- and 5-point data folders, a 4-point OpenVINO model and test videos. About 2 GB, and the author says much of it is unused.",
   "season": 2023,
   "lang": "zh",
   "license": "GPL-3.0",
@@ -587,7 +587,7 @@
   "url": "https://github.com/RoryLi98/EnergyMechanism",
   "cat": "vision/energy-rune",
   "kind": "code",
-  "desc": "C++ and OpenCV code for hitting the power rune, built with qmake and a MindVision camera SDK. Includes the match-ready version (0.7.1), a rune simulation program for calibration, and clips of big rune aiming and simulated runes.",
+  "desc": "C++ and OpenCV code for hitting the power rune, built with qmake and a MindVision camera SDK. Includes the match-ready version (0.7.1) and a rune simulation program for calibration. README links clips of big rune aiming and simulated runes.",
   "season": 2021,
   "lang": "zh",
   "license": "GPL-3.0",
@@ -653,11 +653,10 @@
   "url": "https://bbs.robomaster.com/wiki/23486459/854146",
   "cat": "vision/energy-rune",
   "kind": "article",
-  "desc": "Explains why a YOLO v12 power rune model did poorly at the 2025 event: training images were far brighter than the low-exposure match camera, and close-range accuracy fell. Sets out 2026 plans for this and other robot-specific work.",
+  "desc": "Why a YOLOv12 rune model did poorly in 2025: training images were far brighter than match camera images, and close-range accuracy fell. 2026 plans: two-stage rune detection, MoveIt2 arm control, reinforcement learning for wheel-legged robots.",
   "team": "JunLin (National University of Defense Technology)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY 4.0",
   "orig": "3.3.2 特定兵种技术储备"
  },
  {
@@ -712,7 +711,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "Midterm test for a 2027 student contest: C++ rune detection, PnP pose, orbit fitting, prediction and aiming. Author reports 20 of 20 hits in one recorded Gazebo run, fixed targets to big rune. ROS 2 Jazzy, ONNX on CPU.",
+  "desc": "Midterm test for a 2027 student contest: C++ rune detection, PnP pose, orbit fitting, prediction and aiming. Author reports 20 of 20 hits in one recorded Gazebo run. ROS 2 Jazzy, ONNX on CPU. Model weights are not included.",
   "season": 2027,
   "lang": "zh",
   "access": "Model weights and third-party libraries are not included",
@@ -733,7 +732,7 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "Python scripts to extract frames, pre-label with a weak model, train and export ONNX for OpenCV DNN. Detects the R mark and lit targets. Reports mAP50 0.99 on a held-out 20% of 866 frames from two videos.",
+  "desc": "Python scripts to extract frames, pre-label with a weak model, train and export ONNX for OpenCV DNN. Finds the R mark and lit targets. Reports mAP50 0.99 on a held-out 20% of 866 frames. Labels are included; images and weights are not.",
   "lang": "zh",
   "orig": "windmill_detection"
  },
@@ -790,11 +789,10 @@
   "url": "https://bbs.robomaster.com/wiki/9302731/644667",
   "cat": "vision/energy-rune",
   "kind": "article",
-  "desc": "Explains why the team dropped YOLO keypoints for template matching on the fan blade head and body: pixel-level accuracy and a higher frame rate. Linked pages log YOLOv8 (28-32 FPS, 43.8 MB) and the move to YOLOv11 (10.4 MB).",
+  "desc": "Explains why the team dropped YOLO keypoints for template matching on the fan blade head and body: pixel-level accuracy, no detection jitter and 120-150 FPS. Notes that template matching is sensitive to lighting and appearance changes.",
   "team": "SuperPower (Tongji University)",
   "season": 2025,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.3.4 能量机关识别器",
   "files": [
    {
@@ -975,14 +973,14 @@
  },
  {
   "id": "50606e0f",
-  "title": "RM2022 power rune technical report and infantry vision code",
+  "title": "RM2022 power rune technical report",
   "url": "https://bbs.robomaster.com/wiki/4577/9080",
   "cat": "vision/energy-rune",
   "also": [
    "vision/auto-aim"
   ],
   "kind": "report",
-  "desc": "PDF report on the team's first usable power rune solution, used at the 2022 regional. A second post links the full infantry vision code with rune shooting and motion prediction. The authors say neither is polished.",
+  "desc": "PDF technical report on the team's first usable power rune solution, used at the 2022 regional. The author says it was not among the best on the field and activation often did not go smoothly. Credits Shenzhen University's RobotPilots for the idea.",
   "team": "IRobot (Xidian University)",
   "season": 2022,
   "lang": "zh",
@@ -1191,26 +1189,6 @@
   "season": 2019,
   "lang": "zh",
   "orig": "内附代码｜今年的大风车能量机关识别就是这么地so easy！"
- },
- {
-  "id": "3cc545de",
-  "title": "YOLOv7 keypoint inference in OpenVINO for power rune and armor",
-  "url": "https://github.com/AwKings/rm_buffshot",
-  "cat": "vision/energy-rune",
-  "also": [
-   "vision/deployment"
-  ],
-  "kind": "code",
-  "desc": "C++ demo based on XJTLU GMaster's 2023 code, with PnP solver files and test videos. Modes: 4-point armor, 5-point rune, vision marker board. The README's weights folder is missing; the original repo has training code.",
-  "season": 2023,
-  "lang": "zh",
-  "orig": "rm_buffshot: 2023 RoboMaster XJTLU Armor Keypoints Detection (C++ Openvino inference)",
-  "files": [
-   {
-    "name": "Original GMaster training and inference repo",
-    "url": "https://github.com/zRzRzRzRzRzRzR/YOLO-of-RoboMaster-Keypoints-Detection-2023"
-   }
-  ]
  },
  {
   "id": "d42cd990",
@@ -1829,7 +1807,7 @@
   "cat": "vision/energy-rune",
   "kind": "code",
   "desc": "The rune library from an infantry robot, split out to run on still images. Reads the small and large rune digits with a CNN. Includes pictures taken at the 2018 finals. Built for Ubuntu 16.04, OpenCV 3.0 and TensorFlow 1.4.",
-  "team": "University of Electronic Science and Technology of China",
+  "team": "UESTC RoboMaster (University of Electronic Science and Technology of China)",
   "season": 2018,
   "lang": "zh",
   "license": "GPL-3.0 (stated in README)",
@@ -2172,6 +2150,27 @@
    {
     "name": "Sample rune video",
     "url": "https://github.com/PIP-AlgorithmGroup/2026-buff-yolo/blob/main/Buff/buff_roling.mp4"
+   }
+  ]
+ },
+ {
+  "id": "3cc545de",
+  "title": "YOLOv7 keypoint inference in OpenVINO for power rune and armor",
+  "url": "https://github.com/AwKings/rm_buffshot",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "C++ OpenVINO demo carrying XJTLU GMaster's 2023 README, plus PnP solver files and test videos that README does not mention. Modes: 4-point armor, 5-point rune, vision marker board. The demo_weight folder named in the README is missing.",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "rm_buffshot: 2023 RoboMaster XJTLU Armor Keypoints Detection (C++ Openvino inference)",
+  "files": [
+   {
+    "name": "Original GMaster training and inference repo",
+    "url": "https://github.com/zRzRzRzRzRzRzR/YOLO-of-RoboMaster-Keypoints-Detection-2023"
    }
   ]
  },
