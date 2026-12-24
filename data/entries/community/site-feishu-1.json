@@ -82,10 +82,6 @@
     "url": "https://github.com/scutrobotlab/wheeled-legged_RL.git"
    },
    {
-    "name": "ROS 2 simulation (GitHub)",
-    "url": "https://github.com/scutrobotlab/wheelbipe_ros2_sim"
-   },
-   {
     "name": "Forum post",
     "url": "https://bbs.robomaster.com/article/1942489"
    }
@@ -103,16 +99,10 @@
   "desc": "Worked sizing for a chassis with two steering and two omni wheels: Adams ramp-jump simulation, M3508 torque and speed, springs, anti-dive angle and track width. Picks 1:14 gearing with 114 mm wheels over 1:19 with 155 mm.",
   "team": "South China Tiger (South China University of Technology)",
   "lang": "zh",
-  "season": 2024,
-  "files": [
-   {
-    "name": "Forum wiki page on steering wheel know-how",
-    "url": "https://bbs.robomaster.com/wiki/20735577/812531"
-   }
-  ]
+  "season": 2024
  },
  {
-  "title": "Full gravity compensation derivation for a 7-axis engineer arm",
+  "title": "Full gravity compensation derivation for a humanoid-style 7-axis arm",
   "orig": "7轴机械臂重力补偿详细推导",
   "url": "https://my.feishu.cn/wiki/GhwrwC7Szi21pkk1IrtcVzrsn4c",
   "cat": "embedded/engineer-control",
@@ -123,6 +113,7 @@
   "desc": "Derives joint torques that cancel gravity on a 7-joint arm while keeping all seven masses and 3D centers of mass. Covers MDH frames, potential-energy derivatives and the fully expanded formulas, for arms that break the simpler 3-mass model.",
   "team": "DreamChaser (Beijing Institute of Technology)",
   "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (forum post)",
   "season": 2026,
   "files": [
    {
@@ -138,7 +129,7 @@
     "url": "https://my.feishu.cn/wiki/NBR0wrzq5im2Pukb0FvchLKxnYe"
    },
    {
-    "name": "Arm control code (GitHub)",
+    "name": "Partial dual-arm code: IK, arm control (GitHub, MIT)",
     "url": "https://github.com/NomadJoeviolet/Double7RArm"
    },
    {
@@ -173,9 +164,10 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "wiki",
-  "desc": "Imports the RMUC 2024 field into Isaac Sim 4.1, sets collisions, exports an occupancy map, builds a four-steering-wheel robot and links camera, lidar and IMU to ROS 2 Humble and Nav2. Honest about the GPU load and bugs.",
+  "desc": "Imports the RMUC 2024 field into Isaac Sim 4.1, sets collisions, exports an occupancy map, builds a four-steering-wheel robot and links camera, lidar and IMU to ROS 2 Humble and Nav2. Author warns of high hardware needs and many bugs.",
   "team": "WMJ (Northwestern Polytechnical University)",
   "lang": "zh",
+  "license": "GPL-3.0 (GitHub repo; README also bars commercial use without permission)",
   "season": 2024,
   "files": [
    {
@@ -250,12 +242,20 @@
    "embedded/robot-code"
   ],
   "kind": "code",
-  "desc": "C firmware for an aerial robot's gimbal and shooter on HAL and FreeRTOS, with layered BSP, devices and tasks that talk by messages. Builds with CMake or Keil and includes referee UI. The team ran it in 2026 regional matches.",
+  "desc": "C firmware for a drone's gimbal and shooter on HAL and FreeRTOS, with separate BSP, component and task layers that pass messages. Builds with CMake or Keil and draws the referee UI. Based on the COD H7 template; used in 2026 regionals.",
   "team": "RCS (Xiamen University)",
   "lang": "zh",
   "license": "MIT",
   "season": 2026,
   "files": [
+   {
+    "name": "Dev environment setup guide (Feishu)",
+    "url": "https://xmurcsrobot.feishu.cn/wiki/Fcf8wtRrjieQ5nkUoMUcyZltnld"
+   },
+   {
+    "name": "COD H7 template it builds on (GitHub)",
+    "url": "https://github.com/GrassFanWang/COD-H7-Template"
+   },
    {
     "name": "Forum post",
     "url": "https://bbs.robomaster.com/article/1985555"
@@ -271,7 +271,7 @@
    "team-admin/season-plans"
   ],
   "kind": "article",
-  "desc": "Project manager's account of a full season: August planning with stretch, stable and fallback goals per robot, first designs over summer, re-planning after the rules drop, then mid-term review, league, regional and handover.",
+  "desc": "How one team schedules a full season: August planning with stretch, stable and fallback goals per robot, first designs over summer, re-planning after the rules drop, then mid-term check, league, regional and national stages.",
   "team": "ACE (Dongguan University of Technology)",
   "lang": "zh",
   "season": 2025,
@@ -313,15 +313,9 @@
   ],
   "kind": "wiki",
   "desc": "Compares Taobao shops by area per yuan for 3 to 5 mm fiberglass, then covers carbon plate, CNC, aluminum tube, bearings, screws, filament and friction wheels (65 yuan each). Explains how to estimate cost from a nested cut layout.",
-  "team": "Triple i (Civil Aviation University of China and Tiangong University)",
+  "team": "Triple i",
   "lang": "zh",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Forum wiki page with the team's handover list",
-    "url": "https://bbs.robomaster.com/wiki/24969388/901428"
-   }
-  ]
+  "season": 2026
  },
  {
   "title": "Damiao help center: motor files, firmware rules and SDKs",
@@ -426,16 +420,16 @@
    "events/rmuc"
   ],
   "kind": "website",
-  "desc": "Photo sets shot with 70-200 mm and 600 mm lenses on a Nikon Z7 II. Free to share, edit and print without credit, but not for commercial use. Handy for slides, posters and reference views of finalist robots.",
+  "desc": "Two photo sets taken from the stands: semifinals from area A and the final from area C. Shot on a Nikon Z7 II with 70-200 mm and 600 mm lenses. Free to share, edit and print without credit; no direct commercial use.",
   "lang": "zh",
   "season": 2026,
   "files": [
    {
-    "name": "Photo archive 1 (zip on Feishu)",
+    "name": "Semifinals, area A (zip on Feishu)",
     "url": "https://wcn7gjg7tydx.feishu.cn/wiki/WXd6wAW4tiJYp0kpZcnc9kdanRe"
    },
    {
-    "name": "Photo archive 2",
+    "name": "Final, area C (zip on Feishu)",
     "url": "https://wcn7gjg7tydx.feishu.cn/wiki/V2uWw7s1qiwtNCkt12LcsjZWnIg"
    },
    {
@@ -453,7 +447,7 @@
    "team-admin/media"
   ],
   "kind": "template",
-  "desc": "Zip of material from an online simulator league for operators. The team says one person could run the whole live stream, with background music, title cards, a warm-up video and a rules video.",
+  "desc": "Zip from the team's online mock league for operators. The forum post says one person can run the live stream with background music, title cards, a warm-up video and a rules video. The zip's file list has not been checked.",
   "team": "RCS (Xiamen University)",
   "lang": "zh",
   "season": 2023,

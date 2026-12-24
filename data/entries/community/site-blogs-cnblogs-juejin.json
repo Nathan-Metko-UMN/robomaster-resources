@@ -57,7 +57,7 @@
    "team-admin/training"
   ],
   "kind": "course",
-  "desc": "Team-run blog with 2021 to 2023 training lectures. The 2023 summer set covers CubeMX and Keil, GPIO, interrupts and timers, UART with DMA, CAN and RTOS. Older posts cover PID, RM motors, DT7 remote decoding and Python.",
+  "desc": "Team-run blog with 2021 to 2023 training lectures. The 2023 summer set covers CubeMX and Keil, GPIO, interrupts and timers, UART with DMA, CAN and RTOS. Older posts cover PID and motor basics, DT7 remote decoding and beginner Python.",
   "team": "DreamChaser (Beijing Institute of Technology)",
   "lang": "zh",
   "star": true,
@@ -101,12 +101,12 @@
   "title": "PID library and a four-part guide to PID improvements",
   "orig": "PID库与PID基本优化（一）至（四）- WangHongxi",
   "url": "https://www.cnblogs.com/WangHongxi/p/12404424.html",
-  "cat": "embedded/gimbal-shooter-control",
+  "cat": "embedded/tutorials",
   "also": [
-   "embedded/drivers"
+   "embedded/gimbal-shooter-control"
   ],
   "kind": "article",
-  "desc": "Explains an open C PID library feature by feature and by intuition rather than theory: code structure, trapezoidal integration, derivative on measurement, integral separation, output limits and integral anti-windup, with code.",
+  "desc": "Explains an open C PID library by intuition, not theory: trapezoidal integration, derivative on measurement, integral separation, variable-rate integration, output limits, anti-windup and motor stall detection.",
   "lang": "zh",
   "star": true,
   "season": 2020,
@@ -116,11 +116,11 @@
     "url": "https://www.cnblogs.com/WangHongxi/p/12405456.html"
    },
    {
-    "name": "Part 3",
+    "name": "Part 3: integral separation, variable-rate integral",
     "url": "https://www.cnblogs.com/WangHongxi/p/12409382.html"
    },
    {
-    "name": "Part 4: integral anti-windup",
+    "name": "Part 4: anti-windup, motor stall detection",
     "url": "https://www.cnblogs.com/WangHongxi/p/12410012.html"
    },
    {
@@ -135,7 +135,7 @@
   "url": "https://www.cnblogs.com/WangHongxi/p/12357230.html",
   "cat": "embedded/state-estimation",
   "kind": "article",
-  "desc": "Derives the Mahony filter step by step: Euler angles, direction cosine matrix, quaternions, then accelerometer and gyro fusion. Part 2 continues with the nine-axis version. Shared on the RoboMaster forum in 2020.",
+  "desc": "Derives the Mahony filter step by step: Euler angles, direction cosine matrix, quaternions, then accelerometer and gyro fusion. Part 2 adds the magnetometer with commented C code and warns that gimbal magnetic noise can make it worse.",
   "lang": "zh",
   "season": 2020,
   "files": [
@@ -151,10 +151,16 @@
   "url": "https://www.cnblogs.com/aker-whale/articles/12257109.html",
   "cat": "electrical/supercapacitors",
   "kind": "article",
-  "desc": "Compares a 2019 design (BQ24640 charger, INA226 sensing, STM32F103) with a 2020 constant-power buck board (LM5106, INA226, STM32F405). Gives tuning steps, tests from 30 W to 120 W, and a low-cost version near 60 RMB.",
+  "desc": "Compares a 2019 design (BQ24640 charger, INA226 sensing, STM32F103) with a 2020 constant-power buck board (LM5106, INA226, STM32F405, about 60 RMB). Gives PID tuning steps and on-robot tests from 30 W to 120 W. No source files.",
   "team": "FYT (Central South University)",
   "lang": "zh",
-  "season": 2020
+  "season": 2020,
+  "files": [
+   {
+    "name": "Original post by the team (CSDN)",
+    "url": "https://blog.csdn.net/weixin_42583985/article/details/104072195"
+   }
+  ]
  },
  {
   "title": "Setting up a local referee system server for practice matches",
@@ -178,7 +184,7 @@
    "electrical/sensors"
   ],
   "kind": "article",
-  "desc": "Uses Bosch's precompiled BSXLite library instead of a hand-written filter. Explains which library file fits Cortex-M4 or M7, the data structures, and yaw drift tests on STM32G473 and H723 with a BMI088. Demo project on GitHub.",
+  "desc": "Uses Bosch's precompiled BSXLite library instead of a hand-written filter. Explains which file fits Cortex-M4 or M7, CMake setup and data structures, with a demo project. The yaw drift results are unclearly written, so run your own test.",
   "lang": "zh",
   "season": 2025,
   "files": [
@@ -378,7 +384,7 @@
    "autonomy/drone-autonomy"
   ],
   "kind": "article",
-  "desc": "Notes on building the one-command Docker image that the RoboMaster drone perception contest (RMUA) asks teams to submit. Covers installing Docker, giving containers NVIDIA GPU access, and problems met while packing code and environment.",
+  "desc": "Dockerfiles and commands for the one-command image that the drone perception contest asks teams to submit. Layers ROS Noetic, GPU PyTorch, ORB-SLAM3 or VINS-Fusion, then the team's own code. Written in October 2023.",
   "lang": "zh"
  },
  {

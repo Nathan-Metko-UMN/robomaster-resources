@@ -8,8 +8,9 @@
    "embedded/tutorials"
   ],
   "kind": "wiki",
-  "desc": "About 130 public documents by one RoboMaster control engineer. The RoboMaster part covers gimbal control, two supercapacitor generations, wheel-legged infantry and motor bench tests; the rest is smart-car, STM32, RT-Thread and ROS2 notes.",
-  "lang": "zh"
+  "desc": "About 130 documents by one RoboMaster control engineer. The RoboMaster part covers gimbal control, two supercapacitor generations, wheel-legged infantry and motor bench tests; the rest is smart-car, STM32, RT-Thread and ROS2 notes.",
+  "lang": "zh",
+  "access": "login may be needed"
  },
  {
   "title": "Infantry and hero gimbal controller design notes, from motor model to setpoint planning",
@@ -23,6 +24,7 @@
   "desc": "Long write-up after a season of gimbal tuning: GM6020 voltage-to-current linearization, axis decoupling, gravity and friction compensation, a modified Madgwick filter, cascaded feedforward control, setpoint planning and tuning order.",
   "lang": "zh",
   "star": true,
+  "access": "login may be needed",
   "season": 2023,
   "files": [
    {
@@ -44,6 +46,7 @@
   "desc": "Linked pages on two generations of RoboMaster supercap boards: inductor current limits, buck and boost linearization, average current conversion, charge observers compared in simulation, HRTIM and ADC setup, and bring-up faults.",
   "lang": "zh",
   "star": true,
+  "access": "login may be needed",
   "season": 2023,
   "files": [
    {
@@ -89,8 +92,9 @@
    "embedded/drivers"
   ],
   "kind": "report",
-  "desc": "Measures what the GM6020 manual leaves out, using a coupled M3508 as the torque meter. Finds about 0.2 mA per feedback count and that the 0.741 Nm/A constant refers to q-axis phase current. Phase inductance could not be fitted.",
+  "desc": "Measures what the GM6020 manual leaves out, comparing its currents with an M3508. Finds about 0.2 mA per feedback count, that 0.741 Nm/A relates torque to q-axis current, and that 13.33 rpm/V relates speed to q-axis voltage.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2023,
   "files": [
    {
@@ -112,8 +116,9 @@
    "mechanical/feeder"
   ],
   "kind": "report",
-  "desc": "Bench test of the beeping stall fault. Stall protection trips near a current command of 4700, feedback drops from about 1 kHz to 200 Hz, and control returns about 3 s after the beeps end. Advises against holding commands above 4.5 A.",
-  "lang": "zh"
+  "desc": "Bench test of the beeping stall fault on a C610 with an M2006. Protection trips near a current command of 4700, feedback drops from about 1 kHz to 200 Hz, and control returns about 3 s after the beeps end.",
+  "lang": "zh",
+  "access": "login may be needed"
  },
  {
   "title": "M3508 power model for chassis power control, with test data",
@@ -123,6 +128,7 @@
   "kind": "report",
   "desc": "Derives motor input power from torque current and speed with copper and iron loss terms, then tests it on an M3508. Covers ADC noise, two-stage FIR filtering and MATLAB fitting. The author stopped before the final parameter fit.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2023,
   "files": [
    {
@@ -140,7 +146,7 @@
   ]
  },
  {
-  "title": "Wheel-legged infantry motor selection: joint and hub torque, backlash and gear ratio",
+  "title": "Wheel-legged infantry motor selection: joint and hub torque, speed and backlash",
   "orig": "轮腿步兵电机选型文档",
   "url": "https://www.yuque.com/addisionharry/technologycompetition/imyfswhyregqsxdd",
   "cat": "mechanical/balance-infantry",
@@ -148,8 +154,9 @@
    "parts/motors"
   ],
   "kind": "article",
-  "desc": "Sizing for a 25.2 kg robot: joint motors need 15 Nm, or 22 Nm to jump; hub motors need 5 Nm, or 7 Nm for a 35.5 degree slope, at about 600 rpm. Follow-up pages simulate backlash and argue against a stock M3508 as hub motor.",
+  "desc": "Sizing for a wheel-legged robot: joint motors need at least 15 Nm (22 Nm to jump) at 82 rpm, hub motors 5 or 7 Nm at 600 rpm. Follow-up pages cover hub motor choice, a backlash simulation and a failed in-house FOC driver.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2023,
   "files": [
    {
@@ -182,6 +189,7 @@
   "kind": "article",
   "desc": "Maps wanted body forces to joint and hub motor torques for a five-bar leg, with MATLAB files; about 3% CPU load at 1 kHz on a 72 MHz MCU. A second page covers slip, lift-off, jumps and falls, but that controller was abandoned.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2023,
   "files": [
    {
@@ -210,6 +218,7 @@
   "kind": "article",
   "desc": "Explains threads, priorities, time slices and semaphores against a bare-metal loop. Works through real robot code: a multi-threaded gimbal IMU program, the RT-Thread CAN driver, and a power rune display program kept as a bad example.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2023,
   "files": [
    {
@@ -233,6 +242,7 @@
   "kind": "article",
   "desc": "Short debugging notes from a wheel-legged robot project: checking that an STM32F40x UART can run at 4 Mbps, adding that rate to the RT-Thread serial driver, RS-485 wire order, protocol parsing and byte order.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2023
  },
  {
@@ -243,6 +253,7 @@
   "kind": "article",
   "desc": "Simulates a motion source, actuator and virtual accelerometer, then compares direct integration, removing the DC part, band-pass filtering before integration, and fusing the results. An archive is attached.",
   "lang": "zh",
+  "access": "login may be needed",
   "season": 2023,
   "files": [
    {
@@ -262,7 +273,7 @@
   "kind": "wiki",
   "desc": "Link page a youth coach keeps for students: rule notices, engineer arm and gripper builds, infantry auto-aim, rune sorting code, drone drop mechanisms, Fusion 360 lessons, tactics, match recordings and documentary notes.",
   "lang": "zh",
-  "access": "Some linked pages in the same notebook are private",
+  "access": "Login may be needed; some linked pages in the same notebook are private",
   "files": [
    {
     "name": "2024 practice match recordings (Aliyun Drive)",
@@ -288,7 +299,8 @@
   ],
   "kind": "article",
   "desc": "Dated work log from 2023 to January 2025 on RoboMaster EP and Tello Talent robots: AI module dataset relabeling and training runs, target search and selection, ballistic curve fitting, rune code, and an engineer cargo box build.",
-  "lang": "zh"
+  "lang": "zh",
+  "access": "login may be needed"
  },
  {
   "title": "DJI AI module basics: data collection, labeling and training for EP auto-aim",
@@ -299,8 +311,9 @@
    "vision/datasets"
   ],
   "kind": "article",
-  "desc": "Notes on DJI's K210-based AI education kit with the RoboMaster EP: fixes for camera link and firmware upgrade failures, how to shoot training images, label types, and links to DJI specs, downloads and training guides.",
+  "desc": "Notes on DJI's AI education module with the RoboMaster EP: fixes for camera link and firmware upgrade failures, how to shoot training images, label types, and links to DJI specs, downloads and training guides.",
   "lang": "zh",
+  "access": "login may be needed",
   "files": [
    {
     "name": "DJI AI module downloads",
@@ -322,7 +335,8 @@
   ],
   "kind": "article",
   "desc": "Examples of RoboMaster youth training rooms and match fields in several Chinese provinces, plus one organizer's packing list for running an event: glue and tape, network gear, inspection tools, goggles and recording gear.",
-  "lang": "zh"
+  "lang": "zh",
+  "access": "login may be needed"
  },
  {
   "title": "Ubuntu setup for vision programmers: OpenCV with contrib, OpenVINO, autostart",
@@ -330,10 +344,10 @@
   "url": "https://www.yuque.com/ajiong-hwcyf/geap87",
   "cat": "vision/deployment",
   "kind": "wiki",
-  "desc": "Five short guides linked from the Wildwolf team's 2023 auto-aim README. Covers building OpenCV 4.5.0 with contrib, installing OpenVINO with GPU drivers, and starting a program at boot through a GNOME autostart script.",
+  "desc": "Five short guides. The Wildwolf WolfVision_2023 README links the OpenVINO and OpenCV ones. Covers building OpenCV 4.5.0 with contrib (the README recommends 4.5.3), OpenVINO with GPU drivers, and a GNOME autostart script.",
   "team": "Wildwolf",
   "lang": "zh",
-  "access": "The serial port permission page needs a login",
+  "access": "Login may be needed; the serial port permission page requires one",
   "files": [
    {
     "name": "OpenCV and contrib build",
@@ -364,6 +378,7 @@
   "kind": "manual",
   "desc": "General drone simulator manual, not RoboMaster specific. Steps for PX4 setup, Docker, visual and lidar SLAM, simulated Livox lidars, 2D and 3D motion planning, YOLO tracking, precision landing, ground vehicles and drone formations.",
   "lang": "zh",
+  "access": "login may be needed",
   "files": [
    {
     "name": "Livox lidar SLAM page",
@@ -398,7 +413,7 @@
    "events/rmyc"
   ],
   "kind": "code",
-  "desc": "Python armor detector for the youth championship, built on the DF-WOLF author's earlier code and model. Ships trained weights and an autorun script. The README reports 9 ms inference on a Jetson TX2 NX without TensorRT.",
+  "desc": "Python armor detector for the youth championship, built on the DF-WOLF author's code and model. Ships trained weights and an autorun script. README reports 9 ms inference but 8 FPS overall on a Jetson TX2 NX without TensorRT.",
   "team": "Robo-pioneer (RMYC youth team)",
   "lang": "both",
   "license": "AGPL-3.0",
