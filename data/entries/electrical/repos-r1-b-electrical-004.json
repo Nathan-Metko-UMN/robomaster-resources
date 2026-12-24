@@ -1,0 +1,203 @@
+[
+ {
+  "title": "Four-omni-wheel chassis firmware for the RoboMaster C board",
+  "orig": "RoboMaster C 板四全向轮底盘",
+  "url": "https://github.com/0319czy/robomaster-cboard-omni",
+  "cat": "embedded/chassis-control",
+  "kind": "code",
+  "desc": "STM32 HAL and PlatformIO project for 4x M3508/C620 on CAN1 with SBUS remote and BMI088. Can translate while spinning, with 30 ms gyro-based prediction. Includes 100 Hz logging, analysis tools, host tests and Chinese docs.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Architecture notes",
+    "url": "https://github.com/0319czy/robomaster-cboard-omni/blob/HEAD/docs/architecture.md"
+   },
+   {
+    "name": "Known limitations",
+    "url": "https://github.com/0319czy/robomaster-cboard-omni/blob/HEAD/docs/known-limitations.md"
+   }
+  ]
+ },
+ {
+  "title": "External IMU board with MCU and CAN (Altium)",
+  "orig": "Altium-PCB-External-IMU",
+  "url": "https://github.com/Aryan6449/Altium-PCB-External-IMU",
+  "cat": "electrical/sensors",
+  "kind": "hardware",
+  "desc": "Altium PCB layout and one schematic sheet (MCU and CAN) for an external IMU board made for a RoboMaster club robot. The README has two images only: no part list, firmware or test results.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "PCB layout (PcbDoc)",
+    "url": "https://github.com/Aryan6449/Altium-PCB-External-IMU/blob/HEAD/External_IMU.PcbDoc"
+   },
+   {
+    "name": "MCU and CAN schematic (SchDoc)",
+    "url": "https://github.com/Aryan6449/Altium-PCB-External-IMU/blob/HEAD/MCU%20and%20CAN2.SchDoc"
+   }
+  ]
+ },
+ {
+  "title": "Connector hat for the RoboMaster Development Board Type A (KiCad)",
+  "orig": "RoboMasterHatBoard",
+  "url": "https://github.com/CoRE-MA-KING/RoboMasterHatBoard",
+  "cat": "electrical/main-boards",
+  "also": [
+   "electrical/wiring"
+  ],
+  "kind": "hardware",
+  "desc": "KiCad files and v0.1 Gerbers for a hat that breaks out Type A header pins to connectors: 2 PWM, 2 encoders, photo sensors, relay, e-stop. Built for Japan's CoRE contest. On v0.1, follow the silkscreen, not the schematic.",
+  "lang": "other",
+  "files": [
+   {
+    "name": "KiCad PCB",
+    "url": "https://github.com/CoRE-MA-KING/RoboMasterHatBoard/blob/HEAD/RoboMasterHatBoard.kicad_pcb"
+   },
+   {
+    "name": "KiCad schematic",
+    "url": "https://github.com/CoRE-MA-KING/RoboMasterHatBoard/blob/HEAD/RoboMasterHatBoard.kicad_sch"
+   },
+   {
+    "name": "Type A board schematic (PDF)",
+    "url": "https://ausdroid.co/wp-content/uploads/2020/08/RoboMaster-Development-Board-Type-A-Schematic.pdf"
+   }
+  ]
+ },
+ {
+  "title": "GM6020 sine speed and position control with watchdog and host tests",
+  "orig": "GM6020 正弦速度与位置控制",
+  "url": "https://github.com/Fqin9/gm6020-sine-control",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C board (STM32F407) firmware with a 1 kHz position P loop around a speed PI loop in current mode. Has button start/stop, feedback timeout and fault stop, CMake presets, Ozone projects, a measured speed plot and Python-run tests.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Control parameters (ControlConfig.h)",
+    "url": "https://github.com/Fqin9/gm6020-sine-control/blob/HEAD/C_board_src/ControlConfig.h"
+   }
+  ]
+ },
+ {
+  "title": "GM6020 control guide for the C board: CubeMX, CAN and FreeRTOS setup",
+  "orig": "GM6020 电机控制 - CubeMX 配置与使用指南",
+  "url": "https://github.com/Gunian7/GM6020_control",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "C code plus a step-by-step Chinese guide: wiring, 168 MHz clock, 1 Mbps CAN timing, moving CAN1 to PD0/PD1, UART commands and a FreeRTOS task. Includes a Python script for step-response analysis.",
+  "lang": "zh"
+ },
+ {
+  "title": "Single-motor bringup package for a hero chassis controller",
+  "orig": "hero_motor_bringup",
+  "url": "https://github.com/ImTTired/hero_motor_bringup",
+  "cat": "embedded/chassis-control",
+  "kind": "code",
+  "desc": "Python package with package.xml, launch files, config, URDF, scripts and an experiments folder for testing one motor on real hardware before full chassis control. There is no README, so expect to read the code.",
+  "lang": "en"
+ },
+ {
+  "title": "Board-independent C++ library for M2006 and M3508 motors",
+  "orig": "RoboMaster (KARURA-project)",
+  "url": "https://github.com/KARURA-project/RoboMaster",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "C++11 protocol and PID control for M2006/M3508 with C610/C620. Has feedback and command watchdogs, current limits and latched emergency stop. CAN access comes from the separate CANBridge library. Includes examples and tests.",
+  "lang": "en",
+  "license": "MIT",
+  "star": true,
+  "files": [
+   {
+    "name": "CANBridge (required CAN library)",
+    "url": "https://github.com/KARURA-project/CANBridge"
+   }
+  ]
+ },
+ {
+  "title": "Supercapacitor module V3: power board, control board and firmware",
+  "orig": "SuperCap",
+  "url": "https://github.com/Kylineason-Liu/SuperCap",
+  "cat": "electrical/supercapacitors",
+  "kind": "hardware",
+  "desc": "EDA projects for the power board (V3.30), control board (v3.2) and capacitor bank, BOM, Gerber and placement files for the regulator board, and STM32CubeMX/Keil firmware (V3.1). No README or test data.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Hardware folder",
+    "url": "https://github.com/Kylineason-Liu/SuperCap/tree/main/SuperCap_hardware"
+   },
+   {
+    "name": "Firmware folder",
+    "url": "https://github.com/Kylineason-Liu/SuperCap/tree/main/SuperCap_V3.1"
+   },
+   {
+    "name": "CubeMX project (.ioc)",
+    "url": "https://github.com/Kylineason-Liu/SuperCap/blob/main/SuperCap_V3.1/SuperCap_V3.1.ioc"
+   }
+  ]
+ },
+ {
+  "title": "GM6020 sine tracking with speed feedforward and cascaded PID",
+  "orig": "RM 电控第一部分考核：GM6020 正弦跟随",
+  "url": "https://github.com/Lenis460/robomaster-test_firstpart",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Recruit test project on the C board. 1 kHz voltage control with speed feedforward and an outer angle loop; reports about 95% position tracking at 0.5 Hz. README lists tuned gains and explains why high-gain P control went unstable.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Speed tracking plot",
+    "url": "https://github.com/Lenis460/robomaster-test_firstpart/blob/HEAD/docs/speed_curve.png"
+   },
+   {
+    "name": "Position tracking plot",
+    "url": "https://github.com/Lenis460/robomaster-test_firstpart/blob/HEAD/docs/position_curve.png"
+   },
+   {
+    "name": "Speed mode video",
+    "url": "https://github.com/Lenis460/robomaster-test_firstpart/blob/HEAD/docs/demo_speed.mp4"
+   },
+   {
+    "name": "Position mode video",
+    "url": "https://github.com/Lenis460/robomaster-test_firstpart/blob/HEAD/docs/demo_position.mp4"
+   }
+  ]
+ },
+ {
+  "title": "UW-Madison 2023-24 standard robot firmware for 1v1",
+  "orig": "WISC_RoboMaster",
+  "url": "https://github.com/LssTA/WISC_RoboMaster",
+  "cat": "embedded/robot-code",
+  "also": [
+   "teams/north-america"
+  ],
+  "kind": "code",
+  "desc": "Keil and FreeRTOS firmware for a standard robot, based on open-source standard robot code with changes in the application tasks. Docs cover gyro, gimbal and chassis calibration, and OLED and buzzer fault codes.",
+  "team": "MendotaSteamboat (University of Wisconsin-Madison)",
+  "lang": "both",
+  "season": 2024,
+  "files": [
+   {
+    "name": "English readme",
+    "url": "https://github.com/LssTA/WISC_RoboMaster/blob/HEAD/doc/en/readme.md"
+   },
+   {
+    "name": "2020 standard robot user manual (Chinese PDF)",
+    "url": "https://github.com/LssTA/WISC_RoboMaster/blob/HEAD/doc/cn/2020年外赠步兵机器人使用手册.pdf"
+   },
+   {
+    "name": "2020 standard robot developer manual (Chinese PDF)",
+    "url": "https://github.com/LssTA/WISC_RoboMaster/blob/HEAD/doc/cn/2020年外赠步兵机器人开发手册.pdf"
+   }
+  ]
+ }
+]
