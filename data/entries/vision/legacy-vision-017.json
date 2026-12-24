@@ -12,7 +12,7 @@
   "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
   "season": 2022,
   "lang": "zh",
-  "license": "RoboMaster team technical exchange only, no commercial use",
+  "license": "MIT in the repo; post says RoboMaster team technical exchange only, no commercial use",
   "files": [
    {
     "name": "GitHub repo",
@@ -109,7 +109,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Armor detection with constant-velocity motion prediction, power rune code, a first version of anti-spin aiming, and the author's written notes on how to tune vision parameters.",
+  "desc": "Runs on a Jetson TX2 with a Daheng camera. Light-bar armor detection, HOG+SVM number classification, EKF tracking and power rune code, plus a PDF on tuning. The README says its anti-spin mode was hard to use in matches.",
   "team": "Langya (Huazhong University of Science and Technology)",
   "season": 2022,
   "lang": "zh",
@@ -118,10 +118,11 @@
     "name": "GitHub repo",
     "url": "https://github.com/XianMengxi/AutoAim_HUST"
    }
-  ]
+  ],
+  "license": "GPL-3.0"
  },
  {
-  "title": "RMUA 2022 decision module and sentry-post camera perception",
+  "title": "RMUA 2022 two-robot decision code and sentry-post camera perception",
   "orig": "【RM2022-人工智能挑战赛算法开源】吉林大学",
   "url": "https://bbs.robomaster.com/article/9138",
   "cat": "autonomy/ai-challenge",
@@ -129,11 +130,11 @@
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "Two repos. The sentry-post one runs YOLOv5n on TensorRT with two wide-angle cameras in opposite corners, maps detections to field coordinates by perspective transform and broadcasts them over UDP. The other holds decision code.",
+  "desc": "Decision repo: behavior tree for two cooperating robots, with influence maps for escape positions. Sentry-post repo: YOLOv5n on TensorRT with two wide-angle cameras in opposite corners; positions go out over UDP.",
   "team": "TARS_GO (Jilin University)",
   "season": 2022,
   "lang": "zh",
-  "license": "Sentry-post repo: MulanPSL-2.0. Post says RoboMaster teams only, no commercial use",
+  "license": "Decision repo MIT, sentry-post repo MulanPSL-2.0; post says RoboMaster teams only, no commercial use",
   "files": [
    {
     "name": "Decision module (GitHub)",
@@ -151,10 +152,10 @@
   "url": "https://bbs.robomaster.com/article/9142",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "ROS 2 stack covering several RoboMaster vision tasks, with a documentation site that holds the design docs, example results and a list of the projects it builds on.",
+  "desc": "Modular ROS 2 stack: armor detection by classical vision or YOLOv5, power rune detection, auto-aim, state-machine decisions, and drivers for Hikrobot and Daheng cameras. Has a documentation site and a Jetson Docker image.",
   "team": "Birdiebot (Shanghai University of Engineering Science)",
   "season": 2022,
-  "lang": "zh",
+  "lang": "both",
   "license": "AGPL-3.0; post adds no commercial use without permission",
   "files": [
    {
@@ -173,10 +174,13 @@
     "name": "Related projects",
     "url": "https://birdiebot.github.io/bubble_documentation/resources/%E7%9B%B8%E5%85%B3%E9%A1%B9%E7%9B%AE.html"
    }
+  ],
+  "also": [
+   "vision/energy-rune"
   ]
  },
  {
-  "title": "Four-point detection model and dataset built on PaddleDetection",
+  "title": "Four-point armor plate detection model and dataset (PaddleDetection)",
   "orig": "【RM2022-四点模型开源】仲恺农业工程学院-奇点战队",
   "url": "https://bbs.robomaster.com/article/9143",
   "cat": "vision/armor-detection",
@@ -184,11 +188,11 @@
    "vision/datasets"
   ],
   "kind": "code",
-  "desc": "Object detection model that outputs four points per target, developed with PaddleDetection early in the 2022 season. Includes the training code, a Baidu AI Studio project and the dataset.",
+  "desc": "Detection model that outputs four points per armor plate and can be trained on Baidu AI Studio without a local GPU. The dataset is synthetic, made with projective transforms; the author says the model was not tested on real data.",
   "team": "Qidian (Zhongkai University of Agriculture and Engineering)",
   "season": 2022,
   "lang": "zh",
-  "license": "RoboMaster teams only, no commercial use or reposting without permission",
+  "license": "Repo has an Apache-2.0 file but its README says AGPL-3.0; post says RoboMaster teams only, no commercial use",
   "files": [
    {
     "name": "GitHub repo",
@@ -213,13 +217,7 @@
   "desc": "PDF with the sentry section of the team's 2022 technical report. The post gives no summary of the contents and has no CAD or code attached.",
   "team": "PIONEER (South China Normal University)",
   "season": 2022,
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Sentry technical report (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202210/13/213034vsiskxsql7uvs7su.attach/华南师范大学%2BPIONEER%2B哨兵技术报告.pdf"
-   }
-  ]
+  "lang": "zh"
  },
  {
   "title": "3D-printable desk model of a 2022 sentry robot",
@@ -328,7 +326,7 @@
   "team": "TUP (Shenyang Aerospace University)",
   "season": 2023,
   "lang": "zh",
-  "license": "GPL-3.0",
+  "license": "GPL-3.0; post says no commercial use without permission",
   "files": [
    {
     "name": "GitHub repo",

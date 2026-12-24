@@ -119,12 +119,16 @@
   "orig": "基于H750XBH6的全向麦轮步战车，仿大疆机甲大师，支持手柄控制和视觉云台自瞄",
   "url": "https://github.com/BiaoZai1214/AutoAimCombatBot",
   "cat": "embedded/robot-code",
-  "also": [
-   "vision/auto-aim"
-  ],
   "kind": "code",
   "desc": "RoboMaster-style hobby build, not a competition robot. STM32H750 with FreeRTOS drives mecanum wheels and a two-servo gimbal; an ESP32-S3 camera tracks a colored target (not armor plates) and sends angles over I2C. Has study guides.",
-  "lang": "zh"
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Author's project blog",
+    "url": "https://biaozai1214.github.io/Bzone-blog/"
+   }
+  ]
  },
  {
   "title": "CU Boulder Buff-Code: ROS auto-aim and robot deployment tools",
@@ -157,7 +161,7 @@
    "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "STM32 firmware in C for Keil with FreeRTOS. Covers chassis power allocation, spin mode, gimbal, shooter, referee data and vision link. README logs pitfalls such as a DMA circular-mode conflict; a March 2025 note says auto-aim was weak.",
+  "desc": "STM32 firmware in C for Keil with FreeRTOS. Covers chassis power allocation, spin mode, gimbal, shooter, referee and vision link. README logs pitfalls such as a DMA circular-mode conflict; auto-aim still had big issues in March 2025.",
   "season": 2025,
   "lang": "zh"
  },
@@ -170,7 +174,7 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "C++ detection code for Jetson, plus watchdog scripts. The README lists Kalman prediction, camera-IMU calibration, anti-spin mode and simple ballistic compensation as still to do, so treat it as a detector and not a full aiming system.",
+  "desc": "C++ auto-aim code for Jetson. Folders cover detection (TRT, likely TensorRT), angle solving, Kalman filter, camera, calibration and serial. The README still lists prediction, anti-spin and ballistic compensation as to do; check the code.",
   "team": "Shanhai (Shandong University, Weihai)",
   "season": 2024,
   "lang": "zh"
