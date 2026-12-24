@@ -1,0 +1,59 @@
+[
+ {
+  "title": "6-DOF robot arm kinematics, IK and MuJoCo simulation",
+  "orig": "Robot-Arm-Modeling: 6DOF Robot Arm Development",
+  "url": "https://github.com/PurdueRM/Robot-Arm-Modeling",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Python IK scripts for several arms (one 7-DOF), neural-network IK weights, MuJoCo model, URDF and meshes, C source, and IMU and joystick control scripts. README is only a task list; its stated goal is real-time IK on an STM32.",
+  "team": "Purdue RoboMaster (Purdue University)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Paper: IK for 6-DOF arms with offset wrists",
+    "url": "https://www.researchgate.net/publication/360442615_Forward_Inverse_Kinematics_Solution_of_6-DOF_Robots_Those_Have_Offset_Spherical_Wrists"
+   },
+   {
+    "name": "Damped pseudo-inverse IK handout (Caltech PDF)",
+    "url": "https://robotics.caltech.edu/~jwb/courses/ME115/handouts/damped.pdf"
+   }
+  ]
+ },
+ {
+  "title": "RM2027 sentry decision code with hierarchical RL design (RMUC map)",
+  "orig": "27BT_UC_RL · 哨兵决策侧",
+  "url": "https://github.com/QDU-Robomaster/27BT_UC_RL",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Jazzy C++ behavior trees for sentry decisions. Separate processes handle buying/posture, navigation and auto-aim. Manager/worker RL inference and training are not done; a design document covers them. No simulator or tests.",
+  "team": "QDU-Future (Qingdao University)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Manager/worker RL design document",
+    "url": "https://github.com/QDU-Robomaster/27BT_UC_RL/blob/main/docs/hrl_implementation_design.md"
+   }
+  ]
+ },
+ {
+  "title": "SysID: closed-loop system identification for gimbal motors",
+  "orig": "SysID：基于 LibXR/XRobot 的闭环系统辨识模块",
+  "url": "https://github.com/QDU-Robomaster/SysID",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "code",
+  "desc": "Fits inertia, damping and Coulomb friction of a gimbal axis from PRBS torque tests, for LQR and feedforward. C++ LibXR/XRobot module plus Python fit scripts. Closest GM6020 run was 0.84% off reference inertia; damping is unverified.",
+  "team": "QDU-Future (Qingdao University)",
+  "lang": "zh"
+ }
+]

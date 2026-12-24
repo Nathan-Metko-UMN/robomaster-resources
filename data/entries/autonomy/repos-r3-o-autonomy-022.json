@@ -1,0 +1,133 @@
+[
+ {
+  "title": "NEXT-E sentry navigation stack with Point-LIO, ROG-Map, ESDF and MPC",
+  "orig": "ne_sentry_nav",
+  "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble code for a Livox MID360. Point-LIO feeds a rolling 3D map, then height and density checks make a 2D obstacle grid. Readme covers perception only. Planner and SE2 MPC folders are included, plus a JPS planner derivation.",
+  "team": "NEXT-E (Xi'an University of Technology)",
+  "lang": "zh",
+  "access": "The ne_rog_map link in the repo returned a 404, so the mapping and terrain code the readme describes may be missing",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Main config (YAML)",
+    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/blob/main/ne_nav_config.yaml"
+   },
+   {
+    "name": "Global planner",
+    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/tree/main/ne_global_planner"
+   },
+   {
+    "name": "SE2 MPC controller",
+    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/tree/main/ne_se2_mpc"
+   },
+   {
+    "name": "ESDF builder",
+    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/tree/main/ne_esdf_builder"
+   },
+   {
+    "name": "JPS planner optimization derivation",
+    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/blob/main/docs/jps_planner_optimization_derivation.md"
+   },
+   {
+    "name": "Perception front end notes",
+    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/blob/main/docs/perception_frontend.md"
+   }
+  ]
+ },
+ {
+  "title": "Xidian IRobot 2026 season firmware for the STM32F407 RoboMaster C board",
+  "orig": "2026赛季嵌入式组软件仓库",
+  "url": "https://github.com/XDU-IRobot/embedded-2026",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "One CMake/CubeMX repo with CI builds for swerve infantry chassis and gimbal, omni target car, drone gimbal, 2025 sentry and dart rack. Shared modules sit apart from per-robot targets. Includes branch rules and guides for adding modules.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Application code",
+    "url": "https://github.com/XDU-IRobot/embedded-2026/tree/main/app"
+   },
+   {
+    "name": "librm library (submodule)",
+    "url": "https://github.com/XDU-IRobot/librm"
+   },
+   {
+    "name": "Guide: add a shared module",
+    "url": "https://github.com/XDU-IRobot/embedded-2026/blob/main/app/common/new_common_module.md"
+   },
+   {
+    "name": "Guide: add a robot target",
+    "url": "https://github.com/XDU-IRobot/embedded-2026/blob/main/app/targets/new_target.md"
+   },
+   {
+    "name": "Guide: OpenOCD debugging",
+    "url": "https://github.com/XDU-IRobot/embedded-2026/blob/main/openocd/README.md"
+   }
+  ]
+ },
+ {
+  "title": "STM32F407 RoboMaster C board CMake template with OpenOCD and CI",
+  "orig": "C板模板工程",
+  "url": "https://github.com/XDU-IRobot/stm32f4_template",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "template",
+  "desc": "CubeMX-generated CMake starter for CLion or VS Code, with FreeRTOS and the librm library. Has build targets to flash, erase and reset the board, VS Code debug configs and a GitHub Actions build check. Clone with --recursive.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "access": "Archived in October 2025, read-only",
+  "files": [
+   {
+    "name": "Original repo it was forked from",
+    "url": "https://github.com/Specific-Cola/stm32f4_template"
+   }
+  ]
+ },
+ {
+  "title": "WildWolf sentry post for the ICRA AI Challenge: YOLOv5 robot locating",
+  "orig": "哨岗",
+  "url": "https://github.com/wildwolf-team/WildWolf_ICRA_SENTRY",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "code",
+  "desc": "C++ code for a fixed camera that finds robots and armor plates, maps them to field positions by perspective transform with height correction, and sends them over ZeroMQ. With TensorRT on a GTX 1660 Ti, YOLOv5s takes 4 ms at 640x640.",
+  "team": "WildWolf",
+  "lang": "zh"
+ },
+ {
+  "title": "UT Austin RAS rover: ROS 2 mapping with RealSense D435IF and RTAB-Map",
+  "orig": "rosbot",
+  "url": "https://github.com/ut-ras/rosbot",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "Not a RoboMaster robot. ROS 2 Humble RTAB-Map launch files for RGB-D or infrared stereo, with IMU filtering. Includes a long guide to running the camera on Windows through WSL 2. LiDAR and wheel odometry are still on the roadmap.",
+  "team": "UT IEEE RAS (University of Texas at Austin)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "D435IF on ROS 2 Humble and WSL 2 guide",
+    "url": "https://github.com/ut-ras/rosbot/blob/main/docs/d435if_wsl_ros2_setup.md"
+   },
+   {
+    "name": "ROS 2 packages",
+    "url": "https://github.com/ut-ras/rosbot/tree/main/src"
+   }
+  ]
+ }
+]
