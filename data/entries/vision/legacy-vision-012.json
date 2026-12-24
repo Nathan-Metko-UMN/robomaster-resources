@@ -7,14 +7,7 @@
   "kind": "code",
   "desc": "Beginner-level code that finds the rune's center R mark with an SVM, locates the target blade by geometry, then applies a ballistic offset. Only run on official sample footage, never on a robot.",
   "season": 2019,
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Baidu Pan (code)",
-    "url": "https://pan.baidu.com/s/1qHXxlgwj6spPwVMv5SmReQ",
-    "code": "373t"
-   }
-  ]
+  "lang": "zh"
  },
  {
   "title": "RM2019 Central Region final review: five ways to play defense",
@@ -25,7 +18,7 @@
    "strategy/gameplay"
   ],
   "kind": "article",
-  "desc": "Game-by-game review of the best-of-five final between Nanjing Univ. of Science and Technology and China Univ. of Mining and Technology. Shows how a weaker team won game 1 by defending while uncoordinated rune and drone pushes failed.",
+  "desc": "Game-by-game review of the final between Nanjing Univ. of Science and Technology (NJUST) and China Univ. of Mining and Technology (CUMT). In game 1, NJUST won by defending while CUMT's rune and drone attacks fell apart.",
   "season": 2019,
   "lang": "zh"
  },
@@ -54,17 +47,23 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Infantry vision code with armor number recognition. Runs several binarization thresholds and removes duplicate light bars to cope with glare. For the rune, it finds the fan blades first to narrow the search for the center.",
+  "desc": "Finds light bars at several brightness thresholds, then a CNN rejects false plates and reads the number. Runs at 120 fps to about 8 m with a 5 mm lens. Includes rune code, CNN training source and in-match camera video.",
   "team": "Jiaolong (Shanghai Jiao Tong University)",
   "season": 2019,
   "lang": "zh",
-  "license": "Custom: non-commercial, credit required",
+  "license": "MIT (repo); the post asks for non-commercial use and credit",
   "files": [
    {
     "name": "GitHub repo",
     "url": "https://github.com/xinyang-go/SJTU-RM-CV-2019"
+   },
+   {
+    "name": "In-match camera video (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1LwxEpeYYblX3cSzb59MTVg",
+    "code": "84ju"
    }
-  ]
+  ],
+  "star": true
  },
  {
   "title": "OpenCV 3 beginner study notes (PDF)",
@@ -90,11 +89,11 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "Hero auto-aim where the main controller sends gimbal encoder values with timestamps, and the vision computer does time sync, conversion to absolute coordinates and lead prediction. Moves work away from a small embedded group.",
+  "desc": "Vision PC syncs its clock with the main controller, converts to absolute angles and predicts with a Kalman filter. README covers timing and serial protocol. Author reports it worked in some matches but not others.",
   "team": "TRoMaC (Taiyuan University of Technology)",
   "season": 2019,
   "lang": "zh",
-  "license": "Custom: non-commercial, credit required",
+  "license": "GPL-3.0 (repo); the post asks for non-commercial use and credit",
   "files": [
    {
     "name": "GitHub repo",
@@ -114,8 +113,8 @@
   "desc": "ROS Melodic auto-aim on a Jetson AGX Xavier and RealSense D435. Darknet plate detection, 3D tracking with odometry, Kalman filters and ballistics. English README, wiki and setup scripts. Training data is not included.",
   "team": "ARUW (University of Washington)",
   "season": 2019,
-  "lang": "both",
-  "license": "MIT",
+  "lang": "en",
+  "license": "MIT (repo); the post limits use to RM2019 teams, non-commercial",
   "star": true,
   "files": [
    {
@@ -141,7 +140,7 @@
   "team": "Yiheng (Beijing Institute of Technology, Zhuhai)",
   "season": 2019,
   "lang": "zh",
-  "license": "Custom: RoboMaster teams only, non-commercial",
+  "license": "Post: RoboMaster teams only, non-commercial. Repo file is copied RoboRTS license text (GPL 3.0)",
   "files": [
    {
     "name": "GitHub repo",
@@ -219,23 +218,20 @@
   "desc": "Match video frames from the 2019 South, Central and North regionals and the finals. Bounding boxes cover robots, sentries, bases and every armor plate, with plate number and color labels. Includes a readme and sample images.",
   "season": 2019,
   "lang": "zh",
-  "star": true,
   "files": [
    {
     "name": "RoboMaster download page",
     "url": "https://www.robomaster.com/zh-CN/resource/download"
    }
-  ]
+  ],
+  "access": "Link opens a general file list; the dataset was not on page 1 of 13 when checked"
  },
  {
   "title": "Darknet training test on the DJI RM2019 dataset",
   "orig": "【分享帖】西南民族大学 神经网络训练大疆开源数据集效果",
   "url": "https://bbs.robomaster.com/article/6793",
   "cat": "vision/deployment",
-  "also": [
-   "vision/datasets"
-  ],
-  "kind": "video",
+  "kind": "article",
   "desc": "Short result post with a demo video on 2019 finals footage. Darknet trained on DJI's open dataset for 2,600 iterations to a loss of 1.88, using a Ryzen 3700X and RTX 2070 Super. An early test; no code or weights are shared.",
   "team": "AJI (Southwest Minzu University)",
   "season": 2019,
