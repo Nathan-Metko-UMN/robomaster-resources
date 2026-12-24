@@ -1,0 +1,149 @@
+[
+ {
+  "title": "SPR_Client_27: RoboMaster 2027 custom client for RMUC, RMUL 3v3 and 1v1",
+  "orig": "SPR_Client_27",
+  "url": "https://github.com/SPR-Algorithm/SPR_Client_27",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Qt6/QML operator client with pilot HUD and command screen. MQTT, Protobuf and HEVC over UDP. Its simulator uses the 2026 profile. Builds on Windows and Ubuntu; not yet tested on the official 2027 engine. Based on Fudan's RM26 client.",
+  "team": "SPR (China University of Petroleum, Beijing)",
+  "season": 2027,
+  "lang": "both",
+  "license": "MIT (maps and media under separate licenses)",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/SPR-Algorithm/SPR_Client_27/blob/main/README.en.md"
+   },
+   {
+    "name": "User guide (Chinese)",
+    "url": "https://github.com/SPR-Algorithm/SPR_Client_27/blob/main/docs/getting-started/user-guide.md"
+   },
+   {
+    "name": "Client configuration",
+    "url": "https://github.com/SPR-Algorithm/SPR_Client_27/blob/main/docs/getting-started/configuration.md"
+   },
+   {
+    "name": "Simulator README",
+    "url": "https://github.com/SPR-Algorithm/SPR_Client_27/blob/main/sim/README.md"
+   },
+   {
+    "name": "Upstream RM26 client (Fudan EGA)",
+    "url": "https://github.com/ClearWei/RM26_Client"
+   }
+  ]
+ },
+ {
+  "title": "Virginia Tech operator client UI code for infantry and hero (RMUL NA 2022)",
+  "orig": "Infantry_Client_UI",
+  "url": "https://github.com/RoboGrinder-at-Virginia-Tech/Infantry_Client_UI",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "FreeRTOS task for STM32F4 that draws aim lines, auto-aim status and supercap voltage on the operator screen. Reads the robot ID from the referee serial port. Fixes text and float drawing in the Shandong UT code it extends.",
+  "team": "RoboGrinder (Virginia Tech)",
+  "season": 2022,
+  "lang": "zh"
+ },
+ {
+  "title": "Tiangong University 2025 engineer robot firmware (swerve, STM32H723)",
+  "orig": "RM2025_Robot_Engineering",
+  "url": "https://github.com/TGURM304/RM2025_Robot_Engineering",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "Firmware for a swerve-drive engineer on the Damiao MC02 board. C++ app layer over a C board layer with FreeRTOS, a CubeMX file, a serial terminal for gyro calibration, LED fault codes, and board and chip manuals in PDF.",
+  "team": "RoboMaster 304 (Tiangong University)",
+  "season": 2025,
+  "lang": "zh"
+ },
+ {
+  "title": "Tiangong University 2025 infantry firmware (DJI Type C board, STM32F407)",
+  "orig": "RM2025_Robot_Infantry",
+  "url": "https://github.com/TGURM304/RM2025_Robot_Infantry",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Infantry firmware for the DJI Type C board, with separate gimbal and chassis builds, FreeRTOS, a CubeMX file and a serial terminal for gyro calibration. The readme warns that many features are untested. Repo is archived.",
+  "team": "RoboMaster 304 (Tiangong University)",
+  "season": 2025,
+  "lang": "zh"
+ },
+ {
+  "title": "ROS 2 serial link between vision computer and control board",
+  "orig": "lc_rm_serial",
+  "url": "https://github.com/Spaaaace-yyj/lc_rm_serial",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "C++ package for ROS 2 Humble on Ubuntu 22.04, made to talk to firmware based on Hunan University's basic_framework. The readme documents the frame format: 921600 baud, 0xA5 header, command ID, variable-length data and CRC16.",
+  "team": "Lichuang (Hubei University of Technology)",
+  "season": 2026,
+  "lang": "zh"
+ },
+ {
+  "title": "Preconfigured pin setup for the RoboMaster Type C board",
+  "orig": "robotConfig",
+  "url": "https://github.com/RobomasterOwltech/robotConfig",
+  "cat": "embedded/tools",
+  "kind": "code",
+  "desc": "Base code with the board pins already configured: startup, USB device, source and header folders in C. Type C is taken from the default branch name (devTypeC); the one-line readme only says RoboMaster development boards.",
+  "lang": "en"
+ },
+ {
+  "title": "Triton Robotics 2021 test code on the Taproot library",
+  "orig": "TR-mcb-SU21",
+  "url": "https://github.com/Triton-Robotics/TR-mcb-SU21",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "2021 trial of ARUW's Taproot C++ library, with a sentry code folder, the Taproot template project and VS Code build tasks. Its readme says Taproot supports only the Type A board, so check current Taproot for new work.",
+  "team": "Triton Robotics (UC San Diego)",
+  "season": 2021,
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Taproot library (ARUW)",
+    "url": "https://gitlab.com/aruw/controls/taproot"
+   },
+   {
+    "name": "Taproot code generation guide",
+    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/Code-Generation-in-User-Projects"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster question-answering chatbot with a searchable knowledge base",
+  "orig": "robomaster-chatbot",
+  "url": "https://github.com/SamharAdeljan/robomaster-chatbot",
+  "cat": "tools/other",
+  "kind": "code",
+  "desc": "Chat widget for a match livestream page. React front end, FastAPI back end, and TF-IDF search with jieba over a RoboMaster knowledge base. Docker setup included. The readme names both Claude and DeepSeek as the model.",
+  "season": 2026,
+  "lang": "zh",
+  "access": "Needs your own LLM API key to run",
+  "files": [
+   {
+    "name": "Online demo",
+    "url": "https://frontend-psi-nine-29.vercel.app"
+   }
+  ]
+ },
+ {
+  "title": "Thornbots team website source code",
+  "orig": "website",
+  "url": "https://github.com/Thornbots/website",
+  "cat": "team-admin/media",
+  "kind": "code",
+  "desc": "Source for the Rose-Hulman team's public website, built with SvelteKit, TypeScript and Tailwind CSS. Could be a starting point for another team's site. The readme is still the default Svelte text.",
+  "team": "Thornbots (Rose-Hulman Institute of Technology)",
+  "season": 2025,
+  "lang": "en",
+  "license": "MIT"
+ }
+]
