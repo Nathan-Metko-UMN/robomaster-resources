@@ -9,7 +9,7 @@
   "lang": "en"
  },
  {
-  "title": "Hero gimbal, engineer chassis and custom controller design write-up",
+  "title": "Student write-up: hero gimbal, engineer chassis and custom controller design",
   "orig": "Robomaster | 项目档案",
   "url": "https://yizhixiaocangshu.github.io/competitions/robomaster",
   "cat": "mechanical/engineer",
@@ -18,7 +18,7 @@
    "mechanical/custom-controller"
   ],
   "kind": "article",
-  "desc": "Student portfolio page with photos. Covers hero gimbal structure outside the shooter, an engineer chassis, ore pickup and exchange practice props, and a controller rework. Explains assembly order, wiring space and rebuilding lost drawings.",
+  "desc": "Student portfolio page with photos and CAD renders, no downloadable files. Covers a hero gimbal rework outside the shooter, an engineer chassis, ore exchange practice props, a revised controller and a ball-collecting cart.",
   "lang": "zh",
   "season": 2025
  },
@@ -42,21 +42,6 @@
   ]
  },
  {
-  "title": "Purdue mecanum standard robot firmware, 2022-2023",
-  "orig": "RoboMaster_Mecanum_Standard",
-  "url": "https://github.com/CuboiLeo/RoboMaster_Mecanum_Standard",
-  "cat": "embedded/robot-code",
-  "also": [
-   "mechanical/infantry"
-  ],
-  "kind": "code",
-  "desc": "STM32 HAL and CubeMX code for DJI Board A (STM32F427). Drives M3508 chassis and friction wheels, GM6020 gimbal and M2006 trigger. Includes chassis-follow and spin modes, supercapacitor and referee system links.",
-  "team": "Purdue RoboMaster (Purdue University)",
-  "lang": "en",
-  "license": "MIT",
-  "season": 2023
- },
- {
   "title": "SkyWalker diagnostic console: Qt 6 serial plotting and parameter tool",
   "orig": "SkyWalker 诊断台 · SirinLink V2",
   "url": "https://github.com/SHM-white/skywalker_diag",
@@ -65,7 +50,7 @@
    "embedded/tools"
   ],
   "kind": "tool",
-  "desc": "Qt 6/QML app for desktop and Android that plots variables, edits parameters, records and replays CSV over serial. Speaks the SirinLink V2 protocol of the SkyWalker firmware and has a simulated device.",
+  "desc": "Qt 6 app for Windows, Linux, macOS and Android. Plots variables, edits parameters, records and replays CSV, and shows 14 sentry motor states in 3D. Needs SirinLink V2 firmware, or use the demo device. Real serial tests are pending.",
   "lang": "zh"
  },
  {
@@ -74,7 +59,7 @@
   "url": "https://seredenfei.github.io/work/robomaster",
   "cat": "embedded/robot-code",
   "also": [
-   "mechanical/hero"
+   "embedded/gimbal-shooter-control"
   ],
   "kind": "article",
   "desc": "Short project page on a four-layer C++ firmware design using STM32, FreeRTOS, HAL and CMake. Covers cascaded PID, the auto-aim link, and finding motor resonance and packet loss with CAN interrupts, DMA and timeouts. No code.",
@@ -83,15 +68,12 @@
   "season": 2026
  },
  {
-  "title": "Xiamen University robot bill of materials with prices",
+  "title": "Xiamen University bill of materials with prices for seven robot types",
   "orig": "兵种BOM表 | XMU-Robot-Team",
   "url": "https://asr-crash.github.io/XMU-Robot-Team/ArmsBOM.html",
   "cat": "team-admin/finance",
-  "also": [
-   "mechanical/hero"
-  ],
   "kind": "article",
-  "desc": "Parts tables with quantity, process, supplier type, material and unit price in RMB. The hero table covers chassis, gimbal, shooter, ammo feed and magazine, including mecanum wheels, M3508, GM6020 and M2006 motors and Board A.",
+  "desc": "Parts tables with RMB prices for hero, engineer, infantry, drone, sentry, dart and radar, each with a total (hero 19,264, infantry 18,557, sentry 7,681). Lists motors, ESCs, wheels, batteries, cameras and stock. Prices are undated.",
   "team": "Xiamen University",
   "lang": "zh"
  },
@@ -109,18 +91,24 @@
   "lang": "en"
  },
  {
-  "title": "RM2021 launcher CAD and STM32F4 code from Southwest University",
+  "title": "RM2021 dart launcher CAD and STM32F427 code from Southwest University",
   "orig": "RMfashejia",
   "url": "https://gitee.com/gong-yuzhi/rmfashejia",
-  "cat": "mechanical/shooter",
+  "cat": "mechanical/dart",
   "also": [
-   "embedded/gimbal-shooter-control"
+   "embedded/dart-drone-control"
   ],
   "kind": "cad",
-  "desc": "Launcher design files in SolidWorks, STEP and DXF, with gcode for printed parts and STM32F4 control code in C. The README gives only the project name and members, so expect to work from the files.",
+  "desc": "SolidWorks assembly and parts for a dart launcher with rubber-band holders, slide rails and a linear motor, plus some STEP, DXF, STL and G-code files. Includes an STM32F427 CubeMX and Keil project. The README only lists the members.",
   "team": "GKD (Southwest University)",
   "lang": "zh",
-  "season": 2021
+  "season": 2021,
+  "files": [
+   {
+    "name": "Launcher CAD folder",
+    "url": "https://gitee.com/gong-yuzhi/rmfashejia/tree/master/%E5%8F%91%E5%B0%84%E6%9E%B64"
+   }
+  ]
  },
  {
   "title": "swDescribe: SolidWorks to MuJoCo and ROS 2 URDF exporter with closed chains",

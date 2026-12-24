@@ -1,6 +1,6 @@
 [
  {
-  "title": "HITCRT 2027 mechanical training camp video course",
+  "title": "Harbin Institute of Technology 2027 mechanical training camp (video course)",
   "orig": "【2027机械组竞培营】第一讲 机械组导论",
   "url": "https://www.bilibili.com/video/BV1zM3V6eExP",
   "cat": "learning/mechanical-courses",
@@ -35,27 +35,6 @@
   "season": 2026
  },
  {
-  "title": "Wheel-Legged-Gym: RL training environments for wheel-legged robots",
-  "url": "https://github.com/clearlab-sustech/Wheel-Legged-Gym",
-  "cat": "autonomy/learning",
-  "also": [
-   "embedded/balance-control"
-  ],
-  "kind": "code",
-  "desc": "Isaac Gym Preview 4 environments built on legged_gym and rsl_rl, with a two-wheeled legged robot model. Not a RoboMaster project itself, but Fudan's wheel-legged RL code is based on it. Last updated June 2024.",
-  "lang": "en",
-  "files": [
-   {
-    "name": "legged_gym (upstream)",
-    "url": "https://github.com/leggedrobotics/legged_gym"
-   },
-   {
-    "name": "rsl_rl (upstream)",
-    "url": "https://github.com/leggedrobotics/rsl_rl"
-   }
-  ]
- },
- {
   "title": "DynamicX trainee assignment: ros_control chassis controller template",
   "url": "https://github.com/gdut-dynamic-x/simple_chassis_controller",
   "cat": "team-admin/training",
@@ -63,46 +42,23 @@
    "embedded/chassis-control"
   ],
   "kind": "template",
-  "desc": "Starter ROS Noetic package used to assess reserve members, who write a chassis controller as a ros_control plugin. Needs the team's rm_description package. README is in English; the assignment requirements are in Chinese.",
+  "desc": "Starter ROS Noetic package for assessing reserve members. A launch file runs a hero-chassis-only simulation with the example controller. Needs the team's rm_description package. README is English; the task sheet is Chinese.",
   "team": "DynamicX (Guangdong University of Technology)",
   "lang": "both",
   "license": "BSD 3-Clause",
   "files": [
    {
-    "name": "rm_description robot models",
-    "url": "https://github.com/gdut-dynamic-x/rm_description"
+    "name": "Assignment requirements (Chinese)",
+    "url": "https://github.com/gdut-dynamic-x/simple_chassis_controller/blob/master/doc/requirement.md"
    }
   ]
  },
  {
-  "title": "RM2024 ROS 2 serial driver for CH343 USB-UART link",
-  "orig": "基于CH343芯片的UART通信上位机处理",
-  "url": "https://github.com/hkustenterprize/RM2024-SerialDriver-ROS",
-  "cat": "embedded/drivers",
-  "also": [
-   "electrical/communication"
-  ],
-  "kind": "code",
-  "desc": "PC-side C++ driver for ROS 2 Humble on Ubuntu 22.04, paired with separate STM32 code. Defines packets with header and data CRCs. README covers installing the CH343 Linux driver with gcc-12; a Chinese report (docx) is included.",
-  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
-  "lang": "zh",
-  "season": 2024,
-  "files": [
-   {
-    "name": "CH343 Linux driver",
-    "url": "https://github.com/WCHSoftGroup/ch343ser_linux"
-   }
-  ]
- },
- {
-  "title": "RoboMaster 2026 referee protocol component for TRobot",
+  "title": "RoboMaster 2026 referee system protocol code (TRobot add-on)",
   "url": "https://github.com/lym12321/tr_comp_robomaster",
   "cat": "embedded/referee-ui",
-  "also": [
-   "rules/referee-system"
-  ],
   "kind": "code",
-  "desc": "Small C++ component for referee system communication, written against the 2026 university series protocol V1.1.0 (2025-12-17). Optional add-on to the TRobot firmware framework; depends on its utils component.",
+  "desc": "C++ component for referee system communication, written against the 2026 university series protocol V1.1.0 (2025-12-17). Optional add-on for TRobot, added as a git submodule; depends on its utils component.",
   "lang": "zh",
   "season": 2026
  },
@@ -114,7 +70,7 @@
    "teams/north-america"
   ],
   "kind": "code",
-  "desc": "Rust, C++ and Python source for several robots, plus buffpy, a command-line tool that builds the code and installs it to robots over Ethernet. Runs on Ubuntu or in Docker. Marked deprecated; last push October 2023.",
+  "desc": "Rust ROS nodes, Teensy firmware (PlatformIO), and detector and tracker nodes, plus buffpy, a command-line tool that builds the code and installs it on robots over Ethernet. Ubuntu or Docker. Deprecated; last push October 2023.",
   "team": "CU Robotics (University of Colorado Boulder)",
   "lang": "en",
   "files": [
@@ -129,7 +85,7 @@
   "url": "https://github.com/aliuexa/26hero_chassis-public",
   "cat": "embedded/chassis-control",
   "also": [
-   "mechanical/hero"
+   "embedded/robot-code"
   ],
   "kind": "code",
   "desc": "C firmware for a 2026 hero chassis, reported to include power control. Has CubeMX board support files, a CMake build and the GSRL library folder. The README is only a title, so expect to read the source.",
@@ -144,9 +100,23 @@
    "tools/other"
   ],
   "kind": "tool",
-  "desc": "SolidWorks add-in that exports parts and assemblies as URDF robot descriptions with STL meshes. Includes arm and four-wheeler examples. Hubei University of Technology used it to turn 2023 field CAD into ROS packages.",
+  "desc": "SolidWorks add-in (2018 SP5 or later) that exports CAD models as URDF robot descriptions with meshes. Includes arm and four-wheeler examples. Hubei University of Technology used it to turn 2023 field CAD into ROS packages.",
   "lang": "en",
-  "license": "MIT"
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Release 1.6.1 (SolidWorks 2021)",
+    "url": "https://github.com/ros/solidworks_urdf_exporter/releases/tag/1.6.1"
+   },
+   {
+    "name": "Release 1.6.0 (SolidWorks 2020)",
+    "url": "https://github.com/ros/solidworks_urdf_exporter/releases/tag/1.6.0"
+   },
+   {
+    "name": "Usage guide (ROS wiki)",
+    "url": "http://wiki.ros.org/sw_urdf_exporter"
+   }
+  ]
  },
  {
   "title": "C/C++ and Git homework from HKUST ENTERPRIZE software training",
@@ -156,7 +126,7 @@
    "learning/embedded-courses"
   ],
   "kind": "course",
-  "desc": "Four homework folders for new software members, used in RM2023 training. Students clone the repo, push to a private remote, and use a develop branch for the last task. Exercises only; no solutions are mentioned.",
+  "desc": "Four homework folders used in RM2023 software training. Students clone the repo, push to a private remote, and use a develop branch for homework 4. Exercises only; the README mentions no solutions.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "lang": "en",
   "season": 2023

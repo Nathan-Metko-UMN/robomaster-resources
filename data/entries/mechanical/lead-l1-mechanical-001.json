@@ -8,7 +8,7 @@
    "tools/debugging"
   ],
   "kind": "code",
-  "desc": "Scripts and C++ tests for image transport delay and CPU use on ROS 2 Humble. At 1440x1080 across processes, the README reports 3.118 ms for ROS 2 and 46 us for LibXR shared memory; ROS 2 intra-process is 0.027 ms.",
+  "desc": "C++ tests and scripts for image transport delay and CPU use on ROS 2 Humble. README results at 1440x1080: across processes, 3.118 ms for ROS 2 vs 46 us for LibXR shared memory; within one process, 27 us vs 0.7 us.",
   "lang": "both",
   "files": [
    {
@@ -38,7 +38,7 @@
    "embedded/engineer-control"
   ],
   "kind": "code",
-  "desc": "Keil and CubeMX project using HAL and FreeRTOS. Drives ZDT X42 and MIT-mode motors over FDCAN, with gravity compensation, joint impedance control, forward and inverse kinematics, and 0x0302 referee-system frames.",
+  "desc": "Keil and CubeMX project using HAL and FreeRTOS. Drives ZDT X42 and MIT-mode motors over FDCAN, with kinematics, joint impedance control and 0x0302 data frames. As committed, a flag limits it to gravity compensation only.",
   "team": "printk (Guizhou University)",
   "lang": "zh",
   "season": 2026
@@ -59,21 +59,9 @@
   "url": "https://github.com/Q1anWan/WheelBotLite",
   "cat": "embedded/balance-control",
   "kind": "code",
-  "desc": "C firmware on ThreadX for a small five-bar wheel-legged robot. The README covers coordinate frames, LQR state variables based on a Harbin Engineering University design, and the idle, escape, normal, shuttle and jump modes.",
+  "desc": "C firmware on ThreadX for a small five-bar wheel-legged robot. The README covers coordinate frames, LQR state variables based on a Harbin Engineering University design, the idle, escape and normal modes, and remote control mapping.",
   "lang": "zh",
   "season": 2023
- },
- {
-  "title": "UIML: config-driven firmware middleware for STM32 and FreeRTOS",
-  "orig": "UIML",
-  "url": "https://gitee.com/tarsgo-embedded/UIML",
-  "cat": "embedded/frameworks",
-  "kind": "code",
-  "desc": "C middleware that adapts to different robots mainly by editing a configuration file. Modules load dynamically and talk over a software bus with topics, broadcasts and remote functions. Docs cover the bus and the configuration format.",
-  "team": "TARS_Go (Jilin University)",
-  "lang": "zh",
-  "license": "GPL-3.0",
-  "star": true
  },
  {
   "title": "WDR team Bilibili channel (Hefei University of Technology, Xuancheng)",
@@ -89,19 +77,6 @@
   "lang": "zh"
  },
  {
-  "title": "ITL team Bilibili channel (Civil Aviation University of China)",
-  "orig": "中国民航大学ITL战队",
-  "url": "https://space.bilibili.com/2075522539",
-  "cat": "media/channels",
-  "also": [
-   "teams/china-north"
-  ],
-  "kind": "video",
-  "desc": "Team channel with about 94 videos, including a mechanical training series and robot build videos.",
-  "team": "ITL (Civil Aviation University of China)",
-  "lang": "zh"
- },
- {
   "title": "BUPT 2025 infantry gimbal firmware",
   "orig": "BUPT 2025 步兵云台代码",
   "url": "https://github.com/cygnomatic/BubinGimbal",
@@ -112,28 +87,7 @@
   "season": 2025
  },
  {
-  "title": "PFA 2026 parallel-leg balancing infantry firmware",
-  "orig": "2026BalanceInfantry",
-  "url": "https://gitee.com/XMUT-PFA/balance_chassis",
-  "cat": "embedded/balance-control",
-  "also": [
-   "embedded/robot-code"
-  ],
-  "kind": "code",
-  "desc": "STM32F407 firmware in C built on Hunan University's basic_framework, plus a MATLAB archive and an Ozone data log. The README is the unchanged framework text, so nothing there explains the balancing controller.",
-  "team": "PFA (Xiamen University of Technology)",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2026,
-  "files": [
-   {
-    "name": "MATLAB archive",
-    "url": "https://gitee.com/XMUT-PFA/balance_chassis/blob/main/matlab.zip"
-   }
-  ]
- },
- {
-  "title": "HXC ESP32 board libraries and DJI motor driver",
+  "title": "ESP32 libraries for the HXC team's Board A, including DJI motor control",
   "orig": "重庆邮电大学HXC战队开发板A型代码仓库",
   "url": "https://github.com/CQUPTHXC/BoardA",
   "cat": "embedded/drivers",

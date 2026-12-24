@@ -56,32 +56,6 @@
   "lang": "zh"
  },
  {
-  "title": "RMAI 2020 perception code: robot detection, ID, position and heading",
-  "url": "https://github.com/DRL-CASIA/RMAI2020-Perception",
-  "cat": "autonomy/ai-challenge",
-  "also": [
-   "vision/radar",
-   "vision/datasets"
-  ],
-  "kind": "code",
-  "desc": "PyTorch demo for two fixed sentry cameras: pruned YOLOv3 detection, color and ID classification, PnP plus MLP positioning, and 8-way heading. Full run takes 0.0746 s on a GTX 1050 Ti. Weights and dataset included.",
-  "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2020,
-  "files": [
-   {
-    "name": "Dataset (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/14o_p44uMYHcNfe80j9vjxg",
-    "code": "fd4x"
-   },
-   {
-    "name": "Demo code and weights",
-    "url": "https://github.com/DRL-CASIA/RMAI2020-Perception/tree/master/demo"
-   }
-  ]
- },
- {
   "title": "RM2021 hero robot firmware with anti-spin aiming logic",
   "url": "https://github.com/JustBeNotebook/HERO",
   "cat": "embedded/robot-code",
@@ -89,7 +63,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "Keil 5 projects for the STM32F407 gimbal and chassis controllers. The README explains a low-cost way to aim at spinning robots by limiting prediction to the angle range where plates appear; it is weaker on targets that also move.",
+  "desc": "Keil 5 projects for the STM32F407 gimbal and chassis controllers. README explains a low-compute way to aim at spinning robots: limit prediction to the angle range where plates appear. Hit rate drops if the target also moves.",
   "team": "RobotPilots (Shenzhen University)",
   "lang": "zh",
   "season": 2021
@@ -103,7 +77,7 @@
    "team-admin/knowledge"
   ],
   "kind": "manual",
-  "desc": "PDF handbook written by team members to bring new embedded members up to speed, started in August 2025. The repo also holds past 2024 and 2025 code, an Ozone debugging tutorial, a code framework PDF, and C620 ESC and Board A manuals.",
+  "desc": "PDF handbook that gathers the team's embedded and algorithm material, started in August 2025. The repo also holds code from 2024 and 2025, an Ozone debugging tutorial, a code framework PDF, and C620 ESC and Board A manuals.",
   "team": "WTR (Harbin Institute of Technology, Shenzhen)",
   "lang": "zh"
  },
@@ -121,43 +95,12 @@
   "lang": "zh"
  },
  {
-  "title": "TARS Go team website",
-  "orig": "TARSGO | 吉林大学吉甲大师战队",
-  "url": "https://jijiamaster.com/",
-  "cat": "teams/china-northeast",
-  "kind": "website",
-  "desc": "Official site with robot photos, competition record, team history from 2018 to 2026 and joining information for five groups. Also has a browser 3D view of the RMUC 2027 field.",
-  "team": "TARS Go (Jilin University)",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "RMUC 2027 3D field",
-    "url": "https://jijiamaster.com/pixel-jijia/arena"
-   },
-   {
-    "name": "Robots",
-    "url": "https://jijiamaster.com/robots"
-   },
-   {
-    "name": "Team history",
-    "url": "https://jijiamaster.com/team-history"
-   },
-   {
-    "name": "Events and honors",
-    "url": "https://jijiamaster.com/events-and-honors"
-   }
-  ]
- },
- {
   "title": "Legged robot control notes",
   "orig": "足式机器人控制",
   "url": "https://my.feishu.cn/wiki/D88NwctmXieODakf3f1cPWCinfe",
   "cat": "learning/robotics-courses",
-  "also": [
-   "embedded/balance-control"
-  ],
   "kind": "article",
-  "desc": "Public Feishu notes on legged robots: actuator types, motion planning as constrained optimization, kinematics, statics and null space. General theory, not RoboMaster specific, but useful background for wheel-legged robots.",
+  "desc": "Public Feishu notes on legged robots: history, hydraulic and electric actuators, motion planning as constrained optimization, kinematics, statics and null space. General theory, not RoboMaster specific.",
   "lang": "zh",
   "files": [
    {
@@ -174,7 +117,7 @@
    "electrical/motor-drivers"
   ],
   "kind": "hardware",
-  "desc": "CoreXY SMT placement machine for in-house board assembly. KiCad boards, firmware, Python host software and CAD. The STM32G431 stepper driver runs torque, speed and angle loops over CAN with a DRV8412 and MA732 encoder.",
+  "desc": "Single-head CoreXY machine that places SMT parts. KiCad boards, firmware, Python host software and CAD. Stepper driver (STM32G431, DRV8412, MA732 encoder) runs torque, speed and angle loops and talks over CAN. Not RoboMaster specific.",
   "lang": "both",
   "license": "MIT (README badge)",
   "files": [

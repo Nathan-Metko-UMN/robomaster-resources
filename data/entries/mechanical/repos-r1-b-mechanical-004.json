@@ -9,7 +9,7 @@
    "mechanical/custom-controller"
   ],
   "kind": "website",
-  "desc": "Design notes and renders, no CAD. Covers a 38 kg six-axis engineer with swerve chassis, a vacuum pump converted to a 3508 motor, a matching arm controller, and a 42 mm side-feed hero with double-supported friction wheels.",
+  "desc": "Design notes and images; CAD is not in the repo, but the engineer's forum release is linked. Covers a 38 kg six-axis engineer with swerve chassis, 3508-driven vacuum pump and matching arm controller, plus a 42 mm side-feed hero.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "lang": "both",
   "season": 2025,
@@ -29,7 +29,7 @@
   ]
  },
  {
-  "title": "Four-servo arm firmware for the CVIR 2026 electrical recruiting test (STM32F103)",
+  "title": "Four-servo arm firmware from the CVIR 2026 control-group assessment (STM32F103)",
   "orig": "CVIR 机甲大师 2026 电控二轮考核：四自由度舵机机械臂",
   "url": "https://github.com/int1084/cvir-arm-oled",
   "cat": "embedded/tutorials",
@@ -83,12 +83,16 @@
    "mechanical/infantry"
   ],
   "kind": "website",
-  "desc": "SolidWorks screenshots, robot photos and a BOM of about 115 items (about 2,419 RMB) for a heavy chassis with four-bar independent suspension. Author reports 90% success on 200 mm steps. Also covers a center-feed infantry robot.",
+  "desc": "Excel BOM of 115 items (about 2,419 RMB), robot photos and a SolidWorks screenshot, but no CAD, for a mecanum chassis with four-bar independent suspension. Author reports 90% success on 200 mm steps. Also shows a center-feed infantry.",
   "lang": "zh",
   "files": [
    {
     "name": "Heavy chassis folder",
     "url": "https://github.com/luopan-l/luopan-portfolio/tree/HEAD/chassis-heavy"
+   },
+   {
+    "name": "Chassis BOM (Excel)",
+    "url": "https://github.com/luopan-l/luopan-portfolio/blob/HEAD/chassis-heavy/bom-chassis.xlsx"
    },
    {
     "name": "Infantry folder",
@@ -139,12 +143,20 @@
    "embedded/engineer-control"
   ],
   "kind": "code",
-  "desc": "STM32F401RET6 firmware in C++ for a low-cost controller that mirrors the arm. Reads six AS5600, AS5600L or MT6701 encoders over two I2C buses and sends angles to the referee system by RS232. FreeRTOS, OLED status, CMake build.",
+  "desc": "C++ firmware (FreeRTOS, CMake) and EasyEDA Pro board files for an STM32F401RET6 controller that mirrors the arm. Two I2C buses each read three magnetic encoders (AS5600, AS5600L, MT6701); angles go to the referee system over RS232.",
   "team": "PIONEER",
   "lang": "both",
   "license": "GPL-3.0",
   "season": 2026,
   "files": [
+   {
+    "name": "Controller board (EasyEDA Pro)",
+    "url": "https://github.com/woquchonglang/2026_custom_ctrl/blob/HEAD/hardware/ProDoc_custom_ctrl_2026-06-06.epro2"
+   },
+   {
+    "name": "RS232 board (EasyEDA Pro)",
+    "url": "https://github.com/woquchonglang/2026_custom_ctrl/blob/HEAD/hardware/ProDoc_rs232_2026-06-06.epro2"
+   },
    {
     "name": "Encoder drivers and sensor hardware",
     "url": "https://github.com/woquchonglang/Sensor"
@@ -172,7 +184,7 @@
    "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "Keil project driving five Damiao joint motors and a GM6020 swing axis over dual CAN with PVT trajectories. Includes BMI088 attitude, IST8310 and DR16 code, plus a README with pin tables, wiring notes and safety steps.",
+  "desc": "Keil project driving five Damiao joint motors and a GM6020 swing axis on CAN1 from a DR16 remote, using preset hit poses. Has BMI088 attitude code and a README with CAN IDs, pin tables, wiring notes and failsafe details.",
   "lang": "zh"
  }
 ]
