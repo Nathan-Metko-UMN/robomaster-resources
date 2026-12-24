@@ -1,0 +1,166 @@
+[
+ {
+  "title": "RM Sim 2027: multiplayer RoboMaster match simulator (MuJoCo + browser)",
+  "orig": "RM Sim 2027 · V1.3 (field_RL)",
+  "url": "https://github.com/NYUSH-Robotics-Club/field_RL",
+  "cat": "autonomy/simulation",
+  "also": [
+   "strategy/operator-training"
+  ],
+  "kind": "code",
+  "desc": "Browser simulator for RMUL and RMUC fields on a MuJoCo server, with multiplayer rooms. Covers 2027 RMUL rules, lidar navigation and armor vision. Imports annotated STEP CAD and C/C++ chassis controllers.",
+  "team": "NYUSH Robotics Club (NYU Shanghai)",
+  "lang": "zh",
+  "star": true,
+  "season": 2027,
+  "files": [
+   {
+    "name": "CAD annotation spec",
+    "url": "https://github.com/NYUSH-Robotics-Club/field_RL/blob/main/docs/cad-annotation-spec.md"
+   },
+   {
+    "name": "VS Code build and flash guide",
+    "url": "https://github.com/NYUSH-Robotics-Club/field_RL/blob/main/deploy/vscode/README.md"
+   },
+   {
+    "name": "RMUL 2027 rules as simulated",
+    "url": "https://github.com/NYUSH-Robotics-Club/field_RL/blob/main/docs/rmul-2027-rules.md"
+   },
+   {
+    "name": "Sim-to-real audit",
+    "url": "https://github.com/NYUSH-Robotics-Club/field_RL/blob/main/docs/sim2real-audit.md"
+   },
+   {
+    "name": "Desktop guide",
+    "url": "https://github.com/NYUSH-Robotics-Club/field_RL/blob/main/docs/desktop.md"
+   },
+   {
+    "name": "Multiplayer access guide",
+    "url": "https://github.com/NYUSH-Robotics-Club/field_RL/blob/main/docs/multiplayer-access.md"
+   }
+  ]
+ },
+ {
+  "title": "PIP custom operator client for the 2027 season (Qt 6)",
+  "orig": "pip2027赛季自定义客户端",
+  "url": "https://github.com/PIP-AlgorithmGroup/PIP-Client-2027",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "Qt 6.12 / C++20 operator client for Windows and Ubuntu. Has the MQTT/Protobuf link, UDP HEVC video and custom-controller forwarding. RMUL HUD exists but match telemetry is not connected yet; RMUC is a placeholder.",
+  "team": "PIP",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2027,
+  "files": [
+   {
+    "name": "v0.4.0-rc.1 installers (Windows, Ubuntu)",
+    "url": "https://github.com/PIP-AlgorithmGroup/PIP-Client-2027/releases/tag/v0.4.0-rc.1"
+   },
+   {
+    "name": "2027 custom client protocol notes",
+    "url": "https://github.com/PIP-AlgorithmGroup/PIP-Client-2027/blob/main/docs/protocol/protocol_2027.md"
+   },
+   {
+    "name": "Video receiver notes",
+    "url": "https://github.com/PIP-AlgorithmGroup/PIP-Client-2027/blob/main/docs/modules/video_receiver.md"
+   },
+   {
+    "name": "Controller serial port notes",
+    "url": "https://github.com/PIP-AlgorithmGroup/PIP-Client-2027/blob/main/docs/modules/serial_controller.md"
+   }
+  ]
+ },
+ {
+  "title": "RM2027 sentry decision module with behavior trees (ROS 2 Jazzy)",
+  "orig": "RM27赛季的哨兵决策仓库",
+  "url": "https://github.com/PnX-HKUSTGZ/sentry_decision_RM27",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "C++ module on ROS 2 Jazzy and BehaviorTree.CPP v4 that outputs navigation goals, task state and resource exchanges. Includes Docker setup, a local referee simulation with scenario scripts, and a web panel.",
+  "team": "PnX (HKUST Guangzhou)",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Architecture",
+    "url": "https://github.com/PnX-HKUSTGZ/sentry_decision_RM27/blob/main/docs/ARCHITECTURE.md"
+   },
+   {
+    "name": "Usage and commands",
+    "url": "https://github.com/PnX-HKUSTGZ/sentry_decision_RM27/blob/main/docs/USAGE.md"
+   },
+   {
+    "name": "Simulation guide",
+    "url": "https://github.com/PnX-HKUSTGZ/sentry_decision_RM27/blob/main/docs/SIMULATION.md"
+   },
+   {
+    "name": "Older version (no documentation)",
+    "url": "https://github.com/PnX-HKUSTGZ/sentry_DecisionMaking"
+   }
+  ]
+ },
+ {
+  "title": "Sentry navigation in Gazebo and on real robots (PnX fork of PB_RMSimulation)",
+  "orig": "PB_RM_Simulation 哨兵导航仿真/实车包",
+  "url": "https://github.com/PnX-HKUSTGZ/sentry-navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Fork of the Shenzhen MSU-BIT Polar Bear team's ROS 2 Humble package. Simulates a Livox Mid360 and IMU on 2024 RMUL and RMUC fields in Gazebo Classic, with FAST-LIO or Point-LIO plus Nav2 for mapping and navigation.",
+  "team": "PnX (HKUST Guangzhou)",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Original PB_RMSimulation repo",
+    "url": "https://github.com/LihanChen2004/PB_RMSimulation"
+   }
+  ]
+ },
+ {
+  "title": "NUS sentry armor plate tracking with YOLOv8n and RealSense",
+  "orig": "ultralytics_prediction",
+  "url": "https://github.com/nusrobomaster/ultralytics_prediction",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "Python ROS 2 node that detects targets with YOLOv8n, tracks them with the Supervision library, picks the closest one using RealSense depth, and publishes pitch and yaw to the gimbal. Also runs without ROS 2 for testing.",
+  "team": "Calibur Robotics (National University of Singapore)",
+  "lang": "en",
+  "season": 2024
+ },
+ {
+  "title": "PolySTAR introductory ROS training (slides and example workspace)",
+  "orig": "PolySTAR CV - Formation ROS",
+  "url": "https://github.com/PolySTAR-mtl/formation-ros",
+  "cat": "learning/robotics-courses",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "French-language ROS 1 starter material: slides on ROS, client libraries and command-line tools, a sample workspace with Python and C++ packages and custom messages, and a ROS Noetic install guide for Ubuntu 20.04.",
+  "team": "PolySTAR (Polytechnique Montreal)",
+  "lang": "other",
+  "files": [
+   {
+    "name": "Quickstart",
+    "url": "https://github.com/PolySTAR-mtl/formation-ros/blob/main/quickstart.md"
+   }
+  ]
+ },
+ {
+  "title": "NYU Ultraviolet 2021 standard and sentry firmware (Type C board)",
+  "orig": "ultravilot_CS",
+  "url": "https://github.com/NYU-Robomaster-Ultraviolet/ultravilot_CS",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Early C firmware. The standard robot uses DJI's official code with minor changes, also used for the hero. The sentry code only does random movement with left and right distance sensors, written before the robot was finished.",
+  "team": "Ultraviolet (New York University)",
+  "lang": "en",
+  "season": 2021
+ }
+]
