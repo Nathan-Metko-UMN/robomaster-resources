@@ -42,7 +42,7 @@ Combine LiDAR, IMU and wheel odometry. Take heading from a gyro, not UWB: in 201
 ## Starter code
 
 **How do we learn and test sentry navigation without a finished robot?**  
-Start with the Sim2Real project from the Polar Bear team of Shenzhen MSU-BIT University (bbs.robomaster.com/article/714072). It uses ROS 2 Humble, has a Docker setup and runs on a gaming laptop. You can try common localization and planning methods for RMUL and RMUC. Its transform tree also supports vision and large/small yaw gimbals. <sub>staff; 2025 · thread [1](https://bbs.robomaster.com/article/767577)</sub>
+Start with the Sim2Real project from the Polar Bear team of Shenzhen MSU-BIT University (bbs.robomaster.com/wiki/4577/714072). It uses ROS 2 Humble, has a Docker setup and runs on a gaming laptop. You can try common localization and planning methods for RMUL and RMUC. Its transform tree also supports vision and large/small yaw gimbals. <sub>staff; 2025 · thread [1](https://bbs.robomaster.com/article/767577)</sub>
 
 **Which older sentry navigation code is still useful to read?**  
 Three 2023 sources: the official Livox package (Lio-Livox, FAST-LIO, simulator); github.com/Wangben1019/KDRobot_RM2023Sentry_Navigation, aimed at beginners, ROS Noetic; and github.com/HUSTLYRM/Hust_Sentry_SLAM. If the official simulator fails to compile on a missing ignition/math header, run: sudo apt-get install libignition-math4-dev <sub>staff; 2023; older gear · threads [1](https://bbs.robomaster.com/article/9269), [2](https://bbs.robomaster.com/article/9479), [3](https://bbs.robomaster.com/article/9389)</sub>
@@ -64,4 +64,4 @@ Yes. On July 18, 2026 RoboMaster released referee system logs of 613 RMUC 2026 r
 ## Operator training
 
 **Is there a match simulator for operators, and what if clients cannot connect?**  
-SimulatorX from South China University of Technology (github.com/scutrobotlab/SimulatorX) covers driving, team battles and tactics. It follows 2022 and 2023 rules, so check what has changed. If clients cannot connect (advice for the university's 2021 simulator), allow both private and public networks in Windows and open inbound port 7777, UDP and TCP, on the host PC or cloud server. <sub>2021 to 2023; older gear · threads [1](https://bbs.robomaster.com/article/9463), [2](https://bbs.robomaster.com/article/9145), [3](https://bbs.robomaster.com/article/8436)</sub>
+SimulatorX from South China University of Technology (github.com/scutrobotlab/SimulatorX) covers driving, team battles and tactics. It follows 2022 and 2023 rules, so check what has changed. If clients cannot connect (advice for the university's 2021 simulator), allow both private and public networks in Windows and open inbound port 7777, UDP and TCP, on the host PC or cloud server. <sub>2021 to 2023; older gear · threads [1](https://bbs.robomaster.com/article/9463), [2](https://bbs.robomaster.com/wiki/4571/9145), [3](https://bbs.robomaster.com/article/8436)</sub>

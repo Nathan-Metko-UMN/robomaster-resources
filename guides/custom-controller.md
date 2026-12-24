@@ -16,7 +16,7 @@ Times are for one ore exchange (placing ore in the scoring station). They come f
 | Motion sensors worn on the arm | Few vision members<sup>[10](https://bbs.robomaster.com/wiki/460455/43552)</sup> | 30 to 40 s, level 5, RPS, 2024<sup>[11](https://bbs.robomaster.com/wiki/460455/43560)</sup> | Hard to change one angle alone<sup>[10](https://bbs.robomaster.com/wiki/460455/43552)</sup> |
 | Tracking camera in a handle | Strong vision members<sup>[12](https://bbs.robomaster.com/wiki/5660226/378371)</sup> | About 3,000 yuan with a T265 camera, BJUT estimate<sup>[13](https://bbs.robomaster.com/article/9556)</sup> | Drift when facing blank walls<sup>[14](https://bbs.robomaster.com/article/9572)</sup> |
 
-- **Worn sensors or leader arm:** RPS (China University of Petroleum, East China) switched to a small twin arm. Level-5 exchange fell to 10 to 15 s, then 6 to 8 s with practice<sup>[11](https://bbs.robomaster.com/wiki/460455/43560)</sup>.
+- **Worn sensors or leader arm:** RoboPioneers (China University of Petroleum, East China) switched to a small twin arm. Level-5 exchange fell to 10 to 15 s, then 6 to 8 s with practice<sup>[11](https://bbs.robomaster.com/wiki/460455/43560)</sup>.
 - **Delta or leader arm:** HKUST tried a delta and found no advantage<sup>[15](https://bbs.robomaster.com/article/803685)</sup>. HIT Shenzhen chose one for the 2026 task<sup>[7](https://bbs.robomaster.com/wiki/36756457/1645628)</sup>.
 
 ## Build the leader arm in six steps
@@ -41,7 +41,7 @@ Times are for one ore exchange (placing ore in the scoring station). They come f
 - **Analog sensor noise:** CUBOT (China University of Mining and Technology) cut it from 8.5° to 0.78° with oversampling and a slower converter clock<sup>[21](https://bbs.robomaster.com/wiki/40640484/1691929)</sup>.
 - **Filter delay:** CUBOT measured 24 ms for low-pass and 12 ms for a Kalman filter, which left slightly more noise<sup>[21](https://bbs.robomaster.com/wiki/40640484/1691929)</sup>.
 - **2026 video link:** 30 bytes to the robot at up to 30 Hz, and 30 bytes back at up to 10 Hz<sup>[22](https://github.com/Zsdhak1/robomaster-custom-client)</sup>. OmniX fits seven joint targets in one packet<sup>[23](https://github.com/Chenxi-Li24/OmniX_Engineer)</sup>.
-- **2027 limits:** 30 V, 600 x 600 x 600 mm stowed, no wireless, no exposed live wires<sup>[24](https://bbs.robomaster.com/article/1969149)</sup>. Check the current manual before you design.
+- **2027 limits:** 30 V, 600 x 600 x 600 mm stowed, no wireless, no exposed live wires<sup>[24](https://bbs.robomaster.com/wiki/20204847/1969149)</sup>. Check the current manual before you design.
 
 ## Fix these faults before a match
 
@@ -67,16 +67,16 @@ Times are for one ore exchange (placing ore in the scoring station). They come f
 
 1. [Nanjing Univ. of Sci. and Tech. Alliance: Engineer Technical Report (RM2024, 52 pages)](https://bbs.robomaster.com/article/43607), 2024
 2. [Scaled-down master arm custom controller for the engineer](https://bbs.robomaster.com/wiki/8628672/573084), I Hiter (Harbin Institute of Technology), 2025
-3. [RM2025 engineer mechanical design: six-axis arm and mecanum chassis](https://bbs.robomaster.com/wiki/13136008/637005), South China Tiger (South China University of Technology), 2025
+3. [RM2025 engineer mechanical design: six-axis arm and mecanum chassis](https://bbs.robomaster.com/wiki/13136008/637005), SouthChinaTiger (South China University of Technology), 2025
 4. [2027 heavy robot (merged hero and engineer) design comparison](https://bbs.robomaster.com/wiki/78890980/2226804), Jingang (Hebei Normal University), 2027
 5. [Engineer robot test log and problem-fix record](https://bbs.robomaster.com/wiki/20260548/809856), ARTINX (Southern University of Science and Technology), 2025
 6. [CUBOT engineer arm and wheel-legged jump control report](https://bbs.robomaster.com/wiki/91166/814277), CUBOT (China University of Mining and Technology), 2025
-7. [Delta-arm custom controller design for an engineer robot](https://bbs.robomaster.com/wiki/36756457/1645628), Nangong Xiaoying (Harbin Institute of Technology, Shenzhen), 2026
+7. [Delta-arm custom controller design for an engineer robot](https://bbs.robomaster.com/wiki/36756457/1645628), Critical HIT (Harbin Institute of Technology, Shenzhen), 2026
 8. [Engineer robot design choices for 2026 energy units (Triple i)](https://bbs.robomaster.com/wiki/24969388/874074), Triple i (Civil Aviation University of China and Tiangong University), 2026
 9. [Engineer Robot Technical Document, USTC RoboWalker (2024)](../translations/mechanical/engineer/ustc-robowalker-engineer-report-2024/ustc-robowalker-engineer-report-2024.pdf), 2024
-10. [RPS 2024 engineer: software design for chassis, arm and controller](https://bbs.robomaster.com/wiki/460455/43552), RPS (China University of Petroleum, East China), 2024
-11. [RPS 2024 engineer: match performance review](https://bbs.robomaster.com/wiki/460455/43560), RPS (China University of Petroleum, East China), 2024
-12. [RPS comparison of motion-sensing custom controller designs](https://bbs.robomaster.com/wiki/5660226/378371), RPS / RoboPioneers (China University of Petroleum, East China), 2025
+10. [RPS 2024 engineer: software design for chassis, arm and controller](https://bbs.robomaster.com/wiki/460455/43552), RoboPioneers (China University of Petroleum, East China), 2024
+11. [RPS 2024 engineer: match performance review](https://bbs.robomaster.com/wiki/460455/43560), RoboPioneers (China University of Petroleum, East China), 2024
+12. [RPS comparison of motion-sensing custom controller designs](https://bbs.robomaster.com/wiki/5660226/378371), RoboPioneers (China University of Petroleum, East China), 2025
 13. [Beijing University of Technology PIP RMUC 2024 Season Plan](https://bbs.robomaster.com/article/9556), 2023
 14. [Northwestern Polytechnical University WMJ RMUC 2024 Season Plan](https://bbs.robomaster.com/article/9572), 2023
 15. [HKUST ENTERPRIZE Wheeled Six-Axis Arm Engineer Mechanical Design (RM2025)](https://bbs.robomaster.com/article/803685), 2025
@@ -86,9 +86,9 @@ Times are for one ore exchange (placing ore in the scoring station). They come f
 19. [Foshan University Xingshi (Lion Dance) Team Season Summary (2024)](https://bbs.robomaster.com/article/9675), 2024
 20. [RM2026 "Pacific Rim" custom controller built from spare motors](https://bbs.robomaster.com/article/1970331), Ambition (Shenyang Ligong University), 2026
 21. [Filtering ADC noise from analog joint angle encoders on STM32H750](https://bbs.robomaster.com/wiki/40640484/1691929), CUBOT (China University of Mining and Technology), 2026
-22. [RoboMaster 2026 University Series Communication Protocol V1.3.1 (May 19, 2026)](https://github.com/Zsdhak1/robomaster-custom-client), 2026
+22. [WOD Client repository, which holds the official 2026 protocol V1.3.1 as a Chinese PDF](https://github.com/Zsdhak1/robomaster-custom-client), 2026
 23. [OmniX 2026 engineer robot and custom controller firmware (STM32H723)](https://github.com/Chenxi-Li24/OmniX_Engineer), OmniX, 2026
-24. [RoboMaster 2027 University Series Robot Building Specifications V1.0.0 (October 2026)](https://bbs.robomaster.com/article/1969149), 2026
+24. [RoboMaster 2027 University Series Robot Building Specifications V1.0.0 (October 2026)](https://bbs.robomaster.com/wiki/20204847/1969149), 2026
 25. [Engineer arm firmware and bug notes from the 2026 Engineer Challenge](https://bbs.robomaster.com/article/1882732), NOTOS (Nanfang College Guangzhou), 2026
 26. [RCS 2027 custom terminal design: Qt6 operator client and arm controller](https://bbs.robomaster.com/wiki/79252748/2062079), RCS (Xiamen University), 2027
 27. [(注意)请在文末设置参考文献](https://bbs.robomaster.com/article/636995), SouthChinaTiger, 2025

@@ -9,10 +9,10 @@ Jump to: [Yaw drift and heating](#yaw-drift-and-heating) · [Calibration](#calib
 ## Yaw drift and heating
 
 **Yaw drifts or the robot slowly spins at rest, and a real 90 degree turn does not read 90 degrees.**  
-Keep the board level and still at power-on, average the gyro output and subtract it as the zero offset. Repeat whenever the robot is stationary. Then hold the IMU at a constant temperature. Some drift always remains, because the accelerometer corrects roll and pitch but not yaw. The official type A board example drifts like this on good boards too. <sub>tested, staff; 2018 to 2022 · threads [1](https://bbs.robomaster.com/article/9148), [2](https://bbs.robomaster.com/article/8985), [3](https://bbs.robomaster.com/article/6139), [4](https://bbs.robomaster.com/article/5767)</sub>
+Keep the board level and still at power-on, average the gyro output and subtract it as the zero offset. Repeat whenever the robot is stationary. Then hold the IMU at a constant temperature. Some drift always remains, because the accelerometer corrects roll and pitch but not yaw. The official type A board example drifts like this on good boards too. <sub>tested, staff; 2018 to 2022 · threads [1](https://bbs.robomaster.com/article/9148), [2](https://bbs.robomaster.com/article/8985), [3](https://bbs.robomaster.com/wiki/697214/6139), [4](https://bbs.robomaster.com/article/5767)</sub>
 
 **Does the IMU need heating, and how do I control it?**  
-Yes. A DJI engineer said closed-loop temperature control is necessary. Drive the heating resistor next to the IMU with PWM (duty cycle sets the heat) and run a PID loop that holds a constant temperature above ambient. This reduces temperature drift but does not remove it. One user of a 2015 MPU6050 gimbal board reported little effect there. <sub>staff; 2015 to 2020 · threads [1](https://bbs.robomaster.com/article/6909), [2](https://bbs.robomaster.com/article/4773), [3](https://bbs.robomaster.com/article/380)</sub>
+Yes. A DJI engineer said closed-loop temperature control is necessary. Drive the heating resistor next to the IMU with PWM (duty cycle sets the heat) and run a PID loop that holds a constant temperature above ambient. This reduces temperature drift but does not remove it. One user of a 2015 MPU6050 gimbal board reported little effect there. <sub>staff; 2015 to 2020 · threads [1](https://bbs.robomaster.com/wiki/697214/6909), [2](https://bbs.robomaster.com/article/4773), [3](https://bbs.robomaster.com/article/380)</sub>
 
 **The gimbal still creeps to one side after offset removal and heating. What next?**  
 Log motor commands, motor feedback and gyro values to see which one moves. Change the control loop so that drift cannot move the gimbal without a command, for example stop following the gyro after a period with no remote input. Tuning kp and ki of the AHRS filter may also help. Last option: a separate lower-drift gyro. Allow time for bring-up; one team ran out. <sub>staff; 2018 to 2019 · threads [1](https://bbs.robomaster.com/article/5767), [2](https://bbs.robomaster.com/article/4773)</sub>
@@ -20,7 +20,7 @@ Log motor commands, motor feedback and gyro values to see which one moves. Chang
 ## Calibration
 
 **Must the gyro be calibrated at every power-up, or can a stored offset be reused?**  
-You can reuse a stored offset. The official code saves the zero offset to flash, and you can rely on that value and skip calibration at startup. Calibrating at each start gives better stability after power-up, so do it when the robot can sit still. <sub>staff; 2018 to 2020 · threads [1](https://bbs.robomaster.com/article/6909), [2](https://bbs.robomaster.com/article/4773)</sub>
+You can reuse a stored offset. The official code saves the zero offset to flash, and you can rely on that value and skip calibration at startup. Calibrating at each start gives better stability after power-up, so do it when the robot can sit still. <sub>staff; 2018 to 2020 · threads [1](https://bbs.robomaster.com/wiki/697214/6909), [2](https://bbs.robomaster.com/article/4773)</sub>
 
 **Pitch fluctuates when the robot spins flat about its Z axis, and more at higher speed.**  
 Suspect poor calibration. Run the board's calibration mode, which calibrates the whole gyro and not only the pitch axis. After power-on, wait a while before you move the gimbal. <sub>2019 · thread [1](https://bbs.robomaster.com/article/6090)</sub>
@@ -34,7 +34,7 @@ Keep hands clear on first power-up: one team started with the control board loos
 Bolt it rigidly to the gimbal, always in the same place. A loose board gives wrong readings and an unstable gimbal. Encoders only give the angle relative to the chassis; the gyro lets you hold aim relative to the ground while the chassis turns. If you use the raw gyro reading as yaw rate, correct it with the pitch angle. <sub>2017 to 2018 · threads [1](https://bbs.robomaster.com/article/4244), [2](https://bbs.robomaster.com/article/3309)</sub>
 
 **What are the linearity value and the matrix in the official gyro example, and how do I check axis signs?**  
-The linearity value is the scale factor between measured and true values. The matrix corrects for board mounting; there are 24 possible orientations, each with its own matrix. To check axes, use the accelerometer frame from the datasheet as reference, rotate the board about one axis at constant speed, see which gyro channel changes, and invert its sign if needed. <sub>2015 to 2021 · threads [1](https://bbs.robomaster.com/article/8594), [2](https://bbs.robomaster.com/article/133)</sub>
+The linearity value is the scale factor between measured and true values. The matrix corrects for board mounting; there are 24 possible orientations, each with its own matrix. To check axes, use the accelerometer frame from the datasheet as reference, rotate the board about one axis at constant speed, see which gyro channel changes, and invert its sign if needed. <sub>2015 to 2021 · threads [1](https://bbs.robomaster.com/article/8594), [2](https://bbs.robomaster.com/wiki/4574/133)</sub>
 
 ## Sensor fusion
 
@@ -45,7 +45,7 @@ Make the real update rate equal sampleFreq (1000.0f). Do not run the filter in a
 Most balancing infantry teams that answered use the BMI088, usually the one on the type C board. A complementary filter on gyro and accelerometer is enough for one team; a Kalman filter also works. The official MPU6500 code reads at 1 kHz. MPU6050/MPU9250 DMP output stops at 200 Hz: one reply called that enough, but another team suspected wrong DMP yaw at high angular rate. <sub>tested; 2018 to 2023 · threads [1](https://bbs.robomaster.com/article/9299), [2](https://bbs.robomaster.com/article/5287), [3](https://bbs.robomaster.com/article/4802), [4](https://bbs.robomaster.com/article/4301)</sub>
 
 **How do I design a low-pass filter for noisy gyro data and run it on an STM32?**  
-Run fdatool in MATLAB. Example: Chebyshev Type II low-pass, minimum order, Fs 1000 Hz, Fpass 50 Hz, Fstop 60 Hz, which gives order 17. Choose Edit > Convert to Single Section, then Targets > Generate C Header. Run the filter at a fixed rate equal to Fs, in a timer interrupt, the data-receive interrupt or an RTOS task with a stable period. <sub>2019 · thread [1](https://bbs.robomaster.com/article/4064)</sub>
+Run fdatool in MATLAB. Example: Chebyshev Type II low-pass, minimum order, Fs 1000 Hz, Fpass 50 Hz, Fstop 60 Hz, which gives order 17. Choose Edit > Convert to Single Section, then Targets > Generate C Header. Run the filter at a fixed rate equal to Fs, in a timer interrupt, the data-receive interrupt or an RTOS task with a stable period. <sub>2019 · thread [1](https://bbs.robomaster.com/wiki/4574/4064)</sub>
 
 ## Magnetometer
 

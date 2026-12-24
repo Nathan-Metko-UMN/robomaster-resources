@@ -22,7 +22,7 @@
 | 10-state LQR | Self-righting, one-leg step climbing<sup>[5](https://github.com/jeffrey070318/infantry_balance_test)</sup> | 40 gains<sup>[5](https://github.com/jeffrey070318/infantry_balance_test)</sup> | COD (USTL) saw divergence at high speed<sup>[12](https://bbs.robomaster.com/wiki/87269098/1999512)</sup> |
 | LQR plus incremental MPC (predictive control) | Wheel motors cannot reach the requested torque<sup>[10](https://bbs.robomaster.com/wiki/79756928/2000169)</sup> | 6 states, horizon 5<sup>[10](https://bbs.robomaster.com/wiki/79756928/2000169)</sup> | RoboBraver (UESTC Zhongshan) lost some acceleration<sup>[13](https://bbs.robomaster.com/wiki/91166/22843)</sup> |
 
-Skip MPC with hard limits for now: Shanhai Jijia (HEBUT) found it too complex to deploy<sup>[10](https://bbs.robomaster.com/wiki/79756928/2000169)</sup>.
+Skip MPC with hard limits for now: Mas robot (HEBUT) found it too complex to deploy<sup>[10](https://bbs.robomaster.com/wiki/79756928/2000169)</sup>.
 
 ## Numbers to start from
 
@@ -73,7 +73,7 @@ Check the current manual for step heights and power limits.
 
 <details><summary>Sources (25)</summary>
 
-1. [RM2026 hero firmware design on STM32F4 and FreeRTOS](https://bbs.robomaster.com/wiki/49406239/1942862), RPS (China University of Petroleum, East China), 2026
+1. [RM2026 hero firmware design on STM32F4 and FreeRTOS](https://bbs.robomaster.com/wiki/49406239/1942862), RoboPioneers (China University of Petroleum, East China), 2026
 2. [RM2024 wheel-legged infantry: LQR and VMC control design](https://bbs.robomaster.com/wiki/431158/43227), FYT (Central South University), 2024
 3. [Serial-Leg Infantry Chassis Control Design, Tongji University SuperPower (RM2026)](../translations/embedded/balance-control/tongji-superpower-serial-leg-control-2026/tongji-superpower-serial-leg-control-2026.pdf), SuperPower, 2026
 4. [Infantry design options: serial-leg vs parallel-leg wheel-legged chassis](https://bbs.robomaster.com/wiki/21898602/837437), Born of Fire (Nanjing University of Aeronautics and Astronautics Jincheng College), 2026
@@ -82,18 +82,18 @@ Check the current manual for step heights and power limits.
 7. [Wheel-legged balancing robot firmware with LQR and leg-length PID](https://github.com/Luo25177/wheel-legged), 2025
 8. [Central South University FYT Infantry Technical Report (RM2024)](https://bbs.robomaster.com/article/43412), 2024
 9. [Southwest Jiaotong University Helios RMUC 2024 Season Plan](https://bbs.robomaster.com/article/9565), 2023
-10. [Wheel-legged tunnel infantry: control design with LQR and incremental MPC](https://bbs.robomaster.com/wiki/79756928/2000169), Shanhai Jijia (Hebei University of Technology), 2027
+10. [Wheel-legged tunnel infantry: control design with LQR and incremental MPC](https://bbs.robomaster.com/wiki/79756928/2000169), Mas robot (Hebei University of Technology), 2027
 11. [SUSTech ARTINX Technical Report (RM2024)](https://bbs.robomaster.com/article/55220), 2024
 12. [Wheel-legged infantry design options for 2027](https://bbs.robomaster.com/wiki/87269098/1999512), COD (University of Science and Technology Liaoning), 2027
 13. [RoboBraver control notes: wheel-legged balancing infantry and drone endurance](https://bbs.robomaster.com/wiki/91166/22843), RoboBraver (University of Electronic Science and Technology of China, Zhongshan Institute), 2024
-14. [Wheelleg: LibXR wheel-legged chassis control module](https://github.com/QDU-Robomaster/Wheelleg), QDU-Robomaster (Qingdao University), 2026
+14. [Wheelleg: LibXR wheel-legged chassis control module](https://github.com/QDU-Robomaster/Wheelleg), WEILAI (Qingdao University), 2026
 15. [Wheel-legged balancing infantry firmware with LQR and VMC on STM32H723](https://github.com/Tensor-0/rm-biased-parallel-controller), 2026
 16. [HKU Astar 2026 wheel-legged robot dynamics model and LQR design (MATLAB)](https://github.com/HKUAstar/Balance-Model-2026), HKU Astar (University of Hong Kong), 2026
 17. [Offset Parallel Wheel-Legged Balancing Inspection Robot, Hebei Univ. of Tech. Thesis (2026)](../translations/mechanical/balance-infantry/hebut-wheel-legged-balance-thesis-2026/hebut-wheel-legged-balance-thesis-2026.pdf), 2026
 18. [Infantry build review: legged robot and tunnel-passing robot](https://bbs.robomaster.com/wiki/31962716/1514585), Nautilus (Wuhan Institute of Technology), 2026
 19. [HKU Wheel-Legged Balance Infantry: Mechanical and Control Summary, 2024 Season](https://github.com/jeffrey070318/infantry_balance_test), 2026
-20. [Wheel-legged hero problems and fixes: yaw response, gas springs, liftoff](https://bbs.robomaster.com/wiki/49406239/1942856), RPS (China University of Petroleum, East China), 2026
-21. [Chassis Power Control Algorithm for All Configurations, Shanhai Jijia (2026 pre-release)](../translations/embedded/chassis-control/shanhai-jijia-chassis-power-control-2026/shanhai-jijia-chassis-power-control-2026.pdf), 2026
+20. [Wheel-legged hero problems and fixes: yaw response, gas springs, liftoff](https://bbs.robomaster.com/wiki/49406239/1942856), RoboPioneers (China University of Petroleum, East China), 2026
+21. [Chassis Power Control Algorithm for All Configurations, Mas robot (2026 pre-release)](../translations/embedded/chassis-control/shanhai-jijia-chassis-power-control-2026/shanhai-jijia-chassis-power-control-2026.pdf), 2026
 22. [RM2024 compact wheel-legged infantry CAD from Wuhan Institute of Technology](https://bbs.robomaster.com/article/9657), Wuhan Institute of Technology, 2024
 23. [Serial-leg balancing infantry control and chassis power limiting (early release)](https://bbs.robomaster.com/article/1969319), 2026
 24. [CUBOT engineer arm and wheel-legged jump control report](https://bbs.robomaster.com/wiki/91166/814277), CUBOT (China University of Mining and Technology), 2025

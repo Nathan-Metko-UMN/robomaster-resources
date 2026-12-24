@@ -81,7 +81,7 @@ PX4 is open-source flight controller software. EKF2 is the part that estimates p
 10. [RMUC 2027 four-drone system with battery-swap station](https://bbs.robomaster.com/wiki/103325896/2017390), Combat (Nanjing University of Science and Technology, Jiangyin Campus), 2027
 11. [Aerial Robot Technical Document, Shenzhen University RobotPilots, RM2024](https://bbs.robomaster.com/article/54104), 2024
 12. [Drone that finds a green guide light and rams an armor plate (PX4, LicheeRV Nano)](https://github.com/HDU-PHOENIX/Quadrotor_aim), PHOENIX (Hangzhou Dianzi University), 2026
-13. [Autonomous drone and hangar design for RMUC 2027](https://bbs.robomaster.com/wiki/104157318/2166004), Chengfeng (Jiangxi University of Science and Technology), 2027
+13. [Autonomous drone and hangar design for RMUC 2027](https://bbs.robomaster.com/wiki/104157318/2166004), ride the wind (Jiangxi University of Science and Technology), 2027
 14. [TUP Flight Controller Tuning Notes, Shenyang Aerospace University](../translations/embedded/dart-drone-control/tup-flight-controller-tuning/tup-flight-controller-tuning.pdf), TUP, 2025
 15. [RM2020 roundtable: indoor visual positioning for drones](https://bbs.robomaster.com/wiki/697214/6870), 2020
 16. [RM2027 aerial system design: small autonomous drones and hangar](https://bbs.robomaster.com/wiki/79476243/2198823), SuperPower (Tongji University), 2027
@@ -92,7 +92,7 @@ PX4 is open-source flight controller software. EKF2 is the part that estimates p
 21. [RM2024 guided dart with ducted fan, onboard vision and launcher aiming](https://bbs.robomaster.com/article/54237), Ling BUG (Dalian University of Technology), 2024
 22. [HIT Weihai onboard dart vision for LicheeRV Nano: code and demo](https://github.com/Ruakker/dart_vision_26), HERO (Harbin Institute of Technology, Weihai), 2026
 23. [Vision-guided dart flight controller (STM32F103 + OpenMV)](https://github.com/Panorama-me/rm-dart-flight-control), 2026
-24. [WDR reading of the RMUC 2026 rule changes](https://bbs.robomaster.com/wiki/22675807/972654), WDR (Hefei University of Technology, Xuancheng), 2026
+24. [WDR reading of the RMUC 2026 rule changes](https://bbs.robomaster.com/wiki/22675807/972654), Wandering (Hefei University of Technology, Xuancheng), 2026
 25. [RM2027 drone autonomy and four-drone swarm workspace (PX4, ROS 2)](https://github.com/PingTIKES/origin_drone_27), 2027
 26. [RM2026 drone SLAM and PX4 deployment stack](https://github.com/Fudan-RobotEGA/RM2026_UAV_AIDFLY_UC), RobotEGA (Fudan University), 2026
 27. [Four-drone swarm simulation for RMUC 2027 on PX4 and Gazebo](https://github.com/PingTIKES/rm27-uav-swarm), 2027

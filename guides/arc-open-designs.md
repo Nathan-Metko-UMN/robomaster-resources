@@ -7,7 +7,7 @@
 ## The open-source rule
 
 - **Banned:** verbatim (copied) use of an open robot design, subassembly or code. Confirmed cases are subject to disqualification<sup>[R16]</sup>.
-- **Allowed:** concepts, architectures, algorithms, and key dimensions or subcomponents<sup>[R16]</sup>.
+- **Allowed:** concepts, architectures, algorithms, and key dimensions or subcomponents<sup>[R16]</sup>. Our reading: a gear or a bracket is a subcomponent, a complete gimbal is a subassembly.
 - **Disclose:** any use of an open design, during inspection<sup>[R16]</sup>. The manual gives no form for this. A team asked how to do it and got no method<sup>[Q4]</sup>.
 - **Responsible:** the team captain<sup>[E65]</sup>.
 - **Also banned:** reverse engineering or replication that violates intellectual property rights. ARC tells teams to respect the rights of DJI and RoboMaster<sup>[E5]</sup>.
@@ -22,6 +22,7 @@ ARC's own Q&A answers outrank the manuals. Official RoboMaster Q&A does not appl
 | Preprocessing changed? | Acceptable if preprocessing is a significant part of the pipeline<sup>[Q3]</sup> |
 | Linking against an open component? | Acceptable if the component is not an entire system on its own. ARC points to Taproot, an open robot code library, as the example<sup>[Q3]</sup> |
 | Open robot arm with your own code? | No ruling yet. Check again after version 1.1<sup>[Q4]</sup> |
+| Official DJI robot kit, such as Type A? | We found no ruling. Ask through ARC's [Q&A form](https://forms.gle/a5sTr9pz3bcybqNP9) before you field one |
 | Stock DJI drone with your own turret? | Generic off-the-shelf flight controllers, motors and propellers may be reused. ARC did not clearly rule on the complete airframe. Updated open-source rules will follow<sup>[Q27]</sup> |
 
 DJI accepts one complete or three partial redesign steps<sup>[C26]</sup>. ARC has no such count, so passing DJI's test proves nothing at ARC.
@@ -48,7 +49,7 @@ This is our advice, not an ARC procedure.
 5. Keep a log for each subsystem: source link, version, license, what you took, what you changed, who did it, test evidence.
 6. Have the responsible member explain the design without notes.
 7. Bring a one-page source list to inspection.
-8. Check licenses. ARC's conference rules say that code based on Taproot or HuskyBot must be GPLv3 or AGPLv3<sup>[E48]</sup>.
+8. Check licenses. NC means no commercial use, ND means do not share modified versions, GPL means publish your source when you share the code, and "not stated" means ask the team. ARC's conference rules say that code based on [Taproot](https://gitlab.com/aruw/controls/taproot) or [HuskyBot](https://gitlab.com/aruw/controls/huskybot), the University of Washington's control library and starter code for 1v1 teams, must be GPLv3 or AGPLv3<sup>[E48]</sup>.
 
 ## What to change in a Chinese design
 

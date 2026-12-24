@@ -2,7 +2,9 @@
 
 [Home](../README.md) › [Guides](README.md)
 
-**In short:** Find armor plates (the robot's hit sensors) with a neural network, then refine the four corners it returns. Storm (University of Emergency Management) and TRoMaC (Taiyuan University of Technology) dropped light-bar-only detection because it kept needing retuning<sup>[1](https://bbs.robomaster.com/wiki/36418838/1670911) [2](https://bbs.robomaster.com/wiki/21498773/823534)</sup>. Start with the v5n model from RobotPilots (Shenzhen University), which outputs corners, plate number and color together<sup>[3](https://bbs.robomaster.com/article/1942761)</sup>. Keep the detector easy to replace: 2027 plates may lose their light bars, so check the current manual<sup>[4](https://bbs.robomaster.com/wiki/79252748/1977029)</sup>.
+**In short:** Find armor plates (the robot's hit sensors) with a neural network, then refine the four corners it returns. Storm (University of Emergency Management) and TRoMaC (Taiyuan University of Technology) dropped light-bar-only detection because it kept needing retuning<sup>[1](https://bbs.robomaster.com/wiki/36418838/1670911) [2](https://bbs.robomaster.com/wiki/21498773/823534)</sup>. Start with the v5n model from RobotPilots (Shenzhen University), which outputs corners, plate number and color together<sup>[3](https://bbs.robomaster.com/article/1942761)</sup>. Keep the detector easy to replace: in 2027 the hit face is a dot-matrix screen, and its patterns will be published later ([ARC specification, page 10](https://files.arc-robotics.org/rules/2027/v1.0/2027_ARCC_Robot_Building_Specifications.pdf#page=10)).
+
+**Competing at ARC?** ARC does not accept an open vision pipeline that you only tuned, so write your own version and disclose the source ([rules](arc-open-designs.md)).
 
 ## Pick a detector: network plus corner refinement
 
@@ -22,7 +24,7 @@ RobotPilots offers two models:
 ## Build it in seven steps
 
 1. **Calibrate the camera.** Ignoring lens distortion shifted yaw by 0.80 degrees near the image edge in one test<sup>[8](https://github.com/ForgettingOfLove/rm-vision-recruit-LiuYongrong)</sup>.
-2. **Set exposure.** Start with low exposure and high gain<sup>[9](https://github.com/broalantaps/RobotDetectionModel)</sup>. Raise exposure if bars are cut off or numbers vanish; lower it if the image blurs<sup>[10](../translations/vision/auto-aim/hust-langya-vision-tuning-2022/hust-langya-vision-tuning-2022.pdf) [11](https://bbs.robomaster.com/wiki/86858058/1988791)</sup>.
+2. **Set exposure.** Start at 2 ms and raise gain only if the image stays too dark, because gain adds noise ([details](cameras-calibration.md#fix-the-exposure-first-then-the-rest)). RobotPilots recommends low exposure with high gain for its 2024 model<sup>[9](https://github.com/broalantaps/RobotDetectionModel)</sup>. Raise exposure if bars are cut off or numbers vanish; lower it if the image blurs<sup>[10](../translations/vision/auto-aim/hust-langya-vision-tuning-2022/hust-langya-vision-tuning-2022.pdf) [11](https://bbs.robomaster.com/wiki/86858058/1988791)</sup>.
 3. **Run the model.** Save its corners, number and color for each plate.
 4. **Refine the corners.** Use the ends of each bar's long axis, not its highest and lowest points<sup>[8](https://github.com/ForgettingOfLove/rm-vision-recruit-LiuYongrong)</sup>.
 5. **Sort the corners by position.** A wrong order gives mirrored poses with believable distances<sup>[6](https://github.com/qzxkgin/camera-pnp-kalman)</sup>.
@@ -51,7 +53,7 @@ Test still, spinning, angled and dimmed plates. Compare the output with tape-mea
 
 ## Prepare for 2027 plates
 
-- RCS (Xiamen University) expects dot-matrix screens without side light bars. It plans to redo detection and PnP but keep its tracking structure<sup>[4](https://bbs.robomaster.com/wiki/79252748/1977029)</sup>.
+- The ARC specification still mentions side lights on two edges of the armor module ([page 44](https://files.arc-robotics.org/rules/2027/v1.0/2027_ARCC_Robot_Building_Specifications.pdf#page=44)). RCS (Xiamen University) expects none and plans to redo detection and PnP but keep its tracking structure<sup>[4](https://bbs.robomaster.com/wiki/79252748/1977029)</sup>.
 - Plan to label new images, because a network can fail when the plate pattern changes<sup>[24](../translations/mechanical/infantry/hfut-sky-team-infantry-report-2022/hfut-sky-team-infantry-report-2022.pdf)</sup>.
 - Do not rely on early dot-matrix code: one 2026 project used placeholder patterns and is untested on real displays<sup>[25](https://github.com/tedgamer-hub/robomaster-dot-matrix-vision)</sup>.
 
@@ -72,11 +74,11 @@ Test still, spinning, angled and dimmed plates. Compare the output with tape-mea
 4. [RCS 2027 infantry design: comparing ways to fit through the tunnel](https://bbs.robomaster.com/wiki/79252748/1977029), RCS (Xiamen University), 2027
 5. [Auto-aim and power rune pipeline tested in the Daedalus simulator](https://github.com/Yakap168/rm-vision-autoaim), 2026
 6. [Python demo: camera calibration, armor plate PnP and Kalman prediction](https://github.com/qzxkgin/camera-pnp-kalman), 2027
-7. [RM2026 hero auto-aim: classic vision plus YOLO with yaw refinement](https://bbs.robomaster.com/wiki/49406239/1942860), RPS (China University of Petroleum, East China), 2026
+7. [RM2026 hero auto-aim: classic vision plus YOLO with yaw refinement](https://bbs.robomaster.com/wiki/49406239/1942860), RoboPioneers (China University of Petroleum, East China), 2026
 8. [Worked vision recruiting test: calibration, armor detection, PnP, Kalman](https://github.com/ForgettingOfLove/rm-vision-recruit-LiuYongrong), MountainForge (Zhejiang University of Science and Technology), 2027
 9. [RobotPilots armor plate detection model (YOLOv5 keypoints, ONNX)](https://github.com/broalantaps/RobotDetectionModel), RobotPilots (Shenzhen University), 2024
 10. [Vision Group Tuning Guide, HUST Team Langya (2022)](../translations/vision/auto-aim/hust-langya-vision-tuning-2022/hust-langya-vision-tuning-2022.pdf), 2022
-11. [WDR 2027 infantry design: tunnel-passing and wheel-legged robots](https://bbs.robomaster.com/wiki/86858058/1988791), WDR (Hefei University of Technology, Xuancheng), 2027
+11. [WDR 2027 infantry design: tunnel-passing and wheel-legged robots](https://bbs.robomaster.com/wiki/86858058/1988791), Wandering (Hefei University of Technology, Xuancheng), 2027
 12. [Purdue auto-aiming suite for ROS 2 and Jetson Orin](https://github.com/PurdueRM/auto-aiming), Purdue RoboMaster Club (Purdue University), 2025
 13. [USTB Reborn 2024 armor plate inference in C++ with OpenVINO](https://github.com/RebornVision/Reborn-Vision-2024-armor-Inference), Reborn (University of Science and Technology Beijing), 2024
 14. [Outpost rotation estimator with causal distance filter](https://github.com/SecrificeYuan/202612-robomaster-vision), 2026
@@ -86,7 +88,7 @@ Test still, spinning, angled and dimmed plates. Compare the output with tape-mea
 18. [Auto-aim pipeline tested in a Bevy simulator, with written design notes](https://github.com/helioose/robomaster-autonomous-aiming), YueLu (Hunan University), 2026
 19. [Shenyang Aerospace University TUP Team Technical Report (RMUC 2022)](https://bbs.robomaster.com/article/9046), 2022
 20. [MountainForge 2027 vision recruit task: calibration, armor detection and Kalman prediction](https://github.com/brj-boss/rm-vision-recruit-brj), MountainForge (Zhejiang University of Science and Technology), 2027
-21. [WDR recruit assessment: auto-aim pipeline tested in Daedalus](https://github.com/ShiinaMahiur/rm_evaluation_cjl), WDR (Hefei University of Technology), 2027
+21. [WDR recruit assessment: auto-aim pipeline tested in Daedalus](https://github.com/ShiinaMahiur/rm_evaluation_cjl), Wandering (Hefei University of Technology, Xuancheng), 2027
 22. [SCNU PIONEER: Infantry Robot Technical Report (2023)](https://bbs.robomaster.com/article/9454), 2023
 23. [Dongguan University of Technology 2023 auto-aim framework](https://github.com/pcpengchang/vision-code), ACE (Dongguan University of Technology), 2023
 24. [Infantry Robot Technical Report, Hefei University of Technology SKY Team (2022 Season)](../translations/mechanical/infantry/hfut-sky-team-infantry-report-2022/hfut-sky-team-infantry-report-2022.pdf), SKY Team, 2025

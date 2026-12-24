@@ -11,32 +11,32 @@ A forward position is the area around an outpost.
 | Topic | Rule or number | What to do |
 |---|---|---|
 | Time runs out, both bases alive | Control score decides, then attack damage, then ground robot HP<sup>[4](https://bbs.robomaster.com/wiki/78890980/2226768)</sup> | Play for control |
-| Control score | 1 point/s for holding both forward positions, 3 for both base positions<sup>[5](https://bbs.robomaster.com/article/1969149)</sup> | Mass on one route; one position alone scores nothing<sup>[4](https://bbs.robomaster.com/wiki/78890980/2226768)</sup> |
-| Entering an enemy position | Hold one buff point for 5 s in a row for temporary control<sup>[5](https://bbs.robomaster.com/article/1969149)</sup> | Stay the full 5 s |
-| Outpost, 1000 HP | 5 middle-armor hits of 42 mm or 50 of 17 mm, before buffs<sup>[5](https://bbs.robomaster.com/article/1969149)</sup> | Guard a captured one; it restarts at 500 HP<sup>[5](https://bbs.robomaster.com/article/1969149)</sup> |
-| Base, 10,000 HP | 100% defense while its side fully controls its own forward position<sup>[5](https://bbs.robomaster.com/article/1969149)</sup> | Break that control first |
+| Control score | 1 point/s for holding both forward positions, 3 for both base positions<sup>[5](https://bbs.robomaster.com/wiki/20204847/1969149)</sup> | Mass on one route; one position alone scores nothing<sup>[4](https://bbs.robomaster.com/wiki/78890980/2226768)</sup> |
+| Entering an enemy position | Hold one buff point for 5 s in a row for temporary control<sup>[5](https://bbs.robomaster.com/wiki/20204847/1969149)</sup> | Stay the full 5 s |
+| Outpost, 1000 HP | 5 middle-armor hits of 42 mm or 50 of 17 mm, before buffs<sup>[5](https://bbs.robomaster.com/wiki/20204847/1969149)</sup> | Guard a captured one; it restarts at 500 HP<sup>[5](https://bbs.robomaster.com/wiki/20204847/1969149)</sup> |
+| Base, 10,000 HP | 100% defense while its side fully controls its own forward position<sup>[5](https://bbs.robomaster.com/wiki/20204847/1969149)</sup> | Break that control first |
 | Coins | 1600 automatic, plus about 2700 (estimate) for assembly levels 1 to 3 by 0:30, 1:30, 2:30<sup>[3](https://bbs.robomaster.com/wiki/79756928/2000060)</sup> | Rehearse assembly against the clock |
-| Ammunition | At a buff point: 1 coin per 17 mm round, 10 per 42 mm; remote costs 50% more<sup>[5](https://bbs.robomaster.com/article/1969149)</sup> | Buy on site |
+| Ammunition | At a buff point: 1 coin per 17 mm round, 10 per 42 mm; remote costs 50% more<sup>[5](https://bbs.robomaster.com/wiki/20204847/1969149)</sup> | Buy on site |
 
 ## Pick one main plan and one backup
 
 | Plan | Choose it when | Watch out for |
 |---|---|---|
-| Ground control | Default for 2027; COD (Univ. of Science and Technology Liaoning) calls it the safer route<sup>[6](https://bbs.robomaster.com/wiki/87269098/1989225)</sup> | Splitting your robots |
+| Ground control | Default for 2027; COD (University of Science and Technology Liaoning) calls it the safer route<sup>[6](https://bbs.robomaster.com/wiki/87269098/1989225)</sup> | Splitting your robots |
 | Defend and counter | The enemy has mature wheel-legged robots<sup>[7](https://bbs.robomaster.com/wiki/21518048/824531)</sup> | A 2019 review says it suits the team with better robots<sup>[8](https://bbs.robomaster.com/article/6302)</sup> |
-| Fast base rush | The enemy is stronger in a long game; T-DT (Northeastern, China) aimed for 3 minutes in 2025<sup>[9](https://bbs.robomaster.com/article/767486)</sup> | 2025 rushers struggled without a late game<sup>[10](https://bbs.robomaster.com/article/761361)</sup> |
+| Fast base rush | The enemy is stronger in a long game; TDT (Northeastern, China) aimed for 3 minutes in 2025<sup>[9](https://bbs.robomaster.com/article/767486)</sup> | 2025 rushers struggled without a late game<sup>[10](https://bbs.robomaster.com/article/761361)</sup> |
 
 Long 42 mm lob shots are support, not a plan: the launcher is probably ready only after about minute 4<sup>[11](https://bbs.robomaster.com/wiki/78919082/2000924)</sup>.
 
 If people are short, build these three first and the drone last, as two teams advise for 2027<sup>[12](https://bbs.robomaster.com/wiki/78984133/1975151) [3](https://bbs.robomaster.com/wiki/79756928/2000060)</sup>:
 
-- **Heavy robot:** assembles energy units, then fires 42 mm balls.
+- **Heavy robot (Heavy Engineer in the English rules):** assembles energy units, then fires 42 mm balls.
 - **Standards:** infantry robots.
 - **Sentry:** the autonomous robot.
 
 ## What each robot does, minute by minute
 
-This combines 2027 plans from COD and Zhuxi. Lock in standard chassis and shooter types during setup, because they cannot change after the start<sup>[5](https://bbs.robomaster.com/article/1969149)</sup>.
+This combines 2027 plans from COD and Zhuxi. Lock in standard chassis and shooter types during setup, because they cannot change after the start<sup>[5](https://bbs.robomaster.com/wiki/20204847/1969149)</sup>.
 
 | Elapsed time | Heavy robot | Sentry and standards |
 |---|---|---|
@@ -68,7 +68,7 @@ At about 5:30, compare control scores<sup>[6](https://bbs.robomaster.com/wiki/87
 
 ## Read next
 
-- **[RMUC 2027 Competition Rules Manual V1.0.0 (October 2026)](https://bbs.robomaster.com/article/1969149)**: Chinese: official 2027 numbers for economy, damage, revival, assembly and control score. Check for a newer version.
+- **[RMUC 2027 Competition Rules Manual V1.0.0 (October 2026)](https://bbs.robomaster.com/wiki/20204847/1969149)**: Official 2027 numbers for economy, damage, revival, assembly and control score, in Chinese and [English (PDF, October 28, 2026)](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7923150e030c44848d7ae6911521706d1793167825149/RoboMaster%202027%20University%20Championship%20Rule%20Manual%20V1.0.0%EF%BC%8820261028%EF%BC%89.pdf). Check for a newer version.
 - **[Tactics Attachments: Match Plans and Operator Training, Tongji SuperPower (RM2026)](../translations/strategy/gameplay/tongji-superpower-tactics-attachments-2026/tongji-superpower-tactics-attachments-2026.pdf)** `EN`: English: Tongji's 2026 match plans, operator training and lessons from a 0:2 finals loss.
 - **[RMUC 2027 rule changes explained by the COD team](https://bbs.robomaster.com/wiki/87269098/1989225)**: Chinese: COD's full 2027 plan, from the first 15 seconds to the 5:30 decision.
 - **[China Univ. of Petroleum (East China) RPS: Tactics and Operators (RM2026 Best Tactics Award)](https://bbs.robomaster.com/article/1970691)**: Chinese: award-winning RPS plans from 2026, with opponent analysis, failures and changes between rounds.
@@ -79,13 +79,13 @@ At about 5:30, compare control scores<sup>[6](https://bbs.robomaster.com/wiki/87
 
 1. [Offline reinforcement learning for match decisions from RMUC 2026 referee logs](https://github.com/Harkerbest/RMUC-OfflineRL), Navigator (Beijing Normal-Hong Kong Baptist University), 2026
 2. [RM2026 project management write-up, HIT Shenzhen Critical HIT](https://bbs.robomaster.com/article/1942709), Critical HIT (Harbin Institute of Technology, Shenzhen), 2026
-3. [RMUC 2027 rule analysis for season planning](https://bbs.robomaster.com/wiki/79756928/2000060), Shanhai Jijia (Hebei University of Technology), 2027
+3. [RMUC 2027 rule analysis for season planning](https://bbs.robomaster.com/wiki/79756928/2000060), Mas robot (Hebei University of Technology), 2027
 4. [RMUC 2027 rule changes analyzed against 2026](https://bbs.robomaster.com/wiki/78890980/2226768), Jingang (Hebei Normal University), 2027
-5. [RMUC 2027 Competition Rules Manual V1.0.0 (October 2026)](https://bbs.robomaster.com/article/1969149), 2026
+5. [RMUC 2027 Competition Rules Manual V1.0.0 (October 2026)](https://bbs.robomaster.com/wiki/20204847/1969149), 2026
 6. [RMUC 2027 rule changes explained by the COD team](https://bbs.robomaster.com/wiki/87269098/1989225), COD (University of Science and Technology Liaoning), 2027
 7. [Infantry plan for RMUC 2026: rule changes, specs and parts](https://bbs.robomaster.com/wiki/21518048/824531), MSE STAR (Wenhua College), 2026
 8. [RM2019 Central Region final review: five ways to play defense](https://bbs.robomaster.com/article/6302), 2019
-9. [Why T-DT planned fast base rushes in 2024 and 2025, and how it lost the 2025 title](https://bbs.robomaster.com/article/767486), T-DT (Northeastern University, China), 2025
+9. [Why TDT planned fast base rushes in 2024 and 2025, and how it lost the 2025 title](https://bbs.robomaster.com/article/767486), TDT (Northeastern University, China), 2025
 10. [Rule changes made during the national finals to slow base rushes: 2018, 2019, 2025](https://bbs.robomaster.com/article/761361), 2025
 11. [RMUC 2027 key rule changes and their impact](https://bbs.robomaster.com/wiki/78919082/2000924), TARS Go (Jilin University), 2027
 12. [Qiqi 2027 budget by robot, with spreadsheet and sponsorship plan](https://bbs.robomaster.com/wiki/78984133/1975151), Qiqi (Shandong University of Technology), 2027
@@ -93,7 +93,7 @@ At about 5:30, compare control scores<sup>[6](https://bbs.robomaster.com/wiki/87
 14. [China Univ. of Petroleum (East China) RPS: Tactics and Operators (RM2026 Best Tactics Award)](https://bbs.robomaster.com/article/1970691), RoboPioneers, 2026
 15. [Tactics Attachments: Match Plans and Operator Training, Tongji SuperPower (RM2026)](../translations/strategy/gameplay/tongji-superpower-tactics-attachments-2026/tongji-superpower-tactics-attachments-2026.pdf), SuperPower, 2026
 16. [RMUC 2027 rules turned into build priorities by a first-time RMUC team](https://bbs.robomaster.com/wiki/84423720/1986420), DeusEXE (Zhejiang University of Technology), 2027
-17. [RM2026 Best Tactics Award files: plans and reviews of five matches at the national finals](https://bbs.robomaster.com/article/1970691), RPS (China University of Petroleum, East China), 2026
+17. [RM2026 Best Tactics Award files: plans and reviews of five matches at the national finals](https://bbs.robomaster.com/article/1970691), RoboPioneers (China University of Petroleum, East China), 2026
 18. [WMJ 2026 season review: why robots were late and how to fix it](https://bbs.robomaster.com/wiki/78896461/1973849), WMJ (Northwestern Polytechnical University), 2027
 19. [Fixes and metrics for last season's project and management failures](https://bbs.robomaster.com/wiki/26543070/1132764), Zhuxi (Xiangtan University), 2026
 20. [How Technology Supports Tactics, Tongji University SuperPower (RM2026)](../translations/strategy/gameplay/tongji-superpower-tech-for-tactics-2026/tongji-superpower-tech-for-tactics-2026.pdf), SuperPower, 2026

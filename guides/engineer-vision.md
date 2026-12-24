@@ -11,12 +11,12 @@
 3. **Calibrate camera to arm.** DreamChaser's code gives millimeters as seen from the camera, so convert to meters from the arm base<sup>[7](https://github.com/Daisy2048/RM2027-Engineering-Vision-MoveIt2)</sup>.
 4. **Drop weak detections, then smooth.** DreamChaser keeps confidence of at least 0.9 and averages keypoints over 3 frames<sup>[8](https://github.com/luvlife4/BIT_RM_eng_vision)</sup>.
 5. **Solve PnP with RANSAC**, which ignores points that do not fit. DreamChaser allows 3.5 px of error and needs at least 4 good points<sup>[8](https://github.com/luvlife4/BIT_RM_eng_vision)</sup>.
-6. **Reject impossible poses.** South China Tiger (SCUT) rejects corner angles outside 40 to 130 degrees and results identical to the last frame<sup>[9](https://bbs.robomaster.com/wiki/13136008/637002)</sup>.
-7. **Stop short, then push.** In 2023, South China Tiger stopped the ore 20 cm away and pushed it in on a second key press<sup>[10](https://github.com/Alen-Zeng/StationLinearPath)</sup>.
+6. **Reject impossible poses.** SouthChinaTiger (SCUT) rejects corner angles outside 40 to 130 degrees and results identical to the last frame<sup>[9](https://bbs.robomaster.com/wiki/13136008/637002)</sup>.
+7. **Stop short, then push.** In 2023, SouthChinaTiger stopped the ore 20 cm away and pushed it in on a second key press<sup>[10](https://github.com/Alen-Zeng/StationLinearPath)</sup>.
 
 ## Test accuracy before the arm moves
 
-- **Good:** 2 mm average error at 500 mm (South China Tiger, 2023)<sup>[11](https://bbs.robomaster.com/article/9478)</sup>.
+- **Good:** 2 mm average error at 500 mm (SouthChinaTiger, 2023)<sup>[11](https://bbs.robomaster.com/wiki/4577/9478)</sup>.
 - **Borderline:** 1 to 2 cm. ARTINX (SUSTech) accepted about 1.2 cm and 4 degrees for level 3 exchange in 2023, but another team gave up at 1 to 2 cm<sup>[12](https://bbs.robomaster.com/article/9342) [13](https://bbs.robomaster.com/article/9485)</sup>.
 - **Stable:** NYU Ultraviolet's demo arm moves only after five frames in a row agree<sup>[14](https://github.com/Wafleem/viam-natural-lang-pick-place)</sup>.
 - **Faster than a person:** Chang'an University's trained operator did level 3 exchanges in under 20 s without vision in 2023<sup>[15](https://bbs.robomaster.com/article/9378)</sup>.
@@ -43,7 +43,7 @@ Test a depth camera at your closest working distance first. DreamChaser's gave s
 
 ## Avoid these match-day failures
 
-- **No manual backup.** South China Tiger's vision aid failed in about half of its national rounds, so practice both modes<sup>[21](https://bbs.robomaster.com/article/636995)</sup>.
+- **No manual backup.** SouthChinaTiger's vision aid failed in about half of its national rounds, so practice both modes<sup>[21](https://bbs.robomaster.com/article/636995)</sup>.
 - **Arm moves unasked.** Wait for a key press, and time out the vision link after about 100 ms, as one 2026 arm does<sup>[22](https://github.com/Apocalypse-Faiz/Robomaster-Engineer_26)</sup>.
 - **Trusting raw depth in the final push.** CUBOT's (CUMT) depth values jumped even after filtering, and ore scraped the slot<sup>[23](https://bbs.robomaster.com/wiki/91166/814277)</sup>.
 - **Assuming the piece is centered.** CUBOT did not measure its offset on the suction cup and hit slot edges<sup>[23](https://bbs.robomaster.com/wiki/91166/814277)</sup>.
@@ -67,10 +67,10 @@ Test a depth camera at your closest working distance first. DreamChaser's gave s
 5. [Engineer energy unit pose from YOLO crops and point cloud matching](https://bbs.robomaster.com/article/1970703), TARS Go (Jilin University), 2026
 6. [RM2026 engineer arm control: dual-loop PID, feedforward and tuning](https://bbs.robomaster.com/wiki/36312070/1638379), SuperPower (Tongji University), 2026
 7. [RM2027 engineer arm: vision-guided planning with ROS 2 and MoveIt 2](https://github.com/Daisy2048/RM2027-Engineering-Vision-MoveIt2), 2027
-8. [RM2026 engineer vision: dual-target keypoint detection and PnP on ROS 2](https://github.com/luvlife4/BIT_RM_eng_vision), Dream Chaser (Beijing Institute of Technology), 2026
-9. [RM2025 engineer vision and motion planning with ROS and MoveIt](https://bbs.robomaster.com/wiki/13136008/637002), South China Tiger (South China University of Technology), 2025
-10. [StationLinearPath: vision-guided ore exchange path solver for engineer arms](https://github.com/Alen-Zeng/StationLinearPath), South China Tiger (South China University of Technology), 2023
-11. [SCUT South China Tiger RM2023 Engineer Robot Vision Notes](https://bbs.robomaster.com/article/9478), 2023
+8. [RM2026 engineer vision: dual-target keypoint detection and PnP on ROS 2](https://github.com/luvlife4/BIT_RM_eng_vision), DreamChaser (Beijing Institute of Technology), 2026
+9. [RM2025 engineer vision and motion planning with ROS and MoveIt](https://bbs.robomaster.com/wiki/13136008/637002), SouthChinaTiger (South China University of Technology), 2025
+10. [StationLinearPath: vision-guided ore exchange path solver for engineer arms](https://github.com/Alen-Zeng/StationLinearPath), SouthChinaTiger (South China University of Technology), 2023
+11. [SCUT SouthChinaTiger RM2023 Engineer Robot Vision Notes](https://bbs.robomaster.com/wiki/4577/9478), 2023
 12. [SUSTech ARTINX RM2023 Engineer Robot Full Technical Report](https://bbs.robomaster.com/article/9342), 2023
 13. [Six-Axis Arm Engineer Robot Technical Report, RM2023 (Zhejiang University Hello World)](https://bbs.robomaster.com/article/9485), 2023
 14. [NYU Ultraviolet voice-driven pick and place of a RoboMaster cube (Viam hackathon)](https://github.com/Wafleem/viam-natural-lang-pick-place), Ultraviolet (New York University), 2026

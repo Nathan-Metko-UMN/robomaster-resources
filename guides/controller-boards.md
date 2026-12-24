@@ -2,7 +2,7 @@
 
 [Home](../README.md) › [Guides](README.md)
 
-**In short:** For a new robot, start with the DM-MC02, a ready-made DAMIAO board with three CAN ports (CAN is the wiring that links motors to the controller)<sup>[1](https://github.com/yssickjgd/damiao_mc02_bsp)</sup>. SuperPower (Tongji), VGD (Chang'an) and TARS Go (Jilin) chose it for 2027, with DJI's RoboMaster C board as backup<sup>[2](https://bbs.robomaster.com/wiki/79476243/2198835) [3](https://bbs.robomaster.com/wiki/79795306/1995016) [4](https://bbs.robomaster.com/wiki/78919082/1974226)</sup>. Use the C board for training and simple robots, because it has only two CAN buses<sup>[5](https://bbs.robomaster.com/article/557395)</sup>. Design your own board only when you can name what the DM-MC02 lacks.
+**In short:** For a new robot, start with the DM-MC02, a ready-made DAMIAO board with three CAN ports (CAN is the wiring that links motors to the controller)<sup>[1](https://github.com/yssickjgd/damiao_mc02_bsp)</sup>. SuperPower (Tongji), VGD (Chang'an) and TARS Go (Jilin) chose it for 2027, with DJI's RoboMaster C board as backup<sup>[2](https://bbs.robomaster.com/wiki/79476243/2198835) [3](https://bbs.robomaster.com/wiki/79795306/1995016) [4](https://bbs.robomaster.com/wiki/78919082/1974226)</sup>. Use the C board for training and simple robots, because it has only two CAN buses<sup>[5](https://bbs.robomaster.com/article/557395)</sup>. Design your own board only when you can name what the DM-MC02 lacks. ARC teams: we read DJI boards as allowed, but ask ARC before you buy a DM-MC02, because it must pass the [off-the-shelf test](arc-open-designs.md#third-party-parts).
 
 ## Pick a ready-made board
 
@@ -45,7 +45,7 @@ The first two can damage the board.
 
 ## Build your own board only later
 
-- **Allow time:** Ouwo estimated 3-4 extra weeks for a custom H723 board<sup>[28](https://bbs.robomaster.com/wiki/103904966/2129184)</sup>.
+- **Allow time:** OVo estimated 3-4 extra weeks for a custom H723 board<sup>[28](https://bbs.robomaster.com/wiki/103904966/2129184)</sup>.
 - **Start with an STM32G4 chip:** ENTERPRIZE (HKUST) recommends it to smaller teams because it is easier than the H7 and still has three CAN buses<sup>[29](https://bbs.robomaster.com/article/53682)</sup>. It claims under 50 RMB per board with some hand soldering<sup>[29](https://bbs.robomaster.com/article/53682)</sup>.
 - **Make the processor part replaceable:** The Great Lakes and UBC plug a standard core board into a simple carrier made for each robot<sup>[30](https://bbs.robomaster.com/article/1942192)</sup>. Seven boards had one hardware fault in 43 rounds<sup>[30](https://bbs.robomaster.com/article/1942192)</sup>.
 - **Test every board after soldering:** FYT skipped full tests in 2023, and faults delayed its control work<sup>[31](https://bbs.robomaster.com/wiki/91166/22147)</sup>.
@@ -57,7 +57,7 @@ The first two can damage the board.
 - **[COD Team General Control System for DM-MC02 (STM32H723), Liaoning Univ. of Sci. and Tech., 2025](../translations/embedded/frameworks/ustl-cod-h7-control-template-2025/ustl-cod-h7-control-template-2025.pdf)** `EN`: English document on a complete team control system for the DM-MC02.
 - **[NJUST Alliance RMCS_Slave Custom Controller Board Slides by Li Guijia (RM2026)](../translations/electrical/main-boards/njust-rmcs-slave-boards-2026/njust-rmcs-slave-boards-2026.pdf)** `EN`: English slides on why Alliance built its own controller, with CAN counts per robot.
 - **[Easy-to-service STM32H723 controller with a core board and custom carrier board](https://bbs.robomaster.com/article/1942192)**: North American H7 core-and-carrier design with its match reliability record.
-- **[RM2024 STM32G473 main control board with extension and debug boards](https://github.com/hkustenterprize/RM2024-MainControlBoard)**: Open STM32G473 main board with extension and debug boards, a base for a first custom design.
+- **[RM2024 STM32G473 main control board with extension and debug boards](https://github.com/hkustenterprize/RM2024-MainControlBoard)**: Open STM32G473 main board with extension and debug boards. Learn from it for a first custom board, because ARC bans verbatim copies.
 
 <details><summary>Sources (31)</summary>
 
@@ -76,7 +76,7 @@ The first two can damage the board.
 13. [NJUST Alliance RMCS_Slave Custom Controller Board Slides by Li Guijia (RM2026)](../translations/electrical/main-boards/njust-rmcs-slave-boards-2026/njust-rmcs-slave-boards-2026.pdf), Alliance, 2026
 14. [Central South University FYT Engineer Robot Full Technical Report (RM2026)](../translations/mechanical/engineer/csu-fyt-engineer-report-2026/csu-fyt-engineer-report-2026.pdf), FYT, 2026
 15. [Omni-wheel infantry design options for 2027](https://bbs.robomaster.com/wiki/87269098/2000256), COD (University of Science and Technology Liaoning), 2027
-16. [Type C board demo projects with English comments and GCC Makefiles](https://github.com/macrobomastercontrolteam/Controller_Dev_C_Demo), McMaster RoboMaster (McMaster University), 2026
+16. [Type C board demo projects with English comments and GCC Makefiles](https://github.com/macrobomastercontrolteam/Controller_Dev_C_Demo), MacFalcons (McMaster University), 2026
 17. [RoboMaster Development Board Type C Embedded Software Tutorial (bookmarked, 2020)](https://bbs.robomaster.com/article/9544), 2023
 18. [Damiao DM-MC02 (STM32H7) board support package with motor drivers and examples](https://github.com/yssickjgd/damiao_mc02_bsp), 2026
 19. [TCN 2026 hero: unresolved bugs, including DM MC02 CAN1 lockup](https://bbs.robomaster.com/wiki/46351571/1896126), TCN (Liaoning Petrochemical University), 2026
@@ -88,7 +88,7 @@ The first two can damage the board.
 25. [HNU YueLu basic_framework ported to the DM-MC02 (STM32H723) board](https://github.com/XiaoxingCHN/26IRCCSoftware), 2026
 26. [Damiao wheel-legged balancing robot: STM32H723 firmware and build notes](https://github.com/zihanwang0422/wheel-legged-robot), 2026
 27. [C board speed control for M3508, M2006 and GM6020 on one CAN bus, with PC tool](https://github.com/ffx128/-c-M3508-M2006-GM6020-), 2026
-28. [Technical design plan for an RMUL 2027 1v1 infantry robot](https://bbs.robomaster.com/wiki/103904966/2129184), Ouwo (Lanzhou University of Technology), 2027
+28. [Technical design plan for an RMUL 2027 1v1 infantry robot](https://bbs.robomaster.com/wiki/103904966/2129184), OVo (Lanzhou University of Technology), 2027
 29. [STM32G473 main control board with three CAN FD ports and stackable add-ons](https://bbs.robomaster.com/article/53682), ENTERPRIZE (Hong Kong University of Science and Technology), 2024
 30. [Easy-to-service STM32H723 controller with a core board and custom carrier board](https://bbs.robomaster.com/article/1942192), The Great Lakes (McMaster, UIUC, Purdue, Virginia Tech) with UBC Pacific Spirit, 2026
 31. [RM Award 2024 management report: Central South's FYT methods, reused at USTC](https://bbs.robomaster.com/wiki/91166/22147), RoboWalker (University of Science and Technology of China), 2024

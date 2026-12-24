@@ -18,7 +18,7 @@
 | Target | Choose it for | Reported numbers | Watch out for |
 |---|---|---|---|
 | Handheld plate | First tracking checks | About 15 yuan for boards, reusing old shells<sup>[7](https://bbs.robomaster.com/article/1903430)</sup> | Printed housings survive only a few balls; metal is sturdier<sup>[8](https://bbs.robomaster.com/article/715946) [9](https://bbs.robomaster.com/article/54524)</sup> |
-| Movable target robot | Most hit tests | RPS (China University of Petroleum, East China), 2025: budget under 1000 yuan, over 90% of hit tests<sup>[10](https://bbs.robomaster.com/wiki/91166/1884426)</sup> | Name an owner, or it may not get built<sup>[11](https://bbs.robomaster.com/wiki/79252748/1977037)</sup> |
+| Movable target robot | Most hit tests | RoboPioneers (China University of Petroleum, East China), 2025: budget under 1000 yuan, over 90% of hit tests<sup>[10](https://bbs.robomaster.com/wiki/91166/1884426)</sup> | Name an owner, or it may not get built<sup>[11](https://bbs.robomaster.com/wiki/79252748/1977037)</sup> |
 | Rail target | Repeatable sliding and spin | About 4000 yuan; safe at 2 m/s and 4 rev/s<sup>[12](https://github.com/cailikelog/Robomaster-Track-AA-Training-Robot)</sup> | Fit buffers at both rail ends<sup>[12](https://github.com/cailikelog/Robomaster-Track-AA-Training-Robot)</sup> |
 | Homemade hit-sensing plate | Counting hits | TCP (Northeast Agricultural University) claims it handles 20-25 Hz fire<sup>[13](https://bbs.robomaster.com/article/1985479)</sup> | Tune each plate; bumps can count as hits<sup>[13](https://bbs.robomaster.com/article/1985479)</sup> |
 | Simulator | Checking code changes | One sentry: 42-57% hits in fixed tests, 11.2% in a full simulated match<sup>[14](https://github.com/YJsnz/sp_vision_25_gestalt_system_bridge)</sup> | May omit air drag, spread and motion blur<sup>[15](https://github.com/dengzhihang520/rm_aim_sim)</sup> |
@@ -67,7 +67,7 @@
 7. [Handheld armor plate with lights synced over RS485](https://bbs.robomaster.com/article/1903430), Hyacinth (Chengdu University of Information Technology), 2026
 8. [RM2025 handheld and outpost practice armor plate light boards](https://bbs.robomaster.com/article/715946), Helios (Southwest Jiaotong University), 2025
 9. [Battery board that turns retired armor plates into handheld targets](https://bbs.robomaster.com/article/54524), 2025
-10. [RPS captain's management case study: goals, planning, quality, people, cost (RM AWARD 2025)](https://bbs.robomaster.com/wiki/91166/1884426), RPS / RoboPioneers (China University of Petroleum, East China), 2025
+10. [RPS captain's management case study: goals, planning, quality, people, cost (RM AWARD 2025)](https://bbs.robomaster.com/wiki/91166/1884426), RoboPioneers (China University of Petroleum, East China), 2025
 11. [RCS 2026 season review: root causes and fixes for team problems](https://bbs.robomaster.com/wiki/79252748/1977037), RCS (Xiamen University), 2027
 12. [Track-mounted spinning armor target robot for auto-aim testing](https://github.com/cailikelog/Robomaster-Track-AA-Training-Robot), 2026
 13. [Practice armor plate with strain-gauge hit detection](https://bbs.robomaster.com/article/1985479), TCP (Northeast Agricultural University), 2027
@@ -87,7 +87,7 @@
 27. [RMCV Tutorial: RoboMaster Computer Vision Textbook, Aurora-UJS (2026)](../translations/vision/tutorials/aurora-ujs-rmcv-vision-textbook-2026/aurora-ujs-rmcv-vision-textbook-2026.pdf), 2026
 28. [PnX dart vision: guide light detection with Livox range fusion (ROS 2)](https://github.com/PnX-HKUSTGZ/rmvision_dart), PnX (HKUST Guangzhou), 2026
 29. [Hunan University Yuelu 2022: introduction to computer vision and the RoboMaster vision group](https://github.com/pym96/MA_training), 2024
-30. [Why auto-aim missed its hit-rate targets: a 5-why analysis](https://bbs.robomaster.com/wiki/46329876/1906874), Cangxia (Fujian University of Technology), 2026
+30. [Why auto-aim missed its hit-rate targets: a 5-why analysis](https://bbs.robomaster.com/wiki/46329876/1906874), Kael Vanguard (Fujian University of Technology), 2026
 
 </details>
 

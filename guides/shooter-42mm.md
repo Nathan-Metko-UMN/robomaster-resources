@@ -11,7 +11,7 @@
 | Option | Choose it for | Reported results | Watch out for |
 |---|---|---|---|
 | Three wheels | First build | 8 m lab spread of about one ball, QinFeng (Xi'an UST) 2026<sup>[6](../translations/mechanical/hero/xust-three-friction-hero-2026/xust-three-friction-hero-2026.pdf)</sup> | Misalignment wears wheels unevenly<sup>[1](https://bbs.robomaster.com/wiki/79795306/1991696)</sup> |
-| Two wheels | Close combat; calculated 53% lighter than four<sup>[7](https://bbs.robomaster.com/wiki/28979283/1297432)</sup> | ±0.15 m/s with rough tuning, RPS (China University of Petroleum) 2026<sup>[8](https://bbs.robomaster.com/wiki/49406239/1942864)</sup> | More spread expected<sup>[7](https://bbs.robomaster.com/wiki/28979283/1297432)</sup> |
+| Two wheels | Close combat; calculated 53% lighter than four<sup>[7](https://bbs.robomaster.com/wiki/28979283/1297432)</sup> | ±0.15 m/s with rough tuning, RoboPioneers (China University of Petroleum, East China) 2026<sup>[8](https://bbs.robomaster.com/wiki/49406239/1942864)</sup> | More spread expected<sup>[7](https://bbs.robomaster.com/wiki/28979283/1297432)</sup> |
 | Four wheels, two stages | Steadier speed<sup>[2](https://bbs.robomaster.com/wiki/93338328/2184779)</sup> | About 50% lob hits, 64% at regional, RPS 2025<sup>[9](https://bbs.robomaster.com/wiki/49406239/1942867)</sup> | Heavy and long for 2027<sup>[2](https://bbs.robomaster.com/wiki/93338328/2184779)</sup> |
 | Six wheels, two stages | Lobs past 20 m | At least 90% on small armor at 22 m, Wild Wolf (Guangzhou City UT) 2026<sup>[3](../translations/mechanical/hero/gcu-wild-wolf-pneumatic-hero-2026/gcu-wild-wolf-pneumatic-hero-2026.pdf)</sup> | DreamChaser (Beijing IT) got 10% at 21 m: wheel wobble, shifting motors<sup>[10](../translations/team-admin/knowledge/bit-dreamchaser-team-handover-2026/bit-dreamchaser-team-handover-2026.pdf)</sup> |
 | Pneumatic (air) | Not a first build | Taurus (South China Agricultural) dropped it: slow fire, heavy parts<sup>[11](https://bbs.robomaster.com/article/1969879)</sup> | Pressure changes can lower speed<sup>[2](https://bbs.robomaster.com/wiki/93338328/2184779)</sup> |
@@ -21,14 +21,14 @@ Accuracy drops fast with distance: one 2025 hero fell from 80% hits at 7 m to 20
 
 ## Design inside the 2027 limits
 
-The launcher is now a removable module on the "heavy robot." Check the current manual before cutting parts.
+At DJI's 2027 events the launcher is a removable module on the Heavy Engineer, also called the heavy robot. ARC still has a hero with an attached 42 mm launcher ([limits](arc-dji-limits.md)). Check the current manual before cutting parts.
 
-- **Size:** at most 6 kg with referee parts, stowed within 400 x 400 x 400 mm<sup>[15](https://bbs.robomaster.com/article/1969149)</sup>.
-- **Mounting:** in RMUL (league), the robot must fit the module without human help<sup>[16](https://bbs.robomaster.com/wiki/20204847/1970940)</sup>. Its stats improve only after one recognized 42 mm shot<sup>[17](https://bbs.robomaster.com/article/1969150)</sup>.
+- **Size:** at most 6 kg with referee parts, stowed within 400 x 400 x 400 mm<sup>[15](https://bbs.robomaster.com/wiki/20204847/1969149)</sup>.
+- **Mounting:** in RMUL (league), the robot must fit the module without human help<sup>[16](https://bbs.robomaster.com/wiki/20204847/1970940)</sup>. Its stats improve only after one recognized 42 mm shot<sup>[17](https://bbs.robomaster.com/wiki/20204847/1969150)</sup>.
 - **Firing:** RMUC (championship) allows 16.5 m/s and 300 heat. Each shot adds 100; cooling removes 100 per second<sup>[18](https://bbs.robomaster.com/wiki/79756928/2000060)</sup>.
-- **Connector:** losing 5% or more of data packets blocks 42 mm damage<sup>[17](https://bbs.robomaster.com/article/1969150) [19](https://bbs.robomaster.com/article/1969149)</sup>.
-- **Balls:** 41 g in RMUL, 44.5 g in RMUC, so tune with the right ones<sup>[17](https://bbs.robomaster.com/article/1969150) [19](https://bbs.robomaster.com/article/1969149)</sup>.
-- **Feeder:** on the module, it adds weight but avoids jams at the joint<sup>[20](https://bbs.robomaster.com/wiki/87269098/1995983)</sup>. On the robot, docking is simpler but balls must be preloaded<sup>[21](https://bbs.robomaster.com/article/2208839)</sup>.
+- **Connector:** losing 5% or more of data packets blocks 42 mm damage<sup>[17](https://bbs.robomaster.com/wiki/20204847/1969150) [19](https://bbs.robomaster.com/wiki/20204847/1969149)</sup>.
+- **Balls:** 41 g in RMUL, 44.5 g in RMUC, so tune with the right ones<sup>[17](https://bbs.robomaster.com/wiki/20204847/1969150) [19](https://bbs.robomaster.com/wiki/20204847/1969149)</sup>.
+- **Feeder:** on the module, it adds weight but avoids jams at the joint<sup>[20](https://bbs.robomaster.com/wiki/87269098/1995983)</sup>. On the robot, docking is simpler but balls must be preloaded<sup>[21](https://bbs.robomaster.com/wiki/103782514/2208839)</sup>.
 
 ## Start from these numbers
 
@@ -77,33 +77,33 @@ The launcher is now a removable module on the "heavy robot." Check the current m
 5. [RM2027 heavy robot plan: six-axis arm and docking 42 mm shooter](https://bbs.robomaster.com/wiki/103309542/2018377), IRobot (Xidian University), 2027
 6. [Xi'an UST QinFeng Three-Friction-Wheel Hero Robot Mechanical Design for RMUL (RM2026)](../translations/mechanical/hero/xust-three-friction-hero-2026/xust-three-friction-hero-2026.pdf), QinFeng, 2026
 7. [TARS Go 2026 hero robot development priorities](https://bbs.robomaster.com/wiki/28979283/1297432), TARS Go (Jilin University), 2026
-8. [RM2026 hero mechanical design: serial-leg hip joint and tube-carbon frame](https://bbs.robomaster.com/wiki/49406239/1942864), RPS (China University of Petroleum, East China), 2026
-9. [Survey of stair-climbing and wheel-legged designs for a 2026 hero](https://bbs.robomaster.com/wiki/49406239/1942867), RPS (China University of Petroleum, East China), 2026
+8. [RM2026 hero mechanical design: serial-leg hip joint and tube-carbon frame](https://bbs.robomaster.com/wiki/49406239/1942864), RoboPioneers (China University of Petroleum, East China), 2026
+9. [Survey of stair-climbing and wheel-legged designs for a 2026 hero](https://bbs.robomaster.com/wiki/49406239/1942867), RoboPioneers (China University of Petroleum, East China), 2026
 10. [Team Knowledge Handover Analysis, Beijing Institute of Technology DreamChaser (RM2026)](../translations/team-admin/knowledge/bit-dreamchaser-team-handover-2026/bit-dreamchaser-team-handover-2026.pdf), DreamChaser, 2026
 11. [Taurus RM2026 handover report from a top-16 team](https://bbs.robomaster.com/article/1969879), Taurus (South China Agricultural University), 2026
 12. [Hero Long-Range Lob Shot Experience Report, Shenzhen University RobotPilots (RM2022)](https://bbs.robomaster.com/article/9242), 2023
 13. [North China University of Technology DreamTeam: Captain's Lessons, 2025 Season](https://bbs.robomaster.com/article/812995), 2025
-14. [Hero long-range shooting: measured hit rates from 7 m to 20 m and lessons learned](https://bbs.robomaster.com/wiki/5813406/450795), Zhenglong Lingcang (Northeastern University at Qinhuangdao), 2025
-15. [RoboMaster 2027 University Series Robot Building Specifications V1.0.0 (October 2026)](https://bbs.robomaster.com/article/1969149), 2026
+14. [Hero long-range shooting: measured hit rates from 7 m to 20 m and lessons learned](https://bbs.robomaster.com/wiki/5813406/450795), Mosasaurus (Northeastern University at Qinhuangdao), 2025
+15. [RoboMaster 2027 University Series Robot Building Specifications V1.0.0 (October 2026)](https://bbs.robomaster.com/wiki/20204847/1969149), 2026
 16. [RMUL 2027 final robot assessment: required demo videos and scoring](https://bbs.robomaster.com/wiki/20204847/1970940), 2027
-17. [RMUL 2027 Competition Rules Manual V1.0.0 (October 2026)](https://bbs.robomaster.com/article/1969150), 2026
-18. [RMUC 2027 rule analysis for season planning](https://bbs.robomaster.com/wiki/79756928/2000060), Shanhai Jijia (Hebei University of Technology), 2027
-19. [RMUC 2027 Competition Rules Manual V1.0.0 (October 2026)](https://bbs.robomaster.com/article/1969149), 2026
+17. [RMUL 2027 Competition Rules Manual V1.0.0 (October 2026)](https://bbs.robomaster.com/wiki/20204847/1969150), 2026
+18. [RMUC 2027 rule analysis for season planning](https://bbs.robomaster.com/wiki/79756928/2000060), Mas robot (Hebei University of Technology), 2027
+19. [RMUC 2027 Competition Rules Manual V1.0.0 (October 2026)](https://bbs.robomaster.com/wiki/20204847/1969149), 2026
 20. [Heavy robot design options for 2027 (merged hero and engineer)](https://bbs.robomaster.com/wiki/87269098/1995983), COD (University of Science and Technology Liaoning), 2027
-21. [RM2027 heavy robot (merged hero and engineer) design with two 6-axis arms](https://bbs.robomaster.com/article/2208839), Zhenglong Lingcang (Northeastern University at Qinhuangdao), 2027
-22. [Modular 42 mm shooter for the 2027 heavy robot](https://bbs.robomaster.com/wiki/79756928/2000136), Shanhai Jijia (Hebei University of Technology), 2027
+21. [RM2027 heavy robot (merged hero and engineer) design with two 6-axis arms](https://bbs.robomaster.com/wiki/103782514/2208839), Mosasaurus (Northeastern University at Qinhuangdao), 2027
+22. [Modular 42 mm shooter for the 2027 heavy robot](https://bbs.robomaster.com/wiki/79756928/2000136), Mas robot (Hebei University of Technology), 2027
 23. [RM2026 Tunnel-Passing Lob-Shot Hero Robot, Mechanical Design (The Great Lakes)](../translations/mechanical/hero/great-lakes-tunnel-hero-2026/great-lakes-tunnel-hero-2026.pdf), 2026
-24. [SCUT South China Tiger Hero Mechanical Design Report (RM2025)](https://bbs.robomaster.com/article/803686), 2025
+24. [SCUT SouthChinaTiger Hero Mechanical Design Report (RM2025)](https://bbs.robomaster.com/article/803686), 2025
 25. [South China Agricultural University Taurus: Friction Wheel Tuning Guide for Hero (2025)](https://bbs.robomaster.com/article/813002), 2025
 26. [RM2025 Hero Two-Stage Friction Wheel Shooter Design Notes (Tianjin University, Peiyang Robot)](../translations/mechanical/shooter/tianjin-hero-two-stage-shooter-2025/tianjin-hero-two-stage-shooter-2025.pdf), Peiyang Robot, 2026
 27. [DUT Ling BUG Lightweight Hero Body Design and Friction Wheel Tests (RM2025)](https://bbs.robomaster.com/article/803404), 2025
-28. [RM2026 hero test log: feeder, chassis strength and gas springs](https://bbs.robomaster.com/wiki/49406239/1942858), RPS (China University of Petroleum, East China), 2026
+28. [RM2026 hero test log: feeder, chassis strength and gas springs](https://bbs.robomaster.com/wiki/49406239/1942858), RoboPioneers (China University of Petroleum, East China), 2026
 29. [Guangdong University of Technology DynamicX: Hero Robot Mechanical Design (2024)](https://bbs.robomaster.com/article/715941), 2025
 30. [Hero design trade-offs: step-climbing linkage chassis vs passive suspension (2026)](https://bbs.robomaster.com/wiki/23486459/872349), Junlin (National University of Defense Technology), 2026
 31. [WMJ 2027 heavy robot (merged hero and engineer) technical design](https://bbs.robomaster.com/wiki/78896461/2005762), WMJ (Northwestern Polytechnical University), 2027
 32. [Dalian University of Technology Ling BUG Team RM2022 Hero Mechanical Technical Report](https://bbs.robomaster.com/article/9146), 2022
-33. [Wheel-legged hero problems and fixes: yaw response, gas springs, liftoff](https://bbs.robomaster.com/wiki/49406239/1942856), RPS (China University of Petroleum, East China), 2026
-34. [RM2026 hero firmware design on STM32F4 and FreeRTOS](https://bbs.robomaster.com/wiki/49406239/1942862), RPS (China University of Petroleum, East China), 2026
+33. [Wheel-legged hero problems and fixes: yaw response, gas springs, liftoff](https://bbs.robomaster.com/wiki/49406239/1942856), RoboPioneers (China University of Petroleum, East China), 2026
+34. [RM2026 hero firmware design on STM32F4 and FreeRTOS](https://bbs.robomaster.com/wiki/49406239/1942862), RoboPioneers (China University of Petroleum, East China), 2026
 35. [TCN 2026 hero: match failures and testing blind spots](https://bbs.robomaster.com/wiki/46351571/1894510), TCN (Liaoning Petrochemical University), 2026
 
 </details>
