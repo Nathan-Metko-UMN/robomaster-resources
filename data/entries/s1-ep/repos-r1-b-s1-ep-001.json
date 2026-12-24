@@ -5,7 +5,7 @@
   "url": "https://github.com/RamessesN/Robomaster-SDK-Ultra",
   "cat": "s1-ep/sdk",
   "kind": "code",
-  "desc": "Fork of DJI's Python SDK with a rebuilt H.264/Opus decoder (pybind11, FFmpeg 4). README claims Python 3.7 to 3.13, but setup.py needs SciPy 1.15, so 3.10 or later. Use x.12 patch releases; video fails on x.20. No Windows support.",
+  "desc": "Fork of DJI's Python SDK with a rebuilt H.264/Opus decoder. The build file hard-codes ARM64 Linux (Jetson) and Apple Silicon library paths, so x86 machines need edits; no Windows. Needs Python 3.10+ (SciPy 1.15); video fails on 3.x.20.",
   "lang": "en",
   "license": "MIT",
   "files": [
@@ -29,7 +29,7 @@
    "autonomy/drone-autonomy"
   ],
   "kind": "code",
-  "desc": "ROS Noetic packages: an EP driver over DJI's Python SDK (cmd_vel, wheel speeds, set-distance moves), a delivery state machine, a Gazebo world and PX4 drone flight with QR-code landing. Its task list leaves shelf-item recognition open.",
+  "desc": "ROS Noetic: EP driver on DJI's Python SDK, delivery state machine, Gazebo world and PX4/Prometheus drone flight with QR-code landing. Unfinished: item recognition is a random pick, and drone scripts import a driver package since renamed.",
   "lang": "zh",
   "files": [
    {
@@ -77,7 +77,7 @@
   "url": "https://github.com/leehananne/cortex-dji-bci",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Python scripts that turn EMOTIV mental commands into EP moves over DJI's plaintext SDK: push, pull, left and right shift the chassis 0.1 m, neutral turns it 10 degrees. Includes a live video window. Needs a Cortex licence and Python 3.8.",
+  "desc": "Python scripts that turn EMOTIV mental commands or facial expressions into 0.1 m chassis moves over DJI's plaintext SDK. The live-video variant takes mental commands only, mapped differently. Needs a Cortex license and Python 3.6.6-3.8.9.",
   "lang": "en",
   "files": [
    {
@@ -115,6 +115,14 @@
    {
     "name": "Cambridge RoboMaster platform",
     "url": "https://github.com/proroklab/cambridge-robomaster"
+   },
+   {
+    "name": "Platform build guide",
+    "url": "https://proroklab.github.io/cambridge-robomaster/"
+   },
+   {
+    "name": "Platform paper (arXiv)",
+    "url": "https://arxiv.org/abs/2405.02198"
    }
   ],
   "src": "gh:proroklab/robomaster_ros2_can"
@@ -128,7 +136,7 @@
    "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "Two-file HAL library (sbus.c, sbus.h) that sends S.BUS frames from a UART to set the S1's drive, strafe, gimbal pitch, yaw, speed level and chassis mode. Only the send side was tested; the receive decoder is unverified.",
+  "desc": "Two-file HAL library (sbus.c, sbus.h) that sends S.BUS frames to set the S1's drive, strafe, gimbal pitch and yaw, speed level and chassis mode. You configure the UART (100 kbit/s, inverted) yourself. The receive decoder is untested.",
   "lang": "both",
   "files": [
    {
@@ -154,7 +162,7 @@
   "url": "https://github.com/RamessesN/CourtSweeper",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Student build with a Jetson Orin NX, RPLidar A1M8 and an Arduino-driven two-roller intake. Has trained YOLO26 ball-detection weights, slam_toolbox and Nav2 configs, a basic iOS app and PDF reports. Reuse needs the author's permission.",
+  "desc": "Student build: Jetson Orin NX, RPLidar A1M8, Arduino-driven two-roller intake. Has trained YOLO26 ball weights and PDF reports. SLAM and Nav2 run apart from the ball-chasing program. The iOS app is only a mock-up. Reuse needs permission.",
   "team": "Group 13 (Ocean University of China)",
   "lang": "en",
   "license": "Not open source; written permission needed to use or copy",
@@ -188,7 +196,7 @@
   "url": "https://github.com/deltazefiro/Rmepy",
   "cat": "s1-ep/sdk",
   "kind": "code",
-  "desc": "Wraps chassis, gimbal and blaster commands, status push messages and the video stream, with a keyboard-driving example. On PyPI as rmepy 0.1.0. Archived, last updated July 2020; DJI's h264decoder must be installed by hand.",
+  "desc": "Wraps chassis, gimbal and blaster commands, status messages and video. Has a keyboard-and-mouse driving example; the joystick one is unfinished. On PyPI as rmepy 0.1.0. Archived, last updated July 2020; install DJI's h264decoder by hand.",
   "lang": "zh",
   "license": "MIT",
   "files": [
@@ -209,7 +217,7 @@
   "url": "https://github.com/izh20/ros_rmep",
   "cat": "s1-ep/ros",
   "kind": "code",
-  "desc": "Publishes EP odometry and takes cmd_vel over USB, maps with gmapping and an RPLidar A3, and follows faces with Baidu's API and a KCF tracker. Camera and gimbal code is commented out, and rplidar_ros must be cloned separately. 2020 code.",
+  "desc": "Publishes EP odometry and takes cmd_vel over USB; maps with gmapping and an RPLidar A3. Face following (Baidu API plus KCF tracker) is included but its camera and gimbal lines are commented out. Clone rplidar_ros separately. 2020 code.",
   "lang": "zh",
   "src": "gh:izh20/ros_rmep"
  },
@@ -219,7 +227,7 @@
   "url": "https://github.com/liavweiss/RoboMaster-S1",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Eight Python scripts for the S1 that track and fire at people, robots or markers, follow a red line, keep distance from another robot and react to claps. In tests it took 2.8 to 5.2 s to detect a target and about 10 s to reach it.",
+  "desc": "Eight Python scripts for the S1: track and fire at people, robots or markers, follow a red line, and react to claps. The keep-distance script has a syntax error as uploaded. Tests: 2.8 to 5.2 s to detect a target, about 10 s to reach it.",
   "lang": "en",
   "files": [
    {
