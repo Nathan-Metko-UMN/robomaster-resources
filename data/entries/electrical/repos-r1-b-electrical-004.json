@@ -1,0 +1,157 @@
+[
+ {
+  "title": "External IMU board with MCU and CAN (Altium)",
+  "orig": "Altium-PCB-External-IMU",
+  "url": "https://github.com/Aryan6449/Altium-PCB-External-IMU",
+  "cat": "electrical/sensors",
+  "kind": "hardware",
+  "desc": "Altium PCB layout and one schematic sheet (MCU and CAN) for an external IMU board made for a RoboMaster club robot. The README has two images only: no part list, firmware or test results.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "PCB layout (PcbDoc)",
+    "url": "https://github.com/Aryan6449/Altium-PCB-External-IMU/blob/HEAD/External_IMU.PcbDoc"
+   },
+   {
+    "name": "MCU and CAN schematic (SchDoc)",
+    "url": "https://github.com/Aryan6449/Altium-PCB-External-IMU/blob/HEAD/MCU%20and%20CAN2.SchDoc"
+   }
+  ]
+ },
+ {
+  "title": "GM6020 sine speed and position control with watchdog and host tests",
+  "orig": "GM6020 正弦速度与位置控制",
+  "url": "https://github.com/Fqin9/gm6020-sine-control",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C board (STM32F407) firmware: 1 kHz position P loop around a speed PI loop, current mode. Button start/stop, feedback timeout, fault stop, Ozone projects, host tests, measured speed plot. Hardware tracking acceptance still pending.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Control parameters (ControlConfig.h)",
+    "url": "https://github.com/Fqin9/gm6020-sine-control/blob/HEAD/C_board_src/ControlConfig.h"
+   }
+  ]
+ },
+ {
+  "title": "GM6020 control guide for the C board: CubeMX, CAN and FreeRTOS setup",
+  "orig": "GM6020 电机控制 - CubeMX 配置与使用指南",
+  "url": "https://github.com/Gunian7/GM6020_control",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "C code, step-response script and guide: wiring, CubeMX, CAN1 on PD0/PD1, FreeRTOS tasks, UART commands for position, speed and PID. Check the CAN timing: it assumes an 84 MHz APB1 clock, but the STM32F407 maximum is 42 MHz.",
+  "lang": "zh"
+ },
+ {
+  "title": "ROS package for single-motor tests of a hero chassis controller",
+  "orig": "hero_motor_bringup",
+  "url": "https://github.com/ImTTired/hero_motor_bringup",
+  "cat": "embedded/chassis-control",
+  "kind": "code",
+  "desc": "ROS 1 catkin package for testing one motor through rm_hw and ros_control. Has launch files, URDF, real-hardware configs, three experiment configs and a virtual motor script. Needs the hero_chassis_controller package. No README.",
+  "lang": "en",
+  "license": "BSD-3-Clause",
+  "files": [
+   {
+    "name": "Package manifest (dependencies)",
+    "url": "https://github.com/ImTTired/hero_motor_bringup/blob/master/package.xml"
+   },
+   {
+    "name": "Virtual motor script",
+    "url": "https://github.com/ImTTired/hero_motor_bringup/blob/master/scripts/virtual_motor.py"
+   },
+   {
+    "name": "Config folder",
+    "url": "https://github.com/ImTTired/hero_motor_bringup/tree/master/config"
+   }
+  ]
+ },
+ {
+  "title": "Board-independent C++ library for M2006 and M3508 motors",
+  "orig": "RoboMaster (KARURA-project)",
+  "url": "https://github.com/KARURA-project/RoboMaster",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "C++11 protocol and PID control for M2006/M3508 with C610/C620. Feedback and command watchdogs, current limits, latched emergency stop. Needs the CANBridge library for CAN. Examples target XIAO ESP32S3; Arduino, PlatformIO and CMake builds.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "CANBridge (required CAN library)",
+    "url": "https://github.com/KARURA-project/CANBridge"
+   },
+   {
+    "name": "Core API guide",
+    "url": "https://github.com/KARURA-project/RoboMaster/blob/main/docs/CORE_API.md"
+   },
+   {
+    "name": "Examples guide",
+    "url": "https://github.com/KARURA-project/RoboMaster/blob/main/examples/README.md"
+   }
+  ]
+ },
+ {
+  "title": "GM6020 sine tracking with speed feedforward and cascaded PID",
+  "orig": "RM 电控第一部分考核：GM6020 正弦跟随",
+  "url": "https://github.com/Lenis460/robomaster-test_firstpart",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Recruit test project on the C board. 1 kHz voltage control with speed feedforward and an outer angle loop; reports about 95% position tracking at 0.5 Hz. README lists tuned gains and explains why high-gain P control went unstable.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Speed tracking plot",
+    "url": "https://github.com/Lenis460/robomaster-test_firstpart/blob/HEAD/docs/speed_curve.png"
+   },
+   {
+    "name": "Position tracking plot",
+    "url": "https://github.com/Lenis460/robomaster-test_firstpart/blob/HEAD/docs/position_curve.png"
+   },
+   {
+    "name": "Speed mode video",
+    "url": "https://github.com/Lenis460/robomaster-test_firstpart/blob/HEAD/docs/demo_speed.mp4"
+   },
+   {
+    "name": "Position mode video",
+    "url": "https://github.com/Lenis460/robomaster-test_firstpart/blob/HEAD/docs/demo_position.mp4"
+   }
+  ]
+ },
+ {
+  "title": "UW-Madison 2023-24 standard robot firmware for 1v1",
+  "orig": "WISC_RoboMaster",
+  "url": "https://github.com/LssTA/WISC_RoboMaster",
+  "cat": "embedded/robot-code",
+  "also": [
+   "teams/north-america"
+  ],
+  "kind": "code",
+  "desc": "Keil and FreeRTOS firmware for a standard robot, based on open-source standard robot code with changes in the application tasks. Docs cover gyro, gimbal and chassis calibration, and OLED and buzzer fault codes.",
+  "team": "MendotaSteamboat (University of Wisconsin-Madison)",
+  "lang": "both",
+  "season": 2024,
+  "files": [
+   {
+    "name": "English readme",
+    "url": "https://github.com/LssTA/WISC_RoboMaster/blob/HEAD/doc/en/readme.md"
+   },
+   {
+    "name": "2020 standard robot user manual (Chinese PDF)",
+    "url": "https://github.com/LssTA/WISC_RoboMaster/blob/HEAD/doc/cn/2020年外赠步兵机器人使用手册.pdf"
+   },
+   {
+    "name": "2020 standard robot developer manual (Chinese PDF)",
+    "url": "https://github.com/LssTA/WISC_RoboMaster/blob/HEAD/doc/cn/2020年外赠步兵机器人开发手册.pdf"
+   }
+  ]
+ }
+]

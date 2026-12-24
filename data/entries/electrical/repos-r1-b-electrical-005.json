@@ -1,0 +1,170 @@
+[
+ {
+  "title": "RM2026 hero chassis board firmware (STM32H723, mecanum, power control)",
+  "orig": "26_Hero_Chassis — RoboMaster 英雄机器人底盘板电控",
+  "url": "https://github.com/Tummmmmmy/26_Hero_Chassis",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "mechanical/hero",
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS and FDCAN firmware for a hero with four M3508 wheels: predictive power limiting, referee buffer-energy PID, supercap management and a pneumatic step-climbing state machine. README reports a top-12 finish at the 2026 finals.",
+  "lang": "zh",
+  "license": "All rights reserved (display only)",
+  "access": "Code is viewable, but copying, changing or redistributing it needs the author's permission",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Gimbal board firmware (companion repo)",
+    "url": "https://github.com/Tummmmmmy/26_Hero_Gimbal"
+   }
+  ]
+ },
+ {
+  "title": "7-day hardware onboarding course: LTspice, filters, LDO, buck and Git",
+  "orig": "RM2026 硬件方向 7 天任务",
+  "url": "https://github.com/QHU-Hehuang-Robotics/RM2026-Hardware-Sprint",
+  "cat": "learning/electrical-courses",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "Daily tasks of 1 to 2 hours with LTspice .asc files: RC and RL basics, RC/LC filters, an LDO, and a 12 V to 5 V 1 A buck at 500 kHz. Ends with a Git pull request and a 5-minute oral check. Includes pass criteria and student templates.",
+  "team": "Hehuang Robotics (Qinghai University)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Handheld armor plate test board",
+  "orig": "手持装甲板检测板",
+  "url": "https://github.com/chenzimo122/pcb",
+  "cat": "electrical/debug-tools",
+  "kind": "hardware",
+  "desc": "JLCEDA project (PCB.zip) with schematic, PCB and BOM for testing armor modules off the robot. Has infrared receive, a signal output for the referee system or a controller, regulated power with reverse-polarity protection, and test points.",
+  "lang": "zh"
+ },
+ {
+  "title": "Dual GM6020 gimbal motor firmware for the Damiao DM-MC-Board02",
+  "orig": "GM6020 + DM-MC-Board02",
+  "url": "https://github.com/donhauser001/GM6020-DM-MC-Board02",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "PlatformIO project for the STM32H723 board. Sends voltage commands to two GM6020 motors over 1 Mbps FDCAN, reads angle, speed, torque and temperature, and logs over USB CDC and UART. docs/ holds the board manual PDF and protocol notes.",
+  "lang": "zh"
+ },
+ {
+  "title": "Damiao motor MIT-mode sine tracking demo on STM32H723",
+  "orig": "M3508_PSI_Monitor",
+  "url": "https://github.com/NorthQian/M3508_PSI_Monitor",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Bare-metal Keil project based on Damiao's DM-H7 FDCAN demo. Drives one J4310P motor along a sine position path with a 1 kHz control timer and a button to enable or disable it. Despite the name, it has no M3508 or C620 code.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboGrinder 2024 RMUL infantry firmware (single barrel, M3508)",
+  "orig": "Inf_24_temp",
+  "url": "https://github.com/RoboGrinder-at-Virginia-Tech/Inf_24_temp",
+  "cat": "embedded/robot-code",
+  "also": [
+   "teams/north-america"
+  ],
+  "kind": "code",
+  "desc": "STM32F4 firmware for the Type C board using FreeRTOS, CubeMX and Keil MDK 5. README covers remote-stick calibration of gyro, gimbal and chassis motor IDs, plus module-offline alerts. Includes 2020 infantry user and developer manuals.",
+  "team": "RoboGrinder (Virginia Tech)",
+  "lang": "both",
+  "season": 2024,
+  "files": [
+   {
+    "name": "2020 infantry robot developer manual (PDF, Chinese)",
+    "url": "https://github.com/RoboGrinder-at-Virginia-Tech/Inf_24_temp/blob/main/doc/cn/2020%E5%B9%B4%E5%A4%96%E8%B5%A0%E6%AD%A5%E5%85%B5%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C.pdf"
+   }
+  ]
+ },
+ {
+  "title": "Owlware: STM32 middleware for RoboMaster and GoBilda hardware",
+  "orig": "owlware",
+  "url": "https://github.com/RobomasterOwltech/owlware",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "C and C++ layer between STM32 HAL and FreeRTOS application code. Source files cover GM6020, M3508 and C610 motor control, CAN, FDCAN and PWM controllers, BMI088 and IST8310 sensors, FlySky i6X receiver, OLED and PID. Little documentation.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "RobotPilots C++ firmware template",
+  "orig": "RP_CppTemplate",
+  "url": "https://github.com/SiChiTong/RP_CppTemplate",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Object-oriented STM32 library split into algorithm, communication, device, module and FreeRTOS task layers. Needs a board support package; a CubeMX-based gimbal controller example is included. This copy was last updated in November 2023.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "en",
+  "license": "GPL-3.0"
+ },
+ {
+  "title": "RT-Thread base project for the RoboMaster Type C board",
+  "orig": "STM32F407 Robomaster 开发板C型 BSP",
+  "url": "https://github.com/Solonix-Chu/robomaster-c-template",
+  "cat": "embedded/frameworks",
+  "kind": "template",
+  "desc": "Trimmed RT-Thread board package for the STM32F407 Type C board, with SCons, Keil and IAR project files. Early stage: the README lists UART, CAN, PWM, SPI, BMI088 and PID as not yet supported. Last updated in August 2023.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "DJI Type C board user manual (PDF)",
+    "url": "https://rm-static.djicdn.com/tem/35228/RoboMaster%20%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf"
+   }
+  ]
+ },
+ {
+  "title": "NYU Ultraviolet starter project based on Taproot (2022)",
+  "orig": "uv_taproot_template",
+  "url": "https://github.com/NYU-Robomaster-Ultraviolet/uv_taproot_template",
+  "cat": "embedded/frameworks",
+  "also": [
+   "teams/north-america"
+  ],
+  "kind": "template",
+  "desc": "Team setup of the Taproot C++ template, with Docker config, build scripts and setup steps for Linux, macOS and Windows. Only pushed on one day in June 2022, so use it as a layout example and get current code from Taproot itself.",
+  "team": "Ultraviolet (New York University)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "season": 2022,
+  "files": [
+   {
+    "name": "Taproot wiki",
+    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/home"
+   },
+   {
+    "name": "aruw-edu Taproot tutorial",
+    "url": "https://gitlab.com/aruw/controls/aruw-edu"
+   },
+   {
+    "name": "aruw-mcb full robot code",
+    "url": "https://gitlab.com/aruw/controls/aruw-mcb"
+   },
+   {
+    "name": "Taproot API documentation",
+    "url": "https://aruw.gitlab.io/controls/taproot/"
+   }
+  ]
+ },
+ {
+  "title": "Supercapacitor power system requirements and safety documents (design stage)",
+  "orig": "robomaster-supercap",
+  "url": "https://github.com/MiiGoto/robomaster-supercap",
+  "cat": "electrical/supercapacitors",
+  "kind": "report",
+  "desc": "Planning documents for a bidirectional supercap system: requirements, architecture, comparison of existing designs, safety, FMEA and bring-up. The KiCad project is an empty block-level skeleton, with no circuit, PCB or firmware yet.",
+  "lang": "other",
+  "access": "In Japanese; no reuse license chosen yet"
+ }
+]
