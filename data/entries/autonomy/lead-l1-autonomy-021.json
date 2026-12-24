@@ -1,0 +1,145 @@
+[
+ {
+  "title": "Point-LIO ROS 2 fork for the RM2025 sentry, with prior map input",
+  "orig": "Point-LIO ROS2, branch RM2025_SMBU_auto_sentry",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/point_lio/tree/RM2025_SMBU_auto_sentry",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 port of Point-LIO lidar-inertial odometry, from the team's 2025 sentry branch. Adds loading of a prior PCD point cloud map. README covers Livox Mid360 and Velodyne setup and recommends ROS 2 Humble.",
+  "team": "Polar Bear (Shenzhen MSU-BIT University)",
+  "lang": "en",
+  "season": 2025
+ },
+ {
+  "title": "pcd2pgm: convert PCD point clouds to 2D grid maps for navigation",
+  "orig": "pcd2pgm",
+  "url": "https://github.com/LihanChen2004/pcd2pgm",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "tool",
+  "desc": "ROS 2 Humble node that reads a PCD file, applies pass-through and radius outlier filters, and publishes an occupancy grid that can be used as a PGM navigation map. The result can be previewed in RViz. C++ with PCL.",
+  "team": "Polar Bear (Shenzhen MSU-BIT University)",
+  "lang": "zh",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "RM2026 infantry firmware on STM32F407 with FreeRTOS",
+  "orig": "RM2026 机器人控制源码",
+  "url": "https://github.com/totrytakeoff/RM2026/tree/refactor/infantry-freertos",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Single-board STM32F407IGT6 infantry firmware built with CMake. Static FreeRTOS tasks, watchdog, device health checks, host unit tests and VOFA+ tuning telemetry. The README says on-robot acceptance tests are still needed before match use.",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Infantry application code",
+    "url": "https://github.com/totrytakeoff/RM2026/tree/refactor/infantry-freertos/applications/infantry"
+   },
+   {
+    "name": "Control parameter reference",
+    "url": "https://github.com/totrytakeoff/RM2026/blob/refactor/infantry-freertos/docs/motor/infantry_control_parameter_reference.md"
+   },
+   {
+    "name": "Safety and task health service",
+    "url": "https://github.com/totrytakeoff/RM2026/blob/refactor/infantry-freertos/docs/migration/safety_health_service.md"
+   },
+   {
+    "name": "UART6 and VOFA+ tuning telemetry",
+    "url": "https://github.com/totrytakeoff/RM2026/blob/refactor/infantry-freertos/docs/debug/infantry_tuning_telemetry.md"
+   }
+  ]
+ },
+ {
+  "title": "DJI Python SDK examples for the RoboMaster EP education robot",
+  "orig": "RoboMaster-SDK/examples",
+  "url": "https://github.com/dji-sdk/RoboMaster-SDK/tree/master/examples",
+  "cat": "s1-ep/sdk",
+  "kind": "code",
+  "desc": "DJI sample scripts for the RoboMaster EP, sorted by module: chassis, gimbal, camera, vision, blaster, LED, battery, armor, robotic arm, gripper, servo, sensors, multi-robot and AI module.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "SDK repository",
+    "url": "https://github.com/dji-sdk/RoboMaster-SDK"
+   },
+   {
+    "name": "RoboMaster Developer Guide",
+    "url": "https://robomaster-dev.rtfd.io/"
+   }
+  ]
+ },
+ {
+  "title": "FAST_LIO_LC: FAST-LIO with radius-search loop closure",
+  "orig": "FAST_LIO_LC",
+  "url": "https://github.com/yanliang-wang/FAST_LIO_LC",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "General lidar SLAM package, not RoboMaster code. Adds GTSAM pose graph optimization to FAST-LIO and feeds the corrected pose and map back into its Kalman filter to limit drift. Targets Ubuntu 18.04 and ROS Melodic; last push 2023.",
+  "lang": "en"
+ },
+ {
+  "title": "FAST_LIO_SLAM: FAST-LIO2 with Scan Context loop closure",
+  "orig": "FAST_LIO_SLAM",
+  "url": "https://github.com/gisbi-kim/FAST_LIO_SLAM",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "General lidar SLAM package, not RoboMaster code. Runs FAST-LIO2 odometry and a separate SC-PGO node that detects loops with Scan Context and optimizes the map with GTSAM. ROS 1 catkin; the README says it also applies to Livox lidars.",
+  "lang": "en"
+ },
+ {
+  "title": "RoboMaster Aim Lab: Godot auto-aim simulator with ROS 2 bridge",
+  "orig": "RoboMaster Aim Lab",
+  "url": "https://github.com/Supzj9998/rm_aim_sim_training",
+  "cat": "autonomy/simulation",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Closed-loop aiming trainer. Godot simulates gimbal, ballistics and hits; a C++ ROS 2 bridge sends 3D armor corners and takes aim angles and fire permission. No air drag or shot spread. Tested on Ubuntu 24.04 with ROS 2 Jazzy.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Student integration guide",
+    "url": "https://github.com/Supzj9998/rm_aim_sim_training/blob/main/docs/student_guide.md"
+   }
+  ]
+ },
+ {
+  "title": "BIT RM2026 engineer vision: YOLO11-Pose, PnP and IMU fusion",
+  "orig": "eng — RM2026 工程视觉方案",
+  "url": "https://github.com/Daisy2048/RM2027-Engineering-Vision-MoveIt2/tree/main/BIT_RM_eng_vision",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "ROS 2 Humble pipeline: YOLO11-Pose keypoints, RANSAC PnP, IMU world transform, UART output. Includes camera and mount calibration tools. Model weights are a separate HKUST download. Copy inside another user's MoveIt 2 repo.",
+  "team": "BIT RoboMaster team (Beijing Institute of Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Parent repo (2027 engineer vision with MoveIt 2)",
+    "url": "https://github.com/Daisy2048/RM2027-Engineering-Vision-MoveIt2"
+   },
+   {
+    "name": "HKUST model weights (Hugging Face)",
+    "url": "https://huggingface.co/hkustenterprize/RM26_engineer_exchange_model"
+   },
+   {
+    "name": "HKUST training dataset (Hugging Face)",
+    "url": "https://huggingface.co/datasets/hkustenterprize/RM26_engineer_exchange"
+   },
+   {
+    "name": "Camera mount calibration guide",
+    "url": "https://github.com/Daisy2048/RM2027-Engineering-Vision-MoveIt2/blob/main/BIT_RM_eng_vision/src/camera_mount_calibration_pkg/README.md"
+   }
+  ]
+ }
+]
