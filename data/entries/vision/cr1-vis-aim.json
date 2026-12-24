@@ -1,0 +1,387 @@
+[
+ {
+  "title": "RobotPilots 2026 power rune algorithm: pose, prediction, ballistics and auto-fire",
+  "orig": "RP-26Rune｜RoboMaster 能量机关算法全开源",
+  "url": "https://github.com/SZURPVision/RP-26Rune",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "C++20 rune code with a no-hardware demo (video, model, mock control data). Fits contours by Chamfer distance, big-rune motion by LM-IRLS, and solves RK4 ballistics in Ceres. Team reports ten targets in 8-10 s at 8 m.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1942229?source=1"
+   }
+  ]
+ },
+ {
+  "title": "RobotPilots 2026 detection models and C++ deployment library (armor and rune)",
+  "orig": "NNdeployment｜RoboMaster 视觉模型统一部署库",
+  "url": "https://github.com/SZURPVision/26_NNDeployment_Lib_and_Detection_Models",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection",
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "YOLOv5n and YOLOv8n armor 4-keypoint models plus a rune 5-keypoint model, with test videos. One C++20 API over OpenVINO or TensorRT. Armor V5 runs at about 180 FPS end to end on an Intel NUC13.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1942761?source=4"
+   }
+  ]
+ },
+ {
+  "title": "RobotPilots energy rune 5-keypoint model with OpenVINO C++ inference",
+  "orig": "RoboMaster 能量机关（大/小符）5点检测模型 & OpenVINO C++ 高性能推理库",
+  "url": "https://github.com/SZURPVision/RuneDetectionModel",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "ONNX model based on YOLOv8n-pose, trained on 14k labeled images, with a C++17 image, video and benchmark program. Finds four blade corners and the R mark. About 8.5 ms per frame on an Intel NUC13 iGPU. Includes labeling rules.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1939101?source=4"
+   }
+  ]
+ },
+ {
+  "title": "RobotPilots 2026 plugin framework for auto-aim programs (no ROS)",
+  "orig": "RP-26AutoAim-Frame",
+  "url": "https://github.com/SZURPVision/RP-26AutoAim-Frame",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "C++20 framework that loads camera, detector, tracker and fire-control plugins as shared libraries from a JSON file. The plugins are minimal examples with no aiming algorithms. The README explains why the team did not use ROS.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026
+ },
+ {
+  "title": "RobotPilots 2024 armor detection model for OpenVINO on Intel NUC",
+  "orig": "RP24-DetectionModel",
+  "url": "https://github.com/broalantaps/RobotDetectionModel",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Modified YOLOv5 with a MobileNetV3 backbone that outputs four corners, color and number. Trained on about 15k images; the team reports a steady 100 FPS on a NUC12 iGPU. Includes models, C++ inference code and setup steps.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Match video (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1hkM0rZQneXRZiHC24oldig?pwd=RP24",
+    "code": "RP24"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/54091?source=4"
+   }
+  ]
+ },
+ {
+  "title": "rm.cv.fans: SJTU spin-tracking, fire control and ballistic correction code",
+  "orig": "LMTD - Linear Modelled Top Detector",
+  "url": "https://github.com/julyfun/rm.cv.fans",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "C++ predictor with a spinning-robot motion model (LMTD), fire timing, latency matching notes, ballistic solving, automatic aim correction and a reusable EKF class. Slides and a recorded talk explain the method.",
+  "team": "JiaoLong (Shanghai Jiao Tong University)",
+  "lang": "zh",
+  "star": true,
+  "season": 2023,
+  "files": [
+   {
+    "name": "Slides: anti-spin and ballistic correction",
+    "url": "https://sjtu-robomaster-team.github.io/antitop/"
+   },
+   {
+    "name": "Talk recording",
+    "url": "https://www.bilibili.com/video/BV1vX4y1W7U7"
+   },
+   {
+    "name": "Latency notes",
+    "url": "https://github.com/julyfun/rm.cv.fans/blob/main/docs/auto_aim/latency.md"
+   }
+  ]
+ },
+ {
+  "title": "SJTU 2021 sentry auto-aim code with a long written tutorial",
+  "orig": "CVRM2021 上海交通大学 RoboMaster 2021赛季 视觉代码",
+  "url": "https://github.com/Harry-hhj/CVRM2021-sjtu",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "Jetson NX code with a YOLOv5-based four-point armor model in TensorRT, EKF prediction, basic anti-spin logic and web tuning. The README explains latency, coordinate frames and EKF tuning for new teams. No power rune code.",
+  "team": "JiaoLong (Shanghai Jiao Tong University)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "season": 2021,
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/forum.php?mod=viewthread&tid=12309&fromuid=43437"
+   },
+   {
+    "name": "Q&A document",
+    "url": "https://docs.qq.com/doc/DUVZRVmJwaGVBT056"
+   },
+   {
+    "name": "Demo video (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1k2W8T9uvBhpPumMV8EP5UA",
+    "code": "mwnn"
+   }
+  ]
+ },
+ {
+  "title": "SJTU auto-aim user guide: driver tips, hit rates, faults and tuning",
+  "orig": "CVRM 系列自瞄 - 使用说明",
+  "url": "https://sjtu-robomaster-team.github.io/aimer_readme/",
+  "cat": "vision/auto-aim",
+  "also": [
+   "strategy/operator-training"
+  ],
+  "kind": "article",
+  "desc": "Tells drivers when to use auto-aim by target motion and range, with expected hit rates by enemy spin speed. Also has a fault table and steps to tune aim offset, latency and EKF settings.",
+  "team": "JiaoLong (Shanghai Jiao Tong University)",
+  "lang": "zh",
+  "season": 2022
+ },
+ {
+  "title": "How to tune SJTU's rm.cv.std auto-aim: aim offset and latency",
+  "orig": "如何调节 rm.cv.std 的自瞄参数？",
+  "url": "https://sjtu-robomaster-team.github.io/rm-cv-std-how-to-adjust-parameters/",
+  "cat": "vision/prediction-ballistics",
+  "kind": "article",
+  "desc": "Step-by-step field procedure: connect to the robot computer, correct yaw and pitch offset on a still plate, then set three delays using a moving and a spinning target. Screenshots show what a wrong setting looks like.",
+  "team": "JiaoLong (Shanghai Jiao Tong University)",
+  "lang": "zh",
+  "season": 2023
+ },
+ {
+  "title": "SJTU team blog: index of vision lessons, from OpenCV setup to Kalman filters",
+  "orig": "分类 | 云汉交龙",
+  "url": "https://sjtu-robomaster-team.github.io/categories/",
+  "cat": "vision/tutorials",
+  "also": [
+   "learning/vision-courses"
+  ],
+  "kind": "course",
+  "desc": "Index of a ten-part vision tutorial and six 2022 training sessions: C++ threads, CMake, contours, camera calibration, monocular vision, stereo and Kalman filtering. Also links embedded and SolidWorks lessons.",
+  "team": "JiaoLong (Shanghai Jiao Tong University)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Kalman filter lesson",
+    "url": "https://sjtu-robomaster-team.github.io/vision-learning-6/"
+   },
+   {
+    "name": "Camera calibration lesson",
+    "url": "https://sjtu-robomaster-team.github.io/vision-learning-8-camera-calibration/"
+   }
+  ]
+ },
+ {
+  "title": "T-UP 2022 vision code: auto-aim and power rune for infantry, hero and sentry",
+  "orig": "沈阳航空航天大学T-UP战队2022赛季步兵视觉识别程序",
+  "url": "https://github.com/tup-robomaster/TUP-InfantryVision-2022",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ program using OpenVINO 2021.4, curve fitting and particle filters for prediction, with anti-spin and power rune modes. Drivers for Daheng and Hikvision cameras. README claims fairly accurate detection at 0-7 m with an 8 mm lens.",
+  "team": "T-UP (Shenyang Aerospace University)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "season": 2022,
+  "files": [
+   {
+    "name": "Power rune video",
+    "url": "https://www.bilibili.com/video/BV1eT411377v/?spm_id_from=333.999.0.0&vd_source=b9a154f3c3bbc6442d61d52cc78af3d2"
+   },
+   {
+    "name": "Training code",
+    "url": "https://github.com/RangerOnMars/TUP-NN-Train"
+   }
+  ]
+ },
+ {
+  "title": "T-UP 2023 ROS 2 vision code: armor and power rune detection and prediction",
+  "orig": "沈阳航空航天大学TUP战队2023赛季视觉基础程序开发仓库",
+  "url": "https://github.com/tup-robomaster/TUP-Vision-2023-Based",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Galactic packages with separate detector and predictor nodes for armor and rune, IMM motion models, OpenVINO 2022.1, and camera and serial drivers. README logs one test with 50 hits in 55 shots at a moving hero.",
+  "team": "T-UP (Shenyang Aerospace University)",
+  "lang": "zh",
+  "season": 2023
+ },
+ {
+  "title": "T-UP 2023 neural network training code (YOLOX)",
+  "orig": "TUP战队2023神经网络训练程序",
+  "url": "https://github.com/tup-robomaster/TUP-NN-Train-2",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Python training repository built around a yolox package, with experiment, tools and demo folders. An improved version of the team's earlier TUP-NN-Train. Instructions are in the repository wiki.",
+  "team": "T-UP (Shenyang Aerospace University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Wiki",
+    "url": "https://github.com/tup-robomaster/TUP-NN-Train-2/wiki"
+   }
+  ]
+ },
+ {
+  "title": "GMaster 2023 YOLOv7 keypoint models for armor and rune, with dataset",
+  "orig": "2023 RoboMaster XJTLU Armor Keypoints Detection",
+  "url": "https://github.com/zRzRzRzRzRzRzR/YOLO-of-RoboMaster-Keypoints-Detection-2023",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/energy-rune",
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Training to OpenVINO C++ inference for a 4-point armor model (14 classes) and a 5-point rune model. Explains label format and conversion scripts. README counts about 20,500 armor and 3,000 rune images. Archived in August 2023.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Dataset (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1ayRI1MMw40ae4kuFZCXK_Q?pwd=XPGM",
+    "code": "XPGM"
+   }
+  ]
+ },
+ {
+  "title": "LabelRoboMaster: four-corner armor plate labeling tool with auto pre-labeling",
+  "orig": "RoboMaster智能数据集标注工具",
+  "url": "https://github.com/xinyang-go/LabelRoboMaster",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "tool",
+  "desc": "Qt5 and OpenCV desktop tool for marking four armor corners, light color and sticker type. A built-in model can pre-label images, and a sticker overlay helps check alignment. README defines the text format and 36 class numbers.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "Southeast University 2018 auto-aim and rune detection code",
+  "orig": "Robomaster2018-SEU-OpenSource",
+  "url": "https://github.com/SEU-SuperNova-CVRA/Robomaster2018-SEU-OpenSource",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ and Qt project for Jetson TX2 with armor detection, rune detection using Darknet, angle solving, camera driver and STM32 serial link. README says it is basically the competition code. Targets the 2018 rune design.",
+  "team": "Southeast University",
+  "lang": "en",
+  "license": "MIT",
+  "season": 2018
+ },
+ {
+  "title": "rmdecis: C++ library for armor tracking, prediction and ballistic compensation",
+  "orig": "北京邮电大学鸿雁战队 RoboMaster 自瞄预测功能库",
+  "url": "https://github.com/cygnomatic/rmdecis",
+  "cat": "vision/prediction-ballistics",
+  "kind": "code",
+  "desc": "Takes armor corners from any detector and returns gimbal angles, using PnP, SORT tracking, Kalman filtering and ballistic compensation. No ROS needed. The README warns it is untested and was not used in a match.",
+  "team": "Hongyan (Beijing University of Posts and Telecommunications)",
+  "lang": "zh",
+  "season": 2023
+ },
+ {
+  "title": "robomini_sim: Gazebo simulator for power rune aiming (campus contest)",
+  "orig": "robomini_sim（ROBOMINI 自瞄仿真平台）",
+  "url": "https://github.com/tianze-dev/robomini_sim",
+  "cat": "autonomy/simulation",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Jazzy and Gazebo Harmonic world with a rune, two-axis gimbal, ping-pong ball launcher and 1280x720 camera at 60 Hz. Simulates lights, hits and four target stages. Built for a campus contest, so rules differ from RMUC.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "ROBOMINI 2027 rune aiming solution with ROS 2 package and report",
+  "orig": "ROBOMINI 2027 机甲杯 · 算法组中期考核（代码、报告与实测证据）",
+  "url": "https://github.com/sudolord-zephyr/robomini-2027-algo-midterm",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Student solution for the robomini_sim contest: light-state detection, PnP pose, ballistics and a ROS 2 aiming node, with offline tests and a PDF report. README reports 20 of 20 targets in Gazebo. Not tested on a real robot.",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Technical report (PDF)",
+    "url": "https://github.com/sudolord-zephyr/robomini-2027-algo-midterm/blob/main/docs/%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Simulator used",
+    "url": "https://github.com/tianze-dev/robomini_sim"
+   }
+  ]
+ },
+ {
+  "title": "SCUT campus contest rune aiming code for a USB camera",
+  "orig": "2026-SCUT-KO-Vision",
+  "url": "https://github.com/JiSear/2026-SCUT-KO-Vision",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "Small single-file C++ program that finds the colored rune blade with a USB camera, computes the angle offset and sends it to the gimbal over serial. Includes a written technical report and a video. Made for a campus contest.",
+  "team": "KO (South China University of Technology campus contest)",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Technical report",
+    "url": "https://github.com/JiSear/2026-SCUT-KO-Vision/blob/main/%E5%8D%8E%E5%B7%A5%E6%9C%BA%E7%94%B2%E6%9D%AF%E8%83%BD%E9%87%8F%E6%9C%BA%E5%85%B3%E8%87%AA%E5%8A%A8%E7%9E%84%E5%87%86%E8%A7%86%E8%A7%89%E7%B3%BB%E7%BB%9F%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.md"
+   }
+  ]
+ }
+]
