@@ -5,7 +5,7 @@
   "url": "https://github.com/DoongLi/Robomaster-skyteam/blob/main/ICRA/ICAR%E5%85%B6%E4%BB%96%E5%AD%A6%E6%A0%A1%E8%B5%84%E6%96%99/%E8%A5%BF%E5%AE%89%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6%20%E7%AC%83%E8%A1%8C%E6%88%98%E9%98%9F%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%8C%91%E6%88%98%E8%B5%9B%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88.pdf",
   "cat": "autonomy/ai-challenge",
   "kind": "report",
-  "desc": "11-page plan dated December 2020. Covers the split between gimbal, chassis and onboard computer over CAN, and timestamp-based sensor sync with extrapolation for late data. Links a video of sensor layout and detection results.",
+  "desc": "11-page plan dated December 2020. Splits work between gimbal, chassis (linked by CAN) and onboard computer, and syncs sensors by timestamp with extrapolation for late data. Links a video of sensor layout and detection results.",
   "team": "Duxing (Xi'an Jiaotong University)",
   "lang": "zh",
   "season": 2021,
@@ -27,7 +27,7 @@
   "url": "https://github.com/JachinShen/reimagined-meme/blob/master/ICRA2018%20Robomaster/%E5%AE%98%E6%96%B9%E6%96%87%E4%BB%B6/%E3%80%90Important%E3%80%91Some%20information%20from%20RMOC%28Mar16%2C2018%29/EN%EF%BC%9AICRA%202018%20DJI%20RoboMaster%20AI%20Robot%20User%20Manual.pdf",
   "cat": "autonomy/ai-challenge",
   "kind": "manual",
-  "desc": "Official 27-page DJI manual, March 2018, for the robot used in the first ICRA AI Challenge. Opens with warnings, precautions and an introduction to the robot. Copy kept in a team's public repository.",
+  "desc": "Official 27-page DJI manual, March 2018, for the robot used in the ICRA 2018 AI Challenge. Opens with warnings, precautions and an introduction to the robot. Unofficial copy in a public GitHub repository.",
   "lang": "en",
   "season": 2018,
   "files": [
@@ -46,7 +46,7 @@
    "autonomy/decision"
   ],
   "kind": "report",
-  "desc": "Three Word files: the team report, a note on per-robot state machines (start, patrol, pursue, attack) tested in a pygame field simulator after dropping deep RL, and a vision plan for armor detection, HP reading and lidar tracking with...",
+  "desc": "Three Word files: the team report, a note on per-robot state machines (start, patrol, pursue, attack) tested in a pygame field simulator after dropping deep RL, and a vision plan for armor detection, HP reading and EKF lidar tracking.",
   "team": "TPP (Shanghai Jiao Tong University)",
   "lang": "zh",
   "season": 2018,
@@ -178,7 +178,7 @@
   "url": "https://github.com/yikangGu/ICRA2019/blob/master/Technical%20Proposal/Technical%20Proposal.pdf",
   "cat": "autonomy/ai-challenge",
   "kind": "report",
-  "desc": "19-page proposal plus a Word report on chassis, gimbal, camera, lidar, ultrasonic sensors, localization, motion planning, detection, auto-fire, resupply and decisions.",
+  "desc": "19-page proposal plus a Word report on chassis, gimbal, camera, lidar, ultrasonic sensors, localization, motion planning, detection, auto-fire, resupply and decisions. With no official AI robot, the team used a RoboMaster contest robot.",
   "lang": "both",
   "season": 2019,
   "files": [
@@ -202,7 +202,7 @@
   "url": "https://github.com/BSSNBSSN/Ego-plannerforIntelligentUAVChampionshipSimulator/blob/master/docs/readme_en.pdf",
   "cat": "autonomy/drone-autonomy",
   "kind": "course",
-  "desc": "7-page companion to a video course: drone assembly, flight controller wiring and setup, onboard computer and sensors, Ubuntu 20.04 and software environment.",
+  "desc": "7-page companion to a ZJU FAST Lab video course: drone assembly, flight controller setup, onboard computer and sensors, Ubuntu 20.04. The host repo adapts Ego-Planner to the RoboMaster UAV contest simulator.",
   "lang": "en",
   "files": [
    {
@@ -220,22 +220,30 @@
   ]
  },
  {
-  "title": "NCB00 module user manual v1.8 from the official AutoUAV repository (Chinese)",
+  "title": "NCB00 carrier board manual v1.8 for the Jetson Xavier NX (Chinese)",
   "orig": "NCB00使用说明书v1.8.pdf",
   "url": "https://github.com/RoboMaster/AutoUAV/blob/master/docs/NCB00%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6v1.8.pdf",
-  "cat": "autonomy/drone-autonomy",
+  "cat": "parts/compute",
   "kind": "manual",
-  "desc": "19-page hardware manual stored with RoboMaster's own AutoUAV autonomous drone code. Contents include version history, how to mount the module and how to connect its accessories.",
+  "desc": "19-page manual for the carrier board that holds the Jetson Xavier NX in RoboMaster's open-source AutoUAV drone. Covers mounting and connecting accessories. The drone build guide also refers to it for booting from an SD card.",
   "lang": "zh",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "season": 2023,
   "files": [
    {
     "name": "PDF download",
     "url": "https://raw.githubusercontent.com/RoboMaster/AutoUAV/master/docs/NCB00%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6v1.8.pdf"
+   },
+   {
+    "name": "2023 drone build guide (Markdown)",
+    "url": "https://github.com/RoboMaster/AutoUAV/blob/master/docs/RoboMaster%E9%A3%9E%E8%A1%8C%E5%99%A8%E5%A5%97%E4%BB%B62023%E7%89%88%E5%BC%80%E6%BA%90%E6%96%B9%E6%A1%88.md"
    }
   ]
  },
  {
-  "title": "SerialLeg: reinforcement learning design notes for a wheel-legged robot",
+  "title": "SerialLeg: reinforcement learning for a RoboMaster wheel-legged robot, design report",
   "orig": "SerialLeg_创新点说明.docx",
   "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_rl/blob/main/docs/SerialLeg_%E5%88%9B%E6%96%B0%E7%82%B9%E8%AF%B4%E6%98%8E.docx",
   "cat": "autonomy/learning",
@@ -243,13 +251,18 @@
    "embedded/balance-control"
   ],
   "kind": "report",
-  "desc": "Covers a 6-DOF wheel-legged robot from GPU training to ONNX export, MuJoCo sim2sim and the real robot.",
+  "desc": "Word report on a 6-DOF wheel-legged robot, from GPU training through ONNX export and MuJoCo sim2sim to the real robot. Covers closed-chain leg and gas spring model, teacher-student training, jumping, stairs and a small policy for MCUs.",
   "lang": "zh",
   "star": true,
+  "season": 2027,
   "files": [
    {
     "name": "Word download",
     "url": "https://raw.githubusercontent.com/3SE-Competitive-Robotics-Team/se3_rl/main/docs/SerialLeg_%E5%88%9B%E6%96%B0%E7%82%B9%E8%AF%B4%E6%98%8E.docx"
+   },
+   {
+    "name": "Training code repository",
+    "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_rl"
    }
   ]
  },
@@ -289,18 +302,21 @@
   ]
  },
  {
-  "title": "Nanhaisha sentry navigation setup and debugging guide v1.0.5",
+  "title": "Nanhaisha team's sentry navigation setup and debugging guide v1.0.5",
   "orig": "南海鲨哨兵导航调试v1.0.5.pdf",
   "url": "https://github.com/LRaina215/HNU_NHS_SENTRY_UP/blob/main/rm_navi/%E5%8D%97%E6%B5%B7%E9%B2%A8%E5%93%A8%E5%85%B5%E5%AF%BC%E8%88%AA%E8%B0%83%E8%AF%95v1.0.5.pdf",
   "cat": "autonomy/sentry-navigation",
   "kind": "article",
-  "desc": "62-page team handover guide. Starts with 2D navigation and gmapping on an RPLIDAR A2 as a first step before 3D lidar. The host repo runs a Livox MID360 with Point-LIO, ground segmentation, ICP localization and Nav2.",
+  "desc": "62-page handover guide. Opens with 2D navigation using gmapping and scan_tools as a first step before 3D lidar; the author wrote part of this from memory. The host repo runs a Livox MID360 with Point-LIO, ICP localization and Nav2.",
   "lang": "zh",
-  "star": true,
   "files": [
    {
     "name": "PDF download",
     "url": "https://raw.githubusercontent.com/LRaina215/HNU_NHS_SENTRY_UP/main/rm_navi/%E5%8D%97%E6%B5%B7%E9%B2%A8%E5%93%A8%E5%85%B5%E5%AF%BC%E8%88%AA%E8%B0%83%E8%AF%95v1.0.5.pdf"
+   },
+   {
+    "name": "Navigation code repository",
+    "url": "https://github.com/LRaina215/HNU_NHS_SENTRY_UP"
    }
   ]
  },
@@ -321,21 +337,6 @@
    {
     "name": "PDF download",
     "url": "https://raw.githubusercontent.com/WWho22/Hust_Sentry_SLAM/main/SLAM_2d/src/auto_navigation/Sim_launch/%E4%BB%BF%E7%9C%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%28gazebo_laser%E6%94%B9%E5%90%8D%E4%B8%BArm_gazebo%29.pdf"
-   }
-  ]
- },
- {
-  "title": "Multiplayer RoboMaster game: software architecture diagram",
-  "orig": "robomaster game 软件架构.pdf",
-  "url": "https://github.com/wudidadaqiuqiu/robomaster_game/blob/master/UserSettings/robomaster%20game%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84.pdf",
-  "cat": "autonomy/simulation",
-  "kind": "article",
-  "desc": "One-page map of a networked robot game: YAML user settings, host or client start, robot spawning, and the components for input, camera, light bars, state storage and network sync. Also lists planned refactors.",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "PDF download",
-    "url": "https://raw.githubusercontent.com/wudidadaqiuqiu/robomaster_game/master/UserSettings/robomaster%20game%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84.pdf"
    }
   ]
  }
