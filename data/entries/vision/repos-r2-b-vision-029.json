@@ -1,0 +1,154 @@
+[
+ {
+  "title": "Awakening: multi-task vision stack for auto-aim, power rune, sentry and radar",
+  "orig": "武汉科技大学 RoboMaster 崇实战队视觉算法代码仓库",
+  "url": "https://github.com/WUST-RM/awakening",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/radar",
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++23 code with OpenVINO and TensorRT backends, model files, algorithm docs and a web debug view. README reports 250 Hz (camera limit) at 6-8 ms on an Intel 1240P NUC and 2-6 ms on Orin NX 8G. ROS 2 is optional.",
+  "team": "Chongshi (Wuhan University of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "files": [
+   {
+    "name": "Whole-robot state estimation doc",
+    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/estimation.md"
+   },
+   {
+    "name": "Trajectory optimization doc",
+    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/traj_opt.md"
+   },
+   {
+    "name": "Detection doc",
+    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/detect.md"
+   },
+   {
+    "name": "Concurrent inference doc",
+    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/concurrent_inference.md"
+   },
+   {
+    "name": "Personal copy with added camera and hand-eye calibration tools",
+    "url": "https://github.com/helenhanxerrr/awakening-vision"
+   },
+   {
+    "name": "Predecessor: wust_vision",
+    "url": "https://github.com/WUST-RM/wust_vision"
+   }
+  ]
+ },
+ {
+  "title": "RM2027 custom client notes, protocol file and mock referee server",
+  "orig": "RoboMaster 2027 自定义终端开发与调试归档",
+  "url": "https://github.com/herrymen/custom-terminal-ui",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Patches and scripts for the ACE RM26 custom client (C++, Vulkan, ImGui). Has a protobuf file for the RM2027 V1.0.0 protocol, mock MQTT referee servers for RM26 and RM27, an H.265 video streamer for tests, and infantry HUD code.",
+  "season": 2027,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Full build, UI and protocol migration notes",
+    "url": "https://github.com/herrymen/custom-terminal-ui/blob/main/docs/conversation.md"
+   },
+   {
+    "name": "Base project: ACE_RM26_CustomClient",
+    "url": "https://github.com/ACE-Algorithm/ACE_RM26_CustomClient"
+   }
+  ]
+ },
+ {
+  "title": "Pikachu 2025 ROS 2 auto-aim framework",
+  "orig": "Pikachu战队2025 Vision Project",
+  "url": "https://github.com/fsns777/mine",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace built on the FYT 2024 vision release from Central South University. Covers auto-aim, Dahua camera and serial drivers, URDF, PnP, ballistics and auto-start, with step-by-step Ceres, Sophus and G2O setup notes.",
+  "team": "Pikachu (Fujian Normal University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "SJTU 2019 infantry vision code adapted to run without a serial link",
+  "url": "https://github.com/fjiwrogno/Auto_Aim_SJTU",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Tianjin University's edit of the SJTU 2019 armor and power rune code. Swaps the camera class for a KS2A17 and disables serial so it runs from a video file. The original README cites 120 fps and about 8 m range with a 5 mm lens.",
+  "team": "PeiYang Robot (Tianjin University)",
+  "season": 2019,
+  "lang": "both",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Match camera recordings (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1LwxEpeYYblX3cSzb59MTVg",
+    "code": "84ju"
+   }
+  ]
+ },
+ {
+  "title": "GKD 2022 infantry firmware for the DJI C board",
+  "orig": "RM2022-Standard1",
+  "url": "https://github.com/guo625/rm2026-standard1-master",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 and FreeRTOS code based on DJI's official infantry firmware. Adds auto-aim control over CAN, spin mode and CAN friction wheels. README has a dated change log and a walkthrough of the gimbal and chassis tasks.",
+  "team": "GKD (University of Chinese Academy of Sciences)",
+  "season": 2022,
+  "lang": "zh",
+  "access": "Personal re-upload; the repo name says 2026 but the README is for the 2022 season"
+ },
+ {
+  "title": "RM2022CBF: C board firmware framework with infantry projects",
+  "orig": "RM2022CBF",
+  "url": "https://github.com/hanjx12024/Steering_infantry",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS framework for the DJI C board with an English README. Wraps threads, PID, PWM, DJI CAN motors, IMU over DMA, USB serial and battery voltage. Two infantry projects use it; their README covers only the framework.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Second project: new_infantry2026",
+    "url": "https://github.com/hanjx12024/new_infantry2026"
+   }
+  ]
+ },
+ {
+  "title": "LIQUID EDGE: RoboMaster S1 object following with edge computing",
+  "url": "https://github.com/gbaruffa/liquid-edge-microservices-inference-public",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Research demo that refits a RoboMaster S1 with a Raspberry Pi 4, camera and 60 GHz WiGig turret. Video goes to GPU edge servers running Python and OpenCV microservices on Docker and Kubernetes, and the robot follows a target.",
+  "lang": "en"
+ },
+ {
+  "title": "YOLO11n armor detector weights and training scripts (6 classes)",
+  "orig": "RoboMaster 视觉组第一阶段考核",
+  "url": "https://github.com/ghosts-hover-round/demo_ghr_vision_yolo",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Recruit test submission with trained .pt and .onnx weights, train and export scripts, and result plots. Classes are red and blue 1, 3 and sentry. The file list shows no training images, so treat it as a small worked example.",
+  "season": 2027,
+  "lang": "zh"
+ }
+]
