@@ -1,0 +1,164 @@
+[
+ {
+  "title": "Buzzer status-sound task for the RoboMaster C board",
+  "orig": "GTUnderdog/CTGU-LionHeart-Buzzer_Prgm: 为RoboMaster机器人写的简易蜂鸣器程序",
+  "url": "https://github.com/GTUnderdog/CTGU-LionHeart-Buzzer_Prgm",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "C source for a FreeRTOS task that plays 12 preset sounds on the C board's onboard buzzer, so the team can hear robot status from a distance. Uses STM32F4 HAL; the README shows how to add it to DJI's RM2020 infantry code.",
+  "team": "LionHeart (China Three Gorges University)",
+  "lang": "zh",
+  "season": 2020,
+  "files": [
+   {
+    "name": "DJI C board embedded tutorial PDF (buzzer setup on p. 71)",
+    "url": "https://github.com/RoboMaster/Development-Board-C-Examples/blob/master/RoboMaster%E5%BC%80%E5%8F%91%E6%9D%BFC%E5%9E%8B%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E6%95%99%E7%A8%8B%E6%96%87%E6%A1%A3.pdf"
+   }
+  ]
+ },
+ {
+  "title": "Python driver for M3508 motors over a Damiao USB-to-CAN adapter",
+  "orig": "lxhai0621/USBCAN_M3508: 通过达妙科技USB转CAN模块控制大疆M3508电机的Python驱动库",
+  "url": "https://github.com/lxhai0621/USBCAN_M3508",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Runs M3508 motors with C620 ESCs from a PC, no microcontroller needed. Has current control, PID speed control in a 10 ms loop, and speed, angle, current and temperature feedback. Includes the C620 manual and adapter frame format.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "C620 ESC manual (Chinese, English, Japanese)",
+    "url": "https://github.com/lxhai0621/USBCAN_M3508/blob/main/RoboMaster%20C620%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E8%B0%83%E9%80%9F%E5%99%A8%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%EF%BC%88%E4%B8%AD%E8%8B%B1%E6%97%A5%EF%BC%89V1.01.pdf"
+   },
+   {
+    "name": "USB-to-CAN frame format (xlsx)",
+    "url": "https://github.com/lxhai0621/USBCAN_M3508/blob/main/USB%20%E8%BD%ACCAN%20%E5%B8%A7%E6%A0%BC%E5%BC%8F.xlsx"
+   },
+   {
+    "name": "USB-to-CAN software guide (PDF)",
+    "url": "https://github.com/lxhai0621/USBCAN_M3508/blob/main/USB%E8%BD%ACCAN%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B.pdf"
+   }
+  ]
+ },
+ {
+  "title": "Altium library of common RoboMaster connectors and chips",
+  "orig": "Meta-Team/Altium-PCB-Libs",
+  "url": "https://github.com/Meta-Team/Altium-PCB-Libs",
+  "cat": "electrical/design-skills",
+  "kind": "hardware",
+  "desc": "Altium Designer integrated libraries for parts often used on RoboMaster boards, including GH1.25 and XT30 to XT60 connectors. Has separate connector and chip folders, plus compiled libraries. Last updated January 2023.",
+  "team": "Meta (Zhejiang University-UIUC Institute)",
+  "lang": "en"
+ },
+ {
+  "title": "Arduino library for M2006, M3508 and GM6020 motors over CAN",
+  "orig": "Suzu-Gears/RoboMaster_Control_Arduino",
+  "url": "https://github.com/Suzu-Gears/RoboMaster_Control_Arduino",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Drives C610 and C620 ESCs and the GM6020 (voltage or current mode) from an Arduino R4, ESP32 or RP2040/RP2350. Detects CAN ID conflicts when motor types are mixed. Needs a CAN transceiver. README in English and Japanese.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Latest release",
+    "url": "https://github.com/Suzu-Gears/RoboMaster_Control_Arduino/releases/latest"
+   },
+   {
+    "name": "CAN library for RP2040/RP2350",
+    "url": "https://github.com/eyr1n/RP2040PIO_CAN"
+   },
+   {
+    "name": "CAN library for ESP32",
+    "url": "https://github.com/eyr1n/ESP32_TWAI"
+   }
+  ]
+ },
+ {
+  "title": "UT Austin KiCad robot boards and electrical onboarding wiki",
+  "orig": "ut-ras/robomaster_hardware",
+  "url": "https://github.com/ut-ras/robomaster_hardware",
+  "cat": "electrical/power",
+  "also": [
+   "electrical/wiring",
+   "team-admin/training"
+  ],
+  "kind": "hardware",
+  "desc": "KiCad 8 projects for chassis and turret boards joined by a slip ring, plus a dev board shield and wiring diagram. The chassis board has 5 V and 3.3 V buck converters. The wiki covers KiCad and Git setup and a new-member project.",
+  "team": "UT RoboMaster (University of Texas at Austin)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Wiki: projects and setup",
+    "url": "https://github.com/ut-ras/robomaster_hardware/wiki"
+   },
+   {
+    "name": "KiCad help slides",
+    "url": "https://docs.google.com/presentation/d/1-Ia8v5md-MzGnrWI_42ITpRAjh6hs1jIOr2Is40xTJk/edit?usp=sharing"
+   },
+   {
+    "name": "Slip ring wire map",
+    "url": "https://docs.google.com/spreadsheets/d/1xGrWXVASBxTamVNZqNEPU-KvxcFRXomz0dA5LFt9Fwg/edit?usp=sharing"
+   },
+   {
+    "name": "Onboarding project",
+    "url": "https://docs.google.com/document/d/1NGrqgg6zZVWDVN-f_G8iTVfKgs268UxOioQRpw7thUY/edit?usp=drive_link"
+   }
+  ]
+ },
+ {
+  "title": "M3508 motor power prediction model fitted from INA226 measurements",
+  "orig": "yagami-light7/PMSM_Power_Predicted_Model: 对于永磁同步电机PMSM的参数分析并建立功率预测模型",
+  "url": "https://github.com/yagami-light7/PMSM_Power_Predicted_Model",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "electrical/supercapacitors"
+  ],
+  "kind": "code",
+  "desc": "Reproduces the motor power model from XJTLU's supercapacitor report. C board firmware logs M3508 bus power from an INA226 along with CAN speed and current; MATLAB then fits the model parameters. Uses Keil5, CubeMX and Ozone.",
+  "team": "ROBOTZ (Guangxi University)",
+  "lang": "zh"
+ },
+ {
+  "title": "RT-Thread board support package and learning code for the C board",
+  "orig": "Arcueid-creater/robomaster__code_learn: 为个人学习robomaster的代码",
+  "url": "https://github.com/Arcueid-creater/robomaster__code_learn",
+  "cat": "embedded/tutorials",
+  "kind": "code",
+  "desc": "Personal practice code for running RT-Thread on the STM32F407 C board, with Keil, IAR and GCC builds. GPIO, UART, CAN, PWM, SPI and I2C work; the README lists the onboard BMI088 IMU and IST8310 compass as not supported yet.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "DJI C board user manual (PDF)",
+    "url": "https://rm-static.djicdn.com/tem/35228/RoboMaster%20%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf"
+   }
+  ]
+ },
+ {
+  "title": "RoboMasters 2017 main controller schematics and test firmware",
+  "orig": "Beck-Sisyphus/RM2017_MAIN_CONTROLLER_DJI",
+  "url": "https://github.com/Beck-Sisyphus/RM2017_MAIN_CONTROLLER_DJI",
+  "cat": "electrical/main-boards",
+  "kind": "hardware",
+  "desc": "Copy of the 2017 DJI controller board files: schematic PDF, datasheet PDF, Chinese firmware guide, and a CubeMX and Keil test project. Mainly useful for repairing or reusing old boards.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "season": 2017,
+  "files": [
+   {
+    "name": "Schematics (PDF)",
+    "url": "https://github.com/Beck-Sisyphus/RM2017_MAIN_CONTROLLER_DJI/blob/master/RM2017_Schematics.pdf"
+   },
+   {
+    "name": "Datasheet (PDF)",
+    "url": "https://github.com/Beck-Sisyphus/RM2017_MAIN_CONTROLLER_DJI/blob/master/RM2017_datasheet.pdf"
+   },
+   {
+    "name": "Firmware guide (PDF, Chinese)",
+    "url": "https://github.com/Beck-Sisyphus/RM2017_MAIN_CONTROLLER_DJI/blob/master/RM%E5%BC%80%E5%8F%91%E6%9D%BF%20-%20%E5%9B%BA%E4%BB%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf"
+   }
+  ]
+ }
+]
