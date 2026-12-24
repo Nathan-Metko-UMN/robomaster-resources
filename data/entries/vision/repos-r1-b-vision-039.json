@@ -1,0 +1,220 @@
+[
+ {
+  "title": "MA 2025 auto-aim, a copy of the CSU FYT 2024 ROS 2 vision stack",
+  "orig": "MA2025赛季自瞄",
+  "url": "https://github.com/GGbbond/MA_auto_aim_2025",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace with auto-aim, power rune, camera and serial packages. Uses G2O for armor yaw, OpenVINO and Ceres for the rune. README is still FYT's and does not list MA's changes; navigation code is in a separate repo.",
+  "season": 2025,
+  "lang": "zh",
+  "license": "Apache-2.0 (stated in README)",
+  "files": [
+   {
+    "name": "CSU-RM-Sentry (navigation modules)",
+    "url": "https://github.com/baiyeweiguang/CSU-RM-Sentry"
+   },
+   {
+    "name": "Ubuntu auto-start script by the same author",
+    "url": "https://github.com/GGbbond/Ubuntu-autostart-code"
+   }
+  ]
+ },
+ {
+  "title": "Overhead sentry-post camera localization for enemy robots (2020)",
+  "url": "https://github.com/GXUT-LiuzhouMecha/Robomaster2020-LiuzhouMecha-OpenSource-SentinelCamera",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "code",
+  "desc": "C++ program (Windows, VS2017, OpenCV 4.3.0) that finds enemy robots by HSV color and contours, then maps them to field coordinates with a perspective transform. Setup is clicking the four field corners before the match.",
+  "season": 2020,
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "GM6020 sine speed and position tracking on the RoboMaster C board",
+  "orig": "GM6020 正弦速度 / 位置跟踪",
+  "url": "https://github.com/GZY666777/gm6020-sine-tracking",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Single-motor STM32F407 example with Keil and CMake builds, wiring notes, a 100 ms CAN feedback timeout, 250 ms watchdog, and over-temperature, position and bus-off protection. README says it compiles but is not yet tested on hardware.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Wiring notes",
+    "url": "https://github.com/GZY666777/gm6020-sine-tracking/blob/main/docs/wiring.md"
+   },
+   {
+    "name": "GCC build notes",
+    "url": "https://github.com/GZY666777/gm6020-sine-tracking/blob/main/docs/build-gcc.md"
+   }
+  ]
+ },
+ {
+  "title": "Armor detection benchmark: YOLOv11 vs YOLO26 vs RT-DETR",
+  "url": "https://github.com/GabrieleZhang/robomaster-vision-benchmark",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Training and evaluation scripts comparing three detectors on armor plates with PyTorch and OpenVINO. Reports about 98% mAP for all, about 126 FPS on GPU for YOLOv11, and about 13 FPS on CPU for the S-sized models.",
+  "season": 2026,
+  "lang": "en"
+ },
+ {
+  "title": "NYU RoboMaster demos: PyTorch models in C++ and ROS 2 vision nodes",
+  "url": "https://github.com/Gaurang-1402/NYU-RoboMaster-Capstone-demos",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Capstone demo code with wiki guides on installing LibTorch and TorchVision for C++, running PyTorch models from C++, and a ROS 2 traditional computer vision package. Last updated November 2023.",
+  "team": "NYU RoboMaster (New York University)",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Install LibTorch for C++",
+    "url": "https://github.com/Gaurang-1402/NYU-RoboMaster-Capstone-demos/wiki/Install-Libtorch-for-Cpp"
+   },
+   {
+    "name": "Install TorchVision for C++",
+    "url": "https://github.com/Gaurang-1402/NYU-RoboMaster-Capstone-demos/wiki/Install-TorchVision-for-Cpp"
+   },
+   {
+    "name": "Running PyTorch models in C++",
+    "url": "https://github.com/Gaurang-1402/NYU-RoboMaster-Capstone-demos/wiki/Running-Pytorch-models-in-Cpp"
+   },
+   {
+    "name": "ROS 2 traditional CV project",
+    "url": "https://github.com/Gaurang-1402/NYU-RoboMaster-Capstone-demos/wiki/ROS2-Traditional-CV-Project"
+   }
+  ]
+ },
+ {
+  "title": "Reworked HUST 2024 radar station that runs offline without hardware",
+  "orig": "2024 赛季 RoboMaster 战队雷达站：三阶段视觉检测 + 点云定位 + 裁判系统通信",
+  "url": "https://github.com/GenTiCc/2024-zhuxi-radar-test",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python rework of Hust-Radar-2024: YOLOv8 detection, LiDAR positioning, referee serial link. Lists 20 bug fixes, 38 tests, and video and point cloud replay. Real camera, LiDAR and serial use is untested; accuracy was not measured.",
+  "season": 2024,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "files": [
+   {
+    "name": "Original Hust-Radar-2024",
+    "url": "https://github.com/HUSTLYRM/Hust-Radar-2024"
+   },
+   {
+    "name": "Reproduction guide",
+    "url": "https://github.com/GenTiCc/2024-zhuxi-radar-test/blob/main/docs/%E5%A4%8D%E7%8E%B0%E6%8C%87%E5%8D%97.md"
+   },
+   {
+    "name": "Test report",
+    "url": "https://github.com/GenTiCc/2024-zhuxi-radar-test/blob/main/docs/%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A.md"
+   },
+   {
+    "name": "Changelog",
+    "url": "https://github.com/GenTiCc/2024-zhuxi-radar-test/blob/main/docs/CHANGELOG.md"
+   },
+   {
+    "name": "Module-by-module analysis of the original",
+    "url": "https://github.com/GenTiCc/2024-zhuxi-radar-test/blob/main/docs/%E9%A1%B9%E7%9B%AE%E5%89%96%E6%9E%90%E4%B8%8E%E8%90%BD%E5%9C%B0%E6%96%B9%E6%A1%88.md"
+   }
+  ]
+ },
+ {
+  "title": "AIM Radar: YOLOv5 drone detection in match video",
+  "url": "https://github.com/Gentle-Lijie/aim-drone-radar",
+  "cat": "vision/radar",
+  "also": [
+   "vision/dart-drone-vision"
+  ],
+  "kind": "code",
+  "desc": "YOLOv5 scripts to train, fine-tune, benchmark and run drone detection on video or a camera. Includes a keyboard review tool that sorts hits, false alarms and misses, then builds a new YOLO training set from them.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT (stated in README)",
+  "files": [
+   {
+    "name": "Model notes",
+    "url": "https://github.com/Gentle-Lijie/aim-drone-radar/blob/main/models.md"
+   },
+   {
+    "name": "Dataset format",
+    "url": "https://github.com/Gentle-Lijie/aim-drone-radar/blob/main/dataset.md"
+   },
+   {
+    "name": "Deployment guide",
+    "url": "https://github.com/Gentle-Lijie/aim-drone-radar/blob/main/DEPLOY.md"
+   },
+   {
+    "name": "Benchmark results",
+    "url": "https://github.com/Gentle-Lijie/aim-drone-radar/blob/main/benchmark_results.json"
+   }
+  ]
+ },
+ {
+  "title": "YOLO26n armor plate training scripts using the ENTERPRIZE 2025 dataset",
+  "orig": "armor_detection — 装甲板检测模型训练",
+  "url": "https://github.com/Greysea905/armor_detector",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Python scripts to split data, train, validate and export ONNX at 1280 px input. Uses 3,504 open images from HKUST's ENTERPRIZE team with dead, red and blue plate labels. Warns that YOLO26 ONNX may fail to load in OpenCV DNN.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "ENTERPRIZE 2025 radar repo (dataset link in its README)",
+    "url": "https://github.com/hkustenterprize/RM2025-Radar-Algorithm",
+    "code": "987654321"
+   }
+  ]
+ },
+ {
+  "title": "Auto-aim state estimation work logs, November 2026",
+  "orig": "自瞄大思考：决定好好写的工作日志。",
+  "url": "https://github.com/Greysea905/autoaim-logs",
+  "cat": "vision/prediction-ballistics",
+  "kind": "article",
+  "desc": "Dated developer notes on auto-aim tracking: state estimation, a pixel-level EKF, an Interacting Multiple Model filter, target tilt with 15-degree plates, and fixing height jitter of the plate and rotation center. Notes only, no code.",
+  "season": 2027,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "State estimation notes",
+    "url": "https://github.com/Greysea905/autoaim-logs/blob/main/26-11-8%20-%20%E7%8A%B6%E6%80%81%E4%BC%B0%E8%AE%A1%E5%A4%A7%E5%A4%A7%E6%80%9D%E8%80%83.md"
+   },
+   {
+    "name": "Analysis of aimbot_26",
+    "url": "https://github.com/Greysea905/autoaim-logs/blob/main/26-11-8%20-%20aimbot_26%20%E7%9A%84%E5%88%86%E6%9E%90.md"
+   },
+   {
+    "name": "PixelEKF attempt",
+    "url": "https://github.com/Greysea905/autoaim-logs/blob/main/26-11-9%20-%20%E4%BC%98%E5%8C%96%E5%B0%9D%E8%AF%95%EF%BC%9APixelEKF%20%E5%83%8F%E7%B4%A0%E7%BA%A7%E5%8D%A1%E5%B0%94%E6%9B%BC%E6%BB%A4%E6%B3%A2.md"
+   },
+   {
+    "name": "Interacting Multiple Model attempt",
+    "url": "https://github.com/Greysea905/autoaim-logs/blob/main/26-11-12%20-%20%E4%BC%98%E5%8C%96%E5%B0%9D%E8%AF%95%EF%BC%9AInteracting%20Multiple%20Model%EF%BC%88IMM%EF%BC%89.md"
+   },
+   {
+    "name": "Fix for plate and center height jitter",
+    "url": "https://github.com/Greysea905/autoaim-logs/blob/main/26-11-15%20-%20%E8%A7%A3%E5%86%B3%E4%BA%86%E6%9D%BF%E5%92%8C%E6%97%8B%E8%BD%AC%E4%B8%AD%E5%BF%83%E9%AB%98%E5%BA%A6%E6%B3%A2%E5%8A%A8.md"
+   }
+  ]
+ }
+]
