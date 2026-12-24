@@ -8,44 +8,13 @@
    "electrical/communication"
   ],
   "kind": "code",
-  "desc": "C++ Arduino-style library that drives C620 ESCs over CAN using an SPI MCP2515 module. Needs an MCP2515 library, which the author patched because pin handling hangs on GR-PEACH. Written for a 2025 Japanese student robot contest.",
+  "desc": "C++ library that drives C620 ESCs over CAN through an SPI MCP2515 module. Needs an MCP2515 library; the author patched theirs because pin handling stalls on GR-PEACH. Built for a 2025 Kanto spring robot contest in Japan.",
   "team": "Project R",
   "lang": "other",
   "files": [
    {
     "name": "Takizawa Robotics M3508 + MCP2515 guide it is based on",
     "url": "https://takizawa-robotics.com/2024/09/02/m3508-arduino-mcp2515/"
-   }
-  ]
- },
- {
-  "title": "Tech core pose estimation demo with YOLO, LiteHRNet and Blender synthetic data",
-  "orig": "tech_core_estimate_demo",
-  "url": "https://github.com/PnX-HKUSTGZ/tech_core_estimate_demo",
-  "cat": "vision/engineer-vision",
-  "also": [
-   "vision/datasets"
-  ],
-  "kind": "code",
-  "desc": "Python 3.10 code to find the engineer's exchange target and solve its pose. Has YOLO and LiteHRNet training and export, OpenVINO inference, Blender 4.5 rendering and dataset augmentation. Training data and weights are not included.",
-  "team": "PnX (HKUST Guangzhou)",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Training and export guide (YOLO, LiteHRNet)",
-    "url": "https://github.com/PnX-HKUSTGZ/tech_core_estimate_demo/blob/main/src/nn/README.md"
-   },
-   {
-    "name": "Blender synthetic data guide",
-    "url": "https://github.com/PnX-HKUSTGZ/tech_core_estimate_demo/blob/main/src/blender/README.md"
-   },
-   {
-    "name": "Perception module guide (OpenVINO, pose solving)",
-    "url": "https://github.com/PnX-HKUSTGZ/tech_core_estimate_demo/blob/main/src/perception/README.md"
-   },
-   {
-    "name": "Dataset augmentation guide",
-    "url": "https://github.com/PnX-HKUSTGZ/tech_core_estimate_demo/blob/main/src/dataset_augment/README.md"
    }
   ]
  },
@@ -83,24 +52,33 @@
   "url": "https://github.com/Rainerino/robomaster-core",
   "cat": "embedded/robot-code",
   "also": [
-   "teams/north-america"
+   "teams/north-america",
+   "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Archived C code from UBC's 2019 standard robot. Holds a January 2019 infantry firmware snapshot, an embedded test suite and a vision folder. No readme, so expect to work out the setup from the source.",
+  "desc": "Keil C firmware modified from DJI's official standard robot code, with gimbal position control and USART vision tracking. Also has a Python OpenCV power rune folder and an embedded test suite. Changelog runs to July 2019.",
   "team": "UBC RoboMaster (University of British Columbia)",
   "lang": "en",
   "season": 2019,
   "files": [
    {
-    "name": "Infantry firmware snapshot, January 2019",
+    "name": "Infantry firmware with readme and changelog",
     "url": "https://github.com/Rainerino/robomaster-core/tree/master/archive/standard-infantry-20190114"
+   },
+   {
+    "name": "Getting started guide (Google Docs)",
+    "url": "https://docs.google.com/document/d/19cvIZilfux3r4_W7IBOViRhD_JSUb53r_CtSJ3eYy1E/edit?usp=sharing"
+   },
+   {
+    "name": "Firmware documentation (Google Docs)",
+    "url": "https://docs.google.com/document/d/125cNgk1NbFqwFEMUcOG53Q9k7h3AweMsF87ulM5lq9g/edit?usp=sharing"
    },
    {
     "name": "Embedded folder with test suite",
     "url": "https://github.com/Rainerino/robomaster-core/tree/master/embedded"
    },
    {
-    "name": "Vision folder",
+    "name": "Vision folder (power rune, Python)",
     "url": "https://github.com/Rainerino/robomaster-core/tree/master/vision"
    }
   ]

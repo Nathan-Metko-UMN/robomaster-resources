@@ -37,12 +37,12 @@
   ]
  },
  {
-  "title": "GM6020 motor driver for the DJI C board (STM32F407)",
+  "title": "GM6020 dual-motor position and speed control for the DJI C board (STM32F407)",
   "orig": "基于大疆c型开发板stm32f407所实现的GM6020电机控制",
   "url": "https://github.com/shitery/GM6020",
   "cat": "embedded/drivers",
   "kind": "code",
-  "desc": "Small C driver (GM6020.c and .h plus a Keil project) with switchable control modes, target angle and PID gains set by macros in the header. To use it, initialize TIM6 and CAN in main.c, then call the driver's init function.",
+  "desc": "Runs two GM6020 motors from the C board's button: a short press steps the angle, a long press spins them. Header macros set motor IDs, position or speed mode, target rpm and PI gains. Needs TIM6 and CAN initialized in main.c.",
   "lang": "zh",
   "license": "MIT",
   "files": [
@@ -53,16 +53,16 @@
   ]
  },
  {
-  "title": "Dart system embedded code (single-commit upload)",
+  "title": "Dart system firmware (STM32CubeMX and Keil project)",
   "orig": "RoboMaster飞镖系统嵌入式代码",
   "url": "https://github.com/saveyourtear/RoboMaster-Dart",
   "cat": "embedded/dart-drone-control",
   "kind": "code",
-  "desc": "C code for a dart system, uploaded in December 2026 as one commit with a single RemoteControl folder. No README, hardware list or license, so expect to work out the structure from the source.",
+  "desc": "C firmware laid out as an STM32CubeMX and Keil project, uploaded December 2026 in one commit. No README or license. The only top-level folder is named RemoteControl; launcher functions were not confirmed.",
   "lang": "zh"
  },
  {
-  "title": "ARK team website source (Xuzhou University of Technology)",
+  "title": "ARK team website files (Xuzhou University of Technology)",
   "orig": "ARK（云龙）战队 — 徐州工程学院 RoboMaster 战队官网",
   "url": "https://github.com/shixiangyu0523/ark-robomaster",
   "cat": "teams/china-east",
@@ -70,7 +70,7 @@
    "community/wikis"
   ],
   "kind": "website",
-  "desc": "Built pages of the ARK (Yunlong) team site, made with VitePress for Gitee Pages. Has folders for about, guide, docs, projects, blog, news and recruitment. Could serve as a layout example for a team site.",
+  "desc": "Built pages of the ARK (Yunlong) team site, made with VitePress for Gitee Pages. Has folders for about, guide, docs, projects, blog, news and recruitment, plus a PowerShell deploy script.",
   "team": "ARK (Xuzhou University of Technology)",
   "lang": "zh"
  }
