@@ -1,0 +1,136 @@
+[
+ {
+  "title": "Wheelleg: LibXR wheel-legged chassis control module",
+  "orig": "轮腿底盘控制模块",
+  "url": "https://github.com/QDU-Robomaster/Wheelleg",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C++ LibXR module for a five-bar wheel-legged chassis: four DM8009 hip motors, two DJI wheel motors. LQR gains interpolated by leg length, leg and roll PID, 2 ms loop. Modes include spin, jump and stair climbing; also draws the client UI.",
+  "team": "QDU-Robomaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "CH340N USB-to-UART adapter with Damiao and LK motor pinouts",
+  "orig": "RM2026-USB-to-UART",
+  "url": "https://github.com/baoqi-zhong/RM2026-USB-to-UART",
+  "cat": "electrical/debug-tools",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "hardware",
+  "desc": "Small USB-A serial adapter board built on the CH340N, with 2.54 mm header and GH1.25 outputs. Pin order matches Damiao and LK (Lingkong) motors. KiCad schematic and PCB files plus a PDF are included.",
+  "lang": "both",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2026,
+  "files": [
+   {
+    "name": "KiCad schematic",
+    "url": "https://github.com/baoqi-zhong/RM2026-USB-to-UART/blob/7fad91562504e891a198cd4d485ae9eab17123ac/Hardware/RM2026-USB-to-UART.kicad_sch"
+   },
+   {
+    "name": "KiCad PCB",
+    "url": "https://github.com/baoqi-zhong/RM2026-USB-to-UART/blob/7fad91562504e891a198cd4d485ae9eab17123ac/Hardware/RM2026-USB-to-UART.kicad_pcb"
+   },
+   {
+    "name": "Board PDF",
+    "url": "https://github.com/baoqi-zhong/RM2026-USB-to-UART/blob/7fad91562504e891a198cd4d485ae9eab17123ac/Hardware/RM2026-USB-to-UART.pdf"
+   }
+  ]
+ },
+ {
+  "title": "G4_Framework: STM32G473 robot controller firmware framework",
+  "orig": "G4_Framework 主控框架（STM32G473VET6）",
+  "url": "https://github.com/ckq1115/G4_Framework",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Layered C framework for the STM32G473VET6 with FreeRTOS, CMake and GCC, ported from C-board and MC02 code. Has PID, Mahony, quaternion EKF, chassis math and power control. The author says it is unfinished and layers still call each other.",
+  "lang": "zh"
+ },
+ {
+  "title": "GDIPU infantry firmware: bare-metal STM32F427",
+  "orig": "广东轻工职业技术大学步兵机器人",
+  "url": "https://github.com/inknb/gdipu_Infantry",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Keil C firmware for a mecanum infantry robot, no RTOS; a 1 ms timer schedules tasks. Covers DBUS remote, Damiao pitch and GM6020 yaw PID, power limiting, referee UI. README maps CAN IDs. IMU code targets the HWT606, not HWT906.",
+  "team": "Guangdong Industry Polytechnic University",
+  "lang": "zh",
+  "license": "AGPL-3.0"
+ },
+ {
+  "title": "RT-Thread Nano port for RoboMaster A and C boards",
+  "orig": "rt-thread 移植到RoboMaster 开发板",
+  "url": "https://github.com/luoxiaopin/RT-Thread_RM_board",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "Step-by-step port of RT-Thread Nano 3.1.3 to DJI's type A and type C boards, using STM32CubeMX, a Makefile and arm-none-eabi-gcc. One LED-blink project per board, a toolchain setup note, and schematic PDFs for both boards.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Type A board schematic (PDF)",
+    "url": "https://github.com/luoxiaopin/RT-Thread_RM_board/blob/master/doc/schematic/A%E6%9D%BF/RoboMaster%20%E5%BC%80%E5%8F%91%E6%9D%BFA%E5%9E%8B%20%E5%8E%9F%E7%90%86%E5%9B%BE.pdf"
+   },
+   {
+    "name": "Type C board schematic (PDF)",
+    "url": "https://github.com/luoxiaopin/RT-Thread_RM_board/blob/master/doc/schematic/C%E6%9D%BF/RoBoMaster%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E5%8E%9F%E7%90%86%E5%9B%BE.pdf"
+   },
+   {
+    "name": "Makefile and GCC setup note",
+    "url": "https://github.com/luoxiaopin/RT-Thread_RM_board/blob/master/doc/readme/arm_none_eabi_gcc.md"
+   }
+  ]
+ },
+ {
+  "title": "BlackPink: 2023 engineer robot firmware with two arms",
+  "orig": "BlackPink 粉墨 - 2023 RoboMaster 工程 东南大学3SE战队",
+  "url": "https://github.com/AURORALLLL/BlackPink",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Engineer firmware split over an A board (STM32F427) and a C board (STM32F407) linked by UART. One arm catches ore and one exchanges it, with manual and automatic modes. README lists every motor (DJI, Damiao, LK, Haitai) and its bus.",
+  "team": "3SE (Southeast University)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Robot video (Bilibili)",
+    "url": "https://player.bilibili.com/player.html?aid=957486601&bvid=BV1Fp4y1n7fM&cid=1238839479&p=1"
+   }
+  ]
+ },
+ {
+  "title": "DIY referee-style power monitor firmware (STM32F103, INA240)",
+  "orig": "RoboMaster 裁判系统 - 功率监控模块",
+  "url": "https://github.com/Andoray-30/Refere-System",
+  "cat": "electrical/power",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "STM32F103RC firmware that measures voltage, current and power through an INA240A1 and 10 mOhm shunt, and opens a relay above 60 W. Sends binary packets over UART at 115200 baud. README gives circuit values and formulas; no board files.",
+  "lang": "zh"
+ },
+ {
+  "title": "RT-Thread BSP and robot code for the RoboMaster C board",
+  "orig": "STM32F407 Robomaster 开发板C型 BSP 说明",
+  "url": "https://github.com/Arcueid-creater/ros2-control-dmboard",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "RT-Thread board support package for DJI's type C board (STM32F407) with Keil, IAR and GCC builds. README marks the onboard BMI088 and IST8310 as unsupported. Robot code in src is based mainly on Hunan University's basic_framework.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Type C board user manual (PDF)",
+    "url": "https://rm-static.djicdn.com/tem/35228/RoboMaster%20%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf"
+   }
+  ]
+ }
+]
