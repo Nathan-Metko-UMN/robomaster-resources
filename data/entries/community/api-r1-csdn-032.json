@@ -1,0 +1,124 @@
+[
+ {
+  "title": "ROS basics: filesystem, computation graph and community levels",
+  "orig": "This,robot——从零开始的Robomaster之旅（肆）",
+  "url": "https://blog.csdn.net/qq_62530454/article/details/126614413",
+  "cat": "learning/robotics-courses",
+  "kind": "article",
+  "desc": "Part 4 of a beginner's RoboMaster learning series. Explains the three conceptual levels of ROS and their parts, including packages, messages, nodes and services.",
+  "lang": "zh"
+ },
+ {
+  "title": "Infantry robot hardware walkthrough: STM32F407 board, power tree and CAN",
+  "orig": "RoboMaster步兵机器人硬件架构与STM32F407电源控制设计",
+  "url": "https://blog.csdn.net/weixin_42598278/article/details/158013893",
+  "cat": "electrical/main-boards",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "article",
+  "desc": "Two articles on STM32F407IGH6 infantry electronics: clock tree, 24V to 5V to 3.3V conversion (TPS54540, LM2596, AMS1117), TVS and overvoltage protection, DBUS input, IMU over SPI, and C610 ESC on CAN.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Companion article: C board system design",
+    "url": "https://blog.csdn.net/weixin_42598278/article/details/158013829"
+   }
+  ]
+ },
+ {
+  "title": "Driving a GM6020 motor over CAN from the C board with STM32CubeMX",
+  "orig": "RoboMaster电控入门：手把手教你用STM32CubeMX配置大疆C板CAN总线驱动GM6020电机",
+  "url": "https://blog.csdn.net/weixin_30263073/article/details/95280885",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Covers clock and CAN setup, the PD0/PD1 pin remap, 0x1FF control and 0x200+ID feedback frames, and angle/speed PID. A second article adds wiring, motor ID switches, CAN filters, loopback tests and LED states.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Second article: common CAN setup mistakes",
+    "url": "https://blog.csdn.net/weixin_30897079/article/details/95399274"
+   }
+  ]
+ },
+ {
+  "title": "Cascaded angle and speed PID for a GM6020 gimbal",
+  "orig": "深入解析RoboMaster云台控制：如何为GM6020电机编写双环PID（角度环+速度环）",
+  "url": "https://blog.csdn.net/weixin_30580341/article/details/95106646",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Explains 8192-count encoder handling, CAN setup, output limits, anti-windup and tuning with system identification. Also discusses feedforward, fuzzy adaptive gains and state observers.",
+  "lang": "zh"
+ },
+ {
+  "title": "Tanh feedforward for gimbal control: strong push on large error, fine near zero",
+  "orig": "Tanh非线性前馈：大误差猛推小误差微调",
+  "url": "https://blog.csdn.net/2401_88236922/article/details/160155105",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Adds Output = aF * tanh(aK * error) to a gimbal controller. The term saturates on large errors and acts like extra P gain near zero to overcome static friction. Explains what aF and aK do and how to tune them.",
+  "lang": "zh"
+ },
+ {
+  "title": "Setting up a RoboMaster referee system LAN server with MySQL 5.6",
+  "orig": "RoboMaster裁判系统局域网搭建：从零配置到实战调试（含MySQL5.6避坑指南）",
+  "url": "https://blog.csdn.net/ujm567890/article/details/151702603",
+  "cat": "rules/referee-system",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "article",
+  "desc": "Steps for running the referee system on a local network: topology, IP plan, router and MySQL 5.6 settings, service startup. Covers undiscovered clients, robots dropping offline, refused database connections, and RM Referee Aid.",
+  "lang": "zh",
+  "star": true
+ },
+ {
+  "title": "BMI088 IMU driver for an RT-Thread RoboMaster control framework (part 3)",
+  "orig": "基于 RT-Thread 的 RoboMaster 电控框架（三）",
+  "url": "https://blog.csdn.net/m0_59551305/article/details/132997800",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "article",
+  "desc": "Part 3 of a series on building robot firmware on RT-Thread. Wraps the SPI API, initializes the BMI088 gyro and accelerometer, handles calibration, and designs an abstract IMU device layer.",
+  "lang": "zh"
+ },
+ {
+  "title": "Packaging a RoboMaster drone perception contest entry with Docker",
+  "orig": "【docker】docker打包RoboMaster无人飞行器智能感知技术竞赛",
+  "url": "https://blog.csdn.net/caiqidong321/article/details/134104810",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "article",
+  "desc": "Shows how to pack the code and environment into an image that starts with one command. Covers Docker install, NVIDIA GPU support, a multi-stage Dockerfile, and combining ROS, PyTorch and ORB-SLAM3.",
+  "lang": "zh"
+ },
+ {
+  "title": "OpenCV 3.0.0 SVM pitfalls when classifying armor plate numbers",
+  "orig": "RoboMaster_SWPU铁人战队视觉组工作笔记（二）在opencv3.0.0中遇到的SVM坑",
+  "url": "https://blog.csdn.net/yc5300891/article/details/101695535",
+  "cat": "vision/armor-detection",
+  "kind": "article",
+  "desc": "Notes from moving SVM code from OpenCV 2.4.9 to 3.0.0: changes to parameter setup, data format and training calls, with a worked example that recognizes armor plate numbers.",
+  "team": "SWPU Tieren (Southwest Petroleum University)",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster object detection training demo using the official dataset",
+  "orig": "【亲测免费】 快速上手RoboMaster目标检测：官方数据集与完整Demo代码",
+  "url": "https://blog.csdn.net/gitblog_06563/article/details/143391196",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Introduces a project that pairs the official RoboMaster detection dataset with demo code. Covers dataset download, environment setup, training, testing, and further training after unfreezing weights.",
+  "lang": "zh"
+ }
+]
