@@ -10,6 +10,7 @@
   "kind": "code",
   "desc": "HSV light-bar detection, IPPE PnP and an EKF over all four plates, predicting 0.1 s ahead. Author reports 6.8 px mean error on a spinning target and 10.6 px on a moving one, scored against its own detections. About 7 ms per frame.",
   "lang": "zh",
+  "access": "The two test videos (001.avi, 002.avi) are not in the repo",
   "files": [
    {
     "name": "Earlier lab repo: OpenCV and YOLOv8 light-bar detection",
@@ -22,7 +23,7 @@
   ]
  },
  {
-  "title": "3SE YOLO training configs for armor, power rune, robots and the 2027 H marker",
+  "title": "YOLO training configs for armor, power rune, robots and the RMUC 2027 hangar H marker",
   "orig": "基于 Ultralytics YOLO 的 RoboMaster 目标检测模型训练仓库（装甲板 / 能量机关 / 机器人）",
   "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_yolo",
   "cat": "vision/deployment",
@@ -30,8 +31,9 @@
    "vision/datasets"
   ],
   "kind": "code",
-  "desc": "Ultralytics YOLO26 train and ONNX export configs. A Blender script renders and auto-labels 768 images of the RMUC 2027 hangar platform H marker from field CAD. Datasets and trained weights are not in the repo.",
+  "desc": "Ultralytics YOLO26 training and ONNX export configs. A Blender script renders and auto-labels 768 images by default for the H marker on the RMUC 2027 hangar platform, using field CAD. Datasets and trained weights are not in the repo.",
   "lang": "zh",
+  "team": "3SE Competitive Robotics Team",
   "season": 2027,
   "files": [
    {
@@ -49,12 +51,12 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "ROS 2 Jazzy C++ node that aims and fires from armor corner points and gimbal feedback. Reports 18 of 18 simulated kills on fixed, moving and spinning targets at 4 to 10 m. Includes tests and raw logs. Mostly written by OpenAI Codex.",
+  "desc": "ROS 2 Jazzy C++ node that aims and fires from armor corner points and gimbal feedback. Reports 18 of 18 simulated kills with an ideal gimbal: fixed at 4 to 10 m, moving and spinning at 6 m. Raw logs included. Main code by OpenAI Codex.",
   "lang": "zh",
   "files": [
    {
     "name": "Results report",
-    "url": "https://github.com/25icsgaojiaqi/robomaster-auto-aim-assessment/blob/main/RESULTS.md"
+    "url": "https://github.com/25icsgaojiaqi/robomaster-auto-aim-assessment/blob/codex/assessment-submission/RESULTS.md"
    },
    {
     "name": "Aim Lab simulator and ROS bridge (required)",
@@ -71,9 +73,10 @@
    "vision/tutorials"
   ],
   "kind": "tool",
-  "desc": "Windows first-person target game with three maps. A LAN interface streams JPEG frames to a C++ program and accepts view-angle, fire and reload commands. The SDK has an OpenCV template with an empty detector.",
+  "desc": "Windows first-person shooting game, three maps. Over LAN, a C++ program gets JPEG frames and sends view-angle, fire and reload commands. The SDK's OpenCV template has an empty detector. Targets are human figures, not robots.",
   "lang": "zh",
-  "license": "MIT"
+  "license": "MIT",
+  "access": "The prebuilt EXE named in the README is not in the repo; build it with Godot 4.7.2"
  },
  {
   "title": "Beginner armor plate detection demo from Nanhai Shark",
@@ -87,7 +90,8 @@
   "desc": "Small C++17 and OpenCV project for new members: reads a video, finds armor candidates with HSV and geometry filters, and writes an annotated video. Settings are in YAML. No pose solving or tracking.",
   "lang": "zh",
   "license": "MIT",
-  "access": "Training video is not included; it comes with the team's own handbook pack"
+  "access": "Training video is not included; it comes with the team's own handbook pack",
+  "team": "Nanhai Shark"
  },
  {
   "title": "Copy of the rm_vision bringup repo with Docker setup and module links",
@@ -131,7 +135,7 @@
   "url": "https://github.com/17662153280/DJI-Robomaster",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Three Python scripts using the DJI SDK: person tracking with MediaPipe and PID, sensor-based obstacle avoidance, and arm grabbing. A demo video is linked.",
+  "desc": "Three Python scripts for the DJI SDK: person following with MediaPipe and PID, a fixed sidestep when the ToF sensor sees an obstacle, and pickup with a PicoDet ONNX detector, arm and gripper. The PicoDet model is not included.",
   "lang": "zh",
   "license": "MIT",
   "files": [

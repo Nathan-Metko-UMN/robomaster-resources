@@ -1,39 +1,5 @@
 [
  {
-  "title": "COD 2024 radar station code that needs no camera or LiDAR",
-  "orig": "COD-2024简易雷达开源",
-  "url": "https://gitee.com/ustl-cod/cod-2024-radar",
-  "cat": "vision/radar",
-  "kind": "code",
-  "desc": "Python 3.8 code that marks robots without sensors, searching likely positions using referee feedback on mark accuracy. Lightly tested; the team suggests it only as a supplement for blocked areas. A PDF explains the idea.",
-  "team": "COD (University of Science and Technology Liaoning)",
-  "lang": "zh",
-  "license": "Apache-2.0",
-  "season": 2024,
-  "files": [
-   {
-    "name": "Radar approach and outlook (PDF)",
-    "url": "https://gitee.com/ustl-cod/cod-2024-radar/blob/master/RM_Radar%20%E6%80%9D%E8%B7%AF.pdf"
-   },
-   {
-    "name": "Match video (Bilibili)",
-    "url": "https://www.bilibili.com/video/BV1us421P73o/?spm_id_from=333.788&vd_source=1d37ae9e25605e1121cee9187de16dab"
-   }
-  ]
- },
- {
-  "title": "LabelMaster (LabelRoboMaster) armor plate labeling tool and guide",
-  "orig": "LabelMaster数据集标注工具",
-  "url": "https://github.com/Astropiper/LabelRoboMaster",
-  "cat": "vision/datasets",
-  "kind": "tool",
-  "desc": "Qt and OpenCV desktop tool for labeling armor plate images, with a bundled ONNX model. The guide sets labeling rules for motion blur, small targets, side views and blue versus purple lights, and covers shortcuts and Linux builds.",
-  "team": "Nangong Xiaoying (Harbin Institute of Technology, Shenzhen)",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2023
- },
- {
   "title": "SRRS 2023 radar station with LiDAR and camera fusion",
   "orig": "雷达站",
   "url": "https://github.com/Courteous121/SRRS",
@@ -74,7 +40,7 @@
   "url": "https://github.com/coffee-xzm/hero_autoaim",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Source tree built around an rm_auto_aim package with an armor detector and an MLP ONNX model, plus calibration and launch scripts. No README or license, and build output is committed, so expect to read the code.",
+  "desc": "Source tree with an rm_auto_aim package (armor detector, MLP ONNX model) plus calibration and launch scripts. Linked from WDR's handover page. No README or license; build output is committed. Hero use is inferred from the name.",
   "lang": "other",
   "season": 2025
  },
@@ -113,7 +79,7 @@
    "tools/calculators"
   ],
   "kind": "code",
-  "desc": "Qt 6 and C++17 desktop app that computes launch tension from total station measurements of the target and launcher rail, then sends it over serial. README covers the physics, calibration, match workflow and serial commands.",
+  "desc": "Qt 6 and C++17 app that computes launch tension from total station (survey instrument) measurements of the target and launcher rail, then sends it over serial. README covers the physics, calibration, match workflow and serial commands.",
   "lang": "zh",
   "license": "GPL-3.0",
   "star": true,
@@ -122,24 +88,6 @@
    {
     "name": "Demo video (Bilibili)",
     "url": "https://www.bilibili.com/video/BV1rH4y1G72N"
-   }
-  ]
- },
- {
-  "title": "HIT Shenzhen 2024 radar station ROS 2 workspace",
-  "orig": "RoboMaster 2024 哈尔滨工业大学（深圳） 南工骁鹰战队 雷达站 完整开源",
-  "url": "https://github.com/DustinChen04/radar_ros_ws",
-  "cat": "vision/radar",
-  "kind": "code",
-  "desc": "ROS 2 Humble packages for Livox Mid-70 and HAP LiDARs, point cloud alignment and clustering, Hikvision camera detection, target matching and referee link. Includes ONNX models and STL files. Docs are thin; repo is archived.",
-  "team": "Nangong Xiaoying (Harbin Institute of Technology, Shenzhen)",
-  "lang": "zh",
-  "license": "MPL-2.0",
-  "season": 2024,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/55223"
    }
   ]
  },
@@ -161,7 +109,7 @@
   "url": "https://github.com/typical-motion/Dart",
   "cat": "vision/dart-drone-vision",
   "kind": "code",
-  "desc": "C++ program that detects the outpost guide light for dart aiming. Uses OpenVINO inference, a Hikrobot camera and a serial link, with JSON config and a startup script. A yolov8n.pt weight file is in the repo.",
+  "desc": "C++ program that detects the outpost guide light for dart aiming. Uses OpenVINO inference, a One Euro filter, a Hikrobot camera and a serial link. README lists only the file tree, with no setup steps. Includes a yolov8n.pt weight file.",
   "team": "FJUT (Fujian University of Technology)",
   "lang": "zh",
   "license": "MIT",

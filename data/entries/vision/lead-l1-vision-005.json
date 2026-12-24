@@ -1,11 +1,11 @@
 [
  {
-  "title": "WMJ 2023 auto-aim predictor with anti-spin tracking",
+  "title": "WMJ 2023 auto-aim predictor for spinning robots (whole-robot EKF)",
   "orig": "西北工业大学 WMJ 战队 2023 赛季自瞄预测器开源代码",
   "url": "https://github.com/SnocrashWang/WMJAimer",
   "cat": "vision/prediction-ballistics",
   "kind": "code",
-  "desc": "C++ library that turns armor targets into gimbal aim, with an anti-spin predictor (TopAimer) and a gimbal pose solver. Has test programs, a ballistics document and a wiki project report. Needs Ubuntu 18.04+, Eigen 3 and OpenCV 3.4+.",
+  "desc": "C++ predictor that models the whole enemy robot with an extended Kalman filter to hit spinning targets. The wiki report covers entropy-weight armor matching, two-plate fusion, MPC gimbal control and test history. Uses Eigen and OpenCV.",
   "team": "WMJ (Northwestern Polytechnical University)",
   "lang": "zh",
   "license": "BSD-3-Clause",
@@ -22,45 +22,6 @@
   ]
  },
  {
-  "title": "Purdue RoboMaster public wiki",
-  "url": "https://purduerm.github.io/PurdueRM-Wiki/",
-  "cat": "community/wikis",
-  "also": [
-   "teams/north-america",
-   "team-admin/training"
-  ],
-  "kind": "wiki",
-  "desc": "English team docs with sections for algorithm, electrical, mechanical, control and business. Pages include Kalman filters for vision, sentry navigation, flashing an Orin, STM32 basics, wheel-legged state space and onboarding projects.",
-  "team": "Purdue RoboMaster (Purdue University)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Wiki source repo",
-    "url": "https://github.com/PurdueRM/PurdueRM-Wiki"
-   },
-   {
-    "name": "Kalman Filter for Vision",
-    "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/algorithm/operations/documentation/kalman.html"
-   },
-   {
-    "name": "Sentry Auto-Navigation",
-    "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/algorithm/operations/documentation/nav.html"
-   },
-   {
-    "name": "Wheel-Legged Balancing State Space",
-    "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/control/wheel_legged_state_space.html"
-   },
-   {
-    "name": "Algorithm team onboarding",
-    "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/algorithm/operations/onboarding.html"
-   },
-   {
-    "name": "Mechanical design library",
-    "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/mechanical/design_library.html"
-   }
-  ]
- },
- {
   "title": "rm_auto_aim: armor auto-aim module of rm_vision",
   "orig": "rm_vision 装甲板自瞄算法子模块",
   "url": "https://gitlab.com/rm_vision/rm_auto_aim",
@@ -69,7 +30,7 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "Upstream GitLab repo for the armor plate auto-aim part of the rm_vision project, with 213 commits. Many team auto-aim repos cite or copy it, so check here for the original code.",
+  "desc": "Upstream GitLab repo for the armor plate auto-aim submodule of the rm_vision project, created in June 2023. Many later team auto-aim repos cite or copy it.",
   "lang": "zh",
   "license": "MIT",
   "season": 2023,
@@ -118,7 +79,7 @@
   "url": "https://github.com/tup-robomaster/RM_Radar2023",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "C++ radar station program that locates robots by fusing a Livox Mid-70 LiDAR with a MindVision camera, using two-stage YOLOv5 on TensorRT and ROS Noetic. Demo files are in the releases. End of life: not adapted for 2024 or later.",
+  "desc": "C++ radar station program that locates robots by fusing a Livox Mid-70 LiDAR with a MindVision camera, using two-stage YOLOv5 on TensorRT and ROS Noetic. Resource files are in the releases. End of life: not adapted for 2024 or later.",
   "team": "T-UP (Shenyang Aerospace University)",
   "lang": "zh",
   "license": "GPL-3.0",
@@ -139,19 +100,20 @@
   ]
  },
  {
-  "title": "Daheng Imaging talk on industrial cameras and machine vision (RM2021)",
+  "title": "RM2021 course salon 06: machine vision and algorithms (Daheng Imaging)",
   "url": "https://www.bilibili.com/video/BV1LY4y1E7L4/",
   "cat": "media/talks",
   "also": [
    "vision/camera-calibration"
   ],
   "kind": "video",
-  "desc": "Official RM2021 talk by camera maker Daheng Imaging. Covers industrial cameras, BLOB analysis and stereo vision. The slide PDFs are attached to RoboMaster forum article 7853.",
+  "desc": "Livestream replay of an official RoboMaster course salon, given by camera maker Daheng Imaging. Covers industrial cameras, BLOB analysis and stereo vision. PDFs are in RoboMaster forum article 7853.",
   "lang": "zh",
+  "orig": "【直播回放】RM2021高校课程沙龙06：机器视觉及算法",
   "season": 2021
  },
  {
-  "title": "Xi'an Jiaotong University 2021 vision talk: hardware, rune and armor",
+  "title": "RM2021 course salon, Northwest 04: vision algorithms (Xi'an Jiaotong University)",
   "url": "https://www.bilibili.com/video/BV1E3411F7Xw/",
   "cat": "media/talks",
   "also": [
@@ -159,61 +121,10 @@
    "vision/armor-detection"
   ],
   "kind": "video",
-  "desc": "Talk by Xi'an Jiaotong University's RoboMaster team on its 2021 vision system: hardware choices, power rune recognition and armor plate detection. RoboMaster forum article 7954 has a zip download.",
+  "desc": "Livestream replay of an official RoboMaster course salon, given by Xi'an Jiaotong University. Covers vision hardware, the power rune and armor plates. RoboMaster forum article 7954 has a zip download.",
   "lang": "zh",
+  "orig": "【直播回放】RM2021高校课程沙龙-西北04：视觉算法专题",
   "season": 2021
- },
- {
-  "title": "Vision Knowledge Base (VisionKB)",
-  "orig": "苍侠视觉知识库",
-  "url": "https://visionkb.app.lss233.com/",
-  "cat": "community/wikis",
-  "also": [
-   "vision/tutorials"
-  ],
-  "kind": "wiki",
-  "desc": "Chinese computer vision notes and blog aimed at robot competitions, built with Docusaurus and open to contributions. The site footer links to RoboMaster and Fujian University of Technology.",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Backup site",
-    "url": "https://vision-kb-typical-motion.vercel.app/"
-   },
-   {
-    "name": "Source repo",
-    "url": "https://github.com/typical-motion/visionKB"
-   },
-   {
-    "name": "Fork with later edits",
-    "url": "https://github.com/iowqi/visionKB"
-   }
-  ]
- },
- {
-  "title": "HIT Shenzhen radar station point cloud detector",
-  "orig": "RMUC 2023 雷达站点云定位模块",
-  "url": "https://github.com/DustinChen04/PointCloudDetector",
-  "cat": "vision/radar",
-  "kind": "code",
-  "desc": "C++ ROS 2 module that finds and tracks robots from Livox LiDAR alone, using voxel grids, clustering and Kalman filters. The team reports over 500 Hz. Includes slides and background STL models. Archived; the full 2024 code is linked.",
-  "team": "Nangong Xiaoying (Harbin Institute of Technology, Shenzhen)",
-  "lang": "zh",
-  "license": "MPL-2.0",
-  "season": 2023,
-  "files": [
-   {
-    "name": "Full 2024 radar source",
-    "url": "https://github.com/chenx-dust/radar_ros_ws"
-   },
-   {
-    "name": "RMUC 2024 talk video",
-    "url": "https://www.bilibili.com/video/BV1NE4m197pm"
-   },
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/wiki/91166/19786"
-   }
-  ]
  },
  {
   "title": "RobotPilots armor plate detection model (YOLOv5 keypoints, ONNX)",
@@ -234,29 +145,6 @@
     "name": "2024 match demo video (Baidu Pan)",
     "url": "https://pan.baidu.com/s/1hkM0rZQneXRZiHC24oldig?pwd=RP24",
     "code": "RP24"
-   }
-  ]
- },
- {
-  "title": "PFA 2024 radar station using a single camera, no LiDAR",
-  "orig": "厦门理工学院PFA战队单目相机雷达站算法开源（含机器人、装甲板识别模型）",
-  "url": "https://gitee.com/Carryzhangzky/pfa_vision_radar",
-  "cat": "vision/radar",
-  "kind": "code",
-  "desc": "Python radar station that locates robots with one Hikrobot or USB camera. Includes robot and armor models, blind-spot prediction, referee serial link and automatic double-vulnerability trigger. RTX 3060 or better advised.",
-  "team": "PFA (Xiamen University of Technology)",
-  "lang": "zh",
-  "license": "GPL-2.0",
-  "star": true,
-  "season": 2024,
-  "files": [
-   {
-    "name": "Radar development video",
-    "url": "https://www.bilibili.com/video/BV1jD421g7ab/"
-   },
-   {
-    "name": "2024 Young Engineers Conference talk",
-    "url": "https://www.bilibili.com/video/BV1uJ4m137uh/"
    }
   ]
  }

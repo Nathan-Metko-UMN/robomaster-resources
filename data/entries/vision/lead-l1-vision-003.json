@@ -5,7 +5,7 @@
   "url": "https://github.com/floatpigeon/Meteor-Long-Exposure",
   "cat": "vision/prediction-ballistics",
   "kind": "code",
-  "desc": "C++/OpenCV pipeline that turns fixed-view video into one image of projectile trails. Uses ORB registration, frame differencing and connected-component tracking. Marked as in development.",
+  "desc": "C++/OpenCV pipeline that turns a fixed-view video of hero lob shots into one image of projectile trails. ORB registration, frame differencing and blob tracking; 128 fps in the author's test. Debug tools included; in development.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "lang": "zh",
   "season": 2026
@@ -19,25 +19,6 @@
   "desc": "Shell installer and source files that prepare an AX650 board for ShanghaiTech University's auto-aim code. The short README covers only loading the rtl8xxxu Wi-Fi driver at boot and joining the network by hand.",
   "lang": "zh",
   "season": 2026
- },
- {
-  "title": "rmcv armor plate dataset with corner keypoints",
-  "orig": "rmcv/armor",
-  "url": "https://huggingface.co/datasets/rmcv/armor",
-  "cat": "vision/datasets",
-  "also": [
-   "vision/armor-detection"
-  ],
-  "kind": "dataset",
-  "desc": "Armor images from several sources, including Qingdao University (QDU) subsets and a 5,635-image mixed set. JSON labels hold four corners or a box, plus color, size and sticker. An export script writes YOLO pose or COCO.",
-  "lang": "other",
-  "license": "Per source; tools and docs MIT",
-  "files": [
-   {
-    "name": "Dataset files",
-    "url": "https://huggingface.co/datasets/rmcv/armor/tree/main"
-   }
-  ]
  },
  {
   "title": "FoundationPose: 6D pose estimation and tracking of new objects",
@@ -70,8 +51,7 @@
   "kind": "dataset",
   "desc": "2,655 RoboMaster match images labeled in 5 classes for object detection, with export to YOLO and COCO formats.",
   "lang": "en",
-  "license": "CC BY 4.0",
-  "access": "Blocks automated access; open in a normal browser"
+  "license": "CC BY 4.0"
  },
  {
   "title": "TUP TensorRT inference module for YOLOX and YOLOv5",
@@ -122,36 +102,9 @@
   "cat": "vision/radar",
   "kind": "code",
   "desc": "Copy of the first-generation Livox SDK set up for Ubuntu 24.04, needed to run a Livox Avia with ROS 2 Jazzy. The T-DT radar README links to it. Its own README is still the original Livox text and lists older Ubuntu versions.",
-  "lang": "en"
- },
- {
-  "title": "RobotPilots armor detection model (ONNX weights and OpenVINO code)",
-  "orig": "RP24-DetectionModel",
-  "url": "https://github.com/broalantaps/RobotDetectionModel",
-  "cat": "vision/armor-detection",
+  "lang": "both",
   "also": [
-   "vision/deployment"
-  ],
-  "kind": "code",
-  "desc": "Two ONNX models with C++ OpenVINO inference code. Modified YOLOv5 with a MobileNetV3 backbone, trained on about 15,000 images. Outputs 4 corners, color and robot ID; the team reports a steady 100 FPS on a NUC12 GPU.",
-  "team": "RobotPilots (Shenzhen University)",
-  "lang": "zh",
-  "star": true,
-  "season": 2025,
-  "files": [
-   {
-    "name": "Model 0526 (newer)",
-    "url": "https://github.com/broalantaps/RobotDetectionModel/blob/main/Model/0526.onnx"
-   },
-   {
-    "name": "Model 0708",
-    "url": "https://github.com/broalantaps/RobotDetectionModel/blob/main/Model/0708.onnx"
-   },
-   {
-    "name": "2024 regional match demo video (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1hkM0rZQneXRZiHC24oldig?pwd=RP24",
-    "code": "RP24"
-   }
+   "parts/lidar-imu"
   ]
  },
  {
@@ -160,11 +113,11 @@
   "url": "https://gitlab.com/rm_vision",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "GitLab group that preserves Chen Jun's rm_vision project, first released on GitHub, and invites teams to contribute. Many later team auto-aim repos, including FYT's, build on this framework.",
+  "desc": "GitLab group that preserves Chen Jun's rm_vision project, first released on GitHub, and invites teams to contribute. Auto-aim repos from FYT, NEXT E and CSU build on this framework.",
   "lang": "zh"
  },
  {
-  "title": "rm_vision setup guide for infantry and hero robots",
+  "title": "rm_vision auto-aim guide for infantry and hero robots",
   "url": "https://flowus.cn/lihanchen/share/b63e0d4e-10b5-4d3c-8af1-6387158f54c3",
   "cat": "vision/tutorials",
   "also": [
@@ -173,7 +126,6 @@
   "kind": "article",
   "desc": "Guide to using the rm_vision auto-aim framework on infantry and hero robots, compiled by a PolarBear team member and linked from the Double-headed-Sentinel README.",
   "team": "PolarBear (Shenzhen MSU-BIT University)",
-  "lang": "zh",
-  "access": "Needs a browser with JavaScript"
+  "lang": "zh"
  }
 ]

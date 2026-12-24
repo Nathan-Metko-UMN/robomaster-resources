@@ -8,12 +8,11 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "About 15 KB of C++17 that cuts Tongji's sp_vision_25 down to light bar detection, armor pairing and PnP ranging. Needs only OpenCV 4. File headers name the matching original source. No tracking, digit recognition or demo video.",
+  "desc": "About 15 KB of C++17 that reduces Tongji's sp_vision_25 to light bar detection, armor pairing and PnP ranging. Needs only OpenCV 4. Adds a written breakdown of the original code. No tracking, digit recognition or sample video.",
   "lang": "zh",
-  "star": true,
   "files": [
    {
-    "name": "Python version (not opened)",
+    "name": "Python version",
     "url": "https://atomgit.com/seu-cx-solaris/simple-aim-py"
    },
    {
@@ -63,10 +62,10 @@
   "url": "https://github.com/ZQU-Foray/foray_docs",
   "cat": "autonomy/decision",
   "also": [
-   "autonomy/simulation"
+   "vision/armor-detection"
   ],
   "kind": "article",
-  "desc": "Design docs for a layered ROS 2 stack aimed at 3v3 RMUL: safety layer, world model, decision interface, abstract match simulator, red-team RL and match logging. Also covers naming and interface rules. Much of it is a target, not yet built.",
+  "desc": "Design docs for a ROS 2 stack aimed at 3v3 RMUL: layers, world model, decision interface, planned match simulator, RL-trained opponents and match logging. Also interface rules and an armor light detection study. Much is not built yet.",
   "team": "Foray (Zhaoqing University)",
   "lang": "zh",
   "season": 2027,
@@ -74,21 +73,16 @@
    {
     "name": "Algorithm architecture",
     "url": "https://github.com/ZQU-Foray/foray_docs/blob/main/algorithm_structure.md"
+   },
+   {
+    "name": "Interface contract rules",
+    "url": "https://github.com/ZQU-Foray/foray_docs/blob/main/interface_contract.md"
+   },
+   {
+    "name": "Armor light color and pattern study",
+    "url": "https://github.com/ZQU-Foray/foray_docs/blob/main/dual_stream_disentanglement.md"
    }
   ]
- },
- {
-  "title": "Dual Livox Mid-360 test and calibration workspace",
-  "orig": "dual_lidar_test —— 双 Livox Mid-360 测试与标定工作空间",
-  "url": "https://gitee.com/colacondition/dual_lidar_test",
-  "cat": "autonomy/localization-mapping",
-  "also": [
-   "parts/lidar-imu"
-  ],
-  "kind": "tool",
-  "desc": "ROS 2 Humble workspace for testing, calibrating and visualizing two Mid-360 LiDARs before fusing them. Bundles the driver, writes extrinsics back to config and covers PTP sync. Warns that facing LiDARs can damage each other.",
-  "lang": "zh",
-  "license": "MIT"
  },
  {
   "title": "direct_visual_lidar_calibration: targetless LiDAR-camera calibration",
@@ -115,7 +109,7 @@
    "vision/radar"
   ],
   "kind": "article",
-  "desc": "Chinese blog tutorial on calibrating a camera with ROS, written by a RoboMaster radar station group.",
+  "desc": "Blog tutorial on calibrating a camera with ROS, by a RoboMaster radar station group. The page did not load when checked, so the steps covered are unconfirmed.",
   "team": "HORIZON (North China University of Science and Technology)",
   "lang": "zh"
  },
@@ -126,8 +120,7 @@
   "kind": "dataset",
   "desc": "Armor plate images hosted on Roboflow Universe, used by the RoboStrike project. Image count, classes and label format were not checked.",
   "lang": "en",
-  "license": "CC BY 4.0",
-  "access": "Blocks automated access; open in a browser"
+  "license": "CC BY 4.0"
  },
  {
   "title": "YOLOv8 ONNX Runtime node for ROS 2, built for a RoboMaster EP project",
@@ -137,9 +130,9 @@
    "s1-ep/projects"
   ],
   "kind": "code",
-  "desc": "C++17 ROS 2 Humble node that runs YOLOv8 through ONNX Runtime 1.17 with CUDA fallback and a benchmark CLI. Made to replace the HSV obstacle detector in forward_clear_ep, a RoboMaster EP project.",
+  "desc": "C++17 ROS 2 Humble node that runs YOLOv8 through ONNX Runtime on CUDA or CPU, with a benchmark CLI. README reports about 33 ms per frame on an Apple M2 Pro CPU. Replaces the HSV detector in forward_clear_ep, a simulated EP project.",
   "lang": "en",
-  "license": "Apache 2.0 (README badge)",
+  "license": "Apache-2.0",
   "files": [
    {
     "name": "forward_clear_ep (EP project)",

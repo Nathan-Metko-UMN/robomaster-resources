@@ -1,41 +1,11 @@
 [
  {
-  "title": "Tongji 2026 radar anti-drone laser aiming code (sp_antidrone_26)",
-  "orig": "sp_antidrone_26 开源README",
-  "url": "https://github.com/TongjiSuperPower/sp_antidrone_26",
-  "cat": "vision/radar",
-  "also": [
-   "vision/prediction-ballistics"
-  ],
-  "kind": "code",
-  "desc": "ROS 2 C++17 node that aims the radar laser at drones: TensorRT YOLO trained on about 6,000 Blender renders, EKF with delay compensation, off-axis laser solver. Team reports 7th at 2026 nationals. Needs sp_radar_26 to build.",
-  "team": "SuperPower (Tongji University)",
-  "lang": "zh",
-  "access": "README refers to render/ and models/ folders that are not in the repo's file list",
-  "star": true,
-  "season": 2026,
-  "files": [
-   {
-    "name": "sp_radar_26 (needed to build)",
-    "url": "https://github.com/TongjiSuperPower/sp_radar_26"
-   },
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1941197"
-   },
-   {
-    "name": "TensorRT-YOLO library",
-    "url": "https://github.com/laugh12321/TensorRT-YOLO"
-   }
-  ]
- },
- {
-  "title": "DT46 KielasVision auto-aim documentation",
+  "title": "KielasVision auto-aim documentation (team DT46)",
   "orig": "梓喵技术文档",
   "url": "https://github.com/DT46-Vision/RM_KielasVision_doc",
   "cat": "vision/auto-aim",
   "kind": "manual",
-  "desc": "Markdown docs for DT46's KielasVision auto-aim: quick start, operating guide, shopping list and an explainer. The README has a table of its 12 armor class IDs (blue and red 1-5 plus sentry).",
+  "desc": "Docs for a ROS 2 Humble auto-aim: OpenCV light-bar detection, ONNX number classifier, IMM tracker, ballistics and serial link. Covers setup, classifier training, parameters, topics and the packet format. Hik, MindVision and USB cameras.",
   "team": "DT46",
   "lang": "zh",
   "files": [
@@ -44,7 +14,7 @@
     "url": "https://github.com/DT46-Vision/RM_KielasVision_doc/blob/main/%E6%A2%93%E5%96%B5-KielasVision/%E6%A2%93%E5%96%B5-DT46-RM-vision.md"
    },
    {
-    "name": "Quick start",
+    "name": "Quick start and classifier training",
     "url": "https://github.com/DT46-Vision/RM_KielasVision_doc/blob/main/%E6%A2%93%E5%96%B5-KielasVision/%E6%A2%93%E5%96%B5-DT46-RM-vision/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B-%E6%95%99%E7%A8%8B%E6%96%87%E6%A1%A3.md"
    },
    {
@@ -52,26 +22,14 @@
     "url": "https://github.com/DT46-Vision/RM_KielasVision_doc/blob/main/%E6%A2%93%E5%96%B5-KielasVision/%E6%A2%93%E5%96%B5-DT46-RM-vision/%E9%A3%9F%E7%94%A8%E6%8C%87%E5%8D%97-%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97.md"
    },
    {
-    "name": "Shopping list",
+    "name": "Reference: packages, parameters, topics, serial protocol",
     "url": "https://github.com/DT46-Vision/RM_KielasVision_doc/blob/main/%E6%A2%93%E5%96%B5-KielasVision/%E6%A2%93%E5%96%B5-DT46-RM-vision/%E8%B4%AD%E7%89%A9%E6%B8%85%E5%8D%95-%E5%8F%82%E8%80%83%E6%96%87%E6%A1%A3.md"
    },
    {
-    "name": "Explainer",
+    "name": "System design and troubleshooting",
     "url": "https://github.com/DT46-Vision/RM_KielasVision_doc/blob/main/%E6%A2%93%E5%96%B5-KielasVision/%E6%A2%93%E5%96%B5-DT46-RM-vision/%E9%98%85%E8%AF%BB%E7%90%86%E8%A7%A3-%E8%A7%A3%E9%87%8A%E6%96%87%E6%A1%A3.md"
    }
   ]
- },
- {
-  "title": "Miniature light-up armor plate PCB and 3D-print model",
-  "orig": "未成年RM装甲板 @District46战队 2025 周边设计",
-  "url": "https://oshwhub.com/clickovo/mini-armor",
-  "cat": "mechanical/field-props",
-  "kind": "hardware",
-  "desc": "Small armor plate made as team swag for the 2025 RMUL Fujian event: coin cell, three-position switch and 12 LEDs in 0603. Includes a Bambu Studio print project. The author suggests larger LEDs for easier soldering. No BOM is posted.",
-  "team": "District46",
-  "lang": "zh",
-  "license": "CC BY-NC-SA 3.0",
-  "season": 2025
  },
  {
   "title": "C++ style guide with clang-format and clang-tidy configs (SJTU)",
@@ -85,17 +43,24 @@
   "desc": "Formatting rules for team C++ code, modeled on Rust style: 4-space indents, 100-column lines, comment and blank-line rules. Copy the .clang-format and .clang-tidy files from its repo into a workspace to apply them automatically.",
   "team": "Jiao Long (Shanghai Jiao Tong University)",
   "lang": "zh",
-  "season": 2023
+  "season": 2023,
+  "files": [
+   {
+    "name": "Repo with .clang-format and .clang-tidy",
+    "url": "https://github.com/SJTU-RoboMaster-Team/style-team"
+   }
+  ]
  },
  {
   "title": "ABCP: joint block and channel pruning of YOLOv3 for robot detection",
   "url": "https://arxiv.org/abs/2110.03858",
   "cat": "papers/vision",
   "also": [
-   "vision/deployment"
+   "vision/deployment",
+   "vision/datasets"
   ],
   "kind": "paper",
-  "desc": "Uses deep reinforcement learning to choose which blocks and channels to prune. On a mobile robot detection dataset, the pruned YOLOv3 has 99.5% fewer FLOPs and parameters and runs 37.3 times faster, for a 2.8% mAP loss.",
+  "desc": "Reinforcement learning picks which YOLOv3 blocks and channels to prune. On 19,883 robot and armor images inspired by the RoboMaster AI Challenge, it cuts parameters 99.5% and runs 37.3x faster for a 2.8% mAP loss. Datasets are linked.",
   "team": "DRL-CASIA (Institute of Automation, Chinese Academy of Sciences)",
   "lang": "en",
   "files": [
@@ -104,8 +69,21 @@
     "url": "https://arxiv.org/pdf/2110.03858"
    },
    {
-    "name": "Code",
+    "name": "Code and pruned models",
     "url": "https://github.com/DRL-CASIA/ABCP"
+   },
+   {
+    "name": "Datasets (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1RmhjxdZqri_V5GCBnrtI5w",
+    "code": "redc"
+   },
+   {
+    "name": "Datasets (OneDrive)",
+    "url": "https://1drv.ms/u/s!Asc-xz451d9bnSpIYWq_qetgJh5y?e=YcaGWM"
+   },
+   {
+    "name": "Published version (IEEE)",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9994042/"
    }
   ]
  },
@@ -136,7 +114,7 @@
   "url": "https://tamurobomasters.com/",
   "cat": "teams/north-america",
   "kind": "website",
-  "desc": "Home page of Texas A&M's RoboMaster team, with 2025-2026 team photos and an introduction to the team and the competition.",
+  "desc": "Home page of Texas A&M's RoboMaster team, with a 2025-2026 team photo slideshow and a short section on the team in competition.",
   "team": "Texas Aimbots (Texas A&M University)",
   "lang": "en",
   "season": 2026
