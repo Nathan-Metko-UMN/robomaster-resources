@@ -1,0 +1,110 @@
+[
+ {
+  "title": "TIL 2023 Robotics Challenge SDK and simulator",
+  "url": "https://github.com/aliencaocao/til-23-finals-public",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Python challenge SDK built on the RoboMaster SDK, with a simulator, sample maps, configs, sample audio and images, and participant code stubs. This archived fork swaps Flask serving for waitress to speed up the simulator on Windows.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "RoboMaster SDK install guide",
+    "url": "https://robomaster-dev.readthedocs.io/en/latest/python_sdk/installs.html"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster color and shape target scanner with IR firing",
+  "url": "https://github.com/anfaruk00797-dev/robamaster_final",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Python SDK and OpenCV scripts that square the chassis to a wall using ToF, sweep the gimbal for chosen HSV colors and shapes, and fire IR once at each. The target map is estimated from angles, not measured range. Run map_scan.py.",
+  "lang": "other"
+ },
+ {
+  "title": "RoboMaster EP grid path planning with BFS, DFS, Dijkstra and A*",
+  "url": "https://github.com/chatchananboonsong/shortest_planing_RDJ",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Student Python project comparing four search algorithms on a 4 x 4 grid of 60 cm cells with costs. BFS and A* can drive a real EP; DFS and Dijkstra only compute and plot. Checks turns by IMU yaw; stops if ToF reads under 420 mm.",
+  "lang": "other"
+ },
+ {
+  "title": "RoboMaster EP multi-robot control testbed with OptiTrack",
+  "url": "https://github.com/cnunetlab503/Swarm-Drone-Testbed",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Six Python scripts for groups of EP robots: go-to-goal, obstacle avoidance, consensus, formation, leader following and cyclic pursuit. Needs an OptiTrack motion capture system. Demo videos are linked.",
+  "team": "Mobility lab (Chungnam National University)",
+  "lang": "other",
+  "files": [
+   {
+    "name": "Demo video playlist",
+    "url": "https://www.youtube.com/playlist?list=PLzxTrGXs-YYCN0y-ZgE6PvbbiA0Lm5HWJ"
+   },
+   {
+    "name": "RoboMaster SDK docs",
+    "url": "https://robomaster-dev.readthedocs.io/en/latest/"
+   }
+  ]
+ },
+ {
+  "title": "Robomastr: single-function RoboMaster SDK test scripts",
+  "url": "https://github.com/dominikbachinger124/robomastr",
+  "cat": "s1-ep/sdk",
+  "kind": "code",
+  "desc": "Small Python scripts that each test one function: connection, chassis, camera, gimbal or LEDs, over Wi-Fi AP, router or USB. Needs Python 3.8 or 3.9. The planned AI agent and dashboard are only partly started.",
+  "lang": "en",
+  "access": "README points to a bundled RoboMaster-SDK folder that is not in the repo"
+ },
+ {
+  "title": "SEEK: Grok-planned object search with a drone and RoboMaster EP",
+  "url": "https://github.com/eddii1/seek_backend",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Hackathon backend where a drone and an EP rover each run a Grok agent loop to find an object described in plain language. A safety layer checks each move; the rover brakes on its ToF sensor and a depth check. Shows live maps and decisions.",
+  "lang": "en"
+ },
+ {
+  "title": "CIT Physical XR Studio: classroom coding platform with an S1 adapter",
+  "url": "https://github.com/jojungwhan/CITPhysicalXR",
+  "cat": "s1-ep/teaching",
+  "kind": "code",
+  "desc": "Local classroom platform with Blockly-to-Python coding, simulation, record and replay, and safety controls. Has adapters for RoboMaster S1 with Leap, Tello and LEGO. The S1 and Leap flow is tested only in simulation so far.",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "Extintoro: RoboMaster S1 fire detection and patrol robot",
+  "url": "https://github.com/josegg2212/extintoro",
+  "cat": "s1-ep/projects",
+  "also": [
+   "s1-ep/hacks"
+  ],
+  "kind": "code",
+  "desc": "State machine that patrols, searches, aims and shoots at fire found by a YOLO model. Controls an S1 by capturing the RoboMaster app's screen and emulating keyboard and mouse. Includes trained weights, training scripts and results.",
+  "lang": "other"
+ },
+ {
+  "title": "RoboMaster EP wheel and IMU odometry with an EKF in ROS 2",
+  "url": "https://github.com/kaamila42/ADVROBPHASE3",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Python ROS 2 package that fuses wheel speeds and gyro data in a five-state EKF with innovation gating, then drives the EP to an AprilTag. Includes gyro bias calibration, trial logging, error plots and offline evaluation.",
+  "lang": "en",
+  "license": "GPL-3.0"
+ }
+]
