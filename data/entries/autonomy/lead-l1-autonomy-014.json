@@ -8,7 +8,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "C++17 and Python sim with URDF, 10-state LQR solver and derivation notes. Adds a learned residual policy for rough terrain, tested on a 10.5 m course. Author says AI wrote much of that part.",
+  "desc": "C++17 and Python sim with URDF, MuJoCo model, 10-state LQR solver and derivation notes. Adds a learned residual policy for rough terrain, mostly AI-written per the author. The prebuilt .exe named in the README is not in the repo.",
   "lang": "zh",
   "files": [
    {
@@ -30,67 +30,26 @@
   ]
  },
  {
-  "title": "ZHUXI custom operator client (Tauri 2, Vue 3, Rust)",
-  "orig": "逐曦战队 · ZHUXI Client Lab",
-  "url": "https://github.com/RM-ZHUXI/ZHUXI-Client-lab",
-  "cat": "embedded/referee-ui",
-  "kind": "code",
-  "desc": "Desktop client for operators and radar, forked from JNU SharkClient. Handles MQTT/Protobuf match data, 75 Hz keyboard and mouse uplink, and H.265 video over UDP. Uses the 2026 protocol; 2027 features not started.",
-  "team": "ZHUXI (Xiangtan University)",
-  "lang": "zh",
-  "license": "GPL-3.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Documentation index",
-    "url": "https://github.com/RM-ZHUXI/ZHUXI-Client-lab/blob/season-2027/docs/README.md"
-   },
-   {
-    "name": "Verified baseline and limits",
-    "url": "https://github.com/RM-ZHUXI/ZHUXI-Client-lab/blob/season-2027/docs/recovery-baseline.md"
-   },
-   {
-    "name": "MQTT acceptance test",
-    "url": "https://github.com/RM-ZHUXI/ZHUXI-Client-lab/blob/season-2027/scripts/mqtt-acceptance/README.md"
-   },
-   {
-    "name": "UDP video acceptance test",
-    "url": "https://github.com/RM-ZHUXI/ZHUXI-Client-lab/blob/season-2027/scripts/video-acceptance/README.md"
-   },
-   {
-    "name": "Upstream SharkClient",
-    "url": "https://github.com/JNU-SHARK/SharkClient"
-   }
-  ]
- },
- {
-  "title": "HBUT 2027 engineer robot arm control with MoveIt 2",
-  "orig": "湖北工业大学力创RM战队工程机器人ros2控制项目",
-  "url": "https://github.com/LC-RoboMaster/HBUT2027_engineering_robot_control",
-  "cat": "embedded/engineer-control",
-  "kind": "code",
-  "desc": "ROS 2 Humble project for Ubuntu 22.04 that controls the engineer robot through MoveIt 2. Has separate launch files for Isaac Sim and the real robot, plus a servo service. The README covers only build and launch steps.",
-  "team": "Lichuang (Hubei University of Technology)",
-  "lang": "zh",
-  "season": 2027
- },
- {
   "title": "ZHUXI team GitHub (Xiangtan University)",
   "orig": "RM-ZHUXI",
   "url": "https://github.com/RM-ZHUXI",
   "cat": "teams/china-central",
   "kind": "code",
-  "desc": "Eight public repos, including a 2026 custom client in TypeScript, lightly modified host code for countering laser LiDAR, and forks of a sentry stack and a ROS 2 driver for the Damiao IMU.",
+  "desc": "Eight public repos: a 2026 custom client in TypeScript, forks of a sentry stack, Tongji's 2025 vision framework and a Damiao IMU ROS 2 driver, and a lightly edited copy of Horizon's anti-drone laser tracking code.",
   "team": "ZHUXI (Xiangtan University)",
   "lang": "zh",
   "files": [
    {
-    "name": "RM_Client_ZHUXI (2026 client)",
+    "name": "RM_Client_ZHUXI (2026 client, MIT)",
     "url": "https://github.com/RM-ZHUXI/RM_Client_ZHUXI"
    },
    {
-    "name": "Laser-Countermeasures",
+    "name": "Laser-Countermeasures (Horizon copy, AGPL-3.0)",
     "url": "https://github.com/RM-ZHUXI/Laser-Countermeasures"
+   },
+   {
+    "name": "ZhuXi_Vision (fork, Tongji 2025 vision)",
+    "url": "https://github.com/RM-ZHUXI/ZhuXi_Vision"
    },
    {
     "name": "XTU_Sentry (fork)",
@@ -103,34 +62,39 @@
   ]
  },
  {
-  "title": "Foray team GitHub: Diesel ROS 2 autonomy stack (Zhaoqing University)",
+  "title": "Foray team GitHub: Diesel ROS 2 autonomy stack, early stage (Zhaoqing University)",
   "orig": "肇院Foray战队",
   "url": "https://github.com/ZQU-Foray",
   "cat": "teams/china-south",
-  "also": [
-   "autonomy/sentry-navigation"
-  ],
   "kind": "code",
-  "desc": "19 public repos. The Diesel stack splits into LiDAR localization, Nav2 navigation, auto-aim, decision making with match simulation, and message definitions. Also has MCU firmware and design docs. Under active development for 2027.",
+  "desc": "19 public repos. LiDAR localization and MCU firmware hold code. The navigation, decision and workspace repos are plans with no source on main yet; navigation keeps an older pb2025_sentry_nav base on its fork branch. Also has design docs.",
   "team": "Foray (Zhaoqing University)",
   "lang": "zh",
   "season": 2027,
   "files": [
    {
-    "name": "diesel_ws (start here)",
-    "url": "https://github.com/ZQU-Foray/diesel_ws"
-   },
-   {
-    "name": "diesel_navigation",
-    "url": "https://github.com/ZQU-Foray/diesel_navigation"
-   },
-   {
-    "name": "diesel_localization",
+    "name": "diesel_localization (working code)",
     "url": "https://github.com/ZQU-Foray/diesel_localization"
    },
    {
-    "name": "diesel_decision",
+    "name": "foray_mcu (firmware)",
+    "url": "https://github.com/ZQU-Foray/foray_mcu"
+   },
+   {
+    "name": "foray_docs (architecture)",
+    "url": "https://github.com/ZQU-Foray/foray_docs"
+   },
+   {
+    "name": "diesel_navigation (plan only on main)",
+    "url": "https://github.com/ZQU-Foray/diesel_navigation"
+   },
+   {
+    "name": "diesel_decision (plan only)",
     "url": "https://github.com/ZQU-Foray/diesel_decision"
+   },
+   {
+    "name": "diesel_ws (placeholder workspace)",
+    "url": "https://github.com/ZQU-Foray/diesel_ws"
    },
    {
     "name": "diesel_vision_frontend (detection)",
@@ -139,14 +103,6 @@
    {
     "name": "diesel_vision_backend (ballistics, tracking)",
     "url": "https://github.com/ZQU-Foray/diesel_vision_backend"
-   },
-   {
-    "name": "foray_mcu (firmware)",
-    "url": "https://github.com/ZQU-Foray/foray_mcu"
-   },
-   {
-    "name": "foray_docs",
-    "url": "https://github.com/ZQU-Foray/foray_docs"
    }
   ]
  },
@@ -219,7 +175,7 @@
   ]
  },
  {
-  "title": "DREAMER control group GitHub: rmdev and emdevif libraries",
+  "title": "DREAMER team GitHub: rmdev and emdevif firmware libraries (Chongqing Univ. of Technology)",
   "orig": "重庆理工大学机电液实验室 RoboMaster 士继DREAMER 战队电控组",
   "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team",
   "cat": "teams/china-west",
@@ -227,7 +183,7 @@
    "embedded/frameworks"
   ],
   "kind": "code",
-  "desc": "Ten public repos built around rmdev, a C++ library for RoboMaster, and emdevif, an embedded interface layer with an STM32 HAL/LL extension. Also has test repos and a small pure-C test framework for embedded targets.",
+  "desc": "Ten public repos, mostly around rmdev (C++ library for RoboMaster) and emdevif (embedded interface layer with STM32 HAL/LL wrappers). Includes a project template, an LED demo, and small test and benchmark frameworks. Most are MIT.",
   "team": "DREAMER (Chongqing University of Technology)",
   "lang": "zh",
   "files": [
@@ -240,8 +196,12 @@
     "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/emdevif"
    },
    {
-    "name": "emdevif_stm32_peripheral (MIT)",
+    "name": "emdevif_stm32_peripheral",
     "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/emdevif_stm32_peripheral"
+   },
+   {
+    "name": "emdevif_project_template",
+    "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/emdevif_project_template"
    },
    {
     "name": "emdevif_test_framework",
@@ -262,7 +222,7 @@
    "embedded/robot-code"
   ],
   "kind": "code",
-  "desc": "Ten public repos. 2026-RM-MechaCore is the main C firmware repo for the 2026 season. Others cover a BMI088 IMU driver for the DJI C board, a Windows installer for CMake, Arm GCC and OpenOCD, and C++ and simulation training.",
+  "desc": "2026-RM-MechaCore is the 2026 season C firmware, with a shared core and separate robot code. Others: a BMI088 IMU driver for the DJI C board, a Windows installer for CMake, Arm GCC and OpenOCD, and C++ and simulation training.",
   "team": "RCIA (Shenzhen Polytechnic University)",
   "lang": "zh",
   "season": 2026,
@@ -298,7 +258,7 @@
    "embedded/frameworks"
   ],
   "kind": "code",
-  "desc": "Home of UICRM-Embedded (C, 18 stars) and a matching tutorial on STM32, PID and basic control algorithms. Also has a vision repo and a fork of a ROS 2 Hikvision camera driver. The team was founded in 2022.",
+  "desc": "Home of UICRM-Embedded (C, GPL-3.0, updated December 2026) and a tutorial on STM32, PID and basic control algorithms, last updated January 2024. Also has a Python vision repo and a fork of a ROS 2 Hikvision camera driver.",
   "team": "Navigator (Beijing Normal-Hong Kong Baptist University)",
   "lang": "both",
   "files": [
@@ -353,7 +313,7 @@
    "vision/radar"
   ],
   "kind": "code",
-  "desc": "Four public repos. The main one is the 2025 radar station system in Python (15 stars). Also has example code from the vision and navigation group's autumn training, and the source of the team website.",
+  "desc": "Four public repos. The main one is the 2025 radar station in Python, modified from the PFA team's open-source radar. Also has example code from the vision and navigation group's autumn training, and the source of the team website.",
   "team": "Hotpot (Sichuan University)",
   "lang": "zh",
   "files": [
@@ -372,22 +332,18 @@
   ]
  },
  {
-  "title": "TOE team GitHub: ROS 2 robot control without an MCU board (Dalian Jiaotong University)",
+  "title": "TOE team GitHub: radar station, IMU board and motor control (Dalian Jiaotong University)",
   "orig": "大连交通大学TOE战队",
   "url": "https://github.com/DJTU-RM-TOE",
   "cat": "teams/china-northeast",
   "also": [
-   "embedded/frameworks"
+   "vision/radar"
   ],
   "kind": "code",
-  "desc": "25 public repos. TOE_control runs robot control on ROS 2 Humble with no lower-level controller. Others cover a C++ radar station, a BMI088 IMU board that talks to the host over CAN, and Unitree A1 motor control on STM32.",
+  "desc": "25 public repos, including a C++ radar station and forks for a BMI088 CAN IMU board and Unitree A1 motor control on STM32. TOE_control describes ROS 2 control with no MCU board, but its public repos hold only docs, no source.",
   "team": "TOE (Dalian Jiaotong University)",
   "lang": "zh",
   "files": [
-   {
-    "name": "TOE_control_OSS",
-    "url": "https://github.com/DJTU-RM-TOE/TOE_control_OSS"
-   },
    {
     "name": "TOE-rm-radar",
     "url": "https://github.com/DJTU-RM-TOE/TOE-rm-radar"
@@ -399,6 +355,14 @@
    {
     "name": "Unitree A1 motor control (fork)",
     "url": "https://github.com/DJTU-RM-TOE/unitreeA1"
+   },
+   {
+    "name": "TOE_control (docs only)",
+    "url": "https://github.com/DJTU-RM-TOE/TOE_control"
+   },
+   {
+    "name": "TOE_control_OSS (README only)",
+    "url": "https://github.com/DJTU-RM-TOE/TOE_control_OSS"
    },
    {
     "name": "Team docs site",
@@ -435,6 +399,24 @@
    {
     "name": "RoboRTS (fork)",
     "url": "https://github.com/HKU-ICRA/RoboRTS"
+   }
+  ]
+ },
+ {
+  "title": "Hotpot 2025 radar station in Python (Sichuan University)",
+  "orig": "2025赛季火锅战队雷达站系统",
+  "url": "https://github.com/SCU-Hotpot/RM_Radar_SCU2025",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Camera-based radar station modified from the PFA team's code. Two-stage neural detection with TensorRT at about 20 fps, blind-spot position prediction and three ways to trigger double vulnerability. Multi-robot messaging is incomplete.",
+  "team": "Hotpot (Sichuan University)",
+  "lang": "zh",
+  "license": "GPL-2.0",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Upstream PFA radar",
+    "url": "https://github.com/CarryzhangZKY/pfa_vision_radar"
    }
   ]
  }

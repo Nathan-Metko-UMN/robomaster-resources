@@ -15,24 +15,12 @@
   "season": 2025
  },
  {
-  "title": "TARS_Go point cloud alignment for initial robot pose",
-  "orig": "点云配准功能包，用于获取机器人在已知环境中的初始位姿",
-  "url": "https://github.com/TARS-Go-Nav/tars_alignment",
-  "cat": "autonomy/localization-mapping",
-  "kind": "code",
-  "desc": "C++ package that registers point clouds to find a robot's starting pose in an environment that is already mapped. From the group that published the TARS_Go 2025 sentry decision code.",
-  "team": "TARS_Go (Jilin University)",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2025
- },
- {
-  "title": "TARS_Go Gazebo simulator for the 2025 RoboMaster season",
+  "title": "TARS_Go Gazebo simulator with the 2025 RMUC and RMUL fields",
   "orig": "ros_gz_rm2025: Gazebo Simulator For RMU2025",
   "url": "https://github.com/TARS-Go-Nav/ros_gz_rm2025",
   "cat": "autonomy/simulation",
   "kind": "code",
-  "desc": "Gazebo simulation repo for the 2025 university season, mostly C++. Published next to the team's sentry decision and point cloud alignment packages.",
+  "desc": "ROS 2 Humble and Gazebo Fortress worlds for the 2025 RMUC and RMUL fields. Includes a DJI AI Robot 2020 model with mecanum drive, Livox Mid-360 and Daheng camera models, and plugins for true odometry and point clouds.",
   "team": "TARS_Go (Jilin University)",
   "lang": "en",
   "license": "MIT",
@@ -79,17 +67,6 @@
   ]
  },
  {
-  "title": "Lightweight tennis ball detection on the RoboMaster EP (YOLOv5s-Z)",
-  "url": "https://www.mdpi.com/2076-3417/13/6/3461",
-  "cat": "papers/vision",
-  "also": [
-   "s1-ep/projects"
-  ],
-  "kind": "paper",
-  "desc": "2023 Applied Sciences paper, 18 pages, from Chongqing University of Technology. Slims down YOLOv5s with a lighter backbone and neck plus coordinate attention, aimed at embedded devices and the RoboMaster EP.",
-  "lang": "en"
- },
- {
   "title": "ARC Robotics GitHub: mirrors of ARCTIC 2026 team submissions",
   "orig": "ARC-Robotics-Competition",
   "url": "https://github.com/ARC-Robotics-Competition",
@@ -131,27 +108,24 @@
   "lang": "en"
  },
  {
-  "title": "RoboMaster Aim Lab: closed-loop auto-aim simulator in Godot",
-  "orig": "RoboMaster Aim Lab (rm_aim_sim)",
-  "url": "https://github.com/dengzhihang520/rm_aim_sim",
-  "cat": "autonomy/simulation",
-  "also": [
-   "vision/auto-aim"
-  ],
-  "kind": "tool",
-  "desc": "Test your own C++ or Python auto-aim without a robot or ROS. Sends camera frames and gimbal feedback over shared memory and models ballistics and hits. Includes the 2026 outpost and 2025/2027 power runes. Linux x86_64, Godot 4.7.2.",
-  "lang": "zh",
-  "license": "MIT",
-  "star": true
- },
- {
-  "title": "rmoss_gazebo: RoboMaster OSS Gazebo plugins and robot models",
+  "title": "rmoss_gazebo: RoboMaster OSS plugins and interfaces for Gazebo",
   "orig": "rmoss_gazebo（RoboMasterOSS Gazebo仿真支持）",
   "url": "https://github.com/robomaster-oss/rmoss_gazebo/tree/humble",
   "cat": "autonomy/simulation",
   "kind": "code",
-  "desc": "Gazebo support for the RoboMaster OSS software stack, on the humble branch. Packages cover base simulation, a bridge, a camera and plugins, along with robot model resources.",
+  "desc": "ROS 2 Humble packages for Gazebo Fortress: RoboMaster plugins, a simulated camera, and a base interface that mimics part of the robot's microcontroller. Robot and field models are in rmoss_gz_resources, also required.",
   "team": "RoboMaster OSS",
-  "lang": "zh"
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Robot and field models (rmoss_gz_resources)",
+    "url": "https://github.com/robomaster-oss/rmoss_gz_resources.git"
+   },
+   {
+    "name": "ROS interfaces dependency (rmoss_interfaces)",
+    "url": "https://github.com/robomaster-oss/rmoss_interfaces"
+   }
+  ]
  }
 ]

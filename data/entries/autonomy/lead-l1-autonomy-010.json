@@ -8,34 +8,47 @@
    "embedded/drivers"
   ],
   "kind": "manual",
-  "desc": "Official protocol reference for the 2020 AI Challenge robot firmware. Defines the frame header, command IDs, data structs and tail checksum for sensor feedback, chassis and gimbal commands, and forwarded referee data.",
+  "desc": "Official protocol reference for the 2020 AI Challenge robot firmware. Defines the frame header, command IDs, structs and checksum for sensor feedback, chassis speed, friction wheel and firing commands, and forwarded referee data.",
   "team": "DJI RoboMaster (official)",
   "lang": "zh",
   "season": 2020
  },
  {
-  "title": "Blog posts on RM2026 sentry and hero upper-board code and gimbal control",
+  "title": "RM2026 sentry and hero gimbal-board firmware (DM-MC02) with control write-ups",
   "orig": "RM – 阡陌的小站",
   "url": "https://qianmo.icu/index.php/tag/rm/",
-  "cat": "embedded/gimbal-shooter-control",
+  "cat": "embedded/robot-code",
   "also": [
-   "embedded/robot-code"
+   "embedded/gimbal-shooter-control"
   ],
   "kind": "article",
-  "desc": "Student blog with three project posts on upper-board code for a 2026 sentry and two hero versions, tagged as GitHub projects. Separate posts cover pitch gravity compensation and LQR control for a dual-yaw gimbal.",
+  "desc": "Posts link GitHub firmware for one sentry and two hero upper boards: DM-MC02 (STM32H723), FreeRTOS, based on Hunan University's framework. Older hero repo is unmaintained. Others cover pitch gravity compensation and dual-yaw LQR.",
   "lang": "zh",
+  "team": "FZSD (Fuzhou University)",
   "season": 2026,
   "files": [
    {
-    "name": "Sentry upper-board code post",
+    "name": "Sentry firmware (GitHub)",
+    "url": "https://github.com/QianmoNai/RM2026_sentinel_up_board_code"
+   },
+   {
+    "name": "New hero firmware (GitHub)",
+    "url": "https://github.com/QianmoNai/RM2026_hero_up_board_code"
+   },
+   {
+    "name": "Older hero firmware (GitHub, unmaintained)",
+    "url": "https://github.com/QianmoNai/RM_hero_code"
+   },
+   {
+    "name": "Sentry post",
     "url": "https://qianmo.icu/index.php/2026/03/25/rm2026%e8%b5%9b%e5%ad%a3%e5%93%a8%e5%85%b5%e4%b8%8a%e5%b1%82%e6%9d%bf%e4%bb%a3%e7%a0%81%e9%a1%b9%e7%9b%ae/"
    },
    {
-    "name": "New hero upper-board code post",
+    "name": "New hero post",
     "url": "https://qianmo.icu/index.php/2026/03/25/rm2026%e8%b5%9b%e5%ad%a3%e6%96%b0%e8%8b%b1%e9%9b%84%e4%b8%8a%e5%b1%82%e6%9d%bf%e4%bb%a3%e7%a0%81%e9%a1%b9%e7%9b%ae/"
    },
    {
-    "name": "Earlier hero upper-board code post",
+    "name": "Older hero post",
     "url": "https://qianmo.icu/index.php/2025/12/12/github%e7%9b%ae%e5%89%8d%e7%9a%84%e9%a1%b9%e7%9b%ae/"
    },
    {
@@ -57,9 +70,16 @@
    "vision/auto-aim"
   ],
   "kind": "code",
-  "desc": "Windows fork of Tongji SuperPower's 2025 auto-aim. Reads game frames and camera pose from shared memory, runs the original YOLO, PnP, EKF and aimer code, and sends aim commands back. No target ground truth goes to the EKF.",
+  "desc": "Fork of Tongji SuperPower's 2025 auto-aim with a Windows simulator bridge. Takes frames and camera pose from shared memory, reuses YOLO, PnP, EKF and aimer code, and sends aim commands back. Reports 42-57% hit rate in 3 sentry tests.",
   "lang": "zh",
-  "license": "MIT"
+  "license": "MIT",
+  "access": "Needs a separate Gestalt System game build",
+  "files": [
+   {
+    "name": "Upstream bridge repo (this is a fork of it)",
+    "url": "https://github.com/ChangeClock/sp_vision_25_gestalt_system_bridge"
+   }
+  ]
  },
  {
   "title": "Yanshan University algorithm group knowledge base and training path",
@@ -105,7 +125,7 @@
    "electrical/sensors"
   ],
   "kind": "article",
-  "desc": "Compares ways to locate 17 mm hits on a round target. VL53L0X ToF sensors sampled too slowly and were dropped, an infrared frame mostly caught rebounds, and custom resistive panels cost too much. Includes MATLAB simulation code.",
+  "desc": "Compares ways to locate 17 mm hits on a round target. VL53L0X ToF sensors sampled too slowly, an infrared frame mostly caught rebounds, and custom resistive panels cost too much. Its MATLAB simulation code has a known bug.",
   "lang": "zh",
   "season": 2023
  },
@@ -118,23 +138,10 @@
    "autonomy/ai-challenge"
   ],
   "kind": "website",
-  "desc": "Project page for a multi-robot Gazebo simulator meant for reinforcement learning. Combines RoboRTS, an omnidirectional chassis, a turret with camera, a referee system, a debuff-zone costmap layer and an OpenAI Gym link via openai_ros.",
+  "desc": "Project page for a multi-robot Gazebo simulator for reinforcement learning. Combines RoboRTS, an omnidirectional chassis, a turret with camera, a referee system, a debuff-zone avoidance layer and an OpenAI Gym link via openai_ros.",
   "team": "BayesianBot (ShanghaiTech University)",
   "lang": "en",
   "access": "The code link on the page returned 404 when checked"
- },
- {
-  "title": "RMUC 2023 technical defense replays (26 talks)",
-  "url": "https://space.bilibili.com/1672842853/lists/1636459?type=season",
-  "cat": "media/talks",
-  "also": [
-   "events/rmuc"
-  ],
-  "kind": "video",
-  "desc": "Official Bilibili series from the RMUC 2023 Young Engineers Conference. Teams defend their designs for supercapacitors, balance control, robot arms, sentries and energy rune vision.",
-  "lang": "zh",
-  "star": true,
-  "season": 2023
  },
  {
   "title": "RMUC 2024 Young Engineers Conference replays (15 talks)",

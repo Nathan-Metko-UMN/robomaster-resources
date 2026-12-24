@@ -1,41 +1,5 @@
 [
  {
-  "title": "Talos: C++23 auto-aim system for RoboMaster (talos26)",
-  "url": "https://github.com/Blackjack200/talos26",
-  "cat": "vision/auto-aim",
-  "also": [
-   "vision/prediction-ballistics"
-  ],
-  "kind": "code",
-  "desc": "Five-stage pipeline from sensor input to fire decision, with OpenCV, Ceres, oneTBB and ONNX Runtime or TensorRT. Listed as verified on x86 PC, Jetson Orin NX, Axera AX650N and Mac. TOML configs, Foxglove views and a simulator interface.",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Daedalus simulator",
-    "url": "https://github.com/Blackjack200/bevy_robomaster_simulator"
-   }
-  ]
- },
- {
-  "title": "Daedalus: RoboMaster simulator built with Rust and Bevy",
-  "url": "https://github.com/Blackjack200/bevy_robomaster_simulator",
-  "cat": "autonomy/simulation",
-  "also": [
-   "vision/auto-aim"
-  ],
-  "kind": "code",
-  "desc": "Robot simulator written in Rust on the Bevy game engine. Its author also writes the Talos auto-aim system, which can run together with it.",
-  "lang": "other",
-  "files": [
-   {
-    "name": "Talos auto-aim",
-    "url": "https://github.com/Blackjack200/talos26"
-   }
-  ]
- },
- {
   "title": "Small Point-LIO: faster LiDAR-inertial odometry for ROS 2 (Aurora-UJS fork)",
   "url": "https://github.com/Aurora-UJS/small_point_lio",
   "cat": "autonomy/localization-mapping",
@@ -43,7 +7,7 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "code",
-  "desc": "C++ rework of Point-LIO that its README rates at 2-3x the original's speed. Takes Livox LiDAR and IMU topics, with YAML settings for filtering, downsampling and point cloud saving.",
+  "desc": "C++ rework of Point-LIO; its README claims 2-3x the original's speed. Takes Livox LiDAR and IMU topics, with YAML settings for filtering, downsampling and point cloud saving. Default branch is ROS 2; README mentions a non-ROS main branch.",
   "lang": "en",
   "license": "MIT",
   "files": [
@@ -65,7 +29,7 @@
    "vision/auto-aim"
   ],
   "kind": "code",
-  "desc": "Sentry workspace with Nav2 and slam_toolbox launch commands, RPLIDAR C1 driver, saved RMUL maps and the serial packet layout from the lower board. Also bundles FYT_vision auto-aim with LeNet and MLP ONNX armor models.",
+  "desc": "Sentry workspace with Nav2 and slam_toolbox, launch commands for an RPLIDAR C1, saved RMUL maps and the serial packet layout from the lower board. Also bundles FYT_vision auto-aim with LeNet and MLP ONNX armor models. No license stated.",
   "team": "AzureSky",
   "lang": "zh"
  },
@@ -86,52 +50,6 @@
   "desc": "Generated, searchable reference for the Taproot embedded control library, with a page hierarchy and full API index. Use it to look up classes while writing robot firmware; the landing page has no tutorial.",
   "team": "ARUW (University of Washington)",
   "lang": "en"
- },
- {
-  "title": "PnX team GitHub: radar, auto-aim, custom client, supercap and EtherCAT",
-  "url": "https://github.com/PnX-HKUSTGZ",
-  "cat": "teams/china-south",
-  "also": [
-   "vision/radar"
-  ],
-  "kind": "code",
-  "desc": "Two organizations. The main one has 53 repos, including 2026 radar code, auto-aim, a Godot custom client, a 2025 engineer robot and an RMUC 2027 simulator. The second has 15, including EtherCAT-to-CAN hardware and a supercapacitor board.",
-  "team": "PnX (HKUST Guangzhou)",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Second organization (embedded and hardware)",
-    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX"
-   },
-   {
-    "name": "2026 radar wireless",
-    "url": "https://github.com/PnX-HKUSTGZ/RoboMaster-2026-Radar-Wireless"
-   },
-   {
-    "name": "2026 radar counter-UAV",
-    "url": "https://github.com/PnX-HKUSTGZ/RoboMaster-2026-Radar-Counter-UAV"
-   },
-   {
-    "name": "RMSynapse custom client",
-    "url": "https://github.com/PnX-HKUSTGZ/RMSynapse"
-   },
-   {
-    "name": "RMUC 2027 simulator releases",
-    "url": "https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases"
-   },
-   {
-    "name": "EtherCAT-to-CAN hardware",
-    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/ECAT2CAN_OpenSource"
-   },
-   {
-    "name": "Supercapacitor v5.5",
-    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/RM25_SC5.5_OpenSource"
-   },
-   {
-    "name": "2026 embedded training",
-    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/RM26_Tutorial"
-   }
-  ]
  },
  {
   "title": "VANGUARD team GitHub: 2026 ESC, swerve infantry and dart code",
@@ -167,11 +85,8 @@
   "title": "DragoPass embedded development standard",
   "url": "https://github.com/RM-DragoPass-EC-Group/.github/blob/main/profile/Development%20Standard/Development%20Standard.md",
   "cat": "team-admin/project-management",
-  "also": [
-   "embedded/tutorials"
-  ],
   "kind": "article",
-  "desc": "One-page house rules for a firmware group: SI units, axis directions, data types, stable and dev Git branches, one repo per board, and change logs in the README. Lists what to agree on with the mechanical and vision groups.",
+  "desc": "One-page house rules for a firmware group: SI units, axis directions, data types, stable and dev Git branches, one repo per board, README change logs.",
   "team": "DragoPass",
   "lang": "zh"
  },
@@ -186,26 +101,5 @@
   "desc": "Personal site covering STM32, FreeRTOS, ROS 1/2 and Qt6. Its 41-chapter wiki on reproducing the Polar Bear navigation stack covers MID360 setup, Point-LIO, small_gicp relocalization, terrain analysis and serial links.",
   "lang": "zh",
   "access": "Navigation wiki chapters need a login"
- },
- {
-  "title": "RoboMaster S1 Python examples and videos (ROBOMASTER-S1 account)",
-  "url": "https://github.com/ROBOMASTER-S1",
-  "cat": "s1-ep/projects",
-  "also": [
-   "s1-ep/teaching"
-  ],
-  "kind": "code",
-  "desc": "Hobbyist account whose profile links a repo of S1 Python examples and a YouTube playlist of S1 programs. Most of the pinned repos are general Python lessons, so go straight to the S1 links.",
-  "lang": "en",
-  "files": [
-   {
-    "name": "S1 Python examples",
-    "url": "https://github.com/ROBOMASTER-S1/ROBOMASTER-S1-Python-Examples"
-   },
-   {
-    "name": "S1 video playlist",
-    "url": "https://www.youtube.com/playlist?list=PL-Jc1Yxezi_ShdaaEPE3mSawOt79ewUPZ"
-   }
-  ]
  }
 ]
