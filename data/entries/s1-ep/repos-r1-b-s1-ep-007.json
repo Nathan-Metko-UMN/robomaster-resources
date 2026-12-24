@@ -39,7 +39,7 @@
    "s1-ep/hacks"
   ],
   "kind": "code",
-  "desc": "Async Rust (Tokio, SocketCAN) control of S1 chassis motion, gimbal and LEDs on a 1 Mbit/s CAN bus. Includes a CAN setup script and basic, joystick and sensor examples. Sensor data support is only a basic framework.",
+  "desc": "Async Rust (Tokio, SocketCAN) control of S1 chassis motion, gimbal and LEDs over a 1 Mbit/s CAN bus. Has a CAN setup script and basic, simulated-joystick and sensor examples. Sensor reading is unfinished. README is in Japanese.",
   "lang": "other",
   "license": "MIT"
  },
@@ -69,6 +69,10 @@
    {
     "name": "Web client design proposal",
     "url": "https://github.com/Deepmind-hub777/robomaster-web-community/blob/main/robomaster-community-web-design.md"
+   },
+   {
+    "name": "Android 16 audit of the old app",
+    "url": "https://github.com/Deepmind-hub777/robomaster-web-community/blob/main/RoboMaster-Android16-static-audit.md"
    }
   ]
  },
@@ -77,7 +81,7 @@
   "url": "https://github.com/Aunnno/dgzx-robomaster-raspi",
   "cat": "s1-ep/sdk",
   "kind": "code",
-  "desc": "Python control code plus steps for running the RoboMaster SDK on 64-bit Raspberry Pi OS: building Python 3.7.8 from source because the system ships 3.11, enlarging swap, and installing OpenCV dependencies and a TFLite wheel.",
+  "desc": "Python control code plus setup steps for 64-bit Raspberry Pi OS: enlarging swap, building Python 3.7.8 because the system's 3.11 does not suit the SDK, and installing OpenCV dependencies. The guide stops before the OpenCV build.",
   "team": "Team EOR (DGZX)",
   "lang": "zh",
   "license": "GPL-3.0"
@@ -116,7 +120,21 @@
   "cat": "s1-ep/projects",
   "kind": "code",
   "desc": "Student project with a ROS 2 Humble and Gazebo simulation of a mechArm 270 M5, an EP arm runner on the DJI SDK, and a PDF report. The author reports five straight successful hardware trials. Code is in zip files.",
-  "lang": "en"
+  "lang": "en",
+  "files": [
+   {
+    "name": "Project report (PDF)",
+    "url": "https://github.com/HesterWang0419/E5-fixed-pick-place/blob/main/WZH_E5_Fixed_Pick_Place_Report.pdf"
+   },
+   {
+    "name": "EP hardware runner (zip)",
+    "url": "https://github.com/HesterWang0419/E5-fixed-pick-place/blob/main/hardware_adapter.zip"
+   },
+   {
+    "name": "ROS 2 simulation source (zip)",
+    "url": "https://github.com/HesterWang0419/E5-fixed-pick-place/blob/main/simulation_source.zip"
+   }
+  ]
  },
  {
   "title": "Android and iOS apps that send commands to a RoboMaster S1 through a PC",
