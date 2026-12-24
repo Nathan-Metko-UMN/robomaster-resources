@@ -1,15 +1,15 @@
 [
  {
-  "title": "Go SDK for RoboMaster S1 and EP, wrapping the Unity Bridge library",
+  "title": "Go SDK for RoboMaster S1 and EP, built on DJI's Unity Bridge library",
   "url": "https://github.com/brunoga/robomaster",
   "cat": "s1-ep/sdk",
   "kind": "code",
-  "desc": "Controls the chassis, gimbal and blaster and reads camera video, gamepad, battery and SD card over Wi-Fi. Runs on Windows, macOS, iOS and Android, and on Linux through Wine. Still pre-1.0: last release v0.0.11, August 2024.",
+  "desc": "Controls the chassis, gimbal and blaster and reads video, gamepad, battery and SD card over Wi-Fi. No EP arm or gripper module and little documentation. Runs on Windows, macOS, iOS and Android, plus Linux via Wine. Last release August 2024.",
   "lang": "en",
   "license": "Apache-2.0",
   "files": [
    {
-    "name": "S1 ball-tracking demo (video)",
+    "name": "S1 ball-tracking demo from 2020, before the rewrite (video)",
     "url": "https://www.youtube.com/watch?v=KSxQl7B45UA"
    },
    {
@@ -36,7 +36,7 @@
   "url": "https://github.com/LeoWinter15/Tennis-Ball-Autonomous-Retrieval-System",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Finds a ball, grips it with the EP arm and drives to a drop-off box using a Jetson Orin NX and 2D lidar; Chinese voice commands pause it. Has trained weights and a 32-page design document, but the Nav2 and EKF config files are missing.",
+  "desc": "Finds a ball, grips it with the EP arm and drives to a drop-off box using a Jetson Orin NX and 2D lidar. Chinese voice commands pause it. Has a design document and weights trained on 50 images. The Nav2 and EKF config files are missing.",
   "lang": "both",
   "license": "Apache-2.0",
   "files": [
@@ -53,7 +53,7 @@
     "url": "https://github.com/LeoWinter15/Tennis-Ball-Autonomous-Retrieval-System/blob/main/tennis_pick_nav2_voice_mp.py"
    },
    {
-    "name": "Modular ROS 2 package with 4 nodes",
+    "name": "Modular 4-node ROS 2 package (no Nav2 or voice control)",
     "url": "https://github.com/LeoWinter15/Tennis-Ball-Autonomous-Retrieval-System/tree/main/tennis_pick"
    },
    {
@@ -96,7 +96,7 @@
   "url": "https://github.com/collabnix/robomaster",
   "cat": "s1-ep/hacks",
   "kind": "code",
-  "desc": "How to open a root ADB shell on the S1 and add the EP's SDK, so text and binary connections and video work. Use root.py_s1; the PDF's root script no longer works. The notes warn that the patch can break the robot. Also has assembly photos.",
+  "desc": "How to open a root ADB shell on the S1 and install the EP's SDK, giving text and binary connections and video. Use root.py_s1: the notes say the PDF's root script, also shown in the README, no longer works. The patch can break the robot.",
   "lang": "en",
   "files": [
    {
@@ -112,11 +112,11 @@
     "url": "https://github.com/collabnix/robomaster/blob/main/s1_sdk_hack.zip"
    },
    {
-    "name": "Current root script",
+    "name": "Replacement root script (root.py_s1)",
     "url": "https://github.com/collabnix/robomaster/blob/main/root.py_s1"
    },
    {
-    "name": "Vision-marker tracking script for the S1 Lab",
+    "name": "S1 Lab script that aims and fires at vision markers",
     "url": "https://github.com/collabnix/robomaster/blob/main/hunter.py"
    },
    {
@@ -124,19 +124,22 @@
     "url": "https://collabnix.com/how-to-assemble-dji-robomaster-s1/"
    }
   ],
-  "src": "gh:collabnix/robomaster"
+  "src": "gh:collabnix/robomaster",
+  "also": [
+   "s1-ep/sdk"
+  ]
  },
  {
   "title": "MicroPython CAN bus controller for the RoboMaster S1 on STM32",
   "url": "https://github.com/JohnieBraaf/Robomaster-Micropython",
   "cat": "s1-ep/hacks",
   "kind": "code",
-  "desc": "Replaces the S1's Intelligent Controller with an STM32 board on the gimbal's CAN lines, steered from a PC over TCP. Needs a NUCLEO-F767ZI or PYBD-SF6W and the patched MicroPython firmware included. TCP control covers chassis movement only.",
+  "desc": "Replaces the S1's Intelligent Controller with a NUCLEO-F767ZI or PYBD-SF6W board on the gimbal's CAN lines, driven from a PC over TCP. Includes patched MicroPython firmware. Moves the chassis only; main.py sets up Ethernet, not Wi-Fi.",
   "lang": "en",
   "license": "GPL-3.0",
   "files": [
    {
-    "name": "Patched MicroPython firmware",
+    "name": "Patched MicroPython firmware (the F464ZI file is the F767ZI build)",
     "url": "https://github.com/JohnieBraaf/Robomaster-Micropython/tree/main/bin"
    },
    {
@@ -155,7 +158,7 @@
   "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_ros_reference_design",
   "cat": "s1-ep/hacks",
   "kind": "hardware",
-  "desc": "Diagram, parts list, STEP mounting plate and STM32F746 firmware for adding a Jetson Nano, RealSense D435 and T265 and a 2D lidar to an S1. Unfinished: the firmware reads the robot's CAN bus but sends no commands, and there is no ROS code.",
+  "desc": "Diagram, parts list, STEP mounting plate and OpenCR (STM32F746) firmware for adding a Jetson Nano, RealSense D435 and T265 and a 2D lidar to an S1. Unfinished: the firmware reads the CAN bus but sends no commands, and there is no ROS code.",
   "lang": "en",
   "files": [
    {
@@ -175,7 +178,7 @@
     "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_ros_reference_design/tree/master/software/opencr_firmware/RoboMaster_S1_Reference_Design"
    },
    {
-    "name": "Earlier S1 CAN hack with ROS 1 bridge",
+    "name": "Sister repo with S1 control firmware and a ROS 1 bridge",
     "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_can_hack"
    }
   ],
