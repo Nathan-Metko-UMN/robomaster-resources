@@ -21,157 +21,6 @@
   ]
  },
  {
-  "title": "Series-leg balancing infantry: graduation thesis, code and all-chassis power control",
-  "orig": "山海机甲串联腿步兵+全构型功率控制技术方案（先制预发布版）",
-  "url": "https://bbs.robomaster.com/article/1969319",
-  "cat": "papers/control",
-  "also": [
-   "embedded/balance-control",
-   "embedded/chassis-control"
-  ],
-  "kind": "report",
-  "desc": "Trimmed graduation thesis on a series-leg infantry robot with code, MATLAB files and defense slides. Covers VMC with gas springs, roll LQR, step detection, jump modeling and PSO weight tuning. A separate PDF explains power control.",
-  "lang": "zh",
-  "star": true,
-  "license": "CC BY-NC-SA 4.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Graduation thesis (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3692ad2225404c5e9b419d232c25bec31789199755537/定稿-毕业设计说明书.pdf"
-   },
-   {
-    "name": "Power control algorithm (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5ca5c06066ec4e8ba90b8b03584387bd1789196760822/全构型功率控制算法（先制预发布）.pdf"
-   },
-   {
-    "name": "Simulation MATLAB files (ZIP)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f59434b49db2420cb23c724c53a2b7421789199807693/仿真用MATLAB.zip"
-   },
-   {
-    "name": "Tuning MATLAB files (ZIP)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a4e56f2fb2c641dc85e531504a9f14051789199799005/调试用MATLAB.zip"
-   },
-   {
-    "name": "Robot code (ZIP)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3eeac05084354f17921c75da0b20c29d1789199816563/代码.zip"
-   },
-   {
-    "name": "Thesis defense slides (PPTX)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7497f19710ce4b6d90a6b430ae3dcc9e1789230269705/毕设答辩PPT.pptx"
-   }
-  ]
- },
- {
-  "title": "BananaBot: small five-bar wheel-legged robot built as a graduation project",
-  "orig": "B型平衡车BananaBot毕设开源",
-  "url": "https://bbs.robomaster.com/article/17427",
-  "cat": "embedded/balance-control",
-  "also": [
-   "papers/control"
-  ],
-  "kind": "code",
-  "desc": "Firmware for a 3.9 kg five-bar balancing robot based on a 2023 balancing infantry. STM32H723, LQR, VMC, attitude EKF and an anti-slip Kalman filter, plus MATLAB modeling files. The author says it runs but is not match-ready code.",
-  "team": "Ling BUG (Dalian University of Technology)",
-  "lang": "both",
-  "season": 2024,
-  "files": [
-   {
-    "name": "GitHub repository",
-    "url": "https://github.com/Q1anWan/BananaBot"
-   },
-   {
-    "name": "Demo video 1",
-    "url": "https://www.bilibili.com/video/BV1TZ421W7c5"
-   },
-   {
-    "name": "Demo video 2",
-    "url": "https://www.bilibili.com/video/BV1kM4m1U7by"
-   }
-  ]
- },
- {
-  "title": "Friction-wheel vibration and false IMU pitch: cause, fixes and measurements",
-  "orig": "【RM2026】摩擦轮振动导致 IMU 姿态异常的分析、解决和利用",
-  "url": "https://bbs.robomaster.com/article/1972619",
-  "cat": "embedded/state-estimation",
-  "also": [
-   "papers/mechanical-electrical"
-  ],
-  "kind": "article",
-  "desc": "Study of a slow 0.01 rad pitch wobble when both friction wheels spin. Traces it to the wheels' speed difference and Mahony normalization, then compares lower gain, fixed norm, notch, 20 Hz low-pass and VQF on logged data.",
-  "lang": "zh",
-  "star": true,
-  "license": "CC BY-NC-SA 4.0",
-  "season": 2026
- },
- {
-  "title": "Wireless charging module: 108-page design report with loop modeling and field simulation",
-  "orig": "【RM2026-无线充电开源及超级硬核思路分享】——南方科技大学ARTINX战队",
-  "url": "https://bbs.robomaster.com/article/1942375",
-  "cat": "electrical/wireless-charging",
-  "also": [
-   "papers/mechanical-electrical"
-  ],
-  "kind": "hardware",
-  "desc": "Series-series 120 W wireless charger run by a low-cost F031 controller, about 89% efficient. The report covers loop modeling, foreign-object detection and shielding. PCB, SolidWorks, firmware and Maxwell files are included.",
-  "team": "ARTINX (Southern University of Science and Technology)",
-  "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Design report (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cd0167ce28bf4b5a905492587521f9cc1787560118240/WPT开源.pdf"
-   },
-   {
-    "name": "PCB project (EPRO)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/744326481fa64fbab27a1accfbeff0031787555407597/无线充开源_2026-08-24.epro"
-   },
-   {
-    "name": "SolidWorks model (ZIP)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e2491dc7a30743f5845b2d9f25cdccf51787555420842/SW模型.zip"
-   },
-   {
-    "name": "Transmitter firmware (ZIP)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/2e5c9479e567490f96b42f0782a9440f1787558544738/WPT_TX_F0_V1.3.zip"
-   },
-   {
-    "name": "Receiver firmware (ZIP)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6ff45c2240e44475a722905a2983a0221787558599850/WPT_RX_V1.2.zip"
-   },
-   {
-    "name": "Maxwell coil simulation",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d254011e59b24cc485a265c7a81a097a1787555761406/WPT_CoilAnalyse_tp.aedt"
-   }
-  ]
- },
- {
-  "title": "Series-leg robot modeling and control: full document and MATLAB simulation",
-  "orig": "【RM2026-串联腿机器人建模与控制开源】浙江大学-HelloWorld战队",
-  "url": "https://bbs.robomaster.com/article/1946523",
-  "cat": "embedded/balance-control",
-  "also": [
-   "papers/control"
-  ],
-  "kind": "report",
-  "desc": "Derives a series-leg model with leg and body mass offsets, then generates LQR gain and feedforward tables in MATLAB. The second part covers on-robot state estimation, step and jump detection, fall recovery and power control.",
-  "team": "Hello World (Zhejiang University)",
-  "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Document and demo package (ZIP)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7841d8d52993487d860914953ed0a14b1787919512115/【RM2026-串联腿机器人建模与控制开源】浙江大学-HelloWorld战队.zip"
-   },
-   {
-    "name": "MATLAB simulation (GitHub, MIT)",
-    "url": "https://github.com/Particlela/WBR_simulation"
-   }
-  ]
- },
- {
   "title": "Wheel-legged infantry chassis firmware and MATLAB model on STM32F446",
   "orig": "【RM2024-轮腿步兵机器人嵌入式开源】北京科技大学Reborn战队",
   "url": "https://bbs.robomaster.com/article/17668",
@@ -189,143 +38,6 @@
   ]
  },
  {
-  "title": "Wheel-leg balancing control code, LQR modeling and build lessons from HKU",
-  "orig": "【RM2024-轮腿平衡电控代码、建模开源及机械&电控经验分享】香港大学 HerKules战队",
-  "url": "https://bbs.robomaster.com/article/54291",
-  "cat": "embedded/balance-control",
-  "also": [
-   "mechanical/balance-infantry"
-  ],
-  "kind": "code",
-  "desc": "Chassis task code, a MATLAB script that generates the LQR gain matrix, and a PDF of mechanical and control lessons. Modeling builds on Shanghai Jiao Tong's 2023 release. The code must be ported into your own framework to run.",
-  "team": "HerKules (The University of Hong Kong)",
-  "lang": "zh",
-  "season": 2024,
-  "files": [
-   {
-    "name": "Code, MATLAB and report (ZIP)",
-    "url": "https://bbs-web-static.robomaster.com/bbs-prod/76f887e9cd0741a69d787f53961cdfd3/%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%A6%E8%BD%AE%E8%85%BF%E7%94%B5%E6%8E%A7%E5%8F%8A%E5%BB%BA%E6%A8%A1%E5%BC%80%E6%BA%90.zip"
-   }
-  ]
- },
- {
-  "title": "Balancing infantry release: step-by-step simulations, code, and LQR with MPC notes",
-  "orig": "【RM2025 个人开源】山海机甲平衡步兵完全开源",
-  "url": "https://bbs.robomaster.com/article/810688",
-  "cat": "embedded/balance-control",
-  "kind": "code",
-  "desc": "Simulation files that build up from a first-order pendulum to single-leg, two-leg and full motion control, plus robot code and PDFs on roll compensation and LQR with MPC. The robot weighs 23.35 kg and uses DM8009P and MF9025 motors.",
-  "lang": "zh",
-  "season": 2025,
-  "files": [
-   {
-    "name": "GitHub repository",
-    "url": "https://github.com/zpclyn/Mas_Balance_Control"
-   },
-   {
-    "name": "LQR with MPC (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/607f7bf6b4e74407aea34a90a6a2758f1757432523820/LQR串联MPC.pdf"
-   },
-   {
-    "name": "Roll compensation (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a2cb262ab3d24db289cd5d3c0192676a1757432517921/翻滚角补偿.pdf"
-   },
-   {
-    "name": "Full motion control simulation (ZIP)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/20c7ef8bc96646d8a610cf9cf83a88e51757432149689/综合运动控制验证.zip"
-   },
-   {
-    "name": "Earlier technical document post",
-    "url": "https://bbs.robomaster.com/article/696393"
-   }
-  ]
- },
- {
-  "title": "RM2024 infantry technical report: wheel-leg, swerve, supercap, power control and aiming",
-  "orig": "【技术报告-中南大学FYT战队-RM2024步兵开源】中南大学技术报告",
-  "url": "https://bbs.robomaster.com/article/43412",
-  "cat": "mechanical/infantry",
-  "also": [
-   "mechanical/balance-infantry",
-   "embedded/chassis-control"
-  ],
-  "kind": "report",
-  "desc": "PDF report on the team's 2024 infantry robots. Covers balancing chassis shafts and linkage, a mid-mounted magazine gimbal, supercapacitor hardware, balancing and swerve control, model-based power control, auto-aim and the power rune.",
-  "team": "FYT (Central South University)",
-  "lang": "zh",
-  "season": 2024,
-  "files": [
-   {
-    "name": "Technical report (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bbs-prod/a047210666c94cf7b8acd189e8712fac/RoboMaster2024FYT战队机甲大师超级对抗赛技术方案.pdf"
-   }
-  ]
- },
- {
-  "title": "On-board gimbal system identification in three steps (PRBS, frequency response, fit)",
-  "orig": "【RM2027-系统辨识方案开源】北京科技大学 Reborn 战队",
-  "url": "https://bbs.robomaster.com/article/2262661",
-  "cat": "embedded/gimbal-shooter-control",
-  "also": [
-   "papers/control"
-  ],
-  "kind": "code",
-  "desc": "C11 modules that measure gimbal inertia and damping on an STM32F407 with a GM6020. A 20 s PRBS test feeds a frequency-response check, then a batch least-squares fit. Explains why recursive fits diverge and high fit scores mislead.",
-  "team": "Reborn (University of Science and Technology Beijing)",
-  "lang": "zh",
-  "season": 2027,
-  "files": [
-   {
-    "name": "GitHub repository",
-    "url": "https://github.com/LYHrmer/gimbal-lqr-eso"
-   },
-   {
-    "name": "Identification modules",
-    "url": "https://github.com/LYHrmer/gimbal-lqr-eso/tree/main/experimental/prbs_isid"
-   }
-  ]
- },
- {
-  "title": "Sliding mode controller for the gimbal yaw axis, with design write-up",
-  "orig": "【RM2025-复旦大学-星云EGA】云台yaw轴滑模控制器设计过程及算法开源",
-  "url": "https://bbs.robomaster.com/article/714439",
-  "cat": "embedded/gimbal-shooter-control",
-  "also": [
-   "papers/control"
-  ],
-  "kind": "code",
-  "desc": "Three-parameter sliding mode controller class for yaw axes, with setup steps and a design PDF. The team used it on infantry, hero and sentry in 2025 and reports under 4 degrees tracking error and under 0.1 degree steady-state error.",
-  "team": "Nebula EGA (Fudan University)",
-  "lang": "zh",
-  "season": 2025,
-  "files": [
-   {
-    "name": "GitHub repository",
-    "url": "https://github.com/SadMei/SMC_Controller"
-   }
-  ]
- },
- {
-  "title": "Sliding mode controllers for yaw, pitch, feeder and friction wheels, with Simulink models",
-  "orig": "【RM2025-云台各部件滑模控制器开源】四川大学-火锅战队",
-  "url": "https://bbs.robomaster.com/article/715171",
-  "cat": "embedded/gimbal-shooter-control",
-  "also": [
-   "papers/control"
-  ],
-  "kind": "code",
-  "desc": "One C++ class with four position and one speed sliding mode laws, and advice on which suits yaw, pitch, feeder or friction wheels. Includes MATLAB R2024a Simulink models, test videos and tuning notes from two seasons of use.",
-  "team": "Hotpot (Sichuan University)",
-  "lang": "zh",
-  "season": 2025,
-  "files": [
-   {
-    "name": "GitHub repository",
-    "url": "https://github.com/GreenHand314/Sliding"
-   }
-  ]
- },
- {
   "title": "Gravity compensation for a seven-axis arm: full derivation",
   "orig": "【RM2026 北京理工大学 追梦战队 嵌入式/控制方向】仿人形七轴机械臂重力补偿算法详细推导",
   "url": "https://bbs.robomaster.com/article/1970715",
@@ -338,6 +50,7 @@
   "team": "DreamChaser (Beijing Institute of Technology)",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
+  "access": "The derivations are on Feishu pages, which were not checked and may need a login",
   "season": 2026,
   "files": [
    {
@@ -359,72 +72,6 @@
   ]
  },
  {
-  "title": "Guided dart technical report with four-fin dart CAD",
-  "orig": "【RM2025-飞镖技术报告开源】西北工业大学 WMJ",
-  "url": "https://bbs.robomaster.com/article/809863",
-  "cat": "mechanical/dart",
-  "also": [
-   "embedded/dart-drone-control"
-  ],
-  "kind": "report",
-  "desc": "PDF report on the team's 2025 guided dart, from concept to working system, covering mechanical structure, electronics and software. Comes with the CAD assembly of the four-control-surface dart from nationals.",
-  "team": "WMJ (Northwestern Polytechnical University)",
-  "lang": "zh",
-  "season": 2025,
-  "files": [
-   {
-    "name": "Technical report (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1ab1aff78637442c9e48f72def0cfff61756961976052/飞镖技术报告.pdf"
-   },
-   {
-    "name": "Dart CAD assembly (ZIP)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8c4c17e914344e9aba9dd5d3ed482a691756961984306/RM25-国赛-四舵面制导镖总装.zip"
-   }
-  ]
- },
- {
-  "title": "Dart system technical report: aerodynamics, MPC path planning and launcher",
-  "orig": "【RM2026-飞镖系统技术报告开源】大连理工大学-凌Bug战队",
-  "url": "https://bbs.robomaster.com/article/1942996",
-  "cat": "mechanical/dart",
-  "also": [
-   "embedded/dart-drone-control",
-   "vision/dart-drone-vision"
-  ],
-  "kind": "report",
-  "desc": "Report on the 2026 dart system's mechanics, circuits and software. Goes into aerodynamic layouts, MPC trajectory planning with cascaded PID, onboard vision, launcher energy and target switching. Launcher video included.",
-  "team": "Ling BUG (Dalian University of Technology)",
-  "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Report package (ZIP)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a8f1db61b02047b9a49683236810167e1787644434307/RM2026-大连理工大学-凌Bug战队-飞镖系统技术报告开源.zip"
-   },
-   {
-    "name": "Baidu Pan mirror",
-    "url": "https://pan.baidu.com/s/17fEKyae_iRuNWB9BLb3LcA?pwd=0Bug",
-    "code": "0Bug"
-   }
-  ]
- },
- {
-  "title": "Capacitor bank explosion report from an electromagnetic dart launcher test",
-  "orig": "【电磁弹射事故报告】因虚焊引发的电容组短路",
-  "url": "https://bbs.robomaster.com/article/1884263",
-  "cat": "team-admin/safety",
-  "also": [
-   "electrical/wiring"
-  ],
-  "kind": "report",
-  "desc": "Accident review of a 410 V, 40 mF launcher that failed at a badly wetted solder joint on the ground lead. Traces two arc blasts and lists lessons on solder checks, connectors, insulation and hearing protection. Nobody was hurt.",
-  "team": "SPR (China University of Petroleum, Beijing)",
-  "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
-  "season": 2026
- },
- {
   "title": "Finite element settings for 3240 epoxy glass board (FR4-type plate)",
   "orig": "【分享帖】3240环氧板有限元分析（呕心沥血力作）",
   "url": "https://bbs.robomaster.com/article/5464",
@@ -438,22 +85,6 @@
   "season": 2019
  },
  {
-  "title": "Seven-step ANSYS topology optimization tutorial for lighter robot parts",
-  "orig": "【分享帖】中南大学+上理中英 用7步超简明ANSYS拓扑优化教程",
-  "url": "https://bbs.robomaster.com/article/7057",
-  "cat": "mechanical/design-skills",
-  "kind": "pdf",
-  "desc": "PDF guide to topology optimization in ANSYS 19.2, written for RoboMaster part design by a member who worked on infantry and dart launcher projects at two schools. Needs basic ANSYS skills but no finite element theory.",
-  "lang": "zh",
-  "season": 2020,
-  "files": [
-   {
-    "name": "Tutorial (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/13/232808bw1sn888uvlysd8g.attach/RM用7步超简明ANSYS拓扑优化教程.pdf"
-   }
-  ]
- },
- {
   "title": "Simple adaptive suspension with one sliding link, from a graduation thesis",
   "orig": "【分享帖】最简自适应悬挂",
   "url": "https://bbs.robomaster.com/article/8325",
@@ -462,22 +93,8 @@
    "papers/mechanical-electrical"
   ],
   "kind": "article",
-  "desc": "Chassis suspension idea that uses a single slider to add one degree of freedom instead of a complex linkage. The short post shows an ADAMS virtual prototype, simulated ground pressure for four wheels and a structure sketch, but no CAD.",
+  "desc": "Chassis suspension idea that uses a single slider to add one degree of freedom instead of a complex linkage. Shows an ADAMS prototype, simulated wheel loads and a sketch. No CAD, and the author warns it may have flaws.",
   "lang": "zh",
   "season": 2021
- },
- {
-  "title": "Three papers on mecanum and omnidirectional chassis motion",
-  "orig": "【分享帖】三个底盘控制的论文",
-  "url": "https://bbs.robomaster.com/article/234",
-  "cat": "papers/control",
-  "also": [
-   "mechanical/chassis"
-  ],
-  "kind": "paper",
-  "desc": "Forum post attaching three Chinese papers: motion performance and layout choice for four-mecanum-wheel platforms, fuzzy PID on an omnidirectional electric chassis, and a general mecanum kinematic model for uneven ground.",
-  "lang": "zh",
-  "access": "PDFs are copies uploaded by a forum user, not by the publishers",
-  "season": 2015
  }
 ]

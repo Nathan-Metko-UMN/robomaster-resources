@@ -9,8 +9,7 @@
   "kind": "paper",
   "desc": "Compares PD, nonlinear PD and a hybrid of the two on a mecanum RoboMaster EP over circle, figure-eight and square paths. Simulink runs the loop at 50 Hz through the Python SDK, using onboard odometry. No code link.",
   "lang": "en",
-  "license": "CC BY 4.0",
-  "star": true
+  "license": "CC BY 4.0"
  },
  {
   "title": "Cambridge RoboMaster: customised S1 fleet with onboard ROS2 control",
@@ -21,7 +20,7 @@
    "s1-ep/ros"
   ],
   "kind": "paper",
-  "desc": "Turns DJI RoboMaster S1 robots into an autonomous multi-robot testbed with a ROS2 estimation and control stack, peer-to-peer radio and zero-shot multi-agent RL policies. The docs site covers Raspberry Pi and Jetson setup.",
+  "desc": "Turns DJI RoboMaster S1 robots into an autonomous multi-robot testbed with a ROS2 estimation and control stack, peer-to-peer networking and multi-agent RL policies trained in simulation. Docs cover Raspberry Pi and Jetson setup.",
   "lang": "en",
   "star": true,
   "files": [
@@ -36,18 +35,6 @@
   ]
  },
  {
-  "title": "Auto-aim for RoboMaster EP with YOLOv5, DeepSORT and feedforward PID gimbal control",
-  "url": "https://arxiv.org/abs/2312.05055",
-  "cat": "papers/vision",
-  "also": [
-   "papers/control",
-   "s1-ep/projects"
-  ],
-  "kind": "paper",
-  "desc": "Detects EP robots and armor with YOLOv5 and tracks them with DeepSORT. PID with feedforward drives the gimbal, and an FIR controller with a Kalman filter predicts the next target position. Written for the youth championship.",
-  "lang": "en"
- },
- {
   "title": "Online-updated LQR for a five-bar wheel-legged robot and a balancing wheelchair",
   "url": "https://www.mdpi.com/1424-8220/25/23/7144",
   "cat": "papers/control",
@@ -57,8 +44,7 @@
   "kind": "paper",
   "desc": "Model-updating LQR for balance plus PD for turning and leg height, at 500 Hz on an STM32H723 with a BMI088 IMU and six CAN motors. The small robot jumps about 0.1 m. Not a RoboMaster robot, but similar hardware. No code.",
   "lang": "en",
-  "license": "CC BY 4.0",
-  "star": true
+  "license": "CC BY 4.0"
  },
  {
   "title": "LQR balance with friction feedforward for a bipedal wheel-legged robot",
@@ -93,7 +79,8 @@
   ],
   "kind": "paper",
   "desc": "Uses an EKF to filter the LQR torque output, not to estimate state. On hardware, pitch oscillation falls from about 0.03 to 0.01 rad and torque variation by over 60%. Driven only at 0.05 to 0.15 m/s.",
-  "lang": "en"
+  "lang": "en",
+  "license": "CC BY 4.0"
  },
  {
   "title": "Moving horizon estimation and MPC balance under unknown payload and wind",
@@ -101,7 +88,8 @@
   "cat": "papers/control",
   "kind": "paper",
   "desc": "Pairs a moving horizon estimator with constrained MPC for a 9.95 kg wheel-legged robot in MuJoCo and compares it with LQR. With a 2 kg payload and 10 N wind, position error is 6 cm against 81 cm. Simulation only.",
-  "lang": "en"
+  "lang": "en",
+  "license": "CC BY 4.0"
  },
  {
   "title": "Ascento: design and control of a two-wheeled jumping robot",
@@ -179,7 +167,7 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "paper",
-  "desc": "First-order ADRC plus a modified disturbance observer on the 1 kHz speed loop of a direct-drive one-axis gimbal. With a 5 Hz disturbance, peak error is 1.17 deg/s against 3.91 for second-order ADRC. Not a RoboMaster gimbal.",
+  "desc": "First-order ADRC plus a modified disturbance observer on the 1 kHz speed loop of a one-axis gimbal. Under a 5 Hz disturbance, peak error is 1.17 deg/s against 3.91 for second-order ADRC with a low-pass filter. Not a RoboMaster gimbal.",
   "lang": "en",
   "license": "CC BY"
  },
@@ -202,7 +190,7 @@
    "embedded/chassis-control"
   ],
   "kind": "paper",
-  "desc": "Splits mecanum chassis energy into motor loss, friction, cancelling wheel forces, heat and kinetic energy. Steady power at 1 m/s is modeled at 22.6 W and measured at 22.5 to 23.5 W, with a startup peak near 40 W.",
+  "desc": "Splits mecanum chassis energy into motor loss, friction, cancelling wheel forces, heat and kinetic energy. Steady power at 1 m/s is modeled at 22.4 to 23.3 W and measured at 22.5 to 23.5 W, with a startup peak near 40 W. No load tests.",
   "lang": "en",
   "license": "CC BY 4.0"
  },
@@ -253,46 +241,6 @@
   "license": "CC BY-NC-ND 4.0"
  },
  {
-  "title": "Three Chinese papers on mecanum chassis kinematics and fuzzy PID control",
-  "orig": "【分享帖】三个底盘控制的论文",
-  "url": "https://bbs.robomaster.com/article/234",
-  "cat": "papers/control",
-  "also": [
-   "embedded/chassis-control"
-  ],
-  "kind": "thread",
-  "desc": "Forum post with three PDFs on mecanum chassis: motion performance and layout choice for four wheels, fuzzy PID control of an omnidirectional electric chassis, and a general kinematic model for uneven ground.",
-  "lang": "zh",
-  "season": 2015,
-  "files": [
-   {
-    "name": "Mecanum motion performance and layout choice (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201503/10/100531zr49sctiyrk4744i.attach/Mecanum四轮全方位系统的运动性能分析及结构形式优选.pdf"
-   },
-   {
-    "name": "Fuzzy PID on an omnidirectional chassis (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201503/10/100553ommj1knrut4h8ml8.attach/模糊PID控制在万向电动底盘上的应用.pdf"
-   },
-   {
-    "name": "Mecanum kinematics on uneven ground (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201503/10/100559obz9k6qtt1ppbio1.attach/不平地面上Mecanum轮全方位系统运动学通用模型.pdf"
-   }
-  ]
- },
- {
-  "title": "Strategy-based reward shaping for the ICRA RoboMaster AI Challenge",
-  "url": "https://arxiv.org/abs/1910.03144",
-  "cat": "papers/multi-robot",
-  "also": [
-   "autonomy/decision",
-   "autonomy/ai-challenge"
-  ],
-  "kind": "paper",
-  "desc": "Rewards two cooperating robots for reaching a geometric advantage instead of for hits or wins. Compares deep Q-learning with an A* variant that uses the same goal and finds that geometric search often beats the learned policy.",
-  "lang": "en",
-  "season": 2019
- },
- {
   "title": "NeuronsGym: sim-to-real framework behind the 2022 RoboMaster challenge at IEEE CoG",
   "url": "https://arxiv.org/abs/2302.03385",
   "cat": "papers/multi-robot",
@@ -301,9 +249,9 @@
    "autonomy/learning"
   ],
   "kind": "paper",
-  "desc": "Combines a training simulator with physical robots for navigation and robot-versus-robot tasks. Benchmarks sim-to-real methods and proposes a safety-weighted path length metric. Used for the 2022 IEEE CoG sim2real challenge.",
+  "desc": "Unity3D training simulator plus a physical RoboMaster EP with RPLiDAR S2 and Jetson NX, for navigation and robot-versus-robot tasks. Repo has a Python API and ROS Melodic code. Used for the 2022 IEEE CoG sim2real challenge.",
   "lang": "en",
-  "license": "CC BY 4.0",
+  "license": "CC BY 4.0 (paper), MIT (code)",
   "season": 2022,
   "files": [
    {
@@ -311,16 +259,5 @@
     "url": "https://github.com/DRL-CASIA/NeuronsGym"
    }
   ]
- },
- {
-  "title": "Camera-only omnidirectional navigation learned on a RoboMaster platform",
-  "url": "https://arxiv.org/abs/2603.01999",
-  "cat": "papers/navigation",
-  "also": [
-   "autonomy/learning"
-  ],
-  "kind": "paper",
-  "desc": "Trains a LiDAR-based teacher in Isaac Lab, then distills it into a policy using depth predicted from four RGB cameras. Runs onboard a Jetson AGX Orin on a DJI RoboMaster and beats 2D LiDAR on overhanging and low obstacles.",
-  "lang": "en"
  }
 ]

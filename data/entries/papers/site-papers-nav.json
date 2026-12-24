@@ -12,7 +12,6 @@
   "team": "ERA-IITK (Indian Institute of Technology Kanpur)",
   "lang": "en",
   "access": "IEEE Xplore, full text likely needs a subscription",
-  "star": true,
   "season": 2022
  },
  {
@@ -28,7 +27,7 @@
   "desc": "Trains multi-robot match strategy with PPO and self-play under AI Challenge rules. The linked 2D simulator and training code report up to 92% wins against an attacking behavior-tree plus A* opponent.",
   "team": "Harbin Institute of Technology",
   "lang": "en",
-  "access": "Paper is on IEEE Xplore, full text likely needs a subscription; code is open",
+  "access": "Paper is on IEEE Xplore, full text likely needs a subscription; code is public but states no license",
   "star": true,
   "season": 2022,
   "files": [
@@ -39,31 +38,6 @@
    {
     "name": "Demo video (Bilibili)",
     "url": "https://m.bilibili.com/video/BV1Xe411N7rC"
-   }
-  ]
- },
- {
-  "title": "Geometry-based goals versus deep Q-learning for AI Challenge strategy",
-  "orig": "Tactical Reward Shaping: Bypassing Reinforcement Learning with Strategy-Based Goals",
-  "url": "https://arxiv.org/abs/1910.03144",
-  "cat": "papers/multi-robot",
-  "also": [
-   "autonomy/decision",
-   "autonomy/ai-challenge"
-  ],
-  "kind": "paper",
-  "desc": "Rewards robots for reaching a geometric advantage instead of for hits or wins. Compares deep Q-learning with an A* variant that uses the same goal and finds the geometric search far faster than DQL.",
-  "team": "ShanghaiTech University",
-  "lang": "en",
-  "season": 2019,
-  "files": [
-   {
-    "name": "PDF",
-    "url": "https://arxiv.org/pdf/1910.03144"
-   },
-   {
-    "name": "ROBIO 2019 version",
-    "url": "https://doi.org/10.1109/robio49542.2019.8961549"
    }
   ]
  },
@@ -114,31 +88,6 @@
   "season": 2021
  },
  {
-  "title": "NeuronsGym: sim-to-real benchmark for robot navigation and confrontation",
-  "orig": "NeuronsGym: A Hybrid Framework and Benchmark for Robot Tasks with Sim2Real Policy Learning",
-  "url": "https://arxiv.org/abs/2302.03385",
-  "cat": "papers/navigation",
-  "also": [
-   "autonomy/simulation",
-   "autonomy/learning"
-  ],
-  "kind": "paper",
-  "desc": "Paper on a Unity3D simulator paired with physical robots for training navigation and combat policies. Adds a safety-weighted path length metric and served the 2022 IEEE CoG RoboMaster sim2real challenge.",
-  "team": "CASIA Neurons (Institute of Automation, Chinese Academy of Sciences)",
-  "lang": "en",
-  "season": 2022,
-  "files": [
-   {
-    "name": "Code and simulator (GitHub)",
-    "url": "https://github.com/DRL-CASIA/NeuronsGym"
-   },
-   {
-    "name": "Journal version",
-    "url": "https://doi.org/10.1109/tetci.2024.3488732"
-   }
-  ]
- },
- {
   "title": "NeuronsMAE: multi-agent RL environment for real multi-robot tasks",
   "orig": "NeuronsMAE: A Novel Multi-Agent Reinforcement Learning Environment for Cooperative and Competitive Multi-Robot Tasks",
   "url": "https://arxiv.org/abs/2303.12319",
@@ -148,9 +97,10 @@
    "autonomy/simulation"
   ],
   "kind": "paper",
-  "desc": "Defines cooperative and competitive multi-robot tasks with adjustable parameters for studying simulation-to-reality transfer, and benchmarks popular multi-agent RL algorithms. By the group behind NeuronsGym.",
+  "desc": "Unity3D environment modeled on the AI Challenge arena, with a Gym-style API and adjustable physics for simulation-to-reality tests. Benchmarks IQL, VDN and QMIX. The paper promises a code release but the arXiv page links none.",
   "team": "CASIA Neurons (Institute of Automation, Chinese Academy of Sciences)",
   "lang": "en",
+  "license": "CC BY 4.0 (paper)",
   "season": 2023
  },
  {
@@ -163,10 +113,11 @@
    "autonomy/ai-challenge"
   ],
   "kind": "paper",
-  "desc": "Dataset paper covering monocular depth estimation, lightweight object detection and multi-view 3D detection for AI Challenge robots, with baseline tests. The GitHub API loads and displays the sentry and onboard-camera data.",
+  "desc": "Paper on monocular depth, lightweight detection and multi-view 3D detection data for AI Challenge robots, with baselines. The GitHub loader handles sentry and onboard detection data; its README lists depth data as in progress.",
   "team": "CASIA Neurons (Institute of Automation, Chinese Academy of Sciences)",
   "lang": "en",
   "access": "Paper on IEEE Xplore likely needs a subscription; dataset tools are open",
+  "license": "MIT (loader code)",
   "season": 2022,
   "files": [
    {
@@ -174,8 +125,12 @@
     "url": "https://github.com/DRL-CASIA/NeuronsDataset"
    },
    {
-    "name": "Onboard detection data (GitHub)",
+    "name": "Onboard detection model and data (GitHub)",
     "url": "https://github.com/DRL-CASIA/ABCP"
+   },
+   {
+    "name": "Onboard detection datasets (GitHub)",
+    "url": "https://github.com/DRL-CASIA/Detection-Datasets-for-ABCP"
    },
    {
     "name": "Dataset record (ScienceDB)",
@@ -216,7 +171,7 @@
   ],
   "kind": "paper",
   "desc": "RoboMaster EP system that navigates, recognizes, grasps and stacks ore blocks. Vision takes 11 ms per frame and servoing is accurate to under 1 cm. First place in mineral searching at ICRA 2024; full code and simulator linked.",
-  "team": "ZeroBug",
+  "team": "ZeroBug (Tianjin University and Institute of Automation, Chinese Academy of Sciences)",
   "lang": "en",
   "license": "GPL-2.0 (code)",
   "star": true,
@@ -233,7 +188,7 @@
   ]
  },
  {
-  "title": "Lightweight gate navigation that won the 2022 Intelligent UAV Championship",
+  "title": "Lightweight gate navigation without SLAM for the 2022 Intelligent UAV Championship",
   "orig": "A Lightweight Visual Navigation and Control Approach to the 2022 RoboMaster Intelligent UAV Championship",
   "url": "https://www.sciepublish.com/article/pii/122",
   "cat": "papers/navigation",
@@ -241,7 +196,7 @@
    "autonomy/drone-autonomy"
   ],
   "kind": "paper",
-  "desc": "Drone racing without VIO or SLAM: gate detection at 60 Hz, collision checks on depth images and a velocity planner. Flew the course at up to 2.5 m/s and ranked first. Free full text.",
+  "desc": "Drone racing without VIO or SLAM: classical gate detection at 60 Hz, depth-image collision checks and a velocity planner on a Jetson NX and D435i. Peak speed 2.5 m/s over a 74 m course; the authors report first place.",
   "team": "Reliable Flight Control Group (Beihang University)",
   "lang": "en",
   "license": "CC BY 4.0",
@@ -257,7 +212,7 @@
    "autonomy/planning-control"
   ],
   "kind": "paper",
-  "desc": "Replans polynomial trajectories in flight, with gates as hard constraints and several path topologies planned in parallel. Placed first at the DJI RoboMaster Intelligent UAV Championship in under half the runner-up's time.",
+  "desc": "Replans polynomial trajectories in flight, with gates as hard constraints and several path topologies planned in parallel. The authors report winning the 2022 Intelligent UAV Championship in under half the runner-up's time.",
   "team": "Zhejiang University",
   "lang": "en",
   "season": 2022,
@@ -265,31 +220,6 @@
    {
     "name": "IROS 2023 version",
     "url": "https://doi.org/10.1109/iros55552.2023.10342456"
-   }
-  ]
- },
- {
-  "title": "Cambridge RoboMaster: S1 fleet rebuilt as a multi-robot research platform",
-  "orig": "The Cambridge RoboMaster: An Agile Multi-Robot Research Platform",
-  "url": "https://arxiv.org/abs/2405.02198",
-  "cat": "papers/multi-robot",
-  "also": [
-   "s1-ep/hacks",
-   "s1-ep/ros"
-  ],
-  "kind": "paper",
-  "desc": "Customized RoboMaster S1 robots with onboard compute, ROS 2 estimation and control, and peer-to-peer networking. Runs simulator-trained multi-agent RL policies zero-shot. The docs cover Jetson and Raspberry Pi builds.",
-  "team": "Prorok Lab (University of Cambridge)",
-  "lang": "en",
-  "season": 2024,
-  "files": [
-   {
-    "name": "Build documentation",
-    "url": "https://proroklab.github.io/cambridge-robomaster/"
-   },
-   {
-    "name": "Source (GitHub)",
-    "url": "https://github.com/proroklab/cambridge-robomaster"
    }
   ]
  },
@@ -334,19 +264,6 @@
   ]
  },
  {
-  "title": "Camera-only omnidirectional navigation distilled from a LiDAR teacher",
-  "orig": "Learning Vision-Based Omnidirectional Navigation: A Teacher-Student Approach Using Monocular Depth Estimation",
-  "url": "https://arxiv.org/abs/2603.01999",
-  "cat": "papers/navigation",
-  "also": [
-   "autonomy/learning"
-  ],
-  "kind": "paper",
-  "desc": "PPO teacher trained in Isaac Lab on 2D LiDAR, distilled to a student using depth predicted from four RGB cameras. Runs on a Jetson Orin AGX on a RoboMaster base and reaches 82-96.5% success in simulation.",
-  "lang": "en",
-  "season": 2026
- },
- {
   "title": "Map generators that make RL navigation policies robust, tested on a RoboMaster",
   "orig": "Beyond Specialization: Robust Reinforcement Learning Navigation via Procedural Map Generators",
   "url": "https://arxiv.org/abs/2605.02528",
@@ -356,7 +273,7 @@
    "autonomy/simulation"
   ],
   "kind": "paper",
-  "desc": "Compares four map generators for training LiDAR navigation policies. Mixing them gives 91.5% success, and A* subgoals raise the baseline to 98.9%. A Carrot+A* controller drops to 24.9% at 2.0 m/s.",
+  "desc": "Compares four map generators for training LiDAR navigation policies in the MuRoSim 2D simulator. Training on all four gives 91.5% mean success; A* subgoals lift the baseline from 90.2% to 98.9%. Also tested on a real RoboMaster.",
   "team": "Fraunhofer Institute for Material Flow and Logistics",
   "lang": "en",
   "season": 2026
@@ -374,21 +291,6 @@
   "season": 2026
  },
  {
-  "title": "Nonlinear PD trajectory tracking tested on a RoboMaster EP",
-  "orig": "Experimental Evaluation of Nonlinear PD Trajectory Tracking Controllers for a RoboMaster EP Omnidirectional Mobile Robot",
-  "url": "https://www.mdpi.com/2673-4591/158/1/29",
-  "cat": "papers/control",
-  "also": [
-   "autonomy/planning-control",
-   "s1-ep/projects"
-  ],
-  "kind": "paper",
-  "desc": "Compares PD, nonlinear PD and a hybrid controller on circle, figure-eight and square paths. Uses MATLAB/Simulink with Python and the RoboMaster SDK. The fully nonlinear version tracked strongly curved paths best.",
-  "team": "Universidad San Francisco de Quito",
-  "lang": "en",
-  "season": 2026
- },
- {
   "title": "Potential field, neural and hybrid path tracking on a RoboMaster S1",
   "orig": "Balancing Accuracy and Adaptability: Hybrid Analytical-Neural Control in Omnidirectional Robots",
   "url": "https://doi.org/10.1109/enc68268.2025.11311904",
@@ -402,34 +304,6 @@
   "lang": "en",
   "access": "IEEE Xplore, full text likely needs a subscription",
   "season": 2025
- },
- {
-  "title": "ROS 2 driver and paper for mixed fleets of RoboMaster EP, S1 and TT",
-  "orig": "robomaster_ros2: A Framework for Multi-Robot Integration of DJI Robomaster Series with ROS 2",
-  "url": "https://github.com/L2S-lab/robomaster_ros2",
-  "cat": "s1-ep/ros",
-  "also": [
-   "papers/multi-robot"
-  ],
-  "kind": "code",
-  "desc": "ROS 2 Humble drivers that run RoboMaster ground robots and TT drones together, one namespace per device. Covers camera images, EP arm and gripper, armor events, fleet diagnostics and simulation.",
-  "team": "L2S (Universite Paris-Saclay, CNRS, CentraleSupelec)",
-  "lang": "en",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Documentation",
-    "url": "https://l2s-lab.github.io/robomaster_ros2/"
-   },
-   {
-    "name": "Paper (IEEE, ICSTCC 2026)",
-    "url": "https://doi.org/10.1109/icstcc70941.2026.11801928"
-   },
-   {
-    "name": "Paper PDF (HAL)",
-    "url": "https://hal.science/hal-05841823v1/file/ICSTCC_AT_2026_HAL.pdf"
-   }
-  ]
  },
  {
   "title": "Camera-to-gimbal calibration with a laser pointer and mirror",
@@ -465,6 +339,10 @@
    {
     "name": "Third-place match video, game 2",
     "url": "https://www.bilibili.com/video/BV1gZ4y1b7Cy/"
+   },
+   {
+    "name": "Top-eight technical defense recording, part 1",
+    "url": "https://www.bilibili.com/video/BV1rA4y1d7MD/"
    }
   ]
  },
