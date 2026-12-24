@@ -1,57 +1,5 @@
 [
  {
-  "title": "HWSentryNav26: navigation stack for a wheel-legged sentry",
-  "orig": "【RM2026-轮腿哨兵导航算法开源】浙江大学 Hello World 战队",
-  "url": "https://bbs.robomaster.com/article/1938205",
-  "cat": "autonomy/sentry-navigation",
-  "also": [
-   "autonomy/planning-control",
-   "autonomy/localization-mapping"
-  ],
-  "kind": "code",
-  "desc": "ROS 2 Jazzy code for crossing steps and ramps: GLIM-based odometry, kinodynamic A* with MINCO smoothing, and FDDP model predictive control. Has a beginner guide, design notes, and a demo that needs no robot. Ramp jumps were not match-ready.",
-  "team": "Hello World (Zhejiang University)",
-  "season": 2026,
-  "lang": "zh",
-  "license": "MIT (code); CC BY-NC-SA 4.0 (post)",
-  "files": [
-   {
-    "name": "Navigation code (GitHub)",
-    "url": "https://github.com/Polyacetone/HWSentryNav26"
-   },
-   {
-    "name": "Required shared messages and serial bridge (GitHub)",
-    "url": "https://github.com/Polyacetone/HWSentryCommon26"
-   },
-   {
-    "name": "Beginner navigation guide",
-    "url": "https://github.com/Polyacetone/HWSentryNav26/blob/main/TUTORIAL.md"
-   },
-   {
-    "name": "Design overview",
-    "url": "https://github.com/Polyacetone/HWSentryNav26/blob/main/DESIGN.md"
-   },
-   {
-    "name": "Demo instructions, no robot needed",
-    "url": "https://github.com/Polyacetone/HWSentryNav26/blob/main/DEMO.md"
-   },
-   {
-    "name": "Demo recording and RMUC 2026 maps (Google Drive)",
-    "url": "https://drive.google.com/drive/folders/1FJgEmFS2wcuFFTUjiKikhG14Zo43saoj"
-   },
-   {
-    "name": "Robot deployment notes",
-    "url": "https://github.com/Polyacetone/HWSentryNav26/blob/main/DEPLOY.md"
-   },
-   {
-    "name": "Ramp jump test video (MP4)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e392f2d84cb34311b4943c1e6141515e1786120784372/video_20260808_003556_264.mp4"
-   }
-  ],
-  "star": true,
-  "src": "bbs:1938205"
- },
- {
   "title": "Complete sentry code for RMUL 2026: navigation, decisions, auto-aim and firmware",
   "orig": "【RM2026-哨兵机器人导航、决策、自瞄、下位机控制全开源】辽宁科技大学-COD战队",
   "url": "https://bbs.robomaster.com/article/1882897",
@@ -61,11 +9,11 @@
    "embedded/robot-code"
   ],
   "kind": "code",
-  "desc": "Four repos from a team that placed third at RMUL: Nav2 on ROS 2 Humble with MPPI control, BehaviorTree.CPP decisions, auto-aim built on FYT's code, and STM32H723 swerve firmware. Navigation and decisions only suit the RMUL 2026 field.",
+  "desc": "Four repos from a team that came third at its RMUL 2026 regional: Nav2 on ROS 2 Humble with MPPI control, BehaviorTree.CPP decisions, auto-aim based on FYT's code, STM32H723 swerve firmware. Navigation and decisions only suit that field.",
   "team": "COD (University of Science and Technology Liaoning)",
   "season": 2026,
   "lang": "zh",
-  "license": "Apache-2.0 (auto-aim repo only); none stated for the rest",
+  "license": "Apache-2.0 (auto-aim); none stated for the navigation, decision and firmware repos",
   "files": [
    {
     "name": "Navigation code (Gitee)",
@@ -100,7 +48,38 @@
     "url": "https://www.bilibili.com/video/BV1PRDNBUEQC"
    }
   ],
-  "src": "bbs:1882897"
+  "src": "bbs:1882897",
+  "star": true
+ },
+ {
+  "title": "Nav2 loopback simulator ported to ROS 2 Humble",
+  "orig": "COD_loopback_sim",
+  "url": "https://github.com/qza36/COD_loopback_sim",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "tool",
+  "desc": "Runs Nav2 planners, controllers and decision trees without Gazebo by turning velocity commands straight into odometry. The author ported it because Humble has no packaged version. The included Pixi setup targets Apple Silicon Macs only.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2026,
+  "lang": "en",
+  "license": "Apache-2.0 (bundled Nav2 packages); none stated for the repo as a whole",
+  "files": [
+   {
+    "name": "Waypoint editor with Nav2 bridge nodes, English guide (GitHub)",
+    "url": "https://github.com/qza36/waypoint_editor/blob/feature/adaptToNav2/USAGE_WITH_NAV2.md"
+   },
+   {
+    "name": "Video on both tools, 4 min, in Chinese (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1r79cBME6Y"
+   },
+   {
+    "name": "Forum post on the COD sentry code that uses it",
+    "url": "https://bbs.robomaster.com/article/1882897"
+   }
+  ],
+  "src": "gh:qza36/COD_loopback_sim"
  },
  {
   "title": "Energy rune five-keypoint detection model with OpenVINO inference code",
@@ -134,7 +113,7 @@
   "url": "https://bbs.robomaster.com/article/1936372",
   "cat": "autonomy/localization-mapping",
   "kind": "code",
-  "desc": "One filter update per 1 ms of lidar points. Runs 3.5 to 4.7 times faster than point-wise updates on the author's bags, but 1.1 to 1.25 times on three public datasets unless an optional reduced map is on. ROS 2 Humble and Jazzy.",
+  "desc": "One filter update per 1 ms batch of lidar points. On three public datasets it ran 1.1 to 1.25 times faster than point-wise updates, or 3.9 to 4.9 times with an optional reduced map. ROS 2 Humble and Jazzy. Tested on recordings only.",
   "season": 2026,
   "lang": "both",
   "license": "MIT with BSD-3-Clause parts (code); CC BY-NC-SA 4.0 (post)",
@@ -168,11 +147,11 @@
   "url": "https://bbs.robomaster.com/article/1936340",
   "cat": "autonomy/sentry-navigation",
   "kind": "code",
-  "desc": "ROS 2 Humble Nav2 stack based on SMBU PolarBear's code. Odin1 gives odometry and relocalization, and a MID-360 covers its blind spots. Known gaps: lidar time alignment, cloud rotation while the gimbal scans, no mapping while navigating.",
+  "desc": "ROS 2 Humble Nav2 stack based on SMBU PolarBear's code. A Manifold Odin1 gives odometry and relocalization; a MID-360 covers its blind spots. Known gaps: lidar time sync, cloud rotation while the gimbal scans, no mapping while navigating.",
   "team": "WEILAI (Qingdao University)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
+  "license": "Apache-2.0 (navigation package); CC BY-NC-SA 4.0 (post)",
   "files": [
    {
     "name": "Navigation code (GitHub)",
@@ -206,7 +185,7 @@
    "parts/lidar-imu"
   ],
   "kind": "hardware",
-  "desc": "Temperature-controlled board costing about 50 RMB to build. Drift is usually under 10 deg/h. Outputs over USB, UART or CAN and has a sync pin that can trigger a camera. PCB files, compiled firmware, ROS 2 and STM32 example code.",
+  "desc": "Temperature-controlled board costing about 50 RMB to build. The authors report drift usually under 10 deg/h. Outputs over USB, UART or CAN, and a sync pin can trigger a camera. PCB files, compiled firmware, ROS 2 and STM32 examples.",
   "team": "WEILAI (Qingdao University)",
   "season": 2026,
   "lang": "zh",
@@ -263,7 +242,7 @@
   "src": "bbs:1883870"
  },
  {
-  "title": "ROS 2 image message latency and CPU benchmark, compared with LibXR",
+  "title": "ROS 2 image message latency and CPU benchmark, compared with the LibXR C++ library",
   "orig": "ROS 2 多种通信方式性能测试开源（附自研消息系统对比）",
   "url": "https://bbs.robomaster.com/article/856813",
   "cat": "tools/debugging",
@@ -275,7 +254,7 @@
   "team": "WEILAI (Qingdao University)",
   "season": 2026,
   "lang": "both",
-  "license": "CC BY-NC-SA 4.0",
+  "license": "CC BY-NC-SA 4.0 (post); none stated in the repo",
   "files": [
    {
     "name": "Benchmark code and results (GitHub)",
