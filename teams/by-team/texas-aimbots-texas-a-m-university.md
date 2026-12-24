@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # Texas Aimbots (Texas A&M University)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 39 links · USA
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 40 links · USA
 
 Shares 2027 season code in English: Taproot C++ firmware (GPL-3.0) for standard, hero, sentry, engineer, aerial and dart robots, Jetson auto-aim, and ROS 2 Nav2 sentry navigation. A 2025 hero CAD model in Onshape comes with tips on jam points and ball path friction. At the 2023 North American regional, the team won 1v1 and placed third in 3v3.
 
@@ -71,6 +71,7 @@ Shares 2027 season code in English: Taproot C++ firmware (GPL-3.0) for standard,
 |---|---|---|---|---|
 | [Goose-Eyes: Texas A&M autonomy code base for 2026-27](https://github.com/TAMU-Robomasters/Goose-Eyes) `EN` | code | Early-stage Python code for Jetson Orin (JetPack 7), built as dora nodes and dataflow graphs. The README lists only a camera publisher and subscriber so far. Uses a pixi environment with partial macOS and x86_64 Linux support, plus a MkDocs site. | Texas Aimbots (Texas A&M University) · 2027 | [Docs site](https://tamu-robomasters.github.io/Goose-Eyes/) |
 | [Texas Aimbots (Texas A&M) team site and social accounts](https://www.texasaimbots.com/) `EN` | website | Site of the Texas A&M team, set up in fall 2018. Covers all six robot types, the subteams, results by year and posts on the 2023 standard, hero and sentry builds. Instagram and LinkedIn are in the links. | Texas Aimbots (Texas A&M University) · 2026 | [Subteams](https://www.texasaimbots.com/overview) · [History](https://www.texasaimbots.com/history) · [Build news](https://www.texasaimbots.com/news) · [GitHub](https://github.com/TAMU-Robomasters) · [YouTube (match POV videos)](https://www.youtube.com/channel/UCsIyDAdrtFghQYCQ0ALalTA) · [Project page](https://www.instagram.com/texasaimbots/) |
+| [Texas Aimbots official accounts](https://www.youtube.com/channel/UCsIyDAdrtFghQYCQ0ALalTA) `EN` | community | YouTube channel of the Texas Aimbots, linked from the team website along with an Instagram account. | Texas Aimbots (Texas A&M University) | [Instagram](https://www.instagram.com/texasaimbots/) |
 
 ## Events and results
 

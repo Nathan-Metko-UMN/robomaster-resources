@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # VANGUARD (South China Normal University, Foshan Campus)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 35 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 36 links · China
 
 Shares a VESC-based sensorless ESC design for friction wheels, Apache-2.0 XRobot/LibXR C++ modules for retracting-head infantry and dual-board sentries, and ROS 2 code for sentry navigation and 2025 auto-aim. The 2026 C firmware for infantry and drone robots states no license, and the dart code is reserved for the team. Documentation is mostly Chinese, with bilingual C++ modules.
 
@@ -69,6 +69,12 @@ Shares a VESC-based sensorless ESC design for friction wheels, Apache-2.0 XRobot
 |---|---|---|---|---|
 | [Vanguard 2027 sentry and infantry navigation workspace (ROS 2 Humble)](https://github.com/SCNU-Vanguard/2027_VANGUARD_NAV) | code | Nav2, Point-LIO, terrain analysis and relocalization, plus a ZLIO localization option and Gazebo models of RMUC 2024-2026 fields. Merges SMBU PolarBear and rmoss packages with local changes. Point cloud maps are not included. | VANGUARD (South China Normal University, Foshan Campus) · 2027 | [Docs: localization comparison and debugging notes](https://github.com/SCNU-Vanguard/2027_VANGUARD_NAV/tree/main/docs) · [Launch command cheat sheet (start.sh)](https://github.com/SCNU-Vanguard/2027_VANGUARD_NAV/blob/main/start.sh) |
 | [South China Normal University sentry mapping and navigation code](https://github.com/CodeAlanqian/SCNU-RM-Sentry) | code | ROS 2 Humble pipeline for a Livox Mid-360: FAST-LIO2 odometry, linefit ground segmentation, obstacle cloud to laser scan, then slam_toolbox grid mapping. README covers dependencies and a Hikrobot MVS libusb build fix. | VANGUARD (South China Normal University, Foshan Campus) · 2024 · MIT | [CSU-RM-Sentry (reference project)](https://github.com/baiyeweiguang/CSU-RM-Sentry?tab=readme-ov-file) · [PB_RM_Simulation (reference project)](https://gitee.com/SMBU-POLARBEAR/pb_rmsimulation/tree/master/) |
+
+## Team administration
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Vanguard vision group recruiting tasks, July 2023](https://github.com/CodeAlanqian/vision-recruit-task-2023-7) | template | Five ROS 2 and OpenCV warm-up exercises, then a three-week test: detect armor plates and their color in C++ on a supplied rosbag, with number recognition as an extra. Includes the task sheets, the footage archive and submission rules. | VANGUARD (South China Normal University, Foshan Campus) · 2023 | [Repo notes](../../notes/repos/codealanqian-vision-recruit-task-2023-7.md) |
 
 ## Teams
 
