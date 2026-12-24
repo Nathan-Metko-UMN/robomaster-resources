@@ -1,0 +1,148 @@
+[
+ {
+  "title": "ARCC Season 2 (2026-27) browser match simulator",
+  "orig": "ARCC Match Simulator (Season 2, 2026-27)",
+  "url": "https://github.com/raymond-feng26/ARCC-match-simulator-2026",
+  "cat": "autonomy/simulation",
+  "also": [
+   "strategy/operator-training",
+   "events/arc"
+  ],
+  "kind": "tool",
+  "desc": "Unofficial 3v3 Hero, Engineer and Sentry sim with field, scoring and penalties from the S2 Events Manual V1.0. Has gamepad split screen, online rooms and an A* Sentry. Robot sizes and masses are estimates; shots use hit probability.",
+  "lang": "en",
+  "license": "MIT",
+  "star": true,
+  "season": 2027,
+  "files": [
+   {
+    "name": "Play in browser",
+    "url": "https://arcc-match-sim.vercel.app"
+   }
+  ]
+ },
+ {
+  "title": "ROS 2 sentry navigation: integration notes and bug fixes",
+  "orig": "RoboMaster Sentry Navigation (ROS 2)",
+  "url": "https://github.com/qbb233zs/robomaster-sentry-nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/decision"
+  ],
+  "kind": "report",
+  "desc": "Docs for a Humble stack with Mid-360, Point-LIO, small-GICP, Nav2, behavior tree and Gazebo. Explains fixes for a tf2 deadlock, stale timestamps and goal jitter. The git tree holds docs and a lab map, not the source code.",
+  "lang": "zh",
+  "access": "No open-source license. README says the v3.0 source zip is on the Releases page; not confirmed.",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Sentry operating procedure",
+    "url": "https://github.com/qbb233zs/robomaster-sentry-nav/blob/main/docs/operations/%E5%93%A8%E5%85%B5%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%BF%90%E8%A1%8C%E6%96%B9%E6%A1%88.md"
+   },
+   {
+    "name": "Mid-360 mapping and goal guide",
+    "url": "https://github.com/qbb233zs/robomaster-sentry-nav/blob/main/docs/bringup/Mid360%E5%BB%BA%E5%9B%BE%E4%B8%8E%E5%8F%91%E7%9B%AE%E6%A0%87%E7%82%B9%E6%8C%87%E5%8D%97.md"
+   },
+   {
+    "name": "Root cause of the tf2 deadlock",
+    "url": "https://github.com/qbb233zs/robomaster-sentry-nav/blob/main/docs/bugfixes/%E5%BB%BA%E5%9B%BE%E5%A4%B1%E8%B4%A5%E6%A0%B9%E5%9B%A0-%E7%BF%BB%E8%AF%91%E5%AE%98tf2%E6%AD%BB%E9%94%81.md"
+   },
+   {
+    "name": "Behavior tree offline test report",
+    "url": "https://github.com/qbb233zs/robomaster-sentry-nav/blob/main/docs/verification/%E5%86%B3%E7%AD%96%E6%A0%91%E9%AA%8C%E8%AF%81%E6%8A%A5%E5%91%8A-20261019.md"
+   }
+  ]
+ },
+ {
+  "title": "RMUC-OfflineRL fork: radar-side sentry decisions for RMUC 2027",
+  "orig": "RMUC-OfflineRL",
+  "url": "https://github.com/sihp3285-cell/RMUC-OfflineRL",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Python code that picks sentry target coordinates from the radar station, using chase and recovery networks plus rule scheduling. Includes PPO training, 2027 telemetry decoding, and offline training on public 2026 match logs.",
+  "lang": "zh",
+  "access": "Full experiments also need data, the Arena engine and checkpoints; check each entry point's dependencies.",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Training procedure",
+    "url": "https://github.com/sihp3285-cell/RMUC-OfflineRL/blob/main/docs/TRAINING_SOP.md"
+   },
+   {
+    "name": "2027 protocol decoder",
+    "url": "https://github.com/sihp3285-cell/RMUC-OfflineRL/blob/main/rm_rl/waypoint/protocol27.py"
+   },
+   {
+    "name": "Stable version test report",
+    "url": "https://github.com/sihp3285-cell/RMUC-OfflineRL/blob/main/rm_runs/radar_stability_20261124/REPORT.md"
+   },
+   {
+    "name": "Release version README",
+    "url": "https://github.com/sihp3285-cell/RMUC-OfflineRL/blob/aa12900/README.md"
+   }
+  ]
+ },
+ {
+  "title": "ROBOMINI 2027 power rune detector with YOLO11n and classical vision",
+  "orig": "ROBOMINI 2027 · 能量机关视觉算法",
+  "url": "https://github.com/samxi666666/robomini-vision-2027",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "YOLO11n proposes regions, then classical vision reads the light state at full resolution. Includes ONNX model, camera calibration, 720p preview and recording, Gazebo scenes and tests. Real-target accuracy is not measured.",
+  "lang": "zh",
+  "access": "Live recordings, simulation evidence and the technical report are only in the contest package, not the repo.",
+  "season": 2027
+ },
+ {
+  "title": "Overhead-camera RoboMaster navigation with A* in ROS 2 and CoppeliaSim",
+  "orig": "Vision-based robot navigation",
+  "url": "https://github.com/pietroforni/Vision-Based-Autonomous-Robot-Navigation",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "University course project. OpenCV color segmentation builds an occupancy grid, A* plans the route, and camera feedback steers and replans. Tested on ROS 2 Humble and CoppeliaSim 4.7; an image-to-route demo runs without ROS.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Presentation (PDF)",
+    "url": "https://github.com/pietroforni/Vision-Based-Autonomous-Robot-Navigation/blob/main/docs/presentation.pdf"
+   },
+   {
+    "name": "Simulation setup guide",
+    "url": "https://github.com/pietroforni/Vision-Based-Autonomous-Robot-Navigation/blob/main/docs/simulation.md"
+   }
+  ]
+ },
+ {
+  "title": "Gym environment for the RoboMaster AI Challenge",
+  "orig": "Robomaster_env",
+  "url": "https://github.com/sjdsm/Robomaster_env",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/ai-challenge",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Small Python gym environment with map and robot models, run as a ROS Kinetic package on Ubuntu 16.04 through one launch file. The README covers only setup and launch. Last updated in April 2020.",
+  "lang": "en"
+ },
+ {
+  "title": "RM Member Hub: team roster web app",
+  "orig": "RM 队员管理系统 · RoboMaster Team Roster",
+  "url": "https://github.com/qzxkgin/rm-member-hub",
+  "cat": "tools/team-software",
+  "also": [
+   "team-admin/project-management"
+  ],
+  "kind": "tool",
+  "desc": "Member roster with search, charts by group and year, and CSV/JSON export. Opens as a local HTML file or shares data through a Python standard-library server. Fields assume Chinese student IDs, QQ numbers and four fixed groups.",
+  "lang": "zh"
+ }
+]

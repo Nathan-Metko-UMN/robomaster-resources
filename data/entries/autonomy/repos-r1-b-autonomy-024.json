@@ -1,0 +1,172 @@
+[
+ {
+  "title": "BTCreator: behavior tree code generator for sentry robots",
+  "orig": "RoboMaster哨兵行为树代码生成工具",
+  "url": "https://github.com/Santerc/BTCreator",
+  "cat": "autonomy/decision",
+  "kind": "tool",
+  "desc": "Windows program that generates behavior tree code for a sentry. The repo holds only btcreater.exe and a license: no source code, readme or usage notes.",
+  "lang": "zh",
+  "license": "MIT",
+  "access": "Unsourced .exe only; scan it before running"
+ },
+ {
+  "title": "RM.tv: HLTV-style match statistics site for RoboMaster",
+  "orig": "RM.tv —— RoboMaster 数据统计平台",
+  "url": "https://github.com/Savage-Tea/RM.tv",
+  "cat": "strategy/data",
+  "also": [
+   "events/results"
+  ],
+  "kind": "code",
+  "desc": "Self-hosted web app with match lists, Swiss and knockout brackets, team pages and robot ratings. Rust (axum) and PostgreSQL backend, React 19 frontend, and a Python script that imports 2026 regional data from DJI's CDN.",
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "season": 2026
+ },
+ {
+  "title": "Tracked wheel-leg hybrid infantry firmware (STM32F405)",
+  "orig": "厦门大学 RCS 战队 - 履带轮腿复合步兵机器人",
+  "url": "https://github.com/SiChiTong/Tracked-Wheel-Leg-Hybrid-Infantry",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS C++ firmware for an infantry with Damiao-driven folding legs plus tracks for stairs. Covers mixed omni/mecanum kinematics, feeder anti-jam reversal, referee-based power limiting and UART links to vision and gyro.",
+  "team": "RCS (Xiamen University)",
+  "lang": "both",
+  "season": 2026
+ },
+ {
+  "title": "lc_robot_cmd: sentry decision node using a state machine and Nav2",
+  "orig": "机器人导航决策节点",
+  "url": "https://github.com/Spaaaace-yyj/lc_robot_cmd",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "Small ROS 2 C++ package that calls Nav2 actions from a state machine. The readme sets out goals: take the scoring point at match start, go home on low health, and chase targets locked by auto-aim. Early-stage work.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "2026 omni-wheel sentry firmware: gimbal and chassis boards",
+  "orig": "2026OmniSentryGimbal / 2026OmniSentryChassis",
+  "url": "https://github.com/TC635807/2026OmniSentryGimbal",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/gimbal-shooter-control",
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Firmware for two STM32F407 C boards linked by CAN, using FreeRTOS and CMake. Gimbal repo: yaw/pitch loops, BMI088 attitude, shooter, vision serial protocol. Chassis repo: four 3508 omni wheels and power control.",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Chassis board firmware",
+    "url": "https://github.com/TC635807/2026OmniSentryChassis"
+   }
+  ]
+ },
+ {
+  "title": "RoboRTS firmware for the ICRA 2018 AI Challenge robot (Ausdroid copy)",
+  "url": "https://github.com/Team-Ausdroid-Unimelb/RoboRTS-Firmware-2018",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "STM32F4 firmware for the RoboMaster Type A board, built with Keil MDK 5 and FreeRTOS. Manual, debug and fully automatic modes let an onboard PC control chassis, gimbal and shooter. Includes protocol docs.",
+  "team": "Ausdroid (University of Melbourne)",
+  "lang": "both",
+  "season": 2018
+ },
+ {
+  "title": "Isaac Lab reinforcement learning for a RoboMaster mecanum robot",
+  "url": "https://github.com/Thilaksan10/robomaster_isaaclab",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Trains and benchmarks motion controllers in Isaac Lab: a fully learned policy and a hybrid offset controller, each with and without domain randomization. Tests on racetrack and edge-case paths. Has step-by-step reproduction docs.",
+  "lang": "en",
+  "license": "MIT",
+  "access": "Robot USD models and trained checkpoints are not included",
+  "files": [
+   {
+    "name": "Reproduction guide",
+    "url": "https://github.com/Thilaksan10/robomaster_isaaclab/blob/HEAD/docs/ROBOMASTER_REPRODUCTION.md"
+   }
+  ]
+ },
+ {
+  "title": "Thornbots RM_Simulator: Godot simulator for driver practice",
+  "url": "https://github.com/Thornbots/RM_Simulator",
+  "cat": "autonomy/simulation",
+  "also": [
+   "strategy/operator-training"
+  ],
+  "kind": "code",
+  "desc": "Godot project in GDScript for training robot pilots, with player, level and multiplayer scenes. The readme states ROS 2 compatibility but gives no setup steps.",
+  "team": "Thornbots (Rose-Hulman Institute of Technology)",
+  "lang": "en",
+  "license": "MIT",
+  "season": 2025
+ },
+ {
+  "title": "Python sentry autonomy prototype that runs without hardware",
+  "orig": "Sentry 项目：一点说明",
+  "url": "https://github.com/TimmoTaffy/robomaster-sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Python 3.10+ pipeline joining odometry, occupancy grid and terrain cost mapping, target tracking, path planning and Pure Pursuit or cvxpy MPC. Mock serial input replaces hardware. EKF and turret pose are placeholders. Has tests.",
+  "lang": "zh",
+  "season": 2025
+ },
+ {
+  "title": "RMAICS: 2D simulator for the ICRA 2019 AI Challenge, with DQN scripts",
+  "orig": "RoboMaster AI Challenge Simulator 2D",
+  "url": "https://github.com/Tinse/RoboMaster_Car_Simulator_2D",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/ai-challenge",
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "Python simulator of robot physics and the referee system for training decision networks, at about 200 fps with optional pygame display. Users define observation and reward functions. Includes DQN files, a record player and manuals.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2019,
+  "files": [
+   {
+    "name": "rmaics manual",
+    "url": "https://github.com/Tinse/RoboMaster_Car_Simulator_2D/blob/HEAD/docs/rmaics_manual.md"
+   },
+   {
+    "name": "Kernel development guide",
+    "url": "https://github.com/Tinse/RoboMaster_Car_Simulator_2D/blob/HEAD/docs/develop.md"
+   }
+  ]
+ },
+ {
+  "title": "TARS-Go tactical training simulator for RMUL and RMUC 2026 rules",
+  "orig": "TARS-Go RoboMaster 战术训练模拟器",
+  "url": "https://github.com/Tyr1onX/tarsgo-simulator",
+  "cat": "strategy/operator-training",
+  "also": [
+   "strategy/gameplay",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Python/Pygame desktop game for teaching new members tactics. Has a 2v2 infantry sandbox, an RMUL scene and an RMUC V1.4.0 rules lab modeling heat, chassis power, economy, XP, base/outpost and terrain buffs. Rules are in YAML.",
+  "team": "TARS-Go (Jilin University)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2026
+ }
+]
