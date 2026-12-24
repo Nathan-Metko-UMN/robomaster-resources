@@ -5,7 +5,7 @@
   "url": "https://blog.csdn.net/weixin_30892037/article/details/96244445",
   "cat": "embedded/drivers",
   "kind": "article",
-  "desc": "Walks through wiring, CubeMX CAN setup at 1 Mbps, filters, and HAL send and receive code for the M3508. Also covers ID filter and interrupt faults, a 1 kHz control loop, several motors on one bus, and offline detection.",
+  "desc": "Covers wiring, CubeMX CAN setup at 1 Mbps, filters, HAL send and receive code, fault finding and a 1 kHz loop. Caution: its summary cites 192 ohm termination, but standard CAN uses 120 ohm at each end.",
   "lang": "zh",
   "also": [
    "embedded/tutorials"
@@ -45,7 +45,7 @@
   ]
  },
  {
-  "title": "KALBER-C infantry main board: schematic walkthrough in two parts",
+  "title": "KALBER-C infantry main board: hardware design analysis",
   "orig": "RoboMaster步兵机器人C板硬件设计深度解析",
   "url": "https://blog.csdn.net/weixin_42598278/article/details/158014026",
   "cat": "electrical/main-boards",
@@ -57,13 +57,13 @@
   ],
   "files": [
    {
-    "name": "Part on power, clock and peripherals",
+    "name": "Companion article: power, clock and peripherals",
     "url": "https://blog.csdn.net/weixin_42598278/article/details/158013958"
    }
   ]
  },
  {
-  "title": "Electronics design for a serial wheel-legged balancing infantry in LCEDA",
+  "title": "Electronics design for a serial-leg wheeled balancing infantry in EasyEDA",
   "orig": "立创EDA实战：RoboMaster平衡步兵机器人（串联轮腿底盘）电控系统设计解析",
   "url": "https://blog.csdn.net/weixin_35639680/article/details/159035839",
   "cat": "electrical/main-boards",
@@ -80,11 +80,8 @@
   "url": "https://blog.csdn.net/weixin_30412167/article/details/98167525",
   "cat": "tools/other",
   "kind": "article",
-  "desc": "Fixes for seven faults: DJI_WIN_Driver time check failure, Remote NDIS device errors, video link stutter, IP conflicts, admin rights, Secure Boot signature errors and USB IRQ conflicts.",
-  "lang": "zh",
-  "also": [
-   "rules/referee-system"
-  ]
+  "desc": "Fixes for seven faults: DJI_WIN_Driver time check timeout, Remote NDIS errors, video link stutter, IP conflicts, admin rights, Secure Boot signature failures and USB IRQ conflicts. The Secure Boot fix is a bypass.",
+  "lang": "zh"
  },
  {
   "title": "Choosing between M2006, M3508 and GM6020 motors, with C610 ESC notes",
@@ -120,12 +117,12 @@
   "lang": "zh"
  },
  {
-  "title": "Kalman filter target prediction for auto-aim on an STM32",
-  "orig": "RM-目标预测--卡尔曼滤波",
-  "url": "https://blog.csdn.net/fjn110/article/details/124783421",
-  "cat": "vision/prediction-ballistics",
+  "title": "Building a first robot control system on the RoboMaster C board",
+  "orig": "从零到一：如何用RoboMaster开发板C型构建你的第一个机器人控制系统",
+  "url": "https://blog.csdn.net/gitblog_00540/article/details/160134306",
+  "cat": "embedded/tutorials",
   "kind": "article",
-  "desc": "Explains camera delay, the camera, gimbal, robot and ground frames, and motion compensation. Compares plain PID aiming with Kalman prediction of position and angular rate run on the STM32.",
+  "desc": "Beginner guide for the STM32F407 C board: toolchain setup, an LED blink example, HAL, middleware and application layers, I2C/SPI sensors, CAN/PWM motor drive, FreeRTOS tasks and debugging tips.",
   "lang": "zh"
  }
 ]
