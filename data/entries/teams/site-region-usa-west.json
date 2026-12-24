@@ -1,141 +1,5 @@
 [
  {
-  "title": "Taproot: C++ control library for RoboMaster robots",
-  "url": "https://gitlab.com/aruw/controls/taproot",
-  "cat": "embedded/frameworks",
-  "also": [
-   "embedded/drivers"
-  ],
-  "kind": "code",
-  "desc": "C++20 library on modm for the Type A and Type C boards. Has drivers for CAN motors, the DR16 receiver and the referee system, a command-based scheduler, power limiting, jam detection, OLED menus and unit tests that need no hardware.",
-  "team": "ARUW (University of Washington)",
-  "lang": "en",
-  "license": "GPL-3.0-or-later",
-  "star": true,
-  "files": [
-   {
-    "name": "Wiki",
-    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/home"
-   },
-   {
-    "name": "API docs",
-    "url": "https://aruw.gitlab.io/controls/taproot/"
-   },
-   {
-    "name": "Template project",
-    "url": "https://gitlab.com/aruw/controls/taproot-template-project"
-   },
-   {
-    "name": "GitHub mirror",
-    "url": "https://github.com/uw-advanced-robotics/taproot"
-   },
-   {
-    "name": "Overview page",
-    "url": "https://aruw.org/taproot"
-   }
-  ]
- },
- {
-  "title": "aruw-edu: hands-on Taproot tutorials",
-  "url": "https://aruw.gitlab.io/controls/aruw-edu/",
-  "cat": "embedded/tutorials",
-  "kind": "course",
-  "desc": "Step-by-step lessons on writing robot code with Taproot: tank drive, agitator control and adding a new robot type, each with functions to fill in and tests to run. The README says some tutorials are still in beta.",
-  "team": "ARUW (University of Washington)",
-  "lang": "en",
-  "license": "GPL-3.0-or-later",
-  "files": [
-   {
-    "name": "Tutorial code (GitLab)",
-    "url": "https://gitlab.com/aruw/controls/aruw-edu"
-   }
-  ]
- },
- {
-  "title": "Project Otto: ARUW auto-aim and sentry navigation system",
-  "url": "https://gitlab.com/aruw/vision/project-otto",
-  "cat": "vision/auto-aim",
-  "also": [
-   "autonomy/sentry-navigation"
-  ],
-  "kind": "code",
-  "desc": "Python and C++ code that runs on a Jetson, with target detection, EKF tracking, fire-rate control, UART comms, lidar mapping, motion planning and data logging. Has separate configs for hero, sentry and standard robots.",
-  "team": "ARUW (University of Washington)",
-  "lang": "en",
-  "license": "GPL-3.0-or-later",
-  "access": "Setup guides sit on the team's Notion; one submodule or package index may need access",
-  "files": [
-   {
-    "name": "Detector training code",
-    "url": "https://gitlab.com/aruw/vision/detector/aruw-lightning-models"
-   }
-  ]
- },
- {
-  "title": "ARUW armor plate detector models in PyTorch Lightning",
-  "url": "https://gitlab.com/aruw/vision/detector/aruw-lightning-models",
-  "cat": "vision/deployment",
-  "also": [
-   "vision/datasets"
-  ],
-  "kind": "code",
-  "desc": "Training code for the team's own target detectors: several network designs including small CenterNet variants, augmentation, losses, and evaluation scripts for mAP, icon confusion and size error. Pulls labels from a linked data repo.",
-  "team": "ARUW (University of Washington)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Label database (plates and rune images)",
-    "url": "https://gitlab.com/aruw/vision/detector/cv-labels-master"
-   }
-  ]
- },
- {
-  "title": "ARUW A* pathfinding library in Rust for the sentry",
-  "url": "https://gitlab.com/aruw/vision/pathfinding",
-  "cat": "autonomy/planning-control",
-  "kind": "code",
-  "desc": "Small A* grid planner written in Rust and called from Python. Offers two versions, with AStarV2 recommended for speed, plus type hints and a timing notebook. Takes start, goal, blocked squares and grid size.",
-  "team": "ARUW (University of Washington)",
-  "lang": "en",
-  "license": "MIT"
- },
- {
-  "title": "ARUW turret board firmware: IMU fusion sent over CAN",
-  "url": "https://gitlab.com/aruw/controls/aruw-turret-mcb",
-  "cat": "embedded/gimbal-shooter-control",
-  "also": [
-   "embedded/state-estimation"
-  ],
-  "kind": "code",
-  "desc": "Taproot firmware for a second controller mounted on the turret. It reads the IMU, runs sensor fusion and sends the result to the chassis board over CAN, and also drives the laser and hopper cover. Includes an ISM330 IMU driver.",
-  "team": "ARUW (University of Washington)",
-  "lang": "en",
-  "license": "GPL-3.0-or-later"
- },
- {
-  "title": "ARUW CAN sensor firmware in Rust: encoder, power and analog boards",
-  "url": "https://gitlab.com/aruw/public-firmware/can-encoder-firmware",
-  "cat": "electrical/sensors",
-  "also": [
-   "electrical/communication"
-  ],
-  "kind": "code",
-  "desc": "Embassy-based Rust firmware for three small CAN boards: an A1333 magnetic encoder at 600 Hz with DIP-switch IDs, a voltage and current sensor at 500 Hz, and an analog input board. Each README gives the CAN ID and data layout.",
-  "team": "ARUW (University of Washington)",
-  "lang": "en",
-  "license": "GPL-3.0-or-later",
-  "files": [
-   {
-    "name": "Voltage and current sensor",
-    "url": "https://gitlab.com/aruw/public-firmware/aruw-current-voltage-sensor"
-   },
-   {
-    "name": "Analog to CAN board",
-    "url": "https://gitlab.com/aruw/public-firmware/aruw-analog-can-board"
-   }
-  ]
- },
- {
   "title": "ARUW drone vision for spinning target plates",
   "url": "https://gitlab.com/aruw/controls/drone-cv",
   "cat": "vision/dart-drone-vision",
@@ -154,7 +18,7 @@
    "team-admin/finance"
   ],
   "kind": "website",
-  "desc": "Home of the first North American team, founded in 2015 and now 70+ students. Pages cover robots, subteams, yearly results, outreach, open-source awards and a public sponsor tier list from $500 to $10,000+.",
+  "desc": "Home of the first North American team, founded in 2015 and now 70+ students. Pages cover robots, subteams, yearly results, outreach and open-source work. Sponsor tiers run from Bronze (up to $500) to $10,000+, with a PDF package.",
   "team": "ARUW (University of Washington)",
   "lang": "en",
   "files": [
@@ -165,6 +29,10 @@
    {
     "name": "Sponsor tiers",
     "url": "https://aruw.org/sponsor"
+   },
+   {
+    "name": "Sponsorship package PDF",
+    "url": "https://aruw.org/s/ARUW-Sponsorship-Package-9l39.pdf"
    },
    {
     "name": "Open source info",
@@ -203,24 +71,6 @@
    {
     "name": "RMNA 2025 recap",
     "url": "https://www.youtube.com/watch?v=_V_K9AfjzFA"
-   }
-  ]
- },
- {
-  "title": "HuskyBot announcement: ARUW starter robot code project",
-  "url": "https://forums.arc-robotics.org/t/aruw-huskybot-announcement/220",
-  "cat": "learning/getting-started",
-  "also": [
-   "embedded/robot-code"
-  ],
-  "kind": "thread",
-  "desc": "Forum thread on a starter robot modelled on FRC's EveryBot: referee link, power and heat limits, enough for 1v1. Discusses board choice and settles on the RoboMaster Standard kit. Later posts link the MCB and vision code.",
-  "team": "ARUW (University of Washington)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "HuskyBot repositories",
-    "url": "https://gitlab.com/aruw/controls/huskybot"
    }
   ]
  },
@@ -325,7 +175,7 @@
   "url": "https://github.com/TAMU-Robomasters/Tutorial",
   "cat": "embedded/tutorials",
   "kind": "course",
-  "desc": "Week-by-week PDFs with sample code for the Type A board using CubeMX and Keil: GPIO, timers, FreeRTOS, PWM, buzzer, USB, servos, buttons, DMA and the remote control. Written in 2020.",
+  "desc": "Weekly PDFs (none for week 5) with sample code for the Type A board using CubeMX and Keil: GPIO, timers, FreeRTOS, PWM, buzzer, USB, servos, buttons, DMA and the remote control. Written in 2020.",
   "team": "Texas Aimbots (Texas A&M University)",
   "lang": "en",
   "license": "MIT",
@@ -388,101 +238,6 @@
   ]
  },
  {
-  "title": "Stampede chassis, turret and armor plate boards in KiCad",
-  "url": "https://github.com/ut-ras/robomaster_electrical",
-  "cat": "electrical/power",
-  "also": [
-   "electrical/wiring"
-  ],
-  "kind": "hardware",
-  "desc": "Parent repo for the team's boards, with a full-robot wiring schematic. The chassis board routes power and CAN and makes 19 V for the vision computer; turret and armor plate boards come with gerbers. A wiki explains the system.",
-  "team": "Stampede (University of Texas at Austin)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Electrical systems overview",
-    "url": "https://github.com/ut-ras/robomaster_electrical/wiki/Electrical-Systems-Overview"
-   },
-   {
-    "name": "Chassis board",
-    "url": "https://github.com/ut-ras/rm_electrical-chassis"
-   },
-   {
-    "name": "Turret board",
-    "url": "https://github.com/ut-ras/rm_electrical-turret"
-   },
-   {
-    "name": "Armor plate board",
-    "url": "https://github.com/ut-ras/rm_electrical-armor_plate"
-   },
-   {
-    "name": "KiCad symbol library",
-    "url": "https://github.com/ut-ras/KiCad_Library"
-   }
-  ]
- },
- {
-  "title": "Stampede PCB onboarding project for new electrical members",
-  "url": "https://github.com/ut-ras/rm_electrical_onboarding",
-  "cat": "team-admin/training",
-  "also": [
-   "electrical/design-skills"
-  ],
-  "kind": "course",
-  "desc": "A 3 to 4 hour exercise that takes a new member through a boost converter board in KiCad: specifications, schematic, SPICE simulation, layout and gerber export, with a wiki page for each step.",
-  "team": "Stampede (University of Texas at Austin)",
-  "lang": "en",
-  "season": 2027,
-  "files": [
-   {
-    "name": "Step-by-step wiki",
-    "url": "https://github.com/ut-ras/rm_electrical_onboarding/wiki"
-   },
-   {
-    "name": "New member setup",
-    "url": "https://github.com/ut-ras/robomaster_electrical/wiki/New-Members"
-   }
-  ]
- },
- {
-  "title": "Stampede robot firmware and wiki",
-  "url": "https://github.com/ut-ras/robomaster",
-  "cat": "embedded/robot-code",
-  "also": [
-   "embedded/tutorials"
-  ],
-  "kind": "code",
-  "desc": "Taproot and modm firmware for hero, sentry and standard, with chassis, agitator, flywheel, turret, odometry, sound and power-limit code. The wiki has setup, a flywheel starter exercise and tips for drawing a custom HUD.",
-  "team": "Stampede (University of Texas at Austin)",
-  "lang": "en",
-  "license": "GPL-3.0",
-  "season": 2027,
-  "files": [
-   {
-    "name": "Wiki",
-    "url": "https://github.com/ut-ras/robomaster/wiki"
-   },
-   {
-    "name": "Custom HUD tips",
-    "url": "https://github.com/ut-ras/robomaster/wiki/Custom-HUD"
-   },
-   {
-    "name": "Flywheel starter project",
-    "url": "https://github.com/ut-ras/robomaster/wiki/Onboarding-project"
-   }
-  ]
- },
- {
-  "title": "Stampede vision and sentry code for Jetson Orin Nano",
-  "url": "https://github.com/ut-ras/robomaster_cv",
-  "cat": "vision/auto-aim",
-  "kind": "code",
-  "desc": "Docker-based ROS workspace with packages for detection, image preprocessing, RealSense camera, sentry logic and UART or SPI links to the robot board. README walks through setup on Windows, macOS and Linux.",
-  "team": "Stampede (University of Texas at Austin)",
-  "lang": "en",
-  "season": 2026
- },
- {
   "title": "Stampede team site (UT Austin)",
   "url": "https://www.utstampede.org/",
   "cat": "teams/north-america",
@@ -507,26 +262,6 @@
    {
     "name": "Software team page",
     "url": "https://www.utstampede.org/teams/software"
-   }
-  ]
- },
- {
-  "title": "Triton Robotics embedded training 2026, five weeks",
-  "url": "https://github.com/Triton-Robotics-Training/Embed-Training-2026",
-  "cat": "team-admin/training",
-  "also": [
-   "embedded/tutorials"
-  ],
-  "kind": "course",
-  "desc": "Self-paced lessons with coding tasks on the team's own codebase: signals, I2C and CAN with a BNO055 IMU, chassis and gimbal structure, motor IDs, PID tuning by step response, and yaw-oriented drive. Has Windows setup steps.",
-  "team": "Triton Robotics (UC San Diego)",
-  "lang": "en",
-  "star": true,
-  "season": 2027,
-  "files": [
-   {
-    "name": "2023 embedded training (weeks 0-4)",
-    "url": "https://github.com/Triton-Robotics/TR-Embedded-Training-Program"
    }
   ]
  },
@@ -611,17 +346,6 @@
   ]
  },
  {
-  "title": "RMTC robot simulator in PyBullet and ROS 2",
-  "url": "https://github.com/Triton-Robotics/RMTC-Simulation",
-  "cat": "autonomy/simulation",
-  "kind": "code",
-  "desc": "Simulator shared with North American teams at the 2025 technical showcase. Runs ROS 2 Humble nodes with an arena, three robot models and keyboard control, with settings in a YAML file.",
-  "team": "Triton Robotics (UC San Diego)",
-  "lang": "en",
-  "license": "Apache-2.0",
-  "season": 2025
- },
- {
   "title": "Triton Robotics team site and newsletters (UC San Diego)",
   "url": "https://tritonrobotics.org/",
   "cat": "teams/north-america",
@@ -648,10 +372,6 @@
    {
     "name": "Mechanical training slides folder",
     "url": "https://drive.google.com/drive/folders/1EvWl5btmI6TpEX64NfzY4ULqdGzBy8rz"
-   },
-   {
-    "name": "YouTube",
-    "url": "https://www.youtube.com/@tritonrobotics"
    }
   ]
  },
@@ -685,6 +405,7 @@
   "team": "CU Robotics (University of Colorado Boulder)",
   "lang": "en",
   "license": "MIT",
+  "access": "Repository is archived (read-only)",
   "season": 2026
  },
  {
@@ -709,7 +430,7 @@
    "team-admin/finance"
   ],
   "kind": "website",
-  "desc": "Site of the Boulder team, founded in 2020, with a 3D robot viewer and yearly placings such as 1st in 1v1 in 2024-25. The 2026-27 sponsor packet PDF is a useful model for writing your own.",
+  "desc": "Site of the Boulder team, founded in 2020, with a 3D robot viewer and placings by season, including 1st in 1v1 and 2nd in 3v3 in 2024-25. The 2026-27 sponsor packet PDF covers the team, its robots and projects, and why to sponsor.",
   "team": "CU Robotics (University of Colorado Boulder)",
   "lang": "en",
   "season": 2027,
@@ -737,49 +458,19 @@
   ]
  },
  {
-  "title": "How to start a North American RoboMaster team",
-  "url": "https://forums.arc-robotics.org/t/how-to-start-a-north-american-robomaster-team/162",
-  "cat": "learning/getting-started",
-  "also": [
-   "team-admin/project-management"
-  ],
-  "kind": "article",
-  "desc": "Advice for new teams from the student who started the University of Colorado team in 2020, written in 2022 to lower the entry barrier. A reply adds: secure an advisor and workshop first, and aim for one reliable standard robot.",
-  "team": "CU Robotics (University of Colorado Boulder)",
-  "lang": "en",
-  "season": 2023
- },
- {
-  "title": "UC Irvine Legacy Robotics turret and suspension CAD",
-  "url": "https://forums.arc-robotics.org/t/uci-legacy-robotics-cad/215",
-  "cat": "mechanical/cad-parts",
-  "also": [
-   "mechanical/gimbal"
-  ],
-  "kind": "cad",
-  "desc": "Onshape assemblies of Turret V2 and Suspension V4, released when the team left RoboMaster for another contest. The thread also attaches exported zip copies of both, in case the Onshape files disappear.",
-  "team": "Legacy Robotics (UC Irvine)",
-  "lang": "en",
-  "season": 2024,
-  "files": [
-   {
-    "name": "First Onshape assembly",
-    "url": "https://cad.onshape.com/documents/608e0c041e2973f391204088/w/0c78e59be97c1415f6b23815/e/4d7ca9be2552b96a4128cece"
-   },
-   {
-    "name": "Second Onshape assembly",
-    "url": "https://cad.onshape.com/documents/6227643f76a66a607b4f7c5f/w/6ecd562fa859808320805d82/e/23416233a62291c037333684"
-   }
-  ]
- },
- {
-  "title": "Supercapacitor resource pack shared by five US teams",
+  "title": "Supercapacitor resource zip for new North American teams",
   "url": "https://forums.arc-robotics.org/t/super-capacitor-team-resources-information-repository/99",
   "cat": "electrical/supercapacitors",
   "kind": "thread",
-  "desc": "A 2 MB zip of articles and references on building a supercap module, gathered after UW, Virginia Tech, UCSD, Texas A&M and Penn State teams compared designs in December 2020. A reply links basics on the CM01 management module.",
+  "desc": "A 2 MB zip of articles and references on building a supercap module, posted for the 2022 season after UW, Virginia Tech, UCSD, Texas A&M and Penn State members discussed designs in December 2020. Links a thread on DJI's CM01 module.",
   "lang": "en",
-  "season": 2022
+  "season": 2022,
+  "files": [
+   {
+    "name": "SuperCap_Resources.zip",
+    "url": "https://forums.arc-robotics.org/uploads/short-url/Ai3XtQiEz5OHrt632NdLkeETNWV.zip"
+   }
+  ]
  },
  {
   "title": "Fang Robotics team site (Austin Community College)",
