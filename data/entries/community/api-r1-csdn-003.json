@@ -1,0 +1,149 @@
+[
+ {
+  "title": "RoboMaster Development Board Type C interface and sensor walkthrough",
+  "orig": "RoboMaster开发板 C型",
+  "url": "https://blog.csdn.net/lun55423/article/details/106454344",
+  "cat": "parts/escs-boards",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Goes through the Type C board's ports (MicroUSB, SWD, UART, DBUS, CAN), voltage ADC, IMU, magnetometer, camera port, buzzer and PWM. Lists the toolchain: MDK-ARM V5, STM32CubeFW_F4 V1.24.0 and FreeRTOS 10.0.0.",
+  "lang": "zh"
+ },
+ {
+  "title": "CAN control of RoboMaster motors on STM32: CubeMX setup and code",
+  "orig": "RoboMaster电机驱动",
+  "url": "https://blog.csdn.net/qq_53671582/article/details/124505499",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Explains gimbal versus drive motors and how the ESC talks to the main controller, then covers CubeMX CAN setup, receive filters and interrupt parsing. Has sample code for sending motor commands and reading motor feedback.",
+  "lang": "zh"
+ },
+ {
+  "title": "CAN control of M2006, M3508 and GM6020 motors with the STM32 HAL",
+  "orig": "CAN通信控制robomaster电机",
+  "url": "https://blog.csdn.net/2302_80024781/article/details/136040087",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Focuses on M3508 with the C620 ESC in current control. Covers CAN frame IDs 0x200 and 0x1FF, 1 Mbps CubeMX setup, HAL send and receive calls, ESC ID assignment and calibration, plus filter setup and feedback decoding in bsp_can.c.",
+  "lang": "zh"
+ },
+ {
+  "title": "Driving an M2006 motor from the RoboMaster Type C board with CubeMX",
+  "orig": "从零开始，用CubeMX让M2006电机转起来，大疆C板控制M2006电机",
+  "url": "https://blog.csdn.net/asdashhv/article/details/124350747",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "M2006 and C610 bring-up over CAN. Flags a common trap: the board uses PD0/PD1 for CAN1, which differs from the CubeMX default pins and stops the motor from running. Also notes the init functions you must write.",
+  "lang": "zh"
+ },
+ {
+  "title": "BMI088 IMU on the RoboMaster Type C board: SPI driver and Mahony attitude estimation",
+  "orig": "大疆C板利用BMI088传感器进行姿态解算",
+  "url": "https://blog.csdn.net/asdashhv/article/details/125022506",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Two posts using STM32 HAL. One reads the BMI088 over SPI: CubeMX pins, reset, register map and delays. The other runs Mahony AHRS at 1 kHz from TIM1, converts quaternions to Euler angles and notes a sampleFreq fix.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Companion post: reading BMI088 data over SPI",
+    "url": "https://blog.csdn.net/asdashhv/article/details/124413960"
+   }
+  ]
+ },
+ {
+  "title": "M2006 and C610 test notes with CANable Pro, python-can and ROS",
+  "orig": "大疆M2006电机测试文档",
+  "url": "https://blog.csdn.net/m0_56661101/article/details/124551780",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Drives the M2006 from Ubuntu 20.04 through a CANable Pro adapter. Covers wiring, motor calibration, CAN tests, python-can, PID speed control and ROS. Written for an indoor service cart, not a match robot.",
+  "lang": "zh"
+ },
+ {
+  "title": "DIY ST-LINK V2.1 debugger with USB-C and serial port",
+  "orig": "ST-LINK V2.1 制作（含源码及其原理图）（type-c接口）可以配合robomaster 开发板下载口或者直接用杜邦线连接下载，支持串口调试",
+  "url": "https://blog.csdn.net/qq_44340465/article/details/110293394",
+  "cat": "electrical/debug-tools",
+  "kind": "hardware",
+  "desc": "Build log for a small debug probe that fits the RoboMaster board's download port or jumper wires. Does SW debugging, bin file download and serial debugging. Shares source, schematic and BOM, and covers PCB, case and flashing.",
+  "lang": "zh"
+ },
+ {
+  "title": "RM Referee Aid: quick setup tool for the RoboMaster referee system server",
+  "orig": "RoboMaster机甲大师裁判系统赛事引擎助手-RM Referee Aid",
+  "url": "https://blog.csdn.net/qq_34532102/article/details/123801111",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "tool",
+  "desc": "Software for quickly configuring the RoboMaster referee system's event engine. Handles server setup, client configuration and IP settings for the video link devices.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster vision tutorial parts 7 and 8: power rune recognition and serial link",
+  "orig": "RoboMaster视觉教程（7）风车能量机关识别",
+  "url": "https://blog.csdn.net/u010750137/article/details/98503529",
+  "cat": "vision/tutorials",
+  "also": [
+   "vision/energy-rune",
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Part 7 collects tutorial links and code for windmill power rune recognition, including Kalman prediction. Part 8 explains serial code from DJI and Southeast University open-source projects, frame formats, and a Qt serial assistant.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Part 8: serial communication",
+    "url": "https://blog.csdn.net/u010750137/article/details/99995284"
+   }
+  ]
+ },
+ {
+  "title": "Learning plan for RoboMaster vision group members",
+  "orig": "ROBOMASTER机甲大师赛视觉组学习方案",
+  "url": "https://blog.csdn.net/weixin_46214675/article/details/107569314",
+  "cat": "learning/vision-courses",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "article",
+  "desc": "Lists the skills and resources a new vision member needs: C++ and Python programming, vision algorithms, ROS, deep learning and environment setup. Written in 2020, so check tool versions.",
+  "lang": "zh"
+ },
+ {
+  "title": "Choosing and using cameras for RoboMaster vision",
+  "orig": "RoboMaster机甲大师——视觉组——摄像头的选型与应用",
+  "url": "https://blog.csdn.net/whl970831/article/details/100713217",
+  "cat": "parts/cameras",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "article",
+  "desc": "Compares USB webcams with industrial cameras for match use, and explains drivers and how to open the cameras on different operating systems. Dates from 2019, so check current models.",
+  "lang": "zh"
+ },
+ {
+  "title": "Vision group hardware guide: cameras, onboard computers and LiDAR",
+  "orig": "了解CV和RoboMaster视觉组（四）视觉组使用的硬件",
+  "url": "https://blog.csdn.net/neozng/article/details/120625406",
+  "cat": "parts/compute",
+  "also": [
+   "parts/cameras",
+   "learning/vision-courses"
+  ],
+  "kind": "article",
+  "desc": "Part 4 of an introduction to RoboMaster vision. Covers CMOS and CCD sensors and exposure types, compares mini PCs, Intel NUC and Jetson boards, and discusses LiDAR, stereo cameras and low-speed IO links.",
+  "team": "Yuelu (Hunan University)",
+  "lang": "zh"
+ }
+]
