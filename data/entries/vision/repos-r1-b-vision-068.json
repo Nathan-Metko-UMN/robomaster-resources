@@ -9,63 +9,15 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "C++ auto-aim: YOLO, PnP, IMM tracker for speed-varying spin, planner and fire control, plus rune code and calibration tools. Can run closed loop against rm_aim_sim, a separate Godot simulator that is not included. Quickstart is unfinished.",
+  "desc": "C++ auto-aim: YOLO, PnP, IMM tracker for speed-varying spin, planner, fire control, rune code and calibration. Can run against rm_aim_sim, a Godot simulator not included. Build needs the ROS 2 serial_driver. Quickstart unfinished.",
   "team": "Phoenix (Hangzhou Dianzi University)",
   "lang": "zh",
   "license": "MIT",
-  "star": true,
   "season": 2026,
   "files": [
    {
     "name": "Simulator setup and interface guide",
     "url": "https://github.com/omupw/Sc_sim/blob/main/docs/simulator.md"
-   }
-  ]
- },
- {
-  "title": "rm_vision (FaterYU version): ROS 2 vision framework with armor and rune aiming",
-  "orig": "rm_vision",
-  "url": "https://github.com/FaterYU/rm_vision",
-  "cat": "vision/auto-aim",
-  "also": [
-   "vision/energy-rune"
-  ],
-  "kind": "code",
-  "desc": "Extends Chen Jun's rm_vision. Adds least-squares light bar fitting, target switching, fire control logic, a power rune module, serial timestamps and automatic bag recording. Ships a Docker image; source build steps are still marked TBD.",
-  "lang": "zh",
-  "license": "MIT",
-  "files": [
-   {
-    "name": "Armor auto-aim module",
-    "url": "https://github.com/FaterYU/rm_auto_aim"
-   },
-   {
-    "name": "Power rune module",
-    "url": "https://github.com/FaterYU/rm_buff"
-   },
-   {
-    "name": "HikVision camera driver",
-    "url": "https://github.com/FaterYU/ros2_hik_camera"
-   },
-   {
-    "name": "Gimbal description files",
-    "url": "https://github.com/FaterYU/rm_gimbal_description"
-   },
-   {
-    "name": "Serial driver",
-    "url": "https://github.com/FaterYU/rm_serial_driver"
-   },
-   {
-    "name": "Automatic bag recorder",
-    "url": "https://github.com/FaterYU/rm_auto_record"
-   },
-   {
-    "name": "Vision simulator (struck out in copied README)",
-    "url": "https://github.com/FaterYU/rm_vision_simulator"
-   },
-   {
-    "name": "Copy by ouyyyyang",
-    "url": "https://github.com/ouyyyyang/rm_vision"
    }
   ]
  },
@@ -84,7 +36,7 @@
   "url": "https://github.com/nusrobomaster/RMUC_CV_2026_CPP",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Team vision repo with sample videos, tests and config. The README mainly covers its calibur base library: logging, YAML config, pthread wrappers, coroutines and an epoll scheduler. The detection section only covers installing OpenCV.",
+  "desc": "Threaded C++ pipeline with HikRobot USB camera, IMU, YOLO, detection, prediction and USB serial workers. CUDA build for x86 or Jetson (JetPack 6 or 7). Includes sample videos. README mostly covers the base library, not the vision code.",
   "team": "NUS RoboMaster (National University of Singapore)",
   "lang": "en",
   "season": 2026
@@ -98,7 +50,7 @@
    "vision/tutorials"
   ],
   "kind": "code",
-  "desc": "C++ and OpenCV solutions to a team training task: fit the angle curve of a rotating target, then detect and track small and large rune targets. Includes input videos, annotated results, CSV logs and notes on limits.",
+  "desc": "C++ and OpenCV solutions to a team training task: fit the angle curve of a rotating target, then detect and track small and large rune targets. Includes input videos, annotated results and notes on limits. Linux build is untested.",
   "lang": "zh"
  },
  {

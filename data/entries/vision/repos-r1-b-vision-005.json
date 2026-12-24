@@ -6,16 +6,17 @@
   "cat": "vision/auto-aim",
   "kind": "code",
   "desc": "C++ armor auto-aim with neural-network detection, motion prediction, pitch compensation and a custom serial protocol. Tested on an Intel NUC 11 i7 with a Hikvision camera; about 10 ms inference. Setup guide in Chinese.",
+  "team": "SiXuan",
   "lang": "zh",
   "season": 2022
  },
  {
-  "title": "Small Python armor light-bar filter experiment (2020)",
+  "title": "Small Python light-filter script for auto-aim (2020)",
   "orig": "A RoboMaster vision and auto aiming program.",
   "url": "https://github.com/EarthBugs/RM_Vision",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Short Visual Studio Python project with separate preprocessing and light-filter scripts plus a test video folder. No README, and the commits span only two days in September 2020, so treat it as a sketch.",
+  "desc": "Visual Studio Python project with main, preprocessing and light-filter scripts, a test video folder and a mind map of the vision modules. No README; four commits over two days in September 2020, so treat it as a sketch.",
   "lang": "en"
  },
  {
@@ -27,7 +28,7 @@
    "s1-ep/projects"
   ],
   "kind": "course",
-  "desc": "Labs run from first takeoff to an autonomous inspection mission: UDP link, basic motion, rc control and video, HSV detection with PD tracking, then a visual-servoing state machine. Uses raw UDP sockets, no SDK package.",
+  "desc": "Labs go from first takeoff to an autonomous inspection mission: UDP link, basic motion, rc control and video, HSV detection with PD tracking, visual-servoing state machine. Talks over raw UDP, no robomaster or djitellopy package.",
   "lang": "en",
   "license": "MIT",
   "files": [
@@ -77,7 +78,7 @@
   "url": "https://github.com/Kingman8848/RM_VisionScriptsForDataSet",
   "cat": "vision/datasets",
   "kind": "tool",
-  "desc": "About 20 scripts, mainly for YOLOv8 txt labels: json/xml/txt conversion, train/val split, class renumbering, box counts, augmentation, video frame extraction and armor crops. Author no longer maintains them; back up data first.",
+  "desc": "23 scripts, mainly for YOLOv8 txt labels: json/xml/txt conversion, train/val split, class renumbering, box counts, augmentation, video frame extraction and armor crops. Few usage notes: the author had not run them for over a year.",
   "lang": "zh"
  },
  {
@@ -121,7 +122,7 @@
    "vision/radar"
   ],
   "kind": "code",
-  "desc": "Finds robot position and heading from a fixed overhead-view camera: YOLOv3-tiny for red/blue cars, a second net for wheels, armor and tail lights, then Kalman and Hungarian tracking. Includes weights and a test video. TensorFlow 1.15.",
+  "desc": "Finds robot position and heading from a global-view camera at the sentry post: YOLOv3-tiny for red/blue cars, a second net for wheels, armor and tail lights, then Kalman and Hungarian tracking. Has weights and a test video. TensorFlow 1.15.",
   "lang": "zh",
   "license": "MIT",
   "season": 2020
@@ -144,7 +145,13 @@
   "url": "https://github.com/Phoenizard/OpenCV-RoboMaster",
   "cat": "vision/tutorials",
   "kind": "code",
-  "desc": "Small exercises in separate folders: image display, channel split, brightness, contrast, binarization, erosion and dilation, contour finding and light-bar bounding. Includes sample images and a notes file; the README has no instructions.",
-  "lang": "other"
+  "desc": "C++ exercises on image display, channel split, brightness, contrast, binarization, erosion/dilation, contours and light-bar bounding, with sample images. OpenCv.md is an English beginner guide to CLion/CMake setup and image loading.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "OpenCV beginner guide (OpenCv.md)",
+    "url": "https://github.com/Phoenizard/OpenCV-RoboMaster/blob/master/OpenCv.md"
+   }
+  ]
  }
 ]

@@ -15,11 +15,6 @@
   "season": 2026,
   "files": [
    {
-    "name": "XJTLU source dataset (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1ayRI1MMw40ae4kuFZCXK_Q?pwd=XPGM#list/path=%2F",
-    "code": "XPGM"
-   },
-   {
     "name": "XJTLU keypoint detection repo that inspired it",
     "url": "https://github.com/zRzRzRzRzRzRzR/YOLO-of-RoboMaster-Keypoints-Detection-2023"
    }
@@ -31,7 +26,7 @@
   "url": "https://github.com/bret46/RoboMaster-Armor-Detection",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Visual Studio C++ project that runs a 320x320 ONNX YOLO model on video through OpenCV DNN. Detects 5 classes (red/blue robots and armor, dead robots), fuses the result with light-bar pairing, and tracks robot IDs.",
+  "desc": "Visual Studio C++ project that runs a YOLO26n ONNX model (included, 320x320) on video through OpenCV DNN on CPU. Detects red/blue robots and armor plus dead robots, adds light-bar pairing and robot ID tracking. mAP@0.50 about 0.93.",
   "lang": "zh"
  },
  {
@@ -43,7 +38,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "One applicant's Python solution and design report. Covers camera calibration (0.406 px RMS), armor detection on 4 videos, PnP, Kalman prediction and spinning targets. Ranging was unfinished; the task's source data is not included.",
+  "desc": "One applicant's Python report and code: camera calibration (0.41 px RMS), PnP ranging within 5% at 0.5-1.3 m, light-bar armor detection, Kalman prediction, spinning-target fit. Much of it was AI-written; source data not included.",
   "team": "MountainForge (Zhejiang University of Science and Technology)",
   "lang": "zh",
   "season": 2027

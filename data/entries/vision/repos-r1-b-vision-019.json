@@ -1,50 +1,19 @@
 [
  {
-  "title": "robot-vision-aim: C++17 auto-aim with whole-robot EKF, ballistics and offline scoring",
-  "orig": "Kisketch/robot-vision-aim (formerly rm-vision, absorbed rm-autoaim)",
-  "url": "https://github.com/Kisketch/robot-vision-aim",
-  "cat": "vision/auto-aim",
+  "title": "rm_vision_aim: low-memory armor plate detection and tracking with 13-state EKF",
+  "orig": "Kisketch/rm_vision_aim",
+  "url": "https://github.com/Kisketch/rm_vision_aim",
+  "cat": "vision/armor-detection",
   "also": [
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "OpenCV-only pipeline: light bars, IPPE PnP, 13-state robot EKF, drag ballistics, fire control. About 68% virtual hit rate on two test videos. Only the sentry program is ready to run; not yet validated on a robot.",
-  "lang": "both",
-  "license": "AGPL-3.0 (commits up to 5dca7de were MIT)",
-  "files": [
-   {
-    "name": "Archived predecessor repo rm-autoaim (MIT)",
-    "url": "https://github.com/Kisketch/rm-autoaim"
-   },
-   {
-    "name": "Chinese README",
-    "url": "https://github.com/Kisketch/robot-vision-aim/blob/main/README.zh-CN.md"
-   },
-   {
-    "name": "Baseline metrics",
-    "url": "https://github.com/Kisketch/robot-vision-aim/blob/main/BASELINE.md"
-   },
-   {
-    "name": "Performance charts",
-    "url": "https://github.com/Kisketch/robot-vision-aim/blob/main/docs/performance_charts.md"
-   }
-  ]
- },
- {
-  "title": "rm_vision_aim: low-memory auto-aim core with 13-state EKF and telemetry display",
-  "orig": "Kisketch/rm_vision_aim",
-  "url": "https://github.com/Kisketch/rm_vision_aim",
-  "cat": "vision/auto-aim",
-  "also": [
-   "vision/armor-detection"
-  ],
-  "kind": "code",
-  "desc": "C++17 with OpenCV 4 only. Finds plates from left bar, right bar and digit, runs a built-in MLP digit classifier, IPPE pose and EKF. Author reports about 28.6 MB headless memory and 1.28 ms p99 latency. Targets Hikrobot cameras.",
+  "desc": "C++17, OpenCV 4 only. Finds plates from light bars and digit, then MLP digit classifier, IPPE pose and EKF. About 28.6 MB memory, 1.28 ms p99 detection. Tested only on blue No. 4 plates; no ballistics or serial link. Hikrobot cameras.",
   "lang": "both",
   "license": "MIT",
   "files": [
    {
-    "name": "Release v1.0.0",
+    "name": "Release v1.0.0 (test recordings, calibration images, demo video)",
     "url": "https://github.com/Kisketch/rm_vision_aim/releases/tag/v1.0.0"
    }
   ]
@@ -78,7 +47,7 @@
   "lang": "zh"
  },
  {
-  "title": "Vision group interview tasks: armor plate, power rune and digit recognition",
+  "title": "One applicant's Python solutions to vision tryout tasks: armor plate, power rune, digits",
   "orig": "RM 视觉组面试任务仓库",
   "url": "https://github.com/Linmoqian/RM_CV_task",
   "cat": "vision/tutorials",
@@ -90,7 +59,7 @@
   "lang": "zh"
  },
  {
-  "title": "Infantry auto-aim write-up with STM32 gimbal project",
+  "title": "Classic armor plate detection write-up with STM32 infantry firmware",
   "orig": "Keven-yao/Computer-vision",
   "url": "https://github.com/Keven-yao/Computer-vision",
   "cat": "vision/armor-detection",
@@ -98,7 +67,7 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "code",
-  "desc": "README explains classic plate detection step by step: color split, threshold, light-bar pairing and target choice, then cubic trajectory planning and PID for the gimbal. The repo folders hold an STM32 C project.",
+  "desc": "README explains classic plate detection step by step: color split, light-bar pairing, PnP angles, serial link and PID. The folders hold STM32 C firmware with FreeRTOS; no separate vision code folder. From a two-week training project.",
   "lang": "zh"
  },
  {

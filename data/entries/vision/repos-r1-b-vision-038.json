@@ -8,7 +8,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "Another user's copy of Langya's 2024 hero code with the Daheng camera driver swapped out. OpenVINO armor detection, PnP, EKF, outpost shots and lob shots guided by the base's green light. Built for a NUC11.",
+  "desc": "Third-party copy of Langya's 2024 code with the Daheng camera driver swapped. OpenVINO detection, PnP and delayed-fire outpost aiming; reported hit rate 92.3% at 5 m, 81.5% at 7 m. The green-light lob aid never ran in a match.",
   "team": "Langya (Huazhong University of Science and Technology)",
   "lang": "zh",
   "license": "MIT",
@@ -21,6 +21,10 @@
    {
     "name": "UDP to VOFA+ debug tool",
     "url": "https://github.com/liulog/Debug_udp_VOFA"
+   },
+   {
+    "name": "Hero shot dispersion analysis tool",
+    "url": "https://github.com/MicDZ/RM-Ballistic-Analysis"
    }
   ]
  },
@@ -30,7 +34,7 @@
   "url": "https://github.com/GGbbond/MA2025_darts",
   "cat": "vision/dart-drone-vision",
   "kind": "code",
-  "desc": "Python code to find the green guide light, with YOLO11n weights in PT, ONNX and OpenVINO form. Notes explain why color thresholds failed in bright scenes and led to a neural network. Version 4.2 uses a Hikvision camera.",
+  "desc": "Python code to find the green guide light, with YOLO11n in PT, ONNX and OpenVINO form; the README does not say if it was custom trained. Notes explain why color thresholds failed in bright scenes. Version 4.2 uses a Hikvision camera.",
   "lang": "zh",
   "season": 2025
  },
@@ -40,7 +44,7 @@
   "url": "https://github.com/GGbbond/MA2025_hero",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "C++ hero auto-aim source with run scripts and an update log. The README is only a title, so expect to work from the code. Same author as the MA2025 dart auto-aim repo.",
+  "desc": "C++ source with run scripts. The three-entry update log covers aiming the gimbal yaw at the center of a spinning target, a fix to the armor angle calculation and a debug change for number 5 plates. The README is only a title.",
   "lang": "zh",
   "season": 2025
  },
@@ -97,12 +101,12 @@
   ]
  },
  {
-  "title": "YOLOv5 auto-aim detector with data archive and weights",
+  "title": "YOLOv5 training and detection scripts for auto-aim, with a data archive",
   "orig": "RoboMaster Visual Auto-Aim—YOLOv5",
   "url": "https://github.com/Felix331172/RoboMaster-Visual-Auto-Aim",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "YOLOv5 training and detection scripts with a weights folder and data.zip. The README is the stock Ultralytics text, so classes, dataset size and accuracy are not documented.",
+  "desc": "YOLOv5 train and detect scripts with data.zip. The weights folder holds only yolov5s.pt and yolov5m.pt, the stock base model names, so no trained armor model is evident. README is the stock Ultralytics text; classes are undocumented.",
   "lang": "en",
   "files": [
    {
@@ -110,18 +114,18 @@
     "url": "https://github.com/Felix331172/RoboMaster-Visual-Auto-Aim/blob/master/data.zip"
    },
    {
-    "name": "Weights folder",
+    "name": "Weights folder (yolov5s.pt, yolov5m.pt)",
     "url": "https://github.com/Felix331172/RoboMaster-Visual-Auto-Aim/tree/master/weights"
    }
   ]
  },
  {
-  "title": "ROS infantry auto-aim with Darknet YOLO, pose solving and Kalman filter",
+  "title": "ROS infantry auto-aim with Darknet YOLO and PnP pose solving",
   "orig": "RoboMaster-CV",
   "url": "https://github.com/For-LD/RoboMaster-ComputerVision",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "C++ packages for armor detection, pose solving and serial output, with Kalman tracking. The README says YOLOv3, but the bundled config and weights are YOLOv2-tiny. Uses Daheng camera libraries. Uploaded in 2021.",
+  "desc": "C++ ROS packages for armor detection, PnP and serial output. The README claims YOLOv3 and Kalman prediction, but the bundled weights are YOLOv2-tiny and no listed file is named for a Kalman filter. Uses Daheng camera libraries. From 2021.",
   "lang": "zh",
   "files": [
    {
@@ -139,7 +143,7 @@
    "team-admin/recruiting"
   ],
   "kind": "code",
-  "desc": "An applicant's answer to a three-day team entry test, with Python/OpenCV code and a long report. Shows what the test asks for: camera calibration, ranging, armor detection, motion prediction and a threshold tuner.",
+  "desc": "An applicant's answer to a three-day entry test in Python/OpenCV: camera calibration, PnP ranging, armor detection, Kalman prediction and a threshold tuner, with measured errors. Input videos are not included; most bonus tasks are undone.",
   "team": "MountainForge (Zhejiang University of Science and Technology)",
   "lang": "zh",
   "season": 2027
