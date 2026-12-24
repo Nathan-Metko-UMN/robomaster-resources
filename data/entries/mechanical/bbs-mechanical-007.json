@@ -1,6 +1,6 @@
 [
  {
-  "title": "Low-cost 13:1 and 16:1 M3508 gearboxes with wire-cut gears",
+  "title": "Low-cost 13:1 and 16:1 M3508 gearboxes with wire-EDM gears",
   "orig": "【低成本P13/16减速箱开源】线切割非标模数",
   "url": "https://bbs.robomaster.com/article/2290151",
   "cat": "mechanical/chassis",
@@ -10,7 +10,7 @@
   "kind": "cad",
   "lang": "zh",
   "license": "CC BY-NC-ND 4.0",
-  "desc": "STEP files and an 8-page PDF on tooth counts, backlash, preload and shims. The 13.21:1 box is a light XROLL drop-in for about 280 RMB. The 15.95:1 box is for wheel-legged robots, from 380 RMB. No load test is reported.",
+  "desc": "STEP files and an 8-page PDF on tooth counts, backlash, preload, shims and gear phasing. 13.21:1 is a light drop-in for the off-the-shelf XROLL box, about 280 RMB. 15.95:1 is for wheel-legged robots, from 380 RMB. No load test is reported.",
   "files": [
    {
     "name": "Design notes (PDF, 8 pages)",
@@ -21,14 +21,14 @@
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/59522501dc714e6fa67d5741dca435be1797158928681/P13-XROLL-B.step"
    },
    {
-    "name": "P16 gearbox, twin headset bearings (STEP)",
+    "name": "P16 gearbox, paired bike-headset bearings (STEP)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ea9c0b7935614b76af26f635066573301797158938737/P16-%E5%8F%8C%E7%A2%97%E7%BB%84-B.step"
    }
   ],
   "src": "bbs:2290151"
  },
  {
-  "title": "Mechanical beginner tutorial 05: bearings and shaft systems",
+  "title": "Bearings and shaft systems: guide for new mechanical members",
   "orig": "【诺丁汉大学联队】电控最应该看的课程，机械组入门教程05——轴承与轴系",
   "url": "https://bbs.robomaster.com/article/1983525",
   "cat": "mechanical/design-skills",
@@ -39,19 +39,18 @@
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
   "team": "AIM (University of Nottingham Ningbo China)",
-  "star": true,
-  "desc": "Illustrated with 33 figures. Covers ball, angular-contact, crossed-roller and thrust bearings, linear guides, preload, fixed and floating ends, spacers and press fitting, then how to trace a shaft that binds, heats up or wobbles.",
+  "desc": "Part 5 of a training series, with 33 figures. Covers ball, angular-contact, crossed-roller and thrust bearings, linear guides, preload, fixed and floating ends and press fitting, then how to trace a shaft that binds, heats up or wobbles.",
   "files": [
    {
-    "name": "Part 1: exporting URDF",
+    "name": "Part 1: exporting a URDF with Onshape",
     "url": "https://bbs.robomaster.com/article/810105"
    },
    {
-    "name": "Part 2: mechanics as part of the control system",
+    "name": "Part 2: control basics for mechanical designers",
     "url": "https://bbs.robomaster.com/article/1944677"
    },
    {
-    "name": "Part 3: common parts and tools",
+    "name": "Part 3: fasteners, glues and hand tools",
     "url": "https://bbs.robomaster.com/article/1945317"
    },
    {
@@ -76,14 +75,14 @@
   "kind": "manual",
   "lang": "zh",
   "team": "Cangsun (Nanjing Normal University Zhongbei College)",
-  "desc": "Word guide of 30+ pages. Part one teaches FDM basics to new members. Part two explains Bambu Studio quality, strength, speed, support and filament settings, fixes for common failures, and what to change for strong or fast parts.",
+  "desc": "36-page Word guide. Part one teaches FDM basics to new members. Part two explains Bambu Studio quality, strength, speed, support and filament settings, fixes for common failures, and what to change for strong or fast parts.",
   "files": [
    {
     "name": "Guide v1.2 (Word)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6713521e9cad46f181e50bd15c6824f91795149035794/%E6%95%99%E7%A8%8B%EF%BC%8B%E7%84%9A%E5%86%B31.2.docx"
    },
    {
-    "name": "Companion print tool v1.0.2 (Baidu Pan)",
+    "name": "Companion app: fault lookup, filament presets, cost (Baidu Pan)",
     "url": "https://pan.baidu.com/s/1uhHZeWjpZV4IUDejE9BX1g?pwd=pgy3",
     "code": "pgy3"
    }
@@ -101,7 +100,7 @@
   "kind": "tool",
   "lang": "zh",
   "license": "MIT (code), CC BY-NC-SA 4.0 (post)",
-  "desc": "Python add-in with 30 types of screw, nut, washer, standoff, pin and rivet. Select hole edges and it places up to 500 parts per run, with simplified, cosmetic or modelled threads. Tested on Windows only. Menus are in Chinese.",
+  "desc": "Python add-in with 30 types of screw, nut, washer, standoff, pin and rivet. Select hole edges and it places up to 500 parts per run, with simplified, cosmetic or modeled threads. Tested on Windows only. Menus are in Chinese.",
   "files": [
    {
     "name": "GitHub repo",
@@ -139,7 +138,7 @@
   "src": "bbs:2257275"
  },
  {
-  "title": "SolidWorks macro that sends parts to the Quanzhou CNC quote site",
+  "title": "SolidWorks macro that sends a part to a Chinese CNC shop for a quote",
   "orig": "【机械小玩意】sw插件开源：一键出图至铨洲智造",
   "url": "https://bbs.robomaster.com/article/1982836",
   "cat": "mechanical/manufacturing",
@@ -149,66 +148,70 @@
   "kind": "tool",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
-  "access": "Needs an account on gy2025.com, already logged in",
-  "desc": "One-click .dll macro that sends a part, or one selected body, to gy2025.com for a machining quote, with no STEP files to save by hand. Setup steps are in the post. Leave the mouse and keyboard alone while it runs.",
+  "access": "Needs a gy2025.com account, already logged in",
+  "desc": "One-click .dll macro with C# source. Exports the open part, or one selected body, to STEP and uploads it to Quanzhou Zhizao (gy2025.com). It drives your browser window, so leave the mouse and keyboard alone while it runs.",
   "files": [
    {
-    "name": "SwToGy macro (ZIP)",
+    "name": "SwToGy macro and source (ZIP)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4633a6544a58488b982274a6508567a31793958240686/SwToGy.zip"
+   },
+   {
+    "name": "Similar Fusion add-in, by another author (forum)",
+    "url": "https://bbs.robomaster.com/article/2256869"
    }
   ],
   "src": "bbs:1982836"
  },
  {
-  "title": "Three-piece 3D-printed holder for the newer RoboMaster battery",
+  "title": "3D-printed holder for the new battery that replaces TB47/TB48",
   "orig": "新电池电池架3D打印方案",
   "url": "https://bbs.robomaster.com/article/2290135",
-  "cat": "mechanical/cad-parts",
+  "cat": "electrical/power",
   "also": [
-   "electrical/power"
+   "mechanical/cad-parts"
   ],
   "kind": "cad",
   "lang": "zh",
   "license": "CC BY-SA 4.0",
-  "desc": "STEP and SolidWorks files. Side plates print flat in PETG-CF and join the body with M3 bolts that also fit the official holder's holes. Side-plate holes follow Shenyang Ligong's 2025 infantry, but diameters may differ.",
+  "desc": "STEP and SolidWorks files of a body and two side plates, printed in PETG-CF and tested on a robot. M3 bolts join them and fit the official holder. Side-plate holes copy Shenyang Ligong University's 2025 infantry, but sizes may be off.",
   "files": [
    {
-    "name": "Split part 1 (STEP)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6fcad6e005224b2da9bc48f44c392f951796635758809/%E5%88%86%E5%89%B21%5B1%5D.STEP"
-   },
-   {
-    "name": "Split part 2 (STEP)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ce68f2332a4f4625a076fbe150353a681796635760514/%E5%88%86%E5%89%B21%5B2%5D.STEP"
-   },
-   {
-    "name": "Split part 3 (STEP)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3e9a4e0156f64710a5fe937a507834501796635761875/%E5%88%86%E5%89%B21%5B3%5D.STEP"
-   },
-   {
-    "name": "Holder shell (STEP)",
+    "name": "All three parts in one file, 10 mm side plates (STEP)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/367156ac4c4e42ddaa32cfa41ae1e8b01796635906762/%E7%94%B5%E6%B1%A0%E6%9E%B6%E5%A3%B3%E6%96%B02STEP.STEP"
    },
    {
-    "name": "Split part 1 (SolidWorks)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/266f27fc59894cda96c3990bdf1422681796635757130/%E5%88%86%E5%89%B21%5B1%5D%281%29.SLDPRT"
+    "name": "Body (STEP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3e9a4e0156f64710a5fe937a507834501796635761875/%E5%88%86%E5%89%B21%5B3%5D.STEP"
    },
    {
-    "name": "Split part 2 (SolidWorks)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/2a25cff58ee742b3903bed491537f8e11796635759436/%E5%88%86%E5%89%B21%5B2%5D%281%29.SLDPRT"
+    "name": "Side plate 1, 6.5 mm thick (STEP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6fcad6e005224b2da9bc48f44c392f951796635758809/%E5%88%86%E5%89%B21%5B1%5D.STEP"
    },
    {
-    "name": "Split part 3 (SolidWorks)",
+    "name": "Side plate 2, 6.5 mm thick (STEP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ce68f2332a4f4625a076fbe150353a681796635760514/%E5%88%86%E5%89%B21%5B2%5D.STEP"
+   },
+   {
+    "name": "All three parts in one file (SolidWorks)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/59d2bec72cbf418e904b57c31c59972d1796635908551/%E7%94%B5%E6%B1%A0%E6%9E%B6%E5%A3%B3%E6%96%B02SLDPRT.SLDPRT"
+   },
+   {
+    "name": "Body (SolidWorks)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/02b5f6a3784b4557b1e78d010cb655f11796635761012/%E5%88%86%E5%89%B21%5B3%5D.SLDPRT"
    },
    {
-    "name": "Holder shell (SolidWorks)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/59d2bec72cbf418e904b57c31c59972d1796635908551/%E7%94%B5%E6%B1%A0%E6%9E%B6%E5%A3%B3%E6%96%B02SLDPRT.SLDPRT"
+    "name": "Side plate 1 (SolidWorks)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/266f27fc59894cda96c3990bdf1422681796635757130/%E5%88%86%E5%89%B21%5B1%5D%281%29.SLDPRT"
+   },
+   {
+    "name": "Side plate 2 (SolidWorks)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/2a25cff58ee742b3903bed491537f8e11796635759436/%E5%88%86%E5%89%B21%5B2%5D%281%29.SLDPRT"
    }
   ],
   "src": "bbs:2290135"
  },
  {
-  "title": "3D-printable RoboMaster emblem trophy for a campus contest",
+  "title": "3D-printable RoboMaster plaque for an in-house contest prize",
   "orig": "福州大学-云起战队-第三届校内赛奖杯（蚀刻章）开源",
   "url": "https://bbs.robomaster.com/article/2257494",
   "cat": "team-admin/media",
@@ -219,14 +222,14 @@
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
   "team": "WinRise (Fuzhou University)",
-  "desc": "SolidWorks part and 3MF of a hexagonal medal with the RoboMaster R, made for entrants in the team's third internal contest. Each motif is a separate feature, so you can swap it, then set print colours in Bambu Studio.",
+  "desc": "Hexagonal plaque with the RoboMaster R, given to entrants in the team's third internal contest. The 3MF is 240 mm across and already painted white, yellow and black. In the SolidWorks part each motif is a separate feature you can swap.",
   "files": [
    {
-    "name": "Medal (3MF)",
+    "name": "Plaque, painted (3MF)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b2aba85253d54d13a6af2bb99c46093b1795925320826/R%E6%A0%87.3mf"
    },
    {
-    "name": "Medal (SolidWorks)",
+    "name": "Plaque (SolidWorks)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e11d931526144b71bf67d7f5443619761795885402086/R%E6%A0%87.SLDPRT"
    }
   ],
