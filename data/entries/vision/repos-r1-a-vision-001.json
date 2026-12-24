@@ -9,7 +9,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "For standard, sentry and drone. YOLO armor and rune detection (OpenVINO), whole-robot EKF, TinyMPC gimbal planner with fire timing, calibration, module tests. No ROS needed to aim. NUC 12, Hikrobot camera. Best hit rate at nationals 39.6%.",
+  "desc": "For standard, sentry and drone: armor detection (YOLO or classical), YOLO rune detection, whole-robot EKF. Includes calibration, tests, weights. TinyMPC aim/fire planner is standard-only (best hit rate at nationals 39.6%). NUC 12, OpenVINO.",
   "team": "SuperPower (Tongji University)",
   "season": 2025,
   "lang": "zh",
@@ -28,10 +28,11 @@
     "url": "https://github.com/TongjiSuperPower/sp_vision_23"
    }
   ],
-  "src": "gh:TongjiSuperPower/sp_vision_25"
+  "src": "gh:TongjiSuperPower/sp_vision_25",
+  "access": "The sentry programs need ROS 2 and a message package (sp_msgs) that is not in the repo"
  },
  {
-  "title": "SJTU 2021 sentry auto-aim: four-point YOLOv5 armor model, EKF and TensorRT",
+  "title": "Shanghai Jiao Tong 2021 sentry auto-aim: YOLOv5 armor-corner model, EKF and TensorRT",
   "orig": "上海交通大学 RoboMaster 2021赛季 视觉代码",
   "url": "https://github.com/Harry-hhj/CVRM2021-sjtu",
   "cat": "vision/auto-aim",
@@ -40,7 +41,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "C++ for a two-gimbal sentry, one Jetson NX per gimbal. A YOLOv5-based model outputs armor corners and number (ONNX weights included). EKF prediction, basic anti-spin, camera-IMU sync, web debug page. README explains each part. No rune code.",
+  "desc": "C++ for a two-gimbal sentry, one Jetson NX each. YOLOv5-based model outputs armor corners and number; included ONNX weights fail if armor stickers change. EKF prediction, basic anti-spin, web tuning page, detailed README. No rune code.",
   "team": "Jiaoloong (Shanghai Jiao Tong University)",
   "season": 2021,
   "lang": "zh",
@@ -51,11 +52,11 @@
     "url": "https://bbs.robomaster.com/article/8548"
    },
    {
-    "name": "Vision algorithm technical report (PDF)",
+    "name": "Technical report (PDF, 18 pages, mostly the README text)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202108/31/194400n0qjnb29tq9nbp0o.attach/视觉算法技术报告.pdf"
    },
    {
-    "name": "Four-point model demo video",
+    "name": "Armor-corner model demo video",
     "url": "https://github.com/Harry-hhj/CVRM2021-sjtu/blob/main/README.assets/model-preview.mp4"
    },
    {
@@ -74,7 +75,7 @@
    "learning/vision-courses"
   ],
   "kind": "course",
-  "desc": "Book-length illustrated guide: vision work per robot, cameras, compute, detection networks, filters, SLAM, armor and rune aiming, anti-spin, ballistics, study path. Theory, not algorithm code. Adds Ubuntu, OpenCV and calibration guides.",
+  "desc": "Book-length illustrated guide: cameras, compute, detection networks, filters, SLAM, armor and rune aiming, anti-spin, ballistics, study path. No algorithm code. The author's 2023 note calls parts imprecise and too heavy on neural networks.",
   "team": "YueLu (Hunan University)",
   "season": 2023,
   "lang": "zh",
@@ -83,6 +84,10 @@
    {
     "name": "Main handbook (Markdown)",
     "url": "https://github.com/NeoZng/vision_tutorial/blob/main/%E4%BA%86%E8%A7%A3CV%E5%92%8CRoboMaster%E8%A7%86%E8%A7%89%E7%BB%84.md"
+   },
+   {
+    "name": "Setup guides: Ubuntu, OpenCV, camera calibration",
+    "url": "https://github.com/NeoZng/vision_tutorial/tree/main/develop_env"
    },
    {
     "name": "Draft 2026 LaTeX rewrite, most chapters still outlines",
