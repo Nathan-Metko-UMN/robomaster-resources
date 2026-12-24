@@ -1,0 +1,209 @@
+[
+ {
+  "title": "RM2024 hero auto-aim with outpost and lob-shot modes",
+  "orig": "【RM2024-英雄视觉开源】华中科技大学-狼牙",
+  "url": "https://bbs.robomaster.com/article/41998",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "C++ auto-aim for the 42 mm hero: timed shots at the spinning outpost, armor aiming and green-light lob aiming. YOLO on OpenVINO (NUC11), drag-model ballistics. README reports 91% outpost hits in matches; lob mode was not fielded.",
+  "team": "Langya (Huazhong University of Science and Technology)",
+  "season": 2024,
+  "lang": "both",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "GitHub code",
+    "url": "https://github.com/HUSTLYRM/HUST_HeroAim_2024"
+   },
+   {
+    "name": "Outpost auto-aim match video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1ubYueDEk9/"
+   }
+  ]
+ },
+ {
+  "title": "RobotPilots armor plate detection model (RM2024, updated 2025)",
+  "orig": "【RM2024赛季-识别模型】深圳大学 -RobotPilots",
+  "url": "https://bbs.robomaster.com/article/54091",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Modified YOLOv5 with a MobileNetV3 backbone that outputs four armor corner points, color and number. README cites about 15K training images and 100 FPS on a NUC12 with OpenVINO. Has C++ inference code; model 0526 came in Aug 2025.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "No commercial use without permission (stated in post)",
+  "files": [
+   {
+    "name": "GitHub model and inference code",
+    "url": "https://github.com/broalantaps/RobotDetectionModel"
+   },
+   {
+    "name": "RM2024 regional match demo video (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1hkM0rZQneXRZiHC24oldig?pwd=RP24",
+    "code": "RP24"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 low-bandwidth video for hero deployment mode",
+  "orig": "【RM2026】英雄部署模式图传开源 五大湖联合大学",
+  "url": "https://bbs.robomaster.com/article/1883295",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "ROS 2 demo that sends a low-bandwidth view of the impact point to the hero operator in deployment mode. Includes a PDF report. Needs Ubuntu, ROS 2 Kilted and a Hikrobot camera with the MVS SDK. Other RM2026 clients build on it.",
+  "team": "The Great Lakes (joint team: McMaster, UIUC, Purdue, Virginia Tech)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-SA 4.0",
+  "star": true,
+  "files": [
+   {
+    "name": "Design report.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f93495628c304dc1b2ea20c809c8e3dc1775293267964/【RM26】部署模式图传开源-五大湖联合大学.pdf"
+   },
+   {
+    "name": "GitHub code (ROS 2)",
+    "url": "https://github.com/wele0612/Pacific_doorlock_sniper"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV12aDMBcEob"
+   },
+   {
+    "name": "Hero robot mechanical release (forum)",
+    "url": "https://bbs.robomaster.com/article/1883258?source=1"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 LiDAR-assisted hero lob-shot aiming (simulation only)",
+  "orig": "【RM2026-雷达辅助吊射与算法软件框架开发经验分享-】中国民航大学—ITL战队",
+  "url": "https://bbs.robomaster.com/article/1883342",
+  "cat": "vision/auto-aim",
+  "also": [
+   "autonomy/localization-mapping",
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "LiDAR relocalization (Point-LIO, small_gicp) gives the hero pose, then yaw and pitch are solved for lob shots at a known target. Tested only in Gazebo, not on a robot. Lists failure cases such as yaw error after hard motion.",
+  "team": "ITL (Civil Aviation University of China)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "GitHub code",
+    "url": "https://github.com/qwq9966qwq/ITL_Hero_Shoot"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1spDeBAEHx/?spm_id_from=333.1387.upload.video_card.click"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 hero lob-shot camera link and native viewer client",
+  "orig": "[RM2026]英雄吊射用 通过图传链路0x3010传递图像 以及对应解码用自定义客户端",
+  "url": "https://bbs.robomaster.com/article/1884164",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Rust client for Ubuntu plus robot-side code that shows a Hikrobot camera view for hero lob shots. Sends H.264 in 300-byte blocks over the 0x0310 link, based on the Great Lakes code. Has markable aiming lines and IP setup steps.",
+  "team": "PFA (Xiamen University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Custom client (GitHub)",
+    "url": "https://github.com/dkjsiogu/rm-native-viewer.git"
+   },
+   {
+    "name": "Robot-side camera code (GitHub)",
+    "url": "https://github.com/dkjsiogu/minimal_hik_gimbal_bridge.git"
+   }
+  ]
+ },
+ {
+  "title": "Aurora RM2026 hero custom client with dual video feeds",
+  "orig": "【RM2026-英雄机器人自定义客户端开源】江苏大学-Aurora",
+  "url": "https://bbs.robomaster.com/article/1936344",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Linux second-screen client in Go, Wails and Vue 3. Shows official H.265 video and a 0x0310 H.264 camera feed picture-in-picture, with a draggable HUD. Explains stream recovery. Fully tested only on Debian 13; needs X11/XWayland.",
+  "team": "Aurora (Jiangsu University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Custom client (GitHub)",
+    "url": "https://github.com/asterShining/Robomaster_Aurora_Client"
+   },
+   {
+    "name": "Onboard low-bitrate video code (GitHub)",
+    "url": "https://github.com/asterShining/Pacific_doorlock_sniper"
+   },
+   {
+    "name": "Custom image bridge (GitHub)",
+    "url": "https://github.com/asterShining/custom_image_bridge_arch"
+   }
+  ]
+ },
+ {
+  "title": "RP-26AutoAim-Frame: plugin-based auto-aim framework",
+  "orig": "【RM2026-自瞄算法框架开源】深圳大学-RobotPilots战队",
+  "url": "https://bbs.robomaster.com/article/1939253",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "C++20 auto-aim skeleton without ROS. Camera, detector, tracker, planner and comms modules are plugins loaded from a JSON file, with configurable thread groups. Ships minimal sample plugins. Needs Ubuntu 22.04+ and OpenCV 4.8+.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "GitHub code",
+    "url": "https://github.com/SZURPVision/RP-26AutoAim-Frame"
+   }
+  ]
+ },
+ {
+  "title": "ACE RM2026 custom client and hero video encoder",
+  "orig": "【RM26-东莞理工学院ACE战队】英雄机器人 软件方向 自定义客户端开源",
+  "url": "https://bbs.robomaster.com/article/1969512",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "C++20 client on Dear ImGui, Asio and a trimmed FFmpeg (H.264/HEVC), plus the NUC video encoder and a match simulator screen. Used in matches from the regionals on. Logs all traffic for review and sends enemy HP to the robot.",
+  "team": "ACE (Dongguan University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "No commercial use without permission (stated in post)",
+  "files": [
+   {
+    "name": "Custom client (GitHub)",
+    "url": "https://github.com/ACE-Algorithm/ACE_RM26_CustomClient"
+   },
+   {
+    "name": "NUC video encoder (GitHub)",
+    "url": "https://github.com/ACE-Algorithm/ACE_RM26_VideoEncoder"
+   },
+   {
+    "name": "Demo video 1 (mp4)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b244620bff2b40dd95678b6a82d762f81789472175523/微信视频2026-09-16_013716_413.mp4"
+   },
+   {
+    "name": "Demo video 2 (mp4)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5ccaffbd2b284222951863b0cfc8d18f1789472193783/微信视频2026-09-16_013751_103.mp4"
+   }
+  ]
+ }
+]
