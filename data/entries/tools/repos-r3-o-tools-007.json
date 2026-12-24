@@ -21,12 +21,12 @@
  {
   "title": "Build and flash scripts for a custom real-time Jetson Orin Linux image",
   "url": "https://github.com/Meta-Team/Meta-Jetson-BSP-Build",
-  "cat": "vision/deployment",
+  "cat": "parts/compute",
   "also": [
-   "parts/compute"
+   "embedded/tools"
   ],
   "kind": "code",
-  "desc": "Shell scripts to download, extract, prepare, build and flash Jetson Linux on an Orin module in recovery mode over USB-C. Includes edited P3767/P3768 device tree files. Tested on an Ubuntu 24.04 host; needs about 20 GiB. Short README.",
+  "desc": "Shell scripts that download NVIDIA Jetson Linux r36.4.4 and the team's customized RT kernel, build them and flash an Orin module over USB-C. Includes P3767/P3768 device tree files. Tested on Ubuntu 24.04; needs at least 20 GiB of disk.",
   "team": "Meta (ZJU-UIUC Institute, Zhejiang University)",
   "lang": "en",
   "season": 2025,
@@ -38,29 +38,6 @@
   ]
  },
  {
-  "title": "McMaster 2026-2027 coding challenge: discrete low-pass filter in C",
-  "url": "https://github.com/macrobomastercontrolteam/2026_2027_Coding_Challenge",
-  "cat": "team-admin/training",
-  "also": [
-   "embedded/tutorials"
-  ],
-  "kind": "code",
-  "desc": "Small C11 exercise: write one stateful low-pass filter function and check it with an 11-case testbench. Has a requirements PDF, Makefile and CMake builds, CI, prebuilt reference programs, and GCC setup steps for Windows and Linux.",
-  "team": "McMaster RoboMaster Control Team (McMaster University)",
-  "lang": "en",
-  "season": 2027,
-  "files": [
-   {
-    "name": "Challenge requirements PDF",
-    "url": "https://github.com/macrobomastercontrolteam/2026_2027_Coding_Challenge/blob/main/docs/Coding_Challenge_Requirements.pdf"
-   },
-   {
-    "name": "Prebuilt examples README",
-    "url": "https://github.com/macrobomastercontrolteam/2026_2027_Coding_Challenge/blob/main/examples/README.md"
-   }
-  ]
- },
- {
   "title": "Rogi Nav: ROS 2 navigation stack documentation from Keio's robotics club",
   "url": "https://keioroboticsassociation.github.io/rogi_nav_documentation/",
   "cat": "autonomy/sentry-navigation",
@@ -68,9 +45,10 @@
    "autonomy/localization-mapping"
   ],
   "kind": "wiki",
-  "desc": "Japanese docs for a robot-contest navigation stack, not RoboMaster code. Covers SICK LiDAR scan merging, emcl2 and RANSAC line localization, wheel odometry, pure pursuit with stop control, behavior trees and Gazebo simulation.",
+  "desc": "Japanese docs for a ROS 2 Jazzy navigation stack built for robot contests, not RoboMaster. Covers SICK LiDAR scan merging, emcl2 and RANSAC line localization, wheel odometry, pure pursuit, behavior trees and Gazebo simulation.",
   "team": "Keio Robotics Association (Keio University)",
   "lang": "other",
+  "access": "Docs are public; full setup needs SSH access to some private repos",
   "files": [
    {
     "name": "Documentation source",

@@ -8,7 +8,7 @@
    "embedded/robot-code"
   ],
   "kind": "code",
-  "desc": "Runs robot control on a Linux computer instead of an MCU. Single-threaded async design with SocketCAN, serial, UDP and TCP layers, DJI motor drivers, YAML config per robot type, and unit tests that need no hardware. Builds with xmake.",
+  "desc": "Single-threaded async program for a Linux computer: SocketCAN, serial, UDP, TCP, drivers for DJI, J6006 and M9025 motors, YAML configs for hero, infantry and sentry. Docs say features ported from GKD_Control are untested on robots.",
   "team": "GKD (University of Chinese Academy of Sciences)",
   "lang": "zh",
   "files": [
@@ -23,11 +23,15 @@
    {
     "name": "Robot configs",
     "url": "https://github.com/GKD-RM-Lab/GKD.RoboCtrl/tree/master/configs"
+   },
+   {
+    "name": "Migration status and known gaps",
+    "url": "https://github.com/GKD-RM-Lab/GKD.RoboCtrl/blob/master/docs/migration-gkd-control.md"
    }
   ]
  },
  {
-  "title": "Kalman filter in C for gimbal yaw tracking (Keil)",
+  "title": "Kalman filter in C that smooths the gimbal yaw target (Keil)",
   "orig": "kalman-in-keil",
   "url": "https://github.com/DRL-CASIA/kalman-in-keil",
   "cat": "embedded/gimbal-shooter-control",

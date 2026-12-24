@@ -1,36 +1,5 @@
 [
  {
-  "title": "Browser tool for engineer arm reachability and link-length iteration",
-  "orig": "Mathmatic-Robotic-Arm-Fast-Iterators",
-  "url": "https://github.com/trident-rm/Mathmatic-Robotic-Arm-Fast-Iterators",
-  "cat": "mechanical/engineer",
-  "also": [
-   "tools/calculators"
-  ],
-  "kind": "tool",
-  "desc": "Offline single-file HTML tool: build a joint chain with limits, view the reachable set, and check IK success on the rulebook's level 3 assembly poses. Has a Tongji example arm and MATLAB cross-checks. No collision or dynamics.",
-  "team": "Trident RoboMaster",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Built HTML tool (build folder)",
-    "url": "https://github.com/trident-rm/Mathmatic-Robotic-Arm-Fast-Iterators/tree/main/build"
-   },
-   {
-    "name": "MATLAB code",
-    "url": "https://github.com/trident-rm/Mathmatic-Robotic-Arm-Fast-Iterators/tree/main/matlab"
-   },
-   {
-    "name": "Link-length improvement report",
-    "url": "https://github.com/trident-rm/Mathmatic-Robotic-Arm-Fast-Iterators/blob/main/docs/notes/t11_%E8%BF%9E%E6%9D%86%E6%94%B9%E8%BF%9B%E6%8A%A5%E5%91%8A.md"
-   },
-   {
-    "name": "Development history",
-    "url": "https://github.com/trident-rm/Mathmatic-Robotic-Arm-Fast-Iterators/blob/main/HISTORY.md"
-   }
-  ]
- },
- {
   "title": "2027 sentry firmware based on StandardRobot++ (omni chassis, dual C boards)",
   "orig": "TUT-TeamNirvana/up, 2027_pang_shaobing",
   "url": "https://github.com/TUT-TeamNirvana/up",
@@ -39,7 +8,7 @@
    "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "STM32F407 fork of SMBU's StandardRobot++ for a four-omni-wheel chassis. Adds CAN2 board link, heading hold, spin mode, S-curve commands, feedforward, and PID logging over SWD/RTT with Python plots and CSV. Work in progress.",
+  "desc": "Modified copy of SMBU PolarBear's StandardRobot++ for STM32F407. README calls it a chassis-board test build: four omni wheels, CAN2 board link, heading hold, spin mode, feedforward, and PID logging over SWD/RTT to Python plots.",
   "team": "TUT Team Nirvana",
   "lang": "zh",
   "license": "MIT",
@@ -72,7 +41,7 @@
    "tools/debugging"
   ],
   "kind": "code",
-  "desc": "CMake test project with a PID reworked from SkyWalker 4.0: cascade loops, switchable feedforward and derivative-on-measurement, RC low-pass input and integral clamping. Bundled debug tools work with DAPLink, not ST-Link. No README.",
+  "desc": "CMake test project with a PID reworked from SkyWalker 4.0: cascade loops, modular feedforward and derivative-on-measurement, RC low-pass input, integral clamping. Bundled debug tools work with DAPLink, not ST-Link; J-Link untested.",
   "team": "TUT Team Nirvana",
   "lang": "zh",
   "season": 2026,
@@ -84,12 +53,12 @@
   ]
  },
  {
-  "title": "Armor dataset conversion and labeling scripts from TUP",
+  "title": "Scripts to convert YOLO-style armor labels to COCO keypoints",
   "orig": "tup-robomaster/tools",
   "url": "https://github.com/tup-robomaster/tools",
   "cat": "vision/datasets",
   "kind": "code",
-  "desc": "Seven small Python scripts. File names point to SJTU armor labels to COCO, other labels to COCO, polygon to rectangle, YOLO-style auto-anchor, image cutting, renaming and alpha channel removal. The README has no usage notes.",
+  "desc": "Seven small Python scripts. One turns YOLO-style four-corner armor labels into COCO boxes and keypoints with an optional train/val split. autoanchor.py recomputes anchors but needs an outside utils module. No README usage notes.",
   "team": "TUP (Shenyang Aerospace University)",
   "lang": "other",
   "license": "GPL-3.0",
@@ -124,8 +93,14 @@
    "tools/calculators"
   ],
   "kind": "code",
-  "desc": "Python script in best_combination/ that simulates damage dealt over 100 seconds for different pairs of frequency and velocity. Written in 2017, so check the numbers against current rules. Also holds scripts for a knowledge test.",
+  "desc": "Python script that simulates damage dealt over 100 seconds for different fire rates and projectile speeds. Set HEAT_LIMIT and COOL_SPEED for your robot, then run it. Written in 2017, so check it against current rules.",
   "team": "UofA RoboMasters (University of Alberta)",
-  "lang": "en"
+  "lang": "en",
+  "files": [
+   {
+    "name": "Simulation script",
+    "url": "https://github.com/UofA-Robomasters/scripts/blob/master/best_combination/best_combination.py"
+   }
+  ]
  }
 ]

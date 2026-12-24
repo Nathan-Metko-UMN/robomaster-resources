@@ -10,14 +10,24 @@
   "lang": "zh"
  },
  {
-  "title": "GMaster embedded group documentation site (MkDocs source)",
+  "title": "GMaster team docs: C/C++ and STM32 training, PID, CAN and debug checklists",
   "orig": "GmasterDoc",
   "url": "https://github.com/GMasterEmbeddedGroup/GmasterDoc",
   "cat": "community/wikis",
   "kind": "wiki",
-  "desc": "MkDocs source for the GMaster embedded group's documentation, with pages in docs/ and a site/ folder. The repo has no README or topic list, so browse docs/ to see what it covers. Updated through December 2026.",
-  "team": "GMaster",
-  "lang": "zh"
+  "desc": "MkDocs source for the team's site. Mostly software-group training: C and C++ lessons, STM32 GPIO, timers, UART, SPI, I2C and CAN, plus PID, motor and board manuals, ROS 2 topics and debug checklists.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "lang": "zh",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "access": "Some pages need a login",
+  "files": [
+   {
+    "name": "Docs website",
+    "url": "https://www.gmaster.wiki"
+   }
+  ]
  },
  {
   "title": "ros2_control hardware definitions for GMaster robots",
@@ -26,7 +36,7 @@
   "cat": "embedded/frameworks",
   "kind": "code",
   "desc": "Small ROS 2 description package. Its urdf/ros2_control folder holds the ros2_control hardware definitions for all of the team's robots. An example of declaring robot hardware for ros2_control. Last updated in 2023.",
-  "team": "GMaster",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
   "lang": "zh",
   "license": "GPL-3.0"
  },
@@ -49,13 +59,19 @@
    "electrical/wiring"
   ],
   "kind": "wiki",
-  "desc": "Markdown notes for the embedded group: common faults, wiring rules, code style, Git use, how to look things up in manuals, the path from startup to main, and Cortex-M basics.",
+  "desc": "Markdown notes on common faults, code style, Git, finding manuals, startup code and Cortex-M. The robot wiring guide gives wire gauges per motor, CAN termination, slip-ring and shielding rules. Also holds manuals and training files.",
   "team": "PHOENIX (Hangzhou Dianzi University)",
   "lang": "zh",
-  "license": "MIT"
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Robot wiring guide",
+    "url": "https://github.com/HDU-PHOENIX/PHOENIX_Embedded_Document/blob/main/%E8%B5%B0%E7%BA%BF%E8%A7%84%E8%8C%83.md"
+   }
+  ]
  },
  {
-  "title": "PHOENIX new-member software assessment tasks (C++, Linux, Docker, OpenCV, ROS)",
+  "title": "PHOENIX team software assessment tasks (C++, Linux, Docker, OpenCV, ROS)",
   "orig": "Assessment",
   "url": "https://github.com/HDU-PHOENIX/Assessment",
   "cat": "team-admin/training",
@@ -63,7 +79,7 @@
    "team-admin/recruiting"
   ],
   "kind": "course",
-  "desc": "Take-home task set with folders for C++, Linux, Docker, OpenCV, ROS/ROS 2 and one complex task. Applicants fork the repo, finish at least two tasks and submit in their fork. GPT use is banned. Last updated in 2023.",
+  "desc": "Take-home task set with folders for C++, Linux, Docker, OpenCV, ROS/ROS 2 and one complex task. Participants fork the repo, finish at least two tasks and submit in their fork. GPT use is banned. Last updated in 2023.",
   "team": "PHOENIX (Hangzhou Dianzi University)",
   "lang": "zh"
  },
@@ -81,18 +97,18 @@
   "lang": "zh"
  },
  {
-  "title": "Name Checker: checks C++ names against the HKUST team's naming convention",
+  "title": "Name Checker: checks code names against the HKUST team's naming convention",
   "orig": "name_checker: Validate naming",
   "url": "https://github.com/hkustenterprize/name_checker",
   "cat": "embedded/tools",
   "kind": "tool",
-  "desc": "Small Rust command-line tool that reads the ccls language-server cache to find identifiers and checks them against the team's naming rules. Short README with no usage steps; not updated since 2019.",
+  "desc": "Small Rust tool that reads names from the cache of ccls (a C/C++ language server) and checks them against the team's naming rules. The README has no usage steps and does not list the rules. Not updated since 2019.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "lang": "en",
   "license": "MIT"
  },
  {
-  "title": "YueLu electrical control guide: STM32 buses, theory and balancing infantry",
+  "title": "YueLu embedded control guide: serial buses, theory and balancing infantry",
   "orig": "湖南大学跃鹿战队电控技术指南",
   "url": "https://github.com/HNUYueLuRM/YueLu_EC_Guide",
   "cat": "embedded/tutorials",
@@ -100,7 +116,7 @@
    "embedded/balance-control"
   ],
   "kind": "wiki",
-  "desc": "Online handbook by successive members of the control group. Covers required software, basic theory, USART, DMA, SPI, I2C, CAN and USB, 3D rotation for IMUs, and a technical document on the balancing infantry.",
+  "desc": "Team handbook site covering required software, theory, USART, DMA, SPI, I2C, CAN, USB and 3D rotations for IMUs. The balancing infantry page covers leg layouts, LQR, five-bar VMC, lift-off detection, speed estimation and simulation.",
   "team": "YueLu (Hunan University)",
   "lang": "zh",
   "license": "MIT",
@@ -117,12 +133,12 @@
   ]
  },
  {
-  "title": "Illini RoboMaster 2020 computer vision development code",
+  "title": "Illini RoboMaster 2020 vision code: neural network training and detection demo",
   "orig": "iRM_Autonomy_2020",
   "url": "https://github.com/illini-robomaster/iRM_Autonomy_2020",
-  "cat": "vision/auto-aim",
+  "cat": "vision/deployment",
   "kind": "code",
-  "desc": "The team's 2020 vision codebase in C++, Python and Jupyter notebooks, with folders for neural networks, examples and utilities. Needs CMake 3.12+ and Glib2 for LCM messaging. README covers build and tests only, not the algorithms.",
+  "desc": "Python and Jupyter code with a CMake build. The dnn folder has a training script, detection demo, mAP calculation and a synthetic segmentation test. README covers build and tests only and does not say what is detected.",
   "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
   "lang": "en",
   "season": 2020
