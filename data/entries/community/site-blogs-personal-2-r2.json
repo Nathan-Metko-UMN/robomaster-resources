@@ -102,10 +102,6 @@
    {
     "name": "UE5 and ROS 2 simulation",
     "url": "https://acmex-cosmos.github.io/blog/ue5-ros2-simulation/"
-   },
-   {
-    "name": "Q/R noise tuning",
-    "url": "https://acmex-cosmos.github.io/blog/ekf-qr-adaptive-tuning"
    }
   ]
  },
@@ -118,7 +114,6 @@
   "desc": "Derives moving-base dynamics for a big yaw, roll, small yaw, pitch gimbal and two controllers. In simulation, adapting 40 inertia and 8 friction parameters cuts pointing error from 15.5 to 1.1 mrad.",
   "team": "CUBOT (China University of Mining and Technology)",
   "lang": "zh",
-  "star": true,
   "season": 2027,
   "files": [
    {
@@ -301,7 +296,7 @@
   "season": 2026
  },
  {
-  "title": "Post-season auto-aim debugging log: EKF divergence, hand-eye calibration, fire control",
+  "title": "Auto-aim debugging log: EKF divergence, hand-eye calibration, fire control (2026)",
   "orig": "Robomaster Ekf Optimize / 自瞄手眼标定调试优化记录 / 自瞄火控调试踩坑记录",
   "url": "https://winter-raymond.github.io/posts/robomaster-ekf-optimize/",
   "cat": "vision/prediction-ballistics",
@@ -309,7 +304,7 @@
    "vision/camera-calibration"
   ],
   "kind": "article",
-  "desc": "Three posts on real faults after RMUC 2026: an EKF that diverged on spinning targets, hand-eye error that read 0.86 m as 1.1 to 1.2 m at 8 m, and outpost shots that drifted because of small residual velocity.",
+  "desc": "Three posts on faults from the 2026 season: an EKF that diverged on spinning targets, hand-eye error that put a 0.86 m high target at 1.1 to 1.2 m from 8 m away, and outpost shots that drifted from small residual velocity.",
   "lang": "zh",
   "season": 2026,
   "files": [
@@ -327,14 +322,14 @@
   "title": "Vision post-mortems from three jobs: engineer ore pose, dart guide light, auto-aim",
   "orig": "RM工程组经历 / RM自瞄改进经历 / RM飞镖组经历",
   "url": "https://ljk4.github.io/posts/rm%E5%B7%A5%E7%A8%8B%E7%BB%84%E7%BB%8F%E5%8E%86/",
-  "cat": "community/blogs",
+  "cat": "vision/engineer-vision",
   "also": [
-   "vision/engineer-vision",
-   "vision/dart-drone-vision"
+   "vision/dart-drone-vision",
+   "vision/auto-aim"
   ],
   "kind": "article",
-  "desc": "Frank reviews of what failed and what shipped: a 6D pose network dropped for HSV, contours and PnP; dart vision lost early matches to dark arenas and a frozen program; corner correction gave steadier PnP and about 60% hits.",
-  "team": "University of Science and Technology Beijing",
+  "desc": "Frank reviews of what failed and what shipped: a 6D pose network dropped for HSV, contours and PnP; dart vision lost early matches to dark arenas and a frozen program; corner correction steadied PnP; tuning reached about 60% hits.",
+  "team": "Reborn (University of Science and Technology Beijing)",
   "lang": "zh",
   "license": "CC BY 4.0",
   "season": 2025,
@@ -485,11 +480,8 @@
   "orig": "Robomaster AutoAim Transform",
   "url": "https://github.com/melancholyi/melancholyi.github.io/blob/main/_posts/2024-10-05-robomaster-autoaim-transform.md",
   "cat": "vision/tutorials",
-  "also": [
-   "vision/prediction-ballistics"
-  ],
   "kind": "article",
-  "desc": "Long lesson that starts with points on a number line, adds 2D and 3D rotation and translation, then derives yaw and pitch for a target and its position in the world frame using RoboMaster gimbal axes.",
+  "desc": "Starts with points on a number line, adds 2D and 3D rotation and translation, then links the camera, IMU and gimbal world frames to get target position, yaw and pitch. Introduces PnP; leaves out bullet drop and prediction.",
   "lang": "zh",
   "season": 2025
  },
@@ -533,9 +525,10 @@
    "electrical/power"
   ],
   "kind": "wiki",
-  "desc": "One site with every document for the Lite and Plus supercap modules (2023 to 2025): hardware, CubeMX and firmware guides, user and repair manuals, FAQ, and a test of 7-in-series 3 V capacitor packs from several brands.",
+  "desc": "Documents for the Lite and Plus supercap modules (2023 to 2025): hardware, STM32CubeMX and firmware guides, user and repair manuals and FAQ. Also tests six brands of 7-in-series 3 V 60 F packs at 50 to 200 W.",
   "team": "Qunxing (Guilin University of Technology)",
   "lang": "zh",
+  "star": true,
   "season": 2025,
   "files": [
    {
@@ -549,6 +542,10 @@
    {
     "name": "Plus board hardware",
     "url": "https://donotfreeze.github.io/robomaster/supercap-controller-plus-hardware/"
+   },
+   {
+    "name": "Plus board PCB repo",
+    "url": "https://github.com/DonotFreeze/RM-PCB-SuperCapControlBoard_Plus"
    },
    {
     "name": "Firmware guide",
@@ -573,7 +570,7 @@
    "learning/embedded-courses"
   ],
   "kind": "course",
-  "desc": "Eight posts for people new to microcontrollers: what an STM32 is, GPIO, interrupts, UART, DMA, clock tree, timers and PWM, and CAN motor control. The repo has example projects that go with the lessons.",
+  "desc": "Eight posts for people new to microcontrollers: STM32 basics, GPIO, interrupts, UART, DMA, clock tree, timers and PWM, and CAN motor control. The repo has example projects, DJI board and motor manuals and older infantry code.",
   "lang": "zh",
   "license": "MIT",
   "season": 2020,
@@ -597,7 +594,7 @@
   ]
  },
  {
-  "title": "Embedded C code standard of the ECUST Origin team (V1.0)",
+  "title": "Embedded C code standard of the Origin team (V1.0)",
   "orig": "【RM】起源嵌入式软件代码规范",
   "url": "https://shiki0311.github.io/2025/07/30/%E3%80%90RM%E3%80%91%E7%94%B5%E6%8E%A7%E4%BB%A3%E7%A0%81%E8%A7%84%E8%8C%83/",
   "cat": "embedded/tutorials",
@@ -606,9 +603,15 @@
   ],
   "kind": "article",
   "desc": "Team rules for firmware that lasts several seasons: where task, BSP, middleware and app files go in a Keil project, file headers, naming, and removing dead code. Splits rules into required and optional.",
-  "team": "Origin (East China University of Science and Technology)",
+  "team": "Origin",
   "lang": "zh",
-  "season": 2025
+  "season": 2025,
+  "files": [
+   {
+    "name": "Origin 2025 sentry firmware (code)",
+    "url": "https://github.com/shiki0311/origin_2025_autosentry_control"
+   }
+  ]
  },
  {
   "title": "STM32 notes from the 2022 season: three CAN mailboxes, FreeRTOS, DSP, WS2812, drone gimbal",
