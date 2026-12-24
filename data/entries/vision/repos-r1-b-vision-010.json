@@ -10,18 +10,22 @@
   "season": 2026
  },
  {
-  "title": "OpenMV light-bar pairing script for armor plates",
+  "title": "Armor plate detection scripts for OpenMV and OpenCV (2020)",
   "orig": "RoboMaster装甲视觉检测",
   "url": "https://github.com/JohnsonGu/ArmourDetection",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Two Python scripts from 2020. The OpenMV one thresholds grayscale blobs, pairs light bars of similar size, averages 3 samples and sends yaw and pitch offsets over UART. The other is named for still images. No usage notes.",
+  "desc": "Two Python scripts that send aim offsets over serial. One runs on an OpenMV camera and pairs bright blobs by length. The other uses OpenCV on webcam video, with region cropping and a Kalman filter to ride out lost frames. No usage notes.",
   "lang": "zh",
   "season": 2020,
   "files": [
    {
     "name": "OpenMV script",
     "url": "https://github.com/JohnsonGu/ArmourDetection/blob/master/openMVauto.py"
+   },
+   {
+    "name": "OpenCV script with Kalman filter",
+    "url": "https://github.com/JohnsonGu/ArmourDetection/blob/master/NEWdetectArmour_image.py"
    }
   ]
  },
@@ -40,21 +44,7 @@
   "season": 2026
  },
  {
-  "title": "ESP8266 power rune light-strip control board",
-  "orig": "Robomaster ESP8266能量机关灯条控制板",
-  "url": "https://github.com/LX050724/windmill",
-  "cat": "mechanical/field-props",
-  "also": [
-   "vision/energy-rune"
-  ],
-  "kind": "hardware",
-  "desc": "Altium schematics, PCB and BOM for driving a practice rune. Takes 20-30 V. Two chained 74HC595 shift registers switch 16 PMOS strip channels, and 3 IO lines set color through NMOS. No firmware in the repo.",
-  "lang": "zh",
-  "license": "GPL-3.0",
-  "season": 2022
- },
- {
-  "title": "DragoPass 2026 gimbal and auto-aim training template for Board C",
+  "title": "DragoPass 2026 gimbal and auto-aim training template (RoboMaster C board)",
   "orig": "RoboMaster 2026 season DragoPass EC group Gimbal-AutoAiming following project",
   "url": "https://github.com/LareinaWeii/26-orin-Gimbal-AutoAim",
   "cat": "embedded/tutorials",
@@ -68,7 +58,7 @@
   "season": 2026
  },
  {
-  "title": "YOLOv8 and OpenCV armor tracking pretest for the NJU team (discontinued)",
+  "title": "YOLOv8 and OpenCV armor tracking pretest for Nanjing University's team (discontinued)",
   "orig": "A pretest for NJU Robomaster Team",
   "url": "https://github.com/MoyaMryia/Test_RM_Vision",
   "cat": "vision/armor-detection",
@@ -86,12 +76,12 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "Beginner notes on labeling, dataset split, Ultralytics setup on an RTX 5070 and confidence thresholds. Includes XML-to-TXT and split scripts, zipped labels and training results. Two classes: red and blue 3-4 plates.",
+  "desc": "Notes on labeling, dataset split, Ultralytics setup on an RTX 5070 and confidence thresholds. Has label-conversion and split scripts, zipped labels and training results, but no images folder. Classes: red and blue infantry plates 3 and 4.",
   "lang": "zh",
   "season": 2026
  },
  {
-  "title": "NBUT hero auto-aim with video and virtual serial test mode",
+  "title": "Ningbo University of Technology hero auto-aim with video and virtual serial test mode",
   "orig": "用于newlegends的英雄自瞄",
   "url": "https://github.com/October-Vision/NBUT_Hero_AIM",
   "cat": "vision/auto-aim",
@@ -128,10 +118,6 @@
    {
     "name": "Latest PCB on OSHWHub",
     "url": "https://oshwhub.com/qwisme/yi-dong-zhuang-jia-ban"
-   },
-   {
-    "name": "RoboMaster forum thread",
-    "url": "https://bbs.robomaster.com/forum.php?mod=viewthread&tid=21920&extra=#pid142555"
    }
   ]
  }

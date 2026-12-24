@@ -5,12 +5,18 @@
   "url": "https://github.com/ll12136/m3508_can1_test",
   "cat": "embedded/engineer-control",
   "also": [
-   "embedded/drivers"
+   "vision/engineer-vision"
   ],
   "kind": "code",
-  "desc": "STM32F407 firmware for a two-joint arm with three servos and CAN motors. Has preset pose commands, separate red and blue zone parameters, a 115200 baud serial protocol for an Orange Pi, and a Python example with a camera-free self-test.",
+  "desc": "STM32F407 arm firmware with separate red and blue zone settings and closed-loop vision following. Documents the 115200 baud Orange Pi serial link (wiring, frames, commands) and has a Python example that runs without a camera.",
   "lang": "zh",
-  "license": "MIT"
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Orange Pi tracking example (Python)",
+    "url": "https://github.com/ll12136/m3508_can1_test/blob/HEAD/App/Docs/orangepi_track_example.py"
+   }
+  ]
  },
  {
   "title": "Changzhou University Climber: 2023 armor detection and 2024 radar UI",
@@ -95,21 +101,5 @@
   "desc": "C++ program that finds the outpost guide light for dart aiming. Uses OpenVINO inference, a Hikrobot camera, One Euro filter tracking, serial output with CRC and a thread pool. Includes a yolov8n.pt weights file and a startup script.",
   "lang": "zh",
   "license": "MIT"
- },
- {
-  "title": "Python armor detector from Henan University of Science and Technology",
-  "orig": "河南科技大学 RoboMaster 鼎行.双创战队视觉组工程",
-  "url": "https://github.com/lycheeKing1024/Armors",
-  "cat": "vision/armor-detection",
-  "kind": "code",
-  "desc": "Python 3.7 detector using OpenCV, NumPy and Numba. Applies HSV thresholds, morphology and shape filters, then returns armor centers and corner points. README documents the config values and API, with flow diagrams.",
-  "team": "Dingxing Shuangchuang (Henan University of Science and Technology)",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Demo videos",
-    "url": "https://github.com/1Carryon/Armors/tree/master/video"
-   }
-  ]
  }
 ]
