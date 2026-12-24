@@ -1,43 +1,5 @@
 [
  {
-  "title": "USTC RoboWalker embedded control training course",
-  "orig": "RoboMaster机甲大师机器人大赛中国科大RoboWalker战队电控组培训教学资料",
-  "url": "https://github.com/yssickjgd/robowalker_train",
-  "cat": "learning/embedded-courses",
-  "also": [
-   "embedded/tutorials",
-   "embedded/chassis-control"
-  ],
-  "kind": "course",
-  "desc": "Code and slides for a video course that needs only basic C. Covers STM32CubeMX, CAN, DJI and Damiao motors, PID, chassis power control, gimbal, shooter and referee system.",
-  "team": "RoboWalker (University of Science and Technology of China)",
-  "lang": "zh",
-  "license": "CC BY-NC",
-  "star": true,
-  "files": [
-   {
-    "name": "Course videos (Bilibili)",
-    "url": "https://space.bilibili.com/337732684/lists/1043942"
-   },
-   {
-    "name": "Slides (USTC cloud drive)",
-    "url": "https://pan.ustc.edu.cn/share/index/e7cdb46b48f44cdd8bff"
-   },
-   {
-    "name": "Code mirror (USTC GitLab)",
-    "url": "https://git.ustc.edu.cn/yssickjgd/robowalker_train"
-   },
-   {
-    "name": "Environment installers",
-    "url": "http://home.ustc.edu.cn/~yssickjgd"
-   },
-   {
-    "name": "Old Gitee repo (no longer updated)",
-    "url": "https://gitee.com/yssickjgd/robo-walker2023_train"
-   }
-  ]
- },
- {
   "title": "TOE RM2021 infantry firmware with reading guide",
   "orig": "Infantry_embedded",
   "url": "https://gitee.com/toe_202/infantry_embedded2021",
@@ -59,13 +21,13 @@
   "url": "https://github.com/JonasAtelier/mcu-rc",
   "cat": "embedded/drivers",
   "kind": "code",
-  "desc": "C library that reads stick positions and link status from DJI DR16, SBUS and CRSF/ExpressLRS receivers through one API. Runs on STM32 HAL and ESP-IDF 5.2+. Has examples and a wiring guide. Tested only on simulated devices so far.",
+  "desc": "C library that reads stick positions and link status from DJI DR16, SBUS and CRSF/ExpressLRS receivers through one API. Targets STM32 HAL and ESP-IDF 5.2+. STM32 examples cover DR16 and SBUS only. Not yet tested on real hardware.",
   "lang": "en",
   "license": "GPL-3.0",
   "files": [
    {
     "name": "Wiring guide",
-    "url": "https://github.com/JonasAtelier/mcu-rc/blob/HEAD/docs/hardware.md"
+    "url": "https://github.com/JonasAtelier/mcu-rc/blob/stable/docs/hardware.md"
    }
   ]
  },
@@ -80,11 +42,11 @@
   "access": "Design files not released; the author says the board is still in testing"
  },
  {
-  "title": "Open Motor Driver Initiative: dual-axis FOC boards on TI TMS320F2838x",
+  "title": "Open Motor Driver Initiative: FOC motor driver boards on TI TMS320F2838x",
   "url": "https://github.com/open-dynamic-robot-initiative/open-motor-driver-initiative",
   "cat": "electrical/motor-drivers",
   "kind": "hardware",
-  "desc": "KiCad boards, firmware, 3D models and LTspice simulations for sensored FOC, built for legged-robot research. Includes the uOmodri board and an EtherCAT extension board.",
+  "desc": "KiCad boards, firmware, 3D models and LTspice simulations for sensored FOC, built for legged-robot research. Includes the uOmodri board and an EtherCAT extension board. The README says off-the-shelf drivers are often easier and cheaper.",
   "lang": "en",
   "license": "BSD-3-Clause",
   "files": [
@@ -106,10 +68,14 @@
    "autonomy/drone-autonomy"
   ],
   "kind": "hardware",
-  "desc": "Firmware and docs for a small flight controller made for HKUST's drone research group. Measures 27 x 32 x 8 mm and runs PX4 or ArduPilot. Micoair sells finished boards. No schematic or PCB files were found in the repo.",
+  "desc": "Precompiled firmware and setup notes for a small flight controller made for HKUST's drone research group. Runs PX4 or ArduPilot. Micoair sells finished boards. Links to a separate hardware repo, which was not opened.",
   "lang": "en",
   "license": "GPL-3.0",
   "files": [
+   {
+    "name": "Hardware repo (linked submodule)",
+    "url": "https://github.com/Peize-Liu/NxtPX4-Hardware/tree/fad7860aa12501ed6f7dff6d967b4c9bf1c30f9f"
+   },
    {
     "name": "Micoair product page",
     "url": "https://micoair.com/index.php/flightcontroller_nxtpx4v2/"
@@ -121,9 +87,10 @@
   "url": "https://github.com/Serial-Studio/Serial-Studio",
   "cat": "tools/debugging",
   "kind": "tool",
-  "desc": "Desktop app that turns values printed by an STM32, ESP32 or Arduino into plots, gauges, maps and 3D views. Reads serial, Bluetooth LE and network data. CAN and MQTT need the paid version.",
+  "desc": "Desktop app that turns values printed by an STM32, ESP32 or Arduino into plots, gauges, FFTs and maps. Reads serial, Bluetooth LE and TCP/UDP; exports CSV. CAN, MQTT, 3D plots and command buttons need the paid version.",
   "lang": "en",
   "access": "Official binary is a 14-day trial; the free GPL build must be compiled from source",
+  "license": "GPL-3.0-or-later for the free build; paid features are commercial",
   "files": [
    {
     "name": "Releases",
@@ -136,7 +103,7 @@
   ]
  },
  {
-  "title": "MRobot mini-class: controlling DJI motors (10 min video)",
+  "title": "Video lesson: controlling DJI motors with MRobot (10 min)",
   "orig": "《MRobot小课堂》使用MRobot控制大疆电机",
   "url": "https://www.bilibili.com/video/BV1f7nFzYEQU/",
   "cat": "embedded/tutorials",
