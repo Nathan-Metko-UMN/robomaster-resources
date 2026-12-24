@@ -1,13 +1,13 @@
 [
  {
-  "title": "ROS 2 node that turns STM32 chassis odometry into odom TF",
+  "title": "ROS 2 node that publishes STM32 chassis odometry as a TF transform",
   "url": "https://github.com/illini-robomaster/irmn_odom_publisher",
   "cat": "autonomy/localization-mapping",
   "also": [
-   "electrical/communication"
+   "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "Small Python rclpy package. Reads x, y and heading from an STM32 over 115200 baud USB serial and broadcasts the odom to base_link transform. Includes a reusable CRC8-checked Jetson-STM32 packet parser. No README.",
+  "desc": "Small Python rclpy package. Reads x, y and heading from an STM32 over 115200 baud USB serial and broadcasts the odom to base_link transform. Includes a CRC8-checked Jetson-STM32 packet reader and writer. No README.",
   "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
   "lang": "en",
   "files": [
@@ -29,7 +29,7 @@
    "electrical/sensors"
   ],
   "kind": "code",
-  "desc": "Mbed C++ class and PlatformIO project that read the 0-10 V output of a DT35-B15851 (50 mm to 12 m) through the ADC. Japanese README gives wiring, voltage divider values and fault checks. General robotics code, not RoboMaster-specific.",
+  "desc": "Mbed C++ class and PlatformIO project that read the 0-10 V output of a DT35-B15851 (50 mm to 12 m) through the ADC. Japanese README gives wiring, voltage divider values and troubleshooting. General robotics code, not RoboMaster-specific.",
   "team": "Keio Robotics Association (Keio University)",
   "lang": "other",
   "license": "Free for education and research use (README statement)"

@@ -7,7 +7,7 @@
    "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "C firmware for Purdue's swerve-drive standard robot. Robot code sits in app/, on top of the team's shared control-base submodule. Has a Makefile build and a C style guide, but no README. Archived April 2025.",
+  "desc": "C firmware for Purdue's swerve-drive standard robot. Robot code is in app/ (src and inc) and builds with a Makefile on top of the control-base submodule. Includes a style guide but no README. Archived April 2025.",
   "team": "Purdue RoboMaster (Purdue University)",
   "lang": "en",
   "season": 2025,
@@ -45,7 +45,7 @@
    "team-admin/training"
   ],
   "kind": "course",
-  "desc": "PDFs on cascade classifiers and neural networks, plus C++ session folders, a camera test, a GPU project and an opencv_traincascade binary. From the 2018-19 season. No README, so expect to browse the folders.",
+  "desc": "Two PDFs, on cascade classifiers and neural networks, plus C++ folders for one open session and one team session, a camera test and a GPU project. Includes a copy of opencv_traincascade. Dates from 2018-19. No README.",
   "team": "Purdue RoboMaster (Purdue University)",
   "lang": "en",
   "license": "GPL-3.0",
@@ -62,38 +62,11 @@
   ]
  },
  {
-  "title": "Purdue cascade classifier training files",
-  "url": "https://github.com/PurdueRM/cascade-classifier",
-  "cat": "vision/datasets",
-  "kind": "dataset",
-  "desc": "Negative samples with an index file, and several classifier versions (v1, v2, v2v3, v3) from 2018-19. There is no README and the detection target is not stated. Archived.",
-  "team": "Purdue RoboMaster (Purdue University)",
-  "lang": "en",
-  "season": 2019
- },
- {
-  "title": "Purdue team rules and collaboration guide",
-  "url": "https://github.com/PurdueRM/Team-Regulation-and-Code",
-  "cat": "team-admin/project-management",
-  "kind": "article",
-  "desc": "Two short Markdown documents for team members, one on general rules and one on collaboration, also set up as a GitHub Pages site. Written in August 2019 and archived.",
-  "team": "Purdue RoboMaster (Purdue University)",
-  "lang": "en",
-  "license": "MIT",
-  "season": 2020,
-  "files": [
-   {
-    "name": "Website version",
-    "url": "https://robomaster-club.github.io/Team-Regulation-and-Code/"
-   }
-  ]
- },
- {
-  "title": "project-herakles infantry and hero firmware based on RoboRTS",
+  "title": "project-herakles infantry firmware based on RoboRTS (2019)",
   "url": "https://github.com/project-herakles/Infantry-RTOS",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "2019 C firmware built on DJI's RoboRTS-Firmware. The infantry version limits chassis output and retunes the pitch and yaw PID gains. A separate repo holds an interrupt-based hero version. README says it is unfinished.",
+  "desc": "C firmware for an infantry robot, built from a copy of RoboRTS-Firmware. Limits chassis output, fixes a reversed yaw PID output and retunes pitch and yaw gains. README marks it as under construction.",
   "lang": "en",
   "season": 2019,
   "files": [
@@ -104,12 +77,13 @@
   ]
  },
  {
-  "title": "topic_recorder: rosbag-style topic recording package",
+  "title": "topic_recorder: rosbag-style topic recorder for ROS 2",
   "url": "https://github.com/PnX-HKUSTGZ/topic_recorder",
   "cat": "tools/debugging",
   "kind": "code",
-  "desc": "Small C++ package that records topic data, with a purpose similar to rosbag. Includes source and a docs folder. The README is one line and does not state the ROS version or usage.",
+  "desc": "Small C++ ROS 2 package (rclcpp, ament_cmake) that records topic data, similar in purpose to rosbag. Depends on sensor_msgs, cv_bridge and yaml-cpp. The README is one line with no usage steps.",
   "team": "PnX (HKUST Guangzhou)",
-  "lang": "zh"
+  "lang": "zh",
+  "license": "Apache-2.0"
  }
 ]

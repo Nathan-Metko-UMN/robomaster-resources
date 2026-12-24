@@ -19,12 +19,12 @@
   ]
  },
  {
-  "title": "ROS 2 Humble vision Docker image for CI/CD",
+  "title": "ROS 2 Humble Docker image with OpenVINO, CUDA and TensorRT for vision CI",
   "orig": "用于 CI/CD 工作流程的 Docker 镜像仓库",
   "url": "https://github.com/QDU-VRobot/docker_images",
   "cat": "vision/deployment",
   "kind": "tool",
-  "desc": "Dockerfile and image config for a ROS 2 Humble vision environment, used in the CI/CD workflows of the QDU vision group. The README is one line, so read the Dockerfile to see what it installs.",
+  "desc": "Dockerfile on the ROS Humble (Ubuntu 22.04) base image that adds OpenVINO 2026.1.0, CUDA 12.5 and TensorRT 10.3. The build clones the team's vision_dev repo over SSH, so change that step to use it for your own code.",
   "team": "QDU VRobot (Qingdao University)",
   "lang": "zh",
   "files": [
@@ -46,19 +46,19 @@
    "electrical/communication"
   ],
   "kind": "code",
-  "desc": "FDCAN driver inside a CubeMX and Keil project. The repo description lists high-speed data rates, reception over multiple FIFOs and CAN 2.0B compatibility. There is no README, so usage has to be read from the code.",
-  "lang": "other",
+  "desc": "FDCAN driver inside an STM32CubeMX and Keil project with FreeRTOS. The repo description lists high-speed data rates, reception over multiple FIFOs and CAN 2.0B compatibility. There is no README, so usage has to be read from the code.",
+  "lang": "en",
   "license": "Apache-2.0"
  },
  {
-  "title": "DragoPass embedded group recruit task: mecanum chassis control",
+  "title": "DragoPass embedded group orientation task: mecanum chassis control",
   "url": "https://github.com/RM-DragoPass-EC-Group/orientation",
   "cat": "team-admin/training",
   "also": [
    "embedded/chassis-control"
   ],
   "kind": "template",
-  "desc": "Entry assignment in English: write PID, mecanum kinematics and CAN motor control for a chassis on the RoboMaster C board. Has chassis.c/.h starter files, the task text with grading weights, and a grading spreadsheet. Archived.",
+  "desc": "Assignment in English: write PID, mecanum kinematics and CAN motor control for a chassis on the RoboMaster C board. Has chassis.c/.h starter files, the task text with grading weights, and a grading spreadsheet. Archived.",
   "team": "DragoPass (The Chinese University of Hong Kong, Shenzhen)",
   "lang": "en",
   "files": [
@@ -67,7 +67,7 @@
     "url": "https://github.com/RM-DragoPass-EC-Group/orientation/blob/main/questions.md"
    },
    {
-    "name": "DragoPass development standard",
+    "name": "DragoPass development standard (Chinese)",
     "url": "https://github.com/RM-DragoPass-EC-Group/.github/blob/main/profile/Development%20Standard/Development%20Standard.md"
    }
   ]
@@ -88,8 +88,7 @@
   "url": "https://github.com/RM-ITL/ros2_drivers",
   "cat": "embedded/drivers",
   "also": [
-   "vision/camera-calibration",
-   "autonomy/sentry-navigation"
+   "vision/camera-calibration"
   ],
   "kind": "code",
   "desc": "One ROS 2 source tree with a Hikrobot MVS camera package, a Livox LiDAR driver and a DM IMU package. The README is one line with no setup steps.",
@@ -108,12 +107,12 @@
   "url": "https://github.com/RM-ITL/ITL_infantry_new10.2",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "STM32 firmware in C for a new infantry robot, as a CubeMX and Keil project with separate task, application and component folders. The README warns that the pitch axis still has problems.",
+  "desc": "STM32 firmware in C for a new infantry robot, as a CubeMX and Keil project with separate task, application and component folders. The CubeMX file is named hero.ioc. The README warns that the pitch axis still has problems.",
   "team": "ITL",
   "lang": "zh"
  },
  {
-  "title": "ITL embedded group recruit test: reference answers",
+  "title": "ITL embedded group assessment: answer code",
   "orig": "ITL电控组考核答案",
   "url": "https://github.com/RM-ITL/ITL_ElectronicControl_Examine",
   "cat": "team-admin/training",
@@ -121,7 +120,7 @@
    "embedded/tutorials"
   ],
   "kind": "code",
-  "desc": "Answer code for two rounds of the team's embedded control test, as an STM32 CubeMX and Keil project. The project file name points to CAN, PWM and key input exercises. No README.",
+  "desc": "Answer code for the team's embedded control assessment, with folders for assessments 1 and 2 in an STM32 CubeMX and Keil project. The project file name points to CAN, PWM and key input exercises. No README and no task text at the top level.",
   "team": "ITL",
   "lang": "zh"
  },
@@ -131,9 +130,8 @@
   "url": "https://github.com/RMLiChuang/Engineering-truck",
   "cat": "embedded/gimbal-shooter-control",
   "kind": "code",
-  "desc": "Small C program to bench-test a shooter: friction wheel ESCs on the A board PWM ports and an M2006 feeder with ESC ID 1. Remote switches select stop, slow feed or fast feed. The repo is named for an engineer robot.",
+  "desc": "Small C program to bench-test a shooter: friction wheel ESCs on two of the A board's ports A to D, and an M2006 feeder with ESC ID 1. Remote switches select stop, slow feed or fast feed. The repo is named for an engineer robot.",
   "team": "RMLiChuang",
-  "lang": "zh",
-  "season": 2019
+  "lang": "zh"
  }
 ]

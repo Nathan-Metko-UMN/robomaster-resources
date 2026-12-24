@@ -1,22 +1,28 @@
 [
  {
-  "title": "Telescoping mecanum chassis firmware with Unitree joint motors",
+  "title": "Telescoping mecanum chassis firmware with Unitree leg motors",
   "orig": "AT战队伸缩麦轮底盘代码",
   "url": "https://github.com/ActorThinker/Flex_Mc_Chassis",
   "cat": "embedded/chassis-control",
   "kind": "code",
-  "desc": "C firmware for a Damiao H7 board driving 3508 wheel motors and Unitree GO-M8010-6 joints in MIT mode. Stair climbing worked by Nov 2025 but still needed tuning. README explains the Unitree serial protocol; the motor manual PDF is included.",
+  "desc": "C firmware for a Damiao H7 board, 3508 wheel motors and two Unitree GO-M8010-6 leg motors. Climbed steps by Nov 2025 but still needed tuning. README covers motor reset, ID setup and finding joint limits.",
   "team": "Actor Thinker (Hebei University of Science and Technology)",
   "lang": "zh",
-  "season": 2026
+  "season": 2026,
+  "files": [
+   {
+    "name": "GO-M8010-6 motor manual (PDF, Chinese)",
+    "url": "https://github.com/ActorThinker/Flex_Mc_Chassis/blob/main/GO-M8010-6%E7%94%B5%E6%9C%BA%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8Cv1.2.pdf"
+   }
+  ]
  },
  {
-  "title": "3SE XRobot modules: command hub, buzzer and DM-MC02 board support",
+  "title": "3SE's XRobot modules: command hub, buzzer and DM-MC02 board support",
   "orig": "3SE XRobot CMD module",
   "url": "https://github.com/3SE-xrobot-dev/CMD",
   "cat": "embedded/frameworks",
   "kind": "code",
-  "desc": "C++ LibXR modules. CMD merges DR16, VT13 and host input into chassis, gimbal, shooter and feeder topics, with operator and auto modes. Buzzer queues 1-4 beeps over PWM. A separate STM32H723 CMake project covers the DM-MC02 board.",
+  "desc": "C++ modules for LibXR. CMD, a fork of QDU's module, merges DR16, VT13 and host input into chassis, gimbal, shooter and feeder topics. Buzzer plays 1-4 beeps over PWM. A separate STM32H723 CMake project covers the DM-MC02 board.",
   "lang": "both",
   "license": "Apache-2.0 (CMD and Buzzer); none stated for dm_mc02",
   "files": [
@@ -35,15 +41,15 @@
   ]
  },
  {
-  "title": "RMCS notebook: Alliance team notes on its robot control software",
+  "title": "RMCS handbook: ideas, architecture and guide to Alliance's robot control system",
   "orig": "rmcs_notebook",
   "url": "https://github.com/Alliance-Algorithm/rmcs_notebook",
-  "cat": "embedded/tutorials",
+  "cat": "embedded/frameworks",
   "also": [
-   "embedded/frameworks"
+   "embedded/tutorials"
   ],
   "kind": "manual",
-  "desc": "Typst source for a team handbook. Chapter folders cover introduction, environment, communication, algorithm, librmcs and rmcs. No README or description.",
+  "desc": "Typst source for a handbook on RMCS and libRMCS, Alliance's control approach without a lower-level controller. Covers setup, using libRMCS, architecture, communication, and gimbal, omni-wheel and steering-wheel algorithms.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "lang": "zh",
   "license": "GPL-3.0",
@@ -54,11 +60,8 @@
   "orig": "Leveling Up: A Modern C++ Primer for Intermediate Programmers",
   "url": "https://github.com/Alliance-Algorithm/cpp_notebook",
   "cat": "learning/embedded-courses",
-  "also": [
-   "learning/vision-courses"
-  ],
   "kind": "manual",
-  "desc": "Typst source for a C++ handbook from the NJUST Alliance algorithm group, aimed at people who already know the basics. No README; last updated June 2025.",
+  "desc": "Typst source for a Chinese C++ handbook from the NJUST Alliance algorithm group, for people who already know the basics. Has an introduction and seven chapters. No README.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "lang": "zh",
   "license": "GPL-3.0",
@@ -70,8 +73,9 @@
   "url": "https://github.com/AIR-DISCOVER/ICRA-RM-Sim2real-OJ",
   "cat": "autonomy/ai-challenge",
   "kind": "code",
-  "desc": "Python code from Tsinghua AIR's Discover Lab, split into runner and trigger services with install scripts, a Dockerfile and an frp folder. No main README; setup notes sit in two separate files. Last updated February 2023.",
+  "desc": "Python code from Tsinghua AIR's Discover Lab: a Django web service (trigger) and an RPC worker (runner), each using an frp tunnel. Setup notes are four commands each and call a secret.sh that is not in the repo. Last updated February 2023.",
   "lang": "en",
+  "access": "Needs a secret.sh file that is not in the repo",
   "files": [
    {
     "name": "Runner notes",
@@ -80,6 +84,39 @@
    {
     "name": "Trigger notes",
     "url": "https://github.com/AIR-DISCOVER/ICRA-RM-Sim2real-OJ/blob/master/README_trigger.md"
+   }
+  ]
+ },
+ {
+  "title": "Tsinghua Intelligent Systems course on RoboMaster EP and the Sim2Real challenge (Fall 2022)",
+  "orig": "Intelligent-Systems-2022Fall",
+  "url": "https://github.com/AIR-DISCOVER/Intelligent-Systems-2022Fall",
+  "cat": "s1-ep/teaching",
+  "also": [
+   "autonomy/ai-challenge",
+   "s1-ep/ros"
+  ],
+  "kind": "course",
+  "desc": "Docs, homework and Docker client/server folders for a 32-hour course. Students program a RoboMaster EP with NUC, RPLIDAR A2 and RealSense D435i to move ore blocks, in simulation and on the real robot.",
+  "lang": "both",
+  "license": "MIT",
+  "season": 2022,
+  "files": [
+   {
+    "name": "Course overview (Chinese)",
+    "url": "https://github.com/AIR-DISCOVER/Intelligent-Systems-2022Fall/blob/main/docs/INTRO.md"
+   },
+   {
+    "name": "EP hardware and ROS interface (English)",
+    "url": "https://github.com/AIR-DISCOVER/Intelligent-Systems-2022Fall/blob/main/docs/EP.md"
+   },
+   {
+    "name": "Sim2Real challenge summary (English)",
+    "url": "https://github.com/AIR-DISCOVER/Intelligent-Systems-2022Fall/blob/main/docs/CONTEST.md"
+   },
+   {
+    "name": "Sim2Real 2022 rules manual (PDF)",
+    "url": "https://air.tsinghua.edu.cn/robomaster/RMUS2022_rules_manual.pdf"
    }
   ]
  }
