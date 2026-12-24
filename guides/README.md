@@ -16,6 +16,14 @@ New to RoboMaster? Read **[Your first season](first-season.md)**, then **[Which 
 | [Robot build limits and inspection](robot-limits.md) | 2027 size, weight and power limits, and tests to run before inspection |
 | [Getting files from Chinese sites](chinese-sites.md) | Search in English, download from Baidu Pan, translate PDFs and videos |
 
+## Competing at ARC (North America)
+
+| Guide | What it answers |
+|---|---|
+| [ARC 2027 season at a glance](arc-2027-season.md) | Events, fees, deadlines, 3v3 scoring, rules that surprise teams |
+| [Using open designs and code at ARC](arc-open-designs.md) | What ARC lets you reuse, how to disclose it, what to change in a Chinese design |
+| [ARC and DJI 2027 limits side by side](arc-dji-limits.md) | Weight, size, power, speed and heat limits at ARC, RMUC and RMUL |
+
 ## Mechanical
 
 | Guide | What it answers |
