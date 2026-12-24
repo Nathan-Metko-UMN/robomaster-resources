@@ -9,7 +9,7 @@
    "team-admin/culture"
   ],
   "kind": "report",
-  "desc": "Nine chapters on 2026 robots and technology, rule changes, open source, team operations, hiring and startups, DJI's role, and other Chinese contests such as ROBOCON. Web and PDF versions, with sources. Still a review draft.",
+  "desc": "Nine chapters by the Japanese association Scramble on 2026 robots, rule changes, open source, team operations, hiring and startups, DJI's role, and other contests such as ROBOCON. Web and PDF versions, with sources.",
   "season": 2026,
   "lang": "other",
   "access": "In Japanese; review draft, not the final version",
@@ -29,11 +29,17 @@
    "tools/debugging"
   ],
   "kind": "code",
-  "desc": "Electron, React 19 and TypeScript app that works with the SharkDataSever server. Decodes Protobuf match messages over MQTT (port 3333), receives UDP video (port 3334), and shows raw JSON and FPS. Builds a Windows installer.",
+  "desc": "Electron and React 19 app that decodes 20+ Protobuf match message types over MQTT and shows them as JSON. Receives raw UDP video, but decoding is left to you. Connects to SharkDataSever and builds a Windows installer.",
   "team": "Zhuxi (Xiangtan University)",
   "season": 2026,
   "lang": "zh",
-  "license": "MIT"
+  "license": "MIT",
+  "files": [
+   {
+    "name": "SharkDataSever, the server it connects to",
+    "url": "https://github.com/JNU-SHARK/SharkDataSever"
+   }
+  ]
  },
  {
   "title": "librmreferee: C++ referee system serial protocol library",
@@ -121,8 +127,8 @@
    "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "C11 library with one motor API for Damiao DM-J4310-2EC and DJI M3508, M2006 and GM6020. Adds omni and mecanum kinematics, odometry, 4-axis gimbal control and an FDCAN layer. No RTOS or dynamic memory needed.",
-  "team": "LIMITI (UESTC)",
+  "desc": "C11 library with one motor API for Damiao DM-J4310-2EC and DJI M3508, M2006 and GM6020, plus omni/mecanum kinematics, optional odometry and 4-axis gimbal control. No RTOS needed. You supply the FDCAN, GPIO, PWM and time hooks.",
+  "team": "LIMITI (University of Electronic Science and Technology of China)",
   "lang": "zh",
   "license": "MIT"
  },
@@ -173,7 +179,7 @@
   ]
  },
  {
-  "title": "WMJ Unity custom client with built-in match simulator",
+  "title": "WMJ Unity custom client with a built-in mock server",
   "orig": "RoboMaster 客户端 (WMJ 定制版)",
   "url": "https://github.com/dfcyyyds/RoboMasterClientWMJ",
   "cat": "embedded/referee-ui",
@@ -181,7 +187,7 @@
    "tools/referee-sim"
   ],
   "kind": "code",
-  "desc": "Unity 2022.3 client with a match mode and an offline mode that starts a Mosquitto broker and a C++ mock server streaming test video. Decodes H.264/H.265 on NVIDIA GPUs through NVDEC. Mainly developed on Ubuntu 22.04+.",
+  "desc": "Unity 2022.3 client with a match mode and an offline mode that starts a Mosquitto broker and a C++ mock server streaming test video. Decodes H.264/H.265 with NVIDIA NVDEC on Linux. Mainly developed on Ubuntu 22.04+.",
   "team": "WMJ (Northwestern Polytechnical University)",
   "season": 2026,
   "lang": "zh"
