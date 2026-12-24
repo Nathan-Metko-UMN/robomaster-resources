@@ -1,0 +1,164 @@
+[
+ {
+  "title": "STM32H723 robot firmware framework for the DM-MC02 board (2025 season)",
+  "orig": "天津工业大学 2025 赛季电控代码框架",
+  "url": "https://github.com/TGURM304/RM_Framework_H723",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "FreeRTOS framework split into C board support, device components and C++ app code; you fill in the gimbal and chassis apps. Has a serial terminal and IMU calibration. UART and CAN interfaces were reworked for 2026. Now superseded by trobot.",
+  "team": "RoboMaster 304 (Tiangong University)",
+  "lang": "zh",
+  "season": 2025,
+  "files": [
+   {
+    "name": "trobot (successor framework)",
+    "url": "https://github.com/lym12321/trobot"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 wheel-legged robot firmware on STM32H723",
+  "orig": "天津工业大学 2026赛季轮腿电控代码",
+  "url": "https://github.com/TGURM304/RM26_WBR",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "2026 wheel-legged robot firmware built on the team's RM_Framework_H723 for the DM-MC02 board, plus a Matlab folder. The readme is the unchanged framework readme, so the leg control is not documented there.",
+  "team": "RoboMaster 304 (Tiangong University)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "RM2026 sentry firmware on STM32H723",
+  "orig": "天津工业大学 2026 赛季哨兵",
+  "url": "https://github.com/TGURM304/RM_Sentry_2026_New",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "2026 sentry control firmware built on the team's RM_Framework_H723 (FreeRTOS, DM-MC02 board). The readme only covers the base framework, so sentry behavior has to be read from the APP folder.",
+  "team": "RoboMaster 304 (Tiangong University)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "RM2027 sentry firmware on the trobot framework",
+  "orig": "RM2027赛季哨兵电控代码",
+  "url": "https://github.com/TGURM304/RM_Sentry_2027",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "2027 sentry firmware for STM32H723 on trobot, the successor to the team's H723 framework. CMake and Ninja build, OpenOCD flash target, and a board debugging guide covering the serial terminal, GDB and log export.",
+  "team": "RoboMaster 304 (Tiangong University)",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "trobot framework",
+    "url": "https://github.com/lym12321/trobot"
+   },
+   {
+    "name": "Referee system component for trobot",
+    "url": "https://github.com/lym12321/tr_comp_robomaster.git"
+   }
+  ]
+ },
+ {
+  "title": "RM2027 sentry onboard computer code: auto-aim, LiDAR odometry, motion control",
+  "orig": "哨兵上位机代码",
+  "url": "https://github.com/TGURM304/TGU_Sentry_2027",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "C++ workspace for the 2027 sentry's onboard computer, with folders for auto-aim, LiDAR-inertial odometry, a Mid-360 driver, motion control, robot state and host communication. Started December 2026; the readme has only a title.",
+  "team": "RoboMaster 304 (Tiangong University)",
+  "lang": "zh",
+  "season": 2027
+ },
+ {
+  "title": "Sentry localization package with SLAM, AMCL and EKF modes",
+  "url": "https://github.com/Thornbots/sentry_localization",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "ROS 2 package for an ARC 2026 sentry. Takes wheel odometry and a 2D lidar scan, then runs slam_toolbox, AMCL or an EKF and publishes map and local odometry with covariance checks. No hardware dependency. The readme details the interfaces.",
+  "team": "Thornbots",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "season": 2026
+ },
+ {
+  "title": "Sentry simulator and integration tests on the ARCC 3v3 field",
+  "url": "https://github.com/Thornbots/sim",
+  "cat": "autonomy/simulation",
+  "kind": "code",
+  "desc": "Gazebo model of the ARCC Season 2 3v3 field and a sentry URDF, used to test localization drift with the real ROS 2 stack. Also has benches for aim planning and target tracking, and runs compiled sentry firmware over the real UART bridge.",
+  "team": "Thornbots",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "ROS 2 serial bridge between a Jetson and the DJI Type-C board",
+  "url": "https://github.com/Thornbots/ros2_dji_serial_bridge",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "C++ node that maps DJI-framed UART messages to ROS 2 topics: referee status, pose, navigation goals and tracked armor targets. A protocol document gives the frame layout and byte tables for all eight message IDs in both directions.",
+  "team": "Thornbots",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "UART protocol document",
+    "url": "https://github.com/Thornbots/ros2_dji_serial_bridge/blob/main/UART_PROTOCOL.md"
+   }
+  ]
+ },
+ {
+  "title": "RealSense to YOLO armor panel detection pipeline on Isaac ROS",
+  "url": "https://github.com/Thornbots/realsense-yolov8-nitros-bridge",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "One launch file runs the RealSense driver, Isaac ROS image encoder, TensorRT, YOLOv8 decoder and ROI depth node in a single container. The example uses a YOLO11s FP16 engine, which must be built on each Orin. Targets ROS 2 Jazzy.",
+  "team": "Thornbots",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "Boot-time autostart scripts for an Isaac ROS robot on Jetson",
+  "url": "https://github.com/Thornbots/isaac-ros-startup",
+  "cat": "tools/other",
+  "kind": "tool",
+  "desc": "Installer and systemd service that start the sentry's Isaac ROS container and launch files at boot on JetPack 7.2.1. Includes a launch config file, a CUDA probe, tests and an opt-in power-off after map saving.",
+  "team": "Thornbots",
+  "lang": "en"
+ },
+ {
+  "title": "ARCC Season 2 (2027) sentry rules summary with changes from 2026",
+  "url": "https://github.com/Thornbots/thornbots_workspace/blob/main/docs/ARCC_2026_SENTRY_CONTEXT.md",
+  "cat": "rules/arc",
+  "also": [
+   "rules/rule-analysis"
+  ],
+  "kind": "article",
+  "desc": "Tables of sentry limits, 3v3 and Sentry 1v1 rules, field layout and armor mounting limits, citing ARC manual sections and noting changes from 2026. Checked on 2026-11-03 against the V1.0 manuals, before the Site Manual was out.",
+  "team": "Thornbots",
+  "lang": "en",
+  "season": 2027,
+  "files": [
+   {
+    "name": "ARC 2027 manuals page",
+    "url": "https://www.arc-robotics.org/participants/2027-manuals"
+   },
+   {
+    "name": "Season 2 field geometry notes",
+    "url": "https://github.com/Thornbots/thornbots_workspace/blob/main/docs/rules/season2-geometry.md"
+   }
+  ]
+ }
+]

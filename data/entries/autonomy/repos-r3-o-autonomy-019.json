@@ -1,0 +1,98 @@
+[
+ {
+  "title": "Thornbots ARC 2026 sentry ROS 2 package: robot model, target tracking, control board link",
+  "orig": "thornbots_pkg",
+  "url": "https://github.com/Thornbots/thornbots_pkg",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/prediction-ballistics",
+   "teams/north-america"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 2 nodes linking a Jetson to the control board: URDF and meshes, odometry, armor target selection, EKF tracker. Uses an RPLIDAR A2M8; AMCL and slam_toolbox live in a sister repo. Some latency and noise values are unmeasured.",
+  "team": "Thornbots (Rose-Hulman Institute of Technology)",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Simulator repo",
+    "url": "https://github.com/Thornbots/sim"
+   },
+   {
+    "name": "Localization repo",
+    "url": "https://github.com/Thornbots/sentry_localization"
+   },
+   {
+    "name": "Serial bridge repo",
+    "url": "https://github.com/Thornbots/ros2_dji_serial_bridge"
+   },
+   {
+    "name": "UART protocol reference",
+    "url": "https://github.com/Thornbots/ros2_dji_serial_bridge/blob/main/UART_PROTOCOL.md"
+   },
+   {
+    "name": "Control board firmware (MCBV3, GPL-3.0)",
+    "url": "https://github.com/Thornbots/MCBV3"
+   }
+  ]
+ },
+ {
+  "title": "TianRover ROS 2 stack: mapping, laser-inertial odometry and navigation",
+  "orig": "TianRover 火星车使用说明",
+  "url": "https://github.com/tianbot/tianrover",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble packages for Tianbot's rover on a Jetson NX: 2D mapping (SLAM Toolbox, Gmapping, Cartographer), 3D with FAST-LIO2 or KISS-ICP plus RTAB-Map, Nav2. Gazebo simulates motion only. Not a RoboMaster robot.",
+  "lang": "zh",
+  "license": "BSD-3-Clause, with Apache-2.0 also listed",
+  "files": [
+   {
+    "name": "3D mapping guide",
+    "url": "https://github.com/tianbot/tianrover/blob/main/docs/guides/THREED.md"
+   },
+   {
+    "name": "FAST-LIO2 guide",
+    "url": "https://github.com/tianbot/tianrover/blob/main/docs/guides/FASTLIO.md"
+   },
+   {
+    "name": "2D mapping guide",
+    "url": "https://github.com/tianbot/tianrover/blob/main/docs/guides/SLAM_2D.md"
+   },
+   {
+    "name": "Deployment guide",
+    "url": "https://github.com/tianbot/tianrover/blob/main/docs/development/DEPLOYMENT.md"
+   }
+  ]
+ },
+ {
+  "title": "Tianracer: ROS autonomous race car stack with Gazebo simulation",
+  "orig": "tianbot/tianracer",
+  "url": "https://github.com/tianbot/tianracer",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 1 packages for Tianbot's Jetson race cars: Gmapping, Hector and Cartographer SLAM, AMCL, TEB and L1 planners, Gazebo worlds. The race-timing referee is a closed binary. Steering is car-like, not omnidirectional.",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Chinese README",
+    "url": "https://github.com/tianbot/tianracer/blob/master/README_CN.md"
+   },
+   {
+    "name": "Chinese user manual",
+    "url": "http://docs.tianbot.com/tianracer"
+   },
+   {
+    "name": "ROS Wiki page",
+    "url": "https://wiki.ros.org/tianracer"
+   }
+  ]
+ }
+]

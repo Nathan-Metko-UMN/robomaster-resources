@@ -1,0 +1,112 @@
+[
+ {
+  "title": "RM2027 sentry and infantry navigation workspace (ROS 2 Humble, Nav2)",
+  "orig": "HBUT 力创战队 RoboMaster 2027 导航工作空间",
+  "url": "https://github.com/LC-RoboMaster/LCRM_Navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Built on PolarBear's pb2025_sentry_nav with Point-LIO and small_gicp relocalization. Adds passage routing for a shape-changing chassis (TDT global planner), a Qt passage editor and an FSM decision node. Sim and real-robot scripts.",
+  "team": "Lichuang / LCRM (Hubei University of Technology)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Passage navigation guide and parameters",
+    "url": "https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/src/lc_passage_nav2/README.md"
+   },
+   {
+    "name": "Qt passage map editor",
+    "url": "https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/tools/passage_map_editor/README.md"
+   },
+   {
+    "name": "Chassis shape command and feedback interface",
+    "url": "https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/src/lc_passage_nav2/docs/INTERFACES.md"
+   },
+   {
+    "name": "Sentry 2027 robot model",
+    "url": "https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/src/lc_robot_description/README.md"
+   },
+   {
+    "name": "Passage package origins",
+    "url": "https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/docs/passage_packages.md"
+   }
+  ]
+ },
+ {
+  "title": "McMaster 2024 sentry ROS 2 nodes (Mid-360, FAST-LIO, Nav2)",
+  "orig": "2024MacFalcon_Sentry",
+  "url": "https://github.com/macrobomaster/2024_ros2_sentry",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble packages for a Jetson Orin sentry with a Livox Mid-360 and Hikvision camera: FAST_LIO, point cloud to laser scan, a Nav2 publisher, a command bridge and a camera node with trained weights (best.pt).",
+  "team": "MacFalcon (McMaster University)",
+  "lang": "en",
+  "season": 2024
+ },
+ {
+  "title": "Ultrasonic obstacle sensing and random motion for a rail sentry",
+  "orig": "Sentry Ultrasonic Sensor Module",
+  "url": "https://github.com/macrobomastercontrolteam/Sentry_1_Rail",
+  "cat": "embedded/chassis-control",
+  "kind": "code",
+  "desc": "C++ firmware for a rail sentry driven by one M3508. Two ultrasonic sensors detect blocked sides; a four-state machine adds random back-and-forth motion. The attack-mode trigger (ENEMY_DETECT) is left for other modules. Archived repo.",
+  "team": "MacFalcon (McMaster University)",
+  "lang": "both",
+  "season": 2020
+ },
+ {
+  "title": "SolidWorks parts and assemblies for a 2019 rail sentry",
+  "orig": "Sentry-SW",
+  "url": "https://github.com/Meta-Team/Sentry-SW",
+  "cat": "mechanical/sentry",
+  "also": [
+   "mechanical/cad-parts"
+  ],
+  "kind": "cad",
+  "desc": "89 SolidWorks files, no README, including one named sentry assembly 2.1. Covers the rail, chassis, gimbal, magazine and feeder wheel, plus models of M3508, M2006 and GM6020 motors and 2019 referee system modules.",
+  "team": "Meta (ZJU-UIUC Institute)",
+  "lang": "both",
+  "season": 2019,
+  "files": [
+   {
+    "name": "Sentry assembly 2.1 (SLDASM)",
+    "url": "https://github.com/Meta-Team/Sentry-SW/blob/master/%E5%93%A8%E5%85%B5%E8%A3%85%E9%85%8D%E4%BD%932.1.SLDASM"
+   }
+  ]
+ },
+ {
+  "title": "Meta-Nav: Nav2 navigation stack for Meta team robots",
+  "url": "https://github.com/Meta-Team/Meta-Nav",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "Early Nav2-based stack from August 2024 with bringup and odometry folders and third-party submodules. Meant to run with the team's Meta-ROS repo. Only 3 commits and no setup instructions.",
+  "team": "Meta (ZJU-UIUC Institute)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Meta-ROS companion repo",
+    "url": "https://github.com/Meta-Team/Meta-ROS"
+   }
+  ]
+ },
+ {
+  "title": "UWB indoor positioning for multiple RoboMaster robots (ROS 2)",
+  "orig": "UWB 多机器人定位与导航系统",
+  "url": "https://github.com/MohismLab/uwb_navgation_sys",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "Tracks three RoboMaster robots with Nooploop LinkTrack UWB on ROS 2 Humble. Has a modified serial driver, a Kalman filter per robot with dropout detection, and an RViz control panel.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Upstream Nooploop driver",
+    "url": "https://github.com/nooploop-dev/nlink_parser2"
+   }
+  ]
+ }
+]
