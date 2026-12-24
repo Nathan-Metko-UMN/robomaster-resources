@@ -3,7 +3,7 @@
 
 [Home](../README.md) › [Mechanical](README.md) · 108 links, 16 marked ⭐ as the best
 
-The gimbal is the aiming head of a RoboMaster robot: it turns the launcher left and right (yaw) and up and down (pitch). You choose one drive per axis, the path that brings projectiles to the head, and a bearing that carries its weight. For a first 17 mm robot, start with the DM4310 geared motor: a 1:1 belt on yaw, direct drive on pitch. ARC, the first event for new North American teams, bans verbatim use of open designs in 2027, so [study them instead](guides/arc-open-designs.md).
+The gimbal is the aiming head of a RoboMaster robot: it turns the launcher left and right (yaw) and up and down (pitch). You choose one drive per axis, the path that brings projectiles to the head, and a bearing that carries its weight. For a first 17 mm robot, start with the DM4310 geared motor: a 1:1 belt on yaw, direct drive on pitch. ARC, the first event for new North American teams, bans verbatim use of open designs in 2027, so [study them instead](../guides/arc-open-designs.md).
 
 ## Open first
 

@@ -3,7 +3,7 @@
 
 [Home](../README.md) › [Rules and official documents](README.md) · 50 links, 8 marked ⭐ as the best
 
-RMUL is the University League, the smaller league next to the full championship, RMUC. RMUL 2027 is played only in mainland China; a North American team starts at [ARC](rules/arc.md). It has a 3v3 match and a 1v1 match for infantry, the standard 17 mm robots. In 2027 a heavy robot replaces the hero in 3v3 and must install its 42 mm launcher during the match. Pick your match first, then design to the current manual. 1v1 limits include 200 HP and 120 W chassis power.
+RMUL is the University League, the smaller league next to the full championship, RMUC. RMUL 2027 is played only in mainland China; a North American team starts at [ARC](../rules/arc.md). It has a 3v3 match and a 1v1 match for infantry, the standard 17 mm robots. In 2027 a heavy robot replaces the hero in 3v3 and must install its 42 mm launcher during the match. Pick your match first, then design to the current manual. 1v1 limits include 200 HP and 120 W chassis power.
 
 ## Open first
 

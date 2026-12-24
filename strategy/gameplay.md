@@ -3,7 +3,7 @@
 
 [Home](../README.md) › [Strategy and gameplay](README.md) · 70 links, 7 marked ⭐ as the best
 
-Match strategy decides which robots to build first and what each one does. RMUC is the 7-minute full-team match, decided by control score (points for holding ground) if both bases survive. RMUL 3v3 is about control zones. ARC 3v3 in 2027 is a [race to 300 points](guides/arc-2027-season.md#how-3v3-is-scored) with a hero (42 mm shooter), engineer (handles game pieces) and sentry (autonomous robot). Most match data is from RMUC, and no win statistics exist yet for ARC 2027 3v3. Do not assume RMUC or RMUL tactics work in ARC.
+Match strategy decides which robots to build first and what each one does. RMUC is the 7-minute full-team match, decided by control score (points for holding ground) if both bases survive. RMUL 3v3 is about control zones. ARC 3v3 in 2027 is a [race to 300 points](../guides/arc-2027-season.md#how-3v3-is-scored) with a hero (42 mm shooter), engineer (handles game pieces) and sentry (autonomous robot). Most match data is from RMUC, and no win statistics exist yet for ARC 2027 3v3. Do not assume RMUC or RMUL tactics work in ARC.
 
 ## Open first
 
