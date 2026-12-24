@@ -1,0 +1,173 @@
+[
+ {
+  "title": "PolarBear 2027 sentry navigation stack (Nav2, Point-LIO, small_gicp)",
+  "orig": "pb2027_sentry_nav",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2027_sentry_nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace for simulation and real robots: tilted Livox Mid-360, Point-LIO odometry, small_gicp relocalization, terrain analysis, Nav2 planner and omni PID pursuit. README and package names are still those of the 2025 release.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "star": true,
+  "season": 2027,
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2027_sentry_nav/blob/main/README_en.md"
+   },
+   {
+    "name": "2025 release repo",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav"
+   },
+   {
+    "name": "Wiki with real-robot deployment guide",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav/wiki"
+   },
+   {
+    "name": "Prior point cloud maps (FlowUs)",
+    "url": "https://flowus.cn/lihanchen/share/87f81771-fc0c-4e09-a768-db01f4c136f4?code=4PP1RS"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV12qcXeHETR"
+   }
+  ]
+ },
+ {
+  "title": "PolarBear 2027 Gazebo simulator with browser-based LAN matches",
+  "orig": "pb2027_rmu_gazebo_simulator",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2027_rmu_gazebo_simulator",
+  "cat": "autonomy/simulation",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble and Ignition Fortress simulator with 2024 and 2025 RMUL and RMUC fields. Controls chassis, gimbal and shooting, with web pages for drivers and referee over a LAN. The README lists no 2026 or 2027 field.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Original simulator repo",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/rmu_gazebo_simulator"
+   },
+   {
+    "name": "Field selection config",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2027_rmu_gazebo_simulator/blob/main/rmu_gazebo_simulator/config/gz_world.yaml"
+   }
+  ]
+ },
+ {
+  "title": "PolarBear Nav2 plugins: back up to free space and extra costmap layers",
+  "orig": "pb_nav2_plugins",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb_nav2_plugins",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "C++ plugin library for ROS 2 Nav2. The BackUpFreeSpace behavior searches the costmap within a set radius and backs the robot into the nearest open area. Also adds costmap layers. README has parameter tables and a YAML example.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "lang": "zh",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "PolarBear ROS 2 joystick teleop for chassis and gimbal",
+  "orig": "pb_teleop_twist_joy",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb_teleop_twist_joy",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 node that turns gamepad input into chassis velocity and gimbal joint commands, and can send Nav2 goals. Used in the team's sentry stack. The authors call the code messy and advise against building on it.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "TurtleHead: upper-board gimbal and shooter controller for a retracting-neck sentry",
+  "orig": "TurtleHead",
+  "url": "https://github.com/SCNU-Vanguard/TurtleHead",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C++ module for a dual-board sentry with a neck that extends and folds. 1 kHz loop for GM6020 small yaw, DM4310 pitch and J4310 neck with safety interlocks, plus a 200 Hz loop for three friction wheels and an M2006 feeder.",
+  "team": "Vanguard (South China Normal University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "season": 2027
+ },
+ {
+  "title": "SCUT RobotLab CoppeliaSim (V-REP) robot simulation template in C++",
+  "orig": "vrep_template",
+  "url": "https://github.com/scutrobotlab/vrep_template",
+  "cat": "autonomy/simulation",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "CMake project that drives a CoppeliaSim scene from C++, with a balance controller based on a kinematic model. Joint PD runs in a custom client below 200 Hz, and the authors say it is not fully tested. Runs on Ubuntu 18.04 or Windows 10.",
+  "team": "SCUT RobotLab (South China University of Technology)",
+  "lang": "en"
+ },
+ {
+  "title": "HKUST Gazebo gimbal simulator with velocity control plugin",
+  "orig": "gimbal_sim_gazebo",
+  "url": "https://github.com/robomasterhkust/gimbal_sim_gazebo",
+  "cat": "autonomy/simulation",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "Small ROS and Gazebo project from 2018: an SDF gimbal model and a C++ plugin that sets joint velocity, driven from the keyboard with teleop_twist_keyboard. Edit model.sdf and the plugin to match your own gimbal.",
+  "team": "HKUST RoboMaster Team (Hong Kong University of Science and Technology)",
+  "lang": "en",
+  "season": 2018
+ },
+ {
+  "title": "2D laser SLAM from scratch, course code ported to ROS Noetic",
+  "orig": "Creating-2D-laser-slam-from-scratch",
+  "url": "https://github.com/SCAU-RM-NAV/Creating-2D-laser-slam-from-scratch",
+  "cat": "learning/robotics-courses",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "course",
+  "desc": "Lesson-by-lesson C++ code for a Chinese blog series on 2D lidar SLAM, starting with reading scans and extracting features. This copy, kept by a RoboMaster navigation group, updates the g2o calls for Ubuntu 20.04 and ROS Noetic.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Author's CSDN blog",
+    "url": "https://blog.csdn.net/tiancailx?spm=1011.2124.3001.5113"
+   },
+   {
+    "name": "Article series (Zhihu)",
+    "url": "https://www.zhihu.com/column/c_1314297528322764800"
+   },
+   {
+    "name": "Test dataset list",
+    "url": "https://docs.qq.com/sheet/DVElRQVNlY0tHU01I?tab=BB08J2"
+   }
+  ]
+ },
+ {
+  "title": "SCAU navigation recruiting exercise: best attack and defense points",
+  "orig": "optimal_point",
+  "url": "https://github.com/SCAU-RM-NAV/optimal_point",
+  "cat": "team-admin/recruiting",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Python starter for an RM2023 recruit task. Draws a 50x50 map with four round obstacles, one friendly and one enemy robot, and the chosen attack and defense points. The point-finding function is left for the applicant to write.",
+  "team": "Taurus (South China Agricultural University)",
+  "lang": "zh",
+  "season": 2023
+ }
+]

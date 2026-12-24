@@ -1,0 +1,137 @@
+[
+ {
+  "title": "Dual-yaw omni-wheel sentry firmware for STM32F407, based on StandardRobot++",
+  "url": "https://github.com/TUT-TeamNirvana/mpc-world-yaw-control",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "C firmware with CAN link between two boards, heading hold, spin mode, S-curve commands and feedforward. Logs wheel PID data over SWD/RTT to Python plots and CSV. Current config is a chassis test build with the large yaw axis disabled.",
+  "team": "Team Nirvana (TUT)",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Framework overview",
+    "url": "https://github.com/TUT-TeamNirvana/mpc-world-yaw-control/blob/main/doc/framework.md"
+   },
+   {
+    "name": "Two-board chassis debugging guide",
+    "url": "https://github.com/TUT-TeamNirvana/mpc-world-yaw-control/blob/main/doc/%E5%BA%95%E7%9B%98%E5%8F%8C%E6%9D%BF%E8%B0%83%E8%AF%95.md"
+   },
+   {
+    "name": "Chassis stability control test notes",
+    "url": "https://github.com/TUT-TeamNirvana/mpc-world-yaw-control/blob/main/doc/%E5%BA%95%E7%9B%98%E7%A8%B3%E5%AE%9A%E6%8E%A7%E5%88%B6%E5%AE%9E%E6%B5%8B.md"
+   },
+   {
+    "name": "Wireless SWD PID logging guide",
+    "url": "https://github.com/TUT-TeamNirvana/mpc-world-yaw-control/blob/main/doc/SWD%E6%97%A0%E7%BA%BFPID%E6%97%A5%E5%BF%97.md"
+   }
+  ]
+ },
+ {
+  "title": "Team Nirvana fork of the YueLu basic_framework for STM32F407",
+  "url": "https://github.com/TUT-TeamNirvana/basic_framework_LIF",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Fork of Hunan University's three-layer (bsp, module, app) C firmware framework, with CMake presets, Makefile and OpenOCD/J-Link configs. Includes the referee serial protocol PDF V1.9.0 (July 2025). README is still the original.",
+  "team": "Team Nirvana (TUT)",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Original YueLu basic_framework",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   }
+  ]
+ },
+ {
+  "title": "UrsaWorks infantry and hero lower-board firmware (basic_framework)",
+  "url": "https://github.com/UrsaworksWashU/Infantry_Bottom",
+  "cat": "embedded/robot-code",
+  "also": [
+   "teams/north-america"
+  ],
+  "kind": "code",
+  "desc": "Separate infantry and hero repos from a US team, both built on Hunan University's basic_framework for the STM32F407 C board. Each has an English README file. The main README is the original Chinese one and does not list the team's changes.",
+  "team": "UrsaWorks (Washington University in St. Louis)",
+  "lang": "both",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Hero lower-board firmware",
+    "url": "https://github.com/UrsaworksWashU/Hero_Bottom"
+   },
+   {
+    "name": "English README",
+    "url": "https://github.com/UrsaworksWashU/Infantry_Bottom/blob/develop/README_EN.md"
+   },
+   {
+    "name": "Original YueLu basic_framework",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   }
+  ]
+ },
+ {
+  "title": "Odin1 sensor integration for sentry mapping, relocalization and Nav2",
+  "url": "https://github.com/unnc-aim/27UL_Sentry_odin1_sentry_integration",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Three ROS 2 Humble packages: the Odin SDK driver, a bringup package for point cloud filtering, undistortion, odometry and TF, and a package for native mapping, global localization and Nav2.",
+  "team": "AIM Robotics (University of Nottingham Ningbo China)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2027
+ },
+ {
+  "title": "UNNC AIM sentry navigation packages: Nav2 plugins, omni controller, Point-LIO",
+  "url": "https://github.com/unnc-aim/27UL_Sentry_pb_nav2_plugins",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Team copies of SMBU PolarBear ROS 2 packages: a back-up-to-free-space behavior, an intensity voxel costmap layer and an omni PID pursuit controller. Linked repos add Point-LIO with prior map input (2026) and BehaviorTree.CPP wrappers.",
+  "team": "AIM Robotics (University of Nottingham Ningbo China)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Omni PID pursuit controller",
+    "url": "https://github.com/unnc-aim/27UL_Sentry_pb_omni_pid_pursuit_controller"
+   },
+   {
+    "name": "Point-LIO for the 2026 sentry",
+    "url": "https://github.com/unnc-aim/26UL_Sentry_point_lio"
+   },
+   {
+    "name": "BehaviorTree.ROS2 copy",
+    "url": "https://github.com/unnc-aim/BehaviorTree.ROS2"
+   }
+  ]
+ },
+ {
+  "title": "Mastiff quadruped locomotion training in Isaac Lab with PPO",
+  "url": "https://github.com/unnc-aim/Control-Quadruped-Isaaclab-Training",
+  "cat": "autonomy/learning",
+  "kind": "code",
+  "desc": "Isaac Lab and RSL-RL project that trains a self-built 12-joint quadruped to walk on flat and rough ground. The Chinese README teaches PPO, rewards, terrain curriculum and domain randomization.",
+  "team": "AIM Robotics (University of Nottingham Ningbo China)",
+  "lang": "zh"
+ },
+ {
+  "title": "Blender scripts that render a simulated arena",
+  "url": "https://github.com/ubcrm/sim",
+  "cat": "autonomy/simulation",
+  "kind": "code",
+  "desc": "Python scripts that build a Blender scene of the arena with randomized point or spot lights and render frames from the command line. README covers VS Code setup and the lighting functions. Last updated December 2020.",
+  "team": "UBC RoboMaster (University of British Columbia)",
+  "lang": "en"
+ }
+]
