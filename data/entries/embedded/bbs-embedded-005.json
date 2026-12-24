@@ -1,0 +1,204 @@
+[
+ {
+  "title": "Configuring STM32H7 FDCAN as classic CAN at 1 Mbit/s",
+  "orig": "STM32H7系列FDCAN配置成经典CAN的经验教程和注意事项",
+  "url": "https://bbs.robomaster.com/article/18270",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "CubeMX and HAL steps for driving Damiao 4310 motors from the MC02 board (STM32H723). Gives tested bit timing for a 120 MHz clock, message RAM offsets, FIFO sizes, and the filter count that blocks receive interrupts if left at 0.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Sample project code (CAN driver is BSP/Src/bsp_can.c)",
+    "url": "https://gitee.com/kit-miao/agv/tree/master/src/%E4%BB%A3%E7%A0%81"
+   },
+   {
+    "name": "Same article on Zhihu",
+    "url": "https://zhuanlan.zhihu.com/p/714301640"
+   }
+  ],
+  "src": "bbs:18270"
+ },
+ {
+  "title": "Priority UI: scheduler for the referee client's custom graphics",
+  "orig": "【RM2024赛季-UI优先级调度算法开源】深圳大学",
+  "url": "https://bbs.robomaster.com/article/43365",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "C library that sends the most urgent operator-screen graphics first, so limited referee-link bandwidth goes further. You fill in structs with a priority; it sorts them and packs up to 7 shapes per send. Board C example and porting steps.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT in the repo; the post asks for no commercial use",
+  "files": [
+   {
+    "name": "Code, README and demo video (GitHub)",
+    "url": "https://github.com/IsaacZH/Priority_UI"
+   },
+   {
+    "name": "UI configuration example",
+    "url": "https://github.com/IsaacZH/Priority_UI/blob/master/UI_Configuration_Example.md"
+   }
+  ],
+  "src": "bbs:43365"
+ },
+ {
+  "title": "Receiving DJI DT7 remote data on STM32H7 with double-buffered DMA",
+  "orig": "STM32H7系列教程2 使用DMA双缓冲区接收大疆DT7遥控器数据 (SBUS/DBUS协议)",
+  "url": "https://bbs.robomaster.com/article/49254",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "pdf",
+  "desc": "26-page PDF for the Damiao MC02 board. Board C's 8-bit UART setting gave shifted data on the H7; 9-bit words with even parity fixed it. Then sets up the DMA double buffer by register and reads 18-byte frames in the idle-line callback.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Tutorial PDF",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/3bb6e333eaa2478fb4f1275986567aaa/STM32H7%E7%B3%BB%E5%88%97%E6%95%99%E7%A8%8B2%20%20%E4%BD%BF%E7%94%A8DMA%E5%8F%8C%E7%BC%93%E5%86%B2%E5%8C%BA%E6%8E%A5%E6%94%B6DJI%20DT7%E9%81%A5%E6%8E%A7%E5%99%A8%E6%95%B0%E6%8D%AE(SBUSDBUS%E5%8D%8F%E8%AE%AE).pdf"
+   },
+   {
+    "name": "Same article on Zhihu",
+    "url": "https://zhuanlan.zhihu.com/p/720966722"
+   }
+  ],
+  "src": "bbs:49254"
+ },
+ {
+  "title": "STM32H7 notes: WS2812 LED over SPI6 with BDMA, and faster Keil builds",
+  "orig": "STM32H7探索系列 1.通过硬件SPI和DMA点亮WS2812 （BDMA使用注意）",
+  "url": "https://bbs.robomaster.com/article/54142",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Why SPI6 DMA fails on the Damiao MC02 (STM32H723): BDMA only reaches D3 memory. Puts the buffer at 0x38000000 and marks it non-cacheable in the MPU. A second note moves Keil to Arm Compiler 6, cutting builds from over 20 s to under 2 s.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Part 0: switching Keil to Arm Compiler 6",
+    "url": "https://bbs.robomaster.com/article/54137"
+   },
+   {
+    "name": "MPU setup on STM32H743, cited by the author (CSDN)",
+    "url": "https://blog.csdn.net/wallace89/article/details/117233443"
+   }
+  ],
+  "src": "bbs:54142"
+ },
+ {
+  "title": "Building STM32 HAL projects in VS Code with EIDE and CubeMX",
+  "orig": "[分享]浅谈使用VSCode+EIDE+CubeMX开发STM32 HAL库",
+  "url": "https://bbs.robomaster.com/article/54983",
+  "cat": "embedded/tools",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Screenshot guide with GCC and an STM32F334: create a CubeMX Makefile project, add an EIDE project in the same folder, copy in the linker script, macros and include paths, and turn on the FPU. Keil users can build from the same folder.",
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "files": [
+   {
+    "name": "Version the author now maintains (GitHub)",
+    "url": "https://github.com/DonotFreeze/developing-STM32-in-VSCode-with-EIDE"
+   },
+   {
+    "name": "Web version",
+    "url": "https://donotfreeze.github.io/software/vscode-eide-stm32/"
+   },
+   {
+    "name": "EIDE forum: include-path auto search default",
+    "url": "https://discuss.em-ide.com/d/356"
+   }
+  ],
+  "src": "bbs:54983"
+ },
+ {
+  "title": "Manuals for discontinued RoboMaster motors and drivers: RM6623, EC60 and HG900",
+  "orig": "RoboMasters电机使用手册整理",
+  "url": "https://bbs.robomaster.com/article/346276",
+  "cat": "parts/motors",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "manual",
+  "desc": "For teams reusing old stock. Has the RM6623 manual, its CAN protocol with the recalibration command, J-Link reflash steps (firmware file not included), EC60 ratings with sample PID gains, and the HG900 CAN protocol. Links old 6025 threads.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "RM6623 motor and ESC manual V1.0, DIP-switch version (PDF)",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/8adb0609dba84c90974e29bdcb4f2cc2/RM2017_%206623%E4%BA%91%E5%8F%B0%E7%94%B5%E6%9C%BA%E7%94%B5%E8%B0%83%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6(V1.0)%20.pdf"
+   },
+   {
+    "name": "6623 ESC CAN protocol (DOCX)",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/8c507e9f33e4436f940d3f9a80a90a52/6623%E7%94%B5%E8%B0%83%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.docx"
+   },
+   {
+    "name": "RM6623 ESC mounting dimensions and wiring (DOCX)",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/12f3c87c2bb04b7e8e7b174a42d35c2a/RM6623_%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E7%94%B5%E8%B0%83%E8%AF%B4%E6%98%8E%E4%B9%A6.docx"
+   },
+   {
+    "name": "RM6623 firmware update steps (DOCX)",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/a1c57c600ba94d7fba1693d68d29cbba/RM6623%E5%9B%BA%E4%BB%B6%E5%8D%87%E7%BA%A7%E6%AD%A5%E9%AA%A4.docx"
+   },
+   {
+    "name": "EC60 ratings and PID gains (PDF)",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/843321eb0ddb4f729913151029a41b19/EC60.pdf"
+   },
+   {
+    "name": "HG900 driver CAN protocol (PDF)",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/d545bf44cda94a09851e31a3853abb94/HG900%E7%94%B5%E8%B0%83%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf"
+   },
+   {
+    "name": "6025 driver board memo, 12 V version (forum)",
+    "url": "https://bbs.robomaster.com/article/3320"
+   }
+  ],
+  "src": "bbs:346276"
+ },
+ {
+  "title": "CubeMX setup guide for the Lite and Plus supercapacitor controller boards",
+  "orig": "[开源]【RM24-25超级电容控制板Lite & Plus「CubeMX篇」】桂林理工大学-群星战队",
+  "url": "https://bbs.robomaster.com/article/343669",
+  "cat": "electrical/supercapacitors",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Beginner notes on every STM32G431 setting behind a digital half-bridge converter: timer-triggered ADC with DMA, VREFBUF, op-amp follower, TIM1 PWM with dead time and break, and CAN. Covers Lite; the linked web version covers Plus.",
+  "team": "Stellaris (Guilin University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "files": [
+   {
+    "name": "CubeMX project, Plus board, init code only (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f768e047cba848d1b6309ecd9a8f06ac1772332526859/RM-CODE-SuperCapControlBoard_Plus-main.zip"
+   },
+   {
+    "name": "CubeMX project, Lite board (hardware no longer recommended) (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4ad88e4ddf3c400197566298e3fa8d491773067864997/RM-CODE-SuperCapControlBoard_Lite-main.zip"
+   },
+   {
+    "name": "Web version, explains the Plus board",
+    "url": "https://donotfreeze.github.io/robomaster/supercap-controller-cubemx/"
+   },
+   {
+    "name": "Companion article: control software and library",
+    "url": "https://bbs.robomaster.com/article/426424"
+   },
+   {
+    "name": "ST note LAT1076: STM32G4 timer break function (Chinese PDF)",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/070b353273624b75afd4f60e4723202a/LAT1076%20STM32G4%20Advanced%20Timer%20Break%E5%8A%9F%E8%83%BD%E8%AF%A6%E8%A7%A3_v1.0.pdf"
+   },
+   {
+    "name": "ST note LAT1444: ADC input impedance matching (Chinese PDF)",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/eae02f651dc74fbe8f0ceb40bfc25db4/LAT1444ADC%E9%87%87%E6%A0%B7%E4%B8%AD%E7%9A%84%E9%98%BB%E6%8A%97%E5%8C%B9%E9%85%8D%E8%AE%A1%E7%AE%97%E6%96%B9%E6%B3%95_v1.0.pdf"
+   }
+  ],
+  "src": "bbs:343669"
+ }
+]
