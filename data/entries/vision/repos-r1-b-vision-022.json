@@ -32,21 +32,18 @@
    "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "STM32 CubeMX project in C, built with Keil or CLion using armclang. Four LK motors on FDCAN1, four M3508 on FDCAN2, and a 2 Mbaud RS485 link. Basic functions work; PID and offline detection are not ported to this board.",
+  "desc": "STM32 CubeMX project in C, built with Keil or CLion using armclang. Four LK motors on FDCAN1, four M3508 on FDCAN2, and a 2 Mbaud RS485 link. Basic functions work; PID and motor-dropout detection still need porting to C.",
   "lang": "zh",
   "license": "MIT",
   "season": 2025
  },
  {
-  "title": "HFUT 2023 power rune Arduino sketch",
+  "title": "LED control sketch for a 2023 power rune prop (HFUT)",
   "orig": "合肥工业大学能量机关2023版",
   "url": "https://github.com/Sylvan-Cheng/HFUT_RM_Power-rune_2023",
   "cat": "mechanical/field-props",
-  "also": [
-   "vision/energy-rune"
-  ],
   "kind": "code",
-  "desc": "Arduino sketch (Dafu.ino) for a 2023 power rune, with a separate Icon_R folder. The README has no wiring, parts list or usage notes, so expect to read the code.",
+  "desc": "FastLED sketch for a power rune prop: scrolling arrows on an 8x32 WS2812 panel, then a fully lit panel when an input triggers. Pin 13 is set as both LED strip output and trigger input, so check the wiring. README is one line.",
   "team": "Hefei University of Technology",
   "lang": "zh",
   "season": 2023,
@@ -78,12 +75,12 @@
   ]
  },
  {
-  "title": "YOLOv5 armor plate detection with Kalman prediction and deblurring",
+  "title": "YOLOv5 armor plate detection with Kalman prediction (Python demo)",
   "orig": "ThinkBuildMake/robomasters-object-detection",
   "url": "https://github.com/ThinkBuildMake/robomasters-object-detection",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Python demo that finds armor plates in a webcam feed with a custom YOLOv5 model and predicts the plate center with a Kalman filter. Repo also holds DeblurGANv2, images and labels. Tracks one plate only. No README.",
+  "desc": "Finds armor plates in a webcam feed with a YOLOv5 model trained on deblurred images, then predicts the plate center with a Kalman filter. Repo also holds DeblurGANv2, images and labels. Handles one plate at a time. No README.",
   "lang": "en",
   "access": "Archived, read-only",
   "files": [
@@ -94,16 +91,16 @@
   ]
  },
  {
-  "title": "Beginner power rune detector in C++",
+  "title": "Beginner power rune detector and predictor in C++",
   "orig": "TioeAre/RMEnergy",
   "url": "https://github.com/TioeAre/RMEnergy",
   "cat": "vision/energy-rune",
   "kind": "code",
-  "desc": "Small CMake C++ project for detecting the power rune, with a media folder. The author describes it as a first energy detector, and the README gives no method or results.",
+  "desc": "OpenCV program that finds the power rune target in a video file, solves yaw and pitch, predicts motion and plots the angles before and after. The author's first rune detector. Video path is hard-coded; README is one line.",
   "lang": "en"
  },
  {
-  "title": "Wheel-legged balancing infantry collection: firmware, Matlab simulation, papers",
+  "title": "Wheel-legged balancing robot files: firmware, Matlab simulation, BOM, CAD",
   "orig": "WXyuany/Robomaster",
   "url": "https://github.com/WXyuany/Robomaster",
   "cat": "embedded/balance-control",
@@ -111,7 +108,17 @@
    "mechanical/balance-infantry"
   ],
   "kind": "code",
-  "desc": "Chassis control workspace for a balancing infantry. Folders include DM-balanceV1, a Matlab simulation labeled as from HFUT Xuancheng, reference papers and wheel-legged open-source material. Mostly C. No README.",
-  "lang": "zh"
+  "desc": "DM-balanceV1 code, a Matlab simulation labeled HFUT Xuancheng, three reference PDFs, two BOM sheets, power board Gerbers, and SolidWorks and STL parts such as printed wheel hubs. Mostly C. Collected from several sources; no README.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "BOMs, Gerbers and CAD parts (folder)",
+    "url": "https://github.com/WXyuany/Robomaster/tree/main/%E8%BD%AE%E8%85%BF%E5%BC%80%E6%BA%90%EF%BC%88%E7%9B%B8%E5%85%B3%E7%89%A9%E6%96%99%EF%BC%89"
+   },
+   {
+    "name": "Reference papers (folder)",
+    "url": "https://github.com/WXyuany/Robomaster/tree/main/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE"
+   }
+  ]
  }
 ]

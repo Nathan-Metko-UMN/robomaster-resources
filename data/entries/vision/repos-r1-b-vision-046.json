@@ -24,7 +24,7 @@
   ]
  },
  {
-  "title": "Armor number classifier using clustering, with rejection of non-armor images",
+  "title": "Armor plate image classifier using K-Means clustering, with unknown rejection",
   "orig": "RoboMaster装甲板图像分类模型",
   "url": "https://github.com/P1ne4pp1e/RM-Classifier",
   "cat": "vision/armor-detection",
@@ -32,7 +32,7 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "Python classifier for 32x32 armor images: PCA, Hu moments and Fourier descriptors feed per-class K-Means, and distance limits reject unknowns. Has training, evaluation and ONNX scripts. No README; the config comments are in Chinese.",
+  "desc": "Python classifier for 32x32 armor images: PCA, Hu moments, Fourier and topology features feed per-class K-Means, and distance limits reject unknowns. Has training and ONNX inference scripts. No README, dataset or trained model.",
   "lang": "zh",
   "season": 2026,
   "files": [
@@ -47,10 +47,11 @@
   "url": "https://github.com/Nokkxz/RM2020-Dart",
   "cat": "embedded/dart-drone-control",
   "also": [
-   "mechanical/dart"
+   "vision/dart-drone-vision",
+   "electrical/main-boards"
   ],
   "kind": "code",
-  "desc": "C firmware for a dart with camera, IMU, Wi-Fi and servos, using infrared guidance and PID rudder control. Adds launcher control code, a Qt Windows ground station that logs flight data over TCP, and a linked PCB.",
+  "desc": "STM32F407 dart firmware with an OV7725 camera, IMU, Wi-Fi and servos, using infrared guidance and PID rudder control. Adds launcher control code, a Qt Windows ground station that logs flight data over TCP, and a linked PCB.",
   "lang": "en",
   "season": 2020,
   "files": [
@@ -76,9 +77,6 @@
   "title": "RM2021 hero armor detection based on RoboRTS",
   "url": "https://github.com/Nokkxz/RM2021-Vision-Hero",
   "cat": "vision/armor-detection",
-  "also": [
-   "vision/auto-aim"
-  ],
   "kind": "code",
   "desc": "C++ camera-based armor detection for a hero robot, built on DJI's RoboRTS framework and OpenCV. The README is one line, so expect to read the source.",
   "lang": "en",
@@ -101,7 +99,7 @@
   "url": "https://github.com/OTRobotics-ARC/robomaster2024-cv",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Python auto-aim work in progress with two detector versions, RealSense camera code, a camera launch file, test videos and a Docker setup. No README; the authors describe it as an attempt to get a working system.",
+  "desc": "Python auto-aim work in progress with two detector folders (detect and detect_v2), RealSense camera code, a camera launch file, a videos folder and a Docker setup. No README; described as an attempt at a working system.",
   "lang": "en",
   "season": 2024
  },
@@ -115,11 +113,11 @@
   "season": 2018
  },
  {
-  "title": "Object detection training notebooks from a UPM course",
+  "title": "RoboMaster object detection training notebooks (student course project)",
   "url": "https://github.com/Mveradc/RoboMaster-vision-pipeline",
   "cat": "vision/deployment",
   "kind": "code",
-  "desc": "Jupyter notebooks covering a small RoboMaster detection workflow: extract frames from video, explore the data, augment it, then train and evaluate a model. Student course work; the README does not name the model or dataset.",
+  "desc": "Jupyter notebooks for a small RoboMaster detection workflow: extract frames from video, explore and augment the data, then train and evaluate a model. Student course work at UPM; the README does not name the model or dataset.",
   "lang": "en"
  },
  {
