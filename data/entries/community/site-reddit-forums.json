@@ -3,10 +3,10 @@
   "title": "Chief Delphi thread: why and how to join or start an ARC team",
   "orig": "Robotics in College: You should join an ARC team (opinion)",
   "url": "https://www.chiefdelphi.com/t/robotics-in-college-you-should-join-an-arc-team-opinion/509144",
-  "cat": "community/forums",
+  "cat": "learning/getting-started",
   "also": [
    "events/arc",
-   "learning/getting-started"
+   "community/forums"
   ],
   "kind": "thread",
   "desc": "ARC team member's intro for FRC and FTC alumni: Taproot, the HuskyBot starter kit, shared CAD and a first-year cost of about $1200-3000 per robot. Replies cover mecanum, omni and swerve choices and how to register.",
@@ -36,12 +36,13 @@
   "title": "Chief Delphi thread: RoboMaster North America explained by a team president",
   "orig": "RoboMaster NA AMA",
   "url": "https://www.chiefdelphi.com/t/robomaster-na-ama/503072",
-  "cat": "community/forums",
+  "cat": "events/arc",
   "also": [
-   "events/arc"
+   "events/rmul",
+   "community/forums"
   ],
   "kind": "thread",
-  "desc": "Triton Robotics' president explains RMUC (7v7) versus RMUL (3v3), the 1v1 and engineer side events, how rules change yearly, and the size of the North American division in 2025: 28 teams from 6 countries.",
+  "desc": "Triton Robotics' president explains RMUC (7v7) versus RMUL (3v3), the 1v1 and engineer side events, that the game changes little from year to year, and the size of the North American division in 2025: 28 teams from 6 countries.",
   "team": "Triton Robotics (UC San Diego)",
   "lang": "en",
   "season": 2025,
@@ -58,10 +59,10 @@
   "url": "https://www.chiefdelphi.com/t/any-frc-alumni-now-involved-with-a-robomaster-team/358859",
   "cat": "events/history",
   "also": [
-   "community/forums"
+   "teams/north-america"
   ],
   "kind": "thread",
-  "desc": "Lists 12 US and Canadian universities linked to RoboMaster around 2019, with links to many team sites, a summary of that season's robot types, and video of day 1 of the 2018 overseas regional. No replies.",
+  "desc": "Lists 12 US and Canadian universities linked to RoboMaster around 2019, with team or news links for most, a summary of that season's robot types, and video of day 1 of the 2018 overseas regional. No replies.",
   "lang": "en",
   "season": 2019,
   "files": [
@@ -72,22 +73,13 @@
   ]
  },
  {
-  "title": "Spindexer design advice that compares FRC and RoboMaster feeders",
+  "title": "FRC thread on spindexer versus belt ball feeders, with anti-jam tips",
   "orig": "Spindexer vs Belt Indexer",
   "url": "https://www.chiefdelphi.com/t/spindexer-vs-belt-indexer/512046",
   "cat": "mechanical/feeder",
-  "also": [
-   "community/forums"
-  ],
   "kind": "thread",
   "desc": "FRC thread on rotary versus belt ball indexers. The last post cites RoboMaster feeders at a steady 20 shots/s and gives jam fixes: oversize chambers, bearings at problem points, careful exit geometry and a flexible divider.",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Related thread: is a spindexer as effective as expected?",
-    "url": "https://www.chiefdelphi.com/t/is-using-spindexer-as-effective-as-expected/512492"
-   }
-  ]
+  "lang": "en"
  },
  {
   "title": "ROS 2 ros2_control hardware interface for GM6020, M3508 and M2006 motors",
@@ -95,7 +87,7 @@
   "url": "https://github.com/mjforan/rm_motors_ros",
   "cat": "embedded/drivers",
   "also": [
-   "learning/robotics-courses"
+   "electrical/communication"
   ],
   "kind": "code",
   "desc": "C++ plugin that drives DJI motors over CAN from ros2_control. Takes velocity or effort commands and reports position, velocity, effort and temperature. Includes a GM6020 demo script, a Dockerfile and CAN network config.",
@@ -125,7 +117,7 @@
    "parts/motors"
   ],
   "kind": "thread",
-  "desc": "DJI would not share the M3508 feedback pinout, so a user probed the 7-pin plug: sin/cos signals (0.3-1.8 V) on pins 4 and 6, ground on 5, 3.3 V on 7. He then ran the motor at 50 A from a VESC 6 with small firmware edits.",
+  "desc": "DJI would not share the M3508 feedback pinout, so a user probed the 7-pin plug: sin/cos signals (0.3-1.8 V) on pins 4 and 6, ground on 5, 3.3 V on 7. The same user then ran it at 50 A from a VESC 6 with small firmware edits.",
   "lang": "en",
   "star": true,
   "files": [
@@ -136,10 +128,6 @@
    {
     "name": "M3508 P19 datasheet (PDF)",
     "url": "https://rm-static.djicdn.com/tem/17348/RoboMaster%20M3508%20P19%20Brushless%20DC%20Gear%20Motor%20V1.0.pdf"
-   },
-   {
-    "name": "ODrive firmware branch with sin/cos support",
-    "url": "https://github.com/Wetmelon/ODrive/tree/RazorsEdge"
    }
   ]
  },
@@ -175,15 +163,16 @@
   "lang": "en"
  },
  {
-  "title": "Running YOLOv5 on a TI TDA4VM board as a Jetson alternative",
+  "title": "Running a YOLOv5 armor plate detector on a TI TDA4VM board",
   "orig": "\"TDA4VM\" chip family for embedded vision processing",
   "url": "https://forums.arc-robotics.org/t/tda4vm-chip-family-for-embedded-vision-processing/138",
   "cat": "vision/deployment",
   "also": [
-   "parts/compute"
+   "parts/compute",
+   "vision/armor-detection"
   ],
   "kind": "thread",
-  "desc": "ARC forum log comparing TI's TDA4VM chip with the Jetson Nano, then setting up a BeagleBone AI-64. Reports about 160 FPS on TI's ResNet-50 benchmark and a full YOLOv5 train, compile and run flow, with a code walkthrough.",
+  "desc": "ARC forum log comparing TI's TDA4VM with the Jetson Nano, then testing a BeagleBone AI-64. A YOLOv5 armor plate detector, trained on a sample of ARUW's dataset, took about 15 ms per 640x640 image. Links a code walkthrough.",
   "lang": "en",
   "files": [
    {
@@ -220,10 +209,6 @@
    {
     "name": "2021 engineer field elements (GrabCAD)",
     "url": "https://grabcad.com/library/robomaster-2021-engineer-field-elements-1"
-   },
-   {
-    "name": "2022 RMUL field model post (RoboMaster forum)",
-    "url": "https://bbs.robomaster.com/forum.php?mod=viewthread&tid=21820"
    }
   ]
  },
@@ -240,14 +225,6 @@
   "lang": "en",
   "season": 2021,
   "files": [
-   {
-    "name": "RMUL client v7, practice version (Google Drive)",
-    "url": "https://drive.google.com/file/d/1rCdiCaSDUfABEGa9kWwP27sZImwIm2uW/view?usp=sharing"
-   },
-   {
-    "name": "RoboMaster Server v7.5.1.52 for RMUL (Google Drive)",
-    "url": "https://drive.google.com/drive/folders/1jx51W1yNFzrzfEL5ktnrCt8JyTwlRpkH?usp=sharing"
-   },
    {
     "name": "Server download page on robomaster.com",
     "url": "https://www.robomaster.com/zh-CN/products/components/detail/2852"
@@ -283,7 +260,7 @@
   "url": "https://forums.arc-robotics.org/t/fixing-your-vtm-modules-for-new-server-versions/170",
   "cat": "rules/referee-system",
   "kind": "thread",
-  "desc": "Short fix tested between the TAMU and NYU teams in 2022: reactivate the video transmitter module with the newest RMTool2 instead of downgrading the server. Links only the referee manual pages that cover activation.",
+  "desc": "Short fix tested between the Texas A&M and NYU teams in 2022: reactivate the video transmitter module with the newest RMTool2 instead of downgrading the server. Links the referee manual pages on activation, RMTool2, server and client.",
   "lang": "en",
   "season": 2022,
   "files": [
@@ -349,43 +326,6 @@
   ]
  },
  {
-  "title": "Programming a RoboMaster EP Core as a goalkeeper with OpenCV and PID",
-  "orig": "How to Program Your Robot Car into a Goalkeeper?",
-  "url": "https://nanmu.me/en/posts/2020/build-a-goalkeeper-robomaster/",
-  "cat": "s1-ep/projects",
-  "kind": "article",
-  "desc": "Tutorial by the author of the unofficial RoboMasterPy SDK. The robot watches for a tennis ball, intercepts it, kicks it back and stays inside a set field. Explains the watch, chase and kick states and each subtask.",
-  "lang": "both",
-  "files": [
-   {
-    "name": "RoboMasterPy SDK",
-    "url": "https://github.com/nanmu42/robomasterpy"
-   }
-  ]
- },
- {
-  "title": "Step-by-step guide to opening the RoboMaster S1 to outside code (2021)",
-  "orig": "Hack into the DJI Robomaster S1 Battle Bot in 5 Minutes",
-  "url": "https://collabnix.com/the-dji-robomaster-s1-bot-hacked/",
-  "cat": "s1-ep/hacks",
-  "also": [
-   "s1-ep/sdk"
-  ],
-  "kind": "article",
-  "desc": "Uses a short Python script in the S1 app's Lab to start Android debugging, then Android platform tools over USB. Written for Windows 10. DJI forum users later reported that newer S1 firmware blocks the root method.",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Companion repository",
-    "url": "https://github.com/collabnix/robomaster"
-   },
-   {
-    "name": "Forum report that newer firmware breaks the hack",
-    "url": "https://forum.dji.com/thread-286545-1-1.html"
-   }
-  ]
- },
- {
   "title": "EP robot drops off the network when a RealSense camera starts: cause and fix",
   "orig": "ROS2 Node (Robomaster driver) getting disconnected after launching realsense node",
   "url": "https://robotics.stackexchange.com/questions/104393",
@@ -404,7 +344,7 @@
    "autonomy/learning"
   ],
   "kind": "thread",
-  "desc": "A user's RoboMaster URDF would not strafe properly in Isaac Gym, and a Husky rover also veered. The reply advises a contact offset of at least 0.005, ideally 1-2 cm, instead of the user's 0.00001. Test script attached.",
+  "desc": "A user's RoboMaster URDF would not strafe properly in Isaac Gym, and a Husky rover also veered. The reply points to a contact offset of 0.00001, too small for the 1/120 s step, and recommends 0.005 or more. Test script attached.",
   "lang": "en"
  },
  {
@@ -418,7 +358,7 @@
   "kind": "community",
   "desc": "DJI's English board for the RoboMaster S1 and EP, with sub-lists for S1 discussion, S1 Lab programming and the EP. Threads found date mostly from 2019 to 2023 and cover the SDK, bus hacking, parts and small tournaments.",
   "lang": "en",
-  "access": "login may be needed; our tools got an empty page, so this rests on search results"
+  "access": "login may be needed; described from search results only"
  },
  {
   "title": "DJI forum threads on running the EP Python SDK on a RoboMaster S1",

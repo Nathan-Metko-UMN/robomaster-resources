@@ -1,45 +1,5 @@
 [
  {
-  "title": "Taproot wiki: setup, architecture, debugging and referee server guides",
-  "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/home",
-  "cat": "community/wikis",
-  "also": [
-   "embedded/frameworks",
-   "rules/referee-system"
-  ],
-  "kind": "wiki",
-  "desc": "About 28 English pages on the Taproot C++ library: install guides per OS, the command/subsystem design, J-Link and ST-Link debugging, turret control, DT7 firmware, and step-by-step RoboMaster Client and Server setup.",
-  "team": "ARUW (University of Washington)",
-  "lang": "en",
-  "star": true,
-  "files": [
-   {
-    "name": "RoboMaster Server setup",
-    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/RoboMaster-Server-Setup"
-   },
-   {
-    "name": "RoboMaster Client setup",
-    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/RoboMaster-Client-Setup"
-   },
-   {
-    "name": "Command and subsystem framework",
-    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/Command-Subsystem-Framework"
-   },
-   {
-    "name": "Simple turret control",
-    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/Simple-Turret-Control"
-   },
-   {
-    "name": "Generated API reference",
-    "url": "https://aruw.gitlab.io/controls/taproot/"
-   },
-   {
-    "name": "Taproot source",
-    "url": "https://gitlab.com/aruw/controls/taproot"
-   }
-  ]
- },
- {
   "title": "aruw-edu: hands-on Taproot tutorials for tank drive and agitator control",
   "url": "https://aruw.gitlab.io/controls/aruw-edu/",
   "cat": "embedded/tutorials",
@@ -70,85 +30,16 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "code",
-  "desc": "Python and C++ vision stack that runs on a Jetson, with separate config files for hero, sentry and standard robots, unit and snapshot tests, and a documentation build. Dependencies are managed with uv.",
+  "desc": "Python and C++ vision stack for auto-aim and auto-navigation, with separate config files for hero, sentry and standard robots. The public repo dates from 2021 and has over 800 commits.",
   "team": "ARUW (University of Washington)",
   "lang": "en",
   "license": "GPL-3.0-or-later",
-  "access": "Code is public; the online docs ask for a GitLab login and some guides sit in the team's Notion"
- },
- {
-  "title": "CAN magnetic encoder board firmware in Rust (A1333 sensor)",
-  "url": "https://gitlab.com/aruw/public-firmware/can-encoder-firmware",
-  "cat": "electrical/sensors",
-  "also": [
-   "embedded/drivers"
-  ],
-  "kind": "code",
-  "desc": "Embassy-based Rust firmware that reads an A1333 encoder and sends position and magnetic field strength over CAN at 600 Hz. Three DIP switches pick an ID from 0x1E0 to 0x1E7. Sister firmware covers voltage/current and analog inputs.",
-  "team": "ARUW (University of Washington)",
-  "lang": "en",
-  "license": "GPL-3.0-or-later",
-  "files": [
-   {
-    "name": "CAN voltage and current sensor firmware",
-    "url": "https://gitlab.com/aruw/public-firmware/aruw-current-voltage-sensor"
-   },
-   {
-    "name": "Analog-to-CAN board firmware",
-    "url": "https://gitlab.com/aruw/public-firmware/aruw-analog-can-board"
-   }
-  ]
- },
- {
-  "title": "Purdue RoboMaster public wiki for all sub-teams",
-  "url": "https://purduerm.github.io/PurdueRM-Wiki/",
-  "cat": "community/wikis",
-  "also": [
-   "embedded/tutorials",
-   "learning/getting-started"
-  ],
-  "kind": "wiki",
-  "desc": "English pages by sub-team: STM32 basics, control theory and CAN/UART notes, Kalman filter for vision, sentry Nav2 startup, Jetson Orin flashing, standard robot designs, a fastener and bearing library, and onboarding projects.",
-  "team": "BoilerBots (Purdue University)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Control team index",
-    "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/control/README.html"
-   },
-   {
-    "name": "Kalman filter for vision",
-    "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/algorithm/operations/documentation/kalman.html"
-   },
-   {
-    "name": "Sentry auto-navigation",
-    "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/algorithm/operations/documentation/nav.html"
-   },
-   {
-    "name": "Standard robot designs",
-    "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/mechanical/infantry_robot.html"
-   },
-   {
-    "name": "Screw and bearing design library",
-    "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/mechanical/design_library.html"
-   },
-   {
-    "name": "Wiki source (GitHub)",
-    "url": "https://github.com/PurdueRM/PurdueRM-Wiki"
-   },
-   {
-    "name": "Business handbook (Notion, needs JavaScript)",
-    "url": "https://broadleaf-hare-6e9.notion.site/rmpurduebussinesshandbook"
-   }
-  ]
+  "access": "Code is public; the online docs ask for a GitLab login"
  },
  {
   "title": "MATLAB state-space model for a wheel-legged balancing robot",
   "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/control/wheel_legged_state_space.html",
   "cat": "embedded/balance-control",
-  "also": [
-   "papers/control"
-  ],
   "kind": "article",
   "desc": "Symbolic MATLAB walk-through that writes the equations of motion for wheel, leg and body, removes the joint forces, solves for the accelerations, then linearizes with Jacobians into a six-state, two-torque model.",
   "team": "BoilerBots (Purdue University)",
@@ -177,18 +68,6 @@
   ]
  },
  {
-  "title": "Purdue robot firmware monorepo: hero, sentry, standard, swerve and wheel-legged",
-  "url": "https://github.com/PurdueRM/Embedded-Control",
-  "cat": "embedded/robot-code",
-  "also": [
-   "embedded/balance-control"
-  ],
-  "kind": "code",
-  "desc": "C and FreeRTOS firmware for STM32 boards, with one folder per robot plus a shared control-base library, a motor test jig and a starter template. The README gives VSCode, GCC and OpenOCD setup for Windows (WSL), Mac and Linux.",
-  "team": "BoilerBots (Purdue University)",
-  "lang": "en"
- },
- {
   "title": "Rose-Hulman guides for Taproot, ROS 2, Nav2, Jetson and Docker",
   "url": "https://agmui.github.io/notion2hugo_test/docs/guides/",
   "cat": "community/wikis",
@@ -213,32 +92,6 @@
    {
     "name": "Nav2 overview",
     "url": "https://agmui.github.io/notion2hugo_test/docs/guides/intro_to_ros2/nav2-overview/"
-   }
-  ]
- },
- {
-  "title": "Rose-Hulman docs for a Raspberry Pi Pico robot controller",
-  "url": "https://agmui.github.io/rhit_docs.github.io/docs/",
-  "cat": "embedded/tutorials",
-  "also": [
-   "community/wikis"
-  ],
-  "kind": "wiki",
-  "desc": "Docs for the team's Pico-based controller code: C++ basics, LED, servo, motor, remote and IMU lessons, referee system and debugger notes, Wokwi simulation, CMake and unit tests. Some pages are still placeholders.",
-  "team": "RHIT RoboMasters (Rose-Hulman Institute of Technology)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Getting started",
-    "url": "https://agmui.github.io/rhit_docs.github.io/docs/getting_started/"
-   },
-   {
-    "name": "Referee system lesson",
-    "url": "https://agmui.github.io/rhit_docs.github.io/docs/guides/ref_system/"
-   },
-   {
-    "name": "Site source",
-    "url": "https://github.com/agmui/rhit_docs.github.io"
    }
   ]
  },
@@ -282,7 +135,7 @@
    "team-admin/training"
   ],
   "kind": "course",
-  "desc": "KiCad starter project plus a wiki that walks through specs, schematic, SPICE simulation, layout and Gerber export for a 24 V to 48 V boost board. The team estimates 3 to 4 hours of work.",
+  "desc": "KiCad starter project plus a wiki that walks through specs, schematic, layout and fabrication files for a 24 V to 48 V boost board. The SPICE simulation page is marked deprecated. The team estimates 3 to 4 hours of work.",
   "team": "Stampede (University of Texas at Austin)",
   "lang": "en",
   "files": [
@@ -324,19 +177,6 @@
   ]
  },
  {
-  "title": "UT RoboMaster software primer: game overview and ROS starter repo",
-  "url": "https://github.com/Jath-Alison/robomaster_onboarding_cv",
-  "cat": "learning/getting-started",
-  "also": [
-   "vision/tutorials"
-  ],
-  "kind": "course",
-  "desc": "README explains the 1v1 and 3v3 league formats, what each robot does, and how software differs from firmware, for students new to the sport. The repo adds Docker, launch and source folders for the software sub-team.",
-  "team": "Stampede (University of Texas at Austin)",
-  "lang": "en",
-  "season": 2026
- },
- {
   "title": "Triton Robotics 2026 embedded training: weekly labs up to yaw-oriented drive",
   "url": "https://github.com/Triton-Robotics-Training/Embed-Training-2026",
   "cat": "embedded/tutorials",
@@ -344,11 +184,11 @@
    "team-admin/training"
   ],
   "kind": "course",
-  "desc": "Weekly English lessons with a small robot codebase to fill in: I2C and CAN with a BNO055 IMU driver, DJI motors, chassis and turret code, PID tuning with a MATLAB script, then a drive mode that follows the turret's yaw.",
+  "desc": "Assignments for weeks 2 to 5 that fill in a small robot codebase: a BNO055 IMU driver, chassis and gimbal logic, PID tuning with a MATLAB script, then yaw-oriented drive. Has setup steps for Windows, macOS and Linux.",
   "team": "Triton Robotics (UC San Diego)",
   "lang": "en",
   "star": true,
-  "season": 2026,
+  "season": 2027,
   "files": [
    {
     "name": "Embedded team page",
@@ -361,14 +201,14 @@
   ]
  },
  {
-  "title": "Triton Robotics main robot code on Mbed, with setup guides and API docs",
+  "title": "Triton Robotics robot code on Mbed, with setup guides and API docs",
   "url": "https://triton-robotics.github.io/TR-mbed/",
   "cat": "embedded/robot-code",
   "also": [
    "community/wikis"
   ],
   "kind": "code",
-  "desc": "Doxygen site and source for engineer, infantry, sentry, hero and test-bench targets on an STM32 Nucleo F4. Has setup guides for Linux, WSL, macOS, CLion and VS Code, and flashing with J-Link or OpenOCD.",
+  "desc": "Doxygen site and source for engineer, infantry, sentry, hero and test-bench targets on an STM32 Nucleo F4. Has setup guides for Linux, WSL, macOS, CLion and VS Code. The team's site now says it programs with Zephyr RTOS instead.",
   "team": "Triton Robotics (UC San Diego)",
   "lang": "en",
   "files": [
@@ -386,9 +226,10 @@
    "teams/north-america"
   ],
   "kind": "report",
-  "desc": "Fall, winter and spring PDF newsletters from the 2025 season, usable as a model for sponsor updates. The site also describes the mechanical, embedded, autonomy and electronics groups, with links to training folders.",
+  "desc": "Fall, winter and spring PDF newsletters listed under the 2025 season, a possible model for sponsor updates. The site also has pages on the mechanical, embedded, autonomy and electronics groups.",
   "team": "Triton Robotics (UC San Diego)",
   "lang": "en",
+  "season": 2025,
   "files": [
    {
     "name": "Fall 2025 newsletter.pdf",
@@ -448,33 +289,6 @@
   ]
  },
  {
-  "title": "Northstar intro project: spin a GM6020 motor with Taproot",
-  "url": "https://github.com/Northstar-Advanced-Robotics/northstar-intro",
-  "cat": "embedded/tutorials",
-  "also": [
-   "team-admin/training"
-  ],
-  "kind": "course",
-  "desc": "Stripped-down copy of the team's robot code. New members write a motor subsystem and a command so the left stick sets GM6020 speed, and the README explains why each piece exists. Toolchain comes in a Docker dev container.",
-  "team": "Northstar (University of Minnesota)",
-  "lang": "en",
-  "license": "GPL-3.0",
-  "files": [
-   {
-    "name": "Docker and SSH setup guides",
-    "url": "https://github.com/Northstar-Advanced-Robotics/resources"
-   },
-   {
-    "name": "Sentry intro: ROS 2 tutorials",
-    "url": "https://github.com/Northstar-Advanced-Robotics/sentry-intro"
-   },
-   {
-    "name": "Earlier Taproot training project",
-    "url": "https://github.com/Northstar-Advanced-Robotics/northstar-edu"
-   }
-  ]
- },
- {
   "title": "Northstar robot firmware with a documented code structure",
   "url": "https://northstar-advanced-robotics.github.io/northstar-robomaster/",
   "cat": "embedded/robot-code",
@@ -518,23 +332,6 @@
   "team": "RoboX (Pennsylvania State University)",
   "lang": "en",
   "season": 2023
- },
- {
-  "title": "CAN bus lab with three simulated DJI Type A boards, no hardware needed",
-  "url": "https://github.com/bernininini/can-bus-onboarding",
-  "cat": "embedded/tutorials",
-  "also": [
-   "electrical/communication"
-  ],
-  "kind": "course",
-  "desc": "Students write four STM32 HAL functions and watch three virtual STM32F427 boards talk on one CAN bus in Renode. Runs in GitHub Codespaces, has automatic tests and a PDF guide; a solution branch is there for mentors.",
-  "lang": "en",
-  "files": [
-   {
-    "name": "CAN bus onboarding guide.pdf",
-    "url": "https://github.com/bernininini/can-bus-onboarding/blob/main/docs/CAN-Bus-Onboarding.pdf"
-   }
-  ]
  },
  {
   "title": "Meta-ROS documentation: robot control in ROS 2 without a separate microcontroller",
@@ -604,54 +401,11 @@
   ]
  },
  {
-  "title": "Cambridge RoboMaster: adding a Jetson or Raspberry Pi to a DJI robot",
-  "url": "https://proroklab.github.io/cambridge-robomaster/",
-  "cat": "s1-ep/projects",
-  "also": [
-   "papers/multi-robot"
-  ],
-  "kind": "wiki",
-  "desc": "Setup docs from a UK research lab for fitting its own computer to a DJI RoboMaster. Covers Jetson and Raspberry Pi hardware, crimping, networking, Docker, CAN and cameras. The bill of materials is still marked TBD.",
-  "team": "Prorok Lab (University of Cambridge)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Hardware setup, Jetson",
-    "url": "https://proroklab.github.io/cambridge-robomaster/hardware_setup_jetson.html"
-   },
-   {
-    "name": "Hardware setup, Raspberry Pi",
-    "url": "https://proroklab.github.io/cambridge-robomaster/hardware_setup_raspi.html"
-   },
-   {
-    "name": "Software setup",
-    "url": "https://proroklab.github.io/cambridge-robomaster/software_setup.html"
-   },
-   {
-    "name": "Source repo",
-    "url": "https://github.com/proroklab/cambridge-robomaster"
-   }
-  ]
- },
- {
-  "title": "RobotWars wiki: making DJI S1 robots play laser tag on their own",
-  "url": "https://github.com/HU-ICT-LAB/RobotWars/wiki",
-  "cat": "s1-ep/projects",
-  "also": [
-   "autonomy/learning",
-   "s1-ep/hacks"
-  ],
-  "kind": "wiki",
-  "desc": "Student research notes on unlocking the S1 API, comparing SDKs, linking several robots to one network, OpenCV tracking, ArUco SLAM, RRT* path finding, reinforcement learning, and adding a Jetson Nano with ROS 2 in Docker.",
-  "team": "HU ICT Lab (Hogeschool Utrecht)",
-  "lang": "en"
- },
- {
   "title": "MAC RoboMaster team site with fleet and 2026-27 season calendar",
   "url": "https://macrobomaster.com/",
   "cat": "teams/north-america",
   "kind": "website",
-  "desc": "Student team active since 2017. The site introduces its hero, sentry, mecanum and omni standards and engineer, and lists the season's key months for both RMUC in China and the ARC league in the United States.",
+  "desc": "Student team active since 2017. The site introduces its 2026-27 hero, sentry, engineer and two standards (one omnidirectional), shows older robots back to 2022, and lists key months for RMUC in China and the ARC league in the United States.",
   "team": "MAC RoboMaster (McMaster University)",
   "lang": "en",
   "season": 2027,

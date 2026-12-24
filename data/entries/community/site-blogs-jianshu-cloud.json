@@ -1,6 +1,6 @@
 [
  {
-  "title": "RM2019 power rune aiming: method and full error analysis",
+  "title": "RM2019 power rune aiming: method and error analysis",
   "orig": "关于RoboMaster2019能量机关任务",
   "url": "https://www.jianshu.com/p/83b509953198",
   "cat": "vision/energy-rune",
@@ -28,7 +28,7 @@
    "vision/tutorials"
   ],
   "kind": "article",
-  "desc": "Commented C++ based on Southeast University's 2018 open code: low exposure, color channel subtraction, light bar filtering and pairing, then template matching on the plate center. Says his earlier YOLO attempt was too slow.",
+  "desc": "Commented C++ based on Southeast University's 2018 open code: low exposure, color channel subtraction, light bar filtering and pairing, then template matching on the plate center. The author's earlier YOLO attempt ran too slowly.",
   "lang": "zh",
   "files": [
    {
@@ -68,21 +68,13 @@
    "vision/auto-aim"
   ],
   "kind": "article",
-  "desc": "Author's guide to three ROS 2 repos: rmoss_core (camera, serial, ballistics), rmoss_contrib (simple auto-aim, 2019 rune) and rmoss_ign (robot and field models). The simulated AI Challenge robot drives and has sensors but cannot shoot.",
+  "desc": "2020 guide to three ROS 2 repos: rmoss_core (camera, serial, ballistics), rmoss_contrib (simple auto-aim, 2019 rune) and rmoss_ign (robot and field models). The simulated AI Challenge robot drives and has sensors but cannot shoot.",
   "lang": "zh",
   "license": "CC BY-SA 4.0 (article)",
   "files": [
    {
     "name": "RoboMaster OSS on GitHub",
     "url": "https://github.com/robomaster-oss"
-   },
-   {
-    "name": "rm_auto_aim",
-    "url": "https://github.com/robomaster-oss/rmoss_contrib/tree/main/rm_auto_aim"
-   },
-   {
-    "name": "rm_power_rune2019",
-    "url": "https://github.com/robomaster-oss/rmoss_contrib/tree/main/rm_power_rune2019"
    },
    {
     "name": "rmua19_ignition_simulator",
@@ -160,7 +152,7 @@
    "parts/motors"
   ],
   "kind": "article",
-  "desc": "Bench test of an M2006 and C610 from a PC: wiring through Center Board 2, motor calibration, flashing a CANable Pro, bringing up can0 at 1 Mbps, then python-can and a speed PID in ROS on Ubuntu 20.04.",
+  "desc": "Bench test of an M2006 and C610 from a PC: wiring through Center Board 2, motor calibration, a CANable Pro USB-CAN adapter at 1 Mbps, then motor feedback and a speed PID loop in ROS on Ubuntu 20.04.",
   "lang": "zh"
  },
  {
@@ -181,7 +173,7 @@
    "learning/robotics-courses"
   ],
   "kind": "article",
-  "desc": "Six-year self-study path from first year to master's level: linear algebra, C, Linux, STM32, CAD and PCB skills, then quadrotor control and attitude math. Names books and courses, and argues for building a contest robot.",
+  "desc": "Six-year self-study path written in 2016, first year to master's: linear algebra, Python, C, Linux, STM32, SolidWorks and PCB work, then quadrotors, ROS and estimation. Names books and courses. Some tool versions are dated.",
   "lang": "zh",
   "files": [
    {
@@ -199,7 +191,7 @@
    "events/history"
   ],
   "kind": "article",
-  "desc": "Leiphone report on the ICRA 2018 challenge: teams build one or two fully autonomous robots that fight DJI's own robots on a 5 x 8 m field. In the interview, Yang Shuo explains why DJI ran it at a research conference.",
+  "desc": "Leiphone report on the ICRA 2018 challenge: teams build one or two autonomous robots to fight DJI's own robots on a 5 x 8 m field. Harbin Institute of Technology won from 21 entrants. Interview with technical director Yang Shuo.",
   "lang": "zh",
   "season": 2018
  },
@@ -222,7 +214,7 @@
   "url": "https://cloud.tencent.com/developer/article/1812859",
   "cat": "s1-ep/sdk",
   "kind": "article",
-  "desc": "One-page reference for the S1's in-app Python: chassis, LED, timer and camera calls, each with its function name, enum options and numeric limits. Copied from a DJI forum thread, which is linked.",
+  "desc": "Reference for the S1's in-app Python, grouped by chassis, gimbal, blaster, LED, vision, armor and media calls. Gives each function's enum options and numeric limits, plus RmList and PID examples. Copied from a linked DJI forum thread.",
   "lang": "zh",
   "files": [
    {
@@ -247,7 +239,7 @@
   ]
  },
  {
-  "title": "Building an S-Bus radio transmitter and receiver to control a DJI EP or S1",
+  "title": "S-Bus notes and a DIY nRF24L01 transmitter for controlling a DJI EP or S1",
   "orig": "自制S-Bus接收器（控制dji EP车）",
   "url": "https://cloud.tencent.com/developer/article/1877292",
   "cat": "s1-ep/hacks",
@@ -255,12 +247,16 @@
    "electrical/communication"
   ],
   "kind": "article",
-  "desc": "Explains the S-Bus frame (16 channels of 11 bits plus flags), then reads through the schematic of a DIY Arduino radio with an nRF24L01 link and its transmitter code. Parts had not arrived, so there is no hardware test.",
+  "desc": "Lists the S-Bus frame layout, then walks through the schematic of a DIY six-channel Arduino transmitter with an nRF24L01 link. Includes the full transmitter sketch, but no receiver code, and nothing was tested on a robot.",
   "lang": "zh",
   "files": [
    {
     "name": "DJI forum thread on S-Bus receivers",
     "url": "https://bbs.dji.com/thread-233471-1-1.html"
+   },
+   {
+    "name": "Bilibili article with the original DIY radio design",
+    "url": "https://www.bilibili.com/read/cv8758980"
    }
   ]
  },
@@ -310,9 +306,9 @@
   "url": "https://www.elecfans.com/kongzhijishu/2237182.html",
   "cat": "embedded/frameworks",
   "kind": "article",
-  "desc": "Describes a generic motor object for DJI 2006, 3508 and 6020 motors over CAN, holding the CAN device, IDs, type and control callback. RT-Thread software timers detect motors that go offline. Written from the search listing.",
+  "desc": "Describes a motor module for RoboMaster firmware on RT-Thread: one generic motor object covers DJI 2006, 3508 and 6020 motors over CAN, and timers detect motors that go offline.",
   "lang": "zh",
-  "access": "Site refuses automated readers; login may be needed"
+  "access": "Site blocks automated readers (HTTP 403); login may be needed. Details come from a search summary."
  },
  {
   "title": "RoboMaster control training part 1: microcontroller basics",
@@ -323,8 +319,8 @@
    "team-admin/training"
   ],
   "kind": "article",
-  "desc": "First lesson for new control members: the Type A board's STM32F427 and its peripherals, Keil MDK 5 and STM32CubeMX, and how registers, the standard library and HAL compare. Written from the search listing.",
+  "desc": "First lesson for new control members: the STM32F427IIH6 and its two CAN ports, Keil 5 and STM32CubeMX, and programming with registers, the standard library or HAL.",
   "lang": "zh",
-  "access": "Page loads blank for automated readers; login may be needed"
+  "access": "Page loads blank for automated readers; login may be needed. Details come from a search summary."
  }
 ]

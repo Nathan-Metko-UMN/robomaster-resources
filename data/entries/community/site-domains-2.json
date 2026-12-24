@@ -7,9 +7,9 @@
    "rules/announcements"
   ],
   "kind": "tool",
-  "desc": "Unofficial reader for the 2027 RMUC and RMUL rules, build specs, protocol and tech review manuals. Pins official Q&A answers to the matching clause, compares manual versions, and offers full-text search and RSS updates.",
+  "desc": "Unofficial reader for the 2027 RMUC and RMUL rules, build specs, protocol and tech review. Pins official Q&A answers to the matching clause, with search, version diffs and RSS. AI drafts the Q&A notes, so check the original answer.",
   "lang": "zh",
-  "license": "ISC",
+  "license": "ISC (code only)",
   "star": true,
   "season": 2027,
   "files": [
@@ -98,96 +98,6 @@
   ]
  },
  {
-  "title": "RoboMaster open-source directory covering 82 teams and 387 repos",
-  "orig": "机甲大师开源资源目录",
-  "url": "https://seu-cx-rm-solaris.github.io/rm-open-source-leaderboard/",
-  "cat": "community/lists",
-  "kind": "website",
-  "desc": "Filterable directory of code and drawings from teams, individuals, DJI and suppliers on GitHub, Gitee and the forum. Each repo shows language, stars and field, and some are marked as beginner friendly (39) or mature (67).",
-  "team": "Solaris (Southeast University Chengxian College)",
-  "lang": "zh",
-  "star": true
- },
- {
-  "title": "Solaris team blog: auto-aim code walkthrough and training notes",
-  "orig": "天钺 Solaris · RoboMaster 技术博客",
-  "url": "https://seu-cx-rm-solaris.github.io/solaris-blog-rm-seu-cxxy/",
-  "cat": "community/blogs",
-  "also": [
-   "vision/tutorials"
-  ],
-  "kind": "website",
-  "desc": "45 posts. One series explains Tongji's sp_vision_25 auto-aim module by module, with source file and line references. The others are illustrated notes on Tongji's recruit training for mechanical, control, hardware and vision.",
-  "team": "Solaris (Southeast University Chengxian College)",
-  "lang": "zh",
-  "license": "MIT",
-  "files": [
-   {
-    "name": "Auto-aim walkthrough, part 0",
-    "url": "https://seu-cx-rm-solaris.github.io/solaris-blog-rm-seu-cxxy/posts/autoaim-00-overview"
-   },
-   {
-    "name": "Blog source (GitHub)",
-    "url": "https://github.com/SEU-CX-RM-Solaris/solaris-blog-rm-seu-cxxy"
-   },
-   {
-    "name": "Team website",
-    "url": "https://seu-cx-rm-solaris.github.io/solaris-rm/"
-   }
-  ]
- },
- {
-  "title": "Purdue RoboMasters public wiki",
-  "url": "https://purduerm.github.io/PurdueRM-Wiki/",
-  "cat": "community/wikis",
-  "also": [
-   "teams/north-america",
-   "team-admin/training"
-  ],
-  "kind": "wiki",
-  "desc": "English team wiki with new-member projects for vision, ROS 2 and machine learning, plus pages on Kalman filters, Nav2 sentry navigation, flashing a Jetson Orin, STM32 basics, wheel-legged balancing and a mechanical design library.",
-  "team": "Purdue RoboMasters (Purdue University)",
-  "lang": "en",
-  "star": true,
-  "files": [
-   {
-    "name": "Algorithm team onboarding",
-    "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/algorithm/operations/onboarding/how_onboarding_works.html"
-   },
-   {
-    "name": "Sentry navigation guide",
-    "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/algorithm/operations/documentation/nav.html"
-   },
-   {
-    "name": "Wheel-legged state space",
-    "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/control/wheel_legged_state_space.html"
-   },
-   {
-    "name": "Wiki source (GitHub)",
-    "url": "https://github.com/PurdueRM/PurdueRM-Wiki"
-   }
-  ]
- },
- {
-  "title": "Rose-Hulman RoboMasters documentation site",
-  "url": "https://agmui.github.io/rhit_docs.github.io/docs/",
-  "cat": "community/wikis",
-  "also": [
-   "embedded/tutorials",
-   "teams/north-america"
-  ],
-  "kind": "wiki",
-  "desc": "English firmware docs with Pico-based starter guides. Topics include C++ basics, motors, IMU, DBUS remote and referee system, with sections on wiring, Jetson, debugging, writing tests and Wokwi simulation.",
-  "team": "RHIT RoboMasters (Rose-Hulman Institute of Technology)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Site source (GitHub)",
-    "url": "https://github.com/agmui/rhit_docs.github.io"
-   }
-  ]
- },
- {
   "title": "UT RoboMaster software onboarding guide and dev container",
   "url": "https://github.com/Jath-Alison/robomaster_onboarding_cv",
   "cat": "team-admin/training",
@@ -195,9 +105,15 @@
    "learning/getting-started"
   ],
   "kind": "code",
-  "desc": "English onboarding README for new software members. Explains the RMUL 1v1 and 3v3 formats, software versus firmware, Git, ROS, Linux and C++, then walks through install and package builds. The repo includes Docker and launch files.",
-  "team": "UT RoboMaster",
-  "lang": "en"
+  "desc": "English README for new software members. Explains RMUL 1v1 and 3v3, software versus firmware, Git, ROS 2, Linux and C++, then Docker setup and package builds. The clone steps point to a separate robomaster_cv repo.",
+  "team": "UT RoboMaster (University of Texas at Austin)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Team software wiki (GitHub)",
+    "url": "https://github.com/ut-ras/robomaster_cv/wiki"
+   }
+  ]
  },
  {
   "title": "CAN bus onboarding exercise with three simulated Type A boards",
@@ -241,7 +157,7 @@
   ]
  },
  {
-  "title": "BaseVision: preview of the 2027 low-base-health video quality rule",
+  "title": "BaseVision: preview how the 2027 rules blur video as base health falls",
   "orig": "RM2027 BaseVision · 基地视野",
   "url": "https://github.com/mc260/robomaster-2027-vision-simulator",
   "cat": "strategy/operator-training",
@@ -309,7 +225,7 @@
    "mechanical/dart"
   ],
   "kind": "code",
-  "desc": "Vision code that runs inside the dart on a LicheeRV Nano (SG2002) with a GC4653 camera. An NPU network and two classic filters find the guide light, a Kalman filter tracks it, and angles go out by serial. Adds RTSP and onboard video.",
+  "desc": "Runs inside the dart on a LicheeRV Nano (SG2002) with a GC4653 camera. YOLO11n on the NPU plus shape and color checks find the guide light; a Kalman filter tracks it and angles go out by serial. Includes weights, not training code.",
   "team": "HERO (Harbin Institute of Technology, Weihai)",
   "lang": "zh",
   "license": "MIT (code), CC BY-NC-SA 4.0 (post)",
@@ -318,6 +234,10 @@
    {
     "name": "Source code (GitHub)",
     "url": "https://github.com/Ruakker/dart_vision_26"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1Jf7f6UEdA/"
    },
    {
     "name": "Full guided dart release (forum)",
@@ -356,7 +276,14 @@
   "kind": "code",
   "desc": "Five-stage pipeline from sensor input to fire decision with a data-driven scheduler. Uses Ceres, ONNX Runtime and optional TensorRT, Foxglove views and TOML config. Works with the Daedalus simulator.",
   "lang": "zh",
-  "season": 2026
+  "license": "MIT (README badge; no LICENSE file in the repo)",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Daedalus simulator (GitHub)",
+    "url": "https://github.com/Blackjack200/bevy_robomaster_simulator"
+   }
+  ]
  },
  {
   "title": "WDR recruit assessment: auto-aim pipeline tested in Daedalus",
@@ -400,6 +327,10 @@
    {
     "name": "Online packet generator",
     "url": "https://rplc.cone.team"
+   },
+   {
+    "name": "Documentation site",
+    "url": "https://rpl.doc.cone.team"
    }
   ]
  },
@@ -422,35 +353,15 @@
    {
     "name": "Design report (PDF)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/864211d82fa242ea8cbc5fcec30efc1e1781525370423/开源报告.pdf"
-   }
-  ]
- },
- {
-  "title": "EtherCAT beginner tutorial using an off-the-shelf slave module",
-  "orig": "基于成品模块的EtherCAT入门教程-华北理工大学-Horizon战队",
-  "url": "https://bbs.robomaster.com/article/812255",
-  "cat": "electrical/communication",
-  "also": [
-   "embedded/tutorials"
-  ],
-  "kind": "article",
-  "desc": "Step-by-step guide with 63 images for teams that want a PC to drive hardware directly. Covers the DPort-ECT module, TwinCAT, the SSC code generator and the SOEM master on Linux. The author notes it was not tested on a robot.",
-  "team": "Horizon (North China University of Science and Technology)",
-  "lang": "zh",
-  "season": 2025,
-  "files": [
-   {
-    "name": "Example code (Gitee)",
-    "url": "https://gitee.com/wang-juren/Horizon_EtherCAT"
    },
    {
-    "name": "SOEM read/write I/O example (Jianshu)",
-    "url": "https://www.jianshu.com/p/9c95f0949c50"
+    "name": "PC-side control framework (forum)",
+    "url": "https://bbs.robomaster.com/article/1889188?source=1"
    }
   ]
  },
  {
-  "title": "Official parts model pack: referee system, motors, ESCs and manuals",
+  "title": "RM2025 CAD pack of official parts: referee system, motors, ESCs",
   "orig": "【RM2025 裁判系统、电机电调、其他官方元器件、Solidworks插件及说明书汇总集合】仲恺农业工程学院-奇点战队",
   "url": "https://bbs.robomaster.com/article/772526",
   "cat": "mechanical/cad-parts",
@@ -509,7 +420,7 @@
    "autonomy/simulation"
   ],
   "kind": "tool",
-  "desc": "General web tool for viewing, editing and simulating robot models with no install. Supports serial and branched robots, plus MJCF closed-chain linkages. Linked from Fudan's RM2026 balancing infantry reinforcement learning release.",
+  "desc": "General web tool, not RoboMaster-specific. Opens URDF, Xacro, MJCF and some USD models with no install, shows joints, inertia and collision shapes, and simulates MJCF models in MuJoCo. Handles closed-chain linkages in MJCF.",
   "lang": "en",
   "license": "Apache-2.0",
   "files": [
