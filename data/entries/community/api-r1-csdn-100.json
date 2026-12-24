@@ -1,0 +1,124 @@
+[
+ {
+  "title": "LAN deployment guide for the RM Referee Aid match server",
+  "orig": "从零到一：基于RM Referee Aid的RoboMaster赛事局域网快速部署指南",
+  "url": "https://blog.csdn.net/weixin_42524824/article/details/160271884",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Steps to run the referee system on a local network: router setup (2.4 GHz, fixed LAN IP), MySQL install, connecting clients and robots, IP settings for video link units such as VT12, and fixes for error 500 and timeouts.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster C board (STM32F407) tutorial with about 20 step-by-step examples",
+  "orig": "从零到一：快速上手RoboMaster C型开发板的完整嵌入式教程",
+  "url": "https://blog.csdn.net/gitblog_00394/article/details/162167835",
+  "cat": "embedded/tutorials",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "article",
+  "desc": "Beginner walkthrough of C board examples: Keil setup, GPIO, timers, PWM, UART, I2C, SPI, CAN and FreeRTOS. A second article on a similar example set adds ADC, IMU attitude, PID, and chassis and gimbal control.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Second article: 20 STM32F407 examples",
+    "url": "https://blog.csdn.net/gitblog_00068/article/details/162628719"
+   }
+  ]
+ },
+ {
+  "title": "C620 ESC demo: driving an M3508 motor over CAN or PWM",
+  "orig": "RoboMaster C620电调Demo程序：CAN与PWM双模式驱动M3508电机调试指南",
+  "url": "https://blog.csdn.net/weixin_30175731/article/details/172864539",
+  "cat": "embedded/drivers",
+  "also": [
+   "parts/escs-boards"
+  ],
+  "kind": "article",
+  "desc": "Explains an STM32F427 + FreeRTOS demo in Keil 5. In CAN mode the main board runs the speed PID and the ESC closes the current loop; in PWM mode the ESC handles speed. Covers wiring, battery supply and the macro that switches modes.",
+  "lang": "zh"
+ },
+ {
+  "title": "Robot hardware basics handout V0.2.1: architecture, wiring and fault finding",
+  "orig": "RM战队硬件基础讲义V0.2.1：从整机架构到故障排查的实战指南",
+  "url": "https://blog.csdn.net/weixin_29178069/article/details/172680684",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/wiring"
+  ],
+  "kind": "article",
+  "desc": "For new members: infantry main board, CAN bus, motors, ESCs and power distribution, first PID tuning, and a four-step power-up check (static, low voltage, no load, loaded). Related articles add wiring noise, ESC setup and gimbal faults.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Learning path based on the V0.2.1 handout",
+    "url": "https://blog.csdn.net/weixin_42524703/article/details/168326096"
+   },
+   {
+    "name": "Related article: full-robot assembly and debugging",
+    "url": "https://blog.csdn.net/weixin_29164843/article/details/167676185"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster PCB guide: from JLCEDA schematics to signal integrity debugging",
+  "orig": "RoboMaster硬件实战指南：从嘉立创EDA到信号完整性调试",
+  "url": "https://blog.csdn.net/weixin_29188997/article/details/165230513",
+  "cat": "electrical/design-skills",
+  "kind": "article",
+  "desc": "Covers schematic and PCB layout in JLCEDA, power integrity, EMI, impedance matching, crosstalk, ADC noise and CAN termination. Shows fault tracing with thermal imaging, oscilloscope FFT and S-parameter measurements.",
+  "lang": "zh"
+ },
+ {
+  "title": "Reading guide to the RM2019 open-source infantry robot code",
+  "orig": "【珍藏整理】RM2019 机甲大师赛步兵代码开源：新手也能读懂的入手路线与避坑清单",
+  "url": "https://blog.csdn.net/gitblog_00978/article/details/172100144",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Walks through the code layout (chassis, gimbal, shooter), how to trace a command through the layers, and common setup traps: garbled archive names, toolchain mismatch and wrong hardware parameters.",
+  "lang": "zh",
+  "season": 2019
+ },
+ {
+  "title": "Open-loop gimbal angle control on STM32 with S-curve motion",
+  "orig": "STM32云台角度开环控制：原理、硬件约束与S型加减速实现",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157883858",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Uses open-loop control as a safe first step for gimbal bring-up. Covers PWM frequency and dead time, TIM1 and DMA UART setup in HAL, a lookup-table S-curve, and causes of motor creep and mechanical resonance.",
+  "lang": "zh"
+ },
+ {
+  "title": "Sentry robot control system: electronics and firmware engineering notes",
+  "orig": "RoboMaster哨兵机器人电控系统工程实践",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157884125",
+  "cat": "embedded/robot-code",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "article",
+  "desc": "Describes distributed power, a four-layer firmware structure, redundant dual CAN, position-loop anti-windup, a heat detection state machine and handover practices. A companion article covers FOC, FreeRTOS and fault-injection tests.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Companion article: control system life cycle",
+    "url": "https://blog.csdn.net/weixin_33072399/article/details/157882948"
+   }
+  ]
+ },
+ {
+  "title": "Tello drone swarm with live video using the RoboMaster SDK",
+  "orig": "从单机到集群：基于RoboMaster SDK的Tello无人机编队与实时视频流整合实践",
+  "url": "https://blog.csdn.net/weixin_28677005/article/details/160284097",
+  "cat": "s1-ep/projects",
+  "kind": "article",
+  "desc": "Classroom-scale project: multi-drone networking with static IPs, formation control logic, tello-swarm video streams shown in a grid, and battery balancing. About Tello drones, not competition aerial robots.",
+  "lang": "zh"
+ }
+]
