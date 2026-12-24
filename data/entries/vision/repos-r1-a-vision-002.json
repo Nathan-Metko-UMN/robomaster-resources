@@ -1,0 +1,141 @@
+[
+ {
+  "title": "rm_vision: ROS 2 auto-aim framework split into reusable packages",
+  "orig": "RoboMaster 视觉 ROS2 框架",
+  "url": "https://github.com/chenjunnn/rm_vision",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "ROS 2 Humble: light-bar armor detector with MLP number classifier, whole-robot EKF tracker, MindVision and Hikvision cameras, serial link, Unity simulator. You must write prediction, plate choice and ballistics on your control board.",
+  "team": "PIONEER (South China Normal University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "MIT (some modules Apache-2.0)",
+  "access": "The Docker Hub image named in the README is gone; build from the Dockerfile",
+  "files": [
+   {
+    "name": "rm_auto_aim: detector and tracker",
+    "url": "https://github.com/chenjunnn/rm_auto_aim"
+   },
+   {
+    "name": "rm_serial_driver: link to the control board",
+    "url": "https://github.com/chenjunnn/rm_serial_driver"
+   },
+   {
+    "name": "ros2_mindvision_camera: MindVision camera node",
+    "url": "https://github.com/chenjunnn/ros2_mindvision_camera"
+   },
+   {
+    "name": "ros2_hik_camera: Hikvision USB3 camera node (no license stated)",
+    "url": "https://github.com/chenjunnn/ros2_hik_camera"
+   },
+   {
+    "name": "rm_gimbal_description: gimbal and camera frames (URDF)",
+    "url": "https://github.com/chenjunnn/rm_gimbal_description"
+   },
+   {
+    "name": "rm_vision_simulator: Unity test scene",
+    "url": "https://github.com/chenjunnn/rm_vision_simulator"
+   },
+   {
+    "name": "2022 forum post with demo videos",
+    "url": "https://bbs.robomaster.com/article/8979"
+   },
+   {
+    "name": "Demo video: infantry and hero hitting spinning robots",
+    "url": "https://www.bilibili.com/video/BV1Wt4y1W7cG/"
+   }
+  ],
+  "src": "gh:chenjunnn/rm_vision"
+ },
+ {
+  "title": "LMTD: auto-aim motion predictor and fire control for spinning robots",
+  "orig": "RoboMaster 视觉自瞄，包含陀螺运动建模 lmtd、精密火控 watergun、弹道校正 aim-corrector 和各种视觉基础组件",
+  "url": "https://github.com/julyfun/rm.cv.fans",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "9-state EKF for spinning robots, armor yaw from fixed-pitch reprojection, latency-matched fire timing, and aim correction from tracked bullets. C++ excerpt: headers, top-level CMake file and weights are missing, so it won't build as is.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2023,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Slides that explain the method (25 slides, Aug 2023)",
+    "url": "https://sjtu-robomaster-team.github.io/antitop/"
+   },
+   {
+    "name": "RMUC 2023 talk: infantry auto-aim and hero outpost aiming (54 min video)",
+    "url": "https://www.bilibili.com/video/BV1vX4y1W7U7/"
+   },
+   {
+    "name": "Notes on latency and fire timing",
+    "url": "https://github.com/julyfun/rm.cv.fans/blob/main/docs/auto_aim/latency.md"
+   },
+   {
+    "name": "Design log, known defects and tuning notes",
+    "url": "https://github.com/julyfun/rm.cv.fans/blob/main/aimer/auto_aim/README.md"
+   }
+  ],
+  "src": "gh:julyfun/rm.cv.fans"
+ },
+ {
+  "title": "Shanghai Jiao Tong University 2019 infantry auto-aim and energy rune code",
+  "orig": "上海交通大学 RoboMaster 2019赛季 视觉代码",
+  "url": "https://github.com/xinyang-go/SJTU-RM-CV-2019",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ and OpenCV on an Intel NUC with a MindVision camera: light-bar matching, trained CNN digit classifier plus training scripts, KCF tracking, timed shots at robots spinning in place, and rune aiming. About 8 m range at 120 fps, 5 mm lens.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2019,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Match camera recordings (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1LwxEpeYYblX3cSzb59MTVg",
+    "code": "84ju"
+   },
+   {
+    "name": "Digit classifier training scripts",
+    "url": "https://github.com/xinyang-go/SJTU-RM-CV-2019/tree/master/tools/TrainCNN"
+   }
+  ],
+  "src": "gh:xinyang-go/SJTU-RM-CV-2019"
+ },
+ {
+  "title": "Southeast University 2018 auto-aim and digit-rune code for Jetson TX2",
+  "orig": "Robomaster2018-SEU-OpenSource",
+  "url": "https://github.com/SEU-SuperNova-CVRA/Robomaster2018-SEU-OpenSource",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Infantry and sentry vision in C++: light-bar armor matching within 3 m, PnP angle solver, and the 2018 nine-digit rune. SVM armor check and LeNet digit reader are switched off in the code; the LeNet config and singleton.hpp are missing.",
+  "team": "SuperNova (Southeast University)",
+  "season": 2018,
+  "lang": "both",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Armor detection notes and API",
+    "url": "https://github.com/SEU-SuperNova-CVRA/Robomaster2018-SEU-OpenSource/blob/master/Armor/README.md"
+   },
+   {
+    "name": "Angle solver notes and API",
+    "url": "https://github.com/SEU-SuperNova-CVRA/Robomaster2018-SEU-OpenSource/blob/master/Pose/README.md"
+   },
+   {
+    "name": "Digit rune detection notes",
+    "url": "https://github.com/SEU-SuperNova-CVRA/Robomaster2018-SEU-OpenSource/blob/master/Rune/README.md"
+   },
+   {
+    "name": "2018 forum post",
+    "url": "https://bbs.robomaster.com/article/4814"
+   }
+  ],
+  "src": "gh:SEU-SuperNova-CVRA/Robomaster2018-SEU-OpenSource"
+ }
+]
