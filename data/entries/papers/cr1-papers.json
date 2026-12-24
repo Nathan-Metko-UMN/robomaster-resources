@@ -1,0 +1,271 @@
+[
+ {
+  "title": "DVM-SLAM: decentralized single-camera SLAM for robot teams, tested on Cambridge RoboMasters",
+  "url": "https://proroklab.github.io/DVM-SLAM",
+  "cat": "papers/navigation",
+  "also": [
+   "papers/multi-robot",
+   "autonomy/localization-mapping"
+  ],
+  "kind": "paper",
+  "desc": "Robots build a shared map from one camera each, with no central server. Two RoboMasters crossed an intersection four times with no collisions; RMS trajectory error was 7.4 cm over 50 m. Paper, code and Jetson Dockerfile.",
+  "lang": "en",
+  "license": "GPL-3.0 (code)",
+  "star": true,
+  "files": [
+   {
+    "name": "Paper PDF (arXiv)",
+    "url": "https://arxiv.org/pdf/2503.04126.pdf"
+   },
+   {
+    "name": "Code (Prorok Lab)",
+    "url": "https://github.com/proroklab/DVM-SLAM"
+   },
+   {
+    "name": "Code (link on project page)",
+    "url": "https://github.com/jyjblrd/DVM-SLAM"
+   }
+  ]
+ },
+ {
+  "title": "Fast collision-free planning for 40 mixed robots, including RoboMasters (npj Robotics 2026)",
+  "url": "https://proroklab.github.io/agile-mapf",
+  "cat": "papers/multi-robot",
+  "also": [
+   "papers/navigation"
+  ],
+  "kind": "paper",
+  "desc": "Combines discrete path search with learned robot dynamics and optimal control. Run on 20 aerial, 8 ground and 12 obstacle robots in one lab. The C++ solver (LaCAM) ships with a RoboMaster example motion model.",
+  "lang": "en",
+  "license": "MIT (code)",
+  "files": [
+   {
+    "name": "Paper (npj Robotics)",
+    "url": "https://doi.org/10.1038/s44182-026-00083-2"
+   },
+   {
+    "name": "C++ solver code",
+    "url": "https://github.com/proroklab/agile-mapf"
+   },
+   {
+    "name": "Main video",
+    "url": "https://www.youtube.com/watch?v=41kPW6JwXtY"
+   }
+  ]
+ },
+ {
+  "title": "Hazards&Robots: anomaly detection dataset filmed with a RoboMaster S1 camera",
+  "url": "https://github.com/idsia-robotics/hazard-detection",
+  "cat": "papers/vision",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "dataset",
+  "desc": "324,408 corridor frames from an S1 front camera: 145,470 normal and 178,938 anomalous in 20 classes such as people, cables, boxes and robot defects. Includes CLIP features, code and three related papers. Full download is 21.2 GB.",
+  "lang": "en",
+  "license": "CC BY 4.0 (Zenodo dataset)",
+  "files": [
+   {
+    "name": "Dataset v3.1 (Zenodo)",
+    "url": "https://zenodo.org/record/7859211"
+   },
+   {
+    "name": "Data in Brief paper (open access)",
+    "url": "https://doi.org/10.1016/j.dib.2023.109264"
+   },
+   {
+    "name": "Outlier exposure paper (arXiv)",
+    "url": "https://arxiv.org/abs/2209.09786"
+   },
+   {
+    "name": "First dataset paper (arXiv)",
+    "url": "https://arxiv.org/abs/2110.14706"
+   }
+  ]
+ },
+ {
+  "title": "Learning a RoboMaster S1's pose from images with no pose labels, using its LEDs (CoRL 2025)",
+  "url": "https://arxiv.org/abs/2509.10405",
+  "cat": "papers/vision",
+  "kind": "paper",
+  "desc": "Two S1 robots drive randomly and share their LED states; a network trained only on those states learns position, distance and bearing. Median errors: 17 px and 17 degrees. About 6.5 ms per image on an RTX 4080.",
+  "lang": "en",
+  "license": "CC BY 4.0",
+  "files": [
+   {
+    "name": "Paper (HTML)",
+    "url": "https://arxiv.org/html/2509.10405"
+   },
+   {
+    "name": "Supplementary material",
+    "url": "https://github.com/idsia-robotics/ssl-pose-estimation-without-pose-labels"
+   },
+   {
+    "name": "Earlier short paper on heading (2024)",
+    "url": "https://arxiv.org/abs/2410.04536"
+   }
+  ]
+ },
+ {
+  "title": "University robotics lab setup: simulated RoboMaster EP with ROS 2 and CoppeliaSim",
+  "url": "https://github.com/idsia-robotics/robotics-lab-usi-robomaster",
+  "cat": "s1-ep/teaching",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "course",
+  "desc": "Install guide and Pixi project for macOS and Ubuntu that builds the RoboMaster simulator and ROS driver, then drives a simulated EP through /cmd_vel. Covers CoppeliaSim 4.10 and common connection errors.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "RoboMaster simulator it uses",
+    "url": "https://github.com/jeguzzi/robomaster_sim"
+   }
+  ]
+ },
+ {
+  "title": "robomaster_sim: RoboMaster S1 and EP simulator for CoppeliaSim",
+  "url": "https://github.com/jeguzzi/robomaster_sim",
+  "cat": "autonomy/simulation",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Emulates the S1/EP firmware and remote API, so DJI's Python SDK can control simulated robots. CoppeliaSim plugin with camera, armor-hit, distance-sensor and robot-detection support. Prebuilt for Linux, macOS and Windows.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Prebuilt plugin releases",
+    "url": "https://github.com/jeguzzi/robomaster_sim/releases"
+   },
+   {
+    "name": "Lua API reference",
+    "url": "https://github.com/jeguzzi/robomaster_sim/blob/main/lua_api.md"
+   },
+   {
+    "name": "Patched RoboMaster SDK",
+    "url": "https://github.com/jeguzzi/RoboMaster-SDK"
+   }
+  ]
+ },
+ {
+  "title": "C++ library to control a RoboMaster S1 over its internal CAN bus",
+  "url": "https://github.com/proroklab/robomaster_sdk_can",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "code",
+  "desc": "Reverse-engineered S1 CAN protocol: sends wheel speeds and reads IMU, attitude, encoders, battery and velocity. Tested on Raspberry Pi with a CAN hat and on Jetson Orin NX. Needs Linux SocketCAN and C++17.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "ROS 2 driver over CAN",
+    "url": "https://github.com/proroklab/robomaster_ros2_can"
+   }
+  ]
+ },
+ {
+  "title": "FAST-LIO2: LiDAR-inertial odometry paper",
+  "url": "https://arxiv.org/abs/2107.06829",
+  "cat": "papers/navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "paper",
+  "desc": "General SLAM paper, not RoboMaster-specific. Matches raw LiDAR points to an incremental k-d tree map with an iterated Kalman filter. Up to 100 Hz outdoors, handles 1000 deg/s rotation, runs on Intel and ARM.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "PDF",
+    "url": "https://arxiv.org/pdf/2107.06829"
+   }
+  ]
+ },
+ {
+  "title": "Point-LIO: LiDAR-inertial odometry that survives IMU saturation and vibration",
+  "url": "https://github.com/hku-mars/Point-LIO",
+  "cat": "papers/navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "General SLAM code and paper, not RoboMaster-specific. Processes each LiDAR point at its own timestamp for 4-8 kHz odometry with no motion distortion. Tested at 75 rad/s. ROS 1 Noetic; supports Livox, Velodyne and Ouster.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Paper (Advanced Intelligent Systems)",
+    "url": "https://onlinelibrary.wiley.com/doi/epdf/10.1002/aisy.202200459"
+   },
+   {
+    "name": "Video",
+    "url": "https://youtu.be/oS83xUs42Uw"
+   }
+  ]
+ },
+ {
+  "title": "small_gicp: fast point cloud registration library (JOSS paper)",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.06948",
+  "cat": "papers/navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "paper",
+  "desc": "General paper, not RoboMaster-specific. Describes parallel algorithms for aligning point clouds, with a C++ and Python library. Peer reviewed and published in August 2024 by Kenji Koide.",
+  "lang": "en",
+  "license": "CC BY 4.0 (paper)",
+  "files": [
+   {
+    "name": "Paper PDF",
+    "url": "https://joss.theoj.org/papers/10.21105/joss.06948.pdf"
+   },
+   {
+    "name": "Code",
+    "url": "https://github.com/koide3/small_gicp"
+   }
+  ]
+ },
+ {
+  "title": "IPPE: fast pose from a flat target, with both possible solutions",
+  "url": "https://github.com/tobycollins/IPPE",
+  "cat": "papers/vision",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "General method, not RoboMaster-specific. Solves the 3D pose of a flat object from 4 or more points and returns two candidates with errors. README explains why the pose flips and four ways to resolve it. Now part of OpenCV.",
+  "lang": "en",
+  "license": "BSD-3-Clause",
+  "files": [
+   {
+    "name": "Paper (IJCV 2014)",
+    "url": "https://doi.org/10.1007/s11263-014-0725-5"
+   }
+  ]
+ },
+ {
+  "title": "VMAS: fast 2D simulator for training robot teams with reinforcement learning",
+  "url": "https://arxiv.org/abs/2207.03530",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/learning",
+   "autonomy/simulation"
+  ],
+  "kind": "paper",
+  "desc": "General tool from the Cambridge lab behind the RoboMaster research fleet. PyTorch 2D physics with twelve team scenarios; runs 30,000 parallel simulations in under 10 s, over 100 times faster than OpenAI MPE.",
+  "lang": "en",
+  "license": "GPL-3.0 (code)",
+  "files": [
+   {
+    "name": "Code",
+    "url": "https://github.com/proroklab/VectorizedMultiAgentSimulator"
+   },
+   {
+    "name": "Video",
+    "url": "https://youtu.be/aaDRYfiesAY"
+   }
+  ]
+ }
+]
