@@ -1,0 +1,345 @@
+[
+ {
+  "title": "CUBOT RM2026 engineer robot technical report: 7-DOF arms and wearable controller",
+  "orig": "RM2026-中国矿业大学CUBOT战队-技术方案",
+  "url": "https://bbs.robomaster.com/wiki/40640484",
+  "cat": "mechanical/engineer",
+  "also": [
+   "mechanical/custom-controller",
+   "embedded/engineer-control"
+  ],
+  "kind": "wiki",
+  "desc": "24-page report on a 30.5 kg engineer with step-climbing chassis, 7-DOF arms and a wearable controller using 14 magnetic angle sensors. Covers mechanics, circuits, firmware, algorithms, motor list and fault log.",
+  "team": "CUBOT (China University of Mining and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "star": true
+ },
+ {
+  "title": "CUBOT 2026 engineer chassis for climbing 200 mm steps",
+  "orig": "2.1.1 底盘结构设计",
+  "url": "https://bbs.robomaster.com/wiki/40640484/1706212",
+  "cat": "mechanical/engineer",
+  "also": [
+   "mechanical/chassis"
+  ],
+  "kind": "article",
+  "desc": "First test chassis: double-sided timing belts beside the front mecanum wheels and four-bar rear legs with 165 mm of vertical travel. Explains carbon side plates, 268:17 M3508 gearboxes and joint bearing choice.",
+  "team": "CUBOT (China University of Mining and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0"
+ },
+ {
+  "title": "CUBOT 2026 engineer 7-DOF humanoid arm design",
+  "orig": "2.1.2 机械臂结构设计",
+  "url": "https://bbs.robomaster.com/wiki/40640484/1749723",
+  "cat": "mechanical/engineer",
+  "kind": "article",
+  "desc": "Explains why the team chose a 7-DOF spherical-revolute-spherical arm over the usual 6 axes: the spare degree of freedom lets the elbow swing around obstacles and matches a controller worn on the operator's arm.",
+  "team": "CUBOT (China University of Mining and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0"
+ },
+ {
+  "title": "CUBOT 2026 motion-sensing glove board for engineer arm control",
+  "orig": "2.2 硬件设计",
+  "url": "https://bbs.robomaster.com/wiki/40640484/1697302",
+  "cat": "mechanical/custom-controller",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "article",
+  "desc": "Custom STM32F103C8T6 board inside a control glove: BMI088 IMU over SPI for wrist attitude, three EC11 encoders for finger joints, OLED over I2C. Gives filtering values, part selection and the communication layout.",
+  "team": "CUBOT (China University of Mining and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Wearable controller mechanical design page",
+    "url": "https://bbs.robomaster.com/wiki/40640484/1706208"
+   },
+   {
+    "name": "Glove and controller firmware page",
+    "url": "https://bbs.robomaster.com/wiki/40640484/1706192"
+   }
+  ]
+ },
+ {
+  "title": "Real-time kinematics for a wearable 7-DOF arm controller with a glove IMU",
+  "orig": "2.4.2 实时运动学解算",
+  "url": "https://bbs.robomaster.com/wiki/40640484/1695252",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "article",
+  "desc": "Shows how to get the last three joint angles from an IMU on the hand. The IMU reads in the world frame, so forward kinematics from the first four joint encoders is used to separate wrist motion from elbow motion.",
+  "team": "CUBOT (China University of Mining and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0"
+ },
+ {
+  "title": "Filtering ADC noise from analog joint angle encoders on STM32H750",
+  "orig": "2.4.1 角度编码器ADC信号处理",
+  "url": "https://bbs.robomaster.com/wiki/40640484/1691929",
+  "cat": "embedded/drivers",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "article",
+  "desc": "CubeMX setup for multi-channel ADC scan with circular DMA, then signal processing to cut jitter from analog magnetic angle encoders before the readings drive a robot arm. Sets criteria for comparing methods.",
+  "team": "CUBOT (China University of Mining and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0"
+ },
+ {
+  "title": "CUBOT 2026 engineer problem log: climbing, motor overheating and UART faults",
+  "orig": "3.3 重点问题解决记录",
+  "url": "https://bbs.robomaster.com/wiki/40640484/1706236",
+  "cat": "mechanical/engineer",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "report",
+  "desc": "Table of faults, causes and fixes. Belt climber slipped above 12 kg; GO1/A1 leg motors overheated in 1-3 min and were replaced by M3508 with 1:189 gearboxes; blocking UART sends were moved to DMA.",
+  "team": "CUBOT (China University of Mining and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0"
+ },
+ {
+  "title": "How RoboMaster engineer robots moved from gantries to arms, 2023 onward",
+  "orig": "1.2 其他学校机器人分析综述",
+  "url": "https://bbs.robomaster.com/wiki/40640484/1695764",
+  "cat": "mechanical/engineer",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "article",
+  "desc": "Reviews engineer designs from several schools since the movable exchange station arrived in 2023: gantry with multi-axis wrist, SCARA hybrids and 6- or 7-axis arms, plus the rise of custom controllers.",
+  "team": "CUBOT (China University of Mining and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0"
+ },
+ {
+  "title": "RMUC 2026 season plan template from the technical review team",
+  "orig": "RMUC 2026 赛季规划模板",
+  "url": "https://bbs.robomaster.com/wiki/21393987",
+  "cat": "team-admin/season-plans",
+  "also": [
+   "rules/tech-review"
+  ],
+  "kind": "wiki",
+  "desc": "46-page outline with writing instructions and sample tables: goals, root-cause review of last season, per-robot requirements, resources, handover, culture and publicity. Includes timeline and budget spreadsheets.",
+  "season": 2026,
+  "lang": "zh",
+  "star": true,
+  "files": [
+   {
+    "name": "Season timeline template (xlsx)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/daaa14312a4543e18c372936ce391eeb1762518036663/【模板】RoboMaster 机甲大师高校系列赛时间轴规划.xlsx"
+   },
+   {
+    "name": "Team budget template (xlsx)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/02431d1bb4a241c7aedf4c5179c1e9931762518101299/【模板】RoboMaster 机甲大师高校系列赛预算表 .xlsx"
+   }
+  ]
+ },
+ {
+  "title": "RMUC 2026 team budget spreadsheet template",
+  "orig": "团队预算",
+  "url": "https://bbs.robomaster.com/wiki/21393987/817420",
+  "cat": "team-admin/finance",
+  "kind": "template",
+  "desc": "Blank Excel budget file issued with the RMUC 2026 season plan template. The plan's resource chapter asks for a matching summary by robot type, operations and travel.",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Team budget template (xlsx)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/02431d1bb4a241c7aedf4c5179c1e9931762518101299/【模板】RoboMaster 机甲大师高校系列赛预算表 .xlsx"
+   },
+   {
+    "name": "Resource feasibility chapter",
+    "url": "https://bbs.robomaster.com/wiki/21393987/817405"
+   }
+  ]
+ },
+ {
+  "title": "Design option comparison template for RMUC 2026 robots",
+  "orig": "3.2.1.5方案选型设计",
+  "url": "https://bbs.robomaster.com/wiki/21393987/817391",
+  "cat": "team-admin/project-management",
+  "also": [
+   "rules/tech-review"
+  ],
+  "kind": "template",
+  "desc": "Shows how reviewers want design choices argued, using a mecanum versus swerve chassis table with pros, cons, difficulty, cost and reliability risk. Linked pages cover the requirement list, staffing and risk log.",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Requirement list template",
+    "url": "https://bbs.robomaster.com/wiki/21393987/817389"
+   },
+   {
+    "name": "Staffing plan template",
+    "url": "https://bbs.robomaster.com/wiki/21393987/817392"
+   },
+   {
+    "name": "Problem and risk log template",
+    "url": "https://bbs.robomaster.com/wiki/21393987/817394"
+   }
+  ]
+ },
+ {
+  "title": "Technical handover checklist from the RMUC 2026 season plan template",
+  "orig": "5.3技术传承分析",
+  "url": "https://bbs.robomaster.com/wiki/21393987/817410",
+  "cat": "team-admin/knowledge",
+  "kind": "template",
+  "desc": "Example table for tracking CAD, PCB files, code, suppliers and test data, each with storage location, format standard and a named owner. Linked pages cover keeping veteran members and improving team processes.",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Member handover planning page",
+    "url": "https://bbs.robomaster.com/wiki/21393987/817408"
+   },
+   {
+    "name": "Team process planning page",
+    "url": "https://bbs.robomaster.com/wiki/21393987/817409"
+   }
+  ]
+ },
+ {
+  "title": "Publicity and sponsorship plan template for RMUC 2026",
+  "orig": "7.1宣传计划 / 7.2商业计划",
+  "url": "https://bbs.robomaster.com/wiki/21393987/817417",
+  "cat": "team-admin/media",
+  "also": [
+   "team-admin/finance"
+  ],
+  "kind": "template",
+  "desc": "Lists the publicity projects teams are scored on, such as recruiting review, member profiles and event recaps, and how to measure reach. The business page asks for sponsor analysis, SWOT and sponsor tiers.",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Business plan page",
+    "url": "https://bbs.robomaster.com/wiki/21393987/817418"
+   }
+  ]
+ },
+ {
+  "title": "RMUC complete-form review: progress submission template",
+  "orig": "RMUC 完整形态考核 进度展示模板",
+  "url": "https://bbs.robomaster.com/wiki/8497362",
+  "cat": "rules/tech-review",
+  "kind": "wiki",
+  "desc": "19-page template for the review stage where teams show finished robots. Sets out the drawings, photos and videos required per robot type, for both build-rule compliance and function tests.",
+  "season": 2025,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "RMUC 2025 robot photo submission guide (PDF)",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/878aea8a84c64775937397ac04a251ca/RMUC 2025机器人照片提交参考文件.pdf"
+   },
+   {
+    "name": "Template instructions",
+    "url": "https://bbs.robomaster.com/wiki/8497362/558153"
+   }
+  ]
+ },
+ {
+  "title": "RMUC 2025 review tests for infantry, hero and sentry robots",
+  "orig": "机器人功能展示：步兵机器人（1）",
+  "url": "https://bbs.robomaster.com/wiki/8497362/558129",
+  "cat": "rules/tech-review",
+  "also": [
+   "strategy/robot-roles"
+  ],
+  "kind": "template",
+  "desc": "Video test for infantry: one lap between 5 m and 7 m squares under a 60 W chassis limit. Linked pages set 70 W for hero and 100 W for sentry, plus hit-rate tests on a small armor plate spinning above 0.4 rev/s.",
+  "season": 2025,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Hero test page",
+    "url": "https://bbs.robomaster.com/wiki/8497362/558138"
+   },
+   {
+    "name": "Sentry test page",
+    "url": "https://bbs.robomaster.com/wiki/8497362/558143"
+   }
+  ]
+ },
+ {
+  "title": "RMUC 2025 engineer review test with exchange station pose table",
+  "orig": "机器人功能展示：工程机器人",
+  "url": "https://bbs.robomaster.com/wiki/8497362/558141",
+  "cat": "rules/tech-review",
+  "also": [
+   "mechanical/engineer"
+  ],
+  "kind": "template",
+  "desc": "Timed test: start 2 m from the resource island, pick up ore and exchange at least two pieces at the same difficulty level. Lists x, y, z and angle values for the exchange slot at each level.",
+  "season": 2025,
+  "lang": "zh"
+ },
+ {
+  "title": "RMUC 2025 dart system review test at 16 m and 25 m",
+  "orig": "机器人功能展示：飞镖系统",
+  "url": "https://bbs.robomaster.com/wiki/8497362/558150",
+  "cat": "rules/tech-review",
+  "also": [
+   "mechanical/dart"
+  ],
+  "kind": "template",
+  "desc": "Fire eight darts in two rounds of four at an outpost-style target beyond 16 m, then a base-style target beyond 25 m. Setup is capped at 3 min; hits are proven by health loss, carbon paper or close-up frames.",
+  "season": 2025,
+  "lang": "zh"
+ },
+ {
+  "title": "RMUC 2025 build-rule compliance checklist for infantry robots",
+  "orig": "机器人制作规范展示：步兵机器人",
+  "url": "https://bbs.robomaster.com/wiki/8497362/558094",
+  "cat": "rules/robot-spec",
+  "also": [
+   "rules/tech-review"
+  ],
+  "kind": "template",
+  "desc": "Drawings and photos needed to prove referee modules are mounted correctly: positioning module bracket under a 40 N load, clearance around the speed module, and the fluorescent charging device. Other robots linked.",
+  "season": 2025,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Hero checklist",
+    "url": "https://bbs.robomaster.com/wiki/8497362/558095"
+   },
+   {
+    "name": "Engineer checklist",
+    "url": "https://bbs.robomaster.com/wiki/8497362/558096"
+   },
+   {
+    "name": "Sentry checklist",
+    "url": "https://bbs.robomaster.com/wiki/8497362/558097"
+   },
+   {
+    "name": "Drone checklist",
+    "url": "https://bbs.robomaster.com/wiki/8497362/558100"
+   },
+   {
+    "name": "Dart system checklist",
+    "url": "https://bbs.robomaster.com/wiki/8497362/558101"
+   }
+  ]
+ }
+]
