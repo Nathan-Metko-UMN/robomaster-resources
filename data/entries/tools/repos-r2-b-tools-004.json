@@ -55,7 +55,7 @@
    "mechanical/balance-infantry"
   ],
   "kind": "code",
-  "desc": "MATLAB modeling, robot firmware for the RoboMaster C board, mechanical drawings and reports. Uses MG6012E leg motors and GM6020 wheel motors. Gives step-response data and jumps about 0.1 m; the Webots model only verifies balancing.",
+  "desc": "MATLAB modeling, RoboMaster C board firmware, mechanical drawings and reports from a course project. MG6012E leg motors, GM6020 wheel motors. Includes step-response data; jumps about 0.1 m. The Webots model only verified balancing.",
   "lang": "both",
   "license": "MIT",
   "files": [
@@ -103,10 +103,6 @@
    {
     "name": "Application code",
     "url": "https://github.com/PurdueRM/Swerve_Standard/tree/main/app"
-   },
-   {
-    "name": "Control base template",
-    "url": "https://github.com/RoboMaster-Club/Control_Base_Template"
    }
   ]
  },
@@ -216,7 +212,7 @@
   "lang": "en"
  },
  {
-  "title": "Trajectory tracking on RoboMaster EP Core: pole placement, LQR and servo control",
+  "title": "Trajectory tracking on RoboMaster EP Core: pole placement, LQR and integral servo control",
   "orig": "Trajectory-Tracking-Control-of-Differential-Drive-Mobile-Robot",
   "url": "https://github.com/danizvoyager/Trajectory-Tracking-Control-of-Differential-Drive-Mobile-Robot",
   "cat": "s1-ep/projects",
@@ -224,7 +220,7 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "MATLAB and Python versions of three controllers that treat the EP Core as a differential-drive robot. Runs offline comparisons or drives the real robot through the DJI SDK, with logging and live plots. Gains are set in one config file.",
+  "desc": "MATLAB and Python versions of pole placement, LQR and servo pole placement with integral action. Treats the EP Core as a differential-drive robot, in simulation or on hardware through the DJI SDK, with CSV logs and live plots.",
   "lang": "en"
  },
  {
@@ -236,8 +232,18 @@
    "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "Design document and code for a TI mmWave radar robot with RoboRTS-style firmware. M3508 mecanum chassis, GM6020 yaw gimbal and STM32F4 board running FreeRTOS, linked to ROS over USB serial. Includes an ICRA_2020 folder.",
+  "desc": "STM32F407 chassis and gimbal firmware (FreeRTOS, M3508 mecanum wheels, GM6020 yaw) plus notes on linking RoboRTS over USB serial and how TI's ROS driver turns radar packets into point clouds. The ROS packages are not in the repo.",
   "lang": "zh",
-  "season": 2020
+  "season": 2020,
+  "files": [
+   {
+    "name": "Chassis and gimbal firmware (ICRA_2020)",
+    "url": "https://github.com/guaMass/mmWaveRobot/tree/master/ICRA_2020"
+   },
+   {
+    "name": "TI radar flash files",
+    "url": "https://github.com/guaMass/mmWaveRobot/tree/master/Hardware"
+   }
+  ]
  }
 ]

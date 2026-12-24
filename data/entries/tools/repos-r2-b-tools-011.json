@@ -35,7 +35,7 @@
    "electrical/main-boards"
   ],
   "kind": "code",
-  "desc": "FreeRTOS firmware for a ball-handling robot, not a RoboMaster entry. Four omni wheels, M3508 motors with C620 ESCs, DT7/DR16 remote. README explains the carrier board circuits. Chassis and CAN code untested; CAN wire order is swapped.",
+  "desc": "FreeRTOS firmware for a ball-handling robot, not a RoboMaster entry. Four omni wheels, M3508 motors, C620 ESCs, DT7 remote. Includes the carrier board project (.eprj, EasyEDA Pro). CAN edits untested; CAN wires must be swapped.",
   "lang": "zh",
   "files": [
    {
@@ -43,7 +43,7 @@
     "url": "https://github.com/RuitaoShu/standard-robot-gen5.5/blob/WangJiarui/Doc/protocol.md"
    },
    {
-    "name": "Lingyun carrier board folder",
+    "name": "Lingyun carrier board project files",
     "url": "https://github.com/RuitaoShu/standard-robot-gen5.5/tree/WangJiarui/Lingyun-Board/Alpha"
    },
    {
@@ -57,7 +57,7 @@
   "url": "https://github.com/Ryankreys/PingpongPickRobot",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Jetson Orin NX with ROS 2 Humble maps a closed field with a YDLIDAR, localizes with AMCL and patrols. YOLO finds yellow and white balls, the EP arm picks them up, and an Arduino servo sorts them by color.",
+  "desc": "Jetson Orin NX with ROS 2 Humble maps a closed field by YDLIDAR, localizes with AMCL and patrols. YOLO finds yellow and white balls, the EP arm grabs them, an Arduino servo sorts them. Grasping still needs calibration.",
   "lang": "both"
  },
  {
@@ -69,7 +69,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "ROS 2 and OpenCV controller for a simulated EP that scans for colored spheres, picks the reddest one, drives to it, grasps it and stores it. Includes the CoppeliaSim scene, a pixi environment and a report folder.",
+  "desc": "ROS 2 and OpenCV controller for a simulated EP that scans for colored spheres, picks the \"ripest\" red one, drives to it, grasps it and stores it. Includes the CoppeliaSim scene, a pixi environment and a report folder.",
   "lang": "en"
  },
  {
@@ -84,12 +84,16 @@
   "lang": "en",
   "files": [
    {
-    "name": "Task 1 video",
+    "name": "Task 1 video: figure eight",
     "url": "https://drive.google.com/file/d/1dJOj9vw2qktouiqi4kL1qiqRql354LqR/view?usp=sharing"
    },
    {
-    "name": "Task 2 and 3 video",
+    "name": "Task 2 and 3 video: wall alignment and turn",
     "url": "https://drive.google.com/file/d/1kzilR_Ci1_bOxayJx5Kd6GXrljnoIsOI/view?usp=sharing"
+   },
+   {
+    "name": "Task 4 video: obstacle avoidance (10x speed)",
+    "url": "https://drive.google.com/file/d/1lQy3-ZmwJDnhHyp_PHrKcxvEEo9Fiz0B/view?usp=sharing"
    }
   ]
  },
@@ -103,36 +107,37 @@
   "lang": "other"
  },
  {
-  "title": "Software group recruiting project: HTTP text service in Python or Rust",
-  "url": "https://github.com/Seanxlxl/RM2026",
+  "title": "RoboMaster software recruiting project: HTTP text service in Python or Rust",
+  "url": "https://github.com/trident-rm/DGP-Orientation-2026fall-projects",
   "cat": "team-admin/recruiting",
   "also": [
    "team-admin/training"
   ],
   "kind": "template",
-  "desc": "Take-home project for fall 2026 software applicants. Candidates finish an HTTP service from starter code and write tests. Includes tiered tasks, a protocol spec, a Git lesson and a self-check list. A team can adapt the format.",
+  "desc": "Take-home project for fall 2026 software applicants. They finish an HTTP client and async server from starter code and write tests. Python route for beginners, Rust for the experienced. Has a protocol spec, Git lesson and self-check.",
   "lang": "zh",
   "license": "MIT",
+  "orig": "RM 软件组个人项目",
   "files": [
    {
     "name": "Task description",
-    "url": "https://github.com/Seanxlxl/RM2026/blob/main/common/tasks.md"
+    "url": "https://github.com/trident-rm/DGP-Orientation-2026fall-projects/blob/main/common/tasks.md"
    },
    {
     "name": "Preface: what is assessed",
-    "url": "https://github.com/Seanxlxl/RM2026/blob/main/common/preface.md"
+    "url": "https://github.com/trident-rm/DGP-Orientation-2026fall-projects/blob/main/common/preface.md"
    },
    {
     "name": "HTTP protocol spec",
-    "url": "https://github.com/Seanxlxl/RM2026/blob/main/common/protocol.md"
+    "url": "https://github.com/trident-rm/DGP-Orientation-2026fall-projects/blob/main/common/protocol.md"
    },
    {
     "name": "Self-check list",
-    "url": "https://github.com/Seanxlxl/RM2026/blob/main/common/self-check.md"
+    "url": "https://github.com/trident-rm/DGP-Orientation-2026fall-projects/blob/main/common/self-check.md"
    },
    {
-    "name": "Original template repo",
-    "url": "https://github.com/trident-rm/DGP-Orientation-2026fall-projects"
+    "name": "Git and GitHub lesson",
+    "url": "https://github.com/trident-rm/DGP-Orientation-2026fall-projects/blob/main/common/git-github.md"
    }
   ]
  }

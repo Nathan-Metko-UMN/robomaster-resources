@@ -12,7 +12,6 @@
   "team": "ARUW (University of Washington)",
   "lang": "en",
   "license": "GPL-3.0",
-  "star": true,
   "files": [
    {
     "name": "GitLab source repo",
@@ -38,7 +37,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Five-bar wheel-legged robot drives and jumps between set points. PPO picks skills and approach speed; classical control handles balance and takeoff. Trained PPO passed 5 of 5 development routes, rules 4 of 5. Simulation only, no ROS.",
+  "desc": "Simulated five-bar wheel-legged robot drives and jumps between set points. PPO picks skills, approach speed and some jump settings; classical control balances. One run per route: trained PPO 5/5, rules 4/5. Field needs about 16 GB RAM.",
   "lang": "zh",
   "season": 2026,
   "files": [
@@ -61,9 +60,6 @@
   "orig": "基于天工-304战队开源的代码框架进行开发的全向轮步兵",
   "url": "https://github.com/whisper-wjh/RM2025_Robot_Infantry-master",
   "cat": "embedded/robot-code",
-  "also": [
-   "embedded/frameworks"
-  ],
   "kind": "code",
   "desc": "C/C++ code for the DJI C board using FreeRTOS, STM32CubeMX and CLion, split into APP, BSP and Components layers. Includes a serial terminal for gyro calibration. The README is the upstream framework's and warns of untested features.",
   "lang": "zh",
@@ -76,7 +72,7 @@
   ]
  },
  {
-  "title": "C/C++ code style config and clang-format script from WHVCSE",
+  "title": "C/C++ clang-format config and bulk formatting script",
   "orig": "style-team: RFCs for code formatting",
   "url": "https://github.com/whvcse-robot-lab/style-team",
   "cat": "embedded/tools",
@@ -103,7 +99,7 @@
    "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "STM32F427 project with control and IO task folders and IMU code, buildable with Keil MDK5, IAR or GCC. The README covers only the RT-Thread board support (GPIO, UART, CAN, SD card), not the balance controller.",
+  "desc": "STM32F427 project with motion, PID and low-pass filter code plus IMU code, buildable with Keil MDK5, IAR or GCC. The README covers only the RT-Thread board support (GPIO, UART, CAN, SD card), not the balance controller.",
   "lang": "zh",
   "season": 2023,
   "files": [
@@ -114,12 +110,12 @@
   ]
  },
  {
-  "title": "NYU Shanghai infantry firmware for the RoboMaster C board",
+  "title": "NYU Shanghai infantry and sentry firmware for the RoboMaster C board",
   "orig": "RoboMaster Control (NYUSH Robotics Club)",
   "url": "https://github.com/ys7688-code/John_Shao-repository-2",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "STM32F407 firmware built with CMake, Ninja and OpenOCD on Windows, macOS or Linux. Has a publish/subscribe message center, robot configs and the Seasky USB vision protocol. Startup is still bare-metal; the FreeRTOS port is in progress.",
+  "desc": "STM32F407 firmware with infantry_standard and sentry_swerve builds, using CMake, Ninja and OpenOCD. Has a publish/subscribe message center, Seasky USB vision protocol and host tests. Startup is still bare-metal, not FreeRTOS.",
   "team": "NYUSH Robotics Club (NYU Shanghai)",
   "lang": "en",
   "files": [
@@ -154,7 +150,7 @@
    "mechanical/engineer"
   ],
   "kind": "code",
-  "desc": "STM32F405 code for main and secondary boards, plus a design write-up. Covers the steering-wheel chassis, 240 to 1000 mm two-stage lift, mid-air ore catching, version history and a table of ten bugs with fixes. No CAD files.",
+  "desc": "STM32F405 code for main and secondary boards, plus a design write-up. Covers the swerve chassis, 240 to 1000 mm two-stage lift, mid-air ore catching, version history and a table of ten bugs with fixes. No CAD files.",
   "team": "Storm (North China Institute of Science and Technology)",
   "lang": "zh",
   "season": 2022,
@@ -174,7 +170,7 @@
    "mechanical/engineer"
   ],
   "kind": "code",
-  "desc": "Firmware for three builds and a write-up on why the regional design was replaced. Covers suction cups, an ore flipper with four M2006 motors, level 0 to 3 exchange, rewritten swerve math, test logs and bug fixes. No CAD files.",
+  "desc": "Firmware for three builds plus a design write-up. The regional robot used suction cups and an ore flipper with four M2006 motors; the national one was redesigned without the flipper. Has test logs and swerve fixes. No CAD files.",
   "team": "Storm (North China Institute of Science and Technology)",
   "lang": "zh",
   "season": 2023,

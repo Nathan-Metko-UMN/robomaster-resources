@@ -11,6 +11,7 @@
   "desc": "Since the 2026 season only the RMUC/RMUL rules, participant manual, build specs, communication protocol and exam question banks come in English, a bit after the Chinese. For the rest, teams are told to use AI translation.",
   "lang": "both",
   "star": true,
+  "access": "Page text loads by script; login may be needed",
   "season": 2026
  },
  {
@@ -26,29 +27,6 @@
   "lang": "both",
   "access": "Check the current deadline; support contact is on WeChat",
   "season": 2027
- },
- {
-  "title": "How to create a team and register for RMUC and RMUL on the forum",
-  "orig": "RoboMaster 机甲大师高校系列赛报名参赛攻略",
-  "url": "https://bbs.robomaster.com/article/55619",
-  "cat": "events/rmuc",
-  "also": [
-   "events/rmul"
-  ],
-  "kind": "article",
-  "desc": "Official walk-through of forum team creation, member roles, team pages, rosters and entry steps for 2027. States that the forum team feature is open only to mainland China, Hong Kong, Macao and Taiwan, and links a form for overseas teams.",
-  "lang": "zh",
-  "season": 2027,
-  "files": [
-   {
-    "name": "Overseas team registration form",
-    "url": "https://djistore.wjx.cn/vm/Q4bFVhT.aspx"
-   },
-   {
-    "name": "Rules and resources hub",
-    "url": "https://bbs.robomaster.com/wiki/20204847"
-   }
-  ]
  },
  {
   "title": "Official RoboMaster contact channels and rule question forms",
@@ -121,7 +99,7 @@
   "url": "https://immersivetranslate.com/en/docs/usage/",
   "cat": "tools/translation",
   "kind": "tool",
-  "desc": "Browser extension that shows the translation under the original text, so terms can be checked. Covers web pages, PDFs and subtitle files, and lists Bilibili among its video sites. The free PDF mode does not handle scans. Closed source.",
+  "desc": "Browser extension that shows the translation under the original text, so terms can be checked. Covers web pages, PDFs and subtitle files, and lists Bilibili among its video sites. The free PDF mode does not handle scans.",
   "lang": "both",
   "star": true,
   "access": "Scanned PDFs need a paid plan; free image OCR does not read Chinese",
@@ -181,11 +159,8 @@
   "title": "Chrome Live Caption and Live Translate for Chinese video",
   "url": "https://support.google.com/chrome/answer/10538231?hl=en",
   "cat": "tools/translation",
-  "also": [
-   "media/video-tutorials"
-  ],
   "kind": "manual",
-  "desc": "Settings that make Chrome caption any audio in the browser and translate the captions. Simplified and Traditional Chinese are supported source languages, so it can help with videos that have no subtitles. Needs the video volume on.",
+  "desc": "Settings that make Chrome caption audio played in the browser and translate the captions. The help page names Simplified and Traditional Chinese as source languages under Chromebook Plus only, so test on Windows or Mac first.",
   "lang": "en"
  },
  {
@@ -193,7 +168,7 @@
   "url": "https://support.microsoft.com/en-us/accessibility/windows/use-live-captions-to-better-understand-audio",
   "cat": "tools/translation",
   "kind": "manual",
-  "desc": "Built-in Windows feature that captions any sound the PC plays, in any app or video site. Copilot+ PCs can also translate more than 40 languages into English as the video plays. Other Windows 11 PCs get captions only.",
+  "desc": "Built-in Windows feature that captions speech from any app or video site. Copilot+ PCs on version 24H2 or later also translate over 40 languages, including Mandarin and Cantonese, into English. Other Windows 11 PCs get captions only.",
   "lang": "en",
   "access": "Translation works only on Copilot+ PCs"
  },
@@ -202,9 +177,6 @@
   "orig": "卡卡字幕助手 VideoCaptioner",
   "url": "https://github.com/WEIFENG2333/VideoCaptioner",
   "cat": "tools/translation",
-  "also": [
-   "media/video-tutorials"
-  ],
   "kind": "tool",
   "desc": "Desktop app and CLI that download a Bilibili or YouTube video, turn speech into subtitles, translate them and burn them in. Free speech recognition and Bing or Google translation need no setup; an LLM key adds subtitle cleanup.",
   "lang": "zh",
@@ -228,6 +200,7 @@
   "desc": "Streamlit app that runs speech recognition, subtitle splitting, translation and optional dubbing. Accepts a custom term sheet (custom_terms.xlsx), which helps keep RoboMaster words consistent. Chinese input is supported.",
   "lang": "both",
   "license": "Apache-2.0",
+  "access": "Needs your own LLM API key; the README lists built-in download for YouTube only",
   "files": [
    {
     "name": "Documentation",
@@ -317,7 +290,7 @@
    "tools/translation"
   ],
   "kind": "tool",
-  "desc": "Unofficial client for Windows, macOS and Linux. Saves a share link plus its extraction code to your own drive, then downloads with resume. Does not beat Baidu's normal speed limits. Log in with browser cookies.",
+  "desc": "Unofficial client for Windows, macOS and Linux. Saves a share link and code to your drive, then downloads with resume. No faster than the official client. Free accounts should keep max_parallel at 1 to avoid being throttled.",
   "lang": "zh",
   "license": "Apache-2.0",
   "access": "Baidu account needed; third-party tool that handles your login cookies"
@@ -359,17 +332,14 @@
   "kind": "website",
   "desc": "Tencent's page for making the QQ account that team QQ groups require. As checked in December 2026, its country list holds only +86, +852, +853 and +886, so a US number cannot be used here. Plan to ask a member who already has QQ.",
   "lang": "both",
-  "access": "Needs a mainland China, Hong Kong, Macao or Taiwan phone number"
+  "access": "Needs a mainland China, Hong Kong, Macao or Taiwan phone number; sign-up in the QQ mobile app was not checked"
  },
  {
   "title": "Bilibili login page (US and other foreign phone numbers listed)",
   "url": "https://passport.bilibili.com/login",
   "cat": "tools/translation",
-  "also": [
-   "media/channels"
-  ],
   "kind": "website",
-  "desc": "Sign-in page for Bilibili, where most team videos live. The site's own country-code list includes the US and Canada (+1) and about 240 entries in all, so a Chinese number should not be required. An account can unlock subtitles.",
+  "desc": "Sign-in page for Bilibili, where many teams post videos. The site's own country-code list has 240 entries, including the US and Canada (+1), which suggests a Chinese number is not required. Some subtitles only show when logged in.",
   "lang": "zh",
   "access": "Sign-up with a US number was not tested",
   "files": [
@@ -425,16 +395,6 @@
   ]
  },
  {
-  "title": "Repo Translator: Chinese GitHub pages in English with code left alone",
-  "url": "https://github.com/ishaan2006/repo-translator",
-  "cat": "tools/translation",
-  "kind": "tool",
-  "desc": "Chrome and Firefox extension that translates READMEs, commit messages, issues and pull requests in place. Keeps code, commands and links unchanged and has a show-original switch. Very new project with few users.",
-  "lang": "en",
-  "license": "MIT",
-  "access": "Needs your own paid Anthropic API key; Chrome version is loaded by hand"
- },
- {
   "title": "Codebox: copy code and save CSDN, Zhihu and WeChat articles",
   "orig": "codebox-一键复制代码/下载文章",
   "url": "https://github.com/027xiguapi/code-box",
@@ -464,80 +424,12 @@
   "desc": "Go command-line tool that downloads Feishu documents to Markdown, ready for translation. Many Chinese teams keep notes in Feishu. Needs an app ID and secret from the Feishu developer console with read permissions.",
   "lang": "zh",
   "license": "MIT",
-  "access": "Feishu account and developer app needed",
+  "access": "Feishu account and developer app needed; the project is looking for maintainers",
   "files": [
    {
     "name": "lark-doc-exporter (browser script, no token, very new)",
     "url": "https://github.com/sisttri/lark-doc-exporter"
    }
   ]
- },
- {
-  "title": "English translation of Tongji SuperPower's 2026 vision tutorial code",
-  "url": "https://github.com/MichaelXu27/sp_vision_tutorial_26_en",
-  "cat": "vision/tutorials",
-  "also": [
-   "tools/translation"
-  ],
-  "kind": "code",
-  "desc": "Five starter lessons in C++: Ubuntu and git, C++, OOP, armor detection and Kalman filter. Comments and on-screen messages are in English and the code is unchanged. Has a short word list. The lecture videos remain in Chinese.",
-  "lang": "en",
-  "license": "MIT",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Original Chinese repo",
-    "url": "https://github.com/TongjiSuperPower/sp_vision_tutorial_26"
-   },
-   {
-    "name": "Team Bilibili channel with lectures",
-    "url": "https://space.bilibili.com/651837546"
-   }
-  ]
- },
- {
-  "title": "Q&A for overseas RoboMaster teams by Virginia Tech, in English",
-  "orig": "【分享帖】Oversea Teams Q&A Collection - by Virginia Tech",
-  "url": "https://bbs.robomaster.com/article/5492",
-  "cat": "learning/getting-started",
-  "also": [
-   "team-admin/project-management"
-  ],
-  "kind": "article",
-  "desc": "Virginia Tech answers new overseas teams on recruiting, money, shipping robots to Shenzhen, vision on a Raspberry Pi, and homemade armor plates. The Chinese version adds how members share the work of translating Chinese drawings.",
-  "team": "RoboGrinder (Virginia Tech)",
-  "lang": "en",
-  "season": 2019,
-  "files": [
-   {
-    "name": "Chinese version with extra answers",
-    "url": "https://bbs.robomaster.com/article/5496"
-   }
-  ]
- },
- {
-  "title": "How Virginia Tech set up a RoboMaster team in the US",
-  "orig": "【分享帖】How to Establish a RoboMaster Team - by Virginia Tech",
-  "url": "https://bbs.robomaster.com/article/5489",
-  "cat": "learning/getting-started",
-  "also": [
-   "team-admin/finance"
-  ],
-  "kind": "article",
-  "desc": "Covers finding a faculty adviser, a $5000 department grant, becoming a senior design project, school logo rights, a contract clause on Chinese law that the school contested, lab safety rules and US parts suppliers.",
-  "team": "RoboGrinder (Virginia Tech)",
-  "lang": "both",
-  "season": 2019
- },
- {
-  "title": "Recruiting info session plan from McMaster's RoboMaster team",
-  "orig": "【分享帖】海外宣传经理校园招新活动流程",
-  "url": "https://bbs.robomaster.com/article/5362",
-  "cat": "team-admin/recruiting",
-  "kind": "article",
-  "desc": "Minute-by-minute plan for a campus info session in Canada: preparation, team pitch, rules video, a demo of each subteam, sign-up and questions. Reports 146 applications for 30 places, with 47.6 percent from local students.",
-  "team": "MAC RoboMaster (McMaster University)",
-  "lang": "zh",
-  "season": 2019
  }
 ]
