@@ -1,0 +1,136 @@
+[
+ {
+  "title": "MC02-Infantry: wheel-legged infantry firmware with on-chip RL balance policy",
+  "orig": "轮腿平衡步兵双 DM-MC02 (STM32H723) 固件",
+  "url": "https://github.com/34fdsf232sa/MC02-Infantry",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "C++20 firmware for two DM-MC02 boards (STM32H723). Runs a quantized RL balance policy on the chip at 50 Hz in 277 KiB of flash, with five-bar VMC and host unit tests. README still marks the BSP, driver and app layers as to be built.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "RL training repo (rl submodule)",
+    "url": "https://github.com/34fdsf232sa/MC02-Infantry-RL"
+   },
+   {
+    "name": "DS5 remote and Android tuning app",
+    "url": "https://github.com/34fdsf232sa/MC02-DS5-Remote"
+   }
+  ]
+ },
+ {
+  "title": "MC02-Infantry-RL: wheel-legged robot URDF, MuJoCo simulation and PPO training",
+  "orig": "轮腿平衡步兵整车/底盘 URDF、MuJoCo 3.4 五地形 20 导轮无气弹簧仿真与强化学习训练部署套件",
+  "url": "https://github.com/34fdsf232sa/MC02-Infantry-RL",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation",
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "URDFs for the full robot and bare chassis, MuJoCo 3.4 PPO training on five terrains, and an ONNX policy for the RDK X5. The best checkpoint passed 38 of 40 simulated runs with no gas springs. Uses Xiaomi hip motors and M3508 wheels.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Firmware that runs the policy",
+    "url": "https://github.com/34fdsf232sa/MC02-Infantry"
+   },
+   {
+    "name": "Early planning document (archived)",
+    "url": "https://github.com/34fdsf232sa/GoodSmileRacing-RL"
+   }
+  ]
+ },
+ {
+  "title": "Hushi team 2026 sentry firmware (STM32F407, FreeRTOS, C++20)",
+  "orig": "2026赛季RM战队---虎师战队----哨兵电控代码",
+  "url": "https://github.com/3Fish3/2026_hushi_ec_sentinel",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Sentry control code for the STM32F407 with FreeRTOS and C++20. Includes C board pinout notes and dated handoff folders for the chassis, gimbal and shooter apps. The README is one line, so expect to read the code.",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Main firmware folder",
+    "url": "https://github.com/3Fish3/2026_hushi_ec_sentinel/tree/main/Hushi_EC_2026_Refactor"
+   },
+   {
+    "name": "C board pinouts",
+    "url": "https://github.com/3Fish3/2026_hushi_ec_sentinel/tree/main/cboard_pinouts"
+   },
+   {
+    "name": "Handoff notes",
+    "url": "https://github.com/3Fish3/2026_hushi_ec_sentinel/tree/main/docs/handoffs"
+   }
+  ]
+ },
+ {
+  "title": "infantry_vision: ROS 2 infantry auto-aim template for the 2027 season",
+  "orig": "infantry_vision — 2027 赛季步兵视觉项目模板",
+  "url": "https://github.com/521Azusa/infantry_vision",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble packages for a Hikvision camera driver, YOLO plus light-bar armor detection, 9-state EKF tracking, fire control, power rune and serial link. Works without a model using classic detection, or without hardware from a rosbag.",
+  "season": 2027,
+  "lang": "zh"
+ },
+ {
+  "title": "Sensor_FOC: custom FOC driver firmware for the DJI M3508 motor",
+  "orig": "Sensor_FOC",
+  "url": "https://github.com/52Violet1314/SensorFOC_M3508",
+  "cat": "electrical/motor-drivers",
+  "kind": "code",
+  "desc": "FOC firmware for the M3508 on STM32F405 and STM32G431, plus a Simulink model. The G431 version runs a 10 kHz current loop and 1 kHz speed loop from a magnetic encoder. The sliding-mode observer is written but disabled.",
+  "lang": "zh"
+ },
+ {
+  "title": "XTYF wheel-legged balancing robot simulation (ROS 2 Jazzy, Gazebo)",
+  "orig": "XTYF_Balance_wheellegbot",
+  "url": "https://github.com/Alexei-the-rookie/XTYF_Balance_wheellegbot",
+  "cat": "autonomy/simulation",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Gazebo Sim model of a two-wheeled legged robot with an 8-state LQR based on a virtual leg. Controls six joints by torque, takes /cmd_vel, and adds yaw, roll and leg-split control. Python nodes, Ubuntu 24.04. Simulation only.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "RoboMaster Engineer 26: 7-joint arm control firmware with gravity compensation",
+  "orig": "RoboMaster Engineer 26｜七关节机械臂控制工程",
+  "url": "https://github.com/Apocalypse-Faiz/Robomaster-Engineer_26",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "STM32F405 firmware for a 7-joint engineer arm. The README derives the gravity compensation, feedforward and cubic-quintic-cubic trajectories, and documents the state machine and the 67-byte vision packet. Friction terms are set to zero.",
+  "season": 2026,
+  "lang": "zh",
+  "access": "Full build needs the private SRML library, which is not included",
+  "files": [
+   {
+    "name": "Gravity, inertia and friction model",
+    "url": "https://github.com/Apocalypse-Faiz/Robomaster-Engineer_26/blob/main/USP/Application/Compension/Compension.cpp"
+   },
+   {
+    "name": "Trajectory planner (cqc.h)",
+    "url": "https://github.com/Apocalypse-Faiz/Robomaster-Engineer_26/blob/main/USP/Application/Joint_Space/Traj/cqc.h"
+   },
+   {
+    "name": "Motor control and feedforward",
+    "url": "https://github.com/Apocalypse-Faiz/Robomaster-Engineer_26/blob/main/USP/Application/Actuators_Space/Motor/Motor.cpp"
+   },
+   {
+    "name": "Vision link protocol",
+    "url": "https://github.com/Apocalypse-Faiz/Robomaster-Engineer_26/blob/main/USP/Application/Communication/VisualCom.h"
+   }
+  ]
+ }
+]
