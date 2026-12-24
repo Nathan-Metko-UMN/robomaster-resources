@@ -1,0 +1,142 @@
+[
+ {
+  "title": "Armor plate detection on an STM32N6 microcontroller NPU",
+  "url": "https://github.com/Wafleem/UltravioletN6-CV-Firmware",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Runs a quantized 320x320 YOLO-style OBB detector on a NUCLEO-N657X0-Q with an IMX219 camera. About 22 FPS for the compute path, 25-32 FPS NN only. Has model conversion and flash scripts. Aiming output is not done yet.",
+  "team": "ARC Robotics (New York University)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Embedded porting notes",
+    "url": "https://github.com/Wafleem/UltravioletN6-CV-Firmware/blob/main/Doc/embedded-porting-notes.md"
+   },
+   {
+    "name": "Bring-up log",
+    "url": "https://github.com/Wafleem/UltravioletN6-CV-Firmware/blob/main/Doc/bringup-log.md"
+   },
+   {
+    "name": "Benchmarking plan",
+    "url": "https://github.com/Wafleem/UltravioletN6-CV-Firmware/blob/main/Doc/benchmarking-plan.md"
+   },
+   {
+    "name": "Build and model conversion scripts",
+    "url": "https://github.com/Wafleem/UltravioletN6-CV-Firmware/blob/main/scripts/README.md"
+   }
+  ]
+ },
+ {
+  "title": "HZMIR 2025 vision system: auto-aim plus sentry navigation",
+  "url": "https://github.com/William-kkRMer/hzmirmvision-master",
+  "cat": "vision/auto-aim",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "C++ auto-aim for infantry, hero, sentry and drone: light-bar detection with CNN digits, EKF tracking, RK4 drag ballistics, OpenVINO YOLO. Sentry mode uses ROS 2 Humble, FAST-LIO on a Livox MID360 and Nav2. Includes calibration tools.",
+  "team": "Hertz Matrix (Shenyang University of Technology)",
+  "lang": "zh",
+  "license": "MulanPSL-2.0 in the LICENSE file; the README says MIT",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Environment setup guide",
+    "url": "https://github.com/William-kkRMer/hzmirmvision-master/blob/main/docs/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE.md"
+   },
+   {
+    "name": "Vision to controller protocol",
+    "url": "https://github.com/William-kkRMer/hzmirmvision-master/blob/main/docs/%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE.md"
+   },
+   {
+    "name": "Sentry navigation notes",
+    "url": "https://github.com/William-kkRMer/hzmirmvision-master/blob/main/docs/%E5%93%A8%E5%85%B5%E5%AF%BC%E8%88%AA.md"
+   },
+   {
+    "name": "Code structure analysis",
+    "url": "https://github.com/William-kkRMer/hzmirmvision-master/blob/main/docs/%E4%BB%A3%E7%A0%81%E5%88%86%E6%9E%90%E6%8A%A5%E5%91%8A.md"
+   }
+  ]
+ },
+ {
+  "title": "Gen-Tau-Mock: RM2026 custom client data simulator",
+  "orig": "SharkDataServer - RoboMaster 2026 模拟服务器",
+  "url": "https://github.com/VelVenn/Gen-Tau-Mock",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "Node.js server for testing a custom client without match hardware. Streams HEVC video over UDP and 20+ Protobuf message types over MQTT, with a web page to view and send them. The test video is not in the repo; add your own clip.",
+  "team": "Taurus (South China Agricultural University)",
+  "lang": "zh",
+  "license": "ISC per README badge",
+  "season": 2026,
+  "files": [
+   {
+    "name": "MQTT protocol reference",
+    "url": "https://github.com/VelVenn/Gen-Tau-Mock/blob/gt-mock/docs/Protocol.md"
+   },
+   {
+    "name": "Protobuf message definitions",
+    "url": "https://github.com/VelVenn/Gen-Tau-Mock/blob/gt-mock/proto/messages.proto"
+   },
+   {
+    "name": "Original SharkDataServer repo",
+    "url": "https://github.com/tearncolour/SharkDataSever"
+   }
+  ]
+ },
+ {
+  "title": "2025 AutoEngine: exchange station pose for engineer robots",
+  "orig": "2025 AutoEngine — RoboMaster 工程机器人矿石兑换视觉模块",
+  "url": "https://github.com/VanNaNY/2025_AutoEngine",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "Finds the ore exchange station corners with a Luxonis OAK color camera and ToF depth, then computes its 3D center and orientation. Infers a missing fourth corner. C++17, DepthAI and OpenCV; sends a 49-byte serial frame to the controller.",
+  "lang": "zh",
+  "season": 2025
+ },
+ {
+  "title": "Classical power rune detector based on Harbin Institute of Technology code",
+  "orig": "根据哈工大2024年能量机关开源，对ARMOR识别部分进行修改",
+  "url": "https://github.com/WYU-IMCA/rune_traditional_detector",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "C++/OpenCV rune detection and hit-point prediction, with changes to the original's target-panel detection step. Includes sample videos and a YAML config. Needs low-exposure video; no camera or serial code. README is mostly the original's.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2025,
+  "files": [
+   {
+    "name": "HIT article on rune detection and angle fitting",
+    "url": "https://bbs.robomaster.com/article/371982"
+   }
+  ]
+ },
+ {
+  "title": "RMUL 2026 robot workspace on Jetson with ROS 2 Foxy",
+  "orig": "RM26 ROS2 Workspace",
+  "url": "https://github.com/WeitianYuan-web/rm26_ros2_ws",
+  "cat": "embedded/robot-code",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Runs most of the robot from a Jetson: auto-aim with a Hikvision camera, chassis over serial, gimbal control, feeder motor over CAN and video-link remote parsing. Has CAN setup and autostart scripts. The generic serial node is a placeholder.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Engineering training contest robot on the RoboMaster C board",
+  "orig": "Gong_Xun_Sai",
+  "url": "https://github.com/XXY-X/Gong_Xun_Sai",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Firmware and PCB design folders for a non-RoboMaster contest robot built from RoboMaster parts: C board, seven M2006 motors and one GM6020 on two CAN buses, plus a serial link to an RDK X5 vision computer. The README is a short outline.",
+  "lang": "zh"
+ }
+]
