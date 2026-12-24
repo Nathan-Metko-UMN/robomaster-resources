@@ -24,7 +24,7 @@
   "url": "https://github.com/bgkatz/3phase_integrated",
   "cat": "electrical/motor-drivers",
   "also": [
-   "embedded/gimbal-shooter-control"
+   "embedded/drivers"
   ],
   "kind": "hardware",
   "desc": "Eagle project and gerbers for a compact motor drive, in old and new versions; newer ones use the DRV8323 gate driver. The separate motorcontrol repo has STM32F446 firmware with a CAN bootloader for updates over the bus.",
@@ -42,78 +42,6 @@
    {
     "name": "Older mbed firmware for DRV8323 boards",
     "url": "https://os.mbed.com/users/benkatz/code/HKC_MiniCheetah/"
-   }
-  ]
- },
- {
-  "title": "VESC motor control firmware",
-  "url": "https://github.com/vedderb/bldc",
-  "cat": "electrical/motor-drivers",
-  "kind": "code",
-  "desc": "Source code for the VESC controller, covering DC, BLDC and FOC modes. Builds for many boards with one make target each; flash by ST-Link or over USB with VESC Tool. Includes encoder, IMU and CAN (libcanard) code.",
-  "lang": "en",
-  "license": "GPL-3.0",
-  "files": [
-   {
-    "name": "VESC project site",
-    "url": "https://vesc-project.com/"
-   },
-   {
-    "name": "Bootloader",
-    "url": "https://github.com/vedderb/bldc-bootloader"
-   }
-  ]
- },
- {
-  "title": "SimpleFOC documentation: FOC library, driver boards and theory",
-  "url": "https://docs.simplefoc.com/",
-  "cat": "electrical/motor-drivers",
-  "also": [
-   "learning/embedded-courses"
-  ],
-  "kind": "wiki",
-  "desc": "Step-by-step guides for driving BLDC motors with FOC: sensor and driver tests, current sensing, loop tuning and theory pages. Covers STM32, ESP32, Teensy and more, plus open driver boards with fabrication guides.",
-  "lang": "en",
-  "license": "MIT",
-  "files": [
-   {
-    "name": "Getting started",
-    "url": "https://docs.simplefoc.com/example_from_scratch"
-   },
-   {
-    "name": "Theory corner",
-    "url": "https://docs.simplefoc.com/theory_corner"
-   },
-   {
-    "name": "Open driver boards",
-    "url": "https://docs.simplefoc.com/boards"
-   },
-   {
-    "name": "Tuning the current loop",
-    "url": "https://docs.simplefoc.com/tuning_current_loop"
-   }
-  ]
- },
- {
-  "title": "miniFOC: low-cost brushless motor driver with GD32F130",
-  "url": "https://github.com/ZhuYanzhen1/miniFOC",
-  "cat": "electrical/motor-drivers",
-  "kind": "hardware",
-  "desc": "Circuit, production files, firmware and Qt tools for a FOC driver costing about 20 RMB. Uses GD32F130G6U6 and EG2133, 5-18 V input, 5 A maximum, UART control. Has speed and angle loops but no current loop.",
-  "lang": "both",
-  "license": "AGPL-3.0",
-  "files": [
-   {
-    "name": "Wiki",
-    "url": "https://github.com/ZhuYanzhen1/miniFOC/wiki"
-   },
-   {
-    "name": "Gitee mirror",
-    "url": "https://gitee.com/zhuyanzhen1/mini-foc"
-   },
-   {
-    "name": "Code reference",
-    "url": "https://zhuyanzhen1.github.io/miniFOC/"
    }
   ]
  },
@@ -181,9 +109,8 @@
    "electrical/design-skills"
   ],
   "kind": "manual",
-  "desc": "Product page for a 4.2-55 V analog four-switch buck-boost controller. Links four short articles on four-switch layout, a design calculator, a PSpice model and a 300 W, 12 V reference design (PMP21278).",
+  "desc": "Product page for a 4.2-55 V four-switch buck-boost controller. Links four short articles on four-switch layout, a design calculator, a PSpice model and a 300 W, 12 V reference design (PMP21278). TI lists LM51772 as a newer part.",
   "lang": "en",
-  "star": true,
   "files": [
    {
     "name": "Datasheet",
@@ -339,27 +266,6 @@
   ]
  },
  {
-  "title": "candleLight firmware for USB-to-CAN adapters (CANable, CANtact)",
-  "url": "https://github.com/candle-usb/candleLight_fw",
-  "cat": "electrical/communication",
-  "also": [
-   "electrical/debug-tools"
-  ],
-  "kind": "code",
-  "desc": "Turns STM32F042 and STM32F072 USB-CAN boards into native Linux CAN interfaces through the gs_usb driver. Lists over a dozen compatible boards. STM32G0B1 is not in mainline yet, and STM32G431 and STM32F103 do not work.",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Open candleLight hardware",
-    "url": "https://github.com/HubertD/candleLight"
-   },
-   {
-    "name": "USB2CAN hardware (Roboterclub Aachen)",
-    "url": "https://github.com/roboterclubaachen/usb2can"
-   }
-  ]
- },
- {
   "title": "SavvyCAN: desktop tool to capture, plot and decode CAN frames",
   "url": "https://github.com/collin80/SavvyCAN",
   "cat": "electrical/debug-tools",
@@ -370,29 +276,6 @@
   "desc": "Qt program for capturing, loading, saving and visualizing CAN traffic. Works with socketcan, PeakCAN, Vector and other Qt SerialBus drivers, and opens logs from many CAN tools without any adapter attached.",
   "lang": "en",
   "license": "MIT"
- },
- {
-  "title": "Wireless CMSIS-DAP debugger on a single ESP chip",
-  "url": "https://github.com/windowsair/wireless-esp8266-dap",
-  "cat": "electrical/debug-tools",
-  "kind": "hardware",
-  "desc": "Firmware that makes an ESP8266, ESP32, C3, C5 or S3 a Wi-Fi SWD/JTAG probe with an optional UART bridge. Works with Keil, OpenOCD and pyOCD. Includes pin tables, sample firmware and an ESP8266 reference circuit.",
-  "lang": "both",
-  "license": "MIT",
-  "files": [
-   {
-    "name": "Sample firmware releases",
-    "url": "https://github.com/windowsair/wireless-esp8266-dap/releases"
-   },
-   {
-    "name": "elaphureLink (Keil driver)",
-    "url": "https://github.com/windowsair/elaphureLink"
-   },
-   {
-    "name": "OpenOCD version",
-    "url": "https://github.com/windowsair/openocd-elaphurelink"
-   }
-  ]
  },
  {
   "title": "CherryDAP: template for building your own DAPLink debug probe",
@@ -481,66 +364,6 @@
    {
     "name": "DS-018 Autopilot v6C Standard",
     "url": "https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-018%20Pixhawk%20Autopilot%20v6C%20Standard.pdf"
-   }
-  ]
- },
- {
-  "title": "Damiao MC02 controller board: manual, pinout, 3D model and example code",
-  "orig": "DM-MC02 达妙科技 DM_MC02 开发板资料",
-  "url": "https://gitee.com/kit-miao/dm-mc02",
-  "cat": "electrical/main-boards",
-  "also": [
-   "parts/escs-boards"
-  ],
-  "kind": "hardware",
-  "desc": "Official file repository for the DM-MC02 board. Folders hold the user manual and datasheets, 2D drawings and pin diagrams, 3D models, board photos and example projects in C.",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Manual folder",
-    "url": "https://gitee.com/kit-miao/dm-mc02/tree/master/%E8%AF%B4%E6%98%8E%E4%B9%A6"
-   },
-   {
-    "name": "Example code folder",
-    "url": "https://gitee.com/kit-miao/dm-mc02/tree/master/%E4%BE%8B%E7%A8%8B"
-   },
-   {
-    "name": "2D drawings folder",
-    "url": "https://gitee.com/kit-miao/dm-mc02/tree/master/2D%E5%9B%BE%E7%BA%B8"
-   },
-   {
-    "name": "3D model folder",
-    "url": "https://gitee.com/kit-miao/dm-mc02/tree/master/3D%E6%A8%A1%E5%9E%8B"
-   }
-  ]
- },
- {
-  "title": "Damiao official documents: motors, USB-CAN adapters, boards and tools",
-  "orig": "达妙科技官方资料仓库",
-  "url": "https://gitee.com/kit-miao/damiao",
-  "cat": "parts/motors",
-  "also": [
-   "electrical/communication"
-  ],
-  "kind": "manual",
-  "desc": "Main download point for Damiao products: motor documents, motor control SDK and examples, USB2CAN and USB2CANFD adapters, firmware and the motor tuning program. Has 2026 selection guides in English and Chinese.",
-  "lang": "both",
-  "files": [
-   {
-    "name": "2026 Selection Guide (English)",
-    "url": "https://gitee.com/kit-miao/damiao/blob/master/2026-Damiao%20Technology-%20Selection%20Guide-2026-10-28.pdf"
-   },
-   {
-    "name": "2026 Product Selection Manual (English)",
-    "url": "https://gitee.com/kit-miao/damiao/blob/master/2026-Damiao%20Technology-Product%20Selection%20Manual-2026-10-28.pdf"
-   },
-   {
-    "name": "English readme",
-    "url": "https://gitee.com/kit-miao/damiao/blob/master/README_en.md"
-   },
-   {
-    "name": "SDK folder",
-    "url": "https://gitee.com/kit-miao/damiao/tree/master/SDK"
    }
   ]
  }
