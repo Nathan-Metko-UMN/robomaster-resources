@@ -59,7 +59,7 @@
    "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "Robocon team's C++/CMake/FreeRTOS setup for sharing STM32 code as Git submodules, with a Rust package manager. Drivers cover DJI, DM and VESC motors; chassis code covers mecanum, omni and steering wheels with EKF localization.",
+  "desc": "Robocon team's C++/CMake/FreeRTOS setup for sharing STM32 code as Git submodules, with a Rust package manager. Drivers cover DJI, DM and VESC motors; chassis code covers mecanum, omni and swerve drive with EKF localization.",
   "team": "WTRobot (Harbin Institute of Technology, Shenzhen)",
   "lang": "zh",
   "license": "GPL-3.0 (code), CC BY-NC-ND 4.0 (post)",
@@ -97,7 +97,7 @@
   "url": "https://bbs.robomaster.com/article/1973451",
   "cat": "embedded/chassis-control",
   "kind": "article",
-  "desc": "PDF derivation and test video for scaling wheel power while keeping kinematics and wheel PID intact, so the robot does not drift when spinning and moving. Uses HKUST's motor power model. Untested on steering wheels; not for wheel-legged.",
+  "desc": "PDF write-up and test video for scaling wheel power while keeping kinematics and wheel PID intact, so the robot does not drift when spinning and moving. Uses HKUST's motor power model. Untested on swerve drive; not for wheel-legged.",
   "team": "Passion (Nanchang University)",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
@@ -123,9 +123,9 @@
   "url": "https://bbs.robomaster.com/article/17427",
   "cat": "embedded/balance-control",
   "kind": "code",
-  "desc": "Graduation project based on the 0-BUG team's RM2023 balancing infantry. The author says it is demo-grade code, not the match version: remote and control logic are tightly coupled and plotting globals remain. No mechanical files.",
+  "desc": "Graduation project based on the 0-BUG team's RM2023 balancing infantry. The author calls it rushed code that runs, not the match version: remote and control logic are tightly coupled and plotting globals remain. Links software only.",
   "team": "0-BUG (Dalian University of Technology)",
-  "lang": "zh",
+  "lang": "both",
   "files": [
    {
     "name": "BananaBot source (GitHub)",
@@ -175,7 +175,7 @@
   ]
  },
  {
-  "title": "RM2024 steering wheel homing with an MA600 magnetic encoder",
+  "title": "RM2024 swerve module homing with an MA600 magnetic encoder",
   "orig": "【RM2024赛季-舵轮归中方案开源】首都师范大学",
   "url": "https://bbs.robomaster.com/article/9532",
   "cat": "electrical/sensors",
@@ -184,17 +184,10 @@
    "mechanical/chassis"
   ],
   "kind": "hardware",
-  "desc": "Finds the true heading of steering modules driven by a 3508 through a belt or gears, using an MA600 encoder and magnet ring. Includes a Word report on photogate problems and fixes, plus the test board schematic and PCB (EasyEDA Pro).",
+  "desc": "Homes swerve modules steered by a 3508 through a belt or gears, using an MA600 encoder and magnet ring. A photogate is still needed. Has a Word report on problems and fixes, plus test board schematic and PCB (EasyEDA Pro).",
   "team": "Capital Normal University",
   "lang": "zh",
-  "season": 2024,
-  "files": [
-   {
-    "name": "Report, schematic and PCB (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1hSD20oRz5PnUE1TSCfTkig",
-    "code": "6mfz"
-   }
-  ]
+  "season": 2024
  },
  {
   "title": "RM2024 wheel-legged infantry control code, LQR model and lessons learned",

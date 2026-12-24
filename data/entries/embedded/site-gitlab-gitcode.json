@@ -1,34 +1,5 @@
 [
  {
-  "title": "Taproot: C++ control framework for RoboMaster robots",
-  "url": "https://gitlab.com/aruw/controls/taproot",
-  "cat": "embedded/frameworks",
-  "kind": "code",
-  "desc": "C++20 library on modm for Type A and Type C boards. Drivers for CAN motors, DR16 and the referee UART, a command scheduler, power limiting, jam detection and unit tests that need no hardware. Used by several North American teams.",
-  "team": "ARUW (University of Washington)",
-  "lang": "en",
-  "license": "GPL-3.0-or-later",
-  "star": true,
-  "files": [
-   {
-    "name": "API documentation",
-    "url": "https://aruw.gitlab.io/controls/taproot/"
-   },
-   {
-    "name": "Wiki",
-    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/home"
-   },
-   {
-    "name": "Blank template project",
-    "url": "https://gitlab.com/aruw/controls/taproot-template-project"
-   },
-   {
-    "name": "GitHub mirror",
-    "url": "https://github.com/uw-advanced-robotics/taproot"
-   }
-  ]
- },
- {
   "title": "aruw-edu: hands-on Taproot tutorials for new robot programmers",
   "url": "https://gitlab.com/aruw/controls/aruw-edu",
   "cat": "embedded/tutorials",
@@ -56,25 +27,6 @@
    {
     "name": "New robot type tutorial",
     "url": "https://aruw.gitlab.io/controls/aruw-edu/tutorials/4_new_robot_type.html"
-   }
-  ]
- },
- {
-  "title": "Project Otto: ARUW auto-aim and auto-navigation system",
-  "url": "https://gitlab.com/aruw/vision/project-otto",
-  "cat": "vision/auto-aim",
-  "also": [
-   "autonomy/sentry-navigation"
-  ],
-  "kind": "code",
-  "desc": "Vision stack in Python and C++ with separate config files for hero, sentry and two standard robots, plus tests and deployment scripts. Dependencies use uv. Setup guides and architecture notes live in the team's Notion, not in the repo.",
-  "team": "ARUW (University of Washington)",
-  "lang": "en",
-  "license": "GPL-3.0-or-later",
-  "files": [
-   {
-    "name": "Detector training code",
-    "url": "https://gitlab.com/aruw/vision/detector/aruw-lightning-models"
    }
   ]
  },
@@ -126,39 +78,6 @@
   "team": "ARUW (University of Washington)",
   "lang": "en",
   "license": "GPL-3.0-or-later"
- },
- {
-  "title": "ARUW CAN sensor board firmware in Rust",
-  "url": "https://gitlab.com/aruw/public-firmware/can-encoder-firmware",
-  "cat": "electrical/sensors",
-  "also": [
-   "embedded/drivers"
-  ],
-  "kind": "code",
-  "desc": "Embassy-based firmware for small CAN boards: an A1333 magnetic encoder at 600 Hz with DIP-switch IDs, a voltage and current sensor at 500 Hz, and an analog input board at 5 Hz. READMEs give CAN IDs and frame layout. No PCB files seen.",
-  "team": "ARUW (University of Washington)",
-  "lang": "en",
-  "license": "GPL-3.0-or-later (encoder and voltage/current repos)",
-  "files": [
-   {
-    "name": "Voltage and current sensor",
-    "url": "https://gitlab.com/aruw/public-firmware/aruw-current-voltage-sensor"
-   },
-   {
-    "name": "Analog to CAN board",
-    "url": "https://gitlab.com/aruw/public-firmware/aruw-analog-can-board"
-   }
-  ]
- },
- {
-  "title": "ARUW sentry pathfinding library in Rust with Python bindings",
-  "url": "https://gitlab.com/aruw/vision/pathfinding",
-  "cat": "autonomy/planning-control",
-  "kind": "code",
-  "desc": "Grid A* planner for the sentry, written in Rust and called from Python. The recommended second version keeps static obstacles separate and takes both the old and new occupied squares. Includes a timing notebook.",
-  "team": "ARUW (University of Washington)",
-  "lang": "en",
-  "license": "MIT"
  },
  {
   "title": "Magician team public GitLab: training, vision and firmware repos",
@@ -275,7 +194,7 @@
   ]
  },
  {
-  "title": "RMCVSerial: tested serial link library between vision PC and MCU",
+  "title": "RMCVSerial: serial link library between vision PC and MCU",
   "url": "https://gitlab.magician.team/computer-vision/tools/rmcv_serial",
   "cat": "electrical/communication",
   "also": [
@@ -311,7 +230,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "C++ multi-threaded pipeline with TensorRT armor corner detection based on SJTU's open-source method, Hikvision input, IMU reading, ballistic compensation and linear target prediction. Has a power rune folder. README maps out the modules.",
+  "desc": "C++ multi-threaded pipeline with TensorRT armor corner detection based on a Jiaotong University open-source method, Hikvision input, IMU reading, ballistic compensation and linear target prediction. Has a power rune folder.",
   "team": "Magician (ShanghaiTech University)",
   "lang": "zh",
   "season": 2022
@@ -333,7 +252,7 @@
    "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "FreeRTOS SDK for the STM32H723VGH6 board: four CAN FD ports, referee system, VT03/VT13 and DR16 remotes, Ethernet, flash logging and motor drivers. The author says AI wrote most of the code and suggests using it as reference.",
+  "desc": "FreeRTOS SDK for the STM32H723VGH6 board: four CAN FD ports, referee system, VT03/VT13 and DR16 remotes, Ethernet, flash logging and motor drivers. Used at RM2026. The author says AI wrote most of the code and it was not fully audited.",
   "team": "OmniX (Xi'an Jiaotong-Liverpool University, Taicang)",
   "lang": "zh",
   "license": "MPL-2.0",
@@ -383,6 +302,7 @@
   "team": "Hot-Pot (Sichuan University)",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0 and GPL v3",
+  "access": "CODING repo pages load by script; downloads not checked",
   "season": 2021,
   "files": [
    {
@@ -438,34 +358,6 @@
    {
     "name": "rm_vision GitLab group",
     "url": "https://gitlab.com/rm_vision"
-   }
-  ]
- },
- {
-  "title": "Solaris team tech blog: sp_vision_25 source walkthrough and STM32 notes",
-  "orig": "天钺 Solaris · RoboMaster 技术博客",
-  "url": "https://seu-cx-rm-solaris.github.io/solaris-blog-rm-seu-cxxy/",
-  "cat": "community/blogs",
-  "also": [
-   "vision/tutorials"
-  ],
-  "kind": "article",
-  "desc": "README lists 31 posts taking apart Tongji's sp_vision_25 auto-aim code module by module (detection, tracking, whole-robot EKF, TinyMPC), 9 STM32 starter posts and 5 posts of Tongji recruit training notes.",
-  "team": "Solaris (Southeast University Chengxian College)",
-  "lang": "zh",
-  "license": "CC BY-NC-SA 4.0 (content)",
-  "files": [
-   {
-    "name": "Auto-aim series start",
-    "url": "https://seu-cx-rm-solaris.github.io/solaris-blog-rm-seu-cxxy/posts/autoaim-00-overview/"
-   },
-   {
-    "name": "STM32 series start",
-    "url": "https://seu-cx-rm-solaris.github.io/solaris-blog-rm-seu-cxxy/posts/stm32-00-overview/"
-   },
-   {
-    "name": "Blog source",
-    "url": "https://github.com/SEU-CX-RM-Solaris/solaris-blog-rm-seu-cxxy"
    }
   ]
  },

@@ -1,41 +1,6 @@
 [
  {
-  "title": "RM2026 half-steer, half-omni infantry that fits the tunnel: CAD and firmware",
-  "orig": "【RM2026-自适应半舵半全过洞步兵机械结构&电控代码开源】常州大学 Climber战队",
-  "url": "https://bbs.robomaster.com/article/1942756",
-  "cat": "mechanical/infantry",
-  "also": [
-   "embedded/robot-code",
-   "mechanical/chassis"
-  ],
-  "kind": "cad",
-  "desc": "3D CAD, a design report and separate gimbal and chassis firmware for an infantry robot built to pass the tunnel. The adaptive chassis mixes steered and omni wheels.",
-  "team": "Climber (Changzhou University)",
-  "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Mechanical design report.docx",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a363c3b9fa574090b63268f45804b81d1787623578457/Robomaster2026自适应舵全过洞步兵机器人机械结构开源报告.docx"
-   },
-   {
-    "name": "3D CAD (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1txwZOLyJjAJuly6JqrIF3w?pwd=CCZU",
-    "code": "CCZU"
-   },
-   {
-    "name": "Gimbal firmware.zip",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ca1cedbcd59b4a39bee33c39c7fae74f1788149844587/2026_Steer-Omni_infantry_gimbal.zip"
-   },
-   {
-    "name": "Chassis firmware.zip",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/732874ff601845de95c198bac893da271788149838414/2026_Steer-Omni_infantry_chassis.zip"
-   }
-  ]
- },
- {
-  "title": "RM2026 serial-leg wheeled robot: modeling and control guide with MATLAB code",
+  "title": "RM2026 wheel-legged robot (serial legs): modeling and control guide with MATLAB code",
   "orig": "【RM2026-串联腿机器人建模与控制开源】浙江大学-HelloWorld战队",
   "url": "https://bbs.robomaster.com/article/1946523",
   "cat": "embedded/balance-control",
@@ -51,7 +16,7 @@
   "season": 2026,
   "files": [
    {
-    "name": "Control guide and demo videos.zip",
+    "name": "Control guide and demo.zip",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7841d8d52993487d860914953ed0a14b1787919512115/【RM2026-串联腿机器人建模与控制开源】浙江大学-HelloWorld战队.zip"
    },
    {
@@ -119,7 +84,7 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "article",
-  "desc": "Traces a slow pitch error of up to 0.01 rad to two friction wheels vibrating near 100 Hz at slightly different speeds. Accelerometer normalization in the Mahony filter turns the gap into a false tilt. Test data and math included.",
+  "desc": "Traces a slow false pitch swing of up to 0.01 rad (5 cm at 5 m) to two friction wheels vibrating near 100 Hz at slightly different speeds. The Mahony filter's accelerometer normalization mixes the two. Has test data and math.",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
   "season": 2026
@@ -190,7 +155,7 @@
    "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "C files that read either remote over UART through a ring buffer, pick one of four chassis and gimbal modes, and send gimbal targets over CAN. FlySky supports mode 1 only. Copied from sentry code; some headers are missing.",
+  "desc": "C files that read either remote over UART, pick one of four chassis and gimbal modes, and send gimbal targets over CAN. FlySky has mode 1 only and some headers are missing. Author says the DT7 is barred from matches next season.",
   "team": "TSWIN (Xinjiang Agricultural University)",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
@@ -235,7 +200,7 @@
   "url": "https://bbs.robomaster.com/article/2290127",
   "cat": "electrical/power",
   "kind": "hardware",
-  "desc": "60 x 47 mm board that sits between the battery and the PM02 power module. Uses LM74700 reverse-polarity protection and an LMX5069 soft-start and current limiter. Simulation shows about 91 C at 20 A; 30 A needs 2 oz copper.",
+  "desc": "60 x 47 mm board between the battery and the PM02 power module, mainly for infantry. LM74700 reverse-polarity protection, LMX5069 soft start and current limit. Simulated peak: 91 C at 20 A on 1 oz copper, 141 C at 30 A on 2 oz.",
   "team": "Qixuan (Qilu Institute of Technology)",
   "lang": "zh",
   "license": "CC BY-SA 4.0",
