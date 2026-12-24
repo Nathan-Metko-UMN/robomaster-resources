@@ -56,21 +56,12 @@
   "season": 2018
  },
  {
-  "title": "K230 line following with an STM32F407 chassis",
-  "orig": "xgx",
-  "url": "https://github.com/JeanNYuan/xgx",
-  "cat": "embedded/chassis-control",
-  "kind": "code",
-  "desc": "Separate folders for K230 vision code and STM32F407 chassis control in C, plus Chinese handover notes on the line-following and block-handling flow. The repo has no README.",
-  "lang": "zh"
- },
- {
   "title": "Power rune auto-aim for a 2026 campus contest, with report",
   "orig": "2026-SCUT-KO-Vision",
   "url": "https://github.com/JiSear/2026-SCUT-KO-Vision",
   "cat": "vision/energy-rune",
   "kind": "code",
-  "desc": "Single-file C++/OpenCV program for Windows and a USB camera. Hough circle finds the hub, HSV finds the target, angular speed gives a 0.25 s lead, and serial sends angles to an STM32. Report lists tuning ranges and fixes.",
+  "desc": "Single-file C++/OpenCV program for Windows and a USB camera. Target is a wheel with colored squares: Hough circles find the hub, HSV the square, angular speed gives a 0.25 s lead. Serial output to an STM32. Report gives tuning tips.",
   "team": "KO (South China University of Technology, campus contest team)",
   "lang": "zh",
   "season": 2026,
@@ -90,7 +81,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Visual Studio 2017 and OpenCV 3.4.2 project. Light bar matching with a learned sticker check, and pinhole ranging chosen over PnP. README explains the method and lists match test videos, armor samples and an SVM file.",
+  "desc": "Visual Studio 2017 and OpenCV 3.4.2 project. Light bar matching with a learned sticker check, and pinhole ranging chosen over PnP. README explains armor aiming but not the rune code, and lists test videos, armor samples and an SVM file.",
   "lang": "zh",
   "season": 2019
  },
@@ -103,8 +94,9 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "CMake project with separate armor and energy folders and one main program. There is no README, so the camera, algorithms and team are not documented.",
-  "lang": "other"
+  "desc": "C++/OpenCV program that switches between armor and power rune modes on a one-letter serial command. Takes a live camera or recorded video, and receives yaw and pitch over serial. No README; team not stated.",
+  "lang": "zh",
+  "season": 2019
  },
  {
   "title": "YOLOv7 training setup for Windows with a CUDA fix",

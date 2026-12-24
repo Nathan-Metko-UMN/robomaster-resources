@@ -83,46 +83,12 @@
   ]
  },
  {
-  "title": "RM2023 engineer auto-exchange and auto ore pickup: vision and arm control",
-  "orig": "【RM2023-工程视觉自动兑换+自动取矿开源】华南理工大学",
-  "url": "https://bbs.robomaster.com/wiki/4577/9427",
-  "cat": "vision/engineer-vision",
-  "also": [
-   "embedded/engineer-control"
-  ],
-  "kind": "code",
-  "desc": "Pose detection for the exchange station and ore, plus arm control code with a trajectory module driven by position, speed and time. Achieved one-key exchange at steep angles. Arm kinematics are specific to the team's robot.",
-  "team": "South China Tiger (South China University of Technology)",
-  "lang": "zh",
-  "license": "Technical exchange only; no commercial use without permission",
-  "star": true,
-  "season": 2023,
-  "files": [
-   {
-    "name": "GitHub repository",
-    "url": "https://github.com/scutrobotlab/23AutoEngineer"
-   },
-   {
-    "name": "Engineer vision document (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/21/164708mm1rx1b42b1209ub.attach/RM2023-华南理工大学-华南虎-工程视觉开源.pdf"
-   },
-   {
-    "name": "Auto-exchange demo video",
-    "url": "https://b23.tv/rXUvQjc"
-   },
-   {
-    "name": "Forum post for the PDF",
-    "url": "https://bbs.robomaster.com/wiki/4577/9478"
-   }
-  ]
- },
- {
   "title": "RM2023 radar station using one camera and no LiDAR",
   "orig": "【RM2023-雷达站开源】中国石油大学（华东）RPS",
   "url": "https://bbs.robomaster.com/wiki/4577/9429",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "Locates enemy robots with a single industrial camera (1440x1080) through projection and reprojection. The author says it roughly meets the 60 cm error limit of the 2023 rules. Suits teams that cannot afford a LiDAR.",
+  "desc": "C++ program that locates robots with one Hikrobot industrial camera, YOLOv5 on TensorRT and six hand-marked points. The author says it roughly meets the 60 cm error limit of 2023. You must supply your own ONNX model.",
   "team": "RPS (China University of Petroleum, East China)",
   "lang": "zh",
   "license": "For RoboMaster teams only; no commercial use",
@@ -199,36 +165,6 @@
   ]
  },
  {
-  "title": "Practice power rune with ring scoring by microswitches",
-  "orig": "【RM2023-可环数检测能量机关开源】深圳大学-RobotPilots战队",
-  "url": "https://bbs.robomaster.com/wiki/4580/9457",
-  "cat": "mechanical/field-props",
-  "also": [
-   "vision/energy-rune"
-  ],
-  "kind": "hardware",
-  "desc": "Full build files for a practice rune that detects which ring was hit: drawings and STP model, PCBs for the sensing board and F103/F407 controllers, HAL firmware and a report. Microswitches keep cost and control simple.",
-  "team": "RobotPilots (Shenzhen University)",
-  "lang": "zh",
-  "license": "Technical exchange only; no commercial use without permission",
-  "season": 2023,
-  "files": [
-   {
-    "name": "CAD, PCB, firmware and report (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1LJW1IKWjU96x5C280E4VeQ?pwd=RPNB",
-    "code": "RPNB"
-   },
-   {
-    "name": "Ring detection demo video",
-    "url": "https://www.bilibili.com/video/BV1fk4y1j7uh/?share_source=copy_web&vd_source=136c5082faff16fa4001c0c8ca1b36a3"
-   },
-   {
-    "name": "Match rune activation video",
-    "url": "https://www.bilibili.com/video/BV1vj411y7B3/?share_source=copy_web&vd_source=136c5082faff16fa4001c0c8ca1b36a3"
-   }
-  ]
- },
- {
   "title": "Introduction to computer vision and the RoboMaster algorithm group",
   "orig": "【RM2023-算法/视觉组教程开源】",
   "url": "https://bbs.robomaster.com/article/9460",
@@ -237,8 +173,9 @@
    "learning/vision-courses"
   ],
   "kind": "course",
-  "desc": "Written tutorial on GitHub for new vision and algorithm members and for new teams. Introduces computer vision and the work of a RoboMaster algorithm group. The author planned continuing updates.",
+  "desc": "Written tutorial for new vision members, with OpenCV practice code, environment setup files, and notes on serial protocols and SSH access. Explains computer vision basics and what a RoboMaster algorithm group does.",
   "lang": "zh",
+  "license": "MIT",
   "season": 2023,
   "files": [
    {
@@ -275,14 +212,34 @@
   "url": "https://bbs.robomaster.com/wiki/4577/9469",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "Radar station code that ranges robots with two industrial cameras set up as a stereo pair, using a longer baseline and higher resolution in place of LiDAR to save cost. The authors say the final accuracy was not very good.",
+  "desc": "Python code that ranges robots with two synced Hikrobot cameras as a stereo pair, using CoEx stereo matching and YOLOv8 detection. Includes weights and match video. The author says ranging results fell short of hopes.",
   "team": "Langya (Huazhong University of Science and Technology)",
   "lang": "zh",
+  "license": "AGPL-3.0",
   "season": 2023,
   "files": [
    {
     "name": "GitHub repository",
     "url": "https://github.com/HUSTLYRM/HUST_Radar_2023.git"
+   },
+   {
+    "name": "YOLOv8 weights (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1RFK_eKSBh60MukupwbgaCw?pwd=hust",
+    "code": "hust"
+   },
+   {
+    "name": "Two-view match videos (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1_nLqc6f79uhW1FTpmXW91A?pwd=hust",
+    "code": "hust"
+   },
+   {
+    "name": "More two-view match videos, added 2024 (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/13BC1_5Gs5x7TyGvViLxTyA?pwd=lyrm",
+    "code": "lyrm"
+   },
+   {
+    "name": "Map data debug viewer (GitHub)",
+    "url": "https://github.com/HUSTLYRM/RadarDebugger_Monitor"
    }
   ]
  },

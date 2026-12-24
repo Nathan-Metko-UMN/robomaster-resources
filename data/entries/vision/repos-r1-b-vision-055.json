@@ -38,11 +38,11 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Python ROS 2 Humble project: armor detection, PnP, 8-state chassis-center EKF, lead planning and rune sine fitting. Includes result JSON and a demo video.",
+  "desc": "Python ROS 2 Humble assessment project: armor detection, PnP, 8-state chassis-center EKF, lead planning, rune sine fitting. Includes metrics JSON and demo video. Simulator only: about 1.7 FPS on CPU rendering, so live runs never fired.",
   "lang": "zh"
  },
  {
-  "title": "Horizon 2026 ROS 2 auto-aim repo, built on CSU FYT2024 vision",
+  "title": "Horizon 2026 ROS 2 auto-aim, based on Central South University's FYT 2024 code",
   "orig": "Horizon RM26赛季ROS自瞄仓库",
   "url": "https://github.com/Z-rocks/Horizon_Rm_Vision_26_ROS",
   "cat": "vision/auto-aim",
@@ -50,7 +50,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble stack with armor auto-aim (G2O yaw optimization), rune detection (OpenVINO) and curve fitting (Ceres), camera and serial drivers.",
+  "desc": "ROS 2 Humble stack with armor auto-aim (G2O yaw optimization), rune detection (OpenVINO) and curve fitting (Ceres), camera and serial drivers. README is still Central South University FYT's 2024 one; navigation is not included.",
   "team": "Horizon",
   "lang": "zh",
   "license": "Apache-2.0",
@@ -63,7 +63,7 @@
   ]
  },
  {
-  "title": "ZSTU C++ auto-aim code",
+  "title": "C++ auto-aim code from Zhejiang Sci-Tech University",
   "orig": "视觉自瞄算法",
   "url": "https://github.com/ZSTU-Robotics/cv",
   "cat": "vision/auto-aim",
@@ -71,7 +71,10 @@
   "desc": "C++ CMake auto-aim project uploaded in April 2023, with init and start scripts and an SVM model file named for the rune (windcar). The README has only the two script commands, so expect to read the source.",
   "team": "ZSTU-Robotics (Zhejiang Sci-Tech University)",
   "lang": "zh",
-  "license": "GPL-3.0"
+  "license": "GPL-3.0",
+  "also": [
+   "vision/energy-rune"
+  ]
  },
  {
   "title": "Six-stage armor detection pipeline and data filter toolkit in Python",
@@ -91,29 +94,10 @@
   "url": "https://github.com/ZZ8874-001/Armor_Cmzy26_081",
   "cat": "electrical/sensors",
   "also": [
-   "rules/referee-system",
    "mechanical/field-props"
   ],
   "kind": "code",
-  "desc": "Firmware, schematic PDFs and CAN protocol for a DIY armor board. Samples hits with an ADS131M04 ADC and reports strength and force over 500 kbps CAN; four boards auto-enumerate. HP logic runs on a separate L431 board not included here.",
-  "lang": "zh",
-  "star": true,
-  "season": 2026
- },
- {
-  "title": "OCR-filtered RoboMaster image set derived from NYU's Roboflow data",
-  "orig": "Robomaster_OCR_Set",
-  "url": "https://github.com/ZeroGerms/Robomaster_OCR_Set",
-  "cat": "vision/datasets",
-  "kind": "dataset",
-  "desc": "Three zip files (train, valid, test) of preprocessed samples for OCR work, taken from the NYU RoboMaster dataset on Roboflow Universe. The README gives no image count or label format.",
-  "lang": "en",
-  "license": "CC BY 4.0",
-  "files": [
-   {
-    "name": "Source NYU dataset (Roboflow)",
-    "url": "https://universe.roboflow.com/nyu-robomasters/robomasters-nc6sw"
-   }
-  ]
+  "desc": "Firmware, PDF schematics (no PCB files) and CAN protocol for a DIY armor board. Samples hits with an ADS131M04 and reports strength and force over 500 kbps CAN; four boards auto-enumerate. The L431 board that tracks HP is not included.",
+  "lang": "zh"
  }
 ]

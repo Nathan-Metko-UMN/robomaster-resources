@@ -39,10 +39,11 @@
   "url": "https://github.com/DIODE-Algorithm-Team/DIODE---27",
   "cat": "vision/auto-aim",
   "also": [
-   "vision/camera-calibration"
+   "vision/camera-calibration",
+   "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "C++ auto-aim and power rune code without ROS, built on Tongji SuperPower's 2025 release. Adds a ChArUco calibration guide and serial port notes. The README is still Tongji's, so its hit-rate and kill-time results are not DIODE's.",
+  "desc": "C++ auto-aim and power rune code, no ROS needed, based on Tongji SuperPower's 2025 release. Has guides for ChArUco calibration and for adding serial support to the CAN-only capture tool. README results are Tongji's, not DIODE's.",
   "team": "DIODE",
   "lang": "zh",
   "license": "MIT",
@@ -53,7 +54,7 @@
     "url": "https://github.com/DIODE-Algorithm-Team/DIODE---27/blob/main/ChArUco_Calibration_Guide.md"
    },
    {
-    "name": "Capture and serial port migration notes",
+    "name": "Guide: serial support for the calibration capture tool",
     "url": "https://github.com/DIODE-Algorithm-Team/DIODE---27/blob/main/capture_serial_port_migration.md"
    },
    {
@@ -73,41 +74,6 @@
   "lang": "zh"
  },
  {
-  "title": "DT46 KielasVision documentation: quick start, operation guide and shopping list",
-  "orig": "梓喵技术文档",
-  "url": "https://github.com/DT46-Vision/RM_KielasVision_doc",
-  "cat": "vision/tutorials",
-  "also": [
-   "vision/auto-aim"
-  ],
-  "kind": "wiki",
-  "desc": "Markdown docs for DT46's KielasVision system, dated January 2024: quick start, operating guide, parts shopping list and an explanation document. The README lists the 12 armor class IDs (red and blue 1-5 plus sentry).",
-  "team": "DT46",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Documentation index",
-    "url": "https://github.com/DT46-Vision/RM_KielasVision_doc/blob/main/%E6%A2%93%E5%96%B5-KielasVision/%E6%A2%93%E5%96%B5-DT46-RM-vision.md"
-   },
-   {
-    "name": "Quick start tutorial",
-    "url": "https://github.com/DT46-Vision/RM_KielasVision_doc/blob/main/%E6%A2%93%E5%96%B5-KielasVision/%E6%A2%93%E5%96%B5-DT46-RM-vision/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B-%E6%95%99%E7%A8%8B%E6%96%87%E6%A1%A3.md"
-   },
-   {
-    "name": "Operation guide",
-    "url": "https://github.com/DT46-Vision/RM_KielasVision_doc/blob/main/%E6%A2%93%E5%96%B5-KielasVision/%E6%A2%93%E5%96%B5-DT46-RM-vision/%E9%A3%9F%E7%94%A8%E6%8C%87%E5%8D%97-%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97.md"
-   },
-   {
-    "name": "Shopping list",
-    "url": "https://github.com/DT46-Vision/RM_KielasVision_doc/blob/main/%E6%A2%93%E5%96%B5-KielasVision/%E6%A2%93%E5%96%B5-DT46-RM-vision/%E8%B4%AD%E7%89%A9%E6%B8%85%E5%8D%95-%E5%8F%82%E8%80%83%E6%96%87%E6%A1%A3.md"
-   },
-   {
-    "name": "Explanation document",
-    "url": "https://github.com/DT46-Vision/RM_KielasVision_doc/blob/main/%E6%A2%93%E5%96%B5-KielasVision/%E6%A2%93%E5%96%B5-DT46-RM-vision/%E9%98%85%E8%AF%BB%E7%90%86%E8%A7%A3-%E8%A7%A3%E9%87%8A%E6%96%87%E6%A1%A3.md"
-   }
-  ]
- },
- {
   "title": "DT46 early YOLOv8 model for armor plates and the power rune",
   "orig": "初版的YOLOv8识别装甲板和能量机关的仓库（半成品）",
   "url": "https://github.com/DT46-Vision/YOLOv8_Vision_GL",
@@ -117,9 +83,15 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Python training and inference scripts, class list, data config and a weights file (best.pt) for detecting armor plates and the power rune. The team labels it half-finished, with tuning and dataset structure still to improve.",
+  "desc": "YOLOv8 training, inference and dataset-check scripts, weights (best.pt) and a long setup and tuning readme. Uses GMaster's 2023 dataset (link included). Half-finished: the first model false-detects armor in empty areas.",
   "team": "DT46",
-  "lang": "zh"
+  "lang": "zh",
+  "files": [
+   {
+    "name": "YOLO GPU setup document (Kingsoft Docs)",
+    "url": "https://365.kdocs.cn/l/cqrcO9cj2qqr"
+   }
+  ]
  },
  {
   "title": "ICBK armor detection scripts with OpenCV and YOLO",

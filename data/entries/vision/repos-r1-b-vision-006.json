@@ -32,7 +32,7 @@
    "team-admin/training"
   ],
   "kind": "course",
-  "desc": "Study path for new embedded members, with four PDF lessons on C: branches and loops, data types and operators, arrays/functions/structs/enums, and pointers. The intro also lists communication, control and kinematics as topics.",
+  "desc": "Study path for new embedded members: four C lesson PDFs, a robot overview, then linked readings on UART/CAN, motor control, PID and mecanum kinematics. Includes a sample written test. Repo archived December 2026.",
   "team": "DragoPass",
   "lang": "zh",
   "season": 2025,
@@ -52,6 +52,14 @@
    {
     "name": "C lesson 4: pointers (PDF)",
     "url": "https://github.com/RM-DragoPass-EC-Group/EC-Group-Tutorial/blob/main/Getting%20Start%20with%20C%20Language/4.%20%E6%8C%87%E9%92%88.pdf"
+   },
+   {
+    "name": "Introduction to RoboMaster robots",
+    "url": "https://github.com/RM-DragoPass-EC-Group/EC-Group-Tutorial/blob/main/RM-EC%201%20%E2%80%94%E2%80%94%20Introduction%20of%20RoboMaster%20Robots/README.md"
+   },
+   {
+    "name": "Sample written test (DOCX)",
+    "url": "https://github.com/RM-DragoPass-EC-Group/EC-Group-Tutorial/blob/main/test%20template.docx"
    }
   ]
  },
@@ -61,7 +69,7 @@
   "url": "https://github.com/Specialized123/RoboMaster-GKD",
   "cat": "vision/dart-drone-vision",
   "kind": "code",
-  "desc": "Two short Python scripts, one written for OpenMV, that let a dart find the green guide light on its target. They outline green blobs and reject other green objects. Adapted from existing open-source code.",
+  "desc": "Two short Python scripts that find the dart target's green light by color threshold. The OpenMV one sends the blob center over UART; the other outlines green areas in a webcam feed with OpenCV. Adapted from open-source code.",
   "lang": "zh",
   "season": 2021
  },
@@ -88,19 +96,22 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "PyTorch network, training code and weights. One pass gives 16 candidates x 21 values: 4 corners, confidence, 4 colors, 8 patterns. Uses SJTU-style labels and 640x640 input.",
+  "desc": "PyTorch network, training code and weights. One pass gives 16 candidates x 21 values: 4 corners, confidence, 4 colors, 8 patterns. Uses SJTU-style labels and 640x640 input. Weights come from a small dataset and are reference only.",
   "lang": "zh",
   "license": "MIT",
   "season": 2026
  },
  {
-  "title": "RM2026 C++ auto-aim code with ncnn and ByteTrack",
+  "title": "RM2026 C++ detector and tracker with OpenVINO and ByteTrack",
   "orig": "26赛季RM视觉自瞄",
   "url": "https://github.com/abing-coder/RM26",
-  "cat": "vision/auto-aim",
+  "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Early-season C++ auto-aim project built with CMake. Has an ncnn folder, an example config file, a demo video, and notes on adding ByteTrack and splitting the code into modules. No main README.",
+  "desc": "C++ detection and tracking code built with CMake. Runs keypoint detection with OpenVINO, then ByteTrack for target IDs. Has an example config, a demo video and module notes. Its notes do not cover ballistics or gimbal control.",
   "lang": "zh",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
   "season": 2026,
   "files": [
    {
@@ -122,7 +133,6 @@
   "desc": "FreeRTOS firmware that sends arm motor data over USB serial to a PC running ROS 2 and MoveIt2 for path planning. Drives DJI, LK and HT motors over CAN and homes a leadscrew gripper by constant-torque stall. Builds with CMake/GCC or Keil.",
   "team": "ATS (Anhui Institute of Information Technology)",
   "lang": "zh",
-  "star": true,
   "season": 2027,
   "files": [
    {
@@ -151,7 +161,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Fork of Central South University's FYT2024 code for Ubuntu 22.04. Armor detection uses a RobotPilots network on OpenVINO 2024.6; rune curve fitting uses Ceres. Navigation packages are not included.",
+  "desc": "Based on Central South University's FYT2024 code. Armor detection runs a RobotPilots network on OpenVINO 2024.6; rune curve fitting uses Ceres. Navigation packages are not included. README notes two rune program crashes in matches.",
   "team": "COD (University of Science and Technology Liaoning)",
   "lang": "zh",
   "license": "Apache-2.0",
