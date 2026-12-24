@@ -1,0 +1,197 @@
+[
+ {
+  "title": "RM2024 dart launcher auto-aim: green light detection and yaw tracking code",
+  "orig": "【RM2024赛季-飞镖镖架制导设计方案】深圳大学-RobotPilots",
+  "url": "https://bbs.robomaster.com/article/54097",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "embedded/dart-drone-control"
+  ],
+  "kind": "code",
+  "desc": "Vision and Keil firmware for a launcher that follows a moving base target. A neural network finds the green light, and its pixel offset from a setup-time origin drives a yaw PID. Includes a design report and an operating guide.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT in the repo; the post and README say no commercial use without permission",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/Elucidater01/2024_Dart_Algorithm"
+   },
+   {
+    "name": "Launcher guidance design report (PDF)",
+    "url": "https://github.com/Elucidater01/2024_Dart_Algorithm/blob/main/%E9%A3%9E%E9%95%96%E9%95%96%E6%9E%B6%E5%88%B6%E5%AF%BC%E8%AE%BE%E8%AE%A1%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Dart operating guide (PDF)",
+    "url": "https://github.com/Elucidater01/2024_Dart_Algorithm/blob/main/%E9%A3%9E%E9%95%96%E6%93%8D%E4%BD%9C.pdf"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 FPGA guided dart controller hardware (Zynq 7010, 300 FPS camera)",
+  "orig": "【RM2026-北京理工大学-DreamChaser战队】300FPS识别帧率FPGA制导飞镖开源【1/5 硬件篇】",
+  "url": "https://bbs.robomaster.com/article/1438280",
+  "cat": "electrical/main-boards",
+  "also": [
+   "vision/dart-drone-vision"
+  ],
+  "kind": "hardware",
+  "desc": "Zynq 7010 core board and motion control board for a guided dart, with an OV9282 global-shutter camera at 640x400. Explains power tree, DDR3 and impedance choices, and compares cost and frame rate with OpenMV, SG2002 and Pi Zero 2W.",
+  "team": "DreamChaser (Beijing Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC 4.0",
+  "access": "No longer updated; the full hardware and software release is in the later post linked in files",
+  "files": [
+   {
+    "name": "Later post: full hardware and software release",
+    "url": "https://bbs.robomaster.com/article/1939776"
+   },
+   {
+    "name": "Phoenix_V3.2.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/00e68fd6912941c29b56f9cd96edb4321768916017697/Phoenix_V3.2.zip"
+   },
+   {
+    "name": "Phoenix_MoveCtrlBrd.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/efe591d5dae84299b62c7b44ace9c7e61768916011581/Phoenix_MoveCtrlBrd.zip"
+   },
+   {
+    "name": "Phoenix_V3.2.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/205c00e7672c498381c0914a23ce01a41768911346844/Phoenix_V3.2.pdf"
+   },
+   {
+    "name": "Phoenix_MoveCtrlBrd.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/13152d81b4d04f219062947e44e1456d1768911536402/Phoenix_MoveCtrlBrd.pdf"
+   },
+   {
+    "name": "Video (MP4)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4bff0cffeb6f4e20885da216fba0c88e1768911922621/3836652340.mp4"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 low-cost power board for unguided darts with serial team-color setting",
+  "orig": "【RM2026-低成本带串口无控镖电源板开源】西安交通大学-笃行战队",
+  "url": "https://bbs.robomaster.com/article/1884485",
+  "cat": "electrical/power",
+  "also": [
+   "mechanical/dart"
+  ],
+  "kind": "hardware",
+  "desc": "Dart battery board using an IP5306 charger and an STC8G1K08A MCU that costs under 1 RMB. One switch powers the 2026 dart trigger and sends the red or blue setting over serial. EasyEDA Pro project, C source and hex file included.",
+  "team": "Du Xing (Xi'an Jiaotong University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "PCB project (.epro2)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/81bfab65c4e94244a7c5e2881c4bd9ca1780645538187/西安交通大学_26飞镖充电板.epro2"
+   },
+   {
+    "name": "main.c",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bfe4b5042ff64c2a9e33e26d50f306241780645461330/main.c"
+   },
+   {
+    "name": "DartTrigger.hex",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7744d5e746694807bf4191fd24f4a7d71780645392494/DartTrigger.hex"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 dart launcher PC control panel (Electron, USB serial)",
+  "orig": "【RM2026-飞镖镖架上位机开源】北方工业大学DreamTeam战队",
+  "url": "https://bbs.robomaster.com/article/1888985",
+  "cat": "embedded/dart-drone-control",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "tool",
+  "desc": "Desktop app that links a laptop to the launcher's DJI C board. Shows shooter, aiming and motor state, switches modes, and sets yaw offset and charge compensation for each of four darts without reflashing. CRC16 frame protocol documented.",
+  "team": "DreamTeam (North China University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "GPL-3.0 in the repo; the post is CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/SimpleAstronaut/2026RM_Dart_Cli"
+   },
+   {
+    "name": "Protocol documentation (api.md)",
+    "url": "https://github.com/SimpleAstronaut/2026RM_Dart_Cli/blob/main/api.md"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 guided dart: CAD, PCB and OpenMV vision code",
+  "orig": "【RM2026-制导飞镖开源】深圳大学-RobotPilots战队",
+  "url": "https://bbs.robomaster.com/article/1938958",
+  "cat": "mechanical/dart",
+  "also": [
+   "vision/dart-drone-vision"
+  ],
+  "kind": "cad",
+  "desc": "SolidWorks 2024 and STEP models, EasyEDA PCB files and OpenMV H743 + OV5640 code for a guided dart redesigned to survive hard impacts, tune easily and cost less. The August 2026 first release has no technical report yet.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Guided dart release (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/380d2f228eb24ed2aee5e41ffdbc10fc1786770390214/RM2026深圳大学制导飞镖开源.zip"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 dart system technical report with CAD and PCB files (S grade)",
+  "orig": "【飞镖系统技术报告+西安交通大学笃行战队+RM2026技术报告开源】",
+  "url": "https://bbs.robomaster.com/article/1942144",
+  "cat": "mechanical/dart",
+  "also": [
+   "rules/tech-review",
+   "embedded/dart-drone-control"
+  ],
+  "kind": "report",
+  "desc": "Technical review report, graded S by the judges, that follows a dart system from early concept to finished build across mechanics, electronics and software. Mechanical drawings, PCB projects and STEP models are attached.",
+  "team": "Du Xing (Xi'an Jiaotong University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "star": true,
+  "files": [
+   {
+    "name": "Technical report (RoboMaster wiki)",
+    "url": "https://bbs.robomaster.com/wiki/36213326?source=3"
+   },
+   {
+    "name": "Mechanical drawings and PCB projects (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7d3fd9130a8b4898bf2393c19a99f2ae1787562154062/【RM26笃行飞镖开源】 .zip"
+   },
+   {
+    "name": "STEP models (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/73a3e2b2c6aa48b49c386eef4a32585b1788228187820/笃行飞镖开源STEP图纸.zip"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 stereo ranging and front-end guidance method for the dart system",
+  "orig": "【RM2026飞镖系统双目测距及前端制导开源】山东理工大学齐奇战队",
+  "url": "https://bbs.robomaster.com/article/1942708",
+  "cat": "vision/dart-drone-vision",
+  "kind": "pdf",
+  "desc": "PDF write-up of the team's two-camera distance measurement and front-end guidance method for its 2026 dart system. The post itself gives no results and attaches no source code.",
+  "team": "Qiqi (Shandong University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Stereo ranging and front-end guidance (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/984e42cca2734a7ea1ab1118e2f6eccb1787610913626/山东理工大学双目测距及飞镖系统前端制导方法开源.pdf"
+   }
+  ]
+ }
+]
