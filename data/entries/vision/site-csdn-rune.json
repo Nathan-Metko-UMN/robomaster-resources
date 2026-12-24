@@ -1,0 +1,194 @@
+[
+ {
+  "title": "RuneLab: MATLAB comparison of big rune speed-fitting methods",
+  "orig": "【RM2024赛季-反陀螺及能量机关算法开源】西北工业大学",
+  "url": "https://github.com/SnocrashWang/RuneLab",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Tests ways to solve the big rune's sine speed equation: windowed FFT, Gauss-Newton, and alternating least squares with Gauss-Newton. README derives the math; scripts cover Kalman filtering, Monte Carlo and simulated runs.",
+  "team": "WMJ (Northwestern Polytechnical University)",
+  "lang": "zh",
+  "license": "BSD-3-Clause",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/wiki/4577/9508"
+   },
+   {
+    "name": "WMJAimer: anti-spin modeling and control",
+    "url": "https://github.com/SnocrashWang/WMJAimer"
+   },
+   {
+    "name": "MPC test code",
+    "url": "https://github.com/SnocrashWang/MPC"
+   }
+  ]
+ },
+ {
+  "title": "rm_buff: ROS 2 energy rune module for the rm_vision framework",
+  "url": "https://github.com/FaterYU/rm_buff",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "Detects blades with a YOLOv8 pose model on OpenVINO, tracks the whole rune with an extended Kalman filter and fits big rune speed by Gauss-Newton. A long design document covers the 2024 rules, frames and math. Docker image provided.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Design document (2024EnergyGain.md)",
+    "url": "https://github.com/FaterYU/rm_buff/blob/main/docs/2024EnergyGain.md"
+   }
+  ]
+ },
+ {
+  "title": "RM_Buff_Tracker_GUT: Python rune tracking and prediction, no classifier",
+  "url": "https://github.com/DH13768095744/RM_Buff_Tracker_GUT",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "Tracks the center R and blades by thresholding and box overlap, with no SVM or network. predict.md explains difference-based sine fitting. Reports 86 FPS at 768x1280 on an i5-8300H. The first frame's boxes must be supplied.",
+  "team": "Qunxing (Guilin University of Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Prediction method notes",
+    "url": "https://github.com/DH13768095744/RM_Buff_Tracker_GUT/blob/main/predict.md"
+   },
+   {
+    "name": "Test videos for the examples (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1YdAHzPlLhCSI6rkbgHV1gA?pwd=6666",
+    "code": "6666"
+   },
+   {
+    "name": "Detection demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1Ug4y1P7bS/"
+   },
+   {
+    "name": "Prediction demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1zm4y1x7dC/"
+   }
+  ]
+ },
+ {
+  "title": "Transfer-learning recipe for a 2025 rune keypoint model",
+  "url": "https://github.com/shengxiamo/rm2025-buff",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Pretrains YOLOv8n-pose on the GMaster 2023 rune data, then fine-tunes on relabeled images for the 2025 rune. Includes dataset conversion, training commands, ONNX and OpenVINO export and quantization scripts.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2025
+ },
+ {
+  "title": "Storm Energy: YOLOv8s-Pose rune model with INT8 quantization",
+  "url": "https://github.com/Wenyu2405/Storm_Energy_RM",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Scripts to convert labels, train an 8-corner rune pose model, quantize it with NNCF and run it in OpenVINO. Reports about 13 ms per video frame on an i5-13500H. INT8 keeps keypoint mAP50 at 0.995 but lowers box mAP50-95.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026
+ },
+ {
+  "title": "PowerRune24: wireless practice energy rune from Southeast University",
+  "orig": "【RM AWARD 2024】东南大学3SE 程浩 无线键轴大能量机关系统开源",
+  "url": "https://github.com/ChenYuWuAi/powerrune24",
+  "cat": "mechanical/field-props",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "hardware",
+  "desc": "Practice big rune whose parts communicate wirelessly, built on ESP-IDF. Has PCB projects, firmware for targets, motor and R logo with OTA updates, and a Python Bluetooth console that sets modes and shows ring scores.",
+  "team": "3SE (Southeast University)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2024,
+  "files": [
+   {
+    "name": "Design write-up (RM AWARD 2024)",
+    "url": "https://bbs.robomaster.com/wiki/91166/21094"
+   }
+  ]
+ },
+ {
+  "title": "PowerRune26: practice rune firmware updated for the 2026 rules",
+  "orig": "RoboMaster 2026 能量机关固件与上位机，基于东南大学3SE战队PowerRune24开源修改，适配2026规则与实际PCB硬件。",
+  "url": "https://github.com/suiyi29/PowerRune26",
+  "cat": "mechanical/field-props",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "hardware",
+  "desc": "Based on 3SE's PowerRune24. Moves to ESP-IDF 5.1.7, with an ESP32-C3 on the R logo and motor boards and an ESP32-S3 on five targets. Adds a repair mode; includes hardware folders and a Python Bluetooth control program.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026
+ },
+ {
+  "title": "ESP8266 light-strip control board for a practice rune",
+  "orig": "Robomaster ESP8266能量机关灯条控制板",
+  "url": "https://github.com/LX050724/windmill",
+  "cat": "mechanical/field-props",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "hardware",
+  "desc": "Schematics and PCB files for a board that switches rune light strips. Two 74HC595 registers drive 16 PMOS channels and three IO lines pick the color through NMOS. Takes 20 to 30 V input. No firmware in the repo.",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "season": 2022
+ },
+ {
+  "title": "Step-by-step OpenCV detection of the 2023 big rune",
+  "orig": "RoboMaster 2023大能量机关视觉识别教程",
+  "url": "https://blog.csdn.net/m0_68333691/article/details/130411440",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Classical OpenCV tutorial for the 2023 rune: HSV range thresholding, multi-channel binarization, and finding the center R mark with findContours and contour hierarchy.",
+  "lang": "zh",
+  "access": "Blocks automated readers; described from the search summary, login may be needed",
+  "season": 2023
+ },
+ {
+  "title": "Auto-labeling rune images with your own model in X-AnyLabeling",
+  "orig": "X-AnyLabeling用自己训练的模型进行AI标注RM能量机关教程",
+  "url": "https://blog.csdn.net/2401_89692529/article/details/156113750",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "article",
+  "desc": "Windows tutorial for loading a self-trained ONNX model into X-AnyLabeling to label rune images. Covers model configuration, automatic labeling, manual correction and label export.",
+  "lang": "zh",
+  "access": "Blocks automated readers; described from the search summary, login may be needed",
+  "season": 2026
+ },
+ {
+  "title": "CNN digit recognition for the older number-grid rune",
+  "orig": "robomaster比赛大小符识别之使用pytorch卷积神经网络",
+  "url": "https://blog.csdn.net/weixin_50569944/article/details/124000569",
+  "cat": "vision/energy-rune",
+  "kind": "article",
+  "desc": "PyTorch approach to reading the seven-segment display and nine-cell digit grid of the older rune format. Covers collecting data, augmentation, training, and locating the digits under changing light, with code.",
+  "lang": "zh",
+  "access": "Blocks automated readers; described from the search summary, login may be needed"
+ }
+]

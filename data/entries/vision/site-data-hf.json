@@ -1,0 +1,139 @@
+[
+ {
+  "title": "Shared armor plate dataset with corner labels (rmcv)",
+  "orig": "RoboMaster 装甲板数据集 (rmcv/armor)",
+  "url": "https://huggingface.co/datasets/rmcv/armor",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "About 9,100 images with four corners, color, size and sticker per plate. ARTINX's 5,635 mixed-source images were checked by hand; Qingdao University's 3,488 lab images are auto-labeled. Scripts export to YOLO pose, COCO or SJTU text.",
+  "lang": "zh",
+  "license": "CC BY 4.0 per source list; original copyright of the ARTINX images is unverified; tools MIT",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "Source list with teams, cameras and counts",
+    "url": "https://huggingface.co/datasets/rmcv/armor/blob/main/sources.csv"
+   },
+   {
+    "name": "rmcv organization page and contribution rules",
+    "url": "https://huggingface.co/spaces/rmcv/README"
+   }
+  ]
+ },
+ {
+  "title": "Blender-rendered RM2026 armor pose dataset, 5,000 images",
+  "orig": "RM26 装甲板 Blender 渲染数据集（warehouse_training_1108i）",
+  "url": "https://www.modelscope.cn/datasets/P1ne4pp1e/armor-pose-blender-allcls-5k-1109",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "Synthetic PNGs with 18,355 labeled plates in six classes (2, 3, 4, sentry, outpost, base) and four light bar endpoints each, in YOLO pose format. Includes masks, overlays, per-image metadata and a 4,000/1,000 split. About 24 GB.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "access": "Login may be needed",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Earlier 4,000-image set (access on request)",
+    "url": "https://www.modelscope.cn/datasets/P1ne4pp1e/armor-pose-blender-onlyred-4k"
+   }
+  ]
+ },
+ {
+  "title": "HKUST radar station frames from the 2025 RMUC regional, unlabeled",
+  "orig": "images_car_detection_2025-rmuc-regional-radar_fpv",
+  "url": "https://huggingface.co/datasets/hkustenterprize/images_car_detection_2025-rmuc-regional-radar_fpv",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "dataset",
+  "desc": "5,914 JPG frames from 17 videos, named as radar view images for car detection. About 3.2 GB. The repo holds images only, with no labels and no README, so plan on labeling them yourself.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "lang": "en",
+  "season": 2025
+ },
+ {
+  "title": "Single-class robot detection dataset labeled hkust-rm, YOLO format",
+  "orig": "hkust-rm-dataset-yolo26-detect-20261102-v2",
+  "url": "https://huggingface.co/datasets/louisgood/hkust-rm-dataset-yolo26-detect-20261102-v2",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "YOLO detection set with one class, robot. Images are split into hkust and rm folders, with about 105,000 label rows in the viewer. The v2 upload also has a 3.1 GB archive in seven tar parts. No README, so the image source is unknown.",
+  "lang": "en",
+  "access": "No license or source is stated; ask the uploader before reuse",
+  "season": 2027,
+  "files": [
+   {
+    "name": "First version",
+    "url": "https://huggingface.co/datasets/louisgood/hkust-rm-dataset-yolo26-detect-20261102"
+   }
+  ]
+ },
+ {
+  "title": "Browser demo of a wheel-legged robot driving the RMUC 2027 field",
+  "orig": "RMUC2027 轮腿机器人端到端感知试驾 · AME-2",
+  "url": "https://huggingface.co/spaces/liuskywalkerjskd/RM-Drive",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "tool",
+  "desc": "Drive a learned locomotion policy with the keyboard, with nothing to install. Runs MuJoCo in WebAssembly at 400 Hz and the ONNX policy at 50 Hz, and can switch between raw MID-360 points and the learned height map.",
+  "lang": "zh",
+  "star": true,
+  "season": 2027,
+  "files": [
+   {
+    "name": "Forum post on the policy",
+    "url": "https://bbs.robomaster.com/article/2290476"
+   }
+  ]
+ },
+ {
+  "title": "RMUA 2026 drone racing training platform with maps and policies",
+  "orig": "rmua2026-platform",
+  "url": "https://github.com/voicepeak/rmua2026-platform",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "Fast state-only simulator and training code for the RMUA 2026 drone challenge, with gate and route data for 12 maps. A stage 1 policy finished 320 of 320 local test runs, but it uses true state and is not checked in the official simulator.",
+  "lang": "en",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Trained policies",
+    "url": "https://huggingface.co/Vociepeak/rmua2026-platform-policies"
+   },
+   {
+    "name": "Map and gate tables",
+    "url": "https://huggingface.co/datasets/Vociepeak/rmua2026-platform-data"
+   },
+   {
+    "name": "Joint PPO checkpoints for the HITSZ simulator",
+    "url": "https://huggingface.co/Vociepeak/ruma2026-hitsz-joint-ppo"
+   }
+  ]
+ },
+ {
+  "title": "RMUA 2026 simulator flight logs with images and point clouds, 90 GB",
+  "orig": "RMUA 2026 legacy simulation observations",
+  "url": "https://huggingface.co/datasets/Vociepeak/rmua2026-legacy-data",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "dataset",
+  "desc": "Images, point and trace arrays, telemetry and configs from successful and failed drone runs in the RMUA simulator. Split into 86 tar files with checksums. The author warns it is an archive, not synchronized or labeled training data.",
+  "lang": "en",
+  "season": 2026
+ }
+]

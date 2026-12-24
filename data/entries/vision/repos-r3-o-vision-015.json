@@ -1,0 +1,139 @@
+[
+ {
+  "title": "SRM 2022 auto-aim vision project (TensorRT, Kalman prediction)",
+  "orig": "SRM Vision Project 2022",
+  "url": "https://github.com/SRM-Vision/SRM-Vision-2022",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "C++ vision code with run modes for infantry, hero and the sentry lower gimbal. Neural-network detection on CUDA/TensorRT, Kalman prediction, Ceres, Hikrobot and Daheng cameras. English README; Doxygen PDF in docs; SSE2/NEON math benchmarks.",
+  "lang": "en",
+  "season": 2022
+ },
+ {
+  "title": "SRM camera demos: Daheng, Hikrobot and a multi-camera interface",
+  "orig": "大恒相机 Demo 代码 / 海康相机 Demo / 多相机接口测试",
+  "url": "https://github.com/SRM-Vision/multi_camera_demo",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Three small C++ CMake projects from December 2021 to January 2022: one for Daheng industrial cameras, one for Hikrobot, and a multi-camera interface test with a PDF manual in the repo. None has a README.",
+  "lang": "other",
+  "season": 2022,
+  "files": [
+   {
+    "name": "Daheng camera demo",
+    "url": "https://github.com/SRM-Vision/dh-camera-demo"
+   },
+   {
+    "name": "Hikrobot camera demo",
+    "url": "https://github.com/SRM-Vision/hik_camera_demo"
+   },
+   {
+    "name": "Multi-camera manual (PDF)",
+    "url": "https://github.com/SRM-Vision/multi_camera_demo/blob/master/manual.pdf"
+   }
+  ]
+ },
+ {
+  "title": "SZTU Hanjiang auto-aim code, newer version (2022-2023)",
+  "orig": "新的识别代码",
+  "url": "https://github.com/SZTU-hj-Visual-algorithm/new_detection",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "C++ auto-aim project from September 2022 to May 2023. Files cover armor detection and tracking, number recognition, Kalman and Singer prediction, spin tracking, power rune, gimbal control and serial link. Two ONNX models; no README.",
+  "team": "Hanjiang (Shenzhen Technology University)",
+  "lang": "zh",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "season": 2023
+ },
+ {
+  "title": "SZTU Hanjiang RM2022 vision code: armor detection and power rune",
+  "orig": "这里是深圳技术大学悍匠战队视觉组2022赛季代码合集，不包含雷达",
+  "url": "https://github.com/SZTU-hj-Visual-algorithm/2022-Team-Visual-Algorithm",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ code for armor plate detection, power rune recognition and prediction, Kalman filter prediction, camera capture, a serial link with CRC8 and multithreading. Has autostart scripts and a file-by-file guide in Chinese. Radar is separate.",
+  "team": "Hanjiang (Shenzhen Technology University)",
+  "lang": "zh",
+  "season": 2022,
+  "files": [
+   {
+    "name": "File guide (Chinese)",
+    "url": "https://github.com/SZTU-hj-Visual-algorithm/2022-Team-Visual-Algorithm/blob/main/2022-readme.md"
+   }
+  ]
+ },
+ {
+  "title": "SZTU Hanjiang RM2022 radar station code with ONNX models",
+  "orig": "2022赛季悍匠视觉组雷达代码，仅有雷达",
+  "url": "https://github.com/SZTU-hj-Visual-algorithm/2022-Team-layer",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Small C++ CMake program from the 2022 season with two source modules, camera capture and YOLO detection. Includes two ONNX models (best.onnx, fix.onnx) and a class name list. No README.",
+  "team": "Hanjiang (Shenzhen Technology University)",
+  "lang": "zh",
+  "season": 2022
+ },
+ {
+  "title": "Practice outpost rotation firmware for RM2025 (GM6020, C board)",
+  "orig": "25赛季前哨站代码",
+  "url": "https://github.com/SZTU-RoboMaster/25_Outpost",
+  "cat": "mechanical/field-props",
+  "kind": "code",
+  "desc": "STM32F407 firmware that spins a practice outpost with a GM6020 motor at the rulebook speed of 0.8π rad/s. The C board KEY button starts, stops and alternates direction; the LED shows stopped, spinning up or at speed. CubeMX and CMake files.",
+  "team": "Hanjiang (Shenzhen Technology University)",
+  "lang": "zh",
+  "season": 2025
+ },
+ {
+  "title": "Manual LiDAR-camera calibration tool with live point cloud overlay",
+  "orig": "相机和激光雷达联合标定实时调参工具",
+  "url": "https://github.com/SZURPVision/Camera_Lidar_Calibration",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "tool",
+  "desc": "ROS catkin C++ tool that projects LiDAR points onto the camera image so you can hand-tune the transform after a rough calibration. Needs a PCD file, matching image and intrinsics. Unmaintained; the author no longer recalls how to run it.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "both",
+  "files": [
+   {
+    "name": "direct_visual_lidar_calibration (rough calibration step)",
+    "url": "https://github.com/koide3/direct_visual_lidar_calibration"
+   }
+  ]
+ },
+ {
+  "title": "MasterPilot VTR: HEVC video link receiver for a Godot custom client",
+  "orig": "自定义客户端项目`MasterPilot`的图传接收实现",
+  "url": "https://github.com/SZURPVision/MasterPilot.VTR",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Godot extension in C++ that takes the video link's UDP stream, reassembles and decodes HEVC, and draws it in a VTRControl node. Linux only. Nix handles FFmpeg and Godot setup; an example project is included, and RMMock sends test packets.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Dataset cleanup and YOLO label scripts for armor and radar data",
+  "orig": "2024-DYH-DataProcessScripts",
+  "url": "https://github.com/SZURPVision/2024-DYH-DataProcessScripts",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "tool",
+  "desc": "Python scripts named for JSON to YOLO conversion, label checks, removing empty label files, extracting video frames, random augmentation, masking, and turning armor data into radar number data. No README.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "other",
+  "season": 2024
+ }
+]

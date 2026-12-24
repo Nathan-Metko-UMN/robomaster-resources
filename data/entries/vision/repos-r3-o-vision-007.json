@@ -1,0 +1,168 @@
+[
+ {
+  "title": "Armor plate detector using YOLOv8n-pose and OpenVINO",
+  "orig": "YoloDetector",
+  "url": "https://github.com/HKUAstar/YoloDetector",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "C++ detector with models and quantization folders and sample videos. The English README gives OpenVINO latency tips: FP16, async API, preprocessing on the GPU, and splitting work between camera and inference threads.",
+  "team": "HKU Astar (The University of Hong Kong)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "OpenVINO 2023.1 install notes (Ubuntu 20.04)",
+    "url": "https://grateful-casquette-b94.notion.site/Ubuntu-20-04-Openvino-2023-1-Installation-25c6e6a162f74bcbb177272b9e3b0dde"
+   }
+  ]
+ },
+ {
+  "title": "RT-DETRv2 fine-tuning and OpenVINO deployment for auto-aim",
+  "orig": "ly-rtdetr-ov",
+  "url": "https://github.com/HUSTLYRM/ly-rtdetr-ov",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "PyTorch training code for RT-DETRv2 plus a CMake-built test program for deployment. The README links the team's auto-aim detection dataset and pretrained model, and points to an October 2024 training log.",
+  "team": "Langya (Huazhong University of Science and Technology)",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Auto-aim detection dataset (team server)",
+    "url": "http://db.hustlangya.fun/%E6%95%B0%E6%8D%AE%E9%9B%86/AutoAim-ObjDet"
+   },
+   {
+    "name": "Pretrained RT-DETR model (team server)",
+    "url": "http://db.hustlangya.fun/%E6%A8%A1%E5%9E%8B%E5%BA%93/AutoAim-rtdetr"
+   }
+  ]
+ },
+ {
+  "title": "STM32 peripheral library for H723 and F407 boards with ThreadX",
+  "orig": "pnx_bsp",
+  "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/pnx_bsp",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "C++ layer over CubeMX/HAL for the H723 MC02 and F407 C board. Covers ADC, SPI, USART, classic CAN and CAN FD, GPIO, PWM, cycle timing and USB CDC, with DMA buffer handling. Needs separate board and libs targets.",
+  "team": "PNX (HKUST Guangzhou)",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "HKU 2020 robot firmware for the RoboMaster A board",
+  "orig": "automation_2020",
+  "url": "https://github.com/HKURoboMaster/automation_2020",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "STM32F427 and FreeRTOS firmware for chassis, gimbal and shooter, driven by remote or by a PC over USB. Includes gimbal auto-calibration, buzzer fault codes, protocol docs, and Keil and CMake files. Default branch: Engineer.",
+  "team": "HKU RoboMaster (The University of Hong Kong)",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "season": 2020,
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/HKURoboMaster/automation_2020/blob/Engineer/doc/en/readme.md"
+   },
+   {
+    "name": "Protocol document (English)",
+    "url": "https://github.com/HKURoboMaster/automation_2020/blob/Engineer/doc/en/protocol.md"
+   },
+   {
+    "name": "Control notes",
+    "url": "https://github.com/HKURoboMaster/automation_2020/blob/Engineer/Control.md"
+   }
+  ]
+ },
+ {
+  "title": "Huaqiao University 2021 vision code for armor and power rune",
+  "orig": "华侨大学华机战队2021赛季视觉代码",
+  "url": "https://github.com/HuaJIVersion/Huaji-2021",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Multithreaded C++ code for armor and power rune recognition with serial output and YAML robot configs. Uses OpenCV 4.1.0 and yaml-cpp 0.6.0. Setup steps cover Visual Studio 2019 on Windows; the Ubuntu section is blank.",
+  "team": "Huaji (Huaqiao University)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "season": 2021
+ },
+ {
+  "title": "ROS 2 driver for MindVision cameras",
+  "orig": "irmv_camera",
+  "url": "https://github.com/illini-robomaster/irmv_camera",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Fork of the rm_vision MindVision package with the camera SDK bundled. Has a launch file, calibration links and live parameter tuning in RQt. Tested only on Ubuntu 22.04 with ROS 2 Humble.",
+  "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Original rm_vision package",
+    "url": "https://gitlab.com/rm_vision/ros2-mindvision-camera"
+   }
+  ]
+ },
+ {
+  "title": "ROS 2 camera calibration setup for Daheng and USB cameras",
+  "orig": "camera_calibration",
+  "url": "https://github.com/IRobot-Algorithm/camera_calibration",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "ROS 2 Foxy workspace with nodes that publish images from Daheng or USB cameras, plus the checkerboard calibration command. Exposure and image size are set in a YAML file. Written for Ubuntu 20.04.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh"
+ },
+ {
+  "title": "Git and C++ code standard for a RoboMaster algorithm group",
+  "orig": "规范 (CODE_STANDARD)",
+  "url": "https://github.com/IRobot-Algorithm/CODE_STANDARD",
+  "cat": "team-admin/project-management",
+  "also": [
+   "team-admin/knowledge"
+  ],
+  "kind": "article",
+  "desc": "Team rules for commit messages, .gitignore use, project folder layout and C++ naming, with good and bad examples. Includes a .clang-format file that can be reused.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh"
+ },
+ {
+  "title": "Vision marker identification and localization in C++ and Python",
+  "orig": "VisionMarkerSolver",
+  "url": "https://github.com/HKU-ICRA/VisionMarkerSolver",
+  "cat": "autonomy/ai-challenge",
+  "kind": "code",
+  "desc": "Small set of detection, marker dictionary and solver files from HKU's ICRA AI Challenge team, with C++ and Python versions of the detector and dictionary. The README has no instructions.",
+  "team": "HKU ICRA (The University of Hong Kong)",
+  "lang": "en",
+  "season": 2020
+ },
+ {
+  "title": "Python test version of the RoboRTS armor detector",
+  "orig": "PythonCV",
+  "url": "https://github.com/HKU-ICRA/PythonCV",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Single-script Python rewrite of the RoboRTS constraint-set armor detection, made for trying ideas quickly and generating readable protobuf files. Minimal documentation.",
+  "team": "HKU ICRA (The University of Hong Kong)",
+  "lang": "en",
+  "season": 2020
+ }
+]

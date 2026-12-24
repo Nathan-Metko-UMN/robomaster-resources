@@ -1,0 +1,148 @@
+[
+ {
+  "title": "DT46 radar station: Livox Mid-70 plus overhead Hikvision camera on ROS 2",
+  "orig": "DT46_Radar",
+  "url": "https://github.com/DT46-Vision/DT46_Radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Early-stage ROS 2 Humble code: camera capture, ONNX detection, LiDAR driver, fusion stub. Camera and LiDAR drivers run, but joint calibration, depth and referee serial are not done. README lists the remaining steps in order.",
+  "team": "DT46 (Huizhou University)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Docs folder",
+    "url": "https://github.com/DT46-Vision/DT46_Radar/tree/main/docs"
+   }
+  ]
+ },
+ {
+  "title": "Docker setup for DT46's KielasVision armor vision stack (ROS 2 Humble)",
+  "orig": "DT-46-Docker-KielasVision",
+  "url": "https://github.com/DT46-Vision/DT-46-Docker-KielasVision",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Makefile and Compose files to build, export and run the team's vision stack in a container. Its source is cloned from a separate repo. Guides cover rqt, RViz, Foxglove and camera faults; the Hikvision SDK is likely x86_64 only.",
+  "team": "DT46 (Huizhou University)",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Build guide",
+    "url": "https://github.com/DT46-Vision/DT-46-Docker-KielasVision/blob/main/for_builder/readme.md"
+   },
+   {
+    "name": "User guide",
+    "url": "https://github.com/DT46-Vision/DT-46-Docker-KielasVision/blob/main/for_user/readme.md"
+   }
+  ]
+ },
+ {
+  "title": "MLP training scripts for armor plate number classification",
+  "orig": "梓喵的装甲板信息模型训练代码",
+  "url": "https://github.com/DT46-Vision/RM_KielasVison_MLP_Training",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Python scripts to extract armor images from ROS 2 bags and train an MLP on four classes: 1, 3, sentry and negative. CIFAR-100 supplies negative samples. README covers recording at near, middle and far range. No dataset is listed.",
+  "team": "DT46 (Huizhou University)",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "Armor plate perspective transform in Python",
+  "orig": "Armor_transform",
+  "url": "https://github.com/DT46-Vision/Armor_transform",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "Python package in ROS layout (package.xml, setup.py) for perspective transformation of armor plates. Three commits, no README or usage notes, so expect to read the code.",
+  "team": "DT46 (Huizhou University)",
+  "lang": "en"
+ },
+ {
+  "title": "Hikvision and Dahua camera packages with SDKs and drivers",
+  "orig": "包含海康、大华相机包SDK及其驱动",
+  "url": "https://github.com/FJNUpikachu/RM_PKA_Camera",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "C++ camera packages for Hikvision and Dahua industrial cameras, with the vendor SDKs and drivers bundled. Split into dahua_camera, dahua_driver, hik_camera and hik_visual folders. No README.",
+  "team": "Pikachu (Fujian Normal University)",
+  "lang": "zh"
+ },
+ {
+  "title": "Dart launcher vision guidance on ROS 2 Humble",
+  "orig": "RM_PKA_2025_DartRack_AutoAim",
+  "url": "https://github.com/FJNUpikachu/RM_PKA_2025_DartRack_AutoAim",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "C++ ROS 2 packages for aiming the dart launcher: camera, detector, solver, serial link to the control board, and autostart. README covers build, launch and Foxglove debugging, but is marked under construction with gaps.",
+  "team": "Pikachu (Fujian Normal University)",
+  "lang": "zh",
+  "season": 2025
+ },
+ {
+  "title": "GKD software recruit test: build a handwritten digit inference framework in C++",
+  "orig": "手写数字推理框架",
+  "url": "https://github.com/GKD-RM-Lab/GKD-Software-2026-Test",
+  "cat": "team-admin/recruiting",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "Final assessment in six parts: matrix and model classes, binary file reading, templates and polymorphism, multithreading, sockets, and an OpenCV drawing front end. Each part has a Markdown brief. The author's solution is about 350 lines.",
+  "team": "GKD (University of Chinese Academy of Sciences)",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Demo video",
+    "url": "https://github.com/GKD-RM-Lab/GKD-Software-2026-Test/blob/main/show.mp4"
+   }
+  ]
+ },
+ {
+  "title": "GKD intrinsic calibration tool for Hikvision cameras",
+  "orig": "GKD 相机标定工具",
+  "url": "https://github.com/GKD-RM-Lab/GKD_Calibration",
+  "cat": "vision/camera-calibration",
+  "kind": "tool",
+  "desc": "C++17 and OpenCV program that grabs live frames, finds checkerboard corners and writes the camera matrix and distortion to YAML. Board size, gain, exposure and image count are set in a config file. Needs the MVS SDK and OpenVINO.",
+  "team": "GKD (University of Chinese Academy of Sciences)",
+  "lang": "zh"
+ },
+ {
+  "title": "GKD robot vision program in C++ (gkd_vision_25)",
+  "orig": "gkd_vision_25",
+  "url": "https://github.com/GKD-RM-Lab/gkd_vision_25",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "C++ program built with CMake. Source folders include attack, kalman, model, solver, send_control, threads and video, plus config, data and run scripts. README is a single character, so features and hardware are undocumented.",
+  "team": "GKD (University of Chinese Academy of Sciences)",
+  "lang": "zh"
+ },
+ {
+  "title": "GKD vision training assignments: aiming logic, then OpenCV target detection",
+  "orig": "gkd_vision_learning_27",
+  "url": "https://github.com/GKD-RM-Lab/gkd_vision_learning_27",
+  "cat": "learning/vision-courses",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "Two Markdown assignments. Week 1: C++ crosshair control and nearest-armor target selection on typed-in boxes. Week 2: OpenCV HSV masks, contour filtering, a Detector class and video detection with FPS. No solutions.",
+  "team": "GKD (University of Chinese Academy of Sciences)",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Week 1 assignment",
+    "url": "https://github.com/GKD-RM-Lab/gkd_vision_learning_27/blob/main/week1/1.md"
+   },
+   {
+    "name": "Week 2 assignment",
+    "url": "https://github.com/GKD-RM-Lab/gkd_vision_learning_27/blob/main/week2/week2.md"
+   }
+  ]
+ }
+]
