@@ -1,0 +1,102 @@
+[
+ {
+  "title": "gary_ros2 controllers and launch system for ros2_control robots",
+  "orig": "gary_controller / gary_bringup",
+  "url": "https://github.com/GMasterEmbeddedGroup/gary_controller",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Runs robot control on ROS 2 through ros2_control. gary_controller has PID and offline-status controllers designed for loops above 1 kHz. gary_bringup loads URDF, controller and node configs; its README shows an M3508 over CAN.",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "gary_bringup (launch and config)",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_bringup"
+   }
+  ]
+ },
+ {
+  "title": "Chassis power limiter with online RLS model and supercap CAN link",
+  "orig": "PowerControl / SuperPower",
+  "url": "https://github.com/GUET-PLDX/PowerControl",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "electrical/supercapacitors"
+  ],
+  "kind": "code",
+  "desc": "C++ module for LibXR/XRobot. Fits a motor power model with recursive least squares, then splits one power budget across M3508 and GM6020 motors. The paired SuperPower module documents the supercap CAN frames. Includes tests.",
+  "team": "PLDX (Guilin University of Electronic Technology)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "SuperPower (supercap CAN module)",
+    "url": "https://github.com/GUET-PLDX/SuperPower"
+   }
+  ]
+ },
+ {
+  "title": "DualBoard: CAN link between gimbal and chassis controller boards",
+  "orig": "DualBoard",
+  "url": "https://github.com/GUET-PLDX/DualBoard",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Fixed-rate classic CAN protocol in one LibXR C++ header. README lists IDs, periods and scaling for motion commands, chassis velocity, sentry decisions and split referee data (2027 layout). Includes protocol tests.",
+  "team": "PLDX (Guilin University of Electronic Technology)",
+  "lang": "zh",
+  "season": 2027
+ },
+ {
+  "title": "DM-IMU-L1 CAN driver for LibXR, with IST8310 magnetometer driver",
+  "orig": "DmImu / IST8310",
+  "url": "https://github.com/GUET-PLDX/DmImu",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "code",
+  "desc": "Polls acceleration, angular rate and attitude at about 100 Hz by default, corrects for mounting rotation and publishes LibXR topics. README covers CAN IDs, scaling and timing limits. A separate I2C module reads the IST8310.",
+  "team": "PLDX (Guilin University of Electronic Technology)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "IST8310 magnetometer module",
+    "url": "https://github.com/GUET-PLDX/IST8310"
+   }
+  ]
+ },
+ {
+  "title": "Damiao motor CAN driver and common motor interface for LibXR",
+  "orig": "DMMotor / Motor",
+  "url": "https://github.com/GUET-PLDX/DMMotor",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Drives Damiao motors in MIT, position and speed modes; the example config uses a DM4310. README explains how to save position-velocity mode to flash. The Motor base class lets robot code swap motor drivers without changes.",
+  "team": "PLDX (Guilin University of Electronic Technology)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Motor (abstract interface)",
+    "url": "https://github.com/GUET-PLDX/Motor"
+   }
+  ]
+ },
+ {
+  "title": "DR16 and VT13 remote control receiver parsers for LibXR",
+  "orig": "DR16 / VT13",
+  "url": "https://github.com/GUET-PLDX/DR16",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Two UART/DMA modules that turn remote input into commands and events. DR16 decodes DBUS; VT13 decodes the 21-byte video-link frame with a CRC16 check. Both switch to offline output after 100 ms without data.",
+  "team": "PLDX (Guilin University of Electronic Technology)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "VT13 (video-link receiver)",
+    "url": "https://github.com/GUET-PLDX/VT13"
+   }
+  ]
+ }
+]

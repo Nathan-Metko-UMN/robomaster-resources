@@ -1,0 +1,114 @@
+[
+ {
+  "title": "HUST LangYa chassis power limiter module (STM32F042 + INA226)",
+  "orig": "Power_management: 以STM32F042为主控，INA226为ADC的功率控制模块",
+  "url": "https://github.com/HUSTLYRM/Power_management",
+  "cat": "electrical/power",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Firmware that measures chassis power, drains a buffer-energy budget when over the limit, then cuts chassis power for 5 s. Limits are two macros. Includes a portable INA226 HAL driver and STM32F042 boot option-byte steps.",
+  "team": "LangYa (Huazhong University of Science and Technology)",
+  "lang": "zh"
+ },
+ {
+  "title": "HNU supercapacitor control board with firmware and CAN protocol",
+  "orig": "Supercap: 超级电容控制板",
+  "url": "https://github.com/HNU-RoboMaster/Supercap",
+  "cat": "electrical/supercapacitors",
+  "kind": "hardware",
+  "desc": "Altium schematics and PCB for a control + PMOS board, STM32G431CB firmware, and a CAN protocol document: 1 Mbit/s, battery power budget command with 500 ms timeout, 500 Hz feedback of power, stored energy and state. No README.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Altium schematics and PCB",
+    "url": "https://github.com/HNU-RoboMaster/Supercap/tree/master/%E8%B6%85%E7%94%B5%E6%8E%A7%E5%88%B6%E6%9D%BF%2Bpmos%20(2026-10-20%2013-02-55)"
+   },
+   {
+    "name": "CAN protocol document",
+    "url": "https://github.com/HNU-RoboMaster/Supercap/blob/1365e8f4a6c4fd3adca45fd506f0c1e0064196b6/docs/%E4%B8%8A%E4%B8%8B%E4%BD%8D%E6%9C%BACAN%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE.md"
+   },
+   {
+    "name": "Firmware folder",
+    "url": "https://github.com/HNU-RoboMaster/Supercap/tree/master/SuperCap/Remaked_SuperCap"
+   }
+  ]
+ },
+ {
+  "title": "HKUST(GZ) PnX embedded libraries, device drivers and robot modules",
+  "orig": "pnx_libs / pnx_devices / pnx_modules",
+  "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/pnx_devices",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/frameworks",
+   "embedded/state-estimation"
+  ],
+  "kind": "code",
+  "desc": "Three C++ repos for STM32H723/F407 with ThreadX. Devices: DJI, DM and LK motors, DR16/VT03/PS2 remotes, referee UI. Modules: BMI088 ESKF attitude, BMI270, referee receiver. Libs: PID, sliding mode, filters, CRC.",
+  "team": "PnX (HKUST Guangzhou)",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "pnx_modules (IMU, referee)",
+    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/pnx_modules"
+   },
+   {
+    "name": "pnx_libs (control, filters, math)",
+    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/pnx_libs"
+   }
+  ]
+ },
+ {
+  "title": "Bare-metal motor test bench for the Damiao MC02 board (STM32H723)",
+  "orig": "MC02的模块测试平台",
+  "url": "https://github.com/HNU-RoboMaster/Module_Testbench",
+  "cat": "embedded/tools",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "CubeMX/CMake project for testing robot mechanisms one at a time. Runs dual-loop PID at 500 Hz on M2006, M3508 and GM6020 motors over FDCAN1, with IDs, gains and target speeds set in one header. README says no mechanism has been tested yet.",
+  "lang": "zh"
+ },
+ {
+  "title": "HKUST robot power use research: current amplifier board and software",
+  "orig": "PowerResearch",
+  "url": "https://github.com/hkustenterprize/PowerResearch",
+  "cat": "electrical/power",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "hardware",
+  "desc": "Early study of robot power use, last updated February 2019. Has an Altium PCB project and PDF for a current amplifier board, plus an STM32F4 firmware project with DSP and MAVLink folders. Both READMEs are one line and give no results.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Electronics folder (Altium, PDF)",
+    "url": "https://github.com/hkustenterprize/PowerResearch/tree/master/Electronics"
+   },
+   {
+    "name": "Software folder",
+    "url": "https://github.com/hkustenterprize/PowerResearch/tree/master/Software"
+   }
+  ]
+ },
+ {
+  "title": "GUET PLDX buzzer alarm and status LED modules for LibXR",
+  "orig": "BuzzerAlarm / BlinkLED",
+  "url": "https://github.com/GUET-PLDX/BuzzerAlarm",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Two small C++ modules for LibXR 2.0 / xrobot firmware. The buzzer module plays tones by note or frequency and sounds an alarm on fatal errors. The LED module blinks at a set period and switches to a fault pattern on fatal errors.",
+  "team": "PLDX (Guilin University of Electronic Technology)",
+  "lang": "both",
+  "files": [
+   {
+    "name": "BlinkLED",
+    "url": "https://github.com/GUET-PLDX/BlinkLED"
+   }
+  ]
+ }
+]
