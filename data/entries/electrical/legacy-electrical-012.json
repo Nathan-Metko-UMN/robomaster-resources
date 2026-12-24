@@ -5,7 +5,7 @@
   "url": "https://bbs.robomaster.com/article/8396",
   "cat": "electrical/power",
   "kind": "hardware",
-  "desc": "PCB project for a 2021 power board feeding Snail friction wheel ESCs, PC, camera and servos. The author says layout could be better. One chip uses a DIP-switch symbol as a stand-in, and unrelated boards share the panel.",
+  "desc": "Altium schematic and PCB for a 2021 board powering Snail friction wheel ESCs, PC, camera and servos. The author says layout could be better. One chip uses a DIP-switch symbol as a stand-in, and unrelated boards share the panel.",
   "team": "Chengyi College, Jimei University",
   "season": 2021,
   "lang": "zh",
@@ -113,11 +113,11 @@
    "embedded/tools"
   ],
   "kind": "tool",
-  "desc": "PC program that reads, changes and plots global or static variables on a microcontroller with no debug probe. Works wirelessly through a Bluetooth or 2.4 GHz serial link. Handles integers up to 32 bits, float and bool.",
-  "team": "Jilin University",
+  "desc": "PC program that reads, changes and plots global or static MCU variables with no debug probe, wired or over a Bluetooth or 2.4 GHz serial link. Integers up to 32 bits, float and bool. The same author later released LinkScope.",
+  "team": "TARS_Go (Jilin University)",
   "season": 2021,
   "lang": "zh",
-  "license": "Non-commercial without the author's permission; credit the source",
+  "license": "MIT (repository); the post asks for permission before commercial use",
   "files": [
    {
     "name": "GitHub repository",
@@ -138,9 +138,6 @@
   "orig": "【RM2021-步兵硬件开源】华南理工大学广州学院-野狼",
   "url": "https://bbs.robomaster.com/article/8546",
   "cat": "electrical/main-boards",
-  "also": [
-   "mechanical/infantry"
-  ],
   "kind": "hardware",
   "desc": "Circuit board files for a 2021 infantry robot, with a README that explains use. The post does not list the individual boards. Its online PCB preview was set to expire after three months, so use the Baidu Pan copy.",
   "team": "Yelang / Wild Wolf (Guangzhou College of South China University of Technology)",
@@ -205,18 +202,23 @@
   "kind": "tool",
   "desc": "Plots and edits MCU variables live through OpenOCD-supported probes with no firmware change, or over serial after a small port. Exports CSV and shows formatted logs. Samples at about 100 Hz, below J-Scope, and cannot run beside an IDE.",
   "season": 2022,
-  "lang": "zh",
-  "license": "Non-commercial without the author's permission; credit the source",
+  "lang": "both",
+  "license": "GPL-3.0 (repository); the post asks for permission before commercial use",
   "files": [
    {
     "name": "Gitee repository",
     "url": "https://gitee.com/skythinker/link-scope"
    },
    {
+    "name": "GitHub repository",
+    "url": "https://github.com/Skythinker616/LinkScope"
+   },
+   {
     "name": "Releases",
     "url": "https://gitee.com/skythinker/link-scope/releases"
    }
-  ]
+  ],
+  "team": "TARS_Go (Jilin University)"
  },
  {
   "title": "RMUL 2022 Heilongjiang talk: hardware design and supercapacitors",
@@ -228,7 +230,7 @@
    "media/talks"
   ],
   "kind": "slides",
-  "desc": "Recording, slides and Q&A from a March 2022 session by the team's hardware lead. Q&A covers slip ring choice and wiring, back-to-back MOSFETs versus ideal diodes, braking energy, supercap control strategy and power board layout.",
+  "desc": "Recording and slides from a March 2022 talk by the university's hardware lead. Q&A in the post covers slip ring choice and wiring, back-to-back MOSFETs versus ideal diodes, braking energy, supercap control and power board layout.",
   "team": "Chuangmeng Zhiyi (Harbin Engineering University)",
   "season": 2022,
   "lang": "zh",
@@ -240,12 +242,9 @@
    {
     "name": "Slides (PDF)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/21/211646g8gae2pfp2lp938n.attach/RMUL黑龙江区域交流会03-硬件设计分享及超级电容技术经验分享.pdf"
-   },
-   {
-    "name": "Q&A notes (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/21/211645w09ed9kjdcxpmbtk.attach/03 Q&amp;A整理.pdf"
    }
-  ]
+  ],
+  "access": "The separate Q&A PDF link returned 404; excerpts are in the post"
  },
  {
   "title": "Soft-start and overvoltage protection board for LK 9025 balancing motors",
@@ -273,7 +272,7 @@
   "url": "https://bbs.robomaster.com/article/9034",
   "cat": "mechanical/chassis",
   "kind": "cad",
-  "desc": "Demo CAD for a lighter, cheaper swerve module: 3508 rotor, laser-cut 304 steel gear and absolute magnetic encoder. Never fitted to a robot as drawn; slip ring alignment and the exposed encoder are weak points. UIUC ran its own version.",
+  "desc": "Lighter, cheaper swerve module: 3508 rotor, laser-cut 304 steel gear, absolute magnetic encoder. Demo never fitted to a robot; slip ring alignment and the exposed encoder are weak points. UIUC runs it with its own homing method.",
   "season": 2022,
   "lang": "zh",
   "files": [
@@ -324,39 +323,12 @@
   ]
  },
  {
-  "title": "Xiamen University standardized robot hardware modules and manual",
-  "orig": "【RM2022-硬件标准化开源】厦门大学机器人队",
-  "url": "https://bbs.robomaster.com/wiki/4580/9106",
-  "cat": "electrical/main-boards",
-  "also": [
-   "electrical/communication",
-   "electrical/power"
-  ],
-  "kind": "hardware",
-  "desc": "Modular boards with shared connectors and pinouts, used since the 2020 season. Covers main controllers, an F405 dev board, CAN hubs, H-bridge, high-side switch, power conversion and protection, IMU, displays and DAPLink. Has a web manual.",
-  "team": "Xiamen University Robot Team",
-  "season": 2022,
-  "lang": "zh",
-  "license": "CC BY 3.0 (stated on the manual site)",
-  "files": [
-   {
-    "name": "Online manual",
-    "url": "https://asr-crash.github.io/XMU-RM-HWSD-UM/"
-   },
-   {
-    "name": "Baidu Pan: engineering files",
-    "url": "https://pan.baidu.com/s/10hYIpzi0Xv3ymnhmPqZfgw?pwd=HWSD",
-    "code": "HWSD"
-   }
-  ]
- },
- {
   "title": "DIY mini armor plate pendant with hit detection and charging, version 3",
   "orig": "【分享帖】DIY装甲板挂件第三代，纯硬件带击打识别可充电",
   "url": "https://bbs.robomaster.com/article/9223",
   "cat": "team-admin/culture",
   "kind": "hardware",
-  "desc": "Rechargeable armor plate keepsake built without firmware. A microphone senses hits, a potentiometer sets the mode, and an NFC chip can hold a tag. Has assembly notes; the NFC chip needs a hot plate to solder.",
+  "desc": "Rechargeable armor plate keepsake with no firmware. A microphone detects hits, a potentiometer sets the mode, and an NFC chip can be written from a phone. Notes cover assembly; the NFC chip needs a hot plate to solder.",
   "season": 2023,
   "lang": "zh",
   "access": "Post says files are attached, but no download link was found in our copy",
@@ -375,10 +347,10 @@
   "also": [
    "electrical/power"
   ],
-  "kind": "cad",
+  "kind": "article",
   "desc": "Weight-saving mount for an upright battery on a 2023 drone with T-Motor P80III drives. Uses one machined aluminum part, a bought aluminum connector, two fiberglass plates and M3 bolts. Reuses official mount contacts. TB47 does not fit.",
   "season": 2023,
   "lang": "zh",
-  "access": "No download link was found in our copy of the post"
+  "access": "No CAD download link was found in our copy of the post"
  }
 ]
