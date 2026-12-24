@@ -5,21 +5,21 @@
   "url": "https://github.com/PnX-HKUSTGZ/rm_udp_streamer",
   "cat": "embedded/referee-ui",
   "kind": "code",
-  "desc": "Receives and shows the 1080p60 HEVC video link on Windows and Ubuntu. Godot 4.7 C# UI over a C++/FFmpeg core with CUDA, D3D11VA and VAAPI decoding.",
+  "desc": "Shows the robot video link (1080p60 HEVC over UDP) on Windows and Ubuntu. Godot C# UI, C++/FFmpeg core, CUDA, D3D11VA and VAAPI decoding. Local replays averaged 56-60 fps; a LAN test missed the 55 fps goal. Live recovery untested.",
   "team": "PnX (HKUST Guangzhou)",
   "lang": "zh",
   "files": [
    {
     "name": "Usage guide",
-    "url": "https://github.com/PnX-HKUSTGZ/rm_udp_streamer/blob/main/docs/usage.md"
+    "url": "https://github.com/PnX-HKUSTGZ/rm_udp_streamer/blob/master/docs/usage.md"
    },
    {
     "name": "Build guide",
-    "url": "https://github.com/PnX-HKUSTGZ/rm_udp_streamer/blob/main/docs/building.md"
+    "url": "https://github.com/PnX-HKUSTGZ/rm_udp_streamer/blob/master/docs/building.md"
    },
    {
     "name": "Device support matrix",
-    "url": "https://github.com/PnX-HKUSTGZ/rm_udp_streamer/blob/main/docs/support-matrix.md"
+    "url": "https://github.com/PnX-HKUSTGZ/rm_udp_streamer/blob/master/docs/support-matrix.md"
    }
   ]
  },
@@ -40,28 +40,6 @@
   ]
  },
  {
-  "title": "Purdue wheel-legged balancing infantry control code",
-  "orig": "wlb",
-  "url": "https://github.com/PurdueRM/wlb",
-  "cat": "embedded/balance-control",
-  "kind": "code",
-  "desc": "C firmware for a wheeled bipedal standard robot. Demo GIFs show ramps, stairs, leg adaptation, push recovery and two failure cases. Readme covers Makefile, OpenOCD and VS Code setup on Windows, Linux and macOS.",
-  "team": "Purdue RoboMaster (Purdue University)",
-  "lang": "en",
-  "license": "Apache-2.0",
-  "star": true,
-  "files": [
-   {
-    "name": "Docs folder",
-    "url": "https://github.com/PurdueRM/wlb/tree/main/doc"
-   },
-   {
-    "name": "Source folder",
-    "url": "https://github.com/PurdueRM/wlb/tree/main/src"
-   }
-  ]
- },
- {
   "title": "Purdue onboarding project 2: write a UART motor driver on STM32",
   "orig": "Onboarding-Project-2",
   "url": "https://github.com/PurdueRM/Onboarding-Project-2",
@@ -70,10 +48,20 @@
    "team-admin/training"
   ],
   "kind": "course",
-  "desc": "Guided exercise for new embedded members: drive a DDSM210 motor, switch its control modes and read feedback over 115200-baud UART from an STM32F103C6 Bluepill. Explains UART framing and interrupts; starter code and Makefile included.",
+  "desc": "Guided exercise for new embedded members: write the driver for a DDSM210 motor over UART on an STM32F103C6 Bluepill. Explains UART, interrupts and CRC-8; starter code and a driver template included. Follows Onboarding Project 1.",
   "team": "Purdue RoboMaster (Purdue University)",
   "lang": "en",
-  "season": 2026
+  "season": 2026,
+  "files": [
+   {
+    "name": "DDSM210 motor wiki",
+    "url": "https://www.waveshare.com/wiki/DDSM210"
+   },
+   {
+    "name": "Onboarding Project 1 (prerequisite)",
+    "url": "https://github.com/RoboMaster-Club/Onboarding-Project-1"
+   }
+  ]
  },
  {
   "title": "Purdue minibot onboarding template",
@@ -107,7 +95,7 @@
    "team-admin/training"
   ],
   "kind": "template",
-  "desc": "Keil and CubeMX starter project with DR16 remote, Board A MPU6500 IMU and FreeRTOS already set up. New members add motor drivers, PID and robot control by following a step list and naming rules. Archived in 2022.",
+  "desc": "Keil and CubeMX starter project with DR16 remote, Board A MPU6500 IMU and FreeRTOS already set up. New members add motor drivers, PID and robot control by following a step list and naming rules. Last updated October 2022; now archived.",
   "team": "Purdue RoboMaster (Purdue University)",
   "lang": "en",
   "license": "MIT"
