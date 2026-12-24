@@ -1,0 +1,131 @@
+[
+ {
+  "title": "emdevif: modular C++20 embedded interface library",
+  "orig": "emdevif: embedded developing interface 嵌入式开发接口",
+  "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/emdevif",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C++ library with core, logger, microsecond timeline, peripheral and RTOS wrapper modules, added through CMake. Use it as C++20 modules (CMake 3.28+, arm-none-eabi-g++ 14.2+) or plain headers. STM32 HAL/LL wrappers are separate.",
+  "team": "ShiJi DREAMER (Chongqing University of Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "STM32 HAL/LL peripheral wrappers",
+    "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/emdevif_stm32_peripheral.git"
+   },
+   {
+    "name": "Unit test framework",
+    "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/emdevif_test_framework.git"
+   },
+   {
+    "name": "rmdev library",
+    "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/rmdev.git"
+   },
+   {
+    "name": "Coding style guide",
+    "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/rmdev-dev/blob/main/docs/coding-style.md"
+   }
+  ]
+ },
+ {
+  "title": "Gimbal URDF for the rm_vision auto-aim system (mirrors)",
+  "orig": "rm_gimbal_description",
+  "url": "https://github.com/FaterYU/rm_gimbal_description",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "ROS package with the xacro model rm_vision uses for its odom, yaw, pitch, camera and optical frames. To adapt it, edit one camera-to-gimbal-center offset measured from CAD or the robot. Two copies of the rm_vision submodule.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Second copy (2023 backup)",
+    "url": "https://github.com/LihanChen2004/rm_gimbal_description"
+   },
+   {
+    "name": "rm_vision parent project",
+    "url": "https://github.com/chenjunnn/rm_vision"
+   }
+  ]
+ },
+ {
+  "title": "MATLAB kinematics demos for robot arms, including KUKA LBR iiwa",
+  "orig": "cable_driven_manipulator",
+  "url": "https://github.com/Go2SchooI/cable_driven_manipulator",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "MATLAB scripts for forward kinematics, Jacobians and inverse kinematics using damped least squares and gradient projection for joint limits, with tuning notes. A general arm demo for feasibility checks, not RoboMaster robot code.",
+  "lang": "both"
+ },
+ {
+  "title": "Balance robot chassis and gimbal firmware on the DM-MC02 (STM32H723) board",
+  "orig": "Balance_chassis / Balance_gimbal_H7",
+  "url": "https://github.com/HaoRan666666/Balance_chassis",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "Separate chassis and gimbal repos built on a port of Hunan University's basic_framework to the Damiao MC02 board. FDCAN runs as CAN 2.0; flash and USB modules are not ported. READMEs cover only the framework.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Gimbal firmware repo",
+    "url": "https://github.com/HaoRan666666/Balance_gimbal_H7"
+   },
+   {
+    "name": "Original basic_framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "DM-MC02 board documents (Gitee)",
+    "url": "https://gitee.com/kit-miao/dm-mc02"
+   }
+  ]
+ },
+ {
+  "title": "Driving an M3508 motor over CAN with a Nucleo F446RE",
+  "orig": "ロボマスモーターをCAN通信で動かしてみる",
+  "url": "https://github.com/ImANoob1122/CAN_bus",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Small PlatformIO C++ project that runs an M3508 through a C620 speed controller using a Nucleo F446RE and a Seeed CAN bus shield. Japanese notes introduce CAN; usage is in the README inside the include folder.",
+  "lang": "other"
+ },
+ {
+  "title": "RM2024 omni-wheel chassis firmware for STM32F407",
+  "orig": "RM2024_Omni_Chassis",
+  "url": "https://github.com/JerryGong0911/RM2024_Omni_Chassis",
+  "cat": "embedded/chassis-control",
+  "kind": "code",
+  "desc": "C firmware for an omni-wheel chassis on an STM32F407IGH board, with a CubeMX project, CMake build and code split into bsp, modules, algorithm and application layers. Has no README, so expect to read the source.",
+  "lang": "zh",
+  "season": 2024
+ },
+ {
+  "title": "ROS workspace for a RoboMaster EP sim-to-real project (2022)",
+  "orig": "rm2022_sim2real",
+  "url": "https://github.com/JosefGst/rm2022_sim2real",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Catkin workspace from March 2022 holding a single package, sim2real_ep. It has no README or description, and generated build and devel folders are committed with the source.",
+  "lang": "en",
+  "season": 2022
+ },
+ {
+  "title": "Wireless serial debugging system with PC app and ESP8266 link (2017)",
+  "orig": "RM串口调试软件 (RoboMaster-Debug-software)",
+  "url": "https://github.com/LimingsGit/RM_Debug_System",
+  "cat": "tools/debugging",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "tool",
+  "desc": "C# PC app that receives robot data over Wi-Fi, plus interface code for a Cortex-M3 board that sends it by serial through an ESP8266 module. A spreadsheet defines the frame format: header, function code, length, data, checksum.",
+  "team": "Xi'an Jiaotong University RoboMaster team",
+  "lang": "zh",
+  "season": 2017
+ }
+]
