@@ -1,0 +1,172 @@
+[
+ {
+  "title": "RM2026 sentry auto-aim on RK3588, ported from Tongji sp_vision_25",
+  "orig": "26UL_sp_vision_arm",
+  "url": "https://github.com/unnc-aim/26UL_sp_vision_arm",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Replaces OpenVINO with RKNN: YOLOv8 armor model on 3 NPU cores, RGA preprocessing, EKF, ROS 2 Jazzy. 65 FPS live with a Hikrobot camera. Includes the .rknn model, an ONNX-to-RKNN script, demo video and offline tests.",
+  "team": "AIM Robotics (University of Nottingham Ningbo China)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Model conversion scripts",
+    "url": "https://github.com/unnc-aim/26UL_sp_vision_arm/tree/main/scripts"
+   },
+   {
+    "name": "Models and demo video",
+    "url": "https://github.com/unnc-aim/26UL_sp_vision_arm/tree/main/assets"
+   },
+   {
+    "name": "Sentry program and referee protocol package",
+    "url": "https://github.com/unnc-aim/26UL_sp_vision_arm/tree/main/src"
+   }
+  ]
+ },
+ {
+  "title": "Proteus: shared robot firmware for the RoboMaster Type-C board",
+  "orig": "UARM-E&C-Team-Basic-Frame-Type-C",
+  "url": "https://github.com/uarm-artemis-official/Proteus",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 and FreeRTOS code with chassis, gimbal, shooter, IMU and board-to-board CAN tasks. Uses PID with feedforward and a Kalman filter. README lists pin and timer use. Has CMake, Docker and test folders; labelled alpha.",
+  "team": "UARM Artemis (University of Alberta)",
+  "lang": "en",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Documentation site",
+    "url": "https://uarm-artemis-official.github.io/Robots_Basic_Frame_TypeC/"
+   },
+   {
+    "name": "Robot-specific code",
+    "url": "https://github.com/uarm-artemis-official/Proteus/tree/main/robots"
+   },
+   {
+    "name": "Tests",
+    "url": "https://github.com/uarm-artemis-official/Proteus/tree/main/tests"
+   }
+  ]
+ },
+ {
+  "title": "Handheld armor plate firmware for auto-aim testing",
+  "orig": "RMArmor_Plate_Handheld",
+  "url": "https://github.com/uarm-artemis-official/RMArmor_Plate_Handheld",
+  "cat": "mechanical/field-props",
+  "kind": "code",
+  "desc": "STM32F103C8T6 firmware that lights a handheld armor plate as an auto-aim test target. Drives two RGB LED channels with 1 kHz PWM on TIM2 and TIM4, plus a switch on PB10. STM32CubeIDE project; no PCB or CAD files.",
+  "team": "UARM Artemis (University of Alberta)",
+  "lang": "en"
+ },
+ {
+  "title": "UBC RoboMaster Python auto-aim (2019-2020)",
+  "orig": "autoaim",
+  "url": "https://github.com/ubcrm/autoaim",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Finds targets in a camera feed or recorded video and sends 3D coordinates to the embedded side. Python 3.8, with a panel classifier model and Raspberry Pi setup notes. Last updated in November 2020.",
+  "team": "UBC RoboMaster (University of British Columbia)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Architecture diagram",
+    "url": "https://app.diagrams.net/#G1Gtw_IO4ovWzlRxqMIo0SwGJ7QCxx_Pnp"
+   },
+   {
+    "name": "Test videos (Google Drive)",
+    "url": "https://drive.google.com/drive/folders/1YaJ2r4S1ThzvY1khYDgWm0C09EJl-k43"
+   },
+   {
+    "name": "Auto-aim intro (Slite)",
+    "url": "https://ubcrobomaster.slite.com/app/channels/dA4dO1hHij/notes/xn1FDEEL2l"
+   },
+   {
+    "name": "Panel classifier guide (Slite)",
+    "url": "https://ubcrobomaster.slite.com/app/channels/dA4dO1hHij/notes/PBxt9ou6BB"
+   },
+   {
+    "name": "Raspberry Pi setup (Slite)",
+    "url": "https://ubcrobomaster.slite.com/app/channels/dA4dO1hHij/notes/dBspLGe9VC"
+   }
+  ]
+ },
+ {
+  "title": "Cangxia vision group knowledge base",
+  "orig": "苍侠视觉知识库 (Vision Knowledge Base)",
+  "url": "https://visionkb.app.lss233.com/",
+  "cat": "community/wikis",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "wiki",
+  "desc": "Docs site and blog kept by the team's vision group, built with Docusaurus 2. The page source is on GitHub, last updated in August 2024. The home page is still mostly template text, so start from the docs section.",
+  "team": "Cangxia (Fujian University of Technology)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "GitHub source",
+    "url": "https://github.com/typical-motion/visionKB"
+   },
+   {
+    "name": "Mirror site",
+    "url": "https://vision-kb-typical-motion.vercel.app/"
+   }
+  ]
+ },
+ {
+  "title": "rbm: start ROS nodes on boot with systemd",
+  "orig": "rbm",
+  "url": "https://github.com/unnc-aim/rbm",
+  "cat": "tools/other",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "tool",
+  "desc": "Rust command-line tool that turns one rbm.toml in a ROS workspace into systemd services. Commands install, start, list and check services, with shell completion. Replaces the team's older ros2-systemd-manager.",
+  "team": "AIM Robotics (University of Nottingham Ningbo China)",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "AIM Robotics 2026-27 programming assessments with auto-grading",
+  "orig": "AIM 2627 Coursework",
+  "url": "https://github.com/unnc-aim/aim-2627-cpp-1-coursework",
+  "cat": "team-admin/training",
+  "kind": "course",
+  "desc": "Three member assignments with problem PDFs, starter code, public tests and GitHub Actions: C++ basics (PDF also in English), a Python sentry control module, and a C++ OOP task with a ROS 2 demo. AI session logs are required.",
+  "team": "AIM Robotics (University of Nottingham Ningbo China)",
+  "lang": "both",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Python sentry control coursework",
+    "url": "https://github.com/unnc-aim/aim-2627-py-coursework"
+   },
+   {
+    "name": "C++ OOP and ROS 2 coursework",
+    "url": "https://github.com/unnc-aim/aim-2627-cpp-oop-coursework"
+   }
+  ]
+ },
+ {
+  "title": "AIM Robotics Chinese-English glossary and translation prompt",
+  "orig": "专有名词翻译 (aim-translation-skill)",
+  "url": "https://github.com/unnc-aim/aim-translation-skill",
+  "cat": "tools/translation",
+  "also": [
+   "learning/terms"
+  ],
+  "kind": "tool",
+  "desc": "Two-way term list in glossary.json for translating team documents between Chinese and English, with a SKILL.md and prompt file for AI assistants. New terms are added to the JSON file. Small repo with two commits.",
+  "team": "AIM Robotics (University of Nottingham Ningbo China)",
+  "lang": "both"
+ }
+]

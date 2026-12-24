@@ -1,0 +1,165 @@
+[
+ {
+  "title": "TGU 304 auto-aim framework for RM2026 (based on Tongji sp_vision_25)",
+  "orig": "TGU_Vision_2026",
+  "url": "https://github.com/TGURM304/TGU_Vision_2026",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Team fork of Tongji SuperPower's sp_vision_25, adapted for RM2026 and later seasons. Has calibration, configs, IO, tasks and tests folders, autostart scripts, and buff and MPC plot layouts. The team's own README is only a few lines.",
+  "team": "TGU 304 (Tiangong University)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Upstream sp_vision_25",
+    "url": "https://github.com/TongjiSuperPower/sp_vision_25"
+   },
+   {
+    "name": "Upstream README copy",
+    "url": "https://github.com/TGURM304/TGU_Vision_2026/blob/main/readme_spvision.md"
+   }
+  ]
+ },
+ {
+  "title": "Practice armor plate firmware for STM32F103",
+  "orig": "Armor",
+  "url": "https://github.com/TGURM304/Armor",
+  "cat": "mechanical/field-props",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Firmware for a homemade armor plate that flashes when struck. A button on the back changes its color and ID. Runs on STM32F103C6T6 or C8T6, with a CubeMX project and CMake build. Code only: no PCB or CAD files.",
+  "team": "TGU 304 (Tiangong University)",
+  "lang": "zh"
+ },
+ {
+  "title": "ROS 2 node that adds RealSense depth and 3D corners to armor panel detections",
+  "orig": "Realsense_ROI_Depth_Rectifier",
+  "url": "https://github.com/Thornbots/Realsense_ROI_Depth_Rectifier",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "C++ node that takes YOLO-style boxes, samples RealSense depth through a lookup table, and outputs each box's center and corners in meters. Avoids aligning the full depth frame. Output uses the team's dji_serial_bridge message type.",
+  "team": "Thornbots",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "Tianbot infantry firmware for the STM32F407 Type C board",
+  "orig": "nue-Infantry-lower",
+  "url": "https://github.com/tianbot/nue-Infantry-lower",
+  "cat": "embedded/robot-code",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS chassis and gimbal firmware with remote-control and full PC-control modes. A jumper selects the chassis or gimbal role. Includes protocol docs in Chinese and English, offline-module beep codes and an ICRA 2019 robot option.",
+  "lang": "both"
+ },
+ {
+  "title": "Linux receiver for the DJI VT13 USB video link, with a TV-box display kiosk",
+  "orig": "rm_mobile_vt",
+  "url": "https://github.com/trident-rm/rm_mobile_vt",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "electrical/communication",
+   "parts/referee-parts"
+  ],
+  "kind": "code",
+  "desc": "Reads HEVC video from the VT13 receiver over USB and gives OpenCV frames through a Python API. A native C worker on a CM311-1S TV box held 59 FPS at 1080p for 30 minutes. Includes BOM, sample capture, replay tool and tests.",
+  "team": "Trident RoboMaster",
+  "lang": "en",
+  "star": true,
+  "files": [
+   {
+    "name": "Latency and development notes",
+    "url": "https://github.com/trident-rm/rm_mobile_vt/blob/main/archive/DEVELOPMENT_FLOW_AND_LATENCY.md"
+   },
+   {
+    "name": "CM311 build and deployment guide",
+    "url": "https://github.com/trident-rm/rm_mobile_vt/blob/main/docs/REMOTE_MACHINE_USAGE.md"
+   },
+   {
+    "name": "Related project: rm-receiver",
+    "url": "https://github.com/trident-rm/rm-receiver"
+   }
+  ]
+ },
+ {
+  "title": "Triton Robotics ROS 2 autonomy workspace for Jetson",
+  "orig": "TR-Autonomy",
+  "url": "https://github.com/Triton-Robotics/TR-Autonomy",
+  "cat": "vision/auto-aim",
+  "also": [
+   "autonomy/sentry-navigation",
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Parent ROS 2 Humble repo that links submodules for YOLOX detection, aiming, ballistics, state estimation, navigation, Point-LIO, lidar and camera drivers. Also has launch files, boot services and Jetson setup guides.",
+  "team": "Triton Robotics (UC San Diego)",
+  "lang": "en",
+  "access": "Code is in separate submodule repos; public access to each was not checked",
+  "files": [
+   {
+    "name": "Submodule list",
+    "url": "https://github.com/Triton-Robotics/TR-Autonomy/blob/main/.gitmodules"
+   },
+   {
+    "name": "Jetson setup guide",
+    "url": "https://github.com/Triton-Robotics/TR-Autonomy/blob/main/.md/jetson_setup.md"
+   },
+   {
+    "name": "Start nodes on boot with systemd",
+    "url": "https://github.com/Triton-Robotics/TR-Autonomy/blob/main/.md/systemd.md"
+   },
+   {
+    "name": "USB-C serial terminal guide",
+    "url": "https://github.com/Triton-Robotics/TR-Autonomy/blob/main/.md/serial_terminal.md"
+   },
+   {
+    "name": "Code style guide",
+    "url": "https://github.com/Triton-Robotics/TR-Autonomy/blob/main/.md/Styles.md"
+   }
+  ]
+ },
+ {
+  "title": "Docker workstation for Mbed firmware development",
+  "orig": "embedded-dev",
+  "url": "https://github.com/Triton-Robotics/embedded-dev",
+  "cat": "embedded/tools",
+  "kind": "tool",
+  "desc": "Dockerfile and Makefile that set up a container with the dependencies for Mbed development. Running make builds and enters the container, and a projects folder syncs with the host. Last updated in August 2022.",
+  "team": "Triton Robotics (UC San Diego)",
+  "lang": "en"
+ },
+ {
+  "title": "Triton Robotics 2019 infantry firmware (Keil 5, STM32F427)",
+  "orig": "TR-infantry-keil5-2019",
+  "url": "https://github.com/Triton-Robotics/TR-infantry-keil5-2019",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Archive of the team's 2019 infantry robot code as a Keil MDK-ARM 5 project for STM32F427II, with the CubeMX .ioc file and a J-Flash project for M2006 and C610. The README only says how to open it.",
+  "team": "Triton Robotics (UC San Diego)",
+  "lang": "en",
+  "season": 2019
+ },
+ {
+  "title": "TsingYun 2027 vision training project: EKF localization in Python",
+  "orig": "Tsingyun_Vision_Tutorial_2027_1",
+  "url": "https://github.com/TsingYun-RoboMaster/Tsingyun_Vision_Tutorial_2027_1",
+  "cat": "learning/robotics-courses",
+  "also": [
+   "autonomy/localization-mapping",
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "Fill-in-the-code exercise for new members, following Probabilistic Robotics: motion models, beam sensor model with EM, likelihood field, then EKF localization. Has starter code, pseudocode hints, pytest checks and a pygame demo.",
+  "team": "TsingYun",
+  "lang": "zh",
+  "season": 2027
+ }
+]

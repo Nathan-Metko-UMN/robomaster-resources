@@ -1,0 +1,551 @@
+[
+ {
+  "title": "Shared armor plate dataset with corner labels (rmcv)",
+  "orig": "RoboMaster 装甲板数据集 (rmcv/armor)",
+  "url": "https://huggingface.co/datasets/rmcv/armor",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "About 9,100 images from Qingdao University and ARTINX with four corners, color, size and sticker per plate. One JSON label format, some camera intrinsics, and scripts that pack data and export to YOLO pose, COCO or SJTU text.",
+  "lang": "zh",
+  "license": "Per source: data listed as CC BY 4.0, tools MIT",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "Source list with teams, cameras and counts",
+    "url": "https://huggingface.co/datasets/rmcv/armor/blob/main/sources.csv"
+   },
+   {
+    "name": "rmcv organization page and contribution rules",
+    "url": "https://huggingface.co/spaces/rmcv/README"
+   }
+  ]
+ },
+ {
+  "title": "I Hiter armor plate dataset 2025: 21,156 images in YOLO pose format",
+  "orig": "RM2025_ArmorDetect",
+  "url": "https://www.modelscope.cn/datasets/wangyicheng2/RM2025_ArmorDetect",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "21,156 labeled images in 78 folders from practice matches, regionals, the finals and older seasons. Each plate has a box and four corner keypoints. About 13 GB. A trained YOLO11 pose model is published separately.",
+  "team": "I Hiter (Harbin Institute of Technology)",
+  "lang": "en",
+  "license": "Research and education only; no commercial use or redistribution",
+  "access": "ModelScope login and access request needed to download",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Trained YOLO11 pose model",
+    "url": "https://www.modelscope.cn/models/wangyicheng2/RM2025_ArmorDetect_Models"
+   }
+  ]
+ },
+ {
+  "title": "I Hiter YOLO11 pose armor detector weights, 27 classes",
+  "orig": "RM2025_ArmorDetect_Models",
+  "url": "https://www.modelscope.cn/models/wangyicheng2/RM2025_ArmorDetect_Models",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Weights in best.pt and best.onnx from the 2025 national season. Predicts a box, one of 27 armor classes and four corners per plate. Reported box mAP50 is 0.965 and pose mAP50 is 0.966, trained on the team's 21,156 images.",
+  "team": "I Hiter (Harbin Institute of Technology)",
+  "lang": "en",
+  "license": "Custom terms with usage restrictions",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Training dataset (gated)",
+    "url": "https://www.modelscope.cn/datasets/wangyicheng2/RM2025_ArmorDetect"
+   }
+  ]
+ },
+ {
+  "title": "Blender-rendered RM2026 armor pose dataset, 5,000 images",
+  "orig": "RM26 装甲板 Blender 渲染数据集（warehouse_training_1108i）",
+  "url": "https://www.modelscope.cn/datasets/P1ne4pp1e/armor-pose-blender-allcls-5k-1109",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "Synthetic PNGs with 18,355 labeled plates in six classes (2, 3, 4, sentry, outpost, base) and four light bar endpoints each, in YOLO pose format. Includes masks, overlays, per-image metadata and a 4,000/1,000 split. About 24 GB.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Earlier 4,000-image set (access on request)",
+    "url": "https://www.modelscope.cn/datasets/P1ne4pp1e/armor-pose-blender-onlyred-4k"
+   }
+  ]
+ },
+ {
+  "title": "HKUST engineer assembly keypoint dataset: 45,400 synthetic images",
+  "orig": "RM26 Engineer Pillar & Exchange Keypoints",
+  "url": "https://huggingface.co/datasets/hkustenterprize/RM26_engineer_exchange",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "dataset",
+  "desc": "Rendered images of the RM2026 assembly pillar and exchange station with 12 keypoints in YOLO pose format, 40,860 for training and 4,540 for validation. OpenVINO weights for YOLO11s-pose, YOLO26s and LiteHRNet are in a linked repo.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "lang": "zh",
+  "license": "CC BY 4.0 for the dataset; AGPL-3.0 for the weights",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "Trained weights and model notes",
+    "url": "https://huggingface.co/hkustenterprize/RM26_engineer_exchange_model"
+   },
+   {
+    "name": "Assembly algorithm code with rendering and training pipeline",
+    "url": "https://github.com/hkustenterprize/RM2026-Engineer-Assembly-Algorithm"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1895855"
+   }
+  ]
+ },
+ {
+  "title": "HKUST radar station frames from the 2025 RMUC regional, unlabeled",
+  "orig": "images_car_detection_2025-rmuc-regional-radar_fpv",
+  "url": "https://huggingface.co/datasets/hkustenterprize/images_car_detection_2025-rmuc-regional-radar_fpv",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "dataset",
+  "desc": "5,914 JPG frames from 17 videos, named as radar view images for car detection. About 3.2 GB. The repo holds images only, with no labels and no README, so plan on labeling them yourself.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "lang": "en",
+  "season": 2025
+ },
+ {
+  "title": "HKUST engineer first-person frames for ore detection, 2024 RMUC, unlabeled",
+  "orig": "images_mine_detection_2024-rmuc-south-engineer_fpv-live",
+  "url": "https://huggingface.co/datasets/hkustenterprize/images_mine_detection_2024-rmuc-south-engineer_fpv-live",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "dataset",
+  "desc": "14,922 JPG frames from six videos, named as engineer robot first-person footage from the 2024 RMUC south region. About 3.6 GB. Images only, with no labels and no README.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "lang": "en",
+  "season": 2024
+ },
+ {
+  "title": "HKUST-named robot detection dataset in YOLO format, single class",
+  "orig": "hkust-rm-dataset-yolo26-detect-20261102-v2",
+  "url": "https://huggingface.co/datasets/louisgood/hkust-rm-dataset-yolo26-detect-20261102-v2",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Large YOLO detection set with one class, robot, and train and validation images split into hkust and rm folders. The v2 upload also has the archive in seven tar parts, about 3.1 GB. No README, source notes or license.",
+  "lang": "en",
+  "access": "No license or source is stated; ask the uploader before reuse",
+  "season": 2027,
+  "files": [
+   {
+    "name": "First version",
+    "url": "https://huggingface.co/datasets/louisgood/hkust-rm-dataset-yolo26-detect-20261102"
+   }
+  ]
+ },
+ {
+  "title": "Radar station LiDAR recordings from the 2025 RMUC south regional",
+  "orig": "ROBOMASTER-2025 · 华北理工大学HORIZON战队 · LiDAR ROSBAG",
+  "url": "https://huggingface.co/datasets/BreCaspian/ROBOMASTER-2025-LiDAR-ROSBAG",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "dataset",
+  "desc": "Two uncompressed ROS 1 bags, 13 to 14 minutes each and about 24 GB in total, recorded at the venue with a 128-line LeiShen CH128X1 at 10 Hz. Useful for testing point cloud detection and mapping without a field.",
+  "team": "HORIZON (North China University of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2025,
+  "files": [
+   {
+    "name": "GitHub page",
+    "url": "https://github.com/BreCaspian/ROBOMASTER-2025-LiDAR-ROSBAG"
+   },
+   {
+    "name": "Preview video",
+    "url": "https://www.bilibili.com/video/BV1s6tnz9Enr/"
+   }
+  ]
+ },
+ {
+  "title": "RoboMasters object detection set from Roboflow 100, 2,779 images",
+  "orig": "robomasters-285km",
+  "url": "https://huggingface.co/datasets/LibreYOLO/robomasters-285km",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "YOLO boxes for armor, base, car, watcher and several rune classes, split 1,945/556/278. Small and quick to download at 178 MB, good for a first training run. Rune labels overlap, with separate gray and grey classes.",
+  "lang": "en",
+  "license": "CC BY 4.0",
+  "files": [
+   {
+    "name": "COCO-style copy",
+    "url": "https://huggingface.co/datasets/Francesco/robomasters-285km"
+   },
+   {
+    "name": "Original on Roboflow Universe",
+    "url": "https://universe.roboflow.com/object-detection/robomasters-285km"
+   },
+   {
+    "name": "ModelScope mirror",
+    "url": "https://www.modelscope.cn/datasets/LibreYOLO/robomasters-285km"
+   }
+  ]
+ },
+ {
+  "title": "Browser demo of a wheel-legged robot driving the RMUC 2027 field",
+  "orig": "RMUC2027 轮腿机器人端到端感知试驾 · AME-2",
+  "url": "https://huggingface.co/spaces/liuskywalkerjskd/RM-Drive",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "tool",
+  "desc": "Drive a learned locomotion policy with the keyboard, with nothing to install. Runs MuJoCo in WebAssembly at 400 Hz and the ONNX policy at 50 Hz, and can switch between raw MID-360 points and the learned height map.",
+  "lang": "zh",
+  "star": true,
+  "season": 2027,
+  "files": [
+   {
+    "name": "Forum post on the policy",
+    "url": "https://bbs.robomaster.com/article/2290476"
+   }
+  ]
+ },
+ {
+  "title": "Live analyzer for RMUC 2026 region sign-ups and finals slots",
+  "orig": "RMUC 2026 三赛区分析器 (wheretogo)",
+  "url": "https://huggingface.co/spaces/liuskywalkerjskd/wheretogo",
+  "cat": "events/rmuc",
+  "also": [
+   "strategy/data"
+  ],
+  "kind": "tool",
+  "desc": "Web dashboard that pulls sign-up data and official notices to estimate how full each of the three regions is, how many finals and repechage slots each gets, and which teams may be moved. Has a JSON API and open source code.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Source code",
+    "url": "https://github.com/liuskywalkerjskd/wheretogo"
+   }
+  ]
+ },
+ {
+  "title": "RMUA 2026 drone racing training platform with maps and policies",
+  "orig": "rmua2026-platform",
+  "url": "https://github.com/voicepeak/rmua2026-platform",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "Fast state-only simulator and training code for the RMUA 2026 drone challenge, with gate and route data for 12 maps. A stage 1 policy finished 320 of 320 local test runs, but it uses true state and is not checked in the official simulator.",
+  "lang": "en",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Trained policies",
+    "url": "https://huggingface.co/Vociepeak/rmua2026-platform-policies"
+   },
+   {
+    "name": "Map and gate tables",
+    "url": "https://huggingface.co/datasets/Vociepeak/rmua2026-platform-data"
+   },
+   {
+    "name": "Joint PPO checkpoints for the HITSZ simulator",
+    "url": "https://huggingface.co/Vociepeak/ruma2026-hitsz-joint-ppo"
+   }
+  ]
+ },
+ {
+  "title": "RMUA 2026 simulator flight logs with images and point clouds, 90 GB",
+  "orig": "RMUA 2026 legacy simulation observations",
+  "url": "https://huggingface.co/datasets/Vociepeak/rmua2026-legacy-data",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "dataset",
+  "desc": "Images, point and trace arrays, telemetry and configs from successful and failed drone runs in the RMUA simulator. Split into 86 tar files with checksums. The author warns it is an archive, not synchronized or labeled training data.",
+  "lang": "en",
+  "season": 2026
+ },
+ {
+  "title": "Dora robot demo and S1 SDK hack guide with recorded runs",
+  "orig": "Dora-Robomaster",
+  "url": "https://huggingface.co/datasets/dora-rs/dora-robomaster",
+  "cat": "s1-ep/projects",
+  "also": [
+   "s1-ep/hacks"
+  ],
+  "kind": "code",
+  "desc": "Uses the Dora dataflow framework to run a RoboMaster S1 with camera, speech and language model nodes. Has an updated guide to unlocking the S1 SDK plus about 21 GB of recorded images, audio and control messages.",
+  "team": "dora-rs",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Demo video",
+    "url": "https://www.youtube.com/watch?v=NvvTEP8Jak8"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster EP/S1 command line, joystick and LeRobot recording tools",
+  "orig": "RoboMaster Playground",
+  "url": "https://github.com/tiry/RoboMaster-Playground",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Python tools to drive an EP or S1 from the terminal or a game controller, record and replay sessions, stream video and simulate mecanum motion. Linked LeRobot datasets hold 5 and 51 episodes from two 720p cameras.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "LeRobot dataset, 51 episodes",
+    "url": "https://huggingface.co/datasets/TiryML/RoboMasterLeRobot-Orange-v0"
+   },
+   {
+    "name": "LeRobot dataset, 5 episodes",
+    "url": "https://huggingface.co/datasets/TiryML/RoboMasterLeRobot-experiment"
+   }
+  ]
+ },
+ {
+  "title": "Official RM2019 object detection dataset from match footage",
+  "orig": "【RM2019 目标检测数据集】",
+  "url": "https://bbs.robomaster.com/article/6751",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Match video images from the 2019 south, central and north regionals and the finals. Boxes mark every robot, sentry and base, plus each armor plate with its number and color. Posted by the official RoboMaster account.",
+  "team": "RoboMaster (official)",
+  "lang": "zh",
+  "access": "The post links the official download page; the file may need searching for there",
+  "season": 2019,
+  "files": [
+   {
+    "name": "Official download page",
+    "url": "https://www.robomaster.com/zh-CN/resource/download"
+   }
+  ]
+ },
+ {
+  "title": "Five-point armor dataset for YOLOv5-face, about 6,100 images",
+  "orig": "GKD-RoboMaster-Five-Point-Dataset",
+  "url": "https://github.com/HaoqinHong/GKD-RoboMaster-Five-Point-Dataset",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "5,497 plus 607 images taken from Sichuan University camera recordings and match videos, labeled with the SJTU tool. Has scripts that convert labels to YOLOv5-face format, so the model returns light bar positions.",
+  "team": "GKD (Southwest University)",
+  "lang": "en",
+  "season": 2023,
+  "files": [
+   {
+    "name": "YOLOv5-face training code",
+    "url": "https://github.com/HaoqinHong/RoboMasterUnionGKD2023"
+   },
+   {
+    "name": "Forum post on the team's dataset",
+    "url": "https://bbs.robomaster.com/article/9381"
+   },
+   {
+    "name": "Dataset on Baidu Pan",
+    "url": "https://pan.baidu.com/s/1oMtdgmBN5xQZTbv2bSLtog?pwd=z3gc",
+    "code": "z3gc"
+   }
+  ]
+ },
+ {
+  "title": "Small armor plate dataset in SJTU four-point format, with helper scripts",
+  "orig": "RobomasterDataset (Robomaster比赛数据集)",
+  "url": "https://github.com/TAber-W/RobomasterDataset",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "1,264 images with matching label files stored in the repo, using the SJTU 36-class numbering and four normalized corners per plate. Also has scripts to cut video into frames, convert JSON to YOLO and drop unlabeled images.",
+  "lang": "zh",
+  "season": 2022
+ },
+ {
+  "title": "MVM3D: two-camera 3D robot detection dataset and network",
+  "orig": "MVM3Det: A Novel Framework for Multi-view Monocular 3D Object Detection",
+  "url": "https://github.com/DRL-CASIA/MVM3D",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "dataset",
+  "desc": "Images from two synchronized sentry cameras over a 4.49 x 8 m field with nine obstacles, 1 to 4 robots per frame. Labels cover position, heading, 2D/3D boxes and camera calibration. Comes with the MVM3Det code and paper.",
+  "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
+  "lang": "en",
+  "license": "MIT",
+  "season": 2021,
+  "files": [
+   {
+    "name": "Paper on arXiv",
+    "url": "https://arxiv.org/abs/2109.10473"
+   },
+   {
+    "name": "Partial data on Baidu Pan",
+    "url": "https://pan.baidu.com/s/1cL16r0gNa3lVBBdD-BaCTA",
+    "code": "0wp5"
+   },
+   {
+    "name": "Data loader and viewer",
+    "url": "https://github.com/DRL-CASIA/NeuronsDataset"
+   }
+  ]
+ },
+ {
+  "title": "Robot and armor detection datasets used for the ABCP pruning paper",
+  "orig": "Detection-Datasets-for-ABCP",
+  "url": "https://github.com/DRL-CASIA/Detection-Datasets-for-ABCP",
+  "cat": "vision/datasets",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "dataset",
+  "desc": "Robot-mounted camera set with 19,883 images in five classes (red and blue robots and armor, dead robot), plus a Gazebo-to-real set with 7,200 simulated and 3,019 real images. Relative xywh labels for YOLOv3.",
+  "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Data on Baidu Pan",
+    "url": "https://pan.baidu.com/s/1RmhjxdZqri_V5GCBnrtI5w",
+    "code": "redc"
+   },
+   {
+    "name": "ABCP pruning code",
+    "url": "https://github.com/DRL-CASIA/ABCP"
+   }
+  ]
+ },
+ {
+  "title": "Blender add-on that renders labeled RM2027 armor plate images",
+  "orig": "Armor27 Dataset Exporter (Robomaster 2027赛季装甲板数据集生成工作流)",
+  "url": "https://github.com/Hikos666/armor27-dataset-exporter",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Set image count, plate IDs, colors and split in a Blender side panel, then render in the background with keypoint labels and quality stats. Varies pose, distance, occlusion, glare and motion blur. Needs Blender 5.2 and Linux.",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Releases (add-on zip and RMUC 2027 field model)",
+    "url": "https://github.com/Hikos666/armor27-dataset-exporter/releases"
+   }
+  ]
+ },
+ {
+  "title": "BlenderProc script for synthetic armor images with 6D pose labels",
+  "orig": "RoboMaster 装甲板合成数据生成器 (blenderproc_armors)",
+  "url": "https://github.com/XDU-IRobot/blenderproc_armors",
+  "cat": "vision/datasets",
+  "kind": "code",
+  "desc": "Renders armor plates with random distractors, HDR backgrounds, lighting and noise at 640x480. Writes keypoints, BOP 6D pose and COCO labels, up to about 1,000 images per run. A second script and model cover the energy unit.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Radar station vision framework with six pretrained weight files",
+  "orig": "RM Radar Vision Framework",
+  "url": "https://github.com/hyris188/RM-Radar-Vision-Framework",
+  "cat": "vision/radar",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Training and live inference code plus weights for cars, armor color, plate numbers, drones and laser modules. Model card reports mAP50 of 0.959 for cars and 0.900 for armor. Live use needs ROS 2 Humble and a Hikrobot camera.",
+  "lang": "zh",
+  "license": "See LICENSE.md and third-party notices in the repo",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Weights v1.0.0",
+    "url": "https://github.com/hyris188/RM-Radar-Vision-Framework/releases/tag/v1.0.0"
+   },
+   {
+    "name": "Model card",
+    "url": "https://github.com/hyris188/RM-Radar-Vision-Framework/blob/HEAD/MODEL_CARD.md"
+   }
+  ]
+ },
+ {
+  "title": "YOLO26n armor pose models in ONNX, with an Axera650 build",
+  "orig": "【RM2026-YOLO26 端到端装甲板神经网络识别ONNX模型开源】 河北科技大学-Actor&Thinker 战队",
+  "url": "https://bbs.robomaster.com/article/1886180",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Four ONNX models with two attention designs at 640x640 or 576x768, plus a quantized model for the Axera650 board. The team reports 200 FPS on an Orin NX Super and used it at the 2026 north regional without exposure tuning.",
+  "team": "Actor&Thinker (Hebei University of Science and Technology)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (post); AGPL-3.0 (repo)",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Models and C++ code",
+    "url": "https://github.com/PraySky1337/AT_NN_Detector"
+   }
+  ]
+ },
+ {
+  "title": "RobotPilots model deployment library with armor, radar and rune models",
+  "orig": "【RM2026-视觉模型统一部署库与识别模型开源 】深圳大学-RobotPilots战队",
+  "url": "https://bbs.robomaster.com/article/1942761",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "C++ library that runs YOLOv5/v8 keypoint models for armor, radar and five-point rune detection on OpenVINO or TensorRT. Includes the models, test videos and a benchmark, so it can be tried without a camera or robot.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (post); MIT (repo)",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "Library and models",
+    "url": "https://github.com/SZURPVision/26_NNDeployment_Lib_and_Detection_Models"
+   }
+  ]
+ },
+ {
+  "title": "Old OpenCV armor detector measured against 218 hand-labeled frames",
+  "orig": "Finding a robot in video: detection, tracking, pose, and how far off each one is",
+  "url": "https://github.com/CLHITw/robomaster-vision",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Tests a 2021 light bar detector and Kalman tracker on real labels. Swapping hand-written pairing rules for a small MLP and CNN raised correct plates from 40.3% to 82.0% of target frames. Good lesson in measuring vision code.",
+  "lang": "en",
+  "season": 2021
+ }
+]

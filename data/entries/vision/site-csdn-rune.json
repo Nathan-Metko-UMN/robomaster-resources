@@ -1,0 +1,517 @@
+[
+ {
+  "title": "HITCRT energy rune detection and prediction with classical vision",
+  "orig": "哈尔滨工业大学 I Hiter 战队 2023 年能量机关识别算法开源",
+  "url": "https://github.com/zmsbruce/rm_power_rune",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "C++ with OpenCV and Ceres, no neural network. README reports 4 ms per 1280x1024 frame on a NUC 10 and 0.06 rad mean prediction error. A linked article explains detection, PnP angles and sine fitting. Needs changes for the 2025 rune.",
+  "team": "I Hiter (Harbin Institute of Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2023,
+  "files": [
+   {
+    "name": "Article: 2024 rune detection and angle fitting method",
+    "url": "https://bbs.robomaster.com/article/371982"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/18689"
+   }
+  ]
+ },
+ {
+  "title": "RP-26Rune: full 2026 energy rune pipeline from RobotPilots",
+  "orig": "【RM2026-能量机关算法开源】深圳大学-RobotPilots战队",
+  "url": "https://github.com/SZURPVision/RP-26Rune",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "C++20 code for contour refinement, pose solving, LM-IRLS speed fitting, ballistics and fire control. Bundled video, model and mock control data run without hardware. Team reports infantry averages above 5.0 rings and drone above 7.3.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "Forum write-up",
+    "url": "https://bbs.robomaster.com/article/1942229"
+   },
+   {
+    "name": "Algorithm README",
+    "url": "https://github.com/SZURPVision/RP-26Rune/blob/main/src/core/algorithm/power_rune/docs/README.md"
+   }
+  ]
+ },
+ {
+  "title": "South China Tiger rune detector with multi-corner extraction",
+  "orig": "【RM2025-能量机关自瞄算法开源】【神符多角点识别方案】华南理工大学 华南虎战队",
+  "url": "https://github.com/scutrobotlab/rm_vision_core",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "C++ and OpenCV 4.7, no ROS. Finds corner points on rune blades and targets from solid-color contours, then solves pose with PnP. Claims 1 to 3 px corner error and up to 37 corners at once. Includes parameter and logging tools.",
+  "team": "South China Tiger (South China University of Technology)",
+  "lang": "zh",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Forum write-up with test videos",
+    "url": "https://bbs.robomaster.com/article/803708"
+   },
+   {
+    "name": "CSDN note on chain codes (cited background)",
+    "url": "https://blog.csdn.net/qq_63029071/article/details/140361695"
+   }
+  ]
+ },
+ {
+  "title": "Hello World 2026 rune library: 9-keypoint detection and RANSAC sine fit",
+  "orig": "【RM-2026能量机关算法开源】浙江大学Hello World战队",
+  "url": "https://github.com/IC-Alan/HWauto_buff2026",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "ROS-free C++20 library with an ONNX model and sample video. TensorRT detects 9 keypoints, IPPE PnP gives pose, a Kalman filter tracks the small rune and 200-trial RANSAC fits the big rune. Author reports about 6 rings in regionals.",
+  "team": "Hello World (Zhejiang University)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Forum write-up with match clips",
+    "url": "https://bbs.robomaster.com/article/1938210"
+   }
+  ]
+ },
+ {
+  "title": "RuneLab: MATLAB comparison of big rune speed-fitting methods",
+  "orig": "【RM2024赛季-反陀螺及能量机关算法开源】西北工业大学",
+  "url": "https://github.com/SnocrashWang/RuneLab",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Tests ways to solve the big rune's sine speed equation: windowed FFT, Gauss-Newton, and alternating least squares with Gauss-Newton. README derives the math; scripts cover Kalman filtering, Monte Carlo and simulated runs.",
+  "team": "WMJ (Northwestern Polytechnical University)",
+  "lang": "zh",
+  "license": "BSD-3-Clause",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/wiki/4577/9508"
+   },
+   {
+    "name": "WMJAimer: anti-spin modeling and control",
+    "url": "https://github.com/SnocrashWang/WMJAimer"
+   },
+   {
+    "name": "MPC test code",
+    "url": "https://github.com/SnocrashWang/MPC"
+   }
+  ]
+ },
+ {
+  "title": "Alliance auto-aim v2 with neural-network-free rune tracking",
+  "orig": "【RM2026 自瞄开源 地面 | 前哨 | 大小符】南京理工大学 Alliance 战队",
+  "url": "https://github.com/Alliance-Algorithm/rmcs_auto_aim_v2",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ auto-aim for ground robots, outposts and runes. The rune part uses classical detection, Hungarian matching and automatic sine or constant-speed fitting. Team reports 6.4 mean rings, first in the 2026 RMUC rune statistics.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Forum write-up",
+    "url": "https://bbs.robomaster.com/article/1942651"
+   },
+   {
+    "name": "Project site",
+    "url": "https://autoaim.creeper5820.com/"
+   }
+  ]
+ },
+ {
+  "title": "TARS_Go 2026 vision framework with factor-graph rune tracking",
+  "orig": "[RM2026-步兵自瞄/能量机关算法完整开源] 吉林大学TARS Go战队",
+  "url": "https://github.com/Fskaaaaaaaa/jlu_vision_26",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "ROS-free C++ infantry auto-aim for spinning robots, outposts and energy runes. Uses iceoryx shared memory and GTSAM reprojection factor graphs in place of single-frame PnP plus a filter. README warns that setup has many dependencies.",
+  "team": "TARS_Go (Jilin University)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Forum post with demo video",
+    "url": "https://bbs.robomaster.com/article/1883887"
+   }
+  ]
+ },
+ {
+  "title": "rm_buff: ROS 2 energy rune module for the rm_vision framework",
+  "url": "https://github.com/FaterYU/rm_buff",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "Detects blades with a YOLOv8 pose model on OpenVINO, tracks the whole rune with an extended Kalman filter and fits big rune speed by Gauss-Newton. A long design document covers the 2024 rules, frames and math. Docker image named.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Design document (2024EnergyGain.md)",
+    "url": "https://github.com/FaterYU/rm_buff/blob/main/docs/2024EnergyGain.md"
+   }
+  ]
+ },
+ {
+  "title": "RM_Buff_Tracker_GUT: Python rune tracking and prediction, no classifier",
+  "url": "https://github.com/DH13768095744/RM_Buff_Tracker_GUT",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "Tracks the center R and blades by thresholding and box overlap, with no SVM or network. predict.md explains difference-based sine fitting. Reports 86 FPS at 768x1280 on an i5-8300H. The first frame's boxes must be supplied.",
+  "team": "Qunxing (Guilin University of Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Prediction method notes",
+    "url": "https://github.com/DH13768095744/RM_Buff_Tracker_GUT/blob/main/predict.md"
+   },
+   {
+    "name": "Baidu Pan link from the README",
+    "url": "https://pan.baidu.com/s/1YdAHzPlLhCSI6rkbgHV1gA?pwd=6666",
+    "code": "6666"
+   },
+   {
+    "name": "Bilibili video linked in README",
+    "url": "https://www.bilibili.com/video/BV1Ug4y1P7bS/"
+   },
+   {
+    "name": "Second Bilibili video linked in README",
+    "url": "https://www.bilibili.com/video/BV1zm4y1x7dC/"
+   }
+  ]
+ },
+ {
+  "title": "GMaster YOLO keypoint models and dataset for armor plates and runes",
+  "orig": "2023年西交利物浦大学动云科技GMaster战队yolo 装甲板四点模型，能量机关五点模型，区域赛视觉识别板目标检测",
+  "url": "https://github.com/zRzRzRzRzRzRzR/YOLO-of-RoboMaster-Keypoints-Detection-2023",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune",
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "Training, export and OpenVINO C++ inference code for 4-point armor and 5-point rune models based on YOLOv7. Links a labeled dataset with about 3,000 rune images in 4 classes. The repo is archived, and other rune projects reuse the data.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Dataset on Baidu Pan",
+    "url": "https://pan.baidu.com/s/1ayRI1MMw40ae4kuFZCXK_Q?pwd=XPGM",
+    "code": "XPGM"
+   }
+  ]
+ },
+ {
+  "title": "Transfer-learning recipe for a 2025 rune keypoint model",
+  "url": "https://github.com/shengxiamo/rm2025-buff",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Pretrains YOLOv8n-pose on the GMaster 2023 rune data, then fine-tunes on relabeled images for the 2025 rune. Includes dataset conversion, training commands, ONNX and OpenVINO export and quantization scripts.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2025
+ },
+ {
+  "title": "Storm Energy: YOLOv8s-Pose rune model with INT8 quantization",
+  "url": "https://github.com/Wenyu2405/Storm_Energy_RM",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Scripts to convert labels, train an 8-corner rune pose model, quantize it with NNCF and run it in OpenVINO. Reports about 13 ms per 1280x1024 frame on an i5-13500H CPU and unchanged keypoint accuracy after INT8.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026
+ },
+ {
+  "title": "RM_Power_Rune_Sim: rune renderer and synthetic dataset generator",
+  "orig": "基于SDL3的RoboMaster能量机关模拟及数据集生成器",
+  "url": "https://github.com/huhu23333/RM_Power_Rune_Sim",
+  "cat": "vision/datasets",
+  "also": [
+   "autonomy/simulation",
+   "vision/energy-rune"
+  ],
+  "kind": "tool",
+  "desc": "C++ and SDL3 simulator that renders the energy rune, with a C API and Python scripts that create YOLO pose training data and train a model. Build needs OpenCV and FFmpeg. There is no README, so expect to read the code.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Total3DAutoAim: one learned predictor for armor plates and runes",
+  "orig": "能量机关和自瞄的统一预测深度学习方案",
+  "url": "https://github.com/soloplayl/Total3DAutoAim_md",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "PyTorch model that predicts future 3D target positions from a short position history, for both spinning robots and runes. Includes command-line training, ONNX and OpenVINO export, simulated data generation and a C++ example.",
+  "lang": "zh"
+ },
+ {
+  "title": "PowerRune24: wireless practice energy rune from Southeast University",
+  "orig": "【RM AWARD 2024】东南大学3SE 程浩 无线键轴大能量机关系统开源",
+  "url": "https://github.com/ChenYuWuAi/powerrune24",
+  "cat": "mechanical/field-props",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "hardware",
+  "desc": "Practice big rune whose parts communicate wirelessly, built on ESP-IDF. Has PCB projects, firmware for targets, motor and R logo, and a Python Bluetooth console that sets modes, reads ring scores and supports OTA updates.",
+  "team": "3SE (Southeast University)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2024,
+  "files": [
+   {
+    "name": "Design write-up (RM AWARD 2024)",
+    "url": "https://bbs.robomaster.com/wiki/91166/21094"
+   }
+  ]
+ },
+ {
+  "title": "PowerRune26: practice rune firmware updated for the 2026 rules",
+  "orig": "RoboMaster 2026 能量机关固件与上位机，基于东南大学3SE战队PowerRune24开源修改，适配2026规则与实际PCB硬件。",
+  "url": "https://github.com/suiyi29/PowerRune26",
+  "cat": "mechanical/field-props",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "hardware",
+  "desc": "Fork of the 3SE PowerRune24 design. Moves to ESP-IDF 5.1.7, with an ESP32-C3 on the R logo and motor boards and an ESP32-S3 on five targets. Adds repair modes, hardware folders and a Python Bluetooth control program.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026
+ },
+ {
+  "title": "ESP8266 light-strip control board for a practice rune",
+  "orig": "Robomaster ESP8266能量机关灯条控制板",
+  "url": "https://github.com/LX050724/windmill",
+  "cat": "mechanical/field-props",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "hardware",
+  "desc": "Schematics and PCB files for a board that switches rune light strips. Two 74HC595 registers drive 16 PMOS channels and three IO lines pick the color through NMOS. Takes 20 to 30 V input. No firmware in the repo.",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "season": 2022
+ },
+ {
+  "title": "RM19windmillDemo and CSDN tutorials on 2019 windmill rune detection",
+  "orig": "RoboMaster视觉教程（9）风车能量机关识别2",
+  "url": "https://github.com/hejiangda/RM19windmillDemo",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Small Qt and OpenCV C++ demo for the 2019 rune: finds blades by template matching or SVM, locates the target plate and fits the circle. Test video and SVM file included. Two posts in the author's CSDN vision series go with it.",
+  "lang": "zh",
+  "license": "MIT",
+  "access": "The code is open; the CSDN posts block automated readers and may need a login",
+  "season": 2019,
+  "files": [
+   {
+    "name": "CSDN part 9: windmill detection 2",
+    "url": "https://blog.csdn.net/u010750137/article/details/100825793"
+   },
+   {
+    "name": "CSDN part 7: windmill detection links",
+    "url": "https://blog.csdn.net/u010750137/article/details/98503529"
+   }
+  ]
+ },
+ {
+  "title": "Running a rune keypoint model on the RDK X5 board, part 1: detection",
+  "orig": "RoboMaster- RDK X5能量机关实现案例（一）识别",
+  "url": "https://blog.csdn.net/xiongqi123123/article/details/145386988",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "article",
+  "desc": "Trains YOLOv8n-Pose on open rune data and ports it to the RDK X5. Covers changing the output heads, ONNX export, the quantization config and removing dequantize nodes. Written by the developer of a team's 2025 rune vision.",
+  "lang": "zh",
+  "access": "Blocks automated readers; described from the search summary, login may be needed",
+  "season": 2025
+ },
+ {
+  "title": "Step-by-step OpenCV detection of the 2023 big rune",
+  "orig": "RoboMaster 2023大能量机关视觉识别教程",
+  "url": "https://blog.csdn.net/m0_68333691/article/details/130411440",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Classical OpenCV tutorial for the 2023 rune: HSV range thresholding, multi-channel binarization, and finding the center R mark with findContours and contour hierarchy.",
+  "lang": "zh",
+  "access": "Blocks automated readers; described from the search summary, login may be needed",
+  "season": 2023
+ },
+ {
+  "title": "Simple rune detection without template matching",
+  "orig": "RoboMaster能量机关识别的简易实现",
+  "url": "https://blog.csdn.net/qq_45742471/article/details/105183884",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Beginner OpenCV walk-through for the older windmill rune: binarize, flood fill and close, filter contours by area to find the target plate, then fit a circle to get the rune center.",
+  "lang": "zh",
+  "access": "Blocks automated readers; described from the search summary, login may be needed"
+ },
+ {
+  "title": "Notes on the 2019 windmill rune: camera, prediction and error sources",
+  "orig": "关于RoboMaster2019新型能量机关的一些感想（大风车）",
+  "url": "https://blog.csdn.net/whl970831/article/details/98074965",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Post-season reflections on hitting the 2019 rune. Discusses where to mount the camera, lens choice, image processing, motion prediction models, shot control and where the errors come from.",
+  "lang": "zh",
+  "access": "Blocks automated readers; described from the search summary, login may be needed",
+  "season": 2019
+ },
+ {
+  "title": "RMUT classical vision primer with four ways to predict the windmill",
+  "orig": "RMUT传统视觉入门",
+  "url": "https://blog.csdn.net/qq_52854546/article/details/116137476",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Finds windmill blades with OpenCV thresholding, morphology and contours, then discusses predicting rotation by time, by speed, by fitting a sine function and by Kalman filter, including the problems met with each.",
+  "lang": "zh",
+  "access": "Blocks automated readers; described from the search summary, login may be needed",
+  "season": 2021
+ },
+ {
+  "title": "Rune detection log: adapting open code and a YOLO model",
+  "orig": "rm记录第三阶段（一）：能量机关",
+  "url": "https://blog.csdn.net/weixin_46421489/article/details/114290564",
+  "cat": "vision/energy-rune",
+  "kind": "article",
+  "desc": "Two-part build log from a 2021 team member. Part 1 plans changes to other schools' code, mainly Shenzhen University's Detect class. Part 2 uses YOLO for plates and light strips, with angle and distance code based on Jilin University's.",
+  "lang": "zh",
+  "access": "Blocks automated readers; described from the search summary, login may be needed",
+  "season": 2021,
+  "files": [
+   {
+    "name": "Part 2",
+    "url": "https://blog.csdn.net/weixin_46421489/article/details/114836793"
+   }
+  ]
+ },
+ {
+  "title": "Auto-labeling rune images with your own model in X-AnyLabeling",
+  "orig": "X-AnyLabeling用自己训练的模型进行AI标注RM能量机关教程",
+  "url": "https://blog.csdn.net/2401_89692529/article/details/156113750",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "article",
+  "desc": "Windows tutorial for loading a self-trained ONNX model into X-AnyLabeling to label rune images. Covers model configuration, automatic labeling, manual correction and label export.",
+  "lang": "zh",
+  "access": "Blocks automated readers; described from the search summary, login may be needed",
+  "season": 2026
+ },
+ {
+  "title": "Driving WS2812B rune light strips from a RoboMaster Type A board",
+  "orig": "能量机关 STM32HAL库开发大疆A板WS2812B彩灯（PWM+DMA）",
+  "url": "https://blog.csdn.net/m0_51756449/article/details/135067915",
+  "cat": "mechanical/field-props",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Shows how to light a homemade practice rune using WS2812B strips and a Type A board (STM32F427IIH6). Uses PWM with DMA, set up in CubeMX and built in Keil 5.",
+  "lang": "zh",
+  "access": "Blocks automated readers; described from the search summary, login may be needed"
+ },
+ {
+  "title": "CNN digit recognition for the older number-grid rune",
+  "orig": "robomaster比赛大小符识别之使用pytorch卷积神经网络",
+  "url": "https://blog.csdn.net/weixin_50569944/article/details/124000569",
+  "cat": "vision/energy-rune",
+  "kind": "article",
+  "desc": "PyTorch approach to reading the seven-segment display and nine-cell digit grid of the older rune format. Covers collecting data, augmentation, training, and locating the digits under changing light, with code.",
+  "lang": "zh",
+  "access": "Blocks automated readers; described from the search summary, login may be needed"
+ },
+ {
+  "title": "2017 automatic rune shooting with a Raspberry Pi and SVM",
+  "orig": "robomaster自动化打大神符（2017年版本）本文包括图像处理和树莓派与机器交互部分",
+  "url": "https://blog.csdn.net/genglsh/article/details/71481202",
+  "cat": "vision/energy-rune",
+  "kind": "article",
+  "desc": "Historical example for the 2017 big rune. A Raspberry Pi and camera read the target digits with image processing and an SVM, and the post also covers how the Pi communicates with the robot.",
+  "lang": "zh",
+  "access": "Blocks automated readers; described from the search summary, login may be needed",
+  "season": 2017
+ },
+ {
+  "title": "Using findContours and contour features to locate the rune target",
+  "orig": "【RoboMaster大符识别】你确定真的了解寻找轮廓函数吗？【opencv实践】",
+  "url": "https://blog.csdn.net/qq_43667130/article/details/105276577",
+  "cat": "vision/tutorials",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "article",
+  "desc": "Explains OpenCV's findContours function through a rune detection exercise, using contour features to pick out the target pattern. Aimed at people new to image processing.",
+  "lang": "zh",
+  "access": "Blocks automated readers; described from the search summary, login may be needed"
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "title": "Ember: PHOENIX RM2026 auto-aim without ROS, with IMM spin tracking",
+  "orig": "Sc_vision (Ember)",
+  "url": "https://github.com/HDU-PHOENIX/Sc_vision",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics",
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ auto-aim and power rune code with calibration tools and many test programs. An IMM models changing spin speed; a state machine controls fire. Team reports 40%+ hits at about 2 rev/s.",
+  "team": "PHOENIX (Hangzhou Dianzi University)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "IMM notes",
+    "url": "https://github.com/HDU-PHOENIX/Sc_vision/blob/main/imm.md"
+   },
+   {
+    "name": "Config tuning guide",
+    "url": "https://github.com/HDU-PHOENIX/Sc_vision/blob/main/Config_Adjustion_Tutor.md"
+   },
+   {
+    "name": "Debug notes",
+    "url": "https://github.com/HDU-PHOENIX/Sc_vision/blob/main/Debug.md"
+   },
+   {
+    "name": "Communication notes",
+    "url": "https://github.com/HDU-PHOENIX/Sc_vision/blob/main/comm.md"
+   },
+   {
+    "name": "Quickstart (unfinished)",
+    "url": "https://github.com/HDU-PHOENIX/Sc_vision/blob/main/Quickstart.md"
+   }
+  ]
+ },
+ {
+  "title": "Drone that finds a green guide light and rams an armor plate (PX4, LicheeRV Nano)",
+  "orig": "无人机引导灯辅助撞击 Armor",
+  "url": "https://github.com/HDU-PHOENIX/Quadrotor_aim",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "C++ for a LicheeRV Nano (SG2002) with a GC4653 camera. Detects the light, estimates range, and sends PX4 velocity setpoints over MAVLink 2 through search, track, climb, attack and landing states. The final strike is open loop.",
+  "team": "PHOENIX (Hangzhou Dianzi University)",
+  "lang": "zh"
+ },
+ {
+  "title": "ArUco precision landing for a PX4 drone on LicheeRV Nano",
+  "orig": "QuadrotorPilot_identify",
+  "url": "https://github.com/HDU-PHOENIX/QuadrotorPilot_identify",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "vision/dart-drone-vision"
+  ],
+  "kind": "code",
+  "desc": "C++ landing program: GC4653 camera scaled to 320x180, ArUco detection, pose solving, a landing state machine and MAVLink 2 to PX4. Includes calibration and camera tests. Needs the Nano SDK, a RISC-V musl toolchain and OpenCV 5.",
+  "team": "PHOENIX (Hangzhou Dianzi University)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Quick start guide",
+    "url": "https://github.com/HDU-PHOENIX/QuadrotorPilot_identify/blob/main/QUICK_START.md"
+   }
+  ]
+ },
+ {
+  "title": "RM2027 folding infantry firmware, upper and lower boards",
+  "orig": "27赛季折叠步兵代码",
+  "url": "https://github.com/HDU-PHOENIX/PHOENIX_2027_Infantry_jelly",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "C firmware in two projects, named up and down, for an infantry robot that folds. The README only lists remote switch modes: chassis follow, spin, folded, auto-aim, single and burst fire. No build or hardware notes.",
+  "team": "PHOENIX (Hangzhou Dianzi University)",
+  "lang": "zh",
+  "season": 2027
+ },
+ {
+  "title": "PHOENIX vision group winter tryout tasks, 2025",
+  "orig": "杭州电子科技大学PHOENIX 战队视觉组的寒假考核任务",
+  "url": "https://github.com/HDU-PHOENIX/Assetment_winter_2025",
+  "cat": "team-admin/recruiting",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "template",
+  "desc": "Winter-break assessment for vision recruits, done on native Linux and submitted by forking the repo. Four real modules: C++ and algorithms, OpenCV, machine learning, deep learning. Two more ask for proofs of famous open conjectures.",
+  "team": "PHOENIX (Hangzhou Dianzi University)",
+  "lang": "zh",
+  "season": 2025
+ },
+ {
+  "title": "TalosLink: vision-to-MCU serial protocol for STM32 and LibXR",
+  "orig": "TalosLink",
+  "url": "https://github.com/GUET-PLDX/TalosLink",
+  "cat": "embedded/drivers",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Single-header C++20 link over UART or USB CDC, usable on STM32F407. Sends attitude and projectile speed; receives aim angles, feedforward and fire advice. Handles split and noisy frames, has host tests and a 150 ms timeout. No CRC.",
+  "team": "PLDX (Guilin University of Electronic Technology)",
+  "lang": "zh"
+ },
+ {
+  "title": "SharedTopic: forward LibXR topics between boards over UART",
+  "orig": "SharedTopic / SharedTopicClient",
+  "url": "https://github.com/GUET-PLDX/SharedTopic",
+  "cat": "embedded/frameworks",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Pair of C++ LibXR/xrobot modules. The client packs chosen topics and sends them over UART; the server parses and republishes them with original timestamps. Updates are dropped when buffers are full, with no retry or acknowledgement.",
+  "team": "PLDX (Guilin University of Electronic Technology)",
+  "lang": "both",
+  "files": [
+   {
+    "name": "Sender module (SharedTopicClient)",
+    "url": "https://github.com/GUET-PLDX/SharedTopicClient"
+   }
+  ]
+ },
+ {
+  "title": "gary_gimbal: ROS-style gimbal control package with auto-aim input",
+  "orig": "gary_gimbal",
+  "url": "https://github.com/GMasterEmbeddedGroup/gary_gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C++ package with two nodes. One merges remote and vision commands into yaw and pitch targets; the other feeds the motor PID nodes. README explains pitch soft limits and aligning IMU yaw to the motor encoder at power-on.",
+  "team": "GMaster",
+  "lang": "zh"
+ }
+]
