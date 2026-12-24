@@ -1,0 +1,131 @@
+[
+ {
+  "title": "Offline armor plate detection and PnP pipeline in Python (ONNX)",
+  "url": "https://github.com/LyuxuanChen/RoboMaster-Vision",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Runs a pretrained ONNX corner detector on video, then NMS and IPPE PnP, and exports 3D plate corners as JSONL. Ships weights, two clips and calibration. Built on an HKU Astar training template. No tracking or ballistics.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Development log",
+    "url": "https://github.com/LyuxuanChen/RoboMaster-Vision/blob/main/vision_development_log.md"
+   },
+   {
+    "name": "HKU Astar training template",
+    "url": "https://github.com/HKUAstar/vision-training-assignment"
+   },
+   {
+    "name": "Source of the pretrained detector",
+    "url": "https://github.com/broalantaps/RobotDetectionModel"
+   }
+  ]
+ },
+ {
+  "title": "NEXT E 2024 auto-aim system (ROS2, based on rm_vision)",
+  "orig": "autoaim_nexte_2024",
+  "url": "https://github.com/NEXT-E-Vision/autoaim_nexte_2024",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "ROS2 Humble stack based on rm_vision with a rewritten USB-CDC serial module, plus added ballistic solving with air drag, armor plate selection and fire-angle thresholds. Uses MV-CS016 or MV-CA013 cameras. Archived.",
+  "team": "NEXT E (Xi'an University of Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "rm_vision (upstream project)",
+    "url": "https://gitlab.com/rm_vision"
+   }
+  ]
+ },
+ {
+  "title": "ROS2 auto-aim based on Chen Jun's open-source stack, 2024 version",
+  "orig": "2024版自瞄代码",
+  "url": "https://github.com/Nidhogg-max/Auto_aim_test",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Modified copy of Chen Jun's auto-aim for ROS2 Humble: light bar matching, MLP number classifier in ONNX, IPPE PnP and an EKF tracker for 2, 3 and 4 plate targets. README explains each stage. Includes a Hikrobot camera driver.",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "rm_auto_aim by Chen Jun (upstream project)",
+    "url": "https://github.com/chenjunnn/rm_auto_aim"
+   }
+  ]
+ },
+ {
+  "title": "Power rune light panel firmware for STM32F103RC",
+  "orig": "大符灯板测试",
+  "url": "https://github.com/MirikoHi/RM-fu-cmake",
+  "cat": "mechanical/field-props",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ firmware that controls one WS2812 light panel of a power rune. Has a CMake build and a CubeMX .ioc file; current code is in module/. No PCB files or wiring guide. README is signed from HFUT (Hefei University of Technology).",
+  "season": 2026,
+  "lang": "zh"
+ },
+ {
+  "title": "C++ outpost armor detection exercise with reprojection analysis",
+  "orig": "Robomaster 视觉组任务仓库",
+  "url": "https://github.com/NanFang-Mu/Robomaster",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Vision group training task: detects outpost armor plates in video or images and solves pose. Modes check reprojection error and distance, with per-frame CSV output. Docs explain threshold choices. README points to Releases for clips.",
+  "lang": "zh"
+ },
+ {
+  "title": "VisualLab: YOLO mock armor plate tracking and OCR on a Mac",
+  "orig": "007 · VisualLab",
+  "url": "https://github.com/Mavicer/007-visuallab",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Personal learning project: a small YOLO model finds printed mock armor plates, with optical flow covering brief misses. Includes armor-v1.pt weights and notes on training and failures. Not validated on real RoboMaster plates.",
+  "lang": "zh",
+  "license": "AGPL-3.0"
+ },
+ {
+  "title": "Boilerbot head-up display (HUD) for robot operators",
+  "url": "https://github.com/PurdueRM/HUD",
+  "cat": "tools/other",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "hardware",
+  "desc": "Prototype meant to overlay supercap voltage, sensor values and an aim scope on the operator's camera view using an LCD and holographic film. Python GUI and hardware folder. Notes list blurred text and reflection problems. Archived.",
+  "team": "Purdue RoboMaster club (Purdue University)",
+  "season": 2019,
+  "lang": "en"
+ },
+ {
+  "title": "Node.js browser control for the RoboMaster TT drone",
+  "orig": "nodejs-robomaster-tt",
+  "url": "https://github.com/MauriceNorden/nodejs-robomaster-tt",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Proof of concept that flies the RoboMaster TT (Tello) from a web page: a WebSocket server passes plain-text SDK commands to a UDP client. No camera stream. The repo includes the English Tello SDK 3.0 guide.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Tello SDK 3.0 User Guide (PDF)",
+    "url": "https://github.com/MauriceNorden/nodejs-robomaster-tt/blob/main/Tello_SDK_3.0_User_Guide_en.pdf"
+   }
+  ]
+ }
+]
