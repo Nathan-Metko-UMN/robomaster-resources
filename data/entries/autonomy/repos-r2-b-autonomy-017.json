@@ -1,0 +1,60 @@
+[
+ {
+  "title": "HKU Astar sentry decision module with BehaviorTree.CPP (ROS 1)",
+  "orig": "DecisionNode",
+  "url": "https://github.com/HKUAstar/DecisionNode",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "Sentry strategy kept in one XML behavior tree, so priorities change without recompiling. Includes a backup tree for rollback, Groot2 viewing, a serial node for referee, radar and navigation data, and a way to test without a robot.",
+  "team": "HKU Astar (The University of Hong Kong)",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "strategy_tree.xml (current strategy)",
+    "url": "https://github.com/HKUAstar/DecisionNode/blob/main/src/decision_node/config/strategy_tree.xml"
+   },
+   {
+    "name": "backup_tree.xml (rollback strategy)",
+    "url": "https://github.com/HKUAstar/DecisionNode/blob/main/src/decision_node/config/backup_tree.xml"
+   }
+  ]
+ },
+ {
+  "title": "Neural network that solves projectile aim from target position",
+  "orig": "弹道计算神经网络",
+  "url": "https://github.com/Greatghost/Ballistic-Neural-Network",
+  "cat": "vision/prediction-ballistics",
+  "kind": "code",
+  "desc": "Python MLP (about 108k parameters) maps target x, y, z to pitch, yaw and muzzle speed. Trained on simulated flight with gravity, drag and wind. The author estimates 0.05-0.1 ms per solve on an i5, against 10-20 ms for a simulation search.",
+  "lang": "zh"
+ },
+ {
+  "title": "STM32F407 firmware framework for the DJI Type C board, sentry chassis test",
+  "orig": "RM2026_Robot_Sentry_ChassisForTEST",
+  "url": "https://github.com/Interweave05/RM2026_Robot_Sentry_ChassisForTEST",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS framework with a C board layer, C++ app layer and separate device drivers. Has gimbal and chassis app templates, a serial terminal, and gyro calibration saved to flash. The readme warns that many features are untested.",
+  "season": 2026,
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster maze exploration and mapping in Python",
+  "orig": "RoboMaster: สำรวจเขาวงกต",
+  "url": "https://github.com/Isao12345/Rdj",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Explores a grid maze by depth-first search, using a gimbal-swept ToF sensor and two Sharp distance sensors to align to walls. Saves a JSON map and has a simulator, map viewers and unit tests. Tests use simulated data only.",
+  "lang": "other",
+  "files": [
+   {
+    "name": "Development notes",
+    "url": "https://github.com/Isao12345/Rdj/blob/main/DEVELOPMENT.md"
+   }
+  ]
+ }
+]

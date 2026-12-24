@@ -1,0 +1,168 @@
+[
+ {
+  "title": "Sentry mapping and low-speed navigation with a MID360 LiDAR (ROS 2 Humble)",
+  "orig": "rcia哨兵建图和低速导航完整代码开源",
+  "url": "https://github.com/ZAHT2/sentry-mid360-navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Point-LIO odometry, small_gicp relocalization, slam_toolbox mapping and Nav2, plus a serial bridge to an A-board chassis. Builds on PolarBear's pb2025_sentry_nav. Has step-by-step procedures, a known-issues list and a demo video.",
+  "lang": "both",
+  "files": [
+   {
+    "name": "Mapping procedure (Chinese)",
+    "url": "https://github.com/ZAHT2/sentry-mid360-navigation/blob/main/mid360_%E5%AE%BF%E4%B8%BB%E6%9C%BA%E5%BB%BA%E5%9B%BE%E6%B5%81%E7%A8%8B.md"
+   },
+   {
+    "name": "Navigation procedure (Chinese)",
+    "url": "https://github.com/ZAHT2/sentry-mid360-navigation/blob/main/mid360_%E5%AF%BC%E8%88%AA%E5%9B%BA%E5%AE%9A%E6%B5%81%E7%A8%8B.md"
+   },
+   {
+    "name": "Firmware cmd_vel patch notes",
+    "url": "https://github.com/ZAHT2/sentry-mid360-navigation/blob/main/firmware_nav2_cmdvel_patch.md"
+   },
+   {
+    "name": "Known issues",
+    "url": "https://github.com/ZAHT2/sentry-mid360-navigation/blob/main/ISSUES.md"
+   },
+   {
+    "name": "Low-speed navigation demo video",
+    "url": "https://github.com/ZAHT2/sentry-mid360-navigation/blob/main/docs/demo/low_speed_navigation_demo.mp4"
+   }
+  ]
+ },
+ {
+  "title": "NeuronsGym: sim-to-real training for RoboMaster EP navigation and combat",
+  "orig": "NeuronsGym: A Hybrid Framework and Benchmark for Robot Tasks with Sim2Real Policy Learning",
+  "url": "https://github.com/DRL-CASIA/NeuronsGym",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/learning",
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Unity3D simulator (Linux) with a Python API to train navigation and shooting policies, with adjustable friction, mass, PID and delay. Real-robot code runs on a RoboMaster EP with RPLiDAR S2 and Jetson NX under ROS Melodic.",
+  "team": "DRL-CASIA (Institute of Automation, Chinese Academy of Sciences)",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "Infantry robot simulator for Gazebo with Cartographer SLAM",
+  "orig": "InfantryRobotSimulator",
+  "url": "https://github.com/UoN-Lancet/InfantryRobotSimulator",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 1 catkin packages with an infantry robot model, a 1v1 arena, motion control including chassis spin, Cartographer SLAM and 2D navigation. A serial node allows tests on a real robot. Smoother spin while moving is still on the to-do list.",
+  "team": "Lancet (University of Nottingham)",
+  "lang": "zh"
+ },
+ {
+  "title": "2027 sentry firmware for two DM-MC02 boards",
+  "orig": "WHURM2027_sentry_mc02",
+  "url": "https://github.com/Bayekq/WHURM2027_sentry_mc02",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Chassis and gimbal each run on a DM-MC02 (STM32H723VG) from one shared code base, built per role with Make. Uses STM32 HAL, FreeRTOS and C++14. Includes board manuals, a wiring table and a Codex skill for finding and debugging code.",
+  "team": "Wuhan University RoboMaster team",
+  "season": 2027,
+  "lang": "zh"
+ },
+ {
+  "title": "2027 infantry firmware for two STM32F407 C boards",
+  "orig": "RM2027_Foot_Soldier",
+  "url": "https://github.com/CZY-06/RM2027_Foot_Soldier",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "Two C boards linked over CAN1 run a four-wheel chassis with spin, a gimbal with lifting neck and folding, friction wheels and an M2006 feeder. Docs cover data flow, flashing and field problems. Has a separate DM-MC02 (STM32H723) port.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "HNU YueLu basic_framework ported to the DM-MC02 (STM32H723) board",
+  "orig": "26年中国高校智能机器人主题三 / basic_framework for DM-MC02",
+  "url": "https://github.com/XiaoxingCHN/26IRCCSoftware",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Port of Hunan University's C firmware framework to the Damiao DM-MC02, with FDCAN set for CAN 2.0 and DSP libraries for the M7 core. Flash and USB modules are not ported. Used for a 2026 Chinese university robot contest, not RoboMaster.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Original basic_framework (GitHub)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   },
+   {
+    "name": "Original basic_framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "DM-MC02 board documents (Gitee)",
+    "url": "https://gitee.com/kit-miao/dm-mc02"
+   }
+  ]
+ },
+ {
+  "title": "Robocon 2026 R1 and R2 firmware with a custom STM32F407 board",
+  "orig": "Robocon2026主赛R1和R2机器人的代码仓库",
+  "url": "https://github.com/AlexiaQAQ/Robocon2026",
+  "cat": "embedded/robot-code",
+  "also": [
+   "electrical/main-boards",
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "Robocon, not RoboMaster, but one chassis runs on the RoboMaster A board. Code covers omni-wheel chassis, lifts, suction and dual 6-axis arms. Links to board schematic and PCB, mechanical files and vision code. National first prize.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Custom STM32F407VET6 board, schematic and PCB",
+    "url": "https://oshwhub.com/alexia0/project_krimgbaw"
+   },
+   {
+    "name": "Mechanical design files (forum thread)",
+    "url": "https://rcbbs.top/t/topic/4319"
+   },
+   {
+    "name": "Vision and decision code",
+    "url": "https://github.com/inkccc/Rc2026"
+   }
+  ]
+ },
+ {
+  "title": "2019 high school summer camp robot code with genetic-algorithm strategy",
+  "orig": "RM2019高中生夏令营第八组嵌入底层框架",
+  "url": "https://github.com/ZhuYanzhen1/RM2019-Group8",
+  "cat": "embedded/robot-code",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Group 8's Cortex-M4 firmware with FreeRTOS, odometry and PID, plus PC software and a fixed-length serial protocol. Position fuses odometry with vision from a Manifold computer. Notes explain a genetic algorithm for picking game moves.",
+  "team": "RoboMaster 2019 High School Summer Camp, Group 8",
+  "season": 2019,
+  "lang": "zh",
+  "license": "GPL-3.0"
+ },
+ {
+  "title": "Daily arXiv paper digest with RoboMaster relevance notes",
+  "orig": "Auto Paper Agent",
+  "url": "https://github.com/Udian-Semir/Auto_Paper",
+  "cat": "tools/other",
+  "kind": "tool",
+  "desc": "GitHub Actions job that picks up to 6 new papers a day on topics such as SLAM, pose estimation and RL, then posts DeepSeek summaries in Chinese as GitHub Issues. Each notes possible use in auto-aim, radar or sentry. Topics are configurable.",
+  "lang": "zh",
+  "access": "Needs your own DeepSeek API key"
+ }
+]
