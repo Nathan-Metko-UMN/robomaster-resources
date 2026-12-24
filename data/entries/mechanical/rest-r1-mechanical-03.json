@@ -31,7 +31,7 @@
     "url": "https://github.com/woquchonglang/PinyEngineer/blob/2026/.docs/frame.png"
    },
    {
-    "name": "Project details (profile.md)",
+    "name": "Framework design notes (profile.md)",
     "url": "https://github.com/woquchonglang/PinyEngineer/blob/2026/.docs/profile.md"
    }
   ]
@@ -81,52 +81,6 @@
   ]
  },
  {
-  "title": "Cycloidal Studio: browser tool for designing cycloidal reducer tooth profiles",
-  "url": "https://github.com/SHKinsem/cycloidal-studio",
-  "cat": "tools/calculators",
-  "also": [
-   "mechanical/design-skills"
-  ],
-  "kind": "tool",
-  "desc": "Set pin circle, pin radius, eccentricity, lobe count and torque, then export the profile. Predicts as-built backlash and jam risk from the chosen machining processes with a 400-sample Monte Carlo. Includes an NSGA-II optimizer in Python.",
-  "lang": "both",
-  "license": "MIT",
-  "star": true,
-  "files": [
-   {
-    "name": "Live web tool",
-    "url": "https://shkinsem.github.io/cycloidal-studio/"
-   }
-  ]
- },
- {
-  "title": "SJTU mechanical group training handbook and slides (V1.0 draft)",
-  "orig": "机械部培训文档latex&PPT",
-  "url": "https://github.com/SJTU-RoboMaster-Team/Robomaster-training-handbook",
-  "cat": "learning/mechanical-courses",
-  "also": [
-   "team-admin/training"
-  ],
-  "kind": "manual",
-  "desc": "Parts handbook for new mechanical members as PDF with LaTeX source, plus slide decks listed for parts, mechanics of materials, mechanism theory and engineering materials. A first draft from October 2020.",
-  "team": "Jiaolong (Shanghai Jiao Tong University)",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Robomaster.pdf",
-    "url": "https://github.com/SJTU-RoboMaster-Team/Robomaster-training-handbook/blob/main/Robomaster.pdf"
-   },
-   {
-    "name": "RobomasterV1.pdf",
-    "url": "https://github.com/SJTU-RoboMaster-Team/Robomaster-training-handbook/blob/main/RobomasterV1.pdf"
-   },
-   {
-    "name": "Training slides folder",
-    "url": "https://github.com/SJTU-RoboMaster-Team/Robomaster-training-handbook/tree/main/%E6%95%99%E6%9D%90PPT"
-   }
-  ]
- },
- {
   "title": "Moving and rotating practice target vehicle firmware (v1.0)",
   "orig": "RoboMaster TargetVehicle v1.0",
   "url": "https://github.com/WJH66-del/robomaster-target-vehicle",
@@ -140,23 +94,31 @@
   "license": "MIT"
  },
  {
-  "title": "RM2016 infantry robot source code (June 28 version)",
+  "title": "Official RM2016 infantry robot firmware V1.6.4 with calibration tool (mirror)",
   "orig": "RM2016步兵车开源代码 6-28",
   "url": "https://github.com/HML2016/Robomasters",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "C code for a 2016-season infantry robot, uploaded in a single 2018 commit with no README. The repo description also mentions mechanical parts, but only the code folder is present. Mainly of historical interest.",
+  "desc": "Keil project in C for the official 2016 infantry robot, with MPU6050 and protocol code. Also holds the main board calibration software V2.1.0 and its manual. Re-uploaded by a third party in 2018; the mechanical parts it mentions are absent.",
   "lang": "zh",
   "season": 2016,
   "files": [
    {
-    "name": "Code folder",
-    "url": "https://github.com/HML2016/Robomasters/tree/master/RM2016%E6%AD%A5%E5%85%B5%E8%BD%A6%E5%BC%80%E6%BA%90%E4%BB%A3%E7%A0%81%206-28"
+    "name": "Firmware V1.6.4 (Keil project)",
+    "url": "https://github.com/HML2016/Robomasters/tree/master/RM2016%E6%AD%A5%E5%85%B5%E8%BD%A6%E5%BC%80%E6%BA%90%E4%BB%A3%E7%A0%81%206-28/RM2016_INFANTRY_OPEN_SOURCEV.1.6.4"
+   },
+   {
+    "name": "Main board calibration software V2.1.0 (RAR)",
+    "url": "https://github.com/HML2016/Robomasters/blob/master/RM2016%E6%AD%A5%E5%85%B5%E8%BD%A6%E5%BC%80%E6%BA%90%E4%BB%A3%E7%A0%81%206-28/%E6%88%98%E8%BD%A6%E4%B8%BB%E6%8E%A7%E6%9D%BF%E6%A0%A1%E5%87%86%E8%BD%AF%E4%BB%B6V2.1.0.rar"
+   },
+   {
+    "name": "Calibration software manual V1.0 (DOC)",
+    "url": "https://github.com/HML2016/Robomasters/blob/master/RM2016%E6%AD%A5%E5%85%B5%E8%BD%A6%E5%BC%80%E6%BA%90%E4%BB%A3%E7%A0%81%206-28/%E6%AD%A5%E5%85%B5%E8%BD%A6%E6%A0%A1%E5%87%86%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6V1.0.doc"
    }
   ]
  },
  {
-  "title": "Rookie contest car: STM32F103 firmware, parts list and design notes",
+  "title": "Rookie contest robot car: STM32F103 code, wiring tables and design notes",
   "orig": "RoboMaster25届新生赛",
   "url": "https://github.com/sishui945/RoboMaster_Rookie_Contest",
   "cat": "team-admin/training",
@@ -164,7 +126,17 @@
    "embedded/robot-code"
   ],
   "kind": "code",
-  "desc": "Example of a low-cost newcomer contest robot: STM32F103C8T6, four TT motors, two motor driver modules, four servos for gimbal and gripper, a gel-ball shooter and a PS2 gamepad. Includes C code and an overall design document.",
-  "lang": "zh"
+  "desc": "Newcomer contest robot: STM32F103C8T6, four TT motors, servo gimbal and gripper, gel-ball shooter, PS2 gamepad. Has C code and a design document with wiring tables, but its pin lists disagree in places. No CAD.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Design document (wiring, code, button map)",
+    "url": "https://github.com/sishui945/RoboMaster_Rookie_Contest/blob/main/%E6%95%B4%E4%BD%93%E8%AE%BE%E8%AE%A1.md"
+   },
+   {
+    "name": "Firmware folder",
+    "url": "https://github.com/sishui945/RoboMaster_Rookie_Contest/tree/main/RM_CAR_01"
+   }
+  ]
  }
 ]
