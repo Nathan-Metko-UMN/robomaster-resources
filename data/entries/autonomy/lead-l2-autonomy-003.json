@@ -1,98 +1,5 @@
 [
  {
-  "title": "HKUST ENTERPRIZE index of open-source releases",
-  "orig": "【开源汇总】香港科技大学ENTERPRIZE战队（持续更新）",
-  "url": "https://bbs.robomaster.com/article/54254",
-  "cat": "community/lists",
-  "also": [
-   "teams/hk-mo-tw"
-  ],
-  "kind": "article",
-  "desc": "Running list of the team's forum releases: supercapacitor boards, chassis power control, wireless charging, a power rune dataset, gantry and 7-axis engineer robots, and a wheel-legged infantry structure.",
-  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
-  "lang": "zh",
-  "star": true,
-  "files": [
-   {
-    "name": "RM2024 supercapacitor controller, hardware and software",
-    "url": "https://bbs.robomaster.com/wiki/4580/54127"
-   },
-   {
-    "name": "RM2024 chassis power control algorithm",
-    "url": "https://bbs.robomaster.com/article/54121"
-   },
-   {
-    "name": "RM2025 compact 1980 J capacitor bank",
-    "url": "https://bbs.robomaster.com/article/760959"
-   },
-   {
-    "name": "RM2025 supercapacitor and wireless charging system",
-    "url": "https://bbs.robomaster.com/wiki/4580/761385"
-   },
-   {
-    "name": "RM2025 wireless charging station mechanics",
-    "url": "https://bbs.robomaster.com/article/760961"
-   },
-   {
-    "name": "RM2025 power rune simulated dataset",
-    "url": "https://bbs.robomaster.com/article/714430"
-   },
-   {
-    "name": "RM2024 gantry engineer robot and custom controller",
-    "url": "https://bbs.robomaster.com/article/48014"
-   },
-   {
-    "name": "RM2025 7-axis engineer robot",
-    "url": "https://bbs.robomaster.com/article/803685"
-   }
-  ]
- },
- {
-  "title": "Horizon RM2025 radar station: LiDAR and camera fusion code",
-  "orig": "ROBOMASTER-2025-华北理工大学HORIZON战队-雷达站方案",
-  "url": "https://github.com/BreCaspian/ROBOMASTER-HORIZON-LiDAR-2025",
-  "cat": "vision/radar",
-  "also": [
-   "vision/armor-detection"
-  ],
-  "kind": "code",
-  "desc": "ROS Noetic rework of T-UP's 2023 radar code with TensorRT YOLOv5, ByteTrack, a GUI and UART tests. Main LiDAR is the CH128X; Livox units also listed. No longer maintained. Releases hold newer car and armor weights.",
-  "team": "HORIZON (North China University of Science and Technology)",
-  "lang": "zh",
-  "license": "GPL-3.0",
-  "season": 2025,
-  "files": [
-   {
-    "name": "Car and armor detector weights (releases)",
-    "url": "https://github.com/BreCaspian/ROBOMASTER-HORIZON-LiDAR-2025/releases"
-   },
-   {
-    "name": "Project wiki",
-    "url": "https://github.com/BreCaspian/ROBOMASTER-HORIZON-LiDAR-2025/wiki"
-   },
-   {
-    "name": "Demo video",
-    "url": "https://www.bilibili.com/video/BV1AWtgzREbX/"
-   },
-   {
-    "name": "LiDAR rosbag recordings",
-    "url": "https://github.com/BreCaspian/ROBOMASTER-2025-LiDAR-ROSBAG"
-   },
-   {
-    "name": "LiDAR-camera calibration validator",
-    "url": "https://github.com/BreCaspian/LiDAR-Camera_Calibration_Validator"
-   },
-   {
-    "name": "TRTInferX YOLOv11 INT8 inference engine",
-    "url": "https://github.com/BreCaspian/TRTInferX"
-   },
-   {
-    "name": "T-UP 2023 radar code it is based on",
-    "url": "https://github.com/tup-robomaster/RM_Radar2023"
-   }
-  ]
- },
- {
   "title": "TJURM 2024 auto-aim algorithm wiki",
   "orig": "TJURM自瞄算法Wiki",
   "url": "https://github.com/HHgzs/TJURM-2024/wiki/TJURM%E8%87%AA%E7%9E%84%E7%AE%97%E6%B3%95Wiki",
@@ -101,14 +8,22 @@
    "vision/deployment"
   ],
   "kind": "wiki",
-  "desc": "Explains armor detection that combines YOLOv5 with classical vision, then tracking and firing. Covers fixing outpost background bias in the dataset, and distilling YOLOv5x down to YOLOv5n with CrossKD.",
+  "desc": "Explains armor detection combining YOLOv5 with classical vision, two EKF motion models, and firing delay figures. Also covers removing outpost bias from the dataset and distilling YOLOv5x into YOLOv5n with CrossKD.",
   "team": "TJURM (Tianjin University)",
   "lang": "zh",
   "season": 2024,
   "files": [
    {
-    "name": "TJURM-2024 repository",
+    "name": "TJURM-2024 auto-aim code (Apache-2.0)",
     "url": "https://github.com/HHgzs/TJURM-2024"
+   },
+   {
+    "name": "OpenRM-2024 algorithm library it depends on",
+    "url": "https://github.com/HHgzs/OpenRM-2024"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://www.bilibili.com/video/BV1jApUe1EPT/"
    }
   ]
  },
@@ -135,51 +50,16 @@
   ]
  },
  {
-  "title": "Purdue RoboMaster shared control library (archived)",
-  "url": "https://github.com/PurdueRM/control-base",
-  "cat": "embedded/frameworks",
-  "also": [
-   "teams/north-america"
-  ],
-  "kind": "code",
-  "desc": "STM32 and FreeRTOS code shared across Purdue's robots, with board bases for the Type A and Type C boards. README covers VSCode, OpenOCD and GCC setup, a GM6020 motor config example and code style. Read-only since May 2025.",
-  "team": "Purdue RoboMaster (Purdue University)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Commit used by Swerve-Standard",
-    "url": "https://github.com/RoboMaster-Club/control-base/tree/272c4b31958a031b734014169daffa56794cccf1"
-   }
-  ]
- },
- {
-  "title": "UT RAS KiCad library with RoboMaster symbols",
-  "url": "https://github.com/ut-ras/KiCad_Library",
-  "cat": "electrical/design-skills",
-  "also": [
-   "teams/north-america"
-  ],
-  "kind": "hardware",
-  "desc": "KiCad symbols, footprints and 3D models for connectors, ICs and passives. Includes RoboMaster symbol files for connectors and ICs, plus an NVIDIA set. The team's supercapacitor board uses it as a submodule.",
-  "team": "UT RAS (University of Texas at Austin)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Commit used by the supercapacitor board",
-    "url": "https://github.com/ut-ras/KiCad_Library/tree/443e8e3b5d7b99fbbb3a7c256e639e64973168b2"
-   }
-  ]
- },
- {
-  "title": "AT-Docs list of RoboMaster vision projects",
+  "title": "AT-Docs list of RoboMaster algorithm projects",
   "orig": "开源",
   "url": "https://github.com/AovoT/AT-Docs/blob/master/src/share/RM/AlgorithmGroup/OpenSources.md",
   "cat": "community/lists",
   "also": [
-   "vision/auto-aim"
+   "vision/auto-aim",
+   "autonomy/sentry-navigation"
   ],
   "kind": "wiki",
-  "desc": "Short link list for vision members, sorted into classical detection, neural network detection, Kalman filters and ballistics. Names rm_auto_aim, HUST and T-UP infantry vision code, TensorRT and OpenVINO detectors, and SolveTrajectory.",
+  "desc": "Short link list by topic: armor detection, Kalman filters, ballistics, sentry navigation, engineer vision, Unity simulation, rm-controls, a labeled dataset and two labeling tools. Includes T-UP, HUST and SCAU code.",
   "lang": "zh"
  },
  {
@@ -199,8 +79,15 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "video",
-  "desc": "Video on an open-source ROS 2 Humble and Gazebo simulation of an omnidirectional robot carrying a Livox Mid-360. Meant for teams that do not have enough LiDARs to test on.",
-  "lang": "zh"
+  "desc": "Demo of an open-source ROS 2 Humble and Gazebo simulation: an omnidirectional robot with a Livox Mid-360, using the same interface as the real LiDAR. Aimed at teams short of LiDARs. Code is on GitHub.",
+  "lang": "zh",
+  "orig": "（开源）队里mid360不够？ros2 humble +mid360仿真来啦，全向移动小车+mid360雷达+ros2 gazebo仿真，适配实机雷达接口",
+  "files": [
+   {
+    "name": "Simulation code (GitHub)",
+    "url": "https://github.com/Keith-iise/ros2_humble_mid360_simulation.git"
+   }
+  ]
  },
  {
   "title": "Beihang Transistor training, week 4: navigation and ROS 2 basics",
@@ -210,16 +97,28 @@
    "team-admin/training"
   ],
   "kind": "video",
-  "desc": "Week 4 of the algorithm group's member training. Gives an overview of robot navigation and introduces ROS 2.",
+  "desc": "Recorded session from the algorithm group's member training, posted June 2026. Covers the main ideas of robot navigation, ROS 2 basics, and conventions for writing simple ROS 2 packages.",
   "team": "Transistor (Beihang University)",
-  "lang": "zh"
+  "lang": "zh",
+  "orig": "北航Transistor算法组培训第四周——导航组概论、ros2基础"
  },
  {
-  "title": "Balancing infantry series, part 2: MATLAB simulation",
+  "title": "Wheel-legged balancing infantry tutorial, part 2: MATLAB simulation",
   "url": "https://www.bilibili.com/video/BV1Kz421z7bM/",
   "cat": "embedded/balance-control",
   "kind": "video",
-  "desc": "Second video in a series on building a balancing infantry robot. This part covers simulating the robot in MATLAB.",
-  "lang": "zh"
+  "desc": "Walks through the MATLAB simulation and fitting files for a robot with LK9025 wheel motors, DM8009 joint motors and a DJI C board. Part 1 covers theory, part 3 the Keil code. The first 15 minutes were not recorded.",
+  "lang": "zh",
+  "orig": "平衡步兵理论，仿真，源码详细讲解。助您快速上手。（二，matlab仿真讲解）",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "season": 2024,
+  "files": [
+   {
+    "name": "Part 1: theory",
+    "url": "https://www.bilibili.com/video/BV1cw4m1i7fj/"
+   }
+  ]
  }
 ]
