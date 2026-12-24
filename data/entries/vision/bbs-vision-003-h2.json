@@ -8,11 +8,11 @@
    "embedded/frameworks"
   ],
   "kind": "code",
-  "desc": "C++ source and 11-chapter report for ROS 2 Jazzy and ros2_control at 1 kHz: DJI and DM motor plugins over SocketCAN, Pinocchio arm gravity compensation, chassis power limiting, referee link. Authors say arm tracking accuracy is still weak.",
+  "desc": "C++ source and an 11-chapter report. ROS 2 Jazzy and ros2_control at 1 kHz, DJI and Damiao motor plugins over SocketCAN, Pinocchio gravity compensation for the arm, chassis power limiting, referee link. Fast arm moves still track poorly.",
   "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-SA 4.0 (forum post); the repo has no license file",
+  "license": "CC BY-NC-SA 4.0 (forum post); no license for the repo as a whole, src/ecat_interface is GPL-3.0",
   "files": [
    {
     "name": "GitHub repo (source and report)",
@@ -38,7 +38,7 @@
   "src": "bbs:1889188"
  },
  {
-  "title": "Radar station SDR notes, part 2: coax loss, AGC overload and filter setup",
+  "title": "Radar station SDR notes, part 2: coax loss, input overload and filter setup",
   "orig": "Navigator RMUC 2026雷达开发小记【应该不止第二章】",
   "url": "https://bbs.robomaster.com/article/1884176",
   "cat": "vision/radar",
@@ -46,7 +46,7 @@
    "electrical/communication"
   ],
   "kind": "article",
-  "desc": "Fixes for PlutoSDR receivers: 50-5 coax or an LNA at the antenna for 10 m runs, cable strain relief, hardware AGC so a source 0.5-1 m away cannot overload the AD936x, manual filter setup in GNU Radio. Adds an untested anti-drone laser idea.",
+  "desc": "PlutoSDR receivers: 50-5 coax or an LNA at the antenna for 10 m runs, cable strain relief, hardware AGC so a source 0.5-1 m away does not overload the input. Also manual filter settings for FMCOMMS transmitters and an untested laser idea.",
   "team": "Navigator (Beijing Normal-Hong Kong Baptist University)",
   "season": 2026,
   "lang": "zh",
@@ -71,18 +71,22 @@
    {
     "name": "PIP coaxial laser mount that the laser idea builds on",
     "url": "https://bbs.robomaster.com/article/1883343"
+   },
+   {
+    "name": "Coax loss tables: SYV, LMR and RG cable (WeChat article)",
+    "url": "https://mp.weixin.qq.com/s/70XtPb7EJJdpuR0tAn9lWQ"
    }
   ],
   "src": "bbs:1884176"
  },
  {
-  "title": "Quadruped walking policy training for ROBOCON 2026 (Isaac Lab, PPO)",
+  "title": "Reinforcement learning for a walking quadruped, ROBOCON 2026 (Isaac Lab, PPO)",
   "orig": "【RC2026 福州大学浮舟湿地实验室 马术强化学习运控训练开源】",
   "url": "https://bbs.robomaster.com/article/1938225",
   "cat": "autonomy/learning",
   "kind": "code",
-  "desc": "Trains a 12-joint quadruped that senses only IMU and joint data (45 inputs). Reports 3 m/s on rough ground and stable stairs under 15 cm. README explains rewards, curriculum and an actuator network fitted to real motor data for sim-to-real.",
-  "team": "FZSD ROBOCON team (Fuzhou University)",
+  "desc": "Trains a 12-joint robot that senses only IMU and joint data. Reports 3 m/s on rough ground and stable stairs under 15 cm. Includes a motor model fitted to real motor data but no trained policy. README explains rewards and curriculum.",
+  "team": "FZSD (Fuzhou University)",
   "season": 2026,
   "lang": "zh",
   "license": "Apache-2.0 (code), CC BY-NC-SA 4.0 (forum post)",
@@ -96,7 +100,7 @@
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9281863ddf4a444bad9710c1896bde121786270366162/mmexport1786270308320.mp4"
    },
    {
-    "name": "On-robot deployment post (its GitHub link is dead)",
+    "name": "On-robot deployment post (summary only, its GitHub link is dead)",
     "url": "https://bbs.robomaster.com/article/1941477"
    }
   ],
