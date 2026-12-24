@@ -90,11 +90,15 @@
   "kind": "code",
   "lang": "en",
   "team": "Texas Aimbots (Texas A&M University)",
-  "desc": "Main repo aimbots-dev is a Taproot-based C++ firmware for the team's robots (GPL-3.0). Others cover the older vision code, a 2D Monte Carlo localization simulator, ESP32 sensor devices, sentry navigation and interview challenges.",
+  "desc": "Main repo aimbots-dev is Taproot-based C++ firmware (GPL-3.0). Others cover the 2026-27 autonomy code, older vision code, a 2D Monte Carlo localization simulator with A* path finding, ESP32 sensor devices and interview challenges.",
   "files": [
    {
     "name": "aimbots-dev firmware",
     "url": "https://github.com/TAMU-Robomasters/aimbots-dev"
+   },
+   {
+    "name": "Goose-Eyes (2026-27 autonomy)",
+    "url": "https://github.com/TAMU-Robomasters/Goose-Eyes"
    },
    {
     "name": "cv_main (old vision code)",
@@ -158,7 +162,7 @@
    "teams/north-america"
   ],
   "kind": "code",
-  "lang": "en",
+  "lang": "both",
   "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
   "desc": "Firmware for several seasons from 2017 to 2026 (GPL-3.0), a 2026 C++ vision stack with MindVision camera bring-up notes, the Python 2023 perception stack, 2024 navigation work and engineer arm control.",
   "files": [
@@ -238,7 +242,7 @@
   "kind": "code",
   "lang": "en",
   "team": "Triton Robotics (UC San Diego)",
-  "desc": "Main embedded code is TR-mbed, in C++. TR-Autonomy is the parent repo for the Jetson software, with boot, serial terminal and setup notes. Also holds a simulator meant for sharing with other North American teams.",
+  "desc": "Main embedded code is TR-mbed, in C++. TR-Autonomy is the parent repo for the Jetson software, with setup notes. RMTC-Simulation is a ROS 2 Humble and PyBullet simulator with an arena, three robot models and keyboard control.",
   "files": [
    {
     "name": "TR-mbed",
@@ -312,7 +316,7 @@
   "kind": "code",
   "lang": "en",
   "team": "ThornBots (Rose-Hulman Institute of Technology)",
-  "desc": "Third-generation Taproot firmware (MCBV3), ROS 2 sentry packages for Isaac ROS and RealSense, a Gazebo test suite with a model of the ARCC season 2 3v3 field, an engineer URDF, and electrical files.",
+  "desc": "Taproot firmware (MCBV3) plus a ROS 2 sentry stack with RPLIDAR A2M8 localization and EKF armor tracking. Also a Gazebo model of the ARCC season 2 3v3 field, an engineer URDF and electrical files.",
   "files": [
    {
     "name": "MCBV3 firmware",
@@ -366,12 +370,24 @@
     "url": "https://github.com/RoboGrinder-at-Virginia-Tech/Inf_24_temp"
    },
    {
+    "name": "Inf_mini_24_temp (mini infantry)",
+    "url": "https://github.com/RoboGrinder-at-Virginia-Tech/Inf_mini_24_temp"
+   },
+   {
     "name": "Inf_omni_23",
     "url": "https://github.com/RoboGrinder-at-Virginia-Tech/Inf_omni_23"
    },
    {
     "name": "Inf_22",
     "url": "https://github.com/RoboGrinder-at-Virginia-Tech/Inf_22"
+   },
+   {
+    "name": "MATLAB ballistic fitting",
+    "url": "https://github.com/RoboGrinder-at-Virginia-Tech/MATLAB-Ballistic"
+   },
+   {
+    "name": "Operator client UI (2022)",
+    "url": "https://github.com/RoboGrinder-at-Virginia-Tech/Infantry_Client_UI"
    },
    {
     "name": "autoaim-unet-basic",
@@ -462,7 +478,7 @@
   "kind": "code",
   "lang": "both",
   "team": "UrsaWorks (Washington University in St. Louis)",
-  "desc": "Shows a US team adapting Chinese open source: a 2026 ROS 2 vision repo built on SMBU PolarBear's code and a fork of Tongji's sp_vision_25, next to separate lower-board firmware for infantry, hero and sentry.",
+  "desc": "Shows a US team adapting Chinese open source: a 2026 ROS 2 armor auto-aim repo built on SMBU PolarBear's code and a fork of Tongji's sp_vision_25, next to separate lower-board firmware for infantry and hero.",
   "season": 2026,
   "files": [
    {
@@ -522,18 +538,17 @@
   ]
  },
  {
-  "title": "Michigan ARC taproot tutorial and GitHub organization",
+  "title": "Michigan ARC step-by-step Taproot tutorial",
   "url": "https://github.com/Michigan-ARC/taproot-tutorial",
   "cat": "embedded/tutorials",
   "also": [
-   "community/lists",
+   "embedded/frameworks",
    "teams/north-america"
   ],
   "kind": "course",
   "lang": "en",
-  "star": true,
   "team": "Michigan ARC (University of Michigan)",
-  "desc": "Step-by-step wiki on programming a RoboMaster robot with Taproot: setup, command-based structure, hardware abstractions for DJI motors, input mapping and advanced features. The organization also keeps a Taproot fork.",
+  "desc": "Eight chapters on programming a RoboMaster robot with Taproot: setup, command-based structure, DJI motor abstractions, input mapping, advanced features, chassis power limiting and control algorithms. Published in September 2026.",
   "files": [
    {
     "name": "Tutorial website",
@@ -598,7 +613,7 @@
   ],
   "kind": "code",
   "lang": "en",
-  "team": "MacFalcons (McMaster University)",
+  "team": "MAC RoboMaster (McMaster University)",
   "desc": "Two accounts. One holds vision work: YOLO detectors, a 2024 ROS 2 sentry using a Mid-360 and a CV workshop. The other holds C firmware with configs for mecanum, swerve and biped infantry, and a 2023 wheel-legged capstone.",
   "files": [
    {
@@ -833,54 +848,6 @@
   ]
  },
  {
-  "title": "HKUST ENTERPRIZE GitHub organizations",
-  "url": "https://github.com/hkustenterprize",
-  "cat": "community/lists",
-  "also": [
-   "electrical/supercapacitors",
-   "teams/hk-mo-tw"
-  ],
-  "kind": "code",
-  "lang": "both",
-  "star": true,
-  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
-  "desc": "35 repos, strong on hardware: supercap controllers for 2023 and 2024, power and wireless-charging boards, tiny and wireless J-Link probes and a 3D-printed handheld armor plate. Also 2025 radar and 2026 engineer algorithms.",
-  "files": [
-   {
-    "name": "RM2024 supercap controller",
-    "url": "https://github.com/hkustenterprize/RM2024-SuperCapacitorController"
-   },
-   {
-    "name": "RM2024 power module",
-    "url": "https://github.com/hkustenterprize/RM2024-PowerModule"
-   },
-   {
-    "name": "RM2025 radar algorithm",
-    "url": "https://github.com/hkustenterprize/RM2025-Radar-Algorithm"
-   },
-   {
-    "name": "RM2026 engineer assembly algorithm",
-    "url": "https://github.com/hkustenterprize/RM2026-Engineer-Assembly-Algorithm"
-   },
-   {
-    "name": "RM2025 wireless J-Link",
-    "url": "https://github.com/hkustenterprize/RM2025-Wireless-JLink"
-   },
-   {
-    "name": "RM2025 portable armor",
-    "url": "https://github.com/hkustenterprize/RM2025-Portable-Armor"
-   },
-   {
-    "name": "Algorithm team organization",
-    "url": "https://github.com/hkustenterprize-algo"
-   },
-   {
-    "name": "2018 organization",
-    "url": "https://github.com/robomasterhkust"
-   }
-  ]
- },
- {
   "title": "HKU Astar GitHub organization",
   "url": "https://github.com/HKUAstar",
   "cat": "community/lists",
@@ -925,8 +892,14 @@
   "kind": "code",
   "lang": "en",
   "team": "HerKules / Astar (University of Hong Kong)",
-  "desc": "Sentry navigation on Ubuntu 20.04 and ROS Noetic. Uses a Livox Mid-360, NDT scan-to-map localization, ROG-Map 3D occupancy, D* Lite planning, PID tracking and BehaviorTree.CPP decisions, with a serial link to the control board.",
-  "season": 2026
+  "desc": "ROS Noetic sentry stack on Ubuntu 20.04, with Docker. Livox Mid-360, NDT localization against a saved map, D* Lite planning with PID velocity tracking, BehaviorTree.CPP decisions and a serial link. ROG-Map 3D occupancy is optional.",
+  "season": 2026,
+  "files": [
+   {
+    "name": "DecisionNode (behavior tree submodule)",
+    "url": "https://github.com/HKUAstar/DecisionNode"
+   }
+  ]
  },
  {
   "title": "HKU RoboMaster archive organizations (2018 to 2023)",
@@ -977,7 +950,7 @@
   "kind": "code",
   "lang": "en",
   "team": "Calibur Robotics (National University of Singapore)",
-  "desc": "Includes Avalon supercap firmware, a threaded Python power rune aimbot with a long design write-up, 2026 C++ vision code, a dart project, and a web remote for the RoboMaster S1 that streams video over WebRTC.",
+  "desc": "Includes Avalon supercap firmware, a Python power rune aimbot (YOLO11-nano, Kalman tracking, PnP) with a long design write-up, 2026 C++ vision code, a dart project, and a web remote for the RoboMaster S1 that streams video over WebRTC.",
   "files": [
    {
     "name": "Avalon supercap firmware",
@@ -1024,13 +997,12 @@
   "url": "https://github.com/trident-rm/rm-simulator",
   "cat": "autonomy/simulation",
   "also": [
-   "tools/referee-sim",
-   "community/lists"
+   "tools/referee-sim"
   ],
   "kind": "code",
   "lang": "en",
-  "license": "Apache-2.0",
-  "team": "Trident RoboMaster (HKU Astar and CUHK-Shenzhen DragoPass)",
+  "license": "MIT OR Apache-2.0",
+  "team": "Trident RoboMaster (linked to HKU Astar and DragoPass)",
   "desc": "First-person simulator built with Bevy from field CAD. Has combat, territory control, rune and assembly rules, local or network play, 3v3 and 1v1 league modes, and an optional ROS 2 adapter that publishes simulated Livox data.",
   "season": 2027,
   "files": [
@@ -1053,36 +1025,19 @@
   ]
  },
  {
-  "title": "Purdue RoboMaster public wiki",
-  "url": "https://purduerm.github.io/PurdueRM-Wiki/",
-  "cat": "community/wikis",
-  "also": [
-   "team-admin/knowledge",
-   "teams/north-america"
-  ],
-  "kind": "wiki",
-  "lang": "en",
-  "team": "Purdue RoboMaster (Purdue University)",
-  "desc": "Team documentation site in English. The algorithm section covers how the subteam works, how to contribute and test code, a Git guide, a getting-started page and notes on Kalman filters for vision.",
-  "files": [
-   {
-    "name": "Wiki source",
-    "url": "https://github.com/PurdueRM/PurdueRM-Wiki"
-   }
-  ]
- },
- {
   "title": "NYU Shanghai RoboMaster sentry navigation and decision stack",
   "url": "https://github.com/NYUSH-Robotics-Club/nyush_rm_sentry",
   "cat": "autonomy/sentry-navigation",
   "also": [
-   "autonomy/decision"
+   "autonomy/decision",
+   "teams/china-east"
   ],
   "kind": "code",
   "lang": "both",
   "license": "MIT",
   "team": "NYUSH Robotics (NYU Shanghai)",
   "desc": "ROS 2 Humble sentry code adapted from SMBU PolarBear, with English docs. Combines Livox Mid-360, FAST-LIO, Nav2 and BehaviorTree.CPP with one USB serial bridge shared by vision and navigation, plus a Gazebo RMUL 2026 setup.",
+  "season": 2026,
   "files": [
    {
     "name": "English README",

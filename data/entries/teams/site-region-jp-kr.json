@@ -1,19 +1,5 @@
 [
  {
-  "title": "On-site report: FUKUOKA NIWAKA of Japan at the RM2018 finals in Shenzhen",
-  "orig": "【媒体报道】RM2018深圳现场采访・福冈联合大学FUKUOKA NIWAKA",
-  "url": "https://bbs.robomaster.com/article/5065",
-  "cat": "teams/asia-pacific",
-  "also": [
-   "events/history"
-  ],
-  "kind": "article",
-  "desc": "Match-by-match story of the Japanese joint-university team in its first season: second in the international qualifier, then top 16. Covers the 0-2 losses to Northeastern University and North China University of Science and Technology.",
-  "team": "FUKUOKA NIWAKA (Fukuoka joint university team)",
-  "lang": "zh",
-  "season": 2018
- },
- {
   "title": "CoRE: Japan's Championship of Robotics Engineers, a shooting-robot league",
   "orig": "エンジニア選手権 The Championship of Robotics Engineers",
   "url": "https://core.scramble-robot.org/",
@@ -21,7 +7,6 @@
   "kind": "website",
   "desc": "Separate Japanese contest close in format to RoboMaster: first-person driven robots fire flying discs at damage panels that cut HP. Links to rules, team lists, results, blog and match streams for its two leagues.",
   "lang": "other",
-  "star": true,
   "files": [
    {
     "name": "Rules overview",
@@ -65,10 +50,10 @@
   "url": "https://github.com/scramble-robot/Archive-CoRE-Rulebook",
   "cat": "mechanical/field-props",
   "also": [
-   "rules/field"
+   "rules/referee-system"
   ],
   "kind": "rules",
-  "desc": "Rulebooks used through 2026 by Japan's CoRE shooting-robot league, plus Autodesk CAD links for both fields, damage panel, HP indicator, client module and camera module. Useful reference for a home-made hit-detection setup.",
+  "desc": "Rulebooks used through 2026 by Japan's CoRE shooting-robot league. The game system book covers damage panel specs and UART status messages. Autodesk CAD links cover both fields, damage panel, HP indicator and radio modules.",
   "team": "Scramble (Next Generation Robotics Engineer Support Organization, Japan)",
   "lang": "other",
   "season": 2026,
@@ -148,9 +133,9 @@
   "title": "QUESTiX: ROS 2 Jazzy shooting robot on Raspberry Pi 5",
   "orig": "QUESTiX",
   "url": "https://github.com/scramble-robot/questix",
-  "cat": "learning/robotics-courses",
+  "cat": "embedded/robot-code",
   "also": [
-   "embedded/frameworks"
+   "learning/robotics-courses"
   ],
   "kind": "code",
   "desc": "Competition robot stack from Japan's CoRE organizers. ROS 2 packages cover driving, launcher, safety and gamepad input. Docs explain Raspberry Pi 5 setup, RS-485 motors, servos, YDLiDAR and wiring.",
@@ -178,9 +163,19 @@
    "mechanical/design-skills"
   ],
   "kind": "article",
-  "desc": "Student designer explains the drive base of the V2Marine robot: why mecanum wheels, gear drive, and ways to fix a wheel to a motor shaft (D-cut, slit clamp, coupling, set collar). Stresses easy maintenance over looks.",
+  "desc": "Student designer explains the drive base of the V2Marine robot: mecanum wheels, gear drive, and ways to fix a wheel to a motor shaft (D-cut, slit clamp, coupling, set collar). Links drawings and a gear template.",
   "team": "AGA'star. (National Institute of Technology, Kure College)",
-  "lang": "other"
+  "lang": "other",
+  "files": [
+   {
+    "name": "Shaft fastening design data and drawings",
+    "url": "https://drive.google.com/drive/folders/1u4dfjXBFx9GFrIOF8qBh_M3DhH19_onV?usp=drive_link"
+   },
+   {
+    "name": "Gear template",
+    "url": "https://drive.google.com/drive/folders/1cZ6tG9-jPXrug27994vjJOpawwtcJW-W?usp=drive_link"
+   }
+  ]
  },
  {
   "title": "CoRE award application sheets from past teams",
@@ -232,7 +227,7 @@
    "s1-ep/ros"
   ],
   "kind": "article",
-  "desc": "Four posts on driving an unmodified S1 from Python. Decodes the network session header (8-bit XOR check), drive commands, telemetry and in-band H.264 video, then adds speech with a local LLM and ROS 2 Humble visual SLAM.",
+  "desc": "Four posts on driving an unmodified S1 from Python. Covers the session header (8-bit XOR check), drive commands, telemetry, H.264 video, speech with a local LLM and RTAB-Map SLAM on ROS 2 Humble. Part 4 corrects errors in parts 1 and 2.",
   "lang": "other",
   "star": true,
   "season": 2026,
@@ -246,7 +241,7 @@
     "url": "https://qiita.com/tamaki_omoto/items/87f5e6a234fa9f8beb07"
    },
    {
-    "name": "Part 4: problems with a second robot",
+    "name": "Part 4: second robot and corrections",
     "url": "https://qiita.com/tamaki_omoto/items/9795b82bd0e20ef1662c"
    },
    {
@@ -312,7 +307,7 @@
   "url": "https://qiita.com/ossyaritoori/items/db88a5237aaaec4aad6b",
   "cat": "s1-ep/hacks",
   "kind": "article",
-  "desc": "Two-part guide to getting root on an S1 over USB with adb from Windows 10, then finding where app-written scripts live, running Python 3.6.6 without the app's import limits, grabbing video and sending UDP.",
+  "desc": "Two-part guide to getting root on an S1 over USB with adb from Windows 10, then running Python 3.6.6 without the app's import limits, grabbing video and sending UDP. Warns that newer firmware may block rooting.",
   "lang": "other",
   "season": 2020,
   "files": [
@@ -361,26 +356,6 @@
    {
     "name": "GM6020 PWM speed control post",
     "url": "https://qiita.com/Raptor-S/items/199213236d1ae71ee8a5"
-   }
-  ]
- },
- {
-  "title": "GM6020 over CAN with an Arduino: wiring, settings and C++ code",
-  "orig": "CAN通信でDJIのモーター＋センサー「GM6020」を使う",
-  "url": "https://qiita.com/kjkmr/items/717e8cd2aa2987cdcee0",
-  "cat": "embedded/drivers",
-  "kind": "article",
-  "desc": "Introduces CAN for first-time users, lists the parts and wiring, then explains Arduino C++ functions for sending commands to a GM6020 and reading back its angle, speed and torque.",
-  "lang": "other",
-  "season": 2020,
-  "files": [
-   {
-    "name": "Linked library: arduino-mcp2515",
-    "url": "https://github.com/autowp/arduino-mcp2515"
-   },
-   {
-    "name": "Linked library: SparkFun CAN-Bus",
-    "url": "https://github.com/sparkfun/SparkFun_CAN-Bus_Arduino_Library"
    }
   ]
  },
@@ -442,7 +417,7 @@
   "season": 2025
  },
  {
-  "title": "GM6020 motor control with MATLAB/Simulink Home code generation and ROS",
+  "title": "GM6020 ROS node generated from MATLAB/Simulink Home on a Raspberry Pi",
   "orig": "MATLAB/Simulink Homeの自動コード生成を使ってモーター制御ROSノードを作成したかった",
   "url": "https://qiita.com/tatsuyai713/items/bb4f13e0c8d3ad49e607",
   "cat": "embedded/drivers",
@@ -450,7 +425,7 @@
    "embedded/tools"
   ],
   "kind": "article",
-  "desc": "Follows an earlier post on CAN from Simulink Home without paid add-on toolboxes, and tries to run a real motor through ROS. The linked repo is a GM6020 controller with four Simulink models.",
+  "desc": "Builds a ROS 1 node in Simulink that bridges GM6020 voltage commands and feedback over CAN, on a Raspberry Pi 4 with a CAN HAT. Covers R2019a/R2019b build errors and fixes. The PID position model is linked but untested.",
   "lang": "other",
   "season": 2019,
   "files": [
