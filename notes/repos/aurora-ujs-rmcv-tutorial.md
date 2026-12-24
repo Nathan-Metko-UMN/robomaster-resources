@@ -47,4 +47,4 @@ A free textbook for new vision group members by team Aurora of Jiangsu Universit
 - To add a chapter, put a `==` title and an `#include` in that part's index.typ, then start headings inside the chapter file at `===`.
 - The book text is licensed under GPL-3.0. The bundled Fira Mono font is under SIL OFL 1.1, with its own license file.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

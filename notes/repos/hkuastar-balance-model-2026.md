@@ -45,4 +45,4 @@ MATLAB scripts and a written Newton-Euler derivation for a wheel-legged robot wi
 - The full derivation is a Markdown file with a Chinese name in the top folder. Angles are measured from the negative Z axis; torques follow the right-hand rule. References: 2023 Shanghai Jiao Tong and Harbin Engineering University wheel-legged releases.
 - No license is stated. There is no embedded code beyond the README examples, and no simulation model or CAD. The README does not describe mapping hip torque to the joint motors of a specific leg linkage.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

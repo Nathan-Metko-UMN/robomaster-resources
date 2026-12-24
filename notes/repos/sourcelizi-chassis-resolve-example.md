@@ -48,4 +48,4 @@ C example module from team PIONEER, South China Normal University, that computes
 - The license is GPL-2.0, but the README also bars commercial use without the author's permission. Ask the team if that matters to you.
 - The last change was on 2021-08-30, three days after the repository was created.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

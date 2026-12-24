@@ -36,4 +36,4 @@ A Chinese-language README of links for automation students, each with a one-line
 - There is no section on computer vision, auto-aim, mechanical design or RoboMaster rules.
 - The repository is new and small: created 2026-10-25, last changed 2026-11-03, 3 stars. The list is MIT licensed; check the license of each linked project separately.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -57,4 +57,4 @@ Windows desktop app that lets a language model drive a local SolidWorks for Robo
 - The top level also has `backend/`, `native/`, `skills/` and install scripts that the README does not explain. Its build steps use `studio/`.
 - MIT license. Third-party dependencies, model assets and fonts keep their own licenses. The project states it is not affiliated with DJI, RoboMaster, Nous Research or Dassault Systemes.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

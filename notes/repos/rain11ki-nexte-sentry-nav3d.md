@@ -56,4 +56,4 @@ ROS 1 workspace by GitHub user rain11ki that joins the NEXTE_Sentry_Nav localiza
 - No license is stated for the repository as a whole. FAST_LIO, FAST_LIO_LOCALIZATION and livox_ros_driver2 include their own license files; no license file is listed for MoveBase3D.
 - The repository was created on 2025-04-16 and last changed on 2025-04-20. Team and season are not stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

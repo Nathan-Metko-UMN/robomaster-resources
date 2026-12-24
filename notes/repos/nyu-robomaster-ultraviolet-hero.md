@@ -57,4 +57,4 @@ STM32F407 firmware in a hero repository by Ultraviolet (New York University), la
 - Tasks that do not need exact timing use a custom software timer, so their timing depends on task scheduling.
 - GitHub does not recognize the license as a standard one. Read `license.txt` before reusing code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

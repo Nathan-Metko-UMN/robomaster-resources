@@ -46,4 +46,4 @@ STM32F407 embedded controller firmware in C for the 2024 omni wheel infantry of 
 - Do not copy the README's final expanded equations: wheels 3 and 4 have a sign error on the vycmd*sin(theta) term, and vy is left unexpanded. Substitute the rotated vx and vy into the aligned equations instead.
 - GitHub reports the license as NOASSERTION, meaning it did not match a standard license. Read `LICENSE` before reusing code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

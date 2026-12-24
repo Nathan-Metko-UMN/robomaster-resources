@@ -51,4 +51,4 @@ Embedded C firmware for the 2025 season hero of Forestry Wolves (Beijing Forestr
 - Only a Keil workflow is documented; the README gives no GCC, CMake or command-line build.
 - The repository was created 2024-11-09 and last changed 2026-02-25.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

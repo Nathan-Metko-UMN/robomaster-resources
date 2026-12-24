@@ -59,4 +59,4 @@ STM32F407 firmware for a bench setup, not a full robot: a RoboMaster C board rea
 - The README describes no chassis, shooter, referee system or auto-aim code. The Debug build uses 66780 B of flash and 27912 B of RAM.
 - No license is stated. The README does not give compiler or tool versions.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

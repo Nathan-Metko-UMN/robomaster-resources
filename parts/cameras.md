@@ -1,0 +1,93 @@
+<!-- Built by tools/build.py from data/. Edit the data, not this page. -->
+# Cameras and lenses
+
+[Home](../README.md) › [Parts and suppliers](README.md) · 31 links, 6 marked ⭐ as the best
+
+RoboMaster robots use cameras mainly for auto-aim, which is camera-guided aiming at moving targets. A team has to choose a camera, a lens and a driver that feeds images to its onboard computer. The usual choice is a USB 3.0 industrial camera with a global shutter, which exposes the whole image at once. Hikrobot, Daheng and MindVision are the common brands. A 6 mm lens is a good start: longer focal lengths see farther but cover less. Exposure settings and calibration also matter.
+
+## Open first
+
+1. **[Choosing vision hardware: cameras, lenses and onboard computers](https://blog.csdn.net/weixin_29065659/article/details/158401019)**: Overview for newcomers: camera types, global shutter, focal length, exposure, hardware trigger and latency measurement. In Chinese.
+2. **[Focal length and field of view explained, with lens selection formulas](https://www.edmundoptics.com/knowledge-center/application-notes/imaging/understanding-focal-length-and-field-of-view/)** `EN`: English formulas and worked examples linking focal length, sensor size, distance and field of view, for whoever picks the lens.
+3. **[Hikvision industrial camera driver for ROS 2 (SMBU PolarBear)](https://github.com/SMBU-PolarBear-Robotics-Team/hik_camera_ros2_driver)** `EN`: ROS 2 driver for teams with Hikvision cameras. SDK included; exposure, gain and frame rate are parameters.
+4. **[Daheng Galaxy camera driver for ROS 2 Humble (BreCaspian)](https://github.com/BreCaspian/Galaxy-Camera-ROS2)** `EN`: English ROS 2 Humble driver for teams with Daheng cameras, with color conversion, YAML settings and calibration file.
+5. **[Hikrobot MV-CS016-10UC camera: public price, specs and CAD (ZTEC, Denmark)](https://www.ztec.dk/shop/hikrobot-306301894-mv-cs016-10uc-41479)** `EN`: English specs, public price and CAD for the Hikrobot MV-CS016-10UC, the camera to compare others against.
+6. **[Vision group hardware guide: cameras, onboard computers and LiDAR](https://blog.csdn.net/neozng/article/details/120625406)**: Hunan University's guide for new vision members: sensors, exposure types, computers, LiDAR and stereo cameras. In Chinese.
+
+## Read and compare
+
+- Guide: [Choosing computers, cameras and LiDAR](../guides/computers-sensors.md)
+- Common problems and fixes: [Cameras and lenses: common problems](../guides/troubleshooting/cameras-lenses.md)
+- Chinese search terms: 工业相机 (industrial camera) · 海康相机 (Hikvision / Hikrobot camera) · 大恒相机 (Daheng camera) · 迈德威视 (MindVision (camera brand)) · 全局快门 (global shutter) · 镜头焦距 (lens focal length) · 相机标定 (camera calibration) · 曝光时间 (exposure time)
+
+Jump to: [Camera and lens selection guides](#camera-and-lens-selection-guides) (7) · [Lens formulas and calculators](#lens-formulas-and-calculators) (2) · [Camera drivers and calibration code](#camera-drivers-and-calibration-code) (7) · [Vendor SDKs and manuals](#vendor-sdks-and-manuals) (5) · [Prices, specs and model lists](#prices-specs-and-model-lists) (3) · [Video lessons and talks](#video-lessons-and-talks) (3) · [Small or older items](#small-or-older-items) (4)
+
+## Camera and lens selection guides
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| ⭐ [Choosing vision hardware: cameras, lenses and onboard computers](https://blog.csdn.net/weixin_29065659/article/details/158401019) | article | Compares industrial and USB cameras, explains global shutter, focal length and exposure settings, and weighs x86 mini PCs against Jetson boards such as Xavier NX. Covers hardware trigger, time sync and latency measurement. |  |  |
+| ⭐ [Vision group hardware guide: cameras, onboard computers and LiDAR](https://blog.csdn.net/neozng/article/details/120625406) | article | Part 4 of an introduction to RoboMaster vision. Covers CMOS and CCD sensors and exposure types, compares mini PCs, Intel NUC and Jetson boards, and discusses LiDAR, stereo cameras and low-speed IO links. | YueLu (Hunan University) |  |
+| ⭐ [RoboMaster vision tutorial part 1: cameras, lenses and filters](https://blog.csdn.net/musclemonk/article/details/120079976) | article | Explains rolling versus global shutter, how exposure affects recognition, gamma correction, and frame rate when choosing a camera. Also discusses lens choice and the use of optical filters. |  |  |
+| [Vision hardware selection guide: industrial cameras, Jetson and NUC](https://blog.csdn.net/cuda7parallel/article/details/154048423) | article | Compares global and rolling shutter sensors, and Jetson Xavier NX/AGX with x86 NUC on YOLOv5s speed, power and latency. Also covers F1.4 lenses, multi-camera sync, CAN FD links and three budget tiers. |  |  |
+| [Choosing vision hardware for RoboMaster: cameras and onboard computers](https://blog.csdn.net/transformer2023/article/details/155256559) | article | Compares CMOS and CCD, global and rolling shutter, and x86 NUC, Jetson Xavier NX/AGX and K510/K210 on inference speed, power and heat. Also covers infrared and long-range dart detection setups. |  |  |
+| [Camera selection and setup for RoboMaster vision, with OpenCV examples](https://blog.csdn.net/qq_51116518/article/details/119682334) | article | Compares CCD with CMOS sensors and rolling with global shutter, then shows how gamma correction cuts ambient light interference and how frame rate and resolution affect recognition speed. Includes OpenCV sample code. |  |  |
+| [Choosing and using cameras for RoboMaster vision](https://blog.csdn.net/whl970831/article/details/100713217) | article | Compares USB webcams with industrial cameras for match use, and explains drivers and how to open the cameras on different operating systems. Dates from 2019, so check current models. |  |  |
+
+## Lens formulas and calculators
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| ⭐ [Focal length and field of view explained, with lens selection formulas](https://www.edmundoptics.com/knowledge-center/application-notes/imaging/understanding-focal-length-and-field-of-view/) `EN` | article | Optics vendor's application note on choosing a fixed focal length lens. Gives formulas linking focal length, sensor size, working distance and field of view, with worked examples and the drawbacks of zoom and very short lenses. |  |  |
+| [MindVision lens calculator](https://www.mindvision.com.cn/lectotype) | tool | Web calculator for picking a camera lens. Enter any suitable pair of working distance, target width or height, view angle and focal length for a given sensor size. It does not check the lens's minimum focus distance. |  |  |
+
+## Camera drivers and calibration code
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| ⭐ [Hikvision industrial camera driver for ROS 2 (SMBU PolarBear)](https://github.com/SMBU-PolarBear-Robotics-Team/hik_camera_ros2_driver) `EN` | code | ROS 2 node that publishes image and camera_info from Hikvision cameras. The SDK ships in the repo. Exposure, gain, frame rate (165 Hz default), pixel format, ADC bit depth and QoS are all parameters. | Polar bear (Shenzhen MSU-BIT University) · Apache-2.0 | [GitHub](https://github.com/UrsaworksWashU/hik_camera_ros2_driver) |
+| ⭐ [Daheng Galaxy camera driver for ROS 2 Humble (BreCaspian)](https://github.com/BreCaspian/Galaxy-Camera-ROS2) `EN` | code | Sets up a Daheng camera through the official Galaxy SDK, converts the Bayer stream to color, and publishes synchronized image_raw and camera_info. Settings and the calibration file live in YAML. Shown with a MER-139-210U3C. | GPL-3.0-or-later |  |
+| [C++23 wrapper for the Hikrobot MV-CS016-10UC camera](https://github.com/Alliance-Algorithm/ros2-hikcamera) | code | Ament CMake package that configures the USB camera and returns OpenCV frames, with errors reported through std::expected. README covers building, a usage example and the udev rule needed when the camera is not found. | Alliance (Nanjing University of Science and Technology) · GPL-3.0 | [Video streaming example](https://github.com/Alliance-Algorithm/rmcs_auto_aim_v2/blob/main/test/streaming.cpp) |
+| [Camera calibration package for Hikrobot and MindVision cameras in ROS 2](https://github.com/zyicome/ros2-hik-or-mindvision-camera-calibration) | code | Combines the ROS 2 checkerboard calibrator with Hikrobot and MindVision drivers, so intrinsics can be found with two commands. The driver folders also hold the vendors' SDK install documents as PDFs. |  |  |
+| [ROS 2 driver for Hikvision industrial cameras, tested on GigE (sjtu-cyberc3)](https://github.com/sjtu-cyberc3/hikvision_ros2_driver) | code | C++ driver that finds cameras by name and publishes raw images plus exposure, gain and white-balance data. Runs standalone or as a component. Tested on the GigE MV-CS016-10GC; USB is untested. Needs Hikvision's MVS package. | MIT |  |
+| [ROS 2 package that publishes all connected USB and RealSense cameras](https://github.com/unnc-aim/Camera2Topic) `EN` | code | Finds USB webcams and Intel RealSense cameras at launch and publishes their images, plus RealSense depth, point cloud and intrinsics. For ROS 2 Humble or Jazzy. USB cameras get no camera_info. Not tied to RoboMaster in the README. | AIM (University of Nottingham Ningbo China) · 2026 | [Launch files](https://github.com/unnc-aim/Camera2Topic/tree/main/launch) · [Source code](https://github.com/unnc-aim/Camera2Topic/tree/main/src) |
+| [galaxy_camera: ROS driver for Daheng industrial cameras](https://bbs.robomaster.com/article/7341) `EN` | code | ROS 1 (Melodic) wrapper for Daheng Galaxy cameras that follows the ROS image pipeline. Has a launch file, live parameter tuning in rqt_reconfigure and calibration steps. README says it is tested only on the MER-139. | 2020 · MIT | [GitHub repo](https://github.com/QiayuanLiao/galaxy_camera) |
+
+## Vendor SDKs and manuals
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Hikrobot machine vision download center (MVS client and SDK)](https://www.hikrobotics.com/en/machinevision/service/download) `EN` | website | English vendor page for Hikrobot camera software, documents and FAQs, with filters for Windows, Linux, macOS and Android. Go here for the MVS client and SDK that Hikrobot camera drivers rely on. |  |  |
+| [Hikrobot MVS camera client as a Linux AppImage, with SDK mirror](https://github.com/Alliance-Algorithm/hik-mvs) | tool | Unofficial mirror of the MVS SDK for x86_64 and aarch64, handy for CI downloads. The portable client avoids the system changes made by the official installer. AppImage supports USB3 Vision cameras only, not GigE. | Alliance (Nanjing University of Science and Technology) | [Repo notes](../notes/repos/alliance-algorithm-hik-mvs.md) |
+| [Daheng camera downloads: Galaxy SDK, manuals, drawings, frame rate tools](https://en.daheng-imaging.com/list-58-1.html) `EN` | website | English vendor page with the Galaxy SDK for Windows, x86 Linux, ARM Linux and Android; the Linux packages include a Python installer. Linked pages hold camera user manuals, drawings and frame rate calculator spreadsheets. |  | [User manuals](https://en.daheng-imaging.com/list-60-1.html) · [Technical drawings](https://en.daheng-imaging.com/list-61-1.html) · [Frame rate calculators](https://en.daheng-imaging.com/list-934-1.html) |
+| [MindVision camera SDK downloads (Linux, Android, macOS)](https://www.mindvision.ltd/service-support/software-download.html) `EN` | website | English vendor page for MindVision industrial cameras, with SDK packages including Linux SDK 2.1.0.49, Android and macOS versions. The Chinese site has the same section plus a product handbook. |  | [Chinese software page](https://www.mindvision.com.cn/archives/category/software) · [Chinese documents page](https://www.mindvision.com.cn/archives/category/document) |
+| [MindVision camera SDK for Linux V2.1.0.37 (team mirror)](https://github.com/unnc-aim/Mindvision-SDK-For-Linux) `EN` | tool | Headers, libraries, udev rules and an install script for MindVision industrial cameras on Linux. The README covers only running sudo ./install.sh. | AIM (University of Nottingham Ningbo China) · MIT |  |
+
+## Prices, specs and model lists
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Hikrobot MV-CS016-10UC camera: public price, specs and CAD (ZTEC, Denmark)](https://www.ztec.dk/shop/hikrobot-306301894-mv-cs016-10uc-41479) `EN` | product | Listed at about 534 euros before tax. Sony IMX273 color global shutter, 1440 x 1080 at 249.1 fps, USB 3.0, C-mount, about 80 g, Windows and Linux support. Datasheet, manual and CAD are linked. Stock and US shipping are not stated. |  | [Datasheet (PDF)](https://www.ztec.dk/shop/hikrobot-306301894-hikrobot-mv-cs016-10uc-41479/document/1713) · [User manual (PDF)](https://www.ztec.dk/shop/hikrobot-306301894-hikrobot-mv-cs016-10uc-41479/document/1715) · [CAD (RAR)](https://www.ztec.dk/shop/hikrobot-306301894-hikrobot-mv-cs016-10uc-41479/document/1714) · [File](https://www.maxxvision.com/produkte/kameras/usb3-vision-kameras/2735/mv-cs016-10uc) |
+| [RoboMaster vision resource list: code, cameras, computers, suppliers](https://docs.qq.com/sheet/DRmZUbWRTckdwSHNr) | dataset | Community sheet with six tabs. Lists open-source vision code by school from 2016 to 2021, AI Challenge code, industrial cameras with frame rate and user comments, onboard computers, study links and shops for lenses and cables. | 2021 | [AI Challenge code tab](https://docs.qq.com/sheet/DRmZUbWRTckdwSHNr?tab=s4o9xc) · [Camera comparison tab](https://docs.qq.com/sheet/DRmZUbWRTckdwSHNr?tab=x8zqy2) · [Onboard computer tab](https://docs.qq.com/sheet/DRmZUbWRTckdwSHNr?tab=1235kv) · [Forum post](https://bbs.robomaster.com/article/8275) |
+| [Daheng industrial camera packages for RoboMaster teams (RM2021 prices)](https://bbs.robomaster.com/article/7786) `EN` | product | Package PDFs in Chinese and English for the three Daheng camera kits offered to teams. RM prices were 7,580 RMB (239 kit), 3,550 RMB (139 kit) and 2,520 RMB (039 kit). Useful now only as a price and model reference. | 2021 | [English notes](../notes/pdfs/parts/daheng-imaging-camera-bundles-for-robomaster-teams-rm2021.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202012/15/120818y2cmvtscct9nefnu.attach/RM%20x%20大恒合作套餐介绍（EN）.PDF) · [PDF 2](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202012/15/120818b5qcyxaaqqxrxx1q.attach/RM%20x%20大恒合作套餐介绍（CN）.pdf) · Offer ended 30 April 2021 |
+
+## Video lessons and talks
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Camera, lens and calibration lesson from the Zhuxi team's vision course](https://www.bilibili.com/video/BV1WFfBYeEmm) | video | Recorded 29-minute lesson for new vision members: industrial cameras, a short look at lenses, how calibration works, doing it in Python and MATLAB, and a first look at pose estimation. | zhuxi (Xiangtan University) · 2025 |  |
+| [Official RM2021 talk: industrial cameras, blob analysis and stereo vision](https://bbs.robomaster.com/wiki/4577/7853) | video | Two-hour session by a Daheng Imaging engineer, with replay and three slide PDFs. Covers camera choice, blob analysis and stereo vision. Written Q&A covers ARM drivers, Halcon versus OpenCV and compute load of stereo ranging. | 2021 | [Replay (Bilibili)](https://www.bilibili.com/video/BV1LY4y1E7L4/) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202101/08/185810r1h411kyh4zoextc.attach/BLOB分析与实例演示.pdf) · [PDF 2](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202101/08/185805jz2f675axhtuzwzx.attach/双目立体视觉.pdf) |
+| [Hikvision industrial camera and VisionMaster course (26 parts)](https://www.bilibili.com/video/BV1yS3M6cEmo) | course | General factory-vision course, not RoboMaster specific. Parts 3 to 9 cover camera choice, driver connection, camera I/O, lenses and lighting. Most later parts teach vision software tools such as blob analysis, matching and measurement. |  |  |
+
+## Small or older items
+
+<details><summary>Show 4 links</summary>
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Which computers the RoboMaster Daheng camera kits work with](https://bbs.robomaster.com/article/7320) | article | Short compatibility note for the Daheng kits sold to teams. The USB 2.0 030 kit runs on x86/x64 Windows and Linux but not ARM Linux; the USB 3.0 139 and 239 kits also run on ARM Linux and were tested on DJI's Manifold 2-G. | 2020 |  |
+| [Action cameras with live HDMI output for the 2015 sentry video link](https://bbs.robomaster.com/article/549) | article | Compares cameras for DJI's HDMI video link. GoPro works but is costly. Xiaomi Yi works but needs a power bank for longer runs. The SJCAM-type camera they bought only played recordings over HDMI, so check live output before buying. | Ares (Northeast Forestry University) · 2015 |  |
+| [Hikrobot MvCamCtrl camera SDK runtime for x86_64 Linux and Docker](https://github.com/unnc-aim/MvCamCtrlSDK-Runtime-Linux-x86_64) `EN` | tool | Runtime archive of the MvCamCtrl industrial camera SDK with its setup scripts, including USB priority, usbfs memory and socket buffer settings. Uploaded in January 2025 for Docker image builds. No README. | AIM (University of Nottingham Ningbo China) |  |
+| [Vision camera selection table (PDF, August 2022)](https://bbs.robomaster.com/article/9067) | PDF | PDF table for comparing vision cameras, dated 2022-08-18. The post itself only mentions high-speed cameras and does not say which model to pick. |  |  |
+
+</details>

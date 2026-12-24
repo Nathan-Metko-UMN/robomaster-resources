@@ -42,4 +42,4 @@ Personal study notes in Chinese on driving Damiao DM-J4310-2EC and DM-J4340-2EC 
 - The arm is a general learning project. The README mentions no RoboMaster engineer robot, referee system or custom controller.
 - MIT license. Created 2026-06-08 and last changed 2026-06-10.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

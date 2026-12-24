@@ -6,7 +6,7 @@
 
 One season's collection of separate C/C++ firmware projects for wheel-legged infantry, hero, drone, sentry and dart, plus MATLAB simulations and motor PC tools. Published by GitHub user kunkunwei. The infantry balances, jumps and compensates for wheel slip; the mecanum hero is not fully tested and the dart code is likely buggy.
 
-[Repository](https://github.com/kunkunwei/RM2026) · C · 2026 · license: not stated · last change 2026-04-08
+[Repository](https://github.com/kunkunwei/RM2026) · C · 2026 · license: not stated · last change 2026-04-08 · **[Code tour](../code-tours/kunkunwei-rm2026.md)**
 
 ## What you need
 
@@ -52,4 +52,4 @@ One season's collection of separate C/C++ firmware projects for wheel-legged inf
 - No license is stated, and the README says none has been specified. Ask the author before reusing code.
 - No measured results are given, such as jump height, speed or control loop rate. This note is based on the README and top-level file list only, not the source code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

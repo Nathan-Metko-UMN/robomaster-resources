@@ -57,4 +57,4 @@ Embedded firmware for a twin-track chassis that drives two RoboMaster M2006 P36 
 - No wiring diagram, board model, onboard computer code or flashing instructions are mentioned.
 - No license is stated. The repository was created and last changed on 2026-08-29.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

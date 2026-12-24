@@ -57,4 +57,4 @@ Python tool that builds the University Championship (RMUC) field from DJI's offi
 - Friction presets `dry`, `low` and `high` are for sensitivity tests, not measured values. The optional perimeter fence is also approximate in placement and openings.
 - The code is MIT licensed. Read `ASSET_POLICY.md` and `THIRD_PARTY_NOTICES.md` before sharing generated field files. No robot-specific control policy is included.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

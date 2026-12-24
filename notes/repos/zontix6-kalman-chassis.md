@@ -60,4 +60,4 @@ C firmware for a robot with chassis, gimbal and shooter on an STM32F427IIH6 A bo
 - USB is used for telemetry by default. USB vision needs `VISION_USE_VCP=1 USB_TELEMETRY_ENABLE=0`.
 - The repository is MIT; HAL, FreeRTOS and CMSIS keep their own licenses. The README text is Chinese, and names a Gitee repository, `blue-has-qing/NSEonLu`, as the development source.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

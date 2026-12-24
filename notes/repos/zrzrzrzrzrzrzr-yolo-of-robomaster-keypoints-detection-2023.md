@@ -57,4 +57,4 @@ YOLOv7-based code from team GMaster (Xi'an Jiaotong-Liverpool University) for au
 - The multi-GPU command in the README has `-cfg` where the single-GPU command has `--cfg`. Check this if the command fails.
 - Apache-2.0 license. The author has retired from the team and no longer maintains the code. The `only-detect` branch holds detection-only code; radar station detection is in a separate repository by the same author.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

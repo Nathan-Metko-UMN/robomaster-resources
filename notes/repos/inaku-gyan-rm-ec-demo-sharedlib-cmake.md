@@ -54,4 +54,4 @@ Demo of a shared embedded control library (namespace `ecx::`) that several robot
 - The README says the `release` branch can be used with `add_subdirectory`, but also that the root CMake project is not shipped there. Check for a CMake file on that branch first; the include path is the safer route.
 - BSD-3-Clause license. The repository is archived, with its last change listed as 2026-10-02, so do not expect fixes.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

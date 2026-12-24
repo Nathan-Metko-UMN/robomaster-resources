@@ -60,4 +60,4 @@ C firmware that ports basic_framework by Hunan University's YueLu team from F4/b
 - Another board needs new pins in `bsp`. Another robot needs new IDs and tuning in `rm_config.h`. The README says it supplies no complete robot parameters or match strategy.
 - Ported and new parts are MIT. The README says the original framework remains the copyright of the YueLu team and asks users to keep its attribution and the acknowledgements section.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

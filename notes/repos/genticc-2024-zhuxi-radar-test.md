@@ -59,4 +59,4 @@ Radar station software that finds robots with three YOLOv8 stages, locates them 
 - Weights are not in the repository. They come from the upstream GitHub repository, so if upstream moves them you must place the three `.pt` files in `weights/` by hand.
 - Released under AGPL-3.0. The README says upstream has no license file of its own, only an AGPL-3.0 Ultralytics fork inside it. The author asks reusers to credit both repositories.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

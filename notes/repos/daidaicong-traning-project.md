@@ -43,4 +43,4 @@ A one-page training plan for new embedded control members of a RoboMaster team t
 - It links the RoboMaster 2024 competition document package and warns that the rules change every year, so use the current season's documents.
 - No license is stated. The repository was created and last changed on 2024-06-26.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ Desktop operator client from team SHARK, Jiangnan University. It shows live vide
 - The README says MIT License, but no LICENSE file appears in the top-level list and GitHub reports none. Ask the authors before reusing code.
 - The README's clone and issue links point to the author's copy, tearncolour/SharkClientVue. The library index says the team also has a Rust rewrite; this README does not mention it.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

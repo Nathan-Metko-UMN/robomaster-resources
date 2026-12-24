@@ -47,4 +47,4 @@ Materials for hosting a campus shooting match between student-built small cars t
 - The README is in Chinese, and the rules file names are too, so plan on translating the rules before use.
 - The README links a highlights video and a match recording with commentary, both on Bilibili.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

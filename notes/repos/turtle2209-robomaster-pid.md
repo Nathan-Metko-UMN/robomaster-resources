@@ -39,4 +39,4 @@ Four small C projects by GitHub user turtle2209, a first-year student, for learn
 - The README lists fuzzy PID as added but does not explain its rules, inputs or tuning.
 - No license is stated. The repository was created 2026-07-10 and last changed 2026-07-15.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

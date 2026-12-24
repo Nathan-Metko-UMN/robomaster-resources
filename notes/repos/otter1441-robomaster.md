@@ -56,4 +56,4 @@ Offline Windows desktop app for bench tests of shooters with six friction wheels
 - The README describes no English interface. It also gives no sample results, accuracy figures, firmware or VOFA+ channel setup. To build the exe, run the batch file in the top folder on Windows; it must stay in GBK/ANSI encoding.
 - MIT license: use and changes are allowed if the original author notice is kept. If the app fails to start, check `logs/frictool.log` and `logs/crash_*.log` in the extracted folder.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

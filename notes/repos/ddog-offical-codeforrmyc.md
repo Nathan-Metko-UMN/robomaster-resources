@@ -37,4 +37,4 @@ A personal archive of programs and related files for the RoboMaster youth compet
 - The README links two DJI references: the RoboMaster EP SDK guide at https://robomaster-dev.readthedocs.io/ and the extension module guide at https://rm-edu-boards.readthedocs.io/.
 - The README mentions no firmware for university robots, so the likely use is youth outreach or teaching with DJI education robots.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -55,4 +55,4 @@ Docker package by bombomdragon that adds a 1:1 RMUL 2027 3v3 field to SMBU Polar
 - The robot is PolarBear's standard sentry from `pb2025_robot_description` (mecanum chassis, gimbal, shooter). The README does not explain how to swap in another robot.
 - License is Apache-2.0, but the README says field design rights stay with the original designers and asks users to confirm permission before commercial use or redistribution.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

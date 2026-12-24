@@ -57,4 +57,4 @@ Desktop tool (Qt, OpenCV, C++) for labeling four keypoints, class and color of a
 - Autosave, if ticked, works only when you change image with Q or E. The author reports once labeling 600 images in one hour. No accuracy figures are given for auto-labeling.
 - MIT license. Based on SJTU's `xinyang-go/LabelRoboMaster`. Last change October 2024. The README explains how to add a custom mode with an SVG template, limited to two template sizes per mode.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

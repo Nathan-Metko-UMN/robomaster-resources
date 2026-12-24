@@ -53,4 +53,4 @@ Embedded control firmware in C for team HLL's hero robot. It was written for 202
 - The README calls this the final pre-competition version for 2023 and says it is not a public library. No license is stated, so ask the authors before reusing code.
 - No PID values, test results, mechanical data or build instructions are given in the README. The last change was 2023-06-08.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

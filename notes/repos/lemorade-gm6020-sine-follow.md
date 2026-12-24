@@ -54,4 +54,4 @@ STM32 HAL demo by GitHub user lemorade that makes one GM6020 motor follow a sine
 - PA4, PB0, PB14 and PB15 are declared as GPIO outputs in the `.ioc` file and must also be initialized in code.
 - The README gives no toolchain, build command or flashing steps. No license is stated. The repository was created and last changed on 2026-10-18.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 A finished homework exercise from the embedded control group of a team called Nanhai Shark (translated name). An STM32F103C8T6 board runs a three-LED chaser controlled by two buttons and a 6-byte serial protocol, with status on an SSD1306 OLED over hardware I2C. It is not code for a competition robot.
 
-[Repository](https://github.com/lancerArtoriaPendragon/RM2027-EC-HW3-HW-I2C) · C · 2027 · license: not stated · last change 2026-11-14
+[Repository](https://github.com/lancerArtoriaPendragon/RM2027-EC-HW3-HW-I2C) · C · Nanhaisha · 2027 · license: not stated · last change 2026-11-14
 
 ## What you need
 
@@ -55,4 +55,4 @@ A finished homework exercise from the embedded control group of a team called Na
 - The required software I2C version is in a separate repository, `lancerArtoriaPendragon/RM2027-EC-HW3-SW-I2C`. A second Chinese document here compares the two methods, and a demo video is included.
 - No license is stated. The README, extra notes and quoted code comments are in Chinese. The README covers no motors, CAN bus, RTOS or referee system.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

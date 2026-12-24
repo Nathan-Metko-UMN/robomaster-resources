@@ -56,4 +56,4 @@ PlatformIO firmware by GitHub user yixiaosz for a small two-wheel self-balancing
 - No license is stated, so reuse terms are unknown. Ask the author before copying code.
 - Team and season are not stated. The repository was created 2026-08-15 and last changed 2026-09-07. The top level also holds a PDF manual for the A board, with a Chinese file name.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

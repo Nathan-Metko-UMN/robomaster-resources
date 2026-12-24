@@ -58,4 +58,4 @@ A ROS 2 Jazzy C++ package that tracks, leads and fires at a simulated robot from
 - `required_hits` defaults to 18, from 350 HP at 20 HP per hit. Change it if target health or damage differs. Default script paths point to the author's PC, so set `SIM_ROOT` and `TASK_BUILD_ROOT`.
 - No license is stated, so reuse terms are unknown. The graphical launcher selects D3D12/NVIDIA rendering for the author's WSLg computer; the README does not say how it behaves on other graphics hardware.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

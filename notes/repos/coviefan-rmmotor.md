@@ -54,4 +54,4 @@ Bare-metal STM32F427 test project that spins one M2006 feeder wheel motor throug
 - For another feeder, change `normal_rpm`, `load_gear_ratio` and `retreat_output_deg`. Keep the target speed positive. Button, CAN and LED bindings are `DIAL_*` macros below the configuration table.
 - No license is stated. The README title mentions the DT7/DR16 remote, but its text only describes control by the PB2 button. No CMake configure command, compiler version or flashing method is given.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

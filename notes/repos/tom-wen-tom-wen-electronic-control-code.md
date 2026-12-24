@@ -59,4 +59,4 @@ Embedded control firmware collected by Tom-wen over several years: a reusable fi
 - No license is stated, so reuse terms are unclear. Ask the author before reusing the code.
 - Other folders: `nailong/` (STM32H7 robot, DT7 and i6X versions), `MotorM15_test/`, `GQ_Motor_test/` and `huawu+OK/` (STM32F103ZE line-following car). Before pushing Keil projects, run `keilkilll.bat` to remove build files.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

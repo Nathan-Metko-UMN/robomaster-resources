@@ -51,4 +51,4 @@ ROS 2 Humble package that finds a robot's starting pose on a known field by matc
 - The README does not explain how to record the PCD map or list the individual parameters in `config.yaml`.
 - MIT license. The repository was created and last changed on 2025-06-11, so no later maintenance is visible.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

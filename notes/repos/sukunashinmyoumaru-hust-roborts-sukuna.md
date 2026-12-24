@@ -54,4 +54,4 @@ A modified copy of DJI's open-source RoboRTS robot stack that builds on Ubuntu 2
 - No license is stated for this repository. It is based on https://github.com/RoboMaster/RoboRTS, so check the license there and ask the author before reuse.
 - The last change was on 2024-05-07. The team is not named.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -32,4 +32,4 @@ Partial C embedded control code from the Robowarrior team for the 2023 season, w
 - The README says the code for three robot types was identical when written and would be split later. It may be out of date: the repository last changed on 2024-08-02, while the task list dates from March 2023, before an April 21-23 competition in Shanghai.
 - No license is stated. Ask the authors before reusing code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -52,4 +52,4 @@ A Godot 4 game in which one player drives and shoots a robot on the 2026 field, 
 - The 2026 field model comes from https://github.com/hxyulin/rm-map-tools, which converts official CAD to GLB. The README says DJI / RoboMaster holds the copyright and its terms apply.
 - No license is stated for this repository. It was created and last changed on 2026-10-25 and had 0 stars when indexed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

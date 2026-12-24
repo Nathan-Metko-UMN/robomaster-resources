@@ -55,4 +55,4 @@ ROS 2 workspace that makes match decisions for the 2026 sentry of VRobot, Qingda
 - The README does not explain how to deploy on a real sentry: no onboard computer model, embedded controller link or navigation setup is given.
 - The main code is Apache-2.0. `src/referee_interfaces` is MIT with its own LICENSE file, and the imported dependencies keep their own licenses.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

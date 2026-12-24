@@ -57,4 +57,4 @@ Python workspace that flies a RoboMaster TT (RMTT) drone through XYZ waypoints w
 - The README gives no tracking error, flight logs or NMPC tuning guidance, and does not name the solver.
 - No license is stated. The repository was created on 2026-06-16 and last changed on 2026-06-17.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

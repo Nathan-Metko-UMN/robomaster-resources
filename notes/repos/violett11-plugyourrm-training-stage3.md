@@ -58,4 +58,4 @@ A desktop simulator from TJURM for teaching new members auto-aim. It simulates p
 - The repository is marked MIT, but the README also describes it as for use inside the club.
 - The README is in Chinese. The contents of the docs and source files were not reviewed for this note, and the README gives no accuracy or performance results.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

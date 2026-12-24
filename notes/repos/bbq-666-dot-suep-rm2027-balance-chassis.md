@@ -56,4 +56,4 @@ Chassis embedded control firmware for a serial-leg balancing infantry by SUEP (S
 - Created and last changed on 2026-12-02, with 0 stars, so there is no visible record of use by others.
 - The linked documents under `doc/` were not read for this note. The README is in Chinese, so expect them to need translation.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

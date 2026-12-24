@@ -50,4 +50,4 @@ ROS 2 C++ package with a cascaded angle and speed controller for the DJI GM6020 
 - The gains were chosen for no load. Expect to retune for a real gimbal's inertia, friction and gravity load; the README has no gravity compensation.
 - The README gives no step-response figures or plots. No license is stated, so ask the author before reusing the code. The repository was created and last changed on 2026-09-27.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

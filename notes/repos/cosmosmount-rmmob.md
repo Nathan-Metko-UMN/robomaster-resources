@@ -54,4 +54,4 @@ Dark-theme web app that replays RMUC 2026 regional matches on a field map with H
 - Field size, field image, robot numbering and the statistics file are specific to RMUC 2026. Another season would need new data and a new field map.
 - No license is stated. The repository was created 2026-07-25 and last changed 2026-07-26, so expect an early version. Some README code references still point to the old Python files.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

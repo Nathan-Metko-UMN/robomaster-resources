@@ -59,4 +59,4 @@ C firmware for a yaw and pitch gimbal: an STM32F407 reads a BMI088 IMU, estimate
 - No license is stated, so reuse terms are unknown. Ask the author before copying code.
 - An extra top-level folder with a Chinese name holds reference documents for the board, motors and camera.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

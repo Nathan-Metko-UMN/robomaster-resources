@@ -59,4 +59,4 @@ GNU Radio 3.10 module and match applications for the RoboMaster 2026 radar stati
 - The README states GPL-3.0-or-later, while GitHub does not recognize the license (NOASSERTION). Read `LICENSE` before reusing code.
 - The README links `OPEN_SOURCE_REPORT.md`, which is not in the top-level file list. Radio recordings shared by others from the southern and eastern regionals are on Baidu Netdisk (code 2026), linked at the end of the README.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

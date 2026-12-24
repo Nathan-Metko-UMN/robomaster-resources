@@ -60,4 +60,4 @@ Firmware and camera script for a guided dart. An STM32F103 handles attitude, lau
 - `Control_Task.c` and `ctl_task.h` are GBK encoded. Set the editor to GBK, or the Chinese comments may be corrupted on save.
 - No license is stated, so ask the author about reuse terms. The README text seen here gives no mechanical design, schematic or parts list.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

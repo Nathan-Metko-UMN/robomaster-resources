@@ -52,4 +52,8 @@ C++ embedded control module for a RoboMaster shooter, by the Qingdao University 
 - Infantry feeder step and jam reversal are described as 2π/10 per shot, while `num_trig_tooth` is listed only in the speed limit. Check `InfantryLauncher.hpp` before using a feeder wheel without 10 teeth.
 - Apache-2.0 license. Created 2025-11-03, last changed 2026-10-11, 0 stars. No season or competition use is stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Launcher.hpp:173 warning in bullet_speed_to_fric_rpm: non-void function does not return a value in all control paths** Reported fixed in 2025-11. Update the module if you still see this -Wreturn-type warning, since a missing return value here would affect the friction wheel speed. ([issue 3](https://github.com/QDU-Robomaster/Launcher/issues/3))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

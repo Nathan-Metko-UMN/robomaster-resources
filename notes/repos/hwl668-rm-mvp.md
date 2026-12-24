@@ -58,4 +58,4 @@ C++ teaching project by GitHub user hwl668 that finds RoboMaster armor plates in
 - Camera intrinsics scale automatically when the input resolution differs from the calibration resolution. A different camera or lens still needs its own calibration.
 - MIT license. The README says the structure follows the style of Southeast University's open-source project, simplified for teaching. The author's own team and season are not stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

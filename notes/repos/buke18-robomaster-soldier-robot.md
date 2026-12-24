@@ -51,4 +51,4 @@ A complete small infantry robot with four main areas released: 3D-printed struct
 - The README gives no flashing, wiring or tuning steps, no toolchain versions, and no figures for muzzle speed, robot speed or weight.
 - The license file is GPL-3.0, but the README limits use to study, exchange and non-commercial purposes and asks for credit. Ask the author if this matters to you.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

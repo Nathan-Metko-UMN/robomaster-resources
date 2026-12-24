@@ -50,4 +50,4 @@ Entry test used by Beihang University's Transistor team to select new embedded c
 - Submission rules are specific to Beihang (student ID file names, university cloud drive, team email, July deadlines) and need replacing. The C/C++ task bans AI use.
 - No license is stated. Ask the team before republishing the tasks or files.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -54,4 +54,4 @@ Gazebo simulation of a two-wheeled, wheel-legged robot, made as a pretest for te
 - To change leg length, update `target_height`, `virtual_leg_target_length` in the URDF and the spawn height (0.234 m) in the launch file, then recheck the balance point, gravity feedforward and LQR.
 - Apache-2.0 license. Keep the `#!/usr/bin/python3` line in the scripts; a conda Python 3.13 may fail to load `rclpy`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

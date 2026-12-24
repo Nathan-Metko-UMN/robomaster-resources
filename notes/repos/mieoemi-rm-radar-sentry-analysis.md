@@ -33,4 +33,4 @@ Nine AI-written reports in Chinese that review two open-source RM2026 projects: 
 - The README states CC BY 4.0 for the analysis text, although GitHub shows no license for this repository. That license does not cover the T-DT or TCR code.
 - The README gives topics but not the findings or the final recommendations. Those are in the Chinese reports, which were not read for this note.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

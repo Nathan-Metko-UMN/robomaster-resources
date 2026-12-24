@@ -46,4 +46,4 @@ Custom board and firmware that drive up to four DJI M2006 or M3508 motors throug
 - The README mentions no referee system link or power limit. A team using it on a competition robot should check for these and add them if needed.
 - MIT license. Created 2026-07-23 and last changed 2026-07-27, with 0 stars, so there is little sign of outside use.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

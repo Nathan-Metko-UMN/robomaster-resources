@@ -46,4 +46,4 @@ A single-header C++ module for the LibXR firmware framework that drives DJI M200
 - The README gives no build or flash steps, supported boards, LibXR version or test results. It is a module for a LibXR project, not a complete firmware.
 - Apache-2.0 license. Created 2025-11-18, last changed 2026-12-06.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

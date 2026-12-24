@@ -51,4 +51,4 @@ A networked Unity game that simulates RoboMaster University Championship 2023 ma
 - Rules and field are from the 2023 season. The README mentions no support for later seasons, so check differences before using it for tactics practice. License is GPL-3.0. Open an issue before a pull request.
 - Avoid simulatorx.org, which is linked in the team's forum post. The library index records that it is now a gambling site. Use the GitHub releases page for downloads.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

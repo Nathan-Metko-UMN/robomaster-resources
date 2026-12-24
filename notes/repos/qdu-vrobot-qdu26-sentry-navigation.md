@@ -59,4 +59,4 @@ Autonomous navigation stack for the 2026 sentry of team Future (Qingdao Universi
 - GitHub states no license for the repository, but there is a LICENSE file in `src/qdu2026_sentry_nav/`. Read it before reuse.
 - The README gives no measured accuracy or speed, no match results, and no onboard computer model.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

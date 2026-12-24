@@ -57,4 +57,4 @@ Onboard computer software that links Beijing Institute of Technology (BIT) YOLO-
 - The README's older sections call the Panthera folder not yet copied and `dm_mc02_comm` external. The top level now lists `Panthera-HT_ROS2/` and an unexplained `cboard_comm_ws/`. MoveIt Servo files in `demos/` are old experiments.
 - No license is stated for the whole repository. The BIT code has its own `LICENSE`, and the README asks users to keep upstream notices and check the terms of the model, video and Panthera files.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

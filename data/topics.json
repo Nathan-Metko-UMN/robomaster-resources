@@ -1,0 +1,6042 @@
+{
+ "rules/arc": {
+  "intro": "ARC (also written ARCC) is the North American university event that grew out of RoboMaster, DJI's student robot shooting sport. It dropped the RoboMaster name from the 2026 season and now writes its own rules, but kept the same referee system. Teams mainly enter 3v3 with three robots, such as an infantry (the basic shooter), a hero and a sentry (drives and shoots with little or no human control). Design to the current season's manuals, because limits change each year and robots must pass inspection.",
+  "picks": [
+   {
+    "id": "8253cf40",
+    "why": "Current 2027 participant, event and robot building manuals with Q&A and calendar. Every team member should start here."
+   },
+   {
+    "id": "5827ae9e",
+    "why": "Tables of sentry, 3v3 and armor mounting limits with changes from 2026. For sentry and mechanical designers; confirm in the manuals."
+   },
+   {
+    "id": "e72a0887",
+    "why": "Full 3v3 field models for 2023 to 2027. For anyone building a practice field, a simulator or a sentry map."
+   },
+   {
+    "id": "f4fc3624",
+    "why": "Armor checker CAD from the 2026 inspection, plus 2024 robot checklists. For mechanical leads preparing for inspection."
+   },
+   {
+    "id": "ac791451",
+    "why": "Short notice on why the event left the RoboMaster name and what stayed the same. For newcomers confused by RMNA and ARC."
+   }
+  ],
+  "terms": [
+   [
+    "北美赛区",
+    "North America region"
+   ],
+   [
+    "高校联盟赛",
+    "University League (RMUL)"
+   ],
+   [
+    "比赛规则手册",
+    "competition rules manual"
+   ],
+   [
+    "机器人制作规范手册",
+    "robot building specifications manual"
+   ],
+   [
+    "参赛手册",
+    "participant manual"
+   ],
+   [
+    "3V3对抗赛",
+    "3v3 match"
+   ],
+   [
+    "哨兵机器人",
+    "sentry robot"
+   ],
+   [
+    "裁判系统",
+    "referee system"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Current rules (2027)",
+    "ids": [
+     "8253cf40",
+     "5827ae9e"
+    ]
+   },
+   {
+    "name": "Field CAD and inspection files",
+    "ids": [
+     "e72a0887",
+     "f4fc3624",
+     "f18d32b9"
+    ]
+   },
+   {
+    "name": "Past seasons and rebrand",
+    "ids": [
+     "29b43f4f",
+     "ac791451",
+     "acd82b0b",
+     "ecb1917f",
+     "67eae7d2",
+     "80f00b3f"
+    ]
+   }
+  ]
+ },
+ "community/forums": {
+  "intro": "Forums are where RoboMaster teams publish designs, ask rules questions and compare notes. The main one is the official Chinese forum, bbs.robomaster.com, where teams post their original releases. Posts open without an account, but some downloads may ask for a DJI login. RMSearch lets you search it in English; the separate RM Search tool works far better with Chinese keywords. North American teams also talk in English on the ARC Robotics forum and Chief Delphi. S1 and EP boards cover DJI's ready-made educational robots, not team-designed ones.",
+  "picks": [
+   {
+    "id": "8dbb8c4e",
+    "why": "English forum for North American teams: auto-aim design, open-source CAD, circuit boards and server setup. Good place to look first."
+   },
+   {
+    "id": "2d9a508c",
+    "why": "English intro to ARC for newcomers, above all FRC and FTC alumni: starter kit, shared CAD, cost per robot and how to register."
+   },
+   {
+    "id": "9ad9ec49",
+    "why": "Search forum articles, Q&A and text inside official PDFs without a login. For anyone who can paste in Chinese keywords."
+   },
+   {
+    "id": "1df0de33",
+    "why": "Full-text search of about 1,100 mirrored forum articles, most with AI summaries, plus official documents and rules answers."
+   },
+   {
+    "id": "9901e37c",
+    "why": "A team president explains 7v7 and 3v3 contests, side events and the 2025 North American division. For new members, in English."
+   }
+  ],
+  "terms": [
+   [
+    "开源",
+    "open source (release)"
+   ],
+   [
+    "RoboMaster论坛",
+    "RoboMaster forum"
+   ],
+   [
+    "技术报告",
+    "technical report"
+   ],
+   [
+    "规则答疑",
+    "rules Q&A"
+   ],
+   [
+    "机甲大师",
+    "RoboMaster (Chinese name)"
+   ],
+   [
+    "百度网盘",
+    "Baidu Pan (cloud drive)"
+   ],
+   [
+    "提取码",
+    "download code for a shared file"
+   ],
+   [
+    "飞书文档",
+    "Feishu (Lark) document"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "English forums and threads",
+    "ids": [
+     "8dbb8c4e",
+     "2d9a508c",
+     "9901e37c",
+     "95cf0610",
+     "f04fd7b0",
+     "dd829a0d"
+    ]
+   },
+   {
+    "name": "Search and tools for the Chinese forum",
+    "ids": [
+     "9ad9ec49",
+     "1df0de33",
+     "23471527",
+     "f5a238ea",
+     "a2da14e8"
+    ]
+   },
+   {
+    "name": "Official channels and history",
+    "ids": [
+     "fd9f815c",
+     "7a13d35f",
+     "d263472c"
+    ]
+   }
+  ]
+ },
+ "electrical/wireless-charging": {
+  "intro": "Wireless charging in RoboMaster sends power from a transmitter coil at a charging station to a receiver coil on the robot, usually to refill its supercapacitor pack (a fast energy store beside the battery). A team must choose a resonant circuit, often LCC-S, and build coils, transmitter, receiver and control firmware. Several designs also detect foreign objects. Many target 120 W, with reported efficiency from about 63% to 89%. Coil alignment matters: one system passed inspection but gave no benefit in matches.",
+  "picks": [
+   {
+    "id": "d2f72c84",
+    "why": "Best first read: 108-page report from quick start to loop modeling, plus PCB, firmware and coil model. English translation here."
+   },
+   {
+    "id": "4b18246f",
+    "why": "Complete transmitter and receiver under 200 RMB per set, with a coil calculator. For teams with some hardware experience."
+   },
+   {
+    "id": "accc5343",
+    "why": "KiCad boards joining a supercap controller and wireless charging, with reports and field firmware. For teams building both."
+   },
+   {
+    "id": "6bffa944",
+    "why": "120 W system with English notes. Shows how slow alignment and missed RFID reads cancelled its value in matches."
+   },
+   {
+    "id": "773810c6",
+    "why": "Bidirectional charger that ran at the 2026 nationals. For power electronics members studying current control and resonance tracking."
+   },
+   {
+    "id": "bebbd152",
+    "why": "Transmitter firmware with phase-shift control, a Qi-based data link and foreign object detection. For embedded programmers."
+   }
+  ],
+  "terms": [
+   [
+    "无线充电",
+    "wireless charging"
+   ],
+   [
+    "超级电容",
+    "supercapacitor"
+   ],
+   [
+    "发射端",
+    "transmitter side"
+   ],
+   [
+    "接收端",
+    "receiver side"
+   ],
+   [
+    "异物检测",
+    "foreign object detection"
+   ],
+   [
+    "谐振补偿",
+    "resonant compensation"
+   ],
+   [
+    "线圈",
+    "coil"
+   ],
+   [
+    "飞镖",
+    "dart"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Complete charger designs",
+    "ids": [
+     "d2f72c84",
+     "773810c6",
+     "4b18246f",
+     "ab8a2aa2",
+     "6cba967b",
+     "253aaa80",
+     "6bffa944",
+     "33d964f0"
+    ]
+   },
+   {
+    "name": "Combined with supercapacitor boards",
+    "ids": [
+     "accc5343",
+     "17ad7c2b",
+     "52eb9abf"
+    ]
+   },
+   {
+    "name": "Transmitter firmware",
+    "ids": [
+     "bebbd152",
+     "4e501133"
+    ]
+   },
+   {
+    "name": "Station mechanics, robot ID and communication",
+    "ids": [
+     "44a7a076",
+     "20900f02",
+     "9b972eca"
+    ]
+   },
+   {
+    "name": "Design notes and talks",
+    "ids": [
+     "b42c8c14",
+     "80104747",
+     "82b53665"
+    ]
+   },
+   {
+    "name": "Dart charging",
+    "ids": [
+     "0fa3a695",
+     "721a345d"
+    ]
+   }
+  ]
+ },
+ "tools/calculators": {
+  "intro": "Small tools that turn robot design numbers into choices: motors per CAN bus, controller gains, gear profiles, link lengths, supercapacitor packs and shot trajectories. In RoboMaster, the gimbal is the yaw-pitch mount that aims the launcher, and the hero is the robot that fires 42 mm shots. One limit to know first: a 1 Mbps CAN bus fits only 6 or 7 DJI motors at 1 kHz. Many tools use simplified models, so check results against datasheets, the current rules and your own tests.",
+  "picks": [
+   {
+    "id": "448cea54",
+    "why": "Start here to plan motor wiring: bus load from frame size and rate, plus termination advice. English notes available."
+   },
+   {
+    "id": "dab6ddaa",
+    "why": "Complete code for control engineers: log gimbal data, fit 9 parameters, then use the C++ feedforward class on STM32."
+   },
+   {
+    "id": "f08de6ca",
+    "why": "For gearbox designers: set cycloidal tooth geometry, see backlash and stress, export curves to SolidWorks. Has English."
+   },
+   {
+    "id": "37f60cb6",
+    "why": "Quick browser check of minimum, average and maximum load for classic CAN or FDCAN. English notes available."
+   },
+   {
+    "id": "7a47ee99",
+    "why": "For control newcomers: practice speed and cascaded angle PID on a simulated GM6020 motor. Shows trends only."
+   },
+   {
+    "id": "204936e1",
+    "why": "For chassis designers: early swerve sizing in MATLAB, from mass and gear ratio to top speed, torque and slip risk."
+   }
+  ],
+  "terms": [
+   [
+    "计算器",
+    "calculator"
+   ],
+   [
+    "CAN总线负载率",
+    "CAN bus load"
+   ],
+   [
+    "系统辨识",
+    "system identification"
+   ],
+   [
+    "PID调参",
+    "PID tuning"
+   ],
+   [
+    "弹道解算",
+    "ballistic calculation"
+   ],
+   [
+    "摆线针轮减速器",
+    "cycloidal gearbox"
+   ],
+   [
+    "超级电容",
+    "supercapacitor"
+   ],
+   [
+    "舵轮底盘",
+    "swerve chassis"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "CAN bus load and timing",
+    "ids": [
+     "448cea54",
+     "37f60cb6",
+     "e0261993",
+     "24d1ad2a"
+    ]
+   },
+   {
+    "name": "Gimbal and motor tuning",
+    "ids": [
+     "dab6ddaa",
+     "7a47ee99",
+     "00ab4b26",
+     "4a4aadff"
+    ]
+   },
+   {
+    "name": "Chassis, leg and arm geometry",
+    "ids": [
+     "204936e1",
+     "5128f254",
+     "08d86134",
+     "245cb88a",
+     "7c30f8be"
+    ]
+   },
+   {
+    "name": "Gears, strength and machining",
+    "ids": [
+     "f08de6ca",
+     "efaa72e8",
+     "0f44de5b",
+     "8fbea7e5",
+     "9377a23d"
+    ]
+   },
+   {
+    "name": "Ballistics, targeting and lenses",
+    "ids": [
+     "503c82f4",
+     "59687273",
+     "ce54518d",
+     "88ef5ee6",
+     "a3bac2c0"
+    ]
+   },
+   {
+    "name": "Power and supercapacitors",
+    "ids": [
+     "5f0caded",
+     "0a08379d",
+     "72c84d4b"
+    ]
+   }
+  ]
+ },
+ "learning/books": {
+  "intro": "Books and long handbooks for learning the engineering behind RoboMaster, DJI's student robotics sport. They cover control theory, computer vision, SLAM (building a map while locating the robot in it), motion planning, machine design and embedded software. Decide which subject each new member needs first, then choose one main text. Most of the English titles are general robotics books, not RoboMaster guides. The RoboMaster-specific ones are mainly in Chinese, including a 2025 textbook on the infantry, one of the sport's robot types.",
+  "picks": [
+   {
+    "id": "fd8f260a",
+    "why": "Free control book in English: motor modeling, PID tuning, LQR, Kalman filters and debugging, with C++ modules. For control and embedded members."
+   },
+   {
+    "id": "aa3c2d31",
+    "why": "Free six-part RoboMaster vision book in Chinese, from development basics to open-source project analysis. For new vision members."
+   },
+   {
+    "id": "75304ce4",
+    "why": "Free textbook with videos, exercises and a code library on arm kinematics, dynamics and planning. For anyone building a robot arm."
+   },
+   {
+    "id": "094114b7",
+    "why": "Machine design chapters with calculation spreadsheets: power transmission, structures, bearings, error budgets. For mechanical members."
+   },
+   {
+    "id": "3dc67f4a",
+    "why": "English PDF on 2D and 3D LiDAR mapping for vehicles and robots. For members working on sentry navigation."
+   }
+  ],
+  "terms": [
+   [
+    "教材",
+    "textbook"
+   ],
+   [
+    "入门教程",
+    "beginner tutorial"
+   ],
+   [
+    "视觉SLAM十四讲",
+    "14 Lectures on Visual SLAM (book title)"
+   ],
+   [
+    "步兵机器人",
+    "infantry robot"
+   ],
+   [
+    "现代控制理论",
+    "modern control theory"
+   ],
+   [
+    "计算机视觉",
+    "computer vision"
+   ],
+   [
+    "机械设计",
+    "mechanical design"
+   ],
+   [
+    "书籍推荐",
+    "book recommendations"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "RoboMaster books and handbooks",
+    "ids": [
+     "aa3c2d31",
+     "dffb2ff5",
+     "6ec00f19",
+     "f161413f"
+    ]
+   },
+   {
+    "name": "Control theory",
+    "ids": [
+     "fd8f260a",
+     "633c9c75",
+     "08fe79b4"
+    ]
+   },
+   {
+    "name": "Computer vision and SLAM",
+    "ids": [
+     "3dc67f4a",
+     "66b77421",
+     "c9a1afee"
+    ]
+   },
+   {
+    "name": "Robotics and motion planning",
+    "ids": [
+     "75304ce4",
+     "9d46af79",
+     "de01a262"
+    ]
+   },
+   {
+    "name": "Mechanical design and manufacture",
+    "ids": [
+     "094114b7",
+     "37b3fe39"
+    ]
+   },
+   {
+    "name": "Embedded systems and FreeRTOS",
+    "ids": [
+     "1922215d",
+     "9ebd90b4"
+    ]
+   },
+   {
+    "name": "Reading lists and study advice",
+    "ids": [
+     "0560162b",
+     "f7a397b6",
+     "782c97b0",
+     "a6804673"
+    ]
+   }
+  ]
+ },
+ "papers/vision": {
+  "intro": "Auto-aim lets a RoboMaster robot find an opponent's armor plates (the target panels on each robot) with a camera and turn its gimbal, the moving barrel mount, toward them. A team has to choose a detector, a way to get distance and pose, and a tracker that predicts motion. These papers cover classical color and light-strip methods, YOLO networks, PnP or stereo depth, and Kalman filters. Check the test platform first: several use DJI's small EP or S1 robots, not team-built competition robots.",
+  "picks": [
+   {
+    "id": "0db32be0",
+    "why": "Best first read for newcomers: a full auto-aim chain in 12 pages, from YOLOv5 and DeepSORT to gimbal PID and target prediction."
+   },
+   {
+    "id": "37ce93f6",
+    "why": "For teams choosing a detector: a smaller YOLOv4 with accuracy, model size and frame rates on a PC and a DJI Manifold 2-G."
+   },
+   {
+    "id": "75c7e8f9",
+    "why": "Paper, code and weights for a pruned YOLOv3 with 0.3M parameters. For small computers; note that the code runs on Python 2."
+   },
+   {
+    "id": "54854f8e",
+    "why": "Two-camera robot images with position and heading labels, plus inference code. For teams working on sentry or field-side cameras."
+   },
+   {
+    "id": "0ab536f4",
+    "why": "Armor detection without deep learning: Otsu threshold, HOG, SVM and PnP. For students who want to understand each step."
+   },
+   {
+    "id": "e787e36c",
+    "why": "Summaries of 2025-26 student reports, including ROS2 sentry tracking. For readers who want recent work from a competing team."
+   }
+  ],
+  "terms": [
+   [
+    "自瞄",
+    "auto-aim"
+   ],
+   [
+    "装甲板识别",
+    "armor plate detection"
+   ],
+   [
+    "能量机关",
+    "energy rune (power rune)"
+   ],
+   [
+    "目标检测",
+    "object detection"
+   ],
+   [
+    "卡尔曼滤波",
+    "Kalman filter"
+   ],
+   [
+    "位姿解算",
+    "pose solving (PnP)"
+   ],
+   [
+    "弹道解算",
+    "ballistic calculation"
+   ],
+   [
+    "云台",
+    "gimbal"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Auto-aim from camera to gimbal",
+    "ids": [
+     "0db32be0",
+     "82a9ca7d",
+     "e787e36c",
+     "1cee88b3",
+     "17005c17",
+     "5e2bd0a6"
+    ]
+   },
+   {
+    "name": "Armor and robot detectors",
+    "ids": [
+     "37ce93f6",
+     "75c7e8f9",
+     "0ab536f4",
+     "a39db19d",
+     "066df8fb"
+    ]
+   },
+   {
+    "name": "Distance and pose estimation",
+    "ids": [
+     "715e529f",
+     "86702ac1",
+     "da6b2f91",
+     "e386f85a"
+    ]
+   },
+   {
+    "name": "Datasets for robot detection",
+    "ids": [
+     "54854f8e",
+     "af10783d"
+    ]
+   },
+   {
+    "name": "EP and S1 robot research",
+    "ids": [
+     "36ef124a",
+     "ee85ca75",
+     "76fb322b",
+     "561ec14c"
+    ]
+   }
+  ]
+ },
+ "parts/wheels-mechanical": {
+  "intro": "RoboMaster robots usually need wheels that let the chassis move sideways: mecanum wheels (rollers set at an angle) or omni wheels (rollers set across the rim). A team must choose a type, then buy or build it. The official mecanum wheel is about 152.5 mm across and 45 mm wide. Other choices are the yaw bearing, which lets the gimbal (the aiming turret) turn, the slip ring, which carries wires through that joint, and stock parts such as shafts, pulleys and screws.",
+  "picks": [
+   {
+    "id": "8eaedc41",
+    "why": "Complete open CAD for a 150 mm omni wheel with cheap molded rollers, for teams that want to make their own wheels."
+   },
+   {
+    "id": "b281a60d",
+    "why": "Official 152.5 mm mecanum wheel page with bilingual manual and STEP files, for anyone designing a chassis around it."
+   },
+   {
+    "id": "3d733453",
+    "why": "Overview of mecanum against omni wheels on force, control, load and upkeep, for teams still choosing. In Chinese."
+   },
+   {
+    "id": "846cce28",
+    "why": "Table of yaw bearings with size, weight, radial load rating and price, for whoever designs the gimbal. In Chinese."
+   },
+   {
+    "id": "6a549340",
+    "why": "Build notes for light 130 mm omni wheels with part sources, costs and a link to an open CAD repo. In Japanese."
+   },
+   {
+    "id": "3150f42e",
+    "why": "English shop with USD prices for 96 to 140 mm mecanum sets and spare rollers, for teams that want to buy without a Chinese site."
+   }
+  ],
+  "terms": [
+   [
+    "麦克纳姆轮",
+    "mecanum wheel"
+   ],
+   [
+    "麦轮",
+    "mecanum wheel (short form)"
+   ],
+   [
+    "全向轮",
+    "omni wheel"
+   ],
+   [
+    "包胶",
+    "rubber or polyurethane coating on a wheel or roller"
+   ],
+   [
+    "摩擦轮",
+    "friction wheel (launches the projectile)"
+   ],
+   [
+    "交叉滚子轴承",
+    "crossed-roller bearing"
+   ],
+   [
+    "导电滑环",
+    "electrical slip ring"
+   ],
+   [
+    "薄壁轴承",
+    "thin-section bearing"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Build your own omni wheels",
+    "ids": [
+     "8eaedc41",
+     "6a549340"
+    ]
+   },
+   {
+    "name": "Official mecanum wheel and CAD",
+    "ids": [
+     "b281a60d",
+     "d39772fa",
+     "ab86d235",
+     "2ab16546"
+    ]
+   },
+   {
+    "name": "Mecanum or omni: comparisons",
+    "ids": [
+     "3d733453",
+     "35306ecf"
+    ]
+   },
+   {
+    "name": "Other wheels to buy (mecanum, omni, friction)",
+    "ids": [
+     "3150f42e",
+     "4e42905a",
+     "e4a809a9",
+     "5dce556a"
+    ]
+   },
+   {
+    "name": "Yaw bearings and slip rings",
+    "ids": [
+     "846cce28",
+     "b7b5de18",
+     "b7e6b81f",
+     "d211b10a"
+    ]
+   },
+   {
+    "name": "Standard parts, discounts and references",
+    "ids": [
+     "8e7d89ed",
+     "cf645828",
+     "d93791c1",
+     "8fbea7e5"
+    ]
+   }
+  ]
+ },
+ "rules/rmua": {
+  "intro": "RMUA is the RoboMaster University AI Challenge, DJI's contest for autonomous robots. The format has changed: the 2018 to 2022 rules describe matches between AI ground robots, while the 2025 and 2026 editions use drones in an official simulator. Check the season before relying on any rule. For recent seasons a team mainly builds software, and the online stage takes an algorithm uploaded as a Docker image for automatic scoring. The newest manuals are in Chinese; English rules exist for several older seasons.",
+  "picks": [
+   {
+    "id": "7db9350d",
+    "why": "Current 2026 rule and participant manuals, in Chinese. Start here if your team is thinking of entering."
+   },
+   {
+    "id": "c37fc555",
+    "why": "2025 rules for each stage, with links to the drone simulator and base code. For teams planning their software."
+   },
+   {
+    "id": "b2096132",
+    "why": "47-page English rulebook for the 2022 ground robot match. Best for readers without Chinese who want the older format."
+   },
+   {
+    "id": "f300a957",
+    "why": "All 2019 documents in one place: rules, FAQs, manuals, robot CAD and field files, mostly in English and Chinese."
+   },
+   {
+    "id": "e68c3438",
+    "why": "Docs for DJI's ROS code: localization, planning, decisions and armor detection. For programmers who want a full example."
+   }
+  ],
+  "terms": [
+   [
+    "高校人工智能挑战赛",
+    "University AI Challenge (RMUA)"
+   ],
+   [
+    "规则手册",
+    "rule manual"
+   ],
+   [
+    "参赛手册",
+    "participant manual"
+   ],
+   [
+    "无人机",
+    "drone"
+   ],
+   [
+    "模拟器",
+    "simulator"
+   ],
+   [
+    "裁判系统",
+    "referee system"
+   ],
+   [
+    "自主导航",
+    "autonomous navigation"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Recent rules, 2023 to 2026",
+    "ids": [
+     "7db9350d",
+     "30d29ddc",
+     "d89a664a",
+     "c37fc555",
+     "97711d93",
+     "6e60db66"
+    ]
+   },
+   {
+    "name": "Older rules, 2017 to 2022",
+    "ids": [
+     "b2096132",
+     "b6893f73",
+     "7d532d20",
+     "9c8835bb",
+     "87195649",
+     "bf946043",
+     "f300a957",
+     "33945878",
+     "1a493d1b",
+     "6ed839e1"
+    ]
+   },
+   {
+    "name": "Robot code docs and FAQs",
+    "ids": [
+     "e68c3438",
+     "10c01f77",
+     "8500191e"
+    ]
+   }
+  ]
+ },
+ "papers/multi-robot": {
+  "intro": "This topic covers several RoboMaster robots moving, sensing or fighting as a team, often with learned control. Most work is university research on the S1 and EP, DJI's own RoboMaster robots, not on robots built for the main competition. The AI Challenge was a related contest in which autonomous robots fight in an arena. A team must decide how robots find each other, whether control is central or runs on each robot, and how to train in simulation. Typical onboard computers are Raspberry Pi and Jetson.",
+  "picks": [
+   {
+    "id": "8fabdf1e",
+    "why": "Best overall start: modified S1 fleet with ROS 2 bridge, drivers, Docker and docs, for teams building a multi-robot testbed."
+   },
+   {
+    "id": "084b0085",
+    "why": "Six-step guide from plotting one pose to four S1 robots in formation, with gains and loop rates. In Spanish, for beginners with Vicon."
+   },
+   {
+    "id": "3adfe1e0",
+    "why": "Self-play training code for two-robot match strategy under AI Challenge rules, for students working on autonomous decisions."
+   },
+   {
+    "id": "882ce06d",
+    "why": "Unity3D simulator plus code for a real EP, for readers who want to move navigation and shooting policies from simulation to hardware."
+   },
+   {
+    "id": "a9baf5e0",
+    "why": "Deep read: PhD thesis on nine ground robots, comparing centralized and decentralized control and adding shared vision."
+   },
+   {
+    "id": "e887f1eb",
+    "why": "Code for shared mapping with one camera per robot and no central server, with measured error, for localization developers."
+   }
+  ],
+  "terms": [
+   [
+    "人工智能挑战赛",
+    "AI Challenge"
+   ],
+   [
+    "强化学习",
+    "reinforcement learning"
+   ],
+   [
+    "多机器人协同",
+    "multi-robot cooperation"
+   ],
+   [
+    "行为树",
+    "behavior tree"
+   ],
+   [
+    "自主决策",
+    "autonomous decision-making"
+   ],
+   [
+    "多智能体强化学习",
+    "multi-agent reinforcement learning"
+   ],
+   [
+    "编队控制",
+    "formation control"
+   ],
+   [
+    "路径规划",
+    "path planning"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Fleet platforms and learned policies",
+    "ids": [
+     "8fabdf1e",
+     "a9baf5e0",
+     "707700c8",
+     "2cad8811",
+     "29585da7",
+     "f0380ff4"
+    ]
+   },
+   {
+    "name": "Match strategy and combat",
+    "ids": [
+     "3adfe1e0",
+     "882ce06d",
+     "7aa079ef",
+     "9617a45d",
+     "2b8e1bfd",
+     "777d9552"
+    ]
+   },
+   {
+    "name": "Formation and swarm control",
+    "ids": [
+     "084b0085",
+     "7458900a",
+     "69bedee8"
+    ]
+   },
+   {
+    "name": "Path planning and collision avoidance",
+    "ids": [
+     "9138dada",
+     "39b73aab",
+     "7bbea4cb",
+     "9c9d1a52",
+     "d9c6ca72",
+     "a5fc5d4d"
+    ]
+   },
+   {
+    "name": "Localization and shared perception",
+    "ids": [
+     "e887f1eb",
+     "72f98e6a",
+     "5ddb4bab",
+     "ee85ca75",
+     "f8962276",
+     "345e022b"
+    ]
+   },
+   {
+    "name": "Language models and commands",
+    "ids": [
+     "ca05738b",
+     "36ef124a",
+     "49e85ed0"
+    ]
+   }
+  ]
+ },
+ "parts/batteries": {
+  "intro": "RoboMaster robots run on DJI smart batteries, drone packs with built-in protection electronics. These links cover the older TB47 and TB48 packs and the DJI Matrice 4D pack used since 2025. A team has to choose a battery mount, limit current peaks, and plan charging and storage. The Matrice 4D pack trips near 85 A, against 200 A for the TB48, so power-on surges, for example from supercapacitors (short-term energy storage), can lock or damage it. The guides cover soft start, which ramps current up slowly.",
+  "picks": [
+   {
+    "id": "9b6ff654",
+    "why": "Start here: safe current limits, soft start and switch order for the 2025 pack, with English notes. For anyone designing robot power."
+   },
+   {
+    "id": "12885d72",
+    "why": "Official safety rules in English on charging, storage and high-risk packs. For everyone who handles batteries."
+   },
+   {
+    "id": "2b9ff144",
+    "why": "Official mount manual and CAD, with XT60 output, 35 A rating and I2C register table. For mechanical and embedded members."
+   },
+   {
+    "id": "ea7f59a1",
+    "why": "Official and measured trip limits, LED codes and start-up fixes for the Matrice 4D pack. For electrical members chasing shutdowns."
+   },
+   {
+    "id": "2f78ad0d",
+    "why": "Open low-cost TB47/TB48 mount with STEP model, PCB projects and Gerbers. For teams that want to build their own."
+   },
+   {
+    "id": "1e964ceb",
+    "why": "Unofficial TB47/TB48 handbook with English notes: limits, charging faults and used-pack checks. For teams with older packs."
+   }
+  ],
+  "terms": [
+   [
+    "电池架",
+    "battery rack (mount)"
+   ],
+   [
+    "智能电池",
+    "smart battery"
+   ],
+   [
+    "缓启动",
+    "soft start"
+   ],
+   [
+    "过流保护",
+    "overcurrent protection"
+   ],
+   [
+    "超级电容",
+    "supercapacitor"
+   ],
+   [
+    "电池保护板",
+    "battery protection board"
+   ],
+   [
+    "充电管家",
+    "charging hub"
+   ],
+   [
+    "电池安全",
+    "battery safety"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Power limits, protection, supercapacitors",
+    "ids": [
+     "9b6ff654",
+     "ea7f59a1",
+     "eb03effc",
+     "78997b9b",
+     "8e08a6e4"
+    ]
+   },
+   {
+    "name": "Battery mounts and CAD",
+    "ids": [
+     "2b9ff144",
+     "2f78ad0d",
+     "9d16b174",
+     "c082540f",
+     "f4fdd883",
+     "55274030"
+    ]
+   },
+   {
+    "name": "Charging and connector wiring",
+    "ids": [
+     "29eb628c",
+     "f14e0e69",
+     "88511ae6"
+    ]
+   },
+   {
+    "name": "TB47, TB48, Matrice 100 manuals and notes",
+    "ids": [
+     "1e964ceb",
+     "5d4611c6",
+     "b83bfa90",
+     "781763a6"
+    ]
+   },
+   {
+    "name": "Safety, purchase and travel rules",
+    "ids": [
+     "12885d72",
+     "eae1d1da",
+     "aa3e31cb",
+     "0549d5e9"
+    ]
+   }
+  ]
+ },
+ "events/rmyc": {
+  "intro": "RMYC is the RoboMaster youth championship for school teams, split by age group. The RMYC links mostly use the RoboMaster EP, a programmable DJI robot, and the Tello Talent drone. Teams modify robots within a build spec, then write code for auto-aim (camera-based targeting) and the power rune, a target task that used a 24-point arithmetic puzzle in 2022 and 2023. Some teams also build grippers or cargo boxes for engineer robots. Other links cover DJI high school camps, including a 2019 maze and decryption task.",
+  "picks": [
+   {
+    "id": "8aa284cc",
+    "why": "Start here: 2022 match rules, build specs and drone rules, with English manuals up to March 2022. For anyone new to RMYC."
+   },
+   {
+    "id": "0cbf2baf",
+    "why": "A coach's link page for mentors: engineer grippers, auto-aim, rune code, drone drops, CAD lessons and tactics. In Chinese."
+   },
+   {
+    "id": "14449aac",
+    "why": "Full project from a 2018 camp champion: CAD, embedded and vision code, 42-page report. For students who want a complete example."
+   },
+   {
+    "id": "5d5e451a",
+    "why": "Youth team auto-aim in three versions (YOLOv5, Rockchip NPU, OpenCV) with model files and test images. For vision programmers."
+   },
+   {
+    "id": "c72dec5d",
+    "why": "Dated work log, 2023 to January 2025: AI training runs, ballistic fitting, rune code and a cargo box. For readers who want detail."
+   },
+   {
+    "id": "359b38f0",
+    "why": "Seven award-winning 2022 team reports as PDFs. The STI-A one covers training, robot changes and tactics. In Chinese."
+   }
+  ],
+  "terms": [
+   [
+    "机甲大师青少年对抗赛",
+    "RoboMaster Youth Championship (RMYC)"
+   ],
+   [
+    "青少年赛",
+    "youth competition"
+   ],
+   [
+    "自瞄",
+    "auto-aim"
+   ],
+   [
+    "能量机关",
+    "power rune"
+   ],
+   [
+    "24点",
+    "24-point arithmetic puzzle"
+   ],
+   [
+    "工程机器人",
+    "engineer robot"
+   ],
+   [
+    "高中生冬令营",
+    "high school winter camp"
+   ],
+   [
+    "高中生夏令营",
+    "high school summer camp"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Rules and field files",
+    "ids": [
+     "8aa284cc",
+     "5f1d19b4",
+     "7e81297b",
+     "f47bb20e"
+    ]
+   },
+   {
+    "name": "Match code and auto-aim",
+    "ids": [
+     "5d5e451a",
+     "1e378503",
+     "db2e06a0",
+     "407d5abf",
+     "83bc0fed",
+     "0efb0463"
+    ]
+   },
+   {
+    "name": "Coaching, season reports and tactics",
+    "ids": [
+     "0cbf2baf",
+     "c72dec5d",
+     "359b38f0",
+     "a7ebf9e7",
+     "8bfb94d1",
+     "ec40b468",
+     "c1287491"
+    ]
+   },
+   {
+    "name": "Results and match recordings",
+    "ids": [
+     "1c51ca5f",
+     "7a5276be"
+    ]
+   },
+   {
+    "name": "Camp robots: CAD and code",
+    "ids": [
+     "14449aac",
+     "65215f7d",
+     "f68b659f",
+     "bed80dd1",
+     "49ce3a19",
+     "ed55a197"
+    ]
+   },
+   {
+    "name": "Camp reports and general information",
+    "ids": [
+     "9444c022",
+     "6f7bbb8c",
+     "9842a92d",
+     "bd3fcdae",
+     "af17bcdd"
+    ]
+   }
+  ]
+ },
+ "papers/mechanical-electrical": {
+  "intro": "Papers and patents on RoboMaster hardware: launchers, ammo feeds, gimbals (the aiming turret), suspension and power electronics. A key choice is where the magazine sits. On the shooter it adds changing weight; in the chassis or on the gimbal frame it needs a longer feed path that must not jam. Most launchers accelerate projectiles between two or more spinning friction wheels, though compressed air and strikers also appear. Heroes fire 42 mm projectiles; infantry and sentries are other shooting robots. Most links are patents, and several have lapsed.",
+  "picks": [
+   {
+    "id": "e787e36c",
+    "why": "Best overview in English: student report summaries on a dart launcher, wheel-leg robot, feeders, tracking and supercapacitor."
+   },
+   {
+    "id": "3ccfd6dc",
+    "why": "Full drawings of an infantry robot with a half-down feed, for teams choosing where to put the magazine."
+   },
+   {
+    "id": "7285d98d",
+    "why": "Simulation and test data on 42 mm friction-wheel spacing, for anyone designing a hero launcher."
+   },
+   {
+    "id": "b722bca0",
+    "why": "DJI's own explanation of feeding ammo through a hollow gimbal motor, for designers of bottom-fed robots."
+   },
+   {
+    "id": "c9258f4a",
+    "why": "Journal paper on the design and control of a robot that climbs 20 cm steps, for engineer robot and chassis designers."
+   },
+   {
+    "id": "96aa60a0",
+    "why": "Compressed-air alternative to friction wheels, with valve layout, muzzle speed and an accuracy test at 8 m."
+   }
+  ],
+  "terms": [
+   [
+    "云台",
+    "gimbal"
+   ],
+   [
+    "摩擦轮",
+    "friction wheel"
+   ],
+   [
+    "下供弹",
+    "bottom ammo feed"
+   ],
+   [
+    "半下供弹",
+    "half-down ammo feed"
+   ],
+   [
+    "拨弹盘",
+    "feeder wheel"
+   ],
+   [
+    "自适应悬挂",
+    "adaptive suspension"
+   ],
+   [
+    "轮腿",
+    "wheel-leg"
+   ],
+   [
+    "超级电容",
+    "supercapacitor"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Team reports and supercapacitors",
+    "ids": [
+     "e787e36c",
+     "2f958cf5"
+    ]
+   },
+   {
+    "name": "Launchers and friction wheels",
+    "ids": [
+     "7285d98d",
+     "96aa60a0",
+     "0e64d456",
+     "d82e8581",
+     "52bd6de4"
+    ]
+   },
+   {
+    "name": "Ammo feed and magazine placement",
+    "ids": [
+     "3ccfd6dc",
+     "b722bca0",
+     "8e3aa3bf",
+     "ff5f7f03",
+     "8e762277",
+     "769274ba",
+     "8c77162d",
+     "283d76cb"
+    ]
+   },
+   {
+    "name": "Whole-robot layouts in patents",
+    "ids": [
+     "0f85147c",
+     "d8576d52",
+     "94a38ca7",
+     "bf83c829",
+     "76725903"
+    ]
+   },
+   {
+    "name": "Suspension, wheels and step climbing",
+    "ids": [
+     "c9258f4a",
+     "d73abb9a",
+     "71fc0eb2"
+    ]
+   },
+   {
+    "name": "Drone and three-axis gimbals",
+    "ids": [
+     "4915df1c",
+     "246fe8c9"
+    ]
+   },
+   {
+    "name": "Grippers and plate materials",
+    "ids": [
+     "58b9ffa8",
+     "dbaf1b5a"
+    ]
+   }
+  ]
+ },
+ "rules/field": {
+  "intro": "Field models and prop drawings for RMUC (the University Championship), RMUL (the smaller University League) and ARC 3v3. Teams use them to build practice fields, make simulator maps and check robots against game props such as the outpost, base and power rune, a rotating lit target that robots shoot for a team buff. Choose your event, season and rule version first. Official STEP files can be large (653 MB for RMUC 2027) and are for reference only: the rule manual and real field take priority.",
+  "picks": [
+   {
+    "id": "e72a0887",
+    "why": "Full ARC 3v3 fields from 2023 to 2027 in English, with 2027 in Onshape. Start here for a practice field or a sentry map."
+   },
+   {
+    "id": "3fe3ebf2",
+    "why": "Official 2027 STEP models of the RMUC and both RMUL fields plus the energy unit, for mechanical and simulation work."
+   },
+   {
+    "id": "96fc2a6a",
+    "why": "Guide for anyone hosting a scrimmage: plywood field and fence specs, referee modules, RFID zones and network setup."
+   },
+   {
+    "id": "d3a45fe7",
+    "why": "For simulation developers: splits the huge arena STEP file into parts and exports GLB, SDF, MJCF, URDF or USD."
+   },
+   {
+    "id": "8253cf40",
+    "why": "ARC 2027 manuals in English with field CAD, a Q&A sheet and a season calendar. Check the rules here before you build."
+   },
+   {
+    "id": "a0567972",
+    "why": "Official video for engineer robot designers: how the RMUC tech core is assembled at each difficulty, and common problems."
+   }
+  ],
+  "terms": [
+   [
+    "场地模型",
+    "field model"
+   ],
+   [
+    "场地图纸",
+    "field drawings"
+   ],
+   [
+    "场地道具",
+    "field props"
+   ],
+   [
+    "能量机关",
+    "power rune"
+   ],
+   [
+    "前哨站",
+    "outpost"
+   ],
+   [
+    "科技核心",
+    "tech core"
+   ],
+   [
+    "能量单元",
+    "energy unit"
+   ],
+   [
+    "兑换站",
+    "exchange station"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Current fields, 2026 and 2027",
+    "ids": [
+     "e72a0887",
+     "3fe3ebf2",
+     "8253cf40",
+     "47fb129e",
+     "2cd9d6b3"
+    ]
+   },
+   {
+    "name": "Simulator maps and tools",
+    "ids": [
+     "d3a45fe7",
+     "57a190d7",
+     "2829ff6f",
+     "eac49d39",
+     "9808d315"
+    ]
+   },
+   {
+    "name": "Props and practice fields",
+    "ids": [
+     "96fc2a6a",
+     "a0567972",
+     "5f8a7ea6",
+     "5f1d19b4",
+     "c9978e5e",
+     "56b3af44"
+    ]
+   },
+   {
+    "name": "Field CAD, 2021 to 2025",
+    "ids": [
+     "32c9034b",
+     "c18ef3d7",
+     "273ef720",
+     "e9ccf799",
+     "216edb8a",
+     "cb8fbdfe",
+     "fb8977db",
+     "5a1fefdc"
+    ]
+   },
+   {
+    "name": "Fields and rules, 2017-2020",
+    "ids": [
+     "3aaaba80",
+     "951da8ef",
+     "f47bb20e",
+     "4b6051d2",
+     "97e90996",
+     "5d9f66ff"
+    ]
+   }
+  ]
+ },
+ "teams/asia-pacific": {
+  "intro": "RoboMaster teams from Singapore, Japan, Australia and India: their code, robot designs, papers, interviews and event reports. The links cover three kinds of contest: RMUC, the main championship with finals in Shenzhen; RMUL, the smaller University League with 1v1 and Engineering Challenge events; and the older AI Challenge for autonomous robots. Overseas teams had their own international qualifier in 2018. Most Japanese material dates from 2018 and 2019, while the National University of Singapore has the newest code. Several links cover supercapacitors and auto-aim.",
+  "picks": [
+   {
+    "id": "926e7dd4",
+    "why": "Start here for current code in English: supercap firmware, a power rune aimbot with a design write-up, and 2026 C++ vision code."
+   },
+   {
+    "id": "fff91989",
+    "why": "For electrical members: buck-boost supercapacitor firmware on STM32G4, with control loops, CAN and safety handling explained in English."
+   },
+   {
+    "id": "537fbe7a",
+    "why": "For mechanical members: CAD for every robot a first-year overseas team ran at the 2018 finals, plus a PDF machine report."
+   },
+   {
+    "id": "1dbeb9ef",
+    "why": "For team leads: an overseas team's 2018 season plan with structure, reviews, funding and business plan. English notes available."
+   },
+   {
+    "id": "db50a655",
+    "why": "For readers who know other robot contests: compares rules, budgets and sponsorship with NHK Robocon. Japanese, English abstract."
+   },
+   {
+    "id": "90e1f982",
+    "why": "For software members: STM32 firmware, a RoboRTS fork and LiDAR odometry from an Australian AI Challenge team, in English."
+   }
+  ],
+  "terms": [
+   [
+    "海外战队",
+    "overseas team"
+   ],
+   [
+    "国际赛区",
+    "International Regional (qualifier for overseas teams)"
+   ],
+   [
+    "新加坡国立大学",
+    "National University of Singapore (NUS)"
+   ],
+   [
+    "南洋理工大学",
+    "Nanyang Technological University (NTU Singapore)"
+   ],
+   [
+    "日本战队",
+    "Japanese team"
+   ],
+   [
+    "墨尔本大学",
+    "University of Melbourne"
+   ],
+   [
+    "人工智能挑战赛",
+    "AI Challenge"
+   ],
+   [
+    "超级电容",
+    "supercapacitor"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Code and robot designs",
+    "ids": [
+     "926e7dd4",
+     "fff91989",
+     "537fbe7a",
+     "90e1f982"
+    ]
+   },
+   {
+    "name": "Technical papers and season plans",
+    "ids": [
+     "e2c03554",
+     "db50a655",
+     "1dbeb9ef"
+    ]
+   },
+   {
+    "name": "Singapore teams: news and channels",
+    "ids": [
+     "a96dc34b",
+     "d1907042",
+     "d208854a",
+     "75ee65f4",
+     "a603985a",
+     "87a6d0b8"
+    ]
+   },
+   {
+    "name": "Japanese teams: sites, news and interviews",
+    "ids": [
+     "d6cee1a4",
+     "5dd28700",
+     "11a4e82f",
+     "b36410d3",
+     "d33436d7",
+     "05008e65",
+     "40415308",
+     "2ed0a704",
+     "362fcb74"
+    ]
+   },
+   {
+    "name": "Events, leagues and clubs",
+    "ids": [
+     "ff6c27a1",
+     "3dc2cc10",
+     "0df891ac",
+     "cd9502c3"
+    ]
+   }
+  ]
+ },
+ "events/rmua": {
+  "intro": "RMUA, the RoboMaster University AI Challenge, is a contest for fully autonomous machines. In its earlier years, linked to the ICRA robotics conference, teams built one or two ground robots that fought on a 5 m x 8 m field by shooting armor modules. Recent seasons use drones, and the 2026 event runs in an online simulator. Teams must build localization, planning, perception and decision software. The related Sim2Real Challenge moves navigation and grasping code from a simulator to real robots.",
+  "picks": [
+   {
+    "id": "83bb1c22",
+    "why": "Training and deployment code from a 2026 national first prize entry, for teams starting on fast drone flight in simulation."
+   },
+   {
+    "id": "afef37a6",
+    "why": "Official drone build kit with parts list, assembly and tuning manual and ROS examples, for teams that want real hardware."
+   },
+   {
+    "id": "c2127b3b",
+    "why": "English rules, FAQ, report template and baseline simulator links, the easiest start for readers without Chinese."
+   },
+   {
+    "id": "fc61150c",
+    "why": "DJI engineers list the modules a ground robot team needs and how to split prep time. Partly in English, good for planning."
+   },
+   {
+    "id": "4feb33a0",
+    "why": "Japanese report on a full ROS system for two robots, from simulation to decisions and lessons learned. For software leads."
+   },
+   {
+    "id": "c8d14397",
+    "why": "Video of the 2023-24 champion drone run, with system design and algorithms named in the title. For drone teams."
+   }
+  ],
+  "terms": [
+   [
+    "高校人工智能挑战赛",
+    "University AI Challenge (RMUA)"
+   ],
+   [
+    "人工智能挑战赛",
+    "AI Challenge"
+   ],
+   [
+    "自主无人机",
+    "autonomous drone"
+   ],
+   [
+    "无人机仿真",
+    "drone simulation"
+   ],
+   [
+    "技术答辩",
+    "technical defense (team presentation)"
+   ],
+   [
+    "强化学习",
+    "reinforcement learning"
+   ],
+   [
+    "自主决策",
+    "autonomous decision making"
+   ],
+   [
+    "路径规划",
+    "path planning"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Drone code and designs",
+    "ids": [
+     "83bb1c22",
+     "afef37a6",
+     "c8d14397"
+    ]
+   },
+   {
+    "name": "Drone contest and results",
+    "ids": [
+     "30d29ddc",
+     "27f28144",
+     "bc207f0e",
+     "9f1b3565"
+    ]
+   },
+   {
+    "name": "Sim2Real and manipulation contests",
+    "ids": [
+     "c2127b3b",
+     "8139ca83",
+     "9d2adacc",
+     "6ed839e1"
+    ]
+   },
+   {
+    "name": "Ground robot technical material",
+    "ids": [
+     "a8c055b1",
+     "fc61150c",
+     "4feb33a0",
+     "e7c2adee"
+    ]
+   },
+   {
+    "name": "Ground robot matches and stories",
+    "ids": [
+     "b8cea5f7",
+     "ab4cd33b",
+     "37f8619a",
+     "26ef1b78",
+     "49e514d2",
+     "be4d05a6"
+    ]
+   },
+   {
+    "name": "Ground robot results and teams",
+    "ids": [
+     "f73fe341",
+     "550f819f",
+     "6d728094",
+     "fd4fde54",
+     "aa5aca1c",
+     "0df891ac",
+     "a9cbb813"
+    ]
+   }
+  ]
+ },
+ "teams/china-central": {
+  "intro": "RoboMaster teams from universities in central China, including Central South University (FYT), Hunan University (YueLu) and Huazhong University of Science and Technology (LangYa), share code, reports and training material here. Use them to decide which firmware or vision code to study and how to organize and train a team. Teams build several robot types: hero, engineer, infantry, an autonomous sentry, drone, dart and radar station. RMUC is the main championship; RMUL is the smaller league, with 3V3 matches. Teams divide members into groups such as control, mechanical and vision.",
+  "picks": [
+   {
+    "id": "cf01b51f",
+    "why": "2024 wiki on six robot types; most chapters give specs, design, firmware and problem logs. The drone chapter has headings only."
+   },
+   {
+    "id": "1828f041",
+    "why": "Home of basic_framework, a widely starred robot firmware framework, plus a vision tutorial and control guide. For control members."
+   },
+   {
+    "id": "2f89182f",
+    "why": "Full 2024 season vision project in C++ with the group's training documents and English notes here. For vision members."
+   },
+   {
+    "id": "981ab753",
+    "why": "Video courses: hardware for 2023 and 2026, mechanical training for 2027. For hardware and mechanical members."
+   },
+   {
+    "id": "b1c244d4",
+    "why": "Radar station code for 2023 to 2025, hero aim assist and a power-control module, with an English translation here."
+   },
+   {
+    "id": "1dbfa9e9",
+    "why": "2025 overview of how a team of over 100 is grouped, plans its year and builds its robots. For team leads and newcomers."
+   }
+  ],
+  "terms": [
+   [
+    "中南大学 FYT战队",
+    "Central South University, FYT team"
+   ],
+   [
+    "湖南大学 跃鹿战队",
+    "Hunan University, YueLu team"
+   ],
+   [
+    "华中科技大学 狼牙战队",
+    "Huazhong University of Science and Technology, LangYa team"
+   ],
+   [
+    "武汉理工大学 PRIME战队",
+    "Wuhan University of Technology, PRIME team"
+   ],
+   [
+    "武汉科技大学 崇实战队",
+    "Wuhan University of Science and Technology, ChongShi team"
+   ],
+   [
+    "武汉工程大学 Nautilus战队",
+    "Wuhan Institute of Technology, Nautilus team"
+   ],
+   [
+    "电控培训",
+    "control (firmware) training"
+   ],
+   [
+    "技术报告",
+    "technical report"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Robot and vision code",
+    "ids": [
+     "1828f041",
+     "2f89182f",
+     "b1c244d4",
+     "3c957c85",
+     "c78c9c94",
+     "a3cd247d",
+     "db614a3a"
+    ]
+   },
+   {
+    "name": "Technical reports and season plans",
+    "ids": [
+     "cf01b51f",
+     "e02a191f"
+    ]
+   },
+   {
+    "name": "Training material and video channels",
+    "ids": [
+     "981ab753",
+     "dbec73d7",
+     "138a2e8e",
+     "3f27ab33",
+     "602cfaae",
+     "b8e85bde"
+    ]
+   },
+   {
+    "name": "Team organization and results",
+    "ids": [
+     "1dbfa9e9",
+     "7832c8dd",
+     "79323bcb",
+     "83c3be52",
+     "a4672712",
+     "c2f79569",
+     "9e5a70aa"
+    ]
+   }
+  ]
+ },
+ "tools/translation": {
+  "intro": "Most RoboMaster teams (student teams in DJI's robot combat contest) publish in Chinese. This topic covers finding their files, downloading them and turning them into English. Reports are often PDFs, and large files usually sit on Baidu Pan, a Chinese cloud drive where a share link needs a short code. Decide who holds the team's shared logins, and pick one tool each for PDFs, video, code comments and drawings. Literal translation can mislead: the \"energy mechanism\" is officially the Power Rune, so keep a term list.",
+  "picks": [
+   {
+    "id": "279e3086",
+    "why": "Start here to find team releases: type English, search 4,145 Chinese forum articles, and filter by PDF, ZIP or Baidu link."
+   },
+   {
+    "id": "61689866",
+    "why": "Quickest way to read a Chinese page: the English sits under the original text, so anyone on the team can check terms."
+   },
+   {
+    "id": "a11da9e1",
+    "why": "For reading long technical reports: makes bilingual PDFs and keeps formulas and charts. Set the target language to English."
+   },
+   {
+    "id": "15eaa0bb",
+    "why": "For whoever fetches the CAD: saves a Baidu Pan share link and code to your drive, then downloads with resume. Chinese README."
+   },
+   {
+    "id": "04d0a39f",
+    "why": "For Bilibili tutorials: downloads the video, transcribes the speech and translates the subtitles, with free options."
+   },
+   {
+    "id": "118a5f2f",
+    "why": "Tells rule readers which official documents come in English since the 2026 season, and which need AI translation."
+   }
+  ],
+  "terms": [
+   [
+    "开源",
+    "open source (release)"
+   ],
+   [
+    "百度网盘",
+    "Baidu Pan (cloud drive)"
+   ],
+   [
+    "提取码",
+    "extraction code for a share link"
+   ],
+   [
+    "技术报告",
+    "technical report"
+   ],
+   [
+    "图纸",
+    "drawings"
+   ],
+   [
+    "能量机关",
+    "Power Rune (literally \"energy mechanism\")"
+   ],
+   [
+    "飞书文档",
+    "Feishu (Lark) document"
+   ],
+   [
+    "字幕",
+    "subtitles"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "RoboMaster search and terms",
+    "ids": [
+     "279e3086",
+     "870c640c",
+     "aaaa7530",
+     "2b0ed64c",
+     "118a5f2f"
+    ]
+   },
+   {
+    "name": "Translate PDFs and web pages",
+    "ids": [
+     "61689866",
+     "a11da9e1",
+     "77387e64",
+     "1d7b3f61",
+     "74ce198c",
+     "32e55be3",
+     "79539062"
+    ]
+   },
+   {
+    "name": "Download from Chinese cloud drives",
+    "ids": [
+     "15eaa0bb",
+     "ed4a0c96",
+     "9e53cf40",
+     "71969a6a"
+    ]
+   },
+   {
+    "name": "Video subtitles and speech",
+    "ids": [
+     "04d0a39f",
+     "3e9244e8",
+     "841c9e98",
+     "439330e7",
+     "b972b672",
+     "9b8e2775",
+     "f908d686"
+    ]
+   },
+   {
+    "name": "Code comments and CAD drawings",
+    "ids": [
+     "f9105e02",
+     "89175dc9",
+     "ee263591",
+     "896a9029",
+     "e1fe57fa"
+    ]
+   },
+   {
+    "name": "Scans, Feishu and saved articles",
+    "ids": [
+     "d52bad21",
+     "340ca866",
+     "e3d39205",
+     "b74342df",
+     "561dc219"
+    ]
+   },
+   {
+    "name": "Accounts from outside China",
+    "ids": [
+     "4e66a49d",
+     "f41d084f",
+     "2c369a3d",
+     "4d2f597c",
+     "a2eeaf18",
+     "e05e24e3"
+    ]
+   }
+  ]
+ },
+ "events/rmul": {
+  "intro": "RMUL is DJI's smaller RoboMaster university league, a step before the full championship, RMUC. The 2027 season is played only in mainland China, and registration closed on October 30, 2026. In 1v1, each team brings one standard, the basic shooting robot; teams that played on site at RMUC 2025 or 2026 cannot enter. In 3v3, each team brings a heavy, a standard and a fully automatic sentry, and most teams must pass reviews first. Older links show a hero instead of the heavy, and North American events.",
+  "picks": [
+   {
+    "id": "812cfe01",
+    "why": "Bilingual 2027 form with entry conditions for 3v3 and 1v1. Entry has closed; captains can use it to plan next season."
+   },
+   {
+    "id": "9901e37c",
+    "why": "English overview of RMUL, RMUC and the side events by a US team president. For newcomers to the sport."
+   },
+   {
+    "id": "9b89f35c",
+    "why": "Day-by-day 2026 schedules from check-in to finals, with booking rules for practice slots. For whoever plans the trip."
+   },
+   {
+    "id": "d7f877c4",
+    "why": "Five written appeal rulings from 2021 show how referees use logs and recordings. For captains and electrical leads."
+   },
+   {
+    "id": "e87ca348",
+    "why": "North American matches by season, 2021 to 2025, with team names in most titles. For drivers and scouts."
+   },
+   {
+    "id": "b9d4b5aa",
+    "why": "Plain account of the 3v3, infantry and engineer formats at a 2026 stop in China. For members new to the league."
+   }
+  ],
+  "terms": [
+   [
+    "高校联赛",
+    "University League (RMUL)"
+   ],
+   [
+    "3V3对抗赛",
+    "3v3 match"
+   ],
+   [
+    "步兵对抗赛",
+    "Infantry match (1v1)"
+   ],
+   [
+    "工程挑战赛",
+    "Engineer Challenge"
+   ],
+   [
+    "参赛手册",
+    "Participant manual"
+   ],
+   [
+    "比赛回放",
+    "Match replay"
+   ],
+   [
+    "获奖名单",
+    "Award list"
+   ],
+   [
+    "赛前检录",
+    "Pre-match inspection"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Registration and event-day procedure",
+    "ids": [
+     "812cfe01",
+     "7a0b0ed4",
+     "9b89f35c",
+     "22e56f7a",
+     "4e712cef",
+     "4e904389"
+    ]
+   },
+   {
+    "name": "Formats, tactics and appeal rulings",
+    "ids": [
+     "9901e37c",
+     "d7f877c4",
+     "689c8fae",
+     "bbb91eb6",
+     "5c8b3152"
+    ]
+   },
+   {
+    "name": "North American events",
+    "ids": [
+     "f9cab157",
+     "e87ca348",
+     "6a6bef64",
+     "558fcce0",
+     "2db29255",
+     "b72de518",
+     "1c3251fb",
+     "75ee65f4",
+     "019d0b48",
+     "66f9ffb2",
+     "89a1a4b2"
+    ]
+   },
+   {
+    "name": "Match replays from China",
+    "ids": [
+     "8c9c3673",
+     "fd221cfa",
+     "b4d905a1",
+     "4e9218a8"
+    ]
+   },
+   {
+    "name": "Team talks and roundtables",
+    "ids": [
+     "4de916c9",
+     "e220babc",
+     "3edf257c",
+     "6d1dbf31"
+    ]
+   },
+   {
+    "name": "Official results and entry lists",
+    "ids": [
+     "d7530f54",
+     "cf690538",
+     "886a7498",
+     "d726c574",
+     "c7e97900",
+     "927bb5a6"
+    ]
+   },
+   {
+    "name": "Reports from regional stops in China",
+    "ids": [
+     "b9d4b5aa",
+     "aaef3111",
+     "a96dc34b",
+     "4954dd6c",
+     "e5085a73",
+     "91d5c3c4",
+     "550ef6a5",
+     "4b765f16",
+     "83c3be52",
+     "09ed3286"
+    ]
+   }
+  ]
+ },
+ "strategy/match-analysis": {
+  "intro": "Match reviews show why teams won or lost in RoboMaster, DJI's student robotics sport. RMUC is its full-team competition, with 7-minute matches. RMUL is a separate, smaller league. A team has to decide what to record, how to trace a failure to its root cause, and what to change next season. In 613 RMUC regional matches from 2026, the outpost (forward tower) correlated most with winning. Rules change every year, so check the season before copying a tactic from an old match.",
+  "picks": [
+   {
+    "id": "cf9083b5",
+    "why": "Plans and reviews of five 2026 finals matches, with lineups and what went wrong. English notes here. For captains and tacticians."
+   },
+   {
+    "id": "ce3b149d",
+    "why": "English notes on why Shanghai Jiao Tong lost at the 2026 finals and how yearly rule changes shaped robots. For newcomers."
+   },
+   {
+    "id": "7a7e7e1c",
+    "why": "Python code that turns public RMUC 2026 match data into replays and CSV or JSON files. For students who want to study matches."
+   },
+   {
+    "id": "e2c48bb4",
+    "why": "Season review of about 120 pages from a 2026 top-32 team: root causes and failures for each robot. For team leads."
+   },
+   {
+    "id": "ca373a6b",
+    "why": "Fill-in tables to review one robot: targets versus match data, missed tests, open problems. For robot leads after a season."
+   },
+   {
+    "id": "1f45907d",
+    "why": "English video commentary, with daily recaps of the 2025 RMUC finals and a team tier list. For anyone new to watching matches."
+   }
+  ],
+  "terms": [
+   [
+    "复盘",
+    "match or season review"
+   ],
+   [
+    "赛季总结",
+    "season summary"
+   ],
+   [
+    "战术分析",
+    "tactics analysis"
+   ],
+   [
+    "区域赛",
+    "regional competition"
+   ],
+   [
+    "全国赛",
+    "national finals"
+   ],
+   [
+    "比赛数据",
+    "match data"
+   ],
+   [
+    "第一视角",
+    "first-person (operator) view"
+   ],
+   [
+    "前哨站",
+    "outpost"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Tactics and match breakdowns",
+    "ids": [
+     "cf9083b5",
+     "360149a1",
+     "b255ad39",
+     "fed3a591",
+     "59f1867e",
+     "bbd0962b",
+     "2b2b2d3e"
+    ]
+   },
+   {
+    "name": "Match data and replay tools",
+    "ids": [
+     "7a7e7e1c",
+     "ae587b5a",
+     "b563bca9"
+    ]
+   },
+   {
+    "name": "Team season reviews",
+    "ids": [
+     "e2c48bb4",
+     "ee83538c",
+     "83fbc68c",
+     "bbe6c1bf",
+     "342dbfc2",
+     "4bdf8805",
+     "338bac64"
+    ]
+   },
+   {
+    "name": "Reviews of one robot",
+    "ids": [
+     "ca373a6b",
+     "08f6c07d",
+     "a27ff6fd"
+    ]
+   },
+   {
+    "name": "Video and commentary",
+    "ids": [
+     "1f45907d",
+     "362b5aec",
+     "5d12a767",
+     "1dbbadb7"
+    ]
+   },
+   {
+    "name": "Season trends and opinions",
+    "ids": [
+     "ce3b149d",
+     "e5b4d2d7",
+     "334fdebe"
+    ]
+   },
+   {
+    "name": "2019 matches and robots",
+    "ids": [
+     "3f7da548",
+     "45bd6a4b",
+     "efa7ffa3",
+     "465c7723",
+     "455b7ef6",
+     "49c024a9"
+    ]
+   },
+   {
+    "name": "Early seasons, 2015 to 2018",
+    "ids": [
+     "6e3daf43",
+     "8c9bb3bb",
+     "38175187",
+     "ab968b71"
+    ]
+   }
+  ]
+ },
+ "parts/escs-boards": {
+  "intro": "An ESC (electronic speed controller) drives a brushless motor, and a control board is the microcontroller that commands the ESCs, usually over a CAN data bus. A team has to match an ESC to each motor, choose a board and plan wiring and CAN IDs. In DJI's range, the 20 A C620 drives the M3508, the 10 A C610 drives the M2006, and the GM6020 has its driver built in. Common boards are DJI's Type C (STM32F407, two CAN buses) and Damiao's DM-MC02 (STM32H7, three CAN FD ports).",
+  "picks": [
+   {
+    "id": "a8749f72",
+    "why": "DJI's English guides for the C610, C615, C620, GM6020 and M3508 in one place. Start here if you are new to these parts."
+   },
+   {
+    "id": "5717f504",
+    "why": "Specs and manual for the late-2025 C620 revision, with the new CAN error codes. For anyone wiring or coding M3508 motors."
+   },
+   {
+    "id": "39f82e43",
+    "why": "Schematics, pin map, CAD and example code for an STM32H7 board with 3 CAN FD ports. For teams choosing a main controller."
+   },
+   {
+    "id": "c2272942",
+    "why": "DJI's English manual for the Type C board, its STM32F407 robot controller. For new embedded programmers."
+   },
+   {
+    "id": "d3bc8319",
+    "why": "Windows tool to set parameters, plot live data and update firmware on the GM6020, C610 and C620. For whoever sets up motors."
+   },
+   {
+    "id": "6c8208f4",
+    "why": "Official Type C schematics and part placement drawings. For students designing carrier boards or repairing a board."
+   }
+  ],
+  "terms": [
+   [
+    "电调",
+    "ESC (electronic speed controller)"
+   ],
+   [
+    "C板",
+    "DJI Type C development board"
+   ],
+   [
+    "达妙",
+    "Damiao (DM), motor and board maker"
+   ],
+   [
+    "开发板",
+    "development board"
+   ],
+   [
+    "主控板",
+    "main control board"
+   ],
+   [
+    "电调中心板",
+    "ESC center board (power and CAN splitter)"
+   ],
+   [
+    "原理图",
+    "schematic"
+   ],
+   [
+    "固件升级",
+    "firmware update"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "DJI ESCs and motor manuals",
+    "ids": [
+     "5717f504",
+     "a8749f72",
+     "a69ad476",
+     "92393e9c",
+     "7c0fe66b",
+     "99387a5b",
+     "a8676ff4",
+     "b39ae0fd",
+     "c0b61212",
+     "02a2c041",
+     "7d622ba2"
+    ]
+   },
+   {
+    "name": "DJI Type C board",
+    "ids": [
+     "c2272942",
+     "6c8208f4",
+     "66fe067c",
+     "18127eaf",
+     "41dbfb9e",
+     "792650fd",
+     "c2f6b2c4"
+    ]
+   },
+   {
+    "name": "Damiao boards and motor drivers",
+    "ids": [
+     "39f82e43",
+     "58448cd7",
+     "bf6ff2af",
+     "25c4757e",
+     "cfd67ab8",
+     "6dc6eab3"
+    ]
+   },
+   {
+    "name": "Setup, troubleshooting and repair",
+    "ids": [
+     "d3bc8319",
+     "ad7d56e6",
+     "361e0d6c",
+     "792b7775",
+     "0c973764",
+     "df08cc18",
+     "df73c3bc"
+    ]
+   },
+   {
+    "name": "Alternatives to DJI ESCs",
+    "ids": [
+     "25fc5ed9",
+     "571059c7",
+     "971df8cd"
+    ]
+   },
+   {
+    "name": "Older Type A and B boards",
+    "ids": [
+     "9fad85ac",
+     "b419d04c",
+     "d1a1b07d",
+     "45301dbf"
+    ]
+   }
+  ]
+ },
+ "strategy/data": {
+  "intro": "RoboMaster's referee system logs robot health, shots, heat and position in each match. Teams use these records to scout opponents, choose a robot line-up, plan the first minute and check their own robots. Decide which source to trust and how to record your own games. Most sources cover RMUC, the full-size championship, so teams in RMUL, the smaller league, rely more on their own footage. For auto-aim (computer-aided aiming), established teams report hit rates of roughly 20-40%. Logs rarely name the robot that was hit.",
+  "picks": [
+   {
+    "id": "5fc2db72",
+    "why": "Start here to scout: brackets, team history, robot stats and replays for the 2024 to 2026 RMUC seasons."
+   },
+   {
+    "id": "013a9e1d",
+    "why": "The organizers' per-second SQLite logs from the 2026 regionals, for anyone who wants to compute their own statistics."
+   },
+   {
+    "id": "7a7e7e1c",
+    "why": "Open Python code that turns those logs into HTML replays and CSV or JSON files. Good for programmers starting analysis."
+   },
+   {
+    "id": "72f892ea",
+    "why": "One team's per-round hit rate and damage by robot in 2026. Useful as a benchmark for your own robots."
+   },
+   {
+    "id": "e93095c4",
+    "why": "Open Flutter client that records and replays your own RMUC 2026 matches. For teams building a data habit; English notes here."
+   },
+   {
+    "id": "d0526171",
+    "why": "Ranks RMUC teams by robot type and links matching tech reports. For finding who builds the best version of your robot."
+   }
+  ],
+  "terms": [
+   [
+    "比赛数据",
+    "match data"
+   ],
+   [
+    "命中率",
+    "hit rate"
+   ],
+   [
+    "数据分析",
+    "data analysis"
+   ],
+   [
+    "场均伤害",
+    "average damage per match"
+   ],
+   [
+    "区域赛",
+    "regional competition"
+   ],
+   [
+    "裁判系统",
+    "referee system"
+   ],
+   [
+    "比赛回放",
+    "match replay"
+   ],
+   [
+    "胜率预测",
+    "win probability forecast"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Team lookup and scouting",
+    "ids": [
+     "5fc2db72",
+     "d0526171",
+     "b87fd8e7",
+     "f14710d2",
+     "5af5dd46",
+     "dd30d5fb",
+     "d702d627",
+     "f9269113"
+    ]
+   },
+   {
+    "name": "Raw data and results",
+    "ids": [
+     "013a9e1d",
+     "1584fc1b",
+     "bc5e116b",
+     "6ba627fa"
+    ]
+   },
+   {
+    "name": "Replay and heat map viewers",
+    "ids": [
+     "7a7e7e1c",
+     "ae587b5a",
+     "b563bca9"
+    ]
+   },
+   {
+    "name": "Record your own matches",
+    "ids": [
+     "e93095c4",
+     "602da152"
+    ]
+   },
+   {
+    "name": "Team charts and match reviews",
+    "ids": [
+     "72f892ea",
+     "296a6e49",
+     "b3b7daea",
+     "362b5aec",
+     "2ba8edc9"
+    ]
+   },
+   {
+    "name": "Forecasts and decision models",
+    "ids": [
+     "f5c5eed6",
+     "320c5367",
+     "d16d1665",
+     "f89334f8"
+    ]
+   },
+   {
+    "name": "Awards, review scores, design surveys and budgets",
+    "ids": [
+     "cf690538",
+     "d7dc646a",
+     "ed54cc64",
+     "0d26d1d9",
+     "a1270938"
+    ]
+   }
+  ]
+ },
+ "rules/rmul": {
+  "intro": "RMUL, the University League, is the smaller RoboMaster event; RMUC is the full championship. Its contests include a 3v3 match (five minutes in 2026) and a 1v1 duel between infantry (standard 17 mm robots). The 2025 and 2026 rules also had an Engineer Challenge. Robots must meet the specification manual, and teams film them for a technical review. In 2027 a heavy robot replaces the hero in 3v3 and must mount its 42 mm launcher during the match. Check every number against the current manual.",
+  "picks": [
+   {
+    "id": "3fe4aab5",
+    "why": "Official 2027 rule and robot specification manuals in Chinese and English. Every team should start here."
+   },
+   {
+    "id": "258be177",
+    "why": "Turns the 2027 1v1 rules into design choices: heat, chassis power, health and rounds. For infantry designers. In Chinese."
+   },
+   {
+    "id": "1e101cc7",
+    "why": "Lists the 2027 demo videos and points for each robot, such as slalom and hit rate. For planning tests. In Chinese."
+   },
+   {
+    "id": "5f0933d3",
+    "why": "Unofficial English 2027 rules, participant manuals and rule-change preview, with Markdown copies that are easy to search."
+   },
+   {
+    "id": "1204f9d8",
+    "why": "Open 3v3 simulator with editable robot stats, for trying tactics. Uses 2026 rules, so update the values for 2027."
+   }
+  ],
+  "terms": [
+   [
+    "高校联盟赛",
+    "University League (RMUL)"
+   ],
+   [
+    "比赛规则手册",
+    "competition rules manual"
+   ],
+   [
+    "机器人制作规范手册",
+    "robot building specification manual"
+   ],
+   [
+    "3V3对抗赛",
+    "3v3 match"
+   ],
+   [
+    "步兵对抗赛",
+    "infantry duel (1v1)"
+   ],
+   [
+    "完整形态考核",
+    "final (complete robot) assessment"
+   ],
+   [
+    "参赛手册",
+    "participant manual"
+   ],
+   [
+    "裁判系统",
+    "referee system"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Current 2027 rulebooks",
+    "ids": [
+     "3fe4aab5",
+     "5f0933d3",
+     "7a5a3246"
+    ]
+   },
+   {
+    "name": "Technical review and robot tests",
+    "ids": [
+     "1e101cc7",
+     "69a1ba20",
+     "a64eeb07",
+     "fc014e25"
+    ]
+   },
+   {
+    "name": "Rules explained",
+    "ids": [
+     "258be177",
+     "bd179b13",
+     "a0567972",
+     "24db4e98",
+     "5c8b3152"
+    ]
+   },
+   {
+    "name": "Match simulator and software",
+    "ids": [
+     "1204f9d8",
+     "678801df"
+    ]
+   },
+   {
+    "name": "2025 and 2026 rulebooks",
+    "ids": [
+     "e05a8e04",
+     "d01d4caf",
+     "ecb1917f",
+     "31d1c373",
+     "d19657cd",
+     "d97cf46a",
+     "f7d31a50"
+    ]
+   },
+   {
+    "name": "2021 to 2024 rulebooks",
+    "ids": [
+     "994d4ab2",
+     "6b4d06d0",
+     "7f37315d",
+     "8bb51487",
+     "4a4c67b0",
+     "b6893f73",
+     "7d532d20",
+     "b738c81e",
+     "80f00b3f"
+    ]
+   }
+  ]
+ },
+ "media/match-replays": {
+  "intro": "Recorded RoboMaster matches show how robots, drivers and tactics hold up in play. RMUC is the main university championship in China, with regional events and national finals; RMUL is the league, played at local stations. Recent North American events have 3v3 and 1v1 matches plus a timed Engineer Challenge. Decide first what to study: a rival team, one robot type, or the operator's screen. Recent RMUC playlists run from Swiss rounds, the group stage, to the final. Most North American sources are in English, most others in Chinese.",
+  "picks": [
+   {
+    "id": "bf061f3a",
+    "why": "Fifty 3v3 matches from the 2026 North American season in English. Start here to see the level your team will face."
+   },
+   {
+    "id": "ab6bbe83",
+    "why": "All 2026 Chinese national finals matches by stage. Open match 96, the final, to see top robots and team play."
+   },
+   {
+    "id": "f9cab157",
+    "why": "Podiums and match playlists for 2021 to 2025 in English. For newcomers who want to know which teams to study."
+   },
+   {
+    "id": "ac27de83",
+    "why": "Six 2023 Seattle matches from the robot's point of view. For new operators who want to see what a driver sees."
+   },
+   {
+    "id": "d2d4c7be",
+    "why": "Engineer Challenge runs from 2025 and 2026. For arm designers comparing mechanisms and pace between teams."
+   },
+   {
+    "id": "31b31810",
+    "why": "Web viewer with the main view and five camera feeds per side, source included. For watching live matches robot by robot."
+   }
+  ],
+  "terms": [
+   [
+    "比赛回放",
+    "match replay"
+   ],
+   [
+    "超级对抗赛",
+    "RMUC, the main university championship"
+   ],
+   [
+    "高校联盟赛",
+    "RMUL, the university league"
+   ],
+   [
+    "全国赛",
+    "national finals"
+   ],
+   [
+    "区域赛",
+    "regional competition"
+   ],
+   [
+    "第一视角",
+    "first-person view"
+   ],
+   [
+    "总决赛",
+    "final tournament, the older name for the national finals"
+   ],
+   [
+    "复活赛",
+    "repechage, second-chance round"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "North American matches and results",
+    "ids": [
+     "bf061f3a",
+     "46297699",
+     "e87ca348",
+     "f9cab157",
+     "d2d4c7be",
+     "5cf35b37",
+     "e026807f",
+     "ed78a5e5",
+     "33a64749",
+     "77b30fd1",
+     "e6b15000",
+     "32d79e40"
+    ]
+   },
+   {
+    "name": "RMUC replays, 2021 to 2026",
+    "ids": [
+     "ab6bbe83",
+     "1a3effed",
+     "6c8a5ef1",
+     "b01fe1bd",
+     "29261d90",
+     "89e033ec",
+     "87e77282",
+     "fdc4b3da",
+     "b098c763",
+     "cfcf3666",
+     "76657a8d"
+    ]
+   },
+   {
+    "name": "RMUL league replays",
+    "ids": [
+     "8c9c3673",
+     "5d12a767",
+     "fd221cfa",
+     "b4d905a1",
+     "4e9218a8"
+    ]
+   },
+   {
+    "name": "Operator and robot views",
+    "ids": [
+     "ac27de83",
+     "1eef1900",
+     "44ca3bfd",
+     "3b94bec7",
+     "2f4ffe12",
+     "bdb04cb4"
+    ]
+   },
+   {
+    "name": "Live viewers, recorders, match lookup",
+    "ids": [
+     "31b31810",
+     "b87fd8e7",
+     "6663c1a6",
+     "430bc90a",
+     "8a2e9656",
+     "ea03dc87",
+     "f9269113"
+    ]
+   },
+   {
+    "name": "Official channels and archives",
+    "ids": [
+     "91101567",
+     "5ef58370",
+     "230f3527",
+     "38e3e9de"
+    ]
+   },
+   {
+    "name": "AI, youth, exhibition and in-house events",
+    "ids": [
+     "9937e7e2",
+     "5d427d5c",
+     "1c51ca5f",
+     "ff6c27a1",
+     "b8cea5f7",
+     "be4d05a6"
+    ]
+   },
+   {
+    "name": "Older seasons, 2015 to 2019",
+    "ids": [
+     "a4a296fb",
+     "2ad1a475",
+     "88ded543",
+     "587f3755",
+     "4be51bdb",
+     "2ff7f7e8",
+     "4166a2dd",
+     "a65518c3",
+     "ce84abc3",
+     "9c357d0f",
+     "5f48355b"
+    ]
+   }
+  ]
+ },
+ "strategy/gameplay": {
+  "intro": "Match strategy covers how a team wins points, spends coins and gives each robot a job. RMUC is the 7-minute full-team match; RMUL is the smaller 3v3 league. A team needs one main plan, one backup and drills for its operators. In RMUC 2027, if both bases survive, the control score (points for holding ground) decides first. Key targets are the base (10,000 HP) and the outpost, a forward tower (1000 HP). Rules change every season, so check the year of each link.",
+  "picks": [
+   {
+    "id": "8a0b3f8f",
+    "why": "Full 2026 tactics package with English translation: role tables in 30-second steps, 3v3 openings and drills. For strategy leads."
+   },
+   {
+    "id": "3a7fd376",
+    "why": "One team's overview of the 2027 changes and their effect on tactics: control-based wins, one heavy robot. For anyone new to the season."
+   },
+   {
+    "id": "cf9083b5",
+    "why": "Award-winning plans and reviews of five 2026 national finals matches, with English notes. For those who write match plans."
+   },
+   {
+    "id": "9fbbc523",
+    "why": "Simulator for RMUC 2027 and 2026 where strategies are Python functions. For programmers who want to test plans in batches."
+   },
+   {
+    "id": "c487d7ec",
+    "why": "Unofficial English browser game of 2027 ARCC 3v3 matches, with split screen and online rooms. For drivers and new members."
+   }
+  ],
+  "terms": [
+   [
+    "战术",
+    "tactics"
+   ],
+   [
+    "规则解读",
+    "rule analysis"
+   ],
+   [
+    "复盘",
+    "match review"
+   ],
+   [
+    "前哨站",
+    "outpost"
+   ],
+   [
+    "能量机关",
+    "power rune (energy rune)"
+   ],
+   [
+    "中央高地",
+    "central highland"
+   ],
+   [
+    "哨兵决策",
+    "sentry decision-making"
+   ],
+   [
+    "飞坡",
+    "ramp jump"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Tactics plans and lessons",
+    "ids": [
+     "8a0b3f8f",
+     "cf9083b5",
+     "10ad51ca",
+     "b255ad39",
+     "c253df8e",
+     "bbb91eb6",
+     "2b2b2d3e",
+     "2ba8edc9",
+     "71531da6"
+    ]
+   },
+   {
+    "name": "2027 rule changes explained",
+    "ids": [
+     "3a7fd376",
+     "2b1941fc",
+     "f1b81cc0",
+     "42e37229",
+     "9ae08bcf",
+     "c58ec92d",
+     "a4f830c3",
+     "624063a1",
+     "a3ca004e"
+    ]
+   },
+   {
+    "name": "Match simulators and strategy code",
+    "ids": [
+     "9fbbc523",
+     "c487d7ec",
+     "8587ca16",
+     "1204f9d8",
+     "f93f98f4",
+     "81a496ba",
+     "073aaa28",
+     "8d943d96"
+    ]
+   },
+   {
+    "name": "Tactics boards and field models",
+    "ids": [
+     "ee1acc31",
+     "2903de8e",
+     "83ace84b",
+     "c18ef3d7",
+     "e7ddd715",
+     "e21125cf",
+     "cb8fbdfe"
+    ]
+   },
+   {
+    "name": "Match reports and reviews",
+    "ids": [
+     "275865cb",
+     "59f1867e",
+     "8bfb94d1",
+     "efa7ffa3"
+    ]
+   },
+   {
+    "name": "Shooting and radar calculations",
+    "ids": [
+     "503c82f4",
+     "301120e0",
+     "63e0149e"
+    ]
+   },
+   {
+    "name": "Rule changes before 2027",
+    "ids": [
+     "57664cf3",
+     "da16e20a",
+     "390719b2",
+     "2f762305",
+     "23acf467",
+     "8ee4533d"
+    ]
+   }
+  ]
+ },
+ "tools/team-software": {
+  "intro": "Software that keeps a RoboMaster team running: task boards, parts inventory, recruiting, team websites, and tools for match data. The main choice is whether to build on an existing service or host your own system. Many Chinese teams build on Feishu (sold abroad as Lark), a work app with chat, tables and bots, so check what a tool needs first. Inventory tools often use QR or barcode labels. One team dropped its task boards because members would not fill them in, so plan for upkeep.",
+  "picks": [
+   {
+    "id": "8ce9df60",
+    "why": "Chinese case study of a 16-person team using Feishu for tasks and parts lists. States its limits: few real tasks so far."
+   },
+   {
+    "id": "1f47af48",
+    "why": "English design docs for lending about 600 parts by QR code. For whoever sets up the parts store."
+   },
+   {
+    "id": "8e38a835",
+    "why": "Open task board code in English with Docker and a demo mode that runs without Feishu. For software members."
+   },
+   {
+    "id": "f16642dc",
+    "why": "English setup files and backup scripts for OpenProject on your own server, from a US university team."
+   },
+   {
+    "id": "68fd9c81",
+    "why": "Recent parts inventory app with QR labels and a log of who took what. For teams willing to use Feishu tables."
+   },
+   {
+    "id": "51330e9a",
+    "why": "Why TDT gave up Feishu task boards soon after the season began. For team leads, before choosing a tracker."
+   }
+  ],
+  "terms": [
+   [
+    "物资管理系统",
+    "parts and equipment management system"
+   ],
+   [
+    "飞书多维表格",
+    "Feishu (Lark) Base tables"
+   ],
+   [
+    "进度管理",
+    "progress tracking"
+   ],
+   [
+    "飞书机器人",
+    "Feishu (Lark) bot"
+   ],
+   [
+    "招新系统",
+    "recruiting system"
+   ],
+   [
+    "战队管理",
+    "team management"
+   ],
+   [
+    "战队官网",
+    "team website"
+   ],
+   [
+    "库存管理",
+    "inventory management"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Task boards and member tracking",
+    "ids": [
+     "8e38a835",
+     "f16642dc",
+     "8ce9df60",
+     "38dba886",
+     "ffb5cdd5",
+     "fb8137a1",
+     "1d8b040f"
+    ]
+   },
+   {
+    "name": "Parts inventory and loans",
+    "ids": [
+     "68fd9c81",
+     "1f47af48",
+     "d0ea01eb",
+     "be87dcdb",
+     "1ed3c4fa",
+     "a370978e",
+     "ddf1318f",
+     "38cec143",
+     "08d730ce"
+    ]
+   },
+   {
+    "name": "How teams manage work",
+    "ids": [
+     "ed036bf0",
+     "51330e9a",
+     "b6577982",
+     "10b8f41e",
+     "b11916e4"
+    ]
+   },
+   {
+    "name": "Recruiting and training",
+    "ids": [
+     "7a594eb7",
+     "e7920b0d",
+     "89bb4529",
+     "5d9c48d6"
+    ]
+   },
+   {
+    "name": "Team websites and portals",
+    "ids": [
+     "64bdb48f",
+     "117bec47",
+     "7701648a",
+     "926263e2",
+     "3b286ee0",
+     "f73d8ee4"
+    ]
+   },
+   {
+    "name": "Match data, scouting and tactics",
+    "ids": [
+     "5fc2db72",
+     "5af5dd46",
+     "dd30d5fb",
+     "430bc90a",
+     "ee1acc31"
+    ]
+   },
+   {
+    "name": "Chat bots and news alerts",
+    "ids": [
+     "d702d627",
+     "d47f500a",
+     "56cad734"
+    ]
+   },
+   {
+    "name": "Custom match clients",
+    "ids": [
+     "b04ce421",
+     "8af93939"
+    ]
+   }
+  ]
+ },
+ "events/awards": {
+  "intro": "RoboMaster gives prizes for more than match results. Teams can apply for awards for open-source releases, technical reports, season plans (a team's written plan for the year), technical breakthroughs and cost control. Separate awards rank robots by class, such as hero or sentry, on match data, and RM AWARD honors individual students. A team has to decide what to publish and in what form: the 2026 open-source rules score mechanical 3D files only as STEP and drawings only as PDF. Winner lists often link to the winning designs.",
+  "picks": [
+   {
+    "id": "59e37068",
+    "why": "Newest official winners list, linking most winning reports, season plans and open-source posts. For anyone looking for strong examples."
+   },
+   {
+    "id": "1b1a9d35",
+    "why": "Point-by-point scoring for software, embedded, hardware and mechanical releases. For teams preparing their own open-source entry."
+   },
+   {
+    "id": "e9be8a13",
+    "why": "English write-up of ARUW's 2020 open-source entry: C++ firmware, CI checks and architecture. For embedded programmers."
+   },
+   {
+    "id": "b7cbc4f5",
+    "why": "Chinese PDF review of a long-range hero robot that won a 2022 breakthrough award; no CAD attached. For mechanical students."
+   },
+   {
+    "id": "62155b87",
+    "why": "About 17 write-ups by RM AWARD applicants on supercapacitors, radar, balancing robots and management. For subteam leads."
+   },
+   {
+    "id": "add37be1",
+    "why": "All 16 awards of 2026 with prizes, criteria and application steps (now closed). For team leads choosing which to aim for."
+   }
+  ],
+  "terms": [
+   [
+    "开源奖",
+    "open-source award"
+   ],
+   [
+    "获奖名单",
+    "list of award winners"
+   ],
+   [
+    "技术报告",
+    "technical report"
+   ],
+   [
+    "赛季规划",
+    "season plan"
+   ],
+   [
+    "技术突破奖",
+    "technical breakthrough award"
+   ],
+   [
+    "评分标准",
+    "scoring criteria"
+   ],
+   [
+    "成本控制",
+    "cost control"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Winner lists linking reports and code",
+    "ids": [
+     "59e37068",
+     "e716ee05",
+     "1ec69120",
+     "d5558de2",
+     "0bd4eabf",
+     "36bcd47a",
+     "9ce83cc2",
+     "89f81fb8",
+     "4ee785e7",
+     "9daa8891"
+    ]
+   },
+   {
+    "name": "Award rules and scoring",
+    "ids": [
+     "1b1a9d35",
+     "add37be1",
+     "6be181cc",
+     "663ac45f",
+     "c4921a46"
+    ]
+   },
+   {
+    "name": "Award-winning reports and code",
+    "ids": [
+     "e232c5d9",
+     "b7cbc4f5",
+     "865a545d",
+     "bd13f5c1",
+     "e1f4e68f",
+     "e9be8a13"
+    ]
+   },
+   {
+    "name": "RM AWARD and student talks",
+    "ids": [
+     "62155b87",
+     "7e584522",
+     "09eff09c",
+     "206a2727",
+     "cf05d742"
+    ]
+   },
+   {
+    "name": "Match and robot award results",
+    "ids": [
+     "cf690538",
+     "8485fa0f",
+     "79323bcb",
+     "aef8e62a",
+     "66f9ffb2",
+     "b952d822",
+     "6ab13ef7",
+     "7a290ef3",
+     "f3c88ff2",
+     "5b606516"
+    ]
+   },
+   {
+    "name": "Reports from 2015 finals",
+    "ids": [
+     "931cd7f3",
+     "e6034aca",
+     "192d4c41",
+     "61b25cbf",
+     "7b6d1eee"
+    ]
+   }
+  ]
+ },
+ "community/wikis": {
+  "intro": "RoboMaster teams keep handbooks, training courses and code manuals on their own sites so that new members can take over. A team has to decide what to write down, for which subteam, and which firmware its docs support. Common subjects are STM32 microcontrollers, the DJI Type C control board, ROS 2, camera calibration and auto-aim, which is software that tracks and targets enemy robots. Several US teams document code built on Taproot, a C++ firmware framework by ARUW. Most Chinese sites have no English version.",
+  "picks": [
+   {
+    "id": "8aca68a6",
+    "why": "English onboarding from a US team, sorted by subteam: vision, ROS 2, STM32, sentry navigation and parts. For any new member."
+   },
+   {
+    "id": "c016b89a",
+    "why": "One Taproot codebase for standard, hero and sentry, with its structure explained in plain English. For firmware members."
+   },
+   {
+    "id": "5fae7893",
+    "why": "Deep auto-aim report in Chinese, from keypoints to filter and gimbal planning, with C++ code linked. For vision members."
+   },
+   {
+    "id": "f5080d91",
+    "why": "42 HKUST posts from RM2018 to RM2026 with files and short summaries, in Chinese. For anyone looking for designs to study."
+   },
+   {
+    "id": "31ff6e24",
+    "why": "Seven-week electronics course in Chinese, from circuit basics to a 24 V to 12 V buck converter. For new hardware members."
+   },
+   {
+    "id": "db79eac4",
+    "why": "Official 67-page guide in Chinese on roles, budget, recruiting, handover and travel. For captains and advisors."
+   }
+  ],
+  "terms": [
+   [
+    "战队开源",
+    "team open-source release"
+   ],
+   [
+    "知识库",
+    "knowledge base"
+   ],
+   [
+    "技术文档",
+    "technical documentation"
+   ],
+   [
+    "新人培训",
+    "new member training"
+   ],
+   [
+    "技术报告",
+    "technical report"
+   ],
+   [
+    "视觉组",
+    "vision group"
+   ],
+   [
+    "电控组",
+    "embedded control group"
+   ],
+   [
+    "自瞄",
+    "auto-aim"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "English onboarding wikis",
+    "ids": [
+     "8aca68a6",
+     "d88db8e2",
+     "6f4dcef3",
+     "2d923f2c",
+     "090edeb2",
+     "b639765d",
+     "99fa4942",
+     "1a76aee7",
+     "94d8ee10",
+     "09085277"
+    ]
+   },
+   {
+    "name": "Robot code with docs",
+    "ids": [
+     "c016b89a",
+     "240f8c7a",
+     "e663a870",
+     "99110784",
+     "20fe5683",
+     "1a790709",
+     "dc84cb6b",
+     "5ce8af60"
+    ]
+   },
+   {
+    "name": "Vision and algorithm training",
+    "ids": [
+     "5fae7893",
+     "88476af9",
+     "8012c958",
+     "b957161f",
+     "c68977eb",
+     "31888432",
+     "aed51ff0",
+     "fccf33a7",
+     "5164f1ed",
+     "e0b91bd1",
+     "882b8213",
+     "e3456ba7"
+    ]
+   },
+   {
+    "name": "Embedded and control training",
+    "ids": [
+     "26ec7739",
+     "244efd53",
+     "522782c0",
+     "d8135977",
+     "d7b38cde",
+     "218e981f"
+    ]
+   },
+   {
+    "name": "Electronics and circuit boards",
+    "ids": [
+     "31ff6e24",
+     "0ba92e57",
+     "2cf37b6e"
+    ]
+   },
+   {
+    "name": "Team sites and open-source lists",
+    "ids": [
+     "f5080d91",
+     "40488b21",
+     "d6dccb30",
+     "2458d541",
+     "8069a020",
+     "e560193c"
+    ]
+   },
+   {
+    "name": "Technical reports by robot",
+    "ids": [
+     "cf01b51f",
+     "7cb575a3"
+    ]
+   },
+   {
+    "name": "Rules and forum archives",
+    "ids": [
+     "ed4dfe00",
+     "1df0de33",
+     "0b3700a1"
+    ]
+   },
+   {
+    "name": "Running a team",
+    "ids": [
+     "db79eac4",
+     "d4e7c33d",
+     "4792ba2e"
+    ]
+   }
+  ]
+ },
+ "strategy/robot-roles": {
+  "intro": "Each RoboMaster robot type has a set job. Infantry (also called standard) fires 17 mm balls, the hero fires 42 mm balls, the engineer handles ore and energy units, and the sentry drives itself. Drones, darts and radar support them in RMUC, the bigger league. A team must decide which robots to build first, what each must do, and who works on it. Rules change every season: for 2027 a heavy robot replaces hero and engineer, so check a link's season first.",
+  "picks": [
+   {
+    "id": "45888749",
+    "why": "Overview of the 2027 rule changes and robot priorities, with manual page references. For anyone deciding what to build."
+   },
+   {
+    "id": "f1dcc30b",
+    "why": "Complete 2027 plan from a 31-person team, with design and risk pages for each robot. For team leads and project managers."
+   },
+   {
+    "id": "2b28325d",
+    "why": "Health, power and launcher limits of the new 2027 heavy robot, plus its three match phases. For heavy robot designers."
+   },
+   {
+    "id": "cf9083b5",
+    "why": "Best Tactics Award files: plans and reviews of five 2026 national finals matches. For operators and strategists."
+   },
+   {
+    "id": "c8fc61de",
+    "why": "Season timeline, staffing and budget advice: fill missing robots before upgrading others. For small or new teams."
+   }
+  ],
+  "terms": [
+   [
+    "兵种",
+    "robot type"
+   ],
+   [
+    "赛季规划",
+    "season plan"
+   ],
+   [
+    "规则解读",
+    "rule analysis"
+   ],
+   [
+    "步兵机器人",
+    "infantry (standard) robot"
+   ],
+   [
+    "英雄机器人",
+    "hero robot"
+   ],
+   [
+    "工程机器人",
+    "engineer robot"
+   ],
+   [
+    "哨兵机器人",
+    "sentry robot"
+   ],
+   [
+    "战术",
+    "tactics"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Introductions to robot types",
+    "ids": [
+     "92e70227",
+     "821ef826",
+     "22ba2c2b",
+     "759f8449"
+    ]
+   },
+   {
+    "name": "Rule changes by robot",
+    "ids": [
+     "45888749",
+     "2c78e09e",
+     "fcca2232",
+     "b4db7599"
+    ]
+   },
+   {
+    "name": "Full season plans, 2027",
+    "ids": [
+     "f1dcc30b",
+     "07d93ff6",
+     "1eca7fee",
+     "08560f0b",
+     "8add259e"
+    ]
+   },
+   {
+    "name": "Match tactics and results",
+    "ids": [
+     "cf9083b5",
+     "6c05c542",
+     "c253df8e"
+    ]
+   },
+   {
+    "name": "Heavy and hero roles",
+    "ids": [
+     "2b28325d",
+     "28c71a3d",
+     "28f78a2e",
+     "89372071"
+    ]
+   },
+   {
+    "name": "Sentry and infantry roles",
+    "ids": [
+     "10d1f7cd",
+     "700aa120"
+    ]
+   },
+   {
+    "name": "Engineer roles and arm layouts",
+    "ids": [
+     "6bc437ab",
+     "59bb4129",
+     "f74b2d03",
+     "9cefa42f",
+     "0dfd9fa7"
+    ]
+   },
+   {
+    "name": "Earlier plans, small-team advice",
+    "ids": [
+     "39ca0c84",
+     "883b066d",
+     "c8fc61de",
+     "77d36de4",
+     "cb816d14",
+     "70f3de3d"
+    ]
+   }
+  ]
+ },
+ "electrical/motor-drivers": {
+  "intro": "An ESC (electronic speed controller) turns battery power and a control signal into motor current. RoboMaster robots commonly use DJI's M3508 motor with the C620 ESC, commanded over CAN. A team decides whether to buy ESCs or build its own, for example for friction wheels, the spinning wheels that launch projectiles. Custom boards here are often 24 V designs on STM32G4 chips running field-oriented control (FOC), a method of controlling motor current. Before designing, check rotor sensing, current rating and CAN protocol.",
+  "picks": [
+   {
+    "id": "f3152488",
+    "why": "Complete 2026 KiCad boards and FOC firmware for the M3508, partly in English. Best start for teams building their own ESC."
+   },
+   {
+    "id": "7c0fe66b",
+    "why": "DJI's 57-page English manual for the C620. Read it first if you use the stock ESC or want to copy its behavior."
+   },
+   {
+    "id": "1208c1d7",
+    "why": "English guides on drivers, encoders and current control, plus theory. For students new to field-oriented control."
+   },
+   {
+    "id": "deb757a3",
+    "why": "Low-cost sensorless ESC for friction wheels, used on 2026 robots. For teams that want a small VESC 6 based board."
+   },
+   {
+    "id": "b5ec0ead",
+    "why": "VESC-based ESC that reads M3508 and M2006 encoders, with files. For teams that want to tune with the VESC desktop tool."
+   },
+   {
+    "id": "25fc5ed9",
+    "why": "Test results and videos comparing the P630 with the discontinued C620. For teams that would rather buy a substitute."
+   }
+  ],
+  "terms": [
+   [
+    "电调",
+    "ESC (electronic speed controller)"
+   ],
+   [
+    "FOC驱动板",
+    "FOC driver board"
+   ],
+   [
+    "无刷电机驱动",
+    "brushless motor driver"
+   ],
+   [
+    "摩擦轮电调",
+    "friction wheel ESC"
+   ],
+   [
+    "无感FOC",
+    "sensorless FOC"
+   ],
+   [
+    "电流环",
+    "current loop"
+   ],
+   [
+    "电机编码器",
+    "motor encoder"
+   ],
+   [
+    "开源电调",
+    "open-source ESC"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Open driver board designs",
+    "ids": [
+     "f3152488",
+     "deb757a3",
+     "b5ec0ead",
+     "14b71fea",
+     "c0d2a9ad",
+     "c86a7907",
+     "22c5771d",
+     "7e874f68",
+     "bc54f5ad",
+     "590013cc",
+     "be0b793a",
+     "d416118f",
+     "01d43716",
+     "2ddcffea"
+    ]
+   },
+   {
+    "name": "FOC firmware and code",
+    "ids": [
+     "7cc48adb",
+     "f7cc68c2",
+     "d0628902",
+     "3809dc70",
+     "e4eee076",
+     "c91128e2",
+     "ee374b4d"
+    ]
+   },
+   {
+    "name": "ESC manuals and setup tools",
+    "ids": [
+     "7c0fe66b",
+     "571059c7",
+     "971df8cd",
+     "c53312bd",
+     "135b5b05",
+     "dc0f16c3",
+     "c05a2534"
+    ]
+   },
+   {
+    "name": "Pairing DJI motors or ESCs with other hardware",
+    "ids": [
+     "ec780960",
+     "6f133d29",
+     "0b8acd0c",
+     "c0f47d02"
+    ]
+   },
+   {
+    "name": "Learn motor control",
+    "ids": [
+     "1208c1d7",
+     "bd88b2bc",
+     "62d3f0b4",
+     "c73ebcd3",
+     "c6c0de36",
+     "e9f3f66f"
+    ]
+   },
+   {
+    "name": "Tests, teardowns and troubleshooting",
+    "ids": [
+     "25fc5ed9",
+     "017e53d1",
+     "2c23d81c",
+     "af5378b9",
+     "9142a82f"
+    ]
+   },
+   {
+    "name": "Power, wiring and CAN",
+    "ids": [
+     "9971e9f2",
+     "6b848911",
+     "ee80e1fb",
+     "122b20b4",
+     "16799088",
+     "c7732b50",
+     "41940889"
+    ]
+   },
+   {
+    "name": "English help communities",
+    "ids": [
+     "c8a1997a",
+     "87b90d51"
+    ]
+   }
+  ]
+ },
+ "parts/suppliers": {
+  "intro": "Where RoboMaster teams buy motors, control boards, machined parts and chips, and which discounts they can claim. Choose one purchasing account for the season, then register your team and apply for DJI's sponsorship benefits, because education prices depend on both (2027 applications were open until 30 November 2026). Order motors and main control boards 2 months ahead. A combined shipment from China takes about 2 weeks without customs delays. Borrow the referee system (the match modules mounted on each robot) instead of buying it.",
+  "picks": [
+   {
+    "id": "7dbc328a",
+    "why": "Official English guide to DJI discounts, quotas and email orders. For whoever buys parts; the dates are for 2026, so check the 2027 rules."
+   },
+   {
+    "id": "258eca78",
+    "why": "Current 2027 DJI purchasing rules in Chinese: discount dates, Taobao limits and email orders in RMB. For the team's purchasing lead."
+   },
+   {
+    "id": "11b8f243",
+    "why": "Starter robot from a US team with a parts plan of about $1,200, named motors and boards, and vision code. For new teams setting a budget."
+   },
+   {
+    "id": "f15f45ca",
+    "why": "2027 team prices for DAMIAO joint motors, with purchase limits, ordering steps and warranty terms. For anyone choosing joint motors."
+   },
+   {
+    "id": "35c037c9",
+    "why": "Official US customs answers on the suspended $800 exemption and the $2,500 informal entry limit. Read before ordering from abroad."
+   },
+   {
+    "id": "43eec1ef",
+    "why": "US shop for aluminum, carbon fiber and G10/FR4 plates from DXF or STEP files, with instant prices. For mechanical members."
+   }
+  ],
+  "terms": [
+   [
+    "教育优惠",
+    "education discount"
+   ],
+   [
+    "物资采购",
+    "parts purchasing"
+   ],
+   [
+    "淘宝",
+    "Taobao (Chinese marketplace)"
+   ],
+   [
+    "机加工",
+    "machining"
+   ],
+   [
+    "标准件",
+    "standard mechanical parts"
+   ],
+   [
+    "达妙电机",
+    "DAMIAO motor"
+   ],
+   [
+    "导电滑环",
+    "slip ring"
+   ],
+   [
+    "样片申请",
+    "chip sample request"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Buying DJI parts",
+    "ids": [
+     "258eca78",
+     "7dbc328a",
+     "e19f564c",
+     "cb0643fe",
+     "f8ea5e15",
+     "9ad1956a"
+    ]
+   },
+   {
+    "name": "English-language shops, shipping and customs",
+    "ids": [
+     "43eec1ef",
+     "35c037c9",
+     "8dec2a1e",
+     "dd3d5048",
+     "6440225d",
+     "cf645828"
+    ]
+   },
+   {
+    "name": "Team discounts and free samples",
+    "ids": [
+     "f15f45ca",
+     "8e7d89ed",
+     "08638d1a",
+     "235412d7",
+     "d5375249",
+     "eef4dc37",
+     "3d02f172",
+     "043917f4"
+    ]
+   },
+   {
+    "name": "Starter kits and product manuals",
+    "ids": [
+     "11b8f243",
+     "d5566d00",
+     "5c79dfd9"
+    ]
+   },
+   {
+    "name": "Chinese shops and supplier lists",
+    "ids": [
+     "97236b50",
+     "a206dc38",
+     "8eef7608",
+     "0cc5142f",
+     "d93791c1",
+     "178dfe00",
+     "9a9632ea"
+    ]
+   },
+   {
+    "name": "Choosing slip rings",
+    "ids": [
+     "fdfbcef9",
+     "653c89c0"
+    ]
+   }
+  ]
+ },
+ "events/arc": {
+  "intro": "The ARC Championship (ARCC), called RoboMaster North America (RMNA) until 2025, is an independent North American contest between student-built robots. A team decides whether to enter 3v3, 1v1 or both. For 2027, 3v3 uses a Hero, a Sentry (drives and shoots with little or no human control) and a redesigned Engineer; 1v1 uses an Infantry, the basic shooting robot. Plan for at least 10 people and $2,000 to $5,000 per robot. Season 2 runs June 13 to 20, 2027.",
+  "picks": [
+   {
+    "id": "10da7ed7",
+    "why": "Short tables of the 2027 3v3, 1v1 and Sentry formats: robots, field size, ammo, how to win. Best first read for newcomers."
+   },
+   {
+    "id": "f3163b14",
+    "why": "Official starting guide for new teams: people, budget per robot, funding and a September to May plan."
+   },
+   {
+    "id": "f2536f5c",
+    "why": "Official news with the Season 2 rules release, field CAD and Q&A links. For whoever tracks rules and deadlines."
+   },
+   {
+    "id": "9eb77072",
+    "why": "Slides, CAD, code and schematics from 2026 team talks: ball indexer, simulator, circuit boards. For designers and programmers."
+   },
+   {
+    "id": "15413507",
+    "why": "Team code to read: Rose-Hulman C++, NYU control code with schematics, UCSD Python simulation. For software and electrical members."
+   },
+   {
+    "id": "bf061f3a",
+    "why": "Fifty 3v3 matches from the 2026 championship, plus the semifinal and final stream. For anyone who has not seen a match."
+   }
+  ],
+  "terms": [
+   [
+    "北美赛",
+    "North American competition"
+   ],
+   [
+    "海外战队",
+    "overseas team"
+   ],
+   [
+    "高校联盟赛",
+    "RoboMaster University League (RMUL)"
+   ],
+   [
+    "3V3对抗赛",
+    "3v3 match"
+   ],
+   [
+    "步兵对抗赛",
+    "infantry 1v1 match"
+   ],
+   [
+    "哨兵机器人",
+    "sentry robot"
+   ],
+   [
+    "工程机器人",
+    "engineer robot"
+   ],
+   [
+    "裁判系统",
+    "referee system"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Rules, dates and registration",
+    "ids": [
+     "f2536f5c",
+     "10da7ed7",
+     "b2c3d56d",
+     "ab849a84",
+     "afe19bea",
+     "f18d32b9",
+     "98f12074",
+     "4fb2bf5e"
+    ]
+   },
+   {
+    "name": "Starting a team",
+    "ids": [
+     "f3163b14",
+     "2d9a508c",
+     "0ffe338d",
+     "90188afb",
+     "9901e37c"
+    ]
+   },
+   {
+    "name": "Technical talks, code and CAD",
+    "ids": [
+     "9eb77072",
+     "15413507",
+     "1be6efe9",
+     "a358434e"
+    ]
+   },
+   {
+    "name": "Forums and chat",
+    "ids": [
+     "71d36894",
+     "8dbb8c4e",
+     "bcb824b4"
+    ]
+   },
+   {
+    "name": "Match videos",
+    "ids": [
+     "bf061f3a",
+     "e026807f",
+     "ed78a5e5"
+    ]
+   },
+   {
+    "name": "Results by season",
+    "ids": [
+     "46297699",
+     "a84bdc9d",
+     "f9cab157",
+     "77b30fd1",
+     "e6b15000",
+     "32d79e40",
+     "6ba627fa"
+    ]
+   },
+   {
+    "name": "Team profiles and interviews",
+    "ids": [
+     "48561496",
+     "6e1e4285",
+     "52a72549",
+     "a8dba0f7",
+     "6a6bef64",
+     "b6863d9d",
+     "b72de518"
+    ]
+   },
+   {
+    "name": "Hosting, history and organization",
+    "ids": [
+     "5fee1c7c",
+     "a6522502",
+     "ac791451",
+     "1d1133f5",
+     "a95bfc78",
+     "744bd312",
+     "8e7e6ca8",
+     "129189a7"
+    ]
+   }
+  ]
+ },
+ "learning/electrical-courses": {
+  "intro": "These courses train new members to design and wire a robot's electronics for RoboMaster, DJI's student robotics contest. Typical lessons go from basic circuits and soldering to an STM32 microcontroller board, then a buck (step-down) converter. Robots run on a battery of about 24 V, which boards step down to 3.3 V for logic. Motors and controllers talk over CAN, a two-wire bus often set to 1 Mbps. A team has to choose a PCB tool, a practice board and a training schedule.",
+  "picks": [
+   {
+    "id": "bcc76a78",
+    "why": "English book from a RoboMaster team: motors, batteries, wiring and RTOS, with three build activities. Best start for any newcomer."
+   },
+   {
+    "id": "31ff6e24",
+    "why": "Seven-week plan from first circuits to an STM32 board and a 24 V to 12 V, 5 A buck converter. For whoever plans the training."
+   },
+   {
+    "id": "697bbd28",
+    "why": "Seven days of 1 to 2 hour tasks with LTspice files and pass criteria. For new members who want hands-on practice."
+   },
+   {
+    "id": "b411eabf",
+    "why": "Four-week English course ending in a KiCad board and an STM32CubeMX file, with recordings and slides. For first-time PCB designers."
+   },
+   {
+    "id": "326f7a32",
+    "why": "First-year roadmap with time per step, from C and soldering to STM32 and buck circuits; has English notes. For new members and leads."
+   },
+   {
+    "id": "5e0d301c",
+    "why": "Graduate-level English lectures on converters, magnetics, control and layout. For members designing power or supercapacitor boards."
+   }
+  ],
+  "terms": [
+   [
+    "硬件培训",
+    "hardware training"
+   ],
+   [
+    "硬件组",
+    "hardware (electronics) group"
+   ],
+   [
+    "电路设计",
+    "circuit design"
+   ],
+   [
+    "嘉立创EDA",
+    "JLCEDA / EasyEDA PCB design tool"
+   ],
+   [
+    "最小系统板",
+    "minimum system board (basic microcontroller board)"
+   ],
+   [
+    "开关电源",
+    "switching power supply"
+   ],
+   [
+    "数字电源",
+    "digital power supply"
+   ],
+   [
+    "无刷电机驱动",
+    "brushless motor driver"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "English courses for beginners",
+    "ids": [
+     "bcc76a78",
+     "b411eabf",
+     "4c1876b0",
+     "159ea0a6"
+    ]
+   },
+   {
+    "name": "Training plans and roadmaps",
+    "ids": [
+     "31ff6e24",
+     "697bbd28",
+     "a8b83432",
+     "326f7a32",
+     "ed58fc55",
+     "baa881e0",
+     "4fb60603",
+     "0df49fcd"
+    ]
+   },
+   {
+    "name": "Recorded team hardware lectures",
+    "ids": [
+     "5d02fdd1",
+     "22f1754b",
+     "7440e829",
+     "c88a12e7",
+     "b2c761e9",
+     "9f93974d",
+     "1f6e2902",
+     "4f83c28b",
+     "4fbf44ae",
+     "cc3da880"
+    ]
+   },
+   {
+    "name": "PCB design tools and practice",
+    "ids": [
+     "a7aeb9cc",
+     "58f4b88b",
+     "f8a7c3d2",
+     "2ce63fb1",
+     "0cbaca0c"
+    ]
+   },
+   {
+    "name": "Power electronics and batteries",
+    "ids": [
+     "5e0d301c",
+     "60593c9e",
+     "0de7389f",
+     "f89fc912",
+     "074a7964",
+     "d007fd93"
+    ]
+   },
+   {
+    "name": "Motors and motor drivers",
+    "ids": [
+     "1208c1d7",
+     "c73ebcd3",
+     "62d3f0b4",
+     "bd88b2bc"
+    ]
+   },
+   {
+    "name": "Written robot electronics primers",
+    "ids": [
+     "8b3e7d01",
+     "f56baa2b",
+     "8798d1a4",
+     "b8a5f188",
+     "a68dfcfc",
+     "4071225a",
+     "b17d9c85",
+     "8403cdb8",
+     "7b964e07",
+     "cd4e631d",
+     "7857b954"
+    ]
+   },
+   {
+    "name": "Oscilloscope and sensor basics",
+    "ids": [
+     "da283cc8",
+     "eff95348"
+    ]
+   },
+   {
+    "name": "Courses covering all disciplines",
+    "ids": [
+     "7e4ece49",
+     "b6510aee",
+     "da59101c",
+     "ccc5c8f5"
+    ]
+   }
+  ]
+ },
+ "teams/europe": {
+  "intro": "RoboMaster is DJI's student robotics sport. These links cover teams from Europe and other places outside China: who they are, which events they entered and how they present themselves. The sources name teams from Belgium, Italy, the UK and Samara, plus Australia, India and Japan. Two terms help: RMUC and RMUT are separate competitions with their own sign-ups, RMUT being the Technical Challenge, and an infantry is one of the robot types. Expect team profiles and news, not CAD or code.",
+  "picks": [
+   {
+    "id": "afe2d25c",
+    "why": "Best overview of one European team: its divisions, robots and North American events from 2022 to 2026. For anyone new to the topic."
+   },
+   {
+    "id": "5007a5ab",
+    "why": "Official 2021 sign-ups by event, in English. For readers who want names of overseas teams to look up."
+   },
+   {
+    "id": "a3eb4e37",
+    "why": "English news story on Liverpool's first year: a joint team with XJTLU (China) that won 3rd Prize. For teams thinking about a partner."
+   }
+  ],
+  "terms": [
+   [
+    "海外战队",
+    "overseas team"
+   ],
+   [
+    "海外赛区",
+    "overseas region"
+   ],
+   [
+    "国际区域赛",
+    "International Regional"
+   ],
+   [
+    "参赛名单",
+    "list of participating teams"
+   ],
+   [
+    "联队",
+    "joint team"
+   ],
+   [
+    "步兵机器人",
+    "infantry robot"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Team profiles and news",
+    "ids": [
+     "afe2d25c",
+     "a3eb4e37",
+     "ff896e2d"
+    ]
+   },
+   {
+    "name": "Lists of registered teams",
+    "ids": [
+     "5007a5ab"
+    ]
+   }
+  ]
+ },
+ "rules/rmyc": {
+  "intro": "RMYC is the youth series of RoboMaster, DJI's student robotics competition. Documents here cover match rules, participant manuals, robot build specs and drone obstacle maze tasks. In the 2020 preview rules, school teams build or modify infantry (standard ground), engineer and drone robots for 4v4 matches with line following and power rune (target) tasks. The 2022 and 2023 match rules are split by age group, so open the one for your group. Rules change between seasons, the newest rulebooks are from 2023, and most files are Chinese only.",
+  "picks": [
+   {
+    "id": "8aa284cc",
+    "why": "Best start for English readers: 2022 match rules, manuals, build specs and drone maze rules. Later 2022 amendments are Chinese only."
+   },
+   {
+    "id": "194493ad",
+    "why": "58-page English rulebook for the 2020 youth event, with robot specs and field building instructions. For readers without Chinese."
+   },
+   {
+    "id": "a1e235ab",
+    "why": "Newest full rulebooks here: 2023 air-ground battle and obstacle maze, by age group. Chinese only, for teams checking recent rules."
+   },
+   {
+    "id": "89b948b7",
+    "why": "Quick look at the 4v4 format: 2020 preview rules with English notes and a 100-second official video of the field. For newcomers."
+   },
+   {
+    "id": "f47bb20e",
+    "why": "2019 Macao contest folder with STEP field models and report templates, plus English notes. For teams that want to build a field."
+   }
+  ],
+  "terms": [
+   [
+    "青少年挑战赛",
+    "Youth challenge (RMYC)"
+   ],
+   [
+    "规则手册",
+    "Rules manual"
+   ],
+   [
+    "参赛手册",
+    "Participant manual"
+   ],
+   [
+    "机器人制作规范",
+    "Robot building specifications"
+   ],
+   [
+    "空地协同对抗赛",
+    "Air-ground battle"
+   ],
+   [
+    "能量机关",
+    "Power rune"
+   ],
+   [
+    "工程机器人",
+    "Engineer robot"
+   ],
+   [
+    "步兵机器人",
+    "Infantry (standard) robot"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Official RMYC rulebooks by season",
+    "ids": [
+     "8aa284cc",
+     "a1e235ab",
+     "1077a997",
+     "194493ad",
+     "89b948b7",
+     "87195649",
+     "bf946043"
+    ]
+   },
+   {
+    "name": "Rule changes and Q&A",
+    "ids": [
+     "219c2705",
+     "d4ccbda9"
+    ]
+   },
+   {
+    "name": "Macao, S1 and camp contests",
+    "ids": [
+     "7e81297b",
+     "f47bb20e",
+     "8573d8c8",
+     "eb1f270f"
+    ]
+   }
+  ]
+ },
+ "teams/hk-mo-tw": {
+  "intro": "Teams from Hong Kong, Macau and Taiwan enter RoboMaster alongside mainland Chinese schools. Most material here comes from two Hong Kong teams: ENTERPRIZE at HKUST and HerKules at HKU. ENTERPRIZE is strong on open hardware, such as supercapacitor controllers and STM32 main boards. HKU publishes navigation code for the sentry, the autonomous robot, and splits its work between two clubs. DragoPass, a joint team of CUHK-Shenzhen and CUHK, shares a detailed 2026 season plan. Several HKU sources are in English.",
+  "picks": [
+   {
+    "id": "f5080d91",
+    "why": "All 42 ENTERPRIZE forum posts with files, sorted into 9 categories. Best starting point for any technical group."
+   },
+   {
+    "id": "4dcb5b91",
+    "why": "Complete 2026 sentry navigation stack in English, with Docker, for software members working with ROS 1 and a Livox Mid-360."
+   },
+   {
+    "id": "fe654e14",
+    "why": "Open supercapacitor controllers, power modules, debug probes and STM32G4 boards, for electrical members."
+   },
+   {
+    "id": "a7fb3143",
+    "why": "149-page 2026 season plan in Chinese with specs, staffing, tests, risks and budget, for captains and project managers."
+   },
+   {
+    "id": "93309c0c",
+    "why": "Plain English explanation of the game and of each team role, for newcomers and team leads. Dates from 2020."
+   }
+  ],
+  "terms": [
+   [
+    "香港科技大学",
+    "Hong Kong University of Science and Technology (HKUST)"
+   ],
+   [
+    "香港大学",
+    "The University of Hong Kong (HKU)"
+   ],
+   [
+    "香港中文大学（深圳）",
+    "The Chinese University of Hong Kong, Shenzhen"
+   ],
+   [
+    "港澳台",
+    "Hong Kong, Macao and Taiwan"
+   ],
+   [
+    "开源",
+    "open source"
+   ],
+   [
+    "赛季规划",
+    "season plan"
+   ],
+   [
+    "招新",
+    "recruiting new members"
+   ],
+   [
+    "超级电容",
+    "supercapacitor"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Designs, code and season plans",
+    "ids": [
+     "f5080d91",
+     "fe654e14",
+     "4dcb5b91",
+     "a7fb3143",
+     "11abdc11",
+     "8c240386"
+    ]
+   },
+   {
+    "name": "Team pages and recruiting",
+    "ids": [
+     "c89e9a27",
+     "37cf8f38",
+     "13332632",
+     "a9cbb813",
+     "4a37721e",
+     "05f0de97",
+     "93309c0c"
+    ]
+   },
+   {
+    "name": "Team lists, plan ratings and results",
+    "ids": [
+     "c0a788a9",
+     "648a284f",
+     "2be01e68"
+    ]
+   }
+  ]
+ },
+ "parts/projectiles": {
+  "intro": "RoboMaster robots shoot plastic balls called projectiles, in two sizes: 17 mm and 42 mm. The official 17 mm fluorescent ball is TPU, 16.8 mm wide and 3.2 g, and glows yellow-green after ultraviolet (UV) charging so its path can be seen. Teams have to size the barrel, magazine and feeder for the ball, and buy or build a UV charger of roughly 395 nm. The 2016 tests used older balls of about 2.5 g, so do not reuse their numbers directly.",
+  "picks": [
+   {
+    "id": "de1a73e0",
+    "why": "Official size, weight, hardness and tolerances of the 17 mm ball. Start here if you design a barrel, magazine or feeder."
+   },
+   {
+    "id": "129b8ff3",
+    "why": "English page with the list price, $155 per bag of 500, and the same specs. The Buy button does not work and no stock is shown."
+   },
+   {
+    "id": "bb5cd67c",
+    "why": "Official UV charger with English manual, electrical limits and STEP models, for anyone fitting one to a 17 mm shooter."
+   },
+   {
+    "id": "42602801",
+    "why": "2026 PCB project for a home-built UV charger, with LED driver, measured power and layout tips. For electronics members."
+   },
+   {
+    "id": "23d4ea1f",
+    "why": "Team test of weight, diameter, spread and jams, old vs new ball. A model for your own tests; the balls are from 2016 or older."
+   },
+   {
+    "id": "81b91905",
+    "why": "Simulated drag of the 42 mm ball from 10.5 to 15.5 m/s with a fitted curve, for ballistics code. Not checked against real shots."
+   }
+  ],
+  "terms": [
+   [
+    "弹丸",
+    "projectile"
+   ],
+   [
+    "荧光弹丸",
+    "fluorescent projectile"
+   ],
+   [
+    "充能装置",
+    "charging device (UV charger for glowing projectiles)"
+   ],
+   [
+    "42mm弹丸",
+    "42 mm projectile"
+   ],
+   [
+    "卡弹",
+    "projectile jam"
+   ],
+   [
+    "弹道",
+    "trajectory, ballistics"
+   ],
+   [
+    "散布",
+    "shot spread"
+   ],
+   [
+    "弹丸测试",
+    "projectile test"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Official specs and notices",
+    "ids": [
+     "de1a73e0",
+     "129b8ff3",
+     "2bcfbc18"
+    ]
+   },
+   {
+    "name": "UV chargers and pickup tools",
+    "ids": [
+     "bb5cd67c",
+     "42602801",
+     "5d121429",
+     "8ea9612f"
+    ]
+   },
+   {
+    "name": "Test data and simulation",
+    "ids": [
+     "81b91905",
+     "23d4ea1f",
+     "467490e1",
+     "6d8ffdac",
+     "c1af3ff1",
+     "adbcb22d",
+     "32735733"
+    ]
+   }
+  ]
+ },
+ "community/blogs": {
+  "intro": "Blogs by RoboMaster students and teams record what code releases often leave out: why a design was chosen, what failed and how it was tuned. Many posts cover auto-aim, the camera system that finds an enemy robot's armor plates and points the gimbal (the turret that aims the launcher). Others cover STM32 firmware, motor control and wheel-legged infantry, a version of the standard ground robot that balances on two wheeled legs. Expect Kalman filters, PnP (camera pose estimation), CAN bus and PID. Nearly all are in Chinese.",
+  "picks": [
+   {
+    "id": "60a43e24",
+    "why": "For new vision programmers: 31 posts dissect Tongji's auto-aim code from detection to planning, plus 9 posts on STM32 basics."
+   },
+   {
+    "id": "7b33eaee",
+    "why": "For teams with working auto-aim: what ran in 2026 matches, and open problems such as arena lighting and PnP depth error."
+   },
+   {
+    "id": "a0676a2b",
+    "why": "For anyone building a balancing robot: seven posts on mechanics, circuits, control and code, including the design mistakes."
+   },
+   {
+    "id": "1806ac5f",
+    "why": "For firmware beginners, in English: six bugs on the DJI STM32F427 board and their fixes, from crystal frequency to CAN delays."
+   },
+   {
+    "id": "d3fe1496",
+    "why": "For planning recruit training: 40 posts from Shanghai Jiao Tong University, mostly vision, plus motor, chassis and gimbal code."
+   },
+   {
+    "id": "112c2de0",
+    "why": "For pit crews: trace dead motors, lost power and CAN faults by symptom, with a spares list and pre-match vision checks."
+   }
+  ],
+  "terms": [
+   [
+    "自瞄",
+    "auto-aim"
+   ],
+   [
+    "赛季总结",
+    "season review"
+   ],
+   [
+    "轮腿平衡步兵",
+    "wheel-legged balancing infantry"
+   ],
+   [
+    "电控",
+    "embedded control (firmware)"
+   ],
+   [
+    "视觉组",
+    "vision group of a team"
+   ],
+   [
+    "卡尔曼滤波",
+    "Kalman filter"
+   ],
+   [
+    "踩坑",
+    "pitfalls, lessons learned"
+   ],
+   [
+    "能量机关",
+    "power rune"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Auto-aim and vision",
+    "ids": [
+     "60a43e24",
+     "7b33eaee",
+     "ef56f503",
+     "2cdf24ef",
+     "135c439b",
+     "1e1f3243"
+    ]
+   },
+   {
+    "name": "Robot design, control, firmware",
+    "ids": [
+     "a0676a2b",
+     "c17abea9",
+     "1806ac5f",
+     "955885e9",
+     "6c301b8e"
+    ]
+   },
+   {
+    "name": "Team sites, personal wikis and handbooks",
+    "ids": [
+     "d3fe1496",
+     "112c2de0",
+     "67dd014b",
+     "7e194fa7",
+     "fba5d4f8"
+    ]
+   }
+  ]
+ },
+ "papers/education": {
+  "intro": "RoboMaster is DJI's robotics contest for student teams, and universities also use it as a teaching method. These papers cover courses and degree programs built around the contest, what students learn from it, and how it compares with contests such as NHK Student Robocon. They can help a team explain its value to a department or plan training for new members. Two papers instead use the RoboMaster S1, a small programmable robot, for lessons in Scratch or Python. Several papers are in Japanese or other languages.",
+  "picks": [
+   {
+    "id": "eeccefbd",
+    "why": "Start here: a review of four years of one team, and how it led to a degree built on project courses. For team leads and faculty advisors."
+   },
+   {
+    "id": "db50a655",
+    "why": "Compares rules, budgets and sponsorship with NHK Robocon, plus the team's own robot technology. In Japanese with an English abstract."
+   },
+   {
+    "id": "0c0eb2f1",
+    "why": "Questionnaire data on what students gained from competing in Colorado. For teams that need evidence for a department. In English."
+   },
+   {
+    "id": "7977895e",
+    "why": "A plan for a robotics engineering major based on the contest, with an innovation lab and startup support. For faculty. In English."
+   }
+  ],
+  "terms": [
+   [
+    "机甲大师",
+    "RoboMaster (Chinese name of the contest)"
+   ],
+   [
+    "学科竞赛",
+    "academic contests for students"
+   ],
+   [
+    "以赛促学",
+    "learning through competition"
+   ],
+   [
+    "人才培养",
+    "student training and development"
+   ],
+   [
+    "机器人工程专业",
+    "robotics engineering major"
+   ],
+   [
+    "新工科",
+    "New Engineering (Chinese education reform program)"
+   ],
+   [
+    "项目式学习",
+    "project-based learning"
+   ],
+   [
+    "创新实验室",
+    "innovation lab"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "University courses and degrees",
+    "ids": [
+     "eeccefbd",
+     "0c0eb2f1",
+     "7977895e",
+     "0763e4cb",
+     "d19052d4"
+    ]
+   },
+   {
+    "name": "Robot contests compared and used for teaching",
+    "ids": [
+     "db50a655",
+     "816a2e46",
+     "bf8ca885",
+     "28eeaf93"
+    ]
+   },
+   {
+    "name": "Lessons with the RoboMaster S1",
+    "ids": [
+     "afaacabf",
+     "d8ef3b3c"
+    ]
+   }
+  ]
+ },
+ "papers/navigation": {
+  "intro": "Navigation and planning covers how a robot finds its position, chooses a path and avoids obstacles without a driver. In RoboMaster it matters most for the sentry, the robot that acts autonomously. A team must choose sensors (LiDAR, cameras, IMU), a localization method, a planner and a decision layer. Test platforms here include DJI RoboMaster robots in labs, AI Challenge robots and racing drones, so check the setup before reusing results. Onboard computers used include Jetson boards and the Raspberry Pi.",
+  "picks": [
+   {
+    "id": "3f4d0fbd",
+    "why": "Start here: a complete winning system from navigation to grasping, with full code and simulator linked. For anyone new to the topic."
+   },
+   {
+    "id": "4c86223d",
+    "why": "Shows how sensors, detection, self-localization and a state machine fit together. For teams planning a full autonomy stack."
+   },
+   {
+    "id": "e887f1eb",
+    "why": "Open code for camera-only shared mapping, with a Jetson Dockerfile and real robot tests. For teams running several robots."
+   },
+   {
+    "id": "ff306a1b",
+    "why": "Python code for a safe path planner with an MPC tracker, tested on an omni-wheel RoboMaster. For motion planning programmers."
+   },
+   {
+    "id": "ba9298fb",
+    "why": "Compares four map generators for training LiDAR navigation, with success rates and a real robot test. For reinforcement learning users."
+   },
+   {
+    "id": "cdf4c7c9",
+    "why": "Open hardware and ROS 1 code for a LiDAR spun by a GM6020 motor. For teams that want a wider LiDAR view."
+   }
+  ],
+  "terms": [
+   [
+    "哨兵导航",
+    "sentry navigation"
+   ],
+   [
+    "路径规划",
+    "path planning"
+   ],
+   [
+    "激光雷达",
+    "LiDAR"
+   ],
+   [
+    "定位",
+    "localization"
+   ],
+   [
+    "建图",
+    "mapping"
+   ],
+   [
+    "避障",
+    "obstacle avoidance"
+   ],
+   [
+    "自主决策",
+    "autonomous decision-making"
+   ],
+   [
+    "强化学习",
+    "reinforcement learning"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Full systems, sensing and mapping",
+    "ids": [
+     "3f4d0fbd",
+     "4c86223d",
+     "e887f1eb",
+     "cdf4c7c9",
+     "f719a68d"
+    ]
+   },
+   {
+    "name": "Path and motion planning",
+    "ids": [
+     "ff306a1b",
+     "65f072f8",
+     "3597c566",
+     "9c9d1a52",
+     "22bf0c08",
+     "b48cbf0f",
+     "600a19c2"
+    ]
+   },
+   {
+    "name": "Learned navigation and pursuit",
+    "ids": [
+     "ba9298fb",
+     "ca645d83",
+     "d3b3fe09",
+     "345e022b"
+    ]
+   }
+  ]
+ },
+ "learning/terms": {
+  "intro": "RoboMaster is DJI's student robotics sport, and most sources about it are Chinese. A team needs one agreed English name for each robot type, field part and game term, such as barrel heat, buffer energy or the fortress (a named part of the 2027 game). Check the season of a glossary before relying on it. The bilingual lookup table uses field names from 2019, while the Arena-1 glossary follows the 2027 rules but sometimes describes its own simulator.",
+  "picks": [
+   {
+    "id": "d4db26f5",
+    "why": "Short Chinese-English tables of robot types, ID numbers, game terms and code abbreviations. For everyone; field names are from 2019."
+   },
+   {
+    "id": "96c42ae0",
+    "why": "One-line explanations of 2027 match, field and strategy terms, in Chinese. For readers of current rules; some notes are simulator-specific."
+   },
+   {
+    "id": "a3788bc8",
+    "why": "English manual from a US team with a glossary, motor setup, PID tuning and referee system notes. For new embedded members."
+   },
+   {
+    "id": "aaaa7530",
+    "why": "AI assistant skill with a RoboMaster glossary that keeps code and links intact. For anyone translating Chinese technical documents."
+   },
+   {
+    "id": "2b0ed64c",
+    "why": "Notion map of RoboMaster terms for translation, credited by the RMSearch project. For a second check on a term."
+   }
+  ],
+  "terms": [
+   [
+    "术语",
+    "terms, terminology"
+   ],
+   [
+    "参赛手册",
+    "participant manual"
+   ],
+   [
+    "比赛规则手册",
+    "competition rules manual"
+   ],
+   [
+    "枪口热量",
+    "barrel heat"
+   ],
+   [
+    "缓冲能量",
+    "buffer energy"
+   ],
+   [
+    "步兵机器人",
+    "infantry (standard) robot"
+   ],
+   [
+    "英雄机器人",
+    "hero robot"
+   ],
+   [
+    "工程机器人",
+    "engineer robot"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Glossaries and translation tools",
+    "ids": [
+     "d4db26f5",
+     "96c42ae0",
+     "a3788bc8",
+     "aaaa7530",
+     "2b0ed64c",
+     "6f844d63",
+     "b343f121"
+    ]
+   },
+   {
+    "name": "Rules, venue and team names",
+    "ids": [
+     "77878d2c",
+     "3f6149d9",
+     "f6a3ba8f"
+    ]
+   }
+  ]
+ },
+ "parts/compute": {
+  "intro": "The onboard computer runs a robot's heavy software, such as auto-aim (camera-guided aiming) and navigation for the sentry, the robot that drives itself. A team has to choose a computer, power it, mount it and keep its Linux drivers stable. An x86 mini PC is the usual default; NVIDIA Jetson boards suit special needs such as ribbon-cable cameras. Many mini PCs need about 19 V, so teams build converters from the 24 V robot supply. The 2027 rules ban Windows and macOS and limit price or computing power.",
+  "picks": [
+   {
+    "id": "cf28bac3",
+    "why": "Overview for newcomers: compares mini PCs, Intel NUC and Jetson boards, and also explains cameras and LiDAR. In Chinese."
+   },
+   {
+    "id": "30b350c8",
+    "why": "Open 19 V mini PC supply for electronics members, used without faults at a 2025 regional, with ripple, load and thermal tests."
+   },
+   {
+    "id": "535b0a56",
+    "why": "English scripts for software members who want to build and flash a real-time Linux image on a Jetson Orin."
+   },
+   {
+    "id": "907b781f",
+    "why": "SolidWorks files for mechanical members: a CNC Jetson case, about 104 RMB per set, that lasted a full season on two boards."
+   },
+   {
+    "id": "9a3e5f14",
+    "why": "Official English setup guide for first-time Jetson Orin Nano users: USB install, firmware, Docker, CUDA and troubleshooting."
+   },
+   {
+    "id": "1308c04d",
+    "why": "For mini PC users with Hikvision cameras: traces an Ubuntu 24.04 boot freeze to a driver module and gives the commands to fix it."
+   }
+  ],
+  "terms": [
+   [
+    "工控机",
+    "industrial PC / mini PC"
+   ],
+   [
+    "上位机",
+    "onboard (upper-level) computer"
+   ],
+   [
+    "小电脑",
+    "mini PC (informal)"
+   ],
+   [
+    "妙算",
+    "Manifold, DJI's onboard computer"
+   ],
+   [
+    "载板",
+    "carrier board"
+   ],
+   [
+    "升降压",
+    "buck-boost (power converter)"
+   ],
+   [
+    "硬件选型",
+    "hardware selection"
+   ],
+   [
+    "刷机",
+    "flashing a system image"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Choosing a computer",
+    "ids": [
+     "cf28bac3",
+     "b1836841",
+     "84fbf2eb",
+     "fa1aafdb",
+     "551c34af"
+    ]
+   },
+   {
+    "name": "Power supplies for mini PCs",
+    "ids": [
+     "30b350c8",
+     "525a6846",
+     "c3c14aa6",
+     "5295087f",
+     "5632a690"
+    ]
+   },
+   {
+    "name": "Jetson and Linux setup",
+    "ids": [
+     "535b0a56",
+     "9a3e5f14",
+     "1308c04d",
+     "db79de2f",
+     "f47486f2",
+     "6a69d500",
+     "e561ede7",
+     "071c7ec9"
+    ]
+   },
+   {
+    "name": "Carrier boards and cases",
+    "ids": [
+     "907b781f",
+     "d13a146f",
+     "59100afe",
+     "064758ad"
+    ]
+   },
+   {
+    "name": "Orange Pi, RDK, other boards",
+    "ids": [
+     "43c76948",
+     "d5375249",
+     "0e4e432c",
+     "f17852bd",
+     "e624d845",
+     "33fa8714"
+    ]
+   }
+  ]
+ },
+ "parts/lidar-imu": {
+  "intro": "A LiDAR is a laser scanner that measures distances around the robot. An IMU is a motion sensor that tracks rotation and acceleration. In RoboMaster, LiDAR mainly serves the sentry, the robot that drives itself, and many sentry teams use the Livox Mid-360. LiDAR can also serve the radar station, a sensor post beside the field. For the IMU, start with the BMI088 built into the RoboMaster C board, or compare the separate modules below. Never point two LiDARs at each other: this can damage them.",
+  "picks": [
+   {
+    "id": "c6bdb896",
+    "why": "Official Mid-360 manual, STEP model, firmware and viewer in English. Start here if you are mounting or wiring a sentry LiDAR."
+   },
+   {
+    "id": "13d35e12",
+    "why": "Open IMU board for about 50 RMB, with PCB files and ROS 2 and STM32 examples. For teams that want low drift and camera sync."
+   },
+   {
+    "id": "dd1356d9",
+    "why": "Team driver for ROS 2 Humble that publishes both Livox point cloud types at once. For programmers starting sentry navigation."
+   },
+   {
+    "id": "75a7de0c",
+    "why": "A 2026 team weighs Mid-360 against Mid-70 for the radar station. For anyone choosing between wide coverage and long range."
+   },
+   {
+    "id": "da436475",
+    "why": "Maker's wiki for the Odin1 sensor: wiring, mapping, relocalization and time sync. For teams considering it instead of a Livox."
+   },
+   {
+    "id": "a50626d5",
+    "why": "Simulates the Mid-360 scan pattern in Gazebo for ROS 2. For testing navigation code before the real sensor arrives."
+   }
+  ],
+  "terms": [
+   [
+    "激光雷达",
+    "LiDAR"
+   ],
+   [
+    "陀螺仪",
+    "gyroscope (common everyday word for the IMU)"
+   ],
+   [
+    "零漂",
+    "zero drift of a gyroscope"
+   ],
+   [
+    "点云",
+    "point cloud"
+   ],
+   [
+    "外参标定",
+    "extrinsic calibration (sensor position and angle)"
+   ],
+   [
+    "硬件同步",
+    "hardware sync"
+   ],
+   [
+    "重定位",
+    "relocalization"
+   ],
+   [
+    "惯性测量单元",
+    "inertial measurement unit (IMU)"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Livox manuals, models and cables",
+    "ids": [
+     "c6bdb896",
+     "0bea2b65",
+     "bac0c27f",
+     "3fd11c91",
+     "67da0268"
+    ]
+   },
+   {
+    "name": "Livox drivers and simulation",
+    "ids": [
+     "dd1356d9",
+     "a50626d5",
+     "8b0e9a45",
+     "83f4de36"
+    ]
+   },
+   {
+    "name": "IMU boards and modules",
+    "ids": [
+     "13d35e12",
+     "17b1dc5f",
+     "2602a1cb",
+     "09d01b9e",
+     "b12fd13b"
+    ]
+   },
+   {
+    "name": "Odin1 mapping sensor",
+    "ids": [
+     "da436475",
+     "97fdbb86",
+     "ea2fc650",
+     "4a20eb44",
+     "313ba903",
+     "235412d7"
+    ]
+   },
+   {
+    "name": "LiDAR selection, calibration, sync and custom builds",
+    "ids": [
+     "75a7de0c",
+     "866fb09b",
+     "03d438e8",
+     "17160682",
+     "cdf4c7c9"
+    ]
+   },
+   {
+    "name": "Drivers for other LiDARs and sensors",
+    "ids": [
+     "49b6a738",
+     "5aa31652",
+     "899a497d",
+     "0d2c122a"
+    ]
+   }
+  ]
+ },
+ "team-admin/safety": {
+  "intro": "RoboMaster robots combine lithium batteries, capacitor banks (which store energy for fast release), compressed air and launchers that fire projectiles, so testing and workshop work can injure people. A team has to set rules for charging and storage, machine training, first power-up and accident response. Start with four: a wireless power cut on every robot, two people for risky work, attended charging, and training before machine use. Official battery rules ask for a 1 m clear zone while charging. Limits change by season, so check the current manual.",
+  "picks": [
+   {
+    "id": "12885d72",
+    "why": "Official battery rules in English: storage, supervised charging and emergency response. For everyone who handles packs."
+   },
+   {
+    "id": "d08a9d20",
+    "why": "Full set of team documents to adapt: lab management, design and drawing standards, CNC router rules. For team leads."
+   },
+   {
+    "id": "b6b9ca07",
+    "why": "Traces how one bad solder joint shorted a 410 V capacitor bank, with photos and video. For electrical members."
+   },
+   {
+    "id": "1e3ab7ca",
+    "why": "Fault levels from S0 (safety accident) down, with required actions, plus match-ready checks. For leads and testers."
+   },
+   {
+    "id": "5e0e34bc",
+    "why": "Slides and Q&A on TB47S/TB48S drone packs: trip points, charging steps and the 22.5 A continuous limit. For drone crews."
+   }
+  ],
+  "terms": [
+   [
+    "实验室安全",
+    "lab safety"
+   ],
+   [
+    "电池安全",
+    "battery safety"
+   ],
+   [
+    "实验室管理制度",
+    "lab management rules"
+   ],
+   [
+    "超级电容",
+    "supercapacitor"
+   ],
+   [
+    "防爆箱",
+    "explosion-proof box"
+   ],
+   [
+    "事故分析",
+    "accident analysis"
+   ],
+   [
+    "安全操作规范",
+    "safe operating rules"
+   ],
+   [
+    "急停",
+    "emergency stop"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Battery rules and care",
+    "ids": [
+     "12885d72",
+     "5e0e34bc",
+     "9d9543c9",
+     "eae1d1da",
+     "78997b9b",
+     "aa3e31cb",
+     "e860bdf8",
+     "781763a6"
+    ]
+   },
+   {
+    "name": "Accident reports and causes",
+    "ids": [
+     "b6b9ca07",
+     "560b1f25",
+     "4f1b7483",
+     "903e1189"
+    ]
+   },
+   {
+    "name": "Team rules and quality standards",
+    "ids": [
+     "1e3ab7ca",
+     "d08a9d20",
+     "25ebd659",
+     "b9ade792",
+     "63c64052",
+     "a17280c2"
+    ]
+   },
+   {
+    "name": "Risk assessment and safe operation",
+    "ids": [
+     "90ef6fec",
+     "6565c0f3",
+     "ae51e3c7",
+     "2d0ec58e"
+    ]
+   },
+   {
+    "name": "Workshop layout and storage",
+    "ids": [
+     "b97ea5d9",
+     "38a4196c"
+    ]
+   }
+  ]
+ },
+ "parts/cameras": {
+  "intro": "RoboMaster robots use cameras mainly for auto-aim, which is camera-guided aiming at moving targets. A team has to choose a camera, a lens and a driver that feeds images to its onboard computer. The usual choice is a USB 3.0 industrial camera with a global shutter, which exposes the whole image at once. Hikrobot, Daheng and MindVision are the common brands. A 6 mm lens is a good start: longer focal lengths see farther but cover less. Exposure settings and calibration also matter.",
+  "picks": [
+   {
+    "id": "b1836841",
+    "why": "Overview for newcomers: camera types, global shutter, focal length, exposure, hardware trigger and latency measurement. In Chinese."
+   },
+   {
+    "id": "14d6e584",
+    "why": "English formulas and worked examples linking focal length, sensor size, distance and field of view, for whoever picks the lens."
+   },
+   {
+    "id": "c336869a",
+    "why": "ROS 2 driver for teams with Hikvision cameras. SDK included; exposure, gain and frame rate are parameters."
+   },
+   {
+    "id": "9434118a",
+    "why": "English ROS 2 Humble driver for teams with Daheng cameras, with color conversion, YAML settings and calibration file."
+   },
+   {
+    "id": "60cbcfb5",
+    "why": "English specs, public price and CAD for the Hikrobot MV-CS016-10UC, the camera to compare others against."
+   },
+   {
+    "id": "cf28bac3",
+    "why": "Hunan University's guide for new vision members: sensors, exposure types, computers, LiDAR and stereo cameras. In Chinese."
+   }
+  ],
+  "terms": [
+   [
+    "工业相机",
+    "industrial camera"
+   ],
+   [
+    "海康相机",
+    "Hikvision / Hikrobot camera"
+   ],
+   [
+    "大恒相机",
+    "Daheng camera"
+   ],
+   [
+    "迈德威视",
+    "MindVision (camera brand)"
+   ],
+   [
+    "全局快门",
+    "global shutter"
+   ],
+   [
+    "镜头焦距",
+    "lens focal length"
+   ],
+   [
+    "相机标定",
+    "camera calibration"
+   ],
+   [
+    "曝光时间",
+    "exposure time"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Camera and lens selection guides",
+    "ids": [
+     "b1836841",
+     "cf28bac3",
+     "a8158df2",
+     "84fbf2eb",
+     "fa1aafdb",
+     "24919434",
+     "828572e9"
+    ]
+   },
+   {
+    "name": "Lens formulas and calculators",
+    "ids": [
+     "14d6e584",
+     "a3bac2c0"
+    ]
+   },
+   {
+    "name": "Camera drivers and calibration code",
+    "ids": [
+     "c336869a",
+     "9434118a",
+     "63ed4715",
+     "396f3d00",
+     "fb470ef0",
+     "e1302e2a",
+     "e1f54ffe"
+    ]
+   },
+   {
+    "name": "Vendor SDKs and manuals",
+    "ids": [
+     "657a48df",
+     "8911d4ad",
+     "2428516e",
+     "1b54e06f",
+     "e746ecf3"
+    ]
+   },
+   {
+    "name": "Prices, specs and model lists",
+    "ids": [
+     "60cbcfb5",
+     "480e2d44",
+     "043917f4"
+    ]
+   },
+   {
+    "name": "Video lessons and talks",
+    "ids": [
+     "cc46823b",
+     "7e90010c",
+     "5cf5b9dd"
+    ]
+   }
+  ]
+ },
+ "papers/control": {
+  "intro": "Control and dynamics covers the math that keeps a robot balanced, aimed and moving as commanded. A team has to choose a model and a controller for each part: the chassis, the gimbal (the turret that aims the launcher), an arm, or wheeled legs. For wheel-legged robots, the common pairing is a linear-quadratic regulator (LQR) for balance and virtual model control (VMC) to turn leg forces into joint torques. Many papers use non-RoboMaster robots, and some results are simulation only, so check the test setup first.",
+  "picks": [
+   {
+    "id": "3377e3ae",
+    "why": "Best start for a balancing robot: a RoboMaster team's full LQR and VMC method with simulation and real robot data. In Chinese."
+   },
+   {
+    "id": "7557e6db",
+    "why": "English route into wheel-legged control: leg sizing, LQR balance, and printed Q, R and PD values for a 7 kg robot."
+   },
+   {
+    "id": "71df0769",
+    "why": "C++ sliding mode yaw controller with design PDF and English notes, for gimbal programmers who want an alternative to PID."
+   },
+   {
+    "id": "34d61c31",
+    "why": "Complete English project for controls newcomers: LQR and Kalman filter in Python, with simulator, robot logs and report."
+   },
+   {
+    "id": "8b75f351",
+    "why": "Deep derivation, translated to English, of gravity-canceling torques for a 7-joint arm. For teams building a robot arm."
+   },
+   {
+    "id": "de6c215b",
+    "why": "Mecanum energy model within 5% of measured power on a 12 kg robot. For students working on chassis power use."
+   }
+  ],
+  "terms": [
+   [
+    "轮腿机器人",
+    "wheel-legged robot"
+   ],
+   [
+    "平衡步兵",
+    "balancing infantry robot"
+   ],
+   [
+    "虚拟模型控制",
+    "virtual model control (VMC)"
+   ],
+   [
+    "云台控制",
+    "gimbal control"
+   ],
+   [
+    "底盘功率控制",
+    "chassis power control"
+   ],
+   [
+    "滑模控制",
+    "sliding mode control"
+   ],
+   [
+    "自抗扰控制",
+    "active disturbance rejection control (ADRC)"
+   ],
+   [
+    "重力补偿",
+    "gravity compensation"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Wheel-legged balance control",
+    "ids": [
+     "3377e3ae",
+     "a3c330a9",
+     "7557e6db",
+     "3da61372",
+     "91be129f",
+     "e787e36c",
+     "95482204",
+     "56913e6e",
+     "4be50e6e",
+     "1cc6b206"
+    ]
+   },
+   {
+    "name": "Gimbal control and IMU",
+    "ids": [
+     "71df0769",
+     "5d6906c7",
+     "a96c7e6a",
+     "fd405a68",
+     "5daf6171",
+     "5f201ba1",
+     "c2ed60c5",
+     "46f138c9",
+     "8229c49f"
+    ]
+   },
+   {
+    "name": "Chassis steering and power models",
+    "ids": [
+     "de6c215b",
+     "bb03c498",
+     "cccbf3d8",
+     "c6451a5b"
+    ]
+   },
+   {
+    "name": "Robot arm math",
+    "ids": [
+     "8b75f351",
+     "ef74dbaf"
+    ]
+   },
+   {
+    "name": "Wheel-legged jumping, climbing and whole-body control",
+    "ids": [
+     "eeed457f",
+     "2fae917e",
+     "12456ed4",
+     "20c3c4a9",
+     "5ae25c34",
+     "403efb5c",
+     "00f6375f"
+    ]
+   },
+   {
+    "name": "Experiments on RoboMaster S1/EP",
+    "ids": [
+     "34d61c31",
+     "8fabdf1e",
+     "1ee58d62",
+     "d198cdc0",
+     "d9c6ca72",
+     "a5fc5d4d"
+    ]
+   }
+  ]
+ },
+ "teams/china-south": {
+  "intro": "RoboMaster teams at universities in Guangdong and Guangxi, including Guangzhou and Shenzhen, publish code, season plans, test results and training videos. Use them to decide whose firmware, navigation or vision work to study before designing your own. Two contest names appear often: RMUC, the main university championship with regional and national stages, and RMUL, the smaller league. A sentry is the autonomous robot, and much of the ROS 2 navigation code here is written for it. Most repositories and videos are in Chinese.",
+  "picks": [
+   {
+    "id": "a9515dad",
+    "why": "ROS 2 sentry navigation, decision code and a Gazebo simulator, partly in English. For autonomy programmers."
+   },
+   {
+    "id": "a7fb3143",
+    "why": "149-page 2026 plan with specs, staffing, tests and risks for seven robot types. For captains and system leads."
+   },
+   {
+    "id": "cda7478a",
+    "why": "Layered STM32 framework, a 2025 supercapacitor design and control training. For embedded and electrical students."
+   },
+   {
+    "id": "ac030c76",
+    "why": "Beginner tutorial, coding standard and 2026 training tasks. For new firmware members and those who train them."
+   },
+   {
+    "id": "6c4a03c7",
+    "why": "Reported 2026 lap times and hit rates for infantry, hero and sentry. For teams that want numbers to compare with."
+   },
+   {
+    "id": "28fcdf18",
+    "why": "40 repos with wheel-legged reinforcement learning, a match simulator and swerve firmware. For control and software students."
+   }
+  ],
+  "terms": [
+   [
+    "南部赛区",
+    "Southern Region (RMUC regional)"
+   ],
+   [
+    "华南理工大学 华南虎",
+    "South China University of Technology, South China Tiger team"
+   ],
+   [
+    "华南农业大学 Taurus",
+    "South China Agricultural University, Taurus team"
+   ],
+   [
+    "深圳北理莫斯科大学 北极熊",
+    "Shenzhen MSU-BIT University, PolarBear team"
+   ],
+   [
+    "深圳大学 RobotPilots",
+    "Shenzhen University, RobotPilots team"
+   ],
+   [
+    "哈尔滨工业大学（深圳） 南工骁鹰",
+    "Harbin Institute of Technology, Shenzhen, Nangong Xiaoying team"
+   ],
+   [
+    "广东工业大学 DynamicX",
+    "Guangdong University of Technology, DynamicX team"
+   ],
+   [
+    "战队 开源",
+    "team open-source release"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Autonomy, vision and simulation code",
+    "ids": [
+     "a9515dad",
+     "cff568fc",
+     "3bb3aa14",
+     "28fcdf18",
+     "91d46dfa",
+     "0a99a793",
+     "1ffa51b9",
+     "3bafb8f5"
+    ]
+   },
+   {
+    "name": "Firmware and control code",
+    "ids": [
+     "cda7478a",
+     "ac030c76",
+     "2ffd1578",
+     "ffffc22a",
+     "6adaa065",
+     "eb2c0d31",
+     "65b5fd25",
+     "a6a32fca"
+    ]
+   },
+   {
+    "name": "Season plans and robot reports",
+    "ids": [
+     "a7fb3143",
+     "6c4a03c7",
+     "b6cab2ed",
+     "f84324fa"
+    ]
+   },
+   {
+    "name": "Training videos and team channels",
+    "ids": [
+     "5bbc98fd",
+     "c9ec8062",
+     "04882f72",
+     "2fb1f192",
+     "775cc9b3",
+     "11c54a75",
+     "22b0d463",
+     "6614edcb"
+    ]
+   },
+   {
+    "name": "Results and team history",
+    "ids": [
+     "e6273998",
+     "0e154aa5",
+     "339d9554",
+     "a490052c",
+     "ab4cd33b",
+     "4d029ae5",
+     "7ec0234e",
+     "7bc56c81",
+     "7d49ae25"
+    ]
+   }
+  ]
+ },
+ "teams/china-north": {
+  "intro": "University teams from Beijing, Tianjin, Hebei and Shanxi, with their season plans, code, training material and results. They play in RMUC, the main robot-versus-robot championship, and RMUL, a smaller league with 3V3, infantry 1V1 and engineer events. A team fields several robot types, such as hero, infantry (standard shooter), engineer and sentry, so it must decide goals, parts, staffing, tests and budget for each. Newcomers can compare how these teams plan a season and pick new members. Nearly all sources are in Chinese.",
+  "picks": [
+   {
+    "id": "39ca0c84",
+    "why": "Best overview: a 161-page 2026 plan with goals, part choices, staffing, tests and risks per robot. For team leads."
+   },
+   {
+    "id": "fd49982c",
+    "why": "Compares 2024 preseason goals with results for seven robot types, including failures, staffing and budget. For team leads."
+   },
+   {
+    "id": "79342a18",
+    "why": "92-page 2026 project file with hardware picks, labor days, test results, an issue log and costs. For robot designers."
+   },
+   {
+    "id": "b3dfb8e1",
+    "why": "60 public repos, including 2027 navigation, heavy robot firmware and balancing infantry. For programmers."
+   },
+   {
+    "id": "20fe5683",
+    "why": "Module-by-module manual for a firmware framework: motors, power control, referee and more. For embedded developers."
+   },
+   {
+    "id": "dcc78b16",
+    "why": "Technical report on one 2022 infantry robot, with English notes in this library. For readers without Chinese."
+   }
+  ],
+  "terms": [
+   [
+    "赛季规划",
+    "season plan"
+   ],
+   [
+    "完整形态考核",
+    "complete-robot review"
+   ],
+   [
+    "开源",
+    "open source"
+   ],
+   [
+    "技术报告",
+    "technical report"
+   ],
+   [
+    "高校联盟赛",
+    "University League (RMUL)"
+   ],
+   [
+    "校内赛",
+    "campus contest"
+   ],
+   [
+    "招新",
+    "recruiting new members"
+   ],
+   [
+    "华北",
+    "North China"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Season plans, robot reports and CAD",
+    "ids": [
+     "39ca0c84",
+     "5be0cf30",
+     "79342a18",
+     "0fa657e7",
+     "fd49982c",
+     "dcc78b16",
+     "ec9bd99e"
+    ]
+   },
+   {
+    "name": "Team code",
+    "ids": [
+     "b3dfb8e1",
+     "4fb69625",
+     "738eaa55",
+     "b23fd65b",
+     "d6dccb30",
+     "240a17d0",
+     "3346bc53"
+    ]
+   },
+   {
+    "name": "Written manuals and tutorials",
+    "ids": [
+     "20fe5683",
+     "aed51ff0"
+    ]
+   },
+   {
+    "name": "Recruiting and campus contests",
+    "ids": [
+     "07939b98",
+     "49bd4402",
+     "7e0a79d5"
+    ]
+   },
+   {
+    "name": "Bilibili video channels",
+    "ids": [
+     "9d85b56b",
+     "33432044",
+     "134a9f40",
+     "39871158",
+     "08ba59dd",
+     "9dce6a7a"
+    ]
+   },
+   {
+    "name": "Results and team history",
+    "ids": [
+     "e5085a73",
+     "4b765f16",
+     "ccf57587",
+     "56233532",
+     "ac69fb82",
+     "ed2597f9",
+     "b1b4a04a",
+     "d6f4822c"
+    ]
+   }
+  ]
+ },
+ "media/documentaries": {
+  "intro": "RoboMaster is DJI's robotics contest for student teams. Its film record includes an official documentary series that began with the 2018 season and reached season 7 in 2026, films that teams make about their own seasons, and a six-episode anime from 2017. They show team life and pressure more than design detail. A team can use them to explain the contest to recruits and sponsors, or as models for its own season film. Most are in Chinese; the Virginia Tech episode is the easiest start for English speakers.",
+  "picks": [
+   {
+    "id": "b6bcca1c",
+    "why": "25 minutes with an American team, with auto-captions tagged English. The easiest start for new members in the US."
+   },
+   {
+    "id": "454ec801",
+    "why": "The newest official film, 72 minutes on the 2026 season. For anyone who wants to see how student teams develop robots today."
+   },
+   {
+    "id": "6b763691",
+    "why": "54-minute official look back at ten years of the contest, with short team films in the same playlist. For newcomers who want background."
+   },
+   {
+    "id": "7b374ce6",
+    "why": "Fan-made video and document on rule changes, technical firsts and results, 2013 to 2024. The author warns that the video has some errors."
+   },
+   {
+    "id": "011f5944",
+    "why": "A team's own 2026 season film: a trailer and eight episodes. For media members planning a season documentary."
+   },
+   {
+    "id": "37bd1c01",
+    "why": "All six 24-minute episodes of the anime about the contest. For outreach or a team film night; audio language not checked."
+   }
+  ],
+  "terms": [
+   [
+    "机甲大师 纪录片",
+    "RoboMaster documentary"
+   ],
+   [
+    "赛季纪录片",
+    "season documentary"
+   ],
+   [
+    "战队纪录片",
+    "team documentary"
+   ],
+   [
+    "机甲大师 动画",
+    "RoboMaster anime"
+   ],
+   [
+    "宣传片",
+    "promotional film"
+   ],
+   [
+    "十周年",
+    "tenth anniversary"
+   ],
+   [
+    "全国赛",
+    "national finals"
+   ],
+   [
+    "校内赛",
+    "campus contest"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Official season documentaries",
+    "ids": [
+     "454ec801",
+     "104e53b2",
+     "b8b77faf",
+     "dd0e14e7",
+     "efb45e22",
+     "fb04cc25",
+     "30a74177",
+     "4f154d52",
+     "c2241c9b"
+    ]
+   },
+   {
+    "name": "English videos and overseas teams",
+    "ids": [
+     "b6bcca1c",
+     "72d51955",
+     "d33436d7"
+    ]
+   },
+   {
+    "name": "Contest history and overviews",
+    "ids": [
+     "6b763691",
+     "7b374ce6",
+     "486f7cdb",
+     "fe9576c4"
+    ]
+   },
+   {
+    "name": "Films about teams and their labs",
+    "ids": [
+     "011f5944",
+     "241189ff",
+     "88bb30ee",
+     "670b4a97",
+     "d919721e",
+     "b8025843",
+     "224e6121",
+     "4d05b045"
+    ]
+   },
+   {
+    "name": "Team channels with films",
+    "ids": [
+     "6104b8c8",
+     "26e767d2",
+     "cf0508cc",
+     "85b32adb",
+     "1eee7d35"
+    ]
+   },
+   {
+    "name": "Anime and comic",
+    "ids": [
+     "37bd1c01",
+     "e56ba85a",
+     "11da190b",
+     "719fb2af",
+     "14c849f0",
+     "3fa3e162"
+    ]
+   },
+   {
+    "name": "Awards, careers and camps",
+    "ids": [
+     "206a2727",
+     "40f16ed2",
+     "54f72623",
+     "63e75bc8",
+     "bd3fcdae"
+    ]
+   }
+  ]
+ },
+ "teams/china-northeast": {
+  "intro": "University teams from Northeast China, including T-DT (Northeastern University), TARS Go (Jilin University), COD, TUP and C.ONE. They play in RMUC, the RoboMaster championship with national finals, or RMUL, the smaller league with 3V3 matches. Their main public documents are season plans: long wikis that review last year's failures, read the new rules, and set out design and staffing for each robot, often with a budget. Budgets vary widely, from 55,000 RMB in one plan to 250,000 RMB for R&D in another. Most material is in Chinese.",
+  "picks": [
+   {
+    "id": "c6505177",
+    "why": "Full 2027 plan with a 2026 failure review, tactics, risks and budget. For team leads planning a season robot by robot."
+   },
+   {
+    "id": "baa42709",
+    "why": "39 control and algorithm repos with some English, mostly modern C++: CAN, motor drivers, Zephyr firmware. For embedded programmers."
+   },
+   {
+    "id": "eac38b29",
+    "why": "English account of T-DT's 2026 national title, including an overnight dart launcher repair. For newcomers to the region."
+   },
+   {
+    "id": "4da5683c",
+    "why": "Team-reported 2026 lap times for three robots, plus infantry and hero hit rates. For engineers who need numbers to compare with."
+   },
+   {
+    "id": "d63e2ceb",
+    "why": "T-DT's C++ radar station code for the 2025 RMUC. For vision programmers building a radar."
+   },
+   {
+    "id": "4eeb6281",
+    "why": "2027 plan by a 17-member team that lost its funding and workspace. For small teams that must set priorities."
+   }
+  ],
+  "terms": [
+   [
+    "赛季规划",
+    "season plan"
+   ],
+   [
+    "东北大学 T-DT",
+    "Northeastern University, T-DT team"
+   ],
+   [
+    "吉林大学 TARS_Go",
+    "Jilin University, TARS Go team"
+   ],
+   [
+    "技术报告",
+    "technical report"
+   ],
+   [
+    "开源",
+    "open source"
+   ],
+   [
+    "沈阳航空航天大学 TUP",
+    "Shenyang Aerospace University, TUP team"
+   ],
+   [
+    "哈尔滨工程大学 创梦之翼",
+    "Harbin Engineering University, Wings of Dream team"
+   ],
+   [
+    "雷达站",
+    "radar station"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Season plans and technical reports",
+    "ids": [
+     "c6505177",
+     "4eeb6281",
+     "4da5683c",
+     "987a7506",
+     "2e66810b",
+     "3a526e48",
+     "c4e99ca2",
+     "ebf022f8",
+     "cbb5986a"
+    ]
+   },
+   {
+    "name": "Code and firmware",
+    "ids": [
+     "baa42709",
+     "d63e2ceb",
+     "cedc999b",
+     "0f07b3fe",
+     "442d2109",
+     "a44ad33c",
+     "916d7b46",
+     "64bdb48f"
+    ]
+   },
+   {
+    "name": "Match results and season stories",
+    "ids": [
+     "eac38b29",
+     "aaef3111",
+     "3e7e2f77",
+     "625fc8b6",
+     "b4e255c6"
+    ]
+   },
+   {
+    "name": "Team websites and history",
+    "ids": [
+     "868f1faf",
+     "0352be7f",
+     "8c634143",
+     "ff8dbf79",
+     "b69f742b",
+     "6d30aef3",
+     "df259f60",
+     "6ca05e81"
+    ]
+   },
+   {
+    "name": "Video and social channels",
+    "ids": [
+     "fe7ce794",
+     "ddab6d2b",
+     "7b9ae11c",
+     "a2acdcea"
+    ]
+   }
+  ]
+ },
+ "teams/china-west": {
+  "intro": "Teams from universities in Xi'an, Chengdu, Chongqing, Lanzhou, Yunnan and Xinjiang share code, season plans, reports and videos here. A season plan is a team's document on goals, rules, robot designs, staffing and budget; the ones below run 50 to 93 pages. RMUC is the larger RoboMaster university competition; RMUL is the league that newer teams often enter first. Team sizes vary, from 7 students entering one event to about 60 members building several robots, so compare plans from a team close to your size.",
+  "picks": [
+   {
+    "id": "cf561cc6",
+    "why": "Full 78-page RMUC 2027 plan with designs and risks for each robot. For leads who want to see how a team of about 60 plans."
+   },
+   {
+    "id": "c0cce894",
+    "why": "34 repos: STM32 firmware framework, 2026 sentry navigation, ROS 2 referee toolkit. For programmers who want a broad code base."
+   },
+   {
+    "id": "26ec7739",
+    "why": "Guides to STM32, FreeRTOS, motors from several makers, and micro-ROS. For new control and embedded members."
+   },
+   {
+    "id": "10747fb1",
+    "why": "50-page 2027 plan by 7 students for the 1v1 infantry event on 65,000 RMB. For small or new teams."
+   },
+   {
+    "id": "c92435fa",
+    "why": "C++ radar station code for RMUC 2026, the source of a public tutorial site, and a first training task. For vision members."
+   },
+   {
+    "id": "24912f48",
+    "why": "31 repos, mostly C and C++, from 2021 to 2026, including a campus contest car with a build guide. For new members."
+   }
+  ],
+  "terms": [
+   [
+    "赛季规划",
+    "season plan"
+   ],
+   [
+    "技术报告",
+    "technical report"
+   ],
+   [
+    "开源",
+    "open source"
+   ],
+   [
+    "西安电子科技大学 IRobot",
+    "IRobot team, Xidian University"
+   ],
+   [
+    "四川大学火锅战队",
+    "Hotpot team, Sichuan University"
+   ],
+   [
+    "重庆大学千里战队",
+    "Qianli team, Chongqing University"
+   ],
+   [
+    "西安交通大学笃行战队",
+    "Duxing team, Xi'an Jiaotong University"
+   ],
+   [
+    "招新",
+    "recruiting new members"
+   ]
+  ],
+  "groups": [
+   {
+    "name": "Code and firmware docs",
+    "ids": [
+     "c0cce894",
+     "c92435fa",
+     "26ec7739",
+     "be17d3e6",
+     "24912f48",
+     "9419bdd3",
+     "98855911"
+    ]
+   },
+   {
+    "name": "Season plans with budgets",
+    "ids": [
+     "cf561cc6",
+     "10747fb1",
+     "cc368e03",
+     "f5dc0959"
+    ]
+   },
+   {
+    "name": "Technical reports",
+    "ids": [
+     "6a2e4100",
+     "617ca5af",
+     "458f8aff"
+    ]
+   },
+   {
+    "name": "Recruiting, roles and sponsorship",
+    "ids": [
+     "7c57663c",
+     "42a023a9",
+     "3b6fe2c5",
+     "7c730495"
+    ]
+   },
+   {
+    "name": "Team video channels",
+    "ids": [
+     "315b8dc9",
+     "b1b40f84",
+     "a9c0370a",
+     "f60138d7",
+     "ddd82f26",
+     "d2e176cf",
+     "759f8449"
+    ]
+   },
+   {
+    "name": "Team profiles and results",
+    "ids": [
+     "9dc3f7f7",
+     "ecb0f1f7",
+     "91d5c3c4",
+     "8485fa0f",
+     "f4b719d4",
+     "5d0aece0",
+     "b4a0c061"
+    ]
+   }
+  ]
+ }
+}

@@ -38,4 +38,4 @@ A six-axis robot arm built from Damiao joint motors and sheet-metal parts, aimed
 - Plans listed for the follow-up project: control in pure Python without ROS, MuJoCo simulation and digital twin, Pinocchio, diffusion policy imitation learning, reinforcement learning, and joint control with a Unitree Go2.
 - MIT license: reuse and modification are allowed if the copyright and license notice are kept. Last change was 2025-07-27.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

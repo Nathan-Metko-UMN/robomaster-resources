@@ -55,4 +55,4 @@ Embedded C library by team CUBOT that parses, checks, stores and sends referee s
 - After a failed check the parser drops one byte and realigns at the next frame start. For known commands, length differences from the protocol are counted in `size_mismatch`, which helps reveal a protocol revision.
 - No license is stated. The repository was created and last changed on 2026-11-29, so check for later protocol versions before use.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -41,4 +41,4 @@ A C++ rewrite of Liao Jincheng's earlier embedded base code for the RoboMaster T
 - Serial servo support is listed as a possible later addition, not as a present feature.
 - No license is stated, so reuse terms are unclear; ask the author before copying code. The last change was on 2024-09-22.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

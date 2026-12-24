@@ -49,4 +49,4 @@ A SKILL.md package that guides Codex and similar AI assistants through motor CAN
 - No license is stated for this repository. Ask the club before redistributing it.
 - The repository was created and last changed on 2026-11-17. This note is based on the README and file list only; the reference files were not read.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -51,4 +51,4 @@ ROS 1 workspace and setup log for the autonomous sentry of team GKD (Southwest U
 - If `catkin_make` reports a parse error at `CMakeLists.txt:1` mentioning `toplevel.cmake`, delete the CMakeLists.txt in `src` and run `catkin_init_workspace` there.
 - No license is stated and no accuracy, speed or CPU load figures are given. The GitHub description claims a third-place RMUL finish in 2023, the season before this setup.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -54,4 +54,4 @@ Team ITL's ROS 2 Humble workspace for a sentry with a MID360 lidar. It covers lo
 - The README lists no dependency installation steps, simulator name, robot dimensions or measured results. `./nav.sh test` includes a docs check, which may depend on the private `docs/` folder.
 - No license is stated for the repository, so ask the team before reusing its code. Third-party packages in the workspace keep their own upstream documentation.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -52,4 +52,4 @@ A desktop client for robot operators in the RoboMaster 2026 season, attributed t
 - Only Ubuntu setup is documented. There are no Windows or macOS instructions.
 - No license is stated, so reuse terms are unclear; ask the author before copying code. The last listed change is 2026-05-21.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

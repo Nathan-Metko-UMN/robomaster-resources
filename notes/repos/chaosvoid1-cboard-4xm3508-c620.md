@@ -56,4 +56,4 @@ Bench firmware for the RoboMaster Development Board Type C that drives four M350
 - The README does not say how to change the C620 feedback rate, which debug probe to use or which Keil device pack or compiler version is needed. It gives no measured test results.
 - No license is stated, so reuse terms are unknown. The repository was created and last changed on 2026-07-24.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -59,4 +59,4 @@ C++ firmware for team PIONEER's 2026 engineer robot: chassis, gimbal, arm, teach
 - The operator UI shows both the current and the target step of the one-key sequences. Ctrl+Shift+B resets the UI, even when the robot is not enabled.
 - Created 2026-04-03, last changed 2026-06-06, 1 star. The key bindings are in Chinese; the requirements section is in English.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

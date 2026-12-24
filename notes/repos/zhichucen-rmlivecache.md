@@ -55,4 +55,4 @@ Runs on a GL.iNet Slate 7 (OpenWrt) router and shares one cached copy of the off
 - The installer backs up related configuration first. `/usr/sbin/rm-live-cache-uninstall` removes the service, rules and pages and restores that configuration.
 - No license is stated. The README text gives no measured bandwidth savings or client counts, and its screenshots show an earlier 1080p setup. The repository was created and last changed on 2026-08-09.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

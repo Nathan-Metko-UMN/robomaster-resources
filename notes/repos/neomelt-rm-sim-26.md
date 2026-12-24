@@ -55,4 +55,4 @@ Gazebo simulation of an omni wheel sentry with a big yaw, small yaw and pitch gi
 - The GitHub description says mecanum chassis, but the default sentry model uses omni wheels. If the robot drives the wrong way, flip `SIGN` in `scripts/omni_drive.py`. Robot arm simulation is out of scope.
 - No license is stated, so ask the author about reuse terms. The README lists no ROS package dependencies or install commands, and does not describe shooting or a referee system simulation.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

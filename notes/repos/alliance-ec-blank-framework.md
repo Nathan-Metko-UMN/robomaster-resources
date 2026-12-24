@@ -54,4 +54,4 @@ A blank embedded control project for an STM32F407IG main controller from team Al
 - The README says an SVD file for viewing peripheral registers is in the repository root, but none appears in the top-level list. It also says Ozone ships with SVD files.
 - MIT license. Created 2023-10-14 and last changed 2023-10-18, so extension and tool advice may be out of date.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

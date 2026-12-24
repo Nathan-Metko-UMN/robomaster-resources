@@ -59,4 +59,4 @@ Firmware for a two-axis gimbal that closes yaw and pitch loops on BMI088 IMU fee
 - On a stall, the firmware clears that axis's PID, backs off a short distance and returns to the no-target state. The README does not mention shooter, chassis, referee system or operator remote support.
 - MIT license. The README's pitch optimizer example passes gains 28 / 2800 / 420 and limit 3.6, not the current 46 / 3100 / 300 and 3.4, so change them before use. Host commands use Linux-style paths; Windows users must adapt them.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ Board netlists and basic STM32 debug firmware for a home-built RoboMaster power 
 - No license is stated. Ask the author before reusing the code or board data.
 - The repository was created and last changed on 2026-11-07. The README does not name a season or the rune rules version it targets.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

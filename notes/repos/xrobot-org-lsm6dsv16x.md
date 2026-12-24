@@ -50,4 +50,4 @@ Single-header C++ module from xrobot-org that reads an ST LSM6DSV16X IMU over SP
 - Units differ: topics use rad/s and g, while the `show` command prints mrad/s, mg and 0.01 deg C steps.
 - The README gives no supported boards, LibXR version, full build or flash steps, or measured noise and drift. The README is already bilingual, so English readers can use it directly. License: Apache-2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

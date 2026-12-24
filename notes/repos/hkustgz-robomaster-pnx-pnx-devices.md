@@ -57,4 +57,4 @@ C++ device layer from team PnX (HKUST Guangzhou) for STM32H723 and STM32F407 boa
 - PS2 is not configured on F407 by default: SPI2, chip select, board mapping and interrupts must be added. The tested gamepad setup ran at about 82 kHz (PCLK1 21 MHz, divider 256), SPI mode 3, LSB first.
 - `remotes::set_enabled(false)` makes DR16, VT03 and PS2 decoding output neutral values. It does not stop reception or clear copies the application has already saved.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

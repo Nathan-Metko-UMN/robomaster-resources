@@ -55,4 +55,9 @@ Small adapter boards that give an Intel NUC or other x86 onboard computer CAN po
 - The README does not fully match the files: it promises three BOMs but the library index counts two, and it lists `candlelight` and `firmware.bin`, which are not at the top level (`program/` is).
 - MIT license. The firmware is based on the separate candleLight project, so check that project's license too. The authors call this research code with no fitness guarantee; last change 2023-08-08.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Is there a prebuilt firmware file for the adapter?** Yes. Download candleLight.bin from release firmware_v1_0: https://github.com/rm-controls/rm_usb2can/releases/download/firmware_v1_0/candleLight.bin ([issue 1](https://github.com/rm-controls/rm_usb2can/issues/1))
+- **The parts list (BOM) has many duplicated components, so the board cannot be reproduced from it.** Reported solved in 2022-10. Use the latest circuit files in the repository, not an older copy of the parts list. ([issue 2](https://github.com/rm-controls/rm_usb2can/issues/2))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

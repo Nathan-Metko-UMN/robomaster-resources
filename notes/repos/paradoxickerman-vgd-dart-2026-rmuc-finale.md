@@ -45,4 +45,4 @@ C firmware for a RoboMaster dart launcher by team VGD of Chang'an University, us
 - V2.0.0 is described only as the code from before the launcher's pre-inspection check-in. It lists no changes or known problems, and no accuracy or hit-rate results are given.
 - No license is stated, so ask the team about reuse terms. For another launcher, expect to recheck the belt stall and speed thresholds and the motor settings.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

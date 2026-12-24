@@ -59,4 +59,4 @@ C++17 auto-aim software for infantry, with sentry and drone entry points, built 
 - MIT license: Tongji SuperPower holds the copyright on the original code and the additions are also MIT. Keep the license notice when you reuse it.
 - The author's team is not stated. The repository was created in July 2026, last changed in December 2026 and has 2 stars, so expect little outside testing. Compare it with sp_vision_25 before choosing.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

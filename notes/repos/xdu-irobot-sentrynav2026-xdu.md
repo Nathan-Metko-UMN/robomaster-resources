@@ -59,4 +59,4 @@ Autonomous navigation and decision software for the 2026 RoboMaster sentry of IR
 - The top level also holds a navigation experience document in Chinese, University Championship and University League map folders, and behavior tree logs in `26UC_data/`. Their contents were not reviewed for this note.
 - The README's contact says they have retired from the team and may not reply quickly.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

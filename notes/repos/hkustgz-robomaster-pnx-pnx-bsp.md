@@ -55,4 +55,4 @@ A C++ board support layer over CubeMX/HAL with ThreadX and USBX, by team PNX. It
 - ADC is enabled only in the H723 board configuration, with one channel at rank 1. After an interrupt or DMA run ends, even in error, call `stop_it()` or `stop_dma()` before restarting. There is no separate external interrupt (EXTI) module.
 - An `ok` result from an asynchronous call means only that it started; check state, callback or notification for completion. The application must serialize foreground calls to the same peripheral. MIT license.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

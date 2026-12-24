@@ -1,0 +1,2410 @@
+[
+ {
+  "id": "b3c5d0a1",
+  "title": "Barrel heat control that counts shots from friction wheel speed dips (V3.12)",
+  "url": "https://github.com/ffalsk/LocalHeatControlV3",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Counts 17 mm shots on the robot by spotting the friction wheel speed drop at each shot. Uses a 5-sample moving average, a derivative and a comparator. README has the C source and plots at 18 m/s and 30 m/s.",
+  "season": 2023,
+  "lang": "zh",
+  "best": true,
+  "orig": "本地热量管理V3.12"
+ },
+ {
+  "id": "de7423be",
+  "title": "Barrel heat limit and firing control strategy for the 100 ms referee delay",
+  "url": "https://rm-static.djicdn.com/documents/19806/1d5618dad745c1557385676581831829.pdf",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "4-page note on the 100 ms delay in referee heat settlement and how it leads to overheating. Gives a simple heat threshold for low fire rates and a method that counts fired projectiles for higher rates.",
+  "season": 2019,
+  "lang": "en",
+  "best": true,
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/4462"
+   },
+   {
+    "name": "Heat limit and firing strategy (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201804/11/182321kc3eje6099n33y9k.attach/枪口热量限制和射击策略.pdf"
+   }
+  ]
+ },
+ {
+  "id": "dab6ddaa",
+  "title": "Gimbal dynamics identification and feedforward toolkit",
+  "url": "https://github.com/XDU-IRobot/gimbal-tool-suite",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "tools/calculators"
+  ],
+  "kind": "tool",
+  "desc": "Fits 9 inertia, mass-offset and friction parameters of a yaw-pitch gimbal by least squares in a Jupyter notebook. Includes a serial logger, harmonic test signal and C++ feedforward class for STM32. Performance evaluation tool not yet added.",
+  "team": "IRobot (Xidian University)",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "云台控制和性能指标评估工具"
+ },
+ {
+  "id": "ceaf262b",
+  "title": "Gimbal yaw torque controller (LQR + ESO) for use with Tongji University auto-aim",
+  "url": "https://github.com/LamdaDay/YAW_Auto_Controller",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C torque controller for the yaw axis: LQR feedback, feedforward and an extended state observer (ESO) for disturbances. Includes MATLAB script, usage guide and design PDF. Used in 2026 matches on an infantry with a high-inertia gimbal.",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "搭配同济自瞄的云台yaw轴控制器算法",
+  "files": [
+   {
+    "name": "Controller design (PDF)",
+    "url": "https://github.com/LamdaDay/YAW_Auto_Controller/blob/main/%E5%8D%95%E8%BD%B4%E4%BA%91%E5%8F%B0%E6%9C%80%E4%BC%98%E6%8E%A7%E5%88%B6%E5%99%A8%E8%AE%BE%E8%AE%A1.pdf"
+   },
+   {
+    "name": "Usage guide",
+    "url": "https://github.com/LamdaDay/YAW_Auto_Controller/blob/main/yaw_auto_lqr_eso_controller_usage.md"
+   }
+  ]
+ },
+ {
+  "id": "71167b96",
+  "title": "Gimbal: two-axis gimbal control module for LibXR",
+  "url": "https://github.com/QDU-Robomaster/Gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Single-header C++ module with cascaded angle and rate loops on pitch and yaw, using IMU feedback and torque output. Adds inertia feedforward, pitch gravity compensation, yaw damping and pitch limits. Bilingual README.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "Gimbal"
+ },
+ {
+  "id": "4c212c91",
+  "title": "GM6020 control on the Type C board: cascaded PID, feedforward and angle wrap",
+  "url": "https://zhuanlan.zhihu.com/p/2000600565961491567",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Angle and speed loops for a GM6020 with static friction and back-EMF feedforward. Compares two ways to handle the 0 to 360 degree jump: correcting the error by 360 degrees, or rejecting samples that jump between cycles.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "best": true,
+  "orig": "嵌入式笔记：大疆RoboMaster开发板C型控制GM6020直流无刷电机（角度环+速度环+前馈）以及角度跳变两种解决思路"
+ },
+ {
+  "id": "65201594",
+  "title": "Hero pitch gravity and friction compensation from measured torque",
+  "url": "https://qianmo.icu/index.php/2025/12/18/%e5%8f%91%e5%b0%84%e6%9c%ba%e6%9e%84%e4%ba%91%e5%8f%b0%e7%9a%84pitch%e7%94%b5%e6%9c%ba%e7%9a%84%e8%bd%af%e4%bb%b6%e9%87%8d%e5%8a%9b%e8%a1%a5%e5%81%bf/",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Records holding torque against pitch angle on a hero gimbal, then fits sine curves in MATLAB (script and data included). Friction gives separate curves for moving up and down; the author suggests feeding forward the matching one.",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "发射机构云台的pitch电机的软件重力补偿"
+ },
+ {
+  "id": "ae774bd5",
+  "title": "Infantry and hero gimbal controller design notes, from motor model to setpoint planning",
+  "url": "https://www.yuque.com/addisionharry/technologycompetition/gimbalctrllerdesign",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "article",
+  "desc": "Long write-up after a season of gimbal tuning: GM6020 voltage-to-current linearization, axis decoupling, gravity and friction compensation, a modified Madgwick filter, cascaded feedforward control, setpoint planning and tuning order.",
+  "season": 2023,
+  "lang": "zh",
+  "access": "login may be needed",
+  "best": true,
+  "orig": "步兵/英雄云台控制器设计总结",
+  "files": [
+   {
+    "name": "Controller test files (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1692980264868-7ba8fc39-66d0-44f9-b1b4-73a6405771d6.7z"
+   },
+   {
+    "name": "Setpoint planning files (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1693327546738-1ddc3dac-1e48-4ca3-819c-d46dab8fbbe8.7z"
+   }
+  ]
+ },
+ {
+  "id": "f882ef60",
+  "title": "InfantryLauncher: 17 mm shooter control with heat limiting and jam recovery",
+  "url": "https://github.com/QDU-Robomaster/InfantryLauncher",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "LibXR C++ module for two friction wheels and a feeder. Single, 3-round and continuous fire, wheel speed trimmed from referee bullet speed, up to 15 Hz fire rate reduced near the heat limit, and back-and-forth jam clearing.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "QDU-Robomaster/InfantryLauncher"
+ },
+ {
+  "id": "137b30e0",
+  "title": "RM2026 infantry gimbal board firmware (STM32F407)",
+  "url": "https://github.com/ActorThinker/Mid_Infantry",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Gimbal half of a two-board infantry (Keil, FreeRTOS): quaternion EKF on BMI088, 1 ms yaw/pitch loop, two friction wheels, jam reversal, heat limiting, USB CDC to the mini PC. README lists known bugs, including USB receive and gimbal output limits.",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "RM2026 CurrrentSmall / Mid_Infantry"
+ },
+ {
+  "id": "30d8b1e0",
+  "title": "Rose-Hulman turret control design by simulation: slides and Simulink model",
+  "url": "https://drive.google.com/file/d/1XmxCqfp3jXtb99-ybsK7Fva0WgZBSO3h/view",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "slides",
+  "desc": "Derives turret and motor models, then designs a velocity profile and a feedforward plus PI controller for a 20 A limit and 8 ms delay. Gives corrected M3508 motor constants. The Simulink model and MATLAB script are linked.",
+  "team": "Thornbots (Rose-Hulman Institute of Technology)",
+  "season": 2025,
+  "lang": "en",
+  "best": true,
+  "files": [
+   {
+    "name": "Simulink turret model (SLX)",
+    "url": "https://drive.google.com/file/d/15CT6aXSKE8Z4qDFmGN2sP-p-cYFViY1A/view"
+   },
+   {
+    "name": "MATLAB parameter script",
+    "url": "https://drive.google.com/file/d/1AdAlc-pDMq3HiRXdHHA6kJF5t6aMZFDY/view"
+   },
+   {
+    "name": "Project page",
+    "url": "https://drive.google.com/drive/folders/1vdaVlKI0p00rjr4xSI8Tebpm6KmI2D1w"
+   }
+  ]
+ },
+ {
+  "id": "f9f1afd1",
+  "title": "Simple barrel heat control: burst first, then fire at the cooling rate",
+  "url": "https://bbs.robomaster.com/article/630409",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Feedforward fire-rate control for 17 mm barrels. Uses remaining heat and cooling rate from the referee system to set a burst, then a steady rate under the limit. Has C sample code for an M2006 feeder, a heat plot and a PDF.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2024,
+  "lang": "zh",
+  "best": true,
+  "orig": "【RM2024-同济大学-SuperPower】一版简单的枪口热量控制策略",
+  "files": [
+   {
+    "name": "Fire-rate feedforward control (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5f3536f52b004b16aa5797e07347c5881743214044205/枪口射频前馈控制.pdf"
+   }
+  ]
+ },
+ {
+  "id": "a3db5ae8",
+  "title": "Simple gravity compensation formula for gimbal pitch",
+  "url": "https://bbs.robomaster.com/article/1894463",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Feedforward term added to the PID speed loop output for pitch axes that are not balanced. Gives the C formula, derivation, tuning steps, and a way to calibrate the torque factor for current-controlled motors such as the GM6020.",
+  "team": "YIHENG (Beijing Institute of Technology, Zhuhai)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "【RM2026-简易电控云台重力补偿公式开源】-北京理工大学珠海学院-毅恒团队",
+  "files": [
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV17Y7K6dEFC/?spm_id_from=333.1387.homepage.video_card.click"
+   }
+  ]
+ },
+ {
+  "id": "f8a26020",
+  "title": "Sliding mode controllers for yaw, pitch, feeder and friction wheels",
+  "url": "https://bbs.robomaster.com/article/715171",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "One C++ class with four position controllers and one speed controller, plus Simulink models (MATLAB R2024a) and tuning notes. Says which type suits each axis. Smooths output on parameter changes; tested on robots over two seasons.",
+  "team": "Hot Pot (Sichuan University)",
+  "season": 2025,
+  "lang": "zh",
+  "best": true,
+  "orig": "【RM2025-云台各部件滑模控制器开源】四川大学-火锅战队",
+  "files": [
+   {
+    "name": "GitHub repo (code, simulation, documentation)",
+    "url": "https://github.com/GreenHand314/Sliding"
+   },
+   {
+    "name": "Demo video 1",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8d5cd629f2eb4939b62e4b8bf6ceb0571746068089219/video_1.mp4"
+   },
+   {
+    "name": "Demo video 2",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9e0dd67ddb1342089d3cc0f5f322652f1746068106492/video_2.mp4"
+   },
+   {
+    "name": "Demo video 3",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/09baecf2cf4547ad9777258feafdb3bd1746068113512/video_3.mp4"
+   }
+  ]
+ },
+ {
+  "id": "31e38a49",
+  "title": "System identification tutorial on an infantry gimbal yaw speed loop",
+  "url": "https://bbs.robomaster.com/wiki/4574/3559",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Official tutorial that goes beyond tuning PID by eye. Introduces frequency response and open and closed loop transfer functions, then identifies the yaw speed loop using J-Scope, Keil and MATLAB's fdatool and System Identification tools.",
+  "lang": "zh",
+  "best": true,
+  "orig": "【分享帖】官方开源教程-系统辨识基础教程",
+  "files": [
+   {
+    "name": "J-Scope download page",
+    "url": "https://www.segger.com/products/debug-probes/j-link/tools/j-scope/"
+   },
+   {
+    "name": "MATLAB System Identification docs",
+    "url": "https://cn.mathworks.com/help/ident/index.html"
+   }
+  ]
+ },
+ {
+  "id": "5bbd5530",
+  "title": "Transistor MPC torque controller for a dual-yaw gimbal with locked roll",
+  "url": "https://github.com/BUAA-Transistor-alg/TorqueControllerForRollGimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C++17 MPC at 200 Hz for big yaw, small yaw and pitch; roll is mechanically locked. Has chassis motion filter, offline simulation, Python bindings and tests. README calls it a bird photography gimbal; start() drives hardware without safety checks.",
+  "team": "Transistor (Beihang University)",
+  "lang": "zh",
+  "best": true,
+  "orig": "车载鸟类摄影跟踪云台",
+  "files": [
+   {
+    "name": "MPC controller example and API notes",
+    "url": "https://github.com/BUAA-Transistor-alg/TorqueControllerForRollGimbal/blob/HEAD/examples/mpc_controller/README.md"
+   },
+   {
+    "name": "Bring-up and protection conditions",
+    "url": "https://github.com/BUAA-Transistor-alg/TorqueControllerForRollGimbal/blob/HEAD/ROLL_LOCKED_BRINGUP.md"
+   }
+  ]
+ },
+ {
+  "id": "36c3309a",
+  "title": "2024 hero gimbal firmware with PID and disturbance rejection (ADRC) options",
+  "url": "https://github.com/Yourccchen/cmc_gimbal_2024",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "CMake project for the RoboMaster C board driving DM4310 yaw and pitch motors, M3508 friction wheels and feeder, and a CH100 IMU. README lists CAN IDs, the gimbal-to-chassis CAN protocol and how to switch control algorithms.",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "2024英雄云台代码"
+ },
+ {
+  "id": "77f038ec",
+  "title": "ADRC (active disturbance rejection) controller in C, compared with PID on a GM6020",
+  "url": "https://bbs.robomaster.com/article/8805",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "RTOS test project for the DJI A board running ADRC angle control on an unloaded GM6020, with response plots against PID. ADRC rose slightly faster late in the step but was hard to tune; the author advises beginners to use PID.",
+  "team": "Ambition (Shenyang Ligong University)",
+  "season": 2022,
+  "lang": "zh",
+  "orig": "【RM2022-关于ADRC控制算法的程序开源】基于大疆A板"
+ },
+ {
+  "id": "fc29bce9",
+  "title": "ARES hero gimbal firmware (STM32F407, lead-screw pitch)",
+  "url": "https://github.com/Wangfuhen/robomaster_heavy_robot",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Keil and FreeRTOS code for a hero gimbal whose pitch axis is a lead screw driven by an M3508 with C620. Covers gimbal, shooter, IMU, USB and remote control. Docs include a C620 protocol check and pitch-axis problem analysis.",
+  "team": "Ares (Northeast Forestry University)",
+  "lang": "zh",
+  "orig": "在ares战队中调试重装机器人的项目管理"
+ },
+ {
+  "id": "4ca1a5cb",
+  "title": "ARUW turret controller firmware for IMU fusion",
+  "url": "https://gitlab.com/aruw/controls/aruw-turret-mcb",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "code",
+  "desc": "Taproot firmware for a second board on the turret. It reads the IMU, runs fusion and sends the result to the chassis controller over CAN. It also switches the laser and hopper cover, which are not on the chassis CAN bus.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "GPL-3.0-or-later"
+ },
+ {
+  "id": "f479e576",
+  "title": "C++ library for collecting gimbal yaw system identification data",
+  "url": "https://github.com/AlrayQiu/Toolkits",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "CMake library that excites the yaw axis through your own velocity and torque callbacks and collects the response. Aimed at a first-order yaw model with two parameters. It only collects data, so you fit the model yourself.",
+  "lang": "zh",
+  "orig": "算法工具集合 / 系统辨识库",
+  "files": [
+   {
+    "name": "system_identify folder",
+    "url": "https://github.com/AlrayQiu/Toolkits/tree/main/system_identify"
+   },
+   {
+    "name": "Gimbal yaw class documentation",
+    "url": "https://alrayqiu.github.io/toolkits/%E7%B3%BB%E7%BB%9F%E8%BE%A8%E8%AF%86/gimbal_yaw/"
+   }
+  ]
+ },
+ {
+  "id": "e3977ad8",
+  "title": "Canghai infantry gimbal firmware",
+  "url": "https://github.com/XUPT-CangHai/Canghgai_Electrical_Gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Keil project with a control state machine, gimbal and shooter code, and CAN motor wrappers. Remote and mouse control with an auto-aim toggle. README explains the folders and notes slight yaw instability during chassis spin, mainly at start and stop.",
+  "team": "Canghai (Xi'an University of Posts and Telecommunications)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "沧海战队步兵云台部分电控代码"
+ },
+ {
+  "id": "d56174fc",
+  "title": "Cascaded angle and speed PID for a GM6020 gimbal",
+  "url": "https://blog.csdn.net/weixin_30580341/article/details/95106646",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Explains 8192-count encoder handling, CAN setup, output limits, anti-windup and tuning with system identification. Also discusses feedforward, fuzzy adaptive gains and state observers.",
+  "lang": "zh",
+  "orig": "深入解析RoboMaster云台控制：如何为GM6020电机编写双环PID（角度环+速度环）"
+ },
+ {
+  "id": "f25fff02",
+  "title": "Driving DJI 6020/6623 gimbal motors with a DR16 receiver on STM32",
+  "url": "https://blog.csdn.net/weixin_29192141/article/details/169705518",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Wiring through control: 1 Mbps CAN setup, DBUS frame parsing, encoder feedback and cascaded current, speed and position PID. Includes deadband filtering, integral limiting, timeout protection and common debugging problems.",
+  "lang": "zh",
+  "orig": "大疆6020/6623云台电机与DR16遥控器控制全链路实战"
+ },
+ {
+  "id": "0c42e225",
+  "title": "Finite state machine design for a sentry shooter",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157883771",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Designs sentry shooter firmware as a layered, event-driven state machine. Covers graded fault response with a watchdog, avoiding race conditions and state oscillation, and going from a UML state chart to testable STM32 code.",
+  "lang": "zh",
+  "orig": "RoboMaster发射机构有限状态机设计与工程实践"
+ },
+ {
+  "id": "c490434a",
+  "title": "Fixing GM6020 speed-loop vibration in cascaded PID",
+  "url": "https://bbs.robomaster.com/article/558061",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Two fixes for a GM6020 that shakes before speed Kp is high enough: low-pass filter the speed feedback, and retune the motor's internal current loop in DJI's PC tool (Kp 2000, Ki 100). Includes result plots.",
+  "lang": "zh",
+  "orig": "关于6020电机串级时速度环精度不够的问题"
+ },
+ {
+  "id": "31c7d61d",
+  "title": "gary_gimbal: ROS gimbal control package with auto-aim input",
+  "url": "https://github.com/GMasterEmbeddedGroup/gary_gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C++ package with two nodes. One merges remote and vision commands into yaw and pitch targets; the other feeds the motor PID nodes. README explains pitch soft limits and aligning IMU yaw to the motor encoder at power-on.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "lang": "zh",
+  "orig": "gary_gimbal"
+ },
+ {
+  "id": "a436f655",
+  "title": "Gimbal board firmware for a wheel-legged robot on the DJI Type C board",
+  "url": "https://github.com/keil101er/gimbal_code",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "STM32F4 FreeRTOS project in Keil for pitch/yaw, friction wheels, feeder, SBUS remote, referee system and vision link. README lists the CAN IDs and UART map. The separate chassis board, which runs LQR and VMC, is not in this repo.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "yuntai_code"
+ },
+ {
+  "id": "e9d80edf",
+  "title": "Gimbal feedforward for friction, gravity and acceleration, plus cascade PID",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157883698",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "STM32F407 gimbal compensation using a friction lookup table, attitude-based gravity feedforward and acceleration feedforward in a 1 ms interrupt. A companion article covers cascade PID, Kalman filtering and safety interlocks.",
+  "lang": "zh",
+  "orig": "云台多维补偿：阻力、重力与加速度的嵌入式解耦实现",
+  "files": [
+   {
+    "name": "Companion article: gimbal closed loop and real-time PID",
+    "url": "https://blog.csdn.net/weixin_33072399/article/details/157883629"
+   }
+  ]
+ },
+ {
+  "id": "88330720",
+  "title": "Gimbal frequency-response modelling in MATLAB with invfreqs",
+  "url": "https://zhuanlan.zhihu.com/p/449591805",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Fits a gimbal transfer function to sine-sweep data with invfreqs, bode and c2d, with the MATLAB code. A second-order model fits poorly, so the author moves to third order and explains how poles and zeros were chosen.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "系统辨识——云台建模（matlab篇）"
+ },
+ {
+  "id": "17001cef",
+  "title": "Gimbal motor control from DR16 receiver decoding to cascade PID tuning",
+  "url": "https://blog.csdn.net/weixin_29194693/article/details/169115977",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Covers DR16 remote decoding over inverted serial with DMA, CAN control and feedback for GM6020 and RM6623 motors, and the tuning order for position and speed loops. Also explains zero calibration, integral limits and signal-loss protection.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "orig": "云台电机控制系统全链路解析：从DR16解码到串级PID整定"
+ },
+ {
+  "id": "f476e732",
+  "title": "Gimbal PID tuning with MATLAB System Identification and Simulink",
+  "url": "https://bbs.robomaster.com/wiki/162719/22870",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Fits a transfer function to the loaded yaw and pitch motors (91.61% fit after 20 iterations), then tunes single- and multi-loop PID in Simulink with gravity compensation feedforward and added noise.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "2.3.1 上位机"
+ },
+ {
+  "id": "5f1935c3",
+  "title": "Gimbal system identification and MATLAB controller tuning notes",
+  "url": "https://bbs.robomaster.com/article/6480",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Short notes from applying the official system identification tutorial to a gimbal. Speed loop reached 0.1 s rise time with no overshoot. Advises a second-order compensator over third-order, output limits, and closed-loop identification.",
+  "season": 2020,
+  "lang": "zh",
+  "orig": "【分享帖】云台系统辨识及matlab调参控制"
+ },
+ {
+  "id": "8b9dd091",
+  "title": "Gimbal system identification and PID tuning in MATLAB",
+  "url": "https://github.com/Skylark0924/System_Identification",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "6623 motor example. Yaw: 0-10 Hz current sweep logged in J-Scope, state-space fit, then speed and position PID tuning in Simulink. Pitch: closed-loop identification and a sisotool compensator. Includes scripts and sweep data.",
+  "lang": "zh",
+  "orig": "系统辨识及PID参数调节"
+ },
+ {
+  "id": "f76325bf",
+  "title": "Gimbal transfer function analysis and applications (official tutorial)",
+  "url": "https://bbs.robomaster.com/article/3653",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Uses FFT and MATLAB System Identification on an infantry yaw speed loop. Derives PI, plant, open- and closed-loop transfer functions, shows how a 350 g load adds phase lag, and covers compensator design.",
+  "season": 2018,
+  "lang": "zh",
+  "orig": "【分享帖】官方开源教程 云台传递函数分析和应用",
+  "files": [
+   {
+    "name": "Shorter first version of the post",
+    "url": "https://bbs.robomaster.com/article/3652"
+   },
+   {
+    "name": "CSDN",
+    "url": "https://blog.csdn.net/weixin_40874498/article/details/81705439"
+   }
+  ]
+ },
+ {
+  "id": "3570c90a",
+  "title": "Gimbal, chassis and gyro calibration: principles, checks and troubleshooting",
+  "url": "https://blog.csdn.net/weixin_29189363/article/details/159633935",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/state-estimation",
+   "embedded/chassis-control"
+  ],
+  "kind": "article",
+  "desc": "Calibration principles and steps for the gimbal, chassis and gyro, including the effects of temperature, floor surface and vibration. Also covers dynamic checks, PID compensation, live data monitoring and troubleshooting.",
+  "lang": "zh",
+  "orig": "Robomaster三大核心校准指南：云台、底盘与陀螺仪实战详解"
+ },
+ {
+  "id": "b8496daf",
+  "title": "GM6020 angle control on the DJI C board: wiring, CubeMX and dual-loop PID",
+  "url": "https://blog.csdn.net/weixin_29159613/article/details/158981573",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Walks from motor ID and CAN termination to CubeMX setup at 1 Mbps, receive filters and interrupts, then angle and speed PID loops. Includes encoder angle mapping, output limits and anti-windup.",
+  "lang": "zh",
+  "orig": "Robomaster电控进阶：基于大疆C板与CAN总线实现GM6020电机的精准角度闭环控制"
+ },
+ {
+  "id": "9bac3893",
+  "title": "GM6020 angle control with the DJI C board over CAN",
+  "url": "https://blog.csdn.net/weixin_29171087/article/details/158951080",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Beginner walkthrough of wiring, CubeMX CAN setup at 1 Mbps, GM6020 ID and frame formats, and encoder decoding. Builds an outer angle and inner speed PID, with zero calibration, output limits and anti-windup.",
+  "lang": "zh",
+  "orig": "Robomaster电控入门实战：基于大疆C板与CAN总线实现GM6020电机的精准角度控制"
+ },
+ {
+  "id": "d98517df",
+  "title": "GM6020 dual-loop controller and motor simulator for ROS 2",
+  "url": "https://github.com/yanjinxiao/rm_gm6020",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C++ angle and speed PID loops with velocity feedforward and a low-pass filter for the GM6020 gimbal motor. A mock motor node with delay and noise allows tuning without hardware. README uses ROS 2 Jazzy and lists the gains.",
+  "lang": "zh",
+  "orig": "rm_gm6020"
+ },
+ {
+  "id": "c814fc13",
+  "title": "GM6020 gimbal cascade PID tuning, from oscillation to stable",
+  "url": "https://blog.csdn.net/weixin_29161785/article/details/167106398",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Angle outer loop and rate inner loop at 1 kHz, using IMU gyro feedback instead of the motor encoder. Gives a code skeleton, a four-step tuning order, and causes of oscillation, overshoot, drift and CAN dropout.",
+  "lang": "zh",
+  "orig": "GM6020云台双环控制实战：从振荡到稳定的串级PID整定指南"
+ },
+ {
+  "id": "e6d0edfa",
+  "title": "GM6020 gimbal dual-loop PID: theory, feedforward and tuning",
+  "url": "https://blog.csdn.net/diaoju3333/article/details/101993407",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Derives cascaded position and speed control for a gimbal, adds feedforward, integral separation and derivative filtering, and gives an inner-to-outer tuning order. Favors current mode over speed mode; covers oscillation and CAN loss.",
+  "lang": "zh",
+  "orig": "GM6020双环PID控制实战：从原理推导到调参心法"
+ },
+ {
+  "id": "f38d56ce",
+  "title": "GM6020 sine speed and position control with watchdog and host tests",
+  "url": "https://github.com/Fqin9/gm6020-sine-control",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C board (STM32F407) firmware with a 1 kHz position loop around a speed PI loop in current mode. Has button start/stop, feedback timeout, host tests and a measured 8 rad/s speed curve. The repo marks hardware tracking acceptance as pending.",
+  "lang": "zh",
+  "orig": "GM6020 正弦速度与位置控制",
+  "files": [
+   {
+    "name": "Control parameters (ControlConfig.h)",
+    "url": "https://github.com/Fqin9/gm6020-sine-control/blob/HEAD/C_board_src/ControlConfig.h"
+   }
+  ]
+ },
+ {
+  "id": "6805b246",
+  "title": "GM6020 sine speed and position following on STM32F407",
+  "url": "https://github.com/lemorade/gm6020-sine-follow",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "HAL code for one GM6020 over CAN: cascaded position and speed PID at 1 kHz, plus a watchdog reset when CAN feedback stops. Includes gains, plots and CSV logs. No-load RMS error is 13.4 rpm and 6.8 degrees.",
+  "lang": "zh",
+  "orig": "GM6020 正弦速度/位置跟随控制"
+ },
+ {
+  "id": "0fa74dd0",
+  "title": "GM6020 sine speed and position tracking on the RoboMaster C board",
+  "url": "https://github.com/wuzy289-dotcom/gm6020-sine-tracking",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 CMake project with 1 kHz cascade PID, friction feedforward and a watchdog. README explains tuning in current mode (CAN ID 0x1FE), final gains and measured tracking: 10-15 rpm error near zero speed at ±100 rpm, 0.2 Hz.",
+  "lang": "zh",
+  "orig": "GM6020 正弦跟随（RoboMaster 电控第一阶段考核）"
+ },
+ {
+  "id": "8f6b7254",
+  "title": "GM6020 sine tracking with speed feedforward and cascaded PID",
+  "url": "https://github.com/Lenis460/robomaster-test_firstpart",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Embedded control assessment project on the C board. 1 kHz voltage control with speed feedforward and an outer angle loop; reports about 95% position tracking at 0.5 Hz. README lists tuned gains and explains why pure P control went unstable near Kp 820.",
+  "lang": "zh",
+  "orig": "RM 电控第一部分考核：GM6020 正弦跟随",
+  "files": [
+   {
+    "name": "Speed tracking plot",
+    "url": "https://github.com/Lenis460/robomaster-test_firstpart/blob/HEAD/docs/speed_curve.png"
+   },
+   {
+    "name": "Position tracking plot",
+    "url": "https://github.com/Lenis460/robomaster-test_firstpart/blob/HEAD/docs/position_curve.png"
+   },
+   {
+    "name": "Speed mode video",
+    "url": "https://github.com/Lenis460/robomaster-test_firstpart/blob/HEAD/docs/demo_speed.mp4"
+   },
+   {
+    "name": "Position mode video",
+    "url": "https://github.com/Lenis460/robomaster-test_firstpart/blob/HEAD/docs/demo_position.mp4"
+   }
+  ]
+ },
+ {
+  "id": "c2498ee7",
+  "title": "HalfHelmHead: upper-board firmware for a 2026 infantry robot with a retracting head",
+  "url": "https://github.com/SCNU-Vanguard/HalfHelmHead",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Upper-board C++ module (LibXR) for a half-swerve infantry: 1 kHz GM6020 pitch loop with ESO, DM4310 neck interlocks, three VESC friction wheels, CAN-FD link. Also needs the HalfHelmBase lower board and several SCNU and QDU modules.",
+  "team": "VANGUARD (South China Normal University, Foshan Campus)",
+  "season": 2026,
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "HalfHelmHead",
+  "files": [
+   {
+    "name": "Main module header",
+    "url": "https://github.com/SCNU-Vanguard/HalfHelmHead/blob/master/HalfHelmHead.hpp"
+   },
+   {
+    "name": "Board-to-board protocol header",
+    "url": "https://github.com/SCNU-Vanguard/HalfHelmHead/blob/master/HelmProtocol.hpp"
+   }
+  ]
+ },
+ {
+  "id": "4c48cf49",
+  "title": "HeroLauncher: four-friction-wheel hero shooter control module",
+  "url": "https://github.com/QDU-Robomaster/HeroLauncher",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "LibXR C++ module for four friction wheels and a feeder wheel. Covers soft start, first-shot feeder calibration, shot detection from friction wheel torque, heat limiting that counts 100 heat per shot, and referee UI drawing.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "QDU-Robomaster/HeroLauncher"
+ },
+ {
+  "id": "69fc0bea",
+  "title": "HIT Weihai 2026 sentry: RT-Thread firmware and dual-yaw LQR control",
+  "url": "https://bbs.robomaster.com/wiki/36827278/1647282",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "article",
+  "desc": "Firmware chapter for an STM32F407 on RT-Thread. Models coupled big and small yaw axes, identifies them with PRBS torque tests and computes LQR gains in MATLAB (DM4310, GM6020). Tracking results are simulated. Also covers a force-controlled chassis.",
+  "team": "HERO (Harbin Institute of Technology, Weihai)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2.3 软件设计"
+ },
+ {
+  "id": "b0899db6",
+  "title": "Horizon STM32F103 gimbal firmware for a radar laser tracker",
+  "url": "https://github.com/NCST-Horizon-RM/Horizon_frame_f1",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "code",
+  "desc": "Small FreeRTOS framework for the STM32F103C8T6, used for the two-axis gimbal of Horizon's anti-drone laser tracker. README gives the 22-byte serial packets for pitch, yaw and feedforward, plus fixes for GCC build errors.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "f1简化版框架，现用于雷达代码"
+ },
+ {
+  "id": "9cf511f9",
+  "title": "How to track remaining ammo on a robot: sensor options compared",
+  "url": "https://bbs.robomaster.com/wiki/697214/5672",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "article",
+  "desc": "Compares weighing the magazine or whole gimbal with counting rounds loaded minus rounds fired. Counting options are referee system shot data, a photoelectric sensor in the shooter, or the feeder motor encoder. Concepts only, no code.",
+  "season": 2019,
+  "lang": "zh",
+  "orig": "「2019-4」【每周分享】操作手如何知道自己的剩余弹量？"
+ },
+ {
+  "id": "071725f9",
+  "title": "Identifying hero gimbal dynamics: grey-box pitch and black-box yaw",
+  "url": "https://zhuanlan.zhihu.com/p/164413818",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Two articles on a hero robot gimbal. One fits pitch inertia, lever arm and friction with MATLAB idgrey; the other fits a yaw transfer function from step data. Both build a Simulink model for offline PID tuning.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "【系统辨识】灰箱辨识单关节动力学参数 / 黑箱辨识单关节传递函数，离线调PID",
+  "files": [
+   {
+    "name": "Black-box yaw transfer function",
+    "url": "https://zhuanlan.zhihu.com/p/164396509"
+   }
+  ]
+ },
+ {
+  "id": "89157732",
+  "title": "Infantry gimbal yaw axis system identification and simulation",
+  "url": "https://zhuanlan.zhihu.com/p/254889446",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "article",
+  "desc": "Identifies the parameters of an infantry yaw axis with Matlab, CoppeliaSim and Keil, builds a dynamic model, then simulates and tunes the controller. Links to the team's open-source simulation system.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2020,
+  "lang": "zh",
+  "license": "non-commercial, exchange only",
+  "access": "login may be needed",
+  "orig": "开源 (华南理工大学 华南虎 云台系统辨识)"
+ },
+ {
+  "id": "eaaff424",
+  "title": "IRobot 2022 shared gimbal firmware for infantry, hero and sentry (STM32)",
+  "url": "https://github.com/QinnyuLan/gimbal-standard",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C firmware (Keil, CubeMX, FreeRTOS) with per-robot config files and CAN wiring notes. Matches vision data to a 64-sample IMU buffer by timestamp to offset delay. Handles remote and vision signal loss; heat control is test code.",
+  "team": "IRobot (Xidian University)",
+  "season": 2022,
+  "lang": "zh",
+  "orig": "Gimbal standared controller of IRobot 2022 ECHG"
+ },
+ {
+  "id": "f55e8160",
+  "title": "Kalman filter in C that smooths the gimbal yaw target (Keil)",
+  "url": "https://github.com/DRL-CASIA/kalman-in-keil",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "code",
+  "desc": "Small C Kalman filter plus a gimbal task that uses it on the yaw axis. The state is yaw angle and yaw speed, with speed computed from successive angles sent by the onboard computer. Includes short Q/R tuning notes. Fork of bbidong's repo.",
+  "lang": "zh",
+  "orig": "kalman-in-keil",
+  "files": [
+   {
+    "name": "Original repo",
+    "url": "https://github.com/bbidong/kalman-in-keil"
+   },
+   {
+    "name": "Gimbal task example",
+    "url": "https://github.com/DRL-CASIA/kalman-in-keil/blob/master/gimbal_task.c"
+   },
+   {
+    "name": "Filter source",
+    "url": "https://github.com/DRL-CASIA/kalman-in-keil/blob/master/kalman_filter.c"
+   }
+  ]
+ },
+ {
+  "id": "0f13e096",
+  "title": "Launcher: templated shooter module with hero and infantry implementations",
+  "url": "https://github.com/QDU-Robomaster/Launcher",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C++ template shell that runs the control thread, lost-control handling and friction wheel mode events, with hero or infantry logic chosen by template parameter. Reads referee heat limits and has a debug terminal command.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "QDU-Robomaster/Launcher"
+ },
+ {
+  "id": "a8cfc03d",
+  "title": "Linear and fast terminal sliding mode control for gimbal yaw, with derivation and code",
+  "url": "https://bbs.robomaster.com/article/1939327",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Derives linear and fast terminal sliding mode control for yaw. Saturation cuts chatter; near zero error it falls back to the linear surface. Used on 2026 infantry, hero, drone and sentry; team reports a 33% average infantry hit rate.",
+  "team": "EGA (Fudan University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM2026 复旦大学 星云EGA战队】云台滑模控制器教学&开源",
+  "files": [
+   {
+    "name": "Controller code (GitHub)",
+    "url": "https://github.com/xinruilee04/smc_controller.git"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/xinruilee04/smc_controller"
+   }
+  ]
+ },
+ {
+  "id": "51eb86d1",
+  "title": "LQR control notes for a two-stage yaw gimbal",
+  "url": "https://qianmo.icu/index.php/2025/12/23/lqr%e6%8e%a7%e5%88%b6%e7%ae%97%e6%b3%95%e7%9a%84%e7%90%86%e8%ae%ba%e5%ad%a6%e4%b9%a0%e5%92%8c%e5%a4%a7%e5%b0%8fyaw%e4%ba%91%e5%8f%b0%e7%90%86%e8%ae%ba%e5%ba%94%e7%94%a8/",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Sets up a four-state model of a large and small yaw axis with coupling, shows how to choose Q and R weights with starting values, and solves the gain with MATLAB dlqr. Theory only: the author did not test it on a robot.",
+  "lang": "zh",
+  "orig": "针对大小yaw云台的LQR控制算法的理论学习与应用"
+ },
+ {
+  "id": "6803d85f",
+  "title": "M2006 and C610 feeder wheel test with jam recovery on DJI Board A",
+  "url": "https://github.com/CovieFan/RmMotor",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Bare-metal STM32F427 project running one M2006 feeder at a theoretical 20 Hz. Has speed PI, soft start, current limit, feedback timeout and stall back-off with up to 3 retries. README tables list key parameters. CMake and Keil builds.",
+  "lang": "zh",
+  "orig": "Robomaster 2006电机+C610电调测试"
+ },
+ {
+  "id": "1454b40d",
+  "title": "MATLAB test code for model predictive control of gimbal yaw",
+  "url": "https://github.com/SnocrashWang/MPC",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Two MATLAB scripts that track a target yaw sequence: one with position as the state, one with position and velocity. Unconstrained, solved by conjugate gradient. README derives the matrices; both track similarly. Not firmware.",
+  "team": "WMJ (Northwestern Polytechnical University)",
+  "lang": "zh",
+  "license": "BSD-3-Clause",
+  "orig": "SnocrashWang/MPC: A simple test code for Model Predictive Control"
+ },
+ {
+  "id": "bb12a784",
+  "title": "MiniGimbal: small pitch and scope motor control for lob shots",
+  "url": "https://github.com/QDU-Robomaster/MiniGimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "LibXR C++ module that moves a small pitch motor and a scope motor to adjust the view for lob shots. Uses cascaded angle and speed loops, a pitch target taken from the gimbal IMU, a re-zero routine and referee UI lines.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "QDU-Robomaster/MiniGimbal"
+ },
+ {
+  "id": "d4d6efdc",
+  "title": "MPC torque controller for the gimbal yaw axis",
+  "url": "https://github.com/BUAA-Transistor-alg/TorqueController",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Onboard Linux computer fuses a fast IMU with slower MCU data over USB serial and solves yaw torque by MPC at 100 Hz in the example. C++17 with Ceres, plus PyTorch parameter identification and MCU demo code. Yaw lags target 0.2 s by design.",
+  "team": "Transistor (Beihang University)",
+  "lang": "zh",
+  "orig": "TorqueController — 云台偏航轴力矩控制系统"
+ },
+ {
+  "id": "4972e40d",
+  "title": "NeckGimbal: XRobot controller for a 2-axis gimbal on a lifting neck",
+  "url": "https://github.com/SCNU-Vanguard/NeckGimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "1 ms C++ control module for Damiao yaw, pitch and J4310 neck motors. Offers cascade PID or rigid-body feedforward with an extended state observer. The neck retracts only once yaw is centered and pitch is level. Detailed bilingual README.",
+  "team": "VANGUARD (South China Normal University, Foshan Campus)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "NeckGimbal",
+  "files": [
+   {
+    "name": "Vanguard XRobot module index",
+    "url": "https://github.com/SCNU-Vanguard/vanguard-modules"
+   }
+  ]
+ },
+ {
+  "id": "101542c7",
+  "title": "Neural network feedforward for leftover torque on a gimbal pitch axis",
+  "url": "https://github.com/alpha-beta-wang/MLP-enhanced-CTC",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "PyTorch pipeline that trains a small 1-8-8-1 network on leftover pitch torque from cable pull, imbalance and friction, then exports a C/C++ weight header for firmware. Uses synthetic data if no robot log is supplied.",
+  "lang": "zh",
+  "orig": "MLP-CTC: 神经网络增强计算力矩控制 (Pitch 轴残余力矩前馈补偿)"
+ },
+ {
+  "id": "c31ae412",
+  "title": "Nonlinear control of a 4-axis sentry gimbal: two controllers derived and simulated",
+  "url": "https://chose-b-log.top/gimbal-slotine-li/",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Two linked articles on a big yaw, roll, small yaw, pitch gimbal on a moving chassis: backstepping, then an adaptive Slotine-Li controller that adapts 40 inertia and 8 friction parameters. In simulation, adaptation cuts pointing error from 15.5 to 1.1 mrad.",
+  "team": "CUBOT (China University of Mining and Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "基于反步法的云台非线性控制器 / 基于Slotine-Li方法的云台自适应控制器",
+  "files": [
+   {
+    "name": "Backstepping controller with extended state observer",
+    "url": "https://chose-b-log.top/gimbal-controller/"
+   },
+   {
+    "name": "Project page",
+    "url": "https://chose-b-log.netlify.app/gimbal-controller/"
+   },
+   {
+    "name": "Slotine-Li adaptive controller",
+    "url": "https://chose-b-log.netlify.app/gimbal-slotine-li/"
+   },
+   {
+    "name": "All RoboMaster posts",
+    "url": "https://chose-b-log.netlify.app/categories/RoboMaster/"
+   }
+  ]
+ },
+ {
+  "id": "5eb44cdc",
+  "title": "On-board system identification for gimbal inertia and damping",
+  "url": "https://bbs.robomaster.com/article/2262661",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "code",
+  "desc": "C11 modules that measure gimbal inertia and damping on an STM32F407 with a GM6020 motor. Runs a 20 s PRBS test signal, a frequency-response check, then a least-squares fit. Includes angle limits and a PC verification tool.",
+  "team": "Reborn (University of Science and Technology Beijing)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "【RM2027-系统辨识方案开源】北京科技大学 Reborn 战队",
+  "files": [
+   {
+    "name": "gimbal-lqr-eso (GitHub)",
+    "url": "https://github.com/LYHrmer/gimbal-lqr-eso"
+   },
+   {
+    "name": "Identification modules (prbs_isid)",
+    "url": "https://github.com/LYHrmer/gimbal-lqr-eso/tree/main/experimental/prbs_isid"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://player.bilibili.com/player.html?bvid=BV1Reh16vEYY"
+   }
+  ]
+ },
+ {
+  "id": "eab127bb",
+  "title": "Portable C99 sliding mode gimbal controller for GM6020 and DM4310 motors",
+  "url": "https://github.com/LYHrmer/gimbal-smc-controller",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Yaw and pitch control in plain C with no HAL or RTOS. Adds pitch gravity compensation, motor CAN frames, tools to estimate inertia and friction, and a Type C board porting guide. Tested in simulation only, not yet on a real robot.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "Gimbal SMC Controller：面向 STM32 的 C99 云台滑模控制器",
+  "files": [
+   {
+    "name": "Quick start (Chinese)",
+    "url": "https://github.com/LYHrmer/gimbal-smc-controller/blob/main/docs/QUICKSTART.md"
+   },
+   {
+    "name": "STM32 porting guide (Chinese)",
+    "url": "https://github.com/LYHrmer/gimbal-smc-controller/blob/main/docs/STM32_PORT.md"
+   },
+   {
+    "name": "GM6020 parameter identification (Chinese)",
+    "url": "https://github.com/LYHrmer/gimbal-smc-controller/blob/main/docs/GM6020_IDENTIFICATION.md"
+   },
+   {
+    "name": "DM4310 parameter identification (Chinese)",
+    "url": "https://github.com/LYHrmer/gimbal-smc-controller/blob/main/docs/DM4310_IDENTIFICATION.md"
+   },
+   {
+    "name": "Validation record (Chinese)",
+    "url": "https://github.com/LYHrmer/gimbal-smc-controller/blob/main/docs/VALIDATION.md"
+   }
+  ]
+ },
+ {
+  "id": "f9c747e5",
+  "title": "Pre-match calibration guide: gimbal, chassis and gyro",
+  "url": "https://blog.csdn.net/x2y3z4a5b/article/details/154853559",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "article",
+  "desc": "Six-step gimbal calibration, three chassis parameter presets, and three-level gyro temperature control with adaptive filtering. Ends with measurable checks for joint testing. The author says the gimbal method was proven over 20 matches.",
+  "lang": "zh",
+  "orig": "Robomaster比赛前必做的3项校准：云台、底盘、陀螺仪实战指南"
+ },
+ {
+  "id": "7d406ddc",
+  "title": "RM Roundtable 9: PID control questions and answers",
+  "url": "https://bbs.robomaster.com/wiki/697214/5682",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "thread",
+  "desc": "Tuning advice for cascaded loops: plot targets and feedback in J-Scope, tune the inner loop first, handle changing ammo load with gain sets or online identification. Links the guest's notes on Kalman filters and system identification.",
+  "season": 2019,
+  "lang": "zh",
+  "orig": "「2019」「RM圆桌」第九期 PID控制深透析",
+  "files": [
+   {
+    "name": "Zhihu copy",
+    "url": "https://zhuanlan.zhihu.com/p/60704902"
+   },
+   {
+    "name": "Gimbal transfer function analysis",
+    "url": "https://bbs.robomaster.com/article/3653"
+   }
+  ]
+ },
+ {
+  "id": "b9dc0589",
+  "title": "RM2023 hero gimbal firmware with lead-screw pitch and four friction wheels",
+  "url": "https://github.com/JerryGong0911/HAL_Hero_Gimbal_Cpp",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "STM32 HAL and FreeRTOS gimbal code for the Type A board. Pitch is an M3508 on a lead screw, yaw a GM6020 with 1:2 reduction, shooter four M3508 friction wheels plus an M2006 preload wheel. Uses an HI226 IMU; DT7 or keyboard control.",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "RM2023赛季丝杆英雄云台工程框架"
+ },
+ {
+  "id": "99bebcea",
+  "title": "RM2024 infantry gimbal firmware with target prediction and ballistics on the MCU",
+  "url": "https://github.com/Wang-Zhi-Xin-Hub/HBKD_A-T_Infantry_RM2024",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/robot-code",
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "Gimbal-board firmware for two infantry robots: STM32F407, FreeRTOS, GM6020 gimbal, M3508 flywheels, M2006 feeder, WT931 IMU. Runs target prediction and drag-corrected ballistics on the MCU. Chassis-board code is not included.",
+  "team": "Actor Thinker (Hebei University of Science and Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "河北科技大学A&T战队步兵电控代码",
+  "files": [
+   {
+    "name": "Task_Vision.c (prediction and ballistics)",
+    "url": "https://github.com/Wang-Zhi-Xin-Hub/HBKD_A-T_Infantry_RM2024/blob/main/Task/Src/Task_Vision.c"
+   },
+   {
+    "name": "Task_Init.h (wiring and bus map)",
+    "url": "https://github.com/Wang-Zhi-Xin-Hub/HBKD_A-T_Infantry_RM2024/blob/main/Task/Inc/Task_Init.h"
+   }
+  ]
+ },
+ {
+  "id": "d5ea3659",
+  "title": "RM2024 wheel-legged infantry gimbal firmware from Reborn",
+  "url": "https://github.com/JerryGong0911/RM2024_Reborn_LegWheel_Gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Gimbal-side C/C++ code only, for a C-board (STM32F407, BMI088) with two GM6020 gimbal motors, two 3508-rotor friction wheels and a 2006 feeder. Builds with CubeMX, CMake, GCC and OpenOCD; structure draws on Hunan University's YueLu code.",
+  "team": "Reborn (University of Science and Technology Beijing)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "Robomaster 2024赛季北京科技大学Reborn战队轮腿步兵云台控制代码开源"
+ },
+ {
+  "id": "b458c2f2",
+  "title": "RM2025 tech notes: gimbal pitch feedforward, supercap, self-made armor plate",
+  "url": "https://bbs.robomaster.com/wiki/5322089/346452",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "electrical/supercapacitors",
+   "electrical/debug-tools"
+  ],
+  "kind": "article",
+  "desc": "Fits pitch holding torque against angle by least squares and feeds it forward. Also a four-switch supercap converter that held 110 W on the bench, a CAN pump board, a hit-counting armor plate and an untested dual-IMU design. No files.",
+  "team": "Wandering (Hefei University of Technology, Xuancheng)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "RMUC2025 合肥工业大学（宣城校区）WDR 赛季规划：3.3.1 通用技术储备",
+  "files": [
+   {
+    "name": "Full 2025 season plan this chapter belongs to",
+    "url": "https://bbs.robomaster.com/wiki/5322089"
+   }
+  ]
+ },
+ {
+  "id": "16baff23",
+  "title": "RM2026 yaw gimbal torque controller for auto-aim (LQR + ESO)",
+  "url": "https://bbs.robomaster.com/article/1935544",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "LQR plus ESO torque control that tracks angle, speed and acceleration references from vision. Run on a high-inertia DM4310 gimbal, with 3 Hz and 5 Hz tracking plots. Re-identify parameters per robot. Code mostly written by Codex.",
+  "team": "Team Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM2026-为提高自瞄上限的云台控制方案开源】南京理工大学江阴校区-Combat战队",
+  "files": [
+   {
+    "name": "YAW_Auto_Controller (GitHub)",
+    "url": "https://github.com/LamdaDay/YAW_Auto_Controller/tree/main"
+   }
+  ]
+ },
+ {
+  "id": "2b0ab1c8",
+  "title": "RoboMaster C board gimbal firmware using the sp_middleware submodule",
+  "url": "https://github.com/you1369-wu/rm_yuntai",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "STM32F407 CMake and FreeRTOS project that reads the BMI088 IMU, takes DBUS remote input and drives CAN motors, with PID practice, trajectory tracking and serial plotting tasks. README lists pins, SPI limits and build fixes.",
+  "season": 2027,
+  "lang": "en",
+  "orig": "rm 云台c板",
+  "files": [
+   {
+    "name": "Tracking integration and motor ID map",
+    "url": "https://github.com/you1369-wu/rm_yuntai/blob/main/docs/main_tracking_integration.md"
+   }
+  ]
+ },
+ {
+  "id": "5ee24849",
+  "title": "RoboMaster control basics part 7: two-axis gimbal control",
+  "url": "https://blog.csdn.net/weixin_39774682/article/details/112817309",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Explains cascaded angle and speed loops for a two-axis gimbal with a block diagram, how this differs from chassis control, and the order for tuning them. Links the official tutorial and a position servo design report.",
+  "lang": "zh",
+  "orig": "双轴旋转云台plc控制_Robomaster电控入门（7）双轴云台控制"
+ },
+ {
+  "id": "4b3d1afa",
+  "title": "ROS 2 gimbal and chassis control on the onboard computer (Vision_Control)",
+  "url": "https://github.com/IRobot-Algorithm/Vision_Control",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Runs gimbal and chassis control as ROS 2 Galactic nodes on a real-time Linux kernel. Motors sit on two CAN buses; an STM32 C board sends IMU and remote data over USB. Includes Dockerfiles and CAN/USB setup scripts.",
+  "team": "IRobot (Xidian University)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "视控一体的控制代码",
+  "files": [
+   {
+    "name": "STM32 firmware (submodule repo)",
+    "url": "https://github.com/IRobot-EC-2024/vec_gimbal_control_demo/tree/dd499189d1039e327ff54049c325b49fe328e6a8"
+   },
+   {
+    "name": "Gimbal framework the firmware is based on",
+    "url": "https://github.com/Qylann/gimbal-standard"
+   }
+  ]
+ },
+ {
+  "id": "81ed2694",
+  "title": "ROS 2 gimbal control demo with STM32 firmware over USB",
+  "url": "https://github.com/XDU-IRobot/vec_gimbal_control_demo",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Demo that checks whether ROS 2 can run real-time gimbal control, with an STM32 as the actuator layer over USB. Includes firmware plus interface, hardware, sensor and controller packages. Needs ROS 2 Galactic; Foxy fails to build. Archived.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Upstream repo (Skider-Robot)",
+    "url": "https://github.com/Skider-Robot/skider_control_demo"
+   },
+   {
+    "name": "Gimbal firmware it is based on",
+    "url": "https://github.com/Qylann/gimbal-standard"
+   }
+  ]
+ },
+ {
+  "id": "624f6295",
+  "title": "Sentry gimbal auto-aim debugging: serial DMA reception and PID loop",
+  "url": "https://blog.csdn.net/7z8x2c4v6b9/article/details/150835282",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Covers receiving vision data over UART with DMA and idle interrupt, checking framed packets, and closing the gimbal position loop with PID at 500 Hz. Also covers feedforward, low-pass filtering and visual debugging.",
+  "lang": "zh",
+  "orig": "RoboMaster哨兵实战手记——从串口DMA到云台自瞄的调试闭环"
+ },
+ {
+  "id": "48726b14",
+  "title": "Sentry gimbal control and auto-aim integration over UART DMA",
+  "url": "https://blog.csdn.net/2301_80077870/article/details/144230606",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Firmware notes on linking auto-aim to a sentry gimbal on the Type C board: serial DMA with idle interrupt, restarting reception, a struct for the data, header and tail checks, and HAL settings to watch for.",
+  "lang": "zh",
+  "orig": "RoboMaster哨兵电控之路——云台控制以及自瞄联调"
+ },
+ {
+  "id": "00ab4b26",
+  "title": "SI_Processor: MATLAB gimbal controller tuning from system identification",
+  "url": "https://github.com/GUET-PLDX/SI_Processor",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "tools/calculators"
+  ],
+  "kind": "tool",
+  "desc": "Turns identified inertia, damping and friction into sliding-mode and LQR-ESO gains as YAML for firmware. Simulates a 1 kHz loop with delay and noise, and can check results against robot logs. Needs no MATLAB toolboxes; has a GUI.",
+  "team": "PLDX (Guilin University of Electronic Technology)",
+  "lang": "zh",
+  "orig": "SI_Processor 云台轴系统辨识与控制器参数整定工具链"
+ },
+ {
+  "id": "2d79f20a",
+  "title": "Sliding mode controller library for LibXR (five SMC variants)",
+  "url": "https://github.com/QDU-Robomaster/SMC",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "C++17 headers for ESMC, EISMC, TSMC, STSMC (super-twisting) and VGESMC angle control. README lists the parameters, reset rules and output limits of each. Needs LibXR; gravity and friction compensation are left to the caller.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "zh",
+  "orig": "基于 LibXR/xrobot 的滑模控制算法库",
+  "files": [
+   {
+    "name": "Source file origins (SOURCES.md)",
+    "url": "https://github.com/QDU-Robomaster/SMC/blob/main/SOURCES.md"
+   }
+  ]
+ },
+ {
+  "id": "71df0769",
+  "title": "Sliding mode yaw controller in C++ with design PDF and demo video",
+  "url": "https://github.com/SadMei/SMC_Controller",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "papers/control"
+  ],
+  "kind": "code",
+  "desc": "C++ class with gyro feedback, design PDF and demo video. Used on infantry (GM6020), hero and sentry yaw. Team reports under 4 deg tracking and 0.1 deg steady-state error. Not for pitch; filter noisy auto-aim targets.",
+  "team": "EGA (Fudan University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "【2025-复旦大学-星云EGA】 云台Yaw轴滑模控制器开源",
+  "files": [
+   {
+    "name": "Controller design (PDF)",
+    "url": "https://github.com/SadMei/SMC_Controller/blob/master/%E9%99%84%E4%BB%B6/%E6%BB%91%E6%A8%A1%E6%8E%A7%E5%88%B6%E5%99%A8%E8%AE%BE%E8%AE%A1.pdf"
+   },
+   {
+    "name": "Demo video (MP4)",
+    "url": "https://github.com/SadMei/SMC_Controller/blob/master/%E9%99%84%E4%BB%B6/%E8%A7%86%E9%A2%911.mp4"
+   },
+   {
+    "name": "Direct PDF download",
+    "url": "https://raw.githubusercontent.com/SadMei/SMC_Controller/master/%E9%99%84%E4%BB%B6/%E6%BB%91%E6%A8%A1%E6%8E%A7%E5%88%B6%E5%99%A8%E8%AE%BE%E8%AE%A1.pdf"
+   },
+   {
+    "name": "Controller code folder",
+    "url": "https://github.com/SadMei/SMC_Controller/tree/master/SMC"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/714439"
+   }
+  ]
+ },
+ {
+  "id": "4c34b16d",
+  "title": "Sliding-mode controller library for the LibXR and XRobot firmware frameworks",
+  "url": "https://github.com/KaMi-0932/SMC",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "Five header-only C++20 sliding-mode controllers: exponential, integral, terminal, super-twisting and variable-gain. Ported from QDU-Robomaster/SMC to XRobot 1.0.1 and LibXR 2. README lists the parameters; no tuned values are given.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "SMC"
+ },
+ {
+  "id": "792d2f9b",
+  "title": "Small neural network for gimbal pitch friction feedforward",
+  "url": "https://gitee.com/ucas-sas-robot-team/mlp-enhanced-ctc-training",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Trains a 2-8-1 PyTorch network on robot logs to predict the pitch friction torque a 3-parameter model misses, then exports a C/C++ header. With 563 measured samples, RMSE fell 14.8% and max error 27.9%; under 5 us per inference on STM32F4/H7.",
+  "team": "SAS (University of Chinese Academy of Sciences)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "MLP-CTC: 神经网络增强计算力矩控制"
+ },
+ {
+  "id": "aec31782",
+  "title": "STM32F405 two-axis gimbal firmware with GM6020 motors and system ID data",
+  "url": "https://github.com/Destine16/Gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Yaw/pitch gimbal on STM32F405, BMI088 IMU and two GM6020 motors, taking angle offsets from vision over USB CDC. Lists angle, speed and current loop gains and pitch feedforward, with logged step, sine and multisine tests and tuning notes.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "Destine16/Gimbal"
+ },
+ {
+  "id": "b482998c",
+  "title": "STM32F407 two-axis gimbal with BMI088 and dual GM6020 cascaded PID",
+  "url": "https://github.com/czself/gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "code",
+  "desc": "C firmware with AHRS attitude, angle and speed loops over CAN, and VOFA+ tuning on USART6. Builds with Make, flashes with OpenOCD. Includes a debug log on yaw drift and motor ID mapping, plus an OpenMV face detection example.",
+  "lang": "zh",
+  "orig": "STM32F407 双轴云台 · 姿态反馈与串级 PID"
+ },
+ {
+  "id": "4ca01c5e",
+  "title": "SUEP RM2027 gimbal firmware for a serial-leg balancing infantry",
+  "url": "https://github.com/shakuras0606/SUEP_RM2027_balance_gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "C firmware for the gimbal board, built on SMBU Polar Bear's StandardRobot++ framework for the DJI C board. Builds with CMake, Ninja and Arm GNU; flashes and debugs through OpenOCD. The README is mostly the upstream framework's.",
+  "team": "Lingye Lightning (Shanghai University of Electric Power)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "SUEP RM2027 串联腿平衡步兵——云台电控工程（C 语言，CMake + Ninja + Arm GNU）",
+  "files": [
+   {
+    "name": "CMake build guide",
+    "url": "https://github.com/shakuras0606/SUEP_RM2027_balance_gimbal/blob/main/CMAKE_BUILD.md"
+   },
+   {
+    "name": "Framework overview",
+    "url": "https://github.com/shakuras0606/SUEP_RM2027_balance_gimbal/blob/main/doc/framework.md"
+   },
+   {
+    "name": "Module API standard",
+    "url": "https://github.com/shakuras0606/SUEP_RM2027_balance_gimbal/blob/main/doc/API.md"
+   },
+   {
+    "name": "Development log",
+    "url": "https://github.com/shakuras0606/SUEP_RM2027_balance_gimbal/blob/main/doc/LOG.md"
+   },
+   {
+    "name": "Upstream StandardRobot++ (Gitee)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/StandardRobotpp"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/hgz-dhdkf/SUEP_RM2027_balance_gimbal"
+   },
+   {
+    "name": "StandardRobot++ PC debug tool",
+    "url": "https://gitee.com/SMBU-POLARBEAR/Serial_Port_Assistant"
+   },
+   {
+    "name": "StandardRobot++ ROS 2 driver",
+    "url": "https://gitee.com/SMBU-POLARBEAR/ROS2_StandardRobotpp"
+   }
+  ]
+ },
+ {
+  "id": "331f11ea",
+  "title": "SysID: closed-loop system identification for gimbal motors",
+  "url": "https://github.com/QDU-Robomaster/SysID",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "code",
+  "desc": "Fits inertia, damping and friction of a gimbal axis from pseudo-random torque tests, for LQR and feedforward. C++ LibXR module plus Python fit scripts. GM6020 inertia was 0.84% off at best; damping unverified.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "zh",
+  "orig": "SysID：基于 LibXR/XRobot 的闭环系统辨识模块"
+ },
+ {
+  "id": "4a61dee4",
+  "title": "Tanh feedforward to overcome static friction in gimbal control",
+  "url": "https://blog.csdn.net/2401_88236922/article/details/160155105",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Adds Output = aF * tanh(aK * error) to a gimbal controller. The term saturates on large errors and acts like extra P gain near zero to overcome static friction. Explains what aF and aK do and how to tune them.",
+  "lang": "zh",
+  "orig": "Tanh非线性前馈：大误差猛推小误差微调"
+ },
+ {
+  "id": "89a05c3e",
+  "title": "Three-friction-wheel shooter and J4310 yaw gimbal test bench firmware",
+  "url": "https://github.com/huj911419-ctrl/fashejigou",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Two STM32H723 (DM-MC02) FreeRTOS test benches on Meta-Embedded-NG: three friction wheels on M3508/C620 with speed loops, and a DM-J4310 yaw axis. Has host tests and USB diagnostics. Speed control only, not a full firing system.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "fashejigou · RoboMaster 云台与三摩擦轮控制"
+ },
+ {
+  "id": "4c961409",
+  "title": "Three-wheel friction launcher control module for XRobot",
+  "url": "https://github.com/SCNU-Vanguard/TriFricLauncher",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C++ module for three friction wheels and an M2006 feeder, run at 200 Hz. Has spin-up checks, safety interlocks, fire-rate ramping, jam detection with reverse, and shot counting. Needs LibXR plus the G4FricMotor, Motor and CMD modules.",
+  "team": "VANGUARD (South China Normal University, Foshan Campus)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "Tri-wheel G4 friction + M2006 trigger launcher module with jam backoff and shot estimation for XRobot"
+ },
+ {
+  "id": "7c744ff0",
+  "title": "Tuning cascaded angle and speed PID on a GM6020 gimbal motor",
+  "url": "https://blog.csdn.net/weixin_38166557/article/details/101924600",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Step-by-step tuning: speed loop first, then angle loop, judged by rise time, overshoot and settling time. Covers fixes for jitter, slow response and steady-state error, plus feedforward, variable gains and anti-windup.",
+  "lang": "zh",
+  "orig": "从云台控制理解双环PID：手把手调试大疆GM6020电机的角度与速度环"
+ },
+ {
+  "id": "c6ba91fe",
+  "title": "TurtleBase: lower-board controller for a dual-board sentry",
+  "url": "https://github.com/SCNU-Vanguard/TurtleBase",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "C++ module running a 4:1 geared DM4310 big-yaw axis at 1 kHz with relax, follow, hold, direct and lock-zero modes. Checks sync with the upper board (TurtleHead) for timeouts and passes shaped commands to an omni-wheel chassis module.",
+  "team": "VANGUARD (South China Normal University, Foshan Campus)",
+  "season": 2027,
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "SCNU-Vanguard/TurtleBase"
+ },
+ {
+  "id": "d378b9b3",
+  "title": "TurtleHead: upper-board gimbal and shooter controller for a retracting-neck sentry",
+  "url": "https://github.com/SCNU-Vanguard/TurtleHead",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Header-only C++ module for a dual-board sentry: 1 kHz loop for GM6020 small yaw, DM4310 pitch and J4310 neck with retraction interlocks, 200 Hz loop for three friction wheels and an M2006 feeder. Needs separate QDU and SCNU modules.",
+  "team": "VANGUARD (South China Normal University, Foshan Campus)",
+  "season": 2027,
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "TurtleHead"
+ },
+ {
+  "id": "6c3990a7",
+  "title": "Two-axis gimbal and shooter firmware with pitch tuning notes (STM32F405)",
+  "url": "https://github.com/BuyMyCheatPlz/Real_Robot_Gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "FreeRTOS firmware with BMI088 attitude, D-BUS remote, dual-loop PID and gravity feedforward. README logs fixes for GM6020 pitch jitter, integral windup and yaw-pitch coupling; CSV logs and MATLAB identification files included.",
+  "lang": "zh",
+  "orig": "实车云台控制工程"
+ },
+ {
+  "id": "117395c6",
+  "title": "Two-axis gimbal controller in C11 with LQR and a disturbance observer (ESO)",
+  "url": "https://github.com/LYHrmer/gimbal-lqr-eso",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Yaw and pitch control library for GM6020 current mode and DM4310 MIT mode, with no HAL or RTOS dependency. Python simulations call the same C code. Sample parameters are simulation only, and this code has no hardware comparison yet.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "LQR + ESO 双轴云台",
+  "files": [
+   {
+    "name": "Documentation index",
+    "url": "https://github.com/LYHrmer/gimbal-lqr-eso/blob/main/docs/README.md"
+   },
+   {
+    "name": "Quick start",
+    "url": "https://github.com/LYHrmer/gimbal-lqr-eso/blob/main/docs/quickstart.md"
+   },
+   {
+    "name": "Control design and equations",
+    "url": "https://github.com/LYHrmer/gimbal-lqr-eso/blob/main/docs/control_design.md"
+   },
+   {
+    "name": "System identification guide",
+    "url": "https://github.com/LYHrmer/gimbal-lqr-eso/blob/main/docs/system_identification.md"
+   },
+   {
+    "name": "GM6020 integration notes",
+    "url": "https://github.com/LYHrmer/gimbal-lqr-eso/blob/main/docs/gm6020_integration.md"
+   },
+   {
+    "name": "DM4310 variant",
+    "url": "https://github.com/LYHrmer/gimbal-lqr-eso/blob/main/variants/dm4310/README.md"
+   }
+  ]
+ },
+ {
+  "id": "6d9da94e",
+  "title": "Two-axis gimbal pointing control when the chassis is tilted",
+  "url": "https://zhuanlan.zhihu.com/p/1988696935104811632",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Shows why separate yaw and pitch PID loops interfere when the base rolls, and derives an inverse kinematics solution instead. Estimates base attitude from the end IMU and encoders, and handles yaw wrap-around and pitch limits.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "二轴云台末端指向控制"
+ },
+ {
+  "id": "0a5c8a5f",
+  "title": "Two-axis gimbal target tracking simulation in PyBullet",
+  "url": "https://github.com/evolution-ZZ/two-axis-gimbal-target-tracking-simulation",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Python simulation of a yaw-pitch gimbal on a moving aerial platform: GNSS/IMU line-of-sight solving, attitude compensation, cascaded position-velocity-torque control and singularity protection. Includes URDF and STL.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "id": "dcfc27c0",
+  "title": "Yaw auto-aim controller math: LQR with extended state observer",
+  "url": "https://github.com/LamdaDay/Infantry_RMUC_2026/blob/main/docs/yaw-auto-lqreso-math-summary.docx",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Sets out the equations of a yaw auto-aim controller: second-order plant, vision reference, LQR by pole placement, torque feedforward with Coulomb friction, and a third-order ESO for disturbance. Symbols only, no tuned values.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "Yaw 自瞄 LQR-ESO 控制器数学公式说明",
+  "files": [
+   {
+    "name": "Math summary (docx)",
+    "url": "https://raw.githubusercontent.com/LamdaDay/Infantry_RMUC_2026/main/docs/yaw-auto-lqreso-math-summary.docx"
+   }
+  ]
+ },
+ {
+  "id": "0b1e89c2",
+  "title": "2018 gimbal, CAN and MPU9250 test projects",
+  "url": "https://github.com/deweichang/RoboMaster",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Separate test projects from early 2018 for CAN commands, I2C, the MPU9250 IMU, cascaded gimbal control and a hero gimbal. No README or description.",
+  "season": 2018,
+  "lang": "other",
+  "minor": true,
+  "orig": "RoboMaster"
+ },
+ {
+  "id": "f7fc782b",
+  "title": "2022 infantry gimbal firmware with IMU fix log",
+  "url": "https://github.com/kim1226/https---gitee.com-jin-xufeng-robomaster_code",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "STM32 HAL and Keil project for an infantry gimbal, with CubeMX file. The README is a short change log covering Mahony attitude filter settings, IMU interrupt flags, and IMU heater PWM bugs such as a timer that was never started.",
+  "season": 2022,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2022赛季步兵电控代码：云台部分开发者日志"
+ },
+ {
+  "id": "28d065a7",
+  "title": "2023 omni-wheel infantry gimbal firmware for the DJI C board",
+  "url": "https://github.com/Alipay1/RM_304_2023_Standard_Gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Gimbal code in C with FreeRTOS that reuses the WangHongxi C-board INS example and DJI's C-board samples. Includes an AHRS PDF. Run CubeMX (6.8.1) code generation and a port-replacement script before building in Keil 5.38.",
+  "team": "304 (Tiangong University)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2023赛季全向轮步兵云台代码",
+  "files": [
+   {
+    "name": "INS example it reuses",
+    "url": "https://github.com/WangHongxi2001/RoboMaster-C-Board-INS-Example"
+   },
+   {
+    "name": "DJI C board examples",
+    "url": "https://github.com/RoboMaster/Development-Board-C-Examples"
+   }
+  ]
+ },
+ {
+  "id": "3215f670",
+  "title": "Ambition RM2026 radar station gimbal firmware",
+  "url": "https://github.com/Ambition-control-code/2026-RMUC-Rader",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "code",
+  "desc": "C firmware for a gimbal used with the radar station, in one project folder. The repo has no README, and no radar detection software is visible in it.",
+  "team": "Ambition (Shenyang Ligong University)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2026-RMUC-Rader"
+ },
+ {
+  "id": "6fccb730",
+  "title": "Auto-aim yaw output simulator for gimbal tuning",
+  "url": "https://github.com/Astra-Whale/sp_vision_sim_sample_for_control",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "tool",
+  "desc": "Python script that applies the sp_vision_25 gimbal planner to produce sample yaw curves for control engineers. Plots the curves and writes a text file. Yaw only, and the output mixes degrees with rad/s, so check units.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "sp自瞄输出模拟器",
+  "files": [
+   {
+    "name": "Simulator script",
+    "url": "https://github.com/Astra-Whale/sp_vision_sim_sample_for_control/blob/main/spvision_sim_sample.py"
+   },
+   {
+    "name": "Sample output",
+    "url": "https://github.com/Astra-Whale/sp_vision_sim_sample_for_control/blob/main/sample_output.txt"
+   }
+  ]
+ },
+ {
+  "id": "7609b000",
+  "title": "Beijing University of Posts and Telecommunications 2025 infantry gimbal firmware",
+  "url": "https://github.com/cygnomatic/BubinGimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "STM32 gimbal code in C with a Keil project and CubeMX file. The README is only a title, so expect to read the source.",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "BUPT 2025 步兵云台代码"
+ },
+ {
+  "id": "185b9de4",
+  "title": "BUAA torque controller for dual-yaw (big and small yaw) gimbals",
+  "url": "https://github.com/BUAA-Transistor-alg/TorqueControllerForBigSmallYaw_v2",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Torque controller for a gimbal with a big and a small yaw axis. C++ source built with CMake, including an mpc folder, plus Python code, a dynamic model, identified parameters and a sentry velocity-check plot. No readme.",
+  "team": "Transistor (Beihang University)",
+  "lang": "en",
+  "minor": true,
+  "orig": "TorqueControllerForBigSmallYaw_v2"
+ },
+ {
+  "id": "aa88076b",
+  "title": "Debugging a sentry auto-aim system from the control side",
+  "url": "https://blog.csdn.net/weixin_30924239/article/details/97391063",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "Beginner notes on joint vision and control debugging: electromagnetic interference, checking the data link at physical, protocol and application layers, delay compensation, trajectory smoothing and a mode-switching state machine.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "从RoboMaster哨兵联调踩坑到优化：一份给电控新手的自瞄系统调试避坑指南"
+ },
+ {
+  "id": "5e49d481",
+  "title": "Dual-FPGA visual servo system driving a GM6020 gimbal",
+  "url": "https://github.com/cz666GOUTOU/fpga-vision-servo-ab-public",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Verilog for two PH1P35 FPGA boards. One runs camera ISP and HDMI overlay, the other gets targets over gigabit UDP and drives two GM6020 motors by CAN. Detection and tracking are listed as interfaces. This release was not retested.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "双 FPGA 实时视觉伺服系统"
+ },
+ {
+  "id": "3738c99a",
+  "title": "Dual-loop PID tuning and position control for a GM6020 gimbal motor",
+  "url": "https://blog.csdn.net/weixin_30825581/article/details/97283589",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Explains position and speed loops on the GM6020 over CAN, tuning the inner loop first. Lists causes and fixes for oscillation, jitter and slow response, then covers feedforward and anti-windup.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "从云台控制实战出发：双环PID调参指南与大疆GM6020位置控制代码详解"
+ },
+ {
+  "id": "92ea3646",
+  "title": "Gimbal cascade PID and angle wrap-around handling",
+  "url": "https://blog.csdn.net/weixin_27038245/article/details/166928122",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Explains inner and outer PID loops, limits, filtering and tuning order, plus wrapping angle error at 360 degrees so the gimbal takes the shortest path. Example parts are an AS5048A encoder, TB6612FNG driver and STM32F4/F7.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "串级PID与角度过零处理：RoboMaster云台稳定控制的核心原理"
+ },
+ {
+  "id": "cf0811d3",
+  "title": "Gimbal control code for GM6020 and 6623 motors with DR16 remote",
+  "url": "https://github.com/DaZhu520/robomaster-holder-controller",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Small STM32 project from 2020 that drives a gimbal with DJI 6020 or 6623 motors from a DR16 receiver. Uses FreeRTOS, with a CubeMX file and Keil project included. No README.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "基于大疆6020 （&6623）电机的云台控制，遥控器（DR16）控制"
+ },
+ {
+  "id": "aa4c0682",
+  "title": "Gimbal control with gyro and encoder fusion and cascade PID",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157883723",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "article",
+  "desc": "Design notes on two-axis Kalman attitude fusion, current-speed-position cascade PID and motor modeling. Gives timing targets (attitude within 500 us, 20 kHz current loop), DMA UART/CAN communication and a fault diagnosis tree.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster云台控制：陀螺仪融合与实时伺服系统设计"
+ },
+ {
+  "id": "bcba64c8",
+  "title": "Gimbal dual-loop PID tuning notes",
+  "url": "https://blog.csdn.net/weixin_30825581/article/details/98226209",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Tuning steps for angle and speed loops: setting baseline Kp, integral separation and anti-windup, filtered derivative, and disturbance-observer feedforward. Author reports 0.3 degree static accuracy.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster云台调参实战：从‘抽搐’到‘指哪打哪’，我的双环PID避坑笔记"
+ },
+ {
+  "id": "f0d1c817",
+  "title": "Gimbal firmware for the Damiao MC02 board, based on Hunan University's basic_framework",
+  "url": "https://github.com/bhjsd/yuntai-1",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "C gimbal code with a Kalman filter for Problem E of a 2025 electronics contest, not a RoboMaster robot. Shows Hunan University's basic_framework on an STM32H723 board. Has CubeMX file and Makefile; the .Doc guides are missing.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "电赛-云台-dmmc02",
+  "files": [
+   {
+    "name": "Upstream basic_framework (GitHub)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   },
+   {
+    "name": "Upstream basic_framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   }
+  ]
+ },
+ {
+  "id": "246312c5",
+  "title": "Gimbal tuning notes: from single-loop to dual-loop control",
+  "url": "https://bbs.robomaster.com/article/4116",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "pdf",
+  "desc": "PDF write-up on tuning a gimbal with a single control loop, the problems met while debugging, then the move to a dual loop and the final result.",
+  "season": 2018,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】云台调节方法之单环到双环及思路",
+  "files": [
+   {
+    "name": "Gimbal dual-loop tuning.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201802/01/142115qgfjoxh5jf40gjcc.attach/云台双环调节.pdf"
+   },
+   {
+    "name": "Gimbal dual-loop tuning.pdf (first post)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201802/01/120216sciwibmwgggp0zwd.attach/云台双环调节.pdf"
+   },
+   {
+    "name": "First forum post",
+    "url": "https://bbs.robomaster.com/article/4113"
+   }
+  ]
+ },
+ {
+  "id": "7f45233a",
+  "title": "GM6020 angle-speed cascade control example on STM32H723 (TRobot framework)",
+  "url": "https://github.com/lucky-6/6020-angle",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Example of cascaded angle and speed loops for a GM6020, built on the TRobot framework. Uses CubeMX, CMake, CLion and OpenOCD with DAPLink or ST-Link configs. The readme is TRobot's own setup guide and warns the framework is unfinished.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "6020-angle",
+  "files": [
+   {
+    "name": "TRobot framework (upstream)",
+    "url": "https://github.com/lym12321/trobot"
+   },
+   {
+    "name": "TRobot referee system component",
+    "url": "https://github.com/lym12321/tr_comp_robomaster"
+   }
+  ]
+ },
+ {
+  "id": "2de568d5",
+  "title": "GM6020 dual-loop position control on the RoboMaster C board",
+  "url": "https://blog.csdn.net/weixin_30919429/article/details/96799951",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Gimbal motor tutorial covering encoder-to-angle mapping, cascaded position and speed PID, staged tuning with anti-windup and filtering, feedforward and adaptive gains.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "从PID调参到云台稳定：手把手教你用大疆C板实现GM6020电机的双环位置控制"
+ },
+ {
+  "id": "16c4ef89",
+  "title": "GM6020 gimbal angle control with cascaded PID on the DJI C board",
+  "url": "https://blog.csdn.net/weixin_30832405/article/details/97740546",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Outer angle loop and inner speed loop, encoder handling, and a tuning method adapted from Ziegler-Nichols. Diagnoses overshoot, steady-state error and oscillation, then adds feedforward, variable-gain PID and dead-zone compensation.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster云台控制实战：基于大疆C板与GM6020的双环PID调参心得与角度控制优化"
+ },
+ {
+  "id": "5541f7ca",
+  "title": "GM6020 gimbal motor control from an IMU under FreeRTOS",
+  "url": "https://github.com/StarWJack/GM6020_Control",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "C code for a training task: read an IMU under FreeRTOS and use it to control a GM6020 gimbal motor. The README holds only a title, so the control method must be read from the code.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "GM6020_Control"
+ },
+ {
+  "id": "1d541865",
+  "title": "GM6020 gimbal motor tuning with position and speed loops",
+  "url": "https://blog.csdn.net/weixin_33720078/article/details/93753791",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Cascaded PID for a GM6020 gimbal: tuning gains from step responses, reading angle and speed waveforms, anti-windup, changing gains at run time and speed feedforward.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "从PID调参到云台稳定：实战调试GM6020电机位置环与速度环的双环控制"
+ },
+ {
+  "id": "92302a78",
+  "title": "GM6020 motor PID tuning project for STM32F407",
+  "url": "https://github.com/rikkastley/gm6020-pid",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Small C project for tuning PID on a GM6020 motor. Has a CubeMX .ioc file, CMake presets, a Tasks folder and a flash.bat script. No README, so any gains or test notes have to be found in the code.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "对于gm6020电机的pid调试"
+ },
+ {
+  "id": "154e20ce",
+  "title": "GM6020 pan-tilt firmware with BNO085 IMU (STM32F407)",
+  "url": "https://github.com/Fish-SWA/GM6020-BNO085-PTZ",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Makefile-based STM32F407 project, named for a pan-tilt unit using GM6020 motors and a BNO085 IMU. Includes the CubeMX file and a flash script. There is no README, so the wiring and control method must be read from the code.",
+  "lang": "en",
+  "minor": true,
+  "orig": "GM6020-BNO085-PTZ"
+ },
+ {
+  "id": "cee8e21d",
+  "title": "GM6020 sine-wave angle tracking with cascaded PID on the Type C board",
+  "url": "https://github.com/hjlonglong/test-GM6020",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 test project that swings a GM6020 along a sine path over CAN1 at 1 kHz. Uses position and speed loops, speed feedforward, low-pass filtered speed feedback, output limits and protection. Tuning values sit in ControlTask.cpp.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "GM6020 正弦角度跟踪"
+ },
+ {
+  "id": "d891d5fc",
+  "title": "HKUST 2018 gimbal firmware on ChibiOS",
+  "url": "https://github.com/alexacw/HKUSTRM_SentryEmb",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C gimbal firmware on the ChibiOS RTOS. Repo is labeled sentry, but its README describes infantry gimbal code only. Branches cover boards with ADIS16470 or ADIS16425 IMUs. Includes ChibiStudio setup steps for Windows.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2018,
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "a5625a3d",
+  "title": "How to calibrate gimbal, chassis and gyro using the remote and buzzer signals",
+  "url": "https://blog.csdn.net/qxf0806/article/details/125716984",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "article",
+  "desc": "Setup guide to calibrating the gimbal, chassis and gyroscope. Covers how to set the remote's switches, what the buzzer signals indicate and how to operate the robot correctly while calibrating.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "Robomaster云台，底盘，陀螺仪校准"
+ },
+ {
+  "id": "e1d329f8",
+  "title": "Incremental vs positional PID for a GM6020 gimbal on the C board",
+  "url": "https://blog.csdn.net/weixin_33694172/article/details/92086780",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Compares two PID forms on an STM32F407 C board driving a GM6020. The author reports 35% shorter rise time and 18% faster execution for incremental PID. Includes tuning steps, FreeRTOS notes and troubleshooting.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster电机控制进阶：除了位置式PID，增量式PID在C型板上的实战与性能对比"
+ },
+ {
+  "id": "0383960e",
+  "title": "Jiaoloong small gimbal project firmware (STM32F407)",
+  "url": "https://github.com/HiAirman/JiaoloongFinalTask",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C firmware for a small gimbal on STM32F407 with FreeRTOS, in a repo named as a final task. CubeMX and CMake project built in CLion with ST-Link; user logic is in Usercode. The setup guide it cites is an unlinked team Feishu document.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2026,
+  "lang": "both",
+  "minor": true,
+  "orig": "JiaoloongFinalTask"
+ },
+ {
+  "id": "32709d1d",
+  "title": "Mixed-actuator gimbal design: coreless motors, gearmotors and solenoid valves",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157883832",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Coordinates coreless motors, gearmotors and solenoid valves on one gimbal. Covers isolated power domains, a four-layer control structure, CAN FD time sync, FreeRTOS scheduling, EMC, and use of the open-source SRML and UIML frameworks.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "异构型云台系统设计：多执行器协同控制与硬件-算法联合优化"
+ },
+ {
+  "id": "2c4e7f4b",
+  "title": "New Legends sentry gimbal board firmware (RoboMaster C board)",
+  "url": "https://github.com/ailover218/RoboMaster-sentry-gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Keil and CubeMX project with FreeRTOS. The README was carried over from the team's 2022 infantry code: it lists tasks, CAN IDs, wiring, calibration and controls, and marks UI, power and heat limits as unfinished.",
+  "team": "New Legends (Ningbo University of Technology)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "宁波工程学院 New Legends 嵌入式代码"
+ },
+ {
+  "id": "7f2a935a",
+  "title": "Older gimbal controller firmware with CAN motor driver",
+  "url": "https://bbs.robomaster.com/article/184",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Main gimbal controller program from a team's previous season, including the CAN driver for the gimbal motors. The author says the driver works but the code is messy. The attachment is dated January 2016.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】谁有云台电机的驱动程序",
+  "files": [
+   {
+    "name": "Gimbal program 7.2.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201601/17/115403waaamjedh9usuamj.zip/云台程序-7.2.zip"
+   }
+  ]
+ },
+ {
+  "id": "b4f311d4",
+  "title": "Open-loop gimbal angle control on STM32 with S-curve motion",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157883858",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Uses open-loop control as a safe first step for gimbal bring-up. Covers PWM frequency and dead time, TIM1 and DMA UART setup in HAL, a lookup-table S-curve, and causes of motor creep and mechanical resonance.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "STM32云台角度开环控制：原理、硬件约束与S型加减速实现"
+ },
+ {
+  "id": "839d6f55",
+  "title": "Pointing control for a two-axis gimbal using rotation matrices",
+  "url": "https://www.bilibili.com/read/cv44489073",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Derivation of end-point aiming for a yaw and pitch gimbal. Sets out body-fixed Z-Y-X (yaw, pitch, roll) rotations and the frame notation first. Only the opening could be checked.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "minor": true,
+  "orig": "二轴云台末端指向控制"
+ },
+ {
+  "id": "c72db2cb",
+  "title": "RM2015 finals reports: two-axis gimbal, firing control and visual tracking",
+  "url": "https://bbs.robomaster.com/article/1090",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "report",
+  "desc": "Two Word reports from the RM2015 finals, issue 11 of the forum's technical report series. One covers design and implementation of a two-axis gimbal and firing control, the other visual target tracking for the robot.",
+  "team": "Sujiawang (Huazhong University of Science and Technology)",
+  "season": 2015,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2015 总决赛优秀技术报告展示-第十一期】",
+  "files": [
+   {
+    "name": "Two-axis gimbal and firing control.doc",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201510/14/114618ry5x37yjx67kq6jv.attach/3，两轴云台及击发控制的设计与实现.doc"
+   },
+   {
+    "name": "Visual target tracking.doc",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201510/14/114628oddjx0ugpyygsxjp.attach/4，战车视觉目标追踪.doc"
+   }
+  ]
+ },
+ {
+  "id": "d0845d9d",
+  "title": "RM2017 high school summer camp, group 1: gimbal PID and shooter control code",
+  "url": "https://bbs.robomaster.com/article/4636",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Technical files plus two archives: one named for a limit switch, one for gimbal PID, fire rate, muzzle speed and separate chassis and gimbal control. Attachments only, no explanation.",
+  "season": 2017,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2017（高中生）夏令营技术开源资料】第一组技术报告",
+  "files": [
+   {
+    "name": "Technical files.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201805/27/143054bf16h9inr6h8vzvr.zip/技术资料.zip"
+   },
+   {
+    "name": "Gimbal PID, fire rate and speed control.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201805/27/141533lxbt11nghww1rwhb.zip/bxf—云台pid 射频射速 底盘云台分别控制.zip"
+   },
+   {
+    "name": "Limit switch.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201805/27/140809e99vraz9nwega85e.zip/bxf—行程开关.zip"
+   }
+  ]
+ },
+ {
+  "id": "3790a134",
+  "title": "RMLiChuang shooter test firmware for the RoboMaster A board (2018)",
+  "url": "https://github.com/RMLiChuang/Engineering-truck",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Small C program to bench-test a shooter: friction wheel ESCs on two of the A board's ports A to D, and an M2006 feeder with ESC ID 1. Remote switches select stop, slow feed or fast feed. The repo is named for an engineer robot.",
+  "team": "Lichuang (Hubei University of Technology)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "工程车程序"
+ },
+ {
+  "id": "19a88687",
+  "title": "Sentry auto-aim data link: serial DMA reception, CRC16 framing and gimbal PID",
+  "url": "https://blog.csdn.net/weixin_29184371/article/details/159143796",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "STM32F4 side of a sentry auto-aim link: serial DMA with idle interrupt for variable-length frames, header, tail and CRC16 checks, and compact int16 data. Then covers gimbal PID and low-pass filtering against jitter.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster哨兵实战进阶——从串口通信到视觉数据解析的自瞄系统搭建"
+ },
+ {
+  "id": "0e6d0585",
+  "title": "Sentry gimbal auto-aim notes: STM32 serial link, PID and linear prediction",
+  "url": "https://blog.csdn.net/weixin_28717807/article/details/159787655",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Describes UART reception with DMA and idle interrupts, frame header, CRC and checksum handling, double-buffered gimbal PID with tuning steps, and an improved linear target predictor. Also covers timing alignment during integration.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster哨兵实战手记——从串口通信到云台自瞄的工程实现"
+ },
+ {
+  "id": "854b3818",
+  "title": "Single-axis auto-aim gimbal test rig with Raspberry Pi and STM32F103",
+  "url": "https://github.com/baijiazheng/JB-RM-Gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Unfinished yaw-only rig. Plan: a Raspberry Pi 4B finds armor plates, solves PnP and sends 18-byte UART frames to an STM32F103C8T6 driving an MG996R servo. Has protocol and wiring docs; firmware logic and vision loop are still to do.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "JB-RM-Gimbal · 单轴自瞄云台试验台"
+ },
+ {
+  "id": "f5e40011",
+  "title": "Sliding mode controller for gimbal yaw in C++",
+  "url": "https://github.com/Fudan-RobotEGA/SMC_Cpp",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Small C++ class (one .cpp, one .h) that takes yaw angle in degrees and speed in rad/s and outputs motor current. The README shows example gains and the call sequence, and warns to check feedback and output signs.",
+  "team": "EGA (Fudan University)",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【2025-复旦大学-星云EGA】 云台yaw轴滑模控制器"
+ },
+ {
+  "id": "993fb5f8",
+  "title": "STM32 firmware for a small gimbal used by an algorithm group",
+  "url": "https://github.com/PIP-EmbeddedSystemGroup/SmallGimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C project for a small gimbal made for the team's algorithm group. Has an STM32CubeMX .ioc file, a Keil project folder, task and external hardware folders, and USB device code. No README or wiring notes.",
+  "team": "PIP (Beijing University of Technology)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "算法的小云台",
+  "files": [
+   {
+    "name": "CubeMX project",
+    "url": "https://github.com/PIP-EmbeddedSystemGroup/SmallGimbal/blob/main/UniversalGimbal/UniversalGimbal.ioc"
+   },
+   {
+    "name": "Firmware folder",
+    "url": "https://github.com/PIP-EmbeddedSystemGroup/SmallGimbal/tree/main/UniversalGimbal"
+   }
+  ]
+ },
+ {
+  "id": "2046aaf5",
+  "title": "STM32F427 gimbal firmware with DR16 remote and 6020/6623 CAN motors",
+  "url": "https://blog.csdn.net/efc12345678/article/details/161708289",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Describes gimbal firmware that drives DJI 6020 and 6623 motors over two CAN buses, parses DR16 remote data, estimates attitude from an MPU6500 and runs incremental PID. Built on a layered BSP with SysTick scheduling.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "基于STM32F427的RoboMaster云台控制固件，支持DR16遥控与大疆6020/6623电机CAN驱动"
+ },
+ {
+  "id": "84f9cfcd",
+  "title": "Three-axis gimbal firmware for the RoboMaster C board and LK MHF5015 motors",
+  "url": "https://github.com/HolyHighWang/STM32F407IGH6_Gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS and CMake project for a drone-slung yaw-roll-pitch gimbal. The design doc covers the LK motor CAN commands, planned position-speed cascade PID, encoder soft limits and three remote-control modes.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "基于STM32F407IGH6的三轴云台控制工程",
+  "files": [
+   {
+    "name": "Gimbal requirements and CAN protocol notes",
+    "url": "https://github.com/HolyHighWang/STM32F407IGH6_Gimbal/blob/main/gimbal.md"
+   }
+  ]
+ },
+ {
+  "id": "52286705",
+  "title": "TinyMPC gimbal control test in C++",
+  "url": "https://github.com/Hanhsin-Zhang/rm_tinyMPC_test",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Small CMake experiment applying model predictive control to a RoboMaster gimbal. Has separate tiny_mpc and gimbal_control folders, a gimbal_test.cpp program and a Python script for plotting results. No README or usage notes.",
+  "lang": "en",
+  "minor": true,
+  "orig": "rm_tinyMPC_test"
+ },
+ {
+  "id": "e4c7ed05",
+  "title": "Trigger motor CAN firmware, HERO_CAN project (2019)",
+  "url": "https://github.com/marcozzxx810/Robomaster-triggermotor",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C firmware for a trigger (feeder) motor, with a Keil MDK folder and a CubeMX file, HERO_CAN.ioc. Uploaded January 2019. The README does not name the motor, board or robot; only the folder name suggests a hero.",
+  "season": 2019,
+  "lang": "en",
+  "minor": true,
+  "orig": "Robomaster-triggermotor"
+ },
+ {
+  "id": "1a1a2f50",
+  "title": "Two-axis GM6020 gimbal and M3508 speed control on STM32F407",
+  "url": "https://github.com/Ellinston/gimbal_control_F407",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "CMake project in C with GM6020 and M3508 interfaces, IMU leveling code and VOFA plotting. The current main loop runs M3508 speed PI through a C620, not the gimbal. README logs work in progress; some host tests are out of date.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "gimbal_1：STM32F407 双 GM6020 云台"
+ },
+ {
+  "id": "7950a94e",
+  "title": "Two-axis M2006 gimbal firmware with Ethernet control",
+  "url": "https://github.com/ArcShik/gimbal_ship",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "STM32F407 FreeRTOS/LwIP firmware for a yaw-pitch gimbal on M2006 motors with C610 ESCs. Takes target angles over Ethernet or from a WFLY ET16S remote, with encoder or gyro feedback. README gives the packet format and known bugs.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "gimbal_ship"
+ },
+ {
+  "id": "84b479dd",
+  "title": "Vision-tracking gimbal with two GM6020 motors on STM32F407",
+  "url": "https://github.com/Water194910/JGDB01",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "CMake firmware for a yaw/pitch gimbal over CAN, with a BNO085 IMU and MaixCam2 target tracking. The gimbal plan covers control loops, pinout, tuning and faults. Some notes still describe an older servo pitch axis.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "JGDB01: gm6020 x2",
+  "files": [
+   {
+    "name": "Gimbal plan",
+    "url": "https://github.com/Water194910/JGDB01/blob/main/%E4%BA%91%E5%8F%B0%E6%96%B9%E6%A1%88.md"
+   },
+   {
+    "name": "Chassis plan",
+    "url": "https://github.com/Water194910/JGDB01/blob/main/%E5%BA%95%E7%9B%98%E6%96%B9%E6%A1%88.md"
+   },
+   {
+    "name": "Vision plan",
+    "url": "https://github.com/Water194910/JGDB01/blob/main/%E8%A7%86%E8%A7%89%E6%96%B9%E6%A1%88.md"
+   },
+   {
+    "name": "Serial tuning commands",
+    "url": "https://github.com/Water194910/JGDB01/blob/main/%E4%B8%B2%E5%8F%A3%E8%B0%83%E5%8F%82%E6%8C%87%E4%BB%A4.md"
+   }
+  ]
+ },
+ {
+  "id": "504ca6bd",
+  "title": "Wheel-legged robot gimbal firmware with sliding mode yaw control",
+  "url": "https://github.com/doublej222/trobot_gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "STM32H723 firmware for the gimbal half of a wheel-legged robot, with sliding mode control on the yaw axis. Built on the TRobot framework with CubeMX and CMake. The README is the framework's setup guide and skips the controller.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "trobot_gimbal: 轮腿的云台部分，yaw轴采用滑模控制算法",
+  "files": [
+   {
+    "name": "TRobot framework",
+    "url": "https://github.com/lym12321/trobot"
+   },
+   {
+    "name": "TRobot referee system component",
+    "url": "https://github.com/lym12321/tr_comp_robomaster"
+   }
+  ]
+ }
+]

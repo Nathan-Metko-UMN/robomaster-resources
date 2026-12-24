@@ -49,4 +49,4 @@ A single-header C++ module by xrobot-org for the LibXR/XRobot framework. It read
 - The README gives no build or flash steps, supported boards, LibXR version, wiring diagram or measured noise and drift results.
 - Apache-2.0 license. Created 2026-04-30, last changed 2026-10-11, 0 stars when indexed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

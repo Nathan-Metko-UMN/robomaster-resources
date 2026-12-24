@@ -59,4 +59,4 @@ ROS 2 workspace by GitHub user PingTIKES that simulates four small drones search
 - By default all four drones carry cameras, adding 12 rendered streams by the README's count. On 8 GB or integrated-graphics PCs, try `HEADLESS=1`, or `ALL_STEREO=0 VIO_UAV=1` for one camera drone.
 - No license is stated. The field mesh comes from SMBU-PolarBear-Robotics-Team/rmu_gazebo_simulator, so check that project's terms too.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

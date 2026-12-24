@@ -1,0 +1,22 @@
+# QUESTiX: ROS 2 Jazzy shooting robot on Raspberry Pi 5
+
+<!-- source: https://github.com/scramble-robot/questix -->
+<!-- section: embedded/robot-code -->
+<!-- about: Known problems and fixes from the issue threads of scramble-robot/questix. -->
+
+ROS 2 packages from the organizers of CoRE, a robot competition in Japan. They cover driving, launcher, safety and gamepad input. Docs explain Raspberry Pi 5 setup, RS-485 motors, servos, YDLiDAR and wiring.
+
+[Repository](https://github.com/scramble-robot/questix) · JavaScript · Scramble (Next Generation Robotics Engineer Support Organization) · 2026 · license: MIT · last change 2026-11-23
+
+## Known problems and fixes
+
+- **Python process using select() on stdin plus readline() ignores the last of two quick lines, so an OFF permission can stay ON** readline() pulls both lines into its own buffer, then select() sees an empty pipe and waits. Fixed in #214 by handling every line waiting in the pipe, with tests on a real os.pipe (mocked waits had hidden the bug). Passed on one robot; repeat runs on three robots were not done. ([issue 213](https://github.com/scramble-robot/questix/issues/213))
+- **DDT M0602C wheel motors stop with fault 0x10 during 3 minute matches in velocity mode** 0x10 is over-temperature: trips at 80 C, clears at 75 C. Rated current is 1.20 A, but the 60 s average before faults was about 1.4 to 2.5 A. It cleared by itself in 18 to 86 s; do not use a restart as the recovery. A 1.6 Hz speed wobble was also seen, its share in the heating is unconfirmed. ([issue 222](https://github.com/scramble-robot/questix/issues/222))
+- **Shooter roller spun for about 1 s when the robot service was restarted with ESC power on and no command given** Addressed by #185 (lgpio path fix plus an RP1 PWM guard that drives the ESC signal low on faults) and #206 (guard on by default on Pi 5). Integrated build passed on a robot. Root cause was never checked on an oscilloscope, and STOP/CONT/KILL tests were not run on hardware after the move. ([issue 177](https://github.com/scramble-robot/questix/issues/177))
+- **Odometry reads twice the real distance and m/s limits act at half value with wheel_radius: 0.1** The wheel is 100 mm in diameter, so the radius is 0.05 m. #180 set wheel_radius to 0.05; the plan was to halve the m/s settings too so wheel rpm and driving feel stay the same. Later floor tests still read 5 to 9 % long, put down to right wheel slip and the real circumference (about 310 mm). ([issue 179](https://github.com/scramble-robot/questix/issues/179))
+- **Speed reported by the DDT M0602C (velocity_rpm_raw) lags the real wheel speed** Lag is 100 to 120 ms, fitted as about 40 ms dead time plus a 100 ms first-order filter. Speed from position differences over the last two intervals, divided by receive times, lags only about 20 ms with 3.0 to 5.2 rpm noise. Checked on recorded data, not in a closed loop on the robot. ([issue 222](https://github.com/scramble-robot/questix/issues/222))
+- **Odometry logs a gap WARN at each stop and loses 15 to 35 mm of motion on carpet** The motor replies only when commanded, and stop frames repeat every 300 ms, so replies come about 0.32 s apart, over the 0.2 s gap limit. #240 adds odom_stop_gap_recovery (default false), odom_stop_gap_speed_margin: 1.25 and odom_stop_gap_noise_counts: 8. On/off floor test is still open. ([issue 229](https://github.com/scramble-robot/questix/issues/229))
+- **Rosbag recording fails with HTTP 500 in /var/lib/questix/rosbags, and one bag had no metadata.yaml or MCAP footer** A normal user cannot create folders in /var/lib. Fix in #232: StateDirectory=questix/rosbags in the systemd unit, and recording is closed on service stop; passed on a robot. The bag without metadata.yaml was most likely a direct power cut, a case not tested after the fix. ([issue 209](https://github.com/scramble-robot/questix/issues/209))
+- **Minimum fire power set to 0.2 shows as 21 %, and 20 % is refused, after passing through a float32 ROS message** 0.2 as float32 is 0.20000000298, so rounding up gives 21 and a float64 0.2 falls below the limit. Changing only the display makes 20 % selectable but unable to fire. #243 compares values after float32 conversion in the page, bridge and arbiter; firing at 20 % was confirmed on a robot. ([issue 242](https://github.com/scramble-robot/questix/issues/242))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

@@ -59,4 +59,4 @@ Python program that runs on a PC and drives a DJI RoboMaster EP around a yellow-
 - The standalone gimbal re-centering and target demo folder has a Chinese name. Its target demo needs `task04/models/best.pt` copied into that folder as `best.pt`.
 - No license is stated. The task PDF, slides and README are in Chinese. The repository was created 2026-12-11 and last changed 2026-12-19.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

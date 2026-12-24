@@ -50,4 +50,11 @@ RoboMaster's official ROS Noetic workspace for the autonomous drone racing conte
 - The README does not explain the `controller`, `imu_gps_odometry` or `odometry` packages, and gives no performance results or host build steps outside Docker.
 - GitHub does not recognize the license as a standard one (NOASSERTION). Read `LICENSE` before reusing code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **docker build -t basic_dev . fails while catkin builds /basic_dev/src (ROS Noetic, Python 3.8.10)** The stock OpenCV lacks opencv_contrib. In the Dockerfile, clone opencv and opencv_contrib, run cmake -DOPENCV_EXTRA_MODULES_PATH=../../opencv_contrib/modules -DWITH_CUDA=ON .., then make and make install before building the workspace. ([issue 5](https://github.com/RoboMaster/IntelligentUAVChampionshipBase/issues/5))
+- **./run_kbctrl.sh opens no window and repeats "[PIDPositionController] Waiting for odometry!"** Check that the topic /airsim_node/drone_1/debug/pose_gt is actually being received. Issue 4 (drone takes off, then hovers and ignores control) was pointed to the same answer. ([issue 3](https://github.com/RoboMaster/IntelligentUAVChampionshipBase/issues/3))
+- **Keyboard stops working system-wide after starting the keyboard control sample** The sample grabs keyboard events. Press Esc to release the keyboard; no forced shutdown is needed. The readme mentions this. ([issue 3](https://github.com/RoboMaster/IntelligentUAVChampionshipBase/issues/3))
+- **How do you make the drone take off?** Call the takeoff service. basic_dev.cpp contains a description of how to do it. ([issue 6](https://github.com/RoboMaster/IntelligentUAVChampionshipBase/issues/6))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

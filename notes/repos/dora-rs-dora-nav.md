@@ -59,4 +59,4 @@ A C++ navigation stack for ground robots that runs on dora instead of ROS: LiDAR
 - CI runs Python tests, static checks on four profiles (`tracer_mini`, `hunter_se`, `ref_ackermann`, `go2_mid360`) and a core C++ build on Ubuntu 24.04. It does not build drivers, chassis, mapping or visualization, and uses no hardware.
 - The README gives no localization accuracy, speed or CPU load figures. It links an indoor navigation video: https://www.bilibili.com/video/BV199KJ6bEwj
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

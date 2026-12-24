@@ -47,4 +47,4 @@ A single-header C++ module by QDU-Robomaster (Qingdao University) that parses th
 - The module depends on LibXR and the team's CMD module. For other firmware, you would need to port the parser and replace the CMD and event calls.
 - The README gives no full build or flash steps, supported boards, LibXR version or test results. The license is Apache-2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

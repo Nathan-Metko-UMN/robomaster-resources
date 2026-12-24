@@ -60,4 +60,4 @@ Detects, tracks and predicts small and big power runes, and sends gimbal angles 
 - For another robot, change the serial protocol or firmware patch, camera transform, topic names and `auto_aim_interfaces`. The supplied patch targets one specific infantry firmware.
 - Source is MIT licensed; see `models/README.md` for the weights. The project is based on DH13768095744/RM_Buff_Tracker_GUT. On Windows it falls back to OpenCV DNN if ONNX Runtime is missing.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -57,4 +57,4 @@ ROS Noetic workspace for a real sentry robot from a team called Qunxing (roughly
 - The top level also has a folder of other reference configuration files and a folder named for an Ackermann steering model. The README explains neither.
 - Created 2026-08-16 and last changed 2026-08-17. The README names no season.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -48,4 +48,4 @@ Python framework that controls a RoboMaster S1 or EP robot from a Raspberry Pi, 
 - License is GPL-3.0: if you distribute software based on this code, you must release its source under the same license.
 - Created 2025-09-03, last changed 2026-01-01, 2 stars.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

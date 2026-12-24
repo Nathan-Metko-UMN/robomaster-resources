@@ -60,4 +60,4 @@ Tactical decision software for the sentry, by maintainer yelle233 of team Wei La
 - For another robot or field, edit the tactics and field YAML files. Write the field from the red side; blue is mirrored automatically. `goal_scope` can keep the sentry in its own half or off the highland.
 - Code is Apache-2.0. Arena-1, the simulator used for the match tests, is not included and has its own non-commercial learning license. Match data, weights and prebuilt images are not included either.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

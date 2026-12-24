@@ -54,4 +54,4 @@ Homework repository from the TsingYun team for training new vision group members
 - The authors advise against having an LLM write the answers, and say homework scores are not used to select members.
 - MIT license. Created 2026-05-08, last changed 2026-05-18.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

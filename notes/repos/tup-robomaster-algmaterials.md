@@ -50,4 +50,4 @@ Eight beginner courses from the algorithm group of team TUP (Shenyang Aerospace 
 - The README lists only four appendices. It names none for the other basics, Python, ROS 2 and deep learning courses, and gives no lesson counts for the two C++ courses.
 - MIT license. The repository was created on 2026-10-14 and last changed on 2026-11-20.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

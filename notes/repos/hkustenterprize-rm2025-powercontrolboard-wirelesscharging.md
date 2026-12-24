@@ -52,4 +52,4 @@ KiCad hardware, field firmware and reports for a supercapacitor controller that 
 - The capacitor bank (1980 J) and the charging station mechanical design are separate posts on the RoboMaster forum, not part of this repository.
 - License is GPL-3.0. The team also asks users to credit the project in their own open-source releases.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -59,4 +59,4 @@ Android app that drives a robot over Bluetooth LE as a low-cost substitute for t
 - The README says tests and compile checks do not replace board tests. The v1.12.2 settings page fix for clipping on a Redmi Turbo 5 Max and X5 Lite gamepad support still need confirmation on real devices.
 - Project code is MIT. The BLE connection code is adapted from bt_mcu under Mulan PSL v2, so check THIRD_PARTY_NOTICES.md before reuse. The README does not discuss whether the link is allowed in RoboMaster matches.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

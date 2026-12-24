@@ -55,4 +55,4 @@ ROS 2 Jazzy workspace from team Trident that plans and drives an engineer robot'
 - If RViz 2 fails on dynamic linking, the log advises deleting `build`, `install` and `log`, then rebuilding in a clean shell.
 - The README gives no success rate, cycle time or accuracy, does not document the serial protocol, and leaves the `pose_gen` how-to section empty.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ Locates robots on the field for the radar station by fusing one camera with a Li
 - The referee serial port defaults to `/dev/referee`. If it is absent, the program keeps retrying and the algorithm still loads.
 - MIT license. The README credits the 2025 radar station releases of HKUST ENTERPRIZE and Northeastern University T-DT.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

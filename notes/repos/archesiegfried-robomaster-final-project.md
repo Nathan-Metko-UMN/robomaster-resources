@@ -55,4 +55,4 @@ Python course project that makes a DJI RoboMaster SDK robot follow a line at low
 - No license is stated. Ask the author about reuse terms before copying code. CODE_PROVENANCE.md is present, but its content was not reviewed for this note.
 - Changes go from a task branch to a pull request into `integration`, then to `main` with a stable tag. The tag `v0.2-collaboration-baseline` marks the collaboration baseline.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

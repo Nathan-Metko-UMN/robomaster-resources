@@ -60,4 +60,4 @@ Rust/Bevy simulator for testing auto-aim without a robot, adapted by team Combat
 - It comes from an older single-crate branch of Daedalus and lacks upstream's multi-target and Talos features. Exact fork commit is unknown. Also compare upstream: `Blackjack200/bevy_robomaster_simulator`.
 - License is AGPL-3.0; the custom message package keeps Apache-2.0. The team did not test a source setup on a fresh Windows PC, or cross-machine Linux aiming, in its latest local checks.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

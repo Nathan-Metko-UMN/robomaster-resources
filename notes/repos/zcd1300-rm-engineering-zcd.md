@@ -49,4 +49,4 @@ C firmware by GitHub user zcd1300 for a RoboMaster robot with gimbal, two fricti
 - Faults are checked in sequence, so a later fault stays hidden until the earlier one is fixed. The table also lists 1000 0000 twice: as Manifold USB send rate and as unused.
 - No license is stated. The last change was 2020-07-07. The README says an earlier flash erase and write failure under frequent use was fixed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

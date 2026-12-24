@@ -60,4 +60,4 @@ Localization, perception, planning and path tracking for a RoboMaster sentry wit
 - The README does not describe the serial protocol or the embedded chassis code. Expect to adapt `rm_serial_driver-main` to your own controller.
 - License is Apache-2.0, with a separate `NOTICE` file. The README credits `pb2025_sentry_nav` (SMBU PolarBear) and `small_point_lio` (Yancey2023) as references.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

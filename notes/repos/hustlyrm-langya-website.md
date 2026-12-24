@@ -53,4 +53,4 @@ Source of the official website of Langya, the RoboMaster team of Huazhong Univer
 - The README does not document the fields used in member, award or project files, the `_events/` folder or `generate_member.py`. Use the existing entries as examples.
 - GitHub lists the license as BSD-3-Clause. See `LICENSE.md` for the terms.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -50,4 +50,4 @@ C++ module by PLDX (Guilin University of Electronic Technology) that keeps a rob
 - Model coefficients, fitting bounds, energy targets, offline ratios and PD values are defaults inside `PowerControl.hpp`, not configuration options. Expect to edit the header to retune them.
 - No license is stated. The README gives no on-robot results, wiring, main controller model or flashing steps. It points to firmware examples in `User/RobotConfig/`, which is not in this repository.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

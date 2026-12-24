@@ -49,4 +49,4 @@ A Sublime Text 3 plugin by Sun Jiawei that adds a syntax mode and code completio
 - The README gives the license as Apache 2.0, copyright 2019 Sun Jiawei, but the file list shows no separate license file and GitHub reports none.
 - The README links to `sunjiawe/RoboMaster-Easy-S1` as the download source, so this kairo-pi repository appears to be a copy. Check that one for newer changes.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -56,4 +56,4 @@ Web application by team YZ Control, not robot code. Visitors see the robots, app
 - The first admin's username must be a numeric student ID of 6 to 20 digits. A team with other ID formats would need to change this rule.
 - The README gives no step-by-step deployment guide and does not explain how to replace the team's text, images or robot data.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -57,4 +57,4 @@ C firmware for a RoboMaster hero, adapted from the official infantry robot code 
 - The README lists the startup file as `startup_stm32h723vgtx.s` under `Core/`, but the top level has `startup_stm32h723xx.s`. Other README paths may also be out of date.
 - Paths in this note below the top level come from the README. Only the top-level file list was checked, and the source code was not read.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

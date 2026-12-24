@@ -58,4 +58,4 @@ C++ program for a RoboMaster radar station by team RPS, China University of Petr
 - The TensorRT inference code comes from team TUP (Shenyang Aerospace University), `tup-robomaster/TRTInferenceForYolo`, branch `yolov5`.
 - No license is stated. The last change was 2024-01-27, and the program targets the 2023 season, so check field parameters and the serial protocol against current rules.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

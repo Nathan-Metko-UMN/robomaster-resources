@@ -55,4 +55,4 @@ A modified YOLOv5 6.0 that detects RoboMaster armor plates for auto-aim and outp
 - Do not deploy in int8: the authors found its accuracy abnormal. They also advise against starting from the official pretrained weights.
 - License is GPL-3.0. The repository dates from 2023-02-12 with no later changes. The README describes no tracking, ballistics or robot control code, and no TensorRT or OpenVINO inference program.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

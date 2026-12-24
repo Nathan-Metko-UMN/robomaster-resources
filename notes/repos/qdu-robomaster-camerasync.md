@@ -51,4 +51,4 @@ C++ module for the embedded controller by the Qingdao University team. It pulses
 - `FRAME_TRIGGER` proves only that the pulse was sent. Dropped camera frames must be detected from gaps between the camera's own frame timestamps.
 - Apache-2.0 license. The README gives no measured sync accuracy and names no tested camera or board.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

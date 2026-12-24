@@ -59,4 +59,4 @@ Embedded control base code for the Damiao DM-MC02 (STM32H723) board by GitHub us
 - The author also keeps a development log in the top-level folder, in Chinese. This note does not cover its contents.
 - Damiao's official repository for the board is https://gitee.com/kit-miao/dm-mc02
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

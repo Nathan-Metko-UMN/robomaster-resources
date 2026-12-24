@@ -49,4 +49,4 @@ MATLAB live scripts that pick link lengths for the five-bar closed-chain leg of 
 - No license is stated, so reuse terms are unclear. Ask the author before reusing the code.
 - The author lists a related paper on link lengths and obstacle crossing as in preparation for IEEE ICRA 2027, not yet submitted.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

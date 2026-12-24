@@ -57,4 +57,4 @@ C++17 navigation and auto-aim stack for the RoboMaster sentry whose core runs wi
 - The README gives no operating system, compiler version, onboard computer, camera model or measured performance figures. Some may be in the linked documents, which were not read for this note.
 - No license is stated, so ask the author about reuse terms. The project is new: created 2026-09-18, last changed 2026-12-19, 1 star.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

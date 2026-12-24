@@ -59,4 +59,4 @@ Embedded controller firmware for a RoboMaster 2023 sentry. FreeRTOS tasks in a K
 - MIT License: reuse and modification are allowed if the copyright and license notice are kept.
 - The repository was created on 2023-07-10, last changed on 2026-09-22 and has 3 stars. The README does not say what changed after the 2023 season.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

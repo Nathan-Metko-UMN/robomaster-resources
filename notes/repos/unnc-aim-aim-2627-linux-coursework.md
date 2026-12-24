@@ -52,4 +52,4 @@ Template repository from AIM Robotics (University of Nottingham Ningbo China) th
 - To reuse it, replace the AIM submission form (hosted on docs.qq.com) and the deadline process. If you edit the brief or tests, do so in your own template before students copy it.
 - MIT license. Created on 2026-10-09 and last changed on 2026-10-10. AI help is allowed. All grading tests are public, and the README does not mention a reference solution.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -45,4 +45,4 @@ C++ decision node from team TARS-GO for the RMUA 2022 AI Challenge. A behavior t
 - Merging the learned model with the tree, pruning the tree, and joint two-robot path planning are listed as future work. No match results or pincer success rates are given.
 - MIT license. The repository was created and last changed on 2022-10-07, so it shows no later maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

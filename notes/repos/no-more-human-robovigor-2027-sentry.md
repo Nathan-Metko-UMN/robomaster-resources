@@ -60,4 +60,4 @@ ROS 2 software for RoboVigor's fully autonomous sentry for the 2027 University L
 - The STM32 firmware is not among the listed folders. Another robot needs firmware that follows `docs/serial_protocol.md`, plus its own URDF, camera calibration and IP settings.
 - Auto-aim simulation needs a separate project, `ForgetWW520/rm_aim_sim`, connected through the bridge in `sim/rm_aim_sim/`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ C++20/OpenCV library from South China Tiger (SCUT) that detects the RoboMaster 2
 - The README does not explain how to connect a live camera, IMU or serial link, and describes no aim prediction or firing control. Expect to write that integration.
 - No license is stated, so reuse terms are unclear; ask the team. The README gives a Ceres `3.0.0` checkout but also allows another stable version, so confirm that the tag exists.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

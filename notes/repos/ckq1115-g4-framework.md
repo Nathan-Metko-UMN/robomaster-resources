@@ -48,4 +48,4 @@ Layered C firmware framework for RoboMaster robots on an STM32G473VET6 main cont
 - No license is stated. Ask the author before reusing the code.
 - The repository was created 2026-01-18 and last changed 2026-06-16.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

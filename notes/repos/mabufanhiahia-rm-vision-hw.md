@@ -57,4 +57,4 @@ Vision group homework for weeks 2 and 3 of the 2027 season, team not named. It d
 - The classical flow and digit model come from `chenjunnn/rm_auto_aim`; the detection network comes from `SZURPVision/26_NNDeployment_Lib_and_Detection_Models`. Check those projects for reuse terms.
 - No license is stated, so ask the author before reusing code. The repository has 0 stars and was last changed 2026-10-31.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

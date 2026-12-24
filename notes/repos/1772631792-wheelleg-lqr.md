@@ -56,4 +56,4 @@ Python desktop app that loads wheel-legged balancing chassis control code (C, bu
 - The README gives no steps for flashing a board or moving exported code to a robot, and names no team or season. README paths such as `D:\Python310` are the author's own.
 - No license is stated, so reuse terms are unclear. The repository was created 2026-09-14 and last changed 2026-09-30. Most of its 1718 files are the bundled firmware, including clangd cache files.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

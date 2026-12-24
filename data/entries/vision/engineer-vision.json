@@ -1,0 +1,1084 @@
+[
+ {
+  "id": "4f289a27",
+  "title": "Engineer robot vision: Tech Core pose from keypoints and PnP, or point clouds",
+  "url": "https://bbs.robomaster.com/article/1940784",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "Two Python pipelines for the 6DoF pose of the Tech Core. The 12-keypoint one (HKUST weights, RANSAC PnP, sliding-window filter) ran at nationals; the Odin1 point cloud one (FPFH, ICP) was dropped for noisy close-range data.",
+  "team": "DreamChaser (Beijing Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "【RM2026-工程视觉上位机方案开源】北京理工大学 DreamChaser 战队",
+  "files": [
+   {
+    "name": "Keypoint + PnP code (GitHub)",
+    "url": "https://github.com/luvlife4/BIT_RM_eng_vision"
+   },
+   {
+    "name": "Point cloud code (GitHub)",
+    "url": "https://github.com/zz17360039377-sys/BIT_RM_eng_vision_odin"
+   },
+   {
+    "name": "Match footage (MP4)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f9de1f6c914946229766d7ff702061761787151560950/上场效果.mp4"
+   },
+   {
+    "name": "Model weights (HKUST ENTERPRIZE)",
+    "url": "https://huggingface.co/hkustenterprize/RM26_engineer_exchange_model"
+   },
+   {
+    "name": "Training dataset (HKUST ENTERPRIZE)",
+    "url": "https://huggingface.co/datasets/hkustenterprize/RM26_engineer_exchange"
+   }
+  ]
+ },
+ {
+  "id": "087fb2fb",
+  "title": "FoundationPose 6D pose estimation on CPU with OpenVINO and pyrender",
+  "url": "https://bbs.robomaster.com/wiki/36259839/1695105",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Runs FoundationPose without CUDA. OpenVINO cuts network inference from 50 ms to 10 ms, pyrender replaces nvdiffrast at about 10 ms per render, and threading, no depth filtering and 12-step Z symmetry save more. With code snippets; RealSense D415 depth.",
+  "team": "FYT (Central South University)",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "2.4.3 优化方案",
+  "files": [
+   {
+    "name": "Requirements and setup",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1678955"
+   },
+   {
+    "name": "Algorithm analysis",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1695063"
+   },
+   {
+    "name": "Strengths and limits",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1695217"
+   }
+  ]
+ },
+ {
+  "id": "92072e48",
+  "title": "Pose estimation of the engineer exchange target (tech core) with YOLO and LiteHRNet",
+  "url": "https://github.com/PnX-HKUSTGZ/tech_core_estimate_demo",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "YOLO and LiteHRNet training, inference and export, Blender 4.5 synthetic data rendering, offline augmentation, and an OpenVINO module that solves the housing and assembly pillar poses separately. Training data and weights are not in the repo.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "tech_core_estimate_demo",
+  "files": [
+   {
+    "name": "Perception and pose solver README",
+    "url": "https://github.com/PnX-HKUSTGZ/tech_core_estimate_demo/blob/main/src/perception/README.md"
+   },
+   {
+    "name": "YOLO and LiteHRNet training README",
+    "url": "https://github.com/PnX-HKUSTGZ/tech_core_estimate_demo/blob/main/src/nn/README.md"
+   },
+   {
+    "name": "Blender synthetic data README",
+    "url": "https://github.com/PnX-HKUSTGZ/tech_core_estimate_demo/blob/main/src/blender/README.md"
+   },
+   {
+    "name": "Dataset augmentation README",
+    "url": "https://github.com/PnX-HKUSTGZ/tech_core_estimate_demo/blob/main/src/dataset_augment/README.md"
+   }
+  ]
+ },
+ {
+  "id": "2d53907b",
+  "title": "RM2026 engineer semi-automatic energy unit assembly: vision, planning and simulation",
+  "url": "https://github.com/hkustenterprize/RM2026-Engineer-Assembly-Algorithm",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "autonomy/planning-control",
+   "vision/datasets",
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "12-keypoint vision and arm motion planning; the operator inserts the unit with a custom controller. ROS 2 Humble and MuJoCo sim, Blender pipeline, training code, weights, 45,400 synthetic images. No real-robot backend yet.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2026,
+  "lang": "both",
+  "license": "MIT",
+  "best": true,
+  "orig": "RM2026 Engineer Assembly Algorithm",
+  "files": [
+   {
+    "name": "Technical report (PDF)",
+    "url": "https://github.com/hkustenterprize/RM2026-Engineer-Assembly-Algorithm/blob/HEAD/doc/RM2026-Engineer-Assembly-Algorithm.pdf"
+   },
+   {
+    "name": "Runtime setup and launch guide",
+    "url": "https://github.com/hkustenterprize/RM2026-Engineer-Assembly-Algorithm/blob/HEAD/runtime/README.md"
+   },
+   {
+    "name": "Synthetic dataset (Hugging Face)",
+    "url": "https://huggingface.co/datasets/hkustenterprize/RM26_engineer_exchange"
+   },
+   {
+    "name": "Model checkpoints and OpenVINO exports (Hugging Face)",
+    "url": "https://huggingface.co/hkustenterprize/RM26_engineer_exchange_model"
+   },
+   {
+    "name": "Project page",
+    "url": "https://opensource.hkustenterprize.com/post-1895855"
+   },
+   {
+    "name": "Technical report (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7215161b04e244e990db66a2604a53471782305635317/RM2026-Engineer-Assembly-Algorithm.pdf"
+   },
+   {
+    "name": "Match footage",
+    "url": "https://www.bilibili.com/video/BV11fVB6WEj8/"
+   },
+   {
+    "name": "Original forum post",
+    "url": "https://bbs.robomaster.com/article/1895855"
+   },
+   {
+    "name": "Model files",
+    "url": "https://huggingface.co/hkustenterprize/RM26_engineer_exchange_model/tree/main"
+   }
+  ]
+ },
+ {
+  "id": "3a505c4e",
+  "title": "rm_eng: vision-guided 6-DOF engineer arm on ROS 2 and MoveIt 2",
+  "url": "https://github.com/jinfengw03/rm_eng",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace that locates the exchange slot (SQPnP) and the held 224 mm ore cube (YOLOv8, weights included), then replans with MoveIt 2. Has the arm URDF, a documented 14-byte serial protocol, simulation launch and tests.",
+  "lang": "en",
+  "license": "MIT (original code; third-party parts keep their own terms)",
+  "best": true,
+  "orig": "rm_eng",
+  "files": [
+   {
+    "name": "Cube detector and YOLOv8 weights",
+    "url": "https://github.com/jinfengw03/rm_eng/tree/main/src/mine_detector"
+   },
+   {
+    "name": "Arm URDF and meshes",
+    "url": "https://github.com/jinfengw03/rm_eng/tree/main/src/robotic_arm"
+   },
+   {
+    "name": "MCU serial bridge",
+    "url": "https://github.com/jinfengw03/rm_eng/tree/main/src/serial_port"
+   },
+   {
+    "name": "Third-party notices",
+    "url": "https://github.com/jinfengw03/rm_eng/blob/main/THIRD_PARTY_NOTICES.md"
+   }
+  ]
+ },
+ {
+  "id": "025d8806",
+  "title": "SCUT 2023 engineer: automatic ore pickup and exchange with vision",
+  "url": "https://github.com/scutrobotlab/23AutoEngineer",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "EfficientPose (Keras, OpenVINO) estimates gold ore pose; OpenCV corners and solvePnP locate the exchange slot. Arm code plans paths and solves inverse kinematics. README lists ore-model deployment as unsolved. ROS Noetic.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "non-commercial, exchange only",
+  "best": true,
+  "orig": "自动兑换与自动取矿工程",
+  "files": [
+   {
+    "name": "Engineer vision report (PDF)",
+    "url": "https://github.com/scutrobotlab/23AutoEngineer/blob/master/RM2023-%E5%8D%8E%E5%8D%97%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6-%E5%8D%8E%E5%8D%97%E8%99%8E-%E5%B7%A5%E7%A8%8B%E8%A7%86%E8%A7%89%E5%BC%80%E6%BA%90.pdf"
+   },
+   {
+    "name": "Arm motion planning code (submodule)",
+    "url": "https://github.com/ChenmoshaoAlen/ArmMotionPlan_array/tree/016c1f2139d3cefebf7018a958572a294ef45701"
+   },
+   {
+    "name": "Exchange station linear path code (submodule)",
+    "url": "https://github.com/ChenmoshaoAlen/StationLinearPath/tree/5130568a7e3ce7c3f47088fdc4c616dee5242c01"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/wiki/4577/9427"
+   },
+   {
+    "name": "Engineer vision report.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/21/164708mm1rx1b42b1209ub.attach/RM2023-华南理工大学-华南虎-工程视觉开源.pdf"
+   },
+   {
+    "name": "Auto exchange video",
+    "url": "https://b23.tv/rXUvQjc"
+   },
+   {
+    "name": "Second forum post with the PDF",
+    "url": "https://bbs.robomaster.com/wiki/4577/9478"
+   }
+  ]
+ },
+ {
+  "id": "58875356",
+  "title": "2025 AutoEngine: exchange station pose for engineer robots",
+  "url": "https://github.com/VanNaNY/2025_AutoEngine",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "Finds the ore exchange station corners with a Luxonis OAK color camera and ToF depth, then computes its 3D center and orientation. Infers a missing fourth corner. C++17, DepthAI and OpenCV; sends a 49-byte serial frame to the controller.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "2025 AutoEngine — RoboMaster 工程机器人矿石兑换视觉模块"
+ },
+ {
+  "id": "628d2144",
+  "title": "ARUW engineer robot vision: red square detection and position",
+  "url": "https://gitlab.com/aruw/controls/engineer-cv",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "Vision code for the engineer robot that detects red squares and works out their position. The GitLab project was created in February 2025 and shows 86 commits. The README is short.",
+  "team": "ARUW (University of Washington)",
+  "season": 2025,
+  "lang": "en",
+  "license": "GPL-3.0-or-later",
+  "orig": "Engineer CV"
+ },
+ {
+  "id": "7937e17c",
+  "title": "BIT RM2026 engineer vision: YOLO11-Pose, PnP and IMU fusion",
+  "url": "https://github.com/Daisy2048/RM2027-Engineering-Vision-MoveIt2/tree/main/BIT_RM_eng_vision",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "ROS 2 Humble pipeline: YOLO11-Pose keypoints, RANSAC PnP, IMU world transform, UART output. Includes camera and mount calibration tools. Model weights are a separate HKUST download. Copy inside another user's MoveIt 2 repo.",
+  "team": "DreamChaser (Beijing Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "eng — RM2026 工程视觉方案",
+  "files": [
+   {
+    "name": "Parent repo (2027 engineer vision with MoveIt 2)",
+    "url": "https://github.com/Daisy2048/RM2027-Engineering-Vision-MoveIt2"
+   },
+   {
+    "name": "HKUST model weights (Hugging Face)",
+    "url": "https://huggingface.co/hkustenterprize/RM26_engineer_exchange_model"
+   },
+   {
+    "name": "HKUST training dataset (Hugging Face)",
+    "url": "https://huggingface.co/datasets/hkustenterprize/RM26_engineer_exchange"
+   },
+   {
+    "name": "Camera mount calibration guide",
+    "url": "https://github.com/Daisy2048/RM2027-Engineering-Vision-MoveIt2/blob/main/BIT_RM_eng_vision/src/camera_mount_calibration_pkg/README.md"
+   }
+  ]
+ },
+ {
+  "id": "9f87b0fb",
+  "title": "Defining the pose of the RM2026 Tech Core for engineer robots",
+  "url": "https://bbs.robomaster.com/wiki/36756457/1699912",
+  "cat": "vision/engineer-vision",
+  "kind": "article",
+  "desc": "Defines the assembly target's pose with six parameters (position, normal direction and roll) in a ROS frame, including level 4 where both teams' cores take part, and sets up the estimation problem for the arm's camera.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "2.4 算法设计"
+ },
+ {
+  "id": "ffe83130",
+  "title": "Engineer auto-alignment and automatic image labeling tool (RM2020)",
+  "url": "https://bbs.robomaster.com/article/7592",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "vision/datasets",
+   "vision/radar"
+  ],
+  "kind": "code",
+  "desc": "Python code that finds the resource island in RealSense D435 depth images and drives the engineer to it with PID. Also a labeling GUI using CenterNet and tracking that exports COCO, XML or YOLO, plus notes on radar station detection.",
+  "team": "One Point Five (University of Electronic Science and Technology of China)",
+  "season": 2020,
+  "lang": "zh",
+  "orig": "【RM2020-电科算法--工程对位与自动标注软件开源】",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/elevenjiang1/RoboMaster2020-OnePointFive"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1Sf4y117MZ"
+   },
+   {
+    "name": "CenterNet files for the labeling tool (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/11CE55pG4dqt3pEAIKi7EzQ",
+    "code": "mvtq"
+   }
+  ]
+ },
+ {
+  "id": "935030d5",
+  "title": "Engineer energy unit pose from YOLO crops and point cloud matching",
+  "url": "https://bbs.robomaster.com/article/1970703",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "YOLO crops the depth-camera point cloud, then FPFH+RANSAC and point-to-plane ICP find the energy unit's 6D pose. Explains why FoundationPose was dropped (GPU load). Tried on RealSense D435i and Gemini 336L. Never used in a match.",
+  "team": "TARS Go (Jilin University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY 4.0 (post)",
+  "orig": "一种基于2D计算机视觉划分ROI联合3D点云配准获取能量单元等目标姿态的工程自动取矿兑矿视觉方案分享",
+  "files": [
+   {
+    "name": "GitHub repo (version in the post)",
+    "url": "https://github.com/zwt-0214/2D-3D_VISION_1.0"
+   },
+   {
+    "name": "GitHub repo (latest version, per README)",
+    "url": "https://github.com/zwt-0214/tzb"
+   },
+   {
+    "name": "Dataset link 1 (Chaoxing cloud drive)",
+    "url": "https://pan-yz.cldisk.com/v2/external/resourceDetail.html?appid=1D734FA7-035A-4DEC-AA1C-DD63331D9267&nonce=261208913&timestamp=1791560950903&showAppBar=true&puid=356262565&autoPreview=true&resid=1302661632166629376&objectId=&signature=e3d787c86769bd6e2db9c12d35c94c85"
+   },
+   {
+    "name": "Dataset link 2 (Chaoxing cloud drive)",
+    "url": "https://pan-yz.cldisk.com/v2/external/resourceDetail.html?appid=1D734FA7-035A-4DEC-AA1C-DD63331D9267&nonce=1604847939&timestamp=1791560970378&showAppBar=true&puid=356262565&autoPreview=true&resid=1302404153441738752&objectId=&signature=a9425be1229f39e91c2ac41fc696b0ea"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://player.bilibili.com/player.html?bvid=BV1CN7X6aE5i"
+   },
+   {
+    "name": "STL to PCD model tool",
+    "url": "https://github.com/zwt-0214/pcd_tool"
+   },
+   {
+    "name": "YOLOE prompt-to-model tool",
+    "url": "https://github.com/zwt-0214/yoloe_tools"
+   }
+  ]
+ },
+ {
+  "id": "3c377100",
+  "title": "Engineer robot vision for locating the ore exchange station",
+  "url": "https://github.com/Alyaloale/TJURM-Engineering",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "C++ code that finds 4 or 12 corner points and the side V marks, then solves pose with PnP checked against RealSense depth. Supports a Daheng camera, ArUco arm location and CUDA. Also holds a PDF of SCUT's RM2023 engineer vision release.",
+  "team": "Peiyang Robot (Tianjin University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "TJURM Engineering - 工程机器人视觉系统"
+ },
+ {
+  "id": "a5dc7a05",
+  "title": "Engineer robot vision pipeline: calibration, YOLOv5 detection and PnP pose",
+  "url": "https://blog.csdn.net/weixin_33922670/article/details/92324108",
+  "cat": "vision/engineer-vision",
+  "kind": "article",
+  "desc": "Walks through manual exposure, camera calibration, undistortion, digit recognition, YOLOv5 detection, PnP pose solving, coordinate transforms and serial output. Ends with five common faults and how to trace them.",
+  "lang": "zh",
+  "orig": "RoboMaster工程机器人视觉系统实战：从标定到PNP解算全流程解析"
+ },
+ {
+  "id": "8ca01118",
+  "title": "Engineer robot vision walkthrough: calibration, PnP pose and serial link",
+  "url": "https://blog.csdn.net/weixin_29189381/article/details/168652632",
+  "cat": "vision/engineer-vision",
+  "kind": "article",
+  "desc": "Follows the pipeline from camera calibration to color-threshold and light YOLO detection, monocular PnP pose, coordinate alignment and serial output. Lists pitfalls with lighting, filtering, calibration error and lost serial frames.",
+  "lang": "zh",
+  "orig": "RoboMaster工程机器人视觉源码解析：从相机标定到PnP位姿解算与串口通信"
+ },
+ {
+  "id": "8cc2ccb4",
+  "title": "Engineer robot vision: ore face detection and exchange slot 6-DoF pose (RM2022)",
+  "url": "https://github.com/shelly-iris/DetectionforRM2022",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "C++ code that runs YOLOv5 through OpenVINO to tell ore faces apart and solve their pose, and uses OpenCV to get the exchange slot's 6-DoF pose for the arm. Author claims mm-level position and under 1 degree angle error.",
+  "season": 2022,
+  "lang": "zh",
+  "orig": "DetectionforRM2022 工程机器人视觉程序开发"
+ },
+ {
+  "id": "c9c047ed",
+  "title": "Exchange station pose detection for engineer robots",
+  "url": "https://bbs.robomaster.com/wiki/20260548/809642",
+  "cat": "vision/engineer-vision",
+  "kind": "article",
+  "desc": "Weighs methods for finding the ore exchange slot, including contour extraction. The results page reports 140 fps on an Intel NUC, about 0.5 cm position error and under 2 degrees yaw error; on-robot tests were still to do.",
+  "team": "ARTINX (Southern University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "orig": "2.4.1.2 方案选择",
+  "files": [
+   {
+    "name": "Background and task definition",
+    "url": "https://bbs.robomaster.com/wiki/20260548/809646"
+   },
+   {
+    "name": "Survey of other teams' approaches",
+    "url": "https://bbs.robomaster.com/wiki/20260548/809641"
+   },
+   {
+    "name": "Experiments and results",
+    "url": "https://bbs.robomaster.com/wiki/20260548/809635"
+   }
+  ]
+ },
+ {
+  "id": "715e529f",
+  "title": "FoundationPose: 6D pose estimation and tracking of new objects",
+  "url": "https://github.com/NVlabs/FoundationPose",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "papers/vision"
+  ],
+  "kind": "code",
+  "desc": "Official NVIDIA code for the CVPR 2024 paper. Estimates and tracks 6D pose from a CAD model or a few reference images, with no fine-tuning. RoboMaster teams have tried it for locating RM2026 energy units.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Paper (arXiv)",
+    "url": "https://arxiv.org/abs/2312.08344"
+   },
+   {
+    "name": "Project website",
+    "url": "https://nvlabs.github.io/FoundationPose/"
+   }
+  ]
+ },
+ {
+  "id": "b4e2ce0c",
+  "title": "LightViServo: visual servoing for an engineer robot arm without deep learning",
+  "url": "https://doi.org/10.1109/cacre70248.2026.11672957",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "paper",
+  "desc": "Guides a RoboMaster engineer robot's arm with classic computer vision and analytical inverse kinematics. Reports about 13.5 ms latency on an Intel NUC and over 80% manipulation success, against a YOLOv8-Pose baseline.",
+  "season": 2026,
+  "lang": "en",
+  "access": "may need payment"
+ },
+ {
+  "id": "ff90cbb8",
+  "title": "Mineral cube and barcode detector trained with jetson-inference",
+  "url": "https://github.com/zeuuhuang/jetson-AI-for-robomaster-robot-Mineral",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Command-by-command README for training an SSD-MobileNet detector on the yellow mineral cube and its barcode: capture and label images, train, export to ONNX, run detectnet. Models folder has a Cube directory and an SSD checkpoint.",
+  "lang": "en"
+ },
+ {
+  "id": "2f64e3f6",
+  "title": "MRC-Net: 6-DoF object pose estimation (CVPR 2024)",
+  "url": "https://github.com/amzn/mrc-net-6d-pose",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "Python code and pretrained weights for a two-stage network that estimates an object's 6D pose by comparing real and rendered images. Near real-time per its authors. General code, but Xidian's engineer robot README requires it.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "orig": "MRC-Net: 6-DoF Pose Estimation with MultiScale Residual Correlation",
+  "files": [
+   {
+    "name": "Paper (arXiv)",
+    "url": "https://arxiv.org/abs/2403.08019"
+   },
+   {
+    "name": "Pretrained weights (Google Drive)",
+    "url": "https://drive.google.com/file/d/1Bz2ZFAoTHk-pjCcr3HceCLIcj0ugYYia/view?usp=sharing"
+   }
+  ]
+ },
+ {
+  "id": "b670a38b",
+  "title": "NYU Ultraviolet voice-driven pick and place of a RoboMaster cube (Viam hackathon)",
+  "url": "https://github.com/Wafleem/viam-natural-lang-pick-place",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "Python code for an xArm6 with vacuum gripper and wrist RealSense D435. Finds a 200 mm cube from its corner marks plus a depth plane fit, plans a collision-free path, and takes typed or spoken commands through a dashboard.",
+  "team": "Ultraviolet (New York University)",
+  "lang": "en",
+  "orig": "viam-natural-lang-pick-place"
+ },
+ {
+  "id": "8ac2080c",
+  "title": "Ore (resource block) detection and sideways offset measurement with OpenCV",
+  "url": "https://github.com/njtech-robomaster/resource_block",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "C++ OpenCV code that finds an ore block face from its 4- and 6-sided corner marks (brightness threshold, Canny, polygon fit) and gives its sideways offset from image center in mm. Reads a video file; sending the result is a stub.",
+  "team": "BlueSpace (Nanjing Tech University)",
+  "season": 2022,
+  "lang": "both"
+ },
+ {
+  "id": "6f3fef0d",
+  "title": "Ore 6D pose estimation with EfficientPose",
+  "url": "https://bbs.robomaster.com/wiki/20260548/809628",
+  "cat": "vision/engineer-vision",
+  "kind": "article",
+  "desc": "Estimates ore position and rotation from an RGB industrial camera with EfficientPose, on an i7-1165G7 NUC with no discrete GPU. Linked pages compare PVNet, DenseFusion and FoundationPose and describe the software.",
+  "team": "ARTINX (Southern University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "orig": "2.4.2.4 关键技术与算法流程",
+  "files": [
+   {
+    "name": "Algorithm comparison",
+    "url": "https://bbs.robomaster.com/wiki/20260548/809631"
+   },
+   {
+    "name": "System architecture",
+    "url": "https://bbs.robomaster.com/wiki/20260548/809629"
+   },
+   {
+    "name": "Deployment on Intel NUC",
+    "url": "https://bbs.robomaster.com/wiki/20260548/809627"
+   }
+  ]
+ },
+ {
+  "id": "aa449d01",
+  "title": "Ore exchange vision for engineer robots, with 6D pose dataset tools (RM2024)",
+  "url": "https://github.com/wjc123751/RoboMaster-Mineral-Collection-Project",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Python tools for building 6D pose datasets from an RGB-D camera (ArUco markers, ICP, mask and label scripts), plus a ROS Astra camera package. README claims exchanges in 3.5 s or less; no arm control folder is present.",
+  "season": 2024,
+  "lang": "both",
+  "orig": "智能矿石交互系统",
+  "files": [
+   {
+    "name": "South China Tiger engineer vision document (PDF, Chinese)",
+    "url": "https://github.com/wjc123751/RoboMaster-Mineral-Collection-Project/blob/eda40b6b9798495423d965047f7c7e478ea2b21c/Linemod-Real/%E5%8D%8E%E5%8D%97%E8%99%8E%E5%B7%A5%E7%A8%8B%E8%A7%86%E8%A7%89%E5%BC%80%E6%BA%90%E6%96%87%E6%A1%A3.pdf"
+   }
+  ]
+ },
+ {
+  "id": "f9d2a421",
+  "title": "RM2021 engineer ore alignment with a D435i depth camera",
+  "url": "https://bbs.robomaster.com/article/8484",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "Vision and control code for the mining challenge. A Manifold 2 locates ore with a RealSense D435i and sends commands over USB to a C board; a PD controller lines the robot up faster than a driver could.",
+  "team": "ChongShi (Wuhan University of Science and Technology)",
+  "season": 2021,
+  "lang": "zh",
+  "orig": "【RM2021-工程视觉辅助开源】武汉科技大学-崇实",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/chinaheyu/wust_engineer_robot_ws"
+   },
+   {
+    "name": "System diagram",
+    "url": "https://github.com/chinaheyu/wust_engineer_robot_ws/blob/main/resources/framwork.png"
+   }
+  ]
+ },
+ {
+  "id": "a86ad6e5",
+  "title": "RM2025 engineer vision and motion planning with ROS and MoveIt",
+  "url": "https://bbs.robomaster.com/wiki/13136008/637002",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "article",
+  "desc": "Describes the ROS1 Noetic system on Ubuntu 20.04: OpenCV recognition nodes, MoveIt motion planning and ros_control to the hardware layer, with a PREEMPT-RT kernel and Docker for deployment.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "2.4 算法设计"
+ },
+ {
+  "id": "5937e258",
+  "title": "RM2026 energy unit 6DoF pose detection and tracking",
+  "url": "https://bbs.robomaster.com/article/1893539",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "ROS 2 Humble pipeline for a RealSense D435: YOLO detects, SAM segments, FoundationPose sets the first 6DoF pose, then M3T/SRT3D-style tracking takes over. Includes the object model and YOLO weights. Needs an NVIDIA GPU.",
+  "team": "RCIA (Shenzhen Polytechnic University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (post)",
+  "orig": "【RM2026-能量单元6dof位姿检测开源】深圳职业技术大学 RCIA战队",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/BenmaoNeko/RCIA_Benmao_Vision"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ade808b1e267489799666b644b43c0ca1781899285540/2026-06-20%2000-25-33.mp4"
+   },
+   {
+    "name": "FoundationPose weights (Hugging Face mirror)",
+    "url": "https://huggingface.co/gpue/foundationpose-weights"
+   },
+   {
+    "name": "SAM ViT-B weights",
+    "url": "https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth"
+   }
+  ]
+ },
+ {
+  "id": "e24e96c1",
+  "title": "RM2026 Tech Core pose training with YOLO",
+  "url": "https://github.com/PnX-HKUSTGZ/rm26_tech_core_yolo_train",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Ultralytics pose training workspace for locating the Tech Core: configs, Conda environment, grayscale preprocessing, tests and optional Weights & Biases logging. Workflow guide in English and Chinese.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2026,
+  "lang": "both",
+  "orig": "YOLO Pose Training for Energy Core Position Estimate"
+ },
+ {
+  "id": "49784933",
+  "title": "RM2027 engineer arm: vision-guided planning with ROS 2 and MoveIt 2",
+  "url": "https://github.com/Daisy2048/RM2027-Engineering-Vision-MoveIt2",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "Links Beijing Institute of Technology's YOLO-Pose and PnP exchange-station detection to a Panthera arm in ROS 2 Humble, MoveIt 2 and Gazebo. Planning to a simulated target works; no real camera or arm yet.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "RM2027 工程机器人视觉辅助机械臂控制系统",
+  "files": [
+   {
+    "name": "Project status and open issues",
+    "url": "https://github.com/Daisy2048/RM2027-Engineering-Vision-MoveIt2/blob/main/docs/PROJECT_STATUS.md"
+   },
+   {
+    "name": "Bundled BIT engineer vision code",
+    "url": "https://github.com/Daisy2048/RM2027-Engineering-Vision-MoveIt2/tree/main/BIT_RM_eng_vision"
+   },
+   {
+    "name": "Vision-to-MoveIt bridge workspace",
+    "url": "https://github.com/Daisy2048/RM2027-Engineering-Vision-MoveIt2/tree/main/engineer_moveit_ws"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/Daisy2048/engineer_vision_moveit_bridge"
+   }
+  ]
+ },
+ {
+  "id": "e5c36cad",
+  "title": "Talk: Tech Core corner points and engineer arm calibration (Harbin Institute of Technology)",
+  "url": "https://www.bilibili.com/video/BV12T8A6FEd8/",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "embedded/engineer-control",
+   "media/talks"
+  ],
+  "kind": "video",
+  "desc": "A 28 min talk by an RM Award candidate on two engineer problems: relocating the corner points of the Tech Core light bars, and calibrating the arm's link parameters and joint zero positions.",
+  "team": "I Hiter (Harbin Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RMUC 2026 青工会 RM AWARD候选人分享 哈尔滨工业大学 实现对科技核心灯条的角点重定位及机械臂连杆参数、零位的标定"
+ },
+ {
+  "id": "6f89dcbd",
+  "title": "Taurus 2025 engineer vision and MoveIt 2 arm workspace",
+  "url": "https://github.com/asharashi/RM2025-EngRobot-ws",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble packages that detect the exchange slot's light bars, estimate its pose, plan the arm path with MoveIt 2 and send joint angles over serial. Includes the arm URDF and STL models and a dataset recorder.",
+  "team": "Taurus (South China Agricultural University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "2024-2025 Taurus战队工程视觉"
+ },
+ {
+  "id": "6156a582",
+  "title": "TUP 2023 engineer robot vision and arm control in ROS 2",
+  "url": "https://github.com/tup-robomaster/TUP-Engineer-2023",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Galactic C++ nodes that detect the ore exchange station and ore blocks and plan arm trajectories. Uses OpenVINO 2022.1, a USB camera and serial link. Labeled test stage; the log covers calibration and MoveIt 2 trials.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "TUP-Engineer-2023 沈阳航空航天大学TUP战队2023赛季工程视觉开发",
+  "files": [
+   {
+    "name": "Exchange station parameter guide",
+    "url": "https://github.com/tup-robomaster/TUP-Engineer-2023/blob/main/src/global_user/README.md"
+   }
+  ]
+ },
+ {
+  "id": "f0b52e9f",
+  "title": "Vision post-mortems from three jobs: engineer ore pose, dart guide light, auto-aim",
+  "url": "https://ljk4.github.io/posts/rm%E5%B7%A5%E7%A8%8B%E7%BB%84%E7%BB%8F%E5%8E%86/",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "vision/dart-drone-vision",
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "Frank reviews of what failed and what shipped: a 6D pose network dropped for HSV, contours and PnP; dart vision lost early matches to dark arenas and a frozen program; corner correction steadied PnP; tuning reached about 60% hits.",
+  "team": "Reborn (University of Science and Technology Beijing)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "orig": "RM工程组经历 / RM自瞄改进经历 / RM飞镖组经历",
+  "files": [
+   {
+    "name": "Auto-aim improvements",
+    "url": "https://ljk4.github.io/posts/rm%E8%87%AA%E7%9E%84%E6%94%B9%E8%BF%9B%E7%BB%8F%E5%8E%86/"
+   },
+   {
+    "name": "Dart vision",
+    "url": "https://ljk4.github.io/posts/rm%E9%A3%9E%E9%95%96%E7%BB%84%E7%BB%8F%E5%8E%86/"
+   }
+  ]
+ },
+ {
+  "id": "a36d274e",
+  "title": "2020 engineer robot vision prototype with an Orbbec depth camera",
+  "url": "https://github.com/RoryLi98/EngineerRobot",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "C++ prototype using OpenCV, OpenNI2 and an Orbbec Astra Pro RGB-D camera on Ubuntu 18.04 with Qt Creator. The OreTurn folder keeps versions 0.1.0 to 0.2.0 (final). README covers build settings and a demo, not the algorithm.",
+  "season": 2020,
+  "lang": "both",
+  "license": "GPL-3.0",
+  "minor": true,
+  "files": [
+   {
+    "name": "Depth camera view demo (GIF)",
+    "url": "https://github.com/LinkLiar/ImageStorage/blob/master/SimulationForEngineer.gif"
+   },
+   {
+    "name": "OreTurn versions",
+    "url": "https://github.com/RoryLi98/EngineerRobot/tree/master/OreTurn"
+   }
+  ]
+ },
+ {
+  "id": "60c15615",
+  "title": "2024 engineer robot vision workspace (ROS 2, Hikvision and RGB-D cameras)",
+  "url": "https://github.com/Bright-Crest/rm_eng_2024",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "ROS 2 Foxy workspace with Hikvision and RGB-D camera packages and a conda environment. Chinese notes cover OpenCV 4.8 on Jetson, OAK depth camera setup, YOLOv8 pose training and ONNX export. README is one line.",
+  "season": 2024,
+  "lang": "zh",
+  "minor": true,
+  "files": [
+   {
+    "name": "Setup and troubleshooting notes (Chinese)",
+    "url": "https://github.com/Bright-Crest/rm_eng_2024/blob/master/%E5%B7%A5%E7%A8%8B%E8%A7%86%E8%A7%89%E9%97%AE%E9%A2%98%E6%B1%87%E6%80%BB.md"
+   }
+  ]
+ },
+ {
+  "id": "34b66c78",
+  "title": "2025 engineer robot vision: early exchange slot detector and notes",
+  "url": "https://github.com/PnX-HKUSTGZ/25Engineering_robot_vision",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "Early C++ code with arrow and exchange slot detectors, a PnP solver and camera capture. The README is a planning note on ore detection, corner finding and depth estimation. Last push was December 2024.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true
+ },
+ {
+  "id": "56d3b1b2",
+  "title": "Ammo box detection by ellipse fitting (2019)",
+  "url": "https://github.com/EinstainBohr/Ammunition_box",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "Small C++ and OpenCV 3+ program that finds ammo boxes by detecting near-circular shapes with the YAED ellipse detector. Qt project file included; almost no documentation.",
+  "season": 2019,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster弹药箱识别算法",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/6330"
+   }
+  ]
+ },
+ {
+  "id": "d1694815",
+  "title": "Code walkthrough of the Sixuan team's RM2022 engineer robot vision system",
+  "url": "https://blog.csdn.net/weixin_32770423/article/details/168652631",
+  "cat": "vision/engineer-vision",
+  "kind": "article",
+  "desc": "Explains camera calibration, HSV target detection, solvePnP pose, camera-to-gimbal-to-world transforms and a serial protocol with header and checksum. Adds debugging tips such as tuning on recorded footage.",
+  "season": 2022,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster工程机器人视觉系统源码解析：从相机标定到PnP位姿解算与串口通信"
+ },
+ {
+  "id": "f4d568c7",
+  "title": "Code walkthrough: engineer robot auto-alignment and PnP pose (2022)",
+  "url": "https://blog.csdn.net/weixin_29034963/article/details/167454023",
+  "cat": "vision/engineer-vision",
+  "kind": "article",
+  "desc": "Reads through the Sixuan team's 2022 engineer vision code, mainly the auto_alignment module and pose.py. Covers target tracking, PnP pose, camera intrinsics and frames, checksummed serial packets, config, logging and tuning.",
+  "season": 2022,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster工程机器人视觉源码解析：自动对准与位姿解算实战"
+ },
+ {
+  "id": "f55f48f6",
+  "title": "Code walkthroughs of a RoboMaster 2022 engineer robot vision system",
+  "url": "https://blog.csdn.net/weixin_29194255/article/details/169641690",
+  "cat": "vision/engineer-vision",
+  "kind": "article",
+  "desc": "Three third-party articles. Two dissect the Sixuan team's code: HSV thresholds, contour filtering, exposure and serial faults. The third covers ONNX detection, solvePnP and hand-eye calibration; its summary names no team.",
+  "season": 2022,
+  "lang": "zh",
+  "minor": true,
+  "files": [
+   {
+    "name": "HSV detection, dynamic ROI and serial tuning",
+    "url": "https://blog.csdn.net/weixin_31858171/article/details/169489735"
+   },
+   {
+    "name": "Calibration, ONNX detection, PnP and serial link",
+    "url": "https://blog.csdn.net/weixin_29189381/article/details/169641679"
+   }
+  ]
+ },
+ {
+  "id": "9b65590b",
+  "title": "Engineer robot ore alignment vision for a Jetson Nano",
+  "url": "https://github.com/pesionzhao/Engineer_Vision",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "Finds gold or silver ore by HSV color and corner tags, then sends sideways offset and distance over serial. README claims 60 fps at 640x480 with a Daheng camera. Will not compile as is: stone.cpp uses rate before declaring it.",
+  "team": "TARS Go (Jilin University)",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Engineer_Vision | 2021吉林大学tarsgo战队工程视觉代码"
+ },
+ {
+  "id": "6e764918",
+  "title": "Engineer robot vision code walkthrough: ore and digit recognition",
+  "url": "https://blog.csdn.net/weixin_29191761/article/details/166463057",
+  "cat": "vision/engineer-vision",
+  "kind": "article",
+  "desc": "Walks through an OpenCV pipeline on Jetson: HSV preprocessing, two-stage thresholds, template matching, contour filtering, serial protocol, locked exposure and undistortion. No confirmed link to the code.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster工程机器人视觉系统源码解析：从图像处理到串口通信"
+ },
+ {
+  "id": "731eb45b",
+  "title": "Engineer robot vision source code walkthrough: OpenCV to serial control",
+  "url": "https://blog.csdn.net/weixin_29175469/article/details/166462963",
+  "cat": "vision/engineer-vision",
+  "kind": "article",
+  "desc": "Explains an open-source Python engineer vision program: color threshold and contour detection, digit label classification, arm offset from pixel position, and serial protocol. Lists five pitfalls, including exposure drift.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster工程机器人视觉源码解析：从OpenCV到串口控制链路"
+ },
+ {
+  "id": "47719fc8",
+  "title": "HITSZ 2021 engineer robot vision: camera layout and task list",
+  "url": "https://github.com/sylybimike2001/RoboMaster2021_Engineer",
+  "cat": "vision/engineer-vision",
+  "kind": "article",
+  "desc": "Short README on engineer robot vision: which of four cameras does what, ore detection on the resource islands, automatic alignment at about 30 cm, and which functions were finished, untested or not started.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "season": 2021,
+  "lang": "zh",
+  "access": "README only, no code in the repo",
+  "minor": true,
+  "orig": "哈尔滨工业大学（深圳）南工骁鹰工程视觉"
+ },
+ {
+  "id": "48f8ca09",
+  "title": "HKUST internal contest: HSV color block and mineral detection",
+  "url": "https://github.com/Kevin-freshman/2025-Robomaster-HKUST-Internal-Group1-ColorCapture",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "Python and OpenCV webcam script that detects seven colors by HSV range, finds minerals above red or blue blocks and sends results over serial. README gives the HSV ranges and filter sizes. Includes about 20 numbered test versions.",
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "f61a2c51",
+  "title": "OpenCV template matching from a RoboMaster 2022 engineer robot's vision code",
+  "url": "https://blog.csdn.net/weixin_29193259/article/details/169489804",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Walks through 2022 engineer robot vision source: HSV color thresholding, cv2.matchTemplate with multiple templates, camera calibration and undistortion, pixel-to-world mapping, serial communication, logging and speed optimization.",
+  "season": 2022,
+  "lang": "zh",
+  "minor": true,
+  "orig": "从RoboMaster源码拆解到实战：OpenCV视觉识别与模板匹配全解析"
+ },
+ {
+  "id": "93d568ba",
+  "title": "OpenMV4-H7 vision scripts for an engineer robot",
+  "url": "https://github.com/inferiorMouse/EngineerRobotCVcode",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "Python scripts that run on an OpenMV4-H7 camera board: ore grabbing, light strip identification (old and new versions) and two template matching tests. The README gives only the hardware and software needed.",
+  "season": 2023,
+  "lang": "en",
+  "minor": true,
+  "orig": "EngineerRobotCVcode"
+ },
+ {
+  "id": "fc75aaca",
+  "title": "RM2023 engineer robot vision: on-field match footage",
+  "url": "https://bbs.robomaster.com/article/9528",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "video",
+  "desc": "Baidu Pan share of video from the engineer robot's vision system during RM2023 matches. The post has no write-up, code or labels, so its main use is as raw test footage.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2023-工程机器人视觉场上视频开源】华南理工大学华南虎",
+  "files": [
+   {
+    "name": "Baidu Pan",
+    "url": "https://pan.baidu.com/s/164k9hx9nyuWCSP7AHtRx7A?pwd=1uv8",
+    "code": "1uv8"
+   }
+  ]
+ },
+ {
+  "id": "27fa29c1",
+  "title": "RM2025 engineer robot vision code for locating the exchange box",
+  "url": "https://github.com/PnX-HKUSTGZ/Engineering_robot_RM2025_Pnx",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "ROS packages for redeem (exchange) box targeting, camera calibration, sensor drivers, message interfaces and a communication link. Has launch files, RViz configs and an install script. README is one line, so expect to read the code.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Engineering_robot_RM2025_Pnx",
+  "files": [
+   {
+    "name": "Source packages",
+    "url": "https://github.com/PnX-HKUSTGZ/Engineering_robot_RM2025_Pnx/tree/HEAD/src"
+   }
+  ]
+ },
+ {
+  "id": "7eae7d08",
+  "title": "ROS 2 ore detector with Gazebo simulation",
+  "url": "https://github.com/Nangongyeee/robomaster_ore_detector",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "C++ ROS 2 workspace with an ore detection node, a simulation bring-up package and an RViz config. The README gives only build and run commands plus Gazebo and RViz screenshots; it does not explain the detection method.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "robomaster_ore_detector"
+ },
+ {
+  "id": "bb9dd411",
+  "title": "SZTU early vision code for the engineer exchange station",
+  "url": "https://github.com/SZTU-hj-Visual-algorithm/Exchangestation",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "First-draft CMake project for the engineer robot's exchange station, with a video file in the repo. The authors say serial communication and coordinate transforms are not done yet. No README; one-day upload from December 2022.",
+  "team": "HanJiang (Shenzhen Technology University)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "Exchangestation"
+ },
+ {
+  "id": "45d80703",
+  "title": "Vision-based semi-automatic ore exchange demo, Northeastern University T-DT",
+  "url": "https://www.bilibili.com/video/BV13BhVzXEYg/",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "media/robot-showcases"
+  ],
+  "kind": "video",
+  "desc": "A 2.5 min demo of an engineer robot using vision to line up and exchange ore semi-automatically. The author says the vision system was never used in an official match.",
+  "team": "TDT (Northeastern University)",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "东北大学T-DT视觉兑矿，半自动工程展示。以此视频，寄念我没有正式上场工程视觉。"
+ },
+ {
+  "id": "d7833400",
+  "title": "Vision-guided pick-and-place gantry on M3508 and C board (2026 electronics contest)",
+  "url": "https://github.com/lvy-Xie/26EC",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Electronics contest puzzle machine, not a RoboMaster robot. Raspberry Pi 5 C++ vision plans the moves; STM32F407 C board firmware drives M3508 axes. Has calibration tools, unit tests and a UART protocol with ACK and resend.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2026 E 题拼图装置"
+ }
+]

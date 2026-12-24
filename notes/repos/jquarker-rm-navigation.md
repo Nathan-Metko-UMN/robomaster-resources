@@ -49,4 +49,4 @@ ROS 2 localization, mapping, path planning and obstacle avoidance for the 2025 s
 - No license is stated, so reuse terms are unclear. Ask the authors before copying code. The repository was created and last changed on 2025-05-04.
 - The README credits sentry projects from Shenzhen MSU-BIT University (`pb2025_sentry_nav`), Central South University (`CSU-RM-Sentry`) and South China Agricultural University. Compare these before choosing.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

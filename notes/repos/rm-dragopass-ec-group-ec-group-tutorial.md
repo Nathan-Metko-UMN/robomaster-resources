@@ -39,4 +39,4 @@ A reading list and short course by the DragoPass embedded control group for new 
 - The repository was created and last changed on 2025-06-22 and is now archived, so no updates should be expected.
 - No license is stated. Ask the team before translating or redistributing the PDFs or the test.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

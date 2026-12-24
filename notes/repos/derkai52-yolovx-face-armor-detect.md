@@ -43,4 +43,4 @@ C++ auto-aim detection stage that takes a camera image and returns each armor pl
 - No license is stated, so ask the author about reuse terms. Last change was 2023-03-17.
 - The README credits Shenyang Aerospace University's open-source vision team and links its 2022 infantry code: https://github.com/tup-robomaster/TUP-InfantryVision-2022.git
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -57,4 +57,4 @@ Windows desktop app by team XTYF (NUAA) that imitates the on-robot referee syste
 - The README points to ready-made zip files in `dist/`, but the repository has no `dist` folder. Run from source or build it yourself.
 - No license is stated, so ask the team before reusing code. The official protocol PDF is not included.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

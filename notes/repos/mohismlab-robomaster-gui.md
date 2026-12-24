@@ -56,4 +56,4 @@ A Godot 4.5 and ROS 2 desktop program by MohismLab that shows robots and UWB (ul
 - The README relies on `nlink_parser2`, `uwb_ekf_adapter` and `uwb_goal_nav.py`, but does not link to them, and they are not in its folder list. Without a source of UWB poses, only demo mode is useful.
 - No license is stated. The README reports that Godot 4.5 RC crashes on exit with the separate render thread mode, so that mode is left off.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

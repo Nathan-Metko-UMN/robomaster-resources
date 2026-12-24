@@ -6,7 +6,7 @@
 
 A Python command-line tool (`stm32`) for Linux and Windows that generates STM32 HAL setup code from a TOML file, then builds, flashes and monitors the firmware. It is a general development tool, not robot code. Published by GitHub user Zerius486 in December 2026; no team is named.
 
-[Repository](https://github.com/Zerius486/stm32cube_cli) · Python · license: MITNC-1.0 (MIT terms plus a clause excluding Anthropic; read before use) · last change 2026-12-22
+[Repository](https://github.com/Zerius486/stm32cube_cli) · Python · license: MITNC-1.0 (MIT + NO CLAUDE) · last change 2026-12-22
 
 ## What you need
 
@@ -59,4 +59,4 @@ A Python command-line tool (`stm32`) for Linux and Windows that generates STM32 
 - Very new: created 2026-12-08, last changed 2026-12-22, 0 stars. The README gives no list of boards tested on hardware. CI is set up for Linux and Windows.
 - The README is in Chinese; the language of the files in `docs/` was not checked. Commands, options and file names are in English.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 Qt/OpenCV desktop program for labeling keypoints on armor plates, power runes, ore and the exchange station to train auto-aim and engineer vision models. Built by team Nangong Xiaoying on SJTU's LabelRoboMaster. Usable tool with a full Chinese manual, including armor labeling rules.
 
-[Repository](https://github.com/Astropiper/LabelRoboMaster) · C++ · 2023 · license: MIT (stated on the later copy) · last change 2023-12-18 · **[Code tour](../code-tours/astropiper-labelrobomaster.md)**
+[Repository](https://github.com/Astropiper/LabelRoboMaster) · C++ · 2023 · license: MIT · last change 2023-12-18 · **[Code tour](../code-tours/astropiper-labelrobomaster.md)**
 
 ## What you need
 
@@ -58,4 +58,4 @@ Qt/OpenCV desktop program for labeling keypoints on armor plates, power runes, o
 - A custom mode needs edits to the mode list, window, resource file, SVG template points and class names. Each custom mode supports only two template sizes.
 - MIT license. The README's clone command points to `MonthMoonBird/LabelRoboMaster`, not this repository. No auto-label accuracy is given, and no dataset is listed. Last change 2023-12-18, so check the classes against current rules.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

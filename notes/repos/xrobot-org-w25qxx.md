@@ -46,4 +46,4 @@ A single-header C++ template driver from xrobot-org for Winbond W25Qxx SPI NOR f
 - The driver sets the SPI bus itself to clock polarity low and first-edge sampling. Check this if other devices share the bus.
 - The README gives no speed measurements, tested boards, LibXR version or standalone build steps. The license is Apache-2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

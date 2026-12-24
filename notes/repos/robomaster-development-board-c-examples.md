@@ -46,4 +46,9 @@ Official RoboMaster set of numbered embedded C example projects for the Developm
 - The last change was on 2022-09-03 and the listed tools are old, such as STM32CubeMX 5.2.1. The README does not say whether newer versions work.
 - GitHub does not recognize the license as a standard one. Read `license.txt` before reusing the code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **19.gimbal_task: is the sign of error_delta wrong in gimbal_PID_calc, where motor_gyro is passed in?** By the PID formula, yes: the derivative of the error is minus the angular rate, so -motor_gyro fits. The reply agrees you may add the minus, but notes that similar angle loop code usually passes it as positive. No test reported, so check the sign with a low KD. ([issue 3](https://github.com/RoboMaster/Development-Board-C-Examples/issues/3))
+- **The buzzer example stutters with the short HAL_Delay in the loop.** Use a longer delay. The asker found HAL_Delay(100) works. The reply advises more than 250 ms: Timer 4 runs at 84 MHz, so the lowest buzzer frequency is 84 MHz/(1000+1)/(20000+1), about 4.19 Hz. ([issue 2](https://github.com/RoboMaster/Development-Board-C-Examples/issues/2))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

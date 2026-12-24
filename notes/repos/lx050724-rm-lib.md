@@ -50,4 +50,4 @@ C library of reusable embedded control modules for RoboMaster robots, by GitHub 
 - Watchdog structures must be global variables, not local ones. Queues allocate memory, so call `RMQueueDelete` before dropping a queue or the memory leaks.
 - License is GPL-3.0: if you distribute firmware that includes this code, the GPL source-sharing terms apply.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

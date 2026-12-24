@@ -57,4 +57,4 @@ Trains a YOLO26-pose model to find armor plates and their 4 corners, exports it 
 - The README describes only annotated image output. It mentions no pose solving, tracking, trajectory compensation or gimbal control, so those would have to come from elsewhere.
 - No code license is stated. The README asks users to credit the source of the XJTLU dataset.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

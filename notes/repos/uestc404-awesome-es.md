@@ -25,4 +25,4 @@ A single-page reading list for undergraduates learning computer architecture and
 - The student projects listed are four quadcopters (STM32F411, STM32F401RE, a ROS visual SLAM one and a FreeRTOS one) and a Raspberry Pi recognition robot using TensorFlow. Each is in its own repository.
 - Last changed in January 2022, so some links and tool advice may be out of date. No license is stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

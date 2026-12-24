@@ -54,4 +54,4 @@ Design files for one wheel-legged infantry robot: two SolidWorks chassis version
 - The URDF is described as a chassis export for simulation. No simulator, controller or launch instructions are given.
 - Some file names mention China University of Petroleum (chassis frame) and South China Tiger (leg joint distances). The README does not explain these names or credit a source.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

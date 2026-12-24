@@ -57,4 +57,4 @@ A hands-on teaching project that detects the power rune with a two-keypoint YOLO
 - The step-by-step handbook is a Word file in the top folder. The README, tutorial and troubleshooting guide are also in Chinese.
 - MIT license. The repository was created and last changed on 2026-12-09 and had 0 stars when indexed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

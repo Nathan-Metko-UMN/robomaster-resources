@@ -6,7 +6,7 @@
 
 Python tools for the 2026 University Championship radar station. One script imitates the field's official 2-GFSK broadcast or jamming source; the other receives, demodulates and decodes it. Decoding was checked on one official field recording. The authoring team is not named.
 
-[Repository](https://github.com/LoveApple14434/RM_radar_wireless) · Python · 2026 · license: not stated · last change 2026-12-18
+[Repository](https://github.com/LoveApple14434/RM_radar_wireless) · Python · 2026 · license: not stated · last change 2026-12-18 · **[Code tour](../code-tours/loveapple14434-rm-radar-wireless.md)**
 
 ## What you need
 
@@ -53,4 +53,4 @@ Python tools for the 2026 University Championship radar station. One script imit
 - `--tx-gain-db` is chip gain, not antenna dBm. Defaults: -60 dB for information, which may be too weak on the bench and can be raised, and -10 dB for jamming. Use an attenuator or shielding to avoid receiver overload and interference.
 - README commands use the author's local paths, and the field recording is not in the file list. No license is stated. No link to the rest of a radar station's software is described.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

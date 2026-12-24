@@ -58,4 +58,4 @@ Closed-loop MuJoCo simulation of a sentry with two yaw axes, one pitch axis and 
 - About 280 of the 384 files are in `analysis/`, mostly logs and results. The README does not summarize how closely the simulation matches a real robot; look in the `analysis/fidelity/` reports.
 - No license is stated, so ask the author before reusing code. The repository was created 2026-12-07 and last changed 2026-12-21.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

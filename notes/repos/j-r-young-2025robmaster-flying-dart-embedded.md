@@ -56,4 +56,4 @@ Embedded control code for a RoboMaster 2025 dart launcher by team TRoMaC; the RE
 - The README's opening line says STM32F407, but its body and the GitHub description say STM32F427. Check the chip in the .ioc file before flashing.
 - For another launcher, expect to recheck motor assignment, travel limits, homing stall thresholds, PID gains and the vision message format. The README gives no porting guide.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

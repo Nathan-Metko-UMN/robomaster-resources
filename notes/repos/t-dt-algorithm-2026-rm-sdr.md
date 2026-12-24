@@ -57,4 +57,4 @@ Software-defined radio receiver by team T-DT for RoboMaster. One SDR captures th
 - Red and blue use the same ports and SDR, so only one can run at a time. Automatic side switching and a display of reception quality and data are still on the to-do list.
 - MIT license. The repository was created and last changed on 2026-09-13, so the listing shows no later maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

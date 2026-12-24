@@ -56,4 +56,4 @@ A Python command-line program that flies the small RoboMaster TT (Tello) educati
 - The README names the MIT License, but no license file appears in the top-level listing and GitHub shows no license. Ask the author before reusing the code.
 - The repository was created and last changed on the same day, 2025-08-27, and has 0 stars. There is no sign of later maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

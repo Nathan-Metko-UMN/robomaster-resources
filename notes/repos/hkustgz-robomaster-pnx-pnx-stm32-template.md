@@ -58,4 +58,4 @@ C/C++ firmware base from team PnX for two boards, `h723_mc02` and `f407_cboard`.
 - This note is based on the README and a partial file list; source code was not read. The repository was created 2026-07-16, last changed 2026-12-23, and has 0 stars.
 - The repository is under the MIT license. The bundled ST HAL, CMSIS and ThreadX code has separate license files, including `LICENSED-HARDWARE.txt` for ThreadX.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -57,4 +57,4 @@ Navigation stack for an autonomous sentry robot, published by the Huoxian ("line
 - Obstacle detection worked well with a spatio-temporal voxel layer after robot-body points were filtered out. Filtering points by zone removed the tunnel flaps from the cloud.
 - No license is stated. The work builds on open-source code from the PolarBear (Shenzhen MSU-BIT), Sichuan University and Hunan University teams, which the README links. Last change was 2025-08-22.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

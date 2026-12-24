@@ -50,4 +50,4 @@ Prebuilt simulator that streams camera images to your own auto-aim program and a
 - CUDA, TensorRT and ONNX Runtime are not bundled. Install them separately if your auto-aim code uses them.
 - No license is stated. The README gives no frame rate, latency or physics accuracy figures, and names the packaged manuals as Chinese documents.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

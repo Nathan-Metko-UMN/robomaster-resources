@@ -54,4 +54,4 @@ C++ library by team HXC of Chongqing University of Posts and Telecommunications 
 - Licensed under GPL-3.0. Check its source-sharing terms before including the library in code you distribute.
 - The README badges point to `qingmeijiupiao/DJIMotorCtrlESP`, so that account may hold another copy. Compare the two before choosing one.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

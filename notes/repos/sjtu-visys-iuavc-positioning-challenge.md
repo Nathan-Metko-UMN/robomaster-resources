@@ -54,4 +54,8 @@ Dataset and ROS scoring node for the precise positioning event of the Intelligen
 - Contest Docker entries must not set `ROS_IP` or `ROS_MASTER_URI` in their startup files, because the server assigns them. The scoring node runs on the host, outside the container.
 - No license is stated, and the README gives no dependency list, baseline estimator or reference scores. Last change was 2023-12-08; the download links were not checked for this note.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **catkin build on Ubuntu 18.04 Melodic: 'struct rosbag::RecorderOptions' has no member named 'repeat_latched'** The bundled rosbag player is from Noetic. Fix: delete line 39 of the root CMakeLists.txt; in thirdparty/stage4_rosbag/include/stage4_rosbag/player.h line 180 change list to vector; set judgement.cpp line 74 to mlImageStamp_ReciveStamp = mBagPlayer.iImageStamp_ReciveStamp_; ([issue 1](https://github.com/SJTU-ViSYS/IUAVC-Positioning-Challenge/issues/1))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

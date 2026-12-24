@@ -56,4 +56,4 @@ Top-down 2D Python simulator of a full red versus blue RMUC 2026 match, made to 
 - `simulator_3d.py` and `start_3d_simulator.bat` are in the file list, but the README does not explain them. `SIMULATOR_README.md` was not reviewed for this note.
 - Built by vibe coding (AI-generated code) according to the author. Created 2026-03-27, last changed 2026-04-19. The README is in Chinese, as are the decision labels it lists.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

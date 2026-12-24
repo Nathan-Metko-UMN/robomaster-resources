@@ -45,4 +45,4 @@ A C++ firmware module from xrobot-org for projects built on LibXR. It subscribes
 - The README gives no throughput, latency or drop-rate measurements, no tested boards or baud rates, and no build or flash steps.
 - Licensed under Apache-2.0. Created 2025-05-10, last changed 2026-12-08.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

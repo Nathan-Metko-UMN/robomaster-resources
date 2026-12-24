@@ -48,4 +48,4 @@ C++ module from QDU-Robomaster (Qingdao University) that plays the role of the g
 - The README gives no full build walkthrough, no Webots or LibXR version, no world file and no measured tracking results. The listed files include no world either.
 - The README already has English text beside the Chinese. License is Apache-2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

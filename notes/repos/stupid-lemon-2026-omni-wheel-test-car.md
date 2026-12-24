@@ -6,7 +6,7 @@
 
 STM32F407 firmware and Python bench tools for a four-wheel X-layout omni chassis. It identifies wheel friction and inertia, adds feedforward to the wheel speed loops, and measures spin power. It builds on a colleague's RM2027CB-OMNI project; the team is not named. Straight-line power is not measured.
 
-[Repository](https://github.com/stupid-lemon/2026-omni-wheel-test-car) · C · 2027 · license: not stated · last change 2026-11-30
+[Repository](https://github.com/stupid-lemon/2026-omni-wheel-test-car) · C · 2027 · license: not stated · last change 2026-11-30 · **[Code tour](../code-tours/stupid-lemon-2026-omni-wheel-test-car.md)**
 
 ## What you need
 
@@ -59,4 +59,4 @@ STM32F407 firmware and Python bench tools for a four-wheel X-layout omni chassis
 - Known fault: feedback from ESC ID 1 can drop out after 15-20 s. It also happens with the original firmware; the author blames a CAN connector or harness contact.
 - In bench mode, current is cut after 250 ms without a valid command, and moving a remote stick past 0.30 ends PC control. No license is stated, and the documentation is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

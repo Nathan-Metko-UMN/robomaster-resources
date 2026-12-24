@@ -56,4 +56,4 @@ A C++ component package that runs trained ONNX policies inside RMCS, the robot c
 - The README gives no latency figures, robot test results, hardware specifications, or link to the training repository. It says every model has a deployment receipt, but names a receipt folder only for the wheel-legged models.
 - MIT license. The repository was created 2026-08-29 and last changed 2026-12-23. The README and parameter comments are in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

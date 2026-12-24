@@ -55,4 +55,4 @@ STM32F407 firmware for infantry robot No. 5 of team MechaX, Chongqing University
 - The README does not state the wheel type, wiring, a CAN ID table, or any measured performance, and it does not mention auto-aim.
 - No license file is listed. The README describes the code as internal team firmware, for study and reference only. Ask the authors before reusing it.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ A ROS 2 Humble workspace that maps, localizes and navigates an omnidirectional r
 - For localization drift, the README suggests adjusting the LIO motion model, checking the ground segmentation height and raising the SLAM Toolbox loop closure threshold.
 - The repository is MIT licensed. It bundles other projects such as Fast-LIO, Point-LIO and TEB, so check the license of each package before reuse.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

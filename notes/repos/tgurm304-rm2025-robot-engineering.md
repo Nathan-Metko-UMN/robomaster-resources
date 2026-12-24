@@ -56,4 +56,4 @@ Embedded control firmware for the 2025 swerve-drive engineer of RoboMaster 304, 
 - A fast-blinking yellow LED means the program's identity does not match the data stored on the board. Check it with `about`; if the right code is flashed, clear the stored data with `flash clear`.
 - The last change was on 2025-03-20, so later 2025 season work may not be included.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

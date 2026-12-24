@@ -52,4 +52,4 @@ STM32 firmware for one RoboMaster robot, split into an A board project and a cha
 - Missing from the README: robot type, motor models, wiring, CAN IDs, PID gains, tool versions, and test or match results. Expect to work these out from the code.
 - No license is stated, so ask the author about reuse terms. The repository was created and last changed on 2026-07-07 and has 0 stars.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

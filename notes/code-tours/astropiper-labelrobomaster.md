@@ -6,7 +6,7 @@
 
 Qt/OpenCV desktop program for Linux or Windows PCs that labels keypoints, class and color on RoboMaster images, with optional neural network auto-labeling. The README describes version 1.3.6, built on LabelRoboMaster from SJTU. No robot code is included.
 
-[Repository](https://github.com/Astropiper/LabelRoboMaster) · 2023 · license: MIT (stated on the later copy) · commit `b517820` of 2023-09-15 · [README notes](../repos/astropiper-labelrobomaster.md)
+[Repository](https://github.com/Astropiper/LabelRoboMaster) · 2023 · license: MIT · commit `b517820` of 2023-09-15 · [README notes](../repos/astropiper-labelrobomaster.md)
 
 ## How it runs
 

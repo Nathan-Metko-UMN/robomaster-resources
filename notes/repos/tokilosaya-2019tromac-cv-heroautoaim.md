@@ -59,4 +59,4 @@ C++ auto-aim for a hero robot whose 42 mm and 17 mm barrels share one gimbal. An
 - There is no tuning tool or parameter file, so values are changed in source code. The author calls tuning inconvenient.
 - License is GPL-3.0, so check its terms before sharing code built on it. The last change was in June 2021 and the stated software versions are old.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

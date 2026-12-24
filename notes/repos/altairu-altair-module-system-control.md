@@ -60,4 +60,4 @@ A Windows 11 desktop app that drives motors, servos and solenoid valves over CAN
 - The app checks GitHub Releases at startup and can replace its own `.exe` when the user clicks the update button. Keep a copy of a version that works for you.
 - GitHub does not recognize a standard license (NOASSERTION), and the README does not state the terms. Read `LICENSE` before reusing code. The README names no Ethernet-CAN board supplier or design files.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

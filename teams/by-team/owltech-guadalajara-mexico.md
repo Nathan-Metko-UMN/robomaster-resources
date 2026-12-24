@@ -1,0 +1,20 @@
+<!-- Built by tools/build.py from data/. Edit the data, not this page. -->
+# Owltech (Guadalajara, Mexico)
+
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 6 links · Mexico
+
+## Embedded and control
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Owltech AppCodeTemp wiki: STM32, C and FreeRTOS basics](https://github.com/RobomasterOwltech/AppCodeTemp/wiki) `EN` | wiki | Short guides to STM32 firmware basics: compiling, linking and Make, C bitwise operators and pointers, interrupts and FreeRTOS stream buffers, and flashing boards with st-flash or Keil. Some pages are unfinished. | Owltech (Guadalajara, Mexico) | [Compilation and Make](https://github.com/RobomasterOwltech/AppCodeTemp/wiki/Compilation-and-Make) · [Programming in C](https://github.com/RobomasterOwltech/AppCodeTemp/wiki/Programming-in-C) · [Interrupts and stream buffers](https://github.com/RobomasterOwltech/AppCodeTemp/wiki/Stream-Buffers) · [GitHub](https://github.com/RobomasterOwltech/AppCodeTemp/wiki/Getting-ready-to-upload-code) · [GitHub 2](https://github.com/RobomasterOwltech/AppCodeTemp/wiki/Upload-code-ARM-Tool-Chain) · [Upload code with Keil uVision](https://github.com/RobomasterOwltech/AppCodeTemp/wiki/Upload-code-to-the-robot-with-uKeil-Pro-version) |
+| [Owltech deployTools wiki: WSL, Linux and SSH setup guides](https://github.com/RobomasterOwltech/deployTools/wiki) `EN` | wiki | Beginner guides for preparing a computer for STM32 work: WSL with Ubuntu 20.04 and VS Code, Linux files and package installs, and SSH logins. The WSL page hands off to ARUW's Taproot setup guide. The Docker page is empty. | Owltech (Guadalajara, Mexico) | [Windows Subsystem for Linux setup](https://github.com/RobomasterOwltech/deployTools/wiki/Windows-Subsystem-for-Linux) · [Intro to Linux (Ubuntu)](https://github.com/RobomasterOwltech/deployTools/wiki/Intro-to-Linux) · [SSH guide](https://github.com/RobomasterOwltech/deployTools/wiki/SSH) |
+| [Owltech deployTools: Docker and VS Code setup for STM32 builds](https://github.com/RobomasterOwltech/deployTools) `EN` | tool | Dockerfiles, Ubuntu setup scripts and VS Code tasks that give a whole team the same GNU Arm build environment for STM32 boards. Optional scripts install the cross compiler and CubeMX locally. Docs are partly unfinished. | Owltech (Guadalajara, Mexico) |  |
+| [Owltech FreeRTOS application template with Docker build](https://github.com/RobomasterOwltech/AppCodeTemp) `EN` | template | Starter project for FreeRTOS tasks on top of the team's own middleware. Builds with make and arm-none-eabi-gcc in a dev container; the README's sample build targets STM32F407. Boards are switched through a robotConfig submodule branch. | Owltech (Guadalajara, Mexico) |  |
+| [Owltech peripheral starter projects for Nucleo-H745ZI](https://github.com/RobomasterOwltech/baseProjects) `EN` | code | C templates for setting up single peripherals, mostly on the Nucleo-H745ZI board. Folders cover IMU, accelerometer, ADC, I2C LCD, ultrasonic sensor, keypad and joystick chassis movement. README is a few lines; archived in March 2025. | Owltech (Guadalajara, Mexico) |  |
+
+## Community
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Owltech RoboMaster GitHub organization (Guadalajara, Mexico)](https://github.com/RobomasterOwltech) `EN` | code | Owlware is MIT-licensed middleware between the STM32 HAL and FreeRTOS that drives RoboMaster and some goBILDA hardware. Also has preset pin configs for DJI boards, task templates, a deploy script and the 2024 robot code. | Owltech (Guadalajara, Mexico) | [owlware middleware](https://github.com/RobomasterOwltech/owlware) · [robotConfig (board pin setup)](https://github.com/RobomasterOwltech/robotConfig) · [AppCodeTemp (task template)](https://github.com/RobomasterOwltech/AppCodeTemp) · [deployTools](https://github.com/RobomasterOwltech/deployTools) · [huitlacoche (2024 code)](https://github.com/RobomasterOwltech/huitlacoche) |

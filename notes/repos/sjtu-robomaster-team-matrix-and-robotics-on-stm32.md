@@ -52,4 +52,4 @@ C++ library for robot arm math on STM32: matrix templates over arm_math, DH mode
 - The file list has no motor driver, CAN protocol or operator control modules, and no arm CAD. The arm_math binary or source is not listed either, only headers, so you may need to add it before the demo links.
 - MIT license. Last change was 2023-09-10, and the authors say they are not trained software engineers and that the code may have rough spots.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

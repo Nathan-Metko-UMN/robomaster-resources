@@ -6,7 +6,7 @@
 
 Small C library for STM32 robot boards that streams chosen variables over a Bluetooth serial module to Dream Chaser's Android app for live monitoring. It includes a trimmed generic version and the original infantry version. Receiving tuning values from a phone is a first version only.
 
-[Repository](https://github.com/HansZ8/STM32_BluetoothLog) · C · DreamChaser (Beijing Institute of Technology) · 2022 · license: Non-standard joke license in the README · last change 2022-09-28
+[Repository](https://github.com/HansZ8/STM32_BluetoothLog) · C · DreamChaser (Beijing Institute of Technology) · 2022 · license: bachelor License, Version fff.0 (joke license) · last change 2022-09-28
 
 ## What you need
 
@@ -49,4 +49,4 @@ Small C library for STM32 robot boards that streams chosen variables over a Blue
 - The license text is a joke modeled on Apache 2.0 ("bachelor License", copyright 2021 GDDG08), and GitHub lists no license. Ask the author before reusing the code.
 - There is no example project, and no STM32 model or Bluetooth module is named. The last changelog entry (2022-04-30) fixes a pointer precedence bug and adds a remote controller demo. The last repository change is 2022-09-28.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -54,4 +54,4 @@ STM32F4 firmware that drives a four-motor M3508 mecanum chassis from a DJI remot
 - Nine extra Chinese notes cover architecture, debugging, interference resistance, utility functions, quick reference, DBUS and mecanum math. PDFs of the board A schematic and the remote receiver manual are included.
 - No license is stated, so reuse terms are unknown. The repository was created and last changed on 2025-12-15 and has 0 stars.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

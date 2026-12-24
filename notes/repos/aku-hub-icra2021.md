@@ -46,4 +46,4 @@ Perception code from team "Tongzhou Gongji de Gege" for the 2021 ICRA RoboMaster
 - It targets the AI Challenge: one or two robots per side on a 5.1 m x 8.1 m field. A fusion module merges data from both fixed cameras and the team's two robots to output all 4 robots.
 - No license is stated. The README reports a first prize in the China competition and warns that some of the described methods were developed afterwards and not used in matches.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

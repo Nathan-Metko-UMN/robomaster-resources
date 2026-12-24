@@ -59,4 +59,4 @@ Simulation, training and ROS/Docker deployment code for an autonomous quadrotor 
 - On a machine without a display, set `show_depth` to `false` in the config before evaluation.
 - The README credits DiffPhysDrone, rsl_rl, acados and sru-navigation-learning as support or inspiration.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -57,4 +57,4 @@ C++ auto-aim program by team Evolution of Guilin University of Electronic Techno
 - No license is stated, and the last change was on 2021-10-01. The README gives no accuracy or processing speed figures and does not name the onboard computer; a struct name, `TX2CmdStruct`, hints at a Jetson TX2.
 - For another robot, expect to redo the camera calibration, mounting data, thresholds and serial protocol. The camera code relies on the Dahua SDK, so another camera brand needs a new capture layer.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

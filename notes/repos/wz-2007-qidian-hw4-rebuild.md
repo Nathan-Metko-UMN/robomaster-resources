@@ -57,4 +57,4 @@ Training homework by GitHub user Wz-2007, built on Kisketch/rm-autoaim. It finds
 - MIT license, inherited from upstream. The README names a Gitee repository as the main submission and GitHub as the mirror; its own clone command uses Gitee.
 - The README explains basic image terms, each command and common errors for beginners, but only in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

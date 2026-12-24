@@ -57,4 +57,4 @@ Bare-metal C firmware by the Wuhan University of Science and Technology Robocon 
 - The README has no referee system, power limit or shooter code description, so a RoboMaster robot would need those added. It also reports no measured performance results.
 - No license is stated. The README covers only `C_Board/`; the other folders (`02test_clion/`, `Chassis/`, `RC_Review_2026/`, `RC_Source_2026/`, `Rabbit/`, `elephant/`) are not explained.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

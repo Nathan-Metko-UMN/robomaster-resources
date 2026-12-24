@@ -49,4 +49,4 @@ ROS 2 packages from IRobot (Xidian University) that read the referee system seri
 - Both links default to `/dev/ttyUSB0`, so change at least one device name if you enable both.
 - The README does not explain the `/rm_referee/tx` request format, list dependencies beyond the submodules, or give latency or match test results. License: Apache-2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

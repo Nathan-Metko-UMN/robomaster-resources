@@ -47,4 +47,4 @@ Example firmware that estimates attitude from the RoboMaster Type C board's IMU 
 - The README gives no tuning values, mounting-orientation setup, CPU load or flashing steps. Check the code for noise settings, the chi-square threshold and axis directions before using it on another robot.
 - No license is stated, so ask the author about reuse terms. The last change was in August 2022.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

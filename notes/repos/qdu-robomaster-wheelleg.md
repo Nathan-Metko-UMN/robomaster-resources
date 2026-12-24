@@ -50,4 +50,4 @@ C++ module from QDU-Robomaster that balances and drives a wheel-legged chassis w
 - Not in the README: compiler and board setup, flashing, a tuning procedure, test results, CAD, and the season or robot it was used on.
 - Licensed under Apache-2.0. Created 2025-12-10, last changed 2026-12-23. The QDU-Robomaster modules it depends on are separate; check their licenses too.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

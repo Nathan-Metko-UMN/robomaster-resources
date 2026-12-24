@@ -58,4 +58,4 @@ A simulated RoboMaster EP finds blue prisms and red cylinders with two cameras, 
 - No license is stated, so reuse terms are unclear. Ask the author before copying code.
 - This is a condensed version. The README says the full delivery, with 14 process videos, intermediate scripts and scene backups, is in the group repository `Peichen-Shi/Robot-2026-8`. The README and most file names are in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

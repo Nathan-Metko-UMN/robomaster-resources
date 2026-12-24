@@ -50,4 +50,4 @@ A C++ module from xrobot-org that reads a Bosch BMI088 6-axis IMU over SPI, publ
 - It publishes only angular velocity and acceleration. The README describes no attitude estimation, names no supported boards, gives no build or flash steps and reports no measured drift or noise.
 - Apache-2.0 license. The README is already bilingual, so no translation is needed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

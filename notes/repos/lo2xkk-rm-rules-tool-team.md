@@ -6,7 +6,7 @@
 
 Local Python web app that turns the official RoboMaster rule PDFs into a searchable database. It lists every clause matching a search, compares clauses between versions or seasons, and shows the matching PDF page. It is not robot code. The author's team is not stated.
 
-[Repository](https://github.com/Lo2xKK/rm-rules-tool-team) · Python · 2026 · license: MIT · last change 2026-09-05
+[Repository](https://github.com/Lo2xKK/rm-rules-tool-team) · Python · 2026 · license: MIT · last change 2026-09-05 · **[Code tour](../code-tours/lo2xkk-rm-rules-tool-team.md)**
 
 ## What you need
 
@@ -60,4 +60,4 @@ Local Python web app that turns the official RoboMaster rule PDFs into a searcha
 - The page checks for updates when opened, and a button downloads only new versions. If the database is empty, the page offers a one-click first download.
 - MIT license for the code. The repository was created and last changed on 2026-09-05 and has 0 stars, so there is little sign of outside use.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

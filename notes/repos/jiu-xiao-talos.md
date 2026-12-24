@@ -56,4 +56,4 @@ Auto-aim software for a RoboMaster robot's onboard computer. It covers sensor in
 - To move it to another robot, start with a new `config/robot/<name>.toml` and check `calibration.toml`. The README has no porting guide.
 - The README credits earlier open-source auto-aim projects, including sp_vision_25 (Tongji), rm_vision and FYT2024_vision, which are useful for comparison.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

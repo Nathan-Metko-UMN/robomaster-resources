@@ -55,4 +55,4 @@ A RoboMaster training assignment in C++ for ROS 2 Humble. Trainees fork it and w
 - No license is stated, so ask the author before reusing or redistributing the material.
 - This note is based on the README and file list. The assignment, tutorial and source files were not read; the README does not name the team or camera model.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -1,0 +1,1555 @@
+[
+ {
+  "id": "6df91a3d",
+  "title": "3SE SerialLeg wheel-legged robot: RL training and sim2sim framework",
+  "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_rl",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "PPO training in MJLab (MuJoCo-Warp) for the 6-DOF SerialLeg robot, with flat and rough tasks and an RMUC 2027 field scene. Runs exported ONNX policies (MLP, GRU) in MuJoCo for sim2sim. Training needs Linux, an NVIDIA GPU and CUDA 12.4+.",
+  "team": "3SE (Southeast University)",
+  "season": 2027,
+  "lang": "zh",
+  "access": "if the link fails, open it from the wiki menu",
+  "best": true,
+  "orig": "SE3 Wheel Leg",
+  "files": [
+   {
+    "name": "Getting started guide",
+    "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_rl/blob/main/docs/how_to_start.md"
+   },
+   {
+    "name": "Training guide",
+    "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_rl/blob/main/docs/train.md"
+   },
+   {
+    "name": "Training task architecture",
+    "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_rl/blob/main/docs/task_architecture.md"
+   },
+   {
+    "name": "ONNX metadata runtime",
+    "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_rl/blob/main/docs/onnx_runtime.md"
+   },
+   {
+    "name": "RMUC 2027 field scene",
+    "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_rl/blob/main/docs/rmuc2027_field.md"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_rl/blob/main/docs/SerialLeg_%E5%88%9B%E6%96%B0%E7%82%B9%E8%AF%B4%E6%98%8E.docx"
+   },
+   {
+    "name": "Word download",
+    "url": "https://raw.githubusercontent.com/3SE-Competitive-Robotics-Team/se3_rl/main/docs/SerialLeg_%E5%88%9B%E6%96%B0%E7%82%B9%E8%AF%B4%E6%98%8E.docx"
+   }
+  ]
+ },
+ {
+  "id": "2acdf417",
+  "title": "mjlab: robot reinforcement learning with the Isaac Lab API on MuJoCo-Warp",
+  "url": "https://github.com/mujocolab/mjlab",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Python framework for training robot policies with Isaac Lab's manager-based API on GPU-accelerated MuJoCo Warp. Has Unitree G1 velocity and motion-imitation examples and two notebooks. Training needs an NVIDIA GPU. Not RoboMaster-specific.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "best": true,
+  "files": [
+   {
+    "name": "Documentation",
+    "url": "https://mujocolab.github.io/mjlab/"
+   },
+   {
+    "name": "New task notebook",
+    "url": "https://github.com/mujocolab/mjlab/blob/main/notebooks/create_new_task.ipynb"
+   }
+  ]
+ },
+ {
+  "id": "568f27d1",
+  "title": "Reinforcement learning framework for balancing infantry (Wheel-Legged-Gym)",
+  "url": "https://github.com/clearlab-sustech/Wheel-Legged-Gym",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Isaac Gym training setup for wheel-legged balancing robots, built on legged_gym and rsl_rl by CLEAR Lab at SUSTech. Has end-to-end and VMC tasks; the VMC ones make it easier to deploy on closed-chain legs. Needs Isaac Gym Preview 4.",
+  "season": 2024,
+  "lang": "en",
+  "best": true,
+  "orig": "深度强化学习训练平衡步兵机器人开源",
+  "files": [
+   {
+    "name": "Release and demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1QA4m1w7KN/"
+   },
+   {
+    "name": "Earlier RL motion demo (2023)",
+    "url": "https://www.bilibili.com/video/BV1jc411P7pa/"
+   }
+  ]
+ },
+ {
+  "id": "ecf29bb3",
+  "title": "rl_sar: simulate and deploy reinforcement learning policies on real robots",
+  "url": "https://github.com/fan-ziqi/rl_sar",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "C++ framework for testing trained policies in Gazebo or MuJoCo (partial), then running them on hardware. ROS Noetic and ROS 2 Foxy/Humble, libtorch and onnxruntime. Ships policies for 12 legged, wheeled and humanoid robots. Not RoboMaster-specific.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "best": true
+ },
+ {
+  "id": "afa72280",
+  "title": "RM2026 reinforcement learning control for a wheel-legged infantry",
+  "url": "https://bbs.robomaster.com/article/1940342",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Trains a wheel-legged robot in legged_gym, exports ONNX, checks it in MuJoCo and runs on the real robot. Includes URDF, closed-chain XML, network notes and a timeline. Known bug: closed-chain model cannot turn in MuJoCo.",
+  "team": "EGA (Fudan University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "【RM2026 复旦大学 星云EGA战队】平衡步兵强化学习控制训练开源",
+  "files": [
+   {
+    "name": "fudan_rl_wheel_leg (GitHub)",
+    "url": "https://github.com/yly-true/fudan_rl_wheel_leg.git"
+   },
+   {
+    "name": "Robot URDF (infantry_V4.zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1791bd11f57b432aa9602d56fc7473101787035780220/infantry_V4.zip"
+   },
+   {
+    "name": "MuJoCo XML with gas spring model (infantry_V4.zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/db4e6618832d4d5bad6b667ce7a859a41787037098291/infantry_V4.zip"
+   },
+   {
+    "name": "Wheel-Legged-Gym, the base repo (GitHub)",
+    "url": "https://github.com/clearlab-sustech/Wheel-Legged-Gym.git"
+   },
+   {
+    "name": "Online URDF viewer",
+    "url": "https://viewer.robotsfan.com/"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/yly-true/fudan_rl_wheel_leg"
+   }
+  ]
+ },
+ {
+  "id": "ac038e4e",
+  "title": "RM2026 wheel-legged infantry reinforcement learning: training and deployment code",
+  "url": "https://bbs.robomaster.com/article/1942489",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Isaac Lab training for flat and rough terrain with spinning (PPO, DreamWaQ, HimLoco, NP3O), plus ROS 2 control and MuJoCo sim2sim/sim2real code. Covers closed-chain leg models, system identification, reward design and compute cost.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "【RM2026 华南理工大学 华南虎战队】轮足步兵强化学习运动控制训练与部署框架开源",
+  "files": [
+   {
+    "name": "GitHub: training repo (wheeled-legged_RL)",
+    "url": "https://github.com/scutrobotlab/wheeled-legged_RL.git"
+   },
+   {
+    "name": "GitHub: deployment repo (wheelbipe_ros2_sim2sim)",
+    "url": "https://github.com/scutrobotlab/wheelbipe_ros2_sim2sim.git"
+   },
+   {
+    "name": "Guide: exporting models from SolidWorks",
+    "url": "https://scutrobotlab.feishu.cn/wiki/MDApwghO5ichLckV2gGcB4xynRg"
+   },
+   {
+    "name": "Guide: exporting models from SolidWorks, V2.0",
+    "url": "https://scutrobotlab.feishu.cn/wiki/NgrPwkZ5Ji07u7kHo18c5vRgnGh?renamingWikiNode=false"
+   },
+   {
+    "name": "Network architecture comparison",
+    "url": "https://scutrobotlab.feishu.cn/wiki/W69bwboo7ixYtOkMcUvcKQXcnkc?from=from_copylink"
+   },
+   {
+    "name": "Real vs simulated joint curves after identification (video)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f5af1d0a25f84726a2ddd29a56957d491787594414535/calibration.mp4"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/scutrobotlab/wheeled-legged_RL"
+   },
+   {
+    "name": "Pretrained models",
+    "url": "https://github.com/scutrobotlab/wheeled-legged_RL/tree/main/pretrained/26_infantry"
+   },
+   {
+    "name": "Third-party notices",
+    "url": "https://github.com/scutrobotlab/wheeled-legged_RL/blob/main/THIRD_PARTY_NOTICES.md"
+   }
+  ]
+ },
+ {
+  "id": "5e9b3203",
+  "title": "RMUC 2027 wheel-legged robot: RL policy for driving field routes (AME-2 method)",
+  "url": "https://github.com/liuskywalkerjskd/RMUC-Perceptive-Locomotion",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control",
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Reinforcement learning policy that drives a simulated wheel-legged robot over RMUC routes with a Livox MID-360 and an 8x8 ToF sensor. Has a checkpoint, MuJoCo-Warp training, ONNX export and Isaac Sim tests. No real-robot results shown.",
+  "season": 2027,
+  "lang": "en",
+  "best": true,
+  "orig": "RMUC2027 Wheel-Leg Traversal (AME-2)",
+  "files": [
+   {
+    "name": "Browser driving demo (Hugging Face)",
+    "url": "https://huggingface.co/spaces/liuskywalkerjskd/RM-Drive"
+   },
+   {
+    "name": "AME-2 paper (arXiv)",
+    "url": "https://arxiv.org/abs/2601.08485"
+   },
+   {
+    "name": "Bilibili video",
+    "url": "https://www.bilibili.com/video/BV1UsUvzXE48/"
+   },
+   {
+    "name": "Serial-leg robot model by COD, Univ. of Science and Technology Liaoning (forum)",
+    "url": "https://bbs.robomaster.com/article/1315669"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/2290476"
+   }
+  ]
+ },
+ {
+  "id": "3adfe1e0",
+  "title": "Self-play reinforcement learning for multi-robot AI Challenge match strategy",
+  "url": "https://github.com/luo-li-ba-suo/RoboMaster-University-AI-Challenge-with-RL",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation",
+   "papers/multi-robot",
+   "autonomy/ai-challenge"
+  ],
+  "kind": "code",
+  "desc": "PPO with LSTM and 1D convolution, trained by self-play in the included 2D simulator (robomaster2D). The README reports up to 92% wins against an attacking behavior tree plus A* opponent and links a demo video and an IEEE paper.",
+  "team": "I Hiter (Harbin Institute of Technology)",
+  "season": 2022,
+  "lang": "zh",
+  "best": true,
+  "orig": "Robomaster AI Challenge仿真环境",
+  "files": [
+   {
+    "name": "ROBIO 2022 paper (abstract)",
+    "url": "https://doi.org/10.1109/robio55434.2022.10011827"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://m.bilibili.com/video/BV1Xe411N7rC"
+   },
+   {
+    "name": "Project page",
+    "url": "https://ieeexplore.ieee.org/document/10011827"
+   },
+   {
+    "name": "Project page",
+    "url": "https://ieeexplore.ieee.org/abstract/document/10011827"
+   }
+  ]
+ },
+ {
+  "id": "d4312a6d",
+  "title": "UCAS SAS MuJoCo RL platform for wheel-legged infantry with STM32 export",
+  "url": "https://gitee.com/ucas-sas-robot-team/wheelleg_infantry",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "MuJoCo and PyTorch training (PPO, HIMLoco) on native Windows, with DM8009 motor limits, gas springs and a 3v3 field. Covers jumps, stairs, impacts and self-righting. Exports the policy as C99 for STM32: 307 KB flash, 74 us per call in the GCC check.",
+  "team": "SAS (University of Chinese Academy of Sciences)",
+  "season": 2027,
+  "lang": "zh",
+  "best": true,
+  "orig": "轮腿步兵 MuJoCo 仿真与强化学习平台"
+ },
+ {
+  "id": "3bfe7f60",
+  "title": "16-DOF four-wheel-legged robot: RL training, MuJoCo simulation and full design files",
+  "url": "https://bbs.robomaster.com/article/1946179",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation",
+   "community/chat"
+  ],
+  "kind": "code",
+  "desc": "Robocon robot, not RoboMaster. Has mjlab tasks for flat, rough and crawl terrain, MJCF model, sample policies and sim2sim tools. The full repo adds SolidWorks/STEP CAD, BOM, firmware and ROS 2/C++ deployment on a Jetson Orin Nano.",
+  "team": "HYNova (Shandong Huayu University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT (training repo and full project repo); CC BY-NC-SA 4.0 (post)",
+  "orig": "【RC2026 山东华宇工学院HYNova战队】16DOF轮足机器人强化学习、仿真与 Sim2Sim 开源",
+  "files": [
+   {
+    "name": "Training and simulation code (GitHub)",
+    "url": "https://github.com/wusi321/RC_Legged_Training_Simulation"
+   },
+   {
+    "name": "Robot deployment and ROS 2 control (GitHub)",
+    "url": "https://github.com/Dichen33/RC_Legged_Control"
+   },
+   {
+    "name": "Full project: CAD, hardware, firmware, software (GitHub)",
+    "url": "https://github.com/zeitvex/RC_WheelLeg"
+   },
+   {
+    "name": "QQ group join page",
+    "url": "https://qm.qq.com/q/HkdRYwtAYg"
+   }
+  ]
+ },
+ {
+  "id": "f78e7188",
+  "title": "2022 CoG RoboMaster Sim2Real entry: RL navigation and combat",
+  "url": "https://github.com/Jincate/COG",
+  "cat": "autonomy/learning",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Deep reinforcement learning code for EP robot navigation and combat in the CoG 2022 challenge. PyTorch 1.10.2 and Python 3.7, with training and test scripts, a model folder, conda files, a PDF report and a demo video.",
+  "team": "University of Chinese Academy of Sciences",
+  "season": 2022,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Challenge environment repo (CASIA)",
+    "url": "https://github.com/DRL-CASIA/COG-sim2real-challenge"
+   },
+   {
+    "name": "Challenge page",
+    "url": "https://eval.ai/web/challenges/challenge-page/1513/overview"
+   }
+  ]
+ },
+ {
+  "id": "423c7ee0",
+  "title": "DDT Lab: RL locomotion training for wheel-legged robots",
+  "url": "https://github.com/DDTRobot/DDT_Lab",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Vendor code, not RoboMaster-specific. Trains the Tita wheel-legged biped and D1 wheeled quadruped with NP3O, a constrained PPO variant, in Isaac Lab 2.3.0 and Isaac Sim 5.1. A separate repo offers Isaac Gym training environments.",
+  "team": "Direct Drive Technology (company)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Isaac Gym version",
+    "url": "https://github.com/DDTRobot/ddt_rl_isaacgym"
+   },
+   {
+    "name": "Robot models and deployment code",
+    "url": "https://github.com/DDTRobot/ddt_ros2_control"
+   }
+  ]
+ },
+ {
+  "id": "aa8b8649",
+  "title": "Deep Robotics rl_training: Isaac Lab locomotion training tasks",
+  "url": "https://github.com/DeepRoboticsLab/rl_training",
+  "cat": "autonomy/learning",
+  "kind": "code",
+  "desc": "Reinforcement learning locomotion tasks for Deep Robotics robots such as the Lite3, built on Isaac Lab 2.3.2, Isaac Sim 5.1.0 and RSL-RL 5.0.1. Not RoboMaster code, but credited as a reference in a RoboMaster forum post.",
+  "lang": "en",
+  "license": "BSD-3-Clause"
+ },
+ {
+  "id": "60dd9f9f",
+  "title": "Genesis RL training environment for two-wheel-legged robots",
+  "url": "https://www.bilibili.com/video/BV14eKKeiEJB/",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "video",
+  "desc": "Trains a wheel-legged robot in the Genesis simulator; the video covers the first, flat-ground version and shows 100 to 5,000 iterations. The repo has since added terrain, domain randomization and MuJoCo sim2sim. The author advises using a release, not main.",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "【开源】genesis双轮足机器人强化学习（基础版）",
+  "files": [
+   {
+    "name": "Code (GitHub)",
+    "url": "https://github.com/Albusgive/wheel_legged_genesis"
+   }
+  ]
+ },
+ {
+  "id": "29585da7",
+  "title": "Graph neural network control of several RoboMaster robots in a passage (ICRA 2022)",
+  "url": "https://github.com/proroklab/ros2_multi_agent_passage",
+  "cat": "autonomy/learning",
+  "also": [
+   "papers/multi-robot"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 code for a paper on running graph neural network policies on multiple robots. Includes pre-trained models, a RoboMaster simulation, and centralized RVO, centralized GNN and decentralized GNN modes. Real-robot steps are missing.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Paper on arXiv",
+    "url": "https://arxiv.org/abs/2111.01777"
+   },
+   {
+    "name": "Policy training code",
+    "url": "https://github.com/proroklab/rl_multi_agent_passage"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://www.youtube.com/watch?v=COh-WLn4iO4"
+   }
+  ]
+ },
+ {
+  "id": "9132a117",
+  "title": "Humanoid motion control guide, from classic control to RL (RoboParty)",
+  "url": "https://roboparty.feishu.cn/wiki/GvUxwKVeNiGa7kku6vEcvqfKn87",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "article",
+  "desc": "Long guide from classic control (LIP, VMC, WBC, MPC) to reinforcement learning and behavior foundation models. Each method gets its principle, pseudocode-style code and limits. Written for humanoids; the theory helps balancing robots.",
+  "lang": "zh",
+  "orig": "人形机器人运动控制Know-How"
+ },
+ {
+  "id": "22ba5e35",
+  "title": "Isaac Gym RL training for the DIABLO wheel-legged robot",
+  "url": "https://github.com/DDTRobot/Col_DIABLO_Issac_RL",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Python training and playback scripts for a two-wheeled legged robot, based on Wheel-Legged-Gym with changed rewards and the DIABLO model. Needs Isaac Gym Preview 4 and Python 3.8; converges in about 3,000 iterations.",
+  "lang": "en",
+  "orig": "Col_DIABLO_Issac_RL",
+  "files": [
+   {
+    "name": "Wheel-Legged-Gym (base project)",
+    "url": "https://github.com/clearlab-sustech/Wheel-Legged-Gym"
+   }
+  ]
+ },
+ {
+  "id": "8f35140e",
+  "title": "Isaac Lab reinforcement learning for a RoboMaster mecanum robot",
+  "url": "https://github.com/Thilaksan10/robomaster_isaaclab",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Trains and benchmarks motion controllers in Isaac Lab: a fully learned policy and a hybrid offset controller, each with and without domain randomization. Tests on racetrack and edge-case paths. Has step-by-step reproduction docs.",
+  "lang": "en",
+  "license": "MIT",
+  "access": "site blocks some visitors",
+  "files": [
+   {
+    "name": "Reproduction guide",
+    "url": "https://github.com/Thilaksan10/robomaster_isaaclab/blob/HEAD/docs/ROBOMASTER_REPRODUCTION.md"
+   }
+  ]
+ },
+ {
+  "id": "9b09bafe",
+  "title": "Language-Driven Exploration: RL policies deployed on RoboMaster EP",
+  "url": "https://github.com/NicPfitzer/LanguageDrivenExploration",
+  "cat": "autonomy/learning",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Research code for training agents that follow natural-language instructions, using BenchMARL (MAPPO by default) or TorchRL. Includes ROS 2 Humble launch files to run trained policies on real EP robots.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "ROS 2 RoboMaster messages (dependency)",
+    "url": "https://github.com/proroklab/ros2_robomaster_msgs"
+   }
+  ]
+ },
+ {
+  "id": "52d6af1a",
+  "title": "Legged robot reinforcement learning primer with Isaac Gym and legged_gym",
+  "url": "https://za8k8pe2ezm.feishu.cn/wiki/N5hFwIrC3isrVckQRRPcx6cHnPs",
+  "cat": "autonomy/learning",
+  "kind": "article",
+  "desc": "Setup steps for Miniconda, PyTorch, Isaac Gym and MuJoCo, then a parameter-by-parameter walk through ETH's legged_gym config and reward functions. Includes a legged_gym zip. The author warns the open code is not ready for real robots.",
+  "lang": "zh",
+  "orig": "深入浅出强化学习",
+  "files": [
+   {
+    "name": "Notes on legged robot kinematics and control",
+    "url": "https://my.feishu.cn/wiki/D88NwctmXieODakf3f1cPWCinfe"
+   }
+  ]
+ },
+ {
+  "id": "d4ec74d5",
+  "title": "LimX TRON1 locomotion training in Isaac Lab, including a wheel-legged version",
+  "url": "https://github.com/limxdynamics/tron1-rl-isaaclab",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "PPO training for point-foot, sole-foot and wheel-foot TRON1 robots, USD models included. Flat ground, no perception, no trained policies. Learned velocity estimator; exports TorchScript and ONNX. Not a RoboMaster robot.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "MuJoCo simulator for sim-to-sim checks",
+    "url": "https://github.com/limxdynamics/tron1-mujoco-sim"
+   },
+   {
+    "name": "Python deployment with pre-trained policies",
+    "url": "https://github.com/limxdynamics/tron1-rl-deploy-python"
+   },
+   {
+    "name": "ROS 2 deployment",
+    "url": "https://github.com/limxdynamics/tron1-rl-deploy-ros2"
+   },
+   {
+    "name": "Robot description files",
+    "url": "https://github.com/limxdynamics/tron1-robot-description"
+   }
+  ]
+ },
+ {
+  "id": "218e981f",
+  "title": "LocoWiki: legged robot control and reinforcement learning notes",
+  "url": "https://wcn9j5638vrr.feishu.cn/wiki/space/7570988375279517715",
+  "cat": "autonomy/learning",
+  "also": [
+   "community/wikis",
+   "learning/robotics-courses"
+  ],
+  "kind": "wiki",
+  "desc": "Entry-level notes on legged robot motion control for hobbyists, contest teams and new researchers: classic control and part selection from ROBOCON quadrupeds, plus an RL quadruped project (AMP, HIMLoco). The humanoid section is still being built.",
+  "lang": "zh",
+  "orig": "机器人运控开发飞书知识库（LocoWiki）",
+  "files": [
+   {
+    "name": "Project website",
+    "url": "https://locowiki.github.io/"
+   },
+   {
+    "name": "LocoWiki repo (GitHub)",
+    "url": "https://github.com/LocoWiki/LocoWiki"
+   },
+   {
+    "name": "Parallel-leg quadruped project",
+    "url": "https://github.com/Lain-Ego0/ROBOCON-BRS_robot"
+   }
+  ]
+ },
+ {
+  "id": "2ee83107",
+  "title": "MAPPO reinforcement learning workspace for RoboMaster navigation and combat in Gazebo",
+  "url": "https://github.com/742218745/RM_MAPPO",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Trains multi-agent PPO policies on an RMUC 2026 field model (28 x 15 m) in ROS 2 Humble and Gazebo Fortress. Gymnasium environment, 4-stage curriculum, headless mode and 4.5x real-time factor. Uses PyTorch.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RoboMaster RL Training Workspace"
+ },
+ {
+  "id": "44284c63",
+  "title": "Mastiff quadruped locomotion training in Isaac Lab with PPO",
+  "url": "https://github.com/unnc-aim/Control-Quadruped-Isaaclab-Training",
+  "cat": "autonomy/learning",
+  "kind": "code",
+  "desc": "Isaac Lab and RSL-RL project that trains a self-built 12-joint quadruped to walk on flat and rough ground. The Chinese README teaches PPO, rewards, terrain curriculum and domain randomization.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "lang": "zh"
+ },
+ {
+  "id": "9a92cba8",
+  "title": "MC02-Infantry-RL: wheel-legged robot URDF, MuJoCo simulation and PPO training",
+  "url": "https://github.com/34fdsf232sa/MC02-Infantry-RL",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation",
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "URDFs for the full robot and bare chassis, MuJoCo 3.4 PPO training on five terrains, and an ONNX policy for the RDK X5. The best checkpoint passed 38 of 40 simulated runs with no gas springs. Uses Xiaomi hip motors and M3508 wheels.",
+  "lang": "zh",
+  "orig": "轮腿平衡步兵整车/底盘 URDF、MuJoCo 3.4 五地形 20 导轮无气弹簧仿真与强化学习训练部署套件",
+  "files": [
+   {
+    "name": "Full trained checkpoints (GitHub release)",
+    "url": "https://github.com/34fdsf232sa/MC02-Infantry-RL/releases/tag/v4-6dof-champ"
+   },
+   {
+    "name": "Training strategy log",
+    "url": "https://github.com/34fdsf232sa/MC02-Infantry-RL/blob/main/docs/training_strategy_log.md"
+   },
+   {
+    "name": "Firmware that runs the policy",
+    "url": "https://github.com/34fdsf232sa/MC02-Infantry"
+   },
+   {
+    "name": "Early planning document (archived)",
+    "url": "https://github.com/34fdsf232sa/GoodSmileRacing-RL"
+   }
+  ]
+ },
+ {
+  "id": "320c5367",
+  "title": "Offline reinforcement learning for match decisions from RMUC 2026 referee logs",
+  "url": "https://github.com/Harkerbest/RMUC-OfflineRL",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/decision",
+   "strategy/data"
+  ],
+  "kind": "code",
+  "desc": "PyTorch code training IQL, behavior cloning and Decision Transformer on 613 logged matches to pick a move goal, target and fire permission each second. README reports no gain over cloning and two label flaws to fix first. No weights.",
+  "team": "Navigator (Beijing Normal-Hong Kong Baptist University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "【RMUC2026-全兵种自主决策离线强化学习框架】北师香港浸会大学算法组",
+  "files": [
+   {
+    "name": "Match dataset, official forum post",
+    "url": "https://bbs.robomaster.com/article/1936220"
+   },
+   {
+    "name": "Forum write-up",
+    "url": "https://bbs.robomaster.com/article/1936370"
+   },
+   {
+    "name": "Follow-up report, including label flaws found",
+    "url": "https://github.com/Harkerbest/RMUC-OfflineRL/blob/main/jev_demo/REPORT.md"
+   },
+   {
+    "name": "Replay viewer and heatmap guide",
+    "url": "https://github.com/Harkerbest/RMUC-OfflineRL/blob/main/viz/README.md"
+   }
+  ]
+ },
+ {
+  "id": "96eaec57",
+  "title": "Paper: Deep PILCO vs deep Q-learning for AI Challenge robot positioning",
+  "url": "https://arxiv.org/abs/2007.10675",
+  "cat": "autonomy/learning",
+  "also": [
+   "papers/multi-robot",
+   "autonomy/ai-challenge"
+  ],
+  "kind": "paper",
+  "desc": "ShanghaiTech and Harvard authors learn where a robot should move to see enemies in the 2v2 ICRA RoboMaster AI Challenge. Tested in Gazebo and on a real 5 x 8 m arena; Deep PILCO converged in far fewer episodes than DQL.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "PDF",
+    "url": "https://arxiv.org/pdf/2007.10675"
+   },
+   {
+    "name": "HTML version",
+    "url": "https://arxiv.org/html/2007.10675v4"
+   }
+  ]
+ },
+ {
+  "id": "ac14d347",
+  "title": "Policy network comparison for wheel-legged infantry reinforcement learning",
+  "url": "https://scutrobotlab.feishu.cn/wiki/W69bwboo7ixYtOkMcUvcKQXcnkc",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "wiki",
+  "desc": "Compares four network designs for a balancing infantry policy: residual GRU, 5-frame stacking, and two that follow HIM and RMA. Gives the 35 policy inputs, 69 critic inputs, 6 actions and design reasons.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "网络架构对比",
+  "files": [
+   {
+    "name": "Training code (GitHub)",
+    "url": "https://github.com/scutrobotlab/wheeled-legged_RL.git"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1942489"
+   }
+  ]
+ },
+ {
+  "id": "e6228a7c",
+  "title": "Radar-station policy that directs the sentry, RMUC 2027 (based on RMUC-OfflineRL)",
+  "url": "https://github.com/sihp3285-cell/RMUC-OfflineRL",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Radar-side policy outputs movement coordinates that the sentry executes, using chase and recovery networks plus rules. Includes PPO training, 2027 telemetry decoding and offline training on public 2026 match logs. Python.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT (code only; match data is under DJI RoboMaster terms)",
+  "orig": "RMUC-OfflineRL",
+  "files": [
+   {
+    "name": "Training procedure",
+    "url": "https://github.com/sihp3285-cell/RMUC-OfflineRL/blob/main/docs/TRAINING_SOP.md"
+   },
+   {
+    "name": "2027 protocol decoder",
+    "url": "https://github.com/sihp3285-cell/RMUC-OfflineRL/blob/main/rm_rl/waypoint/protocol27.py"
+   },
+   {
+    "name": "Stable version test report",
+    "url": "https://github.com/sihp3285-cell/RMUC-OfflineRL/blob/main/rm_runs/radar_stability_20261124/REPORT.md"
+   },
+   {
+    "name": "Release version README",
+    "url": "https://github.com/sihp3285-cell/RMUC-OfflineRL/blob/aa12900/README.md"
+   },
+   {
+    "name": "Original project (Harkerbest)",
+    "url": "https://github.com/Harkerbest/RMUC-OfflineRL"
+   }
+  ]
+ },
+ {
+  "id": "a9ef43f1",
+  "title": "Reinforcement learning environment for a serial wheel-legged infantry robot",
+  "url": "https://github.com/cpbsdj/Infantry_RL_train",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Velocity-tracking training on flat and rough terrain, built on mjlab (MuJoCo). README covers setup, logging, single and multi-GPU training, and replaying trained policies in MuJoCo or a browser. Needs an NVIDIA GPU.",
+  "lang": "zh",
+  "orig": "基于 mjlab 框架的 RoboMaster 串联轮腿机器人强化学习训练环境"
+ },
+ {
+  "id": "f616da06",
+  "title": "Reinforcement learning for a walking quadruped, ROBOCON 2026 (Isaac Lab, PPO)",
+  "url": "https://bbs.robomaster.com/article/1938225",
+  "cat": "autonomy/learning",
+  "kind": "code",
+  "desc": "Trains a 12-joint robot that senses only IMU and joint data. Reports 3 m/s on rough ground and stable stairs under 15 cm. Includes a motor model fitted to real motor data but no trained policy. README explains rewards and curriculum.",
+  "team": "FZSD (Fuzhou University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0 (code), CC BY-NC-SA 4.0 (forum post)",
+  "orig": "【RC2026 福州大学浮舟湿地实验室 马术强化学习运控训练开源】",
+  "files": [
+   {
+    "name": "GitHub repo (built on robot_lab)",
+    "url": "https://github.com/Taojunfeng123/quadruped_robot_lab"
+   },
+   {
+    "name": "Match video (mp4, 14 MB)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9281863ddf4a444bad9710c1896bde121786270366162/mmexport1786270308320.mp4"
+   },
+   {
+    "name": "On-robot deployment post (summary only, its GitHub link is dead)",
+    "url": "https://bbs.robomaster.com/article/1941477"
+   }
+  ]
+ },
+ {
+  "id": "590b0ecb",
+  "title": "Reinforcement learning policy runner for RMCS robots (rmcs_rl)",
+  "url": "https://github.com/Alliance-Algorithm/rmcs_rl",
+  "cat": "autonomy/learning",
+  "kind": "code",
+  "desc": "Runs ONNX policies inside RMCS, Alliance's robot control framework. YAML maps observations and actions, so one codebase serves several robots. Checks model shape and policy rate at startup, infers in its own thread, supports sim2sim.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RL Deployment System Of RoboMaster Control System"
+ },
+ {
+  "id": "d92c682e",
+  "title": "RM Vision RL: reinforcement learning for armor plate choice and fire timing",
+  "url": "https://github.com/prototype956/rm_vision_rl",
+  "cat": "autonomy/learning",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "Gym environments with static and spinning targets, plus MaskablePPO training that picks the plate and when to fire. Reuses the PnP, prediction, ballistics and TinyMPC code of rm_vision_2027. No model export or real-robot inference yet.",
+  "team": "Beijing Forestry University",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "RM Vision RL",
+  "files": [
+   {
+    "name": "Vision code it builds on (rm_vision_2027)",
+    "url": "https://github.com/prototype956/rm_vision_2027"
+   }
+  ]
+ },
+ {
+  "id": "7c3123d2",
+  "title": "RMUC 2027 sentry decision system trained with reinforcement learning",
+  "url": "https://github.com/biqibao112212-bot/rmuc2027-sentry-rl",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "2D tactical simulator with RMUC 2027 V1.0.0 rules and a 56-node map, PPO self-play training, and pretrained sentry and infantry policies (PyTorch, ONNX). Author reports 57.5% wins over a scripted baseline in 40 simulated games.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "RMUC 2027 Sentry RL Tactical Decision System (sentry-rl-decision)",
+  "files": [
+   {
+    "name": "Sentry v8.0 weights and ONNX",
+    "url": "https://github.com/biqibao112212-bot/rmuc2027-sentry-rl/blob/main/pretrained/v8_0_rmuc2027_pointer_heat"
+   },
+   {
+    "name": "Sentry ONNX interface and node table",
+    "url": "https://github.com/biqibao112212-bot/rmuc2027-sentry-rl/blob/main/pretrained/v8_0_rmuc2027_pointer_heat/model_card.json"
+   },
+   {
+    "name": "Infantry co-op ONNX v8.1",
+    "url": "https://github.com/biqibao112212-bot/rmuc2027-sentry-rl/blob/main/pretrained/v8_1_infantry_coop/infantry_actor_v8_1_coop.onnx"
+   }
+  ]
+ },
+ {
+  "id": "bad58c55",
+  "title": "RMUC wheel-legged infantry RL training in Isaac Lab",
+  "url": "https://github.com/MKKN7/wheel_leg_isaaclab_deeprltrain",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "End-to-end policy (25 inputs, 6 actions) for a closed-chain robot with RM3508 wheels, DM-J8009P legs and gas springs. Has MuJoCo sim2sim. C deployment code lacks ONNX and CAN; no real-robot results shown.",
+  "lang": "zh",
+  "orig": "RMUC Wheel-Leg Deep RL Training"
+ },
+ {
+  "id": "fcafa019",
+  "title": "robot_lab: Isaac Lab reinforcement learning extension for legged robots",
+  "url": "https://github.com/fan-ziqi/robot_lab",
+  "cat": "autonomy/learning",
+  "kind": "code",
+  "desc": "Python extension to Isaac Lab for training legged and wheel-legged robot policies, with robot meshes and Docker files. Not RoboMaster-specific, but South China Tiger credits it and Fuzhou University built its quadruped training on it.",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "id": "835eade6",
+  "title": "ROS 2 sim2real control stack for a 16-DOF wheel-legged robot (Robocon 2026)",
+  "url": "https://bbs.robomaster.com/article/1946164",
+  "cat": "autonomy/learning",
+  "kind": "code",
+  "desc": "Robocon robot with 12 leg and 4 wheel motors on ROS 2 Humble, Jetson Orin and dual SocketCAN. Covers policy inference, CAN bridge, command mux and route tools, plus older Python and STM32 versions. Trained models are not included.",
+  "team": "HYNova (Shandong Huayu University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RC2026 山东华宇工学院 HYNova战队】16DOF轮足机器人嵌入式/控制开源",
+  "files": [
+   {
+    "name": "Control code (GitHub)",
+    "url": "https://github.com/Dichen33/RC_Legged_Control"
+   },
+   {
+    "name": "Training and simulation repo (GitHub)",
+    "url": "https://github.com/wusi321/RC_Legged_Training_Simulation"
+   },
+   {
+    "name": "RC_WheelLeg repo (GitHub)",
+    "url": "https://github.com/zeitvex/RC_WheelLeg"
+   }
+  ]
+ },
+ {
+  "id": "8279a6ce",
+  "title": "Sentry Duel: 1v1 grid game for writing and training sentry AIs",
+  "url": "https://github.com/SJTU-RoboMaster-Team/sentry-duel",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Turn-based 7x7 game where C++ bots move, turn, scan and fire. Includes a C++ engine, sample bots, PPO self-play training that exports to C++, and a FastAPI site with replays, human-vs-AI play, 100-game tests and a leaderboard.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "交龙战队哨兵大战：网页平台、C++ 赛事引擎与 RL 训练环境"
+ },
+ {
+  "id": "8290082c",
+  "title": "Study notes on deep reinforcement learning for legged robots",
+  "url": "https://my.feishu.cn/wiki/Sn4iwqtREio1llkzJ6Vc9wIwnmf",
+  "cat": "autonomy/learning",
+  "kind": "article",
+  "desc": "General theory notes, not RoboMaster-specific, useful before trying RL on a wheel-legged robot. Starts from RL basics such as sparse and dense rewards. Links the author's deep learning and planning/control note repos.",
+  "lang": "zh",
+  "orig": "足式深度强化学习笔记",
+  "files": [
+   {
+    "name": "Deep learning and computer vision notes",
+    "url": "https://github.com/Michael-Jetson/ML_DL_CV_with_pytorch"
+   },
+   {
+    "name": "Planning, decision and control notes",
+    "url": "https://github.com/Michael-Jetson/Planning_Decision_and_Control_Note"
+   }
+  ]
+ },
+ {
+  "id": "a44f5646",
+  "title": "SuperMimic world-model RL on an RM wheel-legged robot",
+  "url": "https://www.bilibili.com/video/BV178UizuEyc/",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "video",
+  "desc": "One policy trained in about 55 minutes on an RTX 4090 with mujoco_warp. The author lists 3.04 m/s sprint, 36 cm jump clearance, driving down a 40 cm platform and 19 degree slopes. Code is promised, not yet released.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "4090 55分钟 SuperMimic, RM轮腿单个模型: 3m/s冲刺/跳跃/下40cm高台/19°爬坡/连续爬楼梯/减速带",
+  "files": [
+   {
+    "name": "Earlier version (Oct 2026)",
+    "url": "https://www.bilibili.com/video/BV1haxM6CEGm/"
+   }
+  ]
+ },
+ {
+  "id": "b3cf754c",
+  "title": "TITA wheel-legged robot reinforcement learning code",
+  "url": "https://github.com/DDTRobot/tita_rl",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Official Isaac Gym training code for the wheel-legged TITA robot, based on N3PO Locomotion. Has training and playback scripts, an example checkpoint and ONNX export. A linked repo covers Webots tests and deployment on the real robot.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "tita_rl_sim2sim2real (Webots simulation and real robot deployment)",
+    "url": "https://github.com/DDTRobot/tita_rl_sim2sim2real"
+   }
+  ]
+ },
+ {
+  "id": "666bd512",
+  "title": "TITA wheel-legged robot: RL policy deployment from Webots to real hardware",
+  "url": "https://github.com/DDTRobot/tita_rl_sim2sim2real",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Official steps for running a trained TITA policy: convert ONNX to TensorRT, test in Webots, then build and launch on the robot with ROS 2 Humble. A Docker setup is linked. The repo itself holds only a readme, pictures and a .repos file that pulls the code.",
+  "lang": "zh",
+  "orig": "tita_rl_sim2sim2real",
+  "files": [
+   {
+    "name": "tita_rl (training environment setup)",
+    "url": "https://github.com/DDTRobot/tita_rl"
+   },
+   {
+    "name": "tita_rl_locomotion (ros2_control controllers)",
+    "url": "https://github.com/DDTRobot/tita_rl_locomotion"
+   },
+   {
+    "name": "tita_rl_webots_ros2 (simulation bridge)",
+    "url": "https://github.com/DDTRobot/tita_rl_webots_ros2"
+   },
+   {
+    "name": "Webots 2023b and ROS 2 Docker setup",
+    "url": "https://github.com/DDTRobot/webots2023b_ros2_docker"
+   }
+  ]
+ },
+ {
+  "id": "8e191a16",
+  "title": "UCAS SAS wheel-legged infantry RL training in Isaac Lab",
+  "url": "https://gitee.com/ucas-sas-robot-team/sas-wheelleg-rl",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Isaac Sim, Isaac Lab and RSL-RL training code for a wheel-legged robot on flat and rough ground. Has PPO, DreamWaQ, HIMLoco and NP3O, jump and stair state machines, keyboard play, sample weights and TorchScript or ONNX export.",
+  "team": "SAS (University of Chinese Academy of Sciences)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "SAS 平衡步兵强化学习 wheeled-legged_RL"
+ },
+ {
+  "id": "449f561f",
+  "title": "Wheel-legged infantry RL training in Isaac Lab with ONNX export for STM32",
+  "url": "https://github.com/Zerius486/wheel_legged_rl",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Asymmetric actor-critic training for a serial-leg balancing infantry. The 38,825-parameter policy runs at 100 Hz, estimated at 3% of a 480 MHz MCU. README documents observations, actions and rewards, but no real-robot results.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "BSD-3-Clause",
+  "orig": "巡天御风战队 2027 赛季串联腿步兵强化学习训练工程",
+  "files": [
+   {
+    "name": "Reference list of wheel-legged RL repos and papers",
+    "url": "https://github.com/Zerius486/wheel_legged_rl/blob/master/Reference/README.md"
+   }
+  ]
+ },
+ {
+  "id": "6197a86e",
+  "title": "Wheel-legged robot navigation on the RM2026 field in MuJoCo with PPO",
+  "url": "https://github.com/w1731331226-code/wheel_leg_robot_work",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Simulated five-bar robot drives and jumps between set points, no ROS needed. PPO picks timing, speeds and skill switches; classical control balances. In one run per route, trained PPO passed 5 of 5 and fixed rules 4 of 5. Runs on Linux or WSL2.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "五连杆轮腿机器人多地形自主导航",
+  "files": [
+   {
+    "name": "WSL2 install and usage manual",
+    "url": "https://github.com/w1731331226-code/wheel_leg_robot_work/blob/main/docs/USAGE.md"
+   },
+   {
+    "name": "Field assets release (batch8-v1)",
+    "url": "https://github.com/w1731331226-code/wheel_leg_robot_work/releases/tag/batch8-v1"
+   },
+   {
+    "name": "Official field files post",
+    "url": "https://bbs.robomaster.com/article/814728"
+   }
+  ]
+ },
+ {
+  "id": "84a6d919",
+  "title": "Wheel-legged robot reinforcement learning in Isaac Gym with MuJoCo checks",
+  "url": "https://github.com/Me864Chen/RM-wheelleg-rl",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Separate training projects for driving and jumping, built on Wheel-Legged-Gym, legged_gym and rsl_rl. Has setup steps, train and play commands, and ONNX sim-to-sim scripts for MuJoCo 3.2.7. Needs Python 3.8 and Isaac Gym Preview 4.",
+  "lang": "zh",
+  "orig": "RoboMaster轮腿机器人强化学习",
+  "files": [
+   {
+    "name": "Upstream Wheel-Legged-Gym",
+    "url": "https://github.com/clearlab-sustech/Wheel-Legged-Gym.git"
+   }
+  ]
+ },
+ {
+  "id": "8f9c6823",
+  "title": "Blog article: reinforcement learning for RoboMaster wheel-legged robots",
+  "url": "https://blog.csdn.net/littlewells/article/details/140179837",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "article",
+  "desc": "CSDN blog article on reinforcement learning for RoboMaster wheel-legged robots. It is linked from the RM-wheelleg-rl repository by Me864Chen.",
+  "lang": "zh",
+  "minor": true
+ },
+ {
+  "id": "def8c2f2",
+  "title": "Closed-chain wheel-leg RL and sim2real check in Isaac Lab (3-minute overview)",
+  "url": "https://www.bilibili.com/video/BV1iD7q6yEzV/",
+  "cat": "autonomy/learning",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "Short overview of training a single policy for several wheel-leg poses in Isaac Lab, debugging rewards, and running the ESP32 motion code on a PC for closed-loop simulation. Not a RoboMaster robot. No code released with the video.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【轮腿强化学习教程】跑通闭链轮腿强化学习与Sim2real仿真验证全过程"
+ },
+ {
+  "id": "28d42727",
+  "title": "COD 2025 balancing infantry models for reinforcement learning (URDF, USD, XML)",
+  "url": "https://github.com/GrassFanWang/COD-2025RoboMaster-Balance-RL",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Balancing infantry robot model in URDF, USD and XML folders, an RMUC 2025 stage folder and one Isaac Sim test script. The top level shows no training code or README, so expect to build your own RL setup.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2025,
+  "lang": "zh",
+  "access": "No README and no license stated",
+  "minor": true,
+  "orig": "20245RoboMaster辽宁科技大学COD战队平衡步兵机器人强化学习代码",
+  "files": [
+   {
+    "name": "Robot URDF folder",
+    "url": "https://github.com/GrassFanWang/COD-2025RoboMaster-Balance-RL/tree/master/Balance_URDF"
+   },
+   {
+    "name": "Robot USD folder",
+    "url": "https://github.com/GrassFanWang/COD-2025RoboMaster-Balance-RL/tree/master/Balance_USD"
+   },
+   {
+    "name": "Robot XML folder",
+    "url": "https://github.com/GrassFanWang/COD-2025RoboMaster-Balance-RL/tree/master/Balance_XML"
+   },
+   {
+    "name": "RMUC 2025 stage folder",
+    "url": "https://github.com/GrassFanWang/COD-2025RoboMaster-Balance-RL/tree/master/RMUC_2025_Stage"
+   },
+   {
+    "name": "Isaac Sim test script",
+    "url": "https://github.com/GrassFanWang/COD-2025RoboMaster-Balance-RL/blob/master/Issaac_sim_test.py"
+   }
+  ]
+ },
+ {
+  "id": "63727d08",
+  "title": "Damiao open-source biped, quadruped and swerve-drive AGV (code, CAD, boards)",
+  "url": "https://github.com/dmBots/bipedal-robot",
+  "cat": "autonomy/learning",
+  "also": [
+   "parts/motors",
+   "community/chat"
+  ],
+  "kind": "code",
+  "desc": "Motor maker's repos with code, CAD and boards; the biped has MPC and RL control. READMEs are mostly blank. Chinese QQ chat groups: 428064389 (biped and quadruped), 745091827 (AGV).",
+  "lang": "zh",
+  "access": "login may be needed",
+  "minor": true,
+  "orig": "达妙科技开源双足 / 开源四转四驱",
+  "files": [
+   {
+    "name": "Four-wheel swerve AGV",
+    "url": "https://github.com/dmBots/agv"
+   },
+   {
+    "name": "OpenDog01 quadruped",
+    "url": "https://github.com/dmBots/open-dog"
+   }
+  ]
+ },
+ {
+  "id": "2e619e5f",
+  "title": "Deep RL navigation in ROS 2 and Gazebo with a RoboMaster robot model",
+  "url": "https://github.com/sameeranees/DRL_robot_navigation_ros2",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Master's thesis code with DQN, DDPG, TD3 and NEAT training for LiDAR navigation, including 3 and 4 robot versions. Has RoboMaster and Pioneer 3DX models and launch files for ROS 2 Humble. The readme gives no result figures.",
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "Isaac Sim version of the thesis work",
+    "url": "https://github.com/sameeranees/RL_Multi_Robot"
+   }
+  ]
+ },
+ {
+  "id": "60fe03db",
+  "title": "EpMineEnv: first-person visual navigation simulator for reinforcement learning",
+  "url": "https://github.com/DRL-CASIA/EpMineEnv",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Not labelled as RoboMaster. Unity ML-Agents environment where a robot finds a target from 128x128 camera images, with sideways, forward and turning speed as actions. Has a PPO script, headless Docker image and Release builds.",
+  "team": "DRL (Institute of Automation, Chinese Academy of Sciences)",
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "EpMineEnv",
+  "files": [
+   {
+    "name": "Simulator downloads",
+    "url": "https://github.com/DRL-CASIA/EpMineEnv/releases"
+   }
+  ]
+ },
+ {
+  "id": "7fa6a58d",
+  "title": "Gym environment for the RoboMaster AI Challenge",
+  "url": "https://github.com/sjdsm/Robomaster_env",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/ai-challenge",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Small Python gym environment with map and robot models, run as a ROS Kinetic package on Ubuntu 16.04 through one launch file. The README covers only setup and launch. Last updated in April 2020.",
+  "lang": "en",
+  "minor": true,
+  "orig": "Robomaster_env"
+ },
+ {
+  "id": "8b827641",
+  "title": "Gym environments for multi-agent RL with a RoboMaster S1 and Tello drone",
+  "url": "https://github.com/JacopoPan/gym-marl-reconnaissance",
+  "cat": "autonomy/learning",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "PyBullet simulation of a ground robot and drone doing task assignment or target tracking; targets can be set to evade. Trains A2C or PPO with stable-baselines3, with configs and replay scripts. Archived, last updated in 2022.",
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "files": [
+   {
+    "name": "Guide to controlling real S1 and Tello Talent in Python",
+    "url": "https://github.com/JacopoPan/a-minimalist-guide/blob/master/Part7-Heterogeneous-Multirobot-Teams-with-the-RoboMaster-SDK.md"
+   }
+  ]
+ },
+ {
+  "id": "23b68e49",
+  "title": "HKU ICRA AI Challenge multi-agent RL training code and MuJoCo environment",
+  "url": "https://github.com/HKU-ICRA/DM_ReinforcementLearning",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/ai-challenge",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "TensorFlow baselines for robot decision making: PPO and DDPG pass the simple test environment; TD3 and SAC are unverified. A second repo has a 1v1 robot simulation on mujoco-py and Gym. Last updated in 2019; no team-specific algorithm.",
+  "team": "HKU ICRA (The University of Hong Kong)",
+  "lang": "en",
+  "minor": true,
+  "orig": "DM_ReinforcementLearning, MultiAgent-Environment",
+  "files": [
+   {
+    "name": "1v1 MuJoCo environment",
+    "url": "https://github.com/HKU-ICRA/MultiAgent-Environment"
+   }
+  ]
+ },
+ {
+  "id": "147bef89",
+  "title": "Isaac Gym RoboMaster reinforcement learning environment",
+  "url": "https://github.com/des-zhong/isaacgym_robomaster",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Python project with an isaacgymenvs folder and a RobomasterFull task. The README gives only the training and inference commands, so the robot model, rewards and results must be read from the code. Last updated July 2024.",
+  "lang": "zh",
+  "minor": true
+ },
+ {
+  "id": "965bc201",
+  "title": "Isaac Lab reinforcement learning for a jumping wheel-legged robot",
+  "url": "https://blog.csdn.net/2301_79339219/article/details/163307124",
+  "cat": "autonomy/learning",
+  "kind": "article",
+  "desc": "Announces an open project that trains balance, driving, height control and several jump types with Isaac Lab and RSL-RL PPO. A follow-up post adds jumping over 0.02 to 0.08 m obstacles. Not RoboMaster-specific.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "minor": true,
+  "orig": "开源了一个能平衡、移动和跳跃的轮腿机器人强化学习项目",
+  "files": [
+   {
+    "name": "Follow-up: obstacle jumping",
+    "url": "https://blog.csdn.net/2301_79339219/article/details/163375055"
+   }
+  ]
+ },
+ {
+  "id": "03d8d8fe",
+  "title": "MLDA reinforcement learning challenge on a 2D RMUA simulator",
+  "url": "https://github.com/architg1/rl_test",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation",
+   "team-admin/recruiting"
+  ],
+  "kind": "code",
+  "desc": "Recruitment task: train an agent to navigate a Pygame arena and beat a rule-based opponent. Includes the 2D simulator adapted from UBC, with docs for its training interface and kernel. No trained solution is described.",
+  "season": 2022,
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "orig": "architg1/rl_test | This is for MLDA RMUA 2022 Recruitment",
+  "files": [
+   {
+    "name": "Original UBC simulator",
+    "url": "https://github.com/ubcrm/sim-2d"
+   }
+  ]
+ },
+ {
+  "id": "f11d68ab",
+  "title": "MuJoCo launcher for testing MOD4 wheel-legged control policies (ONNX)",
+  "url": "https://github.com/lulunomaro/mod4-onnx-mujoco-launcher",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation",
+   "embedded/balance-control"
+  ],
+  "kind": "tool",
+  "desc": "Windows launcher that checks an Isaac Lab ONNX policy against MOD4's expected inputs and outputs, then drives the wheel-legged chassis in MuJoCo by keyboard. Has smoke and robustness tests, but no robot models or trained policies.",
+  "lang": "en",
+  "access": "You must supply the MJCF model, meshes and ONNX policy",
+  "minor": true,
+  "orig": "mod4-onnx-mujoco-launcher"
+ },
+ {
+  "id": "4869c535",
+  "title": "MuJoCo RL environments for RoboMaster S1/EP and an Apollo car",
+  "url": "https://github.com/Johnny-Zhang92/inspection_rl",
+  "cat": "autonomy/learning",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Python gym-style environments with MuJoCo scenes for the EP (gripper) and S1 (turret), using models from jeguzzi/robomaster_ros. The car environment takes throttle and steering, but its reward is left for the user to define.",
+  "lang": "zh",
+  "minor": true,
+  "files": [
+   {
+    "name": "Source of the robot models (robomaster_ros)",
+    "url": "https://github.com/jeguzzi/robomaster_ros"
+   }
+  ]
+ },
+ {
+  "id": "ba62abd1",
+  "title": "NeuronsMAE: multi-agent reinforcement learning environment for robot battles",
+  "url": "https://github.com/DRL-CASIA/NeuronsMAE",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Python training code and two prebuilt Linux Unity environments, loaded through Ray RLlib. Both use 2 agents per side: one has 37 observations and 8 discrete actions, the other 21 and 10. Can run without graphics. No readme.",
+  "lang": "en",
+  "minor": true,
+  "orig": "NeuronsMAE"
+ },
+ {
+  "id": "0bb79a53",
+  "title": "Personal copy of the CoG 2022 RoboMaster Sim2Real Challenge repo (API and agents)",
+  "url": "https://github.com/CRhapsody/2022-cog-cim2real",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Personal copy of the CASIA DRL team's challenge repo: Python API demo, conda files for Windows and Linux, agent and navigation model scripts, v1.3 rules PDFs in Chinese and English. The simulator binary is not in the file tree.",
+  "season": 2022,
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "Official rulebook v1.2 (PDF)",
+    "url": "https://github.com/DRL-CASIA/COG-sim2real-challenge/blob/main/CoG%20Challenge%20Rules-v1.2.pdf"
+   }
+  ]
+ },
+ {
+  "id": "283dd31d",
+  "title": "PPO and DQN agents for a RoboMaster game (Python)",
+  "url": "https://github.com/yingruijie/robomaster-ai-sysu",
+  "cat": "autonomy/learning",
+  "kind": "code",
+  "desc": "Python reinforcement learning experiment from 2019-2020 with PPO and DQN scripts, a game script and a saved PPO weights file. No usage notes, so expect to read the code.",
+  "lang": "other",
+  "minor": true,
+  "orig": "robomaster-ai-sysu"
+ },
+ {
+  "id": "81373ffb",
+  "title": "PPO reinforcement learning test for GM6020 position control",
+  "url": "https://github.com/tlack/PPO-positioner-GM6020",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Python trial of PPO instead of PID to position a GM6020 motor. Has a Linux CAN library, a Gym environment and training scripts, run on a Raspberry Pi 4 with CAN hat. Author reports little success after 40k episodes.",
+  "lang": "en",
+  "minor": true,
+  "orig": "PPO-positioner-GM6020"
+ },
+ {
+  "id": "e4e1c7bf",
+  "title": "Reinforcement learning for a RoboMaster mobile arm that recovers drones",
+  "url": "https://github.com/Eunsung-kespion/UAV_recovery_RL",
+  "cat": "autonomy/learning",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "ROS and Gazebo training environments where a RoboMaster base with an Open Manipulator arm learns to track and recover a UAV. A second task trains UAV trajectory following with SAC and HER. Runs in Docker and needs an NVIDIA GPU.",
+  "lang": "en",
+  "minor": true,
+  "orig": "UAV Recovery RL",
+  "files": [
+   {
+    "name": "FRobs_RL base framework",
+    "url": "https://github.com/jmfajardod/frobs_rl"
+   }
+  ]
+ },
+ {
+  "id": "53943c89",
+  "title": "Reinforcement learning for sentry gimbal tracking in Isaac Lab",
+  "url": "https://github.com/OdeOfFate/SentryGimbal-RL",
+  "cat": "autonomy/learning",
+  "kind": "code",
+  "desc": "Isaac Lab task named Sentry-Gimbal-Tracker-v0 with RSL-RL training and playback scripts. The README gives commands for 512 parallel environments and 1500 iterations. The robot model is a separate download.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "SentryGimbal-RL",
+  "files": [
+   {
+    "name": "Robot model urdf.zip (Quark Pan)",
+    "url": "https://pan.quark.cn/s/9cb74d66382f?pwd=abm3",
+    "code": "abm3"
+   }
+  ]
+ },
+ {
+  "id": "3195199c",
+  "title": "RM-Drone-RL: early-stage RL control project for a RoboMaster micro-drone",
+  "url": "https://github.com/Udian-Semir/RM-Drone-RL",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Setup and architecture docs for PPO drone training in Isaac Lab and OmniDrones. Only the stock hover baseline is described as runnable; the custom perching task and PX4 validation are still planned.",
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "392a06d8",
+  "title": "rm-gym: OpenAI Gym environment for the RoboMaster AI Challenge",
+  "url": "https://github.com/0aqz0/rm-gym",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Small Python environment, RoboMaster-v0. The action is x/y movement, shoot and shoot direction; the observation is the other robots' status; a successful shot earns a reward of 1.",
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "orig": "rm-gym",
+  "files": [
+   {
+    "name": "Usage example",
+    "url": "https://github.com/0aqz0/gym-examples/tree/master/rmSim"
+   }
+  ]
+ },
+ {
+  "id": "0abd0e52",
+  "title": "Wheel-legged balancing infantry URDF for Isaac Lab reinforcement learning",
+  "url": "https://github.com/kunkunwei/IsaacLab",
+  "cat": "autonomy/learning",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "Zipped URDF model of a wheel-legged infantry robot for RL training. The README also mentions USD files, but the top level shows only the URDF archive and no training code. Assumes you know RL and Isaac Sim setup.",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "轮腿平衡步兵机器人的强化学习训练"
+ },
+ {
+  "id": "748ab8e4",
+  "title": "Wheel-legged robot reinforcement learning project in Isaac Lab (RMUL 2026)",
+  "url": "https://github.com/unnc-aim/26UL_wheeled_leg_frog_RL",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Isaac Lab extension for a wheel-legged robot, with task code, assets and shell scripts for flat and terrain runs, plus resume and headless versions. The README is the stock Isaac Lab template, so the robot and results are undocumented.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "season": 2026,
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "Task code",
+    "url": "https://github.com/unnc-aim/26UL_wheeled_leg_frog_RL/tree/master/tasks"
+   },
+   {
+    "name": "Assets",
+    "url": "https://github.com/unnc-aim/26UL_wheeled_leg_frog_RL/tree/master/assets"
+   }
+  ]
+ }
+]

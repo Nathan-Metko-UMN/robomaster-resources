@@ -45,4 +45,4 @@ Embedded control firmware for a RoboMaster University Championship dart launcher
 - No license is stated, so ask the author about reuse terms. The repository was created and last changed on 2026-12-22 and has 0 stars.
 - The README says motor drivers are wrapped separately from the firing logic to ease debugging and changes. The README is in Chinese; a top-level log file with a Chinese name was not read for this note.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

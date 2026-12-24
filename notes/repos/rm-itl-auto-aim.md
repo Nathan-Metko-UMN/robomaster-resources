@@ -58,4 +58,4 @@ C++ vision framework from RM-ITL meant to serve all robot types: armor plate aut
 - No license is stated. Ask the authors before reusing the code, and check the terms of the Tongji SuperPower project it builds on.
 - The README and the setup guides in `scripts` are in Chinese. The README does not state the team's full name or season.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

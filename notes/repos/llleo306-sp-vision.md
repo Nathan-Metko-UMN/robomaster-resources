@@ -58,4 +58,4 @@ Port of Tongji University SuperPower's 2025 auto-aim (sp_vision_25), split into 
 - Limits of the original: it ignores the robot's own movement, so first shots miss while driving. The planner was used only on infantry at the national finals, not on hero, sentry or drone.
 - MIT license. The port was created 2026-02-16 and last changed 2026-02-17, with 2 stars, so expect little support. The original is TongjiSuperPower/sp_vision_25; compare the two before choosing.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

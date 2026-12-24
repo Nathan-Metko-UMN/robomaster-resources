@@ -51,4 +51,4 @@ PyTorch pipeline that trains a 1-8-8-1 network to predict the pitch torque left 
 - No license is stated. Ask the author before reusing the code.
 - The repository was created and last changed on 2026-09-07 and has 0 stars. The README is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

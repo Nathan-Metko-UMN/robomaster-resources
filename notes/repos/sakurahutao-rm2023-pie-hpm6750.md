@@ -51,4 +51,4 @@ C firmware template from team PIE for its main controller board based on the HPM
 - No license is stated, so ask the authors about reuse terms.
 - The repository was created and last changed on 2025-03-25, although its name refers to 2023. A version log text file with a Chinese name sits at the top level; its content was not reviewed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

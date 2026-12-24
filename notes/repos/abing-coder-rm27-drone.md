@@ -58,4 +58,4 @@ C++ simulation of one small quadrotor on the RMUC 2027 field, by GitHub user abi
 - Licenses are mixed. The author's own code is MIT, but `rm_ego_planner` is GPL-3.0, OpenVINS is GPL-3.0-or-later and the default YOLO weights are AGPL-3.0.
 - The 2027 STEP field has no stated license or download link. The training source and license of the older RM27 weights are unverified.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

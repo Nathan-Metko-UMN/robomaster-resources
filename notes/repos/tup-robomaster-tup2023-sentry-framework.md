@@ -55,4 +55,4 @@ Top-level repository of TUP's 2023 sentry software on ROS 2 Galactic: auto-aim, 
 - No performance figures are given; a LIO-SAM and FAST-LIO comparison is still on the to-do list. The team says the program has many shortcomings because it had few developers.
 - License is GPL-3.0. The last change was in September 2023. Module details are in the README of each submodule repository.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

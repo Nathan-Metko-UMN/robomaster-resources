@@ -46,4 +46,4 @@ Embedded control program that runs on a Linux computer and talks to motors and s
 - Control modules hold non-owning `motor_base*` pointers, so the motor type is named only once at setup. Bind them after the motor object is initialized. `set_motor<T>()` remains for older code.
 - No license is stated, so ask the team before copying code. The repository was created 2025-10-30 and last changed 2026-09-19. The README is in Chinese and names no season.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ C++23 program for the onboard computer of CONE's 2026 engineer robot. It drives 
 - GitHub lists the license as ISC, a short permissive license that requires keeping the copyright notice. The README's own license section is empty.
 - Small, recent project: 1 star, created 2026-02-05, last changed 2026-04-02. This note is based on the README and top-level file list, not on the source code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

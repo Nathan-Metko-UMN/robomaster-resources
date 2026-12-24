@@ -6,7 +6,7 @@
 
 Embedded control firmware for a 2025 hero robot with a swerve chassis, published by one team member (team not named). An STM32F407 C board runs gimbal, shooter and operator UI; a dual-core HPM6750 runs the chassis. It is a post-season snapshot of the full robot code.
 
-[Repository](https://github.com/starliliko/RM2025-Hero-Robot) · C · 2025 · license: not stated · last change 2026-07-26
+[Repository](https://github.com/starliliko/RM2025-Hero-Robot) · C · 2025 · license: not stated · last change 2026-07-26 · **[Code tour](../code-tours/starliliko-rm2025-hero-robot.md)**
 
 ## What you need
 
@@ -56,4 +56,4 @@ Embedded control firmware for a 2025 hero robot with a swerve chassis, published
 - No license is stated. The README says no extra permission to reuse the code is granted unless a file or upstream component says otherwise.
 - The three shared team libraries were Git submodules on Gitee. They are frozen here as plain folders at the version used in competition, so later team updates are not included.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

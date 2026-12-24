@@ -57,4 +57,4 @@ Embedded control firmware in C for RoboMaster infantry and sentry robots. It por
 - MIT license, Copyright (c) 2025 Meta-Team. The base framework is also MIT, Copyright (c) 2022 NeoZng / Even. Keep both notices when reusing the code.
 - The repository was created and last changed on 2026-11-23 and has 0 stars, so there is no sign of outside use or later maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

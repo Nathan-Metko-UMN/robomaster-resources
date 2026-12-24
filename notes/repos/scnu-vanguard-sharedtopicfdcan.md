@@ -47,4 +47,4 @@ A single-header C++ module by Vanguard (South China Normal University) that mirr
 - Not stated: supported boards or MCUs, bit rates, thread stack sizes and priorities, RAM use, measured latency or bus load, and build or flash steps.
 - The repository was created 2026-12-05 and last changed 2026-12-06, with 0 stars, so expect little outside use. Apache-2.0 requires keeping the license and notices when redistributing.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ Fork of Tongji SuperPower's 2025 C++ auto-aim framework that adds a Windows prog
 - After a respawn the bridge applies the camera settings again and checks them. Without this, a 400 cm camera arm and 90 degree FOV can return; damage fell from 377 to 15 in a comparison run.
 - Known limit: the code ignores the robot's own movement, so shooting while driving is inaccurate. For another robot, redo the camera and hand-eye calibration and set its YAML file. MIT license.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

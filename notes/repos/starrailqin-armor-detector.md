@@ -45,4 +45,4 @@ A ROS2 Humble node that finds armor plates in a camera image with YOLOv8, refine
 - No license is stated. Ask the author before reusing the code or the model.
 - The repository was created 2026-09-27 and last changed 2026-09-29. Team and season are not stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

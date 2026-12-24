@@ -52,4 +52,4 @@ Archive of work on the ACE-Algorithm RM26 custom client (operator PC program): b
 - No license is stated for this repository, and the README does not give the base client's license.
 - The detailed reasoning is in `docs/conversation.md`, a technical conversation log. The README is in Chinese, so plan on translating.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

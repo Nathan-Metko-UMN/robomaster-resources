@@ -49,4 +49,4 @@ A Nav2 workspace for a sentry robot, published by the GCCC-Sentry group and buil
 - Other Chinese documents at the top level cover, by file name, behavior tree strategy and usage, serial communication, omnidirectional sensing and the match navigation workflow. They were not read for this note.
 - No license is stated. Ask the authors before reusing the code, and check the license of the upstream pb2025_sentry_nav packages separately.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

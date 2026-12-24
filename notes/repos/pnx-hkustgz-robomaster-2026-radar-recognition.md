@@ -58,4 +58,4 @@ Python software for the radar station. It finds robots in one camera view, conve
 - Two more Chinese guides sit in the top folder: one on switching settings for a match, one on the 2026 match parameters. Their text was not reviewed for this note.
 - License is GPL-2.0. The repository was created and last changed on 2026-06-15, so it shows no later updates.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

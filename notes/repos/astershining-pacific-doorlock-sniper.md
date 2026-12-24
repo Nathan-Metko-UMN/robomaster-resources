@@ -6,7 +6,7 @@
 
 A C++17 program that captures Daheng USB3 camera frames, crops and x264-encodes them, and sends rate-limited H.264 over USB CDC to the gimbal board, which passes it on to the operator's PC. It is a modified version of a ROS 2 project by a team the README calls the Great Lakes joint university. No robot type is named.
 
-[Repository](https://github.com/asterShining/Pacific_doorlock_sniper) · C · The Great Lakes (McMaster University, University of Illinois Urbana-Champaign, Purdue University, Virginia Tech) · 2026 · license: MIT · last change 2026-07-15
+[Repository](https://github.com/asterShining/Pacific_doorlock_sniper) · C · not stated · 2026 · license: MIT · last change 2026-07-15
 
 ## What you need
 
@@ -54,4 +54,4 @@ A C++17 program that captures Daheng USB3 camera frames, crops and x264-encodes 
 - If `libgxiapi.so` is not found, add `Galaxy_camera/lib/x86_64` to `LD_LIBRARY_PATH`. The README gives only this x86 path, so check that ARM libraries are present before choosing a Jetson.
 - MIT license. The repository was created and last changed on 2026-07-15, has 0 stars, and does not name the modifying team.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -50,4 +50,4 @@ C++ module from xrobot-org that reads a TDK ICM42688 IMU over SPI, publishes ang
 - The README names no tested board, gives no standalone build or flash steps, and reports no measured noise or drift. Using it outside LibXR would mean porting the hardware and storage interfaces.
 - Apache-2.0 license. The README is already fully in English alongside the Chinese. Created 2025-04-01, last changed 2026-10-11.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -28,4 +28,4 @@ House coding standard of the TUP robotics club at Shenyang Aerospace University,
 - The file list shows no formatter or linter configuration such as `.clang-format`, so a team adopting these rules must write its own to enforce them.
 - No license is stated. The text is Chinese only, and many rules rely on example pictures that were not viewed for this note.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

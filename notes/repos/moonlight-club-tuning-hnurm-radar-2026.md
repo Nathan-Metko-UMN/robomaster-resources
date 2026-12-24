@@ -59,4 +59,4 @@ ROS 2 Humble software for a RoboMaster 2026 radar station, named HNURM. It locat
 - No accuracy, frame rate or match results are given, and no computer or GPU is specified. The quick-start commands use a fixed virtual environment path, `/data/venv/radar-env`, which you may need to change.
 - License is MulanPSL-2.0. The repository was created 2026-03-15 and last changed 2026-04-06. The README does not say what was tuned compared with any original HNURM code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

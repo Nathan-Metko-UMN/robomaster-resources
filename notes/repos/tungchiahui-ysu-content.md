@@ -51,4 +51,4 @@ Markdown and media source for the Yanying team website. The useful part is a Chi
 - The ROS 2 material is general robotics teaching. The visible chapter titles name no RoboMaster robot type, auto-aim or referee system topic.
 - A successful GitHub Actions run only means EO Pages accepted the build request. The actual build result appears in the EO console.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

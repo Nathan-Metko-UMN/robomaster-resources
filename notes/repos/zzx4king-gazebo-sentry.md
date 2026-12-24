@@ -55,4 +55,4 @@ Simulates an omni wheel RoboMaster 2026 sentry with a 3-axis gimbal and Livox Mi
 - For another robot, expect to replace the robot model and lidar pose. Main interfaces are `/cmd_vel`, `/livox/lidar`, `/livox/imu` and `/gimbal/big_yaw/cmd_pos`, `/gimbal/small_yaw/cmd_pos`, `/gimbal/pitch/cmd_pos`.
 - No license is stated. The README does not explain how to install Nav2 or RGL. It says `scripts/` covers mapping but gives no steps for building a new map. It describes no auto-aim, referee system or real-robot deployment.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -46,4 +46,4 @@ A single-page, seven-stage study outline for new hardware and embedded control m
 - The README says the team planned to update the tutorials over the winter break. The last recorded change is 2025-04-20, and the README still links to the original external videos.
 - No license is stated, so ask the team before republishing or adapting the text.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

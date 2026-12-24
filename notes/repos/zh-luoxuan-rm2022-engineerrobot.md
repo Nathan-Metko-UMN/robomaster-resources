@@ -39,4 +39,4 @@ STM32F405 code for the main and secondary boards of a RoboMaster 2022 engineer w
 - Undersized valve fittings and hoses made the frame rise too slowly and drop too fast; larger ones fixed it. Valve states at power-up were fixed by rewiring to pull the default signal low.
 - No license is stated, so ask the authors about reuse. Final versions are main board V2.1 (2022-06-20) and secondary board V1.8 (2022-06-24), the latter with stable mid-air catching.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

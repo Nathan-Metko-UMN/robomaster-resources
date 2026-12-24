@@ -60,4 +60,4 @@ Embedded-controller program, run on an Ubuntu PC, for a dual-arm RoboMaster 2027
 - Changes to CAN routing, motor tables, network or web settings need a restart. Do not judge the code by the binaries in `dist/`; rebuild from source.
 - Project code is MIT licensed; bundled third-party code keeps its own licenses. The README gives no mechanical drawings, wiring diagram, robot photos or match results, and does not include the 50 Hz trajectory sender.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

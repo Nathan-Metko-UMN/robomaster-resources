@@ -49,4 +49,4 @@ A middleware layer for STM32 robot firmware from South China University of Techn
 - Licensed GPL-3.0. Read the terms before combining it with code you plan to distribute.
 - The README jokingly renames the project "Shit Rubbish Mountain Library", and the root contains `shit_mountain.cpp` and `shit_mountain.h`. Their purpose is not explained.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

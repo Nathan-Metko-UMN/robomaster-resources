@@ -46,4 +46,4 @@ A Webots simulation in which a DJI RoboMaster S1 model must drive through a maze
 - The README has a full English version. A PowerPoint guide to the experiment in the top folder has a Chinese file name.
 - MIT license. Last change February 2024. The author credits `PeytomX/RoboMasterS1_Webots` and `PriyankaPrakashChand/Micromouse_E-Puck` as references.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

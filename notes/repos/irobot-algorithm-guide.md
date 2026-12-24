@@ -48,4 +48,10 @@ A reading and practice syllabus for new vision and algorithm members of the IRob
 - The README spells the guide folder two ways, `assets` and `asserts`. The folder in the repository is `assets/`.
 - No license is stated. The last repository change was 2024-10-17.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Where to learn CAN and serial communication?** A communication guide was added to the repository: a Markdown file with a Chinese name meaning "communication", in the folder the reply calls "assert". The thread also links a WeChat article. ([issue 7](https://github.com/IRobot-Algorithm/GUIDE/issues/7))
+- **Which tools help with common build and run problems such as segfaults and missing libraries?** A member planned to document gdb for debugging, ldd to see which libraries a binary links to, and c++filt for undefined symbols. The thread does not show the finished text. ([issue 12](https://github.com/IRobot-Algorithm/GUIDE/issues/12))
+- **Which simulation tools do members suggest for robot arms and reinforcement learning?** Members' opinions, not tested results. Arm: ros2_control, MoveIt and ikfast; the hard part of ikfast is its configuration, and rviz plus Gazebo is enough to check its solutions. RL: Isaac Lab trains fast with parallel simulation, but had little ecosystem in 2024. ([issue 21](https://github.com/IRobot-Algorithm/GUIDE/issues/21))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

@@ -55,4 +55,4 @@ A simulator that renders robot camera images, publishes them over ROS 2, and acc
 - The README gives no frame rate, latency or hit-rate results, and does not compare the simulator with a real robot. No test video is included for the video mode of example 1.
 - Licenses differ by folder: simulator AGPL-3.0, `examples/simplified_auto_aim` MIT, `examples/armor_aim` GPL-3.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

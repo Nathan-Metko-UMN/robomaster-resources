@@ -56,4 +56,4 @@ ROS 2 C++ behavior trees that make decisions for a sentry on the RMUC map, by Qi
 - For another robot, expect to change map points, calibration, the referee payload on the embedded side, the auto-aim link and the tunnel folding steps. README commands use a developer's home path; substitute your own.
 - MIT license. The README is in Chinese and lists no full dependency versions, onboard computer model or sensors. A separate fallback decision repository for RMUC, RMUL and the campus field is mentioned without a link.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

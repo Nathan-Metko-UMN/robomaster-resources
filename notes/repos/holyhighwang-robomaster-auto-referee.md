@@ -58,4 +58,4 @@ Windows Python program that watches the referee client's main control panel, rea
 - For a fully offline computer, copy the `.paddleocr` folder from the user directory of a computer that has already downloaded the models.
 - No license is stated. No recognition accuracy or speed figures are given. The last change was 2026-08-07.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

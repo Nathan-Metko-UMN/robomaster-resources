@@ -55,4 +55,4 @@ A 2D tactical simulator, self-play training code and pretrained policies that ch
 - Rules and map follow RMUC 2027 V1.0.0 (2026.10.15). Compare them with the current rulebook before training or deployment. Older models in `pretrained/` use earlier maps or networks.
 - No license is stated, so ask the author about reuse terms. The README gives no training time, GPU model or real-robot test.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

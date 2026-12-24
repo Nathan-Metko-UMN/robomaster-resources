@@ -59,4 +59,4 @@ FreeRTOS test firmware from CUBOT that checks whether a newly built STM32H750VB 
 - To change peripherals or devices, edit `icbsp_selection.json`, then run `python3 Middlewares/Third_Party/ICBSP/tools/integrate.py --apply user/board/icbsp_selection.json`. Do not hand-edit blocks marked `ICBSP-GEN`.
 - No license is stated, and the file list shows no schematic or PCB files. The `status` and `stream` figures in the README only illustrate the format; they are not measurements.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

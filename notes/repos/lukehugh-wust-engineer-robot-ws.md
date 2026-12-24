@@ -52,4 +52,4 @@ Software for an engineer robot in the 2021 RoboMaster Technical Challenge ore-mi
 - Missing setup details: ROS, Ubuntu and librealsense versions, and steps to flash the C board. The Python path in the build command is specific to the team's computer.
 - MIT license. The repository was created on 2021-07-08 and last changed on 2021-07-28, so expect old dependencies.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

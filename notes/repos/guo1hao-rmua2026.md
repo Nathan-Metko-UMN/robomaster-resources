@@ -45,4 +45,4 @@ Local ROS 1 workspace by GitHub user guo1hao for the simulated drone of the 2026
 - The README gives no simulator download link, dependency list, controller gains, flight results or comparison data. It describes no obstacle avoidance or path planner.
 - No license is stated, so reuse terms are unclear. The repository was created 2026-04-16 and last changed 2026-04-18. The author's team is not named.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -1,0 +1,2097 @@
+[
+ {
+  "id": "4b5ecd69",
+  "title": "AIM EtherCAT: control motors and sensors from ROS 2 without writing MCU code",
+  "url": "https://bbs.robomaster.com/article/1327134",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/frameworks",
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 master node plus schematic and firmware for an EtherCAT slave board. Devices show up as readable ROS topics; the example uses DBUS, a Damiao motor and an LK 1-to-4 driver. Needs this custom board, not a DJI C board. No clock sync yet.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "【诺丁汉大学联队】基于 EtherCAT&ROS2 的无(轻)下位机方案开源",
+  "files": [
+   {
+    "name": "GitHub organization",
+    "url": "https://github.com/AIMEtherCAT"
+   },
+   {
+    "name": "ROS 2 master node",
+    "url": "https://github.com/AIMEtherCAT/EcatV2_Master"
+   },
+   {
+    "name": "Slave firmware (AX58100 + STM32H750)",
+    "url": "https://github.com/AIMEtherCAT/EcatV2_AX58100_H750_Universal"
+   },
+   {
+    "name": "Slave board hardware",
+    "url": "https://github.com/AIMEtherCAT/EasyCAT_Board"
+   },
+   {
+    "name": "Configuration generator",
+    "url": "https://github.com/AIMEtherCAT/TaskEditor"
+   },
+   {
+    "name": "STM32H723 slave firmware",
+    "url": "https://github.com/AIMEtherCAT/EcatV2_AX58100_H723_Universal"
+   },
+   {
+    "name": "HiPNUC IMU forwarding board",
+    "url": "https://github.com/AIMEtherCAT/hipnucimu"
+   },
+   {
+    "name": "16-channel servo controller",
+    "url": "https://github.com/AIMEtherCAT/servo_controller"
+   }
+  ]
+ },
+ {
+  "id": "448cea54",
+  "title": "CAN and CAN FD bus load calculator with wiring notes",
+  "url": "https://bbs.robomaster.com/article/557395",
+  "cat": "electrical/communication",
+  "also": [
+   "tools/calculators"
+  ],
+  "kind": "tool",
+  "desc": "Excel and web tools that compute bus load from frame size and rate, including bit stuffing. Shows why 1 Mbps fits only 6 or 7 DJI motors at 1 kHz. Wiring notes: 60 ohm termination, load under 80%. In Chinese.",
+  "team": "ironSpirit (Southwest Petroleum University)",
+  "season": 2025,
+  "lang": "zh",
+  "best": true,
+  "orig": "【RM2025-西南石油大学-铁人】CAN负载计算器和提高CAN总线利用率技巧分享",
+  "files": [
+   {
+    "name": "Web calculator",
+    "url": "https://lc6464.github.io/CANbus-Load-Calculator/"
+   },
+   {
+    "name": "Web calculator source (GitHub)",
+    "url": "https://github.com/lc6464/CANbus-Load-Calculator"
+   },
+   {
+    "name": "Excel calculator (Excel 2019 or later)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/405e256403ed4a9fa781daaa271967b21783347334852/CAN%E8%B4%9F%E8%BD%BD%E8%AE%A1%E7%AE%97%E5%99%A8.xlsx"
+   },
+   {
+    "name": "Damiao test of termination resistors and CAN waveforms (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/60a058eb092243aeb62bcc550892b57f1768399534829/5.%20%E7%94%B5%E6%9C%BA%E4%B8%8A%E6%89%8B%E6%B5%81%E7%A8%8B%28%E4%BA%94%29-CAN%E6%80%BB%E7%BA%BF%E6%B3%A2%E5%BD%A2%E7%9A%84%E7%AE%80%E5%8D%95%E6%B5%8B%E8%AF%95.pdf"
+   },
+   {
+    "name": "XRobot CAN throughput measurements (in English)",
+    "url": "https://xrobot.work/en/docs/perf/perf-can"
+   },
+   {
+    "name": "5. 电机上手流程(五)-CAN总线波形的简单测试.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/60a058eb092243aeb62bcc550892b57f1768399534829/5. 电机上手流程(五)-CAN总线波形的简单测试.pdf"
+   },
+   {
+    "name": "CAN负载计算器.xlsx",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/405e256403ed4a9fa781daaa271967b21783347334852/CAN负载计算器.xlsx"
+   },
+   {
+    "name": "5. 电机上手流程(五)-CAN总线波形的简单测试.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/03d5d7e971c044e895334c2aeff72d8d1768399325405/5. 电机上手流程(五)-CAN总线波形的简单测试.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0e79d7b0",
+  "title": "CAN bus wiring guide: cable choice, topology and stub length",
+  "url": "https://www.eepw.com.cn/article/280911.htm",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/wiring"
+  ],
+  "kind": "article",
+  "desc": "Article from 2015. Advises 120 ohm twisted pair, a 120 ohm resistor at both ends, daisy-chain layout and stubs under 0.3 m at 1 Mbps. Also covers star layouts and stub length by baud rate.",
+  "lang": "zh",
+  "best": true,
+  "orig": "CAN总线布线规范",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1644"
+   }
+  ]
+ },
+ {
+  "id": "a8a31926",
+  "title": "candleLight_fw: USB-to-CAN adapter firmware for STM32",
+  "url": "https://github.com/candle-usb/candleLight_fw",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C firmware, compatible with gs_usb, for USB-CAN adapters such as candleLight, CANable and cantact. Runs on STM32F042 and F072; G0B1 boards are not yet supported in mainline, and F103 cannot work. DynamicX's rm_usb2can adapter is built on it.",
+  "lang": "en",
+  "best": true
+ },
+ {
+  "id": "0dc8fa1c",
+  "title": "Compact Ethernet switch that powers two MID-360 LiDARs",
+  "url": "https://bbs.robomaster.com/article/760947",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/wiring",
+   "mechanical/sentry"
+  ],
+  "kind": "hardware",
+  "desc": "KiCad board, 60 x 45 x 10 mm, linking two PCs and two LiDARs: RTL8367N, two gigabit ports, two 100 Mbit ports that also supply 17 V. Ran on the team's sentry from April 2025 with no power or data faults. Swapped cables can burn a PC port.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "best": true,
+  "orig": "【RM2025-更适合RM宝宝体质的交换机开源】香港科技大学ENTERPRIZE战队",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/hkustenterprize/RM2025-Ethernet-Switch"
+   },
+   {
+    "name": "Schematic and PCB in the browser (KiCanvas)",
+    "url": "https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2Fhkustenterprize%2FRM2025-Ethernet-Switch"
+   },
+   {
+    "name": "Production files",
+    "url": "https://github.com/hkustenterprize/RM2025-Ethernet-Switch/tree/main/production"
+   },
+   {
+    "name": "2026 version, 54 x 45 x 10 mm",
+    "url": "https://bbs.robomaster.com/article/1889602"
+   },
+   {
+    "name": "2026 version KiCad 10 project (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1f79e3677cec44198fcce5c85caa6b7f1781277276040/Sentry_MID360_Switcher.zip"
+   },
+   {
+    "name": "RTL8367N switch it references (OSHWHub)",
+    "url": "https://oshwhub.com/wanfang/rtl8367n-qian-zhao-jiao-huan-ji"
+   },
+   {
+    "name": "PCB layout (KiCad)",
+    "url": "https://github.com/hkustenterprize/RM2025-Ethernet-Switch/blob/main/Sentry_MID360_Switcher.kicad_pcb"
+   },
+   {
+    "name": "Schematic (KiCad)",
+    "url": "https://github.com/hkustenterprize/RM2025-Ethernet-Switch/blob/main/Sentry_MID360_Switcher.kicad_sch"
+   },
+   {
+    "name": "Interactive BOM",
+    "url": "https://github.com/hkustenterprize/RM2025-Ethernet-Switch/blob/main/ibom.html"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/760947?source=8"
+   },
+   {
+    "name": "Ethernet_Switch.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6611bd97eb214614b58551dfe3c903431753973776666/Ethernet_Switch.zip"
+   }
+  ]
+ },
+ {
+  "id": "77082dfb",
+  "title": "Damiao USB2CANFD adapter tools, firmware and SDK",
+  "url": "https://gitee.com/kit-miao/dm-tools",
+  "cat": "electrical/communication",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "tool",
+  "desc": "Files for the single and dual USB-to-CANFD adapters: PC tool, setup guide, slcan firmware with flashing steps, SDK and gs_usb Linux driver notes. Links to a separate general SDK repo that also covers ECAT2CANFD. English translation is pending.",
+  "lang": "zh",
+  "best": true,
+  "orig": "dm-tools 上位机工具",
+  "files": [
+   {
+    "name": "General USB device SDK",
+    "url": "https://gitee.com/kit-miao/dm-device-sdk"
+   },
+   {
+    "name": "DmCanStudio manual",
+    "url": "https://gitee.com/kit-miao/DmCanStudio"
+   }
+  ]
+ },
+ {
+  "id": "6b2afdae",
+  "title": "Fix for Jetson to Type C board UART errors",
+  "url": "https://forums.arc-robotics.org/t/performing-surgery-to-fix-jetson-xavier-nx-dji-type-c-development-board-uart-communication/155",
+  "cat": "electrical/communication",
+  "kind": "article",
+  "desc": "A 4.7k pull-up resistor on the RoboMaster Type C board keeps a Jetson Xavier NX from driving the line, so bytes read as 0xFF. Shows the cause and how to remove the resistor, with a video. UART then worked at 1 kHz.",
+  "season": 2022,
+  "lang": "en",
+  "best": true,
+  "files": [
+   {
+    "name": "Resistor removal video",
+    "url": "https://www.youtube.com/watch?v=W1AC-a8rgK4"
+   }
+  ]
+ },
+ {
+  "id": "2e95bea0",
+  "title": "HKUST RM2024 high-speed serial link between STM32 and ROS",
+  "url": "https://bbs.robomaster.com/article/54198",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Lock-free UART driver pair for STM32 and ROS, in two GitHub repos. Runs 2 Mbit/s each way without CTS/RTS; the team reports CRC errors below 0.01%. Protocol layer is separate, so frames are easy to add or remove. Used on all the team's 2024 robots.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "best": true,
+  "orig": "【香港科技大学】-RM2024赛季上下位机高速（收发各2M）通讯方案开源",
+  "files": [
+   {
+    "name": "STM32 driver",
+    "url": "https://github.com/hkustenterprize/RM2024-SerialDriver-STM32"
+   },
+   {
+    "name": "ROS driver",
+    "url": "https://github.com/hkustenterprize/RM2024-SerialDriver-ROS"
+   },
+   {
+    "name": "STM32 driver design document",
+    "url": "https://github.com/hkustenterprize/RM2024-SerialDriver-STM32/blob/main/Doc/serial_driver_MCU_doc.md"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/hkustenterprize/RM2024-SerialDriver-STM32/blob/main/Doc/serial_driver_MCU_doc.pdf"
+   },
+   {
+    "name": "STM32 side PDF (direct)",
+    "url": "https://raw.githubusercontent.com/hkustenterprize/RM2024-SerialDriver-STM32/main/Doc/serial_driver_MCU_doc.pdf"
+   },
+   {
+    "name": "ROS side report (page)",
+    "url": "https://github.com/hkustenterprize/RM2024-RosComm/blob/main/doc/RosComm%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.docx"
+   },
+   {
+    "name": "ROS side report DOCX (direct)",
+    "url": "https://raw.githubusercontent.com/hkustenterprize/RM2024-RosComm/main/doc/RosComm%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.docx"
+   },
+   {
+    "name": "ROS 2 code",
+    "url": "https://github.com/hkustenterprize/RM2024-RosComm"
+   },
+   {
+    "name": "CH343 Linux driver",
+    "url": "https://github.com/WCHSoftGroup/ch343ser_linux"
+   },
+   {
+    "name": "API header with comments",
+    "url": "https://github.com/hkustenterprize/RM2024-SerialDriver-STM32/blob/main/NewRosComm/NewRosComm.hpp"
+   }
+  ]
+ },
+ {
+  "id": "857a4b95",
+  "title": "Unofficial maintenance manual for the DT7 remote and DR16 receiver, V1.8",
+  "url": "https://bbs.robomaster.com/article/9629",
+  "cat": "electrical/communication",
+  "kind": "manual",
+  "desc": "PDF on DJI's discontinued remote and receiver: mounting, internal wiring, antenna repair, part suppliers. The organizer stopped reflashing DR16 and Phantom V4 receivers on 12 September 2026, and the author urges teams to switch to another remote.",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "best": true,
+  "orig": "【分享帖】RoboMaster DT7&DR16遥控接收系统 使用与维护手册",
+  "files": [
+   {
+    "name": "Manual V1.8, August 2026 (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1db79ee118e144df99430e3d75d241251786979646018/DJI%20DT7-DR16%E9%81%A5%E6%8E%A7%E7%B3%BB%E7%BB%9F%E7%BB%B4%E6%8A%A4%E6%89%8B%E5%86%8CV1.8.pdf"
+   },
+   {
+    "name": "Printable DT7 thumbwheel (zip, STEP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bbs-prod/0f24dce1db394ede99b0eca413937dbc/%E6%8B%A8%E8%BD%AE.zip"
+   },
+   {
+    "name": "Official notice: DR16 firmware service closed after 11 September 2026",
+    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1926"
+   },
+   {
+    "name": "DJI DT7-DR16遥控系统维护手册V1.8.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1db79ee118e144df99430e3d75d241251786979646018/DJI DT7-DR16遥控系统维护手册V1.8.pdf"
+   },
+   {
+    "name": "DJI DT7-DR16遥控系统维护手册V1.7.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d18c5b039cd84a12ade2020c9e6fcd201766931718829/DJI DT7-DR16遥控系统维护手册V1.7.pdf"
+   },
+   {
+    "name": "DJI DT7-DR16遥控系统维护手册V1.6.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d78be88588264508a8d8d4c673bd58621749614146941/DJI DT7-DR16遥控系统维护手册V1.6.pdf"
+   },
+   {
+    "name": "DJI%20DT7-DR16%E9%81%A5%E6%8E%A7%E7%B3%BB%E7%BB%9F%E7%BB%B4%E6%8A%A4%E6%89%8B%E5%86%8CV1.5.pdf",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/98945269e011405389390f797929406a/DJI%20DT7-DR16%E9%81%A5%E6%8E%A7%E7%B3%BB%E7%BB%9F%E7%BB%B4%E6%8A%A4%E6%89%8B%E5%86%8CV1.5.pdf"
+   },
+   {
+    "name": "DJI%20DT7-DR16%E9%81%A5%E6%8E%A7%E7%B3%BB%E7%BB%9F%E7%BB%B4%E6%8A%A4%E6%89%8B%E5%86%8CV1.4.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bbs-prod/50d0f7f0396c42a1b361091a0cf2022d/DJI%20DT7-DR16%E9%81%A5%E6%8E%A7%E7%B3%BB%E7%BB%9F%E7%BB%B4%E6%8A%A4%E6%89%8B%E5%86%8CV1.4.pdf"
+   }
+  ]
+ },
+ {
+  "id": "4b902796",
+  "title": "USB-to-CAN, UART and DBUS adapter boards for Intel NUC and x86 computers",
+  "url": "https://github.com/rm-controls/rm_usb2can",
+  "cat": "electrical/communication",
+  "kind": "hardware",
+  "desc": "Gerbers and BOMs for three two-layer boards of about 20 x 30 mm (2x CAN + UART + DBUS, 4x CAN, UART + DBUS), plus an example Altium design. STM32F072 chips run candleLight-based firmware and show up as CAN interfaces on Ubuntu.",
+  "team": "DynamicX (Guangdong University of Technology)",
+  "lang": "both",
+  "license": "MIT",
+  "best": true,
+  "files": [
+   {
+    "name": "Gerbers for the three versions",
+    "url": "https://github.com/rm-controls/rm_usb2can/tree/main/gerber"
+   },
+   {
+    "name": "Prebuilt firmware (candleLight.bin)",
+    "url": "https://github.com/rm-controls/rm_usb2can/releases/download/firmware_v1_0/candleLight.bin"
+   },
+   {
+    "name": "Example schematic (PDF)",
+    "url": "https://github.com/rm-controls/rm_usb2can/blob/main/circuit/USB2CAN.pdf"
+   },
+   {
+    "name": "PDF download",
+    "url": "https://raw.githubusercontent.com/rm-controls/rm_usb2can/main/circuit/USB2CAN.pdf"
+   },
+   {
+    "name": "BOMs",
+    "url": "https://github.com/rm-controls/rm_usb2can/tree/main/bom"
+   }
+  ]
+ },
+ {
+  "id": "dea4d0a5",
+  "title": "Android Bluetooth remote app to replace the DT7, with STM32H723 driver",
+  "url": "https://github.com/Norlive666/remote-control",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "tool",
+  "desc": "Phone app with two joysticks, sliders and custom buttons. Sends 20-byte frames at a nominal 50 Hz via a Feasycom FSC-BT630 BLE module to an STM32H723 C driver, which zeroes output after 300 ms without data. Has a VS Code tuning add-on.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "Remote Control / 蓝牙遥控面板",
+  "files": [
+   {
+    "name": "Android APK v1.12.2",
+    "url": "https://github.com/Norlive666/remote-control/releases/download/v1.12.2/remote-control-v1.12.2.apk"
+   },
+   {
+    "name": "Current STM32H723 driver source (UART8)",
+    "url": "https://github.com/Norlive666/remote-control/blob/codex/remote-control/stm32/h723"
+   },
+   {
+    "name": "BT630 wiring and troubleshooting guide",
+    "url": "https://github.com/Norlive666/remote-control/blob/codex/remote-control/docs/bt630-porting.md"
+   },
+   {
+    "name": "Older USART3 STM32 driver v4.0.0 and protocol doc",
+    "url": "https://github.com/Norlive666/remote-control/releases/download/stm32-v4.0.0/remote-control-stm32-v4.0.0.zip"
+   },
+   {
+    "name": "rc-tune VS Code extension v0.1.1",
+    "url": "https://github.com/Norlive666/remote-control/releases/tag/rc-tune-v0.1.1"
+   }
+  ]
+ },
+ {
+  "id": "14d96a45",
+  "title": "CAN bus bench: live bus load and packet loss tester for RoboMaster motors",
+  "url": "https://github.com/trident-rm/can-bus-bench",
+  "cat": "electrical/communication",
+  "also": [
+   "tools/debugging",
+   "embedded/drivers"
+  ],
+  "kind": "tool",
+  "desc": "Rust GUI plus Embassy firmware for the DAMIAO DM-MC-02 (STM32H723). Shows live bus load, packet loss and motor speed, with CSV logs. One classic CAN bus takes DJI, DAMIAO and LingKong motors; two CAN FD buses take DAMIAO only.",
+  "team": "Trident RoboMaster",
+  "lang": "both",
+  "license": "Apache-2.0 / MIT",
+  "orig": "can-bus-bench",
+  "files": [
+   {
+    "name": "Motor protocol notes",
+    "url": "https://github.com/trident-rm/can-bus-bench/blob/main/docs/protocols.md"
+   },
+   {
+    "name": "Custom CAN protocol guide",
+    "url": "https://github.com/trident-rm/can-bus-bench/blob/main/docs/custom-protocol.md"
+   },
+   {
+    "name": "DM-MC-02 firmware",
+    "url": "https://github.com/trident-rm/can-bus-bench/tree/main/firmware"
+   },
+   {
+    "name": "Nine-motor arm test firmware",
+    "url": "https://github.com/trident-rm/can-bus-bench/tree/main/robot-arm-test-firmware"
+   }
+  ]
+ },
+ {
+  "id": "21f8de72",
+  "title": "Capturing M2006 ESC CAN traffic on the C board with a logic analyzer",
+  "url": "https://blog.csdn.net/weixin_33724570/article/details/91384947",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/debug-tools"
+  ],
+  "kind": "article",
+  "desc": "Decodes 1 Mbps CAN frames between a C board and the M2006 ESC byte by byte, including control IDs 0x200 and 0x1FF. Covers three fault types: distorted signals, wrong byte order and a send rate that is too low.",
+  "lang": "zh",
+  "orig": "RoboMaster C型板CAN总线调试实录：用逻辑分析仪抓包分析M2006电调协议"
+ },
+ {
+  "id": "0d3a6462",
+  "title": "CDTP: lightweight C packet protocol for UART, SPI and I2C",
+  "url": "https://github.com/ZhuYanzhen1/CDTP",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Portable C framing code that needs only single-byte send and receive functions. Three versions: up to 3 bytes, up to 128 bytes, or unlimited length. Grew out of a protocol the author wrote at a RoboMaster high school camp.",
+  "lang": "both",
+  "license": "AGPL-3.0",
+  "orig": "数传协议"
+ },
+ {
+  "id": "36e34a7d",
+  "title": "Custom RS485 driver board for Unitree A1 and 8010 motors",
+  "url": "https://blog.csdn.net/m0_73936717/article/details/145055048",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "hardware",
+  "desc": "RS485 driver for the Unitree A1 joint motor and 8010 wheel motor, built because the official one lost packets, had noisy waveforms and cost too much. Uses the CS48520S chip; includes schematic, design notes and code. In use for two months.",
+  "lang": "zh",
+  "orig": "宇树a1，8010电机自研RS485驱动"
+ },
+ {
+  "id": "63a119a3",
+  "title": "DAMIAO USB-to-CAN FD device SDK for C/C++, C#, Python and Rust",
+  "url": "https://gitee.com/kit-miao/dm-device-sdk",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Native libdmcan library plus wrappers for USB2CANFD_S (1 channel), USB2CANFD_D (2) and LinkX4C (4). Classic CAN and CAN FD, hot-plug; UART passthrough except on LinkX4C. Needs firmware V2.0.0 or later. Windows, Linux, macOS.",
+  "lang": "both",
+  "files": [
+   {
+    "name": "C# NuGet package",
+    "url": "https://www.nuget.org/packages/DM_DeviceSDK_CSharp"
+   },
+   {
+    "name": "Python PyPI package",
+    "url": "https://pypi.org/project/dmcan-sdk/"
+   }
+  ]
+ },
+ {
+  "id": "56bf93b6",
+  "title": "Debugging CAN failures between a GM6020 motor and the Type A board",
+  "url": "https://blog.csdn.net/weixin_32899685/article/details/172342865",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Works through termination, signal quality, clock accuracy, init order, TX FIFO setup, motor states and current units, with a 12-minute check routine. It assumes an STM32H743, but DJI's Type A board uses an STM32F427.",
+  "lang": "zh",
+  "orig": "GM6020与A板CAN通信失效的底层原因与调试体系"
+ },
+ {
+  "id": "2f4a06b3",
+  "title": "DR16 receiver pairing and remote control repair notes",
+  "url": "https://blog.csdn.net/weixin_74792978/article/details/144597281",
+  "cat": "electrical/communication",
+  "kind": "article",
+  "desc": "Pairing: hold the receiver's bind button about 5 s with the remote on and nearby, until the LED is solid green. Traces unstable control to weak solder joints and shows how to resolder them.",
+  "lang": "zh",
+  "orig": "RoboMaster遥控器DR16接收机（部分）维修方案"
+ },
+ {
+  "id": "1d14c553",
+  "title": "DT7 and DR16 2.4 GHz remote control system user manual V1.00 (English, ManualsLib copy)",
+  "url": "https://www.manualslib.com/manual/977022/Dji-Dt7.html",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "manual",
+  "desc": "7-page ManualsLib copy of DJI's 2013 manual, with a German legal section at the end. Covers channel mapping, receiver linking, status LEDs, stick calibration, firmware upgrade and specs. A later V2.0 (2015.02) exists.",
+  "lang": "en",
+  "access": "browser check may appear",
+  "orig": "DT7&DR16 2.4G RC System User Manual"
+ },
+ {
+  "id": "4c60f11b",
+  "title": "DT7 remote: simple repair and stick calibration guide",
+  "url": "https://bbs.robomaster.com/article/9654",
+  "cat": "electrical/communication",
+  "kind": "manual",
+  "desc": "Downloadable guide to basic DT7 repairs and joystick calibration, written for the author's younger teammates. Useful because the DT7 is out of production and many teams still depend on it.",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "【分享贴】DT7的简易修理和校准",
+  "files": [
+   {
+    "name": "DT7 repair and calibration guide (RAR)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202405/30/143545caja88jv5rza9elp.rar/DT7遥控器简单维修与校准.rar"
+   }
+  ]
+ },
+ {
+  "id": "0186b1dd",
+  "title": "DualBoard: CAN link between gimbal and chassis controller boards",
+  "url": "https://github.com/GUET-PLDX/DualBoard",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C++ header for the LibXR library. Carries motion commands, gimbal angles, chassis velocity and 2027 referee data in 8-byte Classic CAN frames, plus sentry decisions on demand. Chassis relaxes on link loss. README lists IDs, periods, scaling. Has tests.",
+  "team": "PLDX (Guilin University of Electronic Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "DualBoard"
+ },
+ {
+  "id": "ef12f341",
+  "title": "ECAT2CAN: EtherCAT to 4-channel CAN module",
+  "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/ECAT2CAN_OpenSource",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "hardware",
+  "desc": "JLCEDA Pro boards and firmware for HPM5E31 and HPM5E3Y, plus a design report. The HPM5E31 version ran a season on an engineer robot with up to 12 Damiao and 4 M3508 motors at 1 kHz. 5E3Y and the second-port fix were not proven on a robot.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "ECAT2CAN硬件开源仓库 2026",
+  "files": [
+   {
+    "name": "Design report",
+    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/ECAT2CAN_OpenSource/blob/main/%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.md"
+   },
+   {
+    "name": "PCB design files (.epro2)",
+    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/ECAT2CAN_OpenSource/tree/main/PCB%E8%AE%BE%E8%AE%A1%E6%96%87%E4%BB%B6"
+   },
+   {
+    "name": "Firmware projects",
+    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/ECAT2CAN_OpenSource/tree/main/%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6"
+   },
+   {
+    "name": "Host PC control framework (forum post)",
+    "url": "https://bbs.robomaster.com/article/1889188?source=1"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1345989"
+   },
+   {
+    "name": "Design report (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/864211d82fa242ea8cbc5fcec30efc1e1781525370423/开源报告.pdf"
+   }
+  ]
+ },
+ {
+  "id": "e0cc1f3b",
+  "title": "ESP32 gadgets: flight-stick controller, power sensor, CAN sound",
+  "url": "https://github.com/TAMU-Robomasters/Aimbots-ESP32-Devices",
+  "cat": "electrical/communication",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "Arduino sketches for four ESP32 add-ons: an INA260 power sensor, a flight-stick custom controller for standard and hero, a converter from video-module UART to CAN, and a sound player triggered over CAN.",
+  "team": "Texas Aimbots (Texas A&M University)",
+  "season": 2027,
+  "lang": "en",
+  "license": "GPL-3.0"
+ },
+ {
+  "id": "7516d8df",
+  "title": "ESP32-C3 UART to ESP-NOW bridge for RoboMaster protocol frames",
+  "url": "https://github.com/njupt-robomasters/c3-sender",
+  "cat": "electrical/communication",
+  "kind": "code",
+  "desc": "PlatformIO firmware that relays whole RoboMaster 2026 V2.0.0 protocol frames, up to 1470 bytes, both ways between two ESP32-C3 boards at 921600 baud. No CRC check or retransmission. Includes wiring table and fault notes.",
+  "team": "PoTenTial (Nanjing University of Posts and Telecommunications)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "使用espnow通信的边缘项目"
+ },
+ {
+  "id": "801a0717",
+  "title": "ESP32-S3 wireless UART link over ESP-NOW",
+  "url": "https://bbs.robomaster.com/article/716388",
+  "cat": "electrical/communication",
+  "kind": "hardware",
+  "desc": "Two-way serial bridge used in place of the official video link while testing a custom controller. EasyEDA project and PlatformIO/Arduino code for an ESP32-S3-N16R8 with CH343P. Pins and baud rate are set in code. GH1.25 pin order is the reverse of DJI's.",
+  "team": "TARS Go (Jilin University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "【RM2025-双向无线串口收发器软硬件开源】基于ESP32-S3的双向无线串口收发器-吉林大学 TARS_Go战队",
+  "files": [
+   {
+    "name": "Firmware source (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7a364cf3f15a472e866ebc47cd9255a41760781488039/ESP32S3-Wireless-Transmission.zip"
+   },
+   {
+    "name": "EasyEDA Pro board project",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/aa0719258d98469db71043fb8f5396ac1760781533288/ProPrj_ESP32%E6%97%A0%E7%BA%BF%E4%B8%B2%E5%8F%A3%E6%9D%BF_2025-10-18.epro"
+   },
+   {
+    "name": "ProPrj_ESP32无线串口板_2025-10-18.epro",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/aa0719258d98469db71043fb8f5396ac1760781533288/ProPrj_ESP32无线串口板_2025-10-18.epro"
+   }
+  ]
+ },
+ {
+  "id": "71c57874",
+  "title": "EtherCAT slave firmware for an STM32H723 and AX58100 control board",
+  "url": "https://github.com/AIMEtherCAT/EcatV2_AX58100_H723_Universal",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS and SOES firmware. The master picks tasks at startup, so no recompiling. Tested with DJI GM, Damiao and LKTECH CAN motors, DSHOT600, PWM, DBUS and SBUS. Actuators go to a safe state if the link drops. No PCB files listed.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "season": 2026,
+  "lang": "en",
+  "license": "LGPL-2.1",
+  "orig": "EcatV2_AX58100_H723_Universal"
+ },
+ {
+  "id": "7a409b14",
+  "title": "EtherCAT starter tutorial with an off-the-shelf module and STM32H723",
+  "url": "https://bbs.robomaster.com/article/812255",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Links a mini PC to an STM32H723 through a bought DPort-ECT module over SPI. Covers TwinCAT, SSC and SOEM setup, CubeMX pins, porting functions and data mapping. Repo has master and slave demos. The author has not tested it on a robot.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "lang": "zh",
+  "orig": "基于成品模块的EtherCAT入门教程-华北理工大学-Horizon战队",
+  "files": [
+   {
+    "name": "Gitee: Horizon_EtherCAT demos and hardware",
+    "url": "https://gitee.com/wang-juren/Horizon_EtherCAT"
+   },
+   {
+    "name": "SOEM 1.4.0 master source",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d6e55df07baf434c90fbe79bd65f80311759209279068/SOEM-1.4.0.tar.gz"
+   },
+   {
+    "name": "SSC V5i13 slave code generator",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e170ac79f7714643a06eefdc93bc6f321759229084015/SSC_V5i13.zip"
+   },
+   {
+    "name": "TwinCAT 3.1 installer, part 1",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b1bb4866a2354a3994faf734f7b2c9371759206521507/TC31-FULL-Setup.3.1.4024.68.zip.001"
+   },
+   {
+    "name": "TwinCAT 3.1 installer, part 2",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3b5757e0a5df487286967ce668a6a1581759206976704/TC31-FULL-Setup.3.1.4024.68.zip.002"
+   },
+   {
+    "name": "SOEM I/O read/write article (Jianshu)",
+    "url": "https://www.jianshu.com/p/9c95f0949c50"
+   },
+   {
+    "name": "vs_Community.exe",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8bed684e0c0b4d4081f37f4ba7c835601759206355001/vs_Community.exe"
+   }
+  ]
+ },
+ {
+  "id": "f959ff38",
+  "title": "Five-port gigabit switch that also powers two Livox LiDARs",
+  "url": "https://bbs.robomaster.com/article/769266",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "hardware",
+  "desc": "63 x 75 mm RTL8367N-VB board for sentry and radar: two RJ45 ports for computers, two M12 ports with 12 V for LiDARs and one GH1.25 port for a controller. Takes 12-26 V. EasyEDA Pro project (password ngxy) and layout notes included.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY-NC 4.0",
+  "access": "Project file password: ngxy",
+  "orig": "【RM2025-五口双雷达供电交换机开源】哈尔滨工业大学（深圳）南工骁鹰战队",
+  "files": [
+   {
+    "name": "LCEDA Pro project (.epro)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8ac0b744327e433a841dc443226f7dba1755163046813/ProDoc_千兆五口交换机.epro",
+    "code": "ngxy"
+   }
+  ]
+ },
+ {
+  "id": "df53c660",
+  "title": "Forward error correction for sending images over the lossy match network",
+  "url": "https://bbs.robomaster.com/article/1939677",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "Specifies a packet format that splits JPEG frames into 296-byte payloads with Cauchy Reed-Solomon parity, so lost packets are rebuilt without resending. Used for hero lob-shot video at nationals. Links simulation, robot and client code.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM2026-FEC前向纠错防丢包通信技术及其应用开源】南京理工大学 Alliance战队",
+  "files": [
+   {
+    "name": "GitHub: FEC simulation",
+    "url": "https://github.com/floatpigeon/FEC-Communication-Simulation"
+   },
+   {
+    "name": "GitHub: robot-side packet encoder",
+    "url": "https://github.com/Alliance-Algorithm/rmcs-hero-lob/blob/main/src/image_packetizer.cpp"
+   },
+   {
+    "name": "GitHub: client-side receiver",
+    "url": "https://github.com/Alliance-Algorithm/Alliance-Client/tree/main/src/Alliance.Client/Features/RmcsImage"
+   }
+  ]
+ },
+ {
+  "id": "ea2c191c",
+  "title": "FRC custom CAN devices, with RoboMaster motor and DT7 remote gateways",
+  "url": "https://github.com/sikaxn/FRC-Custom-CAN-Sensor",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Arduino, ESP32 and roboRIO code for FRC CAN devices. Includes an ESP32 dual-CAN gateway for RoboMaster motors and a DT7 remote bridge, both marked not FRC legal. Author calls it a work-in-progress demo with AI-generated content.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "orig": "FRC-Custom-CAN-Sensor",
+  "files": [
+   {
+    "name": "Project wiki",
+    "url": "https://github.com/sikaxn/FRC-Custom-CAN-Sensor/wiki"
+   },
+   {
+    "name": "ESP32 dev board code and CAD",
+    "url": "https://github.com/sikaxn/FRC-Custom-CAN-Sensor/tree/dev-board/pcb"
+   },
+   {
+    "name": "ESP32 dev board design file",
+    "url": "https://oshwlab.com/sikaxn/seal-v2-dev-board"
+   },
+   {
+    "name": "Chief Delphi thread",
+    "url": "https://www.chiefdelphi.com/t/custom-can-sensor-some-good-progress/501764"
+   }
+  ]
+ },
+ {
+  "id": "58b7f0c1",
+  "title": "gary_can: SocketCAN send, receive and bus monitor library for ROS 2",
+  "url": "https://github.com/GMasterEmbeddedGroup/gary_can",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 2 package for running CAN from a Linux computer. Classes for non-blocking send and receive by CAN ID, plus a lifecycle node that reports offline devices, bus errors, load and per-ID message rate. README has usage code.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "gary_can",
+  "files": [
+   {
+    "name": "gary_ros2 metapackage",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_ros2"
+   }
+  ]
+ },
+ {
+  "id": "4a0990ea",
+  "title": "GM6020 motor and CAN bus hardware bring-up guide",
+  "url": "https://blog.csdn.net/weixin_32390647/article/details/172342868",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Covers shielded twisted pair, 120 ohm termination, ground integrity, supply capacitors, motor ID assignment, CAN transmit by DMA and PID tuning for the GM6020. The author says it draws on 27 failed tests.",
+  "lang": "zh",
+  "orig": "RoboMaster中GM6020与CAN总线硬件联调实战指南"
+ },
+ {
+  "id": "af5378b9",
+  "title": "GM6020 motor stutters and sends no CAN feedback: possible causes",
+  "url": "https://bbs.robomaster.com/article/5663",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/motor-drivers"
+  ],
+  "kind": "article",
+  "desc": "Troubleshooting digest for a GM6020 that jerks and sends no CAN feedback. PWM control rules out a mechanical fault; suspects are CAN damage from shorts, interference or back-EMF, bus overload and CAN voltage levels. No confirmed cause.",
+  "season": 2019,
+  "lang": "zh",
+  "orig": "「2019」【大佬说】第二期 今天的6020卡顿了吗？"
+ },
+ {
+  "id": "08f374ee",
+  "title": "GM6020 or C620 not responding on CAN: three-step troubleshooting",
+  "url": "https://blog.csdn.net/weixin_30268071/article/details/98520310",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Beginner checklist for motors that ignore CAN commands. Checks termination, wire order and power first, then CAN frames, IDs and baud rate, then signal quality, firmware state and protection resets.",
+  "lang": "zh",
+  "orig": "RoboMaster哨兵机器人新手必看：CAN通讯驱动电机无响应？三步排查搞定GM6020/C620电调"
+ },
+ {
+  "id": "3774dbc1",
+  "title": "Hardware debugging notes for GD32H7 boards and the CAN bus",
+  "url": "https://blog.csdn.net/weixin_28292761/article/details/165723249",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "article",
+  "desc": "Board-level checks for a GD32H7 controller: power tree, CAN eye diagram, termination resistance, EMC pre-scan, ADC filtering and DMA timing. Adds PCB rules for differential impedance and spacing, and component derating advice.",
+  "lang": "zh",
+  "orig": "RoboMaster硬件实战讲义V0.2.1：GD32H7与CAN总线调试指南"
+ },
+ {
+  "id": "0b96120a",
+  "title": "Horizon EtherCAT boards, master and slave firmware",
+  "url": "https://gitee.com/wang-juren/Horizon_EtherCAT",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/main-boards",
+   "embedded/tutorials"
+  ],
+  "kind": "hardware",
+  "desc": "Design files for EtherCAT expansion and controller boards, three SOEM master demos (IMU, robot control, HPM), SSC slave firmware for HPM5E3Y, Damiao MC02 with LAN9252 and STM32H7 with a ZLG ET1100 module, and a tutorial series.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "Horizon EtherCAT 华北理工大学Horizon战队EtherCAT通讯Demo开源",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1304098"
+   },
+   {
+    "name": "Beginner EtherCAT forum tutorial",
+    "url": "https://bbs.robomaster.com/article/812255"
+   },
+   {
+    "name": "Earlier EtherCAT beginner tutorial (forum)",
+    "url": "https://bbs.robomaster.com/article/812255?source=8"
+   }
+  ]
+ },
+ {
+  "id": "098bf207",
+  "title": "Isolated CAN repeater for the 2027 modular 42 mm shooter",
+  "url": "https://bbs.robomaster.com/article/2256871",
+  "cat": "electrical/communication",
+  "kind": "hardware",
+  "desc": "Isolates CAN and power between a robot and its modular shooter, as 2027 rules require. Uses TCAN1042, NSI1042 and logic chips, with no MCU or firmware. About 140 ns delay; worked on a robot. Rule S145 short-circuit tests not yet done.",
+  "team": "Virtus Apex (Fuzhou University Zhicheng College)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM-2026基于重装检录隔离CAN中续器开源】福州大学至诚学院榕诚战队",
+  "files": [
+   {
+    "name": "Isolated CAN repeater project.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/767c6e6aad154b99ada3e9c6dd8b5efa1795779909796/榕诚隔离CAN中续.zip"
+   },
+   {
+    "name": "On-robot test video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7b6ca5e3dcc2424a89a32343f71a30001795086450042/c3b167abb39d3e5128b10a096391e24c.mp4"
+   }
+  ]
+ },
+ {
+  "id": "05a4722a",
+  "title": "LimeRC remote control with digital video, DBUS and SBUS output",
+  "url": "https://oshwhub.com/phantom001/limerc3-1_release",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/debug-tools"
+  ],
+  "kind": "hardware",
+  "desc": "STM32 handheld transmitter plus camera receiver with DBUS or SBUS output (SBUS marked unfinished). PCBs, firmware hex files and 3D-printed shell. Author reports steady video at 40 m in the open and lists RoboMaster as a use. About 190 RMB.",
+  "lang": "zh",
+  "license": "CC BY-SA 4.0",
+  "access": "Author bars commercial use without written permission",
+  "orig": "LimeRC青柠 数字图传遥控器系统",
+  "files": [
+   {
+    "name": "LimeMini driver for 3 motors and 3 servos",
+    "url": "https://oshwhub.com/phantom001/limeminidriver"
+   },
+   {
+    "name": "Older DBUS receiver (superseded)",
+    "url": "https://oshwhub.com/phantom001/shou-v1"
+   }
+  ]
+ },
+ {
+  "id": "00136ce7",
+  "title": "Low-cost wireless video, keyboard and mouse link using an MR300C module",
+  "url": "https://bbs.robomaster.com/article/1970484",
+  "cat": "electrical/communication",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "code",
+  "desc": "Stand-in for the official video link when testing driver controls, about 300 RMB. Windows app, STM32 parser code and STEP case. Input arrives at 410 to 420 Hz; 720p video runs at only 12 to 15 fps at 2 m and 6 to 8 fps at 5 m.",
+  "team": "DreamTeam (North China University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC 4.0",
+  "orig": "【RM2026-基于MR300C成品模块300块低成本图传键鼠方案开源】北方工业大学DreamTeam战队",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/shen633/MR300C-Wireless-KVM"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a926fad94d534010a3838370b4887e721790645294087/展示视频.mp4"
+   }
+  ]
+ },
+ {
+  "id": "e9db81cb",
+  "title": "Low-latency UDP networking on robot microcontrollers with LwIP and FreeRTOS",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157884074",
+  "cat": "electrical/communication",
+  "kind": "article",
+  "desc": "Design notes for predictable millisecond-level networking: UDP broadcast, a trimmed LwIP stack with zero-copy, static memory, time sync and jitter control, FreeRTOS network task scheduling, and fault recovery.",
+  "lang": "zh",
+  "orig": "机器人实时网络通信：面向确定性服务的嵌入式网络设计"
+ },
+ {
+  "id": "2259ac42",
+  "title": "Minimal SLCAN USB-to-CAN adapter for Arduino, ESP32 and Pico",
+  "url": "https://github.com/Suzu-Gears/SLCAN_Arduino",
+  "cat": "electrical/communication",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "code",
+  "desc": "Arduino sketch that turns an Uno R4, Nano R4, ESP32 or Raspberry Pi Pico into a basic USB-to-CAN bridge using the SLCAN protocol. Handles 11-bit and 29-bit data frames; no remote frames or detailed error reports.",
+  "lang": "en",
+  "orig": "Minimal SLCAN USB-CAN Adapter (Arduino)",
+  "files": [
+   {
+    "name": "ESP32_TWAI library",
+    "url": "https://github.com/eyr1n/ESP32_TWAI"
+   },
+   {
+    "name": "RP2040PIO_CAN library (Pico)",
+    "url": "https://github.com/eyr1n/RP2040PIO_CAN"
+   }
+  ]
+ },
+ {
+  "id": "dd16db97",
+  "title": "Reliable vision-to-controller communication protocol for sentries and other robots",
+  "url": "https://blog.csdn.net/weixin_33724046/article/details/159870296",
+  "cat": "electrical/communication",
+  "kind": "article",
+  "desc": "Explains packet layout, the choice between interrupt, DMA and RTOS reception, CRC16 plus double-frame checks, an error detection matrix with a state machine, and five real-time parameters including end-to-end latency.",
+  "lang": "zh",
+  "orig": "从RoboMaster哨兵到通用机器人：如何设计一个稳定可靠的视觉-控制器通信协议？"
+ },
+ {
+  "id": "6c2a95c9",
+  "title": "rm-transport: serial and CAN communication framework for ROS 2 or plain C++",
+  "url": "https://github.com/kidecr/rm-transport",
+  "cat": "electrical/communication",
+  "kind": "code",
+  "desc": "Mostly header-only C++20 library for serial and CAN packets, aimed at new teams. A YAML config sets ports and packet IDs, and a scheduler moves traffic from a failed port to a backup. README covers building and adding packets.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "一个用于RoboMaster的串口/can通信框架，支持ROS2和纯C++两种接口模式"
+ },
+ {
+  "id": "c9e8549b",
+  "title": "RM2026 compact Ethernet switch with MID360 LiDAR power (2nd generation)",
+  "url": "https://bbs.robomaster.com/article/1889602",
+  "cat": "electrical/communication",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "hardware",
+  "desc": "54 x 45 x 10 mm switch with 3 gigabit ports and two 100 Mbps ports that also power MID360 LiDARs. Used on two sentries with dual MID360 and dual NUC. KiCad 10 files; most design notes are in last year's post.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM2026-第二代更适合RM宝宝体质的交换机开源】香港科技大学ENTERPRIZE战队",
+  "files": [
+   {
+    "name": "Switch board (KiCad 10)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1f79e3677cec44198fcce5c85caa6b7f1781277276040/Sentry_MID360_Switcher.zip"
+   }
+  ]
+ },
+ {
+  "id": "d1956ca3",
+  "title": "RMCVSerial: serial link library between vision PC and MCU",
+  "url": "https://gitlab.magician.team/computer-vision/tools/rmcv_serial",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C++ library with a Boost.Asio port layer and a frame layer using 0xA5 start byte, CRC8 header and CRC16 tail. README documents the byte layout, check values for firmware authors, threading rules and usage. Protocol tests are included.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "en"
+ },
+ {
+  "id": "c198caef",
+  "title": "RoboMaster hardware primer: CAN bus and motor control bring-up",
+  "url": "https://blog.csdn.net/weixin_29164091/article/details/168539304",
+  "cat": "electrical/communication",
+  "also": [
+   "learning/getting-started"
+  ],
+  "kind": "article",
+  "desc": "Explains why robots use CAN, how ESCs are controlled over it, and how to choose SPI, I2C or UART for sensors. Gives a bring-up order from power to controller, ESC and motor, with fixes for ID conflicts, termination and supply noise.",
+  "lang": "zh",
+  "orig": "RoboMaster硬件入门：从系统架构到CAN总线与电机控制实战"
+ },
+ {
+  "id": "c73b69e3",
+  "title": "ROS 2 CAN link between Jetson Orin NX and the robot controller",
+  "url": "https://github.com/handshow888/can_serial",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 2 node that swaps auto-aim data with the robot's main control board over 1 Mbps CAN. Tested on Jetson Orin NX and Orange Pi 5 Pro. Includes a CAN autostart script, loopback test commands and an example frame layout.",
+  "team": "Mosasaurus (Northeastern University at Qinhuangdao)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "东北大学秦皇岛分校 Robomaster征龙凌沧战队2025赛季上位机can通信代码"
+ },
+ {
+  "id": "dc2b37f4",
+  "title": "ROS 2 high-speed serial module with protocol V2 and ring-buffer parsing",
+  "url": "https://blog.csdn.net/2402_87862217/article/details/153522326",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Design report for a ROS 2 serial node running at 921600 baud or more. Covers the protocol header, a lock-free ring buffer, resync after lost frames, routing by message ID, auto-reconnect and ROS topics.",
+  "lang": "zh",
+  "orig": "Robomaster串口通信技术报告"
+ },
+ {
+  "id": "462aed9f",
+  "title": "ROS 2 to LibXR firmware two-way serial bridge",
+  "url": "https://github.com/QDU-VRobot/ROS2_LIBXR",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "Colcon workspace linking a ROS 2 computer to a control board over UART. Topics in LibXR, the board's firmware library, map to ROS 2 topics both ways. Has referee and auto-aim messages. Baud rate is set in code.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "ROS2 与 LibXR 融合串口通信框架",
+  "files": [
+   {
+    "name": "LibXR library",
+    "url": "https://github.com/Jiu-xiao/libxr"
+   }
+  ]
+ },
+ {
+  "id": "fcededa7",
+  "title": "ROS 2 to STM32 bridge using MAVLink over UDP",
+  "url": "https://github.com/KeioRoboticsAssociation/mavlink_udp_ros2",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Jazzy package that talks to STM32 boards over WiFi or Ethernet with MAVLink, in server or client mode. Has messages and services for RoboMaster motors, DC motors, servos and encoders.",
+  "team": "Keio Robotics Association (Keio University)",
+  "lang": "en",
+  "orig": "STM32 MAVLink UDP Interface"
+ },
+ {
+  "id": "ed588712",
+  "title": "STM32F103 serial bridge from custom controller to robot video link port",
+  "url": "https://github.com/055KiLer/simulated-video-transmission",
+  "cat": "electrical/communication",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "Two-way transparent bridge between a custom controller's DB9 port (RS232, 115200) and the robot's video link UART (TTL, 921600). STM32F103C8T6, CubeMX and Keil projects, PC test scripts. Only loopback results are reported.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "模拟图传串口桥（Simulated Video Transmission）"
+ },
+ {
+  "id": "af1a0de9",
+  "title": "STM32H723 100 Mbit Ethernet test board with chip transformer",
+  "url": "https://bbs.robomaster.com/article/769330",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "hardware",
+  "desc": "Reference design pairing the STM32H723 with a LAN8742A PHY, which CubeMX supports. A TXF353229NF-121 chip transformer and small choke take about half the space of a normal one. Has 24 V input, debug and GH1.25 Ethernet ports.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "lang": "zh",
+  "license": "CC BY-NC 4.0",
+  "access": "Project file password: ngxy",
+  "orig": "STM32H723片式变压器以太网测试板开源",
+  "files": [
+   {
+    "name": "PCB project (H723chiplan.epro)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bd542163ae6a4bda8e3730e9824a380f1755111006757/H723chiplan.epro",
+    "code": "ngxy"
+   }
+  ]
+ },
+ {
+  "id": "326e76e2",
+  "title": "SX1281/SX1280 2.4 GHz radio driver (XRobot module)",
+  "url": "https://github.com/xrobot-org/SX1281",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C++ SPI driver for Semtech 2.4 GHz transceivers in LoRa, GFSK (2 Mb/s) or FLRC (1.3 Mb/s) mode. Needs the LibXR library. Polled, with no threads or interrupts; controls the RF switch pins and recovers from receive stalls.",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "id": "b14b5eb2",
+  "title": "Trimming lwIP on STM32 for referee system UDP networking",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157884178",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Low-latency UDP design with a cut-down lwIP stack on STM32: memory pool sizing, disabled modules, interrupt and task scheduling. Also covers isolating multiple network ports, layered diagnostics and self-recovery.",
+  "lang": "zh",
+  "orig": "嵌入式机器人网络：裁判系统UDP通信与LwIP裁剪实践"
+ },
+ {
+  "id": "eb45f9b9",
+  "title": "Type C board to ROS 2 serial protocol guide",
+  "url": "https://blog.csdn.net/2501_93056993/article/details/164124648",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Explains a 16-byte serial packet between a RoboMaster Type C board and a ROS 2 computer: USB or UART link, port permissions, little-endian floats, frame checks, ring-buffer parsing, yaw/pitch meaning and a six-step safe bring-up.",
+  "lang": "zh",
+  "orig": "C板调用指南"
+ },
+ {
+  "id": "9d9afdd4",
+  "title": "UART-to-CAN adapter board for time-of-flight sensors (STM32G0B1)",
+  "url": "https://github.com/QDU-Robomaster/TTLtoCAN",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "hardware",
+  "desc": "KiCad 10 project, BOM, STEP model and production files for a 36 x 20 mm board. Takes 24 V in, powers the sensor at 5 V through a TPS54202 and connects to the bus with a TCAN3413. Firmware and message protocol are not included.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "zh",
+  "orig": "TTLtoCANforTOF",
+  "files": [
+   {
+    "name": "PCB (KiCad)",
+    "url": "https://github.com/QDU-Robomaster/TTLtoCAN/blob/HEAD/TTLtoCANforTOF.kicad_pcb"
+   },
+   {
+    "name": "Schematic (KiCad)",
+    "url": "https://github.com/QDU-Robomaster/TTLtoCAN/blob/HEAD/TTLtoCANforTOF.kicad_sch"
+   }
+  ]
+ },
+ {
+  "id": "6307dfc4",
+  "title": "USB 3.0 redriver board for long camera cables (PI3EQX7502)",
+  "url": "https://github.com/mnblzs/usb3-redriver-pi3eqx7502",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/wiring"
+  ],
+  "kind": "hardware",
+  "desc": "Brought a RealSense D450 on a 3 m cable from USB 2.0 back to 5 Gbps with a Jetson Orin. Single-channel tuning board: DIP switches set EQ and de-emphasis. Schematic, BOM, Gerbers, STEP. Chip is not recommended for new designs.",
+  "lang": "both",
+  "license": "CERN-OHL-S-2.0",
+  "orig": "USB 3.0 ReDriver 中继板（PI3EQX7502）",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/mnblzs/usb3-redriver-pi3eqx7502/blob/main/README_EN.md"
+   },
+   {
+    "name": "Schematic PDF",
+    "url": "https://github.com/mnblzs/usb3-redriver-pi3eqx7502/blob/main/hardware/schematic.pdf"
+   },
+   {
+    "name": "BOM CSV",
+    "url": "https://github.com/mnblzs/usb3-redriver-pi3eqx7502/blob/main/hardware/BOM.csv"
+   },
+   {
+    "name": "Gerber ZIP",
+    "url": "https://github.com/mnblzs/usb3-redriver-pi3eqx7502/blob/main/hardware/gerber/Gerber_PCB2_4_2026-09-01.zip"
+   },
+   {
+    "name": "EasyEDA source folder",
+    "url": "https://github.com/mnblzs/usb3-redriver-pi3eqx7502/tree/main/hardware/source"
+   },
+   {
+    "name": "STEP model folder",
+    "url": "https://github.com/mnblzs/usb3-redriver-pi3eqx7502/tree/main/hardware/3d"
+   }
+  ]
+ },
+ {
+  "id": "1748e9ce",
+  "title": "USB adapter with 3 CAN, 3 UART and 1 DBUS channel",
+  "url": "https://bbs.robomaster.com/article/1634352",
+  "cat": "electrical/communication",
+  "kind": "hardware",
+  "desc": "CH335 hub feeding three STM32F072 USB-CAN channels (canable firmware, SocketCAN) and a CH344Q for UART and DR16. Ran at RMUL and RMUC, but the author advises reusing single blocks, not the whole board. No flashing header.",
+  "team": "OmniX Team (XJTLU Entrepreneur College, Taicang)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【硬件设计】USB转3路CAN+3路UART+1路DBUS协议转换器",
+  "files": [
+   {
+    "name": "OSHWHub project page",
+    "url": "https://oshwhub.com/misakasirin/gm-mn-usb-3uart-3can-1dbus"
+   },
+   {
+    "name": "EasyEDA Pro source",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5829fc68753149a09abb45588d5326261770220713441/ProPrj_SRN_USB_3CAN_3UART_DBUS.epro2"
+   },
+   {
+    "name": "Gerbers (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/169cd456515c451aabc441c05f6f97061770220549658/Gerber_SRN_USB_3CAN_3UART_DBUS.zip"
+   },
+   {
+    "name": "Pick-and-place (XLSX)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/86ba679d58844d72b7103e661b6216bc1770220550900/PickAndPlace_SRN_USB_3CAN_3UART_DBUS.xlsx"
+   },
+   {
+    "name": "CAN channel 0 firmware (BIN)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b7878b1ada134364b63cd4747151832d1770220768322/sirin_ch0_fw.bin"
+   },
+   {
+    "name": "CAN channel 1 firmware (BIN)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/41ca34929b994e22b635dd4fd50234f41770220769499/sirin_ch1_fw.bin"
+   },
+   {
+    "name": "CAN channel 2 firmware (BIN)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/54af5740e9e0423787a5daafc2bfcfe71770220770523/sirin_ch2_fw.bin"
+   },
+   {
+    "name": "canable-fw source (GitHub)",
+    "url": "https://github.com/normaldotcom/canable-fw"
+   }
+  ]
+ },
+ {
+  "id": "0a6185b7",
+  "title": "USB virtual serial link between the RoboMaster C board and ROS",
+  "url": "https://www.cnblogs.com/MORAN-123/p/17077070.html",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Step-by-step setup for sending data between a C board (STM32F407IGH) and a PC over USB CDC. Shows the STM32CubeIDE settings and HAL code, then a ROS Noetic node on Ubuntu 20.04 that opens the port.",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "STM32F407IGHX与Ubuntu20.04串口通信 - 墨髯"
+ },
+ {
+  "id": "18a6b82c",
+  "title": "Xbox controller receiver and expansion board for the RoboMaster Type A board",
+  "url": "https://bbs.robomaster.com/article/814346",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "hardware",
+  "desc": "Stand-in for the discontinued DT7 remote, under 100 RMB. An ESP32-C3 reads an Xbox pad over Bluetooth and feeds the A board's DBUS port through an inverting transistor. PCB files, sender code and USART1 receiver code are included.",
+  "team": "SaltWave (Yancheng Institute of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "【RM2025-Xbox临时遥控器及A板拓展板开源】盐城工学院 SlatWave战队",
+  "files": [
+   {
+    "name": "Type A expansion board (EasyEDA .epro)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/35fafc5f0bab48c9b6641da54a62a6b51760806958501/ProDoc_A%E6%9D%BF%E6%8B%93%E5%B1%95%E6%9D%BF.epro"
+   },
+   {
+    "name": "Matching CAN and power splitter (EasyEDA .epro)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5416900da7bd4e44b550275988866e641760807065119/CAN%E5%88%86%E7%94%B5%E6%9D%BF.epro"
+   },
+   {
+    "name": "ESP32-C3 module PCB (.pcbdoc)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ed67965014d3451b99a1374933ab95aa1760804171193/ESP32-C3-mini.pcbdoc"
+   },
+   {
+    "name": "ESP32 sender code (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5a74786b779f441c992c16ae0aca8f6c1760806021231/esp%E6%A8%A1%E5%9D%97%E5%8F%91%E9%80%81.zip"
+   },
+   {
+    "name": "STM32F407 receiver example (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d89aef746d414370bf6f0888a9f303881760806029863/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E6%8E%A7%E5%88%B6%E5%8E%86%E7%A8%8B.zip"
+   },
+   {
+    "name": "Original ESP32 Xbox project (GitHub, GPL-3.0)",
+    "url": "https://github.com/LiZhiY0u/ESP32_connect_XboxController"
+   },
+   {
+    "name": "ProDoc_A板拓展板.epro",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/35fafc5f0bab48c9b6641da54a62a6b51760806958501/ProDoc_A板拓展板.epro"
+   },
+   {
+    "name": "CAN分电板.epro",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5416900da7bd4e44b550275988866e641760807065119/CAN分电板.epro"
+   },
+   {
+    "name": "esp模块发送.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5a74786b779f441c992c16ae0aca8f6c1760806021231/esp模块发送.zip"
+   },
+   {
+    "name": "上位机控制历程.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d89aef746d414370bf6f0888a9f303881760806029863/上位机控制历程.zip"
+   }
+  ]
+ },
+ {
+  "id": "58b1c4cc",
+  "title": "XRobot CAN and CAN FD throughput measurements on STM32H750",
+  "url": "https://xrobot-org.github.io/docs/perf/perf-can",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "article",
+  "desc": "Measured frame rates between two FDCAN ports using LibXR, with test code. At 1 Mbps, 8-byte standard frames reach 8917 per second; 64-byte FD frames with a 2.5 Mbps data phase reach 3929. Helps when budgeting motor bus load.",
+  "lang": "zh",
+  "orig": "CAN/CAN FD 性能测试"
+ },
+ {
+  "id": "0f639ce0",
+  "title": "ZeroNode: MC02 board as a USB data router for robot control",
+  "url": "https://gitee.com/gxu-roboz/damiao-mc-02-data-router",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Firmware that makes an STM32H723 board pass CAN, UART and IMU data to a PC over USB bulk, so control code runs on the PC. Demo stage: CAN is tested only in internal loopback mode, and UART is unstable at high rates, so the authors advise avoiding it.",
+  "team": "ROBOTZ (Guangxi University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "ZeroNode V3.7 RoboMaster 上下位机通信系统"
+ },
+ {
+  "id": "d42a7a3b",
+  "title": "Atheros/Qualcomm Wi-Fi card driver for the DJI Manifold",
+  "url": "https://bbs.robomaster.com/article/3200",
+  "cat": "electrical/communication",
+  "also": [
+   "parts/compute"
+  ],
+  "kind": "tool",
+  "desc": "Installer that adds Atheros 802.11n card support, for the Manifold's stock system only. Lists chips supported in theory, AR5008 to AR9004, and removal steps if it will not boot. The post's run command misspells .bin as .bim.",
+  "season": 2017,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】妙算Atheros/Qualcomm无线网卡驱动",
+  "files": [
+   {
+    "name": "ath_install.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201704/25/203542ui8syrzarannjy3a.zip/ath_install.zip"
+   }
+  ]
+ },
+ {
+  "id": "7b870910",
+  "title": "Auto-aim serial protocol between vision computer and microcontroller, 2020 V1.0 (Chinese)",
+  "url": "https://github.com/typical-motion/ark_balancer/blob/master/src/uart_process_2/RM2020%E4%B8%B2%E5%8F%A3%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE.pdf",
+  "cat": "electrical/communication",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "pdf",
+  "desc": "4-page frame format for auto-aim data on infantry, hero and sentry: 0xA5 header, command ID, length, data, CRC16. Sends yaw, pitch, distance, time and fire flag; returns gimbal angles, aim mode and team color. Not the referee protocol.",
+  "season": 2020,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM2020串口通信协议.pdf",
+  "files": [
+   {
+    "name": "PDF download",
+    "url": "https://raw.githubusercontent.com/typical-motion/ark_balancer/master/src/uart_process_2/RM2020%E4%B8%B2%E5%8F%A3%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE.pdf"
+   }
+  ]
+ },
+ {
+  "id": "c3a5bfb0",
+  "title": "Birdiebot Communication Protocol (BCP) specification",
+  "url": "https://github.com/Ligcox/BTP_DM/blob/main/doc/%E6%9C%A8%E9%B8%A2%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE.pdf",
+  "cat": "electrical/communication",
+  "kind": "pdf",
+  "desc": "10-page definition of the message protocol used by the team's BTP&DM perception and decision framework. Covers the frame format, basic configuration and a quick start. The repository was archived in August 2022.",
+  "team": "Birdiebot (Shanghai University of Engineering Science)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "木鸢通讯协议.pdf",
+  "files": [
+   {
+    "name": "PDF download",
+    "url": "https://raw.githubusercontent.com/Ligcox/BTP_DM/main/doc/%E6%9C%A8%E9%B8%A2%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE.pdf"
+   }
+  ]
+ },
+ {
+  "id": "888bda1c",
+  "title": "CAN bus basics tutorial (PDF)",
+  "url": "https://bbs.robomaster.com/article/2341",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "pdf",
+  "desc": "Introductory CAN bus PDF shared by a forum member in 2016, when the RoboMaster chassis used CAN. The post holds only the file and a short note.",
+  "season": 2016,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】CAN总线的基础教程",
+  "files": [
+   {
+    "name": "CAN introduction tutorial.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201603/17/193411qe9wotyyuqgy7oub.attach/can入门教程.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0f7e3f70",
+  "title": "CAN bus basics: arbitration and differential signaling",
+  "url": "https://bbs.robomaster.com/article/377",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Short reposted primer on message priority, non-destructive arbitration, CANH and CANL levels in dominant and recessive states, and noise rejection. Mentions CAN FD only briefly.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【转载】控制器局域网 (CAN) 总线的工作方式（基础知识普..."
+ },
+ {
+  "id": "20a75668",
+  "title": "CAN bus reading set, from basics to system design",
+  "url": "https://bbs.robomaster.com/article/2993",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "pdf",
+  "desc": "Five CAN bus PDFs covering fundamentals, beginner practice, a study series and application system design, plus one on modular C programming. The embedded CAN development book is only a preview sample.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】最近研究can通信，顺便整理了一些入门到深入"
+ },
+ {
+  "id": "6136c0ee",
+  "title": "CAN bus starter material for new control members",
+  "url": "https://bbs.robomaster.com/article/5594",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "CAN bus reading collected for team beginners after a bus failure caused by a missing termination resistor. The download is a Windows .exe file and the post does not list its contents.",
+  "season": 2019,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】整理了一些CAN总线的资料，让队内新人快速入门",
+  "files": [
+   {
+    "name": "CAN bus material (.exe)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201903/04/112737dird7cradgg3xx2k.attach/CAN总线的一些资料.exe"
+   }
+  ]
+ },
+ {
+  "id": "0e51b88a",
+  "title": "DIY SBUS receiver with wireless serial passthrough for PID tuning",
+  "url": "https://bbs.robomaster.com/article/9257",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/debug-tools"
+  ],
+  "kind": "hardware",
+  "desc": "8051-based RC receiver that also passes serial data wirelessly. Works with transmitters using the Loli radio protocol, including OpenTX radios. Outputs SBUS, not the DBUS used in matches. The post links only a video.",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2023-分享一个接收机+串口透传模块的开源】",
+  "files": [
+   {
+    "name": "Bilibili video",
+    "url": "https://www.bilibili.com/video/BV1EM411b7Sg/?spm_id_from=333.999.0.0"
+   }
+  ]
+ },
+ {
+  "id": "f8ad7cda",
+  "title": "DT7 remote and DR16 receiver firmware: what can and cannot be flashed",
+  "url": "https://bbs.robomaster.com/article/9387",
+  "cat": "electrical/communication",
+  "kind": "thread",
+  "desc": "Test report: a NAZA-V2 controller could read the DR16 receiver but offered no firmware update, so flashing it failed. For the DT7 remote, it links a newer method that switches freely between versions.",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】DT7/DR16刷固件方法",
+  "files": [
+   {
+    "name": "Newer DT7 flashing method (forum post)",
+    "url": "https://bbs.robomaster.com/article/5334"
+   },
+   {
+    "name": "Older DT7 and DR16 flashing post (irreversible)",
+    "url": "https://bbs.robomaster.com/article/2397"
+   }
+  ]
+ },
+ {
+  "id": "30d9b5f0",
+  "title": "ESP32-S2 USB-to-CAN adapter compatible with ZLG WiFi-CAN software",
+  "url": "https://note.youdao.com/s/D0wWeRdR",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/debug-tools"
+  ],
+  "kind": "hardware",
+  "desc": "CAN-to-USB transceiver stick built on the ESP32-S2. It follows the ZLG WIFICAN adapter protocol, so it works with software made for that adapter. Source code and the PC tool are in a linked note.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "ESP32_CAN_STICK"
+ },
+ {
+  "id": "30bb5dbe",
+  "title": "GNU Radio flowgraphs explained through a RoboMaster SDR project (part 1)",
+  "url": "https://blog.csdn.net/wildsheep_/article/details/163210463",
+  "cat": "electrical/communication",
+  "kind": "article",
+  "desc": "Uses the software-defined radio design from NJUST Jiangyin's Combat team as its example. Compares GNU Radio flowgraphs with the pyadi-iio library and explains the inputs, outputs and Python logic of a custom max-hold block.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "从GNU Radio的流程图开始，理解SDR的软件层——基于南理工大学江阴校区Combat战队RoboMaster SDR方案的再创作（1）"
+ },
+ {
+  "id": "33e9dcd3",
+  "title": "Handheld joystick remote for a miniature Standard robot: PCB, case and firmware",
+  "url": "https://github.com/nusrobomaster/tiny_stanley",
+  "cat": "electrical/communication",
+  "kind": "hardware",
+  "desc": "KiCad schematic and PCB, SolidWorks parts, STL files and a firmware folder for the remote of a scaled-down Standard robot. Includes two controller box versions and battery holder models. The robot itself is not published.",
+  "team": "Calibur Robotics (National University of Singapore)",
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "orig": "tiny_stanley",
+  "files": [
+   {
+    "name": "Remote schematic (KiCad)",
+    "url": "https://github.com/nusrobomaster/tiny_stanley/blob/HEAD/remote/remote_pcb/remote_pcb.kicad_sch"
+   },
+   {
+    "name": "Remote PCB (KiCad)",
+    "url": "https://github.com/nusrobomaster/tiny_stanley/blob/HEAD/remote/remote_pcb/remote_pcb.kicad_pcb"
+   },
+   {
+    "name": "Case and remote CAD",
+    "url": "https://github.com/nusrobomaster/tiny_stanley/tree/HEAD/remote/remote_SLDPRTS"
+   },
+   {
+    "name": "Remote firmware",
+    "url": "https://github.com/nusrobomaster/tiny_stanley/tree/main/remote/remote_firmware"
+   }
+  ]
+ },
+ {
+  "id": "23170038",
+  "title": "MCP2515 CAN module manual and STC89 example code",
+  "url": "https://bbs.robomaster.com/article/103",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "User manual for an MCP2515 CAN module plus three example projects for the STC89 microcontroller: standard frames, extended frames and loopback mode. Basic CAN practice material, not RoboMaster motor code.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "CAN总线用户手册及相关资料",
+  "files": [
+   {
+    "name": "MCP2515 CAN module user manual.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201502/27/184342j0c5izda5biio4mo.attach/MCP2515_CAN模块用户手册.pdf"
+   },
+   {
+    "name": "Standard frame example (STC89).rar",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201502/27/184345d5932kd9q59kvedc.rar/泥人MCP2515模块－标准帧例程(STC89).rar"
+   },
+   {
+    "name": "Loopback mode example (STC89).rar",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201502/27/184349e55qbk1krs1az5go.rar/泥人MCP2515模块－环回模式例程(STC89).rar"
+   },
+   {
+    "name": "Extended frame example (STC89).rar",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201502/27/184353hwfgkxxqx0uwbx0e.rar/泥人MCP2515模块－拓展帧例程(STC89).rar"
+   }
+  ]
+ },
+ {
+  "id": "bd5adeae",
+  "title": "Outdated mini NRF24 receiver with DBUS output for self-built remotes",
+  "url": "https://oshwhub.com/phantom001/shou-v1",
+  "cat": "electrical/communication",
+  "kind": "hardware",
+  "desc": "31 x 40 mm receiver with STM32F030F4P6 and ML01S radio that outputs DBUS with hardware signal inversion. Needs a self-built transmitter, not the DJI remote. The author calls it outdated, advises against building it and points to LimeRC.",
+  "lang": "zh",
+  "license": "CC BY 3.0",
+  "minor": true,
+  "orig": "迷你接收机V1-可替换大疆DR16遥控套装"
+ },
+ {
+  "id": "bdc3d0c7",
+  "title": "Python serial communication demo for vision code",
+  "url": "https://bbs.robomaster.com/article/8714",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Small Python module for teams that write vision in Python. Once you add your own protocol encoder and decoder, it exposes one read and one write call. A FIFO buffers received data to limit lost frames.",
+  "team": "V ctim (Chengdu College of University of Electronic Science and Technology of China)",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2021-一个串口通信demo开源】电子科技大学成都学院",
+  "files": [
+   {
+    "name": "Gitee repo",
+    "url": "https://gitee.com/Ly051/python-serial-communication"
+   }
+  ]
+ },
+ {
+  "id": "2eecd02c",
+  "title": "RM2026 sentry: serial protocol between onboard computer and chassis, v3",
+  "url": "https://github.com/da-zhexue/sentry26/blob/main/Module/%E5%93%A8%E5%85%B5%E5%BA%95%E7%9B%98%E9%80%9A%E4%BF%A1v3.docx",
+  "cat": "electrical/communication",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "manual",
+  "desc": "Byte-by-byte description of a 22-byte velocity frame: 0xA5 header with CRC8, command ID 0x0402, little-endian floats for x, y and yaw speed, then CRC16. Includes a worked example and a command ID table.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "哨兵底盘通信v3.docx",
+  "files": [
+   {
+    "name": "Protocol Word file (direct download)",
+    "url": "https://raw.githubusercontent.com/da-zhexue/sentry26/main/Module/%E5%93%A8%E5%85%B5%E5%BA%95%E7%9B%98%E9%80%9A%E4%BF%A1v3.docx"
+   }
+  ]
+ },
+ {
+  "id": "448c572f",
+  "title": "rogilinkFlex: typed UART and CAN messaging library for STM32F446 (mbed)",
+  "url": "https://github.com/KeioRoboticsAssociation/rogilinkFlex-f446",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C++ publisher/subscriber templates that send typed data over UART or CAN, between MCUs or between an MCU and ROS 2. PlatformIO and mbed OS project, marked as in development. Japanese README with examples. Not RoboMaster-specific.",
+  "team": "Keio Robotics Association (Keio University)",
+  "lang": "other",
+  "minor": true,
+  "files": [
+   {
+    "name": "ESP32 version (untested per README)",
+    "url": "https://github.com/KeioRoboticsAssociation/rogilinkFlex-esp32"
+   }
+  ]
+ },
+ {
+  "id": "4bd6b6ee",
+  "title": "ROS 2 serial driver linking auto-aim to the control board (PnX copy)",
+  "url": "https://github.com/PnX-HKUSTGZ/rm_serial_driver",
+  "cat": "electrical/communication",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble node from the rm_vision stack. Receives robot color, gimbal pitch/yaw and aim point, and sends armor tracker output. Prediction, plate choice and ballistics run on the control board. The control-side guide is still marked TBD.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true,
+  "files": [
+   {
+    "name": "Packet definitions",
+    "url": "https://github.com/PnX-HKUSTGZ/rm_serial_driver/blob/main/include/rm_serial_driver/packet.hpp"
+   },
+   {
+    "name": "rm_vision (parent project)",
+    "url": "https://github.com/chenjunnn/rm_vision"
+   },
+   {
+    "name": "rm_auto_aim",
+    "url": "https://github.com/chenjunnn/rm_auto_aim"
+   }
+  ]
+ },
+ {
+  "id": "6fc0818f",
+  "title": "Running SPI at high speed across an isolation barrier",
+  "url": "https://bbs.robomaster.com/article/313",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/design-skills"
+  ],
+  "kind": "article",
+  "desc": "Reposted article on why isolator delay can cut the SPI clock to a few MHz, using a fast ADC as the example. The fix sends a copy of the clock back with the data and receives it in a separate shift register.",
+  "season": 2015,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【转载】SPI总线在隔离系统中的处理方法"
+ },
+ {
+  "id": "86bc0b2b",
+  "title": "Serial link test code between vision PC and controller (TUP)",
+  "url": "https://bbs.robomaster.com/article/8641",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Small C++ serial port test program that follows the protocol in TUP's earlier firmware release. Set the port name in main.cpp and serialport.h before use. The authors call it basic.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2021-电控视觉串口通讯部分开源】沈航TUP",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/tup-robomaster/Serial_test"
+   }
+  ]
+ },
+ {
+  "id": "0810228a",
+  "title": "Sichuan University serial protocol 2.0 document",
+  "url": "https://scurm.coding.net/s/b2b521bf-b138-4054-bfd2-a62f487049a3/22",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Document on the team's serial link protocol, version 2.0. Described as UDP-like, with routing, integrity checks and forwarding of referee system data.",
+  "team": "Hot Pot (Sichuan University)",
+  "lang": "zh",
+  "access": "not opened by us",
+  "minor": true
+ },
+ {
+  "id": "5eaa98fc",
+  "title": "STM32 CAN bus setup guide with code and diagrams",
+  "url": "https://bbs.robomaster.com/article/110",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "pdf",
+  "desc": "PDF collected from the web on STM32 CAN: configuration code and an explanation of data frames. Uses the TJA1050 transceiver, wired as in the organizers' reference design. Aimed at teams getting no data or garbled data.",
+  "season": 2015,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】STM32的CAN通信实现（代码+图示）",
+  "files": [
+   {
+    "name": "STM32 CAN guide.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201502/28/005224jhglhcyizfgafh9a.attach/STM32的CAN通信实现（代码 图示）.pdf"
+   }
+  ]
+ },
+ {
+  "id": "9e46216a",
+  "title": "STM32 handheld remote controller schematic V3.6 (NRF24L01)",
+  "url": "https://github.com/HDU-PHOENIX/RM25_Engineer/blob/main/25%E5%B1%8A%E5%B7%A5%E7%A8%8B/Car_Data/Remote/%E5%8E%9F%E7%90%86%E5%9B%BE/STM32%E9%81%A5%E6%8E%A7%E5%99%A8%E5%8E%9F%E7%90%86%E5%9B%BEV3.6.pdf",
+  "cat": "electrical/communication",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "hardware",
+  "desc": "2-page schematic of a battery-powered STM32 remote with two analog joysticks, an NRF24L01 radio, battery sensing and an SWD port. Drawing dated 2021, kept in the team's 2025 engineer robot repository.",
+  "team": "PHOENIX (Hangzhou Dianzi University)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "STM32遥控器原理图V3.6.pdf",
+  "files": [
+   {
+    "name": "PDF",
+    "url": "https://raw.githubusercontent.com/HDU-PHOENIX/RM25_Engineer/main/25%E5%B1%8A%E5%B7%A5%E7%A8%8B/Car_Data/Remote/%E5%8E%9F%E7%90%86%E5%9B%BE/STM32%E9%81%A5%E6%8E%A7%E5%99%A8%E5%8E%9F%E7%90%86%E5%9B%BEV3.6.pdf"
+   }
+  ]
+ },
+ {
+  "id": "c58a4d62",
+  "title": "STM32H753 Ethernet UDP project with lwIP HardFault fix",
+  "url": "https://github.com/KeioRoboticsAssociation/H753_UDP_checked",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "STM32CubeMX and CMake project for UDP over Ethernet on the STM32H753. Includes a HardFault fix in lwIP ip4.c that copies IP addresses byte by byte; the Japanese README says it is already applied. Not RoboMaster-specific.",
+  "team": "Keio Robotics Association (Keio University)",
+  "lang": "other",
+  "minor": true
+ },
+ {
+  "id": "f28f01a9",
+  "title": "Two ways to speed up ordinary optocouplers for digital isolation",
+  "url": "https://bbs.robomaster.com/article/376",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/design-skills"
+  ],
+  "kind": "article",
+  "desc": "Reposted circuit note with diagrams. Covers how load resistance and stray capacitance slow an optocoupler, a push-pull pair of two, and a feedback circuit on the phototransistor base said to raise the data rate about 10 times.",
+  "season": 2015,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【转载】提高光耦传输速度的方法"
+ },
+ {
+  "id": "90e78a7b",
+  "title": "UART-to-CAN bridge firmware for a power distribution board (STM32F042)",
+  "url": "https://github.com/njupt-robomasters/uart2can",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "code",
+  "desc": "Firmware that converts between UART and CAN in both directions on the team's power distribution board. STM32F042 with a CubeMX .ioc file, CMake build and ring buffer code. No README and no board files.",
+  "team": "PoTenTial (Nanjing University of Posts and Telecommunications)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true
+ },
+ {
+  "id": "20df71f6",
+  "title": "Unfinished design for encrypting the PC-to-STM32 UART link on HKU robots",
+  "url": "https://github.com/ECS153/Robotics_Inner_Communication",
+  "cat": "electrical/communication",
+  "kind": "code",
+  "desc": "Unfinished 2020 UC Davis course project. README and wiki cover the threat model, a key exchange at boot followed by symmetric encryption, an API sketch and a TCP simulator. Targets STM32F4 with FreeRTOS. The src folder has one file.",
+  "team": "HerKules (The University of Hong Kong)",
+  "lang": "en",
+  "minor": true,
+  "orig": "ECS153/Robotics_Inner_Communication",
+  "files": [
+   {
+    "name": "HKU UART protocol document",
+    "url": "https://github.com/HKURoboMaster/automation_2019/blob/infantry/doc/en/protocol.md"
+   },
+   {
+    "name": "Project wiki",
+    "url": "https://github.com/ECS153/Robotics_Inner_Communication/wiki"
+   }
+  ]
+ },
+ {
+  "id": "79cdc694",
+  "title": "USB gamepad to CAN bridge on a Nucleo F446RE",
+  "url": "https://github.com/KeioRoboticsAssociation/gamepad-receiver-f446",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "STM32 firmware that reads a USB HID gamepad and sends sticks and buttons over CAN at 500 kbps, ID 0x334. Lists pins, frame layout and tested gamepads, with an mbed example. General robotics, not RoboMaster-specific. README in Japanese.",
+  "team": "Keio Robotics Association (Keio University)",
+  "lang": "other",
+  "minor": true,
+  "files": [
+   {
+    "name": "Firmware releases",
+    "url": "https://github.com/KeioRoboticsAssociation/gamepad-receiver-f446/releases"
+   },
+   {
+    "name": "mbed receiver example",
+    "url": "https://github.com/KeioRoboticsAssociation/gamepad-receiver-f446/tree/master/example"
+   }
+  ]
+ },
+ {
+  "id": "5071b518",
+  "title": "Wi-Fi communication example and supply station code package (2018)",
+  "url": "https://bbs.robomaster.com/article/4213",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "One 7z archive posted by the RoboMaster account. Lists a web-page tutorial, the network-to-serial module manual, upgrade firmware, an example code project, and supply station technical documents with embedded code.",
+  "season": 2018,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【求助帖】Wi-Fi通信示例",
+  "files": [
+   {
+    "name": "Wi-Fi communication example (7z)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201803/06/141340ycsb4acr647bagrr.attach/Wifi通信示例(1).7z"
+   }
+  ]
+ },
+ {
+  "id": "244f6072",
+  "title": "Wi-Fi communication for robots: CSMA, RTS/CTS and positioning",
+  "url": "https://bbs.robomaster.com/wiki/697214/5711",
+  "cat": "electrical/communication",
+  "kind": "article",
+  "desc": "Introduces robot communication and where Wi-Fi fits next to UART, SPI and CAN. Explains channel sharing with CSMA/CA and RTS/CTS, then position estimation with a least-squares solution.",
+  "season": 2019,
+  "lang": "zh",
+  "minor": true,
+  "orig": "「2019-5」【每周分享】机器人通信？而且还是用Wifi？"
+ },
+ {
+  "id": "e4890efa",
+  "title": "Wireless link between two Arduinos with APC220 radio modules",
+  "url": "https://bbs.robomaster.com/article/1148",
+  "cat": "electrical/communication",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "article",
+  "desc": "Beginner walkthrough: install the USB driver, set both radios with RF-ANET, then switch an LED remotely at 9600 baud. Includes full sender and receiver code and a fix for a USB adapter mismatch.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】两个Arduino之间的无线通讯实验,Arduino资料第二弹",
+  "files": [
+   {
+    "name": "APC220 manual PDF",
+    "url": "http://www.eefocus.com/blog/media/download/id-214263"
+   },
+   {
+    "name": "RF-ANET setup software (apc220.rar)",
+    "url": "http://www.eefocus.com/blog/media/download/id-214267"
+   },
+   {
+    "name": "CDM20602.zip",
+    "url": "http://www.eefocus.com/blog/media/download/id-214273"
+   }
+  ]
+ },
+ {
+  "id": "af647332",
+  "title": "WMJ CAN communication module for Jetson TX2",
+  "url": "https://github.com/ToothpasteInside/WMJ_Communication_Module",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Small C++ CMake library for sending and receiving CAN frames from a TX2 onboard computer. Offers a constructor taking the CAN device name plus send and read calls keyed by a header byte mapped to the CAN ID.",
+  "team": "WMJ (Northwestern Polytechnical University)",
+  "season": 2019,
+  "lang": "zh",
+  "minor": true,
+  "orig": "WMJ_Communication_Module"
+ },
+ {
+  "id": "4dff7d3a",
+  "title": "Writing a C++ serial library on Windows for the vision computer",
+  "url": "https://blog.csdn.net/gen_tic/article/details/137630394",
+  "cat": "electrical/communication",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Covers UART basics, then writes a small C++ serial library and shows how to call it. Says full code and library files are attached and sets practice tasks.",
+  "team": "zhuxi (Xiangtan University)",
+  "season": 2024,
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "minor": true,
+  "orig": "Windows上位机C++串口通信 原理+库代码编写+库运用（机甲大师逐曦战队算法组主线教程1）"
+ }
+]

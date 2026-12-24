@@ -57,4 +57,4 @@ Minimal bench test firmware that spins one DJI M2006 motor through a C610 ESC ov
 - The README does not give the test current level, toolchain versions or measured results. It refers to the test record for results.
 - No license is stated. The repository was created 2026-09-06 and last changed 2026-12-15.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

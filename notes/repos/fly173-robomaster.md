@@ -26,4 +26,4 @@ A single README that lists links for learning RoboMaster mechanical design, embe
 - Many of the theory links (PID, Kalman filter, IMU attitude, motor FOC, PnP, trajectory compensation) are Chinese articles on Zhihu, so a reader without Chinese will need translation.
 - The links were not checked for this note. No license is stated; the README says rights to linked material stay with the original authors.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

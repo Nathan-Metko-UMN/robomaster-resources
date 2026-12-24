@@ -50,4 +50,4 @@ A C++ module by Qingdao University's RoboMaster team that reads the referee syst
 - The README gives no supported board list, LibXR version or full build and flash steps. Its example parameters come from `User/RobotConfig/omni_infantry_3.yaml` in the team's bsp-dev-c project, a useful reference for a full setup.
 - Licensed under Apache-2.0. Created 2026-01-24, last changed 2026-12-06. The README is already bilingual, so its English half can be used directly.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

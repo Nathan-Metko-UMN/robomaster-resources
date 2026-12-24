@@ -53,4 +53,4 @@ Embedded control code for a swerve infantry robot by South China Tiger (South Ch
 - The Apache-2.0 license allows reuse and modification; keep the license and copyright notices and mark changed files.
 - The repository was created and last changed on 2021-08-24, so it shows no later maintenance. Check power limits and referee system protocol against current rules.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

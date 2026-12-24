@@ -58,4 +58,9 @@ ROS Melodic global (A*) and local (TEB) path planning for the autonomous infantr
 - The README shows before-and-after pictures but gives no measured success rate, position error or computing load. It also has no steps for starting the code on a real robot.
 - MIT license. Last change January 2021; the stated platform is Ubuntu 18.04 with ROS Melodic (ROS 1), and no ROS 2 version is mentioned.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Build error: roborts_msgs/GlobalPlannerActionGoal.h: No such file or directory (also issue 2)** Generate the messages first, then build everything: catkin_make --pkg roborts_msgs, then catkin_make. Issue 2 points to this answer. Suggested, not confirmed. ([issue 3](https://github.com/DRL-CASIA/RMAI2020-Planning/issues/3))
+- **Compile errors about the abs() data type in a_star_planner.cpp** Add an int cast inside abs(), i.e. abs(int(...)), at lines 86, 244 and 245 of a_star_planner.cpp. Reported by one user. ([issue 2](https://github.com/DRL-CASIA/RMAI2020-Planning/issues/2))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

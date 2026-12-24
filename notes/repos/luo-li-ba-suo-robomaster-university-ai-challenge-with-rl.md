@@ -50,4 +50,4 @@ A Python 2D simulation of the RoboMaster University AI Challenge arena, plus cod
 - Rendering does not work with multiprocess environments because fork does not support pygame.font. A collision penalty and velocity observations are still listed as TODO.
 - No license is stated, and the README lists no dependency versions or pretrained model. Ask the author about reuse terms before copying code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ Third-party copy of the ROS-free C++ auto-aim that Tongji University's SuperPowe
 - For another robot, redo both calibrations, edit the YAML file, find the gimbal's maximum acceleration (motor torque divided by inertia) and tune the delay offset, about 15 ms on Tongji's robots.
 - MIT license. ROS is needed only for the optional navigation interface used by the sentry's chase function.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

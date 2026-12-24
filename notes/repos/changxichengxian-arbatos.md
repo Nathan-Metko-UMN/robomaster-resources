@@ -59,4 +59,4 @@ STM32 firmware by Chen Xuan that shares chassis, gimbal, shooter, wheel-legged, 
 - Use the `main` branch; `zephyr` only holds finished migration history. Old Keil/CubeMX projects and removed robots are at commit `951857f` or `6bdf19e`.
 - The project's own code and documents are Apache-2.0; third-party parts keep their own licenses. A separate root document covers commercial use and contributions. The linked manuals were not read for this note.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

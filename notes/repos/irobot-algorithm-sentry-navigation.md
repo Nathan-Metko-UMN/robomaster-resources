@@ -55,4 +55,4 @@ Autonomous navigation workspace for the 2024 RoboMaster sentry of IRobot, Xidian
 - For another robot or field, expect to replace the prebuilt point cloud map, the static obstacles from obstacle_generator and the lidar transform. The README does not explain how to make the map or where the parameters are.
 - No license is stated, so ask the team about reuse terms. The README sources `/devel/setup.bash` at the filesystem root; outside Docker you probably need the `devel` folder in your workspace.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ Embedded controller firmware for RoboMaster robots by team Foray of Zhaoqing Uni
 - No license is stated, so reuse terms are unclear. Ask the team before copying code.
 - The repository was created 2026-10-26 and last changed 2026-12-24, so expect changes. The README is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

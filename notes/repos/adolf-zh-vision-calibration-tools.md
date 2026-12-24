@@ -6,7 +6,7 @@
 
 Scripts that record camera and IMU data, pick calibration frames, feed them to basalt, and check the result by measuring range to an armor plate with PnP. Made for auto-aim cameras and split out of a larger project called Vision2027. The Python flow is complete, but basalt must be installed separately.
 
-[Repository](https://github.com/Adolf-ZH/vision_calibration_tools) · Python · 2027 · license: not stated · last change 2026-09-23
+[Repository](https://github.com/Adolf-ZH/vision_calibration_tools) · Python · 2027 · license: Project-internal use (README) · last change 2026-09-23 · **[Code tour](../code-tours/adolf-zh-vision-calibration-tools.md)**
 
 ## What you need
 
@@ -58,4 +58,4 @@ Scripts that record camera and IMU data, pick calibration frames, feed them to b
 - No operating system version is stated. The install commands use `apt`, so a Debian or Ubuntu type of Linux is implied.
 - No open-source license is given. The README says the tool code is for the project's internal use, and that ethz_apriltag2 stays under its original license. Ask the author before reusing code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -52,4 +52,4 @@ ROS 2 mapping, odometry, terrain analysis and Nav2 path following for a RoboMast
 - No license is stated for the repository, and it bundles third-party code. No speed, accuracy or match results are given.
 - Projects to compare: baiyeweiguang/CSU-RM-Sentry (main reference) and SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav. The authors also suggest trying Beibu Gulf University's newly released LIO work.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

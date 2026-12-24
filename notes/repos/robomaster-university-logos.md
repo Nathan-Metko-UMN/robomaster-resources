@@ -31,4 +31,4 @@ An image collection from RoboMaster's own GitHub account, made to introduce univ
 - SVG files exist for only 65 of the 109 schools. The others have raster images only, which limits large prints.
 - Some folder names contain apostrophes, parentheses or an ampersand, such as `Xi'an_University/` and `Northwest_A&F_University/`. Quote or escape these paths in scripts.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

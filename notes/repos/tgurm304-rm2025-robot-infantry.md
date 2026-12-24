@@ -57,4 +57,4 @@ STM32F407 firmware framework for an infantry robot on the DJI Type C board, by T
 - Only the DJI Type C board is supported. Any other board requires your own port.
 - No license is stated. The repository is archived and was last changed on 2025-03-25.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

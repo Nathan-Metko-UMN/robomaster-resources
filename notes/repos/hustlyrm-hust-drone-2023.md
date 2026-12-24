@@ -59,4 +59,4 @@ STM32F405 firmware for the two-axis gimbal and shooter of a RoboMaster drone, by
 - The attitude estimation and gimbal controller credit Wang Hongxi of Harbin Engineering University: https://github.com/WangHongxi2001/RoboMaster-C-Board-INS-Example
 - The README gives no PID values, limit angles, wiring, CAN IDs or measured results. The repository was created and last changed on 2023-09-19.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ C firmware by GitHub user YLING-O1 that drives DJI M3508, M2006 and GM6020 motor
 - The README says MIT License, but no license file appears at the top level and GitHub reports none. HAL and CMSIS parts are under their own license in `Drivers/`.
 - For another board, change the clock, CAN pins and timer in the `.ioc` file. A different STM32 chip also needs a new startup file and linker script.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

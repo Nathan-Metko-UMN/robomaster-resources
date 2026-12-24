@@ -52,4 +52,4 @@ STM32F405 firmware and board design files for a CAN adapter between a main contr
 - The license is Apache-2.0, but the README also asks users to contact the authors before commercial use.
 - The last change was on 2019-08-18, four days after the repository was created.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

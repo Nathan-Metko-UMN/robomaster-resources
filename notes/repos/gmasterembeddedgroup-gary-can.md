@@ -48,4 +48,4 @@ C++ ROS 2 package from GMaster (Xi'an Jiaotong-Liverpool University) that lets a
 - The README shows no motor protocol. You must pack and decode the data bytes for your own motors and boards.
 - License is GPL-3.0. Last change listed is 2025-03-14.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ Embedded control firmware and a ROS 2 navigation stack for a 15.9 kg four-omni-w
 - Not stated in the README: dependency installation, ROS workspace builds, flashing, wiring, motor and ESC models, and how to build or run the vision workspace.
 - No license is stated, so reuse terms are unknown; ask the author. This repository manages its own `c-board/`; another copy, `RM2027/RM2027/c-board/`, is in a separate Git repository and changes do not sync between them.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

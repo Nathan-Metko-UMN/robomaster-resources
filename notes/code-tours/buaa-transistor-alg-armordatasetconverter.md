@@ -6,7 +6,7 @@
 
 Offline Python tool for a PC. It finds armor plates in photos with an ONNX model on the CPU, erases them, pastes new target art in the same perspective and writes a YOLO-Pose dataset. The pipeline looks complete, but the configured target art is placeholder images.
 
-[Repository](https://github.com/BUAA-Transistor-alg/ArmorDatasetConverter) · Transistor (Beihang University) · 2027 · license: CC BY-NC-SA 4.0 (post) · commit `26fe1e9` of 2026-11-08 · [README notes](../repos/buaa-transistor-alg-armordatasetconverter.md)
+[Repository](https://github.com/BUAA-Transistor-alg/ArmorDatasetConverter) · Transistor (Beihang University) · 2027 · license: not stated · commit `26fe1e9` of 2026-11-08 · [README notes](../repos/buaa-transistor-alg-armordatasetconverter.md)
 
 ## How it runs
 

@@ -54,4 +54,4 @@ C++20 library that detects the power rune in camera images, solves its pose, tra
 - Not described in the README: training data or training code, tested GPU and library versions, camera calibration steps, and gimbal or firing control.
 - MIT license. It bundles termcolor (BSD 3-Clause). The README links a `THIRD_PARTY_NOTICES.md` that is missing from the file list. It cites Tongji SuperPower's `sp_vision_25` as a reference.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

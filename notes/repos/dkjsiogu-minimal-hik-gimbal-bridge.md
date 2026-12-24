@@ -59,4 +59,4 @@ C++17 onboard program, independent of ROS, that sends Hikrobot camera video as H
 - The README describes no finished player client. A receiver must take the 300 bytes, parse the 3-byte header and feed the H264 to a decoder. It also gives no measured latency, packet loss or match results.
 - No license is stated. The repository also includes the Hikrobot SDK and PDFs of the 2026 rules manual (V1.4.2) and communication protocol (V1.3.0).
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

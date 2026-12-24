@@ -51,4 +51,4 @@ ROS workspace for the ICRA 2019 RoboMaster AI Challenge by Kinetic Robotics (Don
 - No license is stated, so reuse terms are unclear. Ask the author before copying code.
 - Last change was 2019-04-18, and setup is documented only for Ubuntu 16.04 and ROS Kinetic. Expect porting work on newer systems.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

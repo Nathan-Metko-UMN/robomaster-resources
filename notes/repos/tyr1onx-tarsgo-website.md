@@ -58,4 +58,9 @@ Source code of the public website and internal management platform of TARS-Go, t
 - The README does not mention an English interface or a way to rebrand the site for another team. Expect to translate and replace content yourself.
 - The README warns to use only local or isolated test data and never commit `internal/backend/.env`, production keys or real applicant data.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **What must be migrated before deploying the daily check-in feature (PR #76)?** Apply database migration 14, which adds the daily_signals table. The author reports it was applied in production after a backup, but no restore drill was done. ([issue 68](https://github.com/Tyr1onX/tarsgo-website/issues/68))
+- **test:public-site has 5 failures in a local sparse checkout** The author put them down to asset files missing from the sparse checkout. CI on a full checkout passed, so use a full clone to run this test. ([issue 68](https://github.com/Tyr1onX/tarsgo-website/issues/68))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

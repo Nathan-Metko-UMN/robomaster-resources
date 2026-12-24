@@ -59,4 +59,4 @@ PC-side Python demo for the DJI RoboMaster S1 by GitHub user lgp2013. It reads t
 - For failed SDK connections the README calls `diagnose_sdk_connectivity.py` from the parent folder, but that script is not in the file list. It says unreachable ports 40923 and 20020 mean the S1's PC SDK service is not open, without explaining how to open it.
 - No license is stated, so reuse terms are unknown. The repository was created 2026-06-03 and last changed 2026-06-05.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

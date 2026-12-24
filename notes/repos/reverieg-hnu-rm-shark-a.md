@@ -56,4 +56,4 @@ RT-Thread port for the RoboMaster Type A development board (STM32F427IIH6). It b
 - GCC is said to be supported, but no GCC build or flash steps are given. The README's link to a peripheral driver tutorial points outside this repository.
 - No license is stated. The repository was created 2023-11-29 and last changed 2023-12-26.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

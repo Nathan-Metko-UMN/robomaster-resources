@@ -54,4 +54,4 @@ Vision code from team SPR, China University of Petroleum (Beijing), for its robo
 - The README gives no accuracy, frame rate or hit rate figures and does not name the onboard computer used.
 - Apache-2.0 license. The repository name says 2024, but the README describes the 2025 season project. Last change was 2025-07-17.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

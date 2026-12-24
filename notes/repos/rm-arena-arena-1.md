@@ -54,4 +54,4 @@ Physics-based simulator of a RoboMaster University Championship match, run as a 
 - The README names no physics engine, gives no figures on simulation accuracy or speed, and does not mention use with real robot code or hardware.
 - This note is based on the README and top-level file list only. The README says the WeChat group QR code has expired.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

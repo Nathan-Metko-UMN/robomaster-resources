@@ -59,4 +59,4 @@ Desktop match client for RoboMaster operators, with infantry and hero layouts. I
 - The README gives no latency, frame rate or match-use results. It points to a test report in docs/ with screenshots and acceptance records for each phase.
 - The README is in Chinese and joins two overlapping versions. Last change was 2026-03-04, so check the protocol against the current season's rules.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

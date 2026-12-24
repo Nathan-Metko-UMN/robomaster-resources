@@ -56,4 +56,4 @@ Python tool that launches a team's auto-aim program on a Jetson or Linux compute
 - No license is stated, so the terms for reuse are unclear. Ask the team before you copy or publish the code.
 - The repository was created on 2026-12-18 and last changed on 2026-12-21. This note is based on the README and top-level file list; the code and `docs/` were not read.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

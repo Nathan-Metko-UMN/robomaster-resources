@@ -58,4 +58,4 @@ Desktop operator client for the RoboMaster 2026 University Championship, showing
 - Project code is MIT. The field map and robot icons come from ClearWei/RM26_Client, a community project from Fudan University; check `src/assets/rm26/LICENSE.txt` for their terms.
 - The GitHub description still calls this a UI prototype with a protocol skeleton. The README describes a later state with working local MQTT and video; docs with old version numbers are history only.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

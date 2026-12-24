@@ -54,4 +54,4 @@ Embedded control firmware for MechaX's dart launcher at the 2023 University Cham
 - A separate Chinese usage guide sits in the top folder next to the README. Its contents were not available for this note.
 - No license is stated for the team's code. The README points to a license note in the repository, but none is in the top-level file list. ST and FreeRTOS code carries its own copyright.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

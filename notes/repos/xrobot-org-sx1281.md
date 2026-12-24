@@ -51,4 +51,4 @@ C++ driver from xrobot-org that sends and receives packets through a Semtech SX1
 - The README gives no range, latency or packet-loss results, no tested boards or radio modules, and no standalone build steps. No separate examples or tests folder is listed.
 - Licensed under Apache-2.0. The repository was created 2026-05-13 and last changed 2026-12-18.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

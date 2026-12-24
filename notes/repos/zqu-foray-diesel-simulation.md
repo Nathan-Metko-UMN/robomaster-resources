@@ -56,4 +56,8 @@ Simulates the RMUL 2027 3v3 field in Gazebo Fortress and feeds LiDAR and IMU dat
 - Localization must refuse to start if a map file differs from its hash in `manifest.yaml`. Regenerate the manifest with the script, do not edit hashes by hand, and keep the map files at their paths relative to it.
 - No license is stated for the repository. Field geometry follows the RMUL 2027 rules V1.0.0, and meshes and maps come from a third-party transfer package. Read `THIRD_PARTY_NOTICES.md` before reuse.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **rmul_2027 simulation: localization differs from Gazebo ground truth by up to 43 cm, changing with heading** Still open. After localization PR #27 the worst error fell to 19.8 cm, still above the 7.35 cm clearance per side in the tunnel. Do not use simulated localization to judge tunnel passage or wall contact. Gazebo's own pose is accurate to under 1 mm, so compare against that. ([issue 26](https://github.com/ZQU-Foray/diesel_simulation/issues/26))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

@@ -50,4 +50,4 @@ Small STM32 HAL example for the RoboMaster Development Board Type C. CAN1 sends 
 - The 1 s send uses `HAL_GetTick()` polling in the main loop. The author says millisecond-period work such as PID needs a timer interrupt instead. The README describes no motor control.
 - No license is stated. The development log and video named in the README are in a separate submission archive and do not appear in the top-level file list.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

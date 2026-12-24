@@ -60,4 +60,4 @@ Full ROS 2 Humble autonomy stack for an omnidirectional sentry: dual-lidar odome
 - `start.bash` assumes `~/2025-sentry-navi`, GNOME Terminal and sudo, so use the separate launch files over SSH. `simlation.bash` and simulation packages are listed, but the README has no simulation steps.
 - Root license is Apache-2.0; bundled third-party code may differ, so check each folder. The authors ask for credit to this project and its sources. They name USTC's 2025 sentry technical report as a key reference for the overall architecture.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ ROS 2 Humble course project by a student robotics integration group for the DJI 
 - On WSL with software rendering, the arm meshes can crash the Gazebo render thread and stop the camera topics. `make_novis_urdf.py` generates a model without visuals as a fallback.
 - The repository license is Apache-2.0. The grasp plugin and robomaster_ros are third-party code, so check their licenses separately. The README also cites some report folders that are not in the top-level file list.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

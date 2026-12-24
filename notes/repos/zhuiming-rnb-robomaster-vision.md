@@ -55,4 +55,4 @@ C++17 auto-aim chain that runs on recorded video, from armor plate detection to 
 - The classifier knows nine standard classes. Non-standard digits get low confidence and may be mislabeled, but the pose solution still works. A first attempt at gating in the predictor missed its goal and was reverted.
 - No license is stated, so reuse terms are unclear; ask the author before copying code. The README gives no package install commands. Long videos read through a VM shared folder sometimes end early; copy them into the VM first.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

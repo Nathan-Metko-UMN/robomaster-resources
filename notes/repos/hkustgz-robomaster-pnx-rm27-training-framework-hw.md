@@ -56,4 +56,4 @@ Final homework for embedded control recruits of team PnX, HKUST (Guangzhou). It 
 - The README links three references: Tianbot's Type C board tutorial (github.com/tianbot/RM-Board-C-Tutorial), a USTC embedded control video series and a quaternion derivation PDF.
 - No license is stated, so ask the team before reusing the code. The README is in Chinese. The repository was created 2026-09-28 and last changed 2026-09-30.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ Embedded control firmware for sentry and infantry robots by Meta Team (Shanghai 
 - Many modules are said to have their own `.md` notes; the README does not say what language they are in.
 - MIT license, Copyright (c) 2025 Meta-Team. The base, basic_framework, is also MIT, Copyright (c) 2022 NeoZng / Even.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

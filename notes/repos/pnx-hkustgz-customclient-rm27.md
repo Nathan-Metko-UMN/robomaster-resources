@@ -57,4 +57,4 @@ Desktop client by team PnX that replaces the official RoboMaster 2027 player cli
 - The project is new: created 2026-11-26, last changed 2026-12-14, example package versions 0.1.0 and 0.1.1. The README lists no known problems.
 - Interface text and project documents are the stated exception to the English-only rule for code and comments, so expect to translate them. The README mentions no English interface.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

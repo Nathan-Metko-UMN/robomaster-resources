@@ -59,4 +59,4 @@ Python library and CLI by GitHub user lich0821 for the Quark cloud drive (pan.qu
 - MIT license. The README also says the project is for study and personal use, not commercial use, and asks users to follow Quark's terms of service.
 - The file list shows no test folder, although the README names pytest as a development dependency. The last change was on 2025-11-29.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

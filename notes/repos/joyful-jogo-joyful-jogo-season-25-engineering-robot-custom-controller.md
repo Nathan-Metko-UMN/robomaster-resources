@@ -42,4 +42,4 @@ Sender program for a custom controller that drives the engineer robot's arm. It 
 - The author reports that encoder reading, the USART6 link and STM32 parsing all work, but gives no latency, accuracy or error-rate figures.
 - No license is stated. The repository was created and last changed on 2026-01-02, and no team is named.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

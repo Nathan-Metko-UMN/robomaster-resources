@@ -50,4 +50,8 @@ ROS 2 packages from the RoboMaster OSS project that add Gazebo simulation suppor
 - The design is explained on a separate page: https://robomaster-oss.github.io/rmoss_tutorials/#/design/rmoss_ign_design
 - License: Apache-2.0. Created 2020-11-23, last change 2026-01-25. The README names Zhenpeng Ge as maintainer.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Build on ROS 2 Humble fails: "fatal error: ros_ign_bridge/convert.hpp: No such file or directory"** A bug in the repository: ros-ign was renamed to ros-gz. The fix is in pull request 9 (https://github.com/robomaster-oss/rmoss_gazebo/pull/9), so update to a version that includes it. ([issue 8](https://github.com/robomaster-oss/rmoss_gazebo/issues/8))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

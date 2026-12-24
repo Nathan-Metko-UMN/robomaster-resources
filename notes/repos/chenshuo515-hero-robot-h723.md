@@ -58,4 +58,4 @@ Embedded control firmware for a RoboMaster hero with a mecanum chassis, written 
 - The `cmake-build-debug/` folder is committed. If CMake reports cached paths from another computer, configure in a new empty build folder.
 - The change log lists a 2025 rework into hero code and supercapacitor support added in 2026. The last repository change was 2026-06-28. The team and season are not stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

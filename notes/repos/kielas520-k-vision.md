@@ -58,4 +58,4 @@ Python pipeline by GitHub user Kielas520 that trains a neural network to find th
 - Validation score is 0.65 x corner accuracy within 5 px + 0.35 x class accuracy. Training runs up to 200 epochs and stops after 60 without improvement.
 - MIT license. The README lists a `uv.lock` file, but it is absent from the top-level file list, so installed dependency versions may differ from the author's.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -56,4 +56,4 @@ Python prototype of a sentry autonomy stack: localization, mapping, target track
 - For a real robot, set wheel track, wheel diameter, scale factors and noise, then tune `grid_size`, `size`, `lookahead_distance` and the speed profile.
 - No license is stated, so ask the author before reusing the code. This note is based on the README and top-level file list; the source code was not reviewed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

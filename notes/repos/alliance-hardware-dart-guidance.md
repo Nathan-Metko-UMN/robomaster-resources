@@ -58,4 +58,4 @@ C firmware for the main controller of a guided dart, by team Alliance (Nanjing U
 - The README reports no flight tests, accuracy, control rate or other measurements.
 - The repository was created 2026-04-05 and last changed 2026-05-27.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

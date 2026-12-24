@@ -57,4 +57,4 @@ A course project that moves a 7 cm cube between two fixed points with a simulate
 - The course specified a mechArm 270 with a Jetson Orin, but the hardware branch targets the RoboMaster EP. The README warns against presenting EP work as mechArm results.
 - No license is stated. This is course work on the RoboMaster EP/Core, not code for a competition engineer robot.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

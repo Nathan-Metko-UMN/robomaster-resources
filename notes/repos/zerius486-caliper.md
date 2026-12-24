@@ -59,4 +59,4 @@ C11 and FreeRTOS firmware framework by GitHub user Zerius486 for RoboMaster robo
 - The license is MITNC-1.0, which the README describes as "MIT + NO CLAUDE". GitHub does not recognize it as a standard license. Read `LICENSE` before using the code; its terms are not in the README.
 - The repository was created 2026-12-09, last changed 2026-12-22 and has 0 stars, so it is very new. The README is in Chinese; the language of the two manuals in `docs/` was not checked.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

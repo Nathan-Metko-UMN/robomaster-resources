@@ -56,4 +56,4 @@ STM32F407 firmware for a mecanum infantry robot with a gimbal and a friction whe
 - The README does not mention auto-aim, a supercapacitor or chassis power limit control, and gives no test results.
 - GitHub does not recognize the license (NOASSERTION), so read `license.txt`. The repository was created 2021-04-13 and last changed 2021-04-15.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

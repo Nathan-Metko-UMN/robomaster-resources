@@ -59,4 +59,4 @@ Two ROS 2 Humble packages by YuriOcean that make a RoboMaster EP pick objects fr
 - CoppeliaSim's ZMQ Remote API is expected at `127.0.0.1:23000` and the camera at `/TopCamera`; change the camera with `sensor_path:=/YourCamera`. Robot connection types are `ap` (default), `sta` and `rndis`.
 - MIT license. Created 2026-09-23 and last changed 2026-09-24, with 0 stars, so there is little sign of outside use. The author's team or school is not stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ Embedded control firmware for Xiamen University RCS's 2026 infantry robot, which
 - The README links no CAD, board schematics, pin map, wiring diagram or vision code. It also gives no step height, speed or other test results.
 - No license is stated. The README says the code is for technical exchange and the team's own knowledge handover, so ask the team before reusing it.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

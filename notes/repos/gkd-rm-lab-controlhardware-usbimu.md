@@ -55,4 +55,4 @@ Firmware for a USB IMU module that fuses 9-axis data on the chip and streams yaw
 - No host-side driver or ROS node is described. Expect to write the serial parser from the packed structs in the README.
 - No license is stated, so reuse terms are unclear; ask the team. The repository was created 2025-03-22 and last changed 2026-05-30.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -41,4 +41,4 @@ C firmware for the 2023 engineer of team 3SE, Southeast University. One arm catc
 - The top level has no CAD, schematics or key map file, and the README gives no test results. Key functions are described only as example keys A to E. The README links one Bilibili video (BV1Fp4y1n7fM).
 - MIT license: reuse and changes are allowed if the copyright and license notice are kept. The last repository change was 2024-09-07.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -56,4 +56,9 @@ Embedded control framework in C for RoboMaster robots by team Horizon of North C
 - No license is stated, so ask the team about terms before reusing the code.
 - The library index mentions older single-board versions for the H723 (Damiao MC02) and the C board, but the README does not link to them.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Serial receive loses or delays packets when a frame arrives in two parts** The receive code returns early if Size != slot->expected_size, so a frame arriving as 7 bytes and then 5 is dropped. The reporter asks for a buffer that joins partial frames, plus half-frame and offline timeouts. Reported on several boards; no fix in the thread, issue still open. ([issue 22](https://github.com/NCST-Horizon-RM/Horizon_Control_Framework/issues/22))
+- **error: implicit declaration of function 'CDC_Receive_FS' when using USB virtual serial in an App** The CDC receive function was internal to its own file, so Robot_Cmd.c in F407 8_dart_rack could not call it. The issue is closed without a stated fix, but issue 22 lists a recent change that lets CDC reception be registered in the robot config file like a normal serial port. ([issue 21](https://github.com/NCST-Horizon-RM/Horizon_Control_Framework/issues/21))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

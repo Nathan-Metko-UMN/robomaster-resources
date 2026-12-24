@@ -1,0 +1,826 @@
+[
+ {
+  "id": "25cf67c4",
+  "title": "Dual-head sentry: autonomous pursuit and navigation on 20-degree slopes",
+  "url": "https://bbs.robomaster.com/wiki/5813406/451351",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "report",
+  "desc": "Short text-only report: behavior tree, navigation and auto-aim chase targets that leave firing range, heroes first. Also covers swerve wheels with 6020 motors and costmap tuning for the 20-degree fortress slope, and a Y offset for spinning armor.",
+  "team": "Mosasaurus (Northeastern University at Qinhuangdao)",
+  "season": 2025,
+  "lang": "zh",
+  "best": true,
+  "orig": "2.5.4 已规划功能且成功实现及经验",
+  "files": [
+   {
+    "name": "Planned vs achieved sentry features",
+    "url": "https://bbs.robomaster.com/wiki/5813406/451339"
+   },
+   {
+    "name": "Unmet sentry goals: radar link, 20 cm step, dual battery",
+    "url": "https://bbs.robomaster.com/wiki/5813406/451347"
+   },
+   {
+    "name": "Sentry summary and open problems",
+    "url": "https://bbs.robomaster.com/wiki/5813406/451358"
+   }
+  ]
+ },
+ {
+  "id": "60e54ac9",
+  "title": "HKU Astar sentry decision module with BehaviorTree.CPP (ROS 1)",
+  "url": "https://github.com/HKUAstar/DecisionNode",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "Sentry strategy kept in one XML behavior tree, so priorities change without recompiling. Includes a backup tree for rollback, Groot2 viewing, a serial node for referee, radar and navigation data, and a way to test without a robot.",
+  "team": "HerKules (The University of Hong Kong)",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "DecisionNode",
+  "files": [
+   {
+    "name": "strategy_tree.xml (current strategy)",
+    "url": "https://github.com/HKUAstar/DecisionNode/blob/main/src/decision_node/config/strategy_tree.xml"
+   },
+   {
+    "name": "backup_tree.xml (rollback strategy)",
+    "url": "https://github.com/HKUAstar/DecisionNode/blob/main/src/decision_node/config/backup_tree.xml"
+   }
+  ]
+ },
+ {
+  "id": "d50126b4",
+  "title": "RM2027 sentry decision module with behavior trees (ROS 2 Jazzy)",
+  "url": "https://github.com/PnX-HKUSTGZ/sentry_decision_RM27",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "C++ module on ROS 2 Jazzy and BehaviorTree.CPP v4 that outputs navigation goals, task state and resource exchanges. Includes Docker setup, a local referee simulation with scenario scripts, and a web panel.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2027,
+  "lang": "zh",
+  "best": true,
+  "orig": "RM27赛季的哨兵决策仓库",
+  "files": [
+   {
+    "name": "Architecture",
+    "url": "https://github.com/PnX-HKUSTGZ/sentry_decision_RM27/blob/main/docs/ARCHITECTURE.md"
+   },
+   {
+    "name": "Usage and commands",
+    "url": "https://github.com/PnX-HKUSTGZ/sentry_decision_RM27/blob/main/docs/USAGE.md"
+   },
+   {
+    "name": "Older version (no documentation)",
+    "url": "https://github.com/PnX-HKUSTGZ/sentry_DecisionMaking"
+   }
+  ]
+ },
+ {
+  "id": "4bc24113",
+  "title": "SentryWeave: sentry decisions with rules and offline reinforcement learning (ROS 2)",
+  "url": "https://github.com/yelle233/SentryWeave",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Jazzy/Python sentry decision layer for RMUC 2027 that sends goals to Nav2. Combines referee and radar data, rules and optional offline-trained policies. Tested in simulation; no trained weights.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "未来战队 · RoboMaster 哨兵自主协同决策与离线学习框架",
+  "files": [
+   {
+    "name": "Input/output interface spec",
+    "url": "https://github.com/yelle233/SentryWeave/blob/HEAD/docs/interfaces.md"
+   },
+   {
+    "name": "Navigation stack integration guide",
+    "url": "https://github.com/yelle233/SentryWeave/blob/main/docs/navigation-integration.md"
+   },
+   {
+    "name": "Real robot setup guide",
+    "url": "https://github.com/yelle233/SentryWeave/blob/main/docs/real-robot.md"
+   },
+   {
+    "name": "Offline RL guide",
+    "url": "https://github.com/yelle233/SentryWeave/blob/main/docs/offline-rl.md"
+   },
+   {
+    "name": "Benchmarks",
+    "url": "https://github.com/yelle233/SentryWeave/blob/main/docs/benchmarks.md"
+   },
+   {
+    "name": "RMUC 2027 tactics config",
+    "url": "https://github.com/yelle233/SentryWeave/blob/HEAD/src/sentry_bringup/config/tactics_rmuc2027.yaml"
+   },
+   {
+    "name": "RMUC 2027 field config",
+    "url": "https://github.com/yelle233/SentryWeave/blob/HEAD/src/sentry_bringup/config/field_rmuc2027.yaml"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/2257379"
+   }
+  ]
+ },
+ {
+  "id": "dca96f36",
+  "title": "SMBU PolarBear 2025 sentry behavior tree",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_behavior",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "Sentry decisions on BehaviorTree.CPP and ROS 2 Humble. Nodes pick attack positions from the costmap, send Nav2 goals, and check hits, enemies, match status and RFID. README warns it is in development and may break.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "pb2025_sentry_behavior",
+  "files": [
+   {
+    "name": "Related vision repo (armor_tracker)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_rm_vision/tree/main/armor_tracker"
+   }
+  ]
+ },
+ {
+  "id": "b2a2fef3",
+  "title": "ArborFlow: desktop editor and live monitor for BehaviorTree.CPP",
+  "url": "https://github.com/RoboMaster-DLMU-CONE/Arborflow",
+  "cat": "autonomy/decision",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "tool",
+  "desc": "Electron app for Windows, Linux and macOS. Drag-and-drop tree editing, import and export of BehaviorTree.CPP v4 XML, multi-tree projects, and live node status over WebSocket or rosbridge. Prebuilt installers are on the releases page.",
+  "team": "C ONE (Dalian Minzu University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "ArborFlow",
+  "files": [
+   {
+    "name": "Installers (latest release)",
+    "url": "https://github.com/RoboMaster-DLMU-CONE/Arborflow/releases/latest"
+   },
+   {
+    "name": "Gitee",
+    "url": "https://gitee.com/dlmu-cone/Arborflow"
+   }
+  ]
+ },
+ {
+  "id": "8587ca16",
+  "title": "Arena-Strategies: strategy library for the Arena-1 match simulator",
+  "url": "https://github.com/RM-Arena/Arena-Strategies",
+  "cat": "autonomy/decision",
+  "also": [
+   "strategy/gameplay"
+  ],
+  "kind": "code",
+  "desc": "Python strategies for simulated RMUC 2026 and 2027 matches, some written by AI models such as Claude and GPT, with benchmark records and a submission format. Needs Arena-1 v0.7.0-beta.1 or later.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "Non-commercial learning license (same as Arena-1)",
+  "files": [
+   {
+    "name": "Arena-1 simulator",
+    "url": "https://github.com/RM-Arena/Arena-1"
+   }
+  ]
+ },
+ {
+  "id": "83a92871",
+  "title": "Behavior tree decision framework for sentry robots (ROS 2)",
+  "url": "https://github.com/laohao78/ROS2_RM_Decision",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "Sentry decision making built on BehaviorTree.CPP and BehaviorTree.ROS2 for ROS 2 Humble. Includes tree plugins, launch and config files, and a script that publishes simulated referee data so trees can be tested without a robot.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "ROS2_RM_Decision"
+ },
+ {
+  "id": "11277de2",
+  "title": "Foray 2027 software architecture and interface documents",
+  "url": "https://github.com/ZQU-Foray/foray_docs",
+  "cat": "autonomy/decision",
+  "also": [
+   "vision/armor-detection",
+   "autonomy/learning"
+  ],
+  "kind": "article",
+  "desc": "Design docs for a ROS 2 stack aimed at 3v3 RMUL: layers, world model, decision interface, planned match simulator, RL-trained opponents and match logging. Also interface rules and an armor light detection study. Much is not built yet.",
+  "team": "Foray (Zhaoqing University)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "Foray 技术文档",
+  "files": [
+   {
+    "name": "Algorithm architecture",
+    "url": "https://github.com/ZQU-Foray/foray_docs/blob/main/algorithm_structure.md"
+   },
+   {
+    "name": "Interface contract rules",
+    "url": "https://github.com/ZQU-Foray/foray_docs/blob/main/interface_contract.md"
+   },
+   {
+    "name": "Armor light color and pattern study",
+    "url": "https://github.com/ZQU-Foray/foray_docs/blob/main/dual_stream_disentanglement.md"
+   },
+   {
+    "name": "Repository structure",
+    "url": "https://github.com/ZQU-Foray/foray_docs/blob/main/repository_structure.md"
+   },
+   {
+    "name": "Decision repo (docs only, no code yet)",
+    "url": "https://github.com/ZQU-Foray/diesel_decision"
+   },
+   {
+    "name": "Robot bringup repo (docs only, no code yet)",
+    "url": "https://github.com/ZQU-Foray/diesel_robots"
+   }
+  ]
+ },
+ {
+  "id": "d1cf5723",
+  "title": "ICRA 2020 AI Challenge decision making with reinforcement learning (OpenAI Gym)",
+  "url": "https://github.com/gongpx20069/ICRA2020_RM_decision-making",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "Gym environments for 1v1, 1v2 and 2v2 matches. A learned policy (PPO) picks one of five robot behaviors: shoot, chase, escape, heal, reload. Includes path planning, win-rate demos and Jetson TX2 inference tests.",
+  "season": 2020,
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "id": "42746a6d",
+  "title": "JSON-configured behavior tree for ROS 2 robot decisions, with GUI and fake match data",
+  "url": "https://github.com/tup-robomaster/JsonFileBased_RobotDecision",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "ROS 2 Galactic behavior-tree node with logic and allowed movement areas set in JSON files. Reads robot HP, positions and game info, sends Nav2 goals, shows state in a GUI, and has a fake message publisher for offline tests.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "基于Json文件解析的行为树，为机器人宏观决策设计"
+ },
+ {
+  "id": "2b93dddc",
+  "title": "PRIME 2026 sentry decision code using behavior trees",
+  "url": "https://github.com/Bourne-z04/RM-Decision",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "Sentry decision making built on BehaviorTree.CPP for ROS 2 Humble and Ubuntu 22.04. Contains a behavior tree package and custom ROS interfaces. Depends on Nav2. The README covers installation only, not the tree logic.",
+  "team": "PRIME (Wuhan University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "武汉理工大学RoboMaster PRIME战队算法组2026赛季决策代码"
+ },
+ {
+  "id": "fe4a4af1",
+  "title": "QDU VRobot 2026 sentry behavior tree workspace (ROS 2)",
+  "url": "https://github.com/QDU-VRobot/qdu2026_sentry_behavior",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Sentry decision code on BehaviorTree.CPP 4.9 and BehaviorTree.ROS2 (Humble). Has 31 custom nodes, RMUC 2026 and RMUL 2025 trees and a referee simulator. Full Gazebo field runs need packages not in the repo. Still in development.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "qdu2026_sentry_behavior"
+ },
+ {
+  "id": "cf7f8c1b",
+  "title": "RM2024 sentry decision code with BehaviorTree.CPP and ROS 2",
+  "url": "https://github.com/EEEEEatWhat/BTLibraryBased_Decision",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "Behavior tree sentry decisions on BehaviorTree.CPP 4.5 and BehaviorTree.ROS2, with tree files, node plugins, referee headers and an action server linking the tree to Nav2. The team calls it incomplete, and the README node tables are empty.",
+  "team": "TARS Go (Jilin University)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "TARS_Go-Decision"
+ },
+ {
+  "id": "a5f1371f",
+  "title": "RM2024 sentry decision tree for ROS 2 (GitHub copy of the SMBU PolarBear package)",
+  "url": "https://github.com/niurunhua/behavior_tree",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "Sentry behavior trees on BehaviorTree.CPP 4.5 and ROS 2 Humble. Presets cover left or right attack, retreat, supply defense and ramp blocking. Has referee message types and a fake referee publisher. Depends on the parent sentry workspace.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "rm_behavior_tree",
+  "files": [
+   {
+    "name": "Original package (Gitee)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/rm_behavior_tree"
+   },
+   {
+    "name": "Parent sentry workspace (Gitee)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/RM2024_SMBU_auto_sentry_ws"
+   },
+   {
+    "name": "Simulation environment (Gitee)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/pb_rmsimulation"
+   }
+  ]
+ },
+ {
+  "id": "eea70c3f",
+  "title": "RM2026 sentry posture selection with model predictive control (Python simulation)",
+  "url": "https://github.com/ECUST-Origin-Sentry-Team/SentryStateMPC",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Python scripts that pick attack, defense or move posture from HP, heat, posture time and switch cooldown. The README derives the model and cost terms. A simulator runs timed or repeated duels and exports CSV results and plots.",
+  "team": "Origin (East China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2026赛季哨兵机器人姿态系统设计"
+ },
+ {
+  "id": "422ae562",
+  "title": "RM2027 sentry behavior trees for RMUC (reinforcement learning planned, not built)",
+  "url": "https://github.com/QDU-Robomaster/27BT_UC_RL",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Jazzy C++ behavior trees for sentry decisions. Separate processes handle buying/posture, navigation and auto-aim. The tree pauses without RL actions, and RL inference and training are not done; a design document covers them. No simulator or tests.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "27BT_UC_RL · 哨兵决策侧",
+  "files": [
+   {
+    "name": "Manager/worker RL design document",
+    "url": "https://github.com/QDU-Robomaster/27BT_UC_RL/blob/main/docs/hrl_implementation_design.md"
+   }
+  ]
+ },
+ {
+  "id": "8c25a87d",
+  "title": "rm_behavior: 2025 sentry decision system with behavior trees",
+  "url": "https://github.com/QDU-VRobot/rm_behavior",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "Sentry decision package on BehaviorTree.CPP and ROS 2, with tree logic kept in XML files. Replaces the 2024 approach of hard-coded waypoints in firmware. README shows how to write custom condition and action nodes.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "青岛大学哨兵行为决策系统"
+ },
+ {
+  "id": "7bef4bc7",
+  "title": "rmcs-navigation: sentry navigation and decision system in C++ and Lua",
+  "url": "https://github.com/Alliance-Algorithm/rmcs-navigation",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Runs as a plugin of the RMCS control system. Nav2 plans paths; match decisions are Lua scripts with hot reload and coroutines, split into intents and tasks. Referee data can be faked locally for testing. The guide is unfinished.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "BSD-2-Clause",
+  "orig": "rmcs-navigation | 使用现代 C++ 与 Lua 构建的机器人自主导航与规划系统",
+  "files": [
+   {
+    "name": "RMCS control system (required runtime)",
+    "url": "https://github.com/Alliance-Algorithm/RMCS"
+   }
+  ]
+ },
+ {
+  "id": "d16d1665",
+  "title": "RMUC 2026 match forecasting and tactical decision pipeline",
+  "url": "https://github.com/AntonyTang-AT/RMUC",
+  "cat": "autonomy/decision",
+  "also": [
+   "strategy/data"
+  ],
+  "kind": "code",
+  "desc": "Python pipeline from match replays to world state, time-series forecasts and behavior tree decisions, with RL and LoRA training code and a browser replay demo. The match database and trained weights are not included; the LLM loop is off by default.",
+  "season": 2026,
+  "lang": "zh",
+  "access": "Match database and trained weights are not included",
+  "orig": "RMUC 2026 决策与时序预测"
+ },
+ {
+  "id": "82c5abd6",
+  "title": "RMUL 2027 sentry decision workspace with threat scoring and behavior tree",
+  "url": "https://github.com/WEN491/RMul_27_1",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace linking referee serial and radar data to a Python threat scorer with A*, then a BT.CPP v4 behavior tree. Includes offline pipeline tests and a shadow mode that logs decisions without taking control.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "RMul_27 — 哨兵决策工作空间（单一工作空间）"
+ },
+ {
+  "id": "d2044e2f",
+  "title": "ROS 2 GUI simulator for testing sentry behavior trees",
+  "url": "https://github.com/1111-Elysia/bt_sim_gui",
+  "cat": "autonomy/decision",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "tool",
+  "desc": "PyQt5 control panel for ROS 2 Humble that publishes mock referee data and TF, so sentry behavior trees can be tested without a robot. Message packages come from Xidian's 2025 navigation code. The author calls it half finished and not tested in practice.",
+  "lang": "zh",
+  "orig": "烧饼行为树测试模拟器"
+ },
+ {
+  "id": "b78923aa",
+  "title": "RPS 2025 sentry autonomous decision-making plan",
+  "url": "https://bbs.robomaster.com/wiki/5660226/377935",
+  "cat": "autonomy/decision",
+  "kind": "article",
+  "desc": "Explains the limits of the 2024 sentry logic: single-threaded branches on ROS 1, nested callbacks that hung, referee data only. The 2025 plan uses ROS 2, Groot2 and BehaviorTree.CPP, map-zone decisions and radar input, separate from navigation. No code.",
+  "team": "RoboPioneers (China University of Petroleum, East China)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "3.4.2 哨兵全自动决策研发方案分析",
+  "files": [
+   {
+    "name": "Sentry technical difficulties",
+    "url": "https://bbs.robomaster.com/wiki/5660226/378303"
+   },
+   {
+    "name": "Long-term sentry technology plan",
+    "url": "https://bbs.robomaster.com/wiki/5660226/378308"
+   }
+  ]
+ },
+ {
+  "id": "a0b23226",
+  "title": "Sentry decision simulator for testing ROS 2 behavior trees",
+  "url": "https://github.com/xiix666/decision_sim",
+  "cat": "autonomy/decision",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "tool",
+  "desc": "PyQt6 GUI that sends fake referee, camera and navigation topics at 10 Hz to a ROS 2 decision node and plots its goal points on an RMUC map. Also replays rosbags. Uses the author's own rm_interfaces messages, so expect to adapt topics.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "Sentry Decision Simulator 使用教程"
+ },
+ {
+  "id": "9f8616f4",
+  "title": "Sentry decision state machine for RMUL (ROS 2, Nav2)",
+  "url": "https://github.com/ninesunztx/rm_decision",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Python state machine for a league sentry: reads referee data (HP, color), limits auto-aim angles and sends goals through the Nav2 Python API. Can be tried with a Nav2 simulation and a faked referee topic. Goal points sit in goal.yaml.",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster联盟赛哨兵决策"
+ },
+ {
+  "id": "cfd005c2",
+  "title": "Sentry enemy-chasing node for Nav2",
+  "url": "https://github.com/qza36/enemy_tracking",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble C++ package that turns an auto-aim target into a Nav2 goal. By default samples 36 points on a 3 m circle around the enemy, drops blocked ones using the costmap, and drives to the nearest while facing the target.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "enemy_tracking",
+  "files": [
+   {
+    "name": "Reference: pb2025_sentry_behavior (SMBU PolarBear)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_behavior"
+   }
+  ]
+ },
+ {
+  "id": "ff45b358",
+  "title": "SMACH: ROS state machine library documentation",
+  "url": "http://wiki.ros.org/smach",
+  "cat": "autonomy/decision",
+  "kind": "wiki",
+  "desc": "ROS wiki pages for the SMACH state machine library, cited in a RoboMaster forum post on sentry task planning. An option for sentry decision code built as a state machine.",
+  "lang": "en",
+  "access": "site blocks some visitors"
+ },
+ {
+  "id": "bd414c8d",
+  "title": "TARS_Go 2025 sentry decision code (ROS 2 behavior tree)",
+  "url": "https://github.com/TARS-Go-Nav/tars_sentry_decision",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "C++ behavior tree built on RoboRTS decision code, tested only on ROS 2 Humble with Nav2. Has go-to-goal, resupply, chase and chassis-align actions, an XML semantic map, and a mock referee UI for testing.",
+  "team": "TARS Go (Jilin University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "吉林大学TARS_Go战队2025赛季哨兵决策部分"
+ },
+ {
+  "id": "43a6a8d5",
+  "title": "TLARC: C# and ROS 2 framework that runs robot components in parallel",
+  "url": "https://bbs.robomaster.com/article/716363",
+  "cat": "autonomy/decision",
+  "also": [
+   "tools/other"
+  ],
+  "kind": "code",
+  "desc": "Game-engine style components grouped in YAML pipelines, each pipeline at its own rate. The kernel analyzes dependencies, runs independent components in parallel and handles thread safety. Built on C# 12, RCLNet and ROS 2 Humble.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "【RM2025-多线程架构开源】基于c#+ros2的多线程自动并行化控制系统",
+  "files": [
+   {
+    "name": "TLARCKernel (framework core)",
+    "url": "https://github.com/Alliance-Algorithm/TLARCKernel"
+   },
+   {
+    "name": "TLARC (2024 sentry decision project)",
+    "url": "https://github.com/Alliance-Algorithm/TLARC"
+   },
+   {
+    "name": "rclnet (.NET ROS 2 client)",
+    "url": "https://github.com/noelex/rclnet"
+   }
+  ]
+ },
+ {
+  "id": "b1ad8c86",
+  "title": "TUP sentry decision node V2 (ROS 2, weighted decisions)",
+  "url": "https://github.com/tup-robomaster/TUP-Sentry-Decision-V2",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "C++ ROS 2 node that reads game state over UART and robot position from tf2, picks a predefined decision by weight, and queues its actions. README explains the loop, waypoint lookup and when it switches decisions.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "TUP-Sentry-Decision-V2"
+ },
+ {
+  "id": "ceb01fb5",
+  "title": "WDR 2026 sentry decision workspace (ROS 2, BehaviorTree.CPP)",
+  "url": "https://github.com/0xUwUi/wdr26_sentry_auto_decision",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Behavior tree picks sentry tasks from HP, ammo, match stage and outpost state, then sends Nav2 goals. Attack points come from a zone matrix in YAML. Adds RViz waypoint editor and debug GUI. For ROS 2 Humble; attack.cpp is dead code.",
+  "team": "Wandering (Hefei University of Technology, Xuancheng)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "robomaster 26赛季 WDR战队的哨兵自动决策部分",
+  "files": [
+   {
+    "name": "Base project: SCURM_SentryNavigation",
+    "url": "https://github.com/PolarisXQ/SCURM_SentryNavigation"
+   },
+   {
+    "name": "BehaviorTree.CPP library",
+    "url": "https://github.com/BehaviorTree/BehaviorTree.CPP"
+   }
+  ]
+ },
+ {
+  "id": "5b4e647f",
+  "title": "XDU IRobot 2024 sentry decision code with behavior trees",
+  "url": "https://github.com/IRobot-Algorithm/sentry_desicion",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "C++ behavior-tree decision code for the 2024 sentry. The main branch is for the dual-head robot and spare-sentry for the single-head one. README explains control nodes such as PipelineSequence, ReactiveFallback and Recovery, not setup.",
+  "team": "IRobot (Xidian University)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "Robomaster-2024-XDU-IRobot-哨兵决策仓库"
+ },
+ {
+  "id": "e50f53d0",
+  "title": "BTCreator: behavior tree code generator for sentry robots",
+  "url": "https://github.com/Santerc/BTCreator",
+  "cat": "autonomy/decision",
+  "kind": "tool",
+  "desc": "Windows program that generates behavior tree code for a sentry. The repo holds only btcreater.exe and a license: no source code, readme or usage notes.",
+  "lang": "zh",
+  "license": "MIT",
+  "access": "Unsourced .exe only; scan it before running",
+  "minor": true,
+  "orig": "RoboMaster哨兵行为树代码生成工具"
+ },
+ {
+  "id": "38be2158",
+  "title": "Early plan for an autonomous infantry robot",
+  "url": "https://zhuanlan.zhihu.com/p/450588473",
+  "cat": "autonomy/decision",
+  "kind": "article",
+  "desc": "Three-stage design plan. Weighs UWB, radar station, point cloud matching and visual odometry for localization. Splits decisions into overall state, pathfinding and local combat, with QMIX reinforcement learning.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "minor": true,
+  "orig": "RoboMaster 自动步兵初步方案"
+ },
+ {
+  "id": "c5f5fc92",
+  "title": "GMaster RM2023 sentry decision and navigation module (ROS 1)",
+  "url": "https://github.com/KnightSnape/Guard_Program",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "C++ sentry code for ROS Noetic. Splits the field into key zones and uses a greedy strategy, so global planning becomes straight-line moves on a pre-parsed map, with no point cloud. The author says it no longer suits 2024.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Guard_Program",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/9651"
+   }
+  ]
+ },
+ {
+  "id": "11a2196f",
+  "title": "lc_robot_cmd: sentry decision node using a state machine and Nav2",
+  "url": "https://github.com/Spaaaace-yyj/lc_robot_cmd",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "Small ROS 2 C++ package that calls Nav2 actions from a state machine. The readme sets out goals: take the scoring point at match start, go home on low health, and chase targets locked by auto-aim. Early-stage work.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "机器人导航决策节点"
+ },
+ {
+  "id": "a450715a",
+  "title": "Liuzhou Mecha 2020 two-robot decision state machine (MATLAB)",
+  "url": "https://github.com/GXUT-LiuzhouMecha/Robomaster2020-LiuzhouMecha-OpenSource-Strategy",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "code",
+  "desc": "Finite state machine for a pair of robots, shared as MATLAB-generated code. README lists seven rules based on health gaps and total ammo, such as focus fire, shielding and evasive driving. Authors warn it can lock up when commands overlap.",
+  "team": "Liuzhou Mecha (Guangxi University of Science and Technology)",
+  "season": 2020,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true
+ },
+ {
+  "id": "222a9d94",
+  "title": "Ranking attack targets with a fuzzy wavelet neural network",
+  "url": "https://blog.csdn.net/sheziqiong/article/details/122407761",
+  "cat": "autonomy/decision",
+  "kind": "article",
+  "desc": "Applies a fuzzy wavelet neural network to score which enemy robot to attack first in a RoboMaster match, combining fuzzy rules for uncertain inputs with wavelet networks for faster convergence.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "基于模糊小波神经网络的攻击目标优先级评估"
+ },
+ {
+  "id": "907cf5c0",
+  "title": "RM2023 sentry decision code based on the HIT Shenzhen solution",
+  "url": "https://github.com/openhe-hub/RM2023-decision",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "C++ sentry decision-making code adapted from the approach of Harbin Institute of Technology, Shenzhen. The README has only a title and an empty build section, so expect to read the source. Pushed once, in January 2023.",
+  "season": 2023,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "RM2023 哨兵决策（基于哈工深解决方案）"
+ },
+ {
+  "id": "9d279cd8",
+  "title": "rm_fsm: archived ROS state machine package",
+  "url": "https://github.com/rm-controls/rm_fsm",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "C++ ROS 1 finite state machine package from the rm-controls stack, with one StateMachine.sm definition, a bundled smc library, configs and launch files. Last push 2022, archived January 2023. The README is an unfilled template.",
+  "team": "DynamicX (Guangdong University of Technology)",
+  "lang": "en",
+  "license": "BSD 3-Clause",
+  "minor": true,
+  "orig": "rm_fsm"
+ },
+ {
+  "id": "4e8a77ca",
+  "title": "ROS 2 bot with LLM-assisted decisions for a campus RoboMaster algorithm contest",
+  "url": "https://github.com/Frank-678/RoboMaster-Turing-Competition-BeyondControl",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "C++17 / ROS 2 Humble entry for a lab contest that screens algorithm recruits. Uses BFS resource search, 8-tick safety planning and calls to a DeepSeek model, with offline scenario tests. A second repo tracks rules and test evidence.",
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "RMT C 机甲大师图灵对决赛（RoboMaster Turing Competition — BeyondControl）",
+  "files": [
+   {
+    "name": "Analysis and progress repo",
+    "url": "https://github.com/Frank-678/The-Logical-Structure-of-RMT-C"
+   },
+   {
+    "name": "Implementation notes",
+    "url": "https://github.com/Frank-678/The-Logical-Structure-of-RMT-C/blob/56da8b3de414635bb0cfced3bdf90fcf68409957/docs/implementation/README.md"
+   },
+   {
+    "name": "State machine notes",
+    "url": "https://github.com/Frank-678/RoboMaster-Turing-Competition-BeyondControl/blob/strategy/visible-resource-bfs/STATE_MACHINE.md"
+   },
+   {
+    "name": "Strategy source file",
+    "url": "https://github.com/Frank-678/RoboMaster-Turing-Competition-BeyondControl/blob/strategy/visible-resource-bfs/src/rmtc_bot/src/strategy.cpp"
+   }
+  ]
+ },
+ {
+  "id": "a200e054",
+  "title": "Sentry task planning compared: state machines (SMACH), PDDL and answer set programming",
+  "url": "https://bbs.robomaster.com/article/7394",
+  "cat": "autonomy/decision",
+  "kind": "article",
+  "desc": "Student paper comparing ROS SMACH state machines, PDDL and answer set programming for sentry task planning. Favors SMACH as quick and efficient, and finds PDDL a poor fit. Based on literature only, with no robot tests.",
+  "team": "SI (Northeastern University at Qinhuangdao)",
+  "season": 2020,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】东北大学秦皇岛分校-机器人任务规划"
+ },
+ {
+  "id": "909a8587",
+  "title": "WestWorld behavior tree demo based on RoboRTS",
+  "url": "https://github.com/KenSporger/WestWorld-BehaviorTree",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "Small C++ practice project that shows how a behavior tree runs. Uses action, selector, sequence, parallel and precondition nodes plus a blackboard, following RoboRTS and the JLU TARS_GO ICRA 2020 decision code.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "WestWorld行为树项目",
+  "files": [
+   {
+    "name": "JLU TARS_GO ICRA 2020 decision code",
+    "url": "https://github.com/Junking1/ICRA2020-JLU-TARS_GO-Decision/tree/master/%E5%86%B3%E7%AD%96%E6%A0%91/roborts_decision"
+   },
+   {
+    "name": "DJI RoboRTS",
+    "url": "https://github.com/RoboMaster/RoboRTS"
+   }
+  ]
+ },
+ {
+  "id": "9e346156",
+  "title": "Xiamen University RCS sentry behavior tree (in development)",
+  "url": "https://github.com/XMURCSVision/RCS_Sentry_BT",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "C++ source and config for a sentry decision behavior tree, on a dev branch last updated January 2026. Unfinished: the README is only a to-do list, with radar communication still to add.",
+  "team": "RCS (Xiamen University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "RCS_Sentry_BT"
+ }
+]

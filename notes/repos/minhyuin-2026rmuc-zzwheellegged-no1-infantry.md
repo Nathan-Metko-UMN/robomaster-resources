@@ -55,4 +55,4 @@ C++ firmware on STM32 and FreeRTOS for the author's first wheel-legged infantry 
 - The README says PinyCore is in early development: used daily by its authors, but bugs and breaking changes to the config file are possible.
 - No license is stated, so reuse terms are unclear; ask the author before copying code. Last change listed: 2026-12-22.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

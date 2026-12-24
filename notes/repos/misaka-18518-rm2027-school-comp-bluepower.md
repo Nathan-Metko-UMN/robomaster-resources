@@ -57,4 +57,4 @@ Embedded control code for a RoboMaster 2027 campus contest robot by BluePower: m
 - The robot stops after 100 ms without a remote control frame. USB serial debug prints channel values and wheel motor target, feedback and current at 50 Hz.
 - License is AGPL-3.0, inherited from the DJI campus contest training framework it modifies. The repository has code only, no mechanical design. The README does not name a university.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

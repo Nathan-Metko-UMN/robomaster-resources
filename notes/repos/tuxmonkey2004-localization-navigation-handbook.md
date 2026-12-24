@@ -53,4 +53,4 @@ A Chinese textbook on localization, mapping and navigation, written for new algo
 - The repository was created and last changed on the same day, 2026-11-07, so it shows no record of later corrections.
 - `outlines/` holds old writing outlines that the README says can be deleted. `STYLE.md` sets the writing rules, symbol table and LaTeX conventions.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

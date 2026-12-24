@@ -60,4 +60,4 @@ Infantry auto-aim: Tongji University's SP25 vision code ported to a Raspberry Pi
 - Sentry, drone, MPC and power rune code is kept from SP25 but not validated on this platform. Each needs its own model, devices and process, not just a copied infantry YAML. `autostart.sh` only runs a camera diagnostic.
 - MIT license, with the original SP25 copyright notice kept. SDKs, models and dependencies have their own terms. The repository is not a one-step installer: system drivers and the HEF model are not included.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

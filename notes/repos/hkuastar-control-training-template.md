@@ -55,4 +55,4 @@ Recruit exercise from Herkules, University of Hong Kong: firmware skeleton for a
 - For another rig, set the motor IDs, zero positions, directions, travel limits and any transmission ratio. The GM6020 reports 0 to 8191 counts within one turn only, so automatic homing needs an unambiguous position.
 - No license is stated. The README and both manuals' file names are in Chinese, and wiring is not described in the README. Tuning Studio samples at 100 Hz by default, too slow to rule out fast oscillation.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

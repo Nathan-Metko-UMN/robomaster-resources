@@ -1,0 +1,1570 @@
+[
+ {
+  "id": "66367745",
+  "title": "C++ library to control the RoboMaster S1 over its internal CAN bus",
+  "url": "https://github.com/janblumenkamp/robomaster_sdk_can",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Reverse-engineered S1 CAN protocol wrapped in a small C++ library. Sends work mode and wheel speed commands and subscribes to IMU data. Tested on Raspberry Pi with a CAN HAT and on Jetson Orin NX.",
+  "lang": "en",
+  "license": "MIT",
+  "best": true,
+  "files": [
+   {
+    "name": "ROS 2 driver using the CAN interface",
+    "url": "https://github.com/proroklab/robomaster_ros2_can"
+   },
+   {
+    "name": "ROS 2 message definitions",
+    "url": "https://github.com/proroklab/ros2_robomaster_msgs"
+   }
+  ]
+ },
+ {
+  "id": "50584ac8",
+  "title": "How to unlock DJI's Python SDK on a RoboMaster S1, plus Tello Talent scripts",
+  "url": "https://github.com/JacopoPan/a-minimalist-guide/blob/master/Part7-Heterogeneous-Multirobot-Teams-with-the-RoboMaster-SDK.md",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "article",
+  "desc": "Uses adb over USB to load the files an S1 needs before it accepts the Python SDK, then joins it to Wi-Fi and runs a drive test. Also has UDP flight, telemetry and video scripts for the Tello Talent. Written for macOS in January 2022.",
+  "lang": "en",
+  "best": true,
+  "files": [
+   {
+    "name": "S1 unlock files (zip, use GitHub's download button)",
+    "url": "https://github.com/JacopoPan/a-minimalist-guide/blob/master/files/s1_sdk_hack.zip"
+   },
+   {
+    "name": "S1 Wi-Fi pairing script",
+    "url": "https://github.com/JacopoPan/a-minimalist-guide/blob/master/files/s1_connect.py"
+   },
+   {
+    "name": "S1 drive test script",
+    "url": "https://github.com/JacopoPan/a-minimalist-guide/blob/master/files/s1_movement.py"
+   },
+   {
+    "name": "All scripts, including Tello Talent",
+    "url": "https://github.com/JacopoPan/a-minimalist-guide/tree/master/files"
+   }
+  ]
+ },
+ {
+  "id": "7a2c22c7",
+  "title": "RoboMaster S1 controlled from Python without the app: protocol analysis (part 1 of 3)",
+  "url": "https://qiita.com/tamaki_omoto/items/a1288f39a73954406a64",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/ros"
+  ],
+  "kind": "article",
+  "desc": "First of three posts in Japanese on driving an unmodified S1 from Python without the app: session layer, drive and gimbal commands, telemetry, H.264 video. Later parts cover chat control with speech and ROS 2 VSLAM. Claude wrote nearly all the code.",
+  "season": 2026,
+  "lang": "other",
+  "best": true,
+  "orig": "公式SDKが死んだRoboMaster S1を、プロトコル解析で完全復活させた話（プロトコル解析編）",
+  "files": [
+   {
+    "name": "Part 2: voice and MCP control",
+    "url": "https://qiita.com/tamaki_omoto/items/9f3442cb0cff6bb3f981"
+   },
+   {
+    "name": "Part 3: ROS 2 and visual SLAM",
+    "url": "https://qiita.com/tamaki_omoto/items/87f5e6a234fa9f8beb07"
+   },
+   {
+    "name": "Part 4: second robot and corrections",
+    "url": "https://qiita.com/tamaki_omoto/items/9795b82bd0e20ef1662c"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://youtu.be/rCmKJSrgCE8"
+   }
+  ]
+ },
+ {
+  "id": "7e2d153c",
+  "title": "RoboMaster S1 Hacks: XT30 battery mod, root ADB, lab CLI and offline app patches",
+  "url": "https://github.com/pierluigizagaria/robomaster-s1-hacks",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Tools to keep an S1 usable: external XT30 battery script, CLI to upload and run Python, temporary root shell over Wi-Fi, and Windows/Android patches that skip the account login. Works only on listed builds; the APK is untested with a robot.",
+  "lang": "en",
+  "license": "MIT",
+  "best": true
+ },
+ {
+  "id": "2576b805",
+  "title": "RoboMaster S1 reverse engineering notes: root access, firmware and DUML protocol",
+  "url": "https://github.com/markwinap/dji_robomaster_re",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Notes and tools for the S1 main controller, which runs headless Android 4.4.4 on a Leadcore LC1860. Covers enabling ADB, debug limits, device details and a spec of DUML, DJI's message protocol.",
+  "lang": "en",
+  "best": true
+ },
+ {
+  "id": "6ad1fdda",
+  "title": "RoboMaster S1 system architecture and on-robot SDK technical manual (Japanese)",
+  "url": "https://github.com/tatsuyai713/robo-dev-env/blob/main/docs/Bundle/Technical/RoboMaster-S1.pdf",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "manual",
+  "desc": "Manual for running your own C++17 apps on the S1's Android 4.4.4 ARMv7 computer: processes, camera shared memory, ports, motion safety stops, Wi-Fi deploy. Warns it can brick the robot and that the current image and command paths are untested on a real S1.",
+  "lang": "other",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "RoboMaster S1 のシステム構成と通信",
+  "files": [
+   {
+    "name": "S1 technical manual PDF",
+    "url": "https://raw.githubusercontent.com/tatsuyai713/robo-dev-env/main/docs/Bundle/Technical/RoboMaster-S1.pdf"
+   },
+   {
+    "name": "Environment and simulation CI PDF (93 pages)",
+    "url": "https://raw.githubusercontent.com/tatsuyai713/robo-dev-env/main/docs/Bundle/Technical/Environment.pdf"
+   }
+  ]
+ },
+ {
+  "id": "075d2544",
+  "title": "RoboMaster S1 teardown and bus sniffing log on Hackaday.io",
+  "url": "https://hackaday.io/project/167276-dji-robomaster-s1-hacks",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Nine photo logs from 2019 on the S1's battery, charger, hit detectors, controller, turret and speaker. Shows where to tap the CAN and motor buses, home-made sniffing adapters, and how to charge the battery in place.",
+  "lang": "en",
+  "best": true,
+  "orig": "DJI Robomaster S1 Hacks",
+  "files": [
+   {
+    "name": "Project logs, oldest first",
+    "url": "https://hackaday.io/project/167276/logs?sort=oldest"
+   },
+   {
+    "name": "Sniffing adapters log",
+    "url": "https://hackaday.io/project/167276/log/168046-sniffing-adapters"
+   },
+   {
+    "name": "Files",
+    "url": "https://hackaday.io/project/167276/files"
+   },
+   {
+    "name": "Related DJI forum thread on the battery I2C bus",
+    "url": "https://forum.dji.com/forum.php?mod=viewthread&tid=198978"
+   }
+  ]
+ },
+ {
+  "id": "5fd726bd",
+  "title": "Vega: RoboMaster S1 controller replaced with a Raspberry Pi 4 and CAN HAT",
+  "url": "https://github.com/BaptisteCarbillet/Vega",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Photo wiring guide, parts list and code to run an S1 from a Raspberry Pi 4 with a Waveshare RS485 CAN HAT in place of its controller. C++ wheel and gimbal commands, MQTT keyboard control, USB webcam stream. The CAN library is copied from proroklab.",
+  "team": "Inria Paris and University of Donja Gorica",
+  "lang": "en",
+  "best": true,
+  "files": [
+   {
+    "name": "Wiring diagram",
+    "url": "https://github.com/BaptisteCarbillet/Vega/blob/main/img/wiringSchema.png"
+   },
+   {
+    "name": "CAN SDK code folder",
+    "url": "https://github.com/BaptisteCarbillet/Vega/tree/main/robomaster_sdk_can"
+   },
+   {
+    "name": "Original proroklab CAN SDK",
+    "url": "https://github.com/proroklab/robomaster_sdk_can/tree/main"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/DotBots/Vega"
+   },
+   {
+    "name": "Project page",
+    "url": "https://inria.hal.science/hal-05286515v1"
+   },
+   {
+    "name": "Paper PDF",
+    "url": "https://inria.hal.science/hal-05286515/file/elkilani25vega.pdf"
+   }
+  ]
+ },
+ {
+  "id": "d0b4af49",
+  "title": "wow-ep-wifi: control a RoboMaster EP over Wi-Fi without the DJI app",
+  "url": "https://github.com/uuzjw/wow-ep-wifi",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "code",
+  "desc": "Notes on DJI's DUML protocol, a header-only C++17 library, a Python text SDK client and a Wireshark dissector. Supports direct and router Wi-Fi modes. Targets EP firmware 01.01.1150; tested on Jetson Orin NX.",
+  "lang": "both",
+  "license": "MIT",
+  "best": true,
+  "files": [
+   {
+    "name": "Project site",
+    "url": "https://uuzjw.github.io/wow-ep-wifi/"
+   }
+  ]
+ },
+ {
+  "id": "2c2f2288",
+  "title": "3D printable S1 mecanum wheels, standard and 130 mm",
+  "url": "https://www.thingiverse.com/thing:3753393",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "mechanical/chassis"
+  ],
+  "kind": "cad",
+  "desc": "Printable copy of the S1 mecanum wheel that fits the stock robot, including hub and rollers. Related files give a 130 mm version of the 100 mm wheel and a remix with separate TPU rollers on PLA rods.",
+  "lang": "en",
+  "license": "CC BY 4.0",
+  "orig": "RoboMaster S1 - DIY",
+  "files": [
+   {
+    "name": "130 mm wheels",
+    "url": "https://www.thingiverse.com/thing:4087257"
+   },
+   {
+    "name": "Alternative TPU rollers",
+    "url": "https://www.thingiverse.com/thing:4816742"
+   },
+   {
+    "name": "Wheel files on Internet Archive",
+    "url": "https://archive.org/details/thingiverse-3753393"
+   },
+   {
+    "name": "130 mm wheel files on Internet Archive",
+    "url": "https://archive.org/details/thingiverse-4087257"
+   }
+  ]
+ },
+ {
+  "id": "ccc15eb8",
+  "title": "3D-printable RoboMaster S1 wheel parts, with soft hub damper",
+  "url": "https://3dgo.app/models/printables/142910",
+  "cat": "s1-ep/hacks",
+  "kind": "cad",
+  "desc": "Printable wheel parts for the RoboMaster S1. The designer calls the hub the only hard part to print and built supports into the model. Print the hub damper in a very soft material such as TPU or Ninjaflex.",
+  "lang": "en",
+  "access": "site blocks some visitors",
+  "orig": "RoboMaster S1 - DIY",
+  "files": [
+   {
+    "name": "STLFinder listing",
+    "url": "https://stlfinder.com/model/robomaster-s1-diy-RqCkbe9w/4765374"
+   }
+  ]
+ },
+ {
+  "id": "1e8e8670",
+  "title": "Arduino S-Bus control sketch for the RoboMaster S1",
+  "url": "https://github.com/aKukolja/arduinomaster",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Test sketch: an Arduino MKR1000 drives the S1 chassis back and forth over its S-Bus port through an SN54HCT04N inverter. Comments map the RC channels and note that sending every 16 ms greatly cuts the random freezes seen at 11 ms.",
+  "lang": "en",
+  "orig": "aKukolja/arduinomaster",
+  "files": [
+   {
+    "name": "DJI forum guide: How to Use S-BUS Ports",
+    "url": "https://forum.dji.com/thread-204929-1-1.html"
+   },
+   {
+    "name": "S-Bus on Arduino tutorial the sketch builds on",
+    "url": "https://blog.quadmeup.com/2017/10/25/generate-s-bus-with-arduino-in-a-simple-way/"
+   }
+  ]
+ },
+ {
+  "id": "f26778b3",
+  "title": "Continuous rotation mod for RoboMaster EP: CAD and firmware",
+  "url": "https://github.com/SakuraFue/-RoboMasterEP-InfiniteRotation",
+  "cat": "s1-ep/hacks",
+  "kind": "hardware",
+  "desc": "Adds continuous rotation to the EP. Includes SolidWorks and STL files (V1.0, V1.4), Keil C firmware for an STC15W204S chip, Python scripts and a shop link for one part (Jym012-18S). No README or build guide.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "SolidWorks and STL files",
+    "url": "https://github.com/SakuraFue/-RoboMasterEP-InfiniteRotation/tree/main/Machinery"
+   },
+   {
+    "name": "STC15W204S firmware",
+    "url": "https://github.com/SakuraFue/-RoboMasterEP-InfiniteRotation/tree/main/Software/STC15W204S"
+   },
+   {
+    "name": "All software",
+    "url": "https://github.com/SakuraFue/-RoboMasterEP-InfiniteRotation/tree/main/Software"
+   },
+   {
+    "name": "Part photo and Taobao link",
+    "url": "https://github.com/SakuraFue/-RoboMasterEP-InfiniteRotation/tree/main/Hardware"
+   }
+  ]
+ },
+ {
+  "id": "8f06e90b",
+  "title": "Control a RoboMaster S1 over CAN from a Jetson Nano in Python",
+  "url": "https://github.com/sgrsn/robomaster-python-hack",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Python code that drives an S1 through its CAN bus using a Jetson Nano and a CANable Pro adapter. Includes wiring photos, a can0 setup script, joystick control and remote control over MQTT. README is in Japanese.",
+  "lang": "other",
+  "orig": "RoboMaster S1 をCANでハックするpythonのコードです",
+  "files": [
+   {
+    "name": "CANable adapter site",
+    "url": "https://canable.io/"
+   }
+  ]
+ },
+ {
+  "id": "b44461e8",
+  "title": "DankDroneDownloader: DJI firmware archive covering RoboMaster S1 and EP",
+  "url": "https://github.com/cs2000/DankDroneDownloader",
+  "cat": "s1-ep/hacks",
+  "kind": "tool",
+  "desc": "Windows app and browser version for downloading old and new DJI firmware, including RoboMaster S1 and EP files. It only downloads: flashing needs separate third-party software. Unofficial.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Web version",
+    "url": "https://www.dankdronedownloader.com"
+   },
+   {
+    "name": "Service status page",
+    "url": "https://dddstatus.com"
+   }
+  ]
+ },
+ {
+  "id": "ab0b3069",
+  "title": "DJI forum investigation of the RoboMaster S1 CAN and motor buses",
+  "url": "https://forum.dji.com/thread-197642-1-1.html",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "thread",
+  "desc": "2019 reverse-engineering thread. Posters conclude the wheel motors use an 8-bit RS-485 protocol at 921,600 bps, not CAN, and disagree on whether the CAN bus runs at 1 or 2 Mbps. Linked threads cover gimbal and chassis control.",
+  "lang": "en",
+  "access": "login may be needed",
+  "orig": "S1 can bus investigation",
+  "files": [
+   {
+    "name": "Gimbal control over CAN",
+    "url": "https://forum.dji.com/forum.php?mod=viewthread&tid=203427"
+   },
+   {
+    "name": "M bus hacks, replacing the Type A board",
+    "url": "https://forum.dji.com/thread-201506-1-1.html"
+   },
+   {
+    "name": "CAN bus controller for the S1",
+    "url": "https://forum.dji.com/thread-229812-1-1.html"
+   },
+   {
+    "name": "Recording and reading the CAN stream",
+    "url": "https://forum.dji.com/thread-199396-1-1.html"
+   },
+   {
+    "name": "Development board thread, S1 compatibility",
+    "url": "https://forum.dji.com/thread-195399-1-1.html"
+   }
+  ]
+ },
+ {
+  "id": "f6392eac",
+  "title": "DJI forum threads on running the EP Python SDK on a RoboMaster S1",
+  "url": "https://forum.dji.com/forum.php?mod=viewthread&tid=217520",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "thread",
+  "desc": "Users report that the EP SDK, arm, gripper and distance sensors work on a hacked S1. Later threads track firmware: still working in 2021, broken by newer firmware by 2023. The hack's author warns that it could brick the robot.",
+  "lang": "en",
+  "access": "login may be needed",
+  "orig": "Robomaster EP SDK working on the S1!",
+  "files": [
+   {
+    "name": "SDK hack and latest S1 firmware",
+    "url": "https://forum.dji.com/thread-254027-1-1.html"
+   },
+   {
+    "name": "Latest firmware breaks root hack",
+    "url": "https://forum.dji.com/thread-286545-1-1.html"
+   },
+   {
+    "name": "Text-based Python SDK released",
+    "url": "https://forum.dji.com/thread-210501-1-1.html"
+   },
+   {
+    "name": "Ball tracking demo with the EP SDK",
+    "url": "https://forum.dji.com/thread-219160-1-1.html"
+   }
+  ]
+ },
+ {
+  "id": "2b7787c3",
+  "title": "ESP32 replacement for the RoboMaster S1 Intelligent Controller over CAN",
+  "url": "https://github.com/HayBudden/robomaster_s1_esp32",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "ESP-IDF 5.2 firmware for two ESP32s: one sends chassis and gimbal frames on the S1's 1 Mbit/s CAN bus, the other relays keyboard input over ESP-NOW. Set your own MAC addresses. Blaster frames are defined but never sent; no wiring guide.",
+  "lang": "en",
+  "orig": "HayBudden/robomaster_s1_esp32",
+  "files": [
+   {
+    "name": "CAN frame table and sender",
+    "url": "https://github.com/HayBudden/robomaster_s1_esp32/blob/main/robomaster/main/can.c"
+   },
+   {
+    "name": "Keyboard controller source",
+    "url": "https://github.com/HayBudden/robomaster_s1_esp32/blob/main/controller/main/controller.c"
+   }
+  ]
+ },
+ {
+  "id": "7a6ae878",
+  "title": "How the DJI Python interpreter works on the RoboMaster S1",
+  "url": "https://forum.dji.com/forum.php?mod=viewthread&tid=201733",
+  "cat": "s1-ep/hacks",
+  "kind": "thread",
+  "desc": "DJI forum thread on how DJI's Python interpreter works on the S1.",
+  "lang": "en",
+  "access": "site blocks some visitors"
+ },
+ {
+  "id": "efdeea77",
+  "title": "How to use the S-Bus ports on the RoboMaster S1",
+  "url": "https://forum.dji.com/forum.php?extra=page%3D1&mod=viewthread&page=1&tid=204929",
+  "cat": "s1-ep/hacks",
+  "kind": "thread",
+  "desc": "DJI forum how-to on using the S-Bus ports of the RoboMaster S1.",
+  "lang": "en",
+  "access": "site blocks some visitors"
+ },
+ {
+  "id": "786c5c95",
+  "title": "Intelli v2.0: Raspberry Pi 5 replacement for the S1 Intelligent Controller",
+  "url": "https://github.com/Vinx7a/intelli",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "C++23 software that replaces the stock S1 controller with a Raspberry Pi 5, a PiCAN FD HAT and a small OLED display. Lists the hardware and gives steps to build a PREEMPT_RT Linux kernel.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "id": "88ba7765",
+  "title": "MicroPython CAN bus controller for the RoboMaster S1 on STM32",
+  "url": "https://github.com/JohnieBraaf/Robomaster-Micropython",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Replaces the S1's Intelligent Controller with a NUCLEO-F767ZI or PYBD-SF6W board on the gimbal's CAN lines, driven from a PC over TCP. Includes patched MicroPython firmware. Moves the chassis only; main.py sets up Ethernet, not Wi-Fi.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Patched MicroPython firmware (the F464ZI file is the F767ZI build)",
+    "url": "https://github.com/JohnieBraaf/Robomaster-Micropython/tree/main/bin"
+   },
+   {
+    "name": "S1 CAN command list (CSV)",
+    "url": "https://github.com/JohnieBraaf/Robomaster-Micropython/blob/main/command_list.csv"
+   },
+   {
+    "name": "Original S1 CAN hack it builds on",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_can_hack"
+   },
+   {
+    "name": "Project page",
+    "url": "https://forum.dji.com/thread-229812-1-1.html"
+   }
+  ]
+ },
+ {
+  "id": "f408e6c2",
+  "title": "Mounting a Raspberry Pi 3B+ on a RoboMaster EP as onboard computer",
+  "url": "https://github.com/stmarx/robomaster",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Build notes with photos for running the Python SDK on the robot itself. Covers 5 V power from the EP power module, USB networking over RNDIS, Debian Buster with Python 3.7, a touchscreen, and VNC access from a PC.",
+  "lang": "en",
+  "license": "GPL-2.0",
+  "orig": "autonomous robomaster"
+ },
+ {
+  "id": "4eb78db8",
+  "title": "Nintendo 3DS homebrew controller for the RoboMaster S1",
+  "url": "https://github.com/markwinap/robomaster_3ds",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "C app for a modded 3DS that drives a stock S1 over UDP 10607 with 50 Hz stick frames and nothing installed on the robot. A fallback mode uses a Python bridge on the robot to add gimbal yaw and full telemetry.",
+  "lang": "en"
+ },
+ {
+  "id": "ad5e1275",
+  "title": "NUS web remote control for the RoboMaster S1 over WebRTC",
+  "url": "https://github.com/nusrobomaster/RoboMaster_S1_Web_Remote",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Python scripts that pull video from a modified RoboMaster Unity app, stream it to a site with aioRTC and send commands back as key presses via pyautogui. Includes the modified app files and a webcam feed for queued users. Docs unfinished.",
+  "team": "Calibur Robotics (National University of Singapore)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Web frontend",
+    "url": "https://github.com/nusrobomaster/NUS_RoboMaster_Interactive_Showcase"
+   },
+   {
+    "name": "Signalling server",
+    "url": "https://github.com/nusrobomaster/NUS_RoboMaster_Signalling_Server"
+   },
+   {
+    "name": "DJI forum: turn the RM app into a debug build",
+    "url": "https://forum.dji.com/forum.php?mod=viewthread&tid=202649"
+   }
+  ]
+ },
+ {
+  "id": "7accf3e1",
+  "title": "Paper: RoboMaster S1 adapted for autonomous wind turbine blade inspection",
+  "url": "https://doi.org/10.69849/p0jmq119",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "paper",
+  "desc": "Portuguese paper that studies the S1's mechanical, electronic and computing design, then uses reverse engineering to get around platform limits and add autonomous functions for inspecting the inside of wind turbine blades.",
+  "lang": "other",
+  "orig": "Sistema robótico autônomo baseado no Robomaster S1 para detecção de falhas em pás eólicas"
+ },
+ {
+  "id": "2f1e72b9",
+  "title": "Raspberry Pi 4B CAN controller for RoboMaster S1 and EP",
+  "url": "https://github.com/neohaojun/robomaster-rpi",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Python code that drives an S1 or EP over its CAN bus from a Pi 4B with a Waveshare RS485 CAN HAT, replacing DJI's Intelligent Controller. The readme covers wiring and setup and tabulates EP CAN IDs and command flags (1 Mbps bus).",
+  "season": 2022,
+  "lang": "en",
+  "orig": "DJI Robomaster CAN Controller (Raspberry Pi 4B)",
+  "files": [
+   {
+    "name": "Waveshare RS485 CAN HAT manual (PDF)",
+    "url": "https://www.waveshare.com/w/upload/2/29/RS485-CAN-HAT-user-manuakl-en.pdf"
+   }
+  ]
+ },
+ {
+  "id": "38bbe9fc",
+  "title": "Reading RoboMaster S1 CAN data with a Jetson TX2",
+  "url": "https://wazalabo.com/robomaster_s1_jetson_can_connection.html",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Japanese company blog from 2019. Finds the pinout of the S1's 4-pin CAN connector and its 1 Mbps rate with an oscilloscope, then wires up a Jetson TX2 and logs live frames with candump. All Linux commands are listed.",
+  "lang": "other",
+  "access": "In Japanese",
+  "orig": "ROBOMASTER S1 の CAN データを受信してみる"
+ },
+ {
+  "id": "8f1b11a3",
+  "title": "Removing the RoboMaster EP gimbal rotation limit for 360-degree spin",
+  "url": "https://bbs.robomaster.com/article/8410",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Three ways to let the EP infantry chassis spin under its gimbal: break off the limit clip (not reversible), add an extra motor as shown in a video, or remove the PCB and locknut to reach the mechanical limit ring.",
+  "lang": "zh",
+  "orig": "【分享帖】ep小陀螺360",
+  "files": [
+   {
+    "name": "Motor add-on video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1hK4y137Po"
+   },
+   {
+    "name": "Duplicate post",
+    "url": "https://bbs.robomaster.com/article/8409"
+   }
+  ]
+ },
+ {
+  "id": "9bc96f2d",
+  "title": "Replace the RoboMaster S1 controller with a kakip board over CAN",
+  "url": "https://github.com/YDS-Kakip-Team/DJI_RoboMasterS1",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Removes the S1 intelligent controller and camera and wires a kakip board to the robot's CAN bus. Gives the cable color table, power setup and build steps. The program drives the chassis, gimbal and blaster from a menu.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Source archive (tar.gz)",
+    "url": "https://raw.githubusercontent.com/YDS-Kakip-Team/DJI_RobomasterS1/main/kakipRoboSrc.tar.gz"
+   },
+   {
+    "name": "kakip CAN2 connector specification",
+    "url": "https://yds-kakip-team.github.io/techdoc/en/3/3-1/3-1-5/"
+   }
+  ]
+ },
+ {
+  "id": "a64d59fd",
+  "title": "Restoring SDK access on the RoboMaster S1 after a firmware update",
+  "url": "https://blog.csdn.net/iceeer/article/details/154611776",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "article",
+  "desc": "Steps to reopen port 40923 over USB with ADB so the Python SDK can control an S1 again. Written for firmware 00.06.0521.",
+  "lang": "zh",
+  "orig": "Robomaster S1更新后没有sdk功能了"
+ },
+ {
+  "id": "8897295a",
+  "title": "Reverse engineering the RoboMaster S1 app: ports and encryption",
+  "url": "https://blog.csdn.net/sinat_16065605/article/details/118818970",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Uses dnSpy to decompile the Unity3D-based S1 app. Looks at communication ports 56789 (RM) and 10608 (app) and shows how the SimpleEncrypt and SimpleDecrypt functions handle the data.",
+  "lang": "zh",
+  "orig": "DJI Robomaster S1 APP反汇编"
+ },
+ {
+  "id": "950442bd",
+  "title": "RoboMaster app Python API source, extracted and decompiled",
+  "url": "https://github.com/RMYC-Lab/RoboMaster-Python",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Python library used by programs that run inside the RoboMaster app, taken from DJI Robotic Simulator 1.4.0. Holds the original .py and .pyc files and decompyle3 output, useful for seeing what the app API really does.",
+  "lang": "zh",
+  "orig": "RoboMaster Python API"
+ },
+ {
+  "id": "9154bb93",
+  "title": "RoboMaster EP SDK source pulled from the robot, with research notes",
+  "url": "https://github.com/RMYC-Lab/RM-EP-Source-Code",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "EP SDK files pulled from the robot over adb (Sdk folder), plus notes from the research (Posts folder). The README allows study use only and bars commercial use.",
+  "lang": "zh",
+  "orig": "RM-EP-Source-Code",
+  "files": [
+   {
+    "name": "Related repo: partly decompiled .pyc files from the simulator",
+    "url": "https://github.com/RMYC-Lab/RoboMaster-Python"
+   },
+   {
+    "name": "Article: hacking an S1 to use the EP SDK",
+    "url": "https://cloud.tencent.com/developer/article/1877300"
+   }
+  ]
+ },
+ {
+  "id": "30d09ea5",
+  "title": "RoboMaster S1 API documentation, OpenCV use and bus speeds",
+  "url": "https://forum.dji.com/thread-191588-1-1.html",
+  "cat": "s1-ep/hacks",
+  "kind": "thread",
+  "desc": "DJI forum thread covering API documentation for the S1, using OpenCV with it, and the robot's bus speeds.",
+  "lang": "en",
+  "access": "site blocks some visitors"
+ },
+ {
+  "id": "2927632b",
+  "title": "RoboMaster S1 circuit board teardown: chassis and central boards",
+  "url": "https://bbs.dji.com/thread-227408-1-1.html",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "thread",
+  "desc": "Photo teardown. The chassis board uses an NXP i.MX RT1021; its PWM ports worked in tests, but S-Bus and UART gave no response. The central board carries a Leadcore LC1160, Micron DDR3, and Atheros and SKY85809 parts.",
+  "season": 2019,
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "robomaster s1 底盘主控板评测1 / Robomaster s1 中控板评测",
+  "files": [
+   {
+    "name": "Central board review",
+    "url": "https://bbs.dji.com/thread-227524-1-1.html"
+   }
+  ]
+ },
+ {
+  "id": "12da7efe",
+  "title": "RoboMaster S1 control over CAN with STM32 and ROS 1: code and protocol articles",
+  "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_can_hack",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/ros"
+  ],
+  "kind": "code",
+  "desc": "STM32 firmware and a ROS node that stand in for the S1's Intelligent Controller on its CAN bus. The author's Japanese articles explain the protocol: 1 Mbps, 0x55 frames, CRC8/CRC16. README wiring section is blank.",
+  "season": 2019,
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "CAN command table (CSV)",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_can_hack/blob/master/stm32f4/robomaster_s1_mikroe_stm32/Core/Inc/command_list.csv"
+   },
+   {
+    "name": "Follow-up design: STEP plate, parts list, OpenCR firmware",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_ros_reference_design"
+   },
+   {
+    "name": "M5Stack Core2 version, with a micro-ROS sketch (2022)",
+    "url": "https://github.com/RoboMasterS1Challenge/robostacks1"
+   },
+   {
+    "name": "Project page",
+    "url": "https://qiita.com/tatsuyai713/items/aa338d6b07af11bde88a"
+   },
+   {
+    "name": "GitHub: robomaster_s1_can_hack",
+    "url": "https://github.com/tatsuyai713/robomaster_s1_can_hack"
+   },
+   {
+    "name": "ROSCon JP 2019 slides",
+    "url": "https://www.slideshare.net/tatsuyaishikawa507/ros-con-jp-2019-lt-tatsuya-ishikawa"
+   },
+   {
+    "name": "Demo video",
+    "url": "http://www.youtube.com/watch?v=u9NQQNjxe1s"
+   },
+   {
+    "name": "Part: preparation before buying",
+    "url": "https://qiita.com/tatsuyai713/items/3acb160ba96f1788ce97"
+   },
+   {
+    "name": "Part: collecting CAN data",
+    "url": "https://qiita.com/tatsuyai713/items/901b90d0f6d0d011e4c9"
+   },
+   {
+    "name": "Part: protocol analysis 1",
+    "url": "https://qiita.com/tatsuyai713/items/486b7bf58be7d22d2b58"
+   },
+   {
+    "name": "Part: protocol analysis 2",
+    "url": "https://qiita.com/tatsuyai713/items/d8766c4535cb337c0563"
+   },
+   {
+    "name": "Jetson Nano and RealSense D435/T265 setup",
+    "url": "https://qiita.com/tatsuyai713/items/5365cd405a092c08b221"
+   }
+  ]
+ },
+ {
+  "id": "8a15b026",
+  "title": "RoboMaster S1 gripper modification tutorial",
+  "url": "https://www.bilibili.com/video/BV1rV411o7yy/",
+  "cat": "s1-ep/hacks",
+  "kind": "video",
+  "desc": "Shows how to fit a mechanical gripper to a RoboMaster S1. Posted April 2020 by a Jiangsu channel that covers DJI industry products. The video page gives no parts list, CAD or code.",
+  "lang": "zh",
+  "orig": "「机甲大师 RoboMaster S1」机械爪改装教程"
+ },
+ {
+  "id": "44512e75",
+  "title": "RoboMaster S1 mod tutorials: servo claw and Lego truck",
+  "url": "https://bbs.dji.com/thread-240240-1-1.html",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "thread",
+  "desc": "Two photo guides. One wires a servo claw to the PWM ports, with a parts list and PWM values of 7.5 and 12.5. The other builds a Lego truck on the S1 and swaps the gimbal and front armor cables. Lists app 1.1.0 and firmware 00.05.0100.",
+  "season": 2020,
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "【改装教程】vol.2--大疆小车S1机械爪 / vol.1--大疆小车S1改装乐高货车",
+  "files": [
+   {
+    "name": "Vol. 1: Lego truck",
+    "url": "https://bbs.dji.com/thread-240232-1-1.html"
+   }
+  ]
+ },
+ {
+  "id": "01d934de",
+  "title": "RoboMaster S1 model in CATIA",
+  "url": "https://www.shanhu3d.com/model/10154087",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "mechanical/cad-parts"
+  ],
+  "kind": "cad",
+  "desc": "CATIA product of the DJI RoboMaster S1 with separate parts for body, turret, antenna and wheel rollers, 22 MB. Uploaded by a site user, not an official DJI drawing.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "DJI机甲大师Robomaster S1"
+ },
+ {
+  "id": "d7efb7a9",
+  "title": "RoboMaster S1 motor bus and CAN bus reverse engineering notes",
+  "url": "https://bbs.dji.com/thread-227461-1-1.html",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "thread",
+  "desc": "Lists the S1 CAN bus settings (1 Mbaud, IDs 0x205 and 0x208), the connector pin order (CAN L, CAN H, 12 V, GND) and captured hex frames. A follow-up thread finds that the motor bus is RS-485 serial, not CAN.",
+  "season": 2019,
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "robomaster s1 底盘主控板评测2_增加协议格式说明 / M bus破解",
+  "files": [
+   {
+    "name": "M-bus decoding follow-up with video",
+    "url": "https://bbs.dji.com/thread-228459-1-1.html"
+   },
+   {
+    "name": "Gimbal control over CAN (short post)",
+    "url": "https://bbs.dji.com/thread-233266-1-1.html"
+   }
+  ]
+ },
+ {
+  "id": "ebc79fff",
+  "title": "RoboMaster S1 network ports, heartbeat packet and firmware file notes",
+  "url": "https://timonpeng.com/dji-robomaster-s1-analyses/",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Short 2019 reverse engineering notes. Lists open TCP ports, including anonymous FTP on 21 and a state logger on 8916, a UDP 10607 packet thought to be the heartbeat, and the module list from firmware 00.05.0028.",
+  "lang": "en",
+  "orig": "DJI RoboMaster S1 analyses"
+ },
+ {
+  "id": "e8828b4d",
+  "title": "RoboMaster S1 printable parts: battery mod, hinges and speaker shell",
+  "url": "https://makerworld.com/en/models/3343753",
+  "cat": "s1-ep/hacks",
+  "kind": "cad",
+  "desc": "Four 3D-print models for the DJI RoboMaster S1 from one author: a battery mod, a front plate hinge, an antenna hinge and a speaker top shell.",
+  "lang": "en",
+  "orig": "DJI Robomaster S1 Battery Mod",
+  "files": [
+   {
+    "name": "Front plate hinge",
+    "url": "https://makerworld.com/en/models/3209256"
+   },
+   {
+    "name": "Antenna hinge",
+    "url": "https://makerworld.com/en/models/3213008"
+   },
+   {
+    "name": "Speaker top shell",
+    "url": "https://makerworld.com/en/models/3209285"
+   }
+  ]
+ },
+ {
+  "id": "912e568e",
+  "title": "RoboMaster S1 research platform design with Jetson Nano, OpenCR and RealSense",
+  "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_ros_reference_design",
+  "cat": "s1-ep/hacks",
+  "kind": "hardware",
+  "desc": "Diagram, parts list, STEP mounting plate and OpenCR (STM32F746) firmware for adding a Jetson Nano, RealSense D435 and T265 and a 2D lidar to an S1. Unfinished: the firmware reads the CAN bus but sends no commands, and there is no ROS code.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "System diagram (PDF)",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_ros_reference_design/blob/master/robomasters1_reference_design.pdf"
+   },
+   {
+    "name": "Parts list (XLSX)",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_ros_reference_design/blob/master/hardware/robomasters1_bom.xlsx"
+   },
+   {
+    "name": "Mounting plate (STEP)",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_ros_reference_design/blob/master/hardware/mount_3d_data/robomaster_s1_plate.step"
+   },
+   {
+    "name": "OpenCR firmware project (STM32CubeIDE)",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_ros_reference_design/tree/master/software/opencr_firmware/RoboMaster_S1_Reference_Design"
+   },
+   {
+    "name": "Sister repo with S1 control firmware and a ROS 1 bridge",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_can_hack"
+   }
+  ]
+ },
+ {
+  "id": "10bba354",
+  "title": "RoboMaster S1 root guide and unofficial EP SDK patch",
+  "url": "https://github.com/collabnix/robomaster",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "code",
+  "desc": "How to open a root ADB shell on the S1 and install the EP's SDK, giving text and binary connections and video. Use root.py_s1: the notes say the PDF's root script, also shown in the README, no longer works. The patch can break the robot.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Root guide (PDF, 3 pages)",
+    "url": "https://github.com/collabnix/robomaster/blob/main/How%20to%20Root%20-%20Robomaster%20S1.pdf"
+   },
+   {
+    "name": "SDK patch notes and install steps",
+    "url": "https://github.com/collabnix/robomaster/blob/main/hack.md"
+   },
+   {
+    "name": "SDK patch files (zip)",
+    "url": "https://github.com/collabnix/robomaster/blob/main/s1_sdk_hack.zip"
+   },
+   {
+    "name": "Replacement root script (root.py_s1)",
+    "url": "https://github.com/collabnix/robomaster/blob/main/root.py_s1"
+   },
+   {
+    "name": "S1 Lab script that aims and fires at vision markers",
+    "url": "https://github.com/collabnix/robomaster/blob/main/hunter.py"
+   },
+   {
+    "name": "S1 assembly walkthrough (blog post)",
+    "url": "https://collabnix.com/how-to-assemble-dji-robomaster-s1/"
+   },
+   {
+    "name": "Project page",
+    "url": "https://collabnix.com/the-dji-robomaster-s1-bot-hacked/"
+   },
+   {
+    "name": "Project page",
+    "url": "https://ajeetraina.medium.com/hack-into-the-dji-robomaster-s1-battle-bot-in-5-minutes-collabnix-708da1ae262a"
+   }
+  ]
+ },
+ {
+  "id": "28a0086b",
+  "title": "RoboMaster S1 stock firmware investigation and measurement records (Japanese)",
+  "url": "https://github.com/tatsuyai713/robo-dev-env/blob/main/docs/Bundle/Research/records.pdf",
+  "cat": "s1-ep/hacks",
+  "kind": "report",
+  "desc": "39 pages of Japanese test records on the S1's stock software, USB ADB access, sensors, video, communication and computing speed. Also has reinforcement learning results from Isaac and MuJoCo.",
+  "lang": "other",
+  "license": "Apache-2.0",
+  "orig": "試験・調査記録",
+  "files": [
+   {
+    "name": "Research records PDF",
+    "url": "https://raw.githubusercontent.com/tatsuyai713/robo-dev-env/main/docs/Bundle/Research/records.pdf"
+   }
+  ]
+ },
+ {
+  "id": "69ab189c",
+  "title": "RoboMaster S1 teardown (140 minutes)",
+  "url": "https://www.bilibili.com/video/BV1K54y1d7S2",
+  "cat": "s1-ep/hacks",
+  "kind": "video",
+  "desc": "Long-form disassembly of the RoboMaster S1 by an electronics education channel, posted March 2020.",
+  "lang": "zh",
+  "orig": "强势拆解，你想知道的关于机甲大师Robomaster S1的一切，都在这里了！"
+ },
+ {
+  "id": "2319c514",
+  "title": "RoboMaster S1/EP gel blaster repair: weak shots and odd noise",
+  "url": "https://www.bilibili.com/read/cv31811207",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Short illustrated teardown of the S1/EP gel bead blaster. The symptoms were abnormal noise and weak shots; the cause was a rusted, broken return spring in the air cylinder.",
+  "lang": "zh",
+  "orig": "大疆机甲大师EP、S1水弹发射器检修、排故"
+ },
+ {
+  "id": "9936e8a1",
+  "title": "Rooting a RoboMaster S1 and exploring its Python environment",
+  "url": "https://qiita.com/ossyaritoori/items/db88a5237aaaec4aad6b",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Two-part Japanese guide to rooting an S1 over USB with adb from Windows 10, then running Python 3.6.6 without the app's import limits, grabbing video and sending UDP. Newer firmware may block rooting.",
+  "season": 2020,
+  "lang": "other",
+  "orig": "RobomasterS1をハックしたい ①ルート化とファイル構成確認",
+  "files": [
+   {
+    "name": "Part 2: Python environment",
+    "url": "https://qiita.com/ossyaritoori/items/22b05b11f120bb72e5a9"
+   },
+   {
+    "name": "Color tracking code",
+    "url": "https://github.com/YoshiRi/robomasters1_colortracking"
+   }
+  ]
+ },
+ {
+  "id": "63252f9b",
+  "title": "Rooting the RoboMaster S1 so the official Python SDK works",
+  "url": "https://www.reddit.com/r/RobomasterS1/comments/lwx45c/robomaster_s1_sdk_hack/",
+  "cat": "s1-ep/hacks",
+  "kind": "thread",
+  "desc": "Reddit tutorial on rooting the S1 to use DJI's RoboMaster Python SDK on it. Linked from the jukindle/robomaster_ros driver.",
+  "lang": "en",
+  "access": "not opened by us"
+ },
+ {
+  "id": "51997cb4",
+  "title": "Rust no_std library for the RoboMaster S1 CAN bus protocol",
+  "url": "https://github.com/ProfFan/robomaster-s1-proto",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "code",
+  "desc": "Parses and edits S1 CAN frames: CRCs, module addresses, command IDs, chassis speed, gimbal angle. Knows the IMU, ESC and battery topic IDs but leaves their data as raw bytes. Unit tests and a candump log decoder included. Blaster: IDs only.",
+  "lang": "en",
+  "license": "MIT OR Apache-2.0",
+  "orig": "ProfFan/robomaster-s1-proto",
+  "files": [
+   {
+    "name": "API docs (docs.rs)",
+    "url": "https://docs.rs/robomaster-s1-proto/latest/robomaster_s1_proto/"
+   },
+   {
+    "name": "candump decoder example",
+    "url": "https://github.com/ProfFan/robomaster-s1-proto/blob/main/examples/rm-can-decode.rs"
+   },
+   {
+    "name": "S1 command ID list",
+    "url": "https://github.com/ProfFan/robomaster-s1-proto/blob/main/src/duss/cmd_set_rm.rs"
+   },
+   {
+    "name": "Telemetry topic IDs",
+    "url": "https://github.com/ProfFan/robomaster-s1-proto/blob/main/src/duss/vbus/topics.rs"
+   }
+  ]
+ },
+ {
+  "id": "46fdb6e8",
+  "title": "S1 repair: tracing a 'no chassis connection' CAN wiring fault",
+  "url": "https://www.youtube.com/watch?v=rIiF0I7LT-g",
+  "cat": "s1-ep/hacks",
+  "kind": "video",
+  "desc": "A 19-minute repair of an S1 that reports no chassis connection. Uses a multimeter to find the CAN wiring fault, which turned out to be a loose connector inside the gimbal.",
+  "lang": "en"
+ },
+ {
+  "id": "7dc42d8a",
+  "title": "STM32F4 library that drives the RoboMaster S1 over S.BUS",
+  "url": "https://github.com/0xcyc/SBUS-Communication-Library-for-DJI-RoboMaster-S1",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Two-file HAL library (sbus.c, sbus.h) that sends S.BUS frames to set the S1's drive, strafe, gimbal pitch and yaw, speed level and chassis mode. You configure the UART (100 kbit/s, inverted) yourself. The receive decoder is untested.",
+  "lang": "both",
+  "orig": "0xcyc/SBUS-Communication-Library-for-DJI-RoboMaster-S1",
+  "files": [
+   {
+    "name": "S1 user manual (English PDF)",
+    "url": "https://dl.djicdn.com/downloads/robomaster-s1/20220429UM/RoboMaster_S1_User_Manual_v1.8_EN.pdf"
+   }
+  ]
+ },
+ {
+  "id": "933a9cd2",
+  "title": "Android app that reads RoboMaster S1/EP Wi-Fi QR codes",
+  "url": "https://github.com/RMYC-Lab/Wifi-QR-Code-App",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "tools/other"
+  ],
+  "kind": "tool",
+  "desc": "Flutter app that scans the S1/EP connection QR code and shows the SSID, password, BSSID, port and app ID. Handles the mirrored codes the RoboMaster app generates. APKs are on the releases page; the in-app connect button is experimental.",
+  "team": "RMYC-Lab",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "RoboMaster Wifi 解析软件",
+  "files": [
+   {
+    "name": "APK releases",
+    "url": "https://github.com/RMYC-Lab/Wifi-QR-Code-App/releases"
+   }
+  ]
+ },
+ {
+  "id": "a07f2daf",
+  "title": "Can a RoboMaster S1 be upgraded to an EP? Community thread",
+  "url": "https://bbs.dji.com/thread-258775-1-1.html",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "community/forums"
+  ],
+  "kind": "thread",
+  "desc": "Short answer from the replies: no, an S1 cannot be upgraded to an EP. Another reply explains that the EP API works over the network from a PC, and mentions S-Bus as a way to connect a Jetson Nano.",
+  "season": 2020,
+  "lang": "zh",
+  "access": "login may be needed",
+  "minor": true,
+  "orig": "s1这个有啥办法能升ep吗？"
+ },
+ {
+  "id": "d3a41eda",
+  "title": "Controlling a DJI RoboMaster robot remotely from another location",
+  "url": "https://www.bilibili.com/video/BV1b3411B7R4",
+  "cat": "s1-ep/hacks",
+  "kind": "video",
+  "desc": "Short 2021 tutorial (2:15) on driving a DJI RoboMaster robot and monitoring through it from a different location.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "异地远程控制大疆机甲大师，机甲大师远程控制教程#在野清风"
+ },
+ {
+  "id": "b73000e6",
+  "title": "DIY RoboMaster S1 3D model (Tim O'Brien)",
+  "url": "https://www.printables.com/model/142910-robomaster-s1-diy",
+  "cat": "s1-ep/hacks",
+  "kind": "cad",
+  "desc": "Printables model by Tim O'Brien, titled as a do-it-yourself RoboMaster S1. Not confirmed here: whether it covers the whole robot, and which motors and electronics it needs.",
+  "lang": "en",
+  "minor": true,
+  "orig": "RoboMaster S1 - DIY"
+ },
+ {
+  "id": "a56cce39",
+  "title": "DJI forum thread with early RoboMaster S1 CAN captures",
+  "url": "https://forum.dji.com/forum.php?mod=viewthread&tid=195399",
+  "cat": "s1-ep/hacks",
+  "kind": "thread",
+  "desc": "Forum thread with early captures of CAN bus traffic from the RoboMaster S1. Listed from another source's description; the thread text could not be checked.",
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "8f611efd",
+  "title": "Flipper Zero infrared file for the DJI RoboMaster blaster",
+  "url": "https://github.com/glutesha/FlipIRDumpster",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Five Flipper Zero .ir remote files, one of them for the DJI RoboMaster blaster. The other four are for two lights, a Roomba and a HexBug spider toy. The README has photos and links but no usage notes.",
+  "lang": "en",
+  "minor": true,
+  "orig": "My Flipper Zero IR Remotes",
+  "files": [
+   {
+    "name": "Robomaster_Blaster.ir",
+    "url": "https://github.com/GlUTEN-BASH/FlipIRDumpster/blob/main/Robomaster_Blaster.ir"
+   }
+  ]
+ },
+ {
+  "id": "ff9e6511",
+  "title": "Front bumper for RoboMaster S1 and EP",
+  "url": "https://www.printables.com/model/143279-robomaster-eps1-front-bumper",
+  "cat": "s1-ep/hacks",
+  "kind": "cad",
+  "desc": "3D-printable front bumper that fits the RoboMaster EP and S1, by madeby_aaron.",
+  "lang": "en",
+  "minor": true,
+  "orig": "Robomaster EP/S1 Front Bumper"
+ },
+ {
+  "id": "3cca2763",
+  "title": "Infrared distance sensor bracket for RoboMaster S1 and EP",
+  "url": "https://www.printables.com/model/143429-dji-robomaster-s1ep-infrared-distance-sensor-brack",
+  "cat": "s1-ep/hacks",
+  "kind": "cad",
+  "desc": "3D-printable bracket for mounting an infrared distance sensor on a RoboMaster S1 or EP, by madeby_aaron.",
+  "lang": "en",
+  "minor": true,
+  "orig": "DJI Robomaster S1/EP Infrared Distance Sensor Bracket"
+ },
+ {
+  "id": "367a063d",
+  "title": "Oversized 3D-printable wheels for the RoboMaster S1",
+  "url": "https://www.printables.com/model/142907-dji-robogod-big-robomaster-s1-wheels",
+  "cat": "s1-ep/hacks",
+  "kind": "cad",
+  "desc": "3D-printable wheels, larger than stock, for the DJI RoboMaster S1, by Tim O'Brien. Wheel size and mounting method are not confirmed here.",
+  "lang": "en",
+  "minor": true,
+  "orig": "DJI RoboGOD- BIG Robomaster S1 Wheels"
+ },
+ {
+  "id": "6787d48e",
+  "title": "Python callbacks from the RoboMaster S1 app's unitybridge.dll (Q&A thread)",
+  "url": "https://stackoverflow.com/questions/63879301/c-dll-unitybridge-dll-asynchronous-callback-to-python-function",
+  "cat": "s1-ep/hacks",
+  "kind": "thread",
+  "desc": "Question about getting asynchronous callbacks from unitybridge.dll into a Python function while rebuilding the DJI RoboMaster S1 app in Python. The DLL does most of the communication. Links the Go code it is based on.",
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "Go unitybridge wrapper",
+    "url": "https://git.bug-br.org.br/bga/robomasters1/src/master/app/internal/dji/unity/bridge/wrapper"
+   }
+  ]
+ },
+ {
+  "id": "5aec301f",
+  "title": "RMYC-Lab: Wi-Fi QR code app, EP SDK research and youth-team tools",
+  "url": "https://github.com/RMYC-Lab",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "events/rmyc"
+  ],
+  "kind": "code",
+  "desc": "GitHub group with youth competition (RMYC) tools: an app that reads S1/EP Wi-Fi QR codes, EP SDK files pulled over adb, decompiled DJI simulator code for study only, and auto-aim on an add-on NUC.",
+  "team": "RMYC-Lab",
+  "lang": "zh",
+  "minor": true,
+  "files": [
+   {
+    "name": "Wi-Fi QR code app (GPL-3.0)",
+    "url": "https://github.com/RMYC-Lab/Wifi-QR-Code-App"
+   },
+   {
+    "name": "App downloads",
+    "url": "https://github.com/RMYC-Lab/Wifi-QR-Code-App/releases"
+   },
+   {
+    "name": "EP SDK source study",
+    "url": "https://github.com/RMYC-Lab/RM-EP-Source-Code"
+   },
+   {
+    "name": "Decompiled simulator Python (archived, DJI copyright)",
+    "url": "https://github.com/RMYC-Lab/RoboMaster-Python"
+   },
+   {
+    "name": "Auto-aim on an add-on NUC",
+    "url": "https://github.com/RMYC-Lab/Auto-Aim"
+   },
+   {
+    "name": "dspy-tool (GPL-2.0)",
+    "url": "https://github.com/RMYC-Lab/dspy-tool"
+   },
+   {
+    "name": "RMYC knowledge base",
+    "url": "https://github.com/RMYC-Lab/knowledge-base"
+   }
+  ]
+ },
+ {
+  "id": "aa0b440b",
+  "title": "RoboMaster DSP program file decryptor and encryptor",
+  "url": "https://github.com/STC-STEM/RoboMaster-Dsp-Decryptor",
+  "cat": "s1-ep/hacks",
+  "kind": "tool",
+  "desc": "Two Python scripts that decrypt and re-encrypt the .dsp program files of DJI's RoboMaster app, with notes on how the key and IV were found. The author points to the dsp package in brunoga/robomaster as a better option.",
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "Recommended alternative (brunoga dsp)",
+    "url": "https://github.com/brunoga/robomaster/tree/main/support/dsp"
+   }
+  ]
+ },
+ {
+  "id": "6f297722",
+  "title": "RoboMaster EP engineer robot modification CAD",
+  "url": "https://grabcad.com/library/ep-8",
+  "cat": "s1-ep/hacks",
+  "kind": "cad",
+  "desc": "CAD for modifying the engineer robot build of the RoboMaster EP education robot. About 31 downloads. The title, in Chinese, does not say which parts are changed.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "机甲大师EP-工程机器人改造"
+ },
+ {
+  "id": "4e3fb530",
+  "title": "RoboMaster EP gripper and armor plate teardowns, with parts photos",
+  "url": "https://www.bilibili.com/read/cv37161313",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Three photo posts by one author: opening the stock EP gripper, opening an EP or S1 armor plate to show the sound sensor that detects hits, and unboxing pictures of the EP parts.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "minor": true,
+  "orig": "机甲大师EP机器人原装机械爪拆解",
+  "files": [
+   {
+    "name": "Armor plate teardown",
+    "url": "https://www.bilibili.com/read/cv50675992"
+   },
+   {
+    "name": "EP unboxing and parts photos",
+    "url": "https://www.bilibili.com/read/cv39947479"
+   }
+  ]
+ },
+ {
+  "id": "643da325",
+  "title": "RoboMaster EP modification log with Jetson Xavier NX",
+  "url": "https://zhuanlan.zhihu.com/p/412296052",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "article",
+  "desc": "Log of adding a Jetson Xavier NX to a RoboMaster EP for autonomous cruising through the official SDK. The author says all source code is open.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "minor": true,
+  "orig": "Robomaster 改造记录"
+ },
+ {
+  "id": "7fbe70e0",
+  "title": "RoboMaster EP robotic arm fitted to an S1 chassis",
+  "url": "https://www.bilibili.com/video/BV1GD9XBqEuV",
+  "cat": "s1-ep/hacks",
+  "kind": "video",
+  "desc": "Video from May 2026 of an EP arm attached to an S1 chassis. Its title says the two are compatible with no extra purchase. The description gives no files, wiring or build steps.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "无需另外购买，机甲大师s1底盘兼容ep机械臂！硬核拼接！"
+ },
+ {
+  "id": "5bbf980a",
+  "title": "RoboMaster S1 assembly walkthrough with photos",
+  "url": "https://www.bilibili.com/opus/264780172543320352",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Photo build log of the S1 kit from June 2019: greasing and assembling left and right mecanum wheels, direct-drive motor mounts, armor plates, motor wiring and the gimbal. Useful for seeing the internals.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "理工男的最爱 大疆黑科技RoboMaster S1机器人组装解析"
+ },
+ {
+  "id": "fe5ae818",
+  "title": "RoboMaster S1 CAN bus reader for PCAN adapters",
+  "url": "https://github.com/JohnieBraaf/Robomaster-Python",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Small Python script that reads the S1's CAN bus at 1 Mbit/s through a PEAK PCAN adapter and prints each frame's timestamp, ID and hex data. The main script only listens and does not decode messages. Needs Windows and PCANBasic.dll.",
+  "lang": "en",
+  "license": "MIT",
+  "minor": true
+ },
+ {
+  "id": "881b2ec6",
+  "title": "RoboMaster S1 close look: specs and modding ideas",
+  "url": "https://cloud.tencent.com/developer/article/1812899",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Photos and first impressions after about two hours with the S1, plus its published numbers: M3508I motor limits, gimbal range, launch speed, camera and battery. Modding ideas (SBUS receiver, Jetson or Raspberry Pi) are untested.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster S1 高清大图+改装建议"
+ },
+ {
+  "id": "87c13ebd",
+  "title": "RoboMaster S1 control notes: API links and an SBUS receiver in Arduino",
+  "url": "https://cloud.tencent.com/developer/article/1812865",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Links to S1 Python API lists and notes on the S1's PWM and SBUS ports. Explains the 25-byte SBUS frame and includes Arduino code that turns an RF24 radio link into SBUS output. Written before the author had the robot.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster S1资料汇总.1",
+  "files": [
+   {
+    "name": "SBUS with Arduino, original tutorial",
+    "url": "https://quadmeup.com/generate-s-bus-with-arduino-in-a-simple-way/"
+   },
+   {
+    "name": "DIY SBUS receiver post",
+    "url": "https://blog.csdn.net/weixin_42268054/article/details/105826739"
+   },
+   {
+    "name": "S1 control post",
+    "url": "https://blog.csdn.net/weixin_42268054/article/details/105536264"
+   },
+   {
+    "name": "S1 Python API list (Markdown)",
+    "url": "https://github.com/program-in-chinese/overview/wiki/%E5%A4%A7%E7%96%86Python-API%E5%88%97%E8%A1%A8"
+   }
+  ]
+ },
+ {
+  "id": "c9215393",
+  "title": "RoboMaster S1 converted into a time-lapse camera rig",
+  "url": "https://bbs.robomaster.com/article/7088",
+  "cat": "s1-ep/hacks",
+  "kind": "video",
+  "desc": "Points to a Bilibili video in which a user modifies an S1 to work as a time-lapse photography device. The post has no build files or parts list.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】S1改装变身延时摄影装置（花样玩法）",
+  "files": [
+   {
+    "name": "Bilibili video",
+    "url": "https://www.bilibili.com/video/av61042813/"
+   }
+  ]
+ },
+ {
+  "id": "83f1fd3c",
+  "title": "RoboMaster S1 mod tutorial: gripper and truck conversion",
+  "url": "https://www.bilibili.com/video/BV13741117b6",
+  "cat": "s1-ep/hacks",
+  "kind": "video",
+  "desc": "Beginner video on basic S1 modifications: adding a mechanical gripper and turning the robot into a cargo truck. A separate clip by another maker shows an EP-style arm fitted to an S1.",
+  "season": 2020,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【改装教程】大疆小车S1机器人机械抓及货车改装",
+  "files": [
+   {
+    "name": "EP-style arm on an S1 (another maker)",
+    "url": "https://www.bilibili.com/video/BV1eu411y71a"
+   }
+  ]
+ },
+ {
+  "id": "9b1bdc98",
+  "title": "RoboMaster S1 protocol notes: raw data, CRC16, addressing and wheel readback",
+  "url": "https://github.com/sunduoze/DJI_Robomaster_S1",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Folder of S1 notes with a CRC16 directory, a raw data directory, and Markdown files on addressing and on reading back the four wheels one by one. The main notes file runs past 7,000 lines. No README text explains the contents.",
+  "lang": "zh",
+  "minor": true
+ },
+ {
+  "id": "66d4db9f",
+  "title": "RoboMaster S1 root access with a Python script (2024)",
+  "url": "https://blog.csdn.net/m0_63439113/article/details/141201269",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Steps to unlock an S1: run a Python script to gain root, then connect to the intelligent controller's port with a separate tool. The author warns not to upgrade the firmware.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "robomaster s1 破解(最新研究成果） 注意：不要升级固件！！"
+ },
+ {
+  "id": "09477d81",
+  "title": "RoboMaster S1 SDK hack guide (original ZIP)",
+  "url": "https://www.bug-br.org.br/s1_sdk_hack.zip",
+  "cat": "s1-ep/hacks",
+  "kind": "manual",
+  "desc": "Original S1 SDK hack guide that the Dora-RoboMaster project updates. The link downloads a ZIP of about 0.7 MB. Its contents are unverified, so check the files before running anything.",
+  "lang": "en",
+  "access": "Direct ZIP download; contents not checked",
+  "minor": true
+ },
+ {
+  "id": "0fcd8b1e",
+  "title": "Running the EP SDK on a rooted RoboMaster S1 (unfinished attempt)",
+  "url": "https://cloud.tencent.com/developer/article/1877300",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Opens ADB on the S1 from its in-app Python, then replaces the SDK files so EP code can connect. The author's own test ended in a connection timeout, so treat it as notes. Unofficial, and it changes files on the robot.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "破解Dji robomaster S1使用EP SDK",
+  "files": [
+   {
+    "name": "SDK connection docs",
+    "url": "https://robomaster-dev.readthedocs.io/zh_CN/latest/text_sdk/connection.html"
+   }
+  ]
+ },
+ {
+  "id": "07de3edf",
+  "title": "S-Bus notes and a DIY nRF24L01 transmitter for controlling a DJI EP or S1",
+  "url": "https://cloud.tencent.com/developer/article/1877292",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Lists the S-Bus frame layout, then walks through the schematic of a DIY six-channel Arduino transmitter with an nRF24L01 link. Includes the full transmitter sketch, but no receiver code, and nothing was tested on a robot.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "自制S-Bus接收器（控制dji EP车）",
+  "files": [
+   {
+    "name": "DJI forum thread on S-Bus receivers",
+    "url": "https://bbs.dji.com/thread-233471-1-1.html"
+   },
+   {
+    "name": "Bilibili article with the original DIY radio design",
+    "url": "https://www.bilibili.com/read/cv8758980"
+   }
+  ]
+ },
+ {
+  "id": "6addce29",
+  "title": "Side bumpers and camera protector for RoboMaster S1",
+  "url": "https://www.printables.com/model/1344293-robomaster-s1-side-bumpers",
+  "cat": "s1-ep/hacks",
+  "kind": "cad",
+  "desc": "Two 3D-printable protective add-ons for the RoboMaster S1 by Axiale: side bumpers and a camera protector, each on its own Printables page.",
+  "lang": "en",
+  "minor": true,
+  "orig": "Robomaster s1 Side Bumpers; Dji Robomaster S1 Camera Protector",
+  "files": [
+   {
+    "name": "Camera protector",
+    "url": "https://www.printables.com/model/1344286-dji-robomaster-s1-camera-protector"
+   }
+  ]
+ },
+ {
+  "id": "1aa37515",
+  "title": "Simple EP engineer claw mod for the 2022-2023 youth air-ground match",
+  "url": "https://www.bilibili.com/video/BV1oj411V7HK",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "events/rmyc"
+  ],
+  "kind": "video",
+  "desc": "Short clip of a servo added to the EP arm so the claw turns sideways for ammo bottles 1 and 2 and upright for bottle 3. Line following aligns the robot: slow, but the maker reports over 95% success on the first bottle.",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster EP 机甲大师 2022-2023空地协同对抗赛 工程车简易改装 3号瓶获取赛事引擎视角",
+  "files": [
+   {
+    "name": "National final version of the mod",
+    "url": "https://www.bilibili.com/video/BV1p24y1b7Wj"
+   },
+   {
+    "name": "How to drive a third-party servo with PWM",
+    "url": "https://www.bilibili.com/video/BV1nT411H7Do"
+   }
+  ]
+ },
+ {
+  "id": "6e8ab003",
+  "title": "Upgrading a RoboMaster S1 to an EP with root access and ADB",
+  "url": "https://blog.csdn.net/u010986958/article/details/127641118",
+  "cat": "s1-ep/hacks",
+  "kind": "article",
+  "desc": "Steps for turning an S1 into an EP: gain superuser access, connect over ADB, upload the files and reboot. Written in 2022.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "强行把Robomaster S1升级为EP机器人"
+ }
+]

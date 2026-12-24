@@ -43,4 +43,4 @@ Header-based C++ library from xrobot-org that measures how long a code scope tak
 - The README gives no standalone build steps, supported boards, LibXR version or figures for the overhead of a measurement.
 - Licensed under Apache-2.0. The repository was created 2026-08-18 and last changed 2026-12-02.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

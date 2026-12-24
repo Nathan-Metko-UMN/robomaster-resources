@@ -57,4 +57,4 @@ A control library, not full firmware, for RoboMaster yaw and pitch gimbal axes d
 - Your firmware must supply tasks, modes and the only CAN sender. Coordination of large yaw, small yaw and pitch, automatic tuning and gain switching while running are not implemented.
 - MIT license for the new code, docs and simulation data. The control idea credits LamdaDay/YAW_Auto_Controller (team Combat); that original source is downloaded by script and not relicensed here.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

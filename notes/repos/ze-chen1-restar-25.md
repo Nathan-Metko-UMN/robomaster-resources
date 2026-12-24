@@ -60,4 +60,4 @@ C++17 auto-aim software for the onboard computer of team Restar's sentry. It cov
 - Setting `GPU` in the YAML does not prove inference runs on the GPU. Install the matching Intel driver and runtime, then confirm the device through an OpenVINO query and the run logs.
 - Another robot needs its own calibration, yaw/pitch offsets, planning parameters and matching serial protocol. MIT license; the README also asks users to keep original copyright notices and follow third-party licenses.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

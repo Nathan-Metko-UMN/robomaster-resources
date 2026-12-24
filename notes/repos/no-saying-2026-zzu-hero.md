@@ -57,4 +57,4 @@ Embedded control code for the 2026 hero robot of team Zhulong, Zhengzhou Univers
 - The README gives no wiring diagram, CAN ID list, supercapacitor design or explicit flashing command. Its linked guides have Chinese file names and are probably in Chinese.
 - MIT License. The repository was created and last changed on 2026-05-24, so it shows no later maintenance. Compare it with the original HNUYueLuRM/basic_framework before choosing a base.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

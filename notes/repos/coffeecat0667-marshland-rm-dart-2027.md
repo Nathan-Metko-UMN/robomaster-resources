@@ -57,4 +57,4 @@ Main control program for a RoboMaster 2027 dart launcher, designed to fire four 
 - Still undecided: reload motor CAN IDs and PID, limit switch GPIO pins, some servo channels and firing angles, and calibration values. The default PID for motors 1 to 4 is only Kp 3, Ki 0, Kd 0.
 - No license is stated, so ask the author before reusing code. The README status may be out of date: its design baseline is 2026-10-10, the last repository change is 2026-11-12, and it gives no test results on hardware.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ Working archive for a rubber-band RoboMaster dart launcher: STM32F407 firmware, 
 - The README commands contain one developer's Windows paths for MinGW and OpenOCD, so replace them. It gives no toolchain versions, CMake configure step or simulation package list.
 - No license is stated, and the README gives no dart accuracy or range results. The documentation is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

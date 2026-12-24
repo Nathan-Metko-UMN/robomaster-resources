@@ -53,4 +53,4 @@ Recruiting and training documents of the embedded control group of team IRobot. 
 - The README also lists optional advanced topics, including embedded Linux, reinforcement learning with Isaac Sim, ROS 2 control frameworks and power electronics. It lists topics only, without lessons.
 - Last change was 2024-11-22, so the content reflects the 2025 season intake.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

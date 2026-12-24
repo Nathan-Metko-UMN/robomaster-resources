@@ -59,4 +59,4 @@ Decodes the enemy base's radio broadcasts (robot positions, HP, ammo, economy, b
 - The README gives no measured range or decoding success rate, and says its dashboard screenshots use simulated data. Protocol, demodulation, RF and fusion documents are still unchecked to-do items.
 - MIT license. The repository also holds PDFs of the RM2026 rules manual V2.0.1 and communication protocol V2.0.0; file names are in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

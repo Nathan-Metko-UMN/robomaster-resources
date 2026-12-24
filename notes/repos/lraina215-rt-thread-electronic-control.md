@@ -59,4 +59,4 @@ Embedded control firmware for team QHXD's sentry on an STM32F407 board. It runs 
 - It is based on the official RT-Thread BSP for this board and credits `basic_framework` by Hunan University's Yuelu team (HNUYueLuRM) as a reference.
 - No license is stated, so ask the authors before reusing code. The repository was created 2026-07-08 and last changed 2026-07-14; no season is named.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

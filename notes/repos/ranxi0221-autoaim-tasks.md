@@ -59,4 +59,4 @@ A summer practice rework of sp_vision_25, the auto-aim code of Tongji's SuperPow
 - The pip build of OpenVINO has a different C++ ABI from the system libraries (ABI 0 against ABI 1). Changing to the Intel APT version solved it.
 - For another robot, change the camera intrinsics and extrinsics, enemy color, tracker settings and serial link. The aimer and planner are described as not connected in the practice work.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

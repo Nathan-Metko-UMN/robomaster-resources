@@ -57,4 +57,4 @@ Infantry embedded control firmware in C for the DJI C Board, derived from the St
 - The upstream project is on Gitee as SMBU-POLARBEAR/StandardRobotpp. Compare against it before choosing this copy.
 - MIT license. The repository was created 2026-10-14 and last changed 2026-11-27, although its name says 2025.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

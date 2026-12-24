@@ -41,4 +41,4 @@ Demo C firmware that runs a power converter with constant on-time (COT) control,
 - At power-up there is no ripple to trip the comparator, so TIM2 triggers TIM1 (ITR1) at half the normal switching frequency. Once the comparator triggers steadily, the TIM1 trigger source changes to ETRF.
 - The README has no build, flash or tuning steps, and does not state voltage setpoint, switching frequency, or protection features. MIT license; ST and CMSIS drivers carry their own license files.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

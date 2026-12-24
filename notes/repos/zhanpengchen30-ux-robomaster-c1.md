@@ -52,4 +52,4 @@ STM32F4 firmware built on DJI's C board standard example. It adds two-loop gimba
 - The README does not name a specific robot type or claim competition use.
 - The repository was created and last changed on the same day, 2026-10-24, so it shows no later maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ Self-hosted lab web server by team Foray. A management portal synced with Feishu
 - Server addresses, domain and Feishu IDs are replaced by placeholders. You must supply your own `.env`, `config/feishu.json` and `config/deploy_server.json`.
 - Code is MIT. Bundled fonts are under SIL OFL 1.1. Some fonts and textures are left out for licensing reasons; a fresh clone uses fallback fonts and works the same.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

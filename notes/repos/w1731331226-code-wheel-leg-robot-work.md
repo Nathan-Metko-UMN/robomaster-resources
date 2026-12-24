@@ -52,4 +52,4 @@ MuJoCo simulation of a five-bar wheel-legged robot that drives and jumps between
 - Navigation depends on a pre-registered CAD map plus live lidar, IMU and encoder data. The README gives no hardware deployment steps, real-robot results or instructions for adapting it to another robot.
 - The README names an MIT license only for the robot model subproject (`wheelleg_ppo/LICENSE`). No license is stated for the rest of the repository.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

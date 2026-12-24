@@ -36,4 +36,4 @@ Template repository for stage 2 of the Deus (Zhejiang University of Technology) 
 - A team could reuse the structure for its own recruiting test by supplying its own test material and ground truth in `detect/assets/`.
 - No license is stated. The repository was created 2026-05-13 and last changed 2026-05-21.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

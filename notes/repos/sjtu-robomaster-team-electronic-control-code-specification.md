@@ -26,4 +26,4 @@ A single README with coding rules for the embedded control group's shared robot 
 - Framework functions need a Doxygen-style comment with `@brief`, `@param` and `@return`. Important or hard functions also need `@author`. Key steps get `//` comments that a mid-level member can follow.
 - The control algorithm, Git and static global variable sections are headings only. No formatter or linter config is included, no license is stated, and the last change was 2020-10-10.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 Embedded control firmware in C for a mecanum infantry on the DJI C board, using FreeRTOS and CMake. It covers attitude estimation, chassis, gimbal, shooter and remote input. The author expects recruits to use it as reference for a recruiting exercise, admits known flaws, and warns that a fresh clone may not compile.
 
-[Repository](https://github.com/Charlotte-Nao/Infantry__demo) · C · 2026 · license: not stated · last change 2026-04-20
+[Repository](https://github.com/Charlotte-Nao/Infantry__demo) · C · 2026 · license: not stated · last change 2026-04-20 · **[Code tour](../code-tours/charlotte-nao-infantry-demo.md)**
 
 ## What you need
 
@@ -55,4 +55,4 @@ Embedded control firmware in C for a mecanum infantry on the DJI C board, using 
 - No license is stated, so terms for reuse are unclear. Ask the author before copying code.
 - Created 2026-03-26, last changed 2026-04-20. The team is not named.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

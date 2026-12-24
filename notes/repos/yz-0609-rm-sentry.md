@@ -60,4 +60,4 @@ Embedded control firmware in C and FreeRTOS for a sentry: chassis, gimbal, shoot
 - The README gives no measured results, match record, team name or season. It says some older modules remain in the repository, so check the application configuration to see what is really enabled.
 - GitHub could not identify the license (NOASSERTION). Read the `LICENSE` file, and the terms of the original basic_framework, before reusing code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

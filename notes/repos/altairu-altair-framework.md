@@ -60,4 +60,4 @@ Python ROS 2 packages by Altairu that control CAN actuator modules from a PC on 
 - Humble support is planned until its end of life in May 2027. The tag `v1.0.0-humble` keeps the state before the move to Lyrical, dated 2026-12-05.
 - License conflict: the README says MIT, but GitHub reports Apache-2.0. Check `LICENSE` before reuse. The README also gives no source, schematics or firmware for the Ethernet-CAN board or the Altair modules.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

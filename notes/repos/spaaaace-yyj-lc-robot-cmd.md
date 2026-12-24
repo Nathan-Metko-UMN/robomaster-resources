@@ -36,4 +36,4 @@ A small C++ ROS 2 package meant to decide where a sentry drives, using a finite 
 - The README gives no build steps, launch command, parameters, message definitions, or ROS 2 version. The source code was not reviewed for this note, so how much of the plan is implemented is unknown.
 - No license is stated. The repository was created and last changed on the same day, 2026-01-12.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -49,4 +49,4 @@ A Python script and GitHub Actions job that picks up to 6 arXiv papers each day,
 - The README says MIT License, but GitHub shows no license and no license file appears in the top-level list. Confirm with the author before redistributing.
 - This note is based on the README and file list only; the code was not read or run.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

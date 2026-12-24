@@ -55,4 +55,4 @@ C firmware for a mecanum chassis with two motor-driven rear legs, written by tea
 - Not covered in the README: build and flash steps, operator controls, mechanical drawings, leg geometry, step height and test data. A port to the RoboMaster C board was planned, not included.
 - No license is stated, so reuse terms are unclear; ask the team. The Unitree motor manual v1.2 is included as a PDF. Last repository change: 2025-12-14.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

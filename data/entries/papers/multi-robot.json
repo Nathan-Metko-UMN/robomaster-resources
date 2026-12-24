@@ -1,0 +1,526 @@
+[
+ {
+  "id": "2b8e1bfd",
+  "title": "Behavior-tree cooperation for multiple RoboMaster AI robots",
+  "url": "https://doi.org/10.1109/icus50048.2020.9275007",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "paper",
+  "desc": "Describes how to model cooperative decisions for several vehicles as a behavior tree, sets out the general modeling process, and demonstrates it on the RoboMaster AI robot.",
+  "team": "DreamChaser (Beijing Institute of Technology)",
+  "season": 2020,
+  "lang": "en",
+  "access": "may need payment",
+  "orig": "A Collaborative Decision Making Approach for Multi-Unmanned Combat Vehicles based on the Behaviour Tree"
+ },
+ {
+  "id": "7aa079ef",
+  "title": "Camera-based shooting policy for multi-robot laser tag (paper and code)",
+  "url": "https://arxiv.org/abs/2603.11980",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "paper",
+  "desc": "Not a RoboMaster paper, but a similar shooting task. Robots act from camera images, with 16.7% better hit accuracy than classic methods. Repo has training code and partial onboard (Jetson) code.",
+  "lang": "en",
+  "orig": "Learning Visuomotor Policy for Multi-Robot Laser Tag Game",
+  "files": [
+   {
+    "name": "Code repository (GitHub)",
+    "url": "https://github.com/woodyhaki/laser-tag"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.48550/arXiv.2603.11980"
+   }
+  ]
+ },
+ {
+  "id": "a5fc5d4d",
+  "title": "Collision avoidance with safety limits tuned live by reinforcement learning",
+  "url": "https://arxiv.org/abs/2303.04313",
+  "cat": "papers/multi-robot",
+  "also": [
+   "papers/control"
+  ],
+  "kind": "paper",
+  "desc": "Online control barrier functions: a graph neural network adjusts each robot's safety filter from what it sees nearby. Four modified RoboMasters with Raspberry Pis pass a narrow gap without colliding.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "season": 2023,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Video",
+    "url": "https://youtu.be/SVVWLnRh1KY"
+   },
+   {
+    "name": "Paper PDF",
+    "url": "https://arxiv.org/pdf/2303.04313"
+   }
+  ]
+ },
+ {
+  "id": "72f98e6a",
+  "title": "CoViS-Net: camera-based relative positioning between robots (code and paper)",
+  "url": "https://github.com/proroklab/CoViS-Net",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "CoRL 2024 work. Robots estimate relative poses and a bird's-eye view from onboard cameras, even without shared view. Tested on four RoboMasters and a Unitree Go1. Has pretrained models, a dataset and ROS 2 code.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "season": 2024,
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Project page",
+    "url": "https://proroklab.github.io/CoViS-Net/"
+   },
+   {
+    "name": "Paper (PDF)",
+    "url": "https://arxiv.org/pdf/2405.01107"
+   },
+   {
+    "name": "Real-world dataset",
+    "url": "https://drive.google.com/file/d/1Bbf-S4_jxr5AdLceIrHYhLQitqkQBv8R/view?usp=sharing"
+   },
+   {
+    "name": "Video",
+    "url": "https://www.youtube.com/watch?v=ovoj62CElmE"
+   },
+   {
+    "name": "Project page",
+    "url": "https://arxiv.org/abs/2405.01107"
+   }
+  ]
+ },
+ {
+  "id": "9138dada",
+  "title": "D4ORM: diffusion-based trajectory planning for robot teams",
+  "url": "https://arxiv.org/abs/2609.35651",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "paper",
+  "desc": "GPU sampling planner that refines team trajectories to obey robot dynamics and avoid collisions. The distributed version runs on six RoboMasters with Jetson Orin that keep getting new random goals. Accepted by IEEE T-RO, with code.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "season": 2026,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Code",
+    "url": "https://github.com/proroklab/d4orm"
+   },
+   {
+    "name": "Paper PDF",
+    "url": "https://arxiv.org/pdf/2609.35651"
+   }
+  ]
+ },
+ {
+  "id": "345e022b",
+  "title": "Fixed cameras that guide a robot to an unseen target (cooperative perception)",
+  "url": "https://arxiv.org/abs/2208.00759",
+  "cat": "papers/multi-robot",
+  "also": [
+   "papers/navigation"
+  ],
+  "kind": "paper",
+  "desc": "Camera nodes in a room learn to send viewpoint hints to a mobile robot through a graph neural network, with no global positioning. Trained in simulation and moved without retraining to a DJI RoboMaster with a camera node on top.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "season": 2022,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Video",
+    "url": "https://www.youtube.com/watch?v=kcmr6RUgucw"
+   },
+   {
+    "name": "Paper PDF",
+    "url": "https://arxiv.org/pdf/2208.00759"
+   }
+  ]
+ },
+ {
+  "id": "2cad8811",
+  "title": "HetGPPO: multi-robot reinforcement learning with a separate policy per robot (code, paper)",
+  "url": "https://github.com/proroklab/HetGPPO",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "Code for two papers: robots that each learn their own policy, and measuring how much those policies differ. RLlib 2.1.0 training scripts for the VMAS 2D simulator, plus data from tests on two RoboMaster S1 robots.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "season": 2023,
+  "lang": "en",
+  "files": [
+   {
+    "name": "HetGPPO paper",
+    "url": "https://arxiv.org/abs/2301.07137"
+   },
+   {
+    "name": "System Neural Diversity paper",
+    "url": "https://arxiv.org/abs/2305.02128"
+   },
+   {
+    "name": "RoboMaster experiments folder",
+    "url": "https://github.com/proroklab/HetGPPO/tree/main/robomaster_experiments"
+   },
+   {
+    "name": "Presentation video",
+    "url": "https://www.youtube.com/watch?v=J81IVQEy-zw"
+   },
+   {
+    "name": "VMAS simulator",
+    "url": "https://github.com/proroklab/VectorizedMultiAgentSimulator"
+   },
+   {
+    "name": "Paper PDF",
+    "url": "https://arxiv.org/pdf/2301.07137"
+   }
+  ]
+ },
+ {
+  "id": "39b73aab",
+  "title": "LF: online multi-robot path planning with trajectory control",
+  "url": "https://github.com/proroklab/lf",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "paper",
+  "desc": "Pairs the LaCAM multi-agent planner with Freyja on-robot controllers and replans at up to 20 Hz on a laptop CPU. Shown on 5 Cambridge RoboMaster ground robots and up to 15 drones with moving obstacles.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "lang": "en",
+  "access": "Project page only; code is marked as in review",
+  "files": [
+   {
+    "name": "Paper on arXiv",
+    "url": "https://arxiv.org/abs/2507.11464"
+   },
+   {
+    "name": "Project page",
+    "url": "https://proroklab.github.io/lf/"
+   },
+   {
+    "name": "LaCAM planner",
+    "url": "https://github.com/kei18/lacam3"
+   },
+   {
+    "name": "Freyja controller",
+    "url": "https://github.com/ajshank/Freyja"
+   }
+  ]
+ },
+ {
+  "id": "9617a45d",
+  "title": "NeuronsMAE: simulator for training robot teams with reinforcement learning",
+  "url": "https://arxiv.org/abs/2303.12319",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/learning",
+   "autonomy/simulation"
+  ],
+  "kind": "paper",
+  "desc": "Unity3D simulation of the AI Challenge arena with a Gym-style API and adjustable physics for sim-to-real tests. Compares three multi-robot learning methods. Code was promised, but the arXiv page links none.",
+  "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
+  "season": 2023,
+  "lang": "en",
+  "license": "CC BY 4.0 (paper)",
+  "orig": "NeuronsMAE: A Novel Multi-Agent Reinforcement Learning Environment for Cooperative and Competitive Multi-Robot Tasks"
+ },
+ {
+  "id": "707700c8",
+  "title": "Paper: robomaster_ros2, a ROS 2 framework for multiple DJI RoboMaster robots",
+  "url": "https://doi.org/10.1109/icstcc70941.2026.11801928",
+  "cat": "papers/multi-robot",
+  "kind": "paper",
+  "desc": "ICSTCC 2026 paper on a framework that connects several DJI RoboMaster series robots to ROS 2. Listed from its title; the abstract and any code link were not checked.",
+  "lang": "en",
+  "access": "may need payment",
+  "orig": "robomaster_ros2: A Framework for Multi-Robot Integration of DJI Robomaster Series with ROS 2"
+ },
+ {
+  "id": "a9baf5e0",
+  "title": "PhD thesis: learned cooperation and perception on the Cambridge RoboMaster fleet",
+  "url": "https://www.repository.cam.ac.uk/handle/1810/381756",
+  "cat": "papers/multi-robot",
+  "kind": "paper",
+  "desc": "Uses graph neural networks so robots learn what to share. Builds nine ground robots, compares centralized and decentralized deployment, and adds a shared visual model for relative pose and formation control. 27 MB PDF, free to download.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "lang": "en",
+  "license": "All rights reserved",
+  "orig": "Learning-based cooperative perception and control for multi-robot systems",
+  "files": [
+   {
+    "name": "Thesis PDF",
+    "url": "https://www.repository.cam.ac.uk/bitstreams/bf60d789-e460-4cdf-8bcd-8a6504199dd8/download"
+   }
+  ]
+ },
+ {
+  "id": "ca05738b",
+  "title": "Plain-language commands for robot teams (code and paper)",
+  "url": "https://github.com/proroklab/team-prompting",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "Turns language-model task plans into a small neural network that runs on each robot. Includes VMAS simulations and a ROS 2 node for RoboMaster EP with Jetson Orin. No trained weights. RA-L 2026 paper.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "season": 2025,
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Project page and videos",
+    "url": "https://sites.google.com/view/prompting-teams"
+   },
+   {
+    "name": "Project page",
+    "url": "https://arxiv.org/abs/2509.24575"
+   },
+   {
+    "name": "Paper PDF",
+    "url": "https://arxiv.org/pdf/2509.24575"
+   }
+  ]
+ },
+ {
+  "id": "d9c6ca72",
+  "title": "ReCoDe: learning extra safety constraints for multi-robot coordination",
+  "url": "https://arxiv.org/abs/2507.19151",
+  "cat": "papers/multi-robot",
+  "also": [
+   "papers/control"
+  ],
+  "kind": "paper",
+  "desc": "Keeps a hand-written optimization controller and uses multi-agent RL to add constraints on top, for example to stop robots jamming in clutter. Shown on Cambridge RoboMasters in a narrow corridor.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "season": 2025,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Robot demo video",
+    "url": "https://www.youtube.com/watch?v=PQTa5rV8d4g"
+   },
+   {
+    "name": "Paper PDF",
+    "url": "https://arxiv.org/pdf/2507.19151"
+   }
+  ]
+ },
+ {
+  "id": "777d9552",
+  "title": "Reward design and A* tactics for the ICRA RoboMaster AI Challenge",
+  "url": "https://arxiv.org/abs/1910.03144",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "paper",
+  "desc": "Rewards two cooperating robots for holding a better geometric position instead of for hits or wins. Compares Deep Q Learning paths with a modified A* that uses the same goal; the search method often did better.",
+  "season": 2019,
+  "lang": "en",
+  "orig": "Tactical Reward Shaping: Bypassing Reinforcement Learning with Strategy-Based Goals",
+  "files": [
+   {
+    "name": "PDF",
+    "url": "https://arxiv.org/pdf/1910.03144"
+   }
+  ]
+ },
+ {
+  "id": "7458900a",
+  "title": "Robot formations with a vision transformer, no communication (code and paper)",
+  "url": "https://github.com/xinchihuang/vit_formation_control",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic code with a pretrained model that runs 7 simulated RoboMasters in Gazebo, plus training script and data link. In the paper, robots hold a triangular formation from LiDAR maps alone.",
+  "team": "Stevens Institute of Technology",
+  "season": 2026,
+  "lang": "en",
+  "orig": "Learning Decentralized Formation Using Transformer codes",
+  "files": [
+   {
+    "name": "Training data (Google Drive)",
+    "url": "https://drive.google.com/file/d/1W7qcYFSZWF3qwU3ZK7PjQT3_lXx_Qk4P/view?usp=sharing"
+   },
+   {
+    "name": "Project page",
+    "url": "https://doi.org/10.1109/icra57385.2026.11697469"
+   }
+  ]
+ },
+ {
+  "id": "f0380ff4",
+  "title": "ROS2 framework for running graph neural network policies on real robot teams",
+  "url": "https://arxiv.org/abs/2111.01777",
+  "cat": "papers/multi-robot",
+  "kind": "paper",
+  "desc": "Five modified RoboMasters with Raspberry Pis pass a narrow gap using fully decentralized GNN policies over ad-hoc networking. Compares four ways of running the policy and reports the drop in success rate from simulation to reality.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "season": 2021,
+  "lang": "en",
+  "files": [
+   {
+    "name": "ROS2 code",
+    "url": "https://github.com/proroklab/ros2_multi_agent_passage"
+   },
+   {
+    "name": "Video",
+    "url": "https://www.youtube.com/watch?v=COh-WLn4iO4"
+   },
+   {
+    "name": "Paper PDF",
+    "url": "https://arxiv.org/pdf/2111.01777"
+   }
+  ]
+ },
+ {
+  "id": "fa17d2ee",
+  "title": "Self-play PPO for multi-robot fights under AI Challenge rules (ROBIO 2022)",
+  "url": "https://doi.org/10.1109/robio55434.2022.10011827",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "paper",
+  "desc": "Trains cooperating robots with an improved PPO algorithm and self-play in a simulation based on the RoboMaster University AI Challenge rules. Reports a higher win rate than methods such as behavior trees.",
+  "season": 2022,
+  "lang": "en",
+  "access": "may need payment"
+ },
+ {
+  "id": "49e85ed0",
+  "title": "Steering a RoboMaster S1 team with plain-language commands (offline learning)",
+  "url": "https://arxiv.org/abs/2407.20164",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "paper",
+  "desc": "Navigation policies that follow plain-language commands, trained offline from randomly collected robot data without a simulator. Tested on five customized RoboMaster S1 robots with mecanum wheels.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "season": 2024,
+  "lang": "en",
+  "orig": "Language-Conditioned Offline RL for Multi-Robot Navigation",
+  "files": [
+   {
+    "name": "Experiment videos",
+    "url": "https://sites.google.com/view/llm-marl"
+   }
+  ]
+ },
+ {
+  "id": "c0b4d4e6",
+  "title": "Optimizing obstacle layout and robot policies together",
+  "url": "https://arxiv.org/abs/2403.14583",
+  "cat": "papers/multi-robot",
+  "also": [
+   "papers/navigation"
+  ],
+  "kind": "paper",
+  "desc": "Alternates between training a navigation policy and moving the obstacles, so the layout itself helps separate traffic. Includes a convergence analysis and warehouse-style tests with Cambridge RoboMasters in a 4.5 m square arena.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "season": 2024,
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "Paper PDF",
+    "url": "https://arxiv.org/pdf/2403.14583"
+   }
+  ]
+ },
+ {
+  "id": "cd942959",
+  "title": "P-CaP: robots that agree on a message protocol and write their own code",
+  "url": "https://arxiv.org/abs/2612.25186",
+  "cat": "papers/multi-robot",
+  "kind": "paper",
+  "desc": "Each robot's language model negotiates a message format with its peers, then writes its side of the protocol into control code. All five hardware trials on RoboMasters in a motion-capture room succeed.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "season": 2026,
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "Paper PDF",
+    "url": "https://arxiv.org/pdf/2612.25186"
+   }
+  ]
+ },
+ {
+  "id": "5bb0b141",
+  "title": "Robot motion as a hidden message channel and policy watermark (two papers)",
+  "url": "https://arxiv.org/abs/2609.08920",
+  "cat": "papers/multi-robot",
+  "kind": "paper",
+  "desc": "Hides information in small motion noise that can be read from video. One paper sends short keyed messages, including 8 bits on real robots. The earlier one (CoNoCo) marks a trained policy to show who owns it. Both test on RoboMaster.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "season": 2026,
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "Messaging project site",
+    "url": "https://sites.google.com/view/motionbasedmessaging"
+   },
+   {
+    "name": "Watermarking paper",
+    "url": "https://arxiv.org/abs/2512.15379"
+   },
+   {
+    "name": "Watermarking project site",
+    "url": "https://sites.google.com/view/robotpolicywatermarking/"
+   }
+  ]
+ },
+ {
+  "id": "6780b84b",
+  "title": "Sharing value functions so robots leave a workspace ready for the next one",
+  "url": "https://arxiv.org/abs/2611.08075",
+  "cat": "papers/multi-robot",
+  "kind": "paper",
+  "desc": "Robots that never trained together share which states they prefer, so the first leaves the space useful for the second. Task success rises by up to 48.5 points. A household scenario runs on two RoboMasters tracked by OptiTrack.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "season": 2026,
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "Project site (PAVE)",
+    "url": "https://proroklab.github.io/PAVE/"
+   },
+   {
+    "name": "Paper PDF",
+    "url": "https://arxiv.org/pdf/2611.08075"
+   }
+  ]
+ },
+ {
+  "id": "30d0c523",
+  "title": "STIGSAR: robot swarm search using physical trails instead of radio",
+  "url": "https://www.researchsquare.com/article/rs-11601876/v1",
+  "cat": "papers/multi-robot",
+  "kind": "paper",
+  "desc": "Search robots leave short-lived trails that push others away and a lasting one that calls them to a found target. RoboMasters laid and sensed real repulsive trails and kept searching after losing a robot, with no direct communication.",
+  "season": 2026,
+  "lang": "en",
+  "license": "CC BY 4.0",
+  "access": "Preprint, not peer reviewed",
+  "minor": true
+ }
+]

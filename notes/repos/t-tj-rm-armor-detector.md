@@ -54,4 +54,4 @@ Finds RoboMaster armor plates in images and video with three pipelines: classica
 - The model, about 4 MB, comes from the Horizon team. The README describes no training code or dataset, and does not say which classes the model outputs.
 - No license is stated, so reuse terms are unclear. Ask the author before copying code, and check the Horizon repository's terms for the weights.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

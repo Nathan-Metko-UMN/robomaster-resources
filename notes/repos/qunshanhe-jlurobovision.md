@@ -54,4 +54,8 @@ Vision software for the 2020 infantry robot of team TARS-GO, Jilin University. I
 - For another robot, expect to replace the camera parameters, the camera-to-barrel offset and possibly the protocol. The README gives no calibration or SVM training steps.
 - MIT license. Last change was September 2020. The README links separate demos on Gitee (`mountain123/JLUVision_Demos`), including an armor plate demo for Linux and Windows.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Build in Qt Creator reports the files "general" and "general.h" as missing (OpenCV 3.4.3).** Not solved in the thread. The owner says the code runs only in Qt Creator on Linux with the Daheng camera driver and OpenCV set up. To test only the armor plate module, use Armor_Demo at https://gitee.com/qunshanhe/JLUVision_Demos. ([issue 1](https://github.com/QunShanHe/JLURoboVision/issues/1))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

@@ -54,4 +54,4 @@ A Rust desktop client and robot-side gateway by Simba Robotics that find a robot
 - The license is GPL-2.0-only. The full text is in `LICENSE`.
 - The project is new: the repository was created on 2026-12-01 and last changed on 2026-12-11.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

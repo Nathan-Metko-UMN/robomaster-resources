@@ -41,4 +41,4 @@ Visual Studio project from SCUT RobotLab that controls a CoppeliaSim (V-REP) inf
 - The repository was created and last changed on the same day, 2020-09-19, so expect no maintenance.
 - License is Apache-2.0. The bundled FreeRTOS folder also contains third-party vendor drivers, at least one with its own EULA file.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

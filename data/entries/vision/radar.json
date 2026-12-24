@@ -1,0 +1,4884 @@
+[
+ {
+  "id": "376ef618",
+  "title": "Comparison of RoboMaster radar station approaches by TDT",
+  "url": "https://bbs.robomaster.com/wiki/260375/27117",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Short review of four designs: camera only (TDT 2023, up to 91% accuracy in one match), LiDAR-camera calibration (SJTU 2021), direct clustering (HIT 2024), and outlier clustering plus camera (HIT Shenzhen 2024). Lists weak points of the approaches.",
+  "team": "TDT (Northeastern University)",
+  "season": 2024,
+  "lang": "zh",
+  "best": true,
+  "orig": "1.2 其它学校机器人分析综述"
+ },
+ {
+  "id": "14181898",
+  "title": "HIT Shenzhen radar station: LiDAR point cloud clustering module (2023 season code)",
+  "url": "https://bbs.robomaster.com/wiki/91166/19786",
+  "cat": "vision/radar",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Point cloud positioning module of a radar that clusters LiDAR points to track robots, then matches armor detections for identity. Team claims over 500 Hz and detection of partly visible robots. Links slides, a talk and the full 2024 release.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MPL-2.0",
+  "best": true,
+  "orig": "【RM AWARD 2024】哈工大（深圳） 陈希峻 雷达站点云定位模块 先行开源",
+  "files": [
+   {
+    "name": "GitHub: PointCloudDetector (2023 module)",
+    "url": "https://github.com/PageChen04/PointCloudDetector"
+   },
+   {
+    "name": "GitHub: radar_ros_ws (full 2024 code)",
+    "url": "https://github.com/PageChen04/radar_ros_ws"
+   },
+   {
+    "name": "Full 2024 release post with season review",
+    "url": "https://bbs.robomaster.com/article/55223"
+   },
+   {
+    "name": "Slides: point cloud clustering radar.pptx",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/d54b53cb25dd4a4197f65af75313ff60/一种基于点云聚类的雷达算法.pptx"
+   },
+   {
+    "name": "Video: RM Award candidate talk",
+    "url": "https://www.bilibili.com/video/BV1NE4m197pm/"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/DustinChen04/PointCloudDetector"
+   },
+   {
+    "name": "Full 2024 season radar code (ROS workspace)",
+    "url": "https://github.com/chenx-dust/radar_ros_ws"
+   },
+   {
+    "name": "Talk slides (PPTX, Chinese)",
+    "url": "https://github.com/DustinChen04/PointCloudDetector/blob/main/doc/%E4%B8%80%E7%A7%8D%E5%9F%BA%E4%BA%8E%E7%82%B9%E4%BA%91%E8%81%9A%E7%B1%BB%E7%9A%84%E9%9B%B7%E8%BE%BE%E7%AE%97%E6%B3%95.pptx"
+   },
+   {
+    "name": "pylivox2 (suggested for sending LiDAR commands)",
+    "url": "https://github.com/shirok1/pylivox2"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/DustinChen04/radar_ros_ws"
+   }
+  ]
+ },
+ {
+  "id": "0ab4363e",
+  "title": "HKUST ENTERPRIZE RM2025 single-camera radar station algorithm",
+  "url": "https://opensource.hkustenterprize.com/post-761138",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets",
+   "community/chat"
+  ],
+  "kind": "code",
+  "desc": "Code, PDF report, car and armor datasets, and first-person radar video. Ray-casts detections onto a 3D field model and tracks IDs with Hungarian matching. Enemy vulnerability time averaged 1618.3 s per match, best 1912.1 s.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "[局均易伤时间1618.3s, 单局易伤时间最高1912.1s !] RM2025-香港科技大学-ENTERPRIZE战队单目雷达站算法开源",
+  "files": [
+   {
+    "name": "GitHub code",
+    "url": "https://github.com/hkustenterprize/RM2025-Radar-Algorithm"
+   },
+   {
+    "name": "Technical report (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/46bab51e5a444271a3f4e10fb86e8d081754315293521/HKUST_ENTERPRIZE_RM2025_Radar开源报告-1.pdf"
+   },
+   {
+    "name": "Car and armor datasets (SharePoint)",
+    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/EvYDNGry-DBBjr9eSzpacGcBPlSS7KpMZmSE3KGzeJMJKw",
+    "code": "987654321"
+   },
+   {
+    "name": "Radar first-person video (SharePoint)",
+    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/Em-C9pLwhhtJnkbOREwY9C0B37jB_n-zCewAGKSgpXGVSQ?e=MwoMSc",
+    "code": "987654321"
+   },
+   {
+    "name": "Original forum post",
+    "url": "https://bbs.robomaster.com/wiki/4577/761138"
+   },
+   {
+    "name": "Radar report PDF",
+    "url": "https://github.com/hkustenterprize/RM2025-Radar-Algorithm/blob/HEAD/docs/HKUST_ENTERPRIZE_RM2025_Radar开源报告.pdf"
+   },
+   {
+    "name": "Supercap and wireless charging repo",
+    "url": "https://github.com/hkustenterprize/RM2025-PowerControlBoard-WirelessCharging"
+   },
+   {
+    "name": "Radar algorithm code (GitHub)",
+    "url": "https://github.com/hkustenterprize/RM2025-Radar-Algorithm/tree/main"
+   },
+   {
+    "name": "Gitee",
+    "url": "https://gitee.com/fourzkw/rader"
+   },
+   {
+    "name": "Technical report (PDF)",
+    "url": "https://gitee.com/fourzkw/rader/blob/main/docs/HKUST_ENTERPRIZE_RM2025_Radar开源报告.pdf"
+   }
+  ]
+ },
+ {
+  "id": "b36efae9",
+  "title": "Horizon radar station car and armor detection weights, with dataset",
+  "url": "https://github.com/BreCaspian/ROBOMASTER-HORIZON-LiDAR-2025/releases/tag/2026.04.24",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets",
+   "vision/armor-detection",
+   "vision/deployment"
+  ],
+  "kind": "dataset",
+  "desc": "YOLOv8-Ghost-P2 weights at 1280 input: car (v8s, mAP50 0.956, trained on 100,000+ images) and 7-class armor (v8n, 0.847, 50,000+ images; does not separate red from blue). Links the full training dataset, released later.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "best": true,
+  "orig": "华北理工大学 Horizon 战队为雷达系统所训练的 Car & Armor 检测模型部分原始权重先行开源",
+  "files": [
+   {
+    "name": "RM2026 vision dataset (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1txnwiRhaagbzC4SFumfbfw?pwd=h6ky",
+    "code": "h6ky"
+   },
+   {
+    "name": "2025 radar station code (GPL-3.0)",
+    "url": "https://github.com/BreCaspian/ROBOMASTER-HORIZON-LiDAR-2025"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1883640?source=1"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1883640"
+   }
+  ]
+ },
+ {
+  "id": "707c276f",
+  "title": "HUST 2024 radar station code (camera and Livox LiDAR)",
+  "url": "https://github.com/HUSTLYRM/Hust-Radar-2024",
+  "cat": "vision/radar",
+  "also": [
+   "autonomy/decision",
+   "media/robot-showcases",
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "YOLO with ByteTrack, then robot number and dead-robot classifiers, using a Hikrobot 12 MP camera and Livox Mid-70. Alerts the sentry to enemy heroes and triggers double vulnerability; two other sentry links are off in the public code. Detects at about 25 Hz.",
+  "team": "LANGYA (Huazhong University of Science and Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "best": true,
+  "orig": "RoboMaster机甲大师-华中科技大学狼牙战队2024赛季-雷达站代码开源",
+  "files": [
+   {
+    "name": "Test video and rosbag (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1MK92NfBCb8PhtyJTz9ZiwQ?pwd=HUST",
+    "code": "HUST"
+   },
+   {
+    "name": "Radar PC setup guide (Tencent Docs)",
+    "url": "https://docs.qq.com/doc/DZFFWV3ZJcFVlb3lB?"
+   },
+   {
+    "name": "National finals demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1TMeGedETC/?share_source=copy_web&vd_source=6f2ebe510c8892396ae0b07a82be0d23"
+   },
+   {
+    "name": "Detection demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV13jHYeoE5z/?share_source=copy_web&vd_source=6f2ebe510c8892396ae0b07a82be0d23"
+   },
+   {
+    "name": "Bilibili video",
+    "url": "https://www.bilibili.com/video/BV1TMeGedETC/"
+   },
+   {
+    "name": "Target detection demo",
+    "url": "https://www.bilibili.com/video/BV13jHYeoE5z/"
+   },
+   {
+    "name": "Project page",
+    "url": "https://docs.qq.com/doc/DZFFWV3ZJcFVlb3lB"
+   }
+  ]
+ },
+ {
+  "id": "e5f8674f",
+  "title": "NYU Robotics radar station: Mid-360 LiDAR and camera fusion in ROS 2",
+  "url": "https://github.com/AlanZhu2006/LIDAR_Station",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "ROS 2 Humble stack that tracks opponent robots with a Livox Mid-360 and a Hikvision camera: FAST-LIO field map, camera detection, Kalman fusion. Built on T-DT's 2024 radar. Camera calibration needs a separate NYUSH repo.",
+  "team": "NYUSH Robotics (New York University Shanghai)",
+  "season": 2026,
+  "lang": "en",
+  "license": "MIT",
+  "best": true
+ },
+ {
+  "id": "2be15cee",
+  "title": "Open radar vision weights: car, armor, digit, drone and laser module",
+  "url": "https://github.com/hyris188/RM-Radar-Vision-Framework",
+  "cat": "vision/radar",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Training and deployment code with v1.0.0 pretrained weights for car, armor and drone detection, MobileNet armor digits and laser-module pose, in PyTorch or ONNX. Builds on HKUST's 2025 radar code. The training data stays private.",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "RM Radar Vision Framework",
+  "files": [
+   {
+    "name": "Model archive v1.0.0",
+    "url": "https://github.com/hyris188/RM-Radar-Vision-Framework/releases/download/v1.0.0/rm_radar_integrated_models-v1.0.0.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "b9025613",
+  "title": "PFA 2025 single-camera radar station with trained models",
+  "url": "https://github.com/Y-Tomorrow/PFA_radar-2025",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python radar station using one Hikrobot or USB camera. Includes car and armor models (ONNX, PT), 2025 map, blind-spot prediction, optional Kalman filter, referee serial link and two PDFs on the design. RTX 3060 or better advised.",
+  "team": "PFA (Xiamen University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "GPL-2.0",
+  "best": true,
+  "orig": "厦理PFA2025雷达项目",
+  "files": [
+   {
+    "name": "Radar design talk (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1jD421g7ab/"
+   },
+   {
+    "name": "2024 Young Engineers Conference radar vision talk (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1uJ4m137uh/"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/715022"
+   },
+   {
+    "name": "Radar algorithm explained.pdf",
+    "url": "https://github.com/Y-Tomorrow/PFA_radar-2025/blob/main/%E5%8E%A6%E9%97%A8%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2-%E5%BC%A0%E5%87%AF%E7%91%9C-%E9%9B%B7%E8%BE%BE%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3.pdf"
+   },
+   {
+    "name": "Radar and engineer vision talk slides.pdf",
+    "url": "https://github.com/Y-Tomorrow/PFA_radar-2025/blob/main/%E5%8E%A6%E9%97%A8%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%E9%9B%B7%E8%BE%BE%E3%80%81%E5%B7%A5%E7%A8%8B%E8%A7%86%E8%A7%89%E9%9D%92%E5%B7%A5%E4%BC%9A%E5%88%86%E4%BA%AB.pdf"
+   }
+  ]
+ },
+ {
+  "id": "cc496c71",
+  "title": "PFA RM2026 radar station: robot detection and laser drone countermeasure code",
+  "url": "https://bbs.robomaster.com/article/1884254",
+  "cat": "vision/radar",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Two repos: robot recognition, and a drone countermeasure tracker with simulation. The tracker uses a telephoto camera, spiral-scan reacquisition and laser boresight calibration. Once tuned, it countered drones one to two times per game.",
+  "team": "PFA (Xiamen University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "RM2026-厦理PFA-雷达站算法开源",
+  "files": [
+   {
+    "name": "Recognition code (GitHub)",
+    "url": "https://github.com/zZ-strawberry/PFA_radar-2026.git"
+   },
+   {
+    "name": "Countermeasure and simulation code (GitHub)",
+    "url": "https://github.com/zZ-strawberry/radar-sim.git"
+   }
+  ]
+ },
+ {
+  "id": "706fef84",
+  "title": "QDU VRobot single-camera radar station (2025-2026)",
+  "url": "https://github.com/QDU-VRobot/radar_station",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++ radar for one camera: YOLO (TensorRT) and ByteTrack find and track robots, solvePnP locates them. ONNX models included; needs an NVIDIA GPU. Reports 515.8 s average opponent vulnerability per game in 2026, 338.1 s in 2025.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2026,
+  "lang": "en",
+  "best": true,
+  "orig": "radar_station",
+  "files": [
+   {
+    "name": "SCAU Taurus 2023 radar dataset (credited data source)",
+    "url": "https://github.com/SCAU-RM-NAV/RM2023_Radar_Dataset"
+   },
+   {
+    "name": "TensorRT-YOLO (bundled library)",
+    "url": "https://github.com/laugh12321/TensorRT-YOLO"
+   }
+  ]
+ },
+ {
+  "id": "ed5f9a0e",
+  "title": "Radar RF development notes for RMUC 2026: SDR setup, LNAs, filters and antennas",
+  "url": "https://bbs.robomaster.com/article/1882741",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Beginner guide to the 433 MHz radar RF task under rules V1.4.x. Covers GNU Radio workflow, PlutoSDR oscillator calibration, transmit power, a QPL9547 LNA, a pre-filter, 50 ohm matching, and which antenna types to buy or avoid.",
+  "team": "Navigator (Beijing Normal-Hong Kong Baptist University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "best": true,
+  "orig": "Navigator RMUC 2026雷达射频开发小记【应该不止第一章】",
+  "files": [
+   {
+    "name": "FIR filter playground",
+    "url": "https://fiiir.com/"
+   }
+  ]
+ },
+ {
+  "id": "fe1f611c",
+  "title": "Radio and SDR basics for the radar station, part 1",
+  "url": "https://bbs.robomaster.com/article/1972729",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Beginner text with 33 images on how SDR works, Fourier series, the Fourier transform and its properties (frequency shift, scaling, convolution). Outlines 8 steps up to decoding position and HP, but demodulation and CRC are not taught in part 1.",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "无线电的一些基础知识（1）",
+  "files": [
+   {
+    "name": "Embedded video (Bilibili)",
+    "url": "https://player.bilibili.com/player.html?bvid=BV1q8pq6oEJW"
+   },
+   {
+    "name": "Fourier Series (Wolfram MathWorld, English)",
+    "url": "https://mathworld.wolfram.com/FourierSeries.html"
+   },
+   {
+    "name": "Fourier transform explainer (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1eUHjzgEAd/?spm_id_from=333.337.search-card.all.click&vd_source=ecb2cceebd8d0f18c0f8208b03680cc4"
+   }
+  ]
+ },
+ {
+  "id": "07cb04b7",
+  "title": "RM2026 complete radar station: ground vision, radio decoding and counter-drone",
+  "url": "https://bbs.robomaster.com/article/1938244",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Ground vision, radio decoding with one AD9361 SDR, and counter-drone aiming. Includes counter-drone weights, radio IQ test data and parts list. Ground vision adapts HKUST's 2025 radar. Reports 2050+ s average enemy vulnerability per fault-free match.",
+  "team": "TCR (Xiamen University Tan Kah Kee College)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "【RM2026 雷达地面视觉、无线电与无人机反制开源】厦门大学嘉庚学院 TCR 战队",
+  "files": [
+   {
+    "name": "GitHub: TCR-RM2026-Radar-OpenSource",
+    "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource"
+   },
+   {
+    "name": "Release v1.1.0",
+    "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource/releases/tag/v1.1.0"
+   },
+   {
+    "name": "Match IQ test pack",
+    "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource/releases/download/v1.0.0/tcr_rm2026_single_channel_iq_test_pack_v1.tar.gz"
+   },
+   {
+    "name": "Counter-drone model weights",
+    "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource/releases/download/v1.1.0/tcr_counter_drone_weights_v1.1.tar.gz"
+   },
+   {
+    "name": "Architecture doc",
+    "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource/blob/v1.1.0/docs/ARCHITECTURE.md"
+   },
+   {
+    "name": "Model training doc",
+    "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource/blob/v1.1.0/docs/MODEL_TRAINING.md"
+   },
+   {
+    "name": "Radio safety doc",
+    "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource/blob/v1.1.0/docs/RADIO_SAFETY.md"
+   },
+   {
+    "name": "Changes from upstream Combat code",
+    "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource/blob/v1.1.0/CHANGES_FROM_UPSTREAM.md"
+   }
+  ]
+ },
+ {
+  "id": "a31b35ad",
+  "title": "RM2026 counter-drone gimbal with coaxial laser: CAD, firmware and vision (CUAS)",
+  "url": "https://bbs.robomaster.com/article/1941689",
+  "cat": "vision/radar",
+  "also": [
+   "mechanical/gimbal",
+   "embedded/gimbal-shooter-control",
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Coaxial camera-laser gimbal using a dichroic mirror, with STEP file, report and code. OpenVINO YOLO runs on a CPU-only PC; STM32F405 firmware runs ESKF and 1 kHz control. Reached all five counter stages; 5th in counter-drone at nationals excluding all-stars.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (post); MIT (code)",
+  "best": true,
+  "orig": "[共轴所见即所得，ESKF，虚拟调参！RM2026-反无人机机械结构和算法完整开源]华南理工大学华南虎战队",
+  "files": [
+   {
+    "name": "GitHub: CUAS",
+    "url": "https://github.com/TheDude-Nio/CUAS"
+   },
+   {
+    "name": "Algorithm report.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ffc0729872704698ac8c4b783f70bd401787471536467/华南虎反无人机算法开源报告.pdf"
+   },
+   {
+    "name": "Radar gimbal.STEP",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8677b6d8af754ada8d3a11e8ee704dda1787472823001/雷达云台.STEP"
+   },
+   {
+    "name": "Tracking video (2026-08-07)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/24b73d6e938046dfa56247dd8d11e8381787390256971/cuas_20260807_205859_gamma06_first35s.mp4"
+   },
+   {
+    "name": "Forum post with demo videos",
+    "url": "https://bbs.robomaster.com/article/1941689?source=1"
+   },
+   {
+    "name": "Full open-source report (PDF)",
+    "url": "https://github.com/TheDude-Nio/CUAS/blob/HEAD/docs/华南虎开源报告.pdf"
+   },
+   {
+    "name": "Gimbal control architecture",
+    "url": "https://github.com/TheDude-Nio/CUAS/blob/HEAD/docs/gimbal_control_architecture.md"
+   },
+   {
+    "name": "Firmware and control docs",
+    "url": "https://github.com/TheDude-Nio/CUAS/blob/HEAD/cuas-fw/README.md"
+   },
+   {
+    "name": "Tracking demo video (65 s)",
+    "url": "https://github.com/TheDude-Nio/CUAS/blob/HEAD/docs/assets/demo_tracking.mp4"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/TheDude-Nio/CUAS/blob/main/docs/%E5%8D%8E%E5%8D%97%E8%99%8E%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Report PDF",
+    "url": "https://raw.githubusercontent.com/TheDude-Nio/CUAS/main/docs/%E5%8D%8E%E5%8D%97%E8%99%8E%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.pdf"
+   }
+  ]
+ },
+ {
+  "id": "dbcbde0a",
+  "title": "RM2026 radar signal transmitter and receiver for PlutoSDR radio",
+  "url": "https://github.com/LoveApple14434/RM_radar_wireless",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication",
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Python tools that emulate the field's 2-GFSK radar broadcast (433.2 and 433.92 MHz) and jamming, then receive and decode frames 0x0A01-0x0A05 (positions, HP, ammo, economy, buffs) and jam keys. Decoding was checked on an official field recording.",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "RoboMaster 2026 雷达信息波收发程序"
+ },
+ {
+  "id": "0c21da55",
+  "title": "RM2026 radar station fusing radio decoding and camera vision",
+  "url": "https://bbs.robomaster.com/article/1938353",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication",
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 radar code using ANTSDR E310 radios and a Hikvision camera. Decodes the official enemy-info broadcast under jamming; falls back to vision if radio drops. Has web dashboard, lab transmitter and 56-page technical document.",
+  "team": "SHARK (Jiangnan University, Xiake Bay Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "【局均易伤1927.2s，稳定三级干扰，多模态识别敌方我方单位!】RM2026-江南大学霞客湾校区-SHARK 战队雷达站无线电+视觉融合识别系统全开源",
+  "files": [
+   {
+    "name": "GitHub: full system",
+    "url": "https://github.com/JNU-SHARK/shark-radar-system"
+   },
+   {
+    "name": "GitHub: radio subsystem",
+    "url": "https://github.com/JNU-SHARK/shark-radar-radio"
+   },
+   {
+    "name": "GitHub: vision subsystem",
+    "url": "https://github.com/JNU-SHARK/shark-radar-vision"
+   }
+  ]
+ },
+ {
+  "id": "6b9640c6",
+  "title": "RM2026 radar station radio report: 2-GFSK receiver from RF front end to referee system",
+  "url": "https://github.com/JNU-SHARK/shark-radar-system/blob/main/docs/tech-report/SHARK-RM2026-Radio-Radar-Report.pdf",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "report",
+  "desc": "57 pages on receiving the 2026 radar broadcast: 2-GFSK demodulation, coping with a 50 dB stronger jammer, why AGC must be off, key recovery from repeated frames, fusion with vision, and a web diagnostics panel. Logs mistakes too.",
+  "team": "SHARK (Jiangnan University, Xiake Bay Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "SHARK-RM2026-Radio-Radar-Report.pdf",
+  "files": [
+   {
+    "name": "Report PDF",
+    "url": "https://raw.githubusercontent.com/JNU-SHARK/shark-radar-system/main/docs/tech-report/SHARK-RM2026-Radio-Radar-Report.pdf"
+   }
+  ]
+ },
+ {
+  "id": "311f279e",
+  "title": "RM2026 radar station radio wave decoder with two Pluto SDRs",
+  "url": "https://github.com/Breeze-by/FDUEGA_RM2026_Waves_Analyze",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication",
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "MATLAB GFSK demodulation and Python referee-link code for two Pluto-type SDRs. Decodes enemy data and level 1 and 2 jamming keys; level 3 is not in the match flow. Team reports 2303.7 s of enemy vulnerability per round, first at the 2026 finals.",
+  "team": "EGA (Fudan University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "RM2026 Pluto 电磁波解析 (复旦大学星云EGA战队)",
+  "files": [
+   {
+    "name": "Decoding algorithm notes",
+    "url": "https://github.com/Breeze-by/FDUEGA_RM2026_Waves_Analyze/blob/main/docs/decoding_algorithm.md"
+   },
+   {
+    "name": "Communication and use of decoded data",
+    "url": "https://github.com/Breeze-by/FDUEGA_RM2026_Waves_Analyze/blob/main/docs/communication_and_usage.md"
+   },
+   {
+    "name": "Match results and use cases",
+    "url": "https://github.com/Breeze-by/FDUEGA_RM2026_Waves_Analyze/blob/main/docs/results_showcase.md"
+   },
+   {
+    "name": "Linux deployment guide",
+    "url": "https://github.com/Breeze-by/FDUEGA_RM2026_Waves_Analyze/blob/main/docs/linux_deployment.md"
+   },
+   {
+    "name": "Match footage (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1Vd846yEPq/?share_source=copy_web&vd_source=67c57643dbdb07c4faf1bef2262017cc"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1941833"
+   },
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/Breeze-by/FDUEGA_RM2026_Waves_Analyze.git"
+   },
+   {
+    "name": "Bilibili video",
+    "url": "https://player.bilibili.com/player.html?bvid=BV1Vd846yEPq"
+   },
+   {
+    "name": "Video: enemy drone ammo and economy display",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/fde7e599a163482ca582cbaab795ecd31787410988852/敌方无人机发弹量、剩余经济实时显示.mp4"
+   },
+   {
+    "name": "Video: enemy HP, buff and ammo display",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/41eb4af45bf446b0a41b55f8dc3a41cd1787411263608/敌方血量、增益、发弹量实时显示.mp4"
+   },
+   {
+    "name": "Video: sentry skips invincible targets",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c2b27867bbcc47618d40ce6d6c56d4e51787411353925/哨兵不打无敌目标.mp4"
+   },
+   {
+    "name": "Video: sentry tunnel route choice",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d0400ee020314adca124110d5ea827671787411396478/哨兵过洞路径判断.mp4"
+   }
+  ]
+ },
+ {
+  "id": "4acc97d6",
+  "title": "RM2026 radar station: camera and LiDAR fusion with models and replay data",
+  "url": "https://github.com/Ryaxwn7/EGA_Radar_Algorithm",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets",
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 and Python code used in matches: Livox HAP localization and clustering fused with a Hikvision camera. Has car, armor and number models, field maps, UI and 9.9 min of synced replay data. No radio decoding or laser aiming code.",
+  "team": "EGA (Fudan University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "RM2026 相机与激光雷达融合定位算法",
+  "files": [
+   {
+    "name": "Replay data: 7 s sample and 9.9 min recording (Quark)",
+    "url": "https://pan.quark.cn/s/e95318734e1a",
+    "code": "Z2s1"
+   },
+   {
+    "name": "Fusion localization algorithm notes",
+    "url": "https://github.com/Ryaxwn7/EGA_Radar_Algorithm/blob/main/docs/%E8%9E%8D%E5%90%88%E5%AE%9A%E4%BD%8D%E7%AE%97%E6%B3%95%E8%AF%B4%E6%98%8E.md"
+   },
+   {
+    "name": "Main program data flow notes",
+    "url": "https://github.com/Ryaxwn7/EGA_Radar_Algorithm/blob/main/docs/%E4%B8%BB%E7%A8%8B%E5%BA%8F%E6%95%B0%E6%8D%AE%E6%B5%81%E8%AF%B4%E6%98%8E.md"
+   },
+   {
+    "name": "List of included and excluded content",
+    "url": "https://github.com/Ryaxwn7/EGA_Radar_Algorithm/blob/main/OPEN_SOURCE_CONTENTS.md"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1942193"
+   }
+  ]
+ },
+ {
+  "id": "c6efa0c7",
+  "title": "RM2026 single-camera radar station code with match model weights",
+  "url": "https://github.com/PnX-HKUSTGZ/RoboMaster-2026-Radar-Recognition",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Radar code run at the venue: YOLO car and armor detection, map calibration, blind-zone prediction, Kalman filtering and referee serial output. Has .pt, .onnx and TensorRT weights, a drone model, unit tests and a pre-match check.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "GPL-2.0",
+  "best": true,
+  "orig": "RoboMaster-2026-Radar-Recognition"
+ },
+ {
+  "id": "7a15ce8c",
+  "title": "RMUC 2026 full radar station with dual-SDR decoding and laser counter-drone",
+  "url": "https://bbs.robomaster.com/article/1940695",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Code for vision, laser counter-drone, radio decoding with two AD9361 SDRs, and robot messaging. Average counter time: 1st of 96 teams at regionals, 2nd of 32 at nationals. Decodes data and jamming waves at once. Runs on a laptop plus a mini PC.",
+  "team": "Du Xing (Xi'an Jiaotong University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "【RMUC 2026 雷达开源】西安交通大学-笃行",
+  "files": [
+   {
+    "name": "GitHub: Radar26 (full radar code)",
+    "url": "https://github.com/XJTU-RMV/Radar26"
+   },
+   {
+    "name": "GitHub: RM-Radio-Decoder",
+    "url": "https://github.com/yuyu290/RM-Radio-Decoder"
+   },
+   {
+    "name": "Laser countermeasure design notes",
+    "url": "https://github.com/XJTU-RMV/Radar26/blob/main/docs/%E5%8F%8D%E5%88%B6.md"
+   },
+   {
+    "name": "Radio demodulation report (docx)",
+    "url": "https://github.com/XJTU-RMV/Radar26/blob/main/docs/%E8%A5%BF%E5%AE%89%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6%E8%A7%A3%E8%B0%83%E4%BF%A1%E6%81%AF%E6%B3%A2%E9%A1%B9%E7%9B%AE%E5%BC%80%E6%BA%90.docx"
+   }
+  ]
+ },
+ {
+  "id": "582ce5ec",
+  "title": "SuperPower RM2026 radar station code (ROS 2, LiDAR and camera fusion)",
+  "url": "https://github.com/TongjiSuperPower/sp_radar_26",
+  "cat": "vision/radar",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 2 nodes for camera, YOLO detection on TensorRT, Livox LiDAR filtering, clustering, ICP relocalization, fusion, referee link and double-vulnerability decisions. Includes car and armor .pt weights.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "sp_radar_26 2026赛季雷达站代码"
+ },
+ {
+  "id": "60678928",
+  "title": "T-DT 2025 radar station: LiDAR and camera late fusion in ROS2",
+  "url": "https://github.com/T-DT-Algorithm-2025/T-DT_Radar",
+  "cat": "vision/radar",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Fuses Livox Avia clusters with a three-network camera detector (50 Hz on an RTX A4000) via a Kalman filter. Has ONNX models, RM2025 field point cloud and test rosbag; no serial, camera driver or training code. Links a technical report.",
+  "team": "TDT (Northeastern University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "2025年东北大学T-DT实验室 RoboMaster超级对抗赛 雷达代码",
+  "files": [
+   {
+    "name": "RM2025 radar technical report (RoboMaster forum)",
+    "url": "https://bbs.robomaster.com/article/803954"
+   },
+   {
+    "name": "Test rosbag (Google Drive)",
+    "url": "https://drive.google.com/file/d/1hBJER_jnCrIQ21ojHj7HG4pWShSiCSPD/view?usp=sharing"
+   },
+   {
+    "name": "2024 season version (GitHub)",
+    "url": "https://github.com/T-DT-Algorithm-2024/T-DT-2024-Radar"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/Aurovora/SRM_lidar2026"
+   },
+   {
+    "name": "Livox SDK 1 for Ubuntu 24.04",
+    "url": "https://github.com/mozihe/Livox-SDK-24.04"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/Aurovora/SRM_laser"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/RchenHuang/radar_success"
+   }
+  ]
+ },
+ {
+  "id": "962403a3",
+  "title": "T-DT 2026 radar station radio receiver and decoder (GNU Radio + ROS 2)",
+  "url": "https://github.com/T-DT-Algorithm-2026/RM_sdr",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "One SDR (ADALM-Pluto, FMComms2 or ANTSDR) receives the information wave and jamming waves in parallel. C++ GFSK demodulator, CRC checks, then ROS 2 topics for robot position, HP, ammo, buffs and jamming keys. Red and blue flowgraphs.",
+  "team": "TDT (Northeastern University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "T-DT 2026 Radio：东北大学 T-DT 战队 RoboMaster 无线电接收与解码程序",
+  "files": [
+   {
+    "name": "GNU Radio module build guide",
+    "url": "https://github.com/T-DT-Algorithm-2026/RM_sdr/blob/main/gr-robomaster/README.md"
+   },
+   {
+    "name": "T-DT team site",
+    "url": "https://neutdt.cn"
+   }
+  ]
+ },
+ {
+  "id": "6e259737",
+  "title": "T-DT RM2026 radar station: LiDAR, camera and radio fusion",
+  "url": "https://github.com/T-DT-Algorithm-2026/T-DT_Radar",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 radar code with late fusion of Livox Avia and one Hikrobot camera, plus optional radio positions and an anti-drone lock module. Includes ONNX models and an RM2026 field map. Camera driver, serial and training code are left out.",
+  "team": "TDT (Northeastern University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "T-DT 2026 Radar 东北大学T-DT实验室 雷达代码",
+  "files": [
+   {
+    "name": "Radio decoding program (RM_sdr)",
+    "url": "https://github.com/T-DT-Algorithm-2026/RM_sdr"
+   },
+   {
+    "name": "RM2024 radar technical report",
+    "url": "https://bbs.robomaster.com/wiki/260375/27115"
+   },
+   {
+    "name": "RM2025 radar technical report",
+    "url": "https://bbs.robomaster.com/article/803954?source=8"
+   },
+   {
+    "name": "Test ROS 2 bag (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1ogRvs3v1OMCVUbAlUsOGQA?pwd=52rm",
+    "code": "52rm"
+   },
+   {
+    "name": "Anti-drone lock module README",
+    "url": "https://github.com/T-DT-Algorithm-2026/T-DT_Radar/blob/HEAD/src/lock/README.md"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1970119"
+   }
+  ]
+ },
+ {
+  "id": "1737f9e3",
+  "title": "2027 radar station design: camera, radio and sentry strategy",
+  "url": "https://bbs.robomaster.com/wiki/78890980/2226784",
+  "cat": "vision/radar",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "article",
+  "desc": "Weighs single-camera detection with field projection against adding cameras or ranging sensors. The wider plan fuses vision with radio data and sends strategy choices to the sentry. The risk page reports replay checks and known USB faults.",
+  "team": "JINGANG (Hebei Normal University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.2.6.3 技术方案设计（雷达系统）",
+  "files": [
+   {
+    "name": "Tactical role and marking rules",
+    "url": "https://bbs.robomaster.com/wiki/78890980/2226786"
+   },
+   {
+    "name": "Requirements and test targets",
+    "url": "https://bbs.robomaster.com/wiki/78890980/2226785"
+   },
+   {
+    "name": "Feasibility, test data and risks",
+    "url": "https://bbs.robomaster.com/wiki/78890980/2226783"
+   }
+  ]
+ },
+ {
+  "id": "b476de4d",
+  "title": "AIM Radar: YOLOv5 drone detection in match video",
+  "url": "https://github.com/Gentle-Lijie/aim-drone-radar",
+  "cat": "vision/radar",
+  "also": [
+   "vision/dart-drone-vision"
+  ],
+  "kind": "code",
+  "desc": "YOLOv5 scripts to train, fine-tune, benchmark and run drone detection on video or a camera. Includes a keyboard review tool that sorts hits, false alarms and misses, then builds a new YOLO training set from them.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT (stated in README)",
+  "files": [
+   {
+    "name": "Model notes",
+    "url": "https://github.com/Gentle-Lijie/aim-drone-radar/blob/main/models.md"
+   },
+   {
+    "name": "Dataset format",
+    "url": "https://github.com/Gentle-Lijie/aim-drone-radar/blob/main/dataset.md"
+   },
+   {
+    "name": "Deployment guide",
+    "url": "https://github.com/Gentle-Lijie/aim-drone-radar/blob/main/DEPLOY.md"
+   },
+   {
+    "name": "Benchmark results",
+    "url": "https://github.com/Gentle-Lijie/aim-drone-radar/blob/main/benchmark_results.json"
+   }
+  ]
+ },
+ {
+  "id": "90696e6c",
+  "title": "Alliance LiDAR and camera localization stack for the radar station",
+  "url": "https://github.com/Alliance-Algorithm/alliance_radar_location_lidar",
+  "cat": "vision/radar",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Jazzy workspace with GICP scan-to-map registration, TensorRT camera detection, sensor fusion and a ZMQ bridge. Covers Livox, Odin and WS_30PCD_ET3 LiDARs, automatic camera extrinsic calibration, a field map and a Docker image.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "ROS 2 workspace",
+    "url": "https://github.com/Alliance-Algorithm/alliance_radar_location_lidar/tree/master/ros_ws"
+   },
+   {
+    "name": "Models and field maps",
+    "url": "https://github.com/Alliance-Algorithm/alliance_radar_location_lidar/tree/master/model"
+   },
+   {
+    "name": "SLAM study notes",
+    "url": "https://github.com/Alliance-Algorithm/alliance_radar_location_lidar/tree/master/docs"
+   }
+  ]
+ },
+ {
+  "id": "bd94337d",
+  "title": "Anti-drone laser tracking for the radar station (camera, YOLO, two-axis gimbal)",
+  "url": "https://github.com/BreCaspian/LaserTracking-2026",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets",
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "C++ code that keeps a laser on a drone: Hikvision camera, TensorRT YOLO, GM6020 gimbal, boresight tool. Demo models track a ping-pong ball; drone weights are separate. Lags at 19 fps; the improved match version was unreleased in June 2026.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "orig": "ROBOMASTER-2026-华北理工大学HORIZON战队-反无人机激光追踪方案",
+  "files": [
+   {
+    "name": "Forum write-up: control math and model scores",
+    "url": "https://bbs.robomaster.com/article/1883301"
+   },
+   {
+    "name": "Four drone-detection models with test scores (April 2026)",
+    "url": "https://github.com/BreCaspian/LaserTracking-2026/releases/tag/2026.04.05"
+   },
+   {
+    "name": "Demo detector models, ONNX and TensorRT (January 2026)",
+    "url": "https://github.com/BreCaspian/LaserTracking-2026/releases/tag/2026.01.09"
+   },
+   {
+    "name": "Drone image dataset, over 30,000 images, about 50 GB (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1S1_69TW8DKxkilbdVH6cXg?pwd=rmer",
+    "code": "rmer"
+   },
+   {
+    "name": "Gimbal firmware (STM32F103)",
+    "url": "https://github.com/NCST-Horizon-RM/Horizon_frame_f1"
+   },
+   {
+    "name": "TRTInferX TensorRT engine (has an English README)",
+    "url": "https://github.com/BreCaspian/TRTInferX"
+   },
+   {
+    "name": "Hikvision camera driver",
+    "url": "https://github.com/BreCaspian/Hikrobot-Industrial-Camera-Driver"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1ud6mBQE5d"
+   },
+   {
+    "name": "TRTInferX performance report",
+    "url": "https://github.com/BreCaspian/TRTInferX/blob/main/docs/PerformanceReport.md"
+   }
+  ]
+ },
+ {
+  "id": "0b835b2c",
+  "title": "Anti-drone laser tracking software for the radar station (modified Horizon code)",
+  "url": "https://github.com/RM-ZHUXI/Laser-Countermeasures",
+  "cat": "vision/radar",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "Lightly modified copy of the NCST Horizon tracker. C++ Hikvision camera driver, OpenCV or TensorRT detection, two-axis gimbal control over serial, laser boresight calibration tool and hardware list. The detector is only a test demo.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "orig": "激光雷达反制上位机代码，做了一些小的修改。",
+  "files": [
+   {
+    "name": "Original Horizon forum post",
+    "url": "https://bbs.robomaster.com/article/1883301?source=1"
+   },
+   {
+    "name": "Horizon two-axis gimbal firmware",
+    "url": "https://github.com/NCST-Horizon-RM/Horizon_frame_f1"
+   }
+  ]
+ },
+ {
+  "id": "363c1515",
+  "title": "ARPS-unity: single-camera radar station localization in Unity",
+  "url": "https://github.com/Lisiiii/ARPS-unity",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Finds robot positions by matching camera detections to the official 3D field model, so no LiDAR. YOLOv8 ONNX, multi-camera, referee serial link. README reports an RMUC 2024 radar first prize; far targets are weak. Archived.",
+  "lang": "zh",
+  "orig": "基于Unity的单目雷达站定位方案 （legacy）",
+  "files": [
+   {
+    "name": "Successor repo (C++, early stage)",
+    "url": "https://github.com/HarryPotter1tech/alliance_radar_vision_location"
+   }
+  ]
+ },
+ {
+  "id": "cd8fa060",
+  "title": "ARPS: single-camera radar station using Unity ray casting",
+  "url": "https://github.com/Alliance-Algorithm/ARPS",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Locates robots with one camera and no LiDAR by ray casting into a Unity field model. ROS 2 Humble, two-stage YOLOv5 on TensorRT, about 40 FPS on an RTX 3070 laptop. Camera is aligned by hand; you supply the trained models. Archived.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "orig": "Automatic Radar Positioning System",
+  "files": [
+   {
+    "name": "ARPS-unity (newer version)",
+    "url": "https://github.com/Lisiiii/ARPS-unity"
+   },
+   {
+    "name": "2023 radar station match recording",
+    "url": "https://www.bilibili.com/video/BV1LW4y1Q7ab"
+   }
+  ]
+ },
+ {
+  "id": "267b6bea",
+  "title": "Deep learning 3D point cloud detection for the radar station: lessons learned",
+  "url": "https://bbs.robomaster.com/article/2257277",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Tries CenterPillars on distant robots that return only a few LiDAR points. Trained on 20,000 simulated Mid-70 and HAP frames made in Godot from about 210 robot models. Transferred poorly to real data; lists causes and next steps.",
+  "team": "NEXT E (Xi'an University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "access": "No code link; source only on request to the author",
+  "orig": "【RM2027 西安理工大学 NEXT E战队】关于深度学习 3D点云检测技术的尝试与吐槽（雷达系统）"
+ },
+ {
+  "id": "5eeca382",
+  "title": "DragoPass 2026 radar station plan with Livox Avia",
+  "url": "https://bbs.robomaster.com/wiki/21515027/1102648",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Radar station functions, with a target mean error of 0.3 m or less when locating enemy robots. Linked pages explain the Livox Avia choice, compare LiDAR only, added filtering and LiDAR-camera fusion, and set a 6-hour stability test.",
+  "team": "DragoPass (The Chinese University of Hong Kong, Shenzhen)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.2.7.2 核心研发功能点",
+  "files": [
+   {
+    "name": "Role under the 2026 rules",
+    "url": "https://bbs.robomaster.com/wiki/21515027/1101738"
+   },
+   {
+    "name": "Requirements and targets",
+    "url": "https://bbs.robomaster.com/wiki/21515027/1102676"
+   },
+   {
+    "name": "Hardware selection",
+    "url": "https://bbs.robomaster.com/wiki/21515027/1103281"
+   },
+   {
+    "name": "Design comparison",
+    "url": "https://bbs.robomaster.com/wiki/21515027/1103426"
+   },
+   {
+    "name": "Reliability tests",
+    "url": "https://bbs.robomaster.com/wiki/21515027/1104388"
+   }
+  ]
+ },
+ {
+  "id": "c49c5dfd",
+  "title": "DX_Radar: RM2025 radar station with YOLOv5 and one or two cameras",
+  "url": "https://github.com/HenceHzw/DX_Radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python program that finds cars and armor plates with YOLOv5 on TensorRT 8.6.1, maps them to field coordinates by perspective transform, filters them, predicts blind-zone positions and sends results over serial.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "HenceHzw/DX_Radar"
+ },
+ {
+  "id": "9f11866d",
+  "title": "Fengxinzi 2027 radar: one or two PlutoSDR boards to decode the info-wave radio signal",
+  "url": "https://bbs.robomaster.com/wiki/80217595/2002632",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Compares a single PlutoSDR with Python/GNU Radio against two boards that split strong and weak signals. The second option eases a power gap of about 50 dB between the signals; the first is cheaper and simpler to debug.",
+  "team": "Hyacinth (Chengdu University of Information Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-ND 4.0",
+  "orig": "3.2.6.5 方案选型设计"
+ },
+ {
+  "id": "855d1bee",
+  "title": "FJUT 2026 radar station: YOLOv11 detection, tracking and map UI on ROS 2",
+  "url": "https://github.com/typical-motion/fjut-rm2026-radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "ROS 2 Humble radar code with YOLOv11 on TensorRT, ByteTrack tracking, camera calibration, positioning and a map UI. Serial was only tested on a virtual port and failed in matches; laser detection is untested.",
+  "team": "Kael Vanguard (Fujian University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "FJUT rm2026视觉雷达",
+  "files": [
+   {
+    "name": "Handover document (Markdown)",
+    "url": "https://github.com/typical-motion/fjut-rm2026-radar/blob/main/%E4%BC%A0%E6%89%BF%E6%96%87%E6%A1%A3.md"
+   },
+   {
+    "name": "What worked and what did not",
+    "url": "https://bbs.robomaster.com/wiki/46329876/1902839"
+   },
+   {
+    "name": "Match failures and test gaps",
+    "url": "https://bbs.robomaster.com/wiki/46329876/1902841"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/ZqZSFTJ/rm2026-"
+   }
+  ]
+ },
+ {
+  "id": "c273f695",
+  "title": "FPGA receiver for the RM2026 radar station radio signals (ZC706 + AD9361)",
+  "url": "https://bbs.robomaster.com/article/1970483",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Report and partial code for decoding the information and jamming signals in FPGA logic, without a PC. Compares four timing sync methods and covers anti-jamming. The author says PlutoSDR with GNU Radio is the easier route.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM2026-基于FPGA的雷达信息波全硬件解析系统开源】深圳大学-RobotPilots战队",
+  "files": [
+   {
+    "name": "Technical report (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1c1d6a2c8eb642269093ff97a1cc8a0b1790667998771/RM2026_深圳大学RobotPilots_基于FPGA的雷达信息波全硬件解析系统开源.pdf"
+   },
+   {
+    "name": "Source files (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/2e69677fcf6c4e63a3963f82cf8462f61790672237274/开源.zip"
+   }
+  ]
+ },
+ {
+  "id": "8900205b",
+  "title": "Fudan EGA radar station design comparison, RMUC 2026",
+  "url": "https://bbs.robomaster.com/wiki/28708500/1263607",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Compares a single camera with camera plus LiDAR fusion for locating robots. Linked pages set targets (over 95% detection, under 0.8 m error), pick a Livox HAP and MV-CS060 camera, and cover anti-drone and radio decoding tasks.",
+  "team": "EGA (Fudan University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "3.2.7.5方案选型设计",
+  "files": [
+   {
+    "name": "Match role analysis",
+    "url": "https://bbs.robomaster.com/wiki/28708500/1263648"
+   },
+   {
+    "name": "Core functions and targets",
+    "url": "https://bbs.robomaster.com/wiki/28708500/1263641"
+   },
+   {
+    "name": "Hardware selection",
+    "url": "https://bbs.robomaster.com/wiki/28708500/1263625"
+   },
+   {
+    "name": "Reliability test plan",
+    "url": "https://bbs.robomaster.com/wiki/28708500/1263590"
+   },
+   {
+    "name": "Risk list",
+    "url": "https://bbs.robomaster.com/wiki/28708500/1263579"
+   }
+  ]
+ },
+ {
+  "id": "b201ebee",
+  "title": "FYT 2024 radar station: one camera, YOLOv10 and perspective transform",
+  "url": "https://github.com/baiyeweiguang/FYT2024_radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "ROS 2 Humble radar. Two YOLOv10-n models find robots, then armor plates; separate transforms for high and low ground give map positions. Has drag-to-fit calibration, weights and referee link. Built in about 3 days on another team's dataset.",
+  "team": "FYT (Central South University)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "FYT2024 国赛雷达",
+  "files": [
+   {
+    "name": "Robot and armor model weights (.pt, .onnx)",
+    "url": "https://github.com/baiyeweiguang/FYT2024_radar/tree/master/radar_detector/model"
+   },
+   {
+    "name": "Forum post with the team's other 2024 repos",
+    "url": "https://bbs.robomaster.com/article/19374"
+   }
+  ]
+ },
+ {
+  "id": "d9d0bb06",
+  "title": "FYT RM2024 radar station review: two-plane perspective localization",
+  "url": "https://bbs.robomaster.com/wiki/420785/43010",
+  "cat": "vision/radar",
+  "kind": "report",
+  "desc": "Radar rebuilt after regionals around a two-plane perspective transform, against a 0.8 m error target. Linked pages cover weak detection of distant robots, the lack of radar-view training data, and a GUI that eased setup.",
+  "team": "FYT (Central South University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.8.1 赛季初目标功能需求与实际实现功能的对比",
+  "files": [
+   {
+    "name": "3.8.2 Detection limits and dataset gaps",
+    "url": "https://bbs.robomaster.com/wiki/420785/43009"
+   },
+   {
+    "name": "3.8.4 What worked and why",
+    "url": "https://bbs.robomaster.com/wiki/420785/43006"
+   },
+   {
+    "name": "3.8.8 Lessons learned",
+    "url": "https://bbs.robomaster.com/wiki/420785/43002"
+   }
+  ]
+ },
+ {
+  "id": "1b56f63e",
+  "title": "GMaster 2023 radar small-object detection: YOLOv7/YOLOv8 training and deployment",
+  "url": "https://github.com/zRzRzRzRzRzRzR/Mult-YOLO-alogorithm-of-RoboMaster-Radar-Detection-2023",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets",
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Training code plus C++ TensorRT inference for finding armor plates from the radar station view. OpenVINO code covers the anchor-based model only. Links a labeled set of about 11,200 images from drone, campus and 2023 match footage.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "2023年西交利物浦大学动云科技GMaster战队雷达yolo小目标检测"
+ },
+ {
+  "id": "dcffcab5",
+  "title": "GNU Radio generators for RMUC 2026 information and interference waves",
+  "url": "https://github.com/SIANQSQ/RMUC2026_RF",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "GNU Radio 3.10 flowgraphs and Python blocks for a PlutoSDR. Each of the two flowgraphs sends and decodes GFSK at 432.2 MHz with a 1 MS/s sample rate, one for the information wave and one for the interference wave. No README.",
+  "team": "LingBUG (Dalian University of Technology)",
+  "season": 2026,
+  "lang": "en",
+  "license": "GPL-3.0 (stated in script headers only)",
+  "orig": "RMUC2026_RF"
+ },
+ {
+  "id": "4fb97ee3",
+  "title": "HERO 2026 radar station plan: detection, drone countermeasures, signal decoding",
+  "url": "https://bbs.robomaster.com/wiki/29222608/1315401",
+  "cat": "vision/radar",
+  "kind": "report",
+  "desc": "Splits radar work into robot detection and positioning, laser lock on drones, and decoding information waves. Discusses multi-sensor fusion versus single-camera methods. Linked pages compare two- and three-stage networks.",
+  "team": "HERO (Harbin Institute of Technology, Weihai)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.2.7.2核心研发功能点",
+  "files": [
+   {
+    "name": "Rule changes and radar role",
+    "url": "https://bbs.robomaster.com/wiki/29222608/1315411"
+   },
+   {
+    "name": "Requirements list",
+    "url": "https://bbs.robomaster.com/wiki/29222608/1315393"
+   },
+   {
+    "name": "Hardware selection",
+    "url": "https://bbs.robomaster.com/wiki/29222608/1315392"
+   },
+   {
+    "name": "Design comparison (two vs three networks)",
+    "url": "https://bbs.robomaster.com/wiki/29222608/1315389"
+   },
+   {
+    "name": "Reliability test plan",
+    "url": "https://bbs.robomaster.com/wiki/29222608/1315386"
+   }
+  ]
+ },
+ {
+  "id": "bdff9bd4",
+  "title": "HKUST 2025 radar station code, repackaged by Combat Algorithm Team for 2026",
+  "url": "https://github.com/Combat-Algorithm-Team/Combat_radar2026",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Copy of HKUST's 2025 radar code with Docker files, WSL scripts and training notebooks. YOLOv12 finds robots and plates, MobileNetV2 reads plate IDs, ray casting on a field mesh gives 3D position. About 10 fps on an RTX 3060.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "HKUST ENTERPRIZE RoboMaster 2025 Radar Algorithm",
+  "files": [
+   {
+    "name": "HKUST RM2025 radar report (PDF)",
+    "url": "https://github.com/Combat-Algorithm-Team/Combat_radar2026/blob/main/docs/HKUST_ENTERPRIZE_RM2025_Radar%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Environment setup guide",
+    "url": "https://github.com/Combat-Algorithm-Team/Combat_radar2026/blob/main/docs/env.md"
+   },
+   {
+    "name": "HKUST labeled dataset: robots, plates, plate patterns",
+    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/EvYDNGry-DBBjr9eSzpacGcBPlSS7KpMZmSE3KGzeJMJKw",
+    "code": "987654321"
+   },
+   {
+    "name": "HKUST 2025 radar first-person video",
+    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/Em-C9pLwhhtJnkbOREwY9C0B37jB_n-zCewAGKSgpXGVSQ?e=MwoMSc",
+    "code": "987654321"
+   }
+  ]
+ },
+ {
+  "id": "ab838a8a",
+  "title": "HKUST radar station code adapted for the 2026 field",
+  "url": "https://github.com/Myrmecos/RM2026_Radar_Algorithm",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "HKUST ENTERPRIZE's 2025 radar code with English notes on training, setup and swapping in the 2026 field model. YOLOv12 car and armor detection, ray casting for 3D position. HKUST reports about 10 fps on an RTX 3060.",
+  "season": 2026,
+  "lang": "both",
+  "license": "MIT",
+  "orig": "HKUST ENTERPRIZE RoboMaster 2025 Radar Algorithm",
+  "files": [
+   {
+    "name": "English adaptation notes",
+    "url": "https://github.com/Myrmecos/RM2026_Radar_Algorithm/blob/master/ReadMe_adapted.md"
+   },
+   {
+    "name": "HKUST 2025 radar report (PDF)",
+    "url": "https://github.com/Myrmecos/RM2026_Radar_Algorithm/blob/master/docs/HKUST_ENTERPRIZE_RM2025_Radar%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Environment setup guide",
+    "url": "https://github.com/Myrmecos/RM2026_Radar_Algorithm/blob/master/docs/env.md"
+   },
+   {
+    "name": "HKUST 2025 labeled dataset (SharePoint)",
+    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/EvYDNGry-DBBjr9eSzpacGcBPlSS7KpMZmSE3KGzeJMJKw",
+    "code": "987654321"
+   },
+   {
+    "name": "HKUST 2025 radar first-person videos (SharePoint)",
+    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/Em-C9pLwhhtJnkbOREwY9C0B37jB_n-zCewAGKSgpXGVSQ?e=MwoMSc",
+    "code": "987654321"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/trident-rm/RM2026_Radar_Algorithm"
+   },
+   {
+    "name": "Original HKUST 2025 repo",
+    "url": "https://github.com/hkustenterprize/RM2025-Radar-Algorithm"
+   },
+   {
+    "name": "HKUST RM2025 radar report (PDF)",
+    "url": "https://github.com/trident-rm/RM2026_Radar_Algorithm/blob/master/docs/HKUST_ENTERPRIZE_RM2025_Radar%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Notes on the adaptation (ReadMe_adapted.md)",
+    "url": "https://github.com/trident-rm/RM2026_Radar_Algorithm/blob/master/ReadMe_adapted.md"
+   },
+   {
+    "name": "RMUC 2026 rules manual V1.4.2 (PDF)",
+    "url": "https://github.com/trident-rm/RM2026_Radar_Algorithm/blob/master/UTF-8__RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8CV1.4.2%EF%BC%8820260430%EF%BC%89.pdf"
+   },
+   {
+    "name": "RM2026 communication protocol V1.3.0 (PDF)",
+    "url": "https://github.com/trident-rm/RM2026_Radar_Algorithm/blob/master/UTF-8__RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE%20V1.3.0%EF%BC%8820260327%EF%BC%89.pdf"
+   }
+  ]
+ },
+ {
+  "id": "f8c39987",
+  "title": "HKUST radar station frames from the 2025 RMUC regional, unlabeled",
+  "url": "https://huggingface.co/datasets/hkustenterprize/images_car_detection_2025-rmuc-regional-radar_fpv",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "dataset",
+  "desc": "5,914 JPG frames from 17 videos, named as radar view images for car detection. About 3.2 GB. The repo holds images only, with no labels and no README, so plan on labeling them yourself.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2025,
+  "lang": "en",
+  "orig": "images_car_detection_2025-rmuc-regional-radar_fpv"
+ },
+ {
+  "id": "e6b6baf9",
+  "title": "HNURM 2026 radar station code: camera-only, camera plus LiDAR, and drone tracking",
+  "url": "https://github.com/moonlight-club/tuning-HNURM-radar-2026",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "ROS 2 Humble radar code with three schemes: camera homography, camera plus Livox HAP fusion, and LiDAR-only drone detection with DBSCAN. All feed an EKF, referee serial link and display. This copy is for tuning the camera-only scheme.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MulanPSL-2.0",
+  "orig": "HNURM Radar 2026 (26赛季雷达站代码仓库,用于优化纯透视方案)"
+ },
+ {
+  "id": "3edffae0",
+  "title": "Hotpot 2025 radar station in Python (Sichuan University)",
+  "url": "https://github.com/SCU-Hotpot/RM_Radar_SCU2025",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Camera-based radar station modified from the PFA team's code. Two-stage neural detection with TensorRT at about 20 fps, blind-spot position prediction and three ways to trigger double vulnerability. Multi-robot messaging is incomplete.",
+  "team": "Hot Pot (Sichuan University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "GPL-2.0",
+  "orig": "2025赛季火锅战队雷达站系统",
+  "files": [
+   {
+    "name": "Upstream PFA radar",
+    "url": "https://github.com/CarryzhangZKY/pfa_vision_radar"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/780311"
+   },
+   {
+    "name": "GitHub code",
+    "url": "https://github.com/SCU-Hotpot/RM_Radar_SCU2025.git"
+   },
+   {
+    "name": "PFA 2024 radar post it builds on",
+    "url": "https://bbs.robomaster.com/article/43538"
+   }
+  ]
+ },
+ {
+  "id": "d7841c76",
+  "title": "HUST LangYa 2025 radar station code",
+  "url": "https://github.com/HUSTLYRM/Hust_Radar_2025",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python radar station with single-camera or camera-plus-LiDAR modes. Kalman filter and Hungarian matching fuse sensors; a topology map predicts blind spots and guides the sentry. Used a Hikvision 12 MP camera; the LiDAR was not fielded.",
+  "team": "LANGYA (Huazhong University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "2025赛季狼牙战队雷达站代码仓库&开源",
+  "files": [
+   {
+    "name": "Demo video and rosbag (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1MK92NfBCb8PhtyJTz9ZiwQ?pwd=HUST",
+    "code": "HUST"
+   },
+   {
+    "name": "Radar PC setup guide (Tencent Docs)",
+    "url": "https://docs.qq.com/doc/DZFFWV3ZJcFVlb3lB?"
+   }
+  ]
+ },
+ {
+  "id": "6bfa7945",
+  "title": "I Hiter 2024 radar station: camera and LiDAR fusion in C++",
+  "url": "https://bbs.robomaster.com/article/18691",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++20 detection, LiDAR positioning and tracking with YOLOv8m, CUDA and TensorRT. About 11 ms per cycle on an RTX 3060 Ti; 83.66% average mark accuracy reported. Leaves out serial link, camera and LiDAR drivers, decision making and UI.",
+  "team": "I Hiter (Harbin Institute of Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "哈尔滨工业大学 I Hiter 战队 2024 年雷达站算法开源",
+  "files": [
+   {
+    "name": "GitHub: rm_radar",
+    "url": "https://github.com/zmsbruce/rm_radar"
+   }
+  ]
+ },
+ {
+  "id": "a7582e78",
+  "title": "JGRadar: radar station vision with radio position fusion",
+  "url": "https://github.com/MEKO747/JGRadar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python pipeline: ONNX car, armor and digit detection, field positioning, Kalman tracking, and fusion with GNU Radio receiver positions. Ships replay tools and a ROS 2 Jazzy dev container. Inference is not yet real time; no GUI.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "JGRadar 雷达站视觉检测、定位、跟踪和无线电坐标融合",
+  "files": [
+   {
+    "name": "Vision architecture",
+    "url": "https://github.com/MEKO747/JGRadar/blob/main/ARCHITECTURE.md"
+   },
+   {
+    "name": "Radio and vision integration",
+    "url": "https://github.com/MEKO747/JGRadar/blob/main/docs/radio_integration.md"
+   },
+   {
+    "name": "Radio tuning by offline replay",
+    "url": "https://github.com/MEKO747/JGRadar/blob/main/docs/radio_tuning.md"
+   },
+   {
+    "name": "Marking progress and 0x0305 strategy",
+    "url": "https://github.com/MEKO747/JGRadar/blob/main/docs/marking_progress.md"
+   },
+   {
+    "name": "Hardware checklist",
+    "url": "https://github.com/MEKO747/JGRadar/blob/main/docs/hardware_checklist.md"
+   },
+   {
+    "name": "Inference setup and speed tests",
+    "url": "https://github.com/MEKO747/JGRadar/blob/main/docs/inference_deps.md"
+   }
+  ]
+ },
+ {
+  "id": "031a0e99",
+  "title": "Laser guidance system for countering drones with a galvo mirror",
+  "url": "https://github.com/Alliance-Algorithm/laser_guidance",
+  "cat": "vision/radar",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "C++ system that steers a laser galvo onto a moving target. ONNX or TensorRT detection, EKF tracking, Ceres rotation calibration and FT4222H USB-to-SPI output. Tracks hit progress under the 2026 rules; has a mock referee tool and Docker.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh"
+ },
+ {
+  "id": "26dcb00c",
+  "title": "Nautilus 2026 radar station with two-axis anti-drone laser gimbal",
+  "url": "https://bbs.robomaster.com/wiki/39678063/1703500",
+  "cat": "vision/radar",
+  "also": [
+   "mechanical/gimbal"
+  ],
+  "kind": "report",
+  "desc": "Two direct-drive GM6020 motors aim a laser at enemy drones; precise aiming was still unsolved. Linked pages cover an RTL2832/R828D radio receiver, under 0.8 m error on static robots within 15 m, and CPU throttling after 15 min.",
+  "team": "Nautilus (Wuhan Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "2.7.4 方案选型落地验证",
+  "files": [
+   {
+    "name": "Hardware selection and changes",
+    "url": "https://bbs.robomaster.com/wiki/39678063/1703501"
+   },
+   {
+    "name": "Requirements vs. measured results",
+    "url": "https://bbs.robomaster.com/wiki/39678063/1703503"
+   },
+   {
+    "name": "Reliability tests",
+    "url": "https://bbs.robomaster.com/wiki/39678063/1703495"
+   },
+   {
+    "name": "Risk log",
+    "url": "https://bbs.robomaster.com/wiki/39678063/1703494"
+   }
+  ]
+ },
+ {
+  "id": "fe757a11",
+  "title": "PFA 2024 single-camera radar station: code, models and talk",
+  "url": "https://bbs.robomaster.com/article/43538",
+  "cat": "vision/radar",
+  "also": [
+   "media/talks",
+   "media/robot-showcases"
+  ],
+  "kind": "code",
+  "desc": "Locates robots with one USB or Hikvision camera and YOLOv5, no LiDAR. Has robot and armor models, blind-spot prediction, double-vulnerability trigger, referee link, PDF notes and a 12-minute talk. RTX 3060 advised.",
+  "team": "PFA (Xiamen University of Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "GPL-2.0",
+  "orig": "【RM2024赛季-单目相机雷达站视觉算法开源】厦门理工学院PFA",
+  "files": [
+   {
+    "name": "GitHub: pfa_vision_radar",
+    "url": "https://github.com/CarryzhangZKY/pfa_vision_radar"
+   },
+   {
+    "name": "Gitee: pfa_vision_radar",
+    "url": "https://gitee.com/Carryzhangzky/pfa_vision_radar"
+   },
+   {
+    "name": "Radar algorithm explained.pdf",
+    "url": "https://github.com/CarryzhangZKY/pfa_vision_radar/blob/master/%E5%8E%A6%E9%97%A8%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2-%E5%BC%A0%E5%87%AF%E7%91%9C-%E9%9B%B7%E8%BE%BE%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3.pdf"
+   },
+   {
+    "name": "Video: radar development overview",
+    "url": "https://www.bilibili.com/video/BV1jD421g7ab/"
+   },
+   {
+    "name": "Video: 2024 Young Engineers Conference talk",
+    "url": "https://www.bilibili.com/video/BV1uJ4m137uh/"
+   }
+  ]
+ },
+ {
+  "id": "7c0111b4",
+  "title": "PFA single-camera radar station with robot and armor models",
+  "url": "https://github.com/CarryzhangZKY/pfa_vision_radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python radar station needing one camera and no LiDAR. Includes YOLOv5-based robot and armor ONNX models, manual calibration tool, blind-spot prediction, referee serial link and an algorithm PDF. Supports Hikrobot and USB cameras.",
+  "team": "PFA (Xiamen University of Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "GPL-2.0",
+  "orig": "厦门理工学院PFA战队单目相机雷达站算法开源（含机器人、装甲板识别模型）",
+  "files": [
+   {
+    "name": "Radar algorithm explained (PDF)",
+    "url": "https://github.com/CarryzhangZKY/pfa_vision_radar/blob/master/%E5%8E%A6%E9%97%A8%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2-%E5%BC%A0%E5%87%AF%E7%91%9C-%E9%9B%B7%E8%BE%BE%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3.pdf"
+   },
+   {
+    "name": "Radar and engineer vision conference talk (PDF)",
+    "url": "https://github.com/CarryzhangZKY/pfa_vision_radar/blob/master/%E5%8E%A6%E9%97%A8%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%E9%9B%B7%E8%BE%BE%E3%80%81%E5%B7%A5%E7%A8%8B%E8%A7%86%E8%A7%89%E9%9D%92%E5%B7%A5%E4%BC%9A%E5%88%86%E4%BA%AB.pdf"
+   },
+   {
+    "name": "Radar development overview (video)",
+    "url": "https://www.bilibili.com/video/BV1jD421g7ab/"
+   },
+   {
+    "name": "2024 Young Engineers Conference talk (video)",
+    "url": "https://www.bilibili.com/video/BV1uJ4m137uh/"
+   }
+  ]
+ },
+ {
+  "id": "53f6e143",
+  "title": "PinyRadioV2: GNU Radio transmit and receive chain for the RM2026 radar station",
+  "url": "https://github.com/Kamie1103/PinyRadioV2",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Decodes the RM2026 information and jamming waves (2-GFSK) into referee frames. PlutoSDR transmits, USRP B210 receives. Has GUIs, a ROS 2 bridge and a no-radio simulation mode. Weak under level 2-3 jamming.",
+  "team": "PIONEER (South China Normal University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "GPL-3.0-or-later",
+  "orig": "gr-roboframeV2",
+  "files": [
+   {
+    "name": "Algorithm and architecture notes",
+    "url": "https://github.com/Kamie1103/PinyRadioV2/blob/main/resources/docs/ALGORITHM_AND_ARCHITECTURE.md"
+   },
+   {
+    "name": "Test and run records",
+    "url": "https://github.com/Kamie1103/PinyRadioV2/blob/main/resources/docs/TEST_AND_RECORDS.md"
+   },
+   {
+    "name": "Hardware setup guide",
+    "url": "https://github.com/Kamie1103/PinyRadioV2/blob/main/applications/README.hardware.md"
+   },
+   {
+    "name": "Recorded regional match radio captures (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/19fn84IklqiVtDng5ARjyeQ?pwd=2026",
+    "code": "2026"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1885744"
+   }
+  ]
+ },
+ {
+  "id": "0b29a878",
+  "title": "Radar station 2026: multi-target tracking and other module options compared",
+  "url": "https://bbs.robomaster.com/wiki/21859545/867050",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Module-by-module option comparison. For multi-target tracking it weighs classical vision with ByTrack and a Kalman filter against YOLO with DeepSORT or BOT-SORT. A related page sets a goal of under 0.8 m error within 15 m at 5 Hz.",
+  "team": "Nautilus (Wuhan Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.2.7.5方案选型设计",
+  "files": [
+   {
+    "name": "Requirements page",
+    "url": "https://bbs.robomaster.com/wiki/21859545/866901"
+   },
+   {
+    "name": "Reliability test page",
+    "url": "https://bbs.robomaster.com/wiki/21859545/867181"
+   }
+  ]
+ },
+ {
+  "id": "848e286b",
+  "title": "Radar station accuracy tests: multi-camera vs single-camera multi-point calibration",
+  "url": "https://bbs.robomaster.com/wiki/5813406/451566",
+  "cat": "vision/radar",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "report",
+  "desc": "Tests on a 1:1 mock field found that joint calibration of several cameras did not fix long-range point cloud error. The team moved to one camera calibrated at many points by region, with scale correction for distant robots.",
+  "team": "Mosasaurus (Northeastern University at Qinhuangdao)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "orig": "2.7.6 经验总结",
+  "files": [
+   {
+    "name": "Radar design: ZED 2i, YOLOv5, TensorRT, Qt UI",
+    "url": "https://bbs.robomaster.com/wiki/5813406/451557"
+   },
+   {
+    "name": "Dropped plans: three-camera calibration and YOLOv8",
+    "url": "https://bbs.robomaster.com/wiki/5813406/451558"
+   },
+   {
+    "name": "Single-camera multi-calibration method",
+    "url": "https://bbs.robomaster.com/wiki/5813406/451559"
+   },
+   {
+    "name": "Detection, tracking and UI lessons",
+    "url": "https://bbs.robomaster.com/wiki/5813406/451561"
+   }
+  ]
+ },
+ {
+  "id": "893a095b",
+  "title": "Radar station anti-drone laser gimbal, RMUC 2026 mid-season",
+  "url": "https://bbs.robomaster.com/wiki/29877349/1496163",
+  "cat": "vision/radar",
+  "kind": "report",
+  "desc": "Two-axis gimbal with two GM6020 motors, magnetic encoders and a Type C board that switches and dims the laser by PWM, wired without a slip ring. Linked tests report 44 Hz detection and oscillation in single-camera tracking.",
+  "team": "SKY Team (Hefei University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "2.7.4 方案选型落地验证",
+  "files": [
+   {
+    "name": "Targets vs measured results",
+    "url": "https://bbs.robomaster.com/wiki/29877349/1496140"
+   },
+   {
+    "name": "Cameras, lenses and compute",
+    "url": "https://bbs.robomaster.com/wiki/29877349/1496149"
+   },
+   {
+    "name": "Reliability tests",
+    "url": "https://bbs.robomaster.com/wiki/29877349/1497173"
+   },
+   {
+    "name": "Issue and risk log",
+    "url": "https://bbs.robomaster.com/wiki/29877349/1497178"
+   }
+  ]
+ },
+ {
+  "id": "1a1e55c1",
+  "title": "Radar station build check: 3D-printed structure and ground computer",
+  "url": "https://bbs.robomaster.com/wiki/30807504/1451172",
+  "cat": "vision/radar",
+  "kind": "report",
+  "desc": "Field check of a low-cost radar station with a fully 3D-printed structure instead of CNC parts and a ground-based computer. Covers fixing weak support stiffness and adding an anti-drone gimbal with same-day design changes.",
+  "team": "PIP (Beijing University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC0 1.0",
+  "orig": "2.7.4 方案选型落地验证（雷达）"
+ },
+ {
+  "id": "ba3437f9",
+  "title": "Radar station camera design and Q&A from RoboMaster engineers (2020)",
+  "url": "https://bbs.robomaster.com/wiki/697214/7149",
+  "cat": "vision/radar",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "thread",
+  "desc": "RoboMaster engineers describe two camera setups: a single camera over the base to identify robots, and a stereo pair (12 mm lenses, 780 mm baseline) with a Kalman filter to locate darts. Includes a video and 42 answered questions.",
+  "season": 2020,
+  "lang": "zh",
+  "orig": "新兵种讨论之雷达站",
+  "files": [
+   {
+    "name": "Stereo target-locating device demo.mp4",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202003/13/205447wpmv4entg85geaam.attach/基于双目检测动态目标位置的装置.mp4"
+   },
+   {
+    "name": "ROS camera_calibration",
+    "url": "http://wiki.ros.org/camera_calibration"
+   },
+   {
+    "name": "Kalibr (GitHub)",
+    "url": "https://github.com/ethz-asl/kalibr"
+   }
+  ]
+ },
+ {
+  "id": "88eecd17",
+  "title": "Radar station dataset building and YOLOv5 tuning guide",
+  "url": "https://blog.csdn.net/s8t9u0v1w/article/details/150457478",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets",
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Reviews open radar datasets, including SCAU RM2023 and Jiaolong team data, then covers mosaic and noise augmentation, YOLOv5m settings, small-object changes (NWD loss, custom anchors), pruning and TensorRT deployment.",
+  "lang": "zh",
+  "orig": "RoboMaster雷达站数据集优化与YOLOv5实战指南"
+ },
+ {
+  "id": "5e0f3f74",
+  "title": "Radar station datasets and open-source radar code from several teams",
+  "url": "https://blog.csdn.net/m0_74137224/article/details/137094738",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Explains the limits of DJI's official ROCO dataset, then lists other open datasets and models, such as SCAU's RM2023 radar set, and radar station code released by university teams.",
+  "season": 2024,
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "orig": "RM雷达站数据集汇总&雷达站开源",
+  "files": [
+   {
+    "name": "Deploying HUST's radar station",
+    "url": "https://blog.csdn.net/m0_74137224/article/details/138476009"
+   },
+   {
+    "name": "List of university team blogs",
+    "url": "https://blog.csdn.net/m0_74137224/article/details/138013107"
+   }
+  ]
+ },
+ {
+  "id": "4e91851f",
+  "title": "Radar station design with camera and dual SDR receivers for RMUC 2027",
+  "url": "https://bbs.robomaster.com/wiki/78920236/1984838",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Plan built on the team's ATS-Radar: camera detection and tracking, one SDR for the information wave, one for the jamming wave, then fusion and referee link. Map, calibration, over-the-air and referee hardware tests were still open.",
+  "team": "Artisans (Anhui Institute of Information Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "3.2.6.3 技术方案设计",
+  "files": [
+   {
+    "name": "Requirements and feature list",
+    "url": "https://bbs.robomaster.com/wiki/78920236/1984792"
+   },
+   {
+    "name": "Hardware, test status and risks",
+    "url": "https://bbs.robomaster.com/wiki/78920236/1984846"
+   },
+   {
+    "name": "Staffing and schedule",
+    "url": "https://bbs.robomaster.com/wiki/78920236/1984978"
+   }
+  ]
+ },
+ {
+  "id": "0dfd54bb",
+  "title": "Radar station design with camera-LiDAR fusion and SDR for RMUC 2027",
+  "url": "https://bbs.robomaster.com/wiki/79795306/1999552",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Late fusion of camera detection and LiDAR clusters, SDR decoding of the information wave, and a Qt debug screen. Builds on open code from TDT (Northeastern University, China). Targets: 20 Hz or more, under 0.8 m error.",
+  "team": "VGD (Chang'an University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.2.7.3 技术方案设计 (雷达系统)",
+  "files": [
+   {
+    "name": "Role analysis and match review",
+    "url": "https://bbs.robomaster.com/wiki/79795306/1998055"
+   },
+   {
+    "name": "Requirements and acceptance targets",
+    "url": "https://bbs.robomaster.com/wiki/79795306/1999422"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/79795306/1999612"
+   }
+  ]
+ },
+ {
+  "id": "63d1577e",
+  "title": "Radar station lessons: high-resolution camera lag and shared memory",
+  "url": "https://bbs.robomaster.com/wiki/19000946/776785",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "A 5472 x 3648 CS200 camera made ROS image transport too slow and put LiDAR and camera timestamps out of step. The team swapped ROS transport for shared memory, plus a thread that publishes compressed images for debugging.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.8.8 经验总结",
+  "files": [
+   {
+    "name": "Radar targets vs results",
+    "url": "https://bbs.robomaster.com/wiki/19000946/776761"
+   },
+   {
+    "name": "YOLO and TensorRT detector changes",
+    "url": "https://bbs.robomaster.com/wiki/19000946/776776"
+   },
+   {
+    "name": "Features not finished and why",
+    "url": "https://bbs.robomaster.com/wiki/19000946/776774"
+   }
+  ]
+ },
+ {
+  "id": "c4734c7b",
+  "title": "Radar station open-source projects reviewed, from datasets to YOLOv5",
+  "url": "https://blog.csdn.net/weixin_29053577/article/details/158549566",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets",
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Reviews radar code from Shanghai Jiao Tong, T-UP (Shenyang Aerospace) and Huazhong University of Science and Technology. Covers South China Agricultural's RM2023 dataset, YOLOv5 tuning, pruning, TensorRT and coordinate solving.",
+  "lang": "zh",
+  "orig": "RoboMaster雷达站开源项目全解析：从数据集到YOLOv5实战"
+ },
+ {
+  "id": "a3e9faa3",
+  "title": "Radar station pipeline: calibration, field coordinates, tracking and reporting",
+  "url": "https://blog.csdn.net/weixin_32678995/article/details/171323423",
+  "cat": "vision/radar",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "article",
+  "desc": "Explains camera calibration, ray-to-ground intersection for field position, moving gimbal camera extrinsics, lightweight YOLOv5 and Kalman tracking. Suggests replay tests, a latency budget and P95 error as acceptance checks.",
+  "lang": "zh",
+  "orig": "RM雷达站数据集与开源工程：标定、坐标解算、跟踪上报全链路"
+ },
+ {
+  "id": "2157a747",
+  "title": "Radar station plan with camera positioning and software radio (RMUC 2027)",
+  "url": "https://bbs.robomaster.com/wiki/104157318/2165992",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Single-camera positioning with a Hikvision MV-CS016-10UC, plus a ZYNQ7010 and AD9363 radio to decode the information wave. Camera and lens cost about 2,700 RMB, the radio about 1,500. The radio software was not yet working.",
+  "team": "ride the wind (Jiangxi University of Science and Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "orig": "3.2.6.3 技术方案设计（雷达系统）",
+  "files": [
+   {
+    "name": "Feasibility and risk page",
+    "url": "https://bbs.robomaster.com/wiki/104157318/2165991"
+   },
+   {
+    "name": "Requirements and function list",
+    "url": "https://bbs.robomaster.com/wiki/104157318/2165994"
+   }
+  ]
+ },
+ {
+  "id": "37404cb9",
+  "title": "Radar station plan with LiDAR fusion and SDR decoding (Cangqiong, 2027)",
+  "url": "https://bbs.robomaster.com/wiki/104016864/2146820",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Reviews a 2026 radar with under 30% position accuracy, then plans late fusion of a Livox Mid-70 (not yet bought) with a Hikvision camera, plus B210 and Pluto radios to decode info and jamming signals. Includes test criteria.",
+  "team": "SKY Team (Hefei University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.2.6 雷达系统",
+  "files": [
+   {
+    "name": "Vision and point cloud localization",
+    "url": "https://bbs.robomaster.com/wiki/104016864/2181690"
+   },
+   {
+    "name": "Hardware choices",
+    "url": "https://bbs.robomaster.com/wiki/104016864/2182023"
+   },
+   {
+    "name": "Radio reception and decoding",
+    "url": "https://bbs.robomaster.com/wiki/104016864/2182026"
+   },
+   {
+    "name": "Mounting and sentry data sharing",
+    "url": "https://bbs.robomaster.com/wiki/104016864/2182041"
+   },
+   {
+    "name": "Test methods and schedule",
+    "url": "https://bbs.robomaster.com/wiki/104016864/2182382"
+   },
+   {
+    "name": "Referenced code: T-DT Radar 2026",
+    "url": "https://github.com/T-DT-Algorithm-2026/T-DT_Radar"
+   },
+   {
+    "name": "Referenced RMUC 2027 Unity map",
+    "url": "https://github.com/diaofenyuan/RMUC_2027map_unity"
+   }
+  ]
+ },
+ {
+  "id": "c5bb11f2",
+  "title": "Radar station review: laser anti-drone gimbal and localization limits",
+  "url": "https://bbs.robomaster.com/wiki/47157172/1912886",
+  "cat": "vision/radar",
+  "kind": "report",
+  "desc": "A two-axis gimbal, laser and single-camera detection held a lock on enemy drones for about 90 s in some matches. The planned long/short lens switching was not finished. Linked pages cover localization error and test gaps.",
+  "team": "SKY Team (Hefei University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.1.3 核心方案成败总结与经验沉淀（雷达）",
+  "files": [
+   {
+    "name": "Role and match performance",
+    "url": "https://bbs.robomaster.com/wiki/47157172/1912884"
+   },
+   {
+    "name": "Targets vs measured results",
+    "url": "https://bbs.robomaster.com/wiki/47157172/1912885"
+   },
+   {
+    "name": "Match shortfalls and test gaps",
+    "url": "https://bbs.robomaster.com/wiki/47157172/1912888"
+   },
+   {
+    "name": "Open problems: UWB ground truth, info-wave decoding",
+    "url": "https://bbs.robomaster.com/wiki/47157172/1912891"
+   }
+  ]
+ },
+ {
+  "id": "14197faa",
+  "title": "Radar station SDR notes, part 2: coax loss, input overload and filter setup",
+  "url": "https://bbs.robomaster.com/article/1884176",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "PlutoSDR receivers: 50-5 coax or an LNA at the antenna for 10 m runs, cable strain relief, hardware AGC so a source 0.5-1 m away does not overload the input. Also manual filter settings for FMCOMMS transmitters and an untested laser idea.",
+  "team": "Navigator (Beijing Normal-Hong Kong Baptist University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "Navigator RMUC 2026雷达开发小记【应该不止第二章】",
+  "files": [
+   {
+    "name": "Part 1: SDR, antenna and filter basics (forum post)",
+    "url": "https://bbs.robomaster.com/article/1882741"
+   },
+   {
+    "name": "Radar RF repo: GNU Radio flows, Python, hardware (GPL-3.0)",
+    "url": "https://github.com/dfdtc/RMUC2026_RF"
+   },
+   {
+    "name": "LNA board with SAW band-pass filter (KiCad)",
+    "url": "https://github.com/dfdtc/RMUC2026_RF/tree/main/Hardware/BPF_LNA"
+   },
+   {
+    "name": "Antenna connector bracket (STEP)",
+    "url": "https://github.com/dfdtc/IC_705_CNC_Shield/blob/main/Accessories/M%E5%A4%B4%E5%A4%A9%E7%BA%BF%E6%9E%B6.STEP"
+   },
+   {
+    "name": "PIP coaxial laser mount that the laser idea builds on",
+    "url": "https://bbs.robomaster.com/article/1883343"
+   },
+   {
+    "name": "Coax loss tables: SYV, LMR and RG cable (WeChat article)",
+    "url": "https://mp.weixin.qq.com/s/70XtPb7EJJdpuR0tAn9lWQ"
+   }
+  ]
+ },
+ {
+  "id": "75a7de0c",
+  "title": "Radar station sensor comparison: Livox Mid-360 vs Mid-70 (Lightning 2026)",
+  "url": "https://bbs.robomaster.com/wiki/25840632/1121612",
+  "cat": "vision/radar",
+  "also": [
+   "parts/lidar-imu"
+  ],
+  "kind": "report",
+  "desc": "Weighs one Mid-360 with 360-degree coverage and simple calibration against one or more Mid-70 units with longer range and denser points ahead. Linked pages cover the camera choice, tests, and a fan fix that cut CPU temperature about 12 C.",
+  "team": "Lingye Lightning (Shanghai University of Electric Power)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC 4.0",
+  "orig": "3.2.7.5方案选型设计",
+  "files": [
+   {
+    "name": "Requirements list",
+    "url": "https://bbs.robomaster.com/wiki/25840632/1120574"
+   },
+   {
+    "name": "LiDAR and camera selection",
+    "url": "https://bbs.robomaster.com/wiki/25840632/1121222"
+   },
+   {
+    "name": "Reliability test plan",
+    "url": "https://bbs.robomaster.com/wiki/25840632/1123425"
+   },
+   {
+    "name": "Problem and risk list",
+    "url": "https://bbs.robomaster.com/wiki/25840632/1123621"
+   }
+  ]
+ },
+ {
+  "id": "08e8f973",
+  "title": "Radar station signal decoding notes and 2026 protocol PDFs",
+  "url": "https://github.com/hulepeng0928/RoboMaster_radar_message",
+  "cat": "vision/radar",
+  "kind": "pdf",
+  "desc": "Four PDFs: notes on how the radar station decodes the information wave, the RoboMaster communication protocol V1.2.0, a V1.4.0 document, and a comparison of V1.3.0 with V1.4.0. No code.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "有关雷达解析信息波的整理",
+  "files": [
+   {
+    "name": "Radar information wave notes.pdf",
+    "url": "https://github.com/hulepeng0928/RoboMaster_radar_message/blob/main/%E9%9B%B7%E8%BE%BE%E8%A7%A3%E6%9E%90%E4%BF%A1%E6%81%AF%E6%B3%A2_20260212233824.pdf"
+   },
+   {
+    "name": "Communication protocol V1.2.0.pdf",
+    "url": "https://github.com/hulepeng0928/RoboMaster_radar_message/blob/main/V1.2.0RoboMaster%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE_20260213231822.pdf"
+   },
+   {
+    "name": "RoboMaster V1.4.0.pdf",
+    "url": "https://github.com/hulepeng0928/RoboMaster_radar_message/blob/main/RoboMaster_V1.4.0.pdf"
+   },
+   {
+    "name": "V1.3.0 vs V1.4.0 comparison.pdf",
+    "url": "https://github.com/hulepeng0928/RoboMaster_radar_message/blob/main/V1.3.0%20%E4%B8%8EV1.4.0%20%E5%AF%B9%E6%AF%94.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0ff65f67",
+  "title": "Radar station two-axis GM6020 gimbal for laser counter-drone aiming",
+  "url": "https://bbs.robomaster.com/wiki/31962716/1514528",
+  "cat": "vision/radar",
+  "also": [
+   "mechanical/gimbal"
+  ],
+  "kind": "article",
+  "desc": "Explains a two-axis gimbal that points the radar station's laser at enemy drones. Two GM6020 motors drive it without a gearbox, and signal wires run through the hollow shafts to avoid tangling.",
+  "team": "Nautilus (Wuhan Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "2.7.4 方案选型落地验证"
+ },
+ {
+  "id": "16eee5a9",
+  "title": "Radar station with camera, Livox LiDAR and SDR fusion (radar_26)",
+  "url": "https://github.com/Ruakker/radar_26",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "ROS 2 system: three-stage YOLO/MobileNetV2 detection, ray casting onto a field PLY mesh, GICP LiDAR localization, GNU Radio 2GFSK demodulation on ADALM-PLUTO, referee link with double-damage logic, PyQt5 UI and anti-drone aiming.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster 雷达系统"
+ },
+ {
+  "id": "79a7825f",
+  "title": "Radar station with ZED 2i and YOLOv8: methods and lessons from RMUC 2025",
+  "url": "https://bbs.robomaster.com/wiki/8553954/643308",
+  "cat": "vision/radar",
+  "kind": "report",
+  "desc": "Radar station using a ZED 2i stereo camera, two-stage YOLOv8 on TensorRT with target tracking, and a C++ Qt interface. Linked pages explain correcting depth error beyond 20 m and why three-camera calibration gave no gain.",
+  "team": "Mosasaurus (Northeastern University at Qinhuangdao)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "orig": "2.7.4 已规划功能且成功实现及经验（雷达）",
+  "files": [
+   {
+    "name": "Planned vs achieved functions",
+    "url": "https://bbs.robomaster.com/wiki/8553954/643288"
+   },
+   {
+    "name": "Multi-camera calibration: why it was dropped",
+    "url": "https://bbs.robomaster.com/wiki/8553954/643295"
+   },
+   {
+    "name": "Depth error recalibration beyond 20 m",
+    "url": "https://bbs.robomaster.com/wiki/8553954/643303"
+   }
+  ]
+ },
+ {
+  "id": "be56784d",
+  "title": "radar-egui: radar station HUD and process launcher in Rust",
+  "url": "https://github.com/Alliance-Algorithm/radar-egui",
+  "cat": "vision/radar",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "Linux operator panel that starts and monitors a ROS2 lidar locator, SDR receiver and laser guidance. Shows minimap, point cloud status and laser video via ZMQ and shared memory. README tabulates referee packets. Needs sibling repos.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster 比赛实时雷达 HUD"
+ },
+ {
+  "id": "7c2f898e",
+  "title": "Radar26: RM2026 radar station with three-stage YOLOv11 and height-layer mapping",
+  "url": "https://github.com/Nidhogg-max/Radar26",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python radar station for Hikrobot or USB cameras. Detects car, armor, then number; tracks with Kalman and Hungarian matching; maps three height layers. Predicts where hidden robots are, sends data over serial, has training scripts.",
+  "team": "NEXT E (Xi'an University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "access": "README says to supply your own trained model files",
+  "orig": "Radar26 Final · 面向 RoboMaster 2026 赛季的全自动雷达视觉与决策辅助系统"
+ },
+ {
+  "id": "e252febe",
+  "title": "Radio basics for the radar station, part 2: FFT, negative frequency and Nyquist",
+  "url": "https://bbs.robomaster.com/article/2257376",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Beginner tutorial with 32 images for members starting on radar station radio decoding. Explains FFT bins, frequency resolution, I/Q samples, negative frequency, the Nyquist limit and aliasing with worked examples.",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "无线电的一些基础知识（2）",
+  "files": [
+   {
+    "name": "GitHub: WebFFT library",
+    "url": "https://github.com/IQEngine/WebFFT"
+   },
+   {
+    "name": "WebFFT benchmark",
+    "url": "https://webfft.com/"
+   }
+  ]
+ },
+ {
+  "id": "ae5240d9",
+  "title": "Radio basics for the radar station: filtering, frequency shift, downsampling, GFSK",
+  "url": "https://bbs.robomaster.com/article/2257390",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Beginner tutorial on the receive chain: shift, low-pass filter, downsample, demodulate. Uses small number examples to explain aliasing, 2-FSK, symbol rate, samples per symbol, symbol timing sync and GFSK.",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "无线电的滤波、移频、降采样、解调"
+ },
+ {
+  "id": "d1c9dd51",
+  "title": "RCIA RM2026 radar station development plan",
+  "url": "https://bbs.robomaster.com/wiki/21484196/1183863",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Splits the 2026 radar into robot location, minimap, double-damage logic, laser tracking of drones, radio decoding and jamming-key cracking. Linked pages cover YOLOv11 on an RTX A2000, frames and tests.",
+  "team": "RCIA (Shenzhen Polytechnic University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "3.2.7.2 核心研发功能点（雷达）",
+  "files": [
+   {
+    "name": "Tactical role and rule changes",
+    "url": "https://bbs.robomaster.com/wiki/21484196/1183894"
+   },
+   {
+    "name": "Requirements list",
+    "url": "https://bbs.robomaster.com/wiki/21484196/1183832"
+   },
+   {
+    "name": "Hardware selection",
+    "url": "https://bbs.robomaster.com/wiki/21484196/1183831"
+   },
+   {
+    "name": "Design option comparison",
+    "url": "https://bbs.robomaster.com/wiki/21484196/1183830"
+   },
+   {
+    "name": "Reliability test plan",
+    "url": "https://bbs.robomaster.com/wiki/21484196/1183732"
+   }
+  ]
+ },
+ {
+  "id": "08a9669b",
+  "title": "Reworked HUST 2024 radar station that runs offline without hardware",
+  "url": "https://github.com/GenTiCc/2024-zhuxi-radar-test",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python rework of Hust-Radar-2024: YOLOv8 detection, LiDAR positioning, referee serial link. Lists 20 bug fixes, 38 tests, and video and point cloud replay. Real camera, LiDAR and serial use is untested; accuracy was not measured.",
+  "season": 2024,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "orig": "2024 赛季 RoboMaster 战队雷达站：三阶段视觉检测 + 点云定位 + 裁判系统通信",
+  "files": [
+   {
+    "name": "Original Hust-Radar-2024",
+    "url": "https://github.com/HUSTLYRM/Hust-Radar-2024"
+   },
+   {
+    "name": "Reproduction guide",
+    "url": "https://github.com/GenTiCc/2024-zhuxi-radar-test/blob/main/docs/%E5%A4%8D%E7%8E%B0%E6%8C%87%E5%8D%97.md"
+   },
+   {
+    "name": "Test report",
+    "url": "https://github.com/GenTiCc/2024-zhuxi-radar-test/blob/main/docs/%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A.md"
+   },
+   {
+    "name": "Changelog",
+    "url": "https://github.com/GenTiCc/2024-zhuxi-radar-test/blob/main/docs/CHANGELOG.md"
+   },
+   {
+    "name": "Module-by-module analysis of the original",
+    "url": "https://github.com/GenTiCc/2024-zhuxi-radar-test/blob/main/docs/%E9%A1%B9%E7%9B%AE%E5%89%96%E6%9E%90%E4%B8%8E%E8%90%BD%E5%9C%B0%E6%96%B9%E6%A1%88.md"
+   }
+  ]
+ },
+ {
+  "id": "b1d7846b",
+  "title": "RM2021 LiDAR radar station code and technical report",
+  "url": "https://bbs.robomaster.com/article/8478",
+  "cat": "vision/radar",
+  "also": [
+   "community/chat"
+  ],
+  "kind": "code",
+  "desc": "Radar station code, flowcharts and a PDF report. Uses Livox Mid-70 depth maps and a MindVision camera to show robot positions and warnings in a UI. The neural network code is not included.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2021,
+  "lang": "zh",
+  "license": "RoboMaster teams only, non-commercial",
+  "orig": "【RM2021-雷达站算法部分开源】上海交通大学-云汉交龙战队",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/COMoER/LCR_sjtu"
+   },
+   {
+    "name": "Radar technical report (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202108/27/173256qunkyonzf5khsh5u.attach/雷达站技术报告.pdf"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/SJTU-RoboMaster-Team/LCR_sjtu"
+   },
+   {
+    "name": "Demo walkthrough video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1FM4y1579H/"
+   }
+  ]
+ },
+ {
+  "id": "f725d789",
+  "title": "RM2022 radar station with two cameras and Livox Mid-70 LiDAR",
+  "url": "https://bbs.robomaster.com/wiki/4577/9107",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "ROS 1 radar station fusing two MindVision cameras with a Livox Mid-70. Two-stage YOLOv5 on TensorRT finds cars, then armor; Qt5 minimap. Two PDF reports. You train the models; dart and ore detection are unfinished.",
+  "team": "Changkong Yufeng (Nanjing University of Aeronautics and Astronautics)",
+  "season": 2022,
+  "lang": "zh",
+  "license": "MIT (stated in the README)",
+  "orig": "【RM2022-雷达站开源】南京航空航天大学长空御风",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/nuaa-rm/radar_station2022"
+   },
+   {
+    "name": "Radar station report (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202209/24/105128vy1l24z4uuu2envy.attach/开源报告.pdf"
+   },
+   {
+    "name": "Livox report (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202209/23/193800yw0bnvhii9yr9hcc.attach/livox开源报告 .pdf"
+   },
+   {
+    "name": "Demo video (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1_ihbI33VKgut-maC3GB7XQ?pwd=0z5b",
+    "code": "0z5b"
+   },
+   {
+    "name": "Earlier forum post on the Livox part",
+    "url": "https://bbs.robomaster.com/article/9103"
+   },
+   {
+    "name": "Technical report (PDF)",
+    "url": "https://github.com/DoveJH/readme_source/raw/main/2020radar_station/%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Older display UI (RadarDisplayer)",
+    "url": "https://github.com/bismarckkk/RadarDisplayer"
+   }
+  ]
+ },
+ {
+  "id": "3da28467",
+  "title": "RM2023 radar station with a self-built stereo camera",
+  "url": "https://bbs.robomaster.com/wiki/4577/9469",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python code that ranges robots with two synced Hikrobot cameras as a stereo pair, using CoEx stereo matching and YOLOv8 detection. Includes weights and match video. The author says ranging results fell short of hopes.",
+  "team": "LANGYA (Huazhong University of Science and Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "orig": "【RM2023-雷达站算法开源】华中科技大学-狼牙战队",
+  "files": [
+   {
+    "name": "GitHub repository",
+    "url": "https://github.com/HUSTLYRM/HUST_Radar_2023.git"
+   },
+   {
+    "name": "YOLOv8 weights (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1RFK_eKSBh60MukupwbgaCw?pwd=hust",
+    "code": "hust"
+   },
+   {
+    "name": "Two-view match videos (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1_nLqc6f79uhW1FTpmXW91A?pwd=hust",
+    "code": "hust"
+   },
+   {
+    "name": "More two-view match videos, added 2024 (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/13BC1_5Gs5x7TyGvViLxTyA?pwd=lyrm",
+    "code": "lyrm"
+   },
+   {
+    "name": "Map data debug viewer (GitHub)",
+    "url": "https://github.com/HUSTLYRM/RadarDebugger_Monitor"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/HUSTLYRM/HUST_Radar_2023"
+   }
+  ]
+ },
+ {
+  "id": "887ce8e9",
+  "title": "RM2023 single-camera radar station with YOLOv5 on TensorRT (RPS)",
+  "url": "https://github.com/AliceInOcean/RMRPSradar2023",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++ program using one Hikrobot MV-CA016-10UC camera, YOLOv5 on TensorRT and six hand-picked field points. Author says it roughly meets the 60 cm error limit. Supply your own ONNX model and add a small code patch.",
+  "team": "RoboPioneers (China University of Petroleum, East China)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "RoboMaster teams only, non-commercial",
+  "orig": "中国石油大学（华东）RPS战队2023赛季雷达程序",
+  "files": [
+   {
+    "name": "TensorRT YOLOv5 inference code it builds on (TUP)",
+    "url": "https://github.com/tup-robomaster/TRTInferenceForYolo/tree/yolov5"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/wiki/4577/9429"
+   },
+   {
+    "name": "GitHub repository",
+    "url": "https://github.com/AliceInOcean/RMRPSradar2023.git"
+   }
+  ]
+ },
+ {
+  "id": "64211faf",
+  "title": "RM2024 radar station: two-stage YOLOv10 detection and position solving",
+  "url": "https://bbs.robomaster.com/wiki/431158/43303",
+  "cat": "vision/radar",
+  "kind": "report",
+  "desc": "One YOLOv10-n network finds enemy robots and a second reads their IDs; a separate ROS2 package solves positions. Linked pages explain why the LiDAR-camera version was too slow to deploy and too inaccurate at regionals.",
+  "team": "FYT (Central South University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "7.5.2 算法设计",
+  "files": [
+   {
+    "name": "Software setup and launch",
+    "url": "https://bbs.robomaster.com/wiki/431158/43316"
+   },
+   {
+    "name": "Camera specs",
+    "url": "https://bbs.robomaster.com/wiki/431158/43326"
+   },
+   {
+    "name": "Version history",
+    "url": "https://bbs.robomaster.com/wiki/431158/43301"
+   },
+   {
+    "name": "Problem log",
+    "url": "https://bbs.robomaster.com/wiki/431158/43300"
+   },
+   {
+    "name": "Regional vs national review",
+    "url": "https://bbs.robomaster.com/wiki/431158/43296"
+   }
+  ]
+ },
+ {
+  "id": "feabf714",
+  "title": "RM2024 single-camera radar station with two-stage YOLO",
+  "url": "https://github.com/B737MAX10/RM-Radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python code that detects robots, then reads armor numbers inside each box. Four clicked point pairs give a homography from the camera to the 2D map, and positions go out over serial. The team reports a top-10 finish and second prize.",
+  "team": "PKA Team (Fujian Normal University)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "福建师范大学Pikachu战队2024Robomaster雷达组源码"
+ },
+ {
+  "id": "18e9c6e0",
+  "title": "RM2025 radar station plan and open-source survey",
+  "url": "https://bbs.robomaster.com/wiki/2436481/113465",
+  "cat": "vision/radar",
+  "also": [
+   "team-admin/season-plans"
+  ],
+  "kind": "article",
+  "desc": "Lists LiDAR plus camera, camera-only and ultrasonic options, and sums up open-source radar work from four universities. Plans a modular ROS2 system with Docker and better detection and tracking.",
+  "team": "DragonBot (Zhejiang Sci-Tech University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "orig": "3.2.7 雷达"
+ },
+ {
+  "id": "25336d62",
+  "title": "RM2025 radar station season summary: lessons from starting at zero",
+  "url": "https://github.com/BreCaspian/ROBOMASTER-HORIZON-LiDAR-2025/blob/main/Docs/2025-Summary-Report-YAO.pdf",
+  "cat": "vision/radar",
+  "also": [
+   "team-admin/knowledge"
+  ],
+  "kind": "report",
+  "desc": "5-page review by the radar lead. Covers LiDAR-camera fusion and joint calibration work, then advice: log every problem with its fix, learn the math behind the libraries, and never change parameters before a match without testing.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "2025-Summary-Report-YAO.pdf",
+  "files": [
+   {
+    "name": "Report PDF",
+    "url": "https://raw.githubusercontent.com/BreCaspian/ROBOMASTER-HORIZON-LiDAR-2025/main/Docs/2025-Summary-Report-YAO.pdf"
+   }
+  ]
+ },
+ {
+  "id": "335477e9",
+  "title": "RM2026 counter-drone laser aiming code with Blender-rendered dataset",
+  "url": "https://bbs.robomaster.com/article/1941197",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "C++17/ROS2 code that aims the radar laser at enemy drones: TensorRT YOLO, EKF tracking with delay compensation, laser offset calibration. Training images are rendered in Blender. Averaged 153.3 s of counter time, 7th at nationals.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "【RM2026-无人机反制算法开源】同济大学SuperPower战队",
+  "files": [
+   {
+    "name": "GitHub: sp_antidrone_26",
+    "url": "https://github.com/TsukiShima987/sp_antidrone_26"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/TongjiSuperPower/sp_antidrone_26"
+   }
+  ]
+ },
+ {
+  "id": "d43b1e14",
+  "title": "RM2026 radar broadcast and jamming signal decoder with report (GNU Radio, dual SDR)",
+  "url": "https://github.com/yuyu290/RM-Radio-Decoder",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "GNU Radio 3.10 flowgraphs and Python decoders for the 2-GFSK radar signals, using two AD9361 SDRs. Covers red-side broadcast and jamming levels 1-2; blue needs new center frequencies. A Word report explains the design.",
+  "team": "Du Xing (Xi'an Jiaotong University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RM2026 雷达信息波 / 干扰波解调开源",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/XJTU-RMV/Radar26/blob/main/docs/%E8%A5%BF%E5%AE%89%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6%E8%A7%A3%E8%B0%83%E4%BF%A1%E6%81%AF%E6%B3%A2%E9%A1%B9%E7%9B%AE%E5%BC%80%E6%BA%90.docx"
+   },
+   {
+    "name": "Word document",
+    "url": "https://raw.githubusercontent.com/XJTU-RMV/Radar26/main/docs/%E8%A5%BF%E5%AE%89%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6%E8%A7%A3%E8%B0%83%E4%BF%A1%E6%81%AF%E6%B3%A2%E9%A1%B9%E7%9B%AE%E5%BC%80%E6%BA%90.docx"
+   }
+  ]
+ },
+ {
+  "id": "5b2edcd5",
+  "title": "RM2026 radar radio decoder and test transmitter for NanoSDR (sp_rf_2026)",
+  "url": "https://bbs.robomaster.com/article/1942083",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "ROS2 package that encodes and decodes the 2026 info and jamming waves with GFSK in GNU Radio. Runs on NanoSDR (AD9363) or as a software-only loopback, with a web debug page, IQ recording and WSL2 setup steps.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM2026-雷达解析信息波算法开源】同济大学SuperPower战队",
+  "files": [
+   {
+    "name": "GitHub: sp_rf_2026-OpenSource",
+    "url": "https://github.com/WeltStalin/sp_rf_2026-OpenSource.git"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/WeltStalin/sp_rf_2026-OpenSource"
+   }
+  ]
+ },
+ {
+  "id": "e44b3799",
+  "title": "RM2026 radar SDR receiver for jamming and information waves",
+  "url": "https://bbs.robomaster.com/article/1884180",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Python receiver for one PlutoSDR. Reads enemy positions (information wave) and jamming keys from the referee system's radio signals. Has GUIs and test transmitters. At the East regional it decoded two keys but few information-wave frames.",
+  "team": "Team Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM2026 -雷达无线电 开源】南京理工大学江阴校区-Combat战队",
+  "files": [
+   {
+    "name": "SDR receiver code (GitHub)",
+    "url": "https://github.com/qianchuan-wys/CombatRadarSdr2026"
+   },
+   {
+    "name": "Radar positioning program (GitHub)",
+    "url": "https://github.com/KellenCevo122/CombatRadar2026"
+   }
+  ]
+ },
+ {
+  "id": "c6f323bb",
+  "title": "RM2026 radar station anti-drone laser mount, coaxial with the camera",
+  "url": "https://bbs.robomaster.com/article/1883343",
+  "cat": "vision/radar",
+  "also": [
+   "mechanical/cad-parts"
+  ],
+  "kind": "cad",
+  "desc": "STEP files for a 3D-printed mount that uses a 45-degree beam splitter to put the laser on the camera axis, removing parallax. Covers two rejected designs, parts list and 5-15 m tests. Not proven in RMUC matches.",
+  "team": "PIP (Beijing University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT stated in the post text; forum page lists CC0 1.0",
+  "orig": "RM2026 北京工业大学 PIP战队 反无人机部分机械结构开源",
+  "files": [
+   {
+    "name": "GitHub: RM2026_LaserMount",
+    "url": "https://github.com/PIP-AlgorithmGroup/RM2026_LaserMount"
+   }
+  ]
+ },
+ {
+  "id": "e9ec3603",
+  "title": "RM2026 radar station counter-drone laser aiming",
+  "url": "https://github.com/PnX-HKUSTGZ/RoboMaster-2026-Radar-Counter-UAV",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python code that finds the lit module on a drone with classical vision (no model weights) and steers a laser gimbal over serial by pixel-angle error. Has Hikvision camera support, video replay and laser boresight calibration.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RoboMaster 2026 Radar Counter-UAV"
+ },
+ {
+  "id": "2b6ff1a7",
+  "title": "RM2026 radar station laser anti-drone system with a single camera",
+  "url": "https://bbs.robomaster.com/article/1938198",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++ code that aims a laser at enemy drones: YOLOv8-OBB detection, PnP, Kalman lead, laser-axis solving and calibration tools. Averaged 175 s of countermeasure time per round with about 800 RMB of new parts.",
+  "team": "Ambition (Shenyang Ligong University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "[局均反制时间175s，单局最高反制时间225s] - RM2026-沈阳理工大学-Ambition战队雷达反制算法开源",
+  "files": [
+   {
+    "name": "GitHub: ambition_radar-main",
+    "url": "https://github.com/lenzmj/ambition_radar-main"
+   },
+   {
+    "name": "Baidu Pan: match recordings",
+    "url": "https://pan.baidu.com/s/1l_jyV6rNtuGUHN3uAuKIgg?pwd=7777",
+    "code": "7777"
+   }
+  ]
+ },
+ {
+  "id": "f534f1c5",
+  "title": "RM2026 radar station options: single camera, point cloud, or LiDAR plus camera",
+  "url": "https://bbs.robomaster.com/wiki/26543070/1129078",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Compares a low-cost single camera using YOLOv5 and perspective transform, point cloud plus armor detection, and LiDAR plus camera. Linked pages cover a two-DM4310 laser gimbal with 0.05 degree steps for locking out enemy drones.",
+  "team": "zhuxi (Xiangtan University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.2.7.5方案选型设计（雷达）",
+  "files": [
+   {
+    "name": "Parts selection",
+    "url": "https://bbs.robomaster.com/wiki/26543070/1129079"
+   },
+   {
+    "name": "Requirements list",
+    "url": "https://bbs.robomaster.com/wiki/26543070/1129095"
+   },
+   {
+    "name": "Reliability test plan",
+    "url": "https://bbs.robomaster.com/wiki/26543070/1129073"
+   },
+   {
+    "name": "Referenced repo: PFA_radar-2025",
+    "url": "https://github.com/Y-Tomorrow/PFA_radar-2025"
+   },
+   {
+    "name": "Referenced repo: radar_ros_ws",
+    "url": "https://github.com/PageChen04/radar_ros_ws"
+   },
+   {
+    "name": "Referenced repo: T-DT-2024-Radar",
+    "url": "https://github.com/T-DT-Algorithm-2024/T-DT-2024-Radar"
+   }
+  ]
+ },
+ {
+  "id": "6c87a7b9",
+  "title": "RM2026 radar station SDR link: 2-GFSK transmit and receive in Python",
+  "url": "https://github.com/Gypsophilazd/RCS-Radar_SDR-Gypsophila",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Decodes the opponent key broadcast under the 2026 radar rules. ADALM-PLUTO TX/RX, 2-GFSK demodulation, access code search, CRC and frame parsing, live plots. Has 28 hardware-free tests, an RTL-SDR script and the older 4-RRC-FSK mode.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RCS-Radar-SDR — RM2026 雷达电子对抗 2-GFSK 收发系统"
+ },
+ {
+  "id": "e21ac9ad",
+  "title": "RM2026 radar station with a two-axis anti-drone laser gimbal",
+  "url": "https://bbs.robomaster.com/wiki/39659128/1725072",
+  "cat": "vision/radar",
+  "kind": "report",
+  "desc": "Radar station adding a GM6020 two-axis gimbal, a Class 2 laser and 20-120 mm and 12-50 mm lenses to track drones. Runs on an RTX 4060 laptop. Logs cover the C++ port at about 60 Hz and a ROS 2 tf fix for frame mismatch.",
+  "team": "SKY Team (Hefei University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "2.7.4 方案选型落地验证（雷达）",
+  "files": [
+   {
+    "name": "Requirements against measured results",
+    "url": "https://bbs.robomaster.com/wiki/39659128/1725051"
+   },
+   {
+    "name": "Hardware list",
+    "url": "https://bbs.robomaster.com/wiki/39659128/1725065"
+   },
+   {
+    "name": "Reliability tests",
+    "url": "https://bbs.robomaster.com/wiki/39659128/1725202"
+   },
+   {
+    "name": "Issue and risk log",
+    "url": "https://bbs.robomaster.com/wiki/39659128/1725208"
+   }
+  ]
+ },
+ {
+  "id": "2a73505e",
+  "title": "RM2026 radar station with LiDAR and multi-camera fusion",
+  "url": "https://github.com/Y-SHEN-Y/ROBOMASTER-HORIZON-LiDAR-2026",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Match radar code built on HUST's 2025 radar. Fuses an LSLidar CH128X1 with Hikvision cameras using two-stage YOLO, ByteTrack and C++ point cloud nodes, plus referee serial messages. Needs Ubuntu 20.04 and ROS Noetic.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "ROBOMASTER-2026-华北理工大学HORIZON战队-雷达站方案",
+  "files": [
+   {
+    "name": "Car and armor detection weights",
+    "url": "https://github.com/BreCaspian/ROBOMASTER-HORIZON-LiDAR-2025/releases/tag/2026.04.24"
+   },
+   {
+    "name": "Upstream project: HUST Radar 2025",
+    "url": "https://github.com/HUSTLYRM/Hust_Radar_2025"
+   }
+  ]
+ },
+ {
+  "id": "80b8075c",
+  "title": "RM2026 radar station workspace from SCAU Taurus",
+  "url": "https://github.com/SCAU-RM-NAV/SCAU_RADAR_26",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace with TensorRT vision, small_gicp relocalization, LiDAR-camera fusion, drone aiming, laser calibration and SDR radio reception. README says the LiDAR startup and fusion scripts are mostly abandoned.",
+  "team": "Taurus (South China Agricultural University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "26雷达站仓库",
+  "files": [
+   {
+    "name": "SDR-Zero radio dependency (use V2 branch)",
+    "url": "https://github.com/keqinjian/SDR-Zero"
+   }
+  ]
+ },
+ {
+  "id": "95a16d22",
+  "title": "RM2026 radar wireless link receiver and decoder (SDR)",
+  "url": "https://github.com/PnX-HKUSTGZ/RoboMaster-2026-Radar-Wireless",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Receives the official radio jamming and info signals with an ANTSDR E200 and GNU Radio. Decodes jamming keys, robot positions, HP, economy and ammo; uploads keys over the referee serial link. Parses .c64 IQ recordings offline.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RM2026 Wireless Link"
+ },
+ {
+  "id": "ea6491df",
+  "title": "RM2026 radar: counter-drone model and single-SDR radio decoder (WMJRadar)",
+  "url": "https://bbs.robomaster.com/article/1938208",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Detection model for countering drones, averaging 186.4 s of counter time per round, plus a one-SDR GNU Radio decoder. Got about 80 sets of information-wave packets from a 10 s recording with level 3 jamming.",
+  "team": "WMJ (Northwestern Polytechnical University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "[西北工业大学WMJ战队雷达开源] 局均186.4s反制模型+单SDR方案无线电开源",
+  "files": [
+   {
+    "name": "GitHub: WMJRadar",
+    "url": "https://github.com/zplszz/WMJRadar"
+   }
+  ]
+ },
+ {
+  "id": "16b1c13e",
+  "title": "RM2026 single-camera radar positioning program",
+  "url": "https://github.com/KellenCevo122/CombatRadar2026",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Built on 2024 code from PFA (Xiamen University of Technology). YOLOv5 finds robots and armor plates, ONNX models included; points clicked at three heights map them to the field. Talks to the referee serial port and the team's SDR.",
+  "team": "Team Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "南京理工大学江阴校区Combat战队2026赛季雷达定位主程序",
+  "files": [
+   {
+    "name": "Companion SDR receiver (forum post)",
+    "url": "https://bbs.robomaster.com/article/1884180"
+   }
+  ]
+ },
+ {
+  "id": "ed83ac11",
+  "title": "RM2026 single-camera radar station software (YSU)",
+  "url": "https://github.com/YJsnz/RM2026-Radar-2026",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "One Hikrobot camera: YOLOv8 finds cars, an ONNX pose model reads armor IDs, then Kalman tracking, ray projection to field coordinates and referee serial output. PyQt5 display. Model weights appear to be missing.",
+  "team": "Yanying (Yanshan University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RM2026 Radar YSU System"
+ },
+ {
+  "id": "e77cf465",
+  "title": "RM2027 radar station design for dot-matrix armor plates",
+  "url": "https://bbs.robomaster.com/wiki/78919082/1980390",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Selects a 12 MP MV-CU120-10UC camera and 6 mm FA0613A lens for the new dot-matrix armor, and cites radar work by two other teams. Linked pages cover planned GNU Radio GFSK work to read the information signal, plus SDR and antenna costs.",
+  "team": "TARS Go (Jilin University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC 4.0",
+  "orig": "3.2.6.3 技术方案设计（雷达系统）",
+  "files": [
+   {
+    "name": "Radar tactical role",
+    "url": "https://bbs.robomaster.com/wiki/78919082/1980377"
+   },
+   {
+    "name": "Radar requirements and features",
+    "url": "https://bbs.robomaster.com/wiki/78919082/1980384"
+   },
+   {
+    "name": "Radar feasibility, cost and risk",
+    "url": "https://bbs.robomaster.com/wiki/78919082/1980398"
+   }
+  ]
+ },
+ {
+  "id": "c2ad9cc8",
+  "title": "RM2027 radar station design: SDR signal decoding and local LLM decisions",
+  "url": "https://bbs.robomaster.com/wiki/103782514/2168393",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Uses a Yagi antenna and software-defined radio to decode the radio information signal, Kalman filter tracking, a custom client for alerts, and a small local LLM for radar decisions. Team reports match-testing the radio setup in 2026.",
+  "team": "Mosasaurus (Northeastern University at Qinhuangdao)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "3.2.6.3 技术方案设计 (雷达系统)",
+  "files": [
+   {
+    "name": "Tactical role after 2027 rule changes",
+    "url": "https://bbs.robomaster.com/wiki/103782514/2167869"
+   },
+   {
+    "name": "Requirements and function list",
+    "url": "https://bbs.robomaster.com/wiki/103782514/2168387"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/103782514/2168395"
+   }
+  ]
+ },
+ {
+  "id": "81e40fab",
+  "title": "RM2027 radar station plan with three PlutoSDR receivers",
+  "url": "https://bbs.robomaster.com/wiki/103309542/2018497",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "report",
+  "desc": "A Linux PC with three PlutoSDRs and GNU Radio demodulates the information wave (radio signal carrying opponent data) and enemy key. A second computer checks CRC, tracks state and decides. Logs can be replayed for testing.",
+  "team": "IRobot (Xidian University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.2.1.3 技术方案设计（雷达系统）",
+  "files": [
+   {
+    "name": "Tactical role and 2027 protocol changes",
+    "url": "https://bbs.robomaster.com/wiki/103309542/2018494"
+   },
+   {
+    "name": "Requirements and function list",
+    "url": "https://bbs.robomaster.com/wiki/103309542/2018495"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/103309542/2018518"
+   }
+  ]
+ },
+ {
+  "id": "0ccaeadd",
+  "title": "RM2027 radar station plan: SDR signal receiver plus camera and LiDAR",
+  "url": "https://bbs.robomaster.com/wiki/104148053/2163152",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "ZYNQ7020 + AD9361 radio receives the official information wave and three jamming levels; a Hik camera and Livox Avia locate targets. The feasibility page reports a 600 s dual-receiver bench test at 4 MS/s. No code attached.",
+  "team": "Polar Dragon (Shenzhen University of Information Technology; Shenzhen MSU-BIT University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.2.6 雷达系统",
+  "files": [
+   {
+    "name": "Tactical role",
+    "url": "https://bbs.robomaster.com/wiki/104148053/2162730"
+   },
+   {
+    "name": "Requirements list",
+    "url": "https://bbs.robomaster.com/wiki/104148053/2162738"
+   },
+   {
+    "name": "Feasibility, risks and bench test results",
+    "url": "https://bbs.robomaster.com/wiki/104148053/2163155"
+   },
+   {
+    "name": "Staffing and schedule",
+    "url": "https://bbs.robomaster.com/wiki/104148053/2163161"
+   }
+  ]
+ },
+ {
+  "id": "302ba746",
+  "title": "RM2027 radar station plan: single camera versus camera-LiDAR fusion",
+  "url": "https://bbs.robomaster.com/wiki/84423720/2009064",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Starts with a one-camera locating baseline, then tests whether adding LiDAR justifies its cost and setup time on the same field. Simulation, CAD and model training are done; real-world tests are pending. Hardware list is linked.",
+  "team": "DeusEXE (Zhejiang University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.2.6.5 方案选型设计（雷达系统）",
+  "files": [
+   {
+    "name": "Hardware selection and budget",
+    "url": "https://bbs.robomaster.com/wiki/84423720/2009060"
+   },
+   {
+    "name": "Requirements and acceptance criteria",
+    "url": "https://bbs.robomaster.com/wiki/84423720/2009058"
+   },
+   {
+    "name": "Core functions",
+    "url": "https://bbs.robomaster.com/wiki/84423720/2009054"
+   },
+   {
+    "name": "Staffing and schedule",
+    "url": "https://bbs.robomaster.com/wiki/84423720/2009065"
+   }
+  ]
+ },
+ {
+  "id": "e03452d0",
+  "title": "RMUC 2026 radar RF receiver in GNU Radio, with filter and amplifier board",
+  "url": "https://bbs.robomaster.com/article/1884147",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "PlutoSDR flowgraphs and Python to receive the broadcast and jamming signals under rules V1.4+, plus a KiCad band-pass filter and low-noise amplifier. Author warns that only jamming-key decoding is tested and much of the code is AI-written.",
+  "team": "Navigator (Beijing Normal-Hong Kong Baptist University)",
+  "season": 2026,
+  "lang": "both",
+  "license": "GPL-3.0",
+  "orig": "【BNBU Navigator 2026雷达射频二阶段开源】+ 开发计划",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/dfdtc/RMUC2026_RF"
+   },
+   {
+    "name": "Software for rules V1.4+",
+    "url": "https://github.com/dfdtc/RMUC2026_RF/tree/main/Software/V1_4"
+   },
+   {
+    "name": "Band-pass filter and amplifier board (KiCad)",
+    "url": "https://github.com/dfdtc/RMUC2026_RF/tree/main/Hardware/BPF_LNA"
+   },
+   {
+    "name": "Stage 1 post: V1.3 design and notes on the three jamming levels",
+    "url": "https://bbs.robomaster.com/article/1811559"
+   },
+   {
+    "name": "CC1201 radio board (KiCad, no documentation)",
+    "url": "https://github.com/dfdtc/CC1201"
+   },
+   {
+    "name": "Software folder",
+    "url": "https://github.com/dfdtc/RMUC2026_RF/tree/main/Software"
+   },
+   {
+    "name": "Hardware folder",
+    "url": "https://github.com/dfdtc/RMUC2026_RF/tree/main/Hardware"
+   },
+   {
+    "name": "CC1201 board (submodule)",
+    "url": "https://github.com/dfdtc/CC1201/tree/0422cb5db7968864f41654a8b3c0c1314ef3509d"
+   }
+  ]
+ },
+ {
+  "id": "53eaf71d",
+  "title": "RMUC 2027 radar station design with one camera and a Pluto SDR",
+  "url": "https://bbs.robomaster.com/wiki/103325896/2017375",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Maps pixels to field positions with an affine transform from one short-lens camera, and decodes radio signals with a Pluto SDR (ZYNQ7020 + AD9361). The same hardware averaged 183.4 s of enemy vulnerability per match last season.",
+  "team": "Team Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "雷达系统 技术方案设计",
+  "files": [
+   {
+    "name": "Match role analysis",
+    "url": "https://bbs.robomaster.com/wiki/103325896/2017378"
+   },
+   {
+    "name": "Requirements and feature list",
+    "url": "https://bbs.robomaster.com/wiki/103325896/2017377"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/103325896/2017374"
+   }
+  ]
+ },
+ {
+  "id": "7494dee9",
+  "title": "RoboMaster 2027 radar station: protocol migration, radio link and vision",
+  "url": "https://github.com/YJsnz/Radar_2027",
+  "cat": "vision/radar",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "Python radar moving from the 2026 to the 2027 protocol: Qt vision, ROS2 radio receive, referee serial, dashboard, calibration tools. Adds a rule-change analysis and the V1.0.0 rule and protocol PDFs. No live referee test yet.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster 2027 雷达系统开发清单：新赛季协议适配、无线电收发与视觉，含迁移分析和逐项验收条件"
+ },
+ {
+  "id": "5c9a80f1",
+  "title": "RP-26BeamLock: radar station gimbal that locks a laser on enemy drones",
+  "url": "https://bbs.robomaster.com/article/1970165",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++20 visual servo code that takes drone coordinates over UDP and corrects laser offset from hit feedback. Runs at 130+ FPS and includes calibration tools and simulators. Main radar program and gimbal firmware are not included.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM2026-雷达云台激光反制开源】深圳大学-RobotPilots战队",
+  "files": [
+   {
+    "name": "GitHub: RP-26BeamLock",
+    "url": "https://github.com/SZURPVision/RP-26BeamLock"
+   },
+   {
+    "name": "Related post: RM2026 anti-drone laser tracking",
+    "url": "https://bbs.robomaster.com/article/1883301"
+   }
+  ]
+ },
+ {
+  "id": "09e73792",
+  "title": "RPS 2025 radar station code with LiDAR and camera fusion",
+  "url": "https://github.com/GyfSky/RM25_Radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++ RMUC radar code for Livox Avia and Mid70 plus two Hikvision cameras. Has YOLO models, ByteTrack, Kalman fusion, the 2025 field map as PCD and STL, and calibration tools. Two branches use the point cloud differently.",
+  "team": "RoboPioneers (China University of Petroleum, East China)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "RPS 2025 Radar"
+ },
+ {
+  "id": "9124795a",
+  "title": "SCNU PIONEER RM2026 radar drone countermeasure: laser gimbal design and code",
+  "url": "https://bbs.robomaster.com/article/1884909",
+  "cat": "vision/radar",
+  "also": [
+   "mechanical/gimbal"
+  ],
+  "kind": "code",
+  "desc": "Code and recorded data for a laser gimbal using a 50 mm lens, YOLOv5s, Huber-loss PnP and a Kalman filter. Explains laser-axis alignment and backlash limits. LiDAR failed the build rules, so it ran camera-only and scored one countermeasure.",
+  "team": "PIONEER (South China Normal University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "[RM2026-无人机反制开源]华南师范大学 PIONEER战队",
+  "files": [
+   {
+    "name": "GitHub code (huber-pnp branch)",
+    "url": "https://github.com/Xsxin1/2026_radar_ws/tree/huber-pnp"
+   },
+   {
+    "name": "Recorded data bags (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1T9Q523qmbyKBVTPdEz2nVg?pwd=rm26",
+    "code": "rm26"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bb1b85169e4445a1b8676ee66736ec411780671513320/6ee8403134b05b034c62b25a0cd01ac8.mp4"
+   }
+  ]
+ },
+ {
+  "id": "92d338fe",
+  "title": "SDR receiver and decoder for the RM2026 radar information wave",
+  "url": "https://github.com/Xuan-BOMS/SDR_FSK_Project",
+  "cat": "vision/radar",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "Python FSK demodulator for SDRPlay, HackRF or RTL-SDR through SoapySDR. Receives the broadcast and jammer signals together, checks CRC8/CRC16, and parses 0x0A01-0x0A06: enemy positions, HP, ammo, buffs and jamming key (protocol V1.1.0).",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RoboMaster 雷达信息波解调系统 (SDR_FSK_Project)"
+ },
+ {
+  "id": "7417db4a",
+  "title": "SDR receiver for the radar station's enemy-data (info wave) and jamming radio signals",
+  "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_radar",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Python and GNU Radio code that receives and decodes the radar info and jamming waves on NanoSDR boards (Zynq-7010, AD9363), plus a test transmitter. Uses the 2026 protocol V2.0.0. Web debug console and IQ replay. First stage: lab tests.",
+  "team": "3SE (Southeast University)",
+  "lang": "zh",
+  "orig": "3se_radar：雷达解析信息波",
+  "files": [
+   {
+    "name": "Info-wave rules and protocol notes",
+    "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_radar/blob/main/docs/rules_info_wave.md"
+   },
+   {
+    "name": "Survey of RM2026 open-source radar receivers",
+    "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_radar/blob/main/docs/research_open_source.md"
+   }
+  ]
+ },
+ {
+  "id": "3db75976",
+  "title": "SDR-Zero: software radio decoders for the 2026 radar station",
+  "url": "https://github.com/keqinjian/SDR-Zero",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Python scripts for decoding radar info and jamming signals, some for ROS 2, plus mock referee and jamming scripts and GNU Radio transmit flowgraphs. South China Agricultural University's 2026 radar station uses the V2 branch. No README.",
+  "season": 2026,
+  "lang": "other"
+ },
+ {
+  "id": "065f0ff9",
+  "title": "SHARK radar station radio receiver for RM2026 (ROS 2 and GNU Radio)",
+  "url": "https://github.com/JNU-SHARK/shark-radar-radio",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Demodulates the enemy base's broadcasts (position, HP, ammo, buffs, jamming key) with an AD9361 SDR, fuses them with vision radar and reports to the referee system. Has web dashboard, IQ replay, lab transmitter and antenna advice.",
+  "team": "SHARK (Jiangnan University, Xiake Bay Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster radar radio communication subsystem (ROS 2)",
+  "files": [
+   {
+    "name": "Parent project: shark-radar-system",
+    "url": "https://github.com/JNU-SHARK/shark-radar-system"
+   }
+  ]
+ },
+ {
+  "id": "60b8746c",
+  "title": "SHARK RM2026 radar station vision with batched armor detection",
+  "url": "https://github.com/JNU-SHARK/shark-radar-vision",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python radar vision for one 4024x3036 Hikrobot camera. YOLOv5 car and armor models on TensorRT, two-height affine map projection, identity hold, blind-zone prediction, Qt launcher and recording.",
+  "team": "SHARK (Jiangnan University, Xiake Bay Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "SHARK Radar Vision",
+  "files": [
+   {
+    "name": "Full radar system (parent repo)",
+    "url": "https://github.com/JNU-SHARK/shark-radar-system"
+   }
+  ]
+ },
+ {
+  "id": "713c6246",
+  "title": "SJTU Jiaolong 2025 radar station: split-head armor network and LiDAR-camera fusion",
+  "url": "https://bbs.robomaster.com/wiki/19139830/779307",
+  "cat": "vision/radar",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "article",
+  "desc": "Splits armor color and number into separate detection heads with their own BCE losses, replacing 36 combined classes and improving classification. Also outlines a LiDAR-camera localization design that scales to several sensors.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.8.4 已规划功能且成功实现及原因",
+  "files": [
+   {
+    "name": "Why neural position prediction failed",
+    "url": "https://bbs.robomaster.com/wiki/19139830/779259"
+   },
+   {
+    "name": "Lessons learned and ROS2 plan",
+    "url": "https://bbs.robomaster.com/wiki/19139830/779337"
+   }
+  ]
+ },
+ {
+  "id": "f24a74d4",
+  "title": "SMBU PolarBear radar station radio receiver on AD9361",
+  "url": "https://gitee.com/SMBU-POLARBEAR/robo-master-radar-station-radio-engineering",
+  "cat": "vision/radar",
+  "also": [
+   "embedded/referee-ui",
+   "tools/debugging"
+  ],
+  "kind": "code",
+  "desc": "Receives match radio signals with an AD9361/ZYNQ7020 two-channel SDR, decodes official frames 0x0A01-0x0A06 and forwards data to the referee UART. Qt interface and Orin NX setup. The October 2026 update uses provisional 2027 settings.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-SA 4.0",
+  "orig": "RoboMaster 雷达站无线电工程",
+  "files": [
+   {
+    "name": "General radio visualization tool",
+    "url": "https://gitee.com/anthony3548/general-purpose-radio-visualization-tool"
+   }
+  ]
+ },
+ {
+  "id": "e2643db5",
+  "title": "SRM 2027 radar station design: camera and LiDAR fusion plus radio decoding",
+  "url": "https://bbs.robomaster.com/wiki/81046149/2134913",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Fuses Hikvision camera detection with Livox Mid-70 point clouds to locate robots, and uses software-defined radio to decode the info and jamming waves. One module sends all referee messages. Radio chain so far run only in software loopback.",
+  "team": "SRM (Shanghai University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "orig": "3.2.6.3 技术方案设计（雷达系统）",
+  "files": [
+   {
+    "name": "Tactical role by match phase",
+    "url": "https://bbs.robomaster.com/wiki/81046149/2134916"
+   },
+   {
+    "name": "Requirements and feature list",
+    "url": "https://bbs.robomaster.com/wiki/81046149/2134914"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/81046149/2134911"
+   },
+   {
+    "name": "Staffing plan",
+    "url": "https://bbs.robomaster.com/wiki/81046149/2134910"
+   }
+  ]
+ },
+ {
+  "id": "5301df90",
+  "title": "SRRS radar station: YOLOX, SORT tracking and LiDAR depth clustering",
+  "url": "https://bbs.robomaster.com/article/9483",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++ radar station code plus PDF write-up. YOLOX-s on TensorRT (about 3 ms per image), modified SORT, and k-means on Ouster LiDAR depth to place robots on the minimap. Also has a behavior tree; the Qt5 UI was dropped for 2023.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "Apache-2.0 (repo); the post asks for no commercial use without permission",
+  "orig": "【RM2023-雷达车组开源】华南理工大学-华南虎",
+  "files": [
+   {
+    "name": "GitHub: SRRS",
+    "url": "https://github.com/Courteous121/SRRS"
+   },
+   {
+    "name": "Radar station write-up (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/21/213005z99kq7k777c0ve78.attach/雷达站开源.pdf"
+   },
+   {
+    "name": "Demo videos (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1HrjQNzdx1k9zInmWbc8xXg?pwd=e37k",
+    "code": "e37k"
+   }
+  ]
+ },
+ {
+  "id": "83d530bd",
+  "title": "SuperPower 2027 radar station design: radio decoding chain reused from 2026",
+  "url": "https://bbs.robomaster.com/wiki/79476243/2198807",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Reuses the 2026 radio chain: NanoSDR capture, GNU Radio demodulation, ZeroMQ, Python parsing and ROS 2 output. Also compares an aluminum frame with a tripod. Linked pages review the 2026 match timeline and LiDAR-camera fusion plans.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.2.6.3 技术方案设计（雷达系统）",
+  "files": [
+   {
+    "name": "Tactical role and 2026 review",
+    "url": "https://bbs.robomaster.com/wiki/79476243/2198809"
+   },
+   {
+    "name": "Requirements and function list",
+    "url": "https://bbs.robomaster.com/wiki/79476243/2198808"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/79476243/2198806"
+   }
+  ]
+ },
+ {
+  "id": "8ab5acf5",
+  "title": "T-DT 2024 radar station: LiDAR and camera late fusion (code and report)",
+  "url": "https://github.com/T-DT-Algorithm-2024/T-DT-2024-Radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++ ROS 2 Humble code fusing a Livox Avia and a Hikvision camera without joint calibration, with ONNX models and field map. The linked report covers hardware, design trade-offs and tests. No serial or training code.",
+  "team": "TDT (Northeastern University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "东北大学2024年雷达代码",
+  "files": [
+   {
+    "name": "Technical report (RoboMaster forum)",
+    "url": "https://bbs.robomaster.com/wiki/260375/27115"
+   },
+   {
+    "name": "Test ROS 2 bag (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1ogRvs3v1OMCVUbAlUsOGQA?pwd=52rm",
+    "code": "52rm"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/wiki/260375"
+   },
+   {
+    "name": "Hardware and software versions",
+    "url": "https://bbs.robomaster.com/wiki/260375/27119"
+   },
+   {
+    "name": "Design trade-offs",
+    "url": "https://bbs.robomaster.com/wiki/260375/27131"
+   },
+   {
+    "name": "Version history",
+    "url": "https://bbs.robomaster.com/wiki/260375/27125"
+   },
+   {
+    "name": "Problems solved",
+    "url": "https://bbs.robomaster.com/wiki/260375/27126"
+   },
+   {
+    "name": "Match performance",
+    "url": "https://bbs.robomaster.com/wiki/260375/27129"
+   },
+   {
+    "name": "Lessons and future work",
+    "url": "https://bbs.robomaster.com/wiki/260375/27130"
+   }
+  ]
+ },
+ {
+  "id": "275480dd",
+  "title": "T-UP 2023 radar station: Livox Mid-70 plus one industrial camera",
+  "url": "https://github.com/tup-robomaster/RM_Radar2023",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++ radar station program that locates robots by fusing a Livox Mid-70 LiDAR with a MindVision camera, using two-stage YOLOv5 on TensorRT and ROS Noetic. Resource files are in the releases. End of life: not adapted for 2024 or later.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "沈阳航空航天大学TUP战队 2023赛季雷达程序",
+  "files": [
+   {
+    "name": "TensorRT YOLOv5 inference module",
+    "url": "https://github.com/tup-robomaster/TRTInferenceForYolo"
+   },
+   {
+    "name": "ONNX to TensorRT engine converter",
+    "url": "https://github.com/INIF-FISH/onnx2tensorrt_cpp"
+   },
+   {
+    "name": "Match recognition video",
+    "url": "https://www.bilibili.com/video/BV11u4y1x7qh/?vd_source=5db413777174c970e9df0ab76facd06c"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/wiki/4577/9317"
+   },
+   {
+    "name": "CSDN",
+    "url": "https://blog.csdn.net/gitblog_00951/article/details/142275479"
+   }
+  ]
+ },
+ {
+  "id": "7ee9d689",
+  "title": "TCN 2026 radar station plan: Livox Mid-70 design, tests and risks",
+  "url": "https://bbs.robomaster.com/wiki/21488369/878714",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Radar station design around a Mid-70 LiDAR, targeting under 0.8 m marking error at 5 Hz or more. Linked pages give acceptance criteria, vibration and long-run tests, and a risk list with fixes such as heartbeat checks and a spare LiDAR.",
+  "team": "TCN (Liaoning Petrochemical University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "orig": "3.2.7.5方案选型设计",
+  "files": [
+   {
+    "name": "Requirements and acceptance criteria",
+    "url": "https://bbs.robomaster.com/wiki/21488369/878701"
+   },
+   {
+    "name": "Reliability test plan",
+    "url": "https://bbs.robomaster.com/wiki/21488369/878721"
+   },
+   {
+    "name": "Risk list",
+    "url": "https://bbs.robomaster.com/wiki/21488369/1144237"
+   },
+   {
+    "name": "Tactical role analysis",
+    "url": "https://bbs.robomaster.com/wiki/21488369/878680"
+   }
+  ]
+ },
+ {
+  "id": "ed573b7b",
+  "title": "TCN 2026 radar station: anti-drone laser options and lessons",
+  "url": "https://bbs.robomaster.com/wiki/46351571/1893681",
+  "cat": "vision/radar",
+  "kind": "report",
+  "desc": "Compares three ways to aim the anti-drone laser: a fixed wide camera plus a long-lens camera, a single searching camera, or LiDAR cueing. Related pages explain why the team skipped it and why its radio decoding went unused in matches.",
+  "team": "TCN (Liaoning Petrochemical University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "orig": "3.7.3 核心方案成败总结与经验沉淀",
+  "files": [
+   {
+    "name": "Radar requirements versus match results",
+    "url": "https://bbs.robomaster.com/wiki/46351571/1893680"
+   },
+   {
+    "name": "Radar match failures",
+    "url": "https://bbs.robomaster.com/wiki/46351571/1893683"
+   },
+   {
+    "name": "Radar season summary",
+    "url": "https://bbs.robomaster.com/wiki/46351571/1884971"
+   }
+  ]
+ },
+ {
+  "id": "ca4c4f5c",
+  "title": "TDT 2024 radar: detachable sensor mount with laser alignment",
+  "url": "https://bbs.robomaster.com/wiki/260375/27120",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Sensor head that splits from a magnetic base for transport. A red-dot laser and yaw/pitch fine-adjust knobs let one person aim it at a fixed field point within the 3-minute setup. Includes a drawing.",
+  "team": "TDT (Northeastern University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "1.5.1 机械结构设计"
+ },
+ {
+  "id": "43411a31",
+  "title": "TDT 2024 radar: GICP registration and dynamic point detection",
+  "url": "https://bbs.robomaster.com/wiki/260375/27122",
+  "cat": "vision/radar",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "article",
+  "desc": "Aligns the LiDAR to the field model with GICP and no initial guess by adding four walls to the model. Also covers perspective transforms with height zones and KD-tree outlier search at about 1 ms per 10,000 points.",
+  "team": "TDT (Northeastern University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "1.5.3 算法设计"
+ },
+ {
+  "id": "23726059",
+  "title": "TDT 2024 radar: software architecture and timing",
+  "url": "https://bbs.robomaster.com/wiki/260375/27121",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "ROS2 C++ package layout and data flow for the camera and LiDAR pipelines. Covers 5-point camera calibration, automatic LiDAR registration in the 3-minute setup, and module times such as 20 ms for model inference.",
+  "team": "TDT (Northeastern University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "1.5.2 软件设计"
+ },
+ {
+  "id": "c9d26e2a",
+  "title": "TDT 2024 radar: test log and rosbag replay of real matches",
+  "url": "https://bbs.robomaster.com/wiki/260375/27124",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Explains testing with rosbags of camera images, point clouds and match data from the 2024 regionals. The team says two 7-minute match recordings are on its GitHub. Also describes a 3 x 2 m calibration board made for 211 RMB.",
+  "team": "TDT (Northeastern University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "1.6.1 测试记录"
+ },
+ {
+  "id": "79ba21ac",
+  "title": "TDT 2025 radar station review: planned vs finished functions",
+  "url": "https://bbs.robomaster.com/wiki/20760989/812807",
+  "cat": "vision/radar",
+  "kind": "report",
+  "desc": "Checklist of planned and finished radar functions: robot positioning, warnings to teammates, joint decisions with the sentry, match analysis. A linked page explains why joint camera-LiDAR calibration was dropped.",
+  "team": "TDT (Northeastern University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.8.1 赛季初目标功能需求与实际实现功能的对比",
+  "files": [
+   {
+    "name": "Why joint calibration was dropped",
+    "url": "https://bbs.robomaster.com/wiki/20760989/812711"
+   },
+   {
+    "name": "Added match analysis function",
+    "url": "https://bbs.robomaster.com/wiki/20760989/812710"
+   },
+   {
+    "name": "Lessons learned",
+    "url": "https://bbs.robomaster.com/wiki/20760989/812804"
+   }
+  ]
+ },
+ {
+  "id": "c1f435e1",
+  "title": "Ultra 2025 single-camera radar station, reworked from team PFA's code",
+  "url": "https://github.com/NGC2237plus/ultra_radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python rework of PFA's radar code for the 2025 map and serial protocol. Adds PyQt5 test tools, video recording, blind-spot priority ranking and map display. Ships car and armor ONNX models. Developed on Windows 11 with an RTX 3050.",
+  "team": "Ultra (Chengdu University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "GPL-2.0",
+  "orig": "成都大学 Ultra 战队 2025 赛季单目雷达站开源",
+  "files": [
+   {
+    "name": "Ultra 2025 radar dataset",
+    "url": "https://github.com/NGC2237plus/Ultra-Radar-Dataset-2025"
+   },
+   {
+    "name": "Original PFA radar code",
+    "url": "https://github.com/CarryzhangZKY/pfa_vision_radar"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/759225"
+   }
+  ]
+ },
+ {
+  "id": "631f4b6b",
+  "title": "VGD RM2026 radar station design: detection, SDR radio, anti-drone",
+  "url": "https://github.com/AlwaysLC/AlwaysLC",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "README describing three subsystems: YOLO, MobileNet and ByteTrack robot localization; PlutoSDR with GNU Radio GFSK decoding; and a TensorRT drone tracker on a two-axis gimbal. Lists hardware, data flow and simulation commands.",
+  "team": "VGD (Chang'an University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Custom terms: team permission needed for commercial use or for entering contests under a non-VGD name",
+  "orig": "AlwaysLC² Radar 长安大学 VGD 战队 · RM2026 雷达组"
+ },
+ {
+  "id": "858e33a8",
+  "title": "Wildwolf 2025 radar station with two-stage YOLOv5 detection",
+  "url": "https://github.com/Wizcoo/Radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python radar: YOLOv5 finds robots, then armor plates; affine maps for three height layers give field positions sent over referee serial. Has ONNX models, Hikvision camera code, blind-zone prediction, calibration and match-day notes.",
+  "team": "wild wolf (Guangzhou City University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "2025 Robomaster wildwolf Radar"
+ },
+ {
+  "id": "14d98025",
+  "title": "WIT Radar: camera-only laser aiming at drones for the radar station",
+  "url": "https://github.com/AuroraFYH/wit_radar",
+  "cat": "vision/radar",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "C++ code that aims a gimbal laser at a drone's laser detection module without LiDAR. Uses a Hikrobot camera, TensorRT region detection, red-light extraction, cylinder PnP and tracking. Still in development; needs recalibration.",
+  "team": "Nautilus (Wuhan Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "武汉工程大学Nautilus战队26赛季雷达反制无人机代码",
+  "files": [
+   {
+    "name": "Model location named in the README (RM-Radar-Vision-Framework)",
+    "url": "https://github.com/hyris188/RM-Radar-Vision-Framework"
+   }
+  ]
+ },
+ {
+  "id": "489277dd",
+  "title": "Xidian IRobot 2027 radar station communication and decision node",
+  "url": "https://github.com/XDU-IRobot/Radar2027",
+  "cat": "vision/radar",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "C++ node for the 2027 V1.0.0 protocol. Reads referee serial and TCP data, sends minimap positions (0x0305) and radar commands (0x0121) for double vulnerability and key updates. Has logging and file replay. No camera detection.",
+  "team": "IRobot (Xidian University)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "2027赛季雷达"
+ },
+ {
+  "id": "155377d3",
+  "title": "Yanshan University RM2026 radar station software",
+  "url": "https://github.com/YJsnz/RM2026-Radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python and ROS 2 Humble radar. YOLOv8 finds robots, armor plates and plate numbers; a cascade tracker with Kalman filter follows them and maps positions onto the field. Has referee serial link.",
+  "team": "Yanying (Yanshan University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RM2026 雷达系统（YSU）"
+ },
+ {
+  "id": "45845f68",
+  "title": "ZLLC RM2026 radar tracking method for targets lost from camera view",
+  "url": "https://bbs.robomaster.com/article/1970979",
+  "cat": "vision/radar",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Short write-up on guessing where hidden robots are in a camera-only radar station. Keeps a state and timer per robot, with Kalman filtering, obstacle gradients to avoid walls, and heat zones for long losses. No code or test data.",
+  "team": "Mosasaurus (Northeastern University at Qinhuangdao)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RM2026 雷达追踪算法"
+ },
+ {
+  "id": "b3b78f78",
+  "title": "2027 radar station design with separate vision and radio computers",
+  "url": "https://bbs.robomaster.com/wiki/79756928/2000092",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Two-computer radar plan. One handles vision, coordinate solving, referee system messages and decisions; the other demodulates and parses radio signals from an SDR receiver. They connect over wired gigabit Ethernet.",
+  "team": "Mas robot (Hebei University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "minor": true,
+  "orig": "3.2.7.3.1 算法方案分析",
+  "files": [
+   {
+    "name": "Role analysis from the rules",
+    "url": "https://bbs.robomaster.com/wiki/79756928/2000091"
+   },
+   {
+    "name": "Requirements and feature list",
+    "url": "https://bbs.robomaster.com/wiki/79756928/2000090"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/79756928/2000088"
+   }
+  ]
+ },
+ {
+  "id": "0aaef786",
+  "title": "BNBU Navigator RM2026 radar RF receiver, stage one (PlutoSDR and GNU Radio)",
+  "url": "https://bbs.robomaster.com/article/1811559",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "GNU Radio flowgraphs for 4FSK packet generation, transmit and demodulation on PlutoSDR. Bit recovery was unstable in real tests; RF noise cancelling (KiCad, STEP files) was shelved. Built for rules V1.3.0; V1.4.0 changed the format.",
+  "team": "Navigator (Beijing Normal-Hong Kong Baptist University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "minor": true,
+  "orig": "【BNBU Navigator 2026雷达射频一阶段开源】+开发计划+吐槽",
+  "files": [
+   {
+    "name": "GitHub code and hardware files",
+    "url": "https://github.com/dfdtc/RMUC2026_RF"
+   }
+  ]
+ },
+ {
+  "id": "ac61e7d1",
+  "title": "Building a radar station dataset and choosing a detection model",
+  "url": "https://blog.csdn.net/weixin_29053577/article/details/164244876",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Covers real and synthetic data capture, VOC/YOLO labels and small-target augmentation. Compares YOLOv5, YOLOv8, RTMDet and mmrotate, then explains camera calibration, coordinate transforms and Kalman prediction.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster雷达站数据集构建与开源源码选型实战"
+ },
+ {
+  "id": "3790d936",
+  "title": "CC1201 radio board in KiCad for a radar station RF project",
+  "url": "https://github.com/dfdtc/CC1201",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "hardware",
+  "desc": "KiCad schematics and PCB layout for a CC1201 radio board, with separate sheets for channels A and B, RF, MCU, microphone and power. Used as a submodule by the BNBU team's radar RF project. No README and no stated license.",
+  "lang": "other",
+  "minor": true,
+  "orig": "CC1201"
+ },
+ {
+  "id": "40e6dd39",
+  "title": "Changzhou University Climber: 2023 armor detection and 2024 radar UI",
+  "url": "https://github.com/lnoong/RoboMaster",
+  "cat": "vision/radar",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Two C++ projects in one repo: a classical-vision armor plate detector from 2023 and a radar station display from 2024 built with Qt 6.1 and CMake on Ubuntu 18.04. The README is short but includes a GIF of the radar UI.",
+  "team": "Climber (Changzhou University)",
+  "season": 2024,
+  "lang": "zh",
+  "minor": true,
+  "orig": "常州大学RoboMasterClimber"
+ },
+ {
+  "id": "792bfca0",
+  "title": "COD 2024 radar station with no camera or LiDAR",
+  "url": "https://bbs.robomaster.com/wiki/4577/9649",
+  "cat": "vision/radar",
+  "also": [
+   "strategy/gameplay"
+  ],
+  "kind": "code",
+  "desc": "Python script that sends guessed positions at common robot spots, guided by the referee system's mark-progress feedback. An official May 2024 patch cut that feedback to 0 or 1, ending the method; authors suggest it for blind spots only.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "【RM2024-雷达站算法开源】辽宁科技大学-COD战队",
+  "files": [
+   {
+    "name": "GitHub: COD-2024-RADAR",
+    "url": "https://github.com/ahsagdjashdka/COD-2024-RADAR"
+   },
+   {
+    "name": "Gitee: cod-2024-radar",
+    "url": "https://gitee.com/ustl-cod/cod-2024-radar"
+   },
+   {
+    "name": "Radar approach notes.pdf",
+    "url": "https://gitee.com/ustl-cod/cod-2024-radar/blob/master/RM_Radar%20%E6%80%9D%E8%B7%AF.pdf"
+   },
+   {
+    "name": "Match video",
+    "url": "https://www.bilibili.com/video/BV1us421P73o/"
+   }
+  ]
+ },
+ {
+  "id": "2c9c0bfb",
+  "title": "Design plan for a first radar station with LiDAR and camera (RMUC 2027)",
+  "url": "https://bbs.robomaster.com/wiki/98109555/2019799",
+  "cat": "vision/radar",
+  "kind": "report",
+  "desc": "System layout and data flow from LiDAR and industrial camera to detection, tracking, coordinates and the referee server, on an Ubuntu 22.04 laptop. Candidate parts are Livox HAP and an RTX 4060. Radio-wave decoding is left for later.",
+  "team": "FGT (Chongqing University of Education)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "minor": true,
+  "orig": "3.2.6.3 技术方案设计",
+  "files": [
+   {
+    "name": "Function list and priorities",
+    "url": "https://bbs.robomaster.com/wiki/98109555/2019670"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/98109555/2019819"
+   },
+   {
+    "name": "Tactical role and marking rules",
+    "url": "https://bbs.robomaster.com/wiki/98109555/2019616"
+   }
+  ]
+ },
+ {
+  "id": "0f00115c",
+  "title": "DT46 radar station: Livox Mid-70 plus overhead Hikvision camera on ROS 2",
+  "url": "https://github.com/DT46-Vision/DT46_Radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Early-stage ROS 2 Humble code: camera capture, ONNX detection, LiDAR driver, fusion stub. Camera and LiDAR drivers run, but joint calibration, depth and referee serial are not done. README lists the remaining steps in order.",
+  "team": "District 46 (Huizhou University)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "DT46_Radar",
+  "files": [
+   {
+    "name": "Docs folder",
+    "url": "https://github.com/DT46-Vision/DT46_Radar/tree/main/docs"
+   }
+  ]
+ },
+ {
+  "id": "fa0c60d3",
+  "title": "EVO-Heimdal: RM2021 radar station with YOLOv4 and stereo cameras",
+  "url": "https://github.com/Leaf-Jie/EVO-Heimdal",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++ radar code that finds robots with YOLOv4 plus background subtraction, draws enemies on the minimap and warns the sentry of nearby threats. README admits stereo ranging fails beyond the team's own half.",
+  "team": "Evolution (Guilin University of Electronic Technology)",
+  "season": 2021,
+  "lang": "zh",
+  "license": "Non-commercial, credit required",
+  "minor": true,
+  "orig": "桂林电子科技大学Evolution战队2021雷达站视觉代码开源",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/8466"
+   },
+   {
+    "name": "OpenCV build for Windows (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1r81tKHbLn7RWY1WvOUIiBA",
+    "code": "evol"
+   }
+  ]
+ },
+ {
+  "id": "3a198e15",
+  "title": "GMaster anti-drone radar project based on T-DT 2025 Radar",
+  "url": "https://github.com/Mingdong24/Robomaster_drone_counter",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Work in progress built on T-DT's 2025 radar code: Livox Avia and camera fusion, YOLOv8s and ResNet18 models, ROS 2 Jazzy, with drone and dart detection from LiDAR. README is still T-DT's and does not say what GMaster changed.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "Robomaster_drone_counter",
+  "files": [
+   {
+    "name": "T-DT 2025 radar technical report",
+    "url": "https://bbs.robomaster.com/article/803954"
+   },
+   {
+    "name": "Test rosbag (Google Drive)",
+    "url": "https://drive.google.com/file/d/1hBJER_jnCrIQ21ojHj7HG4pWShSiCSPD/view?usp=sharing"
+   },
+   {
+    "name": "T-DT 2024 radar code",
+    "url": "https://github.com/T-DT-Algorithm-2024/T-DT-2024-Radar"
+   }
+  ]
+ },
+ {
+  "id": "9bf42d1c",
+  "title": "Harbin Institute of Technology, Shenzhen: radar station video",
+  "url": "https://www.bilibili.com/video/BV1RAmtYhEor/",
+  "cat": "vision/radar",
+  "also": [
+   "media/robot-showcases"
+  ],
+  "kind": "video",
+  "desc": "Official team clip, in Chinese, about its radar station. The level of technical detail is unknown.",
+  "lang": "zh",
+  "access": "Page would not load for our reader; open in a browser",
+  "minor": true
+ },
+ {
+  "id": "f90a44fc",
+  "title": "HITSZ 2024 radar station workspace (ROS 2 Humble)",
+  "url": "https://github.com/Zrj03/HITSZ_Radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Full RMUC 2024 radar code: Livox Mid-70 and Hikrobot camera drivers, point cloud alignment and clustering, neural detection, cluster-to-image matching, referee link and double-damage trigger. The authors say the docs are incomplete.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MPL-2.0",
+  "minor": true,
+  "orig": "南工骁鹰雷达站工作空间"
+ },
+ {
+  "id": "05eba91a",
+  "title": "HKU Astar radar station code for RMUC 2024",
+  "url": "https://github.com/memset0x3f/HKUAstar_Radar_Station_2024",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "ROS 1 Noetic workspace in C++ using a Livox LiDAR and a Hikrobot stereo camera driver, with TensorRT 10.1 on CUDA 11.8. Includes launch and capture scripts and a structure diagram. The README is brief.",
+  "team": "HerKules (The University of Hong Kong)",
+  "season": 2024,
+  "lang": "en",
+  "minor": true,
+  "orig": "Radar Station Source Code of HKU Astar Team in RMUC 2024",
+  "files": [
+   {
+    "name": "Source packages",
+    "url": "https://github.com/memset0x3f/HKUAstar_Radar_Station_2024/tree/main/src"
+   },
+   {
+    "name": "livox_camera_calib (dependency)",
+    "url": "https://github.com/hku-mars/livox_camera_calib"
+   },
+   {
+    "name": "livox_ros_driver (dependency)",
+    "url": "https://github.com/Livox-SDK/livox_ros_driver"
+   }
+  ]
+ },
+ {
+  "id": "11605d3c",
+  "title": "HKUST ENTERPRIZE RM2025 radar station camera auto-calibration",
+  "url": "https://github.com/hkustenterprize-algo/RM2025-Radar-AutoCalibration",
+  "cat": "vision/radar",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "Python scripts to find a radar camera's pose. Matches Canny/Hough image edges to edges from a field point cloud with a rotation search, then ICP and RANSAC PnP. No README; file paths and intrinsics are hard-coded.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true
+ },
+ {
+  "id": "a908c13d",
+  "title": "HORIZON 2025 radar station code: LiDAR and camera on ROS Noetic",
+  "url": "https://github.com/BreCaspian/ROBOMASTER-HORIZON-LiDAR-2025",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++ rework of Shenyang Aerospace University T-UP's 2023 radar program. Fuses LiDAR and camera data with TensorRT and ByteTrack on Ubuntu 20.04. The team no longer maintains it and says the detection models need retraining.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "ROBOMASTER-2025-华北理工大学HORIZON战队-雷达站方案",
+  "files": [
+   {
+    "name": "Demo video",
+    "url": "https://www.bilibili.com/video/BV1AWtgzREbX/"
+   },
+   {
+    "name": "Project wiki",
+    "url": "https://github.com/BreCaspian/ROBOMASTER-HORIZON-LiDAR-2025/wiki"
+   },
+   {
+    "name": "Original T-UP 2023 radar code",
+    "url": "https://github.com/tup-robomaster/RM_Radar2023"
+   }
+  ]
+ },
+ {
+  "id": "ed9f4f9e",
+  "title": "HUST LYRM radar station map viewer for serial debugging (2023)",
+  "url": "https://github.com/HUSTLYRM/RadarDebugger_Monitor",
+  "cat": "vision/radar",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "tool",
+  "desc": "Small Python viewer (pygame, pyserial) that draws the map data a radar station sends over serial. Can be tested through a virtual serial port pair. The README says to run watcher.py, but that file is missing; try main.py.",
+  "team": "LANGYA (Huazhong University of Science and Technology)",
+  "season": 2023,
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "orig": "RadarDebugger_Monitor"
+ },
+ {
+  "id": "2c48ba9f",
+  "title": "Installing the HUST 2023 radar station code",
+  "url": "https://blog.csdn.net/m0_74137224/article/details/138476009",
+  "cat": "vision/radar",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Environment setup for the Huazhong University of Science and Technology team's 2023 radar project: Python 3.8 virtual environment, PyTorch, OpenCV, Albumentations, CUDA and cuDNN, and using the Anaconda environment in PyCharm.",
+  "team": "LANGYA (Huazhong University of Science and Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "华中科技大学雷达站部署"
+ },
+ {
+  "id": "17b1b8fc",
+  "title": "Livox SDK 1 port for Ubuntu 24.04",
+  "url": "https://github.com/mozihe/Livox-SDK-24.04",
+  "cat": "vision/radar",
+  "also": [
+   "parts/lidar-imu"
+  ],
+  "kind": "code",
+  "desc": "Copy of the first-generation Livox SDK set up for Ubuntu 24.04, needed to run a Livox Avia with ROS 2 Jazzy. The T-DT radar README links to it. Its own README is still the original Livox text and lists older Ubuntu versions.",
+  "lang": "both",
+  "minor": true
+ },
+ {
+  "id": "6e9b1387",
+  "title": "Northeastern University (China): radar station development video",
+  "url": "https://www.bilibili.com/video/BV1khD5Y1EQa/",
+  "cat": "vision/radar",
+  "also": [
+   "media/talks"
+  ],
+  "kind": "video",
+  "desc": "Official video, in Chinese, on the team's radar station research. The title mentions a data model; the level of technical detail is unknown.",
+  "lang": "zh",
+  "access": "Page would not load for our reader; open in a browser",
+  "minor": true
+ },
+ {
+  "id": "2eec116f",
+  "title": "Notes on algorithm work shown in the 2020 RoboMaster online review",
+  "url": "https://blog.csdn.net/qq_45165703/article/details/110424844",
+  "cat": "vision/radar",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "article",
+  "desc": "One author's critique of algorithms from the 2020 online review: weak generalization in radar station deep learning, limits of learned armor detection, and open questions on stereo camera baseline length.",
+  "season": 2020,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2020RM线上评审 算法部分概况"
+ },
+ {
+  "id": "d9aaf75f",
+  "title": "PinyRadio: Python modulator and demodulator for RM2026 radar radio signals",
+  "url": "https://bbs.robomaster.com/article/1882730",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Python modulator, demodulator, frame decoder and PyQt viewer for the radar RF task, using a B210mini receiver and PlutoSDR source. One broadcast source only; built for old V1.3.0 rules. Repo (linked in post): SCNU-PIONEER/PinyRadio.",
+  "team": "PIONEER (South China Normal University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "minor": true,
+  "orig": "【RM2026 4-RRC-FSK调制解调】华南师范大学PIONEER",
+  "files": [
+   {
+    "name": "Demo video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7ccd8cbe1ab548edb674871b2d2819b11774259326737/演示效果.mp4"
+   }
+  ]
+ },
+ {
+  "id": "56c2843f",
+  "title": "Python serial link between radar station and referee system (RM2021)",
+  "url": "https://bbs.robomaster.com/article/8699",
+  "cat": "vision/radar",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "article",
+  "desc": "Python version of the official serial protocol, so the radar computer talks to the referee system without a C board. Explains a CRC16 mismatch with Python's crc library, fixed by reversing the output. Code is shown only as screenshots.",
+  "team": "RoboFuture (Zhejiang Fashion Institute of Technology)",
+  "season": 2021,
+  "lang": "zh",
+  "access": "Code only as screenshots; the attachment failed to upload",
+  "minor": true,
+  "orig": "【RM2021-雷达通讯开源】浙江纺织服装职业技术学院-robofuture"
+ },
+ {
+  "id": "055bcb57",
+  "title": "Radar station camera localization in C++ (early framework)",
+  "url": "https://github.com/HarryPotter1tech/alliance_radar_vision_location",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++ base for a radar station: YAML config, OpenCV camera or video input, OBJ field map loading and per-triangle bounding boxes. README lists the locating and recognition modules as skeletons only. Docker setup included.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "alliance_radar_vision_location"
+ },
+ {
+  "id": "ef3dfda5",
+  "title": "Radar station dataset building and YOLO deployment guide",
+  "url": "https://blog.csdn.net/weixin_33402252/article/details/167100831",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets",
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Covers labeling rules, negative samples, YOLO and MMRotate training, camera calibration, PnP angles, TensorRT and serial protocol matching. Lists fixes for dark scenes, low frame rate and rotated-box error.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM雷达站数据集与开源源码：从目标检测到YOLO部署的实战指南"
+ },
+ {
+  "id": "01751697",
+  "title": "Radar station dataset building and YOLO training with TensorRT deployment",
+  "url": "https://blog.csdn.net/weixin_29050513/article/details/166614239",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Small-target workflow: labeling rules, video frame extraction, YOLO format conversion, high-resolution input and anchor clustering. Covers fixes for zero mAP, domain shift, box jitter and out-of-memory errors, then TensorRT/ONNX deployment.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM雷达站数据集构建与YOLO训练部署全流程指南"
+ },
+ {
+  "id": "425db5f9",
+  "title": "Radar station design choices: camera only vs camera plus LiDAR (Triple i, 2026)",
+  "url": "https://bbs.robomaster.com/wiki/24969388/874030",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Compares YOLO detection from a single camera with YOLO plus LiDAR point clouds. Sibling pages cover the anti-drone role, the laptop chosen to run the models, tests on Ubuntu 22.04 with public rosbags, and time-sync risks.",
+  "team": "Triple i (Civil Aviation University of China and Tiangong University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "minor": true,
+  "orig": "3.2.9.5 方案选型设计（雷达）",
+  "files": [
+   {
+    "name": "Role analysis page",
+    "url": "https://bbs.robomaster.com/wiki/24969388/874035"
+   },
+   {
+    "name": "Core features page",
+    "url": "https://bbs.robomaster.com/wiki/24969388/874034"
+   },
+   {
+    "name": "Hardware selection page",
+    "url": "https://bbs.robomaster.com/wiki/24969388/874031"
+   },
+   {
+    "name": "Reliability test plan page",
+    "url": "https://bbs.robomaster.com/wiki/24969388/874027"
+   },
+   {
+    "name": "Risk list page",
+    "url": "https://bbs.robomaster.com/wiki/24969388/874026"
+   }
+  ]
+ },
+ {
+  "id": "22544b66",
+  "title": "Radar station design for RM2026: YOLO deployment, sensors and targets",
+  "url": "https://bbs.robomaster.com/wiki/29208610/1313223",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Starts by comparing YOLO on TensorRT with plain Python inference. Linked pages name a Livox HAP LiDAR and 12 MP Hikvision camera, and set targets: about 5 ms detection, 0.5 m position error, 15 s of continuous laser on a drone.",
+  "team": "Born of Fire (Nanjing University of Aeronautics and Astronautics Jincheng College)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-SA 4.0",
+  "minor": true,
+  "orig": "3.2.7.5方案选型设计",
+  "files": [
+   {
+    "name": "Radar requirements list",
+    "url": "https://bbs.robomaster.com/wiki/29208610/1313236"
+   },
+   {
+    "name": "Radar hardware selection",
+    "url": "https://bbs.robomaster.com/wiki/29208610/1313229"
+   },
+   {
+    "name": "Radar reliability tests",
+    "url": "https://bbs.robomaster.com/wiki/29208610/1313204"
+   }
+  ]
+ },
+ {
+  "id": "963157f1",
+  "title": "Radar station design options, including YOLO on TensorRT vs Python inference",
+  "url": "https://bbs.robomaster.com/wiki/21898602/840693",
+  "cat": "vision/radar",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Weighs YOLO compiled to TensorRT and deployed in C++ against running the original PyTorch or ONNX model in Python. TensorRT is credited with the lowest latency, highest throughput and better resource efficiency.",
+  "team": "Born of Fire (Nanjing University of Aeronautics and Astronautics Jincheng College)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-SA 4.0",
+  "minor": true,
+  "orig": "3.2.7.5方案选型设计"
+ },
+ {
+  "id": "aef39f5e",
+  "title": "Radar station detection from data collection to ONNX with YOLOv5",
+  "url": "https://blog.csdn.net/weixin_29057237/article/details/171323450",
+  "cat": "vision/radar",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Fixed-camera radar detection using YOLOv5 nano/small at 640 input. Covers sampling under varied lighting, COCO/YOLO conversion, splitting data by scene, ROI cropping, matching preprocessing, coordinate offset fixes and ONNX export.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM雷达站数据集与开源源码：从采集标注到ONNX部署的检测链路"
+ },
+ {
+  "id": "812968b0",
+  "title": "Radar station detection: data collection, YOLOv8 tuning and Jetson deployment",
+  "url": "https://blog.csdn.net/weixin_29039773/article/details/164244902",
+  "cat": "vision/radar",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Covers spotting small, fast targets from a fixed camera: frame sampling, three-class labeling, a YOLOv8 P2 layer, distillation and TensorRT quantization on Jetson. Notes trouble with light flicker, overfitting and label offset.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster雷达站目标检测：数据采集、YOLOv8优化与边缘部署实战"
+ },
+ {
+  "id": "cda36eec",
+  "title": "Radar station detection: dataset collection to YOLOv5 baseline training",
+  "url": "https://blog.csdn.net/weixin_30558697/article/details/166614238",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Covers radar-view data capture, YOLO vs COCO labels, syncing timestamps with gimbal angle, YOLOv5 settings (imgsz=1280, rotation augmentation off), mapping detections back to coordinates, and five common training failures.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM雷达站数据集与开源源码：从数据采集到基线训练全流程"
+ },
+ {
+  "id": "4c0d0e52",
+  "title": "Radar station perception pipeline with monocular camera and LiDAR (project page)",
+  "url": "https://chuan7one.github.io/portfolio/radar-station/",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Short write-up with no code or files linked. Three-stage target detection on camera images, ray-based matching to LiDAR measurements, then tracks that give each robot's class and estimated position.",
+  "team": "WINGS OF DREAM (Harbin Engineering University)",
+  "lang": "en",
+  "minor": true,
+  "orig": "Radar Station - Chuanhe Zhou"
+ },
+ {
+  "id": "660d891a",
+  "title": "Radar station plan: SDR signal decoding and test targets",
+  "url": "https://bbs.robomaster.com/wiki/23121970/872433",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Test targets for decoding radio signals at 432.2 to 434.92 MHz: 95% success over 10 minutes, 90% decoding of 6-character keys within 3 s under -10 dBm interference. Related pages: AD9361 and Zynq 7020 SDR, camera, neural networks.",
+  "team": "Team Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "minor": true,
+  "orig": "3.2.7.7可靠性测试方案",
+  "files": [
+   {
+    "name": "Parts selection page",
+    "url": "https://bbs.robomaster.com/wiki/23121970/872436"
+   },
+   {
+    "name": "Design comparison page",
+    "url": "https://bbs.robomaster.com/wiki/23121970/872435"
+   },
+   {
+    "name": "Core features page",
+    "url": "https://bbs.robomaster.com/wiki/23121970/872438"
+   }
+  ]
+ },
+ {
+  "id": "9c215e1d",
+  "title": "Radar station requirements list: camera, LiDAR, GPU PC and software",
+  "url": "https://github.com/Franpin/WDR-RoboMaster-Lidar/blob/main/%E8%B5%84%E6%96%99/%E6%8A%80%E6%9C%AF%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90--%E9%9B%B7%E8%BE%BE%E7%AB%99%28%E6%9C%80%E6%96%B0%29.docx",
+  "cat": "vision/radar",
+  "kind": "report",
+  "desc": "Short parts and task list for a radar station: MV-UBS31GM camera, Livox Mid-70 LiDAR, GPU PC with 12 GB or more of video memory, PyQt interface and referee system link. The folder also has a technical report, not reviewed here.",
+  "team": "Wandering (Hefei University of Technology, Xuancheng)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "技术需求分析--雷达站(最新).docx",
+  "files": [
+   {
+    "name": "Requirements (Word)",
+    "url": "https://raw.githubusercontent.com/Franpin/WDR-RoboMaster-Lidar/main/%E8%B5%84%E6%96%99/%E6%8A%80%E6%9C%AF%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90--%E9%9B%B7%E8%BE%BE%E7%AB%99%28%E6%9C%80%E6%96%B0%29.docx"
+   },
+   {
+    "name": "Technical report (Word)",
+    "url": "https://raw.githubusercontent.com/Franpin/WDR-RoboMaster-Lidar/main/%E8%B5%84%E6%96%99/%E9%9B%B7%E8%BE%BE%E7%AB%99%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.doc"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1Z34y1Q7te/?spm_id_from=333.999.0.0"
+   }
+  ]
+ },
+ {
+  "id": "74d8a1fd",
+  "title": "Radar station SDR link: GFSK signal and jamming-key decoding with GNU Radio",
+  "url": "https://github.com/Alliance-Algorithm/alliance_radar_sdr",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "GNU Radio flowgraphs transmit GFSK through a Pluto SDR and demodulate it. Python tools build test frames and parse robot position, HP, ammo, economy and the 6-byte noise key over TCP. Frame slicing and CRC checks are still to do.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "alliance_radar_sdr"
+ },
+ {
+  "id": "abd2bc42",
+  "title": "Radar station vision: labeling, YOLO training and TensorRT/ROS deployment",
+  "url": "https://blog.csdn.net/weixin_32377497/article/details/170876474",
+  "cat": "vision/radar",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Covers labeling, data splits, small-object augmentation, YOLO training, ONNX export, TensorRT FP16 accuracy loss, single-camera calibration, ROS sync and serial position reports. Its title promises data and code; no link confirmed.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "雷达站数据集与源码：从标注训练到TensorRT/ROS部署"
+ },
+ {
+  "id": "748e2138",
+  "title": "Radar station vision: YOLO detection to PnP coordinates",
+  "url": "https://blog.csdn.net/weixin_33309048/article/details/171116782",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Covers dataset structure, VOC-to-YOLO label conversion, training at 960 resolution for small targets, camera calibration, PnP positioning, Kalman tracking and serial output. Dataset and code downloads were not verified.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM雷达站数据集与源码：从YOLO检测到PnP坐标解算全链路"
+ },
+ {
+  "id": "6a2bde91",
+  "title": "Radar station with camera-LiDAR fusion and YOLOv5 on TensorRT",
+  "url": "https://github.com/wjc123751/RoboMaster-Lidar-Project",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "ROS Noetic C++ workspace with camera and Livox drivers, camera-LiDAR calibration, YOLOv5 on TensorRT, PnP positioning and serial output. README claims 60 FPS and under 5 cm error, but its model download link is a placeholder.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster Radar Station System"
+ },
+ {
+  "id": "c2495d42",
+  "title": "Radar4RM: LiDAR-to-map calibration for the radar station",
+  "url": "https://github.com/ggamaz/Radar4RM",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++ packages for a radar station with a Livox LiDAR. The one listed feature is direct calibration of the LiDAR against a field map. Depends on Ceres, Sophus, Eigen, Iridescence and livox_ros_driver2. Short README with no usage steps.",
+  "lang": "en",
+  "license": "MIT (stated in README, no license file)",
+  "minor": true,
+  "orig": "Radar4RM"
+ },
+ {
+  "id": "dbe13d5d",
+  "title": "RadarDisplayer: web display for the radar station with ROS1 backend",
+  "url": "https://github.com/bismarckkk/RadarDisplayer",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "React front end with a Flask/rospy backend. Shows several cameras, draws shapes sent over ROS topics, sends drawings back for camera extrinsic calibration, and estimates robot HP limits. Needs Python 3. Repo is archived.",
+  "team": "Changkong Yufeng (Nanjing University of Aeronautics and Astronautics)",
+  "season": 2022,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "RadarDisplayer",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/8816"
+   }
+  ]
+ },
+ {
+  "id": "ae287b70",
+  "title": "RM2023 radar station code with YOLOv7 and map projection",
+  "url": "https://github.com/CH053N0N3/CSU-radar-23-season",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python radar station for a Daheng industrial camera. YOLOv7 finds robots, a four-point calibration maps them onto the field map, and results go out over serial. The readme credits the Shanghai Jiao Tong University radar release.",
+  "team": "FYT (Central South University)",
+  "season": 2023,
+  "lang": "zh",
+  "access": "Trained weights are not included; supply your own .pt file",
+  "minor": true,
+  "orig": "Robomaster2023 CSU FYT Radar",
+  "files": [
+   {
+    "name": "SJTU radar station code it credits",
+    "url": "https://github.com/COMoER/LCR_sjtu"
+   }
+  ]
+ },
+ {
+  "id": "d4096657",
+  "title": "RM2026 radar station armor aiming program",
+  "url": "https://github.com/Insely/26_Radar_Vision",
+  "cat": "vision/radar",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Multithreaded C++17 and OpenCV program that pairs armor light bars from a Hikvision industrial camera, then sends yaw and pitch error plus a fire command over serial. YAML config, demo video mode and Ubuntu 22.04 setup steps.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "26赛季雷达自瞄方案"
+ },
+ {
+  "id": "ab552361",
+  "title": "RM2026 radar station plan with anti-drone gimbal",
+  "url": "https://bbs.robomaster.com/wiki/23894663/858101",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Compares single-model YOLO with two-stage robot-then-armor detection. Sets targets of under 0.8 m position error and 0.5 degree gimbal pointing error at 50 m. Lists Hikvision cameras, an RTX 4060 laptop, tests and risks.",
+  "team": "SKY Team (Hefei University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "minor": true,
+  "orig": "3.2.7 雷达"
+ },
+ {
+  "id": "75ebad15",
+  "title": "RM_Radar2023 setup guide: LiDAR and camera radar station from TUP",
+  "url": "https://blog.csdn.net/gitblog_00989/article/details/142276393",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Third-party quick start for TUP's radar station code, which combines a LiDAR and an industrial camera under ROS to detect and locate robots. Covers environment setup, cloning and dependencies.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM_Radar2023雷达系统搭建与使用教程"
+ },
+ {
+  "id": "d79cb710",
+  "title": "RoboMaster 2020 radar station detection with YOLOv3 and RealSense",
+  "url": "https://github.com/se7ven012/Robomaster2020-Radar-station",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Early Python detector in Keras-YOLOv3 and Darknet versions using a RealSense camera. README covers labeling format and training. Depth filtering and multi-camera coverage were still planned. Python 3.5, TensorFlow 1.6.",
+  "season": 2020,
+  "lang": "en",
+  "minor": true,
+  "orig": "Robomasters 2020 radar system"
+ },
+ {
+  "id": "75fd7e58",
+  "title": "Single-camera radar station code used by Shenyang Ligong Ambition in 2025",
+  "url": "https://github.com/zhuanyelushu/ambitionlidar2025",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python code adapted from Xiamen University of Technology's PFA team. One Hikvision or USB camera, YOLOv5 robot and armor weights, Kalman or sliding-window filter, referee serial link. README warns the 2025 height mask has a major bug.",
+  "team": "Ambition (Shenyang Ligong University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "GPL-2.0",
+  "minor": true,
+  "orig": "厦门理工学院PFA战队单目相机雷达站算法开源（沈阳理工大学Ambition25赛季雷达站实际上场代码）",
+  "files": [
+   {
+    "name": "Match recording forum post",
+    "url": "https://bbs.robomaster.com/article/716337?source=8"
+   }
+  ]
+ },
+ {
+  "id": "22975747",
+  "title": "SRM Radar 2027: early radar station code with LiDAR",
+  "url": "https://github.com/MIR-YHANG/srm_radar_2027",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Mostly C++ radar station project with driver, LiDAR and vision interface folders, plus a Python fake referee script. No README, so expect to read the source.",
+  "season": 2027,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster 2027 雷达站项目"
+ },
+ {
+  "id": "8bf0539c",
+  "title": "SuperPower 2025 radar station plan: dual LiDAR and ROS 2 move",
+  "url": "https://bbs.robomaster.com/wiki/988098/65961",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Lists limits of the 2024 radar: i5-9th-gen computer, low camera resolution, sparse Mid-70 point cloud and slow calibration. Plans dual-LiDAR fusion, depth-map positioning, semi-automatic field calibration and a move from ROS 1 to ROS 2.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "minor": true,
+  "orig": "3.2.7 雷达"
+ },
+ {
+  "id": "c5eb9790",
+  "title": "SZTU Hanjiang RM2022 radar station code with ONNX models",
+  "url": "https://github.com/SZTU-hj-Visual-algorithm/2022-Team-layer",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Small C++ CMake program from the 2022 season with two source modules, camera capture and YOLO detection. Includes two ONNX models (best.onnx, fix.onnx) and a class name list. No README.",
+  "team": "HanJiang (Shenzhen Technology University)",
+  "season": 2022,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2022赛季悍匠视觉组雷达代码，仅有雷达"
+ },
+ {
+  "id": "6e1f70dd",
+  "title": "T-DT 2026 SDR radio receiver and decoder (third-party reproduction)",
+  "url": "https://github.com/XeuLes/TDT_sdr",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "GNU Radio 3.10 flowgraphs for red and blue sides that receive the information and jamming signals in parallel with one SDR. GFSK output goes over ZeroMQ to a ROS 2 node for CRC checks and parsing. Personal repo reproducing T-DT's release.",
+  "team": "TDT (Northeastern University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "TDT开源sdr复现"
+ },
+ {
+  "id": "e75c4c38",
+  "title": "TOE 2023 radar station: ROS packages for detection, map position, serial and UI",
+  "url": "https://github.com/DJTU-RM-TOE/TOE-rm-radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++ radar station split into detector, serial, UI, keyboard and master packages. One node finds robots in the image, another converts them to field map positions. The README only lists nodes and messages.",
+  "team": "TOE (Dalian Jiaotong University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "TOE-rm-radar"
+ },
+ {
+  "id": "a44ff423",
+  "title": "TUP RM2026 radar station development plan",
+  "url": "https://bbs.robomaster.com/wiki/21459839/1102616",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Plan only; the team is short of people, so radar is not a high priority. Proposes a lighter tracker, updated cuDNN inference and a ROS 2 rewrite of the Ubuntu 20, ROS 1 Noetic code. Uses a Mid-70 LiDAR and USB camera.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC0 1.0",
+  "minor": true,
+  "orig": "3.2.7.2核心研发功能点",
+  "files": [
+   {
+    "name": "Requirements list",
+    "url": "https://bbs.robomaster.com/wiki/21459839/1102615"
+   },
+   {
+    "name": "Hardware selection",
+    "url": "https://bbs.robomaster.com/wiki/21459839/1102613"
+   },
+   {
+    "name": "Software stack comparison",
+    "url": "https://bbs.robomaster.com/wiki/21459839/1102612"
+   },
+   {
+    "name": "Test plan",
+    "url": "https://bbs.robomaster.com/wiki/21459839/1102609"
+   }
+  ]
+ },
+ {
+  "id": "d5d66e62",
+  "title": "Vision-only radar station localization demo, 2024",
+  "url": "https://www.bilibili.com/video/BV1hw4m1a7Wa/",
+  "cat": "vision/radar",
+  "also": [
+   "media/robot-showcases"
+  ],
+  "kind": "video",
+  "desc": "Five-minute demo of locating robots from the radar station with vision only. The author built it after reading the Xiamen University of Technology open-source release, ahead of the 2024 nationals.",
+  "season": 2024,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM雷达纯视觉定位"
+ },
+ {
+  "id": "b6bf6911",
+  "title": "WDR radar station source code with YOLOv4 and Livox LiDAR support",
+  "url": "https://github.com/Franpin/WDR-RoboMaster-Lidar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Two radar station codebases uploaded in October 2022: the team's first-generation YOLOv4 program for Linux, started with one script, and a framework from Shanghai Jiao Tong University that works with Livox LiDAR. Demo video linked.",
+  "team": "Wandering (Hefei University of Technology, Xuancheng)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "合肥工业大学WDR战队雷达站源码",
+  "files": [
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1Z34y1Q7te/?spm_id_from=333.999.0.0"
+   }
+  ]
+ }
+]

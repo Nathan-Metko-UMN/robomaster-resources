@@ -1,0 +1,1271 @@
+[
+ {
+  "id": "4fa31a07",
+  "title": "BMI088 IMU on the RoboMaster Type C board: SPI driver and Mahony attitude estimation",
+  "url": "https://blog.csdn.net/asdashhv/article/details/125022506",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Two posts using STM32 HAL. One reads the BMI088 over SPI: CubeMX pins, reset, register map and delays. The other runs Mahony AHRS at 1 kHz from TIM1, converts quaternions to Euler angles and notes a sampleFreq fix.",
+  "lang": "zh",
+  "best": true,
+  "orig": "大疆C板利用BMI088传感器进行姿态解算",
+  "files": [
+   {
+    "name": "Companion post: reading BMI088 data over SPI",
+    "url": "https://blog.csdn.net/asdashhv/article/details/124413960"
+   }
+  ]
+ },
+ {
+  "id": "1f952fc0",
+  "title": "How ARUW cut IMU yaw drift",
+  "url": "https://forums.arc-robotics.org/t/sumedhs-imu-saga/228",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "article",
+  "desc": "Drift per match fell from over 100 degrees to about 5 on the Type A board, mainly by calibrating at a stable temperature. Also covers BMI088 oversampling, why the magnetometer failed near motors, and the $20 ISM330DHCX.",
+  "team": "ARUW (University of Washington)",
+  "season": 2025,
+  "lang": "en",
+  "best": true
+ },
+ {
+  "id": "3325c428",
+  "title": "Kalman Filter Explained Through Examples (kalmanfilter.net)",
+  "url": "https://www.kalmanfilter.net/",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "course",
+  "desc": "English guide that teaches the Kalman filter through worked numbers, such as a radar tracking an aircraft. Free one-page overview and step-by-step web tutorial with derivations, no prior knowledge needed. EKF, UKF and sensor fusion are in the paid book.",
+  "lang": "en",
+  "best": true
+ },
+ {
+  "id": "2d974c83",
+  "title": "Mahony attitude estimation notes, six-axis and nine-axis",
+  "url": "https://www.cnblogs.com/WangHongxi/p/12357230.html",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "article",
+  "desc": "The linked part 1 builds the six-axis filter: rotation matrices, quaternions, then PI correction of the gyro from the accelerometer, with commented C code. Part 2, a separate post, adds the magnetometer and warns that gimbal magnetic noise can make it worse.",
+  "season": 2020,
+  "lang": "zh",
+  "best": true,
+  "orig": "Mahony姿态解算算法笔记（一）（二）- WangHongxi",
+  "files": [
+   {
+    "name": "Part 2: nine-axis version",
+    "url": "https://www.cnblogs.com/WangHongxi/p/12398197.html"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/wiki/4574/7420"
+   },
+   {
+    "name": "Part 1: 6-axis (forum)",
+    "url": "https://bbs.robomaster.com/article/7419"
+   },
+   {
+    "name": "Part 1: 6-axis (blog)",
+    "url": "https://www.cnblogs.com/HongxiWong/p/12357230.html"
+   },
+   {
+    "name": "Part 2: 9-axis (blog)",
+    "url": "https://www.cnblogs.com/HongxiWong/p/12398197.html"
+   },
+   {
+    "name": "Original algorithm source (x-io)",
+    "url": "https://x-io.co.uk/open-source-imu-and-ahrs-algorithms/"
+   }
+  ]
+ },
+ {
+  "id": "6a64df75",
+  "title": "Quaternion EKF attitude estimation example for the RoboMaster Type C board",
+  "url": "https://github.com/WangHongxi2001/RoboMaster-C-Board-INS-Example",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS project that reads the board's BMI088 IMU at about 1 kHz. The EKF estimates x/y gyro bias and rejects motion acceleration with a chi-square test. The README derives the math and plots it against Mahony. Keil or Makefile build.",
+  "team": "WINGS OF DREAM (Harbin Engineering University)",
+  "season": 2022,
+  "lang": "zh",
+  "best": true,
+  "orig": "惯导姿态解算项目",
+  "files": [
+   {
+    "name": "Algorithm write-up (PDF)",
+    "url": "https://github.com/WangHongxi2001/RoboMaster-C-Board-INS-Example/blob/master/README.pdf"
+   },
+   {
+    "name": "QuaternionEKF.c",
+    "url": "https://github.com/WangHongxi2001/RoboMaster-C-Board-INS-Example/blob/master/Components/Algorithm/QuaternionEKF.c"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/wexhi/Robomaster_9-10"
+   }
+  ]
+ },
+ {
+  "id": "49695c68",
+  "title": "Understanding Kalman Filters: 7-part MATLAB video series",
+  "url": "https://www.youtube.com/playlist?list=PLn8PRpmsu08pzi6EMiYnR-076Mh-q3tWr",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "course",
+  "desc": "Explains state observers, optimal estimation and the filter algorithm, then nonlinear estimators. The last two parts build a Kalman filter and an extended Kalman filter in Simulink.",
+  "lang": "en",
+  "best": true
+ },
+ {
+  "id": "631ea886",
+  "title": "Why friction wheel vibration corrupts IMU pitch, and how to fix it",
+  "url": "https://bbs.robomaster.com/article/1972619",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "article",
+  "desc": "Traces a slow false pitch swing of 0.01 rad (5 cm at 5 m) to two friction wheels near 100 Hz at slightly different speeds, mixed by Mahony's accelerometer normalization. A 20 Hz accelerometer low-pass cut it to 13%. Also tests notch, lower Kp and VQF.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "【RM2026】摩擦轮振动导致 IMU 姿态异常的分析、解决和利用"
+ },
+ {
+  "id": "2cec00ad",
+  "title": "XRobot Madgwick attitude estimation module",
+  "url": "https://github.com/xrobot-org/MadgwickAHRS",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "C++ LibXR module that fuses gyro and accelerometer topics with the Madgwick filter and publishes quaternion and Euler angles. Shell commands print data for the VOFA+ plotter and measure yaw drift over 10 s.",
+  "team": "XRobot",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "基于 Madgwick 梯度下降算法的姿态和航向参考系统（AHRS）模块"
+ },
+ {
+  "id": "e5cadb48",
+  "title": "Accelerometer integration simulation: estimating speed and position from IMU data",
+  "url": "https://www.yuque.com/addisionharry/technologycompetition/kipck4rpnp6cgxwk",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Simulates a motion source, actuator and virtual accelerometer, then compares direct integration, removing the DC part, band-pass filtering before integration, and fusing the results. An archive is attached.",
+  "season": 2023,
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "加速度计数据积分仿真",
+  "files": [
+   {
+    "name": "Attached archive (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1684415620016-4e8aa7c0-07cd-4ea0-9c1d-3166b8d54ba9.7z"
+   }
+  ]
+ },
+ {
+  "id": "79041502",
+  "title": "Attitude estimation collection: Mahony, Madgwick, PSINS and RoboMaster EKF",
+  "url": "https://github.com/wxr-npu/AHRS_collect",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "Mahony and Madgwick filters in C, the PSINS C++ library, an STM32F4 quaternion EKF project and the RoboMaster C Board INS example, plus notes on rotations, Kalman filters and magnetometer calibration.",
+  "lang": "zh",
+  "orig": "AHRS-航姿解算资料汇总",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/wxr-npu/AHRS_collect/tree/master/doc"
+   },
+   {
+    "name": "ENU attitude angles.docx",
+    "url": "https://raw.githubusercontent.com/wxr-npu/AHRS_collect/master/doc/%E4%B8%9C%E5%8C%97%E5%A4%A9%E5%A7%BF%E6%80%81%E8%A7%92.docx"
+   },
+   {
+    "name": "Kalman filter notes.docx",
+    "url": "https://raw.githubusercontent.com/wxr-npu/AHRS_collect/master/doc/%E5%8D%A1%E5%B0%94%E6%9B%BC%E6%BB%A4%E6%B3%A2%E5%99%A8%E7%AC%94%E8%AE%B0.docx"
+   },
+   {
+    "name": "Inertial navigation formulas.docx (30 MB)",
+    "url": "https://raw.githubusercontent.com/wxr-npu/AHRS_collect/master/doc/%E6%83%AF%E5%AF%BC%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%8F.docx"
+   },
+   {
+    "name": "Magnetometer calibration.docx",
+    "url": "https://raw.githubusercontent.com/wxr-npu/AHRS_collect/master/doc/%E7%A3%81%E5%8A%9B%E8%AE%A1%E6%A0%A1%E5%87%86.docx"
+   }
+  ]
+ },
+ {
+  "id": "dd85b0a5",
+  "title": "Attitude estimation on the RoboMaster C board with BMI088",
+  "url": "https://blog.csdn.net/weixin_29195217/article/details/158873715",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Walks from the SPI driver (chip-select timing, dummy bytes, accelerometer wake-up) to static calibration, then complementary and Mahony quaternion filters run from a timer interrupt on STM32F407. The title says full code is included.",
+  "lang": "zh",
+  "orig": "从零开始：用RoboMaster开发板C型+BMI088实现姿态解算（附完整代码）"
+ },
+ {
+  "id": "a44251bc",
+  "title": "BMI088 attitude estimation on the C board using only a timer interrupt",
+  "url": "https://blog.csdn.net/weixin_30699955/article/details/95344214",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Reads the BMI088 over SPI and runs a Mahony filter in a 1 ms TIM1 interrupt, with no DMA or FreeRTOS. Covers sensor initialization, SPI timing and troubleshooting. Author reports gimbal pitch accuracy of about 0.5 degrees.",
+  "lang": "zh",
+  "orig": "RoboMaster C板实战：不用DMA和FreeRTOS，只用TIM定时器搞定BMI088姿态解算"
+ },
+ {
+  "id": "1e8f3ff8",
+  "title": "BMI088 IMU on the RoboMaster C board: SPI pitfalls and Mahony attitude estimation",
+  "url": "https://blog.csdn.net/weixin_31476015/article/details/166555209",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Explains the BMI088's two chip selects, SPI mode 0/3, init order, range conversion and temperature compensation on the STM32F407, then Mahony filter tuning, zero-bias calibration and vibration damping.",
+  "lang": "zh",
+  "orig": "大疆C板与BMI088实战避坑指南：SPI通信与姿态解算"
+ },
+ {
+  "id": "c8083303",
+  "title": "C board and BMI088 IMU: five common problems from SPI to attitude estimation",
+  "url": "https://blog.csdn.net/weixin_29189373/article/details/158900432",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Troubleshooting guide for the BMI088 on the DJI C board: SPI Mode 3 setup, 16-bit two's complement decoding, zero-bias calibration, 1 kHz timer sampling, Mahony Kp/Ki tuning, and power ripple and noise reduction.",
+  "lang": "zh",
+  "orig": "大疆C板+BMI088传感器避坑指南：从SPI通信到姿态解算的5个常见问题"
+ },
+ {
+  "id": "ee68084d",
+  "title": "C source rebuilt from the RoboMaster C board AHRS.lib attitude library",
+  "url": "https://github.com/nuaa-rm/mcu_ahrs",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "Plain C99 version of the closed AHRS.lib, rebuilt from its ARM disassembly with the same public API. Quaternion filter with gyro integration and accelerometer correction; magnetometer sets only the initial yaw. Needs no CMSIS.",
+  "team": "Changkong Yufeng (Nanjing University of Aeronautics and Astronautics)",
+  "lang": "zh",
+  "orig": "C板 AHRS.lib姿态解算库反编译"
+ },
+ {
+  "id": "f6bdd78c",
+  "title": "DCM tutorial: orientation kinematics and IMU fusion",
+  "url": "http://www.starlino.com/dcm_tutorial.html",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Derives the direction cosine matrix, then a complementary filter that fuses gyroscope, accelerometer and optional magnetometer data. Code is linked on Google Code, not shown in the article. Needs basic matrix math.",
+  "lang": "en",
+  "orig": "DCM Tutorial – An Introduction to Orientation Kinematics",
+  "files": [
+   {
+    "name": "Tutorial PDF (Rev 0.1 draft)",
+    "url": "https://www.starlino.com/wp-content/uploads/data/dcm_tutorial/Starlino_DCM_Tutorial_01.pdf"
+   },
+   {
+    "name": "IMU Guide (read first)",
+    "url": "https://www.starlino.com/imu_guide.html"
+   }
+  ]
+ },
+ {
+  "id": "637a826b",
+  "title": "EKF attitude estimation with the 9-axis IMU on the RoboMaster C board",
+  "url": "https://blog.csdn.net/weixin_31476015/article/details/168093227",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Quaternion extended Kalman filter for STM32. Covers gyro bias modeling, asynchronous accelerometer and magnetometer updates, covariance adjustment, rejection of motion and magnetic disturbance, and parameter tuning.",
+  "lang": "zh",
+  "orig": "RM赛事C型板九轴IMU卡尔曼滤波姿态解算实战"
+ },
+ {
+  "id": "3dcf472a",
+  "title": "Error-state Kalman filter in C++ with 6-axis IMU attitude demo",
+  "url": "https://github.com/xinyang-go/eskf",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "C++ error-state Kalman filter (ESKF) with a small attitude fusion example for a 6-axis IMU. Depends on Eigen3, Ceres Solver 2 and pybind11. The README is short and links two Zhihu articles that explain the theory and the code.",
+  "lang": "zh",
+  "orig": "误差状态卡尔曼滤波器(Error State Kalman Filter, ESKF)",
+  "files": [
+   {
+    "name": "Article 1: ESKF theory",
+    "url": "https://zhuanlan.zhihu.com/p/545370811"
+   },
+   {
+    "name": "Article 2: implementation",
+    "url": "https://zhuanlan.zhihu.com/p/545525697"
+   }
+  ]
+ },
+ {
+  "id": "1b6223b4",
+  "title": "Finding the inertia and damping of an MF9025 wheel motor",
+  "url": "https://xianmengxi.github.io/2023/10/15/lun-gu-dian-ji-can-shu-bian-shi/",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "article",
+  "desc": "Logs torque and speed of a free-spinning MF9025 in Ozone and fits a first-order transfer function in MATLAB: 88.56% fit, J = 0.0003636, B = 0.00388. Then estimates load torque to detect wheel lift or slip. Links a Kalman filter tutorial.",
+  "team": "LANGYA (Huazhong University of Science and Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "orig": "轮毂电机参数辨识 / 卡尔曼滤波系列教程",
+  "files": [
+   {
+    "name": "Kalman series introduction",
+    "url": "https://xianmengxi.github.io/2023/09/10/qia-er-man-lu-bo-xi-lie-xu/"
+   },
+   {
+    "name": "From low-pass filter to Kalman filter",
+    "url": "https://xianmengxi.github.io/2023/10/15/qia-er-man-lu-bo-xi-lie-jiao-cheng-cong-yi-jie-di-tong-lu-bo-dao-qia-er-man-lu-bo/"
+   }
+  ]
+ },
+ {
+  "id": "77d118f8",
+  "title": "First-order low-pass filters for RoboMaster embedded control",
+  "url": "https://blog.csdn.net/weixin_49837118/article/details/147879490",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Derives the first-order low-pass filter from an inertial system and gives its discrete update formula for STM32. Covers gyro denoising, encoder speed smoothing, and how cutoff frequency and phase lag affect PID stability.",
+  "lang": "zh",
+  "orig": "对信号处理及滤波器的理解---基于robomaster机器人嵌入式控制系统"
+ },
+ {
+  "id": "92324f89",
+  "title": "Fixing C board IMU drift: BMI088 mounting, axes and calibration",
+  "url": "https://blog.csdn.net/weixin_30279315/article/details/99135181",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "article",
+  "desc": "Blames failed calibration on mounting error and mismatched axes. Covers mapping sensor orientation, building the rotation matrix, damping material, cable strain relief, screw torque and checking drift with static samples.",
+  "lang": "zh",
+  "orig": "别再只调参数了！搞定大疆RoboMaster C板IMU零漂，你得先懂传感器安装与坐标系"
+ },
+ {
+  "id": "ccc15e93",
+  "title": "Gimbal yaw angle and rate from wheel motors, without an IMU",
+  "url": "https://github.com/SourceLizi/chassis_resolve_example",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "C module that computes absolute gimbal yaw from four M3508 mecanum wheel motors and a GM6020 yaw motor on the Type A board. Has a PDF write-up and drift calibration steps. The author says accuracy still falls short.",
+  "team": "PIONEER (South China Normal University)",
+  "season": 2021,
+  "lang": "zh",
+  "license": "GPL-2.0; README also bars commercial use without the author's permission",
+  "orig": "无IMU代码示例",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/8475"
+   },
+   {
+    "name": "Theory document (PDF)",
+    "url": "https://github.com/SourceLizi/chassis_resolve_example/blob/main/doc.pdf"
+   }
+  ]
+ },
+ {
+  "id": "fe668bf6",
+  "title": "GM6020 speed estimate from a Kalman filter with speed-dependent noise",
+  "url": "https://bbs.robomaster.com/article/1938355",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Fuses encoder position with the motor's coarse (1 RPM) speed feedback, trusting position more at low speed. No-load bench test against an E6B2 encoder: jitter down 16-49%, error down 3-7%, worse at standstill. Author calls it a toy project.",
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "orig": "【电控小巧思】6020的神秘速度反馈和奇妙变噪卡尔曼",
+  "files": [
+   {
+    "name": "C source (needs the author's own headers, not attached)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b7c209d6745649c8bdf6cb004ee04d2e1786770627727/chassis_task.c"
+   }
+  ]
+ },
+ {
+  "id": "9af8aaff",
+  "title": "Gyroscope Q&A: drift, update rate and gimbal stability (RM Roundtable 17)",
+  "url": "https://bbs.robomaster.com/wiki/697214/6229",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "thread",
+  "desc": "19 answered questions on IMUs in gimbals. Advises 500 Hz or faster feedback, averaging data at rest to remove zero drift (about 1 deg/min left on the Type A board's MPU6500), complementary filtering over the built-in DMP, and mounting near the center axis.",
+  "season": 2019,
+  "lang": "zh",
+  "orig": "「2019」「RM圆桌」第十七期 陀螺仪"
+ },
+ {
+  "id": "4be889da",
+  "title": "How gyroscopes keep a robot driving straight",
+  "url": "https://bbs.robomaster.com/wiki/697214/6139",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "article",
+  "desc": "Beginner explainer on MEMS gyroscopes using the ADI ADIS16470: the Coriolis principle, integrating rate to angle, temperature drift and its hardware or software fixes, and fusing a magnetometer with Kalman or complementary filters.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2019,
+  "lang": "zh",
+  "orig": "「2019-11」【每周分享】陀螺仪：少了我你连直线都走不了！",
+  "files": [
+   {
+    "name": "What is PID control in robot competitions? (WeChat article)",
+    "url": "http://mp.weixin.qq.com/s?__biz=MzA3ODg5MTIxOQ==&mid=2651204661&idx=1&sn=d1171492435c0ccc258f2ac915ec1538&chksm=84495d89b33ed49f83e26578923429396807aea7e5cc47641de66ee4ace008507889e584be7d&scene=21#wechat_redirect"
+   }
+  ]
+ },
+ {
+  "id": "54432532",
+  "title": "How much the STM32H7 cache speeds up attitude estimation",
+  "url": "https://bbs.robomaster.com/article/18269",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "One quaternion EKF timed in SystemView: 220-230 us on an STM32F407 at 168 MHz; on an STM32H723, 200-205 us at 480 MHz, 100-105 us with cache on, 93-95 us overclocked to 640 MHz. Timings only; the cache setup guide was promised for later.",
+  "lang": "zh",
+  "orig": "【开源预告】通过STM32H7系列Cache加速陀螺仪解算",
+  "files": [
+   {
+    "name": "Attitude EKF code used in the test (GitHub)",
+    "url": "https://github.com/WangHongxi2001/RoboMaster-C-Board-INS-Example"
+   },
+   {
+    "name": "Same author: H7 RAM regions and which DMA can reach them (forum post)",
+    "url": "https://bbs.robomaster.com/article/55648"
+   }
+  ]
+ },
+ {
+  "id": "ec4610db",
+  "title": "IMU attitude estimation series, final part: error-state Kalman filter",
+  "url": "https://sourcelizi.github.io/202311/imu-practice3/",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "article",
+  "desc": "Builds a six-axis error-state Kalman filter from Joan Sola's paper: prediction, update and reset steps. Code on GitHub runs on an STM32F302 with a QMI8658C IMU. No gyro bias estimate; strong motion still disturbs yaw. Follows quaternion and DCM posts.",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "IMU算法：终 | 算法设计实践：采用ESKF的解算",
+  "files": [
+   {
+    "name": "BMI088 driver on the Type C board",
+    "url": "https://sourcelizi.github.io/202204/bmi088-drv-setup/"
+   },
+   {
+    "name": "Quaternion-based filter",
+    "url": "https://sourcelizi.github.io/202304/imu-practice/"
+   },
+   {
+    "name": "DCM-based filter",
+    "url": "https://sourcelizi.github.io/202307/imu-practice2/"
+   },
+   {
+    "name": "Understanding the Kalman filter",
+    "url": "https://sourcelizi.github.io/202204/explaining-kalman-filter/"
+   }
+  ]
+ },
+ {
+  "id": "4569ccac",
+  "title": "Kalman filter course from theory to practice (5-part video)",
+  "url": "https://www.bilibili.com/video/BV1Rh41117MT",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "video",
+  "desc": "Five parts, about 82 minutes: overview, filtering basics, plain-language walk through the equations, then going from theory to practice. Aims to leave viewers able to design their own filter. Posted January 2021, about 839,000 plays.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "lang": "zh",
+  "orig": "从放弃到精通！卡尔曼滤波从理论到实践~"
+ },
+ {
+  "id": "3f7d4057",
+  "title": "Kalman filter explained for RoboMaster control members",
+  "url": "https://yuanluochen.github.io/posts/kalman-filter-%E7%9A%84%E4%B8%AA%E4%BA%BA%E7%90%86%E8%A7%A3/index.html",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Builds from noise and state observers to the five Kalman equations, then Q/R tuning and a 1D example that smooths auto-aim data on the control board. Gain is not derived, and the Q and R names get swapped in the tuning part.",
+  "team": "qiqi (Shandong University of Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "CC BY-NC 4.0",
+  "orig": "kalman filter 卡尔曼滤波的个人理解",
+  "files": [
+   {
+    "name": "Reference: RM control group training video",
+    "url": "https://www.bilibili.com/video/BV1cJ411K7Na?p=11&vd_source=fb54463fa9160b349a7111ad9b7afbf8"
+   },
+   {
+    "name": "Reference: What is a Kalman filter (video)",
+    "url": "https://www.bilibili.com/video/BV1V5411V72J?p=1&vd_source=fb54463fa9160b349a7111ad9b7afbf8"
+   }
+  ]
+ },
+ {
+  "id": "033dbd38",
+  "title": "Kalman filter in C using the CMSIS DSP matrix API",
+  "url": "https://bbs.robomaster.com/article/7417",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "Kalman filter written in C that uses the CMSIS DSP matrix functions for its math. The short forum post links the GitHub repository (CharlesW1970/kalman-filter-implementation) and shows its README. The author warns the code may contain errors.",
+  "season": 2020,
+  "lang": "zh",
+  "orig": "【分享帖】基于DSP lib矩阵api的卡尔曼滤波kalman filter实现",
+  "files": [
+   {
+    "name": "GitHub repo (link in post, redirects)",
+    "url": "https://github.com/CharlesW1970/kalman-filter-implementation"
+   },
+   {
+    "name": "GitHub repo (current name)",
+    "url": "https://github.com/WangHongxi2001/kalman-filter-C-implementation"
+   }
+  ]
+ },
+ {
+  "id": "15150a9a",
+  "title": "Kalman filter intuition for RoboMaster: from probability to state estimation",
+  "url": "https://blog.csdn.net/weixin_29192211/article/details/165725170",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Explains variance, covariance, Gaussian properties and Kalman gain as Bayesian estimation, then how to set Q and R from sample variance. Examples are IMU fusion, ballistic prediction and battery state of charge.",
+  "lang": "zh",
+  "orig": "卡尔曼滤波前瞻：从概率统计到状态估计的直觉理解"
+ },
+ {
+  "id": "cf22dd79",
+  "title": "Kalman filter matrices explained for RoboMaster control engineers",
+  "url": "https://blog.csdn.net/weixin_28273593/article/details/165725309",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Explains what the state vector and the F, H, P, Q, R and K matrices mean, using IMU attitude, gimbal angle and ballistic prediction as examples. Covers dimension mismatches, a P matrix that is not positive definite, and Q/R tuning.",
+  "lang": "zh",
+  "orig": "卡尔曼滤波与矩阵分析：RM电控状态估计的数学基础"
+ },
+ {
+  "id": "4c1f21df",
+  "title": "Kalman filtering for RoboMaster control: gyro smoothing and target prediction",
+  "url": "https://blog.csdn.net/weixin_29168813/article/details/165725959",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Explains the F, H, Q, R and P matrices with embedded C for a 1D angular rate filter and a 4D target motion predictor. Covers Q and R tuning, angle wraparound and prediction through dropped frames.",
+  "lang": "zh"
+ },
+ {
+  "id": "7875be91",
+  "title": "Kalman filtering for RoboMaster firmware: IMU, chassis speed and supercap power",
+  "url": "https://blog.csdn.net/weixin_34199335/article/details/89616488",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Applies Kalman filters to IMU attitude, chassis speed and supercapacitor power prediction. Covers Q and R tuning, an embedded C version with an angle plus gyro-bias model, numerical stability, and use alongside PID and feedforward.",
+  "lang": "zh",
+  "access": "not opened by us",
+  "orig": "程序员零点睡觉被领导怒批：零点睡觉的你也配在我企业工作？"
+ },
+ {
+  "id": "e397d04f",
+  "title": "Kalman filters for gimbal yaw estimation and auto-aim target prediction",
+  "url": "https://blog.csdn.net/weixin_29189003/article/details/165725070",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Builds a two-state IMU filter (angle and gyro bias) and a four-state constant-velocity target filter, with C code for STM32. Covers Q/R tuning, waveform checks, and divergence, timestamp and unit errors.",
+  "lang": "zh",
+  "orig": "卡尔曼滤波在RM机器人电控中的实战：云台姿态估计与自瞄目标预测"
+ },
+ {
+  "id": "fff1c33e",
+  "title": "Kalman filters for motor speed, gimbal attitude and chassis power control",
+  "url": "https://blog.csdn.net/weixin_30036289/article/details/165726049",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Applies one- and two-state Kalman filters to speed measurement, gimbal attitude and chassis power, with STM32 C code. Gives a five-step Q/R tuning method and notes on timing checks, P0 setup and residual-based adaptive R.",
+  "lang": "zh",
+  "orig": "卡尔曼滤波在RM电控中的实战：从测速到云台姿态融合"
+ },
+ {
+  "id": "31a95e6c",
+  "title": "Kalman filters in C on STM32 for gimbal attitude and projectile speed",
+  "url": "https://blog.csdn.net/weixin_29168153/article/details/165726048",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Covers a 2D filter fusing gyro and accelerometer data with bias estimation, and a 1D filter for encoder speed. Explains what Q and R mean, how to tune them, and angle wraparound. Handwritten C with no matrix library.",
+  "lang": "zh",
+  "orig": "卡尔曼滤波实战：从RM云台姿态到弹丸测速的完整落地指南"
+ },
+ {
+  "id": "e7a0a76f",
+  "title": "Mahony complementary filter for attitude estimation, with C code",
+  "url": "http://www.21ic.com/app/control/201410/604751.htm",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Walks line by line through a 6-axis IMU update function written for quadcopters. Uses the accelerometer cross-product error with PI gains to correct gyro drift, then integrates the quaternion at 500 Hz. Recommended on the RoboMaster forum.",
+  "lang": "zh",
+  "orig": "一种常见的四轴飞行器姿态解算方法分析",
+  "files": [
+   {
+    "name": "Forum post recommending it",
+    "url": "https://bbs.robomaster.com/article/3412"
+   }
+  ]
+ },
+ {
+  "id": "2ef42bff",
+  "title": "Matrix math needed for Kalman filters in RoboMaster control",
+  "url": "https://blog.csdn.net/weixin_29058331/article/details/165447395",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Explains the A, B, H, P and K matrices using gimbal yaw estimation and chassis speed filtering. Covers a 2D filter on STM32 and common bugs such as wrong dimensions, missed transposes and unstable inverses.",
+  "lang": "zh",
+  "orig": "卡尔曼滤波学不懂？先补矩阵分析：从状态空间到RM电控实战"
+ },
+ {
+  "id": "7c03b036",
+  "title": "MPU6500 pitch estimation on STM32F4 with a lightweight Kalman filter",
+  "url": "https://blog.csdn.net/weixin_27956639/article/details/165163481",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Describes a 64-line C one-dimensional Kalman filter for pitch, with register setup and FIFO reading tips. Compares RMSE and phase lag against a first-order low-pass filter and covers online gyro temperature drift calibration.",
+  "lang": "zh",
+  "orig": "MPU6500姿态解算实战：轻量卡尔曼滤波器嵌入式实现"
+ },
+ {
+  "id": "5b297020",
+  "title": "Open-source attitude estimation for the RoboMaster Type C board",
+  "url": "https://zhuanlan.zhihu.com/p/540676773",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Article releasing an attitude estimation solution that runs directly on the RoboMaster Type C development board. The author says it builds on more than two years of work on the problem.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "RoboMaster机器人姿态解算方案开源"
+ },
+ {
+  "id": "4037e1bc",
+  "title": "Porting Bosch BSXLite IMU fusion to STM32 with a BMI088",
+  "url": "https://www.cnblogs.com/Santerc/p/18868575",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "article",
+  "desc": "Uses Bosch's precompiled BSXLite library instead of a hand-written filter. Explains which file fits Cortex-M4 or M7, CMake setup and data structures, with a demo project. The yaw drift results are unclearly written, so run your own test.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "STM32平台博世BSXLite IMU解算算法移植方案 - Santerc",
+  "files": [
+   {
+    "name": "Demo project for STM32G474 (GitHub)",
+    "url": "https://github.com/Santerc/bsx_lite-demo"
+   }
+  ]
+ },
+ {
+  "id": "8c239501",
+  "title": "Probability and Kalman filter basics for RoboMaster control programmers",
+  "url": "https://blog.csdn.net/weixin_42628941/article/details/165761865",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "article",
+  "desc": "Builds from Gaussian distributions and Bayes updates to a hand-derived 1D Kalman filter and its matrix form. Explains what Q and R mean, with data collection and tuning advice for gimbal, chassis and vision signals.",
+  "lang": "zh",
+  "orig": "从概率统计到卡尔曼滤波：RM电控状态估计基础"
+ },
+ {
+  "id": "8c6fdb2e",
+  "title": "Probability basics for Kalman filtering in RoboMaster control",
+  "url": "https://blog.csdn.net/weixin_29062823/article/details/165761864",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Background math for the Kalman filter: random variables, Gaussian noise, covariance, conditional probability and Bayesian inference. Explains what the P matrix means and links it to attitude estimation, target tracking and odometry fusion.",
+  "lang": "zh",
+  "orig": "从高斯分布到协方差矩阵：RoboMaster电控卡尔曼滤波概率基础"
+ },
+ {
+  "id": "db57ffed",
+  "title": "Quaternion derivation notes for attitude estimation (PDF)",
+  "url": "https://krasjet.github.io/quaternion/quaternion.pdf",
+  "cat": "embedded/state-estimation",
+  "kind": "pdf",
+  "desc": "Derivation of quaternion math, cited as attitude estimation reading in the PnX team's training README. General math background, not RoboMaster code.",
+  "lang": "zh"
+ },
+ {
+  "id": "1c29a4b2",
+  "title": "Quaternions, Euler angles and rotation matrices explained",
+  "url": "https://bbs.robomaster.com/article/3626",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Math notes on three ways to describe orientation. Covers unit quaternions as axis-angle rotations, the 12 Euler and Tait-Bryan orders, yaw-pitch-roll conversion to and from quaternions, and the 3x3 rotation matrix.",
+  "lang": "zh",
+  "orig": "【分享帖】机器人运动基础：四元数，欧拉角和旋转矩阵"
+ },
+ {
+  "id": "c674303d",
+  "title": "TiltAHRS: IMU attitude estimation module for XRobot / LibXR",
+  "url": "https://github.com/xrobot-org/TiltAHRS",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "C++ module that fuses gyro and accelerometer data with a BasicVQF-style tilt correction. Learns gyro bias at rest, handles gyro saturation, and publishes quaternion and Euler topics. No magnetometer, so yaw is relative. Needs LibXR.",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "id": "4d95cac3",
+  "title": "USB IMU module firmware with servo and laser outputs (STM32G431)",
+  "url": "https://github.com/GKD-RM-Lab/ControlHardware-USBIMU",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "code",
+  "desc": "Firmware only, no board files. An STM32G431CBU6 with LSM6DSO IMU and MMC5603 magnetometer runs a 9-axis EKF and sends Euler angles to a NUC over USB serial at 1 kHz by default. Also drives 4 PWM servos and a laser. Packet format given.",
+  "team": "GKD (University of Chinese Academy of Sciences)",
+  "lang": "zh",
+  "orig": "负责陀螺仪与dbus转发的stm32固件"
+ },
+ {
+  "id": "89bd52ac",
+  "title": "x-io Madgwick and Mahony IMU/AHRS algorithms: original source code",
+  "url": "https://x-io.co.uk/open-source-imu-and-ahrs-algorithms/",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "Madgwick's 2009 orientation filter in C, C# and MATLAB, plus his quaternion version of Mahony's DCM filter. Includes the internal report and MATLAB example data. The page points to Fusion on GitHub as the current version.",
+  "lang": "en"
+ },
+ {
+  "id": "09b9dfe7",
+  "title": "AccDataGen: accelerometer data generator for Type C board calibration",
+  "url": "https://github.com/zitongbai/AccDataGen",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "code",
+  "desc": "Firmware for the RoboMaster Type C board that produces multiple sets of accelerometer readings for calibration experiments. Includes CubeMX and Keil MDK project files. The README is two lines and gives no calibration steps.",
+  "season": 2023,
+  "lang": "both",
+  "license": "MIT",
+  "minor": true
+ },
+ {
+  "id": "6b298695",
+  "title": "Attitude estimation on the DJI C board with BMI088 and a Mahony filter",
+  "url": "https://blog.csdn.net/weixin_42520780/article/details/159910599",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Walks through reading the BMI088 IMU over SPI on the STM32F407 C board, CubeMX setup for SPI1 and TIM1, and Mahony filter code. Adds sensor calibration, moving-average filtering and temperature compensation.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "minor": true,
+  "orig": "手把手教你用大疆C板和BMI088传感器实现高精度姿态解算（附完整代码）"
+ },
+ {
+  "id": "39663a9c",
+  "title": "Attitude estimation on the RoboMaster C board with BMI088 and Mahony filter",
+  "url": "https://blog.csdn.net/wine/article/details/151520597",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Covers BMI088 reading and calibration, Mahony quaternion fusion and its tuning, DMA sampling, low-pass filtering and zero-bias correction. Also outlines 9-axis fusion and EKF as next steps.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "基于大疆C板和BMI088传感器的实时姿态解算实现与优化"
+ },
+ {
+  "id": "05b853c0",
+  "title": "Attitude update with a quaternion extended Kalman filter (EKF)",
+  "url": "https://zhuanlan.zhihu.com/p/454155643",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Zhihu article in Chinese on updating attitude with a quaternion extended Kalman filter. The page blocked our check, so its depth and any code are unconfirmed.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "minor": true
+ },
+ {
+  "id": "207644f5",
+  "title": "Beginner's summary of quadrotor attitude estimation algorithms",
+  "url": "https://bbs.robomaster.com/article/1051",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/dart-drone-control"
+  ],
+  "kind": "article",
+  "desc": "RAR archive for quadrotor beginners that mainly explains the code used to compute aircraft attitude. Shared in 2015.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】新手四旋翼算法总结",
+  "files": [
+   {
+    "name": "Quadrotor algorithm summary (rar)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201510/08/141711cymvyufdy4ter4nu.rar/新手四旋翼算法总结.rar"
+   }
+  ]
+ },
+ {
+  "id": "f652c049",
+  "title": "BMI088 attitude estimation on RT-Thread for the DJI C board",
+  "url": "https://github.com/Fredie06/RM_IMU_BMI088",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "Drop-in main.c for the RT-Thread C board BSP: reads the BMI088 over SPI, runs a Mahony filter (the README calls it Madgwick) or a complementary filter, and streams angles to VOFA+. The 200 Hz filter only gets new samples about every 50 ms.",
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "在 RT-Thread 下实现互补滤波与Madgwick姿态解算",
+  "files": [
+   {
+    "name": "main.c with the Mahony filter",
+    "url": "https://github.com/Fredie06/RM_IMU_BMI088/blob/main/main.c"
+   },
+   {
+    "name": "Complementary filter version",
+    "url": "https://github.com/Fredie06/RM_IMU_BMI088/blob/main/Complementary_Filter_Algorithm.c"
+   },
+   {
+    "name": "Zhihu write-up (Chinese)",
+    "url": "https://zhuanlan.zhihu.com/p/1999886285305835642"
+   },
+   {
+    "name": "GM6020 angle, speed and feedforward control",
+    "url": "https://zhuanlan.zhihu.com/p/2000600565961491567"
+   }
+  ]
+ },
+ {
+  "id": "ab581fcd",
+  "title": "Data filtering files for an MPU-series IMU (2017 zip)",
+  "url": "https://bbs.robomaster.com/article/3876",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "Zip on filtering data from an MPU-series IMU, posted December 2017. The post does not name the sensor model, the filter type or the target chip.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】MPU滤波",
+  "files": [
+   {
+    "name": "MPU filtering (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201712/13/212331oz1z911g141gep4p.zip/mpu滤波.zip"
+   }
+  ]
+ },
+ {
+  "id": "76464384",
+  "title": "Improving C board attitude estimation: BMI088 setup and Mahony tuning",
+  "url": "https://blog.csdn.net/weixin_30410119/article/details/97847777",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "article",
+  "desc": "Covers BMI088 range and SPI timing, zero-bias calibration, moving-average filtering, and matching Mahony Kp/Ki to the sample rate on the DJI C board. Also discusses time sync and temperature compensation.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "大疆C板姿态解算精度上不去？聊聊BMI088传感器配置与Mahony算法调参那些事儿"
+ },
+ {
+  "id": "4f60cd43",
+  "title": "IMU attitude estimation by combining accelerometer and gyroscope (PDF)",
+  "url": "https://bbs.robomaster.com/article/993",
+  "cat": "embedded/state-estimation",
+  "kind": "pdf",
+  "desc": "Chinese PDF note on fusing accelerometer and gyroscope readings to compute attitude. Shared on the forum in 2015. The post has no code and no summary beyond the title.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】IMU（加速度计和陀螺）组合姿态解算",
+  "files": [
+   {
+    "name": "IMU attitude estimation.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201509/23/102206wdzptev8tq9m8t8i.attach/IMU（加速度计和陀螺）组合姿态解算  .pdf"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1237"
+   },
+   {
+    "name": "IMU attitude estimation.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201511/03/093016q7ucfnf7xc3uuuuk.attach/IMU（加速度计和陀螺）组合姿态解算  .pdf"
+   }
+  ]
+ },
+ {
+  "id": "d9b79105",
+  "title": "IMU attitude estimation tutorial project for the Type C board",
+  "url": "https://github.com/JohnsonGu/TypeC_Lesson7_IMU_Task",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Keil and CubeMX lesson project in C on computing attitude from the gyroscope. Published in 2020 and not updated since. The README is only a title, so the code is the whole lesson.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "TypeC_Lesson7_IMU_Task: RoboMaster电控陀螺仪姿态解算教程"
+ },
+ {
+  "id": "fa8b4510",
+  "title": "IMU attitude estimator for an infantry gimbal",
+  "url": "https://github.com/robomasterhkust/attitude-estimator",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "C code from 2017 that estimates attitude from an IMU for the infantry robot's gimbal, split into calibration, embedded and simulation folders. The README is very short and does not name the filter used.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "lang": "en",
+  "minor": true,
+  "orig": "attitude-estimator"
+ },
+ {
+  "id": "1941ef95",
+  "title": "IMU660RA attitude estimation library",
+  "url": "https://github.com/zzz0620/imu660ra-ahrs",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Reads IMU660RA gyro and accelerometer data, filters it and computes attitude angles. Built on the SeekFree open-source library. The repo page shows no usage notes and no license.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "基于逐飞开源库的 IMU660RA 姿态解算库",
+  "files": [
+   {
+    "name": "Gyro code",
+    "url": "https://github.com/zzz0620/imu660ra-ahrs/tree/main/gyro"
+   },
+   {
+    "name": "Quaternion code",
+    "url": "https://github.com/zzz0620/imu660ra-ahrs/tree/main/quater"
+   }
+  ]
+ },
+ {
+  "id": "a215285e",
+  "title": "Kalman filter reference code",
+  "url": "https://bbs.robomaster.com/article/1038",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "RAR archive with a reference Kalman filter that the poster says can be reused directly. The post does not state the programming language or target platform. Shared in 2015.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】卡尔曼滤波参考算法",
+  "files": [
+   {
+    "name": "KalmanFilter.rar",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201510/06/155533lolr21str1rb7t1q.rar/KalmanFilter.rar"
+   }
+  ]
+ },
+ {
+  "id": "a546664e",
+  "title": "Matrix basics behind the Kalman filter for RoboMaster firmware developers",
+  "url": "https://blog.csdn.net/weixin_32239523/article/details/165784184",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Explains the physical meaning of the state vector and the A, H, P, Q, R and K matrices, plus transpose, inverse and positive definiteness, for target tracking, attitude and ballistic estimation.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "从矩阵基础到卡尔曼滤波：RM电控状态估计实战解析"
+ },
+ {
+  "id": "2165ae9a",
+  "title": "Matrix math behind Kalman filters for RoboMaster control engineers",
+  "url": "https://blog.csdn.net/weixin_29159441/article/details/165784189",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Explains the F, H, P, Q, R and K matrices, how eigenvalues relate to stability, and Cholesky and SVD decomposition. Also covers how norms and condition numbers affect numerical stability, with debugging tips.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "卡尔曼滤波与矩阵分析：RM电控工程师的数学地基"
+ },
+ {
+  "id": "a63b0a57",
+  "title": "Matrix math behind the Kalman filter for RoboMaster state estimation",
+  "url": "https://blog.csdn.net/weixin_29574585/article/details/165725310",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Links linear algebra to each Kalman filter step: state transition, covariance propagation and gain. Explains rank and observability, eigenvalues and convergence, and plotting covariance ellipses for debugging.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "矩阵分析如何成为卡尔曼滤波的地基：从RM电控到状态估计实战"
+ },
+ {
+  "id": "fe481fe9",
+  "title": "Matrix math needed before learning Kalman filters for gimbals and aiming",
+  "url": "https://blog.csdn.net/weixin_29596051/article/details/165726164",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Primer for new control members on what the A, H, P, Q, R and K matrices mean, plus inversion, positive definiteness, eigenvalues and EKF Jacobians, tied to gimbal attitude and ballistic prediction.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "卡尔曼滤波前置：RM电控必会的矩阵分析基础"
+ },
+ {
+  "id": "cdb7734b",
+  "title": "MPU6050 attitude estimation document pack",
+  "url": "https://bbs.robomaster.com/article/1558",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "pdf",
+  "desc": "Five PDFs and a ZIP from 2015: annotated attitude code from a small quadcopter, accelerometer and gyro fusion, quaternion to Euler conversion, MEMS gyro calibration, initial alignment by nonlinear filtering, and quaternion updates.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】MPU6050姿态解算",
+  "files": [
+   {
+    "name": "Annotated attitude estimation code (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201512/04/205204fbdvcii4y20vzuv1.attach/姿态解算核心程序的详细注释 圆点博士小四轴.pdf"
+   },
+   {
+    "name": "Accelerometer and gyro attitude fusion (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201512/04/205209r7y72ynt8zgt3e6t.attach/IMU（加速度计和陀螺）组合姿态解算  .pdf"
+   },
+   {
+    "name": "Quaternion and Euler angle conversion (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201512/04/205222x4k47q4q5l4a4eaa.attach/四元数与欧拉角之间的转换.pdf"
+   },
+   {
+    "name": "Simple MEMS gyro calibration (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201512/04/205253of8qadlafpql25dm.attach/MEMS陀螺仪的简单校准.pdf"
+   },
+   {
+    "name": "Initial alignment with nonlinear filtering (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201512/04/205305h1ull9e11388vv8q.attach/基于非线性滤波的初始对准研究.pdf"
+   },
+   {
+    "name": "New quaternion attitude update method (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201512/04/205324jmba8yb8mybsb666.zip/四元数姿态更新新方法.zip"
+   }
+  ]
+ },
+ {
+  "id": "e9a95110",
+  "title": "MPU6050 Kalman filter project for STM32F103RC",
+  "url": "https://bbs.robomaster.com/article/128",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "Firmware project that reads an MPU6050 IMU on an STM32F103RC and applies a Kalman filter. The poster found it online and suggests it for gimbals; no test results or original source are given.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享】卡尔曼滤波",
+  "files": [
+   {
+    "name": "Kalman filter project.rar",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201503/01/225053h2a1esshyy2wfwc1.rar/卡尔曼滤波.rar"
+   }
+  ]
+ },
+ {
+  "id": "54ce5f49",
+  "title": "MPU6050 reading and quaternion attitude code for a Renesas chip",
+  "url": "https://bbs.robomaster.com/article/1318",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "RAR archive that reads 6050 IMU data and solves for angles with quaternions on a Renesas chip. The post does not name the exact chip or give instructions. Shared in 2015.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】为了凑够600金币莫法了",
+  "files": [
+   {
+    "name": "6050 data reading and quaternion angles (rar)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201511/10/210715a5ns4zxyz7rq33oy.rar/01 6050数据读取 四元素解算角度.rar"
+   }
+  ]
+ },
+ {
+  "id": "3914c564",
+  "title": "PDF set on attitude estimation, IMU and compass calibration",
+  "url": "https://bbs.robomaster.com/article/1951",
+  "cat": "embedded/state-estimation",
+  "kind": "pdf",
+  "desc": "14 Chinese PDFs, mostly on multirotor attitude: Kalman and Mahony filters, quaternions and Euler angles, MPU6050 raw data, magnetometer calibration, MEMS inertial navigation, plus an STM32 SD-card bootloader guide.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】补点算法",
+  "files": [
+   {
+    "name": "Kalman filter for quadrotor attitude (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201601/06/112931ii4i8d6z5i36qzi6.attach/卡尔曼滤波在四旋翼飞行器姿态测量中的应用 (1).pdf"
+   },
+   {
+    "name": "Mahony filter and PID quadrotor attitude control (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201601/06/112929j99ktnntgn9nhznw.attach/基于Mahony滤波器和PID控制器的四旋翼飞行器姿态控制_黄坡.pdf"
+   },
+   {
+    "name": "Euler angles and quaternions for multirotors (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201601/06/112926jgfk6fkefkkh8c46.attach/大话多旋翼飞行器--欧拉角与四元数.pdf"
+   },
+   {
+    "name": "MPU6050 raw data analysis (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201601/06/112922ervyqvrrvy45y5rr.attach/MPU6050原始数据分析.pdf"
+   },
+   {
+    "name": "Simple magnetometer calibration (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201601/06/112923aqlvr8ehhpeb1mrz.attach/磁传感器的简易标定说明.pdf"
+   },
+   {
+    "name": "Magnetic compass error and calibration (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201601/06/112925y8bwzw79wwwcrvzr.attach/磁罗盘误差分析及校准.pdf"
+   },
+   {
+    "name": "Square-root cubature Kalman filter (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201601/06/112932mgqjexj2h23kj8hx.attach/平方根容积卡尔曼滤波器_郝燕玲.pdf"
+   },
+   {
+    "name": "STM32 bootloader from SD card (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201601/06/112932mz0euhx2x8ut8mle.attach/手把手教你写STM32的bootloader(SDIO读取TF更新Bootloader).pdf"
+   }
+  ]
+ },
+ {
+  "id": "68f5d262",
+  "title": "Probability and covariance background for Kalman filters in robot control",
+  "url": "https://blog.csdn.net/weixin_42620255/article/details/165563154",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Primer on random variables, Gaussians, covariance matrices and Bayes' rule, using gimbal angle and rate and auto-aim as examples. Covers noise modeling, setting the Q and R parameters, and what to do when noise is not Gaussian.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "卡尔曼滤波前置课：概率统计、高斯分布与协方差矩阵在电控中的应用"
+ },
+ {
+  "id": "7fbcc9f9",
+  "title": "Probability basics needed before learning the Kalman filter",
+  "url": "https://blog.csdn.net/weixin_31715171/article/details/165725050",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Written for RoboMaster control engineers. Explains Gaussian variables, covariance and Bayes' theorem, then ties them to Q/R tuning, filter divergence and fusing 30 Hz vision with a 1000 Hz IMU.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "卡尔曼滤波前必懂的概率统计基础：从协方差到贝叶斯定理"
+ },
+ {
+  "id": "dcb447cc",
+  "title": "QDU fixed-size matrix math module for robot firmware (C++)",
+  "url": "https://github.com/QDU-Robomaster/Matrix",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "Small C++ matrix class for control and estimation code: arithmetic, block, row and column access, transpose, trace, norm and inverse. Used as an include, with no application instance needed. Archived; README in Chinese.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "Matrix"
+ },
+ {
+  "id": "998278c2",
+  "title": "Strapdown inertial navigation and integrated navigation lecture notes (2017-02-20 version)",
+  "url": "https://github.com/pym96/MA_training/blob/main/%E6%8D%B7%E8%81%94%E6%83%AF%E5%AF%BC%E7%AE%97%E6%B3%95%E4%B8%8E%E7%BB%84%E5%90%88%E5%AF%BC%E8%88%AA%E5%8E%9F%E7%90%86%E8%AE%B2%E4%B9%8920170220.doc",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "learning/books"
+  ],
+  "kind": "course",
+  "desc": "25 MB Word file of lecture notes on strapdown INS algorithms and integrated navigation, kept in a vision group's training repo. Background theory for IMU attitude and sensor fusion work, not RoboMaster-specific.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "捷联惯导算法与组合导航原理讲义20170220.doc",
+  "files": [
+   {
+    "name": "Lecture notes.doc (25 MB)",
+    "url": "https://raw.githubusercontent.com/pym96/MA_training/main/%E6%8D%B7%E8%81%94%E6%83%AF%E5%AF%BC%E7%AE%97%E6%B3%95%E4%B8%8E%E7%BB%84%E5%90%88%E5%AF%BC%E8%88%AA%E5%8E%9F%E7%90%86%E8%AE%B2%E4%B9%8920170220.doc"
+   }
+  ]
+ },
+ {
+  "id": "e95d54ef",
+  "title": "Strapdown inertial navigation text and IMU field calibration method",
+  "url": "https://bbs.robomaster.com/article/1522",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "pdf",
+  "desc": "Two reference files shared for aircraft work: a 164-page scanned Chinese text on strapdown inertial navigation systems, and a ZIP on a quick field calibration method for inertial measurement units. The post adds no explanation or code.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】捷联式惯性导航系统",
+  "files": [
+   {
+    "name": "Strapdown inertial navigation PDF (scan)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201512/02/091436jhmet0hzz1l0blkr.attach/捷联式惯性导航系统.pdf"
+   },
+   {
+    "name": "IMU field calibration method (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201512/02/091610t4lx888gf89zzner.zip/一种惯性测量组合现场快速标定方法.zip"
+   }
+  ]
+ }
+]

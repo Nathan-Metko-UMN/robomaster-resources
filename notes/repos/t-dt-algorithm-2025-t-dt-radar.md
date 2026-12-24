@@ -59,4 +59,4 @@ ROS2 software for the RMUC 2025 radar station by the T-DT lab at Northeastern Un
 - The included field map is for the 2025 field. If the field changes, expect to need a new point cloud map and to check the five calibration points.
 - MIT license. Last change 2025-09-02. The technical report is at bbs.robomaster.com/article/803954; earlier versions are in T-DT-Algorithm-2024/T-DT-2024-Radar.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

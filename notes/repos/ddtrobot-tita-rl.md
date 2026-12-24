@@ -60,4 +60,4 @@ Trains a reinforcement learning control policy for TITA, a wheel-legged robot, i
 - DDTRobot has separate training repositories for its TITATIT robot: `titatit_rl` (quadruped mode) and `quadruped-wheel-titatit-rl` (four wheeled legs).
 - MIT license. Last change 2025-11-04. The README says an English version is planned but not yet available.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

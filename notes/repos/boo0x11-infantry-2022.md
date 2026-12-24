@@ -58,4 +58,4 @@ Embedded control firmware for the 2022 infantry robot of team HLL, covering chas
 - The README's folder guide lists a `SHELL` folder, but the top level has none. The shell code must be in another folder.
 - No license is stated, so terms for reuse are unknown. The last change was on 2023-04-19. Check the referee system protocol against the current season before use.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

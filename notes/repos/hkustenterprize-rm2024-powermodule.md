@@ -55,4 +55,4 @@ C++ source from HKUST's ENTERPRIZE team that keeps a chassis within the referee 
 - Known weaknesses per the team: the robot may veer when it starts moving, wheel slip wastes power with no slip detection, and the error-based and swerve power splits could be improved.
 - No build files, wiring, board list or flashing steps are listed, so plan on porting work. No license is stated; ask the team before reusing the code. Last change was 2024-09-24, so check limits against current rules.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

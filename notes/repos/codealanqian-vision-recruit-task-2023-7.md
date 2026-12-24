@@ -43,4 +43,4 @@ Task sheets the Vanguard team's vision group used to test new recruits in summer
 - The test stops at detection and color. The README explains that real auto-aim sends the plate's angle relative to the barrel to an embedded controller, but recruits are not asked to do that.
 - No license is stated. The repository was created and last changed on July 30, 2023. The README does not name the team's university.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

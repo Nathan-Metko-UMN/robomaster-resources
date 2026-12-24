@@ -60,4 +60,4 @@ Embedded control firmware by the Infinity team of Shantou University for an infa
 - The main README gives no test results or match record, and its console screenshots were taken with no robot connected. The repository was created and last changed on 2026-12-23.
 - Original code is GPL-3.0-or-later. Attitude code is adapted from xrobot-org/MadgwickAHRS (Apache-2.0). SDK parts keep their own licenses, and some USB files use ST SLA0044.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

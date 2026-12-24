@@ -57,4 +57,4 @@ STM32G474 firmware template by T-semi (Tohoku University) for an NHK Robocon 202
 - Test commands run inside the 1 ms interrupt, so avoid `HAL_Delay()`, wait loops and `printf()`. They repeat every cycle with no automatic stop.
 - No license is stated, and the README reports no measured results. It describes no gimbal, shooter or referee system code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

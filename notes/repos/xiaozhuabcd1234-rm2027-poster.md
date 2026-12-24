@@ -55,4 +55,4 @@ Web app that shows the 2027 roster of team Lingye, Shanghai University of Electr
 - The dev server can show a blank page after a module is deleted or renamed. Restart `pnpm dev`.
 - Screenshots use Chrome with `--headless=old`. The README reports that `--headless=new` gave 1936x1175 images instead of 1920x1080.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

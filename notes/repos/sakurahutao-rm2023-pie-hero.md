@@ -42,4 +42,4 @@ Embedded C code for team PIE's 2023 hero robot, built on its 2022 hero. Three se
 - No license is stated, so reuse terms are unclear. Ask the authors before copying code.
 - The README gives no test results or tuning values. The repository was created and last changed on 2025-03-25, and no newer version is linked.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

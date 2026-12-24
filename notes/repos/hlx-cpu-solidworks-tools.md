@@ -56,4 +56,4 @@ Three Windows tools for mechanical design in SolidWorks: a macro that dimensions
 - A toolbar button for the macro needs manual setup: save the `.bas` source as `.swp` in the macro editor, then bind it. Undo across two separate button presses also has to be set up and checked locally.
 - The usage guides and test reports are in Chinese. MIT license: commercial use is allowed if the copyright notice is kept.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

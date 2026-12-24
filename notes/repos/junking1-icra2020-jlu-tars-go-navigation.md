@@ -52,4 +52,4 @@ Navigation code for an autonomous robot in the ICRA 2020 AI Challenge, by the TA
 - The repository was created on 2020-08-26 and last changed on 2020-08-27, so expect no maintenance.
 - GitHub does not recognize the license as a standard one (NOASSERTION). Read `license.txt` before reusing code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

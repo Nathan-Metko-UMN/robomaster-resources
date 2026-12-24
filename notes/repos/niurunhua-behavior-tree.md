@@ -54,4 +54,4 @@ Behavior tree that decides where a RoboMaster sentry goes: attack, retreat, resu
 - The README's script path starts with `rm_decision_ws/`, a folder that is not in this repository. Use the copy in `rm_decision_interfaces/`.
 - This GitHub copy was created and last changed on 2026-06-08 and has 0 stars. The README points to Gitee for the original. It gives no match results or test data.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -53,4 +53,4 @@ A written training plan that takes first-year students from Ubuntu and C++ basic
 - The plan was new when published: the README says to run it for two weeks and then adjust the later tasks. No results from students are reported.
 - No license is stated. This note is based on the README and top-level file list; the weekly files were not read. The README also credits public training material from Zhejiang, Tongji and Qingdao universities.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

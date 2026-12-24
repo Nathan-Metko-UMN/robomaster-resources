@@ -59,4 +59,4 @@ Embedded firmware for the Wuhan University RoboMaster sentry, season 2027. One s
 - The README names no flashing command, motor models, wheel type or auto-aim interface, and gives no measured results. For another robot, start with the role configuration headers and the CubeMX file.
 - No license is stated for the repository. The matrix module is adapted from the SJTU Jiaolong team's library and keeps its MIT license. Last change listed: 2026-12-21.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ A CMake starter project from xrobot-org for the WCH CH32V307VC RISC-V microcontr
 - The README gives no standalone command-line flash command. It covers starting the OpenOCD server and downloading through VS Code with Cortex-Debug.
 - License is Apache-2.0. WCH code in `Core/` and `Peripheral/`, the startup file and the `FreeRTOS/` code keep the copyright and license notices in their own file headers.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

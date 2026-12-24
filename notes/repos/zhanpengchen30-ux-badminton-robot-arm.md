@@ -60,4 +60,4 @@ Embedded control firmware for a five-joint arm that swings at a badminton shuttl
 - For another arm, change the motor IDs, directions, zero points, preset poses such as `FRONT_READY`, and the GM6020 range (about 3200 to 7800 encoder counts). Confirm every target lies inside the hard stops.
 - No license is stated. The README gives no mechanical files, arm dimensions, motor models, test results or flashing tool details. The repository was created and last changed on 2026-10-24.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

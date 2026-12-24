@@ -52,4 +52,4 @@ Training course of the Venom algorithm group: four units with starter code cover
 - The top README gives no ROS 2 build commands, library versions or measured control results. It sends readers to the unit READMEs, which were not read for this note.
 - No license is stated, so reuse terms are unknown. Ask the authors before copying code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

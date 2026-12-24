@@ -54,4 +54,4 @@ Website modeled on HLTV.org that shows RoboMaster events, brackets, match result
 - An admin area at `/admin` can create, edit and delete matches, teams and events. The README does not mention login or access control, so check this before exposing the site.
 - License is AGPL-3.0: if you modify it and let users access it over a network, you must offer them the modified source code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

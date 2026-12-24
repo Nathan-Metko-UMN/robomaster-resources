@@ -42,4 +42,4 @@ C++ program that finds armor plates in live images from a Daheng MER2 industrial
 - The README mentions no distance or pose solving, tracking, trajectory calculation or serial link to the gimbal, so it is not a full auto-aim system.
 - No accuracy, frame rate, training data or test hardware is reported, and no license is stated. The repository was created and last changed on 2026-10-07.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ Re-upload of DJI's package for its 2020 self-assembly infantry kit: development,
 - Tasks that do not need exact timing use a custom software timer, so their timing depends on task scheduling.
 - GitHub does not recognize a standard license, so read `license.txt`. The repository was created and last changed on 2021-03-10.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

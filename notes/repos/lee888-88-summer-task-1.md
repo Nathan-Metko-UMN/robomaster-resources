@@ -55,4 +55,4 @@ Bench model of a RoboMaster infantry control chain, by GitHub user lee888-88 (te
 - To use it on a real infantry you would have to add what the README does not cover: referee system, IMU, RoboMaster motors and ESCs, multi-wheel chassis kinematics, shooter and power limit. Input is a wired joystick, not an RC receiver.
 - No license is stated. The README has no exact build or flash commands, wiring diagram, CAN transceiver model or closed-loop test results.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

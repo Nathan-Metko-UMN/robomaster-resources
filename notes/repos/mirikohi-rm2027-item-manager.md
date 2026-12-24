@@ -48,4 +48,4 @@ A Next.js web app that tracks a hardware group's electronics parts, with one Exc
 - Main API routes: `GET` and `POST /api/inventory`, `POST /api/inventory/upload`, `GET /api/lcsc?code=C1592`, `POST /api/ai/chat` (streamed reply).
 - No license is stated, so reuse terms are unknown. The README does not name a university.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

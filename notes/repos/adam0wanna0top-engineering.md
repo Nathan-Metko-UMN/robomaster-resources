@@ -53,4 +53,4 @@ STM32 firmware in C for an infantry robot from HerKules, The University of Hong 
 - The README has no build or flash instructions, tool versions, or test results. The yaw/pitch mode and auto-aim error variables are still marked TODO there.
 - No license is stated. The repository was created on 2024-04-24 and last changed on 2024-04-26.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

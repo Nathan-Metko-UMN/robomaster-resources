@@ -59,4 +59,4 @@ Embedded control firmware for the 2023 infantry robot of team GKD (University of
 - For movement, keyboard input overrides the remote control until no keyboard signal arrives for a while. For aiming, mouse and remote control have equal priority.
 - The README gives no PID gains, tuning steps or test results. No license is stated. The last change was on 2023-12-01. Older development history is in the original branch.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

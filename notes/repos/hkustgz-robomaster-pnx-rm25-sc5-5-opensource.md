@@ -56,4 +56,4 @@ A 68 x 45 mm bidirectional buck-boost supercapacitor controller with schematics,
 - The authors advise against copying the whole design because it includes experimental circuits. They warn that the UCC27211 gate driver has undervoltage lockout faults and use SLM27211 instead.
 - Ignore some schematic part numbers (BSC028N06NS, input and output capacitors) and use the parts list. The README gives no Keil version, build steps or CAN message format.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

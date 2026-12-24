@@ -60,4 +60,4 @@ STM32F407 firmware in C that makes one GM6020 motor follow a sine speed curve an
 - The README tells students to capture tracking plots but shows none, and does not say the code was tested on hardware. It calls this a version ported to the Type C board.
 - No license is stated, so reuse terms are unknown. The compiler toolchain and its version are not named in the README. The flash scripts are Windows batch files.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

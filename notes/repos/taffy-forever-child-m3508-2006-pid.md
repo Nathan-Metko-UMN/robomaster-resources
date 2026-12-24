@@ -54,4 +54,4 @@ Small STM32 HAL project that runs independent PID speed loops for four DJI M3508
 - The author says AI helped write the README and that it is for reference only. Check it against the code.
 - No license is stated. The repository was created on 2026-04-11 and last changed on 2026-04-13.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

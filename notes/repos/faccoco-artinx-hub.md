@@ -60,4 +60,4 @@ Integration framework of the ARTINX vision group for detection, tracking and mot
 - The README mixes OpenVINO versions: it asks for 2022 but sources a 2021 setup script. If vcpkg packages need dependencies that are too new, it suggests an older tag such as 2023.01.09.
 - No license is stated, and no accuracy, frame rate or latency figures are given in the README. It does not say which season or robots used this version.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

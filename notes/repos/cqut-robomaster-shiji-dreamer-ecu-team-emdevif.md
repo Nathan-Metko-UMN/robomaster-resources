@@ -54,4 +54,4 @@ A C++20 library by team ShiJi DREAMER (Chongqing University of Technology) with 
 - The team's related repositories are `rmdev` and `rmdev-dev`. The coding style document is in `rmdev-dev`, so its relative link does not work from this repository alone.
 - MIT license. Created 2025-07-27, last changed 2026-09-07, 1 star. The README gives no performance measurements or record of use on a robot.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

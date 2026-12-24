@@ -6,7 +6,7 @@
 
 Training framework and trained weights for a RoboMaster armor plate detector by the Dream Chaser team, Beijing Institute of Technology. One forward pass returns the box, 7 robot classes, red/blue/gray color and 4 corner points. It covers detection only; the README describes no tracking or aiming code.
 
-[Repository](https://github.com/zz17360039377-sys/armor-ulm) · Python · DreamChaser (Beijing Institute of Technology) · license: AGPL-3.0 · last change 2026-11-09
+[Repository](https://github.com/zz17360039377-sys/armor-ulm) · Python · DreamChaser (Beijing Institute of Technology) · license: AGPL-3.0 · last change 2026-11-09 · **[Code tour](../code-tours/zz17360039377-sys-armor-ulm.md)**
 
 ## What you need
 
@@ -37,4 +37,4 @@ Training framework and trained weights for a RoboMaster armor plate detector by 
 - Part of the training data was labeled with open-source weights from the RobotPilots team, Shenzhen University. The README does not mention a dataset download.
 - Code and weights are AGPL-3.0, inherited from Ultralytics. The README says closed-source commercial use needs an Ultralytics Enterprise License.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 Teaching example for the first stage of auto-aim: it finds the light bars of an enemy armor plate in one image and computes the plate's four corner pixels. Published by GitHub user peilinstar. It covers detection only and is not tied to a robot type.
 
-[Repository](https://github.com/peilinstar/rm-lecture3-detection) · C++ · license: not stated · last change 2026-07-14
+[Repository](https://github.com/peilinstar/rm-lecture3-detection) · C++ · license: README: for learning and exchange only · last change 2026-07-14
 
 ## What you need
 
@@ -45,4 +45,4 @@ Teaching example for the first stage of auto-aim: it finds the light bars of an 
 - The approach follows the `armor_detector` package of rm_vision/rm_auto_aim on GitLab, simplified in code and parameters. The README also cites ailuree/Board_detect_RM on GitHub.
 - There is no license file. The README says only that the code is for learning and exchange, so ask the author before other use.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

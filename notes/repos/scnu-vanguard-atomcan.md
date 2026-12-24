@@ -46,4 +46,4 @@ A single-header C++ module for the XRobot/LibXR framework that reads an AtomF3 I
 - The repository was created and last changed on 2026-12-06 and had 0 stars, so there is no sign yet of outside use.
 - Licensed under Apache-2.0. The library index also lists AtomUart, a companion driver that reads the same IMU over 2 Mbps UART.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

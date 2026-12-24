@@ -58,4 +58,4 @@ Firmware, KiCad control and power boards, and a calibration spreadsheet for a ro
 - The README mentions a `CMakeLists.txt`, but it is not in the top-level file list. Use the Makefile.
 - License is GPL-3.0. The README links the HKUST originals, `hkustenterprize/RM2023-SuperCapacitor` and `hkustenterprize/RM2024-SuperCapacitorController`, and GKD's own RM2024 version.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

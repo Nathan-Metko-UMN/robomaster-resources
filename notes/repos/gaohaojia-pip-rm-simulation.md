@@ -52,4 +52,4 @@ A Gazebo simulator for testing navigation, mapping and obstacle avoidance on a f
 - No license is stated for the repository, so ask the author about reuse terms. No benchmarks or test results are given.
 - The last change was on 2024-09-01, three days after the repository was created. The upstream project is at https://gitee.com/SMBU-POLARBEAR/pb_rm_simulation.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

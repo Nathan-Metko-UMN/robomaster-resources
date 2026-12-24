@@ -58,4 +58,4 @@ A C++20 framework that sends and receives a robot's serial and CAN packets, with
 - Still to do: sending or receiving several buffers at once, and replacing buffer copies with pointers.
 - No license is stated, so ask the author about reuse terms. The README does not cover the matching embedded controller firmware, the CAN adapter model, or where to get `base_interfaces` and libbase.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

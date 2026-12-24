@@ -56,4 +56,4 @@ Embedded code for a small unmanned ground vehicle project by GitHub user xym-ee,
 - GCC is listed as supported, but no GCC build or flash steps are given.
 - No license is stated for the repository. The last change was on 2023-06-25.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

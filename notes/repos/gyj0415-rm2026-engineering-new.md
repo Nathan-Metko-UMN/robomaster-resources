@@ -55,4 +55,4 @@ STM32H723 firmware repository for Tiangong University's 2026 engineer robot, bui
 - No toolchain versions, build commands, test results or robot photos are given in the README.
 - The repository was created and last changed on the same day, 2026-05-24, so it shows no later maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

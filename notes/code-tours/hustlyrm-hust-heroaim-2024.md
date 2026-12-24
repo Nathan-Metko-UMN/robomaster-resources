@@ -6,7 +6,7 @@
 
 C++ program that aims a hero robot's 42 mm shooter at outposts and robots, and guides lob shots by the green dart light on the base. It runs on an onboard computer (NUC11) with a Daheng camera and a serial link to a C-Board. Some old code is commented out and some parts are stubs. `PoseSolver.cpp` was not available for this tour.
 
-[Repository](https://github.com/HUSTLYRM/HUST_HeroAim_2024) · LANGYA (Huazhong University of Science and Technology) · 2024 · license: MIT · commit `8fe6bf9` of 2025-10-25
+[Repository](https://github.com/HUSTLYRM/HUST_HeroAim_2024) · LANGYA (Huazhong University of Science and Technology) · 2024 · license: MIT · commit `8fe6bf9` of 2025-10-25 · [README notes](../repos/hustlyrm-hust-heroaim-2024.md)
 
 ## How it runs
 

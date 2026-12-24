@@ -49,4 +49,4 @@ A Node.js command-line tool that records RoboMaster match broadcasts. It reads t
 - No license is stated. The README asks users to follow platform terms, copyright and competition rules, and disclaims responsibility for content compliance.
 - The repository was created 2026-03-27 and last changed 2026-03-28, so there is no sign of later maintenance. Test it against a current broadcast before relying on it.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

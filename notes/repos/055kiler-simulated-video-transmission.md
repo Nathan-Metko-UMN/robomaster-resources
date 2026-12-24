@@ -54,4 +54,4 @@ Firmware for an STM32F103C8T6 board that passes bytes unchanged in both directio
 - Open questions for use in a match: GH1.25 connector pin order, board power supply, and whether the referee system reports the video link module offline when a wire replaces it.
 - No license is stated. The README and the four design documents in the top folder are in Chinese; those cover wiring, CubeMX settings, parts list and schedule. The README gives no flashing steps.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -54,4 +54,4 @@ C firmware for the gimbal side of a serial-leg balancing infantry, by SUEP (Shan
 - The README gives no wiring, motor IDs, control gains or test results for this robot.
 - MIT license. The repository was created 2026-10-26 and last changed 2026-12-22, so it may still be changing during the 2027 season.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

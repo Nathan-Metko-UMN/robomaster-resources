@@ -6,7 +6,7 @@
 
 Desktop operator client in Python and PyQt5 by Storm Team for the RoboMaster 2026 season. It shows robot status on a HUD, plays the video link, and sends keyboard, mouse, map-click and configuration commands. The README does not say whether it was used in a match.
 
-[Repository](https://github.com/futang0416/Storm_RM_Client) · Python · 2026 · license: not stated · last change 2026-06-17
+[Repository](https://github.com/futang0416/Storm_RM_Client) · Python · Storm (University of Emergency Management) · 2026 · license: not stated · last change 2026-06-17
 
 ## What you need
 
@@ -54,4 +54,4 @@ Desktop operator client in Python and PyQt5 by Storm Team for the RoboMaster 202
 - The README does not mention a simulator or recorded data for trying the client without a robot.
 - The file list also has an extra Python script whose Chinese name means environment installation. The README does not describe it.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -57,4 +57,4 @@ LaTeX template from the Jiao Loong team at Shanghai Jiao Tong University for pro
 - The README warns users new to LaTeX not to run the compiler directly. Use the supplied scripts or the documented editor settings.
 - The repository was created and last changed on 2023-08-24. The README refers to a manual named `sjtuthesis.pdf`, which is not in the top-level file list.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

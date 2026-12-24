@@ -52,4 +52,4 @@ A single Python file for the consumer RoboMaster S1, run onboard through the Lab
 - The README warns that the S1 may block firing at high pitch angles and leaves the safety area to the user. It gives no accuracy, detection range or run time results.
 - MIT license. The `resources/` and `scripts/` folders are reserved placeholders, and `logs/` is for local debug screenshots. The README is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ Operator-side client for the RoboMaster custom terminal by Alliance (Nanjing Uni
 - The referee simulator sends 23 downlink topics but receives only 8 of 9 uplink topics; `KeyboardMouseControl` is not implemented in it.
 - Licenses differ by folder: `src/` is GPL-3.0-or-later; `proto/`, `libs/`, `tools/` and `docker/` are Apache-2.0; `docs/` is CC-BY-4.0. The README has only a short English summary.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

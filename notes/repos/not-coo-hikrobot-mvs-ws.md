@@ -59,4 +59,4 @@ A Python package, C++ static library and command line tools over the Hikrobot MV
 - The README and the short error hints are in Chinese, but function names, options and error code names are in English. The README does not mention a ROS node.
 - The wrapper is MIT licensed. The Hikrobot SDK and its Python bindings are not included and have their own license. This is not an official Hikrobot project.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

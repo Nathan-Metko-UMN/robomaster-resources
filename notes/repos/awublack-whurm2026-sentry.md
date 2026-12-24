@@ -48,4 +48,4 @@ Embedded control firmware in C for the sentry robots of team Luojia_Fox, Wuhan U
 - To report a problem, the README asks you to add it to `doc/questions.md` and contact the person responsible. Fixes can be sent as pull requests.
 - GitHub lists the last change as 2025-11-18, early in the 2026 season, so later work by the team is not included.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

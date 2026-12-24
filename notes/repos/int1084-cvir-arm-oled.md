@@ -58,4 +58,4 @@ STM32F103C8T6 firmware for a small four-axis hobby-servo arm (base, shoulder, el
 - No license is stated, so reuse terms are unclear. Ask the author before copying code.
 - The README gives no measured accuracy, speed or load figures. It says test records are in the design notes, which were not read for this note.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -39,4 +39,4 @@ Rules, budget and team structure of a three-week robot camp that feeds Xidian Un
 - The 2019 section was written before that camp ran in July. The last change was on 2019-06-07, so no 2019 results or reports are included.
 - No source code, CAD files, wiring or build instructions appear in the top-level file list. The 2019 camp planned to use a RoboMaster education kit sponsored by Tianbot (Nanjing).
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

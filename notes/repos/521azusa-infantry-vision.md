@@ -60,4 +60,4 @@ ROS 2 Humble auto-aim template for an infantry robot: Hikvision camera driver, a
 - The README gives no measured hit rate, detection accuracy or processing speed. It also does not name the onboard computer.
 - No license is stated, so reuse terms are unclear. The repository is new: created 2026-12-09, last changed 2026-12-21, 0 stars.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

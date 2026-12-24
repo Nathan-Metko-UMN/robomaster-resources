@@ -56,4 +56,4 @@ Vendor ROS 2 packages from Direct Drive (DDTRobot) that control the DIABLO wheel
 - Default logins are published: root/root on the X3 Pi and diablo/diablo123 on the Raspberry Pi. Change them before putting the robot on a shared network.
 - License is Apache-2.0. Last change was 2024-06-29, and Foxy is the only ROS 2 release named. For work without ROS, the README points to the separate `diablo-sdk-v1` repository.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

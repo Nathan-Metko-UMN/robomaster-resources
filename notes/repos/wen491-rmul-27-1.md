@@ -57,4 +57,4 @@ A single ROS 2 Humble workspace for sentry decisions. It takes referee serial an
 - No license is stated. The README gives no robot hardware list, computer specification, dependency install steps or measured performance.
 - Created and last changed on 2026-12-22, with 0 stars. The README is in Chinese, and the documents it lists appear to be too.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

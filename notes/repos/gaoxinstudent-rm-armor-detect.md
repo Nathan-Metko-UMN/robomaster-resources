@@ -56,4 +56,4 @@ Training, inference and export code for a neural network that finds armor plates
 - The repository was created and last changed on 2024-05-30, so do not expect updates for later seasons.
 - The license is AGPL-3.0. Read its source-sharing terms before you include this code in your own project.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

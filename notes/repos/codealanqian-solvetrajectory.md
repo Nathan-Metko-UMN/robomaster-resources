@@ -38,4 +38,4 @@ Small C example by CodeAlanqian for the embedded control side of auto-aim. Given
 - No build steps, target board, compiler, wiring or accuracy results are given. This note is based on the README and file list; the source code was not read.
 - No license is stated, so ask the author about reuse terms. Last change was 2024-03-22; check that the data format still matches your rm_vision version.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

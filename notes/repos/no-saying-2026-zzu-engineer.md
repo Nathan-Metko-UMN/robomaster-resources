@@ -50,4 +50,4 @@ Embedded control firmware for the RoboMaster 2026 engineer robot of team Zhongzh
 - GitHub shows no license for the repository. The README refers to LICENSE files inside the projects, so read those before reusing code.
 - Created and last changed on 2026-05-24, so there is no sign of later maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

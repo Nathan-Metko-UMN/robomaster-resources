@@ -56,4 +56,4 @@ Playable simulator of a RoboMaster 2026 match in which you drive red or blue inf
 - If the feed is slow, the README advises lowering `send_hz` or `jpeg_quality`. For a black image, check that the vision camera is current, the SubViewport update mode, and that FrameSender finds the player.
 - No license is stated. Field models are credited to github.com/Blackjack200/bevy_robomaster_simulator, so check that project's terms too. The README lists an AI model (DeepSeek) as a coding aid.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

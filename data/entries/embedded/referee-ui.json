@@ -1,0 +1,3216 @@
+[
+ {
+  "id": "3a9f6c4f",
+  "title": "ACE RM2026 custom client and hero video encoder",
+  "url": "https://bbs.robomaster.com/article/1969512",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "C++20 client on Dear ImGui, Asio and a trimmed FFmpeg (H.264/HEVC), plus the NUC video encoder and a match simulator screen. Used in matches from the regionals on. Logs all traffic for review and sends enemy HP to the robot.",
+  "team": "ACE (Dongguan University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "No commercial use without permission (stated in post)",
+  "best": true,
+  "orig": "【RM26-东莞理工学院ACE战队】英雄机器人 软件方向 自定义客户端开源",
+  "files": [
+   {
+    "name": "Custom client (GitHub)",
+    "url": "https://github.com/ACE-Algorithm/ACE_RM26_CustomClient"
+   },
+   {
+    "name": "NUC video encoder (GitHub)",
+    "url": "https://github.com/ACE-Algorithm/ACE_RM26_VideoEncoder"
+   },
+   {
+    "name": "Demo video 1 (mp4)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b244620bff2b40dd95678b6a82d762f81789472175523/微信视频2026-09-16_013716_413.mp4"
+   },
+   {
+    "name": "Demo video 2 (mp4)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5ccaffbd2b284222951863b0cfc8d18f1789472193783/微信视频2026-09-16_013751_103.mp4"
+   }
+  ]
+ },
+ {
+  "id": "e8335f80",
+  "title": "Custom operator client and match simulator for RMUL 3V3 (Qt 6, MQTT, Protobuf)",
+  "url": "https://github.com/Yang9008-max/27RM_Terminal",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Qt/C++17 client with tactical map, H.264/H.265 video over UDP, MQTT/Protobuf match data and sound alerts. A separate Python web simulator fakes match state, commands and video, so no field is needed. Source only, no installers.",
+  "team": "EGA (Fudan University)",
+  "season": 2027,
+  "lang": "both",
+  "license": "MIT",
+  "best": true,
+  "orig": "RoboMaster 2027 RMUL 3V3 自定义终端与模拟器",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/Yang9008-max/27RM_Terminal/blob/main/README.en.md"
+   },
+   {
+    "name": "Simulator guide",
+    "url": "https://github.com/Yang9008-max/27RM_Terminal/blob/main/sim/README.md"
+   },
+   {
+    "name": "Linux build guide",
+    "url": "https://github.com/Yang9008-max/27RM_Terminal/blob/main/docs/getting-started/linux.md"
+   },
+   {
+    "name": "Architecture overview",
+    "url": "https://github.com/Yang9008-max/27RM_Terminal/blob/main/docs/architecture/overview.md"
+   },
+   {
+    "name": "Protocol versions and sources",
+    "url": "https://github.com/Yang9008-max/27RM_Terminal/blob/main/docs/architecture/protocol-boundary.md"
+   },
+   {
+    "name": "Source reading path",
+    "url": "https://github.com/Yang9008-max/27RM_Terminal/blob/main/docs/learning-path.md"
+   }
+  ]
+ },
+ {
+  "id": "9170612f",
+  "title": "How to read referee system user data over UART (official 2018 guide)",
+  "url": "https://bbs.robomaster.com/article/4157",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Explains the referee serial frame (0xA5 header, CRC8, command ID, data, CRC16) and how to receive variable-length frames with UART idle interrupt, DMA double buffer and a FIFO queue. Links sample code in RoboRTS-Firmware.",
+  "season": 2018,
+  "lang": "zh",
+  "best": true,
+  "orig": "【通知帖】裁判系统用户数据读取",
+  "files": [
+   {
+    "name": "RoboRTS-Firmware repository",
+    "url": "https://github.com/RoboMaster/RoboRTS-Firmware"
+   },
+   {
+    "name": "bsp_uart.c (UART and DMA receive)",
+    "url": "https://github.com/RoboMaster/RoboRTS-Firmware/blob/master/MDK-ARM/bsp/bsp_uart.c"
+   },
+   {
+    "name": "data_fifo.c (receive queue)",
+    "url": "https://github.com/RoboMaster/RoboRTS-Firmware/blob/master/MDK-ARM/other_lib/data_fifo.c"
+   }
+  ]
+ },
+ {
+  "id": "aa699ebc",
+  "title": "RM UI Generator: build referee UI code from .rmui files in CMake",
+  "url": "https://github.com/bismarckkk/RM_UI_Generator",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "tool",
+  "desc": "CMake addUI command that turns .rmui designer files into static or dynamic UI code at build time, so nothing is copied by hand. Prebuilt for 64-bit Windows and Linux; other hosts need a C++20 compiler. Keeps edits in User Code blocks.",
+  "lang": "zh",
+  "best": true,
+  "orig": "RM UI Generator",
+  "files": [
+   {
+    "name": "addUI.cmake (latest release)",
+    "url": "https://github.com/bismarckkk/RM_UI_Generator/releases/latest/download/addUI.cmake"
+   },
+   {
+    "name": "Dynamic UI usage guide (forum)",
+    "url": "https://bbs.robomaster.com/article/580951"
+   },
+   {
+    "name": "Static UI usage guide (forum)",
+    "url": "https://bbs.robomaster.com/article/558118"
+   },
+   {
+    "name": "Later copy by esunyao (Nov 2026)",
+    "url": "https://github.com/esunyao/RM_UI_Generator"
+   }
+  ]
+ },
+ {
+  "id": "83ed0a76",
+  "title": "RM2026 custom client in the browser (React, Node.js, MQTT, FFmpeg)",
+  "url": "https://github.com/dkjsiogu-lab/rm-client",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Web replacement for the official Unity client. Decodes 35 Protobuf message types over MQTT, reassembles the UDP HEVC video and transcodes it to H.264 for the browser. Has a local mock mode. Based on protocol V1.2.0.",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "RoboMaster 2026 自定义客户端"
+ },
+ {
+  "id": "bb2605c1",
+  "title": "RM2026 custom client: native Rust viewer for the 0x0310 H.264 video link",
+  "url": "https://github.com/dkjsiogu/rm-native-viewer",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Native Rust viewer for Ubuntu: takes 300-byte 0x0310 packets from MQTT topic CustomByteBlock, rebuilds the H.264 stream and decodes it with FFmpeg. Built for 50 Hz, about 14.85 KB/s of video. Has a headless test mode. README covers the receiver only.",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "rm-native-viewer / minimal_hik_gimbal_bridge",
+  "files": [
+   {
+    "name": "Onboard camera sender (C++)",
+    "url": "https://github.com/dkjsiogu/minimal_hik_gimbal_bridge"
+   }
+  ]
+ },
+ {
+  "id": "5bfa6aef",
+  "title": "RM2026 custom operator client in Electron and Vue 3",
+  "url": "https://github.com/luckylca/customClient",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "Desktop client with MQTT and Protobuf data, UDP H.264/H.265 video, a drag-and-drop HUD, key remapping and an offline demo mode. Only the hero view is adapted so far. Includes the V1.3.0 protocol PDF.",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "RoboMaster 2026 自定义客户端 (Custom Client)",
+  "files": [
+   {
+    "name": "RM2026 communication protocol V1.3.0 (PDF)",
+    "url": "https://github.com/luckylca/customClient/blob/master/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE%20V1.3.0%EF%BC%8820260327%EF%BC%89.pdf"
+   },
+   {
+    "name": "Protocol API notes",
+    "url": "https://github.com/luckylca/customClient/blob/master/RM2026_PROTOCOL_API.md"
+   },
+   {
+    "name": "HUD system docs",
+    "url": "https://github.com/luckylca/customClient/blob/master/HUD_SYSTEM_DOCS.md"
+   },
+   {
+    "name": "HUD component template",
+    "url": "https://github.com/luckylca/customClient/blob/master/docs/HUD_COMPONENT_TEMPLATE.md"
+   }
+  ]
+ },
+ {
+  "id": "23ef1089",
+  "title": "RM2027 custom client protocol backend with MQTT broker and video link",
+  "url": "https://github.com/BUAA-Transistor-alg/RM2027-CustomTerminal-CommunicationBackend",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim",
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "C++17 server and client for all 32 commands in protocol V1.0.0. Has a built-in MQTT broker, HEVC video over UDP with fault injection, C and Python APIs, PyQt5 panels and tests. Not compatible with the RM2026 protocol.",
+  "team": "Transistor (Beihang University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "RM2027 自定义终端协议后端",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1972652"
+   },
+   {
+    "name": "GUI demo video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/2bf3f31508cd484491d507249612c2261793285872481/2026-10-29%2022-33-45.mp4"
+   }
+  ]
+ },
+ {
+  "id": "3e840198",
+  "title": "RM2027 referee system serial protocol library in portable C11",
+  "url": "https://github.com/CUBOT-robomaster/Referee",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "Parses and sends referee serial frames per the 2027 protocol V1.0.0, plus client UI drawing. Needs no HAL, RTOS or heap. Setup steps for CMake, Keil AC6 and FreeRTOS; only GCC is verified. Omits the MQTT custom client protocol.",
+  "team": "CUBOT (China University of Mining and Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "best": true,
+  "orig": "referee — RoboMaster 裁判系统串口协议库",
+  "files": [
+   {
+    "name": "Headers (protocol structs, UI, CRC, config)",
+    "url": "https://github.com/CUBOT-robomaster/Referee/tree/main/include/referee"
+   },
+   {
+    "name": "Source files",
+    "url": "https://github.com/CUBOT-robomaster/Referee/tree/main/src"
+   },
+   {
+    "name": "Host tests",
+    "url": "https://github.com/CUBOT-robomaster/Referee/tree/main/tests"
+   }
+  ]
+ },
+ {
+  "id": "3cd20b20",
+  "title": "RM26 Custom Client: RoboMaster 2026 operator client and match simulator",
+  "url": "https://github.com/ClearWei/RM26_Client",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Qt 6/QML desktop client with tactical map, alerts, MQTT/UDP/Protobuf links and H.264/H.265 video. A separate FastAPI web simulator fakes match state, commands and video, so no field is needed. Used in 2026 matches.",
+  "team": "EGA (Fudan University)",
+  "season": 2026,
+  "lang": "both",
+  "license": "MIT",
+  "best": true,
+  "orig": "RM26 Custom Client — RoboMaster 自定义客户端与模拟器",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/ClearWei/RM26_Client/blob/HEAD/README.en.md"
+   },
+   {
+    "name": "Architecture overview",
+    "url": "https://github.com/ClearWei/RM26_Client/blob/HEAD/docs/architecture/overview.md"
+   },
+   {
+    "name": "Protocol boundary notes",
+    "url": "https://github.com/ClearWei/RM26_Client/blob/HEAD/docs/architecture/protocol-boundary.md"
+   },
+   {
+    "name": "Configuration guide",
+    "url": "https://github.com/ClearWei/RM26_Client/blob/HEAD/docs/getting-started/configuration.md"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1943329"
+   },
+   {
+    "name": "Match overview video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/0307ef2284f94c6e9227e045d62f1b2e1787679805654/match-overview.mp4"
+   },
+   {
+    "name": "Tactical map and base status video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/475f5f9679da48beafe1c5fa1771859b1787679906423/tactical-map-and-base-status.mp4"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/xinghaod/RMUC"
+   }
+  ]
+ },
+ {
+  "id": "c32ac029",
+  "title": "RoboMaster UI Designer: draw the operator overlay and export C code",
+  "url": "https://bbs.robomaster.com/wiki/4574/9614",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "tool",
+  "desc": "Browser or desktop editor for the custom graphics operators see in the client. Exports C code (also at build time through CMake), simulates the serial link, flags bad packets and can draw on a real referee system. Post covers V1.4.0, May 2025.",
+  "team": "Changkong Yufeng (Nanjing University of Aeronautics and Astronautics)",
+  "season": 2024,
+  "lang": "zh",
+  "best": true,
+  "orig": "【RM2024赛季-UI设计器开源】南京航空航天大学",
+  "files": [
+   {
+    "name": "Online designer (English menus)",
+    "url": "https://ui.bismarck.xyz/"
+   },
+   {
+    "name": "Desktop installers for Windows, Linux and macOS",
+    "url": "https://github.com/bismarckkk/RM-UI-Designer/releases/latest"
+   },
+   {
+    "name": "Source code (GitHub)",
+    "url": "https://github.com/bismarckkk/RM-UI-Designer"
+   },
+   {
+    "name": "CMake code generator for .rmui files (GitHub)",
+    "url": "https://github.com/bismarckkk/RM_UI_Generator"
+   },
+   {
+    "name": "Guide: static code, fixed packets (forum post)",
+    "url": "https://bbs.robomaster.com/article/558118"
+   },
+   {
+    "name": "Guide: dynamic code, packed at run time (forum post)",
+    "url": "https://bbs.robomaster.com/article/580951"
+   }
+  ]
+ },
+ {
+  "id": "4f5b251a",
+  "title": "RoboMaster UI-Studio: browser-based client UI designer and simulator",
+  "url": "https://github.com/youyucat/RoboMaster-UI-Studio",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "tool",
+  "desc": "Draw the operator UI in a browser, check it against 2027 protocol (0x0301) limits and export C code. Replays UI from C projects, ELF files, .bin captures or live serial. Works offline. Official client test still pending.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "best": true,
+  "orig": "RoboMaster 裁判系统 0x0301 UI 设计器 + 客户端仿真器",
+  "files": [
+   {
+    "name": "Online version",
+    "url": "https://youyucat.github.io/RoboMaster-UI-Studio/"
+   },
+   {
+    "name": "Illustrated tutorial",
+    "url": "https://github.com/youyucat/RoboMaster-UI-Studio/blob/main/docs/post/RoboMaster-UI-Studio-%E4%BB%8B%E7%BB%8D%E5%B8%96.md"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/2290091?source=8"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/youyucat/RoboMaster-UI-Studio/blob/main/docs/post/RoboMaster-UI-Studio-%E4%BB%8B%E7%BB%8D%E5%B8%96.docx"
+   },
+   {
+    "name": "Introduction (docx)",
+    "url": "https://raw.githubusercontent.com/youyucat/RoboMaster-UI-Studio/main/docs/post/RoboMaster-UI-Studio-%E4%BB%8B%E7%BB%8D%E5%B8%96.docx"
+   },
+   {
+    "name": "Project plan (docx)",
+    "url": "https://raw.githubusercontent.com/youyucat/RoboMaster-UI-Studio/main/docs/RoboMaster-UI-Studio-%E8%AE%A1%E5%88%92%E4%B9%A6.docx"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/2290091"
+   }
+  ]
+ },
+ {
+  "id": "e8436981",
+  "title": "Rose-Hulman client UI design with Taproot",
+  "url": "https://drive.google.com/file/d/1xfWlmHSiC3yr0Drzlo1-4cqszxTYrtdw/view",
+  "cat": "embedded/referee-ui",
+  "kind": "slides",
+  "desc": "Explains referee system graphics and how long each message takes to send (120 ms for seven shapes, 60 ms for text), then a C++ design where one subsystem sends only graphics that changed. The robot code is linked.",
+  "team": "Thornbots (Rose-Hulman Institute of Technology)",
+  "season": 2026,
+  "lang": "en",
+  "best": true,
+  "files": [
+   {
+    "name": "Robot code with the UI classes (GPL-3.0)",
+    "url": "https://github.com/Thornbots/MCBV3"
+   }
+  ]
+ },
+ {
+  "id": "fbb4ff9a",
+  "title": "RPL: C++20 packet library for the referee system and custom protocols",
+  "url": "https://github.com/RoboMaster-DLMU-CONE/rpl",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "embedded/drivers",
+   "embedded/frameworks",
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Header-only library that packs and parses referee and VT03 video-link frames with CRC checks and no dynamic memory. DMA writes into its buffer. Runs on STM32, Linux and Zephyr, with an Arduino package.",
+  "team": "C ONE (Dalian Minzu University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "ISC",
+  "best": true,
+  "files": [
+   {
+    "name": "Online packet generator",
+    "url": "https://rplc.cone.team"
+   },
+   {
+    "name": "Documentation site",
+    "url": "https://rpl.doc.cone.team"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1883369"
+   },
+   {
+    "name": "Quick start",
+    "url": "https://github.com/RoboMaster-DLMU-CONE/rpl/blob/main/docs/pages/quick_start.md"
+   },
+   {
+    "name": "Integration guide",
+    "url": "https://github.com/RoboMaster-DLMU-CONE/rpl/blob/main/docs/pages/integration_guide.md"
+   },
+   {
+    "name": "Design document (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f4ba81fa9ffb4b0fae5cc2bed572cd741775749113705/rpl_design.pdf"
+   },
+   {
+    "name": "rplc: turns JSON packet definitions into C++ headers",
+    "url": "https://github.com/RoboMaster-DLMU-CONE/rplc"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/RoboMaster-DLMU-CONE/rpl-arduino"
+   }
+  ]
+ },
+ {
+  "id": "91ed94f7",
+  "title": "SPR_Client_27: RoboMaster 2027 custom client for RMUC, RMUL 3v3 and 1v1",
+  "url": "https://github.com/SPR-Algorithm/SPR_Client_27",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Qt6/QML operator client with pilot HUD and command screen. MQTT, Protobuf and HEVC over UDP. Its simulator uses the 2026 profile. Builds on Windows and Ubuntu; not yet tested on the official 2027 engine. Based on Fudan's RM26 client.",
+  "team": "SPR (China University of Petroleum, Beijing)",
+  "season": 2027,
+  "lang": "both",
+  "license": "MIT (maps and media under separate licenses)",
+  "best": true,
+  "orig": "SPR_Client_27",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/SPR-Algorithm/SPR_Client_27/blob/main/README.en.md"
+   },
+   {
+    "name": "User guide (Chinese)",
+    "url": "https://github.com/SPR-Algorithm/SPR_Client_27/blob/main/docs/getting-started/user-guide.md"
+   },
+   {
+    "name": "Client configuration",
+    "url": "https://github.com/SPR-Algorithm/SPR_Client_27/blob/main/docs/getting-started/configuration.md"
+   },
+   {
+    "name": "Simulator README",
+    "url": "https://github.com/SPR-Algorithm/SPR_Client_27/blob/main/sim/README.md"
+   },
+   {
+    "name": "Upstream RM26 client (Fudan EGA)",
+    "url": "https://github.com/ClearWei/RM26_Client"
+   }
+  ]
+ },
+ {
+  "id": "45cc89ff",
+  "title": "ZHUXI Client Lab: custom RoboMaster operator and radar client (Tauri 2, Vue 3, Rust)",
+  "url": "https://github.com/RM-ZHUXI/ZHUXI-Client-lab",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Built on JNU-SHARK SharkClient v1.0.0, 2026 protocol: MQTT/Protobuf match data (26 topics), 75 Hz key and mouse uplink, H.265 over UDP, XML HUD layouts. Use branch season-2027. Tested on one PC only; telemetry is mock data, no 2027 features yet.",
+  "team": "zhuxi (Xiangtan University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "access": "Use the season-2027 branch; install Git LFS before cloning",
+  "best": true,
+  "orig": "逐曦战队 · ZHUXI Client Lab",
+  "files": [
+   {
+    "name": "Upstream project: JNU-SHARK SharkClient",
+    "url": "https://github.com/JNU-SHARK/SharkClient"
+   }
+  ]
+ },
+ {
+  "id": "ca91b7c8",
+  "title": "Alliance Terminal: custom operator client over MQTT (in development)",
+  "url": "https://github.com/Alliance-Algorithm/Alliance-Terminal",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "C++ client linking the team's RMCS robot framework to the referee system over MQTT (32 official topics), with recording and a referee simulator. HEVC video display is the next planned stage; RMCS runtime tests are on hold.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "GPL-3.0 (src), Apache-2.0 (proto, libs, tools), CC BY 4.0 (docs)",
+  "orig": "Alliance-Terminal",
+  "files": [
+   {
+    "name": "RMCS-side bridge plugin (rmcs_terminal_bridge)",
+    "url": "https://github.com/Alliance-Algorithm/rmcs_terminal_bridge"
+   },
+   {
+    "name": "Custom client protocol notes (32 topics)",
+    "url": "https://github.com/Alliance-Algorithm/Alliance-Terminal/blob/main/docs/custom-terminal-protocol.md"
+   },
+   {
+    "name": "Architecture document",
+    "url": "https://github.com/Alliance-Algorithm/Alliance-Terminal/blob/main/docs/teleop-client-architecture.md"
+   },
+   {
+    "name": "Latency test report",
+    "url": "https://github.com/Alliance-Algorithm/Alliance-Terminal/blob/main/docs/latency-test-report.md"
+   }
+  ]
+ },
+ {
+  "id": "14eabf83",
+  "title": "Alliance-Client: custom operator client for RoboMaster 2026",
+  "url": "https://github.com/Alliance-Algorithm/Alliance-Client",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Desktop HUD in Avalonia and .NET 10 for Linux, Windows and macOS. Reads match telemetry over MQTT and Protobuf and shows a match timer, team panels and robot status. Sending commands to robots is still an empty stub.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Forum post on the image packet format",
+    "url": "https://bbs.robomaster.com/article/1939677"
+   }
+  ]
+ },
+ {
+  "id": "b04ce421",
+  "title": "Aurora RM2026 hero custom client with dual video feeds",
+  "url": "https://bbs.robomaster.com/article/1936344",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/team-software"
+  ],
+  "kind": "code",
+  "desc": "Linux client in Go, Wails and Vue 3 showing official H.265 video, a 0x0310 H.264 camera feed and an editable HUD. Verified only on Debian 13, needs X11/XWayland. A backup view, not a replacement for the official client; never proven in a match.",
+  "team": "AURORA (Jiangsu University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM2026-英雄机器人自定义客户端开源】江苏大学-Aurora",
+  "files": [
+   {
+    "name": "Custom client (GitHub)",
+    "url": "https://github.com/asterShining/Robomaster_Aurora_Client"
+   },
+   {
+    "name": "Onboard low-bitrate video code (GitHub)",
+    "url": "https://github.com/asterShining/Pacific_doorlock_sniper"
+   },
+   {
+    "name": "Custom image bridge (GitHub)",
+    "url": "https://github.com/asterShining/custom_image_bridge_arch"
+   }
+  ]
+ },
+ {
+  "id": "08cdb4e7",
+  "title": "Beginner guide to parsing referee system serial data in C",
+  "url": "https://bbs.robomaster.com/article/6326",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Explains the frame layout (5-byte header starting 0xA5, 2-byte command ID, data, CRC16) and walks through C code that checks CRC8 and CRC16, then copies data into structs with memcpy. Briefly shows a union method. Posted July 2019.",
+  "season": 2019,
+  "lang": "zh",
+  "orig": "【分享帖】小白数据处理---裁判系统数据读取",
+  "files": [
+   {
+    "name": "Author's Youdao note",
+    "url": "http://note.youdao.com/noteshare?id=f64638b3d3aaa0ec75a461dd6fa7c9d1&sub=0798968BB8A04ED3BE6940B57D013328"
+   }
+  ]
+ },
+ {
+  "id": "320a4d23",
+  "title": "BNGUClient: Windows custom client for RMUC 2026 and 2027",
+  "url": "https://github.com/afterrain2006/BNGUClient",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "tool",
+  "desc": "Vue 3 and Tauri 2 client, based on JNU-SHARK's SharkClient. Shows robot status over MQTT and UDP video, sends keyboard and mouse input. Has a portable Windows build and a mock server. Not yet tested with the official RMUC 2027 client.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "GPL-3.0 (separately usable original tools and docs: MITNC-1.0)",
+  "files": [
+   {
+    "name": "Latest release (Windows portable ZIP)",
+    "url": "https://github.com/afterrain2006/BNGUClient/releases/latest"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/afterrain2006/bnguclient-field-test"
+   },
+   {
+    "name": "Windows and Linux test packages (v1.0.0-field-test.1)",
+    "url": "https://github.com/afterrain2006/bnguclient-field-test/releases/tag/v1.0.0-field-test.1"
+   },
+   {
+    "name": "RM2026 mock server",
+    "url": "https://github.com/afterrain2006/bnguclient-field-test/tree/main/tools/rm2026-mock-server"
+   },
+   {
+    "name": "Upstream SharkClient",
+    "url": "https://github.com/JNU-SHARK/SharkClient"
+   }
+  ]
+ },
+ {
+  "id": "028c755d",
+  "title": "Building referee system UI frames: graphics, custom characters and CRC-16",
+  "url": "https://blog.csdn.net/weixin_30240349/article/details/97681689",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Explains how to build the 60-byte UI data frame: memory alignment of graphic_data_struct_t, custom character layout with bit fields, little-endian CRC-16, a double-buffered memory pool and serial waveform debugging.",
+  "lang": "zh",
+  "orig": "ROBOMASTER UI绘制避坑指南：从graphic_data_struct_t到自定义字符的完整数据帧构建"
+ },
+ {
+  "id": "4c99725a",
+  "title": "Custom client design talk by Fudan University EGA",
+  "url": "https://www.bilibili.com/video/BV1ayYt6QEUs/",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "media/talks"
+  ],
+  "kind": "video",
+  "desc": "The team presents its approach to a custom operator client. Posted by the official RoboMaster account in September 2026. The page links no code or slides.",
+  "team": "EGA (Fudan University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "自定义客户端方案分享｜复旦大学 星云EGA战队"
+ },
+ {
+  "id": "3645477c",
+  "title": "Custom client for hero lob shots: 24 fps video in 560 bytes a frame",
+  "url": "https://bbs.robomaster.com/article/1884179",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Neural codec (CompressAI mbt2018_mean, QVRF rate control) for 192x192 video. About 11 ms a frame on an Intel NUC, upscaled to 384x384 on an NVIDIA laptop. Blurry, but shot landings showed in tests; the team never landed a match hit with it.",
+  "team": "3SE (Southeast University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 on the post; none stated in the repo",
+  "orig": "[RM2026 东南大学] 基于神经网络压缩的低码率吊射图传自定义客户端",
+  "files": [
+   {
+    "name": "GitHub repo with code and models",
+    "url": "https://github.com/weiyuhao258/rm_compress"
+   },
+   {
+    "name": "Robot-side sender setup (English)",
+    "url": "https://github.com/weiyuhao258/rm_compress/blob/main/rm_qvrf_sender/README.md"
+   },
+   {
+    "name": "Client-side receiver setup (English)",
+    "url": "https://github.com/weiyuhao258/rm_compress/blob/main/rm_qvrf_receiver/README.md"
+   }
+  ]
+ },
+ {
+  "id": "1fc5de0a",
+  "title": "Custom client UI drawing: Q&A and manual (2019 forum round table 19)",
+  "url": "https://bbs.robomaster.com/wiki/697214/6304",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "thread",
+  "desc": "Answers on drawing custom UI over the 2019 referee serial link: 1280 bytes/s cap including header and CRC, about 18 Hz for drawing only, no Chinese text, and why reused graphic names fail to show. Includes the UI manual PDF.",
+  "season": 2019,
+  "lang": "zh",
+  "orig": "「2019」「RM圆桌」第十九期 自定义客户端"
+ },
+ {
+  "id": "6075f5e3",
+  "title": "Custom client UI guide with a rotating armor plate display",
+  "url": "https://bbs.robomaster.com/article/8222",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Steps to add Shandong University of Technology's UI library to Keil, set sender and receiver IDs, and draw static and moving shapes. Shows armor plates turning with the chassis and marks hits. Advises sending at about 10 Hz.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2021,
+  "lang": "zh",
+  "access": "The author set a price of 1 forum coin for the code download",
+  "orig": "【RM2021-辽宁科技大学-自定义UI从入坑到入土 动态装甲板】",
+  "files": [
+   {
+    "name": "Modified UI library and dynamic UI code.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202104/19/203729khnedece1w44z4j8.zip/辽宁科技大学COD-雨落长安.zip"
+   },
+   {
+    "name": "Armor hit demo video.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202104/19/194035d49o1m5omvu77cmt.zip/装甲板受打击视频.zip"
+   },
+   {
+    "name": "Original UI library post (Shandong Univ. of Technology)",
+    "url": "https://bbs.robomaster.com/article/8195?extra=page%3D1%26filter%3Dtypeid%26orderby%3Ddateline"
+   }
+  ]
+ },
+ {
+  "id": "677d9954",
+  "title": "Custom operator client design using MQTT and Protobuf for RM2027",
+  "url": "https://bbs.robomaster.com/wiki/78920236/2008154",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Client plan: direct link to the official 2027 MQTT server, Protobuf parsing, shared state store, and a separate UDP path that rebuilds and decodes H.265 video. Lists data pitfalls (units, ordering, zero values). Official link still untested.",
+  "team": "Artisans (Anhui Institute of Information Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.7.3 技术方案设计",
+  "files": [
+   {
+    "name": "Rules and protocol analysis",
+    "url": "https://bbs.robomaster.com/wiki/78920236/2007452"
+   },
+   {
+    "name": "Requirements and feature list",
+    "url": "https://bbs.robomaster.com/wiki/78920236/2008148"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/78920236/2008295"
+   }
+  ]
+ },
+ {
+  "id": "0deb73ee",
+  "title": "Custom operator client for RMUL 2027, by team PIP (Qt 6)",
+  "url": "https://github.com/PIP-AlgorithmGroup/PIP-Client-2027",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "Qt 6.12 / C++20 operator client for Windows and Ubuntu. Has the MQTT/Protobuf link, UDP HEVC video and custom-controller forwarding. RMUL HUD exists but match telemetry is not connected yet; RMUC is a placeholder.",
+  "team": "PIP (Beijing University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "pip2027赛季自定义客户端",
+  "files": [
+   {
+    "name": "v0.4.0-rc.1 installers (Windows, Ubuntu)",
+    "url": "https://github.com/PIP-AlgorithmGroup/PIP-Client-2027/releases/tag/v0.4.0-rc.1"
+   },
+   {
+    "name": "2027 custom client protocol notes",
+    "url": "https://github.com/PIP-AlgorithmGroup/PIP-Client-2027/blob/main/docs/protocol/protocol_2027.md"
+   },
+   {
+    "name": "Video receiver notes",
+    "url": "https://github.com/PIP-AlgorithmGroup/PIP-Client-2027/blob/main/docs/modules/video_receiver.md"
+   },
+   {
+    "name": "Controller serial port notes",
+    "url": "https://github.com/PIP-AlgorithmGroup/PIP-Client-2027/blob/main/docs/modules/serial_controller.md"
+   }
+  ]
+ },
+ {
+  "id": "b11804ff",
+  "title": "Custom operator client plan for RM2027 (Qt/C++ and QML)",
+  "url": "https://bbs.robomaster.com/wiki/78890980/2226779",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Compares moving an existing Qt/C++ and QML desktop client to the 2027 protocol with rebuilding it in a browser, and picks Qt. Covers hardware choice, 1080p60 HEVC video, commander and heavy robot screens, and why paid commands are not auto-resent.",
+  "team": "JINGANG (Hebei Normal University)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.7.3 技术方案设计（自定义终端）",
+  "files": [
+   {
+    "name": "Role and match timeline",
+    "url": "https://bbs.robomaster.com/wiki/78890980/2226781"
+   },
+   {
+    "name": "Requirements and test targets",
+    "url": "https://bbs.robomaster.com/wiki/78890980/2226780"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/78890980/2226778"
+   }
+  ]
+ },
+ {
+  "id": "4141f687",
+  "title": "Custom operator client requirements for the RM2027 video link and match data",
+  "url": "https://bbs.robomaster.com/wiki/78984133/2003545",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Requirements table for a custom client that decodes the official 1080p60 H.265 stream on UDP 3334. Targets: at least 55 fps, 50 ms or less average client delay, video-loss alert within 1 s, and shortcut ammo/health buys in under 0.5 s instead of 3 s.",
+  "team": "qiqi (Shandong University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.7.2 需求分析与功能清单（自定义终端）",
+  "files": [
+   {
+    "name": "Hardware and technical design",
+    "url": "https://bbs.robomaster.com/wiki/78984133/2014681"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/78984133/2014591"
+   },
+   {
+    "name": "Role in matches",
+    "url": "https://bbs.robomaster.com/wiki/78984133/2003541"
+   }
+  ]
+ },
+ {
+  "id": "8af93939",
+  "title": "Custom operator client with HUD, minimap and buyback warning",
+  "url": "https://github.com/Ace-teng/RM_client",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/team-software"
+  ],
+  "kind": "code",
+  "desc": "Python 3.10+ and Qt match client fed over MQTT. Overlays HP, supercap, heat and auto-aim state on the video link, with a minimap, infantry and hero layouts and buyback alerts. Includes handover docs and a React preview of the HUD.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster 自定义客户端"
+ },
+ {
+  "id": "b50ab6dd",
+  "title": "Cutting serial bandwidth used by animated custom UI graphics",
+  "url": "https://blog.csdn.net/weixin_30709061/article/details/95161066",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Explains how a kill icon redrawn at 10 Hz can take 15-18% of the serial link. Suggests static layers, key frames, adaptive refresh rates and DMA; the author claims 60% less bandwidth and control delay within 80 ms.",
+  "lang": "zh",
+  "orig": "RoboMaster自定义UI性能优化实战：为什么动态击杀图标是个“带宽刺客”？"
+ },
+ {
+  "id": "1f173453",
+  "title": "DragoPass 2026 custom operator client: functions and latency targets",
+  "url": "https://bbs.robomaster.com/wiki/21515027/1106222",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Function list for a custom client with target numbers: command round trip up to 5 ms, video delay up to 40 ms at 60 fps or more, UI drawing under 2 ms per frame, gamepad input at 100 Hz or more. Suggests GPU decoding and Qt or Unity/Unreal. No code.",
+  "team": "DragoPass (The Chinese University of Hong Kong, Shenzhen)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "3.2.8.2 核心研发功能点",
+  "files": [
+   {
+    "name": "Requirements list",
+    "url": "https://bbs.robomaster.com/wiki/21515027/1107349"
+   },
+   {
+    "name": "Hardware selection",
+    "url": "https://bbs.robomaster.com/wiki/21515027/1109520"
+   },
+   {
+    "name": "Software architecture",
+    "url": "https://bbs.robomaster.com/wiki/21515027/1109633"
+   },
+   {
+    "name": "Reliability tests",
+    "url": "https://bbs.robomaster.com/wiki/21515027/1110553"
+   },
+   {
+    "name": "Risk list",
+    "url": "https://bbs.robomaster.com/wiki/21515027/1110835"
+   }
+  ]
+ },
+ {
+  "id": "04edb86c",
+  "title": "Drawing custom client UI over the referee serial protocol",
+  "url": "https://blog.csdn.net/weixin_42524708/article/details/160360131",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Walks through getting a first line on the operator screen: serial wiring, frame structure, server-side debugging and layered drawing. Points out CMD_ID direction, coordinate system and CRC range mistakes, plus bandwidth limits.",
+  "lang": "zh",
+  "orig": "RoboMaster客户端UI绘制避坑指南：从串口协议到服务器调试，手把手教你显示第一条线"
+ },
+ {
+  "id": "3f18b4e7",
+  "title": "Fudan EGA custom operator client design comparison, RMUC 2026",
+  "url": "https://bbs.robomaster.com/wiki/28708500/1263606",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Compares Qt C++, Qt Python (PySide6) and Unity 3D for a 2026 custom client and picks Qt 6 with C++ for speed and stability. Describes network, protocol, UI and data modules and shows a first demo. Data links assume last season's protocol.",
+  "team": "EGA (Fudan University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "3.2.8.5方案选型设计",
+  "files": [
+   {
+    "name": "Core functions",
+    "url": "https://bbs.robomaster.com/wiki/28708500/1263640"
+   },
+   {
+    "name": "Prioritized feature list",
+    "url": "https://bbs.robomaster.com/wiki/28708500/1263633"
+   },
+   {
+    "name": "Labor plan",
+    "url": "https://bbs.robomaster.com/wiki/28708500/1263598"
+   },
+   {
+    "name": "Reliability test plan",
+    "url": "https://bbs.robomaster.com/wiki/28708500/1263589"
+   },
+   {
+    "name": "Risk list",
+    "url": "https://bbs.robomaster.com/wiki/28708500/1263578"
+   }
+  ]
+ },
+ {
+  "id": "c1a70318",
+  "title": "Gestalt custom client: RoboMaster HUD as a standalone Tauri app",
+  "url": "https://github.com/ChangeClock/Gestalt-User-Interface",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Reuses the game's Vue HUD components, fed by referee data over MQTT and Protobuf (2026 protocol V1.2.0), with HEVC video over UDP. Tauri 2.0 targets desktop and mobile. Runs in a browser on mock data or with RMMock.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "ChangeClock/Gestalt-User-Interface",
+  "files": [
+   {
+    "name": "RMMock referee simulator",
+    "url": "https://github.com/stydxm/RMMock"
+   }
+  ]
+ },
+ {
+  "id": "7c0cf103",
+  "title": "Godot client for the RoboMaster UDP HEVC video stream",
+  "url": "https://github.com/PnX-HKUSTGZ/rm_udp_streamer",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Shows the robot video link (1080p60 HEVC over UDP) on Windows and Ubuntu, with GPU decoding. Local replays averaged 56-60 fps; a LAN test missed the 55 fps goal. Recovery during live use is untested.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "lang": "zh",
+  "orig": "rm_udp_streamer",
+  "files": [
+   {
+    "name": "Usage guide",
+    "url": "https://github.com/PnX-HKUSTGZ/rm_udp_streamer/blob/master/docs/usage.md"
+   },
+   {
+    "name": "Build guide",
+    "url": "https://github.com/PnX-HKUSTGZ/rm_udp_streamer/blob/master/docs/building.md"
+   },
+   {
+    "name": "Device support matrix",
+    "url": "https://github.com/PnX-HKUSTGZ/rm_udp_streamer/blob/master/docs/support-matrix.md"
+   }
+  ]
+ },
+ {
+  "id": "525f01e4",
+  "title": "HERO (HIT Weihai) 2027 design: Qt 6 operator client and 6-DOF custom controller",
+  "url": "https://bbs.robomaster.com/wiki/86243714/2001797",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "report",
+  "desc": "Design page, no CAD or code. Client: Qt 6 (C++/QML), match data and commands over MQTT, UDP video with hardware decoding and software fallback. Controller: 6 DOF, six Damiao DM motors, STM32F407ZGT6, 500 Hz target loop with gravity compensation.",
+  "team": "HERO (Harbin Institute of Technology, Weihai)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.7.3 技术方案设计",
+  "files": [
+   {
+    "name": "Requirements and targets (page)",
+    "url": "https://bbs.robomaster.com/wiki/86243714/2001794"
+   },
+   {
+    "name": "Feasibility and risks (page)",
+    "url": "https://bbs.robomaster.com/wiki/86243714/2001801"
+   }
+  ]
+ },
+ {
+  "id": "fc316d56",
+  "title": "Hero custom video link: gimbal-board bridge code and architecture notes",
+  "url": "https://github.com/asterShining/custom_image_bridge_arch",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 C module that takes H.264 over USB, cuts it into 300-byte 0x0310 packets at up to 50 Hz and sends them via VT03. Notes cover buffers, 89% RAM use, fault recovery and why a direct computer link may be better.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "图传链路通信架构说明"
+ },
+ {
+  "id": "156c0e74",
+  "title": "Hero deployment-mode video link over the RM2026 custom data stream",
+  "url": "https://github.com/2500123/RM-customization",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble pipeline that sends Hikrobot camera video as H.264 in 300-byte 0x0310 packets to a PyQt viewer over MQTT. Targets 12 kB/s with a 14 kB/s hard limit. Includes a serial bridge, a local MQTT test path and autostart files.",
+  "team": "Kael Vanguard (Fujian University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RM-customization / 3.8 自定义客户端",
+  "files": [
+   {
+    "name": "Custom client season review (docx)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/aa2218435f6941f3a40ba8f29e28f0401782635159070/自定义客户端赛季总结.docx"
+   },
+   {
+    "name": "Role and match review",
+    "url": "https://bbs.robomaster.com/wiki/46329876/1907000"
+   },
+   {
+    "name": "What worked and what did not",
+    "url": "https://bbs.robomaster.com/wiki/46329876/1907003"
+   },
+   {
+    "name": "Open problems and next steps",
+    "url": "https://bbs.robomaster.com/wiki/46329876/1907007"
+   }
+  ]
+ },
+ {
+  "id": "58cd557c",
+  "title": "Hikrobot camera video bridge for the RM2026 custom client (0x0310 link)",
+  "url": "https://github.com/dkjsiogu/minimal_hik_gimbal_bridge",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "C++17 onboard program, no ROS. Sends Hikrobot camera video as H264 fragments in 0x0310 frames over 921600 baud serial to the video link transmitter. Reconnects by itself. Includes a Python player-client emulator for lab tests.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "minimal_hik_gimbal_bridge"
+ },
+ {
+  "id": "00d447ec",
+  "title": "How to send custom client UI graphics through the referee system",
+  "url": "https://bbs.robomaster.com/article/8182",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Walks through the 0x0301 frame: header with CRC8, sender and receiver IDs, graphic config and whole-packet CRC16. Adds bench-test steps and checks for when the server sees data but the client draws nothing.",
+  "season": 2021,
+  "lang": "zh",
+  "orig": "【分享帖】自定义UI界面",
+  "files": [
+   {
+    "name": "Original CSDN article",
+    "url": "https://blog.csdn.net/dbqwcl/article/details/115518917"
+   }
+  ]
+ },
+ {
+  "id": "ba604357",
+  "title": "JLUI: player client UI drawing library for RMUC 2024",
+  "url": "https://github.com/RigoLigoRLC/rmuc2024_jlui",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Small C++ library for drawing custom graphics on the player client over the referee serial port. Tracks changed objects and sends up to 7 per packet. Includes a FreeRTOS port file and porting guide. Used by the team at RMUC 2024.",
+  "team": "TARS Go (Jilin University)",
+  "season": 2024,
+  "lang": "both",
+  "license": "MIT",
+  "orig": "JLUI"
+ },
+ {
+  "id": "de549cec",
+  "title": "Linux C++ demo that decodes referee system serial data",
+  "url": "https://github.com/CCongCirno/rm_referee_uart",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Linux console program (one main.cpp) that reads /dev/ttyUSB0 at 115200 baud, checks CRC8/CRC16 and prints seven message types, including game status, robot HP and shot data. From March 2025: check against the current protocol.",
+  "lang": "zh",
+  "orig": "rm_referee_uart"
+ },
+ {
+  "id": "65ab2c75",
+  "title": "Linux receiver for the DJI VT13 USB video link, with a TV-box display kiosk",
+  "url": "https://github.com/trident-rm/rm_mobile_vt",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "electrical/communication",
+   "parts/referee-parts"
+  ],
+  "kind": "code",
+  "desc": "Reads HEVC video from the VT13 receiver over USB and gives OpenCV frames through a Python API. A native C worker on a CM311-1S TV box held 59 FPS at 1080p for 30 minutes, but needs a custom kernel module. Has BOM and replay tool.",
+  "team": "Trident RoboMaster",
+  "lang": "en",
+  "orig": "rm_mobile_vt",
+  "files": [
+   {
+    "name": "Latency and development notes",
+    "url": "https://github.com/trident-rm/rm_mobile_vt/blob/main/archive/DEVELOPMENT_FLOW_AND_LATENCY.md"
+   },
+   {
+    "name": "CM311 build and deployment guide",
+    "url": "https://github.com/trident-rm/rm_mobile_vt/blob/main/docs/REMOTE_MACHINE_USAGE.md"
+   }
+  ]
+ },
+ {
+  "id": "81a35734",
+  "title": "Low-bandwidth H.264 camera sender for Daheng cameras (C++17, no ROS 2)",
+  "url": "https://github.com/asterShining/Pacific_doorlock_sniper",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "electrical/communication",
+   "media/robot-showcases"
+  ],
+  "kind": "code",
+  "desc": "C++17 single-process rework of the Great Lakes joint team's ROS 2 project. Crops and x264-encodes Daheng USB3 camera frames, then sends rate-limited H.264 over USB CDC to the gimbal board. Has YAML config, auto-reconnect and a hardware-free fake mode.",
+  "team": "not stated",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "Pacific_doorlock_sniper",
+  "files": [
+   {
+    "name": "Original ROS 2 project (Hikvision camera)",
+    "url": "https://github.com/wele0612/Pacific_doorlock_sniper"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1883295"
+   },
+   {
+    "name": "Design report.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f93495628c304dc1b2ea20c809c8e3dc1775293267964/【RM26】部署模式图传开源-五大湖联合大学.pdf"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV12aDMBcEob"
+   },
+   {
+    "name": "Hero robot mechanical release (forum)",
+    "url": "https://bbs.robomaster.com/article/1883258?source=1"
+   }
+  ]
+ },
+ {
+  "id": "e0a31a42",
+  "title": "MAS custom operator client and referee system simulator (Qt6)",
+  "url": "https://github.com/HebutMas/mas_selfclient",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "C++17 custom client with a full-screen HUD plus a local referee simulator, built on the official 2026 V2.0.0 protobuf protocol. Uses MQTT (Paho) for data and FFmpeg to decode UDP video, with VAAPI/NVDEC. Builds on Linux and Windows.",
+  "team": "Mas robot (Hebei University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RoboMaster 自定义客户端 (mas_selfclient)"
+ },
+ {
+  "id": "1ba111dd",
+  "title": "MasterPilot custom-data protocol for robot to custom client links",
+  "url": "https://github.com/SZURPVision/MasterPilot-CustomData",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "Splits Protobuf messages into slices for the referee system's custom data: 300-byte CustomByteBlock (50 Hz) and 30-byte CustomControl (75 Hz). C, C++ and C# code; README has Keil setup and send examples, but receiving is marked TODO.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "MasterPilot-CustomData 自定义数据协议"
+ },
+ {
+  "id": "fde5de88",
+  "title": "MasterPilot VTR: HEVC video link receiver for a Godot custom client",
+  "url": "https://github.com/SZURPVision/MasterPilot.VTR",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Godot extension in C++ that takes the video link's UDP stream, reassembles and decodes HEVC, and draws it in a VTRControl node. Linux only. Nix handles FFmpeg and Godot setup; an example project is included, and RMMock sends test packets.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "自定义客户端项目`MasterPilot`的图传接收实现"
+ },
+ {
+  "id": "55ceed29",
+  "title": "One-button ammo purchase and revive controller for the operator PC",
+  "url": "https://github.com/sr-wrcr/rm2025--automatic-bullet-exchanger",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/other"
+  ],
+  "kind": "code",
+  "desc": "STM32F103C8T6 button box that sends mouse and key sequences to the match client over RS232, using referee protocol command 0x0306. Screen coordinates must be calibrated per PC. The author leaves rule compliance to the user.",
+  "season": 2025,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "RoboMaster 一键操作控制器"
+ },
+ {
+  "id": "0a3c68ce",
+  "title": "Parsing the referee system serial protocol with C structs",
+  "url": "https://blog.csdn.net/weixin_33709590/article/details/94556866",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Covers frame layout, CRC checks and commands 0x0301, 0x0302 and 0x0303, then struct alignment, UI graphic bit fields, text drawing, ring buffers and error recovery. Check IDs against the current official protocol.",
+  "lang": "zh",
+  "orig": "ROBOMASTER裁判系统串口协议解析与结构体封装实战"
+ },
+ {
+  "id": "3d933844",
+  "title": "Priority_UI: priority scheduler for referee system custom UI",
+  "url": "https://github.com/IsaacZH/Priority_UI",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "C library that picks which UI elements go in each referee system packet by priority plus waiting time, to raise refresh rate on limited bandwidth. Example project for the RoboMaster Type C board with FreeRTOS, plus porting steps.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "优先级UI调度",
+  "files": [
+   {
+    "name": "Latest release (files to port)",
+    "url": "https://github.com/IsaacZH/Priority_UI/releases/latest"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/43365"
+   },
+   {
+    "name": "UI configuration example",
+    "url": "https://github.com/IsaacZH/Priority_UI/blob/master/UI_Configuration_Example.md"
+   }
+  ]
+ },
+ {
+  "id": "e6e94fc0",
+  "title": "Qt 6 custom operator client with MQTT, Protobuf and UDP video",
+  "url": "https://github.com/suhezhou/RobomasterClient",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Qt 6.5+/QML operator client with 24 receive and 11 send MQTT handlers (Protobuf), H.264/H.265 video over UDP via FFmpeg, and keyboard/mouse control. Includes a camera streaming server. Some UI panels are unfinished.",
+  "season": 2026,
+  "lang": "en"
+ },
+ {
+  "id": "2b3b2add",
+  "title": "RCS 2027 custom terminal design: Qt6 operator client and arm controller",
+  "url": "https://bbs.robomaster.com/wiki/79252748/2062079",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "article",
+  "desc": "Design plan for a client in Qt6, C++17 and QML (MQTT, Protobuf, UDP H.265 video via FFmpeg), based on Fudan EGA's 2026 client, and a 7-axis arm controller with DM-J4310P and DM-J3507 motors, an STM32F405 board and simplified gravity compensation.",
+  "team": "RCS (Xiamen University)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.7.3 技术方案设计",
+  "files": [
+   {
+    "name": "Tactical role analysis",
+    "url": "https://bbs.robomaster.com/wiki/79252748/2057148"
+   },
+   {
+    "name": "Requirements and function list",
+    "url": "https://bbs.robomaster.com/wiki/79252748/2058541"
+   },
+   {
+    "name": "Feasibility and risk analysis",
+    "url": "https://bbs.robomaster.com/wiki/79252748/2062961"
+   }
+  ]
+ },
+ {
+  "id": "113f239d",
+  "title": "Referee client UI designer (NUAA): guides to generating and deploying the C code",
+  "url": "https://bbs.robomaster.com/article/580951",
+  "cat": "embedded/referee-ui",
+  "kind": "manual",
+  "desc": "Draw the operator's in-match overlay in a visual editor and export C code. Static code has near-zero runtime cost; dynamic code sends only changed elements but uses more RAM and CPU. Covers UART sending, robot ID, RTOS tasks and lost packets (V1.5.1).",
+  "team": "Changkong Yufeng (Nanjing University of Aeronautics and Astronautics)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "南航UI设计器动态版完整使用指南 / 南航UI设计器静态版完整使用指南",
+  "files": [
+   {
+    "name": "Static version guide (V1.3.0)",
+    "url": "https://bbs.robomaster.com/article/558118"
+   },
+   {
+    "name": "Original designer post with tool address",
+    "url": "https://bbs.robomaster.com/wiki/4574/9614"
+   },
+   {
+    "name": "GitHub: local CMake code generator",
+    "url": "https://github.com/bismarckkk/RM_UI_Generator"
+   },
+   {
+    "name": "Dynamic version example (main.cpp)",
+    "url": "https://github.com/bismarckkk/RM_UI_Generator/blob/main/test/dynamic/main.cpp"
+   }
+  ]
+ },
+ {
+  "id": "6d8eff9f",
+  "title": "Referee system custom UI: protocol parsing and drawing guide",
+  "url": "https://blog.csdn.net/weixin_26873711/article/details/162887751",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Explains the UI frame format (SOF, data_length, seq, CRC16), seven graphic types, layers and coordinate byte splitting. Also covers serial debugging, resending lost packets and sending only changed graphics.",
+  "lang": "zh",
+  "orig": "RoboMaster 自定义UI：从协议解析到实战避坑指南"
+ },
+ {
+  "id": "a91ac580",
+  "title": "Referee system module for the XRobot / LibXR firmware framework (2025 protocol)",
+  "url": "https://github.com/3SE-xrobot-dev/Referee",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "C++ module that checks CRCs, parses referee, radar-link and video-link data and publishes it as topics. Also draws client UI shapes and sends sentry and radar decisions. Includes tests. Fork of the QDU-Robomaster module.",
+  "season": 2025,
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "3SE XRobot Referee module",
+  "files": [
+   {
+    "name": "Upstream QDU Referee module",
+    "url": "https://github.com/QDU-Robomaster/Referee"
+   }
+  ]
+ },
+ {
+  "id": "2393ed8e",
+  "title": "Referee system parser and client UI drawing code for microcontrollers",
+  "url": "https://github.com/EuwHusky/RoboMaster-Referee-On-MCU",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "C source files to add to robot firmware: referee frame processing, protocol definitions, CRC8/CRC16, FIFO, robot interaction manager and client UI drawing. Published September 2024. The README is only a title.",
+  "lang": "zh",
+  "orig": "RoboMaster 裁判系统下位机引擎"
+ },
+ {
+  "id": "8e20a06e",
+  "title": "Referee system protocol structs and parser in C++ (New-Legends)",
+  "url": "https://github.com/New-Legends/Referee_System_Protocol",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Referee.h and Referee.cpp to copy into robot firmware. The header defines packed structs for command IDs 0x0001 to 0x0310, with Chinese field notes. Needs fifo.h and struct_typedef.h, which are not in the repo.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "Referee_System_Protocol",
+  "files": [
+   {
+    "name": "Referee.cpp",
+    "url": "https://github.com/New-Legends/Referee_System_Protocol/blob/main/referee/Referee.cpp"
+   },
+   {
+    "name": "Referee.h",
+    "url": "https://github.com/New-Legends/Referee_System_Protocol/blob/main/referee/Referee.h"
+   }
+  ]
+ },
+ {
+  "id": "dfd87343",
+  "title": "Referee system serial protocol and custom UI drawing structs",
+  "url": "https://blog.csdn.net/weixin_45624682/article/details/124078534",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Walks through the robot interaction frame: header, command code, data segment and CRC. Defines structs such as frame_header and graphic_data_struct_t, and gives a full frame for drawing text on the client. From April 2022.",
+  "lang": "zh",
+  "orig": "ROBOMASTER裁判系统数据交互"
+ },
+ {
+  "id": "428259f5",
+  "title": "Referee system UART module with client UI, sentry and radar commands",
+  "url": "https://github.com/QDU-Robomaster/Referee",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "C++ module for the 2025 referee protocol. Checks CRC8 and CRC16, publishes parsed data as topics, draws client UI shapes, and sends sentry and radar decisions. Can also pass video-link keyboard and mouse input to robot control.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "qdu裁判系统"
+ },
+ {
+  "id": "68fadd30",
+  "title": "RM2025 operator UI and custom controller design notes",
+  "url": "https://bbs.robomaster.com/wiki/5322089/346450",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "article",
+  "desc": "Lists what to draw for the pilot: bullet-drop marks at 3, 5, 7 and 9 m, supercap percent, ammo left, leg and arm pose. Adds a controller that mirrors the engineer arm, with gravity compensation, and a backup LED board on video. No code.",
+  "team": "Wandering (Hefei University of Technology, Xuancheng)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "RMUC2025 合肥工业大学（宣城校区）WDR 赛季规划：3.2.8 人机交互",
+  "files": [
+   {
+    "name": "Full 2025 season plan this chapter belongs to",
+    "url": "https://bbs.robomaster.com/wiki/5322089"
+   }
+  ]
+ },
+ {
+  "id": "0d50dcf3",
+  "title": "RM2026 custom client for Windows with local match simulator",
+  "url": "https://github.com/xieyunyan-123/RM-Custom-Terminal",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Windows build of Fudan's RM26_Client (Qt 6, Protobuf, MQTT, FFmpeg) with one-click start and a match simulator. Adds an onboard bridge sending Hikrobot H.264 video over VT03 serial 0x0310; tested at 360x270, 8 FPS.",
+  "team": "Nanjing University",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RoboMaster 自定义终端：Windows 本地开发版",
+  "files": [
+   {
+    "name": "Upstream Fudan RM26_Client",
+    "url": "https://github.com/ClearWei/RM26_Client"
+   },
+   {
+    "name": "Upstream version with the needed assets",
+    "url": "https://github.com/ClearWei/RM26_Client/tree/e291f2f65f5a5924509e4e2fe1b148ff9d4b24af"
+   }
+  ]
+ },
+ {
+  "id": "35234f85",
+  "title": "RM2026 custom client in Python and Qt",
+  "url": "https://github.com/ZEALHT001/robomaster-custom-client-2026",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Custom operator client for protocol V1.3.1: MQTT/Protobuf control, UDP video with NVIDIA hardware decoding and software fallback, and panels for heat, ammo, power, revive and exchange. README lists the topics not yet connected.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "orig": "RoboMaster 客户端 (Python/Qt)"
+ },
+ {
+  "id": "fe742f55",
+  "title": "RM2026 custom client that shows H.264 video sent by the robot (command 0x0310)",
+  "url": "https://github.com/9170282/RM2026-Custom-Client-H.264-",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Python client that takes 300-byte H.264 slices from the MQTT CustomByteBlock topic (robot command 0x0310), rebuilds frames, decodes with PyAV and shows them in OpenCV.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RM2026 Custom Client (H.264)"
+ },
+ {
+  "id": "51aa40c3",
+  "title": "RM2026 custom operator client in C++ and Qt6 with H.265 video",
+  "url": "https://github.com/Justin186/gxu_rm_custom_client",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Ubuntu client that decodes the H.265 video link from UDP port 3334 with FFmpeg and overlays a crosshair, gauges and clickable minimap. Exchanges match data and controls over MQTT and Protobuf. README documents the video packet header.",
+  "team": "ROBOTZ (Guangxi University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RoboMaster 2026 自定义客户端 (C++/Qt6版)"
+ },
+ {
+  "id": "f68ba2c9",
+  "title": "RM2026 engineer operator UI design with code (Tongji SuperPower)",
+  "url": "https://bbs.robomaster.com/wiki/36312070/1638378",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Operator overlay on the team's sp_middleware library. C++ snippets for guide lines, bit-coded motor status per FDCAN bus, and a mode label redrawn by delete then add to stop leftover text. Arm pose sketch and camera frame are planned, with demo code.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2.5 其它"
+ },
+ {
+  "id": "092f8113",
+  "title": "RM2026 hero lob-shot camera link and native viewer client",
+  "url": "https://bbs.robomaster.com/article/1884164",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Ubuntu client plus robot-side code that sends a camera view over the video link for hero lob shots. Images are packed into 300-byte blocks, based on the Great Lakes code. Has markable aiming lines, exposure and gain sliders, and IP setup steps.",
+  "team": "PFA (Xiamen University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "[RM2026]英雄吊射用 通过图传链路0x3010传递图像 以及对应解码用自定义客户端",
+  "files": [
+   {
+    "name": "Custom client (GitHub)",
+    "url": "https://github.com/dkjsiogu/rm-native-viewer.git"
+   },
+   {
+    "name": "Robot-side camera code (GitHub)",
+    "url": "https://github.com/dkjsiogu/minimal_hik_gimbal_bridge.git"
+   }
+  ]
+ },
+ {
+  "id": "7a983b02",
+  "title": "RM2027 custom client notes, protocol file and mock referee server",
+  "url": "https://github.com/herrymen/custom-terminal-ui",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Patches and scripts for the ACE RM26 custom client (C++, Vulkan, ImGui). Has a protobuf file for the RM2027 V1.0.0 protocol, mock MQTT referee servers for RM26 and RM27, an H.265 video streamer for tests, and infantry HUD code.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "RoboMaster 2027 自定义终端开发与调试归档",
+  "files": [
+   {
+    "name": "Q&A log: build fixes, UI choices, RM2027 protocol migration",
+    "url": "https://github.com/herrymen/custom-terminal-ui/blob/main/docs/conversation.md"
+   },
+   {
+    "name": "Base project: ACE_RM26_CustomClient",
+    "url": "https://github.com/ACE-Algorithm/ACE_RM26_CustomClient"
+   }
+  ]
+ },
+ {
+  "id": "67cedfcd",
+  "title": "RM2027 custom operator client design in PySide6 and Rust",
+  "url": "https://bbs.robomaster.com/wiki/84423720/2006205",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Plan for a Python and PySide6 front end with a Rust back end for MQTT, Protobuf and video decoding. Reuses an existing offline interface. One video feed per seat, fixed quality first, adaptive later. Linux tests start with infantry 3. Text only.",
+  "team": "DeusEXE (Zhejiang University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.7.3 技术方案设计（自定义终端）",
+  "files": [
+   {
+    "name": "Tactical role",
+    "url": "https://bbs.robomaster.com/wiki/84423720/2005249"
+   },
+   {
+    "name": "Requirements and feature list",
+    "url": "https://bbs.robomaster.com/wiki/84423720/2261440"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/84423720/2006327"
+   }
+  ]
+ },
+ {
+  "id": "d20835b4",
+  "title": "RM2027 custom operator client in Godot and .NET with HEVC video",
+  "url": "https://github.com/PnX-HKUSTGZ/CustomClient-RM27",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Replaces the official player client on Windows 11 and Ubuntu. Handles all 32 MQTT messages of protocol V1.0.0, decodes UDP 3334 HEVC video by GPU or software, relays between operator PCs, and has a movable HUD and an offline demo mode.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "CustomClient RM27"
+ },
+ {
+  "id": "86a49564",
+  "title": "RM2027 custom operator client in Qt 6 with local simulator",
+  "url": "https://github.com/rgzrj/Custom_Client",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Windows Qt 6.9+/QML/C++ client with a HUD over video, team health bars, map and gauges. A Python simulator feeds it over local UDP and MQTT. Official RM2027 protocols are not connected, so it only does local simulation and playback.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "RM2027 自定义终端",
+  "files": [
+   {
+    "name": "Simulator guide",
+    "url": "https://github.com/rgzrj/Custom_Client/blob/main/simulator/README.md"
+   }
+  ]
+ },
+ {
+  "id": "fbe07136",
+  "title": "RM2027 custom operator terminal design in C++17 and Qt",
+  "url": "https://bbs.robomaster.com/wiki/79476243/2198802",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Plan based on sp_vision_26 for Ubuntu 22.04. MQTT/Protobuf match data, H.265 over UDP with CPU decoding, map panel, voice alerts and chat, preset tactics, dart and sentry controls, simulator and replay. Includes a hardware table.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.7.3 技术方案设计（自定义终端）",
+  "files": [
+   {
+    "name": "Tactical role and 2026 review",
+    "url": "https://bbs.robomaster.com/wiki/79476243/2198804"
+   },
+   {
+    "name": "Requirements and function list",
+    "url": "https://bbs.robomaster.com/wiki/79476243/2198803"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/79476243/2198801"
+   },
+   {
+    "name": "Reference: Fudan EGA RM26 client",
+    "url": "https://github.com/ClearWei/RM26_Client"
+   },
+   {
+    "name": "Reference: BUAA Transistor terminal backend",
+    "url": "https://github.com/BUAA-Transistor-alg/RM2027-CustomTerminal-CommunicationBackend"
+   }
+  ]
+ },
+ {
+  "id": "c12cd970",
+  "title": "Rm_Client-27: custom client UI with a local 3v3 match simulator",
+  "url": "https://github.com/Xi-G-Wei/Rm_Client-27",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "C++ custom client for RMUL 3v3, forked from SPR_Client_27. Local JSON match data drives the clock, score, robot status, supercap and map views. Real MQTT, video link and robot telemetry are not yet tested.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "Rm_Client-27",
+  "files": [
+   {
+    "name": "User guide (build steps)",
+    "url": "https://github.com/Xi-G-Wei/Rm_Client-27/blob/HEAD/docs/getting-started/user-guide.md"
+   },
+   {
+    "name": "Direct upstream: SPR_Client_27",
+    "url": "https://github.com/SPR-Algorithm/SPR_Client_27"
+   },
+   {
+    "name": "Earlier upstream: RM26_Client",
+    "url": "https://github.com/ClearWei/RM26_Client"
+   }
+  ]
+ },
+ {
+  "id": "f1b63195",
+  "title": "RMCP: Protobuf definitions for the RoboMaster client protocol (2027)",
+  "url": "https://github.com/SZURPVision/RMCP",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "A single rmu2027.proto file with Buf configs for code generation and a Nix setup. Aimed at teams writing a custom operator client. The README has no usage notes.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2027,
+  "lang": "en",
+  "license": "MIT",
+  "orig": "RobotMaster Client Protocol in Protobuf"
+ },
+ {
+  "id": "84e024f3",
+  "title": "rmproto: referee serial and client protocol definitions in Go",
+  "url": "https://github.com/OpenRoboSouls/rmproto",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Go code for two RoboMaster protocols: client.proto with generated protobuf code, and serialport.xml with matching Go code. The readme names the V1.9.0 serial protocol appendix (July 2025) but has no usage guide.",
+  "season": 2026,
+  "lang": "en",
+  "orig": "OpenRoboSouls/rmproto",
+  "files": [
+   {
+    "name": "Serial port package",
+    "url": "https://github.com/OpenRoboSouls/rmproto/tree/v2026/serialport"
+   },
+   {
+    "name": "Client package",
+    "url": "https://github.com/OpenRoboSouls/rmproto/tree/v2026/client"
+   },
+   {
+    "name": "RoboMaster 2026 wiki page cited in the readme",
+    "url": "https://bbs.robomaster.com/wiki/20204847/809871?source=7"
+   }
+  ]
+ },
+ {
+  "id": "64a409d2",
+  "title": "rmreco: Rust parser for the referee system serial protocol",
+  "url": "https://github.com/shirok1/rmreco",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "Rust library that parses the RoboMaster referee system serial protocol. Has a Tokio async serial wrapper (recommended by the author), an experimental blocking one, and examples. Last updated August 2023; check the current protocol.",
+  "lang": "zh",
+  "license": "Apache-2.0 and MIT license files",
+  "orig": "RoboMaster 裁判系统串口协议解析库"
+ },
+ {
+  "id": "c0de0c01",
+  "title": "RMUC 2026 custom client desktop app in React and Tauri",
+  "url": "https://github.com/JFCY2718/rmuc-custom-client-ui",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Windows operator client with match state, video and map views. Reads V2 Protobuf over MQTT and HEVC video over UDP, and includes a local simulator with its own broker. Tested only on a local PC, not with real referee hardware.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RMUC Custom Client UI"
+ },
+ {
+  "id": "db5462a1",
+  "title": "RMUL 2021 inspection and operator notes, plus operator UI design guide",
+  "url": "https://github.com/xrobot-org/Doc-RM",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "strategy/operator-training",
+   "rules/robot-spec"
+  ],
+  "kind": "article",
+  "desc": "Short notes from the 2021 Shandong league stop: inspection steps, mouse sensitivity, chassis and shooter type choice, heat control. The UI guide covers layout, color, circular gauges and splitting graphics by refresh rate to save bandwidth.",
+  "season": 2021,
+  "lang": "zh",
+  "orig": "RM Competition Documents",
+  "files": [
+   {
+    "name": "UI design guide",
+    "url": "https://github.com/xrobot-org/Doc-RM/blob/main/ui.md"
+   },
+   {
+    "name": "Inspection walkthrough",
+    "url": "https://github.com/xrobot-org/Doc-RM/blob/main/check_in.md"
+   },
+   {
+    "name": "Operator guide",
+    "url": "https://github.com/xrobot-org/Doc-RM/blob/main/operator.md"
+   }
+  ]
+ },
+ {
+  "id": "c46baded",
+  "title": "RMUL custom client with operator and command screens (Qt/QML)",
+  "url": "https://github.com/xinghaod/RMUL",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "C++/QML client with 1v1 and 3v3 launch scripts for demo and real-robot use. Reads MQTT data, decodes H.264/H.265 or MJPEG video, and shows latency and dropped frames. Python tools test link delay and simulate a camera feed.",
+  "lang": "zh"
+ },
+ {
+  "id": "9bef1048",
+  "title": "RoboMaster 2026 custom client and operator terminal with mock referee system",
+  "url": "https://github.com/xq395/bevy_robomaster_simulator",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Python browser terminal for protocol V2.0.0: MQTT data, HEVC video on UDP 3334, 0x0310 video and offline 0x0301 UI preview. Runs on a mock referee or Godot sim. Not tested on a real referee system; some radar fields are guesses.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "orig": "RMU2026 自定义客户端 · 操作终端",
+  "files": [
+   {
+    "name": "Protocol and video link code",
+    "url": "https://github.com/xq395/bevy_robomaster_simulator/tree/main/tools"
+   },
+   {
+    "name": "Developer docs folder",
+    "url": "https://github.com/xq395/bevy_robomaster_simulator/tree/main/docs"
+   }
+  ]
+ },
+ {
+  "id": "332a0616",
+  "title": "RoboMaster 2027 communication protocol definitions in Go and Protobuf",
+  "url": "https://github.com/yyx123-code/rmproto-2027",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "Go module with Go/Proto definitions for the 2027 university protocol V1.0.0 (2026-10-29). Separate client and serialport packages plus a Makefile. The README gives only the protocol version and a link, with no usage notes.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "RoboMaster 2027 高校赛通信协议 Go/Proto 定义",
+  "files": [
+   {
+    "name": "Source protocol V1.0.0 (forum wiki)",
+    "url": "https://bbs.robomaster.com/wiki/20204847/1969151?source=7"
+   }
+  ]
+ },
+ {
+  "id": "b58945c7",
+  "title": "RoboMaster Dual: third-party client for DT07 and VT13 remotes",
+  "url": "https://github.com/Situ-zzz/RoboMaster-Dual",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/other"
+  ],
+  "kind": "tool",
+  "desc": "Unofficial Windows and Ubuntu app for keyboard and mouse control plus VT13 USB video (HEVC). Uses DT07 first with VT13 as backup, and has a 250 ms input watchdog and command-line protocol tools. Python 3.12, PySide6, v1.4.0.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster Dual",
+  "files": [
+   {
+    "name": "v1.4.0 release page",
+    "url": "https://github.com/Situ-zzz/RoboMaster-Dual/releases/tag/v1.4.0"
+   },
+   {
+    "name": "Windows x64 portable ZIP",
+    "url": "https://github.com/Situ-zzz/RoboMaster-Dual/releases/download/v1.4.0/RoboMaster-Dual-Windows-x64-1.4.0.zip"
+   },
+   {
+    "name": "Ubuntu source package",
+    "url": "https://github.com/Situ-zzz/RoboMaster-Dual/releases/download/v1.4.0/RoboMaster-Dual-Ubuntu-1.4.0.tar.gz"
+   },
+   {
+    "name": "SHA256 checksums",
+    "url": "https://github.com/Situ-zzz/RoboMaster-Dual/releases/download/v1.4.0/SHA256SUMS.txt"
+   }
+  ]
+ },
+ {
+  "id": "d3ae6687",
+  "title": "ROS 2 message package for gimbal, shooter and 2026 referee data",
+  "url": "https://github.com/Combat-Algorithm-Team/combat_rm_interfaces",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 messages for the StandardRobot++ project: absolute gimbal angles in radians, shoot commands with a round count, and referee data for serial protocol V1.2.0 (2026-02-09). The readme still carries SMBU PolarBear badges.",
+  "team": "Team Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "combat_rm_interfaces"
+ },
+ {
+  "id": "596c7205",
+  "title": "ROS 2 package for the RM2026 referee system serial protocol",
+  "url": "https://github.com/unnc-aim/26UL_dji_referee_protocol",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "Python nodes for ROS 2 Humble: parse referee serial data into one topic per message type and send 0x0301 UI drawings. Baud scan, reconnect, ROS-free serial test. README targets protocol V1.2.0; the V1.3.0 PDF is also included.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "id": "e60fbba3",
+  "title": "ROS 2 referee system driver with raw data recording and replay",
+  "url": "https://github.com/XDU-IRobot/rm_referee_ros2",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Serial node publishes referee data as ROS 2 topics and sends data back through a service. Supports the normal and video links, including VT03. Records raw bytes and replays them from a chosen match stage. Tags match protocol versions.",
+  "team": "IRobot (Xidian University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "RoboMaster裁判系统ROS2工具包"
+ },
+ {
+  "id": "7d0ac19f",
+  "title": "ROS 2 referee system serial receiver node",
+  "url": "https://github.com/EEEEEatWhat/RefereeSystem",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "ROS 2 Humble node in C++ that reads the referee serial port with boost::asio and returns raw struct bytes by command ID through a service. Written for protocol V1.6.1; the repo also holds the V1.6.4 PDF. Usage notes are unfinished.",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "Referee_System"
+ },
+ {
+  "id": "63a503b7",
+  "title": "ROS2 custom client bridge for sentry commands, with web HUD",
+  "url": "https://github.com/Doris619619/rm_client",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "autonomy/decision",
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS2 package that turns referee MQTT/Protobuf data into topics and sends sentry commands back. Adds an HTTP JSON API, web HUD and Hikvision input. Repo also has a table of the 33 protocol V1.1.0 topics.",
+  "team": "DragoPass (The Chinese University of Hong Kong, Shenzhen)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2026赛季香港中文大学(深圳)过岗龙战队 哨兵自定义决策系统",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/Doris619619/rm_client/blob/main/RM_%E8%87%AA%E5%AE%9A%E4%B9%89%E5%AE%A2%E6%88%B7%E7%AB%AF_topic_message%E6%80%BB%E8%A1%A8_%E5%9F%BA%E5%87%86%E7%89%88.docx"
+   },
+   {
+    "name": "Topic table (docx)",
+    "url": "https://raw.githubusercontent.com/Doris619619/rm_client/main/RM_%E8%87%AA%E5%AE%9A%E4%B9%89%E5%AE%A2%E6%88%B7%E7%AB%AF_topic_message%E6%80%BB%E8%A1%A8_%E5%9F%BA%E5%87%86%E7%89%88.docx"
+   }
+  ]
+ },
+ {
+  "id": "d946fc27",
+  "title": "Rust library for the RM2025 referee system serial protocol (V1.9.0)",
+  "url": "https://github.com/EzekielDaun/rm-referee-protocol",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "Data structures and frame packing for the July 2025 protocol appendix. Works in no_std + alloc firmware, uses deku for bit fields and checks CRC8/CRC16. Includes an example and tests. Early stage, not tested on a real robot.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "RM-referee-protocol",
+  "files": [
+   {
+    "name": "Referee serial protocol appendix V1.9.0 (PDF)",
+    "url": "https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2025/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E4%B8%B2%E5%8F%A3%E5%8D%8F%E8%AE%AE%E9%99%84%E5%BD%95%20V1.9.0%EF%BC%8820250703%EF%BC%89.pdf"
+   }
+  ]
+ },
+ {
+  "id": "dd66fdc5",
+  "title": "Sending images to the RM custom client at 60 kbps (demo)",
+  "url": "https://www.bilibili.com/video/BV1J1SeBWE8f/",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "video",
+  "desc": "December 2025 demo by MicDZ of compressed images sent within the official limit of 1.2 kbit per packet at 50 Hz. Credits an earlier video on sending an image in 150 data bits. No code is linked.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RM 60kbps 自定义客户端传输图像",
+  "files": [
+   {
+    "name": "Earlier video: sending an image in 150 data bits",
+    "url": "https://www.bilibili.com/video/BV118UZBZEAo/"
+   }
+  ]
+ },
+ {
+  "id": "02b112f0",
+  "title": "SentryProtocol: module that sends sentry decisions to the referee system",
+  "url": "https://github.com/QDU-Robomaster/SentryProtocol",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Single-header C++ module that turns topic messages into sentry decision packets (0x0120): buy projectiles or HP remotely, instant revive, and attack/defense/move stance. Confirms revival automatically when the robot dies.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2026,
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "QDU-Robomaster/SentryProtocol"
+ },
+ {
+  "id": "47d85a6b",
+  "title": "SharkClient: custom competition client in Electron and Vue 3",
+  "url": "https://github.com/JNU-SHARK/SharkClientVue",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "tool",
+  "desc": "Desktop client with live video, UDP and MQTT data, crosshair presets, barrel heat and a CAN load calculator. Overlays robots and armor found by a Python detection server kept in a separate project. The team also has a Rust rewrite.",
+  "team": "SHARK (Jiangnan University, Xiake Bay Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "SharkClientVue",
+  "files": [
+   {
+    "name": "SharkClient (Rust rewrite)",
+    "url": "https://github.com/JNU-SHARK/SharkClient"
+   },
+   {
+    "name": "SharkDataSever (MQTT and UDP test server)",
+    "url": "https://github.com/JNU-SHARK/SharkDataSever"
+   },
+   {
+    "name": "Detection quick start",
+    "url": "https://github.com/JNU-SHARK/SharkClientVue/blob/vue/docs/QUICKSTART.md"
+   },
+   {
+    "name": "Detection integration guide",
+    "url": "https://github.com/JNU-SHARK/SharkClientVue/blob/vue/docs/DETECTION_INTEGRATION.md"
+   }
+  ]
+ },
+ {
+  "id": "9f93b61f",
+  "title": "SharkClient: custom operator client in Rust, Tauri 2 and Vue 3",
+  "url": "https://github.com/JNU-SHARK/SharkClient",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Operator client v1.0.0 from SHARK (Jiangnan University) for Windows and Linux: UDP H.265 video, MQTT/protobuf referee data, editable XML HUD. Optional Python AI server detects armor and robots.",
+  "team": "SHARK (Jiangnan University, Xiake Bay Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "SharkClient: Rust重构版本自定义客户端",
+  "files": [
+   {
+    "name": "AI detection server source and models (zip)",
+    "url": "https://github.com/JNU-SHARK/SharkClient/blob/main/SharkVisionLiteServer-open-source-v1.0.0-20260519.zip"
+   },
+   {
+    "name": "MQTT protocol definition (messages.proto)",
+    "url": "https://github.com/JNU-SHARK/SharkClient/blob/main/UDP-MQTT%20Server/proto/messages.proto"
+   },
+   {
+    "name": "HUD, map and robot config resources",
+    "url": "https://github.com/JNU-SHARK/SharkClient/tree/main/resources"
+   },
+   {
+    "name": "Design notes (UDP low latency)",
+    "url": "https://github.com/JNU-SHARK/SharkClient/tree/main/docs"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1882895"
+   }
+  ]
+ },
+ {
+  "id": "8df2b2eb",
+  "title": "SMBU Polar Bear custom client v1.0.1 (Python, tkinter)",
+  "url": "https://github.com/ZEALHT001/robomaster_custom_client",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Simple Windows-tested client for the 2026 protocol: MQTT/Protobuf messages, UDP video on port 3334, map targets and remote control. Has an offline mode and a serial fallback. README warns the student engine may not support MQTT.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "SMBU RM北极熊战队自定义客户端v1.0.1"
+ },
+ {
+  "id": "2a231df3",
+  "title": "SRM 2027 custom operator client design in Qt 6 with a protocol simulator",
+  "url": "https://bbs.robomaster.com/wiki/81046149/2134907",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "article",
+  "desc": "Qt 6, QML and C++ client planned for the 2027 protocol: MQTT with Protobuf v3, H.265 video over UDP 3334 with hardware decoding, and layouts per operator role. Four-layer design, with a separate simulator for offline tests.",
+  "team": "SRM (Shanghai University)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.7.3 技术方案设计（自定义终端）",
+  "files": [
+   {
+    "name": "Tactical role and protocol limits",
+    "url": "https://bbs.robomaster.com/wiki/81046149/2134909"
+   },
+   {
+    "name": "Requirements and feature list",
+    "url": "https://bbs.robomaster.com/wiki/81046149/2134908"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/81046149/2134906"
+   },
+   {
+    "name": "Staffing plan",
+    "url": "https://bbs.robomaster.com/wiki/81046149/2134905"
+   }
+  ]
+ },
+ {
+  "id": "a1eb567e",
+  "title": "Storm RM Client: PyQt5 custom client for the 2026 season",
+  "url": "https://github.com/futang0416/Storm_RM_Client",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "code",
+  "desc": "Python operator client with a HUD for health, ammo, economy and chassis energy. Decodes UDP HEVC main video and H.264 over MQTT, sends keyboard, mouse and map-click commands, and has a runtime config panel. Uses robomaster.proto.",
+  "team": "Storm (University of Emergency Management)",
+  "season": 2026,
+  "lang": "zh"
+ },
+ {
+  "id": "0ebcc04d",
+  "title": "Storm RM2026 custom client design in PyQt5 with MQTT and UDP video",
+  "url": "https://bbs.robomaster.com/wiki/36418838/1665805",
+  "cat": "embedded/referee-ui",
+  "kind": "report",
+  "desc": "Compares Qt C++, PyQt5 and Unity for a custom operator client and picks PyQt5. Modules: MQTT state sync, Protobuf parsing of 24 message types, UDP H.265 video decoded with FFmpeg, HUD, map, and simulated data for offline tests. No source code.",
+  "team": "Storm (University of Emergency Management)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2.8.5方案选型落地验证",
+  "files": [
+   {
+    "name": "Core features and architecture",
+    "url": "https://bbs.robomaster.com/wiki/36418838/1665800"
+   },
+   {
+    "name": "Requirements and measured status",
+    "url": "https://bbs.robomaster.com/wiki/36418838/1665802"
+   },
+   {
+    "name": "Reliability test plan and results",
+    "url": "https://bbs.robomaster.com/wiki/36418838/1665814"
+   },
+   {
+    "name": "Role and crash-fix notes",
+    "url": "https://bbs.robomaster.com/wiki/36418838/1665801"
+   },
+   {
+    "name": "Labor estimate by module",
+    "url": "https://bbs.robomaster.com/wiki/36418838/1665812"
+   }
+  ]
+ },
+ {
+  "id": "08c1f4f1",
+  "title": "Structuring referee system serial parsing in C with layered structs",
+  "url": "https://blog.csdn.net/weixin_30691871/article/details/97128302",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Refactors referee serial code into frame, command and application struct layers. Uses a receive state machine, static ring buffer, byte-order handling and table-based CRC, and covers protocol version compatibility and Doxygen docs.",
+  "lang": "zh",
+  "orig": "告别混乱代码：手把手教你用C语言结构体重构RoboMaster裁判系统串口通信"
+ },
+ {
+  "id": "3d4a3f82",
+  "title": "Type C board: read referee system data with CubeMX and UART6 idle interrupt",
+  "url": "https://blog.csdn.net/weixin_28685287/article/details/170974079",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Shows how to receive referee system data on UART6 with HAL idle-line interrupts: 168 MHz clock and pin remap settings, buffer length and interrupt priority traps, a callback template, and a four-layer check procedure.",
+  "lang": "zh",
+  "orig": "RoboMaster C型板HAL开发：CubeMX配置与串口空闲中断实战"
+ },
+ {
+  "id": "fced4cf3",
+  "title": "Ultra referee UI designer: draw operator graphics and export C code",
+  "url": "https://github.com/NGC2237plus/RoboMaster_UI",
+  "cat": "embedded/referee-ui",
+  "kind": "tool",
+  "desc": "Windows app for laying out static operator graphics. Draw lines, boxes, circles, arcs and text over a match-screen background, then export calls for bsp_ui.c or your own function format. Numbers export only as fixed text. No source code.",
+  "team": "Ultra (Chengdu University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "Ultra战队RoboMaster UI设计器",
+  "files": [
+   {
+    "name": "UltraApp v1.1.3 (ZIP, 40 MB)",
+    "url": "https://github.com/NGC2237plus/RoboMaster_UI/releases/download/v1.1.3/UltraApp-v1.1.3.zip"
+   }
+  ]
+ },
+ {
+  "id": "aef88bde",
+  "title": "Ultra-low-bandwidth video link demo for the RoboMaster custom client",
+  "url": "https://www.bilibili.com/video/BV1QVSDBJE3C/",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "video",
+  "desc": "April 2026 demo of a video link to the custom client over a very low-bandwidth channel. The video page gives no bit rate, method or code, so it only shows the result.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RoboMaster 自定义客户端 超低带宽图传技术展示"
+ },
+ {
+  "id": "25b9502c",
+  "title": "Virginia Tech operator client UI code for infantry and hero (RMUL NA 2022)",
+  "url": "https://github.com/RoboGrinder-at-Virginia-Tech/Infantry_Client_UI",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "FreeRTOS task for STM32F4 that draws aim lines, auto-aim status and supercap voltage on the operator screen. Reads the robot ID from the referee serial port. Fixes text and float drawing in the Shandong UT code it extends.",
+  "team": "RoboGrinder (Virginia Tech)",
+  "season": 2022,
+  "lang": "zh",
+  "orig": "Infantry_Client_UI"
+ },
+ {
+  "id": "680f0160",
+  "title": "VTLink: Python SDK for direct access to VT02/VT12 and VT03/VT13 video links",
+  "url": "https://github.com/MiSAKASiRiN/vtlink",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "code",
+  "desc": "Reads H.264 or HEVC video and exchanges data over USB without the official client. Python 3.10+, offline samples. Debugging only: the author says 2027 rules bar custom clients from direct access.",
+  "team": "OmniX Team (XJTLU Entrepreneur College, Taicang)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "OmniX VTLink VT02/12 · VT03/13 图传SDK",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/2009363"
+   },
+   {
+    "name": "OmniX GitLab repo",
+    "url": "https://git.omni-x.net/pub/vtlink"
+   },
+   {
+    "name": "Nintendo Switch with VT13 demo",
+    "url": "https://www.bilibili.com/video/BV1eVnA6XEDv"
+   },
+   {
+    "name": "Nintendo Switch with VT12 demo",
+    "url": "https://www.bilibili.com/video/BV1sV486FEEr"
+   },
+   {
+    "name": "Third demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV11ysw67EUq"
+   }
+  ]
+ },
+ {
+  "id": "cb1bb4c6",
+  "title": "WMJ 2027 custom terminal design: MQTT client, video and dual-PC backup",
+  "url": "https://bbs.robomaster.com/wiki/78896461/1996843",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Design plan, no code. Two operator-room terminals in hot standby (failover within 3 s) read match data over MQTT/Protobuf and decode HEVC video from UDP 3334. Radar and robot data are fused on one map and timeline. Lists hardware and fallback options.",
+  "team": "WMJ (Northwestern Polytechnical University)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.8.3 技术方案设计（自定义终端）",
+  "files": [
+   {
+    "name": "Role and protocol rule analysis",
+    "url": "https://bbs.robomaster.com/wiki/78896461/1996756"
+   },
+   {
+    "name": "Requirements and feature list",
+    "url": "https://bbs.robomaster.com/wiki/78896461/1996818"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/78896461/1996848"
+   }
+  ]
+ },
+ {
+  "id": "08268741",
+  "title": "WMJ Unity custom client with a built-in mock server",
+  "url": "https://github.com/dfcyyyds/RoboMasterClientWMJ",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Unity 2022.3 client with a match mode and an offline mode that starts a Mosquitto broker and a C++ mock server streaming test video. Decodes H.264/H.265 with NVIDIA NVDEC on Linux. Mainly developed on Ubuntu 22.04+.",
+  "team": "WMJ (Northwestern Polytechnical University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RoboMaster 客户端 (WMJ 定制版)"
+ },
+ {
+  "id": "e93095c4",
+  "title": "WOD Client: Flutter match monitor and custom client for RMUC 2026",
+  "url": "https://github.com/Zsdhak1/robomaster-custom-client",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "strategy/data",
+   "tools/debugging"
+  ],
+  "kind": "code",
+  "desc": "Shows live HP, economy, ammo and events from MQTT, plus HEVC video over UDP and custom H.264 video over 0x0310. Records matches to JSON, replays them, merges logs from several robots and syncs through GitHub. Flutter/Dart.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "WOD Client · 自定义客户端数据监控"
+ },
+ {
+  "id": "b2a40fcd",
+  "title": "WS2812 LED status board as a backup for the referee client UI",
+  "url": "https://bbs.robomaster.com/article/9413",
+  "cat": "embedded/referee-ui",
+  "kind": "hardware",
+  "desc": "Light board for when the client UI fails to refresh, about 3 RMB per set. Drives WS2812 LEDs by SPI+DMA, talks I2C to the RoboMaster C board, 5 V input. Ran a full season. The PCB included is an early test version with no SWD header.",
+  "team": "GIRT (Guilin Institute of Information Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "【RM2023-低成本LED显示灯板开源】桂林信息科技学院-GIRT战队",
+  "files": [
+   {
+    "name": "Code and board files (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/01/012035exdwx9tx9fx1t1ux.zip/light-plus-master.zip"
+   }
+  ]
+ },
+ {
+  "id": "9ab02032",
+  "title": "Building a RoboMaster operator client: protocol, UI refresh and fault handling",
+  "url": "https://blog.csdn.net/weixin_29194255/article/details/170655455",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Compares serial with UDP and Qt with Tauri for PC-side software. Covers binary protocol design, 60 Hz refresh, layouts usable without looking, reconnection, watchdogs and fallback modes, with a control latency target under 50 ms.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster上位机开发实战：通信协议、界面刷新与异常处理避坑指南"
+ },
+ {
+  "id": "91c5c30f",
+  "title": "Building a RoboMaster operator PC app with Qt or PyQt",
+  "url": "https://blog.csdn.net/weixin_33910191/article/details/170655450",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "article",
+  "desc": "Design notes for a PC app with live robot status, low-latency commands and UI overlaid on video. Compares C++ Qt with PyQt and covers serial, CAN and network protocols, thread-safe buffers, and fixes for lag and packet loss.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM上位机开发实战：从实时状态显示到自定义UI的稳定方案"
+ },
+ {
+  "id": "b2e7e810",
+  "title": "C++ driver for referee system serial data",
+  "url": "https://github.com/almu6129/code_for_ref",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Small C++ class (ref_sys.cpp and ref_sys.h) that reads and parses serial bytes from the referee system, with an example folder. Last updated in November 2022, so check it against the current protocol. The README is unfinished.",
+  "lang": "en",
+  "minor": true,
+  "orig": "Robomaster Ref system data handler"
+ },
+ {
+  "id": "aa621bba",
+  "title": "Custom client status: MQTT and Protobuf link to the match server",
+  "url": "https://bbs.robomaster.com/wiki/30807504/1460592",
+  "cat": "embedded/referee-ui",
+  "kind": "report",
+  "desc": "Requirement-by-requirement status of a 2026 custom operator client. The MQTT module is done: it connects to 192.168.12.1:3333 with measured latency under 5 ms. Also lists parsing of Protobuf messages such as GameStatus to update the UI.",
+  "team": "PIP (Beijing University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC0 1.0",
+  "minor": true,
+  "orig": "2.8.2 功能需求清单闭环（自定义客户端）"
+ },
+ {
+  "id": "5957d01b",
+  "title": "Custom operator client feature plan for RM2026 (Lightning)",
+  "url": "https://bbs.robomaster.com/wiki/25840632/1109532",
+  "cat": "embedded/referee-ui",
+  "kind": "report",
+  "desc": "Planned modules: wired RJ45 link to the match server with JSON/Protobuf data, H.264/H.265 over UDP video from the VT13 receiver, and an OpenGL, Vulkan or Qt Quick overlay. Hardware pick is a Jetson Orin Nano Super. Plan only, no code.",
+  "team": "Lingye Lightning (Shanghai University of Electric Power)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC 4.0",
+  "minor": true,
+  "orig": "3.2.8.2核心研发功能点",
+  "files": [
+   {
+    "name": "Role of the custom client",
+    "url": "https://bbs.robomaster.com/wiki/25840632/1109465"
+   },
+   {
+    "name": "Hardware selection",
+    "url": "https://bbs.robomaster.com/wiki/25840632/1110349"
+   },
+   {
+    "name": "Problem and risk list",
+    "url": "https://bbs.robomaster.com/wiki/25840632/1111143"
+   }
+  ]
+ },
+ {
+  "id": "449077dc",
+  "title": "Custom operator client in Rust and Bevy",
+  "url": "https://github.com/Neomelt/RM_client",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Operator-side client using serial, UDP and MQTT. README lists referee protocol V1.9.0 parsing with CRC checks and a 3D field view, but its to-do list still includes video display and the full UI. Protocol PDF is in the repo.",
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "RoboMaster 操作手端客户端",
+  "files": [
+   {
+    "name": "Referee serial protocol V1.9.0 (PDF)",
+    "url": "https://github.com/Neomelt/RM_client/blob/master/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E4%B8%B2%E5%8F%A3%E5%8D%8F%E8%AE%AE%E9%99%84%E5%BD%95%20V1.9.0%EF%BC%8820250703%EF%BC%89.pdf"
+   }
+  ]
+ },
+ {
+  "id": "69bba79c",
+  "title": "Extracted image assets from the RM2016 operator client",
+  "url": "https://bbs.robomaster.com/article/2568",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "events/history"
+  ],
+  "kind": "dataset",
+  "desc": "ZIP of images from the 2016 operator client, including the main background and the overlays shown on hits and on death. The author criticizes how much of the driver's view the overlays block.",
+  "season": 2016,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】2016客户端资源解析",
+  "files": [
+   {
+    "name": "rm2016res.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201605/21/114515erx37nuquqjpsjnj.zip/rm2016res.zip"
+   }
+  ]
+ },
+ {
+  "id": "62012d69",
+  "title": "FreeRTOS parser for the 2026 referee system serial protocol (V1.1.0)",
+  "url": "https://github.com/happyjie-rm/game",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "C parser for the 2026 referee serial protocol V1.1.0, credited to team FHU. Structs for commands 0x0001-0x020E and 0x0301-0x0304, UART DMA receive with a FIFO and split-frame handling. Needs the author's own BSP headers.",
+  "team": "FHU",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "rm裁判系统26赛季代码",
+  "files": [
+   {
+    "name": "game.h (protocol structs and API)",
+    "url": "https://github.com/happyjie-rm/game/blob/main/game.h"
+   },
+   {
+    "name": "game.c (parser source)",
+    "url": "https://github.com/happyjie-rm/game/blob/main/game.c"
+   }
+  ]
+ },
+ {
+  "id": "68a70caa",
+  "title": "Getting radar minimap data to show in the client (referee protocol v1.2)",
+  "url": "https://bbs.robomaster.com/article/8782",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "article",
+  "desc": "Debugging notes with partial code. The v1.2 radar minimap packet only worked after adding a reserved float left over from the v1.0 heading field. Check the client map itself, since the server log showed nothing even when it worked.",
+  "season": 2022,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】雷达小地图交互"
+ },
+ {
+  "id": "af569bfd",
+  "title": "Godot custom client feasibility test: video stream, HUD and 3D",
+  "url": "https://github.com/SZURPVision/Godot-Video-HUD-Test",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Prototype operator client in Godot 4.5 with an FFmpeg stream module. A C++ sender streams a drone recording you supply (test.avi) to port 9999 and other data to port 9998.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Godot自定义客户端的可行性测试"
+ },
+ {
+  "id": "8f5daa8e",
+  "title": "Guide to linking the remote controller with the PC client",
+  "url": "https://bbs.robomaster.com/article/2187",
+  "cat": "embedded/referee-ui",
+  "kind": "pdf",
+  "desc": "PDF instructions for connecting the RoboMaster remote controller to a computer so the robot can be driven from the PC client. Dates from February 2016; the post itself gives no steps.",
+  "season": 2016,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】电脑客户端与遥控器连接的解决方法",
+  "files": [
+   {
+    "name": "Remote controller instructions (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201602/21/182932e1ps6df53z644zhh.attach/遥控器说明.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0664f895",
+  "title": "How to draw custom client UI through the referee system",
+  "url": "https://bbs.robomaster.com/article/8163",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Q&A on custom UI: frame format, CRC8/CRC16, wiring to the power module UART, checking packets on the server, up to 7 shapes per packet, and where to place graphics on a 1920x1080 screen. Code is shown as screenshots. Based on 2021 protocol.",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【交流帖】裁判系统-画客户端UI",
+  "files": [
+   {
+    "name": "Official protocol post cited by the author",
+    "url": "https://bbs.robomaster.com/article/4157"
+   },
+   {
+    "name": "Author's CSDN blog",
+    "url": "https://blog.csdn.net/Monster5782?spm=1001.2014.3001.5343&type=blog"
+   },
+   {
+    "name": "CSDN",
+    "url": "https://blog.csdn.net/Monster5782/article/details/115406667"
+   }
+  ]
+ },
+ {
+  "id": "33dcafee",
+  "title": "librmreferee: C++ referee system serial protocol library",
+  "url": "https://github.com/RigoLigoRLC/librmreferee",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "Unfinished C++ library for the referee system serial protocol, with a CMake build and a test folder. Only 4 commits, no README, and no updates since July 2023, so check it against the current protocol before use.",
+  "season": 2023,
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "22f94ec8",
+  "title": "Luojiamaster custom client: interface and controls development log",
+  "url": "https://github.com/CHEOUS128/luojiafox/blob/main/Custom%20Terminal/luojiamaster/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/%E7%BB%88%E7%AB%AF%E4%BC%98%E5%8C%96%E5%8E%86%E5%8F%B2.pdf",
+  "cat": "embedded/referee-ui",
+  "kind": "report",
+  "desc": "9-page dated log of design choices for a custom operator client. The first record covers heat brackets around the crosshair, a hit-reliability readout and heat-limited firing, tried first in the team's own simulation game.",
+  "season": 2027,
+  "lang": "zh",
+  "minor": true,
+  "orig": "珞珈狐终端界面与操作优化历史",
+  "files": [
+   {
+    "name": "Development log (PDF)",
+    "url": "https://raw.githubusercontent.com/CHEOUS128/luojiafox/main/Custom%20Terminal/luojiamaster/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/%E7%BB%88%E7%AB%AF%E4%BC%98%E5%8C%96%E5%8E%86%E5%8F%B2.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0ddc7b90",
+  "title": "Nautilus 2026 browser-based custom client and low-bandwidth video",
+  "url": "https://bbs.robomaster.com/wiki/39678063/1703490",
+  "cat": "embedded/referee-ui",
+  "kind": "report",
+  "desc": "Client runs in a laptop browser over RJ45. Estimates how far to cut image quality to fit video into about 150-byte packets at 50 Hz. A 7-minute link test lost 0.3% of packets; UDP video is still unresolved.",
+  "team": "Nautilus (Wuhan Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "minor": true,
+  "orig": "2.8.4 方案选型落地验证",
+  "files": [
+   {
+    "name": "Goals and scope",
+    "url": "https://bbs.robomaster.com/wiki/39678063/1703493"
+   },
+   {
+    "name": "Requirements vs. current state",
+    "url": "https://bbs.robomaster.com/wiki/39678063/1703492"
+   },
+   {
+    "name": "Reliability tests",
+    "url": "https://bbs.robomaster.com/wiki/39678063/1703485"
+   },
+   {
+    "name": "Risk log",
+    "url": "https://bbs.robomaster.com/wiki/39678063/1703484"
+   }
+  ]
+ },
+ {
+  "id": "a18dda86",
+  "title": "Parsing referee system serial data with a logic analyzer",
+  "url": "https://bbs.robomaster.com/article/4493",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Student notes on decoding 2018 referee frames. Shows several packets joined in one burst (54 or 71 bytes), then handles them with UART idle interrupt plus DMA, a CRC check per packet and an array offset. No code; includes a Saleae guide.",
+  "season": 2018,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2018 心得分享】裁判系统解析数据",
+  "files": [
+   {
+    "name": "Saleae logic analyzer manual (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201804/17/151021wmtsmmbmlczbvmlb.attach/Saleae逻辑分析仪应用手册--着迷.pdf"
+   }
+  ]
+ },
+ {
+  "id": "1e89e91b",
+  "title": "Phoenix custom client: Slint desktop UI for RoboMaster robots",
+  "url": "https://github.com/SillyBeee/Robomaster_Phoenix_Custom_Client",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "C++ custom operator client built with Slint 1.14.1, OpenCV, SDL2, Paho MQTT and Protobuf, with dashboard and settings pages. Setup steps cover Debian/Ubuntu. The README marks it as still in development.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "RoboMaster Phoenix Custom Client(开发ing)"
+ },
+ {
+  "id": "ead6ef34",
+  "title": "POLAR custom RoboMaster 2026 client in Python and PySide6",
+  "url": "https://github.com/huvh/polar_custom_client",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Operator client with video feed, HUD overlay, key binding and MQTT/UDP/serial backends. Ships Tongji's YOLOv5 weights for optional OpenVINO detection. The README says it is not ready for a real match.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "POLAR 自定义 RoboMaster 客户端",
+  "files": [
+   {
+    "name": "Tongji sp_vision_25 auto-aim (used for external aiming)",
+    "url": "https://github.com/TongjiSuperPower/sp_vision_25"
+   }
+  ]
+ },
+ {
+  "id": "0c8c4c09",
+  "title": "Python custom client with H.265 video link decoding: progress notes",
+  "url": "https://bbs.robomaster.com/wiki/29772139/1443726",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Status of a Python client that decodes the H.265 video link in software over UDP with an FFmpeg pipe, reassembles frames after packet loss, and parses match data with Protobuf. Shows interface screenshots; no source code is linked.",
+  "team": "Storm (University of Emergency Management)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "minor": true,
+  "orig": "2.8.4方案选型落地验证",
+  "files": [
+   {
+    "name": "Client goals and status (ports 3333 and 3334)",
+    "url": "https://bbs.robomaster.com/wiki/29772139/1443723"
+   },
+   {
+    "name": "Receive and send test result",
+    "url": "https://bbs.robomaster.com/wiki/29772139/1443728"
+   }
+  ]
+ },
+ {
+  "id": "2b4e0178",
+  "title": "Python interface for the referee system serial link (2021)",
+  "url": "https://bbs.robomaster.com/article/8445",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "code",
+  "desc": "Small Python 3 module written for a 2021 radar station to talk to the referee system. Separate files handle the serial port, packets, CRC and data conversion. No README, so check the code against the current protocol.",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】裁判系统python接口",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/nowzycc/RefereeCommunicate"
+   }
+  ]
+ },
+ {
+  "id": "2f249f42",
+  "title": "Qt Quick 6 operator client UI demo with simulated match data",
+  "url": "https://github.com/Jixin-323/first",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "QML and C++ overlay showing health, ammo, heat, buffer energy and base status on a first-person view. Data is simulated and commands only print to the console. Recruiting task for Taurus (South China Agricultural University).",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster 操作员客户端 - 招新面试作答项目"
+ },
+ {
+  "id": "5e395420",
+  "title": "Reading mouse and keyboard data from the video link serial port",
+  "url": "https://www.bilibili.com/read/cv23722395",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Shows code added to DJI's referee system example to receive operator mouse and keyboard input through the video transmitter's user serial port, using a packed C struct for mouse axes and buttons. Only an excerpt could be checked.",
+  "season": 2023,
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "minor": true,
+  "orig": "机甲大师图传控制链路控制"
+ },
+ {
+  "id": "7657e838",
+  "title": "Referee system code walkthrough (video)",
+  "url": "https://www.bilibili.com/video/BV1V84y1h7iT",
+  "cat": "embedded/referee-ui",
+  "kind": "video",
+  "desc": "22-minute Bilibili video from January 2023 explaining code for the RoboMaster referee system. The description field is empty, so it does not say which framework or board is used.",
+  "lang": "zh",
+  "minor": true
+ },
+ {
+  "id": "306d23bc",
+  "title": "Referee system custom UI code from the 2021 season",
+  "url": "https://bbs.robomaster.com/wiki/4574/9334",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Operator UI drawing code on the STM32 Standard Peripheral Library; you must add DMA sending yourself. The author said in 2023 that the protocol was mostly unchanged, but a robot can now send UI only to its own operator.",
+  "team": "Sixuan (Institute of Disaster Prevention)",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2023-UI开源】防灾科技学院思玄战队",
+  "files": [
+   {
+    "name": "2021 season UI code (7z)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202305/20/164131fwaz8agzggefbezi.attach/21赛季UI.7z"
+   }
+  ]
+ },
+ {
+  "id": "cac2c0a2",
+  "title": "Referee system serial CRC8 check fails until light bar and armor plates are connected",
+  "url": "https://juejin.cn/post/7259961908383088695",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "One-paragraph debugging note for code stuck at the CRC8 header check when reading referee serial data. The author's fix is to connect the light bar and armor plates to the referee system, since check bytes are not sent without them.",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "[RoboMaster]电源管理模块校验失败"
+ },
+ {
+  "id": "354011ad",
+  "title": "Referee system serial data reader for the Type C board (protocol V1.3)",
+  "url": "https://github.com/DoveOutland/RoboMasterJudgeRead",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "STM32F4 Keil and CubeMX project that receives referee system data over serial with DMA and parses most robot and field messages. Written for protocol V1.3, so check it against the current version. The V1.3 PDF is in the repo.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMasterJudgeRead",
+  "files": [
+   {
+    "name": "Referee serial protocol appendix V1.3 (PDF)",
+    "url": "https://github.com/DoveOutland/robomaster-judge-read/blob/main/RoboMaster_%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E4%B8%B2%E5%8F%A3%E5%8D%8F%E8%AE%AE%E9%99%84%E5%BD%95%20V1.3.pdf"
+   }
+  ]
+ },
+ {
+  "id": "a2f2c7de",
+  "title": "Referee system serial parsing rebuilt with C structs",
+  "url": "https://blog.csdn.net/weixin_30394981/article/details/96710101",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Replaces magic numbers and manual byte handling in referee serial code with layered C structs, controlled memory alignment, endian conversion and static assertions, so protocol changes are easier to absorb.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "告别混乱！用C语言结构体重构ROBOMASTER裁判系统串口通信（附完整代码）"
+ },
+ {
+  "id": "756b8c75",
+  "title": "Referee system serial protocol notes: wiring and frame format",
+  "url": "https://blog.csdn.net/dreamer_xc/article/details/122715821",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Personal notes on how the referee system sends data to the robot: physical connection, frame header, command ID, data and frame tail, and how to implement each part. Dates from January 2022, so check the current protocol.",
+  "season": 2022,
+  "lang": "zh",
+  "minor": true,
+  "orig": "robomaster裁判系统个人整理"
+ },
+ {
+  "id": "996f7656",
+  "title": "Referee system to PC serial bridge for the 2017 development board",
+  "url": "https://github.com/SyndicateYe/Robomaster_Referee",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "STM32F4 firmware that reads referee system data and forwards it to a PC serial port. Uses FreeRTOS 9.0.0, with a CubeMX project plus IAR and Keil folders. Dates from July 2018, so check it against the current protocol.",
+  "lang": "en",
+  "minor": true,
+  "orig": "Robomaster_Referee"
+ },
+ {
+  "id": "3967a89f",
+  "title": "RefereeProtocol: C++ library for the referee system serial protocol",
+  "url": "https://bbs.robomaster.com/article/54165",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "C++ types for referee serial protocol 1.6.4, covering command IDs 0x001 to 0x20E. A Frame class converts data to and from bytes. Added to a project through CMake. Check the IDs against the current protocol version before use.",
+  "team": "PIE (Capital Normal University)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享贴】  首都师范大学 - RefereeProtocol-C++的裁判系统通信协议封装库",
+  "files": [
+   {
+    "name": "GitHub repository",
+    "url": "https://github.com/HystrixL/referee-protocol"
+   }
+  ]
+ },
+ {
+  "id": "5c476d41",
+  "title": "Restructuring referee system serial code with C structs",
+  "url": "https://blog.csdn.net/weixin_30735745/article/details/97841153",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Maps referee protocol frames to layered C structs with fixed-width integers, then adds typed interfaces, automatic CRC checks and serialization to make the serial module easier to maintain.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "告别混乱代码：手把手教你用C语言结构体重构RoboMaster裁判系统串口通信"
+ },
+ {
+  "id": "2884f3d0",
+  "title": "RM2017 referee system serial protocol code with CRC check",
+  "url": "https://bbs.robomaster.com/article/3357",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "RAR archive for the 2017 referee system serial link with CRC checking. The author tested receiving data; sending custom data to the referee system is untested. The post gives no other documentation.",
+  "season": 2017,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2017 裁判系统串口CRC校验】"
+ },
+ {
+  "id": "e2945bc9",
+  "title": "RM2021 custom client UI drawing library in C",
+  "url": "https://bbs.robomaster.com/article/8195",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "C library with calls to draw and refresh lines, rectangles, arcs and circles, plus sample code. The author says it is untested after edits, cannot draw text or floats, and cannot refresh 7 shapes at once.",
+  "team": "qiqi (Shandong University of Technology)",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2021-自定义UI开源】山东理工大学",
+  "files": [
+   {
+    "name": "UI.rar (library source)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202104/12/130942k7rvobo6cac7zfvf.rar/UI.rar"
+   }
+  ]
+ },
+ {
+  "id": "be5a8696",
+  "title": "RM2025 operator UI and custom controller plan",
+  "url": "https://bbs.robomaster.com/wiki/2436481/113463",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "article",
+  "desc": "Plans to send slow-changing UI data less often to save link bandwidth, and to simplify the drawing library. Also compares other schools' custom controllers, including a 72 RMB design using rotary encoders.",
+  "team": "DragonBot (Zhejiang Sci-Tech University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "minor": true,
+  "orig": "3.2.8 人机交互"
+ },
+ {
+  "id": "a10cb6a7",
+  "title": "RM2026 custom operator client plan: Electron vs Qt",
+  "url": "https://bbs.robomaster.com/wiki/29210720/1313914",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Compares Electron and Qt for a custom client that shows live robot video and match data and sends commands. Linked pages give targets such as under 0.1% parse errors over 5 minutes, an 8-hour stress test and a risk list.",
+  "team": "IMCA (Wuyi University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-SA 4.0",
+  "minor": true,
+  "orig": "3.2.8.5方案选型设计",
+  "files": [
+   {
+    "name": "Core development targets",
+    "url": "https://bbs.robomaster.com/wiki/29210720/1314094"
+   },
+   {
+    "name": "Requirements list",
+    "url": "https://bbs.robomaster.com/wiki/29210720/1313918"
+   },
+   {
+    "name": "Test plan",
+    "url": "https://bbs.robomaster.com/wiki/29210720/1313899"
+   },
+   {
+    "name": "Risk list",
+    "url": "https://bbs.robomaster.com/wiki/29210720/1313700"
+   }
+  ]
+ },
+ {
+  "id": "fa7de98a",
+  "title": "RM2026 referee system protocol code with notes on what changed",
+  "url": "https://github.com/SCNU-Vanguard/2026Referee",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "C referee parser and shooter UI code. README lists 2026 changes: new commands 0x0310, 0x0F01, 0x0F02 and new lengths for 0x0003, 0x0202, 0x0204. The authors have not confirmed that the split serial ports or the added functions work.",
+  "team": "VANGUARD (South China Normal University, Foshan Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2026Referee"
+ },
+ {
+  "id": "5423f613",
+  "title": "RMCS referee system plugin (rmcs_referee)",
+  "url": "https://github.com/Alliance-Algorithm/rmcs_referee",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "C++ package that sends and receives referee system data inside Alliance's RMCS control framework. README only lists the exposed interfaces: game stage, HP, shooter heat, chassis power, positions and UI sending. Last updated August 2024.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2024,
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "1bfa0245",
+  "title": "RMSynapse: RoboMaster 2026 custom client in Godot 4.5",
+  "url": "https://github.com/PnX-HKUSTGZ/RMSynapse",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Operator client using MQTT and Protobuf for data, a React HUD, and an FFmpeg H.265 decoder plugin for UDP video. The video plugin must be rebuilt before video shows, and keyboard/mouse control is not yet wired into the UI.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster 自定义客户端 godot实现",
+  "files": [
+   {
+    "name": "React UI source",
+    "url": "https://github.com/PnX-HKUSTGZ/RMSynapse/tree/main/react-ui"
+   },
+   {
+    "name": "2026 rules and protocol PDFs (references folder)",
+    "url": "https://github.com/PnX-HKUSTGZ/RMSynapse/tree/main/references"
+   }
+  ]
+ },
+ {
+  "id": "f2ea2ee4",
+  "title": "RMUL 2027 3V3 custom client based on 27RM_Terminal, with match simulator",
+  "url": "https://github.com/Chilli-qwe/RMUL-2027-3V3-Terminal",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Unofficial C++17/Qt 6 operator client: MQTT and Protobuf match data, HEVC video over UDP, 3V3 minimap, 0x0310/0x0311 serial frames. Adds a Python match simulator, serial probe, tests and Chinese wiring and setup notes.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "RMUL 2027 3V3 Custom Terminal",
+  "files": [
+   {
+    "name": "Upstream client (27RM_Terminal)",
+    "url": "https://github.com/Yang9008-max/27RM_Terminal"
+   }
+  ]
+ },
+ {
+  "id": "281ae184",
+  "title": "RoboMaster 2026 referee system protocol code (TRobot add-on)",
+  "url": "https://github.com/lym12321/tr_comp_robomaster",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "C++ component for referee system communication, written against the 2026 university series protocol V1.1.0 (2025-12-17). Optional add-on for TRobot, added as a git submodule; depends on its utils component.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true
+ },
+ {
+  "id": "0457328b",
+  "title": "RoboMaster UI Designer: WYSIWYG editor for the custom operator UI (unfinished)",
+  "url": "https://github.com/RigoLigoRLC/RoboMasterUIDesigner",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/other"
+  ],
+  "kind": "tool",
+  "desc": "Qt 5.15.2 desktop app in C++ for laying out the custom operator UI visually. Marked as work in progress; last push was September 2024. Must be built from source, and the translation file has to be published by hand in Qt Linguist first.",
+  "lang": "en",
+  "minor": true,
+  "orig": "A WYSIWYG RoboMaster UI designer"
+ },
+ {
+  "id": "2dea34d6",
+  "title": "RoboMasterUI_Designer: Qt desktop tool for laying out the operator UI",
+  "url": "https://github.com/345ljh/RoboMasterUI_Designer",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/other",
+   "tools/referee-sim"
+  ],
+  "kind": "tool",
+  "desc": "Open-source Qt/C++ program to set UI elements in a GUI and preview them without a robot. The preview can differ slightly from the real client. A 2023 demo video shows it in use; the README is one build note.",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RMUI设计助手",
+  "files": [
+   {
+    "name": "Bilibili video",
+    "url": "https://www.bilibili.com/video/BV1Cu4y1X7uZ"
+   }
+  ]
+ },
+ {
+  "id": "642c5f8a",
+  "title": "sp_referee: ROS 1 package for referee system data on a mini PC",
+  "url": "https://github.com/TongjiSuperPower/sp_referee",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "C++ catkin package that reads and writes referee system data over serial on the onboard PC. Messages cover robot status, power and heat, shooting, position, map, radar, remote control and sentry info. Last push May 2024; no readme.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2024,
+  "lang": "zh",
+  "minor": true,
+  "orig": "miniPC裁判系统数据读写",
+  "files": [
+   {
+    "name": "Message definitions",
+    "url": "https://github.com/TongjiSuperPower/sp_referee/tree/main/msg"
+   }
+  ]
+ },
+ {
+  "id": "3f9fae58",
+  "title": "XJTU STM32F4 serial library for the referee system and onboard PC",
+  "url": "https://github.com/adayimaxiga/serial_common_32",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C code for UART links to the referee system and an onboard PC, using LL drivers, DMA, idle interrupts and FreeRTOS unpack tasks. README gives step-by-step porting notes. Written in 2018, so check it against the current protocol.",
+  "team": "Du Xing (Xi'an Jiaotong University)",
+  "season": 2018,
+  "lang": "zh",
+  "minor": true,
+  "orig": "裁判系统及上位机串口移植方法"
+ },
+ {
+  "id": "a93c8d14",
+  "title": "Zhuxi RoboMaster 2026 desktop client (Electron)",
+  "url": "https://github.com/RM-ZHUXI/RM_Client_ZHUXI",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "code",
+  "desc": "Electron and React 19 app that decodes 20+ Protobuf match message types over MQTT and shows them as JSON. Receives raw UDP video, but decoding is left to you. Connects to SharkDataSever and builds a Windows installer.",
+  "team": "zhuxi (Xiangtan University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "RoboMaster 2026 客户端(湘潭大学逐曦战队)",
+  "files": [
+   {
+    "name": "SharkDataSever, the server it connects to",
+    "url": "https://github.com/JNU-SHARK/SharkDataSever"
+   }
+  ]
+ }
+]

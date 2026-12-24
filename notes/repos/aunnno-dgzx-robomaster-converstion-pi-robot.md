@@ -44,4 +44,4 @@ Two small Python scripts by Team EOR from DGZX that link a RoboMaster robot and 
 - Messages are bare numbers. The README describes no checksum, packet framing or automatic reconnect.
 - Not stated: robot model, wiring, dependency versions, test results and license. The repository was last changed on 2025-06-26.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

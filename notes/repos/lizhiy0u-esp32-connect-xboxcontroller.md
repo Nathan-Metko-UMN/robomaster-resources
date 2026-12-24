@@ -47,4 +47,4 @@ PlatformIO example for the ESP32-WROOM-32E by GitHub user LiZhiY0u. It connects 
 - The README describes no link to a robot: no wiring, output protocol, motor control or loss-of-signal behavior. It also gives no latency or range figures.
 - The repository is licensed under GPL-3.0. The last change was on 2024-10-12.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

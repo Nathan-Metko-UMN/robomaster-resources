@@ -56,4 +56,4 @@ C firmware for a four-wheel mecanum chassis with M3508 motors and an ELRS remote
 - The README warns that a successful build does not replace checks of wiring, motor direction, sensors and the full vehicle. It reports no measured driving performance or CPU load.
 - No license is stated. The repository was created and last changed on 2026-09-08.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

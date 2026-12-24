@@ -47,4 +47,4 @@ Embedded control code by the Reborn team (University of Science and Technology B
 - The code is for the 2022 season. Check it against current sentry and drone rules and the current referee system protocol before reuse.
 - License is MIT: reuse and changes are allowed if the copyright and license notice are kept.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ Desktop and browser workbench to build, flash, debug and plot variables on Corte
 - No license is stated for the repository as a whole. There is a `native/LICENSE` file, and bundled probe-rs, Capstone and fonts have their own licenses. Check before reuse.
 - Plugins run with the same permissions as the app, and project builds can run local commands, so use only trusted projects and plugins. The README is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

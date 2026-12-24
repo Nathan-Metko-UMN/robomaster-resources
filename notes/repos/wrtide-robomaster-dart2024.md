@@ -57,4 +57,4 @@ Embedded control firmware for the 2024 dart launcher of team Qianli, Chongqing U
 - No CAD, wiring diagram or parts list is mentioned.
 - No standard license is given. The README says the project is for competition use and for study and reference only.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

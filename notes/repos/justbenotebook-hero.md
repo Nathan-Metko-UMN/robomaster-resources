@@ -6,7 +6,7 @@
 
 C firmware for the RoboMaster 2021 hero of team RobotPilots, Shenzhen University. It has two Keil projects, one for the gimbal main controller and one for the chassis main controller, plus an auto-aim routine for spinning targets. Vision code and the supercapacitor board's firmware are not included.
 
-[Repository](https://github.com/JustBeNotebook/HERO) · C · RobotPilots (Shenzhen University) · 2021 · license: Non-commercial, technical exchange only · last change 2021-09-02
+[Repository](https://github.com/JustBeNotebook/HERO) · C · RobotPilots (Shenzhen University) · 2021 · license: not stated · last change 2021-09-02
 
 ## What you need
 
@@ -53,4 +53,4 @@ C firmware for the RoboMaster 2021 hero of team RobotPilots, Shenzhen University
 - No license is stated, and the last change was 2021-09-02. Check referee system code against the current protocol before reuse.
 - The README gives no wiring, pin map, motor list or tuning steps, so a port to another robot has to work these out from the code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

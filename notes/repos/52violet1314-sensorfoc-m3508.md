@@ -58,4 +58,4 @@ Field-oriented control firmware that drives a DJI M3508 motor on a 24 V bus usin
 - The README gives no flashing steps, schematic, PCB files or wiring, and warns against using the parameters on untested hardware. It does not explain the two EtherCAT folders.
 - No license is stated. The README asks people to get the author's permission before redistributing the code or using it commercially.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

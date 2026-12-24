@@ -50,4 +50,4 @@ C++ module from xrobot-org that estimates attitude from a gyro and accelerometer
 - The repository was created and last changed on 2026-12-02 and has 2 stars. The README does not mention use on a competition robot.
 - Code is Apache-2.0, except the core tilt correction in `TiltFilter.hpp`, which derives from BasicVQF by Daniel Laidig and Thomas Seel (MIT).
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

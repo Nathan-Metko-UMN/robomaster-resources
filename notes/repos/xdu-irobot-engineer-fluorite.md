@@ -58,4 +58,8 @@ Full C++ software for IRobot's 2025 season engineer: chassis and arm control, de
 - For another robot, expect to change at least the CAN IDs, motor settings, arm model and remote channel setup. The computers use fixed addresses: 192.168.1.201 (Orange Pi) and 192.168.1.202 (Jetson).
 - No license is stated, so reuse terms are unclear; ask the team before reusing code or boards. The repository is archived, with the last change on 2025-06-16.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Arm control crashes with a double free or the arm jumps in keyboard mode; log: "no reference trajectory"** Race condition: while the IK thread was in SwitchTrajectory with the vector cleared, the control loop called trajectory_tracker.Update(), saw an empty trajectory and called SwitchTrajectory too. Marked fixed. A mutex on IK alone did not prevent it. ([issue 10](https://github.com/XDU-IRobot/engineer-fluorite/issues/10))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

@@ -56,4 +56,4 @@ PC tools by RobotEGA (Fudan University) for firmware projects built on the team'
 - Optional AI agent skills come from a separate repository, `Fudan-RobotEGA/ega-forge-skills`, and are installed per project into `.agents/skills/` with `ega skill install`.
 - License is Apache-2.0. The project is new: created 2026-11-01, last changed 2026-12-24, 2 stars. The README gives no test results or list of robots that use it.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

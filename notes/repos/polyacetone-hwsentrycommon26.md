@@ -54,4 +54,4 @@ Shared C++ ROS 2 packages for the 2026 wheel-legged sentry of team Hello World, 
 - For another robot, expect to change the fixed transforms (IMU, camera, friction wheel, lidar), the udev path, and the serial protocol on one side of the link.
 - MIT license. The README reports no test results, message rates or competition performance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

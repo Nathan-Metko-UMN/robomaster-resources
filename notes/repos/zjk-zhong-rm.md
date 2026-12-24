@@ -59,4 +59,4 @@ C firmware that runs a whole sentry robot (chassis, gimbal, shooter, remote, vis
 - Some modules and documents are inherited and may be unused or outdated. The README says to trust the source, `Makefile` and `basic_framework.ioc`. CMake files are kept, but Make is the default workflow.
 - The README does not name the wheel type (check `application/chassis/chassis.c`) or describe the onboard vision software. GitHub does not recognize the license (NOASSERTION), so read `LICENSE` before reuse.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

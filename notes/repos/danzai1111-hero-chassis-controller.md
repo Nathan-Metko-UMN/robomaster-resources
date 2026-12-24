@@ -59,4 +59,4 @@ A ROS 1 `ros_control` plugin that turns `/cmd_vel` into torques for the four mec
 - Not covered in the README: real motors, CAN, referee system power limit, gimbal or shooter. It also gives no command-line build steps and no link to `rm_description_for_task`.
 - BSD-3-Clause license. The repository was created 2026-11-10 and last changed 2026-11-11. If the keyboard launch file ignores key presses, use the `rosrun` command instead.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

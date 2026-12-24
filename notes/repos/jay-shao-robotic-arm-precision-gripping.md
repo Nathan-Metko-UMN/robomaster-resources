@@ -55,4 +55,4 @@ Moves a block from point A to point B and returns home, for the RoboMaster EP ed
 - The real-robot script defaults to 5 rounds with no pause to reload. If a motion wait fails, it falls back to a fixed delay, so its log does not prove that the arm reached each target.
 - The model comes from jeguzzi/robomaster_ros and is MIT licensed. `robomaster_ep_sim/package.xml` declares Apache-2.0 without the license text. `robot_control.py` has no stated license.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 Complete auto-aim program for infantry robots by team Dust of Hunan University of Science and Technology. It covers camera capture, armor plate detection, PnP, 11-state EKF tracking, trajectory prediction, TinyMPC yaw/pitch planning and the gimbal link, plus calibration, replay and test tools.
 
-[Repository](https://github.com/HNUST-Dust/Dust_infantry_vision) · C++ · Dust (Hunan University of Science and Technology) · 2026 · license: not stated · last change 2026-12-17
+[Repository](https://github.com/HNUST-Dust/Dust_infantry_vision) · C++ · Dust (Hunan University of Science and Technology) · 2026 · license: not stated · last change 2026-12-17 · **[Code tour](../code-tours/hnust-dust-dust-infantry-vision.md)**
 
 ## What you need
 
@@ -60,4 +60,4 @@ Complete auto-aim program for infantry robots by team Dust of Hunan University o
 - TensorRT `.engine` files are not included; convert `assets/0526.onnx` on the target machine. The README gives no conversion command.
 - No license is stated, so ask the team before reusing code. The README gives no hit rate, latency or detection accuracy figures.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

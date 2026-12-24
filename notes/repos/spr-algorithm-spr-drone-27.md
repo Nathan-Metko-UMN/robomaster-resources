@@ -59,4 +59,4 @@ ROS 2 Jazzy workspace that runs OpenVINS on Intel D435i infrared stereo plus the
 - The README does not name the onboard computer, the flight controller model or the drone frame, and gives no accuracy figures.
 - No license is stated. The repository was created 2026-10-29 and last changed 2026-12-14, so expect interfaces to change.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

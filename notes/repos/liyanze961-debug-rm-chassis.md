@@ -54,4 +54,4 @@ STM32CubeIDE project that drives a four-wheel X-pattern mecanum chassis from a D
 - The README gives no test results, robot weight, wheel size or top speed.
 - No license is stated, so ask the author before reusing the code. The repository has 0 stars, and its creation and last change are both dated 2026-12-16.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

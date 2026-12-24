@@ -55,4 +55,4 @@ A turn-based 1v1 game on a 7x7 grid where two C++ bots play sentries that move, 
 - The README uses the folder name `sentry_duel_engine`, but the listed files sit at the repository root. Adjust paths to match your clone.
 - MIT license. Created 2026-09-04 and last changed 2026-09-14.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

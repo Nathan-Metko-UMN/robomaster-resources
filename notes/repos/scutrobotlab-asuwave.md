@@ -54,4 +54,8 @@ PC debugging tool by SCUTRobotLab (South China University of Technology). It plo
 - The README links a demo on Heroku; whether it still works was not checked.
 - License is GPL-3.0. The last repository change was 2023-09-23, and the README itself says the project went through long inactive periods.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Watched variables could not be added or removed while the serial port was closed** Commit 0a60b8e lets the variable list be edited with the port closed, and the websocket returns correct data. The chart did not refresh at that point: the code in src/components/ChartCard.vue seemed to only add series, never remove them. No chart fix is confirmed in the thread. ([issue 4](https://github.com/scutrobotlab/asuwave/issues/4))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

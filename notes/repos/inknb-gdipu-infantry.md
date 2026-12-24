@@ -55,4 +55,4 @@ Embedded control firmware in C for a mecanum wheel infantry robot from Guangdong
 - License is AGPL-3.0: distributing modified versions, or offering them over a network, carries source-sharing conditions. Read `LICENSE` before reuse.
 - The repository was created 2026-01-31 and last changed 2026-03-07.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

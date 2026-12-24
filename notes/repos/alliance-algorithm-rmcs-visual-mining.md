@@ -59,4 +59,4 @@ C++ auto-aim system by team Alliance, Nanjing University of Science and Technolo
 - Video uses RTP to port 5000 instead of ROS 2 image topics; the team says it handles over 100 Hz. Firefox may fail to play the page. For OpenCV window faults on NVIDIA GPUs, set `LIBGL_ALWAYS_SOFTWARE=1`.
 - MIT license. The README does not name the detection model, ROS 2 distribution, camera model or computer specification, and gives no calibration steps; check `doc/` and `config/`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

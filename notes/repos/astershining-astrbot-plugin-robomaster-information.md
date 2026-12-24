@@ -52,4 +52,4 @@ Python plugin for the AstrBot chat bot. It polls the article page of the officia
 - The README does not mention English output or a summary language setting. Its sample message is in Chinese.
 - License is AGPL-3.0. The repository was created 2026-05-31 and last changed 2026-06-09, so it had about 10 days of activity.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

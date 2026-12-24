@@ -53,4 +53,4 @@ Desktop app for building auto-aim training datasets. The user marks the 4 corner
 - One click can label all images automatically, but the run cannot be stopped midway or resumed. The README gives no accuracy or speed figures.
 - The light bar corner definition was refined at some point, and no script exists to convert older label files. MIT license; last change 2021-11-16, so check the classes against current armor stickers.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

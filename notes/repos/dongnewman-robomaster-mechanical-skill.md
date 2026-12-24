@@ -45,4 +45,4 @@ A Codex skill that gives an AI agent RoboMaster mechanical design rules for draw
 - Two top-level files have Chinese names: a quick-start guide (`.md`) and a Windows `.cmd` script whose name says it fills in missing manuals. The README does not explain the script, so read it before running it.
 - The README is in Chinese, and the language of the skill files was not checked. The license is MIT. The repository was created on 2026-12-22 and last changed on 2026-12-23, so it has little history.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

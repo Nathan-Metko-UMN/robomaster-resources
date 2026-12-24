@@ -47,4 +47,4 @@ Top-level bringup package and Docker image for a RoboMaster vision stack coverin
 - The MindVision camera driver and the vision simulator are struck through in the module list, so do not count on either.
 - The README gives no hit rates, frame rates, computer model or camera calibration steps. License is MIT; last change was 2024-06-19.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

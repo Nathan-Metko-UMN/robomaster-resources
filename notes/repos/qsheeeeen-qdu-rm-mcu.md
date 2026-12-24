@@ -58,4 +58,4 @@ C firmware for RoboMaster infantry and hero robots from WEILAI, the Qingdao Univ
 - The repository is archived and last changed on 2022-03-27. Check referee system protocol code and power rules against the current season before use.
 - License is GPL-3.0: if you distribute firmware based on this code, you must provide its source under the same license.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -37,4 +37,4 @@ A single-file browser userscript by GitHub user CreeperDisco that changes how th
 - Created 2025-05-16 and last changed 2025-05-19. The README names no tested browser versions, and later changes to the forum's pages could break it.
 - Licensed under GPL-3.0. This note is based on the README and file list; the script's code was not reviewed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

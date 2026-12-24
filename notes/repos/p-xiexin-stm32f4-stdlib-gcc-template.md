@@ -59,4 +59,4 @@ A firmware starter project for the STM32F407IGH using ST's Standard Peripheral L
 - The README gives no Windows or macOS steps, no board name, no pin map and no FreeRTOS version.
 - No license is stated, so ask the author about reuse terms before copying code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

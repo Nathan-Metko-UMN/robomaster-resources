@@ -52,4 +52,4 @@ Six lessons of C++ ROS nodes that teach 2D lidar SLAM, from reading scans to loo
 - The README does not mention RoboMaster, a specific robot, a lidar model or accuracy figures. Using it on a robot would mean adapting topics, frames and parameters yourself.
 - The code targets ROS 1. The repository was created on 2022-11-16 and last changed on 2022-11-18. The license is Apache-2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

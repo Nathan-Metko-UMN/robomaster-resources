@@ -60,4 +60,4 @@ Calibrates a Hikrobot camera's intrinsics, the camera-IMU time offset and the ca
 - A one-sample gyro spike every second broke still-period detection. Median filtering recovered a 6.9 s still segment for bias estimation. A different IMU needs its own parser in place of `calib/imu_h7.py`.
 - No license is stated, so ask the author about reuse. README and docs are in Chinese. The README does not give aravis install steps or library versions; check `requirements.txt` and `tools/setup_permissions.sh`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

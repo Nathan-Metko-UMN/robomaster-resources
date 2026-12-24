@@ -57,4 +57,4 @@ Project files for BH4, a self-balancing robot with two five-bar legs, four joint
 - No license covers the whole package. STM32 HAL, CMSIS and FreeRTOS keep their own licenses. Ask the author before reusing code or CAD.
 - The files come from a zip supplied by a senior student, without Git history. The uploader does not claim all code, CAD or control derivations as original work.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

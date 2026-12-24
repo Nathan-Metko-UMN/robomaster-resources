@@ -59,4 +59,4 @@ A ROS 2 Humble workspace for the 2027 sentry of team Transistor, Beihang Univers
 - The README names no onboard computer, embedded controller or chassis type, and gives no speed, accuracy or match results. It warns that some dependencies may be private to the team.
 - Much of the navigation, simulation and robot description work derives from the SMBU PolarBear team, including `pb2025_sentry_nav` and `rmu_gazebo_simulator`. License is Apache-2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

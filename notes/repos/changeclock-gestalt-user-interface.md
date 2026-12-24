@@ -56,4 +56,4 @@ A custom operator client that takes the first-person HUD out of the RoboMaster g
 - The README gives no latency, frame rate or match results, and no tested device list. It also has no separate build steps for Android or iOS.
 - The repository was created on 2026-03-11 and last changed on 2026-03-12, so there is no sign of later maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

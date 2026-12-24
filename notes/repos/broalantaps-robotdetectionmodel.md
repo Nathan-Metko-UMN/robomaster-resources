@@ -6,7 +6,7 @@
 
 Trained neural network for auto-aim by RobotPilots, Shenzhen University. It finds armor plates and returns four corner points, color and number. The repository holds two ONNX models and C++ OpenVINO inference code (one .cpp and one .h file), not a complete auto-aim program.
 
-[Repository](https://github.com/broalantaps/RobotDetectionModel) · C++ · RobotPilots (Shenzhen University) · 2024 · license: No commercial use without permission (stated in post) · last change 2026-06-02 · **[Code tour](../code-tours/broalantaps-robotdetectionmodel.md)**
+[Repository](https://github.com/broalantaps/RobotDetectionModel) · C++ · RobotPilots (Shenzhen University) · 2024 · license: not stated · last change 2026-06-02 · **[Code tour](../code-tours/broalantaps-robotdetectionmodel.md)**
 
 ## What you need
 
@@ -47,4 +47,8 @@ Trained neural network for auto-aim by RobotPilots, Shenzhen University. It find
 - No license is stated. Ask the authors before reusing the models or code.
 - The GitHub description says 2022, but the README title is RP24 and it links a video from the 2024 southern regional. The video is on Baidu Pan, extraction code RP24.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Does the model take a single-channel grayscale image?** No. It takes a three-channel BGR image with input shape {1, IMAGE_HEIGHT, IMAGE_WIDTH, 3}. The first dimension is the batch size and the last is the number of channels. ([issue 1](https://github.com/broalantaps/RobotDetectionModel/issues/1))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

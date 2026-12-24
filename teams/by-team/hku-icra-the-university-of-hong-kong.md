@@ -1,0 +1,15 @@
+<!-- Built by tools/build.py from data/. Edit the data, not this page. -->
+# HKU ICRA (The University of Hong Kong)
+
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 6 links · Hong Kong
+
+## Autonomy and simulation
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Parallel RRT planner with RVO collision avoidance for the 2020 ICRA AI Challenge](https://github.com/Ericcsr/wheeled_robot_navigation) `EN` | code | Python 2D planner for omnidirectional robots. Runs RRT in parallel over MPI with sampling biased by probability maps, then avoids moving robots with RVO and replanning. Includes A* and plain RRT examples and an ICRA map. | HKU ICRA (The University of Hong Kong) · 2020 · GPL-2.0 |  |
+| [Pulsar: self-play training platform for the RoboMaster AI Challenge](https://github.com/HKU-ICRA/Pulsar) `EN` | code | Python research code with a physics simulation of the AI Challenge, league-style self-play and distributed Truly-PPO, plus a sim2real folder. Other team repos include TF 2.0 YOLOv3 and a RoboRTS fork. | HKU ICRA (The University of Hong Kong) | [GitHub](https://github.com/HKU-ICRA) · [DM_ReinforcementLearning](https://github.com/HKU-ICRA/DM_ReinforcementLearning) · [YoloV3_TF2.0](https://github.com/HKU-ICRA/YoloV3_TF2.0) · [RoboRTS (fork)](https://github.com/HKU-ICRA/RoboRTS) |
+| [Python test version of the RoboRTS armor detector](https://github.com/HKU-ICRA/PythonCV) `EN` | code | Single-script Python rewrite of the RoboRTS constraint-set armor detection, made for trying ideas quickly and generating readable protobuf files. Minimal documentation. | HKU ICRA (The University of Hong Kong) · 2020 |  |
+| [Vision marker identification and localization in C++ and Python](https://github.com/HKU-ICRA/VisionMarkerSolver) `EN` | code | Small set of detection, marker dictionary and solver files from HKU's ICRA AI Challenge team, with C++ and Python versions of the detector and dictionary. The README has no instructions. | HKU ICRA (The University of Hong Kong) · 2020 |  |
+| [HKU ICRA AI Challenge multi-agent RL training code and MuJoCo environment](https://github.com/HKU-ICRA/DM_ReinforcementLearning) `EN` | code | TensorFlow baselines for robot decision making: PPO and DDPG pass the simple test environment; TD3 and SAC are unverified. A second repo has a 1v1 robot simulation on mujoco-py and Gym. Last updated in 2019; no team-specific algorithm. | HKU ICRA (The University of Hong Kong) | [1v1 MuJoCo environment](https://github.com/HKU-ICRA/MultiAgent-Environment) |
+| [MQTT pose sharing between robots for the ICRA AI Challenge](https://github.com/HKU-ICRA/mqttCommunicator) `EN` | code | Small Python ROS package that passes pose messages between robots over MQTT, with publisher and subscriber scripts. Also has Kalman filter, ball detector and calibration scripts. Last updated March 2020; no README. | HKU ICRA (The University of Hong Kong) |  |

@@ -1,0 +1,4705 @@
+[
+ {
+  "id": "3b87148a",
+  "title": "BNBU-UIC embedded library and robot firmware with an English guide",
+  "url": "https://github.com/UIC-RoboMaster/UICRM-Embedded",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C/C++ and CMake code for DJI Type A and C and Damiao MC01 and MC02 boards. Shared drivers, quaternion EKF, power limiting, gimbal, chassis, shooter and referee UI parts, plus full robot programs. README in English and Chinese.",
+  "team": "Navigator (Beijing Normal-Hong Kong Baptist University)",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "best": true
+ },
+ {
+  "id": "7ca082e1",
+  "title": "CAT_BSP (H7_BSP): STM32H7 FreeRTOS framework for the Damiao DM-MC02 board",
+  "url": "https://github.com/MermaidFAR/H7_BSP",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C++ firmware base for STM32H723 using HAL, FreeRTOS and CMake. Handles DMA memory regions, three async CAN queues, a 20 Hz health monitor, attitude estimation, and DJI, Damiao and QD4310 motors. Docs included.",
+  "lang": "both",
+  "license": "MIT",
+  "best": true,
+  "orig": "基于DM MC-02硬件的板级支持包",
+  "files": [
+   {
+    "name": "Original damiao_mc02_bsp it is based on",
+    "url": "https://github.com/yssickjgd/damiao_mc02_bsp"
+   }
+  ]
+ },
+ {
+  "id": "ff3282c2",
+  "title": "FreeRTOS starter framework for the RoboMaster C board (RM2022CBF)",
+  "url": "https://gitlab.magician.team/teaching-project/rm2022cbf_empty_code",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Keil and CubeMX project with ready components for the C board: FreeRTOS thread wrapper, LED, PWM, PID, DJI CAN motors, USB serial, BMI088 IMU attitude, laser and battery monitoring. English README. An F103 board version is linked.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "en",
+  "best": true,
+  "files": [
+   {
+    "name": "2026 demo version",
+    "url": "https://gitlab.magician.team/teaching-project/2026rmcbf_demo"
+   },
+   {
+    "name": "STM32F103C8T6 version (RM2023MBF)",
+    "url": "https://gitlab.magician.team/teaching-project/rm2023mbf"
+   }
+  ]
+ },
+ {
+  "id": "ba19b5c6",
+  "title": "Horizon Control Framework: one STM32 codebase for F407 and H723 boards",
+  "url": "https://github.com/NCST-Horizon-RM/Horizon_Control_Framework",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C firmware on STM32 HAL and FreeRTOS. Shared algorithms and drivers sit above per-board code, linked by publish/subscribe. CMake presets cover a hero on an H723 board and a mecanum infantry chassis and gimbal on F407. Has a guide for adding boards.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "lang": "zh",
+  "best": true,
+  "orig": "Horizon电控代码框架",
+  "files": [
+   {
+    "name": "H7_Framework (Damiao MC02, STM32H723, hero app)",
+    "url": "https://github.com/NCST-Horizon-RM/H7_Framework"
+   },
+   {
+    "name": "C_Board_Framework (STM32F407, no readme)",
+    "url": "https://github.com/NCST-Horizon-RM/C_Board_Framework"
+   }
+  ]
+ },
+ {
+  "id": "60fe214a",
+  "title": "librm C++ driver and control library for STM32 and Linux",
+  "url": "https://github.com/XDU-IRobot/librm",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers",
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "C++17 library for CubeMX CMake projects on STM32F407, F427 and H723, not Keil. Drivers for DJI, Damiao, Unitree and LK motors, DR16 and VT03 remotes, IMUs and referee protocols up to RM2027, plus PID, kinematics and M3508 power limiting.",
+  "team": "IRobot (Xidian University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "【RM2026-嵌入式软件中间件开源】西安电子科技大学 IRobot战队",
+  "files": [
+   {
+    "name": "Documentation site",
+    "url": "https://xdu-irobot.github.io/librm/"
+   },
+   {
+    "name": "Supported hardware and feature list",
+    "url": "https://xdu-irobot.github.io/librm/intro/features"
+   },
+   {
+    "name": "STM32CubeMX setup guide",
+    "url": "https://xdu-irobot.github.io/librm/integration/stm32_cubemx"
+   },
+   {
+    "name": "Motor driver tutorial",
+    "url": "https://xdu-irobot.github.io/librm/tutorials/motor-drivers"
+   },
+   {
+    "name": "Referee system tutorial",
+    "url": "https://xdu-irobot.github.io/librm/tutorials/referee"
+   },
+   {
+    "name": "M3508 power model tutorial",
+    "url": "https://xdu-irobot.github.io/librm/tutorials/m3508-power-model"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1889974"
+   },
+   {
+    "name": "STM32 toolchain setup video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1YosheaEbs"
+   }
+  ]
+ },
+ {
+  "id": "044c1975",
+  "title": "LibXR docs: cross-platform C++ library, CubeMX code generator and module manager",
+  "url": "https://xrobot-org.github.io",
+  "cat": "embedded/frameworks",
+  "also": [
+   "community/chat"
+  ],
+  "kind": "wiki",
+  "desc": "Docs for three linked tools: LibXR, a C++ library with drivers for STM32, CH32, ESP32, Linux and more; CodeGenerator, which turns STM32CubeMX projects into C++ setup code; and XRobot, which fetches and pins modules and generates the main function.",
+  "lang": "zh",
+  "best": true,
+  "orig": "XRobot 文档",
+  "files": [
+   {
+    "name": "Docs source",
+    "url": "https://github.com/xrobot-org/xrobot-org.github.io"
+   },
+   {
+    "name": "CodeGenerator",
+    "url": "https://github.com/Jiu-xiao/LibXR_CppCodeGenerator"
+   },
+   {
+    "name": "QQ group invite",
+    "url": "https://qm.qq.com/q/RPgE71OXmw"
+   }
+  ]
+ },
+ {
+  "id": "0731a0dd",
+  "title": "LibXR: C++ hardware and OS abstraction layer for MCUs and Linux",
+  "url": "https://github.com/xrobot-org/libxr",
+  "cat": "embedded/frameworks",
+  "also": [
+   "community/lists",
+   "embedded/tools"
+  ],
+  "kind": "code",
+  "desc": "C++20 framework: the same app code runs on bare metal, FreeRTOS, ThreadX and Linux. Drivers for STM32, CH32, ESP32, HPMicro and MSPM0, a USB device stack, pub-sub topics and a command-line terminal. Added to a CMake project as a Git submodule.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "xrobot-org/libxr",
+  "files": [
+   {
+    "name": "API reference",
+    "url": "https://xrobot.work/libxr/"
+   },
+   {
+    "name": "Code generator for STM32CubeMX projects",
+    "url": "https://github.com/xrobot-org/LibXR_CppCodeGenerator"
+   },
+   {
+    "name": "Supported peripherals by platform",
+    "url": "https://github.com/xrobot-org/libxr/blob/master/doc/support.md"
+   },
+   {
+    "name": "XRobot module manager",
+    "url": "https://github.com/xrobot-org/XRobot"
+   },
+   {
+    "name": "Video tutorial (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1c8XVYLERR/"
+   },
+   {
+    "name": "Project page",
+    "url": "https://xrobot.work/"
+   },
+   {
+    "name": "Docs introduction (English)",
+    "url": "https://xrobot.work/en/docs/intro"
+   },
+   {
+    "name": "Docs introduction (Chinese)",
+    "url": "https://xrobot.work/docs/intro"
+   },
+   {
+    "name": "Quick start (Chinese)",
+    "url": "https://xrobot.work/docs/quick_start"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/xrobot-org"
+   },
+   {
+    "name": "ATOM IMU SDK",
+    "url": "https://github.com/xrobot-org/atom-sdk"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/572435"
+   }
+  ]
+ },
+ {
+  "id": "06c08321",
+  "title": "little_head_framework: layered C++ firmware framework for STM32F407",
+  "url": "https://github.com/SZTU-RoboMaster/little_head_framework",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "FreeRTOS and CMake framework split into BSP, components, SDK and application layers. Modules exchange latest-value messages by topic. Covers DJI motors, DR16 and VT13 remotes, mecanum chassis, gimbal and shooter. Each layer has a README.",
+  "team": "HanJiang (Shenzhen Technology University)",
+  "lang": "zh",
+  "best": true,
+  "orig": "little_head_framework 基于小头的电控框架",
+  "files": [
+   {
+    "name": "BSP layer README",
+    "url": "https://github.com/SZTU-RoboMaster/little_head_framework/blob/main/bsp/README.md"
+   },
+   {
+    "name": "Components README",
+    "url": "https://github.com/SZTU-RoboMaster/little_head_framework/blob/main/components/README.md"
+   },
+   {
+    "name": "SDK README",
+    "url": "https://github.com/SZTU-RoboMaster/little_head_framework/blob/main/sdk/README.md"
+   },
+   {
+    "name": "Application README",
+    "url": "https://github.com/SZTU-RoboMaster/little_head_framework/blob/main/application/README.md"
+   }
+  ]
+ },
+ {
+  "id": "e807a335",
+  "title": "Mambo: Zephyr RTOS module for robot controllers (RoboMaster A/C, DM MC02)",
+  "url": "https://github.com/ttwards/mambo",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Describes motors, chassis, sensors and comms in devicetree, with drivers, IMU algorithms, an app template and samples such as a DJI M3508 demo. The HAJIMI web IDE builds, flashes and debugs in Chrome or Edge with no toolchain install.",
+  "lang": "both",
+  "license": "MIT per README badge; no license file seen",
+  "best": true,
+  "orig": "Mambo: 面向机器人下位机开发的 Zephyr RTOS 模块",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/ttwards/mambo/blob/master/README.md.eng"
+   },
+   {
+    "name": "HAJIMI web IDE",
+    "url": "https://captainkaz.github.io/hajimi/"
+   },
+   {
+    "name": "HAJIMI source code",
+    "url": "https://github.com/CaptainKAZ/hajimi"
+   },
+   {
+    "name": "HAJIMI beginner tutorial",
+    "url": "https://github.com/CaptainKAZ/hajimi/blob/main/docs/web-ide-tutorial.md"
+   },
+   {
+    "name": "HAJIMI full documentation",
+    "url": "https://github.com/CaptainKAZ/hajimi/blob/main/docs/web-ide.md"
+   }
+  ]
+ },
+ {
+  "id": "4154b2a1",
+  "title": "Proteus: shared Type C board firmware for UARM Artemis robots",
+  "url": "https://github.com/uarm-artemis-official/Proteus",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "STM32F407 code base with FreeRTOS tasks for chassis, gimbal, shooter, IMU and board-to-board CAN. Has base, lib, robots and tests folders plus CMake and Docker files. README covers 2023-2024 and lists heat control and referee UI as unfinished.",
+  "team": "Artemis (University of Alberta)",
+  "season": 2024,
+  "lang": "en",
+  "best": true,
+  "files": [
+   {
+    "name": "System design",
+    "url": "https://github.com/uarm-artemis-official/Proteus/blob/HEAD/docs/SYSTEM_DESIGN.md"
+   },
+   {
+    "name": "Testing strategy",
+    "url": "https://github.com/uarm-artemis-official/Proteus/blob/HEAD/docs/TESTING_STRATEGY.md"
+   },
+   {
+    "name": "Telemetry board firmware",
+    "url": "https://github.com/uarm-artemis-official/Onboard-Telemetry"
+   }
+  ]
+ },
+ {
+  "id": "0dfeb5c5",
+  "title": "rm_control: ROS hardware and simulation interface for RoboMaster robots",
+  "url": "https://github.com/rm-controls/rm_control",
+  "cat": "embedded/frameworks",
+  "also": [
+   "autonomy/simulation",
+   "embedded/robot-code",
+   "community/lists"
+  ],
+  "kind": "code",
+  "desc": "Runs robot control on an Intel NUC or Jetson with no separate MCU, via ros_control and SocketCAN on ROS Noetic. Handles DJI and MIT Cheetah motors, IMUs, DBUS remotes and 2026 referee data. Same code runs in Gazebo; has an RMUL 2026 field.",
+  "team": "DynamicX (Guangdong University of Technology)",
+  "season": 2021,
+  "lang": "both",
+  "license": "BSD-3-Clause",
+  "best": true,
+  "orig": "rm_control",
+  "files": [
+   {
+    "name": "Documentation in English",
+    "url": "https://rm-control-docs.netlify.app/en/"
+   },
+   {
+    "name": "Documentation in Chinese",
+    "url": "https://rm-control-docs.netlify.app/"
+   },
+   {
+    "name": "Chassis, gimbal and shooter controllers (rm_controllers)",
+    "url": "https://github.com/rm-controls/rm_controllers"
+   },
+   {
+    "name": "Robot URDF models the simulator loads (rm_description)",
+    "url": "https://github.com/rm-controls/rm_description"
+   },
+   {
+    "name": "USB-to-CAN adapter for NUC and laptops (rm_usb2can)",
+    "url": "https://github.com/rm-controls/rm_usb2can"
+   },
+   {
+    "name": "Operator control code per robot type (rm_manual)",
+    "url": "https://github.com/rm-controls/rm_manual"
+   },
+   {
+    "name": "Doxygen API reference",
+    "url": "https://rm-control.netlify.app/"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/8565"
+   },
+   {
+    "name": "GitHub organization",
+    "url": "https://github.com/rm-controls"
+   },
+   {
+    "name": "rm_engineer",
+    "url": "https://github.com/rm-controls/rm_engineer"
+   },
+   {
+    "name": "Documentation site source",
+    "url": "https://github.com/rm-controls/rm-control-website"
+   }
+  ]
+ },
+ {
+  "id": "2c96b77d",
+  "title": "rm_controllers: ros_control controllers for RoboMaster robots",
+  "url": "https://github.com/rm-controls/rm_controllers",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/gimbal-shooter-control",
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic C++ controllers for chassis (mecanum, omni, swerve, balancing), gimbal, shooter, calibration, orientation, GPIO and ToF radar. The chassis README lists topics, parameters, a power limit and an omni config example.",
+  "lang": "en",
+  "license": "BSD-3-Clause",
+  "best": true,
+  "files": [
+   {
+    "name": "Documentation (English)",
+    "url": "https://rm-control-docs.netlify.app/en/"
+   },
+   {
+    "name": "Companion repo: rm_control",
+    "url": "https://github.com/rm-controls/rm_control"
+   },
+   {
+    "name": "Tutorial: simulation and a real RM3508",
+    "url": "https://rm-control-docs.netlify.app/en/quick_start/rm-controls_101"
+   },
+   {
+    "name": "Tutorial: chassis control in Gazebo",
+    "url": "https://rm-control-docs.netlify.app/en/quick_start/gazebo_chassis"
+   }
+  ]
+ },
+ {
+  "id": "3fbeb2f6",
+  "title": "RMCS: ROS 2 robot control that runs on the mini PC instead of an MCU",
+  "url": "https://github.com/Alliance-Algorithm/RMCS",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Gimbal, shooter and chassis loops run at 1 kHz under ROS 2 Jazzy; a USB board only relays CAN, UART and IMU data. Has configs for omni and deformable infantry, hero, sentry and drone, plus Docker images for development and robots.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "GPL-3.0 on 4 of 6 packages; rmcs_core and rmcs_msgs state none",
+  "best": true,
+  "orig": "RMCS: RoboMaster Control System based on ROS2",
+  "files": [
+   {
+    "name": "Quick start (wiki, Chinese)",
+    "url": "https://github.com/Alliance-Algorithm/RMCS/wiki/Quick-Start"
+   },
+   {
+    "name": "How to write a component (wiki, Chinese)",
+    "url": "https://github.com/Alliance-Algorithm/RMCS/wiki/Component-Development"
+   },
+   {
+    "name": "USB board library and firmware (librmcs)",
+    "url": "https://github.com/Alliance-Algorithm/librmcs"
+   },
+   {
+    "name": "C board firmware (rmcs_slave)",
+    "url": "https://github.com/Alliance-Algorithm/rmcs_slave"
+   },
+   {
+    "name": "Auto-aim module v2",
+    "url": "https://github.com/Alliance-Algorithm/rmcs_auto_aim_v2"
+   },
+   {
+    "name": "USB board hardware (forum, Chinese)",
+    "url": "https://bbs.robomaster.com/article/1942271"
+   }
+  ]
+ },
+ {
+  "id": "95b78fbb",
+  "title": "RoboMaster firmware framework for STM32H723 and Damiao DM-MC-Board02",
+  "url": "https://github.com/XiaoHao-Engineering/h723-rm-framework",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "Port of Hunan University YueLu's basic_framework from F4/bxCAN to H7 with 3 FDCAN buses. Covers DM4310, M3508/M2006, DBUS, friction wheels and feeder, plus a bug log on D-Cache/DMA and motor IDs. Referee link is untested.",
+  "lang": "zh",
+  "license": "MIT for the ported and new parts; original framework copyright stays with YueLu",
+  "best": true,
+  "orig": "h723-rm-framework: 基于湖南大学跃鹿战队 basic_framework 移植",
+  "files": [
+   {
+    "name": "Docs folder (porting notes, pitfalls, lab guides)",
+    "url": "https://github.com/XiaoHao-Engineering/h723-rm-framework/tree/main/docs"
+   },
+   {
+    "name": "Wiring, controls and wheels-up test guide",
+    "url": "https://github.com/XiaoHao-Engineering/h723-rm-framework/blob/main/application/rm_example/cmd/robot_cmd.md"
+   }
+  ]
+ },
+ {
+  "id": "0ee04190",
+  "title": "RoboMaster firmware framework on RT-Thread, built module by module (6 parts)",
+  "url": "https://blog.csdn.net/m0_59551305/article/details/132703224",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tutorials",
+   "embedded/drivers",
+   "embedded/state-estimation"
+  ],
+  "kind": "article",
+  "desc": "Six posts on building RoboMaster firmware with RT-Thread: a motor module, IST8310 and BMI088 drivers, Kalman attitude estimation with IMU temperature control, SBUS receive over DMA, and a message module for passing data between threads.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "best": true,
+  "orig": "基于 RT-Thread 的 RoboMaster 电控框架（一）",
+  "files": [
+   {
+    "name": "Part 2: IST8310 over I2C",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/132996267"
+   },
+   {
+    "name": "Part 3: BMI088 driver",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/132997800"
+   },
+   {
+    "name": "Part 4: attitude and IMU heating",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/132998963"
+   },
+   {
+    "name": "Part 5: SBUS with double-buffered DMA",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/134088948"
+   },
+   {
+    "name": "Part 6: messages between threads",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/134091572"
+   },
+   {
+    "name": "Project page",
+    "url": "https://www.elecfans.com/kongzhijishu/2237182.html"
+   }
+  ]
+ },
+ {
+  "id": "64b1d059",
+  "title": "SkyWalker: Zephyr RTOS control framework for a dual-board sentry",
+  "url": "https://github.com/SHM-white/SkyWalker_General_Embedded_Code",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C++20 firmware for a sentry on two DM MC02 (STM32H723) boards: dual-yaw gimbal at 1 kHz, four-wheel swerve chassis at 500 Hz, motor and IMU drivers, referee, navigation and vision links. Has motor-free samples, tests and docs.",
+  "team": "XTYF (Nanjing University of Aeronautics and Astronautics)",
+  "lang": "zh",
+  "best": true,
+  "orig": "巡天御风通用电控框架",
+  "files": [
+   {
+    "name": "Documentation site",
+    "url": "https://shm-white.github.io/SkyWalker_General_Embedded_Code"
+   },
+   {
+    "name": "Upstream v1.0 (early, never run on a robot)",
+    "url": "https://github.com/NUAAwyx/SkyWalker_General_Embedded_Code"
+   },
+   {
+    "name": "Quick start",
+    "url": "https://github.com/SHM-white/SkyWalker_General_Embedded_Code/blob/main/docs/getting-started/quickstart.md"
+   },
+   {
+    "name": "Dual-controller design",
+    "url": "https://github.com/SHM-white/SkyWalker_General_Embedded_Code/blob/main/docs/applications/dual-controller.md"
+   },
+   {
+    "name": "Board-to-board protocol",
+    "url": "https://github.com/SHM-white/SkyWalker_General_Embedded_Code/blob/main/docs/protocols/interboard-v4.md"
+   }
+  ]
+ },
+ {
+  "id": "8dde14a0",
+  "title": "sp_middleware: C++ STM32 library for motors, sensors, referee system and control math",
+  "url": "https://github.com/HDMing6/sp_middleware",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Add-on library for CubeMX and CMake projects on DJI Type C and Damiao boards. Covers DJI, Damiao, LK and DDT motors, BMI088 IMU, DBUS remote, supercap, referee data and UI, PID, and mecanum and swerve math. Many modules have a short demo.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2025,
+  "lang": "zh",
+  "access": "login may be needed",
+  "best": true,
+  "orig": "同济大学SuperPower战队25赛季电控中间件",
+  "files": [
+   {
+    "name": "More recent fork, updated for the 2027 season",
+    "url": "https://github.com/HEFZZJM/sp_middleware"
+   },
+   {
+    "name": "Example project that uses it",
+    "url": "https://github.com/OskarPzy/SP_recruitment_proj"
+   }
+  ]
+ },
+ {
+  "id": "0b5a4cfe",
+  "title": "StandardRobot++: configurable C board firmware for many robot types",
+  "url": "https://gitee.com/SMBU-POLARBEAR/StandardRobotpp",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C firmware built on DJI standard_robot. Pick chassis and gimbal types, then set parameters. Supports mecanum, omni and balancing chassis, a 6-DOF arm, and DJI, Damiao, LK and Xiaomi motors. Swerve is not done. Has a ROS 2 driver.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "StandardRobot++",
+  "files": [
+   {
+    "name": "Source ZIP (master)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/StandardRobotpp/repository/archive/master.zip"
+   },
+   {
+    "name": "ROS 2 driver package",
+    "url": "https://gitee.com/SMBU-POLARBEAR/ROS2_StandardRobotpp"
+   },
+   {
+    "name": "StandardRobot++ Tool (PC debugging app)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/Serial_Port_Assistant"
+   }
+  ]
+ },
+ {
+  "id": "c6f66a1b",
+  "title": "STM32H723 robot control framework with a catapult hero application",
+  "url": "https://github.com/ckq1115/H7-Framework",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "CMake project with pub/sub messaging, FDCAN motors, supercap, referee and VT13 input, chassis power control and dual-board link. Attitude options are VQF, Mahony and EKF. The default app is a catapult hero.",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "H7_Framework"
+ },
+ {
+  "id": "5dbdc966",
+  "title": "STM32H723 robot controller template on RT-Thread (TEFCtrl)",
+  "url": "https://github.com/Szturin/TEFCtrl_DMstm32H7_rtt",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "RT-Thread 5.0.2 firmware that builds in Keil or CMake. Drivers for DJI, Damiao, Unitree and Snail motors, BMI088 with Mahony or EKF, PID with VOFA+ tuning, publish/subscribe messaging, watchdog and referee link. Has porting notes.",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "TEFCtrl STM32H7 RT-Thread",
+  "files": [
+   {
+    "name": "Docs folder (RT-Thread, micro-ROS, CubeMX notes)",
+    "url": "https://github.com/Szturin/TEFCtrl_DMstm32H7_rtt/tree/main/docs"
+   },
+   {
+    "name": "CubeMX project (.ioc)",
+    "url": "https://github.com/Szturin/TEFCtrl_DMstm32H7_rtt/blob/main/TEFCtrl_DMstm32H7_template.ioc"
+   }
+  ]
+ },
+ {
+  "id": "555a2ef7",
+  "title": "Taproot: C++ control framework for RoboMaster robots",
+  "url": "https://gitlab.com/aruw/controls/taproot",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tutorials",
+   "teams/north-america"
+  ],
+  "kind": "code",
+  "desc": "C++20 library for DJI Type A and Type C boards: CAN motor, DR16 remote and referee system drivers, command scheduling, power limiting, and tests that need no hardware. The release branch dates from May 2025; newer fixes are on develop.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "GPL-3.0-or-later",
+  "best": true,
+  "files": [
+   {
+    "name": "Wiki: setup and concepts",
+    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/home"
+   },
+   {
+    "name": "API docs",
+    "url": "https://aruw.gitlab.io/controls/taproot/"
+   },
+   {
+    "name": "Hands-on tutorials (aruw-edu)",
+    "url": "https://aruw.gitlab.io/controls/aruw-edu/"
+   },
+   {
+    "name": "Blank starter project",
+    "url": "https://gitlab.com/aruw/controls/taproot-template-project"
+   },
+   {
+    "name": "Discord invite",
+    "url": "https://discord.gg/jjDrGhrjMy"
+   },
+   {
+    "name": "Project page",
+    "url": "https://aruw.org/taproot"
+   },
+   {
+    "name": "Examples repository",
+    "url": "https://gitlab.com/aruw/controls/taproot-examples"
+   },
+   {
+    "name": "Development container",
+    "url": "https://gitlab.com/aruw/controls/aruw-mcb-dev-container"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/PolySTAR-mtl/taproot"
+   },
+   {
+    "name": "ARUW robot code that uses Taproot",
+    "url": "https://gitlab.com/aruw/controls/aruw-mcb"
+   }
+  ]
+ },
+ {
+  "id": "6a025f24",
+  "title": "XRobot: module manager and code generator for LibXR robot firmware",
+  "url": "https://github.com/xrobot-org/XRobot",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools",
+   "vision/auto-aim"
+  ],
+  "kind": "tool",
+  "desc": "Python CLI that fetches LibXR driver and algorithm modules, locks each to a Git commit and generates the C++ main function from YAML. Began as Qingdao University's robot firmware; the team builds its hero, infantry and sentry with it.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2026,
+  "lang": "both",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "XRobot | LibXR 模块管理与主函数生成工具",
+  "files": [
+   {
+    "name": "Documentation in English",
+    "url": "https://xrobot.work/en/docs/intro"
+   },
+   {
+    "name": "LibXR, the C++ driver and RTOS layer it builds on",
+    "url": "https://github.com/xrobot-org/libxr"
+   },
+   {
+    "name": "RoboMaster C board project with robot configs",
+    "url": "https://github.com/QDU-Robomaster/bsp-dev-c"
+   },
+   {
+    "name": "How Qingdao University builds all its robots with it (Chinese forum post)",
+    "url": "https://bbs.robomaster.com/article/1970668"
+   },
+   {
+    "name": "STM32CubeMX code generator for LibXR",
+    "url": "https://github.com/xrobot-org/LibXR_CppCodeGenerator"
+   },
+   {
+    "name": "PyPI package",
+    "url": "https://pypi.org/project/xrobot/"
+   },
+   {
+    "name": "Video tutorials (Bilibili)",
+    "url": "https://space.bilibili.com/339766655/lists"
+   },
+   {
+    "name": "LibXR STM32 C++ code generator (forum post)",
+    "url": "https://bbs.robomaster.com/article/572435"
+   }
+  ]
+ },
+ {
+  "id": "fb647f04",
+  "title": "YueLu basic_framework: C firmware framework for RoboMaster robots",
+  "url": "https://github.com/HNUYueLuRM/basic_framework",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "C firmware for the RoboMaster C board (STM32F407, FreeRTOS), split into BSP, module and app layers. Drives DJI, Damiao, Haitai and LK-TECH motors, referee UI and supercaps. Builds with GCC in VS Code. Has the 2026 V2.0.0 referee protocol.",
+  "team": "YueLu (Hunan University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "basic_framework | 湖南大学RoboMaster跃鹿战队2022-2023电控通用嵌入式框架",
+  "files": [
+   {
+    "name": "VS Code and Ozone setup guide (Chinese)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework/blob/master/.Doc/VSCode%2BOzone%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95.md"
+   },
+   {
+    "name": "Architecture and development guide (Chinese)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework/blob/master/.Doc/%E6%9E%B6%E6%9E%84%E4%BB%8B%E7%BB%8D%E4%B8%8E%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.md"
+   },
+   {
+    "name": "Architecture talk, 58 min (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1Bd4y1E7CN"
+   },
+   {
+    "name": "Gitee mirror",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "C++ rewrite, powerful_framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/powerful_framework"
+   },
+   {
+    "name": "Port to the Damiao MC02 board (STM32H723), no USB or flash support yet",
+    "url": "https://github.com/HNUYueLuRM/basic_framework_MC02"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/9426"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/9384"
+   },
+   {
+    "name": "First release post (Feb 2023)",
+    "url": "https://bbs.robomaster.com/article/9272"
+   }
+  ]
+ },
+ {
+  "id": "5bf4cd78",
+  "title": "Adam embedded framework for RoboMaster Board C",
+  "url": "https://github.com/sethome2/AdamRobomasterEmbeddedFramework",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "HAL and FreeRTOS framework used on all of the team's robot types. Covers gimbal, chassis, IMU, referee parsing and UI drawing, USB serial, supercap and offline checks. Author calls it alpha; releases include engineer match code.",
+  "team": "Adam (Qilu University of Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "MIT (stated in README, no license file)",
+  "orig": "AdamRobomasterEmbeddedFramework",
+  "files": [
+   {
+    "name": "Project PDF (same name as the CubeMX .ioc file)",
+    "url": "https://github.com/sethome2/AdamRobomasterEmbeddedFramework/blob/HEAD/RMc_adam_GeneralRobotSystemCode.pdf"
+   },
+   {
+    "name": "Releases (clean project, engineer code)",
+    "url": "https://github.com/sethome2/AdamRobomasterEmbeddedFramework/releases"
+   }
+  ]
+ },
+ {
+  "id": "91712d85",
+  "title": "Altair Framework: ROS 2 control of CAN motors with a web interface",
+  "url": "https://github.com/Altairu/altair_framework",
+  "cat": "embedded/frameworks",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Japanese ROS 2 package that drives M3508, M2006 and GM6020 motors, servos and valves from a PC over Ethernet-CAN or USB-CAN. Has a browser UI, Blockly programs, omni and mecanum kinematics, and a simulator.",
+  "lang": "other",
+  "license": "Apache-2.0 (LICENSE file); README says MIT",
+  "orig": "Altair_module_system用 ROS2パッケージ",
+  "files": [
+   {
+    "name": "Wiki",
+    "url": "https://github.com/Altairu/altair_framework/wiki"
+   }
+  ]
+ },
+ {
+  "id": "998e090b",
+  "title": "ARBATOS: shared STM32 robot firmware on Zephyr",
+  "url": "https://github.com/Changxichengxian/ARBATOS",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code",
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Zephyr 4.4 firmware sharing chassis, gimbal, shooter, wheel-leg and arm code across robots, with a desktop config client and wheel-leg simulator. The hero drives on real hardware; the wheel-legged robot has only balanced in place.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "ARBATOS"
+ },
+ {
+  "id": "0e09d028",
+  "title": "Basic robot firmware framework for the Damiao DM-MC-Board02 (STM32H723)",
+  "url": "https://github.com/Ymr01/My_RM_Frame",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C and FreeRTOS base project with one motor interface covering 6 motor types, position and speed PID with feedforward, quintic trajectories, BMI088 Mahony attitude and DBUS remote parsing. Uses three FDCAN buses and builds with CMake.",
+  "lang": "zh",
+  "orig": "RM-DM-basic-frame"
+ },
+ {
+  "id": "a2057551",
+  "title": "basic_framework port for the DM-MC02 (STM32H723) board",
+  "url": "https://gitee.com/hnuyuelurm/basic_framework_mc02",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C framework from Hunan University's YueLu team, ported to the Damiao MC02 board. CAN code is reworked for FDCAN in CAN 2.0 mode. Flash and USB modules are not ported. Use J-Link V9 or newer.",
+  "team": "YueLu (Hunan University)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "basic_framework_MC02",
+  "files": [
+   {
+    "name": "Original basic_framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "Original basic_framework (GitHub)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   },
+   {
+    "name": "DM-MC02 board documents",
+    "url": "https://gitee.com/kit-miao/dm-mc02"
+   },
+   {
+    "name": "powerful_framework, C++ successor",
+    "url": "https://gitee.com/hnuyuelurm/powerful_framework"
+   }
+  ]
+ },
+ {
+  "id": "dd1b3597",
+  "title": "BetaRobot: STM32 framework for DJI A, DJI C and DM_MC02 boards",
+  "url": "https://github.com/itgz123/BetaRobot",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C framework added to an app repo as a Git submodule. A Python script sets up new projects, and one CMake board variable selects the CPU, startup file, linker script and OpenOCD config. Needs CMake 3.25+, Ninja and a C23 arm-none-eabi-gcc.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "多开发板，多app的robomaster框架",
+  "files": [
+   {
+    "name": "Project website",
+    "url": "https://itgz123.github.io/BetaRobot/"
+   }
+  ]
+ },
+ {
+  "id": "1ec8bac5",
+  "title": "Breeze: RobotPilots embedded framework on Zephyr RTOS",
+  "url": "https://github.com/RobotPilots-SZU/breeze",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Zephyr-based firmware framework with extra board ports, drivers, libraries and samples, managed with West. Setup by Nix flake, init script or manual steps; Linux is advised, with WSL or a VM on Windows. Last push December 2026.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "orig": "深圳大学RobotPilots战队嵌入式开发框架",
+  "files": [
+   {
+    "name": "Environment setup script",
+    "url": "https://raw.githubusercontent.com/RobotPilots-SZU/breeze/refs/heads/main/scripts/breeze-init.sh"
+   }
+  ]
+ },
+ {
+  "id": "6d417228",
+  "title": "Breeze: Zephyr RTOS module layer for robot firmware",
+  "url": "https://github.com/RobotPilots-SZU/breeze-modules",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C++ module layer on Zephyr with board definitions, samples and a test app that builds with west for native_sim or a real board. A companion repo holds prototypes for on-robot testing. The guide covers only setup, build and test.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "orig": "breeze-modules 模块层仓库",
+  "files": [
+   {
+    "name": "Development guide",
+    "url": "https://github.com/RobotPilots-SZU/breeze-modules/blob/main/DEVELOPMENT.md"
+   },
+   {
+    "name": "breeze-app-poc: on-robot prototypes (GPL-3.0)",
+    "url": "https://github.com/RobotPilots-SZU/breeze-app-poc"
+   }
+  ]
+ },
+ {
+  "id": "c02ebd9d",
+  "title": "C++ firmware framework for an omni-wheel infantry (NEUQ, RM2025)",
+  "url": "https://bbs.robomaster.com/wiki/8552994/564553",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "article",
+  "desc": "Team's own layered C++ framework (drivers, middleware, application, interaction), with code for init and the 1 ms timer task. Also covers jam detection and chassis power limiting with an RLS-fitted model, shown at a 120 W cap.",
+  "team": "Mosasaurus (Northeastern University at Qinhuangdao)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "2.3 软件设计",
+  "files": [
+   {
+    "name": "Gimbal step response and chassis power tests",
+    "url": "https://bbs.robomaster.com/wiki/8552994/564549"
+   }
+  ]
+ },
+ {
+  "id": "fc71f268",
+  "title": "C++20 robot control framework for the DJI C board, based on HNU basic_framework",
+  "url": "https://github.com/qorixkk/f4",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C++20 rewrite of Hunan University's basic_framework for STM32F407, with no heap use. Adds typed pub/sub, VQF attitude, ZDT steppers, LQR, MPC, ADRC and SMC. Set up for a one-board infantry; balance and swerve are unfinished.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster 电控基础框架（STM32F407 / 大疆 C 板）",
+  "files": [
+   {
+    "name": "Original HNU basic_framework",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   },
+   {
+    "name": "H7_BSP (algorithm reference)",
+    "url": "https://github.com/MermaidFAR/H7_BSP"
+   }
+  ]
+ },
+ {
+  "id": "cd04b807",
+  "title": "Caliper: STM32H723 robot control framework without CubeMX",
+  "url": "https://github.com/Zerius486/caliper",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C11 and FreeRTOS firmware set up from one TOML file. Has DJI, DM and LK motor drivers, BMI088 EKF, PID and LADRC, power allocation, system ID, RMUL/RMUC referee protocol and tests that run on a PC. Builds with CMake and GCC.",
+  "lang": "zh",
+  "license": "MITNC-1.0 (MIT + NO CLAUDE)",
+  "orig": "面向 RoboMaster 机器人底层控制的零 CubeMX 依赖 STM32H723 嵌入式控制框架",
+  "files": [
+   {
+    "name": "Algorithm notes",
+    "url": "https://github.com/Zerius486/caliper/blob/main/docs/algorithms.md"
+   },
+   {
+    "name": "Application manual",
+    "url": "https://github.com/Zerius486/caliper/blob/main/docs/manual-application.md"
+   },
+   {
+    "name": "stm32cube_cli code generator",
+    "url": "https://github.com/Zerius486/stm32cube_cli"
+   },
+   {
+    "name": "Vernier auto-aim framework (companion)",
+    "url": "https://github.com/Zerius486/vernier"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/Zerius486/caliper/blob/main/docs/peripheral_state_machine.pdf"
+   },
+   {
+    "name": "State machine diagram (PDF)",
+    "url": "https://raw.githubusercontent.com/Zerius486/caliper/main/docs/peripheral_state_machine.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2d12f328",
+  "title": "CMake C++ firmware framework for DM-MC02 (H723) and Type C (F407) boards",
+  "url": "https://github.com/hcyhappy/Robomaster",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "code",
+  "desc": "Campus contest firmware on ThreadX, built with CMake and ARM GCC. Has BMI088 and DM-IMU attitude output with ESKF, a referee parser, client UI, and motor, remote and RFID code. One JSON file sets board resources and generates the config header.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "校内赛 Embedded Framework",
+  "files": [
+   {
+    "name": "User configuration JSON",
+    "url": "https://github.com/hcyhappy/Robomaster/blob/main/configs/user_config.json"
+   }
+  ]
+ },
+ {
+  "id": "bb3b2752",
+  "title": "CMD: module that merges remote and host PC input into robot commands",
+  "url": "https://github.com/QDU-Robomaster/CMD",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Single-header C++ module that merges DR16, VT13 and host PC input into chassis, gimbal and launcher command topics. Picks the active source, switches when one goes offline, and raises remote online and offline events. Bilingual README.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "CMD"
+ },
+ {
+  "id": "c806e23f",
+  "title": "COD firmware template for the DM-MC02 board (STM32H723), for Keil or CLion",
+  "url": "https://bbs.robomaster.com/article/434199",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Base project for the Damiao MC02 (STM32H723), adapted from COD's C board system, with cache, DSP and hardware float set up. The June 2025 CLion port has had little robot testing. Links tutorials on FDCAN, remote input and SRAM.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "【RM2025-STM32H7电控通用控制系统开源】辽宁科技大学COD战队 20250612更新CLion版本",
+  "files": [
+   {
+    "name": "Keil version (GitHub)",
+    "url": "https://github.com/GrassFanWang/COD-H7-Template"
+   },
+   {
+    "name": "Keil version (Gitee)",
+    "url": "https://gitee.com/wangcaofan/cod-h7-template"
+   },
+   {
+    "name": "CLion version (GitHub)",
+    "url": "https://github.com/GrassFanWang/COD_H7_Template_CLion/tree/main"
+   },
+   {
+    "name": "README.pdf",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/ce2afd79b7714630bd8c92fa6764a160/README.pdf"
+   },
+   {
+    "name": "Article: running H7 FDCAN as classic CAN",
+    "url": "https://zhuanlan.zhihu.com/p/714301640"
+   },
+   {
+    "name": "Article: DT7 remote (DBUS) with DMA double buffer",
+    "url": "https://zhuanlan.zhihu.com/p/720966722"
+   },
+   {
+    "name": "Video: CLion and arm-gcc setup, by USTC (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1Rx4y1C7d4/?spm_id_from=333.337.search-card.all.click&vd_source=4d52cc38b4338dfe9d9c1d0ac021a007"
+   },
+   {
+    "name": "Zhihu introduction",
+    "url": "https://zhuanlan.zhihu.com/p/22679845476"
+   },
+   {
+    "name": "F407 template",
+    "url": "https://gitee.com/cod_-control/COD_F4_Template"
+   },
+   {
+    "name": "H723 template, team copy",
+    "url": "https://gitee.com/cod_-control/cod_-h7_-template"
+   }
+  ]
+ },
+ {
+  "id": "4f750871",
+  "title": "CornerStone firmware docs: motors, remote, gyro, PID and referee serial setup",
+  "url": "https://github.com/RoboVigor/RV-CornerStone-Docs",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "manual",
+  "desc": "Manual for RoboVigor's CornerStone STM32 firmware. The interface guide shows how to add CAN motors, Snail motors, servos, DBUS remote, gyro, relays, distance sensors, PID and serial protocols.",
+  "team": "RoboVigor",
+  "season": 2021,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RV-CornerStone文档",
+  "files": [
+   {
+    "name": "Online docs",
+    "url": "https://robovigor.github.io/RV-CornerStone-Docs/"
+   },
+   {
+    "name": "Interface guide",
+    "url": "https://github.com/RoboVigor/RV-CornerStone-Docs/blob/main/page/guide.md"
+   },
+   {
+    "name": "Best practice",
+    "url": "https://github.com/RoboVigor/RV-CornerStone-Docs/blob/main/page/best_practice.md"
+   },
+   {
+    "name": "Development standard",
+    "url": "https://github.com/RoboVigor/RV-CornerStone-Docs/blob/main/page/development_specification.md"
+   }
+  ]
+ },
+ {
+  "id": "2b55ad25",
+  "title": "Critical HIT STM32F407 control framework and 2022 mecanum infantry firmware",
+  "url": "https://bbs.robomaster.com/article/19321",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C framework with app, HAL and BSP layers, used at the 2022 regionals, shown through a full mecanum infantry project. One codebase builds for gimbal or chassis board through a macro in robot_param.h. A separate C++ version is linked.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "season": 2022,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "哈尔滨工业大学（深圳）南工骁鹰电控框架开源&2022步兵电控开源",
+  "files": [
+   {
+    "name": "C version with infantry code (GitHub)",
+    "url": "https://github.com/KGYu0293/Infantry2022V2_mecanum_f407"
+   },
+   {
+    "name": "C version with infantry code (Gitee)",
+    "url": "https://gitee.com/KGYu/Infantry2022V2_mecanum_f407"
+   },
+   {
+    "name": "C++ framework (GitHub)",
+    "url": "https://github.com/cxnaive/Framework_F407_cpp"
+   }
+  ]
+ },
+ {
+  "id": "9226605e",
+  "title": "CU Robotics firmware platform for Teensy 4.1",
+  "url": "https://github.com/CU-Robotics/firmware",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Robot-agnostic firmware for a PJRC Teensy 4.1 instead of a DJI board. It talks to any device running hive. Make targets build, upload and test the code, and documentation is built on every merge to main. External libraries carry their own licenses.",
+  "team": "CU Robotics (University of Colorado Boulder)",
+  "season": 2027,
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Generated docs",
+    "url": "https://cu-robotics.github.io/firmware/"
+   }
+  ]
+ },
+ {
+  "id": "56dc2eed",
+  "title": "DJI standard_robot firmware ported from Keil to CMake and GCC",
+  "url": "https://github.com/zeal-hope-love/20.standard_robot_vscode",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "template",
+  "desc": "STM32F407 template based on DJI's standard_robot code with Keil removed. Covers gimbal, chassis, shooter, referee and IMU tasks on FreeRTOS. README explains toolchain setup, Debug/Release presets and flashing with ST or OpenOCD tools.",
+  "lang": "zh",
+  "orig": "RM标准模板_vscode"
+ },
+ {
+  "id": "ad8ed594",
+  "title": "dp_sdk_core: C++17 OS, peripheral and device abstraction layer for embedded targets",
+  "url": "https://github.com/KaminDeng/dp_sdk_core",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "General embedded library, formerly dp_osal. Wraps threads, queues and timers over POSIX or CMSIS-OS, so code tested on Linux can move to an RTOS. Adds UART, SPI, CAN and PWM interfaces. Docs in English and Chinese.",
+  "lang": "both",
+  "license": "MIT",
+  "orig": "dp_sdk_core",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1883482"
+   }
+  ]
+ },
+ {
+  "id": "7a8bd3ec",
+  "title": "emdevif: modular C++20 embedded interface library",
+  "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/emdevif",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C++ library with core, logger, microsecond timeline, peripheral and RTOS wrapper modules, added through CMake. Use it as C++20 modules (CMake 3.28+, arm-none-eabi-g++ 14.2+) or plain headers. STM32 HAL/LL wrappers are separate.",
+  "team": "Shiji DREAMER (Chongqing University of Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "emdevif: embedded developing interface 嵌入式开发接口",
+  "files": [
+   {
+    "name": "STM32 HAL/LL peripheral wrappers",
+    "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/emdevif_stm32_peripheral.git"
+   },
+   {
+    "name": "Unit test framework",
+    "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/emdevif_test_framework.git"
+   },
+   {
+    "name": "rmdev library",
+    "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/rmdev.git"
+   },
+   {
+    "name": "Coding style guide",
+    "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/rmdev-dev/blob/main/docs/coding-style.md"
+   }
+  ]
+ },
+ {
+  "id": "e88a192e",
+  "title": "fibril_zephyr: Zephyr firmware for STM32G4 RoboMaster motor boards",
+  "url": "https://github.com/ForteFibre/fibril_zephyr",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Zephyr v4.4.1 workspace for ForteFibre's own boards: RoboMaster Mini V1/V3/V4 (STM32G474) and two others. CAN drivers for C610/C620, ODrive and RobStride. Setup with west update needs two private repos, fibril_can and fibril_common. README in Japanese.",
+  "team": "ForteFibre",
+  "lang": "other",
+  "license": "Apache-2.0",
+  "orig": "fibril_zephyr",
+  "files": [
+   {
+    "name": "Architecture overview",
+    "url": "https://github.com/ForteFibre/fibril_zephyr/blob/main/doc/overview.md"
+   }
+  ]
+ },
+ {
+  "id": "75532da1",
+  "title": "Firmware framework for the Damiao MC-02 board (STM32H723), with a sentry branch",
+  "url": "https://github.com/la-defense/mc-02_framework",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Port of Hunan University's basic_framework with drivers, algorithms, PC-side tests and study notes. The main branch builds no firmware; the sentry branch holds the real robot setup. The infantry gimbal and chassis branches have no working setup yet.",
+  "team": "Restar (Suzhou University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "la-defense/mc-02_framework",
+  "files": [
+   {
+    "name": "Sentry auto-aim branch",
+    "url": "https://github.com/la-defense/mc-02_framework/tree/sentry-vision"
+   },
+   {
+    "name": "Sentry navigation branch",
+    "url": "https://github.com/la-defense/mc-02_framework/tree/sentry-%E5%AF%BC%E8%88%AA%E5%88%86%E6%94%AF"
+   },
+   {
+    "name": "Study notes index",
+    "url": "https://github.com/la-defense/mc-02_framework/blob/main/docs/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/README.md"
+   },
+   {
+    "name": "Porting notes",
+    "url": "https://github.com/la-defense/mc-02_framework/blob/main/docs/README-legacy.md"
+   },
+   {
+    "name": "Upstream basic_framework",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "MC-02 board documents",
+    "url": "https://gitee.com/kit-miao/dm-mc02"
+   }
+  ]
+ },
+ {
+  "id": "b6704aac",
+  "title": "Foray multi-robot, multi-board MCU firmware in C++17",
+  "url": "https://github.com/ZQU-Foray/foray_mcu",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Layered firmware for DM-MC02 (STM32H723) and DM-MC01 (STM32C593) boards. Apps such as chassis, gimbal and IMU talk only through topics; the OS layer is FreeRTOS or bare metal. CMake presets, OpenOCD flashing and host unit tests.",
+  "team": "Foray (Zhaoqing University)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "Foray 下位机程序"
+ },
+ {
+  "id": "a5e58e10",
+  "title": "Gary: ROS 2 robot control that runs on a PC without a microcontroller",
+  "url": "https://github.com/W-YXN/Gary",
+  "cat": "embedded/frameworks",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ros2_control hardware interfaces and controllers for chassis, gimbal, shooter and lift. Uses Linux SocketCAN, natively or through a USB-to-CAN device. Config files adapt it per robot. All but the shooter controllers were tested in Gazebo. Archived.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "orig": "G.a.r.y.: A ROS2 Control Solution for RoboMaster Competitions",
+  "files": [
+   {
+    "name": "gary_ros2",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_ros2/tree/bd97138d29f524166ca31fad4df2ed1e7969ecd1"
+   },
+   {
+    "name": "gary_hardware",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_hardware/tree/4c2c9f7972015d2487c816f544f4f978527c072e"
+   },
+   {
+    "name": "gary_controller",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_controller/tree/a3e143399c1fa863df35d8661c8fdd22c15211cc"
+   },
+   {
+    "name": "gary_can",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_can/tree/ae346e2315ce03cbf248074a952901c6548a25f5"
+   },
+   {
+    "name": "gary_chassis",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_chassis/tree/80a421e38da7c49a72905ae3963c1a63813c1fe3"
+   },
+   {
+    "name": "gary_gimbal",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_gimbal/tree/b892d4737711e0cd9cee7c6660e721c0652330cc"
+   },
+   {
+    "name": "gary_shoot",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_shoot/tree/f4f3b61c28085088b1376c701a405955aee69011"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_controller"
+   },
+   {
+    "name": "gary_bringup (launch and config)",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_bringup"
+   }
+  ]
+ },
+ {
+  "id": "cc575447",
+  "title": "gary_common: ROS 2 diagnostics aggregator and lifecycle node manager",
+  "url": "https://github.com/GMasterEmbeddedGroup/gary_common",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Shared C++ nodes for the gary_ros2 robot stack. One merges self-check messages and flags stale ones (0.5 s default); the other configures, activates and restarts failed lifecycle nodes. Both also load as components.",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "gary_common"
+ },
+ {
+  "id": "f8670f12",
+  "title": "GKD.RoboCtrl: Linux robot control program in C++ with Asio coroutines",
+  "url": "https://github.com/GKD-RM-Lab/GKD.RoboCtrl",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Single-threaded async control program, the successor to GKD's older multi-threaded code. One IO layer covers SocketCAN, serial, UDP and TCP, with packet parsers, a common motor base class and offline detection. README explains each part with code.",
+  "team": "GKD (University of Chinese Academy of Sciences)",
+  "lang": "zh",
+  "orig": "GKD.RoboCtrl",
+  "files": [
+   {
+    "name": "API documentation",
+    "url": "https://gkd-rm-lab.github.io/GKD.RoboCtrl/"
+   },
+   {
+    "name": "Developer docs index",
+    "url": "https://github.com/GKD-RM-Lab/GKD.RoboCtrl/blob/master/docs/README.md"
+   },
+   {
+    "name": "Robot configs",
+    "url": "https://github.com/GKD-RM-Lab/GKD.RoboCtrl/tree/master/configs"
+   },
+   {
+    "name": "Migration status and known gaps",
+    "url": "https://github.com/GKD-RM-Lab/GKD.RoboCtrl/blob/master/docs/migration-gkd-control.md"
+   }
+  ]
+ },
+ {
+  "id": "f28f95a5",
+  "title": "GSRL: GMaster standard robot library for STM32",
+  "url": "https://github.com/GMasterEmbeddedGroup/GSRL",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "STM32 robot library and project skeleton from the GMaster embedded group. Has algorithm, device, driver, template and documentation folders, CubeMX board support, CMake and EIDE setup, and a rename script. The README is only a title.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Original repo it was forked from",
+    "url": "https://github.com/popchutty/GSRL"
+   }
+  ]
+ },
+ {
+  "id": "19f1c856",
+  "title": "GSRL_H7: GMaster STM32H723 firmware base for RoboMaster robots",
+  "url": "https://github.com/GMasterEmbeddedGroup/GSRL_H7",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Firmware project for the STM32H723, built on FreeRTOS and GSRL. Provides peripheral drivers, device interfaces and control algorithms. Builds with CMake and ARM GCC. No README; last push December 2026.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "lang": "zh"
+ },
+ {
+  "id": "d1a1b07d",
+  "title": "Guide: running RT-Thread on the RoboMaster Type A board (STM32F427)",
+  "url": "https://blog.csdn.net/kingpower2018/article/details/134810187",
+  "cat": "embedded/frameworks",
+  "also": [
+   "parts/escs-boards"
+  ],
+  "kind": "article",
+  "desc": "Guide to running the RT-Thread RTOS on DJI's Type A board. Lists board resources and supported peripherals, then covers quick start, advanced use and known cautions, with a link to the source.",
+  "lang": "zh",
+  "orig": "RT-Thread STM32F427 RoboMaster A板BSP说明"
+ },
+ {
+  "id": "792650fd",
+  "title": "Guide: running RT-Thread on the RoboMaster Type C board (STM32F407)",
+  "url": "https://blog.csdn.net/kingpower2018/article/details/134805564",
+  "cat": "embedded/frameworks",
+  "also": [
+   "parts/escs-boards"
+  ],
+  "kind": "article",
+  "desc": "Describes the RT-Thread board support package for the Type C development board (STM32F407): onboard resources, quick-start steps, supported peripherals, and advanced use of the board's features.",
+  "lang": "zh",
+  "orig": "RT-Thread STM32F407 Robomaster开发板C型BSP说明"
+ },
+ {
+  "id": "4d1a0cdc",
+  "title": "GZRL: Zephyr robot control library for the RoboMaster C board",
+  "url": "https://github.com/popchutty/GZRL",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Zephyr v4.4.1 module with a C board port, control algorithms and CAN drivers for DJI GM6020/M3508/M2006, Damiao and LK MG motors. Set to replace the HAL-based GSRL. Hardware checks are unfinished and there is no full robot example yet.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "id": "f312d4a8",
+  "title": "Header-only C++20 embedded shared library demo with CMake (ecx)",
+  "url": "https://github.com/inaku-Gyan/RM-EC-Demo-SharedLib--CMake",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "template",
+  "desc": "Shows how to share code between robot firmware projects: unit tests run on the PC with ctest, arm-none-eabi-gcc checks the cross build, and GitHub Actions publishes flattened headers to a release branch. Archived.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "BSD-3-Clause",
+  "orig": "RoboMaster 电控共享库演示：基于 CMake 构建系统和 GHA 分支发布的现代 C++ 架构设计"
+ },
+ {
+  "id": "5cf3df11",
+  "title": "Header-only C/C++ serialization library for MCU-to-PC messages",
+  "url": "https://github.com/nuaa-rm/serializer",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "code",
+  "desc": "Packs and unpacks structs for MCU-to-computer links or saved data. Macros declare the fields, so there is no code generation step as with protobuf. Includes variable-length arrays in C, C and C++ examples, and an API reference in Chinese.",
+  "team": "Changkong Yufeng (Nanjing University of Aeronautics and Astronautics)",
+  "season": 2022,
+  "lang": "zh",
+  "license": "GPL-3.0"
+ },
+ {
+  "id": "4f485ba4",
+  "title": "HEBUT MAS ThreadX firmware framework for all robot types",
+  "url": "https://github.com/HebutMas/mas_embedded_threadx",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C framework on ThreadX for the DJI C board and a Damiao H7 board. Covers single, gimbal and chassis board setups, with modules for motors, INS, referee, supercap, vision and navigation links.",
+  "team": "Mas robot (Hebei University of Technology)",
+  "lang": "zh",
+  "orig": "mas_embedded_threadx",
+  "files": [
+   {
+    "name": "Development environment setup",
+    "url": "https://github.com/HebutMas/mas_embedded_threadx/blob/main/docs/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA.MD"
+   },
+   {
+    "name": "Module guide",
+    "url": "https://github.com/HebutMas/mas_embedded_threadx/blob/main/modules/MODULES.MD"
+   }
+  ]
+ },
+ {
+  "id": "f05fb43f",
+  "title": "HKUST ENTERPRIZE RM2024 internal competition firmware template",
+  "url": "https://github.com/hkustenterprize/RM2024-Internal-Root",
+  "cat": "embedded/frameworks",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "template",
+  "desc": "Starter project for the team's internal contest on STM32F103 with FreeRTOS, built with a Makefile. Drivers and controllers sit in RM2024-RDC-Core, and AppConfig.h turns certain drivers on or off. The short README covers cloning and building.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2024,
+  "lang": "en",
+  "orig": "RM2024-Internal-Root"
+ },
+ {
+  "id": "56c50a83",
+  "title": "HNU Embedded Framework: RT-Thread firmware for the DJI Type C board (STM32F407)",
+  "url": "https://github.com/ImCompass/HNU_Embedded_Framework",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "RT-Thread 4.1.1 board support and robot code for Board C (STM32F407), with Keil MDK5, IAR and GCC builds. README covers wiring, flashing and menuconfig setup. Credits Hunan University's basic_framework as its main reference.",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "HNU_Embedded_Framework",
+  "files": [
+   {
+    "name": "Robot code folder (src)",
+    "url": "https://github.com/ImCompass/HNU_Embedded_Framework/tree/111/src"
+   },
+   {
+    "name": "Board C user manual (PDF)",
+    "url": "https://rm-static.djicdn.com/tem/35228/RoboMaster%20%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf"
+   },
+   {
+    "name": "basic_framework (Hunan University)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/WwWangGuan/HNU_Embedded_Framework"
+   }
+  ]
+ },
+ {
+  "id": "f89e5f71",
+  "title": "How Team Meta's robot firmware architecture evolved over three generations",
+  "url": "https://github.com/Meta-Team/Meta-Embedded/wiki/程序架构演进史",
+  "cat": "embedded/frameworks",
+  "kind": "article",
+  "desc": "Covers three designs and what was wrong with the first two. The third splits code into Interface, Scheduler (PID threads), Logic, and User/Inspector layers. An FAQ page gives the reasons for ChibiOS, C++ and one shared project.",
+  "team": "Meta (ZJU-UIUC Institute, Zhejiang University)",
+  "lang": "zh",
+  "orig": "程序架构演进史",
+  "files": [
+   {
+    "name": "FAQ: code and architecture choices",
+    "url": "https://github.com/Meta-Team/Meta-Embedded/wiki/常见问题-代码与架构"
+   }
+  ]
+ },
+ {
+  "id": "5ab7bb07",
+  "title": "HPM6750 dual-core controller board template project (PIE)",
+  "url": "https://github.com/SakuraHutao/RM2023-PIE-HPM6750",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Template for the HPMicro HPM6750 with FreeRTOS on both cores. README explains three ways to pass data between cores and gives setup code for GPIO, PWM, I2C, SPI, UART and CAN. No board design files.",
+  "team": "PIE (Capital Normal University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "PIE战队HPM6750主控板示例工程",
+  "files": [
+   {
+    "name": "HPM SDK documentation (Chinese)",
+    "url": "https://hpm-sdk-zh.readthedocs.io/zh_CN/latest/"
+   },
+   {
+    "name": "HPMicro dual-core guide, part 1",
+    "url": "https://mp.weixin.qq.com/s/R-lfra46jt8k-ZyMUFVshA"
+   },
+   {
+    "name": "HPMicro dual-core guide, part 2",
+    "url": "https://mp.weixin.qq.com/s/_Kuas5TpLE8lQoygTnA5Ug"
+   }
+  ]
+ },
+ {
+  "id": "9ccdeedd",
+  "title": "Hunan University basic_framework ported to Damiao MC02 (STM32H723), 2025 engineer robot",
+  "url": "https://github.com/Litz-J/nchu-engineer-controller-2025",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "C firmware that moves the YueLu team's framework to the STM32H723. Reworks the board layer for FDCAN in CAN 2.0 mode and the M7 DSP library. Flash and USB modules are not ported. The README advises a J-Link V9 or newer.",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "Litz-J/nchu-engineer-controller-2025",
+  "files": [
+   {
+    "name": "Original framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "Damiao MC02 board files (Gitee)",
+    "url": "https://gitee.com/kit-miao/dm-mc02"
+   }
+  ]
+ },
+ {
+  "id": "194bac2e",
+  "title": "JustFrame: layered firmware base for several boards and all robot types",
+  "url": "https://github.com/jeffrey070318/JustFrame",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C/CMake base split into Common, Board and Robot layers. Boards: DJI A and C, DM MC02 (STM32H723), TKX F407, STM32F103, MSPM0G3507. README lists Mahony, VQF, PID, LQR and MPC code, plus tests and docs folders that are missing from the repo.",
+  "lang": "zh",
+  "orig": "JustFrame (JF)"
+ },
+ {
+  "id": "8b6f33f0",
+  "title": "JUSTFW: FreeRTOS robot firmware framework",
+  "url": "https://gitee.com/justrm/justfw",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "FreeRTOS framework cloned into a CubeMX project. The README gives CLion and CMake setup steps. Has drivers for C610, C620, M6020, MF9025 and CyberGear motors, AHRS, and mecanum, omni, swerve and wheel-legged chassis kinematics.",
+  "team": "JUST-RM (Jiangxi University of Science and Technology)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "JUSTFW 江西理工大学rm电控框架",
+  "files": [
+   {
+    "name": "CLion demo project",
+    "url": "https://gitee.com/justrm/justfw_-clion_-demo"
+   },
+   {
+    "name": "Keil demo project",
+    "url": "https://gitee.com/justrm/justfw-keil-demo"
+   }
+  ]
+ },
+ {
+  "id": "836f861b",
+  "title": "KUST base firmware for the DJI A board (STM32F427)",
+  "url": "https://github.com/pluto2006c/KUST-RoboMaster-DJI-A-Board--Reinstall",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "C framework on STM32 HAL with PID, ADRC, LADRC and cascade controllers, FIR filter, DJI motor, CAN and DBUS drivers, swerve chassis control and RTT/J-Scope output. README says a C++ rewrite with FreeRTOS and ROS 2 is under way.",
+  "team": "Kunpeng Nanming (Kunming University of Science and Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "KUST Robomaster战队27赛季重装代码",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/Bit-Walker/KUST-RoboMaster-DJI-A-Board"
+   }
+  ]
+ },
+ {
+  "id": "c07baa7d",
+  "title": "Layered STM32F407 firmware framework from Zhuyan's 2026 sentry robot",
+  "url": "https://github.com/da-zhexue/sentry26/tree/robovolley26",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 C firmware (HAL, FreeRTOS) in BSP, Module and APP layers. Moving to another robot mostly means changing the APP layer. Builds with CMake, Ninja and GCC in CLion. Rewritten after the 2026 league; author calls it unfinished.",
+  "team": "Zhuyan (Beijing University of Posts and Telecommunications)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "26赛季哨兵代码（赛季后重构版）"
+ },
+ {
+  "id": "6f1f9c3d",
+  "title": "librmcs: communication core of the RMCS PC-based robot control system",
+  "url": "https://github.com/Alliance-Algorithm/librmcs",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C++ communication core of RMCS, Alliance's control system that works without a separate low-level controller program. The main branch is v3, still in testing and without good docs or tutorials; the v2 branch holds the latest stable version.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "LibRMCS",
+  "files": [
+   {
+    "name": "Stable v2 branch",
+    "url": "https://github.com/Alliance-Algorithm/librmcs/tree/v2"
+   },
+   {
+    "name": "Type C board firmware for v2",
+    "url": "https://github.com/Alliance-Algorithm/rmcs_slave"
+   },
+   {
+    "name": "RMCS main framework",
+    "url": "https://github.com/Alliance-Algorithm/RMCS"
+   }
+  ]
+ },
+ {
+  "id": "4af94963",
+  "title": "librmcspy: control robot hardware from a PC in Python",
+  "url": "https://github.com/Alliance-Algorithm/librmcspy",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Python bindings (pybind11) for librmcs, the communication core of Alliance's PC-based control system RMCS. Lets non-firmware members write test scripts on Windows or Linux without STM32 code, such as logging gimbal data to CSV.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/Alliance-Algorithm/librmcspy/blob/main/README.en-us.md"
+   },
+   {
+    "name": "RMCS (full control system)",
+    "url": "https://github.com/Alliance-Algorithm/RMCS"
+   }
+  ]
+ },
+ {
+  "id": "e8e87922",
+  "title": "LibXR / XRobot board support package for the MC02 board (STM32H723)",
+  "url": "https://github.com/QDU-Robomaster/bsp-dev-mc02",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Starter firmware for the STM32H723VGTx board on FreeRTOS. Includes the CubeMX project, LibXR registration of GPIO, PWM, ADC, SPI, UART and FDCAN, a USB terminal, and a config for a heated BMI088 IMU and buzzer alarm. Builds with CMake.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "bsp-dev-mc02",
+  "files": [
+   {
+    "name": "QDU-Robomaster documentation site",
+    "url": "https://qdu-robomaster.github.io/intro"
+   },
+   {
+    "name": "XRobot configuration docs (English)",
+    "url": "https://xrobot.work/en/docs/proj_man/proj-man-config"
+   },
+   {
+    "name": "LibXR code generator",
+    "url": "https://github.com/xrobot-org/LibXR_CppCodeGenerator"
+   }
+  ]
+ },
+ {
+  "id": "cb208c6d",
+  "title": "LibXR / XRobot board support package for the RoboMaster Type C board",
+  "url": "https://github.com/QDU-Robomaster/bsp-dev-c",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "CMake and CubeMX project for the STM32F407 Type C board on FreeRTOS. Registers peripherals as named LibXR objects. YAML configs build hero, omni infantry, sentry, aerial and dart firmware; swerve infantry, radar and wheel-leg configs are placeholders.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "RoboMaster 开发板 C 型的 LibXR / XRobot BSP",
+  "files": [
+   {
+    "name": "Documentation site",
+    "url": "https://qdu-robomaster.github.io/intro"
+   }
+  ]
+ },
+ {
+  "id": "11cf51f2",
+  "title": "LibXR embedded framework: terminal demo that runs in the browser",
+  "url": "https://github.com/xrobot-org/libxr_web_demo",
+  "cat": "embedded/frameworks",
+  "kind": "tool",
+  "desc": "LibXR compiled to WebAssembly so its command terminal and log output can be tried without hardware. Has a simulated LED and button, with Chinese and English pages. Builds with Emscripten in Docker.",
+  "team": "XRobot",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Live demo",
+    "url": "https://xrobot-org.github.io/libxr_web_demo/"
+   }
+  ]
+ },
+ {
+  "id": "a2503118",
+  "title": "Meta-Embedded-NG: robot firmware for the DaMiao DM-MC02 (STM32H723) board",
+  "url": "https://github.com/Richardxrz/heavy_27",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Port of Hunan University's basic_framework from the STM32F407 C board to STM32H723 with FreeRTOS. Keeps the bsp/module/application layers and message center, adds an XM motor driver, drops HT and LK motors, and fixes referee code.",
+  "lang": "both",
+  "license": "MIT",
+  "orig": "Richardxrz/heavy_27",
+  "files": [
+   {
+    "name": "Original basic_framework",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   }
+  ]
+ },
+ {
+  "id": "28378f80",
+  "title": "Meta-Embedded-NG: sentry and infantry firmware for the DaMiao DM-MC02 board",
+  "url": "https://github.com/Meta-Team/Meta-Embedded-NG",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Port of Hunan University's basic_framework from STM32F407 to STM32H723 with FreeRTOS. Drives DJI, DM and XM motors, and covers chassis, gimbal, shooter, supercap and referee UI. Makefile builds pick sentry or infantry.",
+  "team": "Meta Team (Shanghai Jiao Tong University)",
+  "season": 2026,
+  "lang": "both",
+  "license": "MIT",
+  "orig": "Meta-Embedded-NG",
+  "files": [
+   {
+    "name": "basic_framework (upstream)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   }
+  ]
+ },
+ {
+  "id": "5bc7f300",
+  "title": "modm: C++23 embedded library generator used by Taproot",
+  "url": "https://modm.io/",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "website",
+  "desc": "Generates startup code, hardware drivers, protocols and board support for a chosen microcontroller. Used by the Taproot RoboMaster framework. Has install steps, examples and an API reference.",
+  "lang": "en",
+  "license": "MPL-2.0"
+ },
+ {
+  "id": "bd92be62",
+  "title": "NERV: C library for motors, chassis and gimbals on STM32H7",
+  "url": "https://github.com/UESTC-LIMITI-RM/NERV",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers",
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "C11 library with one motor API for Damiao DM-J4310-2EC and DJI M3508, M2006 and GM6020, plus omni/mecanum kinematics, optional odometry and 4-axis gimbal control. No RTOS needed. You supply the FDCAN, GPIO, PWM and time hooks.",
+  "team": "LIMITI (University of Electronic Science and Technology of China)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "NERV"
+ },
+ {
+  "id": "d31237f4",
+  "title": "one-framework: Zephyr-based RoboMaster firmware framework",
+  "url": "https://github.com/RoboMaster-DLMU-CONE/one-framework",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C++ framework on Zephyr RTOS, meant to let one codebase move between boards. Has motor and buzzer drivers, an application base class and a CPU load counter; builds for the DJI C board with west. The chassis unit is still on the to-do list.",
+  "team": "C ONE (Dalian Minzu University)",
+  "lang": "zh",
+  "license": "BSD-3-Clause",
+  "orig": "one-framework",
+  "files": [
+   {
+    "name": "Documentation site",
+    "url": "https://robomaster-dlmu-cone.github.io/one-framework/"
+   },
+   {
+    "name": "Development guide",
+    "url": "https://robomaster-dlmu-cone.github.io/one-framework/develop.html"
+   }
+  ]
+ },
+ {
+  "id": "1aa26d65",
+  "title": "OneMessage: publish-subscribe message framework in C for embedded systems",
+  "url": "https://github.com/Jiu-xiao/OneMessage",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "code",
+  "desc": "Pure C topics and subscribers for passing data between threads and devices. Includes events, logging, filters, CRC-checked packets and a static-allocation API. Runs on Linux, FreeRTOS and ThreadX; adds about 4.2k flash on an STM32F103.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "Jiu-xiao/OneMessage",
+  "files": [
+   {
+    "name": "User guide",
+    "url": "https://github.com/Jiu-xiao/OneMessage/blob/master/doc/user.md"
+   },
+   {
+    "name": "Configuration guide",
+    "url": "https://github.com/Jiu-xiao/OneMessage/blob/master/doc/config.md"
+   },
+   {
+    "name": "Developer guide",
+    "url": "https://github.com/Jiu-xiao/OneMessage/blob/master/doc/dev.md"
+   },
+   {
+    "name": "STM32F103 example (CMake)",
+    "url": "https://github.com/Jiu-xiao/STM32F1_OneMessage"
+   },
+   {
+    "name": "Linux example (CMake)",
+    "url": "https://gitee.com/jiu-xiao/msg-example.git"
+   },
+   {
+    "name": "C++ wrapper",
+    "url": "https://github.com/Jiu-xiao/OneMessageCPP"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/9613"
+   },
+   {
+    "name": "Gitee mirror",
+    "url": "https://gitee.com/jiu-xiao/one-message"
+   },
+   {
+    "name": "XRobot firmware that uses it",
+    "url": "https://bbs.robomaster.com/article/9270"
+   }
+  ]
+ },
+ {
+  "id": "ad67b2a8",
+  "title": "OnePID: C++20 PID controller library for Zephyr and standard C++",
+  "url": "https://github.com/RoboMaster-DLMU-CONE/OnePID",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/gimbal-shooter-control",
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Header-based PID library with positional and incremental forms, cascaded chains, derivative and output filters, integral limit, deadband and output cap. Works as a Zephyr module or plain CMake project (3.25+); example included.",
+  "team": "C ONE (Dalian Minzu University)",
+  "lang": "zh",
+  "license": "BSD-3-Clause per GitHub; README says ISC"
+ },
+ {
+  "id": "03dfe075",
+  "title": "Owlware: STM32 middleware for RoboMaster and GoBilda hardware",
+  "url": "https://github.com/RobomasterOwltech/owlware",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C and C++ layer between STM32 HAL and FreeRTOS application code. Source files cover GM6020, M3508 and C610 motor control, CAN, FDCAN and PWM controllers, BMI088 and IST8310 sensors, FlySky i6X receiver, OLED and PID. Little documentation.",
+  "lang": "en",
+  "license": "MIT",
+  "orig": "owlware"
+ },
+ {
+  "id": "ffcfe278",
+  "title": "Passion team RM2021 firmware framework with written guide",
+  "url": "https://github.com/gao-yun-hai/RM2021_frame",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "STM32CubeMX and Keil project on FreeRTOS with task, board support and module layers. Includes wireless PID tuning, a 31-page guide, an architecture diagram and a referee data decoding flowchart.",
+  "team": "Passion (Nanchang University)",
+  "season": 2021,
+  "lang": "zh",
+  "orig": "RM2021_frame Passion战队RM2021程序框架",
+  "files": [
+   {
+    "name": "Program guide (PDF, Chinese)",
+    "url": "https://github.com/gao-yun-hai/RM2021_frame/blob/d3ad345e073c271bdc200e4096f52280b0f4f3dc/rm_frame/%E7%A8%8B%E5%BA%8F%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3%E5%8F%8A%E9%99%84%E4%BB%B6/%E7%A8%8B%E5%BA%8F%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3.pdf"
+   },
+   {
+    "name": "Project folder",
+    "url": "https://github.com/gao-yun-hai/RM2021_frame/tree/HEAD/rm_frame"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/gao-yun-hai/RM2021_frame/blob/main/rm_frame/%E7%A8%8B%E5%BA%8F%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3%E5%8F%8A%E9%99%84%E4%BB%B6/%E7%A8%8B%E5%BA%8F%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3.pdf"
+   },
+   {
+    "name": "Framework guide (PDF)",
+    "url": "https://raw.githubusercontent.com/gao-yun-hai/RM2021_frame/main/rm_frame/%E7%A8%8B%E5%BA%8F%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3%E5%8F%8A%E9%99%84%E4%BB%B6/%E7%A8%8B%E5%BA%8F%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3.pdf"
+   },
+   {
+    "name": "Architecture diagram (PDF)",
+    "url": "https://raw.githubusercontent.com/gao-yun-hai/RM2021_frame/main/rm_frame/%E7%A8%8B%E5%BA%8F%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3%E5%8F%8A%E9%99%84%E4%BB%B6/%E9%99%84%E4%BB%B6/RM%E7%A8%8B%E5%BA%8F%E6%9E%B6%E6%9E%84.pdf"
+   },
+   {
+    "name": "Referee decoding flowchart (PDF)",
+    "url": "https://raw.githubusercontent.com/gao-yun-hai/RM2021_frame/main/rm_frame/%E7%A8%8B%E5%BA%8F%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3%E5%8F%8A%E9%99%84%E4%BB%B6/%E9%99%84%E4%BB%B6/%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E6%95%B0%E6%8D%AE%E8%A7%A3%E7%A0%81%E6%B5%81%E7%A8%8B%E5%9B%BE.pdf"
+   }
+  ]
+ },
+ {
+  "id": "abbeef30",
+  "title": "PID library in C with several optimization stages (forum post with links)",
+  "url": "https://bbs.robomaster.com/wiki/4574/7418",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/gimbal-shooter-control",
+   "s1-ep/sdk"
+  ],
+  "kind": "code",
+  "desc": "Short forum post from August 2020 that links to the PID_Library repo on GitHub, a PID in C with several optimization stages, and to the author's blog. The post itself holds no code or explanation.",
+  "lang": "zh",
+  "orig": "【分享帖】包含多种优化环节的PID C语言实现",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/CharlesW1970/PID_Library"
+   },
+   {
+    "name": "Author's blog series",
+    "url": "https://www.cnblogs.com/HongxiWong/category/1660415.html"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/7271"
+   },
+   {
+    "name": "Blog part 1: code structure and use",
+    "url": "https://www.cnblogs.com/HongxiWong/p/12404424.html"
+   }
+  ]
+ },
+ {
+  "id": "d318a16e",
+  "title": "PLDX firmware modules for LibXR / XRobot",
+  "url": "https://github.com/GUET-PLDX",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "GitHub organization with 30 repos, mostly small C++ modules for the LibXR firmware framework: chassis, commands, infantry launcher, buzzer, a DM-IMU-L1 CAN driver, and a ROS 2 navigation bridge for the MC02 board.",
+  "team": "PLDX (Guilin University of Electronic Technology)",
+  "lang": "both",
+  "orig": "GUET-PLDX",
+  "files": [
+   {
+    "name": "ROS 2 navigation bridge (Apache-2.0)",
+    "url": "https://github.com/GUET-PLDX/ROS2_LIBXR"
+   },
+   {
+    "name": "DM-IMU-L1 CAN module",
+    "url": "https://github.com/GUET-PLDX/DmImu"
+   },
+   {
+    "name": "Infantry launcher module",
+    "url": "https://github.com/GUET-PLDX/InfantryLauncher"
+   }
+  ]
+ },
+ {
+  "id": "4be6e389",
+  "title": "PnX STM32 firmware template for STM32H723 (MC02) and DJI C-board",
+  "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/pnx_stm32_template",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/state-estimation",
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "CMake and ThreadX template for STM32H723 and F407 boards. Has error-state Kalman attitude for BMI088, BMI270 and Damiao IMUs, referee parsing and UI, motors and remotes. One JSON file sets wiring.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "id": "256533f8",
+  "title": "powerful_framework: C++ rewrite of YueLu's basic_framework",
+  "url": "https://gitee.com/hnuyuelurm/powerful_framework",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C++ rework of YueLu's basic_framework robot firmware, with a new messaging layer and a CMake and Ninja build. The README is a single line, so expect to learn it from the code. Updated December 2026.",
+  "team": "YueLu (Hunan University)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "powerful_framework 基于basic_framework打造的C++进阶重构版本",
+  "files": [
+   {
+    "name": "basic_framework (the original)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   }
+  ]
+ },
+ {
+  "id": "b35bbda6",
+  "title": "Purdue control template for new robot firmware projects",
+  "url": "https://github.com/PurdueRM/Control-Template",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "template",
+  "desc": "Starter repo with an app folder, the control-base submodule, Makefile, VSCode build and debug tasks, and a C style guide. README covers Arm GCC and OpenOCD setup on Windows, macOS and Linux, plus a GM6020 motor config example. Archived.",
+  "team": "BoilerBots (Purdue University)",
+  "season": 2025,
+  "lang": "en",
+  "files": [
+   {
+    "name": "C style guide",
+    "url": "https://github.com/PurdueRM/Control-Template/blob/master/style_guide.md"
+   },
+   {
+    "name": "control-base submodule (pinned commit)",
+    "url": "https://github.com/RoboMaster-Club/control-base/tree/40ddda19b940208ad722f6ad213e2f4babb4c9a0"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/QuackingBob/Robot-Arm-Engineer"
+   }
+  ]
+ },
+ {
+  "id": "488b6476",
+  "title": "Purdue shared embedded library: BSP, device drivers and algorithms",
+  "url": "https://github.com/PurdueRM/control-hardware-library",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C library added to robot projects as a git submodule. Holds board support, device drivers and control algorithms, including a Mahony IMU attitude filter meant to run in a FreeRTOS task. Archived; last updated April 2024.",
+  "team": "BoilerBots (Purdue University)",
+  "lang": "en",
+  "orig": "control-hardware-library"
+ },
+ {
+  "id": "550462a0",
+  "title": "RAMEN: single-header C++20 message-passing library for real-time firmware",
+  "url": "https://github.com/Zubax/ramen",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Dependency-free dataflow (actor) library from Zubax for hard real-time embedded code. Copy ramen.hpp into a project or add it as a submodule; examples and tests included. General-purpose, and the base that the ramenx library extends.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "id": "3597bdf9",
+  "title": "Raspberry Pi Pico template project for RoboMaster robots",
+  "url": "https://github.com/agmui/sample_rm_pico_app",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "template",
+  "desc": "C++ starter project for running RoboMaster code on a Raspberry Pi Pico with the rm_pico_dev library. Includes Windows and Linux setup scripts and Wokwi simulator files with custom DJI motor and receiver chips.",
+  "team": "Thornbots (Rose-Hulman Institute of Technology)",
+  "lang": "en",
+  "orig": "sample_rm_pico_app",
+  "files": [
+   {
+    "name": "Setup guide",
+    "url": "https://agmui.github.io/rhit_docs.github.io/docs/getting_started/"
+   },
+   {
+    "name": "rm_pico_dev library",
+    "url": "https://github.com/agmui/rm_pico_dev"
+   }
+  ]
+ },
+ {
+  "id": "e87e340d",
+  "title": "RC_02: layered C++ Robocon firmware for STM32H723 with arm and chassis kinematics",
+  "url": "https://github.com/yxming66/RC_02",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "Robocon firmware whose author says the design also suits RoboMaster. C++17 layers over HAL and FreeRTOS, with mecanum kinematics, serial-arm FK, IK and gravity compensation, plus arm checks that run on a PC. Still being migrated from C.",
+  "lang": "both",
+  "access": "No license; README says to treat it as private project code",
+  "orig": "RC_02",
+  "files": [
+   {
+    "name": "Serial arm algorithm library",
+    "url": "https://github.com/yxming66/RC_02/blob/main/User/robotics/arm/README.md"
+   },
+   {
+    "name": "PC communication protocol",
+    "url": "https://github.com/yxming66/RC_02/blob/main/docs/pccomm_protocol.md"
+   },
+   {
+    "name": "Command center API design",
+    "url": "https://github.com/yxming66/RC_02/blob/main/docs/cmd_center_cpp_api_design.md"
+   }
+  ]
+ },
+ {
+  "id": "50ef2d15",
+  "title": "Reusable STM32 peripheral and device driver layers for RoboMaster firmware",
+  "url": "https://github.com/dyxdyx/RoboMaster_Encapsulation",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C11 BSP and device layers for CubeMX CMake projects using FDCAN. Tested on C620/C610, DM-J8009, supercap, CH040 IMU and referee link; BM motor, MF6010 and INA226 drivers are untested. Includes API and integration docs.",
+  "lang": "zh",
+  "orig": "RoboMaster's encapsulation library"
+ },
+ {
+  "id": "1a790709",
+  "title": "rm-controls documentation (ROS control on a PC, no microcontroller firmware)",
+  "url": "https://rm-control-docs.netlify.app/en/",
+  "cat": "embedded/frameworks",
+  "also": [
+   "autonomy/simulation",
+   "community/wikis"
+  ],
+  "kind": "wiki",
+  "desc": "Docs for a ros-control based stack that runs RoboMaster robot control on a PC, with hardware and simulation interfaces and controllers. Starts with driving an RM3508 motor in simulation and on hardware, then mecanum and swerve chassis in Gazebo.",
+  "team": "DynamicX (Guangdong University of Technology)",
+  "lang": "both",
+  "orig": "rm-controls documentation",
+  "files": [
+   {
+    "name": "English introduction",
+    "url": "https://rm-control-docs.netlify.app/en/overview/intro"
+   },
+   {
+    "name": "Getting started with an RM3508",
+    "url": "https://rm-control-docs.netlify.app/quick_start/rm-controls_101"
+   },
+   {
+    "name": "Mecanum and swerve chassis in Gazebo",
+    "url": "https://rm-control-docs.netlify.app/quick_start/gazebo_chassis"
+   },
+   {
+    "name": "rm_control source",
+    "url": "https://github.com/rm-controls/rm_control"
+   },
+   {
+    "name": "rm_controllers source",
+    "url": "https://github.com/rm-controls/rm_controllers"
+   },
+   {
+    "name": "Project page",
+    "url": "https://rm-control-docs.netlify.app/"
+   },
+   {
+    "name": "Why rm-controls",
+    "url": "https://rm-control-docs.netlify.app/overview/intro"
+   }
+  ]
+ },
+ {
+  "id": "423f901c",
+  "title": "RM2022CBF: C board firmware framework with a steering infantry project",
+  "url": "https://github.com/hanjx12024/Steering_infantry",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS framework for the DJI C board, in a steering infantry repo. Wraps threads, PID, PWM, 12 CAN motors, BMI088 IMU over DMA, USB serial and battery voltage. README covers only the framework; 2022 is its version, not a season.",
+  "lang": "en",
+  "orig": "RM2022CBF",
+  "files": [
+   {
+    "name": "Second project: new_infantry2026",
+    "url": "https://github.com/hanjx12024/new_infantry2026"
+   }
+  ]
+ },
+ {
+  "id": "18972eb9",
+  "title": "RM2022CBF: FreeRTOS firmware framework for the RoboMaster C Board",
+  "url": "https://github.com/xingyun0425/target2",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "STM32CubeMX and Keil project with a thin FreeRTOS thread layer. Covers DJI CAN motors, BMI088 attitude, remote control, PID, PWM, USB serial and battery voltage. English README. Extra links are personal copies.",
+  "season": 2022,
+  "lang": "en",
+  "orig": "RM2022CBF",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/xzjshanghaitech/PID-control-3508-speed"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/zjz-666-6/PID111"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/songruoyi/origin"
+   },
+   {
+    "name": "Second copy, used for an assignment",
+    "url": "https://github.com/songruoyi/12.4assignment"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/Owen4834/test"
+   }
+  ]
+ },
+ {
+  "id": "e2c52eb2",
+  "title": "RM2027AT: robot control framework for the AT32F423 MCU",
+  "url": "https://github.com/tzhazuma/RM2027AT-Empty",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Layered C framework on FreeRTOS 11.3.1. Drivers for M2006, M3508 and GM6020 over CAN, six TT motors, six servos, and DBUS/SBUS receivers. Builds with CMake/GCC or Keil; includes an M3508 speed PID example and API docs.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "RM2027AT"
+ },
+ {
+  "id": "f7c42f97",
+  "title": "RM_Framework_F407: simple layered firmware template for the DJI C board",
+  "url": "https://github.com/Luminescence114/RM_Framework_F407",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "STM32F407 template split into C++ application code, a board support layer in C, and reusable components. Builds with CMake and CLion plus STM32CubeMX, with warnings treated as errors. Has DAPLink and ST-Link configs and a quick start.",
+  "lang": "zh",
+  "orig": "Luminescence114/RM_Framework_F407"
+ },
+ {
+  "id": "bcf7e57f",
+  "title": "RMCS handbook: ideas, architecture and guide to Alliance's robot control system",
+  "url": "https://github.com/Alliance-Algorithm/rmcs_notebook",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "manual",
+  "desc": "Typst source for a handbook on RMCS and libRMCS, which run robot control on a PC and use the board only to relay data. Covers setup, architecture, communication, and gimbal, omni and swerve chassis algorithms.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "access": "No ready-made PDF seen; compile main.typ with Typst",
+  "orig": "rmcs_notebook"
+ },
+ {
+  "id": "cb96245e",
+  "title": "RMCS Slave: USB bridge firmware for the DJI Type C board",
+  "url": "https://github.com/Alliance-Algorithm/rmcs_slave",
+  "cat": "embedded/frameworks",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Bare-metal C++20 firmware that forwards CAN, UART and BMI088 IMU data to a PC over USB 2.0 FS, so control code runs on the PC. Builds with xmake; prebuilt binaries offered. I2C and GPIO are not supported yet.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "RMCS Slave",
+  "files": [
+   {
+    "name": "Prebuilt firmware (latest release)",
+    "url": "https://github.com/Alliance-Algorithm/rmcs_slave/releases/latest"
+   },
+   {
+    "name": "RMCS main repo",
+    "url": "https://github.com/Alliance-Algorithm/RMCS"
+   },
+   {
+    "name": "librmcs host library",
+    "url": "https://github.com/Alliance-Algorithm/librmcs"
+   }
+  ]
+ },
+ {
+  "id": "fdf5cdb4",
+  "title": "rmdev-dev: C++20 embedded library workspace with mock unit tests",
+  "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/rmdev-dev",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Bundles rmdev (RoboMaster control algorithms and drivers), emdevif (hardware interface layer) and its STM32 peripheral extension. GoogleTest mock tests run on a PC without a board; CMake presets cover C++20 modules and exceptions on or off.",
+  "team": "Shiji DREAMER (Chongqing University of Technology)",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "id": "4f3b3278",
+  "title": "rmdev: C++20 embedded library for RoboMaster robots",
+  "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/rmdev",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "CMake library usable as C++20 modules or headers. Covers math, control algorithms, kinematics, attitude estimation and publish/subscribe messaging, plus BMI088 and DJI motor drivers. Requires the team's separate emdevif library.",
+  "team": "Shiji DREAMER (Chongqing University of Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "rmdev: RoboMaster Development，适用于 RM 竞赛的库",
+  "files": [
+   {
+    "name": "emdevif (required base library)",
+    "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/emdevif.git"
+   }
+  ]
+ },
+ {
+  "id": "16f26ca5",
+  "title": "RMEC embedded control framework for C board and DM-MC02",
+  "url": "https://github.com/StKooofw/RM-EC",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Six-layer C firmware framework with VS Code, CMake and Ninja builds, static FreeRTOS, BMI088 bench examples and host unit tests. Docs cover architecture, team workflow and a capability matrix; some board items are still untested.",
+  "lang": "zh",
+  "orig": "RMEC · RoboMaster Embedded Control"
+ },
+ {
+  "id": "3b0c903b",
+  "title": "RoboFusionLib: WPIE's general RoboMaster C library (unfinished)",
+  "url": "https://github.com/EuwHusky/RoboFusionLib",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Layered C library with algorithm, device, bsp, chip driver and robot kinematics folders, plus coding rules. README marks most layers as in development and says bsp and driver code gives errors if ported directly. No license stated.",
+  "lang": "zh",
+  "orig": "RoboFusionLib WPIE机甲大师赛通用库"
+ },
+ {
+  "id": "dc2a2dcf",
+  "title": "RobotPilots embedded algorithm library for Zephyr",
+  "url": "https://github.com/RobotPilots-SZU/algo",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "code",
+  "desc": "C++ library with CRC, PID, Kalman filter, extended Kalman filter and matrix operations. Needs Zephyr RTOS, CMSIS-DSP and ETL, and is built inside the team's Breeze workspace.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "orig": "robotpilots_algorithm",
+  "files": [
+   {
+    "name": "Breeze workspace README",
+    "url": "https://github.com/RobotPilots-SZU/breeze/blob/main/README.md"
+   }
+  ]
+ },
+ {
+  "id": "41a83b4d",
+  "title": "RoboVigor RV-CornerStone: FreeRTOS firmware base for robots",
+  "url": "https://github.com/RoboVigor/RV-CornerStone",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C control codebase on FreeRTOS, split into core, device, driver, library and user folders with a Keil MDK project folder. Begun in 2018, last pushed October 2026. README only lists coding rules, with no setup guide.",
+  "lang": "zh",
+  "orig": "RoboVigor 电控基石",
+  "files": [
+   {
+    "name": "Hero robot version",
+    "url": "https://github.com/RoboVigor/RV-CornerStone-Hero"
+   },
+   {
+    "name": "April 2023 snapshot",
+    "url": "https://github.com/RoboVigor/RV-CornerStone-v20230408"
+   }
+  ]
+ },
+ {
+  "id": "6f45193d",
+  "title": "RT-Thread board support package for the RoboMaster Type A board (STM32F427)",
+  "url": "https://github.com/reverieg/HNU_RM_SHARK_A",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "RT-Thread port with Keil MDK5, IAR and GCC support. GPIO, UART, CAN and SD card work; SPI, I2C and PWM do not yet. Only GPIO and UART6 are on by default, the rest via menuconfig. 24 V XT30 power is advised, or CAN may not work.",
+  "lang": "zh",
+  "orig": "STM32F427 RoboMaster A板 BSP 说明"
+ },
+ {
+  "id": "709130e7",
+  "title": "RT-Thread firmware and board support for the RoboMaster Type C board",
+  "url": "https://github.com/Solonix-Chu/HNU_RM_SHARK_C",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "RT-Thread 4.1.1 port for the STM32F407 Type C board with Keil, IAR and GCC builds. Supports CAN, UART, PWM, SPI and I2C. Robot code is in src, with IMU, magnetometer and HT/LK motor modules. Draws on Hunan University's YueLu framework.",
+  "lang": "zh",
+  "orig": "STM32F407 Robomaster 开发板C型 BSP 说明",
+  "files": [
+   {
+    "name": "Robot code (src folder)",
+    "url": "https://github.com/Solonix-Chu/HNU_RM_SHARK_C/tree/master/src"
+   },
+   {
+    "name": "DJI Type C board user manual (PDF)",
+    "url": "https://rm-static.djicdn.com/tem/35228/RoboMaster%20%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf"
+   }
+  ]
+ },
+ {
+  "id": "383461d8",
+  "title": "RT-Thread firmware framework for the RoboMaster A board (TEF BaseLib)",
+  "url": "https://github.com/Szturin/TEFControl_BaseLib",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "STM32 HAL and RT-Thread base project split into driver, app and task layers, with tasks for chassis, gimbal, shooter and command parsing. Drivers cover board power, UART, CAN and LED. Has Keil, IAR and CMake files; short README.",
+  "lang": "zh",
+  "orig": "Robomaster电控基础框架",
+  "files": [
+   {
+    "name": "Earlier version (Nov 2024 to Jan 2025)",
+    "url": "https://github.com/Szturin/TEF_Control_Base"
+   }
+  ]
+ },
+ {
+  "id": "ad970c68",
+  "title": "RTduino: Arduino API layer for RT-Thread, with RoboMaster A and C board support",
+  "url": "https://github.com/RTduino/RTduino",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Runs Arduino sketches and libraries on the RT-Thread RTOS (4.1.1 or later). RoboMaster A (STM32F427) and C (STM32F407) boards have GPIO, PWM, ADC, serial and I2C support but not SPI. General-purpose; GCC toolchain recommended.",
+  "lang": "both",
+  "orig": "RTduino: RT-Thread的Arduino生态兼容层",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/RTduino/RTduino/blob/master/README_en.md"
+   },
+   {
+    "name": "Documentation site",
+    "url": "https://docs.rtduino.com"
+   },
+   {
+    "name": "RoboMaster C board pinout",
+    "url": "https://github.com/RT-Thread/rt-thread/tree/master/bsp/stm32/stm32f407-robomaster-c/applications/arduino_pinout"
+   },
+   {
+    "name": "RoboMaster A board pinout",
+    "url": "https://github.com/RT-Thread/rt-thread/tree/master/bsp/stm32/stm32f427-robomaster-a/applications/arduino_pinout"
+   },
+   {
+    "name": "Gitee mirror",
+    "url": "https://gitee.com/rtduino/RTduino"
+   }
+  ]
+ },
+ {
+  "id": "c1eb9af7",
+  "title": "SASML: reusable embedded middleware library",
+  "url": "https://gitee.com/ucas-sas-robot-team/sasml",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Library in progress with drivers for GM6020, C620, C610 and Damiao motors, CAN, UART, PID, a Kalman filter and referee messages. Limited to C++03 features. Supercap and power control modules are still planned.",
+  "team": "SAS (University of Chinese Academy of Sciences)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "SASML: SAS Middlewares Layer Library"
+ },
+ {
+  "id": "4b6acdeb",
+  "title": "Shared C firmware library demo with Ceedling unit tests and submodule releases",
+  "url": "https://github.com/RM-DragoPass-EC-Group/RM-EC-Demo-SharedLib--Ceedling",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "code",
+  "desc": "Pattern for sharing C code across robot projects: Ceedling tests on main, and GitHub Actions builds a release branch that robots add as a Git submodule. One config header sets options such as FreeRTOS and STM32F4 HAL. Archived demo.",
+  "lang": "zh",
+  "license": "BSD-3-Clause",
+  "orig": "RM-EC-Demo-SharedLib--Ceedling",
+  "files": [
+   {
+    "name": "Setup and usage guide",
+    "url": "https://github.com/RM-DragoPass-EC-Group/RM-EC-Demo-SharedLib--Ceedling/blob/main/src/README.md"
+   },
+   {
+    "name": "Config options header",
+    "url": "https://github.com/RM-DragoPass-EC-Group/RM-EC-Demo-SharedLib--Ceedling/blob/main/src/config/sl_config_default.h"
+   }
+  ]
+ },
+ {
+  "id": "99c11080",
+  "title": "SirinEmbedOS: robot firmware SDK for the OmniCtrl 2 Pro board",
+  "url": "https://git.omni-x.net/software/sirinembedos/sirinembedos",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS SDK for the STM32H723VGH6 board: four CAN FD ports, referee system, VT03/VT13 and DR16 remotes, Ethernet, flash logging and motor drivers. Used at RM2026. The author says AI wrote most of the code and it was not fully audited.",
+  "team": "OmniX Team (XJTLU Entrepreneur College, Taicang)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MPL-2.0",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/2018070"
+   },
+   {
+    "name": "OmniCtrl 2 Pro board design",
+    "url": "https://bbs.robomaster.com/article/1914397"
+   },
+   {
+    "name": "GitHub mirror",
+    "url": "https://github.com/MiSAKASiRiN/SirinEmbedOS"
+   }
+  ]
+ },
+ {
+  "id": "07aae80f",
+  "title": "SP2_CONTROL: ros2_control robot framework with Ignition simulation",
+  "url": "https://github.com/TongjiSuperPower/SP2_CONTROL",
+  "cat": "embedded/frameworks",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble rewrite of the team's SP_CONTROL, built on ros2_control. Has controllers, a hardware interface layer and a robot description that runs in Ignition Fortress. README covers simulator setup and a velocity command test.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "SP2_CONTROL"
+ },
+ {
+  "id": "d69d598e",
+  "title": "Spinach harvester code on the COD HAL template for the RoboMaster Type C board",
+  "url": "https://github.com/ZBYQAQ/2023-USTL-ZBY",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "Code for a spinach harvester in a 2023 national mechanical design contest, built on the COD team's Type C board template. The README is that template's: IMU Kalman filter, rm_serial_driver USB link, 500 Hz ballistics, referee protocol V1.4.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "COD EC HAL Template"
+ },
+ {
+  "id": "64822776",
+  "title": "SRML: SCUT RobotLab embedded middleware library for STM32",
+  "url": "https://github.com/scutrobotlab/srml",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Shared STM32 layer with low-level code, communication protocols, device drivers, function modules and a debug terminal. One header to include; a config file picks which modules compile. V2.2, works with STM32CubeIDE or Keil MDK.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2021,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "SRML 机器人实验室嵌入式软件中间件层库",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/scutrobotlab/RM2021_Hero/tree/master/Chassis/SRML"
+   },
+   {
+    "name": "RM2021 hero repo",
+    "url": "https://github.com/scutrobotlab/RM2021_Hero"
+   }
+  ]
+ },
+ {
+  "id": "0380e322",
+  "title": "StandardRobotPro: general robot firmware for the DJI C board",
+  "url": "https://github.com/JinGangRobo/StandardRobotPro",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C framework adapted from PolarBear's StandardRobot++. Supports DJI, Damiao, LK and Xiaomi motors, mecanum and omni chassis, direct-drive gimbal, shooter and supercap board. Swerve, balancing and arm modules are listed as not finished.",
+  "team": "JINGANG (Hebei Normal University)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "StandardRobotPro",
+  "files": [
+   {
+    "name": "Framework guide",
+    "url": "https://github.com/JinGangRobo/StandardRobotPro/blob/AC6/doc/framework.md"
+   },
+   {
+    "name": "Module API reference",
+    "url": "https://github.com/JinGangRobo/StandardRobotPro/blob/AC6/doc/API.md"
+   }
+  ]
+ },
+ {
+  "id": "fb08a639",
+  "title": "StateAutomata: C++ finite state machine library for robot firmware",
+  "url": "https://github.com/Sequen4e/Automata-for-embedded-system",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Standalone CMake library with an automata builder and input components, taken from the UICRM-Embedded RoboMaster firmware. Has user docs and two examples that run on a PC. Board-specific examples are not included.",
+  "season": 2026,
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Original firmware repo (UICRM-Embedded)",
+    "url": "https://github.com/UIC-RoboMaster/UICRM-Embedded"
+   }
+  ]
+ },
+ {
+  "id": "03b92b55",
+  "title": "STM32F407 C++20 robot firmware template built with Xmake",
+  "url": "https://github.com/inaku-Gyan/RM-EC-Demo-Robo--Xmake",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "template",
+  "desc": "Demo project layout: CubeMX HAL in C11 kept apart from a C++20 application, static FreeRTOS tasks and USB CDC link to a Linux PC. Includes build, OpenOCD flash, clang-format and clang-tidy commands. Archived, read-only.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "BSD-3-Clause",
+  "orig": "RoboMaster 电控业务项目演示方案：基于 Xmake 和 C++ 的现代化架构设计",
+  "files": [
+   {
+    "name": "CubeMX interface header",
+    "url": "https://github.com/inaku-Gyan/RM-EC-Demo-Robo--Xmake/blob/main/bsp/interface.h"
+   },
+   {
+    "name": "OpenOCD probe configs",
+    "url": "https://github.com/inaku-Gyan/RM-EC-Demo-Robo--Xmake/blob/main/tools/openocd"
+   }
+  ]
+ },
+ {
+  "id": "c0f534d6",
+  "title": "STM32F407 RoboMaster C board CMake template with OpenOCD and CI",
+  "url": "https://github.com/XDU-IRobot/stm32f4_template",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "template",
+  "desc": "CubeMX-generated CMake starter for CLion or VS Code with the librm library included. Has targets to flash, erase and reset the board through OpenOCD, VS Code debug configs and a GitHub Actions build check. Clone with --recursive. Archived.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "access": "Archived in October 2025, read-only",
+  "orig": "C板模板工程",
+  "files": [
+   {
+    "name": "Original repo it was forked from",
+    "url": "https://github.com/Specific-Cola/stm32f4_template"
+   }
+  ]
+ },
+ {
+  "id": "8861bc0b",
+  "title": "STM32F407 robot control demo with VS Code, EIDE and C++",
+  "url": "https://github.com/inaku-Gyan/RM-EC-Demo-Robo--EIDE",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "code",
+  "desc": "Example project that keeps CubeMX output, libraries and robot code in separate folders. Builds with ARM GCC, flashes with OpenOCD, uses FreeRTOS and the Embedded Template Library, and has a script for clang-format and clang-tidy checks. Archived.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "BSD-3-Clause",
+  "access": "Archived repo (read-only); uses Git submodules",
+  "orig": "RM-EC-Demo-Robo"
+ },
+ {
+  "id": "175ecc9a",
+  "title": "STM32H723 (MC02 board) robot firmware based on the Hunan University framework",
+  "url": "https://github.com/HopeNoBugs/My_Student_Time",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Adapted from Nanchang Hangkong University's MC02 port of basic_framework. Adds power limiting and a buffer holding up to 20 cycles of a variable to offset vision link delay. Built with CubeMX, VS Code and Ozone.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "My_Student_Time",
+  "files": [
+   {
+    "name": "Upstream MC02 port (Gitee)",
+    "url": "https://gitee.com/LitzJ/basic_framework_mc02"
+   },
+   {
+    "name": "Original Hunan University framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   }
+  ]
+ },
+ {
+  "id": "a34c1b47",
+  "title": "STM32H723 firmware template for the Damiao MC02 controller board",
+  "url": "https://github.com/PP-Algernon/RM_Miao_h723_Template",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "template",
+  "desc": "FreeRTOS and HAL starter project taken from a 2026 engineer robot. Includes DJI, Damiao and HighTorque motor drivers, VT03 and DT7 input, and notes on DMA, MPU and cache setup. Builds with CMake and Ninja.",
+  "team": "PRIME (Wuhan University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "达妙喵板模板",
+  "files": [
+   {
+    "name": "COD H7 template it draws on",
+    "url": "https://github.com/GrassFanWang/COD-H7-Template"
+   },
+   {
+    "name": "2025 engineer code it draws on",
+    "url": "https://gitee.com/omg22212/rtos-engineering-code-edition"
+   }
+  ]
+ },
+ {
+  "id": "4485ba74",
+  "title": "Taproot port for the Raspberry Pi Pico",
+  "url": "https://github.com/agmui/rm_pico_dev",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C++ port of the University of Washington's taproot robot library to the Pi Pico, built on pico-sdk, with examples and docs folders. The README lists a file to remove before it builds. Last push February 2024.",
+  "lang": "en",
+  "orig": "rm_pico_dev",
+  "files": [
+   {
+    "name": "Starter app (sample_rm_pico_app)",
+    "url": "https://github.com/agmui/sample_rm_pico_app"
+   },
+   {
+    "name": "Original taproot library",
+    "url": "https://github.com/uw-advanced-robotics/taproot"
+   }
+  ]
+ },
+ {
+  "id": "80cf3e30",
+  "title": "Taproot template project for new robot firmware",
+  "url": "https://gitlab.com/aruw/controls/taproot-template-project",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "template",
+  "desc": "Blank C++ starter project set up for Taproot and modm. Has VS Code build and debug tasks, simulator, test and hardware targets, per-robot build profiles and GitLab CI. GitLab is the source; the GitHub copy is a mirror.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "GPL-3.0-or-later",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/uw-advanced-robotics/taproot-template-project"
+   },
+   {
+    "name": "Taproot library",
+    "url": "https://gitlab.com/aruw/controls/taproot"
+   },
+   {
+    "name": "Code generation guide",
+    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/Code-Generation-in-User-Projects"
+   },
+   {
+    "name": "Project page",
+    "url": "https://gitlab.com/aruw/controls/aruwlib-template-project"
+   }
+  ]
+ },
+ {
+  "id": "c339c8ca",
+  "title": "TEFCtrl: STM32H723 firmware template for the Damiao DM-MC-Board02",
+  "url": "https://github.com/Szturin/TEFCtrl_DMstm32h7_template",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "template",
+  "desc": "Mixed C and C++ bare-metal template that builds in Keil or CMake. Includes FDCAN, UART DMA and BMI088 drivers, Damiao and DJI motor modules, PID with VOFA+ tuning, and EKF and Mahony filters. The board manual PDF is in the repo.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "TEFCtrl_DMstm32h7_template"
+ },
+ {
+  "id": "e68107c5",
+  "title": "TideControls: ROS 2 motor control from the PC, with no microcontroller",
+  "url": "https://bbs.robomaster.com/article/589979",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/gimbal-shooter-control",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace that drives motors over multiple CAN buses from the PC. Has a custom hardware interface, gimbal and shooter controllers, Gazebo sim and Foxglove views. Author calls it half-finished; used only on the sentry gimbal.",
+  "team": "Tide (Guangdong Ocean University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "【RM2025-广东海洋大学-浪潮】基于ros2control的无下位机控制方案阶段性成果分享",
+  "files": [
+   {
+    "name": "GitHub: tide_controls_ws",
+    "url": "https://github.com/qinghuan0/tide_controls_ws.git"
+   },
+   {
+    "name": "Demo video 1",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8fadcadfd4e0430983f9a12e92d77e5e1742976889660/2789_raw.MP4"
+   },
+   {
+    "name": "Demo video 2",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/fdb5fcc652484e57a4f1ea7c5b0541221742984112976/IMG_8841.MP4"
+   }
+  ]
+ },
+ {
+  "id": "0d7c1220",
+  "title": "TRobot embedded framework for the DJI Type C board",
+  "url": "https://github.com/lym12321/trobot_f4",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "STM32F4 firmware framework with app, bsp and component folders, CMake build, CubeMX project, and board and chip manuals. Referee system support is an add-on submodule. Unfinished; some features may not work.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "TRobot (DJI Development Board Type C)",
+  "files": [
+   {
+    "name": "Referee system component",
+    "url": "https://github.com/lym12321/tr_comp_robomaster"
+   }
+  ]
+ },
+ {
+  "id": "bae0797b",
+  "title": "TRobot STM32H723 robot firmware framework",
+  "url": "https://github.com/lym12321/trobot",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "C framework for STM32H723 built with CubeMX, CMake and CLion, with OpenOCD configs for DAPLink and ST-Link. Referee system communication is an optional add-on submodule. Still in development; some features may not work.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "TRobot: The next robot embedded development framework",
+  "files": [
+   {
+    "name": "Referee system communication component",
+    "url": "https://github.com/lym12321/tr_comp_robomaster"
+   }
+  ]
+ },
+ {
+  "id": "d1ba627e",
+  "title": "UIML: config-driven STM32 and FreeRTOS robot middleware from TARS_Go",
+  "url": "https://gitee.com/tarsgo-embedded/UIML",
+  "cat": "embedded/frameworks",
+  "also": [
+   "community/chat"
+  ],
+  "kind": "code",
+  "desc": "Modules load from a YAML-like config and talk over a software bus with topics, broadcasts and remote calls. Covers M3508, M6020 and M2006 motors, remote, referee system, mecanum chassis, gimbal and shooter. Swerve, INS and arm modules are not done.",
+  "team": "TARS Go (Jilin University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "UIML 统一接口中间件库",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/9327"
+   },
+   {
+    "name": "Releases",
+    "url": "https://gitee.com/tarsgo-embedded/UIML/releases"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/wuchuang2001/UIML"
+   },
+   {
+    "name": "Forum list with the group number",
+    "url": "https://bbs.robomaster.com/article/54979"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/TARSGO/UIML"
+   }
+  ]
+ },
+ {
+  "id": "5197345d",
+  "title": "WTRobot STM32 driver libraries and cpkg package manager",
+  "url": "https://bbs.robomaster.com/article/1944659",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers",
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Robocon team's C++/CMake/FreeRTOS setup for sharing STM32 code as Git submodules, with a Rust package manager. Drivers cover DJI, DM and VESC motors; chassis code covers mecanum, omni and swerve drive with EKF localization. Not yet used on H7 chips.",
+  "team": "WTRobot (Harbin Institute of Technology, Shenzhen)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "GPL-3.0 (driver packages), MIT (stm32tool), CC BY-NC-ND 4.0 (post)",
+  "orig": "RC2026 哈工深南工问天战队 面向 STM32 平台的团队协作与代码复用方案及本赛季可复用驱动库开源",
+  "files": [
+   {
+    "name": "Driver library organization (GitHub)",
+    "url": "https://github.com/HITSZ-WTRobot-Packages"
+   },
+   {
+    "name": "cpkg package manager and docs",
+    "url": "https://github.com/HITSZ-WTRobot-Packages/cpkg"
+   },
+   {
+    "name": "Package index",
+    "url": "https://github.com/HITSZ-WTRobot-Packages/index"
+   },
+   {
+    "name": "ChassisController library",
+    "url": "https://github.com/HITSZ-WTRobot-Packages/ChassisController"
+   },
+   {
+    "name": "stm32tool",
+    "url": "https://github.com/HITSZ-WTRobot/stm32tool"
+   },
+   {
+    "name": "Example project: R2 chassis firmware",
+    "url": "https://github.com/HITSZ-WTRobot/26-v2-r2-ind-mcu-chassis"
+   }
+  ]
+ },
+ {
+  "id": "e9ca7078",
+  "title": "XRobot FreeRTOS template for the Lichee RV Nano C906L core",
+  "url": "https://github.com/xrobot-org/bsp-lichee-rvnano-c906l",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Board support package for running LibXR firmware on the C906L coprocessor of the Sipeed Lichee RV Nano (SG2002, RISC-V). Has platform drivers, vendor SDK patches, and build and SSH deploy scripts. You clone the vendor SDK separately at a pinned commit.",
+  "lang": "en"
+ },
+ {
+  "id": "459571e2",
+  "title": "XRobot module index for firmware, auto-aim and Webots simulation",
+  "url": "https://github.com/QDU-Robomaster/qdu-future-modules",
+  "cat": "embedded/frameworks",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Package index for the XRobot tool. Lists 38 module repos, including RM and DM motors, chassis, gimbal, launchers, wheel-leg, power control, referee, armor detector, tracker, aimer and Webots, plus 5 board or platform packages.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "files": [
+   {
+    "name": "Module index (YAML)",
+    "url": "https://qdu-robomaster.github.io/qdu-future-modules/index.yaml"
+   },
+   {
+    "name": "Wheel-leg control",
+    "url": "https://github.com/QDU-Robomaster/Wheelleg"
+   },
+   {
+    "name": "Power control",
+    "url": "https://github.com/QDU-Robomaster/PowerControl"
+   }
+  ]
+ },
+ {
+  "id": "0906b120",
+  "title": "XRobot SharedTopicClient: send LibXR topics over UART",
+  "url": "https://github.com/xrobot-org/SharedTopicClient",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C++ module for LibXR firmware that packs several topics and sends them over one UART, 16 shared slots by default. SharedTopic on the other end (not in this repo) republishes them with the original timestamps. Packets drop when slots are full or UART is busy.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "SharedTopic (receiver)",
+    "url": "https://github.com/xrobot-org/SharedTopic"
+   }
+  ]
+ },
+ {
+  "id": "e763929c",
+  "title": "XRobot: RM2023 embedded framework with code for several robot types",
+  "url": "https://bbs.robomaster.com/article/9270",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Framework that runs on FreeRTOS, Linux, Webots or bare metal, with code for mecanum, swerve and balancing infantry, hero, sentry, engineer and dart robots. Adds IMU, microswitch and CAN-to-UART modules, a CLI, pub/sub, and CMake, Clang and Ninja builds.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "【RM2023-嵌入式软件框架&全兵种开源】青岛大学-未来战队",
+  "files": [
+   {
+    "name": "XRobot on GitHub",
+    "url": "https://github.com/xrobot-org/XRobot"
+   },
+   {
+    "name": "XRobot on Gitee",
+    "url": "https://gitee.com/xrobot_1/XRobot"
+   },
+   {
+    "name": "Documentation",
+    "url": "https://xrobot-org.github.io/"
+   },
+   {
+    "name": "OneMessage (publish/subscribe and logging)",
+    "url": "https://github.com/Jiu-xiao/OneMessage"
+   },
+   {
+    "name": "MiniShell (command line and file system)",
+    "url": "https://github.com/Jiu-xiao/mini_shell"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/llLeo306/ERobot"
+   },
+   {
+    "name": "XRobot Gitee mirror",
+    "url": "https://gitee.com/x-robot/XRobot"
+   }
+  ]
+ },
+ {
+  "id": "9a0c0e7e",
+  "title": "YueLu basic_framework explained: seven videos from the team",
+  "url": "https://space.bilibili.com/522795884/lists/1569976?type=season",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tutorials",
+   "media/video-tutorials"
+  ],
+  "kind": "course",
+  "desc": "Nearly 6 hours on the team's reusable RoboMaster firmware, version 0.1: overall architecture, application, module and BSP layers, program flow, a HAL serial example, and the toolchain and debugger. The first talk is by the team captain.",
+  "team": "YueLu (Hunan University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "跃鹿干货之电控组框架 湖南大学跃鹿战队",
+  "files": [
+   {
+    "name": "Architecture overview",
+    "url": "https://www.bilibili.com/video/BV1Bd4y1E7CN"
+   },
+   {
+    "name": "Application layer",
+    "url": "https://www.bilibili.com/video/BV1zG4y1y7UC"
+   },
+   {
+    "name": "Module layer",
+    "url": "https://www.bilibili.com/video/BV1LY4y1d7cw"
+   },
+   {
+    "name": "BSP layer",
+    "url": "https://www.bilibili.com/video/BV1TV4y1q7NJ"
+   },
+   {
+    "name": "Program flow",
+    "url": "https://www.bilibili.com/video/BV1o24y1z7uY"
+   },
+   {
+    "name": "HAL notes, serial example",
+    "url": "https://www.bilibili.com/video/BV1Bc411w7qK"
+   },
+   {
+    "name": "Toolchain and debugger",
+    "url": "https://www.bilibili.com/video/BV1ap4y157Yy"
+   },
+   {
+    "name": "basic_framework on Gitee",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "basic_framework on GitHub",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   }
+  ]
+ },
+ {
+  "id": "7b3a65c6",
+  "title": "YueLu basic_framework port for the DM-MC02 board (STM32H723)",
+  "url": "https://github.com/HNUYueLuRM/basic_framework_MC02",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Hunan University's layered C firmware framework moved to the Damiao MC02 board, with FDCAN set up for CAN 2.0 and the Cortex-M7 DSP library. Makefile build. Flash and USB modules are not ported yet. J-Link V9 or later advised.",
+  "team": "YueLu (Hunan University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "basic_framework for DM-MC02",
+  "files": [
+   {
+    "name": "Original basic_framework (GitHub)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   },
+   {
+    "name": "Original basic_framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "powerful_framework, C++ successor (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/powerful_framework"
+   },
+   {
+    "name": "DM-MC02 board files (Gitee)",
+    "url": "https://gitee.com/kit-miao/dm-mc02"
+   }
+  ]
+ },
+ {
+  "id": "c91128e2",
+  "title": "Yumud: C++20 embedded framework for low-cost CH32 microcontrollers",
+  "url": "https://github.com/Left-Hand/Yumud",
+  "cat": "embedded/frameworks",
+  "also": [
+   "electrical/motor-drivers"
+  ],
+  "kind": "code",
+  "desc": "General C++20 library, not RoboMaster-specific: fixed-point math, Result-style errors, SPI/I2C device drivers and motor control. Author reports 40 kHz+ stepper FOC on a CH32V203. Only CH32V2/V3 are fully supported and the API is unstable.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "Yumud: 使用现代C++实现的通用嵌入式库及框架"
+ },
+ {
+  "id": "6feb37b8",
+  "title": "Zephyr RTOS template for Development Board Type C",
+  "url": "https://github.com/Loneyzs/RM_C_template",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "template",
+  "desc": "Minimal Zephyr project with a custom rm_c board definition and device tree. BMI088 and IST8310 IMU, UART2, PWM and CAN1 have basic checks done. Includes Mahony attitude fusion, small board tests, and west build and flash steps.",
+  "lang": "zh",
+  "orig": "RM_C_Template"
+ },
+ {
+  "id": "ecf84c02",
+  "title": "ZLLC RM2027 firmware framework on STM32H723 with FreeRTOS",
+  "url": "https://github.com/ZLLC-NEUQ/ZLLC_2027",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Chassis and gimbal firmware moved from bare metal to four FreeRTOS tasks. Has a VQF attitude filter, UART and CAN fault recovery, timing stats and the 2027 V1.0.0 referee protocol. USB mini PC input is unfinished.",
+  "team": "Mosasaurus (Northeastern University at Qinhuangdao)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "征龙凌沧27赛季嵌入式代码框架",
+  "files": [
+   {
+    "name": "2027 referee system interface notes",
+    "url": "https://github.com/ZLLC-NEUQ/ZLLC_2027/blob/master/Docs/Referee_2027.md"
+   },
+   {
+    "name": "VQF on FreeRTOS porting notes",
+    "url": "https://github.com/ZLLC-NEUQ/ZLLC_2027/blob/master/Docs/VQF_FreeRTOS.md"
+   },
+   {
+    "name": "2026 bare-metal version (M65 branch)",
+    "url": "https://github.com/ZLLC-NEUQ/ZLLC_2026/tree/M65"
+   }
+  ]
+ },
+ {
+  "id": "444fcffe",
+  "title": "3SE's XRobot modules: command hub, buzzer and DM-MC02 board support",
+  "url": "https://github.com/3SE-xrobot-dev/CMD",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C++ modules for LibXR. CMD, a fork of Qingdao University's module, merges remote and PC input into chassis, gimbal, shooter and feeder topics. Buzzer plays 1 to 4 beeps. A CMake project supports the DM-MC02 board.",
+  "lang": "both",
+  "license": "Apache-2.0 (CMD and Buzzer); none stated for dm_mc02",
+  "minor": true,
+  "orig": "3SE XRobot CMD module",
+  "files": [
+   {
+    "name": "Buzzer module",
+    "url": "https://github.com/3SE-xrobot-dev/Buzzer"
+   },
+   {
+    "name": "DM-MC02 board support",
+    "url": "https://github.com/3SE-xrobot-dev/dm_mc02"
+   },
+   {
+    "name": "Upstream CMD module (QDU)",
+    "url": "https://github.com/QDU-Robomaster/CMD"
+   }
+  ]
+ },
+ {
+  "id": "3ad5fbe0",
+  "title": "basic_framework port for the RoboMaster Type A board",
+  "url": "https://gitee.com/hnuyuelurm/basic_framework_atype",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Version of the YueLu team's general embedded framework for the RoboMaster Development Board Type A. The README is shared with the main basic_framework repo and points to a .Doc folder for environment setup and development notes.",
+  "team": "YueLu (Hunan University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "basic_framework_ATYPE",
+  "files": [
+   {
+    "name": "Main basic_framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "Main basic_framework (GitHub)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   },
+   {
+    "name": "powerful_framework, C++ successor",
+    "url": "https://gitee.com/hnuyuelurm/powerful_framework"
+   }
+  ]
+ },
+ {
+  "id": "8ef453f8",
+  "title": "BSP framework for the RoboMaster Type C board (STM32F407, CMake)",
+  "url": "https://github.com/xiao1231231/RM_BSP_XIAO",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Board support code for the Type C board. Has a CubeMX project, CMake presets, USB device code, a J-Link Ozone debug file, and docs and tests folders. No README. Last updated December 2026.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "Robomaster C板的BSP框架"
+ },
+ {
+  "id": "376f17ca",
+  "title": "C++ STM32F407 framework for a mecanum infantry robot",
+  "url": "https://github.com/cxnaive/Framework_F407_cpp",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "One project builds either the gimbal or chassis controller through a macro in robot_def.h. Three PDFs explain startup, layers and threads. Power control, ramp functions and referee system are still on the to-do list.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "Framework_F407_cpp 麦轮机器人代码"
+ },
+ {
+  "id": "e965461e",
+  "title": "CAHRR: C++ task-based robot control framework for STM32F4",
+  "url": "https://github.com/skyzh/CAHRR",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Embeddable C++ framework from 2018 with base classes for CAN, chassis, IMU, remote, ultrasonic and debug systems, PID and ramp helpers, and asynchronous tasks. Includes mocks and tests. Used by Hurricane, an SJTU RoboMaster control system.",
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "orig": "CAHRR - Chi's Advanced Hurricane Robot Runtime"
+ },
+ {
+  "id": "2afe2a85",
+  "title": "CAT_BSP_C: pure C11 real-time framework for STM32H7 (DM-MC02 board)",
+  "url": "https://github.com/MermaidFAR/Cat_BSP_C",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "BSP, device drivers, health monitor and 23 core algorithms on HAL and FreeRTOS for the Damiao DM-MC02 (STM32H723). Has DJI and DM motor drivers, async 3-bus CAN and SystemView tracing. Rarely updated; the C++ H7_BSP repo is the main line.",
+  "lang": "both",
+  "license": "MIT",
+  "minor": true,
+  "orig": "CAT_BSP_C (深度 C 版)",
+  "files": [
+   {
+    "name": "H7_BSP (main C++ version)",
+    "url": "https://github.com/MermaidFAR/H7_BSP"
+   }
+  ]
+ },
+ {
+  "id": "783e203b",
+  "title": "CMake project template for the emdevif embedded C++ library",
+  "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/emdevif_project_template",
+  "cat": "embedded/frameworks",
+  "kind": "template",
+  "desc": "Starter project that wires in emdevif, the team's embedded interface library, as a submodule via C++20 modules or headers. Has placeholder logger and timeline code and notes on adding rmdev. A separate repo tests emdevif's BitInt type.",
+  "team": "Shiji DREAMER (Chongqing University of Technology)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "emdevif 的模板工程",
+  "files": [
+   {
+    "name": "emdevif library (MIT)",
+    "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/emdevif"
+   },
+   {
+    "name": "rmdev RoboMaster library (MIT)",
+    "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/rmdev"
+   },
+   {
+    "name": "BitInt tests and benchmarks (MIT)",
+    "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/rmdev_detailed_test"
+   }
+  ]
+ },
+ {
+  "id": "5e4b7683",
+  "title": "COD_EC_Framework: STM32 HAL template for DJI Board C",
+  "url": "https://github.com/saphyxia/COD_EC_Framework",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Keil MDK project template for the STM32F407 Board C, split into algorithm, controller, BSP, module and task folders. IMU attitude code follows Harbin Engineering University's INS example and has its own doc page. README is short.",
+  "lang": "zh",
+  "minor": true,
+  "files": [
+   {
+    "name": "IMU notes",
+    "url": "https://github.com/saphyxia/COD_EC_Framework/blob/main/Docs/IMU.md"
+   }
+  ]
+ },
+ {
+  "id": "2e8169fa",
+  "title": "Cygnomatic STM32F407 firmware project template with CMake and Doxygen",
+  "url": "https://github.com/cygnomatic/Emedded-Template",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "template",
+  "desc": "Starter project for STM32F407 with CubeMX, FreeRTOS and CMake using gcc-arm-none-eabi. Docs cover VSCode setup, code style and generating a Doxygen site. Two commits from October 2023; the debugging section is still a to-do.",
+  "team": "Cygnomatic (Beijing University of Posts and Telecommunications)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "cygnomatic/Emedded-Template 电控组代码模板",
+  "files": [
+   {
+    "name": "Setup guide",
+    "url": "https://github.com/cygnomatic/Emedded-Template/blob/master/Docs/getting_started.md"
+   },
+   {
+    "name": "Code style guide",
+    "url": "https://github.com/cygnomatic/Emedded-Template/blob/master/Docs/code_guide_style.md"
+   },
+   {
+    "name": "Generated docs site",
+    "url": "https://cygnomatic.github.io/Emedded-Template/"
+   }
+  ]
+ },
+ {
+  "id": "30275ece",
+  "title": "Damiao MC02 (STM32H723) board support framework",
+  "url": "https://github.com/Fudan-RobotEGA/2026_DMmc02BSP_ALL",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Base C project for the Damiao MC02 controller board. Includes the CubeMX .ioc file, CMake build, STM32H723VG linker scripts, and DAPLink and ST-Link config files. The README is one line, so expect to read the code.",
+  "team": "EGA (Fudan University)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "达妙mc02板代码框架"
+ },
+ {
+  "id": "3a659219",
+  "title": "District46 firmware framework for a 2026 hero robot",
+  "url": "https://github.com/Zhangziji-Cumulus/RoboMaster-FrameWork",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C firmware framework built around the team's 2026 hero, with features fitted to that robot first. Repo also has Tools, STM32Skill and UIDesignerSetup folders. The README is one line and no license is stated.",
+  "team": "District 46 (Huizhou University)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "一个RoboMaster框架"
+ },
+ {
+  "id": "7e39f780",
+  "title": "easy_platform_framework: small Linux-style driver framework for MCUs",
+  "url": "https://bbs.robomaster.com/article/9370",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Small C layer modelled on Linux and RT-Thread drivers, with automatic driver init and a read/write device model. The repo holds only the core files and a README with motor and PS2 gamepad examples. The author calls it a toy project.",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】驱动框架开发的抛砖引玉",
+  "files": [
+   {
+    "name": "GitHub repository",
+    "url": "https://github.com/Cagt/easy_platform_framework/tree/main"
+   }
+  ]
+ },
+ {
+  "id": "d7225445",
+  "title": "ECR-MCU: Vanguard's in-house layered firmware platform",
+  "url": "https://github.com/SCNU-Vanguard/ECR-MCU",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C codebase split into application, robot, component, driver, OS abstraction, BSP and platform folders, built with a Makefile. The only platform folder so far is STM32H723VGT6. In active development in late 2026; no README or license.",
+  "team": "VANGUARD (South China Normal University, Foshan Campus)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "ElectricControlRepository-MicroControllerUnit，VANGUARD电控组自研平台化MCU代码仓库"
+ },
+ {
+  "id": "10a236d8",
+  "title": "Embedded System Framework: C++ firmware layer for RoboMaster robots",
+  "url": "https://github.com/null-qwerty/Embedded-System-Framework",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Unfinished C++ framework meant to be portable to Linux. The README marks FreeRTOS tasks, FDCAN, UART, SPI, M3508, Unitree A1 and BMI088 as done. PID, Kalman, LQR, classic CAN and GM6020 support are still open.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "null-qwerty/Embedded-System-Framework"
+ },
+ {
+  "id": "b3dd5a7f",
+  "title": "emdevif LED blink example for STM32F103 with C++20 modules",
+  "url": "https://github.com/CQUT-RoboMaster-ShiJi-DREAMER-ECU-Team/emdevif_demo_blink-LED",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Minimal CMake and CubeMX project showing how to hook the team's emdevif library into an STM32F103C8T6. Covers its logger over USART1 DMA, HAL Tick timeline and peripheral mapping. Readme lists build and check steps.",
+  "team": "Shiji DREAMER (Chongqing University of Technology)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "emdevif 示例工程：LED 闪烁"
+ },
+ {
+  "id": "5ef66a89",
+  "title": "EventBinder: link events between firmware modules from configuration",
+  "url": "https://github.com/QDU-Robomaster/EventBinder",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "LibXR C++ module that maps one module's events to another's at construction, for example remote switches to gimbal, chassis or friction wheel modes. Keeps these mappings in configuration, out of the robot code.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "QDU-Robomaster/EventBinder"
+ },
+ {
+  "id": "b4cc4362",
+  "title": "Firmware framework for an STM32H743 data acquisition board (KUST)",
+  "url": "https://github.com/Bit-Walker/KUST-RoboMaster-H743-Board",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Base C firmware for an STM32H743 data acquisition board, with CMake build files and SEGGER RTT logging library. Drivers cover FDCAN, UART, ADC, PWM, buzzer, LED, motors and an STP23 sensor. No README and no board schematics.",
+  "team": "Kunming University of Science and Technology",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "H743采集板基础框架"
+ },
+ {
+  "id": "a2a0b071",
+  "title": "FreeRTOS 9 template for the RoboMaster Type C board, without CubeMX",
+  "url": "https://github.com/LinmingZhou234/C-RTOS",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "template",
+  "desc": "Keil MDK 5.36 project with HAL, FreeRTOS 9.0.0 and peripheral templates extracted from DJI's sample code. Calls FreeRTOS directly, not through CMSIS-OS. Code ships as a .rar. A second repo explains the port and tests kernel objects.",
+  "team": "C ONE (Dalian Minzu University)",
+  "lang": "zh",
+  "license": "MIT (template repo)",
+  "minor": true,
+  "orig": "C型开发板FreeRTOS移植模板-----大连民族大学 电控组",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/44974"
+   },
+   {
+    "name": "C-RTOS-V2.0.0.rar (forum attachment)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bbs-prod/6777278362ba4512ae8d265e28d19eec/C-RTOS-V2.0.0.rar"
+   },
+   {
+    "name": "FreeRTOS 9 porting tutorial and annotated kernel (GitHub)",
+    "url": "https://github.com/LinmingZhou234/Test-FreeRTOS-V9"
+   },
+   {
+    "name": "Forum post for the tutorial",
+    "url": "https://bbs.robomaster.com/article/54630"
+   }
+  ]
+ },
+ {
+  "id": "443820b9",
+  "title": "FreeRTOS and HAL firmware template for RoboMaster STM32F427 boards",
+  "url": "https://github.com/GCUWildwolfteam/RM_freetrtos_templates_HAL",
+  "cat": "embedded/frameworks",
+  "kind": "template",
+  "desc": "Keil and CubeMX starter project for the old and new RoboMaster STM32F427IIH boards, on STM32CubeF4 1.21.0. Splits code into board support, device, control and application layers. README lists naming rules.",
+  "team": "wild wolf (Guangzhou City University of Technology)",
+  "season": 2019,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM_freetrtos_templates_HAL v1.0",
+  "files": [
+   {
+    "name": "RM_Code, a separate Keil project template",
+    "url": "https://github.com/GCUWildwolfteam/RM_Code"
+   }
+  ]
+ },
+ {
+  "id": "4f307415",
+  "title": "G4_Framework: STM32G473 robot controller firmware framework",
+  "url": "https://github.com/ckq1115/G4_Framework",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Layered C framework for the STM32G473VET6 with FreeRTOS, CMake and GCC, ported from C-board and MC02 code. Has PID, Mahony, quaternion EKF, chassis math and power control. The author says it is unfinished and layers still call each other.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "G4_Framework 主控框架（STM32G473VET6）"
+ },
+ {
+  "id": "f9f477bd",
+  "title": "HKUST RM2023 internal competition code template (STM32F103)",
+  "url": "https://github.com/yrenat/RM2023-Percey",
+  "cat": "embedded/frameworks",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "template",
+  "desc": "Starter firmware for the team's internal contest on an STM32F103C8: FreeRTOS, CubeMX file, Makefile build, and clang-format and clang-tidy settings. The README is short, and the team wiki it links for setup is offline.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2023,
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "orig": "ENTERPRIZE RM2023 Internal competition code template"
+ },
+ {
+  "id": "42144009",
+  "title": "HKUST RM2026 internal contest FreeRTOS template (group copy)",
+  "url": "https://github.com/RM-Internal-Group5-Embedded/Horizon-RM2026-Internal",
+  "cat": "embedded/frameworks",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "template",
+  "desc": "Makefile project for the STM32G431 board used in the team's internal contest. Drivers are switched on in AppConfig.h and tasks go in UserTask.cpp. This is one group's copy; the original template linked in the README returns 404.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2026,
+  "lang": "en",
+  "minor": true,
+  "orig": "RM2026-Internal-Template"
+ },
+ {
+  "id": "f8d7a966",
+  "title": "HostData: feed onboard computer gimbal, chassis and fire commands into firmware",
+  "url": "https://github.com/QDU-Robomaster/HostData",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "LibXR C++ module that merges three topics (gimbal target with rates and accelerations, chassis velocity, fire command) into one AI control frame. Zero pitch and yaw marks the gimbal offline; zero velocity marks the chassis offline.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "QDU-Robomaster/HostData"
+ },
+ {
+  "id": "657e6eb2",
+  "title": "Hunan University basic_framework on the DM-MC02 board (STM32H723), 2026 contest code",
+  "url": "https://github.com/XiaoxingCHN/26IRCCSoftware",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Port of Hunan University's C firmware framework to the Damiao DM-MC02, with FDCAN set for CAN 2.0 and DSP libraries for the M7 core. Flash and USB modules are not ported. Used for a 2026 Chinese university robot contest, not RoboMaster.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "26年中国高校智能机器人主题三 / basic_framework for DM-MC02",
+  "files": [
+   {
+    "name": "Original basic_framework (GitHub)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   },
+   {
+    "name": "Original basic_framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "DM-MC02 board documents (Gitee)",
+    "url": "https://gitee.com/kit-miao/dm-mc02"
+   }
+  ]
+ },
+ {
+  "id": "0a2cfeaf",
+  "title": "Illini RoboMaster embedded libraries for STM32 (2018-2019)",
+  "url": "https://github.com/illini-robomaster/iRM_Embedded_Libraries",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Two-layer C library: a BSP over STM32 HAL (ADC, UART, GPIO, CAN, IMU, PWM) and a control layer with motor control, PID and Kalman filtering. Includes unit and runtime tests, which are poorly documented. Last updated in November 2019.",
+  "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "Generic Libraries for Illini RoboMaster Embedded Control Systems",
+  "files": [
+   {
+    "name": "BSP layer",
+    "url": "https://github.com/illini-robomaster/iRM_Embedded_Libraries/tree/master/BSP"
+   },
+   {
+    "name": "Control libraries",
+    "url": "https://github.com/illini-robomaster/iRM_Embedded_Libraries/tree/master/Libraries"
+   },
+   {
+    "name": "Tests",
+    "url": "https://github.com/illini-robomaster/iRM_Embedded_Libraries/tree/master/Tests"
+   }
+  ]
+ },
+ {
+  "id": "e0b3e8fb",
+  "title": "IRobot shared embedded library (EC_lib)",
+  "url": "https://github.com/XDU-IRobot/EC_lib",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C library split into algorithm, device and board-support layers, with the team's naming rules in the readme. Labelled as a test version and last updated in August 2024. Credits open code from Hunan University's Yuelu team.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "电控库测试使用"
+ },
+ {
+  "id": "fe7247de",
+  "title": "jRMCS: JGROBO's fork of the RMCS ROS 2 robot control system",
+  "url": "https://github.com/JinGangRobo/jRMCS",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Team fork of Alliance-Algorithm's RMCS, a ROS 2 control system in C++. Roughly tracks upstream but is not fully compatible. Has its own Docker images and docs for cross-compiling and remote deployment. Default branch is main-jrmcs.",
+  "team": "JGROBO",
+  "lang": "zh",
+  "minor": true,
+  "orig": "JGROBO modified version of RMCS",
+  "files": [
+   {
+    "name": "Upstream RMCS quick start",
+    "url": "https://github.com/Alliance-Algorithm/RMCS/wiki/Quick-Start"
+   }
+  ]
+ },
+ {
+  "id": "a89e3370",
+  "title": "KUST firmware project for an STM32F407ZGT6 board",
+  "url": "https://github.com/Bit-Walker/KUST-RoboMaster-F407-Board",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "CMake and CubeMX project split into algorithm, application, architecture, driver and library folders, with SEGGER RTT included. The repo description says STM32F427, but the linker files target the STM32F407ZG. No README or PCB files.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "KUST-RoboMaster-F407-Board"
+ },
+ {
+  "id": "d8a1cea4",
+  "title": "LateralRoot (old): Northstar's fork of the Taproot control library",
+  "url": "https://github.com/Northstar-Advanced-Robotics/LateralRoot-old",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C++20 library for RoboMaster Type A and C boards: CAN motor, DR16 and referee drivers, command scheduler, power limiting, unit tests. README is still upstream Taproot's and does not list the fork's changes.",
+  "team": "Northstar (University of Minnesota Twin Cities)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "access": "Archived and read-only since October 2026",
+  "minor": true,
+  "files": [
+   {
+    "name": "Upstream Taproot (University of Washington)",
+    "url": "https://gitlab.com/aruw/controls/taproot"
+   },
+   {
+    "name": "Taproot template project",
+    "url": "https://gitlab.com/aruw/controls/taproot-template-project"
+   },
+   {
+    "name": "Taproot examples",
+    "url": "https://gitlab.com/aruw/controls/taproot-examples"
+   }
+  ]
+ },
+ {
+  "id": "f198c567",
+  "title": "Layered code framework for a wheel-legged infantry robot",
+  "url": "https://github.com/WhiteNightyu/23_WheelManipulator_Infantry_code_struct",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Splits firmware into control, middle and driver layers so the same control code can run in Webots or on the robot. Only the middle layer and C++ wrappers for MF9025, HT04, DJI motors and an LPMS-BE2 IMU are here, with a 15-page write-up.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster华南理工大学华南虎战队23赛季轮足步兵中间层+抽象模块代码开源",
+  "files": [
+   {
+    "name": "Framework design write-up (PDF, Chinese)",
+    "url": "https://github.com/WhiteNightyu/23_WheelManipulator_Infantry_code_struct/blob/main/RM2023%2B%E5%8D%8E%E5%8D%97%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%2B%E5%8D%8E%E5%8D%97%E8%99%8E%2B%E8%BD%AE%E8%B6%B3%E6%AD%A5%E5%85%B5%E7%94%B5%E6%8E%A7%E4%BB%A3%E7%A0%81%E6%A1%86%E6%9E%B6%E8%AE%BE%E8%AE%A1%E6%80%9D%E6%83%B3%E5%88%86%E4%BA%AB.pdf"
+   }
+  ]
+ },
+ {
+  "id": "8189d23d",
+  "title": "LibSE: layered STM32 library for RoboMaster projects",
+  "url": "https://github.com/pun1ru/LibSE",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C library split into BSP, Drivers, Algorithm and Module layers for STM32 robot projects, with a Chinese code architecture document. No readme or stated license. Active from October to December 2026.",
+  "lang": "zh",
+  "minor": true
+ },
+ {
+  "id": "4c520c69",
+  "title": "LibXR project templates for CH32V307 and CH32V203 RISC-V chips",
+  "url": "https://github.com/xrobot-org/CH32V307_LibXR_Template",
+  "cat": "embedded/frameworks",
+  "kind": "template",
+  "desc": "CMake and FreeRTOS starter projects for the WCH CH32V307VC and CH32V203C8, with OpenOCD configs. Both demos run two USB serial ports; the CH32V307 one adds a button interrupt, I2C and a command terminal.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "minor": true,
+  "files": [
+   {
+    "name": "CH32V203C8 template",
+    "url": "https://github.com/xrobot-org/CH32V203C8_LibXR_Template"
+   }
+  ]
+ },
+ {
+  "id": "aff7b7c5",
+  "title": "Minimal ChibiOS C++ starter projects for STM32",
+  "url": "https://github.com/Meta-Team/RM-A-ChibiOS",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Bare ChibiOS project from 2023 with Makefile and CMake files and only basic threads. An archived 2018 version targets an STM32F407VET6 dev board with LEDs, buttons and a serial shell; its README expects an easy port to the RoboMaster board.",
+  "team": "Meta (ZJU-UIUC Institute, Zhejiang University)",
+  "lang": "both",
+  "minor": true,
+  "orig": "RM-A-ChibiOS / Insouled_ChibiOS_CPP",
+  "files": [
+   {
+    "name": "Insouled_ChibiOS_CPP (2018, archived)",
+    "url": "https://github.com/Meta-Team/Insouled_ChibiOS_CPP"
+   }
+  ]
+ },
+ {
+  "id": "6e3584c7",
+  "title": "NCST Horizon main controller framework for STM32G473",
+  "url": "https://github.com/NCST-Horizon-RM/G4_FRAMEWORK",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Layered FreeRTOS framework for STM32G473VET6, built with CMake and GCC. Has chassis math, PID, power control, Kalman, Mahony and quaternion EKF code, much of it ported from older C board and MC02 code. Upper-level tasks are unfinished.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "G4_Framework 主控框架（STM32G473VET6）"
+ },
+ {
+  "id": "1f0b8b8c",
+  "title": "NYU Ultraviolet starter project based on Taproot (2022)",
+  "url": "https://github.com/NYU-Robomaster-Ultraviolet/uv_taproot_template",
+  "cat": "embedded/frameworks",
+  "also": [
+   "teams/north-america"
+  ],
+  "kind": "template",
+  "desc": "Team setup of the Taproot C++ template, with Docker config, build scripts and setup steps for Linux, macOS and Windows. Only pushed on one day in June 2022, so use it as a layout example and get current code from Taproot itself.",
+  "team": "Ultraviolet (New York University)",
+  "season": 2022,
+  "lang": "en",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "uv_taproot_template",
+  "files": [
+   {
+    "name": "Taproot wiki",
+    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/home"
+   },
+   {
+    "name": "aruw-edu Taproot tutorial",
+    "url": "https://gitlab.com/aruw/controls/aruw-edu"
+   },
+   {
+    "name": "aruw-mcb full robot code",
+    "url": "https://gitlab.com/aruw/controls/aruw-mcb"
+   },
+   {
+    "name": "Taproot API documentation",
+    "url": "https://aruw.gitlab.io/controls/taproot/"
+   }
+  ]
+ },
+ {
+  "id": "4b7142a5",
+  "title": "OS-independent C middleware from RobotPilots (rp-midware)",
+  "url": "https://github.com/RobotPilots-SZU/rp-midware",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C middleware written to be independent of the operating system, packaged as a Conan static library. The midware folder holds two components, protocol and posix_limit. CMake build. The README is one sentence.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "os无关中间件仓库"
+ },
+ {
+  "id": "94bb751e",
+  "title": "OSAL test project for the RoboMaster Type A board (STM32F427, CMake)",
+  "url": "https://github.com/KaminDeng/dp_stm32f427_dev_cmake",
+  "cat": "embedded/frameworks",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "code",
+  "desc": "CMake and GCC project that runs the dp_osal operating system abstraction layer on the STM32F427IIH, with test threads, heap monitoring and an LED demo. The doc folder holds the Type A board schematic and part placement PDFs.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "dp_stm32f427_dev - STM32F427开发项目",
+  "files": [
+   {
+    "name": "Type A board schematic (PDF)",
+    "url": "https://github.com/KaminDeng/dp_stm32f427_dev_cmake/blob/master/doc/RoboMaster%20%E5%BC%80%E5%8F%91%E6%9D%BFA%E5%9E%8B%20%E5%8E%9F%E7%90%86%E5%9B%BE.pdf"
+   },
+   {
+    "name": "Type A board part placement map (PDF)",
+    "url": "https://github.com/KaminDeng/dp_stm32f427_dev_cmake/blob/master/doc/RoboMaster%20%E5%BC%80%E5%8F%91%E6%9D%BFA%E5%9E%8B%20%E4%BD%8D%E5%8F%B7%E5%9B%BE.pdf"
+   },
+   {
+    "name": "dp_osal library (GitHub)",
+    "url": "https://github.com/KaminDeng/dp_osal"
+   }
+  ]
+ },
+ {
+  "id": "57c51a56",
+  "title": "Ossian: combined vision and control framework for robots on Nvidia TX2",
+  "url": "https://bbs.robomaster.com/article/8457",
+  "cat": "embedded/frameworks",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Library and robot program for combined vision and control, with hardware abstraction, debug tools and a thread-safe event-driven design. Tested on Nvidia TX2. The team took first prize in the infantry event at the 2021 Central regional.",
+  "team": "Nautilus (Wuhan Institute of Technology)",
+  "season": 2021,
+  "lang": "zh",
+  "license": "GPL-3.0-or-later per the post; GitHub shows the repo as GPL-2.0",
+  "minor": true,
+  "orig": "【RM2021-Ossian机器人视控一体框架开源】武汉工程大学-Nautilus",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/StephanXu/Ossian"
+   },
+   {
+    "name": "RM2021 Hubei salon talk 02 (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1vZ4y1w7EU"
+   }
+  ]
+ },
+ {
+  "id": "2b38782d",
+  "title": "Owltech FreeRTOS application template with Docker build",
+  "url": "https://github.com/RobomasterOwltech/AppCodeTemp",
+  "cat": "embedded/frameworks",
+  "kind": "template",
+  "desc": "Starter project for FreeRTOS tasks on top of the team's own middleware. Builds with make and arm-none-eabi-gcc in a dev container; the README's sample build targets STM32F407. Boards are switched through a robotConfig submodule branch.",
+  "team": "Owltech (Guadalajara, Mexico)",
+  "lang": "en",
+  "minor": true,
+  "orig": "AppCodeTemp"
+ },
+ {
+  "id": "4954bdff",
+  "title": "Preconfigured uC/OS-III for IAR",
+  "url": "https://bbs.robomaster.com/article/2942",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "RAR archive with the uC/OS-III real-time kernel already set up for the IAR toolchain. The post does not name the target chip or kernel version.",
+  "season": 2017,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】配好的ucosIII（IAR版）分享",
+  "files": [
+   {
+    "name": "ucosiii.rar",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201701/16/143951f874bl2m4z2j8q87.rar/ucosiii.rar"
+   }
+  ]
+ },
+ {
+  "id": "80bd1d35",
+  "title": "Purdue RoboMaster legacy control base (STM32, FreeRTOS)",
+  "url": "https://github.com/PurdueRM/control-base",
+  "cat": "embedded/frameworks",
+  "also": [
+   "teams/north-america"
+  ],
+  "kind": "code",
+  "desc": "Archived C code shared by Purdue's robots, with algorithm, BSP and device folders. The English README covers VSCode, Arm GCC and OpenOCD setup on Windows, macOS and Linux, plus a GM6020 motor config example and debugging fixes.",
+  "team": "BoilerBots (Purdue University)",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "control-base",
+  "files": [
+   {
+    "name": "Team website",
+    "url": "https://purduerm.org/"
+   }
+  ]
+ },
+ {
+  "id": "cfb0cdd6",
+  "title": "Purdue Type-C board firmware template (STM32F407)",
+  "url": "https://github.com/PurdueRM/typec-board-base",
+  "cat": "embedded/frameworks",
+  "kind": "template",
+  "desc": "Starter project for the RoboMaster Type-C board: CubeMX .ioc, HAL drivers, FreeRTOS and a Makefile. README covers VSCode builds and CMSIS-DAP debugging on Windows and Mac, but the .vscode folder is not in the repo.",
+  "team": "BoilerBots (Purdue University)",
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "8a365dcf",
+  "title": "ramenx: reactive message-flow operators for Zephyr RTOS",
+  "url": "https://github.com/RobotPilots-SZU/ramenx",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C++ extension of the Zubax ramen messaging library. Adds message queues, thread bridging, and stream operators such as combine, window, hysteresis, deadband and gate, with ztest projects. Most timer operators are still unfinished.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "Ramanx | Raman Extension for Zephyr RTOS",
+  "files": [
+   {
+    "name": "Upstream ramen library",
+    "url": "https://github.com/Zubax/ramen"
+   }
+  ]
+ },
+ {
+  "id": "37413b82",
+  "title": "RM-EC-SharedLib-2026: small C library set for RoboMaster firmware",
+  "url": "https://github.com/inaku-Gyan/RM-EC-SharedLib-2026",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C modules sorted into communication, data structures, utilities and the official video transmission module. The README is one line, so expect to read the source. Archived and read-only since May 2026.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "RoboMaster 电控常用功能库"
+ },
+ {
+  "id": "8101935a",
+  "title": "RM2022 drone gimbal firmware framework for the RoboMaster C board",
+  "url": "https://bbs.robomaster.com/article/9055",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/dart-drone-control"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 and FreeRTOS framework in reusable layers with message passing. Covers GM6020 yaw, GM3510 pitch, Snail friction wheels and BMI088. Unfinished: paused after three drone crashes.",
+  "team": "Ares (Northeast Forestry University)",
+  "season": 2022,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "【RM2022-云台程序框架开源】东北林业大学Ares战队",
+  "files": [
+   {
+    "name": "Source code (GitHub)",
+    "url": "https://github.com/ittuann/RoboMaster_UAV-Gimbal_Ares2022"
+   },
+   {
+    "name": "Project page",
+    "url": "https://ittuann.github.io/2022/08/17/RMGimbal.html"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/ittuann/RoboMaster-NEFU-Ares-UAVGimbal"
+   }
+  ]
+ },
+ {
+  "id": "5be8a7c7",
+  "title": "RM2023MBF: starter firmware framework for STM32F103C8T6 campus contest robots",
+  "url": "https://github.com/Fanch945/Campus-Challenge-of-RoboMaster-2022Aut",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Simple FreeRTOS-based framework for the Magician STM32F103C8T6 board, in a repo named for a fall 2022 campus contest. Wraps thread creation, controller input, PWM and ADC. Keil MDK project with a short English usage guide.",
+  "season": 2023,
+  "lang": "en",
+  "minor": true,
+  "orig": "Campus-Challenge-of-RoboMaster-2022Aut"
+ },
+ {
+  "id": "7d9edba5",
+  "title": "RM2027-EC: layered firmware with PC-side tests for a campus contest robot (unfinished)",
+  "url": "https://github.com/qingchunxiangbei/RM2027-EC",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Unfinished C/C++ code in strict layers: hardware-free PID, mecanum and gimbal math, HAL wrappers for AT8236 motors, encoders and servos, and PC-side tests. Board drivers are only declared and app logic is a skeleton.",
+  "season": 2027,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM2027-EC · 电控组主仓库"
+ },
+ {
+  "id": "908a85d9",
+  "title": "Robo-Rust: RoboMaster firmware framework in Rust on Embassy",
+  "url": "https://github.com/XiaoPengYouCode/Robo-Rust",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Robot firmware framework that uses Embassy async tasks and aims for safer multitasking. The README states goals only and does not list supported boards or motors. Last push April 2025.",
+  "team": "3SE (Southeast University)",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "Robo-Rust"
+ },
+ {
+  "id": "4fb6721f",
+  "title": "RobotPilots C++ firmware template",
+  "url": "https://github.com/SiChiTong/RP_CppTemplate",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Object-oriented STM32 library split into algorithm, communication, device, module and FreeRTOS task layers. Needs a board support package; a CubeMX-based gimbal controller example is included. This copy was last updated in November 2023.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "RP_CppTemplate"
+ },
+ {
+  "id": "61920fd1",
+  "title": "ros2_control hardware definitions for GMaster robots",
+  "url": "https://github.com/GMasterEmbeddedGroup/gary_description",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Small ROS 2 description package. Its urdf/ros2_control folder holds the ros2_control hardware definitions for all of the team's robots. An example of declaring robot hardware for ros2_control. Last updated in 2023.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "gary_description包中包括机器人的描述文件"
+ },
+ {
+  "id": "9c9cd34e",
+  "title": "RP Proto: Protobuf message definitions for robot control, game and module data",
+  "url": "https://github.com/RobotPilots-SZU/rp-proto",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Protobuf schemas split into common, control, game, module, spatial and toplevel packages, with buf, nanopb and Nix tooling. Loads as a Zephyr module that generates nanopb C code.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2027,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RobotPilots 通用协议仓库"
+ },
+ {
+  "id": "75af53dd",
+  "title": "RT-Thread base project for the RoboMaster Type C board",
+  "url": "https://github.com/Solonix-Chu/robomaster-c-template",
+  "cat": "embedded/frameworks",
+  "kind": "template",
+  "desc": "Trimmed RT-Thread board package for the STM32F407 Type C board, with SCons, Keil and IAR project files. Early stage: the README lists UART, CAN, PWM, SPI, BMI088 and PID as not yet supported. Last updated in August 2023.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "STM32F407 Robomaster 开发板C型 BSP",
+  "files": [
+   {
+    "name": "DJI Type C board user manual (PDF)",
+    "url": "https://rm-static.djicdn.com/tem/35228/RoboMaster%20%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf"
+   }
+  ]
+ },
+ {
+  "id": "c78d03b8",
+  "title": "RT-Thread board support and robot code for the RoboMaster C board",
+  "url": "https://github.com/Arcueid-creater/ros2-control-dmboard",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "RT-Thread board support package for DJI's type C board (STM32F407) with Keil, IAR and GCC builds. README marks the onboard BMI088 and IST8310 as unsupported. Robot code in src is based mainly on Hunan University's basic_framework.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "STM32F407 Robomaster 开发板C型 BSP 说明",
+  "files": [
+   {
+    "name": "Type C board user manual (PDF)",
+    "url": "https://rm-static.djicdn.com/tem/35228/RoboMaster%20%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf"
+   }
+  ]
+ },
+ {
+  "id": "8fef2a11",
+  "title": "Rust quickstart for the RoboMaster Type C board using Embassy",
+  "url": "https://github.com/Salfa-04/rm_board_c",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "template",
+  "desc": "Starter Rust workspace for the STM32F407IGH6 board built on embassy-stm32. Has blinky, commu, device and utils folders, an OpenOCD config and a toolchain file. No README, and only three commits.",
+  "lang": "en",
+  "minor": true,
+  "orig": "rm_board_c"
+ },
+ {
+  "id": "6098c238",
+  "title": "SharedTopic: forward LibXR topics to another device over UART",
+  "url": "https://github.com/GUET-PLDX/SharedTopic",
+  "cat": "embedded/frameworks",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Pair of C++ LibXR/xrobot modules. The client packs chosen topics and sends them over UART; the server parses and republishes them with original timestamps. Updates are dropped when buffers are full, with no retry or acknowledgement.",
+  "team": "PLDX (Guilin University of Electronic Technology)",
+  "lang": "both",
+  "minor": true,
+  "orig": "SharedTopic / SharedTopicClient",
+  "files": [
+   {
+    "name": "Sender module (SharedTopicClient)",
+    "url": "https://github.com/GUET-PLDX/SharedTopicClient"
+   }
+  ]
+ },
+ {
+  "id": "e2bb79e5",
+  "title": "SJTU 2023 STM32 control framework (third-party copy)",
+  "url": "https://github.com/ChaiKehang/Inverse-kinematics-practice",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "HAL and FreeRTOS framework for DJI A (STM32F427) and C (STM32F407) boards. Covers motors, IMU, referee, supercap and vision links; builds with Keil or CMake. Single-commit copy; its README does not mention inverse kinematics.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "SJTU Robomaster电控框架（2023版）"
+ },
+ {
+  "id": "3006ff69",
+  "title": "SJTU campus contest firmware framework (STM32F427)",
+  "url": "https://github.com/SJTU-RoboMaster-Team/SchoolFrame",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Starter firmware for SJTU's 2020 campus contest, based on RM_frame2, with Keil, Makefile and CMake files. The changelog calls it unstable. README explains the contest's own referee serial link (2-byte UART packets).",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "lang": "zh",
+  "minor": true,
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/SJTU-RoboMaster-Team/SchoolFrame/blob/main/README.docx"
+   },
+   {
+    "name": "README (docx)",
+    "url": "https://raw.githubusercontent.com/SJTU-RoboMaster-Team/SchoolFrame/main/README.docx"
+   }
+  ]
+ },
+ {
+  "id": "b7a99380",
+  "title": "SJTU campus contest robot firmware framework (2019)",
+  "url": "https://github.com/WanHanxi/RM_frame",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C firmware with CubeMX and Keil projects, adapted from the Jiaolong team's shared robot framework. Motors are set up in one file across two CAN buses. Macros switch on auto-aim, IMU, chassis follow, supercapacitor and power limiting.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "上交RoboMaster校内赛框架 | SJTU Robomaster Robots Competition"
+ },
+ {
+  "id": "3f5a7554",
+  "title": "SJTU JiaoLong 2019 unified robot firmware framework",
+  "url": "https://github.com/1105042987/RM_frame",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "STM32 C code (CubeMX and Keil) shared across robots. Motors are set up per CAN ID; macros switch on auto-aim, supercap, power limit and chassis follow. Includes spreadsheets for bullet drop, calibration and a sentry BOM.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2019,
+  "lang": "zh",
+  "minor": true,
+  "orig": "上海交通大学RoboMaster2019赛季交龙战队机器人代码框架"
+ },
+ {
+  "id": "c4019da9",
+  "title": "SRCSL: hardware-independent control library for simple wheeled robots",
+  "url": "https://bbs.robomaster.com/article/8522",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Commented function library with PID, filters, motor and servo control, chassis, encoder, key, menu, log, timer and buzzer modules. The chassis, motor, encoder, PID and key modules are untested, and it is not thread-safe. Files use GB2312.",
+  "season": 2021,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "【RM2021-个人开源】控制-硬件无关库-SRCSL",
+  "files": [
+   {
+    "name": "GitHub repository",
+    "url": "https://github.com/Silonca/SRCSL"
+   },
+   {
+    "name": "Gitee mirror",
+    "url": "https://gitee.com/silonca/SRCSL"
+   }
+  ]
+ },
+ {
+  "id": "18b8e0ab",
+  "title": "Startup project for the Damiao DM-MC02 (STM32H723) board",
+  "url": "https://github.com/PurdueRM/dm-mc02-board-base",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "CubeMX-generated base for the Damiao DM-MC02 controller board (STM32H723VGT), with the .ioc file, linker script, USB device code and Makefile. Built to be a submodule of Purdue's control-base; has no robot logic of its own.",
+  "team": "BoilerBots (Purdue University)",
+  "lang": "en",
+  "minor": true,
+  "orig": "dm-mc02-board-base"
+ },
+ {
+  "id": "66ed8fa6",
+  "title": "Steering infantry test code on the RM2022CBF framework for the C board",
+  "url": "https://github.com/Dai-DY/Steering_Test",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Keil and CubeMX project for the RoboMaster C board. The README documents the base framework: FreeRTOS threads, DJI CAN motors, PID, PWM, IMU over DMA, USB serial and battery monitoring. It does not explain the steering code itself.",
+  "season": 2026,
+  "lang": "en",
+  "minor": true,
+  "orig": "Steering_Test (RM2022CBF)"
+ },
+ {
+  "id": "cb0b5941",
+  "title": "STM32 HAL template for the RoboMaster C board, in a 2023 Robocon robot repo",
+  "url": "https://github.com/ZBYQAQ/2023-RoboCon-USTL-ZBY",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "Layered STM32F407 HAL project for Keil. README covers EKF attitude estimation, USB link to a mini PC, 500 Hz ballistic solving, and referee protocol V1.4 decoding with custom UI. Published for a provincial Robocon contest.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2023年辽宁省大学生机器人大赛RoboCon-“沙排之王”-辽宁科技大学",
+  "files": [
+   {
+    "name": "Quaternion notes.pdf",
+    "url": "https://github.com/ZBYQAQ/2023-RoboCon-USTL-ZBY/blob/main/Docs/Quaternion.pdf"
+   },
+   {
+    "name": "README.pdf",
+    "url": "https://github.com/ZBYQAQ/2023-RoboCon-USTL-ZBY/blob/main/README.pdf"
+   }
+  ]
+ },
+ {
+  "id": "471b2ffa",
+  "title": "STM32F103 starter template with APP and BSP layers",
+  "url": "https://github.com/gyj0415/stm32f103-Sample-code",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C template for STM32F103 using CubeMX, CLion and FreeRTOS. Board support code covers buzzer, LED, ADC, CAN and UART, with DAPLink and ST-Link configs. README explains setup and the LED and buzzer status signals.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "stm32f103-Sample-code"
+ },
+ {
+  "id": "cbd5da26",
+  "title": "STM32F407 firmware framework for the DJI Type C board, sentry chassis test",
+  "url": "https://github.com/Interweave05/RM2026_Robot_Sentry_ChassisForTEST",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS framework with board support in C, app logic in C++ and separate device drivers. Has gimbal and chassis app modules to fill in, a serial terminal, and gyro calibration saved to flash. Readme warns many features are untested.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM2026_Robot_Sentry_ChassisForTEST"
+ },
+ {
+  "id": "9fbf7eeb",
+  "title": "STM32H723 robot firmware framework for the DM-MC02 board (2025 season)",
+  "url": "https://github.com/TGURM304/RM_Framework_H723",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "FreeRTOS framework split into C board support, device components and C++ app code; you fill in the gimbal and chassis apps. Has a serial terminal and IMU calibration. UART and CAN interfaces were reworked for 2026. Now superseded by trobot.",
+  "team": "304 (Tiangong University)",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "天津工业大学 2025 赛季电控代码框架",
+  "files": [
+   {
+    "name": "trobot (successor framework)",
+    "url": "https://github.com/lym12321/trobot"
+   }
+  ]
+ },
+ {
+  "id": "911a595c",
+  "title": "Team Nirvana fork of the YueLu basic_framework for STM32F407",
+  "url": "https://github.com/TUT-TeamNirvana/basic_framework_LIF",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Fork of Hunan University's three-layer (bsp, module, app) C firmware framework, with CMake presets, Makefile and OpenOCD/J-Link configs. Includes the referee serial protocol PDF V1.9.0 (July 2025). README is still the original.",
+  "team": "Nirvana (Tianjin University of Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "files": [
+   {
+    "name": "Original YueLu basic_framework",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   }
+  ]
+ },
+ {
+  "id": "eab48cdc",
+  "title": "TGURM304 firmware framework for the DJI Type C board (STM32F407)",
+  "url": "https://github.com/TGURM304/RM_Framework_F407",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "FreeRTOS framework with separate app, board support and component layers. Users mainly fill in app_gimbal and app_chassis. Has a serial terminal for gyro calibration and LED status codes. README warns many features are untested.",
+  "team": "304 (Tiangong University)",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "天津工业大学 2025 赛季电控代码框架",
+  "files": [
+   {
+    "name": "Board manual PDF",
+    "url": "https://github.com/TGURM304/RM_Framework_F407/blob/HEAD/board_manual.pdf"
+   },
+   {
+    "name": "Chip manual PDF",
+    "url": "https://github.com/TGURM304/RM_Framework_F407/blob/HEAD/chip_manual.pdf"
+   }
+  ]
+ },
+ {
+  "id": "cc68c2da",
+  "title": "TronOne firmware scaffold for the DAMIAO MC02 (STM32H723) board",
+  "url": "https://github.com/RoboMaster-DLMU-CONE/tronone-h7-scaffold",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C/C++ starter project for the DAMIAO H7 board, built with CMake and Ninja in CLion using Starm-Clang or arm-none-eabi-gcc. Includes OpenOCD and Ozone debug setups. Many README sections are headings only.",
+  "team": "C ONE (Dalian Minzu University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "创一达妙开发板脚手架"
+ },
+ {
+  "id": "fb87a1ce",
+  "title": "uC/OS-III ports for F1 and F4 microcontrollers",
+  "url": "https://bbs.robomaster.com/article/3593",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Two archives with the uC/OS real-time operating system ported to F1 and F4 chips. The author says they were tested and work. No write-up or version details are given.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】UCOSIII 移植",
+  "files": [
+   {
+    "name": "uC/OS port for F4 (rar)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201710/21/154457hfwzfifb2bifwnix.rar/Ucos-F4.rar"
+   },
+   {
+    "name": "uC/OS-III port for F1 (rar)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201710/21/154521t83zi90hn2bqn9ih.rar/UcosIII -F1移植.rar"
+   }
+  ]
+ },
+ {
+  "id": "e2ebf0dd",
+  "title": "Wheel-legged robot firmware skeleton for STM32H723 (chassis and gimbal boards)",
+  "url": "https://github.com/CNYL666/Wheeled_Legged_Robot",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/balance-control",
+   "embedded/state-estimation"
+  ],
+  "kind": "code",
+  "desc": "Layered STM32H723 firmware skeleton on FreeRTOS, built with CMake and GCC. Only a 1 kHz BMI088 attitude task runs. DM8009P and Unitree motor drivers compile but are not wired in, and there is no balance or gimbal control yet.",
+  "lang": "zh",
+  "access": "No license stated",
+  "minor": true,
+  "orig": "Wheeled_Legged_Robot",
+  "files": [
+   {
+    "name": "Chassis project and README",
+    "url": "https://github.com/CNYL666/Wheeled_Legged_Robot/tree/main/Chassis"
+   },
+   {
+    "name": "Gimbal project and README",
+    "url": "https://github.com/CNYL666/Wheeled_Legged_Robot/tree/main/Gimbal"
+   }
+  ]
+ },
+ {
+  "id": "7102fdd8",
+  "title": "XRobot board package for OpenCR 1.0 (STM32F746)",
+  "url": "https://github.com/xrobot-org/BSP-OpenCR-1.0",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "LibXR/XRobot starter project for the OpenCR 1.0 board: CubeMX file, FreeRTOS, USB CDC terminal and CMake presets. Builds as one full firmware image or as a USB DFU bootloader plus matching application.",
+  "team": "XRobot",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "minor": true
+ },
+ {
+  "id": "0fe90777",
+  "title": "XRobot board packages for TI MSPM0G3507 and HPMicro HPM5301",
+  "url": "https://github.com/xrobot-org/bsp-mspm0g3507-mini",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Two bare-metal LibXR/XRobot starter projects for non-STM32 chips: the MSPM0 MINI-D.B.48 board (Cortex-M0+, SysConfig) and the HPM5301EVKLite (RISC-V, HPM SDK v1.13.0). Both build with CMake and pin module versions in a lock file.",
+  "team": "XRobot",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "minor": true,
+  "files": [
+   {
+    "name": "HPM5301EVKLite board package",
+    "url": "https://github.com/xrobot-org/bsp-hpm5301evklite"
+   }
+  ]
+ },
+ {
+  "id": "d2d05d04",
+  "title": "XRobot board support for the RMCS Slave Lite (HPM5361)",
+  "url": "https://github.com/xrobot-org/bsp-rmcs-slave-lite",
+  "cat": "embedded/frameworks",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "code",
+  "desc": "Bare-metal LibXR starting project for a RISC-V board with 4 CAN ports (one shared with JTAG), DBUS input and a BMI088 IMU. Has a pin table and build presets. CAN, SPI and DBUS only get pin and clock setup; the default app is empty.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "minor": true
+ },
+ {
+  "id": "048f174c",
+  "title": "XRobot board support projects for STM32F103 and MSPM0G3519",
+  "url": "https://github.com/xrobot-org/bsp_stm32f103",
+  "cat": "embedded/frameworks",
+  "kind": "template",
+  "desc": "Two starter projects for the XRobot module system: STM32F103RC with FreeRTOS, CubeMX and a USB terminal, and a TI MSPM0G3519 mini board with no OS, set up through SysConfig. The STM32 example blinks a status LED.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "minor": true,
+  "files": [
+   {
+    "name": "MSPM0G3519 project",
+    "url": "https://github.com/xrobot-org/bsp-mspm0g3519-mini"
+   }
+  ]
+ }
+]

@@ -51,4 +51,4 @@ Windows app and single HTML page from team GMASTER for viewing drone CAD, tracki
 - The public copy has only the demo: 65 visible instances and 45 display meshes. The author's two other models, original CAD and rule PDF are excluded. Phones and recipients' computers were not tested.
 - No open-source license is specified. Third-party software and assets keep their own terms.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

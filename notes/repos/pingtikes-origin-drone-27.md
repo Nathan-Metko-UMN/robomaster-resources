@@ -60,4 +60,4 @@ ROS 2 workspace for the RoboMaster 2027 drone: stereo-inertial localization, dep
 - The simulated field is a RMUC 2025 model with walls about 3 m high and 6 added high-contrast columns for visual tracking. Its reference map is for RViz only; the planner does not use it. The real drone has no global position reference on the field.
 - For another airframe, measure the camera IMU-to-body transform, calibrate each drone, and configure a body mask. The existing mask fits only the simulated x500. All four drones share the parameter files, so do not hard-code `uav_id` there.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

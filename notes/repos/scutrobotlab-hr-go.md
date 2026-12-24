@@ -46,4 +46,4 @@ Go backend of a web system that handles a RoboMaster team's yearly recruiting: a
 - The README links two Bilibili videos: a system demo (BV1DC4y1f7Fh) and an RMU 2024 recruiting course talk by SCUT on collecting and using recruiting data (BV1Gh4y1Y73x).
 - It replaces two earlier systems: recruitment (2019) and HR_LV (2020 to 2022). The last repository change listed is 2023-11-26. License is GPL-3.0: if you distribute a modified version, its source must be offered under the same license.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

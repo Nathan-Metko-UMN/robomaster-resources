@@ -6,7 +6,7 @@
 
 Onboard computer workspace for a RoboMaster sentry by RCS, Xiamen University (XMU), 2026 season. It joins Nav2 navigation, armor plate auto-aim, a behavior tree and a serial bridge to the embedded controller. The full launch chain is documented; referee system actions still depend on separate embedded code.
 
-[Repository](https://github.com/RCS-SENTRY/RCS_SENTRY_VISION2026) · C++ · RCS (Xiamen University) · 2026 · license: not stated · last change 2026-06-29
+[Repository](https://github.com/RCS-SENTRY/RCS_SENTRY_VISION2026) · C++ · RCS (Xiamen University) · 2026 · license: not stated · last change 2026-06-29 · **[Code tour](../code-tours/rcs-sentry-rcs-sentry-vision2026.md)**
 
 ## What you need
 
@@ -59,4 +59,4 @@ Onboard computer workspace for a RoboMaster sentry by RCS, Xiamen University (XM
 - No license is stated for the repository as a whole. The bundled SMBU navigation code is Apache-2.0. The README also credits CSU's FYT2024_vision.
 - The README gives no measured accuracy, speed or match results, and does not name the computer or camera model. `SENTRY_BT_HOTFIX_PLAN.md` in the root suggests the behavior tree was still being patched.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

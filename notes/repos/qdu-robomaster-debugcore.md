@@ -46,4 +46,4 @@ Header-only C++ library from QDU-Robomaster (Qingdao University) that gives a fi
 - The README gives no standalone build steps, supported boards, LibXR version, or figures for memory or CPU cost.
 - Licensed under Apache-2.0. The repository was created 2026-02-15 and last changed 2026-10-11.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

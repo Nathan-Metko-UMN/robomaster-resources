@@ -51,4 +51,4 @@ ESP32 firmware reads four VL53L0X time-of-flight distance sensors and a ROS 2 no
 - Known issue: there is no hardware alert when a sensor fails to initialize. A buzzer is planned.
 - No license is stated. The README also gives no ROS 2 distribution, library versions, update rate or measured accuracy.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

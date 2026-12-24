@@ -55,4 +55,4 @@ Python tool by GitHub user WEIFENG2333 that turns speech in a video into subtitl
 - The README does not state the Python version, hardware needs, processing speed or usage limits of the free services.
 - License is GPL-3.0. Last change listed is 2026-09-12.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

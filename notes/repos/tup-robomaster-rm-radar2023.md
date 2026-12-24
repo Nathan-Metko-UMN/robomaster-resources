@@ -58,4 +58,4 @@ C++ radar station program by T-UP (Shenyang Aerospace University). It fuses one 
 - The README gives no accuracy, range or frame rate figures. It links a Bilibili video of recognition in a match.
 - License is GPL-3.0: distributed programs that include this code must also be released under GPL-3.0 with source.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

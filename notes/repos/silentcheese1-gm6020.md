@@ -54,4 +54,4 @@ STM32F407 firmware that makes a GM6020 motor follow a sine wave in speed or in p
 - No license is stated. Ask the author before reusing the code.
 - The repository was created and last changed on 2026-10-18, so there is no visible history of maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

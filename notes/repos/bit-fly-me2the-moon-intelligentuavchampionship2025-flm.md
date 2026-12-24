@@ -52,4 +52,4 @@ ROS Noetic software that flies a simulated drone through DJI's autonomous drone 
 - The README does not give the workspace build command, the acados version or the full dependency list. Check `startup_flow.md` for these.
 - GitHub reports the license as NOASSERTION. Read `LICENSE` before reusing code. The last change was 2026-03-15.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

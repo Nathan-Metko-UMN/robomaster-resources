@@ -41,4 +41,4 @@ STM32F407 C firmware for a rail-running sentry with an upper and a lower gimbal,
 - The team's stated future work is closer integration of vision and control, plus more sensors covering more directions, to improve rail driving and hit performance.
 - License is Apache-2.0. The last recorded change was 2021-09-21.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

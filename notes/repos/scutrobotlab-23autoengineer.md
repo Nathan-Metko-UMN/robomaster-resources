@@ -48,4 +48,4 @@ Vision and arm-planning code that lets an engineer robot pick up gold ore and pl
 - The README lists three open tasks: deploying the ore recognition model, raising the exchange success rate and improving path planning. It gives no success rate, timing or accuracy figures.
 - No build, training or launch steps in the README. The file list, which was cut off, shows dataset tools but no EfficientPose code, weights or slot detector. Commercial use needs the authors' permission; no overall license is stated, but `Linemod-Real` and `BlenderProc` have their own.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

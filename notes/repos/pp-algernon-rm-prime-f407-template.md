@@ -48,4 +48,4 @@ Embedded control firmware for the 2026 season infantry robot of team PRIME (Wuha
 - The README gives no test results, control rates or tuning values.
 - Most of the 492 files in `CppResource/` appear to be bundled ETL headers, so the team's own code is much smaller than the file count suggests.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

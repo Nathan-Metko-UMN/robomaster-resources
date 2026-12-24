@@ -46,4 +46,4 @@ A collection by GitHub user wxr-npu of attitude estimation source code and Chine
 - The README mentions timing measurements and optimization notes for the F4 project on H7 and H4 chips but gives no figures. It also gives no accuracy or drift results.
 - No license is stated for the collection. The two STM32 folder names look like downloaded copies of other repositories, so check the original sources for license terms and newer versions.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

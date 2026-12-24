@@ -57,4 +57,4 @@ Python demo that tracks the power rune's center R and blades in video using only
 - The README describes no camera driver, pose solving, embedded controller link or ROS interface. A team would need to add these to use it on a robot.
 - MIT license. Last change was 2023-11-18, so check it against the current power rune before use. Test videos are not in the repository.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

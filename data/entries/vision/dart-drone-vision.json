@@ -1,0 +1,845 @@
+[
+ {
+  "id": "fe1f1ab0",
+  "title": "ARUW drone vision for spinning target plates",
+  "url": "https://gitlab.com/aruw/controls/drone-cv",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "Python vision code for the drone side competition. Detects the spinning plates with an included ONNX or PyTorch model, estimates plate and outpost position, and sends turret targets over UART. Includes an image labelling helper.",
+  "team": "ARUW (University of Washington)",
+  "season": 2026,
+  "lang": "en",
+  "license": "AGPL-3.0",
+  "best": true
+ },
+ {
+  "id": "b3016963",
+  "title": "Dart guide-light vision in C++20 without ROS",
+  "url": "https://github.com/Aurora-UJS/dart_vision",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "Green-light detection, Kalman tracking, PnP and 1 kHz serial output in one process. Builds for x86 and 32-bit ARM such as RV1106. Includes video replay without hardware, a calibration tool, unit tests and systemd scripts.",
+  "team": "AURORA (Jiangsu University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "dart_vision",
+  "files": [
+   {
+    "name": "Reference: rmvision_dart",
+    "url": "https://github.com/PnX-HKUSTGZ/rmvision_dart"
+   },
+   {
+    "name": "Reference: wust_dart_vision",
+    "url": "https://github.com/WUST-RM/wust_dart_vision"
+   },
+   {
+    "name": "Reference: wust_dart_rack",
+    "url": "https://github.com/WUST-RM/wust_dart_rack"
+   },
+   {
+    "name": "Reference: WMJ RM2025 dart technical report",
+    "url": "https://bbs.robomaster.com/article/809863"
+   }
+  ]
+ },
+ {
+  "id": "c17d6094",
+  "title": "HERO RM2026 onboard dart vision on LicheeRV Nano (HIT Weihai)",
+  "url": "https://github.com/Ruakker/dart_vision_26",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "embedded/dart-drone-control",
+   "mechanical/dart"
+  ],
+  "kind": "code",
+  "desc": "C11 code for a guided-dart seeker on a LicheeRV Nano (SG2002) with a GC4653 camera. NPU detection, two classical vision checks on the CPU and a Kalman tracker run at 83 FPS at 320x320; angles go out by serial. Adds RTSP view and H.264 recording.",
+  "team": "HERO (Harbin Institute of Technology, Weihai)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT (some third-party files differ)",
+  "best": true,
+  "orig": "【RM2026 - 基于 LicheeRV Nano 的镖体视觉系统】哈尔滨工业大学（威海）HERO 战队",
+  "files": [
+   {
+    "name": "Demo video",
+    "url": "https://www.bilibili.com/video/BV1Jf7f6UEdA/"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1972727"
+   },
+   {
+    "name": "Full guided dart release (forum)",
+    "url": "https://bbs.robomaster.com/article/1884423"
+   }
+  ]
+ },
+ {
+  "id": "d8c49237",
+  "title": "PnX dart vision: guide light detection with Livox range fusion (ROS 2)",
+  "url": "https://github.com/PnX-HKUSTGZ/rmvision_dart",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "ROS 2 C++ stack that finds the green guide light with two cameras, fuses Livox points for angle and distance to base or outpost, and sends it over serial. Includes video replay without hardware, rosbag recording and barcode dart ID input.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "PnX Dart Vision"
+ },
+ {
+  "id": "d8da95a5",
+  "title": "RM2024 dart launcher auto-aim: green light detection and yaw tracking code",
+  "url": "https://bbs.robomaster.com/article/54097",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "embedded/dart-drone-control"
+  ],
+  "kind": "code",
+  "desc": "Vision and control code for a dart launcher that follows the moving base target. A neural network finds the green light, and its pixel offset from an origin set in the three-minute setup drives a yaw PID. The linked GitHub repo has a README and documents.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT in the repo; the post and README say no commercial use without permission",
+  "best": true,
+  "orig": "【RM2024赛季-飞镖镖架制导设计方案】深圳大学-RobotPilots",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/Elucidater01/2024_Dart_Algorithm"
+   },
+   {
+    "name": "Launcher guidance design report (PDF)",
+    "url": "https://github.com/Elucidater01/2024_Dart_Algorithm/blob/main/%E9%A3%9E%E9%95%96%E9%95%96%E6%9E%B6%E5%88%B6%E5%AF%BC%E8%AE%BE%E8%AE%A1%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Dart operating guide (PDF)",
+    "url": "https://github.com/Elucidater01/2024_Dart_Algorithm/blob/main/%E9%A3%9E%E9%95%96%E6%93%8D%E4%BD%9C.pdf"
+   }
+  ]
+ },
+ {
+  "id": "fde95e75",
+  "title": "2026 dart launcher guidance workspace with stereo cameras and YOLO (ROS 2)",
+  "url": "https://github.com/0X5A0X480X52/Dart_2026_ws",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace built on Shenzhen University's dart launcher guidance code. Runs OpenVINO YOLO on left and right cameras, with stereo ranging, KF/EKF/IMM filters, a serial driver, and Hikvision, Daheng and MindVision camera drivers.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "Dart 2026 Workspace",
+  "files": [
+   {
+    "name": "Shenzhen University base code (2024)",
+    "url": "https://github.com/Elucidater01/2024_Dart_Algorithm.git"
+   }
+  ]
+ },
+ {
+  "id": "13ebe2f4",
+  "title": "Dart auto-aim with YOLO11n and version notes, 2025 season",
+  "url": "https://github.com/GGbbond/MA2025_darts",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "Python code to find the green guide light, with YOLO11n in PT, ONNX and OpenVINO form; the README does not say if it was custom trained. Notes explain why color thresholds failed in bright scenes. Version 4.2 uses a Hikvision camera.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "MA2025飞镖自瞄"
+ },
+ {
+  "id": "f065aec3",
+  "title": "Dart guide-light tracking in C++ with OpenVINO",
+  "url": "https://github.com/meterCat/Dart",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "Finds the dart guide light with an OpenVINO model on a Hikrobot camera, smooths it with a OneEuro filter and sends yaw error over serial. Lock-free multithreaded pipeline, MCAP recording for Foxglove. Model files included.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "Dart —— RoboMaster 视觉自瞄系统"
+ },
+ {
+  "id": "5ad3180a",
+  "title": "Dart launcher guide-light detection and tracking (ROS 2)",
+  "url": "https://github.com/Xsxin1/Dart_auto_aiming",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "Detects and tracks the guide light for a dart launcher, using the rm_vision framework and a Hikrobot camera driver. Has serial, TF and launch packages for ROS 2 Humble. The author tested it only in a mid-season review.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster 引导灯自瞄系统",
+  "files": [
+   {
+    "name": "rm_vision (base framework)",
+    "url": "https://github.com/chenjunnn/rm_vision"
+   },
+   {
+    "name": "Hikrobot camera ROS 2 driver",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/hik_camera_ros2_driver"
+   }
+  ]
+ },
+ {
+  "id": "a419348c",
+  "title": "Dart launcher vision guidance on ROS 2 Humble",
+  "url": "https://github.com/FJNUpikachu/RM_PKA_2025_DartRack_AutoAim",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "C++ ROS 2 packages for aiming the dart launcher: camera, detector, solver, serial link to the control board, and autostart. README covers build, launch and Foxglove debugging, but is marked under construction with gaps.",
+  "team": "PKA Team (Fujian Normal University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "RM_PKA_2025_DartRack_AutoAim"
+ },
+ {
+  "id": "b98718b9",
+  "title": "Dart stereo vision: green target ranging and yaw aiming over USB",
+  "url": "https://github.com/VINCENT-WHO/GUIDED-DART",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "embedded/dart-drone-control"
+  ],
+  "kind": "code",
+  "desc": "C++17/OpenCV code for two Hikrobot cameras: HSV green-circle detection, triangulated distance, stereo calibration tool, and 8-byte USB yaw packets to and from a C board. Yaw does not use the distance, whose accuracy is unverified.",
+  "team": "Team Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
+  "lang": "zh",
+  "orig": "GUIDED-DART | 绿色圆点双目动态测距"
+ },
+ {
+  "id": "0dc96a4c",
+  "title": "Dart trajectory detection and tracking on a Raspberry Pi 3B+",
+  "url": "https://github.com/illini-robomaster/dart_2025_trajectory",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "Python and OpenCV tool that finds a glowing red dart head by HSV color, draws its flight path and records MP4. Uses a MindVision MV-SUA133GC USB 3.0 camera; about 40 FPS at 640x480. Includes a headless version and a green LED tuner.",
+  "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
+  "lang": "zh",
+  "orig": "dart_2025_trajectory"
+ },
+ {
+  "id": "92d6fdfd",
+  "title": "Detecting incoming darts by their infrared signal: ideas and a camera test",
+  "url": "https://bbs.robomaster.com/article/760717",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "mechanical/gimbal"
+  ],
+  "kind": "article",
+  "desc": "Proof of concept for spotting darts: a 50 RMB USB camera with its IR-cut filter removed and an IR-pass filter added shows the dart head as white on near black. Also proposes a yaw-pitch-yaw gimbal to avoid overhead lock. No code.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "关于飞镖反导识别与锁定的一些想法",
+  "files": [
+   {
+    "name": "Test video (mp4)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6d926bbab9714a6e85b5ffcdf32431721752833188128/VID_20250718_180538.mp4"
+   }
+  ]
+ },
+ {
+  "id": "340a17d5",
+  "title": "Drone that finds a green guide light and rams an armor plate (PX4, LicheeRV Nano)",
+  "url": "https://github.com/HDU-PHOENIX/Quadrotor_aim",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "C++ for a LicheeRV Nano (SG2002) with a GC4653 camera. Detects the light, estimates range, and sends PX4 velocity setpoints over MAVLink 2 through search, track, climb, attack and landing states. The final strike is open loop.",
+  "team": "PHOENIX (Hangzhou Dianzi University)",
+  "lang": "zh",
+  "orig": "无人机引导灯辅助撞击 Armor"
+ },
+ {
+  "id": "d81a7a57",
+  "title": "Fast 3D dart localization by triangulating keypoints",
+  "url": "https://blog.csdn.net/weixin_30328063/article/details/97605971",
+  "cat": "vision/dart-drone-vision",
+  "kind": "article",
+  "desc": "Skips dense matching: a modified YOLOv5s finds the dart, only key points are undistorted, then SVD with RANSAC solves the 3D position. Reports 8 ms per frame on a Jetson Xavier NX, down from 68 ms. Includes industrial camera tuning.",
+  "lang": "zh",
+  "orig": "别再只做图像识别了！聊聊RM比赛中飞镖检测的‘三角测量’优化思路"
+ },
+ {
+  "id": "7ac002da",
+  "title": "FPGA dart vision that tracks the green guide light",
+  "url": "https://bbs.robomaster.com/article/9028",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "mechanical/dart"
+  ],
+  "kind": "code",
+  "desc": "Pipelined FPGA design on a Zynq-7020 with a color MT9V034 global-shutter camera (240x240, 132 fps). Thresholds RGB to find the green guide light and outputs its position. Tested on a bench; a dart-sized board was still planned.",
+  "season": 2022,
+  "lang": "zh",
+  "orig": "【RM2022-飞镖视觉1.0开源】基于FPGA和传统视觉的光点追踪"
+ },
+ {
+  "id": "bcda1268",
+  "title": "LicheeRV Nano system image builds with updated camera sensor support",
+  "url": "https://github.com/scpcom/LicheeSG-Nano-Build",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "tool",
+  "desc": "Third-party SD card images and build scripts for small Sophgo cv181x/sg200x boards such as LicheeRV Nano and Milk-V Duo256/DuoS. Adds camera sensor configs. Team HERO's dart vision code is built on it.",
+  "lang": "en",
+  "orig": "scpcom/LicheeSG-Nano-Build",
+  "files": [
+   {
+    "name": "Image downloads",
+    "url": "https://github.com/scpcom/LicheeSG-Nano-Build/releases/"
+   }
+  ]
+ },
+ {
+  "id": "66b4416c",
+  "title": "LiDAR and camera ranging to the base guide light for darts and hero lob shots",
+  "url": "https://github.com/BreCaspian/LaserGuidance",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "ROS 2 Humble C++ node. Finds the green light by HSV threshold, fits a RANSAC plane to Livox Mid-70 points and intersects the camera ray, then applies a 3D Kalman filter. About 1 cm jitter in short indoor tests; 28 m not tested.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "orig": "ROBOMASTER-2026-华北理工大学HORIZON战队-激光测距方案"
+ },
+ {
+  "id": "31d5efc6",
+  "title": "OpenMV guide-light detection for guided darts with targets under 5 pixels",
+  "url": "https://bbs.robomaster.com/wiki/36213326/1699750",
+  "cat": "vision/dart-drone-vision",
+  "kind": "article",
+  "desc": "Optimizes guide-light detection on a slow OpenMV camera, where the light is under 5 px at about 15 m. Uses a sliding-window median filter to protect frame rate. Handheld tests on a linked page: 91% average recognition with an OV5640.",
+  "team": "Du Xing (Xi'an Jiaotong University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "2.4.3.2 视觉识别优化",
+  "files": [
+   {
+    "name": "Problem analysis",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699751"
+   },
+   {
+    "name": "Dart software test results",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699785"
+   }
+  ]
+ },
+ {
+  "id": "f1a32c96",
+  "title": "RM2026 dart launcher yaw aiming program",
+  "url": "https://github.com/Insely/26_Dart_Vision",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "Dart aiming program using HSV thresholds and a minimum-area filter, with serial output. YAML files set camera, detector and serial options. Has a demo video mode, a run script and a yaw offset calibration step for the outpost.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "26赛季飞镖自瞄方案"
+ },
+ {
+  "id": "18ccb3da",
+  "title": "RM2026 dart system: two-camera ranging and guidance method (PDF)",
+  "url": "https://bbs.robomaster.com/article/1942708",
+  "cat": "vision/dart-drone-vision",
+  "kind": "pdf",
+  "desc": "PDF write-up of the team's two-camera distance measurement and front-end guidance method for its 2026 dart system. The post itself gives no results and attaches no source code.",
+  "team": "qiqi (Shandong University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM2026飞镖系统双目测距及前端制导开源】山东理工大学齐奇战队",
+  "files": [
+   {
+    "name": "Stereo ranging and front-end guidance (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/984e42cca2734a7ea1ab1118e2f6eccb1787610913626/山东理工大学双目测距及飞镖系统前端制导方法开源.pdf"
+   }
+  ]
+ },
+ {
+  "id": "9d5388d3",
+  "title": "RM2027 aerial robot vision prototype for armor ramming",
+  "url": "https://github.com/Ryon-droid/RM2027_Aerial_Vision",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "Python bench prototype for the 2027 drone. Finds armor light bars and the green guide light, solves plate pose with IPPE PnP, tracks it, and sends a 62-byte target packet over UART. Tested only on synthetic images so far.",
+  "season": 2027,
+  "lang": "zh"
+ },
+ {
+  "id": "fdc48cd1",
+  "title": "RMDartsVision: onboard dart vision on a Raspberry Pi Zero W",
+  "url": "https://github.com/gaowanlu/RMDartsVision",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "C++ and OpenCV 3 code that finds the green guide light by thresholding and sends its position over serial. Dropped in-season for lack of a working control scheme. README calls the Pi Zero too slow and suggests OpenMV or a Pi CM4.",
+  "team": "Evolution (Guilin University of Electronic Technology)",
+  "season": 2021,
+  "lang": "zh",
+  "license": "MIT per README; forum post says non-commercial, credit required",
+  "orig": "飞镖视觉 RMDartsVision",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/8466"
+   },
+   {
+    "name": "CSDN",
+    "url": "https://blog.csdn.net/qq_45812941/article/details/118649711"
+   }
+  ]
+ },
+ {
+  "id": "40865ff6",
+  "title": "Talk: dart target recognition and control at Beijing Institute of Technology (2026)",
+  "url": "https://www.bilibili.com/video/BV1bC8A6vESR/",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "embedded/dart-drone-control",
+   "media/talks"
+  ],
+  "kind": "video",
+  "desc": "21-minute talk from the RMUC 2026 Young Engineers Conference. A candidate for the RM AWARD presents a target recognition and control platform for darts.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RMUC 2026 青工会 RM AWARD候选人分享 北京理工大学 飞镖目标识别控制平台"
+ },
+ {
+  "id": "9792998f",
+  "title": "TUP 2026 dart launcher vision code",
+  "url": "https://github.com/tup-robomaster/tup_dart_2026",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "OpenCV target detection for the dart launcher with a Daheng camera; the SDK is bundled. Includes config files, sample images and three detection test programs. The authors found aim_test_v2 worked best. Built on the team's 2025 code.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "tup_dart_2026 沈阳航空航天大学 TUP 机器人俱乐部 2026 赛季飞镖系统视觉与控制代码"
+ },
+ {
+  "id": "9468cd70",
+  "title": "Vision guidance for a dart launcher",
+  "url": "https://bbs.robomaster.com/wiki/21739808/848160",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "embedded/dart-drone-control"
+  ],
+  "kind": "article",
+  "desc": "Technical document for a multithreaded Python and OpenCV system that aims the dart launcher: Hikvision MVS camera capture, target detection, PID with low-pass filtering, serial link and touchscreen tuning.",
+  "team": "PIP (Beijing University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.3.2.1 基于视觉感知的飞镖镖架制导方案",
+  "files": [
+   {
+    "name": "Main wiki (section 3.3.2.1)",
+    "url": "https://bbs.robomaster.com/wiki/21739808"
+   }
+  ]
+ },
+ {
+  "id": "55bb03ef",
+  "title": "Yunqian team 2026 drone auto-aim source",
+  "url": "https://github.com/ChenYouYuan0413/yq_drone_vision",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "ROS 2 packages for a competition drone: auto-aim, Hikrobot camera, serial driver, gimbal description, recording and classifier training. Based mainly on FaterYU's rm_vision. README has no build steps or algorithm notes.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "ROBOMASTER 2026云嵌战队视觉组无人机自瞄仓库",
+  "files": [
+   {
+    "name": "Base project: FaterYU rm_vision",
+    "url": "https://github.com/FaterYU/rm_vision"
+   }
+  ]
+ },
+ {
+  "id": "c1496485",
+  "title": "2017 drone code for automatic landing and base targeting",
+  "url": "https://github.com/KondeU/SEU2017RoboMaster",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "C code for a RoboMaster 2017 drone that lands itself and recognizes and fires at the enemy base. Separate folders hold the regional (P) and national final (G) versions. The README has no build or hardware notes.",
+  "team": "Southeast University",
+  "season": 2017,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "SEU2017RoboMaster：2017年RoboMaster大赛无人机自动降落与基地识别打击"
+ },
+ {
+  "id": "afd89a13",
+  "title": "Dart vision code for aiming at the random fixed target",
+  "url": "https://github.com/ssRhy/RM-Dart-Vision",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "C++ dart auto-aim for the random fixed target. Uses OpenVINO detection, a Hikvision camera, a serial link and One Euro filter tracking, plus a Python script that mocks angle control. README is only a heading; dart.tree lists modules.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "access": "Almost no documentation",
+  "minor": true,
+  "orig": "随机固定靶自瞄算法"
+ },
+ {
+  "id": "9b7f8dfc",
+  "title": "Dart vision: outpost guide light detection with OpenVINO",
+  "url": "https://github.com/lvxingma-web/Dart",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "C++ program that finds the outpost guide light for dart aiming. Uses OpenVINO inference, a Hikrobot camera, One Euro filter tracking, serial output with CRC and a thread pool. Includes a yolov8n.pt weights file and a startup script.",
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "Dart"
+ },
+ {
+  "id": "e7603eab",
+  "title": "Dart vision: simple detector for the base guide light",
+  "url": "https://github.com/SPR-Algorithm/easy-base-detector",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "Small Python program that finds the guide light on the base, for dart aiming. Uses a MindVision industrial camera; the Linux SDK archive, a YAML config and an example image are in the repo. The README is only two lines.",
+  "team": "SPR (China University of Petroleum, Beijing)",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "easy-base-detector 简单的飞镖基地引导灯识别系统"
+ },
+ {
+  "id": "7fe8c568",
+  "title": "Drone landing pad detection for RoboMaster 2017",
+  "url": "https://github.com/anhpngt/landingSite",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "Python script that finds the red or blue circled-cross landing pad from a drone camera. The repo also holds a RANSAC C++ file and several video files. Written for the 2017 competition, so the target may not match current fields.",
+  "season": 2017,
+  "lang": "en",
+  "minor": true,
+  "orig": "anhpngt/landingSite"
+ },
+ {
+  "id": "3c9af046",
+  "title": "FJUT 2026 dart guide light detector",
+  "url": "https://github.com/typical-motion/Dart",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "C++ program that detects the outpost guide light for dart aiming. Uses OpenVINO inference, a One Euro filter, a Hikrobot camera and a serial link. README lists only the file tree, with no setup steps. Includes a yolov8n.pt weight file.",
+  "team": "Kael Vanguard (Fujian University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "飞镖识别引导灯"
+ },
+ {
+  "id": "f0b8674d",
+  "title": "HKUST 2017 team code: drone auto-landing, base tracking, rune digits, stage climbing",
+  "url": "https://github.com/bobbyshashin/RoboMasters",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "autonomy/drone-autonomy",
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Monorepo: ROS Indigo drone auto-landing with DJI Onboard SDK, circle detector and vision PID; base-robot target tracking on a Manifold; rune digit reading with tiny_dnn; STM32F4 stage-climbing lift; and a Manifold setup manual.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2017,
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "Drone ROS workspace",
+    "url": "https://github.com/bobbyshashin/RoboMasters/tree/master/drone/catkin_ws/src"
+   },
+   {
+    "name": "Base-robot vision",
+    "url": "https://github.com/bobbyshashin/RoboMasters/tree/master/base"
+   },
+   {
+    "name": "Rune digit recognition",
+    "url": "https://github.com/bobbyshashin/RoboMasters/tree/master/infantry/rune"
+   },
+   {
+    "name": "STM32 lift and stage climbing",
+    "url": "https://github.com/bobbyshashin/RoboMasters/tree/master/RnD_log/Lucis_Mark/user"
+   },
+   {
+    "name": "Manifold setup manual",
+    "url": "https://github.com/bobbyshashin/RoboMasters/blob/master/Manifold_Setup_Manual.md"
+   }
+  ]
+ },
+ {
+  "id": "fe1134c7",
+  "title": "Newlegends RM2025 dart auto-aim code",
+  "url": "https://github.com/October-Vision/Newlegends_Dart",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "C++ CMake project for dart aiming in the 2025 season, with source and config folders. Published as a single commit; the README is only a title, so expect to read the code to learn the method and hardware.",
+  "team": "New Legends (Ningbo University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "2025赛季newlegnds飞镖自瞄代码"
+ },
+ {
+  "id": "cd5f025b",
+  "title": "OpenMV color blob detection and ranging as a dart guidance idea",
+  "url": "https://blog.csdn.net/weixin_44165203/article/details/106157692",
+  "cat": "vision/dart-drone-vision",
+  "kind": "article",
+  "desc": "Shows how to detect green and red blobs on an OpenMV camera, set color thresholds, use the find_blobs parameters and estimate distance. Offered as one approach to dart guidance.",
+  "season": 2020,
+  "lang": "zh",
+  "minor": true,
+  "orig": "OpenMV实现多色块监测功能、测距功能---robomaster飞镖制导一种思路"
+ },
+ {
+  "id": "c60a6d0a",
+  "title": "OpenMV green target light detection for guided darts (2021)",
+  "url": "https://github.com/Specialized123/RoboMaster-GKD",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "Two short Python scripts that find the dart target's green light by color threshold. The OpenMV one sends the blob center over UART; the other outlines green areas in a webcam feed with OpenCV. Adapted from open-source code.",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster-GKD: robomaster 飞镖 视觉"
+ },
+ {
+  "id": "d555ef9d",
+  "title": "RM2015 summer camp Group 1 drone vision reports",
+  "url": "https://bbs.robomaster.com/article/2273",
+  "cat": "vision/dart-drone-vision",
+  "kind": "report",
+  "desc": "Three PDF vision reports from Group 1 of the 2015 RoboMaster university summer camp. The post itself does not describe what the reports cover.",
+  "season": 2015,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2015大学生夏令营技术开源资料】第一组视觉技术报告",
+  "files": [
+   {
+    "name": "Vision report part 1 (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201603/07/173555lb4wqb43ze6ui66y.attach/夏令营第一组视觉报告（1）.pdf"
+   },
+   {
+    "name": "Vision report part 2 (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201603/07/173556tptpfij86iimtees.attach/夏令营第一组视觉报告（2）.pdf"
+   },
+   {
+    "name": "Vision report part 3 (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201603/07/173556qit15zdaxzddat5m.attach/夏令营第一组视觉报告（3）.pdf"
+   }
+  ]
+ },
+ {
+  "id": "12b29f25",
+  "title": "RM2017 base-zone 2D code recognition for locating the base center",
+  "url": "https://github.com/Ponkux/RM2017-DJTU-VisionOpenSource/blob/master/%E5%9F%BA%E5%9C%B0%E5%8C%BA%E5%9F%9F%E4%BA%8C%E7%BB%B4%E7%A0%81%E8%AF%86%E5%88%AB/%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0%E6%80%9D%E8%B7%AF.pdf",
+  "cat": "vision/dart-drone-vision",
+  "kind": "pdf",
+  "desc": "One page on reading the 2D codes around the 2017 base: warp each candidate flat, shrink to 6x6, read the inner 4x4 bits as a hex ID, then infer the base center from any one code. Made for the first field version, not the finals.",
+  "team": "TOE (Dalian Jiaotong University)",
+  "season": 2017,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Robomaster2017 基地区域二维码识别",
+  "files": [
+   {
+    "name": "PDF",
+    "url": "https://raw.githubusercontent.com/Ponkux/RM2017-DJTU-VisionOpenSource/master/%E5%9F%BA%E5%9C%B0%E5%8C%BA%E5%9F%9F%E4%BA%8C%E7%BB%B4%E7%A0%81%E8%AF%86%E5%88%AB/%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0%E6%80%9D%E8%B7%AF.pdf"
+   },
+   {
+    "name": "Word version",
+    "url": "https://raw.githubusercontent.com/Ponkux/RM2017-DJTU-VisionOpenSource/master/%E5%9F%BA%E5%9C%B0%E5%8C%BA%E5%9F%9F%E4%BA%8C%E7%BB%B4%E7%A0%81%E8%AF%86%E5%88%AB/Robomaster2017%20%E5%9F%BA%E5%9C%B0%E5%8C%BA%E5%9F%9F%E4%BA%8C%E7%BB%B4%E7%A0%81%E8%AF%86%E5%88%AB.docx"
+   }
+  ]
+ },
+ {
+  "id": "591e529f",
+  "title": "RM2017 drone landing pad recognition: method note and code",
+  "url": "https://github.com/Ponkux/RM2017-DJTU-VisionOpenSource/blob/master/%E7%A9%BA%E4%B8%AD%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%81%9C%E6%9C%BA%E7%AB%8B%E6%9F%B1%E8%AF%86%E5%88%AB/Robomaster2017%20%E5%81%9C%E6%9C%BA%E7%AB%8B%E6%9F%B1%E8%AF%86%E5%88%AB%E8%A7%86%E8%A7%89%E7%AE%97%E6%B3%95.docx",
+  "cat": "vision/dart-drone-vision",
+  "kind": "article",
+  "desc": "Short method note: find the landing pad center from the pad's right triangles and circle, even when only one triangle is visible, then smooth it with a Kalman filter. Built on ROS with DJI Onboard SDK 3.2. The PDF has the same text.",
+  "team": "TOE (Dalian Jiaotong University)",
+  "season": 2017,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Robomaster2017 停机立柱识别视觉算法.docx",
+  "files": [
+   {
+    "name": "Method note (DOCX)",
+    "url": "https://raw.githubusercontent.com/Ponkux/RM2017-DJTU-VisionOpenSource/master/%E7%A9%BA%E4%B8%AD%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%81%9C%E6%9C%BA%E7%AB%8B%E6%9F%B1%E8%AF%86%E5%88%AB/Robomaster2017%20%E5%81%9C%E6%9C%BA%E7%AB%8B%E6%9F%B1%E8%AF%86%E5%88%AB%E8%A7%86%E8%A7%89%E7%AE%97%E6%B3%95.docx"
+   },
+   {
+    "name": "Method note (PDF)",
+    "url": "https://raw.githubusercontent.com/Ponkux/RM2017-DJTU-VisionOpenSource/master/%E7%A9%BA%E4%B8%AD%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%81%9C%E6%9C%BA%E7%AB%8B%E6%9F%B1%E8%AF%86%E5%88%AB/%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0%E6%80%9D%E8%B7%AF.pdf"
+   },
+   {
+    "name": "Code repository",
+    "url": "https://github.com/Ponkux/RM2017-DJTU-VisionOpenSource"
+   }
+  ]
+ },
+ {
+  "id": "a50b7152",
+  "title": "RM2027 dart auto-aim code from Transistors",
+  "url": "https://github.com/Shawn061003/DartAutoAim",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "C++ CMake project for dart aiming in the 2027 season by team Transistors, with config, source, submodule, tests and model weights folders. There is no README, so expect to read the code to learn how it works.",
+  "season": 2027,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Transistors RM2027赛季飞镖仓库"
+ },
+ {
+  "id": "17851912",
+  "title": "RMUC 2027 dart guidance proof of concept on a Zynq-7000 FPGA SoC",
+  "url": "https://github.com/MichaelZhang830/ZYNQ_Guidance_Unit_GUGA",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "embedded/dart-drone-control"
+  ],
+  "kind": "code",
+  "desc": "FPGA proof of concept for dart guidance on a Xilinx XC7Z020. Has a Vivado project with Verilog source and a Tcl build script, a Linux folder and one demo image. No README and no stated test results.",
+  "season": 2027,
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "orig": "ZYNQ_Guidance_Unit_GUGA"
+ },
+ {
+  "id": "ee844ce2",
+  "title": "Stereo 3D dart localization with Dahua A5131M cameras and OpenCV",
+  "url": "https://blog.csdn.net/weixin_30542079/article/details/97001279",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "article",
+  "desc": "C++ walkthrough of synced stereo cameras, calibration, SGBM matching, dynamic ROI and Kalman filtering to locate a flying dart. Author reports ±2 cm accuracy within 5 m, 210 FPS and 4.2 ms latency.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "实战分享：用大华A5131M工业相机+OpenCV搞定RM比赛飞镖三维定位（附完整C++代码）"
+ },
+ {
+  "id": "391395ff",
+  "title": "Stereo 3D dart localization with Dahua industrial cameras and OpenCV",
+  "url": "https://blog.csdn.net/weixin_30715523/article/details/95306494",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "article",
+  "desc": "C++ walkthrough of stereo calibration, HSV segmentation, FAST features, SGBM matching and Kalman filtering to locate a dart in 3D. The author claims 45 fps and ±2 cm on a Jetson Xavier NX.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster实战：用大华工业相机+OpenCV搞定飞镖三维定位（附完整C++代码）"
+ },
+ {
+  "id": "2b2ef030",
+  "title": "Stereo dart localization with Dahua A5131M cameras and OpenCV",
+  "url": "https://blog.csdn.net/weixin_30780649/article/details/97010206",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "article",
+  "desc": "C++ pipeline that finds a dart in 3D: stereo calibration and rectification, HSV color filter, contour detection, SGBM matching and multithreading. The author claims about 2 cm accuracy within 5 m.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "实战分享：用大华A5131M工业相机+OpenCV搞定RM比赛飞镖三维定位（附完整C++代码）"
+ },
+ {
+  "id": "e31136d9",
+  "title": "Stereo vision and 3D positioning notes for dart detection",
+  "url": "https://blog.csdn.net/qq_32740315/article/details/106824344",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "article",
+  "desc": "Explains stereo ranging, intrinsic and extrinsic calibration, rectification and matching, then proposes a fast 3D positioning method based on matched points.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "基于RM比赛的飞镖检测总结（三维构建）"
+ },
+ {
+  "id": "62f999d9",
+  "title": "Stereo vision system for locating darts in 3D",
+  "url": "https://blog.csdn.net/weixin_30570101/article/details/97979214",
+  "cat": "vision/dart-drone-vision",
+  "kind": "article",
+  "desc": "Dart tracking with global-shutter cameras on a 15 cm baseline, stereo calibration, SGBM matching and a Kalman filter on a Jetson Xavier NX. The author reports 2 cm X/Y and 5 cm Z accuracy, 68 ms latency and 6.5 m range.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "实战解析：基于双目视觉的RM比赛飞镖三维定位系统构建"
+ },
+ {
+  "id": "19cee126",
+  "title": "Study on moving-target tracking from a drone and vision-assisted landing (PDF)",
+  "url": "https://bbs.robomaster.com/article/5038",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "paper",
+  "desc": "Chinese research document on detecting and tracking moving targets from a drone, plus a vision-assisted landing system. General drone research, not written for RoboMaster. PDF only, no code in the post.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】无人机平台运动目标检测与跟踪",
+  "files": [
+   {
+    "name": "Drone target tracking and landing study.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201811/16/193848ablmf5h2ql32hsch.attach/无人机平台运动目标检测与跟踪及其视觉辅助着陆系统研究.pdf"
+   }
+  ]
+ },
+ {
+  "id": "c1fe3229",
+  "title": "WUST dart launcher auto-guidance software (C++)",
+  "url": "https://github.com/WUST-RM/wust_dart_rack",
+  "cat": "vision/dart-drone-vision",
+  "also": [
+   "embedded/dart-drone-control"
+  ],
+  "kind": "code",
+  "desc": "C++/CMake program for a dart launcher. Folders cover an auto-guidance task, camera and guidance config files, and drivers. Includes Docker deployment and start scripts. The readme is empty, so expect to read the source.",
+  "team": "ChongShi (Wuhan University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "镖架",
+  "files": [
+   {
+    "name": "KalmanHyLib submodule",
+    "url": "https://github.com/hyheiyue/KalmanHyLib"
+   }
+  ]
+ },
+ {
+  "id": "79b3e1c6",
+  "title": "WUST onboard dart vision code (runs inside the dart)",
+  "url": "https://github.com/WUST-RM/wust_dart_vision",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "C++ vision program that runs on the dart itself. Source files cover light detection, a Kalman filter, tracking, UVC camera input and serial output. Has ARM and x86 folders, a TOML config and a service script. Almost no docs.",
+  "team": "ChongShi (Wuhan University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "武汉科技大学RoboMaster崇实战队飞镖视觉代码仓库（镖体端）"
+ }
+]

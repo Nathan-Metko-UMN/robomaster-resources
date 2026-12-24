@@ -59,4 +59,4 @@ A set of separate learning projects in C for the RoboMaster Type C development b
 - The root has no license file, so reuse terms for the author's code are not stated. The README says ST HAL, CMSIS and vendor material follow their own licenses.
 - Commands are written for Windows PowerShell. The repository was created 2026-04-12 and last changed 2026-10-23.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

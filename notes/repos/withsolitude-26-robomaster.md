@@ -6,7 +6,7 @@
 
 C firmware for a hero and an infantry robot, uploaded by one departing team member as reference code. The hero has separate chassis and gimbal board projects. It covers chassis, gimbal, shooter, referee data and board-to-board communication; some features are unfinished.
 
-[Repository](https://github.com/withSolitude/26_robomaster) · C · 2026 · license: not stated · last change 2026-05-16
+[Repository](https://github.com/withSolitude/26_robomaster) · C · 2026 · license: not stated · last change 2026-05-16 · **[Code tour](../code-tours/withsolitude-26-robomaster.md)**
 
 ## What you need
 
@@ -42,4 +42,4 @@ C firmware for a hero and an infantry robot, uploaded by one departing team memb
 - Based on an open-source embedded control framework from USTC, with motor and other low-level drivers changed to suit the school's hardware; expect to do the same. The README also credits Xiangtan University work for the onboard IMU.
 - No license is stated. Most tuning data was not saved: only yaw response and feeder motor plots are shown, with no numeric results in the text.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

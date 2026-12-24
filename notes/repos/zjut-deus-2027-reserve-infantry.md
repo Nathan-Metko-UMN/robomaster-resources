@@ -52,4 +52,4 @@ Embedded control firmware for an infantry robot by team Deus (Zhejiang Universit
 - No license is stated, so reuse terms are unclear. Ask the team before reusing the code.
 - The README directory tree calls the project root `Chasis/`, but the repository folder is `Chassis+Shoot/`. The module folder is spelled `Moudle` in the paths.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

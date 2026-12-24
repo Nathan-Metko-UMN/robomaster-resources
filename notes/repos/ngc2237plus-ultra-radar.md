@@ -58,4 +58,4 @@ Python software for a radar station that finds robots with one camera, computes 
 - The README covers only changes from PFA's code and gives no install commands or detailed calibration steps. See github.com/CarryzhangZKY/pfa_vision_radar for the base project. The dataset is at github.com/NGC2237plus/Ultra-Radar-Dataset-2025.
 - License is GPL-2.0. The map and serial protocol are for season 2025, so check both against the current rules before use.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

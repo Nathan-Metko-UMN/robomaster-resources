@@ -56,4 +56,4 @@ STM32F4 firmware for a mecanum wheel infantry robot, used by MendotaSteamboat (U
 - For the OLED, set `OLED_ONE_COLOR` or `OLED_TWO_COLOR` in `OLED.c` to match the display.
 - GitHub does not recognize the license as a standard one, so read `license.txt` before reuse. The repository was created and last changed on 2024-06-11.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

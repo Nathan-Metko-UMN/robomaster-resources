@@ -59,4 +59,4 @@ ROS 1 workspace that maps a room and drives a DJI RoboMaster EP to goals on its 
 - The README reports no measured mapping accuracy, drift or navigation results. It says 3D maps are meant for future 3D navigation; current navigation uses the 2D map.
 - MIT license. The driver was ported from a ROS 2 version that the README does not link. The README is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

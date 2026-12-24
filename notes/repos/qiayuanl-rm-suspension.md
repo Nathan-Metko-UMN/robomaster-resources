@@ -56,4 +56,4 @@ A C++ ROS package by Qiayuan Liao that simulates how a wheeled RoboMaster chassi
 - Last change was 2020-03-24. The build uses `catkin_make`, so ROS 2 would need a port. Check scene dimensions against the current field before relying on results.
 - License is GPL-3.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

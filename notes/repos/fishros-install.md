@@ -57,4 +57,4 @@ A Python and shell script by Xiaoyu (FishROS) that sets up ROS 1 or ROS 2 on a P
 - The README is in Chinese. A translation module exists in `tools/translation/`, but the README does not say whether the menu can be shown in English.
 - No license is stated, and the README gives no uninstall steps for ROS and no list of supported ROS versions.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

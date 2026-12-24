@@ -53,4 +53,4 @@ A ROS 2 navigation system for RoboMaster robots covering mapping, localization a
 - The README does not state the lidar model, onboard computer, chassis type, how commands reach the embedded controller, or any test results. It also does not explain how to save a map or use the dockerfile.
 - MIT license. Last change was 2025-01-28. Submodules and bundled third-party packages may carry their own licenses.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -50,4 +50,4 @@ Distribution repository for whole-team match strategies that run in the Arena-1 
 - If a strategy needs new SDK, rules or engine features, raise `min_client_version` in `library.json`. Older clients keep their existing strategies and prompt for an upgrade.
 - The license is a non-commercial learning license carried over from Arena-1. Read `LICENSE` before reuse.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

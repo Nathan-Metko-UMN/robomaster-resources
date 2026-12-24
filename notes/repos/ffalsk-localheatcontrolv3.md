@@ -46,4 +46,4 @@ C snippets that count 17 mm shots on the robot by detecting the friction wheel s
 - Only one friction wheel and one 17 mm barrel (`shooter_id1`) are handled. Dual barrels or 42 mm need changes, including the heat per shot, set here to 10.
 - The README gives plots but no counting accuracy figure, build steps, or board and motor models. No license is stated, and the last change was in August 2023, so check referee field names against the current protocol.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

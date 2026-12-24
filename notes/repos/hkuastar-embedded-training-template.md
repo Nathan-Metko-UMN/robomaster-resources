@@ -56,4 +56,4 @@ Training assignment template from HerKules for the DM-MC02 board, not robot code
 - No license is stated, so reuse terms are unclear. Ask the team before copying code.
 - The README is in Chinese and refers trainees to a separate Lecture 0 on the HerKules training site for environment setup.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

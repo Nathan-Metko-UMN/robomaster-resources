@@ -54,4 +54,4 @@ Serial driver package that reads an Oradar MS200 LiDAR and publishes LaserScan d
 - The README does not say what Alliance changed from any vendor version, how the LiDAR is used on a robot, or give any test results.
 - MIT license. Created 2025-03-16 and last changed 2025-03-21, so activity covers less than a week.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

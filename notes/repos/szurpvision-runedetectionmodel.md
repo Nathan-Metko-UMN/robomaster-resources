@@ -53,4 +53,4 @@ A trained YOLOv8n-pose ONNX model that finds power rune blades (4 target corners
 - Labeling rules: put the 4 blade points mid-edge on the dark-to-bright boundary and the fifth at the R mark's rotation center. Blades over 1/3 covered or missing more than 2 keypoints are removed or used as negatives.
 - License is MIT. The README also says RobotPilots keeps the right of final interpretation of the release.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

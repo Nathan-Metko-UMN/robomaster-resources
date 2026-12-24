@@ -57,4 +57,4 @@ ROS 2 auto-aim from team RPS for the 2026 outpost, whose three armor plates sit 
 - For another robot, redo the camera calibration and the camera-to-gimbal transform (`odom_aim2camera`). Both are manual, and errors carry straight into the trajectory solution. The README does not document the serial protocol.
 - MIT license. The README credits rm_vision, FYT2024_vision and other projects as references; the direction vote is adapted from Harbin Institute of Technology's power rune code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

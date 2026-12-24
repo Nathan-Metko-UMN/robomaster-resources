@@ -49,4 +49,4 @@ Single-header C++20 component for the MCU end of the link to the Talos vision pr
 - The firmware module depends on PLDX data sources such as `gimbal_euler`, `gimbal_gyro`, `launcher_ref` and `sentry_ref`. The example in `User/RobotConfig/` is not in this repository's file list, so other robots need their own wiring.
 - No license is stated. The README does not link the Talos vision program or LibXR, and gives no latency or on-robot test results.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

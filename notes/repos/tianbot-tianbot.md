@@ -57,4 +57,4 @@ ROS packages from the robot vendor Tianbot for 2D lidar mapping, saved-map navig
 - Further documentation is linked: a detailed manual in Chinese at doc.tianbot.com/tianbot and a ROS Wiki page at wiki.ros.org/tianbot.
 - License is BSD 3-Clause. The last repository change was 2025-11-05.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

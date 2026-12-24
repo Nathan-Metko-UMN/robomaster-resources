@@ -58,4 +58,4 @@ C++ module for the LibXR/XRobot framework that estimates inertia J, viscous damp
 - For another motor or robot, change the CAN frame ID, byte offset, encoding, torque scale, torque constant, feedback sign, gyro axis and position limits. The README covers RM and DM MIT encodings.
 - No license is stated. The README names no main controller board. In sweep results, `b_positive_supported=false` means the data does not show positive damping; do not read b near 0 as zero damping.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

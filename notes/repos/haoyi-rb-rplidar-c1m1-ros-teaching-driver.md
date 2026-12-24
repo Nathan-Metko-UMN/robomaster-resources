@@ -58,4 +58,4 @@ ROS 2 lifecycle driver that publishes `/scan` from a Slamtec RPLIDAR C1M1. It is
 - With USB unplugged, `ros2 param set` can still block for several seconds because it waits for the serial lock. Lifecycle queries stayed at about 0.9 s after the fix.
 - License is BSD-2-Clause, the same as upstream. Guides and added code comments are in Chinese. Section 2 of `README_CN.md` still says rpm changes have no effect on the C1M1; that describes the driver before the patch.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

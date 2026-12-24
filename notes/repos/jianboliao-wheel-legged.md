@@ -45,4 +45,4 @@ A Webots simulation of a wheel-legged robot balanced by a model predictive contr
 - The state-space and kinematic model comes from a Zhihu article on balancing infantry control, attributed to Harbin Engineering University. That article uses LQR; the MPC reuses its model.
 - No license is stated. The README covers simulation only, with no embedded code or real-robot results, and calls the code somewhat messy. Created and last changed 2024-07-27.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

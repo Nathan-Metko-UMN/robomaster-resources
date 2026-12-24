@@ -52,4 +52,4 @@ Navigation and integration record for a RoboMaster sentry: Mid-360 mapping, loca
 - v3.0 is the only source version offered publicly. v3.1 is file-for-file identical, so it adds nothing. The full vision algorithms are excluded, but the zip is said to include `rm_serial_driver` and `auto_aim_interfaces`.
 - The demo video is still marked as to be added. The README reports stable bench and robot mapping after the deadlock fix but gives no figures for localization accuracy or speed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

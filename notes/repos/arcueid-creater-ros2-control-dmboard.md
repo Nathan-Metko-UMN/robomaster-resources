@@ -58,4 +58,4 @@ RT-Thread board support package for DJI's type C board (STM32F407), with RoboMas
 - The README does not document motors, robot type, control parameters, wiring or test results. Adapting `src/` to another robot means reading the code.
 - No license is stated. The repository was created 2026-04-08 and last changed 2026-04-16.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

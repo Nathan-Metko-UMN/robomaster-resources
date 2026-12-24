@@ -6,7 +6,7 @@
 
 Trains PPO locomotion policies for 3SE Competitive Robotics Team's 6-DOF serial-leg wheel-legged robot in MJLab (GPU MuJoCo-Warp), then checks them in standard CPU MuJoCo. Flat and rough terrain tasks are runnable; no real-robot results are given in the README.
 
-[Repository](https://github.com/3SE-Competitive-Robotics-Team/se3_rl) · Python · 3SE (Southeast University) · 2027 · license: not stated · last change 2026-11-07
+[Repository](https://github.com/3SE-Competitive-Robotics-Team/se3_rl) · Python · 3SE (Southeast University) · 2027 · license: not stated · last change 2026-11-07 · **[Code tour](../code-tours/3se-competitive-robotics-team-se3-rl.md)**
 
 ## What you need
 
@@ -58,4 +58,4 @@ Trains PPO locomotion policies for 3SE Competitive Robotics Team's 6-DOF serial-
 - Checkpoints (`model_*.pt`) are kept out of Git and shared separately. The README links no pretrained policy.
 - No license is stated, so ask the team about reuse terms. The linked docs were not read for this note; they may cover points missing from the README.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

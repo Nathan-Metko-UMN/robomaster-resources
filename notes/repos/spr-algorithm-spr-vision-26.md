@@ -59,4 +59,4 @@ C++17 vision stack for infantry and sentry robots by team SPR, China University 
 - The README gives no build commands, dependency versions, OS version, or measured accuracy, frame rate or hit rate. Setup, YAML fields and calibration steps are left to the Wiki, which was not read for this note.
 - MIT license. Compare it with TongjiSuperPower/sp_vision_25 before choosing: the README says SPR followed that project's overall framework, with changes, and rebuilt the power rune module.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

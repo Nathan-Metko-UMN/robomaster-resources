@@ -53,4 +53,4 @@ A simulator entry for the RMUA 2026 autonomous drone race, built on the official
 - Three gate pose scripts and two controller packages sit side by side. The README does not say which ones the final entry used.
 - GitHub does not recognize the license type (NOASSERTION). Read the `LICENSE` file before reusing code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

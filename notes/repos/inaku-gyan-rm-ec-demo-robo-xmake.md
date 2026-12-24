@@ -60,4 +60,4 @@ Demo project layout for RoboMaster embedded control firmware on an STM32F407. It
 - To adapt it, regenerate the peripheral setup from the `.ioc` file and write your own drivers, protocol messages and tasks in `src/`. The style rules call for code comments in Chinese.
 - License is BSD-3-Clause. The repository was created 2026-04-30, last changed 2026-05-02 and is now archived; no successor is named.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

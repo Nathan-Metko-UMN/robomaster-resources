@@ -6,7 +6,7 @@
 
 Decision software for the 2027 sentry by PnX (HKUST Guangzhou). It merges referee system, perception and navigation data, then outputs navigation goals, a TaskState and resource exchange commands. It is a rewrite of the team's older sentry_DecisionMaking repository and appears to be still in development.
 
-[Repository](https://github.com/PnX-HKUSTGZ/sentry_decision_RM27) · C++ · PnX (Hong Kong University of Science and Technology, Guangzhou) · 2027 · license: not stated · last change 2026-12-08
+[Repository](https://github.com/PnX-HKUSTGZ/sentry_decision_RM27) · C++ · PnX (Hong Kong University of Science and Technology, Guangzhou) · 2027 · license: not stated · last change 2026-12-08 · **[Code tour](../code-tours/pnx-hkustgz-sentry-decision-rm27.md)**
 
 ## What you need
 
@@ -58,4 +58,4 @@ Decision software for the 2027 sentry by PnX (HKUST Guangzhou). It merges refere
 - The README does not state onboard computer requirements or how to start the node automatically on a robot.
 - The README is in Chinese. This note is based on the README and top-level file list; the linked docs and source code were not read.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

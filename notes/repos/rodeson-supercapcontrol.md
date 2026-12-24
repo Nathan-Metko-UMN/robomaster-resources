@@ -49,4 +49,4 @@ Hardware and STM32 HAL firmware for a supercapacitor module that charges from, a
 - The README gives no build or flashing steps, IDE, exact STM32 model, bank size, maximum power or measured efficiency.
 - Licensed GPL-3.0. Last change was 2022-09-11, so check power and capacitor limits against current rules.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

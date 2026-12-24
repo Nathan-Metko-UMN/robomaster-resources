@@ -48,4 +48,4 @@ Client app for the ERP system of HITCRT, the Harbin Institute of Technology team
 - A `web/` folder exists and the README lists web as a platform, but web deployment is still on the to-do list.
 - License is GPL-3.0. The repository was created 2025-05-28 and last changed 2025-06-18, so it shows about three weeks of activity.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 Embedded control firmware for an omni wheel infantry that drives through the tunnel, published under the GitHub account TUT-TeamNirvana. It runs FreeRTOS on two STM32F407 C boards, one for the chassis and one for the gimbal. Supercapacitor and power limit code exists but is switched off by default.
 
-[Repository](https://github.com/TUT-TeamNirvana/omni-hole-infantry) · C · license: MIT · last change 2026-12-19
+[Repository](https://github.com/TUT-TeamNirvana/omni-hole-infantry) · C · Nirvana (Tianjin University of Technology) · license: MIT · last change 2026-12-19
 
 ## What you need
 
@@ -60,4 +60,4 @@ Embedded control firmware for an omni wheel infantry that drives through the tun
 - The README gives no flashing steps, compiler version, wiring diagram or measured results. OpenOCD configs for DAP and J-Link probes are in the top folder.
 - MIT license. The repository was created and last changed on 2026-12-19, and no season or competition use is stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

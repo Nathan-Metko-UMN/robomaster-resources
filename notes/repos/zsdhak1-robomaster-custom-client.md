@@ -58,4 +58,4 @@ Desktop and Android app that connects to the official RoboMaster 2026 custom cli
 - The README gives no measured video latency or match results, and its screenshot section is only a placeholder.
 - The repository includes the official 2026 communication protocol PDF, V1.3.1 (2026-05-19). For a later season, check the protocol constants and `.proto` files against the current version.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

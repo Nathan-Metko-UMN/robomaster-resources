@@ -1,0 +1,4208 @@
+[
+ {
+  "id": "a7bd8dfd",
+  "title": "BIT 2026 sentry navigation stack (Point-LIO, ROGMap, MINCO, SE(2) MPC)",
+  "url": "https://github.com/Walker152/navi_minco_bit",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control",
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Full ROS 2 Humble sentry stack: two Livox MID-360s, Point-LIO, ROGMap with ESDF, MINCO planner, 100 Hz MPC and BehaviorTree.CPP decisions. Runs on an i5-1340P NUC 13. IPs, extrinsics and map origin must be recalibrated for your robot.",
+  "team": "DreamChaser (Beijing Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "BIT RoboMaster Sentry Navigation",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1940848"
+   }
+  ]
+ },
+ {
+  "id": "ea2aad1e",
+  "title": "Complete sentry code for RMUL 2026: navigation, decisions, auto-aim and firmware",
+  "url": "https://bbs.robomaster.com/article/1882897",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision",
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Navigation, decision, auto-aim and firmware repos plus a loopback simulator. Nav2 on ROS 2 Humble with MPPI, BehaviorTree.CPP, FYT-based auto-aim, STM32H7 swerve code. The team placed third in RMUL 2026; navigation and decisions only suit that event.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "【RM2026-哨兵机器人导航、决策、自瞄、下位机控制全开源】辽宁科技大学-COD战队",
+  "files": [
+   {
+    "name": "Navigation code (Gitee)",
+    "url": "https://gitee.com/codnavgation/cod_-rm2026_-navigation"
+   },
+   {
+    "name": "Behavior tree code (Gitee)",
+    "url": "https://gitee.com/codnavgation/cod_-rm2026_-behavior-tree/tree/feature%2Ffinish/"
+   },
+   {
+    "name": "Auto-aim code (Gitee)",
+    "url": "https://gitee.com/ustl-cod/sentry-auto-aim/tree/tmp/"
+   },
+   {
+    "name": "Chassis and gimbal firmware (Gitee)",
+    "url": "https://gitee.com/cod_-control/rmcod2026_-sentry/tree/dev/"
+   },
+   {
+    "name": "Nav2 loopback simulator for Humble, English README (GitHub)",
+    "url": "https://github.com/qza36/COD_loopback_sim"
+   },
+   {
+    "name": "Waypoint editor with Nav2, English guide (GitHub)",
+    "url": "https://github.com/qza36/waypoint_editor/blob/feature/adaptToNav2/USAGE_WITH_NAV2.md"
+   },
+   {
+    "name": "Navigation walkthrough video, 19 min (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1XSXZBUEYL"
+   },
+   {
+    "name": "Decision logic video, 5 min (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1PRDNBUEQC"
+   },
+   {
+    "name": "GitHub copy with added launch and setup scripts",
+    "url": "https://github.com/Logic-Wzj/learn_cod_rm2026"
+   },
+   {
+    "name": "Video 2: loopback sim and waypoint editor",
+    "url": "https://www.bilibili.com/video/BV1r79cBME6Y/"
+   }
+  ]
+ },
+ {
+  "id": "3e5e3674",
+  "title": "FYT RM2024 sentry localization and navigation on ROS 2 Humble (Livox Mid-360)",
+  "url": "https://github.com/baiyeweiguang/CSU-RM-Sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Navigation for a Livox MID-360 sentry: Point-LIO or FAST-LIO2 odometry, ICP relocalization at start-up, linefit ground segmentation and Nav2 with TEB. Has rm_vision-based auto-aim and porting steps. No loop closure.",
+  "team": "FYT (Central South University)",
+  "season": 2024,
+  "lang": "zh",
+  "best": true,
+  "orig": "中南大学FYT战队RM哨兵机器人上位机算法",
+  "files": [
+   {
+    "name": "SMBU Polar Bear simulation that reuses some of this code (Gitee)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/pb_rmsimulation"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/9492"
+   }
+  ]
+ },
+ {
+  "id": "8a84d186",
+  "title": "HERO RM2026 sentry: technical report, navigation code and CAD",
+  "url": "https://bbs.robomaster.com/article/1942944",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "mechanical/sentry",
+   "rules/tech-review",
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Technical review report (rated S) with ROS 2 Nav2 code and mechanical drawings. Covers dual-LiDAR fusion, ROG-Map-style costmaps, MINCO trajectories, acados MPC, and behavior trees used in 2025 and 2026 matches.",
+  "team": "HERO (Harbin Institute of Technology, Weihai)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "【哨兵机器人技术报告-哈尔滨工业大学(威海)HERO战队-RM2026技术报告开源】",
+  "files": [
+   {
+    "name": "Full-form technical report (forum wiki)",
+    "url": "https://bbs.robomaster.com/wiki/36827278?source=3"
+   },
+   {
+    "name": "Navigation code (GitHub)",
+    "url": "https://github.com/LiuJinbo1027/HERO_2026_Sentry_NAV"
+   },
+   {
+    "name": "Mechanical drawings (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1eVxM7K4pP532L--_kr4Eww?pwd=HERO",
+    "code": "HERO"
+   },
+   {
+    "name": "MINCO + MPC demo video",
+    "url": "https://www.bilibili.com/video/BV1u7XZBrEPC/"
+   },
+   {
+    "name": "Manifold Tech and HERO product test video, before the North regional",
+    "url": "https://www.bilibili.com/video/BV16eVJ6ZEDm/"
+   },
+   {
+    "name": "North regional match 77 video, HERO vs Xi'an Jiaotong University",
+    "url": "https://www.bilibili.com/video/BV1vE5F6wELq/"
+   }
+  ]
+ },
+ {
+  "id": "1ce26321",
+  "title": "HWSentryNav26: ROS 2 navigation stack for a wheel-legged sentry",
+  "url": "https://github.com/Polyacetone/HWSentryNav26",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control",
+   "autonomy/localization-mapping",
+   "learning/robotics-courses"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Jazzy stack: GLIM-based factor graph lidar odometry built for impacts and rollovers, step-aware kinodynamic A* and MINCO planning, and a custom FDDP MPC on an identified chassis model. Beginner guide, deploy guide and a demo that needs no robot.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "HWSentryNav26: 浙江大学Hello World战队26赛季轮腿哨兵导航",
+  "files": [
+   {
+    "name": "Beginner navigation guide",
+    "url": "https://github.com/Polyacetone/HWSentryNav26/blob/main/TUTORIAL.md"
+   },
+   {
+    "name": "Architecture and design notes",
+    "url": "https://github.com/Polyacetone/HWSentryNav26/blob/main/DESIGN.md"
+   },
+   {
+    "name": "Deployment guide for a real robot",
+    "url": "https://github.com/Polyacetone/HWSentryNav26/blob/main/DEPLOY.md"
+   },
+   {
+    "name": "Demo guide (no robot needed)",
+    "url": "https://github.com/Polyacetone/HWSentryNav26/blob/main/DEMO.md"
+   },
+   {
+    "name": "Demo lidar bag and RMUC 2026 maps (Google Drive)",
+    "url": "https://drive.google.com/drive/folders/1FJgEmFS2wcuFFTUjiKikhG14Zo43saoj"
+   },
+   {
+    "name": "HWSentryCommon26: required messages, serial bridge and TF nodes",
+    "url": "https://github.com/Polyacetone/HWSentryCommon26"
+   },
+   {
+    "name": "Forum post with test results",
+    "url": "https://bbs.robomaster.com/article/1938205"
+   },
+   {
+    "name": "Ramp jump test video (MP4)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e392f2d84cb34311b4943c1e6141515e1786120784372/video_20260808_003556_264.mp4"
+   }
+  ]
+ },
+ {
+  "id": "d5c561d4",
+  "title": "IRobot 2024 sentry navigation on ROS 1 with Faster-LIO and FAR Planner",
+  "url": "https://github.com/IRobot-Algorithm/sentry_navigation",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS Noetic stack: Faster-LIO at about 200 Hz with IMU prediction, fast_gicp map matching, LIO restart when referee UWB disagrees, FAR Planner routes and the CMU local planner adapted for omni drive. Branches for one- and two-head sentries.",
+  "team": "IRobot (Xidian University)",
+  "season": 2024,
+  "lang": "zh",
+  "best": true,
+  "orig": "【RM2024赛季-哨兵导航算法开源】西安电子科技大学-IRobot战队",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/374512"
+   }
+  ]
+ },
+ {
+  "id": "9f2632d6",
+  "title": "NEXTE sentry navigation with Livox Mid-360 on ROS Noetic",
+  "url": "https://github.com/66Lau/NEXTE_Sentry_Nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Step-by-step guide and code for 2D navigation on an omnidirectional robot: FAST-LIO mapping, ICP relocalization, PCD-to-grid conversion, move_base planning and serial cmd_vel output. READMEs in English and Chinese.",
+  "season": 2024,
+  "lang": "both",
+  "license": "MIT",
+  "best": true,
+  "files": [
+   {
+    "name": "Inverted lidar branch",
+    "url": "https://github.com/66Lau/NEXTE_Sentry_Nav/tree/invert_lidar"
+   },
+   {
+    "name": "3D navigation version",
+    "url": "https://github.com/66Lau/NEXTE_Sentry_Nav_3D"
+   },
+   {
+    "name": "Simulation environment",
+    "url": "https://github.com/66Lau/sentry_sim"
+   },
+   {
+    "name": "March 2024 copy by Linoo0",
+    "url": "https://github.com/Linoo0/rm_nav_sentry"
+   }
+  ]
+ },
+ {
+  "id": "0bb3ba6d",
+  "title": "NYU Shanghai RoboMaster sentry navigation and decision stack",
+  "url": "https://github.com/NYUSH-Robotics-Club/nyush_rm_sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision",
+   "teams/china-east"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble sentry code adapted from SMBU PolarBear: Livox Mid-360, FAST-LIO, Nav2, BehaviorTree.CPP and a Gazebo RMUL 2026 field, with Chinese and English docs. The USB serial bridge and auto-aim code sit in team repos that need access.",
+  "team": "NYUSH Robotics (New York University Shanghai)",
+  "season": 2026,
+  "lang": "both",
+  "license": "MIT",
+  "best": true,
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/NYUSH-Robotics-Club/nyush_rm_sentry/blob/HEAD/README_EN.md"
+   },
+   {
+    "name": "Type C board firmware",
+    "url": "https://github.com/NYUSH-Robotics-Club/rm-cboard-control"
+   },
+   {
+    "name": "NYUSH Robotics Club organization",
+    "url": "https://github.com/NYUSH-Robotics-Club"
+   }
+  ]
+ },
+ {
+  "id": "39b05878",
+  "title": "PnX RM2027 sentry navigation stack on Nav2 and Point-LIO",
+  "url": "https://github.com/PnX-HKUSTGZ/sentry_navgation_RM27",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble stack based on SMBU's PB2025 navigation. Livox Mid360, Point-LIO odometry, small_gicp relocalization, Nav2 planner, omni PID pursuit. Includes an RMUC 2026 Gazebo sim. README setup still pulls SMBU's repo.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2027,
+  "lang": "both",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "RM27赛季的哨兵导航仓库",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/PnX-HKUSTGZ/sentry_navgation_RM27/blob/HEAD/README_en.md"
+   },
+   {
+    "name": "Point-LIO (SMBU version)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/point_lio/tree/RM2025_SMBU_auto_sentry"
+   },
+   {
+    "name": "small_gicp relocalization",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/small_gicp_relocalization"
+   }
+  ]
+ },
+ {
+  "id": "1aefa856",
+  "title": "PolarBear 2025 sentry navigation stack for simulation and real robots (ROS 2 Nav2)",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "community/chat",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Sentry navigation for both simulation and the real robot. Combines Point-LIO, small_gicp relocalization, terrain analysis and an omni PID path follower with Livox lidar. Has an English README, a Dockerfile and a Chinese support group.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "season": 2025,
+  "lang": "both",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "深圳北理莫斯科大学 北极熊战队 2025 赛季哨兵导航仿真/实车包",
+  "files": [
+   {
+    "name": "Bilibili video",
+    "url": "https://www.bilibili.com/video/BV12qcXeHETR"
+   },
+   {
+    "name": "rmu_gazebo_simulator (matching simulator)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/rmu_gazebo_simulator"
+   },
+   {
+    "name": "January 2024 simulation demo",
+    "url": "https://www.bilibili.com/video/BV1xb4y1A71B"
+   },
+   {
+    "name": "June 2024 simulation demo",
+    "url": "https://www.bilibili.com/video/BV1y1421k7sA"
+   },
+   {
+    "name": "pb_rm_simulation code (GitHub, archived, MIT)",
+    "url": "https://github.com/LihanChen2004/pb_rm_simulation"
+   },
+   {
+    "name": "pb_rm_simulation code (Gitee)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/pb_rm_simulation"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/wiki/4577/714072"
+   },
+   {
+    "name": "English README",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav/blob/main/README_en.md"
+   },
+   {
+    "name": "Full sentry workspace: serial, vision, navigation, decision",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_ws"
+   },
+   {
+    "name": "Omni path follower (Nav2 controller plugin)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb_omni_pid_pursuit_controller"
+   },
+   {
+    "name": "Robot joint and sensor model",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_robot_description"
+   }
+  ]
+ },
+ {
+  "id": "badcc60b",
+  "title": "RCS 2026 sentry stack: Nav2 navigation, auto-aim and decision making",
+  "url": "https://github.com/RCS-SENTRY/RCS_SENTRY_VISION2026",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision",
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble sentry code that credits SMBU's pb2025_sentry_nav and CSU's FYT2024_vision. README is a field guide: build a map, measure tactical points into a YAML file, test scripted patrols, then enable the behavior tree.",
+  "team": "RCS (Xiamen University)",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "RCS Sentry Vision 2026"
+ },
+ {
+  "id": "e3b978ab",
+  "title": "RoboWalker 2025 sentry technical report: odometry, planning, MPC and auto-aim",
+  "url": "https://bbs.robomaster.com/article/803727",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control",
+   "vision/auto-aim",
+   "autonomy/localization-mapping"
+  ],
+  "kind": "report",
+  "desc": "PDF and HTML report on a ROS 2 sentry: Batch-LIWO odometry (modified Point-LIO, run at 100 Hz), ROG-Map, MINCO planner, MPC follower. Claims 32.2% hit rate and 1184 average damage per round at nationals. The post marks the code as not yet released.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "season": 2025,
+  "lang": "zh",
+  "best": true,
+  "orig": "【RM2025-哨兵机器人算法及技术报告开源】中国科学技术大学 RoboWalker",
+  "files": [
+   {
+    "name": "Sentry technical report (PDF, 16 MB)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a8c6049af2e54634badc54c41affa0481756104610028/%E4%B8%AD%E7%A7%91%E5%A4%A7%E5%93%A8%E5%85%B52025%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Sentry technical report (web page)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c615a1053da64d7baa1b87758a35ffc21756104609032/%E4%B8%AD%E7%A7%91%E5%A4%A7%E5%93%A8%E5%85%B52025%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.html"
+   },
+   {
+    "name": "Batch-LIWO odometry document (PDF, 13 MB)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f1836e9857fd4b289033b8d927308b751756104901825/Batch-LIWO.pdf"
+   },
+   {
+    "name": "Earlier version submitted for tech review (forum wiki)",
+    "url": "https://bbs.robomaster.com/wiki/8562105"
+   },
+   {
+    "name": "Companion post on the earlier version",
+    "url": "https://bbs.robomaster.com/article/803740"
+   },
+   {
+    "name": "Batch-LIWO repo (README only)",
+    "url": "https://github.com/ZhangHaopeng-Dino/Batch-LIWO"
+   },
+   {
+    "name": "MINCO-Omni-Planner repo (README only)",
+    "url": "https://github.com/ZhangHaopeng-Dino/MINCO-Omni-Planner"
+   },
+   {
+    "name": "中科大哨兵2025技术报告.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a8c6049af2e54634badc54c41affa0481756104610028/中科大哨兵2025技术报告.pdf"
+   },
+   {
+    "name": "中科大哨兵2025技术报告.html",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c615a1053da64d7baa1b87758a35ffc21756104609032/中科大哨兵2025技术报告.html"
+   }
+  ]
+ },
+ {
+  "id": "08db479f",
+  "title": "RPS swerve-drive sentry navigation on ROS 2 Nav2",
+  "url": "https://github.com/xiix666/sentry26",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble stack fusing two Livox MID-360 lidars: lightened Point-LIO, small_gicp relocalization, Theta* planner and own path tracker. Navigation alone uses under 10% CPU on a 13th-gen i7 NUC. Technical PDF included; decision package is not.",
+  "team": "RoboPioneers (China University of Petroleum, East China)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "RPS舵轮哨兵导航系统",
+  "files": [
+   {
+    "name": "Technical document (Markdown)",
+    "url": "https://github.com/xiix666/sentry26/blob/main/docs/technical_document.md"
+   },
+   {
+    "name": "Technical document (PDF)",
+    "url": "https://github.com/xiix666/sentry26/blob/main/docs/technical_document.pdf"
+   },
+   {
+    "name": "Terrain crossing video",
+    "url": "https://www.bilibili.com/video/BV1HQ8c6HE2r/"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1942060"
+   },
+   {
+    "name": "Technical document (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e026fac99b154027b0f3dad4055671171787487658436/technical_document.pdf"
+   },
+   {
+    "name": "Team auto-aim repo (GitHub)",
+    "url": "https://github.com/aiyo472/auto_aim_rps26"
+   }
+  ]
+ },
+ {
+  "id": "4573f6fd",
+  "title": "SCURM 2024 sentry navigation stack with Gazebo simulation",
+  "url": "https://github.com/PolarisXQ/SCURM_Nav_Tutorial",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation",
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 packages: FAST-LIO mapping, ICP relocalization, custom Nav2 plugins (MPPI controller, intensity costmap) and BehaviorTree.CPP decisions. Has a Docker image, a Qt panel that fakes the referee system, and RMUC/RMUL 2024 fields.",
+  "team": "Hot Pot (Sichuan University)",
+  "season": 2024,
+  "lang": "en",
+  "license": "Apache-2.0 for original code; third-party parts keep their own licenses",
+  "best": true,
+  "orig": "SCURM Hotpot Team Sentry Navigation (2024 Season)"
+ },
+ {
+  "id": "23ed8d7e",
+  "title": "Sentry mapping and low-speed navigation with a MID360 LiDAR (ROS 2 Humble)",
+  "url": "https://github.com/ZAHT2/sentry-mid360-navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Point-LIO odometry, small_gicp relocalization, slam_toolbox mapping and Nav2, plus a serial bridge to an A-board chassis. Builds on PolarBear's pb2025_sentry_nav. Has step-by-step procedures, a known-issues list and a demo video.",
+  "lang": "both",
+  "best": true,
+  "orig": "rcia哨兵建图和低速导航完整代码开源",
+  "files": [
+   {
+    "name": "Mapping procedure (Chinese)",
+    "url": "https://github.com/ZAHT2/sentry-mid360-navigation/blob/main/mid360_%E5%AE%BF%E4%B8%BB%E6%9C%BA%E5%BB%BA%E5%9B%BE%E6%B5%81%E7%A8%8B.md"
+   },
+   {
+    "name": "Navigation procedure (Chinese)",
+    "url": "https://github.com/ZAHT2/sentry-mid360-navigation/blob/main/mid360_%E5%AF%BC%E8%88%AA%E5%9B%BA%E5%AE%9A%E6%B5%81%E7%A8%8B.md"
+   },
+   {
+    "name": "Firmware cmd_vel patch notes",
+    "url": "https://github.com/ZAHT2/sentry-mid360-navigation/blob/main/firmware_nav2_cmdvel_patch.md"
+   },
+   {
+    "name": "Known issues",
+    "url": "https://github.com/ZAHT2/sentry-mid360-navigation/blob/main/ISSUES.md"
+   },
+   {
+    "name": "Low-speed navigation demo video",
+    "url": "https://github.com/ZAHT2/sentry-mid360-navigation/blob/main/docs/demo/low_speed_navigation_demo.mp4"
+   }
+  ]
+ },
+ {
+  "id": "74cb26ee",
+  "title": "Sentry Nav 26: ROS 2 Jazzy sentry navigation stack with MINCO and MPC",
+  "url": "https://github.com/Aurora-UJS/sentry_nav_26",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Full sentry stack: Small Point-LIO, online ESDF mapping, JPS global planner, kinodynamic A*, MINCO trajectories and 50 Hz MPC tracking. Adds stuck recovery, a traversability labeling plugin and an RMUC 2025 Gazebo Harmonic world.",
+  "team": "AURORA (Jiangsu University)",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "Sentry Nav 26",
+  "files": [
+   {
+    "name": "RMUC 2025 Gazebo world (rm_sim_26)",
+    "url": "https://github.com/Neomelt/rm_sim_26"
+   },
+   {
+    "name": "Small Point-LIO (LiDAR-inertial odometry)",
+    "url": "https://github.com/Aurora-UJS/small_point_lio"
+   }
+  ]
+ },
+ {
+  "id": "703eba83",
+  "title": "Sichuan University 2025 sentry navigation stack with FAST-LIO2 relocalization",
+  "url": "https://github.com/PolarisXQ/SCURM_SentryNavigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 stack with a modified FAST-LIO2 that maps and relocalizes, Nav2 plugins that back a stuck robot toward free space, and a behavior-tree decision package. About 30% load on a NUC12. Includes PDF report and Dockerfile.",
+  "team": "Hot Pot (Sichuan University)",
+  "season": 2025,
+  "lang": "zh",
+  "best": true,
+  "orig": "SCURM火锅战队 24~25赛季哨兵导航",
+  "files": [
+   {
+    "name": "Sentry navigation technical report (PDF)",
+    "url": "https://github.com/PolarisXQ/SCURM_SentryNavigation/blob/master/%E5%93%A8%E5%85%B5%E5%AF%BC%E8%88%AA%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88.pdf"
+   },
+   {
+    "name": "Dev container guide",
+    "url": "https://github.com/PolarisXQ/SCURM_SentryNavigation/blob/master/DevcontainterGuide.md"
+   },
+   {
+    "name": "Gazebo simulation tutorial repo",
+    "url": "https://github.com/PolarisXQ/SCURM_Nav_Tutorial.git"
+   }
+  ]
+ },
+ {
+  "id": "af2d9de4",
+  "title": "Xidian University 2026 sentry navigation and decision stack (ROS 2 Humble, Nav2)",
+  "url": "https://github.com/XDU-IRobot/SentryNav2026_XDU",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision",
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Super-LIO odometry and Lightning-LM relocalization on a Livox MID360, with custom Nav2 plugins: slope-adaptive MPPI, MINCO target tracking, teammate avoidance. Adds behavior tree, CAN link, referee mock, Gazebo sim and field maps.",
+  "team": "IRobot (Xidian University)",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "西电26赛季哨兵导航仓库",
+  "files": [
+   {
+    "name": "Navigation experience notes",
+    "url": "https://github.com/XDU-IRobot/SentryNav2026_XDU/blob/main/%E5%AF%BC%E8%88%AA%E7%BB%8F%E9%AA%8C%E6%96%87%E6%A1%A3.md"
+   },
+   {
+    "name": "RMUC field maps",
+    "url": "https://github.com/XDU-IRobot/SentryNav2026_XDU/tree/main/UC%E5%9C%B0%E5%9B%BE"
+   },
+   {
+    "name": "RMUL field maps",
+    "url": "https://github.com/XDU-IRobot/SentryNav2026_XDU/tree/main/%E8%81%94%E7%9B%9F%E8%B5%9B%E5%9C%B0%E5%9B%BE"
+   },
+   {
+    "name": "Behavior tree README",
+    "url": "https://github.com/XDU-IRobot/SentryNav2026_XDU/blob/main/src/decision/sentry_nav_bt/README.md"
+   },
+   {
+    "name": "Adaptive MPPI controller README",
+    "url": "https://github.com/XDU-IRobot/SentryNav2026_XDU/blob/main/src/navigation/nav2_plugins/pri_adaptive_mppi/README.md"
+   },
+   {
+    "name": "Elastic tracker planner README",
+    "url": "https://github.com/XDU-IRobot/SentryNav2026_XDU/blob/main/src/navigation/nav2_plugins/elastic_tracker_nav2/README.md"
+   },
+   {
+    "name": "Gazebo simulation README",
+    "url": "https://github.com/XDU-IRobot/SentryNav2026_XDU/blob/main/src/tools/sim/README.md"
+   },
+   {
+    "name": "Referee system mock README",
+    "url": "https://github.com/XDU-IRobot/SentryNav2026_XDU/blob/main/src/tools/rm_referee_mock/README.md"
+   }
+  ]
+ },
+ {
+  "id": "46e7ba30",
+  "title": "2024 sentry navigation stack with FAST-LIO and CMU planner",
+  "url": "https://github.com/David23B/RCS_Sentry",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS Noetic workspace for a sentry with an inverted Livox lidar. FAST-LIO handles mapping and localization, move_base plans global paths, and CMU's local planner avoids obstacles. README lists topics per node and the TF tree, partly in Chinese.",
+  "team": "RCS (Xiamen University)",
+  "season": 2024,
+  "lang": "both",
+  "license": "MIT",
+  "orig": "David23B/RCS_Sentry",
+  "files": [
+   {
+    "name": "rm_nav, later ROS 2 version",
+    "url": "https://github.com/XMURCSVision/rm_nav"
+   }
+  ]
+ },
+ {
+  "id": "2f7906d8",
+  "title": "3D occupancy grid perception for a sentry, based on ROG-Map",
+  "url": "https://bbs.robomaster.com/wiki/8562105/566831",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "article",
+  "desc": "Ports HKU MARS ROG-Map to ROS2 and adds fading of old obstacles and parallel raycasting. Handles full Mid-360 clouds on a 10 x 10 x 1 m map at 2.5 cm resolution in about 6 ms per frame at 50 Hz.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "2.4 感知方案设计",
+  "files": [
+   {
+    "name": "ROG-Map upstream code (HKU MARS)",
+    "url": "https://github.com/hku-mars/ROG-Map"
+   }
+  ]
+ },
+ {
+  "id": "a3ef0dba",
+  "title": "AzureSky sentry workspace: ROS 2 Humble, Nav2 and RPLIDAR C1",
+  "url": "https://github.com/WuSkySky/sentry_ws",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Sentry workspace with Nav2 and slam_toolbox, launch commands for an RPLIDAR C1, saved RMUL maps and the serial packet layout from the lower board. Also bundles FYT_vision auto-aim with LeNet and MLP ONNX armor models. No license stated.",
+  "team": "AzureSky",
+  "lang": "zh"
+ },
+ {
+  "id": "6d9d4e92",
+  "title": "ChongShi 2026 sentry navigation code (rose_navigation)",
+  "url": "https://github.com/hyheiyue/rose_navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble C++ stack for a Livox Mid-360: LiDAR-inertial odometry, local occupancy map and ESDF, A* search, trajectory optimization and MPC output to /cmd_vel. Runs as three nodes with YAML configs. OsqpEigen must be built from source.",
+  "team": "ChongShi (Wuhan University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "【RM2026-算法综合开源（视觉 / 导航 / 决策）】武汉科技大学崇实战队",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1936030"
+   }
+  ]
+ },
+ {
+  "id": "18945956",
+  "title": "CMU full autonomy stack for a mecanum-wheel robot (ROS 2 Jazzy, Livox Mid-360)",
+  "url": "https://github.com/jizhang-cmu/autonomy_stack_mecanum_wheel_platform",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "LOAM-based SLAM, terrain analysis, collision avoidance, FAR route planner and TARE exploration planner, with Unity simulation and sample bags. Not a RoboMaster project; SMBU PolarBear's terrain_analysis package derives from it.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Unity models and sample bag files",
+    "url": "https://drive.google.com/drive/folders/1GNz386h6wiiFuQQdaY2_HbNRyd7nKA1N?usp=sharing"
+   },
+   {
+    "name": "Online tutorial",
+    "url": "https://tarerobotics.readthedocs.io"
+   },
+   {
+    "name": "FAR Planner",
+    "url": "https://github.com/MichaelFYang/far_planner"
+   },
+   {
+    "name": "TARE Planner",
+    "url": "https://github.com/caochao39/tare_planner"
+   }
+  ]
+ },
+ {
+  "id": "ec96d357",
+  "title": "COD 2025 sentry requirements and software plan",
+  "url": "https://bbs.robomaster.com/wiki/5580477/371651",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "article",
+  "desc": "Plans a sentry that must leave base under the 2025 rules and its 20,000 J chassis energy limit. Uses Point-LIO odometry, the Nav2 stack, behavior trees for decisions and light-bar matching for armor detection.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "3.2.4 哨兵机器人"
+ },
+ {
+  "id": "9bc2caaf",
+  "title": "COD RMUL 2026 navigation stack (ROS 2 Humble, Nav2, MID-360)",
+  "url": "https://github.com/WAN-37/cod_-rm2026_-navigation",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "Nav2 stack: MPPI controller, small_point_lio odometry, slam_toolbox mapping while driving. Filters out lidar points on the robot itself, slows near goals, and adds a back-up behavior, waypoint editor, CSV patrol routes and serial link.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "WAN-37/cod_-rm2026_-navigation | 区域赛导航",
+  "files": [
+   {
+    "name": "Gitee mirror",
+    "url": "https://gitee.com/codnavgation/cod_-rm2026_-navigation.git"
+   },
+   {
+    "name": "Video 1: navigation walkthrough",
+    "url": "https://www.bilibili.com/video/BV1XSXZBUEYL/?share_source=copy_web&vd_source=d111e9a34ed9fbf816fa2277f4e3d017"
+   },
+   {
+    "name": "Video 2: loopback sim and waypoint editor",
+    "url": "https://www.bilibili.com/video/BV1r79cBME6Y/?share_source=copy_web&vd_source=d111e9a34ed9fbf816fa2277f4e3d017"
+   },
+   {
+    "name": "Livox ROS driver 2 (dependency)",
+    "url": "https://github.com/Livox-SDK/livox_ros_driver2.git"
+   }
+  ]
+ },
+ {
+  "id": "db568d5b",
+  "title": "COD_NAV: RM2025 sentry navigation on Nav2 with a Livox Mid-360",
+  "url": "https://github.com/qza36/COD_NAV",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble stack: FAST-LIO2 odometry, small_gicp relocalization, Patchwork++ ground segmentation and an MPPI local planner. Includes a transform for driving while the gimbal spins, plus a simulation module.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "BSD-3-Clause",
+  "orig": "RoboMaster2025辽宁科技大学COD战队哨兵机器人上位机导航系统",
+  "files": [
+   {
+    "name": "pcd2pgm map converter",
+    "url": "https://github.com/LihanChen2004/pcd2pgm"
+   },
+   {
+    "name": "Livox SDK2",
+    "url": "https://github.com/Livox-SDK/Livox-SDK2"
+   }
+  ]
+ },
+ {
+  "id": "3e0fad74",
+  "title": "COMBAT RM2026 sentry navigation and behavior tree workspace (ROS 2)",
+  "url": "https://github.com/Combat-Algorithm-Team/sentry_nav_ws",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace for a sentry with Livox MID-360 and Odin1 sensors. Navigation is forked from SMBU PolarBear's Nav2-based pb2025_sentry_nav, with point cloud fusion. Includes behavior trees and Chinese launch notes.",
+  "team": "Team Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Behavior tree package",
+    "url": "https://github.com/Combat-Algorithm-Team/combat_sentry_behavior"
+   },
+   {
+    "name": "Navigation package",
+    "url": "https://github.com/Combat-Algorithm-Team/combat_sentry_nav/tree/c25248a7e4192eb60bd246b5bd4de9548c783b65"
+   },
+   {
+    "name": "Robot interface package",
+    "url": "https://github.com/Combat-Algorithm-Team/standard_robot_pp_ros2/tree/67e1927c63847f3a41d57064f4bd34f552ca0281"
+   },
+   {
+    "name": "Message definitions",
+    "url": "https://github.com/Combat-Algorithm-Team/combat_rm_interfaces/tree/415786f8984ddc4e988382d4e8d5140fb73a2fa6"
+   },
+   {
+    "name": "Launch notes",
+    "url": "https://github.com/Combat-Algorithm-Team/sentry_nav_ws/blob/main/launch.md"
+   }
+  ]
+ },
+ {
+  "id": "9d4fd69e",
+  "title": "dora-nav: LiDAR mapping, localization and path following without ROS",
+  "url": "https://github.com/dora-rs/dora-nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Not RoboMaster-specific. C++ on the dora framework for x86 and Jetson Orin: Livox MID360 and RoboSense drivers, Super-LIO odometry, NDT localization, graph SLAM, A* and pure pursuit. DWA obstacle avoidance is not built by default.",
+  "lang": "zh",
+  "orig": "DORA-NAV",
+  "files": [
+   {
+    "name": "Indoor navigation demo video",
+    "url": "https://www.bilibili.com/video/BV199KJ6bEwj"
+   }
+  ]
+ },
+ {
+  "id": "f1861bb2",
+  "title": "Dual-head swerve sentry 2025: pursuit, 20-degree slopes and lessons learned",
+  "url": "https://bbs.robomaster.com/wiki/8553954/643210",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "report",
+  "desc": "Notes on five working functions: behavior-tree pursuit of enemy robots, driving the 20-degree fortress slope, hitting spinning armor with a tuned y offset, cooling the 19 V NUC supply, and custom Nav2 behavior tree nodes. No images or code.",
+  "team": "Mosasaurus (Northeastern University at Qinhuangdao)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "2.5.4 已规划功能且成功实现及经验（哨兵机器人）",
+  "files": [
+   {
+    "name": "Planned vs achieved functions",
+    "url": "https://bbs.robomaster.com/wiki/8553954/643186"
+   },
+   {
+    "name": "Planned functions not built",
+    "url": "https://bbs.robomaster.com/wiki/8553954/643189"
+   },
+   {
+    "name": "Trajectory tracking and dual-head auto-aim",
+    "url": "https://bbs.robomaster.com/wiki/8553954/643205"
+   },
+   {
+    "name": "Sentry summary",
+    "url": "https://bbs.robomaster.com/wiki/8553954/643215"
+   }
+  ]
+ },
+ {
+  "id": "1ca870a3",
+  "title": "Dual-yaw sentry workspace for 2027: vision, navigation and STM32 firmware",
+  "url": "https://github.com/TUT-TeamNirvana/27-Sentry-Dual-Yaw",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "embedded/robot-code",
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Code for one sentry: sp_vision_25 auto-aim on an RK3588 with five cameras, ZLIO localization, tdt_navigation with Livox drivers, and STM32 firmware. Firmware README covers a test build with one yaw axis off.",
+  "team": "Nirvana (Tianjin University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "27赛季大小yaw哨兵",
+  "files": [
+   {
+    "name": "Vision README",
+    "url": "https://github.com/TUT-TeamNirvana/27-Sentry-Dual-Yaw/blob/main/rm_vision/README.md"
+   },
+   {
+    "name": "Navigation README",
+    "url": "https://github.com/TUT-TeamNirvana/27-Sentry-Dual-Yaw/blob/main/rm_nav/README.md"
+   },
+   {
+    "name": "Firmware README",
+    "url": "https://github.com/TUT-TeamNirvana/27-Sentry-Dual-Yaw/blob/main/mpc-world-yaw-control/README.md"
+   },
+   {
+    "name": "Standalone firmware repo (MIT)",
+    "url": "https://github.com/TUT-TeamNirvana/mpc-world-yaw-control"
+   }
+  ]
+ },
+ {
+  "id": "b2974904",
+  "title": "FJUT RM2026 sentry navigation with mapless exploration (Nav2)",
+  "url": "https://github.com/loong55/sentry_nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision",
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Nav2 workspace based on pb2025_sentry_nav: Point-LIO, small_gicp, tilted Livox MID360, MPPI planner. Adds RMUC 2026 behavior trees, posture switching, a waypoint editor, a referee simulator and Gazebo scripts.",
+  "team": "Kael Vanguard (Fujian University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RoboMaster 哨兵机器人无图探索式自主导航系统",
+  "files": [
+   {
+    "name": "Sentry tactics folder",
+    "url": "https://github.com/loong55/sentry_nav/tree/main/%E5%93%A8%E5%85%B5%E6%88%98%E6%9C%AF"
+   },
+   {
+    "name": "Upstream: pb2025_sentry_nav (SMBU PolarBear)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav"
+   },
+   {
+    "name": "Upstream: autonomous exploration environment (humble)",
+    "url": "https://github.com/HongbiaoZ/autonomous_exploration_development_environment/tree/humble"
+   },
+   {
+    "name": "Dependency: small_gicp",
+    "url": "https://github.com/koide3/small_gicp"
+   }
+  ]
+ },
+ {
+  "id": "02d6b646",
+  "title": "FYT RM2024 sentry algorithms: localization, Nav2 navigation, behavior tree decisions",
+  "url": "https://bbs.robomaster.com/wiki/431158/43238",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "report",
+  "desc": "Report chapter on a ROS 2 Nav2 stack: Livox Mid-360 on the gimbal, FAST-LIO2 odometry, ICP at startup or manual reset, A* planner, STVL for moving obstacles, TEB controller, BehaviorTree.CPP decisions. For auto-aim it only points to the infantry robot.",
+  "team": "FYT (Central South University)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "4.5.4 算法设计",
+  "files": [
+   {
+    "name": "Sentry core specs",
+    "url": "https://bbs.robomaster.com/wiki/431158/43235"
+   },
+   {
+    "name": "Sentry mechanical design",
+    "url": "https://bbs.robomaster.com/wiki/431158/43330"
+   },
+   {
+    "name": "Sentry firmware design",
+    "url": "https://bbs.robomaster.com/wiki/431158/43240"
+   },
+   {
+    "name": "Tests and iteration",
+    "url": "https://bbs.robomaster.com/wiki/431158/43234"
+   }
+  ]
+ },
+ {
+  "id": "6e8b59da",
+  "title": "GCCC 2026 sentry navigation stack with stuck recovery and behavior trees",
+  "url": "https://github.com/GCCC-Sentry/rm_nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Nav2 workspace built on pb2025_sentry_nav, run in a container. Notes explain the back-up-to-free-space recovery and its retry settings, behavior tree strategy, serial protocol and omnidirectional sensing. Has map-saving scripts.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "哨兵导航"
+ },
+ {
+  "id": "deee006b",
+  "title": "GKD AutoSentry: sentry navigation in C++ without ROS",
+  "url": "https://github.com/GKD-RM-Lab/AutoSentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Matches Livox Mid-360 scans to a saved map with NDT, then plans with A* around live obstacles. Includes RMUL point cloud and grid map. Mapping runs in a separate Docker image that is not included. README paths are team-specific.",
+  "team": "GKD (University of Chinese Academy of Sciences)",
+  "lang": "zh"
+ },
+ {
+  "id": "915d8b9e",
+  "title": "GUGANAV: RM2027 sentry navigation workspace on ROS 2 Humble",
+  "url": "https://github.com/LemperorD/guganav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Nav2 stack with Point-LIO odometry, small_gicp relocalization, JPS plus B-spline planning, and PID pure pursuit or acados MPC control. Includes Livox and serial drivers, a decision package and Gazebo sim; prior PCD maps are not included.",
+  "team": "Transistor (Beihang University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "北航Transistor战队27赛季哨兵工作空间"
+ },
+ {
+  "id": "09efe364",
+  "title": "HERO 2026 sentry algorithms: LiDAR localization, obstacle detection, MINCO planning",
+  "url": "https://bbs.robomaster.com/wiki/36827278/1647281",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "article",
+  "desc": "Replaces Point-LIO with LiDAR-only FAST-LIVO2 and fuses it with wheel speed in an EKF for 100 Hz odometry (about 2 mm static error in a 10 x 10 m space). Also covers ground and tunnel filtering, Nav2 and MINCO trajectories.",
+  "team": "HERO (Harbin Institute of Technology, Weihai)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2.4 算法设计"
+ },
+ {
+  "id": "4dcb5b91",
+  "title": "HKU sentry navigation 2026 (ROS 1, Livox Mid-360)",
+  "url": "https://github.com/HKUAstar/HKU_Astar_Nav_26",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "teams/hk-mo-tw"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic sentry stack on Ubuntu 20.04, with Docker. Livox Mid-360, NDT localization against a saved map, D* Lite planning with PID velocity tracking, optional ROG-Map 3D occupancy. The README's DecisionNode behavior tree folder is not in the repo.",
+  "team": "HerKules (The University of Hong Kong)",
+  "season": 2026,
+  "lang": "en",
+  "files": [
+   {
+    "name": "DecisionNode (behavior tree submodule)",
+    "url": "https://github.com/HKUAstar/DecisionNode"
+   }
+  ]
+ },
+ {
+  "id": "48068192",
+  "title": "HWSentryCommon26: shared ROS 2 packages for a wheel-legged sentry",
+  "url": "https://github.com/Polyacetone/HWSentryCommon26",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Jazzy C++ packages shared by auto-aim, navigation and decision code: messages, serial bridge, TF maintainer, bag recorder, launcher. README covers the TF tree and udev setup. Aiming and navigation code is not included.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "浙江大学Hello World战队26赛季轮腿哨兵共用组件",
+  "files": [
+   {
+    "name": "Serial protocol (PROTOCOL.md)",
+    "url": "https://github.com/Polyacetone/HWSentryCommon26/blob/main/PROTOCOL.md"
+   }
+  ]
+ },
+ {
+  "id": "0ebf252f",
+  "title": "ICBK sentry navigation: Nav2, TEB and behavior tree for RM2026",
+  "url": "https://github.com/Juice-cpu/ICBK_navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace for simulation and the real robot: FAST-LIO or Point-LIO, ground segmentation, Nav2 with TEB, and a behavior tree for patrol, target stop and low-HP retreat. HP and match-stage branches need referee serial data.",
+  "team": "IceBreaker (Guangzhou Maritime University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "广州航海学院哨兵机器人导航算法",
+  "files": [
+   {
+    "name": "Match video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV162Es6XEZa/"
+   }
+  ]
+ },
+ {
+  "id": "f54f43f4",
+  "title": "ITL sentry navigation and decision workspace with RMUL 2027 simulation",
+  "url": "https://github.com/RM-ITL/ITL_SentryNav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation",
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble stack for a MID360: Point-LIO, small_gicp relocalization, terrain analysis, and Nav2 with MPPI and Smac2D. Adds a 2027 referee serial driver, a decision engine and a 3v3 simulator. Detailed team docs are not public.",
+  "team": "ITL (Civil Aviation University of China)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "ITL_SentryNav"
+ },
+ {
+  "id": "97e431f2",
+  "title": "JunLin 2025 sentry navigation with Mid-360 and 2D LiDAR fusion",
+  "url": "https://gitee.com/nepenthe886/JunLin_navigation2025",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble stack that adds an Oradar MS200P 2D LiDAR to a Livox Mid-360. Compares FAST-LIO, Faster-LIO and Point-LIO, filters slope points, ignores the 2D LiDAR and slows down on ramps, and uses TEB in Nav2 with a behavior tree.",
+  "team": "JunLin (National University of Defense Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MulanPSL-2.0",
+  "orig": "JunLin_navigation2025 军临战队导航算法仓库"
+ },
+ {
+  "id": "f7d00ef7",
+  "title": "LiDAR-based autonomous sentry navigation project page",
+  "url": "https://qingxin-wang.github.io/projects/LIO_based_navigation/",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "article",
+  "desc": "RoboMaster 2025 sentry with a Livox Mid-360: Point-LIO odometry, SAC-IA plus Small_GICP relocalization, Hybrid A* planning and curvature-adaptive PD tracking. Write-up with formulas and demo videos; no code linked.",
+  "team": "Peiyang Robot (Tianjin University)",
+  "season": 2025,
+  "lang": "en",
+  "orig": "Autonomous Sentry Navigation"
+ },
+ {
+  "id": "64931bb9",
+  "title": "livox_to_laserscan: turn Livox MID-360 data into a 2D scan for Nav2",
+  "url": "https://github.com/is-buiquocdoanh/livox_to_laserscan",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "Small Python ROS 2 package that converts Livox CustomMsg to PointCloud2, then to a LaserScan on /scan for slam_toolbox, Cartographer or Nav2. Needs livox_ros_driver2 and ROS 2 Humble or newer. Adds a static transform from laser to base_link.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "id": "d829275b",
+  "title": "Lucifer_nav: sentry navigation workspace for ROS 2 Humble and Mid-360",
+  "url": "https://github.com/colacondition/Lucifer_nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation",
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Simulation and real-robot stack: trimmed GLIM LiDAR-inertial odometry, prior-map localization, A* planning, MINCO smoothing and MPC. Adds tunnel-aware gimbal lowering, dual-LiDAR merging, calibration scripts and Gazebo fields.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster 哨兵机器人自主导航系统",
+  "files": [
+   {
+    "name": "Dual-LiDAR test and calibration workspace (Gitee)",
+    "url": "https://gitee.com/colacondition/dual_lidar_test"
+   }
+  ]
+ },
+ {
+  "id": "e65389da",
+  "title": "map_edit: RViz2 editor for navigation maps and semantic regions",
+  "url": "https://github.com/Tony-tpc/map_edit",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "tool",
+  "desc": "Cleans up PGM/YAML navigation maps inside RViz2: add or erase obstacles, set brush size, draw straight lines, undo and redo. RegionTool draws polygon zones, such as no-go areas, with YAML import and export.",
+  "team": "Origin (East China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "Map Edit——RViz2 地图编辑工具",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1939399"
+   }
+  ]
+ },
+ {
+  "id": "9cd935a6",
+  "title": "McMaster 2024 sentry ROS 2 nodes (Mid-360, FAST-LIO, Nav2)",
+  "url": "https://github.com/macrobomaster/2024_ros2_sentry",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble packages for a Jetson Orin sentry with a Livox Mid-360 and Hikvision camera: FAST_LIO, point cloud to laser scan, a Nav2 publisher, a command bridge and a camera node with trained weights (best.pt).",
+  "team": "MAC RoboMaster (McMaster University)",
+  "season": 2024,
+  "lang": "en",
+  "orig": "2024MacFalcon_Sentry"
+ },
+ {
+  "id": "6ab3bcd4",
+  "title": "Microcity 2026 sentry functional requirements list",
+  "url": "https://bbs.robomaster.com/wiki/23934990/875179",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "article",
+  "desc": "Numbered requirements for navigation, auto-aim, decisions, mechanics and communication. Navigation uses a Livox MID-360 with FAST-LIO2, ICP for initial alignment and FPFH for relocalization. Lists methods, no numeric targets.",
+  "team": "V ctim (Chengdu College of University of Electronic Science and Technology of China)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "3.2.4.3功能需求清单 / 3.2.4.4核心硬件选型",
+  "files": [
+   {
+    "name": "Core hardware selection (page)",
+    "url": "https://bbs.robomaster.com/wiki/23934990/877073"
+   },
+   {
+    "name": "Design option selection (page)",
+    "url": "https://bbs.robomaster.com/wiki/23934990/877126"
+   },
+   {
+    "name": "Core R&D functions (page)",
+    "url": "https://bbs.robomaster.com/wiki/23934990/876883"
+   }
+  ]
+ },
+ {
+  "id": "f6caeb37",
+  "title": "MID360 and FAST-LIO2 SLAM navigation setup on Ubuntu 20.04",
+  "url": "https://blog.csdn.net/weixin_30879169/article/details/159703610",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "article",
+  "desc": "ROS Noetic walkthrough: Livox MID360 driver, FAST-LIO2 point cloud mapping, conversion to a 2D PGM map, move_base navigation and serial link to the robot. Also discusses moving obstacles in matches.",
+  "lang": "zh",
+  "orig": "RoboMaster备赛实战：用MID360+FAST-LIO2在Ubuntu 20.04上快速搭建SLAM导航系统（附完整代码与避坑清单）"
+ },
+ {
+  "id": "34ae99ee",
+  "title": "Nav2 sentry navigation with dual LiDAR and tunnel passing (2025)",
+  "url": "https://github.com/yuzhuohao111/hx_Sentry_2025",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble stack with dual Livox fusion, FAST-LIO and Point-LIO, ICP/GICP relocalization, terrain analysis and modified Nav2 plugins. README has tuning notes and known issues. Its behavior tree package is not in the top-level folders.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "hx_Sentry_2025 火线战队 2025年哨兵导航学习包",
+  "files": [
+   {
+    "name": "PolarBear 2025 sentry navigation (upstream)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav.git"
+   },
+   {
+    "name": "Sichuan University sentry navigation (upstream)",
+    "url": "https://github.com/PolarisXQ/SCURM_SentryNavigation.git"
+   },
+   {
+    "name": "Hunan University ROS 2 navigation (upstream)",
+    "url": "https://gitee.com/hnuyuelurm/hnunavigation_-ros2"
+   }
+  ]
+ },
+ {
+  "id": "42cefae0",
+  "title": "Navigation stack for the DIABLO wheel-legged robot with Livox Mid-360",
+  "url": "https://github.com/DDTRobot/autonomy_stack_diablo_setup",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble stack with SLAM, terrain analysis, collision avoidance, waypoint following, and route and exploration planners. Has launch scripts for Unity simulation and the real robot, plus a hardware and software setup tutorial.",
+  "lang": "en",
+  "orig": "autonomy_stack_diablo_setup",
+  "files": [
+   {
+    "name": "Original repo (jizhang-cmu)",
+    "url": "https://github.com/jizhang-cmu/autonomy_stack_diablo_setup"
+   }
+  ]
+ },
+ {
+  "id": "d23f5e09",
+  "title": "Navigator 2027 sentry navigation stack (ROS 2 Jazzy, MID-360S, Point-LIO, Nav2)",
+  "url": "https://github.com/Navigator-Vision-Algorithm-Team/Navigation-2027-Jazzy",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "Ubuntu 24.04 workspace for a gimbal-mounted MID-360S: Point-LIO odometry, small_gicp relocalization, Nav2 planning on 2D costmaps. Includes parameter and interface docs. Blocked recovery and fault stop not signed off as of Nov 2026.",
+  "team": "Navigator (Beijing Normal-Hong Kong Baptist University)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "Navigation-2027-Jazzy"
+ },
+ {
+  "id": "2f896805",
+  "title": "NEXT-E sentry navigation stack with Point-LIO, ROG-Map, ESDF and MPC",
+  "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble code for a Livox MID360. Point-LIO feeds a rolling 3D map, then height and density checks make a 2D obstacle grid. Readme covers perception only. Planner and SE2 MPC folders are included, plus a JPS planner derivation.",
+  "team": "NEXT E (Xi'an University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "access": "if the link fails, open it from the wiki menu",
+  "orig": "ne_sentry_nav",
+  "files": [
+   {
+    "name": "Main config (YAML)",
+    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/blob/main/ne_nav_config.yaml"
+   },
+   {
+    "name": "Global planner",
+    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/tree/main/ne_global_planner"
+   },
+   {
+    "name": "SE2 MPC controller",
+    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/tree/main/ne_se2_mpc"
+   },
+   {
+    "name": "ESDF builder",
+    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/tree/main/ne_esdf_builder"
+   },
+   {
+    "name": "JPS planner optimization derivation",
+    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/blob/main/docs/jps_planner_optimization_derivation.md"
+   },
+   {
+    "name": "Perception front end notes",
+    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/blob/main/docs/perception_frontend.md"
+   }
+  ]
+ },
+ {
+  "id": "8738c224",
+  "title": "NEXTE_Sentry_Nav3D: sentry navigation with a 3D motion planner",
+  "url": "https://github.com/rain11ki/NEXTE_Sentry_Nav3D",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Extends NEXTE_Sentry_Nav with the MoveBase3D planner on ROS 1, using FAST_LIO localization. Needs an upright Livox Mid-360, a prior PCD map with dense ground points and a fast computer. Live obstacle avoidance is commented out.",
+  "lang": "zh",
+  "orig": "关于NEXTE_Sentry_Nav的3D版本",
+  "files": [
+   {
+    "name": "NEXTE_Sentry_Nav (base project)",
+    "url": "https://github.com/66Lau/NEXTE_Sentry_Nav"
+   },
+   {
+    "name": "Environment setup guide (Chinese)",
+    "url": "https://github.com/66Lau/NEXTE_Sentry_Nav/blob/main/README_CN.md"
+   },
+   {
+    "name": "MoveBase3D planner",
+    "url": "https://github.com/WilsonGuo/MoveBase3D"
+   }
+  ]
+ },
+ {
+  "id": "24d27464",
+  "title": "NYU Shanghai sentry navigation with FAST-LIO2 / Point-LIO and Nav2",
+  "url": "https://github.com/AlanZhu2006/nyu_robotics_sentry_LIDAR",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble stack with a Livox Mid-360 (Unitree L2 is experimental), point cloud to 2D map conversion, Nav2 with DWB, and serial to an STM32 C-board. Reports 90%+ success over 20 runs on a 5x5 m indoor area at up to 0.26 m/s.",
+  "team": "NYUSH Robotics (New York University Shanghai)",
+  "season": 2026,
+  "lang": "both",
+  "license": "MIT per README badge; no license file"
+ },
+ {
+  "id": "750069c6",
+  "title": "Odin Navigation Stack 2 (ONS2) for the Odin1 spatial sensor",
+  "url": "https://github.com/ManifoldTechLtd/Odin-Nav-Stack2",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Vendor patrol stack for ground robots with the Odin1 sensor: A* planning, NeuPAN local avoidance, web console. ROS 1 Noetic and ROS 2 Jazzy. SLAM runs closed-source inside Odin1. Its Isaac Sim simulator has a RoboMaster arena.",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "access": "Needs an Odin1 sensor, or the companion Isaac Sim simulator",
+  "files": [
+   {
+    "name": "Project page",
+    "url": "https://manifoldtechltd.github.io/Odin-Nav-Stack2-Webpage/"
+   },
+   {
+    "name": "Nav Wiki notes on ONS2",
+    "url": "https://nav-wiki.netlify.app/en/entries/odin-nav-stack2"
+   }
+  ]
+ },
+ {
+  "id": "9e824d46",
+  "title": "Odin1 sensor integration for sentry mapping, relocalization and Nav2",
+  "url": "https://github.com/unnc-aim/27UL_Sentry_odin1_sentry_integration",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Three ROS 2 Humble packages: the Odin SDK driver, a bringup package for point cloud filtering, undistortion, odometry and TF, and a package for native mapping, global localization and Nav2.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "Apache-2.0"
+ },
+ {
+  "id": "bc0aff4a",
+  "title": "Official Livox LiDAR kit for autonomous sentry navigation",
+  "url": "https://bbs.robomaster.com/article/9269",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Organizer's zip for 2023 sentry work: mapping and localization guide, raw LiDAR scans and maps of a test field, Lio-Livox and FAST-LIO code, and a simulator setup with navigation so teams can test without a real field.",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "【RM2023-官方开源】基于livox激光雷达的哨兵机器人自动化",
+  "files": [
+   {
+    "name": "Livox sentry kit (zip)",
+    "url": "https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2022/%E5%9F%BA%E4%BA%8Elivox%E7%9A%84%E8%87%AA%E5%8A%A8%E5%93%A8%E5%85%B5%E8%B5%84%E6%96%99%E5%8C%85.zip"
+   }
+  ]
+ },
+ {
+  "id": "b0f51c70",
+  "title": "PB2025 sentry ROS 2 workspace: auto-aim, Point-LIO navigation and behavior tree",
+  "url": "https://github.com/tonggeshuaiqiwudizuijunlang/pb2025_sentry_robot",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim",
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace for a 2025 sentry, adapted from Polar Bear and FYT team code: YOLO armor detection, EKF tracking, Point-LIO, Nav2 patrol, behavior tree, serial link and a Gazebo field sim. Includes an auto-aim debugging guide.",
+  "season": 2025,
+  "lang": "zh",
+  "license": "Apache-2.0 (README badge says MIT)",
+  "orig": "pb2025_sentry_robot"
+ },
+ {
+  "id": "f33c8f1e",
+  "title": "PIP 2026: tightly coupled LiDAR-inertial SLAM navigation design",
+  "url": "https://bbs.robomaster.com/wiki/21739808/849201",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "article",
+  "desc": "Design text for a LiDAR-inertial stack on ROS 2 Humble: tightly coupled IESKF odometry with an incremental kd-tree, layered costmaps, A* global planning and local avoidance. Gives the state and update equations and lists limits; no code or results.",
+  "team": "PIP (Beijing University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "3.3.2.2基于激光雷达惯性导航紧耦合的SLAM导航方案",
+  "files": [
+   {
+    "name": "Main wiki (section 3.3.2.2)",
+    "url": "https://bbs.robomaster.com/wiki/21739808"
+   },
+   {
+    "name": "PIP 2026 sentry navigation code (fork of pb2025_sentry_nav)",
+    "url": "https://github.com/PIP-AlgorithmGroup/PIP_sentry_nav"
+   },
+   {
+    "name": "Sentry hardware selection page",
+    "url": "https://bbs.robomaster.com/wiki/21739808/839148"
+   }
+  ]
+ },
+ {
+  "id": "b8a58030",
+  "title": "PolarBear 2025 sentry ROS 2 workspace (serial, vision, navigation, decision, simulation)",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_ws",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision",
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Top-level ROS 2 Humble workspace that pulls in every sentry module with one vcs import. One launch file starts serial, vision, navigation and behavior tree. Can record rosbags automatically from referee system match state.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "深圳北理莫斯科大学北极熊战队 哨兵机器人 ROS 工作空间"
+ },
+ {
+  "id": "e05469d3",
+  "title": "PolarBear 2025 sentry workspace with sp_vision_25 auto-aim and Nav2",
+  "url": "https://github.com/happywosabi/pb2025_sentry_ws",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim",
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble sentry code on a personal account, with a Chinese manual. Uses Point-LIO, small_gicp relocalization, Nav2 and BehaviorTree.CPP. sp_vision_25 (YOLO, EKF, MPC) replaces the older armor detector. Has install scripts.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "PB2025 哨兵机器人开发手册"
+ },
+ {
+  "id": "0b029cf5",
+  "title": "PolarBear 2027 sentry navigation stack (Nav2, Point-LIO, small_gicp)",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2027_sentry_nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace for simulation and real robots: tilted Livox Mid-360, Point-LIO odometry, small_gicp relocalization, terrain analysis, Nav2 planner and omni PID pursuit. README and package names are still those of the 2025 release.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "season": 2027,
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "pb2027_sentry_nav",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2027_sentry_nav/blob/main/README_en.md"
+   },
+   {
+    "name": "2025 release repo",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav"
+   },
+   {
+    "name": "Wiki with real-robot deployment guide",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav/wiki"
+   },
+   {
+    "name": "Prior point cloud maps (FlowUs)",
+    "url": "https://flowus.cn/lihanchen/share/87f81771-fc0c-4e09-a768-db01f4c136f4?code=4PP1RS"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV12qcXeHETR"
+   }
+  ]
+ },
+ {
+  "id": "f6d9513c",
+  "title": "PolarBear Nav2 plugins: back up to free space, point cloud intensity layer",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb_nav2_plugins",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "C++ plugins for ROS 2 Nav2. BackUpFreeSpace backs the robot into the nearest open area on the costmap. IntensityVoxelLayer marks obstacles by point cloud intensity, to pair with terrain_analysis. README has YAML examples.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "pb_nav2_plugins"
+ },
+ {
+  "id": "f0ba1500",
+  "title": "Prior traversability analysis from point cloud maps for sentry navigation",
+  "url": "https://github.com/Woah-woah/prior_traversability_analysis",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble C++ package that reads an offline PCD map of the field, separates ground from non-ground, rates slope and height steps, and outputs drivable areas as prior constraints for Nav2. Uses PCL on Ubuntu 22.04.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "prior_traversability_analysis"
+ },
+ {
+  "id": "8135d100",
+  "title": "pure-nav: ROS-free C++17 sentry navigation and auto-aim",
+  "url": "https://github.com/LemperorD/pure-nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation",
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Sentry stack whose core runs without ROS. Uses a MID360 LiDAR with Point-LIO on the robot, or a Gazebo Harmonic RMUL 2026 world with web control pages. The default demo uses ground-truth pose, so LIO needs separate checks.",
+  "lang": "zh",
+  "orig": "尝试使用纯粹的C++工程来实现RoboMaster中哨兵的各种自主任务",
+  "files": [
+   {
+    "name": "Documentation site",
+    "url": "https://lemperord.github.io/pure-nav/"
+   }
+  ]
+ },
+ {
+  "id": "fce71d86",
+  "title": "Qingdao University 2025 sentry navigation and perception stack (ROS 2)",
+  "url": "https://github.com/QDU-VRobot/rm_navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Nav2 stack for a Livox Mid360: FAST-LIO mapping, Point-LIO odometry, CMU terrain analysis and a TEB controller. README notes drift and that relocalization was unstable, so it runs on odometry alone.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "青岛大学哨兵项目"
+ },
+ {
+  "id": "91cb3b5f",
+  "title": "Qingdao University 2025 sentry navigation stack (ROS 2)",
+  "url": "https://github.com/Jquarker/rm_navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 navigation for a Livox Mid-360 sentry: Point-LIO or FAST-LIO odometry, ICP relocalization, terrain analysis and PCD-to-grid maps. One script starts the full stack. Reliable navigation in scan mode is still a to-do.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "青岛大学未来战队 25 赛季哨兵"
+ },
+ {
+  "id": "35b2ab39",
+  "title": "Qingdao University 2026 sentry navigation with Odin1 and Livox MID360 lidars (ROS 2 Nav2)",
+  "url": "https://github.com/QDU-VRobot/qdu26_sentry_navigation",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble stack adapted from SMBU PolarBear's 2025 code. Odin1 gives odometry and relocalization; MID-360 covers its blind spots. Known gaps: lidar time sync, no mapping while navigating.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0 (navigation package); CC BY-NC-SA 4.0 (post)",
+  "orig": "青岛大学未来战队 RoboMaster 26赛季 哨兵导航文档（qdu26_sentry_mix）",
+  "files": [
+   {
+    "name": "Upstream: SMBU PolarBear pb2025_sentry_nav",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1936340"
+   },
+   {
+    "name": "ROS 2 to controller serial link (GitHub)",
+    "url": "https://github.com/QDU-VRobot/ROS2_LIBXR"
+   },
+   {
+    "name": "Odin1 ROS driver (GitHub)",
+    "url": "https://github.com/manifoldsdk/odin_ros_driver"
+   },
+   {
+    "name": "Odin1 documentation",
+    "url": "https://manifoldtechltd.github.io/wiki/odin_series/odin1/"
+   }
+  ]
+ },
+ {
+  "id": "8b5fc059",
+  "title": "QKRT AutoNav wiki: sentry navigation with ROS 2 and Nav2, theory to code",
+  "url": "https://github.com/qkrt-rm/qkrt-nav/wiki",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "learning/robotics-courses",
+   "community/wikis"
+  ],
+  "kind": "wiki",
+  "desc": "Concept pages on ROS 2 Humble, TF, path planning, costmaps, behavior trees and Nav2, then notes on each package of the team's dual-LD19 sentry stack. Starts from Ubuntu VM setup. The robot operation page is marked as largely out of date.",
+  "team": "Queen's Knights Robotics Team (Queen's University)",
+  "season": 2026,
+  "lang": "en",
+  "files": [
+   {
+    "name": "System architecture: topics, nodes, TF tree",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/System-Architecture"
+   },
+   {
+    "name": "Full stack overview",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/Full-Stack-Overview"
+   },
+   {
+    "name": "Nav2 architecture",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/Nav2-Architecture"
+   },
+   {
+    "name": "Path planning",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/Path-Planning"
+   },
+   {
+    "name": "Path execution",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/Path-Execution"
+   },
+   {
+    "name": "Costmaps and obstacle avoidance",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/Costmaps-and-Obstacle-Avoidance"
+   },
+   {
+    "name": "Behavior trees",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/Behavior-Trees"
+   },
+   {
+    "name": "Custom omni pursuit controller",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/omni_pursuit_controller"
+   }
+  ]
+ },
+ {
+  "id": "3d71d69c",
+  "title": "QKRT sentry navigation on ROS 2 Nav2 with two LD19 LiDARs",
+  "url": "https://github.com/qkrt-rm/qkrt-nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Nav2 stack for a mecanum sentry with turret-mounted LiDARs: scan merging, EKF, SLAM Toolbox or AMCL, custom pursuit controller, Gazebo sim. Works in simulation; newest code is untested on the robot, and chassis rotation is not handled.",
+  "team": "Queen's Knights Robotics Team (Queen's University)",
+  "season": 2026,
+  "lang": "en"
+ },
+ {
+  "id": "66ccb06d",
+  "title": "Reproducing Shenyang Aerospace University's 2023 sentry navigation on ROS 2 Humble",
+  "url": "https://blog.csdn.net/2301_79618994/article/details/153051855",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "article",
+  "desc": "Build and deployment notes for running Shenyang Aerospace University's 2023 sentry navigation on Ubuntu 22.04. Covers FAST-LIO and LIO-SAM mapping, grid_map elevation maps and Navigation2 planning.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "orig": "ros2-humble复现沈航23年哨兵导航"
+ },
+ {
+  "id": "d91ee4a1",
+  "title": "RM2023 sentry navigation with two 2D RPLIDARs and Nav2",
+  "url": "https://github.com/EEEEEatWhat/TARS-GO-sentry",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace that merges RPLIDAR S1 and A2 scans, maps with gmapping, gets odometry from laser scan matching and drives with Nav2. Runs on an 11th-gen Intel NUC with serial to a DJI C board. One launch file starts everything.",
+  "team": "TARS Go (Jilin University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "吉林大学TARS_GO 2023 哨兵导航代码"
+ },
+ {
+  "id": "c18ed0c4",
+  "title": "RM2025 sentry navigation with two YDLIDAR X3 2D lidars",
+  "url": "https://github.com/Platinum1154/rm2025_hzu_sentry_ws",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace that merges front and rear 2D lidar scans, maps with Gmapping, uses rf2o laser odometry and drives with Nav2. Picks patrol or resupply points from HP and match state. Launch scripts have hard-coded paths.",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT per README (no LICENSE file in repo)",
+  "orig": "rm2025_hzu_sentry_ws"
+ },
+ {
+  "id": "b9202046",
+  "title": "RM2026 sentry navigation: Point-LIO, A* with MINCO, and MPC (Yiheng)",
+  "url": "https://github.com/normaldreammaker/YH_Sentry_nav_2026",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble C++ stack using a Livox MID-360. small_point_lio gives odometry and mapping, A* plus a safe corridor and MINCO builds the trajectory, and an MPC node sends velocity commands over serial.",
+  "team": "YIHENG (Beijing Institute of Technology, Zhuhai)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "RoboMaster 2026 — 毅恒团队哨兵导航系统",
+  "files": [
+   {
+    "name": "small_point_lio (Point-LIO odometry submodule)",
+    "url": "https://www.yanceymc.cn/gitea/Yancey/small_point_lio"
+   },
+   {
+    "name": "livox_ros_driver2 (LiDAR driver submodule)",
+    "url": "https://github.com/Livox-SDK/livox_ros_driver2"
+   }
+  ]
+ },
+ {
+  "id": "17761cad",
+  "title": "RM2027 sentry and infantry navigation workspace (ROS 2 Humble, Nav2)",
+  "url": "https://github.com/LC-RoboMaster/LCRM_Navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Built on PolarBear's pb2025_sentry_nav with Point-LIO and small_gicp relocalization. Adds passage routing for a shape-changing chassis (TDT global planner), a Qt passage editor and an FSM decision node. Sim and real-robot scripts.",
+  "team": "Lichuang (Hubei University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "HBUT 力创战队 RoboMaster 2027 导航工作空间",
+  "files": [
+   {
+    "name": "Passage navigation guide and parameters",
+    "url": "https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/src/lc_passage_nav2/README.md"
+   },
+   {
+    "name": "Qt passage map editor",
+    "url": "https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/tools/passage_map_editor/README.md"
+   },
+   {
+    "name": "Chassis shape command and feedback interface",
+    "url": "https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/src/lc_passage_nav2/docs/INTERFACES.md"
+   },
+   {
+    "name": "Sentry 2027 robot model",
+    "url": "https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/src/lc_robot_description/README.md"
+   },
+   {
+    "name": "Passage package origins",
+    "url": "https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/docs/passage_packages.md"
+   }
+  ]
+ },
+ {
+  "id": "d8864d6a",
+  "title": "RM2027 sentry navigation and decision design built on Point-LIO",
+  "url": "https://bbs.robomaster.com/wiki/78919082/1980217",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/decision"
+  ],
+  "kind": "article",
+  "desc": "Weighs improving the team's Point-LIO odometry with ideas from Batch-LIWO, COIN-LIO and LTA-OM against a factor-graph rewrite modeled on GLIM. Mechanical and control design is shared with the infantry robot.",
+  "team": "TARS Go (Jilin University)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.2.3 技术方案设计（哨兵机器人）",
+  "files": [
+   {
+    "name": "Sentry tactical role",
+    "url": "https://bbs.robomaster.com/wiki/78919082/1980215"
+   },
+   {
+    "name": "Sentry requirements and features",
+    "url": "https://bbs.robomaster.com/wiki/78919082/1980216"
+   },
+   {
+    "name": "Sentry feasibility and risk",
+    "url": "https://bbs.robomaster.com/wiki/78919082/1980218"
+   }
+  ]
+ },
+ {
+  "id": "73780182",
+  "title": "RM2027 sentry navigation workspace (ROS 2 Humble, Nav2 MPPI, FAST-LIO)",
+  "url": "https://github.com/qiheiouo/rm2027_navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Nav2 stack with MPPI control, MID360 bridge, AMCL and GICP relocalization, behavior tree missions and Gazebo tests, plus interface docs and test reports. FAST-LIO is off by default. Not yet accepted for match use.",
+  "season": 2027,
+  "lang": "both",
+  "orig": "rm27_navigation"
+ },
+ {
+  "id": "eb06d715",
+  "title": "RM2027 sentry software design: FAST-LIO2, Nav2 and behavior tree",
+  "url": "https://bbs.robomaster.com/wiki/103782514/2178830",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "article",
+  "desc": "Maps each sentry function to a module: FAST-LIO2 with GICP relocalization, Nav2 patrol from a behavior tree, and a velocity gate whose leases expire so a tree crash stops the robot. Covers tunnel stages, part choices and a 24.6 kg weight estimate.",
+  "team": "Mosasaurus (Northeastern University at Qinhuangdao)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.2.3 技术方案设计 (哨兵机器人)",
+  "files": [
+   {
+    "name": "Function list and acceptance limits",
+    "url": "https://bbs.robomaster.com/wiki/103782514/2178801"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/103782514/2179174"
+   },
+   {
+    "name": "Work breakdown in person-days",
+    "url": "https://bbs.robomaster.com/wiki/103782514/2180417"
+   }
+  ]
+ },
+ {
+  "id": "2e6f488e",
+  "title": "RM2027 sentry: STM32F407 firmware and ROS 2 navigation while spinning",
+  "url": "https://github.com/czself/rm2027-sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Code for a 15.9 kg omni-wheel sentry with an inverted Mid-360. Uses Point-LIO and small_gicp, with about 5-6 cm median first-fix error. A mixer node adds spin to Nav2 commands under a 100 W limit. Includes host tests and a map.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "RoboMaster 2027 哨兵 · STM32 电控与 ROS 2 实车导航",
+  "files": [
+   {
+    "name": "Project write-up",
+    "url": "https://czself.github.io/resume/#/projects/rm2027-sentinel"
+   }
+  ]
+ },
+ {
+  "id": "9c5177d7",
+  "title": "rm2027_nav: ROS2 Nav2 sentry navigation workspace for 2027",
+  "url": "https://github.com/qiheiouo/rm2027_nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Nav2 workspace where LiDAR and IMU feed a LIO backend for odometry, and global localization plugs in through a separate pose interface. Docs cover mapping, map deployment, match bringup and field debugging. Hardware and motion must be enabled explicitly.",
+  "season": 2027,
+  "lang": "both",
+  "orig": "RoboMaster 2027 哨兵导航工作区",
+  "files": [
+   {
+    "name": "Documentation map",
+    "url": "https://github.com/qiheiouo/rm2027_nav/blob/main/docs/README.md"
+   },
+   {
+    "name": "System architecture",
+    "url": "https://github.com/qiheiouo/rm2027_nav/blob/main/docs/architecture/system_architecture.md"
+   }
+  ]
+ },
+ {
+  "id": "9924fe32",
+  "title": "RMCS Local Map: near-field obstacle grid for Nav2 on sentry robots",
+  "url": "https://github.com/Alliance-Algorithm/rmcs-local-map",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Turns one Livox Mid-360 point cloud plus IMU into a local OccupancyGrid for a Nav2 costmap. Split out of the rmcs_slam obstacle module. C++ for ROS 2 Humble or Jazzy; can be tested from a ROS 2 bag. No global map or planning.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RMCS Local Map For Sentry"
+ },
+ {
+  "id": "29f25e4d",
+  "title": "RMUC 2026 sentry navigation with elevation map and slope costs",
+  "url": "https://github.com/jiedong01/26_rmuc_nav",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Nav2 stack built on pb2025_sentry_nav. Adds a grid_map elevation and slope layer, terrain analysis beyond 4 m, and an RViz view of six obstacle sectors. Uses Point-LIO and small_gicp. Author says it still needs work.",
+  "season": 2026,
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "26_rmuc_nav",
+  "files": [
+   {
+    "name": "Base project: pb2025_sentry_nav",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav"
+   }
+  ]
+ },
+ {
+  "id": "62c17e71",
+  "title": "RMUL navigation with point-cloud map, replanning and MID-360 denoising",
+  "url": "https://github.com/kekekelezzz/RMUL-Nav-2027",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble planner, MPC controller and Point-LIO with a neighbor filter for MID-360 noise. Includes an RMUL 2026 map and an RViz demo for placing obstacles. Tested only on synthetic data, not on a real robot.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "RMUL-Nav-2027",
+  "files": [
+   {
+    "name": "Navigation and simulation guide",
+    "url": "https://github.com/kekekelezzz/RMUL-Nav-2027/blob/main/RMUL_nav_2027/README.md"
+   }
+  ]
+ },
+ {
+  "id": "860ef24b",
+  "title": "RoboRambler sentry navigation: LiDAR relocalization and chassis power model (Georgia Tech)",
+  "url": "https://zerun.wang/projects/robomaster-navigation/",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "teams/north-america"
+  ],
+  "kind": "article",
+  "desc": "ROS 2 node that matches Livox MID-360 scans to a prior map with GICP on top of FAST-LIO2 and flags a lost pose. Tested on a handheld rig, not yet with the robot's planner. Also covers planning and a fitted chassis power model.",
+  "team": "RoboRambler (Georgia Institute of Technology)",
+  "season": 2026,
+  "lang": "en"
+ },
+ {
+  "id": "f944922c",
+  "title": "Robot navigation primer and advanced appendix for new sentry members",
+  "url": "https://zerohour-z.github.io/blog/daily/2609/%E5%AF%BC%E8%88%AA",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "article",
+  "desc": "Splits navigation into relocalization, odometry, global planner, local planner and mapping, using a campus walk as the example. The appendix covers A* variants, RRT, MINCO, distance fields and dynamic obstacles; about 60% AI-assisted.",
+  "team": "Du Xing (Xi'an Jiaotong University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "导航教程 / 导航补充教程",
+  "files": [
+   {
+    "name": "Advanced appendix",
+    "url": "https://zerohour-z.github.io/blog/daily/2609/appendix"
+   }
+  ]
+ },
+ {
+  "id": "aebc2b7e",
+  "title": "RoboVigor 2027 RMUL 3V3 autonomous sentry main repo",
+  "url": "https://github.com/no-more-human/robovigor-2027-sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision",
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble stack on two Jetson Orin Nanos: auto-aim on one; Point-LIO, Theta* + MPPI and py_trees decisions on the other. Uses Mid-360S and Odin1 Lite sensors. Has Docker, a Gazebo field and a mock referee panel.",
+  "team": "RoboVigor",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "robovigor-2027-sentry：2027 赛季 RMUL 3V3 哨兵机器人主仓库",
+  "files": [
+   {
+    "name": "rm_aim_sim (external 3D auto-aim simulator it connects to)",
+    "url": "https://github.com/ForgetWW520/rm_aim_sim"
+   }
+  ]
+ },
+ {
+  "id": "848388f3",
+  "title": "ROS 2 Humble navigation with FAST_LIO, Point-LIO and Gazebo sim",
+  "url": "https://github.com/Xiancaijiang/rm_navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Nav2-based stack with FAST_LIO or Point-LIO odometry, ICP, AMCL or slam_toolbox localization, ground segmentation, A* and the TEB local planner. Launch files cover RMUL and RMUC maps in simulation, plus real robots. Includes a dockerfile.",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RM 导航系统"
+ },
+ {
+  "id": "a3f83323",
+  "title": "ROS 2 Nav2 navigation for RoboMaster, simulation and real robot",
+  "url": "https://github.com/laohao78/ROS2_RM_Navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace for a Livox Mid360 omnidirectional robot: Fast-LIO or Point-LIO, SLAM Toolbox, AMCL or ICP localization, TEB local planner, and Gazebo Classic RMUL/RMUC maps. Has a real-robot setup guide.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RM_Navigation - ROS2 导航仿真与实车系统"
+ },
+ {
+  "id": "df49a466",
+  "title": "ROS 2 navigation and Mid-360 notes, with PolarBear sentry stack commands",
+  "url": "https://qingyaozhuozhang.github.io/",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "wiki",
+  "desc": "Personal knowledge base on Nav2, behavior trees, Livox Mid-360 setup, FAST-LIO mapping, OpenCV and YOLO. One page lists build and launch commands for the SMBU PolarBear 2025 sentry navigation stack and its Gazebo simulator.",
+  "lang": "zh",
+  "orig": "镜神的知识网络",
+  "files": [
+   {
+    "name": "PolarBear Nav2 framework",
+    "url": "https://qingyaozhuozhang.github.io/navigation/%E5%AF%BC%E8%88%AA_%E4%B8%BB%E7%BA%BF/%E5%8C%97%E6%9E%81%E7%86%8ANav2%E6%A1%86%E6%9E%B6/"
+   },
+   {
+    "name": "Mid-360 setup",
+    "url": "https://qingyaozhuozhang.github.io/navigation/lidar/Mid-360%E6%BF%80%E5%85%89%E9%9B%B7%E8%BE%BE%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B/"
+   },
+   {
+    "name": "Navigation2 notes",
+    "url": "https://qingyaozhuozhang.github.io/navigation/%E5%AF%BC%E8%88%AA_%E4%B8%BB%E7%BA%BF/Navigation2%E5%AF%BC%E8%88%AA%E6%A1%86%E6%9E%B6/"
+   }
+  ]
+ },
+ {
+  "id": "01f6fc6a",
+  "title": "ROS 2 port of linefit lidar ground segmentation",
+  "url": "https://github.com/baiyeweiguang/linefit_ground_segmentation_ros2",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "Splits ground from obstacles in lidar point clouds using the Himmelsbach 2010 line-fit method. The C++ library also builds without ROS. To adapt it, set the input topic and the sensor mounting height.",
+  "lang": "en",
+  "license": "BSD-3-Clause",
+  "orig": "linefit_ground_segmentation_ros2"
+ },
+ {
+  "id": "aad4bdcf",
+  "title": "ROS 2 sentry navigation stack with integration notes and bug fixes",
+  "url": "https://github.com/qbb233zs/robomaster-sentry-nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Humble stack with Mid-360, Point-LIO, small-GICP, Nav2, behavior tree and Gazebo. Notes explain fixes for a tf2 deadlock, stale timestamps and goal jitter. The git tree holds docs and a lab map; source is in the v3.0 release.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "RoboMaster Sentry Navigation (ROS 2)",
+  "files": [
+   {
+    "name": "v3.0 release (source snapshot)",
+    "url": "https://github.com/qbb233zs/robomaster-sentry-nav/releases/tag/v3.0"
+   },
+   {
+    "name": "Sentry operating procedure",
+    "url": "https://github.com/qbb233zs/robomaster-sentry-nav/blob/main/docs/operations/%E5%93%A8%E5%85%B5%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%BF%90%E8%A1%8C%E6%96%B9%E6%A1%88.md"
+   },
+   {
+    "name": "Mid-360 mapping and goal guide",
+    "url": "https://github.com/qbb233zs/robomaster-sentry-nav/blob/main/docs/bringup/Mid360%E5%BB%BA%E5%9B%BE%E4%B8%8E%E5%8F%91%E7%9B%AE%E6%A0%87%E7%82%B9%E6%8C%87%E5%8D%97.md"
+   },
+   {
+    "name": "Root cause of the tf2 deadlock",
+    "url": "https://github.com/qbb233zs/robomaster-sentry-nav/blob/main/docs/bugfixes/%E5%BB%BA%E5%9B%BE%E5%A4%B1%E8%B4%A5%E6%A0%B9%E5%9B%A0-%E7%BF%BB%E8%AF%91%E5%AE%98tf2%E6%AD%BB%E9%94%81.md"
+   },
+   {
+    "name": "Behavior tree offline test report",
+    "url": "https://github.com/qbb233zs/robomaster-sentry-nav/blob/main/docs/verification/%E5%86%B3%E7%AD%96%E6%A0%91%E9%AA%8C%E8%AF%81%E6%8A%A5%E5%91%8A-20261019.md"
+   }
+  ]
+ },
+ {
+  "id": "f569c746",
+  "title": "ROS 2 sentry navigation workspace with JPS and MINCO planning, sim and real robot",
+  "url": "https://github.com/xiaoqi371317/rm2026",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble stack on the pb2025 sentry navigation packages: Point-LIO with Livox MID360, small_gicp relocalization, Nav2, JPS and MINCO planning, behavior tree, Gazebo sim, serial bridge. README explains each package.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "凌BUG导航仿真+实车功能包",
+  "files": [
+   {
+    "name": "small_gicp dependency",
+    "url": "https://github.com/koide3/small_gicp"
+   }
+  ]
+ },
+ {
+  "id": "fcd8928b",
+  "title": "ROS 2 sentry simulation with FAST-LIO2, 2.5D mapping, JPS and MINCO planning",
+  "url": "https://github.com/Chigz114/rm_sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation",
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace for a Gazebo RM3V3 field with simulated Mid-360. Chains FAST-LIO2, relocalization, a height-gated traversability map, JPS search, MINCO trajectories and a chassis velocity tracker. No real-robot results.",
+  "season": 2026,
+  "lang": "zh"
+ },
+ {
+  "id": "e333c448",
+  "title": "Running the Polar Bear pb_rm navigation stack in simulation and on a real robot",
+  "url": "https://blog.csdn.net/april_aa/article/details/146165084",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "article",
+  "desc": "Notes on getting the pb_rm ROS 2 stack going: Livox SDK2 install, mapping while navigating, navigating on a known map, saving point clouds, and which parameters to change for a real robot, such as the LiDAR IP.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "orig": "启动pb_rm",
+  "files": [
+   {
+    "name": "Launch command notes",
+    "url": "https://blog.csdn.net/april_aa/article/details/146385758"
+   },
+   {
+    "name": "Adding a simulated MID-360 to your own robot (other author)",
+    "url": "https://blog.csdn.net/hbutneymar/article/details/147891293"
+   }
+  ]
+ },
+ {
+  "id": "ca7db4c8",
+  "title": "RViz waypoint editor with Nav2 bridge nodes",
+  "url": "https://github.com/qza36/waypoint_editor",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "tool",
+  "desc": "Edit waypoints on a 2D map in RViz and save them as CSV; two added nodes send them to Nav2. ROS 2 Humble. Used by COD for RMUL 2026. The README's clone command fetches the upstream repo, not this version.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2026,
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Nav2 usage guide (English)",
+    "url": "https://github.com/qza36/waypoint_editor/blob/feature/adaptToNav2/USAGE_WITH_NAV2.md"
+   },
+   {
+    "name": "Upstream project",
+    "url": "https://github.com/kzm784/waypoint_editor"
+   }
+  ]
+ },
+ {
+  "id": "f5f91614",
+  "title": "Sentry algorithm design: pursuit, navigation, slope filter, dual-head aim, RM2025",
+  "url": "https://bbs.robomaster.com/wiki/8552994/648413",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "article",
+  "desc": "Chapter on a dual-head sentry: behavior-tree pursuit, FAST-LIO2 mapping with external IMU, NDT localization, A* planning with PID tracking, a ground and slope filter (normals plus RANSAC, under 10 ms) and two-head aiming. Lists pros, cons and fixes.",
+  "team": "Mosasaurus (Northeastern University at Qinhuangdao)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "6.4 哨兵-算法设计",
+  "files": [
+   {
+    "name": "Review of other teams' sentries and mapping choices",
+    "url": "https://bbs.robomaster.com/wiki/8552994/648386"
+   },
+   {
+    "name": "Cited navigation code (SMBU PolarBear)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav.git"
+   }
+  ]
+ },
+ {
+  "id": "d7637777",
+  "title": "Sentry Mid-360 navigation and auto-aim algorithm notes (ROS1)",
+  "url": "https://bbs.robomaster.com/wiki/8563640/567208",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "Covers the Livox Mid-360 driver, FAST-LIO (claimed error under 5 cm static, about 10 cm spinning, 15 ms per frame), PCD to grid map, move_base, and armor auto-aim with OpenCV, YOLOv5 and a Kalman filter. Gives launch commands and weak points.",
+  "team": "Astra (Beijing Information Science and Technology University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "2.4 算法设计"
+ },
+ {
+  "id": "ab93c4f7",
+  "title": "Sentry navigation plan: EGO-Planner on a swerve-drive chassis with EtherCAT",
+  "url": "https://bbs.robomaster.com/wiki/24232688/867261",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "article",
+  "desc": "Plan to adapt the EGO-Planner drone planner to a swerve-drive sentry. Targets EtherCAT sync jitter under 1 µs, control loops above 2 kHz and link delay within 1 ms. Adds FAST-LIO2 with wheel odometry and an STM32 fallback if the NUC crashes.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "3.2.4.2核心研发功能点",
+  "files": [
+   {
+    "name": "Requirements list",
+    "url": "https://bbs.robomaster.com/wiki/24232688/882373"
+   },
+   {
+    "name": "Hardware selection",
+    "url": "https://bbs.robomaster.com/wiki/24232688/867272"
+   },
+   {
+    "name": "Design comparison (EtherCAT vs STM32)",
+    "url": "https://bbs.robomaster.com/wiki/24232688/869665"
+   },
+   {
+    "name": "Reliability test plan",
+    "url": "https://bbs.robomaster.com/wiki/24232688/895973"
+   },
+   {
+    "name": "Risk list",
+    "url": "https://bbs.robomaster.com/wiki/24232688/894284"
+   }
+  ]
+ },
+ {
+  "id": "b5a78c6a",
+  "title": "Sentry navigation with Point-LIO and Livox Mid-360 on a NUC",
+  "url": "https://github.com/HaoqinHong/RoboMaster-SLAM",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic workspace and setup log for an RMUL 2024 sentry, run in Docker on Ubuntu 22.04 without a GPU. Covers Livox drivers, the FAST-LIO build, move_base, TEB and DWA packages, C board serial setup and fixes for a few build errors.",
+  "team": "GKD (Southwest University)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "基于 Point-Lio 和 Mid360 的哨兵导航方案"
+ },
+ {
+  "id": "dc113267",
+  "title": "Sentry navigation workspace with RMUL 2026 and 2027 Gazebo fields",
+  "url": "https://github.com/ZhuoruiYUN/Sentry-Navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace for a Livox MID-360 sentry: mapping, localization, Nav2 and a robot model. Has RMUL 2026 and 2027 Gazebo fields, the latter converted from the official STEP file. Hardware guide stops at lidar tests and mapping.",
+  "season": 2027,
+  "lang": "en",
+  "files": [
+   {
+    "name": "RMUL 2027 field guide",
+    "url": "https://github.com/ZhuoruiYUN/Sentry-Navigation/blob/HEAD/src/rm2027_field/README.md"
+   },
+   {
+    "name": "RMUL 2026 field guide",
+    "url": "https://github.com/ZhuoruiYUN/Sentry-Navigation/blob/HEAD/src/rm2026_field/README.md"
+   }
+  ]
+ },
+ {
+  "id": "920dfac8",
+  "title": "Sentry robot autonomous driving design: SLAM, planning and package notes",
+  "url": "https://blog.csdn.net/qq_59657502/article/details/132378119",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "article",
+  "desc": "Walks through a sentry project from Hebei University of Science and Technology: SLAM, path planning, the split between mission and motion planning, what key packages do, parameter tuning and control topics.",
+  "season": 2023,
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "orig": "无人驾驶系统设计--RoboMaster哨兵机器人"
+ },
+ {
+  "id": "852ca11e",
+  "title": "Sentry robot plan: mapping, localization and terrain analysis choices",
+  "url": "https://bbs.robomaster.com/wiki/2555052/115523",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "report",
+  "desc": "Lists each sentry need with the chosen approach. Uses FAST-LIO-SAM for mapping and terrain_analysis for obstacles and slopes, and sets localization needs for fast motion, spin and impacts, including state estimation when the IMU saturates.",
+  "team": "Hot Pot (Sichuan University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "3.2.4 哨兵机器人"
+ },
+ {
+  "id": "fbae3f7f",
+  "title": "Source-code review of T-DT sentry navigation and TCR radio radar (RM2026)",
+  "url": "https://github.com/MIEOEMI/rm-radar-sentry-analysis",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "report",
+  "desc": "Nine AI-written reports citing file and line numbers. Cover T-DT's A* and minimum-snap planners, TCR's radio protocol, decoding and fusion, plus licensing and adoption advice. Performance figures are quoted from upstream, not re-tested.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "orig": "RM 雷达与哨兵开源方案源码分析",
+  "files": [
+   {
+    "name": "Summary report (00)",
+    "url": "https://github.com/MIEOEMI/rm-radar-sentry-analysis/blob/main/reports/00-%E7%BB%BC%E5%90%88%E6%8A%A5%E5%91%8A.md"
+   },
+   {
+    "name": "All reports",
+    "url": "https://github.com/MIEOEMI/rm-radar-sentry-analysis/tree/main/reports"
+   },
+   {
+    "name": "Reviewed code: T-DT tdt-nav-kit",
+    "url": "https://github.com/T-DT-Algorithm-2026/tdt-nav-kit"
+   },
+   {
+    "name": "Reviewed code: TCR RM2026 radar",
+    "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource"
+   }
+  ]
+ },
+ {
+  "id": "aef8b854",
+  "title": "South China Normal University sentry mapping and navigation code",
+  "url": "https://github.com/CodeAlanqian/SCNU-RM-Sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble pipeline for a Livox Mid-360: FAST-LIO2 odometry, linefit ground segmentation, obstacle cloud to laser scan, then slam_toolbox grid mapping. README covers dependencies and a Hikrobot MVS libusb build fix.",
+  "team": "VANGUARD (South China Normal University, Foshan Campus)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "华南师范大学VANGUARD战队哨兵建图导航代码",
+  "files": [
+   {
+    "name": "CSU-RM-Sentry (reference project)",
+    "url": "https://github.com/baiyeweiguang/CSU-RM-Sentry?tab=readme-ov-file"
+   },
+   {
+    "name": "PB_RM_Simulation (reference project)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/pb_rmsimulation/tree/master/"
+   }
+  ]
+ },
+ {
+  "id": "2d6c08dc",
+  "title": "SuperPower 2023 sentry navigation stack (ROS 1, FAST-LIO, Mid-360)",
+  "url": "https://github.com/TongjiSuperPower/sp_nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "ROS 1 catkin workspace for a Livox Mid-360 sentry: FAST-LIO mapping and relocalization, path planning, decision package, USB-to-CAN motion link and a mock referee system. A 10-minute mapping rosbag is linked.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "sp_nav",
+  "files": [
+   {
+    "name": "10-minute sentry mapping rosbag (Feishu)",
+    "url": "https://tj-superpower.feishu.cn/file/L1oybir3dogzCBx3pPfc247tnWc"
+   },
+   {
+    "name": "Contributor's copy (clone URL in README)",
+    "url": "https://github.com/ailiwei17/sp_nav"
+   }
+  ]
+ },
+ {
+  "id": "9c9bde17",
+  "title": "TARS Go RM2025 sentry plan: routes, navigation and decision making",
+  "url": "https://bbs.robomaster.com/wiki/957031/59260",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision",
+   "mechanical/sentry"
+  ],
+  "kind": "article",
+  "desc": "Derives sentry needs from routes on the 2025 field, then picks FAST-LIO on a prior map with a modified AMCL, Nav2 with NavFn A* and TEB, and RoboRTS behavior trees. Also covers a height-gradient obstacle extractor and slip detection on slopes.",
+  "team": "TARS Go (Jilin University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "3.2.4 哨兵机器人"
+ },
+ {
+  "id": "a150043a",
+  "title": "Taurus 2023 sentry navigation with a 2D LiDAR: code, simulation and report",
+  "url": "https://github.com/SCAU-RM-NAV/rm2023_auto_sentry_ws",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic workspace for a low-cost 2D LiDAR: ICP scan matching fused with odometry and IMU in an EKF, relocalization after position loss, and PID path tracking while the chassis spins. Has a simulated RMUC field; the technical report is linked.",
+  "team": "Taurus (South China Agricultural University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "rm2023_auto_sentry_ws | RM2023华南农业大学Taurus机器人战队哨兵定位导航算法与仿真开源",
+  "files": [
+   {
+    "name": "72-page sentry report: chassis, electronics, vision, navigation (PDF, Chinese)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/15/191053i4qqtxmt878kkvss.attach/%E5%8D%8E%E5%8D%97%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6%20Taurus%E6%88%98%E9%98%9F%20%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88.pdf"
+   },
+   {
+    "name": "2023 season summary (DOCX, Chinese)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/15/191056kxd5x8dhf3gqp5he.attach/RoboMaster%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B2023%E8%B5%9B%E5%AD%A3%E6%80%BB%E7%BB%93.docx"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/9453"
+   },
+   {
+    "name": "2022 auto infantry Gazebo simulation",
+    "url": "https://github.com/SCAU-RM-NAV/rm2022_auto_infantry_ws"
+   },
+   {
+    "name": "GitHub repository",
+    "url": "https://github.com/SCAU-RM-NAV/rm2023_auto_sentry_ws.git"
+   },
+   {
+    "name": "Technical report (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/15/191053i4qqtxmt878kkvss.attach/华南农业大学 Taurus战队 技术方案.pdf"
+   },
+   {
+    "name": "2023 season review (DOCX)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/15/191056kxd5x8dhf3gqp5he.attach/RoboMaster 机甲大师超级对抗赛2023赛季总结.docx"
+   }
+  ]
+ },
+ {
+  "id": "6e93af25",
+  "title": "Texas Aimbots sentry navigation on ROS 2 Nav2",
+  "url": "https://github.com/TAMU-Robomasters/sentry-nav",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble stack for a swerve-drive sentry with two LD19 lidars on a Jetson Orin: SLAM, AMCL, Nav2, keepout masks and a 3v3 field map. CLAUDE.md documents launch modes, frames and the UART link to auto-aim.",
+  "team": "Texas Aimbots (Texas A&M University)",
+  "season": 2027,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Architecture notes",
+    "url": "https://github.com/TAMU-Robomasters/sentry-nav/blob/main/CLAUDE.md"
+   }
+  ]
+ },
+ {
+  "id": "6c858473",
+  "title": "Thornbots ARC 2026 sentry ROS 2 package: robot model, target tracking, control board link",
+  "url": "https://github.com/Thornbots/thornbots_pkg",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/prediction-ballistics",
+   "teams/north-america"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 2 nodes linking a Jetson to the control board: URDF and meshes, odometry, armor target selection, EKF tracker. Uses an RPLIDAR A2M8; AMCL and slam_toolbox live in a sister repo. Some latency and noise values are unmeasured.",
+  "team": "Thornbots (Rose-Hulman Institute of Technology)",
+  "season": 2026,
+  "lang": "en",
+  "license": "Apache-2.0",
+  "orig": "thornbots_pkg",
+  "files": [
+   {
+    "name": "Simulator repo",
+    "url": "https://github.com/Thornbots/sim"
+   },
+   {
+    "name": "Localization repo",
+    "url": "https://github.com/Thornbots/sentry_localization"
+   },
+   {
+    "name": "Serial bridge repo",
+    "url": "https://github.com/Thornbots/ros2_dji_serial_bridge"
+   },
+   {
+    "name": "UART protocol reference",
+    "url": "https://github.com/Thornbots/ros2_dji_serial_bridge/blob/main/UART_PROTOCOL.md"
+   },
+   {
+    "name": "Control board firmware (MCBV3, GPL-3.0)",
+    "url": "https://github.com/Thornbots/MCBV3"
+   }
+  ]
+ },
+ {
+  "id": "c7bbbfe0",
+  "title": "Thornbots sentry workspace on Isaac ROS and Jetson",
+  "url": "https://github.com/Thornbots/thornbots_workspace",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Parent repo pinning the sentry's ROS 2 packages: navigation, localization, simulator, DJI serial bridge, laser odometry and a RealSense to YOLOv8 bridge. Main runs ROS 2 Jazzy and Isaac ROS 4.6; a frozen Humble branch is kept.",
+  "team": "Thornbots (Rose-Hulman Institute of Technology)",
+  "season": 2027,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Navigation package",
+    "url": "https://github.com/Thornbots/nav_pkg"
+   },
+   {
+    "name": "Sentry localization",
+    "url": "https://github.com/Thornbots/sentry_localization"
+   },
+   {
+    "name": "Sentry simulator",
+    "url": "https://github.com/Thornbots/sim"
+   },
+   {
+    "name": "DJI board serial bridge",
+    "url": "https://github.com/Thornbots/ros2_dji_serial_bridge"
+   },
+   {
+    "name": "RealSense to YOLOv8 bridge",
+    "url": "https://github.com/Thornbots/realsense-yolov8-nitros-bridge"
+   }
+  ]
+ },
+ {
+  "id": "920f3450",
+  "title": "TUP 2023 sentry framework: ROS 2 navigation, auto-aim, perception and decision",
+  "url": "https://github.com/tup-robomaster/TUP2023-Sentry-Framework",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Galactic sentry stack using a Livox Mid-360, an industrial camera and four USB cameras. Modules sit in submodule repos. README covers FAST-LIO or LIO-SAM mapping, Nav2 grid maps and serial packets, but not running navigation.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "沈阳航空航天大学TUP战队2023年哨兵框架"
+ },
+ {
+  "id": "c3a53b1b",
+  "title": "UCAS SAS RM2025 navigation system walkthrough: architecture",
+  "url": "https://www.bilibili.com/video/BV1xPjXzEEUz/",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "55-minute video posted in May 2025 on the architecture of the team's RM2025 navigation system. The same playlist has a 20-minute practical navigation part and a 17-minute auto-aim walkthrough.",
+  "team": "SAS (University of Chinese Academy of Sciences)",
+  "season": 2025,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Team tutorial playlist (Bilibili)",
+    "url": "https://space.bilibili.com/3546890259925351/channel/collectiondetail?sid=6497873&spm_id_from=333.788.0.0"
+   }
+  ]
+ },
+ {
+  "id": "009793c2",
+  "title": "University of Chinese Academy of Sciences 2027 sentry navigation (ROS 2)",
+  "url": "https://gitee.com/ucas-sas-robot-team/nav-2027",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble sentry stack for Livox Mid-360: ScanContext + small_gicp relocalization, FAST-LIO or Point-LIO odometry, Nav2, CAN chassis control and Gazebo simulation. Third-party source is bundled; README has a pre-match checklist.",
+  "team": "SAS (University of Chinese Academy of Sciences)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "nav-2027 · RoboMaster 哨兵全向导航系统",
+  "files": [
+   {
+    "name": "2026 season version",
+    "url": "https://gitee.com/ucas-sas-robot-team/ros2_navigation_2026"
+   },
+   {
+    "name": "Older ROS 1 version (FAST-LIO + move_base)",
+    "url": "https://gitee.com/ucas-sas-robot-team/ros-navigation-system"
+   }
+  ]
+ },
+ {
+  "id": "2d66040d",
+  "title": "UNNC AIM 2027 RMUL sentry workspace and behavior tree code",
+  "url": "https://github.com/unnc-aim/27UL_Sentry_ws",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 workspace whose submodules cover PolarBear-based navigation, auto-aim, referee protocol, chassis control and Gazebo simulation. The C++ behavior tree package targets Humble and has a simulated referee test script. Thin READMEs.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "season": 2027,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Sentry behavior tree package",
+    "url": "https://github.com/unnc-aim/27UL_Sentry_behavior"
+   },
+   {
+    "name": "26UL navigation fork (Apache-2.0)",
+    "url": "https://github.com/unnc-aim/26UL_pb2025_sentry_nav"
+   }
+  ]
+ },
+ {
+  "id": "b1facf65",
+  "title": "UNNC AIM 2027 sentry Nav2 plugins: clearance planner, back-up behavior, voxel layer",
+  "url": "https://github.com/unnc-aim/27UL_Sentry_pb_nav2_plugins",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "C++ Nav2 plugins based on SMBU PolarBear's pb_nav2_plugins: a planner that refines Theta* routes for clearance, a behavior that backs up into free space, and a voxel layer that marks obstacles by point cloud intensity. README covers only the last two.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Omni PID pursuit controller",
+    "url": "https://github.com/unnc-aim/27UL_Sentry_pb_omni_pid_pursuit_controller"
+   },
+   {
+    "name": "Point-LIO for the 2026 sentry",
+    "url": "https://github.com/unnc-aim/26UL_Sentry_point_lio"
+   },
+   {
+    "name": "BehaviorTree.ROS2 copy",
+    "url": "https://github.com/unnc-aim/BehaviorTree.ROS2"
+   }
+  ]
+ },
+ {
+  "id": "fb4bb942",
+  "title": "Vanguard 2027 sentry and infantry navigation workspace (ROS 2 Humble)",
+  "url": "https://github.com/SCNU-Vanguard/2027_VANGUARD_NAV",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation",
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Nav2, Point-LIO, terrain analysis and relocalization, plus a ZLIO localization option and Gazebo models of RMUC 2024-2026 fields. Merges SMBU PolarBear and rmoss packages with local changes. Point cloud maps are not included.",
+  "team": "VANGUARD (South China Normal University, Foshan Campus)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "27赛季哨兵导航代码",
+  "files": [
+   {
+    "name": "Docs: localization comparison and debugging notes",
+    "url": "https://github.com/SCNU-Vanguard/2027_VANGUARD_NAV/tree/main/docs"
+   },
+   {
+    "name": "Launch command cheat sheet (start.sh)",
+    "url": "https://github.com/SCNU-Vanguard/2027_VANGUARD_NAV/blob/main/start.sh"
+   }
+  ]
+ },
+ {
+  "id": "672673ab",
+  "title": "Venom VNV: ROS 2 Humble workspace for navigation, auto-aim and simulation",
+  "url": "https://github.com/Venom-Algorithm/Venom_VNV",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "General robot workspace, not RoboMaster only. Has Livox and Hikvision drivers, Point-LIO, Fast-LIO, a Nav2 TEB controller, rm_auto_aim, a PX4 bridge and a MID360 Gazebo simulation. Includes an infantry auto-aim launch file.",
+  "lang": "both",
+  "license": "Varies by submodule",
+  "orig": "Venom_VNV",
+  "files": [
+   {
+    "name": "English docs",
+    "url": "https://venom-algorithm.github.io/Venom_VNV/en/"
+   },
+   {
+    "name": "Chinese docs",
+    "url": "https://venom-algorithm.github.io/Venom_VNV/"
+   },
+   {
+    "name": "English README",
+    "url": "https://github.com/Venom-Algorithm/Venom_VNV/blob/master/README_EN.md"
+   }
+  ]
+ },
+ {
+  "id": "44bd23a4",
+  "title": "WMJ 2027 sentry technical design: folding gimbal and navigation stack",
+  "url": "https://bbs.robomaster.com/wiki/78896461/1981337",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "article",
+  "desc": "Names the full planned stack: Point-LIO, small-gicp relocalization, Fiesta ESDF, A* with MINCO, OSQP omnidirectional MPC, MPC gimbal aiming and a Groot2 behavior tree. A one-axis folding gimbal lets the robot fit the tunnel.",
+  "team": "WMJ (Northwestern Polytechnical University)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.3.3 技术方案设计（哨兵机器人）",
+  "files": [
+   {
+    "name": "Role analysis",
+    "url": "https://bbs.robomaster.com/wiki/78896461/1981335"
+   },
+   {
+    "name": "Requirements and feature list",
+    "url": "https://bbs.robomaster.com/wiki/78896461/1981336"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/78896461/1981503"
+   },
+   {
+    "name": "Work breakdown",
+    "url": "https://bbs.robomaster.com/wiki/78896461/1981506"
+   }
+  ]
+ },
+ {
+  "id": "8da7c34b",
+  "title": "XTYF sentry navigation workspace with Gazebo field models",
+  "url": "https://github.com/NUAA-XTYF/SentryNav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "C++ workspace uploaded in March 2026 with launch scripts, including Gazebo and Docker ones. Bundles rmu_gazebo_simulator with RMUC 2024, RMUC 2025 and RMUL 2024 field meshes. No README, so expect to read the source.",
+  "team": "XTYF (Nanjing University of Aeronautics and Astronautics)",
+  "season": 2026,
+  "lang": "other",
+  "orig": "SentryNav"
+ },
+ {
+  "id": "ada552c8",
+  "title": "2025 sentry ROS 1 workspace with C board message format (Hj_sentry_25)",
+  "url": "https://github.com/Monarch-XU/Hj_sentry_25",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 1 catkin workspace with maps, ICP and navigation test scripts. The README mainly documents the messages exchanged with a RoboMaster C board over virtual serial: gimbal pose, outpost HP, ammo, radar data and fire commands.",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "悍匠25赛季代码"
+ },
+ {
+  "id": "d0871bc4",
+  "title": "Actor&Thinker 2023 sentry navigation code and Livox Mid-360 beginner notes",
+  "url": "https://github.com/Wangben1019/KDRobot_RM2023Sentry_Navigation",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS Noetic workspace joining FAST-LIO, FAR Planner and CMU's local planner. Author says it did not suit RM matches and advises Navigation plus 3D lidar-inertial odometry. README covers Mid-360 setup, build errors, topics and tuning.",
+  "team": "Actor Thinker (Hebei University of Science and Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "河北科技大学机器人战队Actor&Thinker RM2023哨兵导航部分代码",
+  "files": [
+   {
+    "name": "KdrobotCppLibs serial library (optional)",
+    "url": "https://github.com/LX050724/KdrobotCppLibs"
+   },
+   {
+    "name": "FAST-LIO",
+    "url": "https://github.com/hku-mars/FAST_LIO"
+   },
+   {
+    "name": "FAR Planner",
+    "url": "https://github.com/MichaelFYang/far_planner"
+   },
+   {
+    "name": "CMU local planner (ground_based_autonomy_basic)",
+    "url": "https://github.com/jizhang-cmu/ground_based_autonomy_basic"
+   },
+   {
+    "name": "Autonomous exploration development environment",
+    "url": "https://github.com/HongbiaoZ/autonomous_exploration_development_environment"
+   },
+   {
+    "name": "Livox ROS driver 2",
+    "url": "https://github.com/Livox-SDK/livox_ros_driver2"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/9389"
+   }
+  ]
+ },
+ {
+  "id": "ce853a16",
+  "title": "auto_car_ws: ROS 2 navigation workspace based on the Polar Bear sentry stack",
+  "url": "https://github.com/LebinLiang/auto_car_ws",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Personal variant of PB_RMSimulation: Livox Mid360, FAST-LIO or Point-LIO and Nav2 on ROS 2 Humble. Includes a Dockerfile and scripts for RealSense, bag recording and map saving. The README is still the original project's.",
+  "lang": "zh",
+  "minor": true,
+  "files": [
+   {
+    "name": "Original PB_RMSimulation",
+    "url": "https://github.com/LihanChen2004/PB_RMSimulation"
+   },
+   {
+    "name": "Demo video of the original",
+    "url": "https://b23.tv/xSNQGmb"
+   }
+  ]
+ },
+ {
+  "id": "4fa24775",
+  "title": "Climber sentry SLAM and navigation workspace, RM2025 to RM2026",
+  "url": "https://github.com/CCZU-Climber/SLAM",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Packages for localization, navigation, perception, sensors and communication, plus mapping and navigation scripts, a sentry URDF and saved maps (PGM, PCD), some labeled 7v7. Credits team FYT's open-source code. Almost no documentation.",
+  "team": "Climber (Changzhou University)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM2025_SLAM",
+  "files": [
+   {
+    "name": "Source packages",
+    "url": "https://github.com/CCZU-Climber/SLAM/tree/HEAD/src"
+   }
+  ]
+ },
+ {
+  "id": "f4d146a2",
+  "title": "COD 2024 sentry software: behavior tree, navigation, vision",
+  "url": "https://gitee.com/ustl-cod/cod_sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspaces from 2024, run on a 12th-gen i7 with Livox Mid-360 and Hikvision MV-CS016-10UC. Navigation follows SMBU's simulation repo and vision follows rm_vision; mainly the decision code and parameters differ.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "2024赛季辽宁科技大学COD战队哨兵上位机方案"
+ },
+ {
+  "id": "9b527a36",
+  "title": "CUHK-Shenzhen 2025 automatic sentry workspaces (ROS 2)",
+  "url": "https://github.com/120090162/RM2025_CUHKsz_auto_sentry_ws",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision",
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "C++ onboard-computer code split into navigation, decision, vision, serial and common workspaces. The short README covers only the serial driver launch, udev rules for two serial ports and the colcon build.",
+  "team": "DragoPass (The Chinese University of Hong Kong, Shenzhen)",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM2025_CUHKsz_auto_sentry_ws"
+ },
+ {
+  "id": "184af133",
+  "title": "FivePines RM2024 sentry navigation with T265 camera and 2D LiDAR",
+  "url": "https://github.com/XEurus/RMUC24",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "ROS1 sentry code using a RealSense T265 for visual odometry plus a 2D LiDAR. Cartographer maps, AMCL localizes, TEB plans. Has commented configs, a simulation with provincial and regional maps, and a simple state machine with serial link.",
+  "team": "FIVE PINES (Jiangsu University)",
+  "season": 2024,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RMUC24 FivePines 哨兵机器人 导航和决策程序",
+  "files": [
+   {
+    "name": "Gitee repository",
+    "url": "https://gitee.com/E_urus/RMUC24.git"
+   }
+  ]
+ },
+ {
+  "id": "bdb04b9f",
+  "title": "FJUT 2026 sentry navigation, a fork of pb2025_sentry_nav",
+  "url": "https://github.com/typical-motion/rm2026_nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Fork of SMBU PolarBear's pb2025_sentry_nav using Nav2, Point-LIO, small_gicp and a Livox MID360. Adds a robot model, behavior tree nodes and serial changes. The team review says it needed manual heading alignment at start.",
+  "team": "Kael Vanguard (Fujian University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "rm2026_nav / sentry_nav_fjut",
+  "files": [
+   {
+    "name": "Sentry role and match review",
+    "url": "https://bbs.robomaster.com/wiki/46329876/1906903"
+   },
+   {
+    "name": "Sentry failures and test gaps",
+    "url": "https://bbs.robomaster.com/wiki/46329876/1906913"
+   },
+   {
+    "name": "Sentry open problems and handover",
+    "url": "https://bbs.robomaster.com/wiki/46329876/1906916"
+   }
+  ]
+ },
+ {
+  "id": "9d6f69de",
+  "title": "FYT RM2023 sentry localization and navigation (FAST-LIO, ICP, Nav2)",
+  "url": "https://github.com/CSU-FYT-Vision/CSU-RM-Sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace: FAST-LIO odometry, ICP relocalization, ground segmentation of MID-360 clouds flattened to LaserScan for Nav2. Includes mapping and nav scripts, URDF, rm_vision-based auto-aim. Ran on a Ryzen 7 7735HS mini PC.",
+  "team": "FYT (Central South University)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "中南大学FYT战队RM23哨兵定位导航算法",
+  "files": [
+   {
+    "name": "Original author's repository",
+    "url": "https://github.com/baiyeweiguang/CSU-RM-Sentry.git"
+   }
+  ]
+ },
+ {
+  "id": "30f55663",
+  "title": "HKU Astar navigation workspace with 3D SLAM launch files",
+  "url": "https://github.com/HKUAstar/HKU_Astar_Nav_25",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS launch files for 3D SLAM and navigation, a sim_nav folder, a navigation filter test workspace and an RViz config. Also includes C tasks for the referee system and strategy. No README or description.",
+  "team": "HerKules (The University of Hong Kong)",
+  "lang": "en",
+  "minor": true,
+  "orig": "HKU_Astar_Nav_25",
+  "files": [
+   {
+    "name": "3D navigation launch file",
+    "url": "https://github.com/HKUAstar/HKU_Astar_Nav_25/blob/main/3DNavUL_Test.launch"
+   },
+   {
+    "name": "3D SLAM launch file",
+    "url": "https://github.com/HKUAstar/HKU_Astar_Nav_25/blob/main/3DSlamFinal_lio.launch"
+   },
+   {
+    "name": "Strategy task (C)",
+    "url": "https://github.com/HKUAstar/HKU_Astar_Nav_25/blob/main/Strategy_Task.c"
+   },
+   {
+    "name": "Referee task (C)",
+    "url": "https://github.com/HKUAstar/HKU_Astar_Nav_25/blob/main/Referee_Task.c"
+   }
+  ]
+ },
+ {
+  "id": "6b06bd67",
+  "title": "HKU sentry autonomous navigation and planning code",
+  "url": "https://github.com/Black-Jack-3844/HKU-RoboMaster-Sentinel-Autonomous-Navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "C++ sentry navigation in two parts, RMUC_Nav and sentry_planning, aimed at smoother paths and motion. No top-level README. The planning folder also holds a Chinese sentry technical document from Harbin Institute of Technology.",
+  "team": "HerKules (The University of Hong Kong)",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "HKU-RoboMaster-Sentinel-Autonomous-Navigation",
+  "files": [
+   {
+    "name": "Harbin Institute of Technology sentry technical document (PDF)",
+    "url": "https://github.com/Black-Jack-3844/HKU-RoboMaster-Sentinel-Autonomous-Navigation/blob/main/sentry_planning/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%E5%93%A8%E5%85%B5%E5%BC%80%E6%BA%90%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3.pdf"
+   }
+  ]
+ },
+ {
+  "id": "98f08c00",
+  "title": "Honglie team navigation code with mapping to a virtual field",
+  "url": "https://github.com/Yyz0305/Robomaster-nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS navigation using LiDAR, IMU, AMCL and move_base. Real sensor data is mapped into a virtual field so the team can test without a physical one. The repo also holds FAST_LIO, hdl_localization, ndt_omp and PCD-to-map packages.",
+  "team": "Honglie (Anhui University of Science and Technology)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "Robomaster 机甲大师 - 鸿烈战队导航开源项目"
+ },
+ {
+  "id": "66aa4788",
+  "title": "Hunan University Yuelu 2025 sentry navigation for ROS 2",
+  "url": "https://gitee.com/hnuyuelurm/hnunavigation_-ros2",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 sentry navigation code. The README is only a task list with no setup guide: TF tree, rear camera and robot-body point removal are done; target chasing and tilt-safe obstacle filtering are open.",
+  "team": "YueLu (Hunan University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "HNUNAVIGATION_ROS2"
+ },
+ {
+  "id": "fc0b861c",
+  "title": "HUST RM2023 sentry navigation with DLO localization and TEB planning",
+  "url": "https://github.com/WWho22/Hust_Sentry_SLAM",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic stack for a Livox MID360 and Intel NUC. Point-LIO builds the map, DLO localizes, move_base with TEB plans paths. Adds state machine decisions and a Gazebo patrol simulation with a usage note.",
+  "team": "LANGYA (Huazhong University of Science and Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "华中科技大学ROBOMASTER 2023赛季 哨兵导航算法开源",
+  "files": [
+   {
+    "name": "Uphill navigation test video (Bilibili)",
+    "url": "https://b23.tv/Br8zgIc"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/WWho22/Hust_Sentry_SLAM/blob/main/SLAM_2d/src/auto_navigation/Sim_launch/%E4%BB%BF%E7%9C%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%28gazebo_laser%E6%94%B9%E5%90%8D%E4%B8%BArm_gazebo%29.pdf"
+   },
+   {
+    "name": "PDF download",
+    "url": "https://raw.githubusercontent.com/WWho22/Hust_Sentry_SLAM/main/SLAM_2d/src/auto_navigation/Sim_launch/%E4%BB%BF%E7%9C%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%28gazebo_laser%E6%94%B9%E5%90%8D%E4%B8%BArm_gazebo%29.pdf"
+   }
+  ]
+ },
+ {
+  "id": "b26b50f0",
+  "title": "MA team sentry code combining ROS 2 navigation and auto-aim",
+  "url": "https://github.com/ZXY595/MA_Sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 workspace in two parts built on other teams' code: navigation from Shenzhen MSU-BIT's PB_RM_Simulation (Nav2, FAST-LIO or Point-LIO), vision from Central South University's FYT2024 project. Unfinished; archived July 2025.",
+  "team": "MA (University of South China)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "minor": true,
+  "files": [
+   {
+    "name": "Navigation folder",
+    "url": "https://github.com/ZXY595/MA_Sentry/tree/main/navigation"
+   },
+   {
+    "name": "Vision folder",
+    "url": "https://github.com/ZXY595/MA_Sentry/tree/main/vision"
+   }
+  ]
+ },
+ {
+  "id": "9adc9abb",
+  "title": "Meta-Nav: Nav2 navigation stack for Meta team robots",
+  "url": "https://github.com/Meta-Team/Meta-Nav",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "Early Nav2-based stack from August 2024 with bringup and odometry folders and third-party submodules. Meant to run with the team's Meta-ROS repo. Only 3 commits and no setup instructions.",
+  "team": "Meta (ZJU-UIUC Institute, Zhejiang University)",
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "Meta-ROS companion repo",
+    "url": "https://github.com/Meta-Team/Meta-ROS"
+   }
+  ]
+ },
+ {
+  "id": "fc6638bd",
+  "title": "MOVE_AI: Mid-360 LiDAR navigation and vision code from QUT MOVE",
+  "url": "https://github.com/qiuyuzhong4-oss/vision",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim",
+   "vision/radar"
+  ],
+  "kind": "code",
+  "desc": "Onboard computer code split by branch: Navigation, sentry, radar, vision. Navigation is a ROS 2 stack using only a Livox Mid-360, with a FAST-LIO option and simulation launch. Owner calls it half-finished; main holds only a README.",
+  "team": "MOVE (Qingdao University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "minor": true,
+  "orig": "MOVE_AI 青岛理工大学（QUT）MOVE 战队 RoboMaster 项目上位机代码仓库",
+  "files": [
+   {
+    "name": "Navigation branch",
+    "url": "https://github.com/qiuyuzhong4-oss/vision/tree/Navigation"
+   },
+   {
+    "name": "Sentry branch",
+    "url": "https://github.com/qiuyuzhong4-oss/vision/tree/sentry"
+   },
+   {
+    "name": "Radar branch",
+    "url": "https://github.com/qiuyuzhong4-oss/vision/tree/radar"
+   },
+   {
+    "name": "Vision branch",
+    "url": "https://github.com/qiuyuzhong4-oss/vision/tree/vision"
+   }
+  ]
+ },
+ {
+  "id": "a195e605",
+  "title": "Nav2 sentry navigation with Super-LIO relocalization and MPPI",
+  "url": "https://github.com/zhangkaiyuan007/sentry_nav2",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "Nav2 setup for a differential-drive sentry with a Mid-360 LiDAR, averaging 2 m/s. Uses a prebuilt PGM map, Super-LIO relocalization, the Smac planner and the MPPI controller. The short README gives a few MPPI tuning values.",
+  "lang": "zh",
+  "minor": true
+ },
+ {
+  "id": "38af4f17",
+  "title": "Nav2 task package for the SMBU RMUL simulation",
+  "url": "https://github.com/wangpengyun-alt/smbu-nav-tasks",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble package on top of pb_rm_simulation (Fast-LIO, slam_toolbox, Nav2, TEB). Adds single-goal runs, wheel TF filtering and routes of 4 or more waypoints on the RMUL 2024 map, with scripts and logged results.",
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "SMBU RMUL 仿真导航任务（单点导航 / 非核心 TF 停发 / 路点导航）",
+  "files": [
+   {
+    "name": "Upstream simulator pb_rm_simulation (Gitee)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/pb_rm_simulation"
+   }
+  ]
+ },
+ {
+  "id": "a19df11b",
+  "title": "Navigator sentry navigation code for ROS 2 Humble",
+  "url": "https://github.com/Navigator-Vision-Algorithm-Team/Navigation-2026",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "Workspace for the team's 2026 sentry using pb2025_sentry_nav, with launch commands for mapping and navigation and go-to-point scripts. Needs the team's auto-aim program for the serial link. Only one point cloud map is included.",
+  "team": "Navigator (Beijing Normal-Hong Kong Baptist University)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "这是2026的老哨兵的导航代码，需要搭配自瞄串口食用"
+ },
+ {
+  "id": "632b8399",
+  "title": "NBUT 2025 sentry navigation workspace (ROS 2 Nav2)",
+  "url": "https://github.com/crabxia/nbut2025_sentery_nav",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble sentry workspace adapted from SMBU PolarBear's pb2025_sentry_nav. Point-LIO odometry, small_gicp relocalization, CMU terrain analysis. README lists launch commands and changes made, and says relocalization can drift.",
+  "team": "New Legends (Ningbo University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "nbut2025_sentry_nav",
+  "files": [
+   {
+    "name": "Upstream pb2025_sentry_nav",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav"
+   }
+  ]
+ },
+ {
+  "id": "e80d57a6",
+  "title": "Northstar sentry ROS 2 stack with AprilTag localization",
+  "url": "https://github.com/Northstar-Advanced-Robotics/northstar_sentry_ros",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "Dockerized ROS 2 workspace for a sentry: localizes from AprilTags, plans Bezier-curve paths to a point and talks to the control board over UART. The README is only a few lines. A newer ARC season 2 repo, also barely documented, is linked.",
+  "team": "Northstar (University of Minnesota Twin Cities)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "northstar_sentry_ros",
+  "files": [
+   {
+    "name": "ARC season 2 sentry repo (MIT)",
+    "url": "https://github.com/Northstar-Advanced-Robotics/sentry_arc_season_2"
+   }
+  ]
+ },
+ {
+  "id": "b231049e",
+  "title": "NUC-Epoch-Robotics 2026 sentry navigation workspace (ROS 2, Mid-360)",
+  "url": "https://github.com/NUC-Epoch-Robotics/2026-Radar-Navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Modified copy of the Polar Bear team's ROS 2 Humble navigation package for an omni robot with a Livox Mid360. Runs FAST_LIO or Point-LIO with slam_toolbox, AMCL or ICP localization. Has Docker steps. Gazebo worlds are 2024 fields.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "Radar Navigation for 2026 Automatic robot"
+ },
+ {
+  "id": "f2e03939",
+  "title": "Patched PolarBear sentry navigation stack with Gazebo simulator",
+  "url": "https://github.com/qing199822/ZZZL_gazebo_really_useful",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Repackaged copy of two SMBU PolarBear projects: the pb2025_sentry_nav stack, with 22 code fixes, and rmu_gazebo_simulator. The uploader calls it a runnable version. Uses Ubuntu 22.04, ROS 2 Humble and Ignition Fortress.",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "北极熊导航落地"
+ },
+ {
+  "id": "d30b089b",
+  "title": "Pikachu 2026 sentry auto-aim and navigation stack (ROS 2 Humble)",
+  "url": "https://github.com/FJNUpikachu/RM_PKA_Sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Armor detector and solver, Hikrobot and Dahua camera drivers, serial driver, URDF and a navigation package. Setup uses OpenVINO, Ceres, G2O, small_gicp, ndt_omp, GTSAM and Nav2. Auto-start covers auto-aim only; README is unfinished.",
+  "team": "PKA Team (Fujian Normal University)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "福建师范大学哨兵算法代码，包含自瞄模块与导航模块。"
+ },
+ {
+  "id": "5e850278",
+  "title": "PolarBear 2025 sentry navigation, modified copy with extra LiDAR odometry packages",
+  "url": "https://github.com/Charles-Aaron/pb2025_sentry_nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Copy of the PolarBear NAV2 sentry stack for simulation and real robots: tilted Livox Mid-360, Point-LIO odometry, small_gicp relocalization, omni PID pursuit. The tree also holds FAST_LIO, faster-lio, small_point_lio and plain_slam_ros2.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "season": 2025,
+  "lang": "both",
+  "license": "Apache-2.0",
+  "minor": true,
+  "files": [
+   {
+    "name": "Original PolarBear repo",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav"
+   },
+   {
+    "name": "Navigation simulation video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV12qcXeHETR"
+   },
+   {
+    "name": "Point-LIO branch used",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/point_lio/tree/RM2025_SMBU_auto_sentry"
+   },
+   {
+    "name": "small_gicp relocalization",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/small_gicp_relocalization"
+   }
+  ]
+ },
+ {
+  "id": "95400945",
+  "title": "PolarBear RM2024 sentry workspace: decision, vision and navigation",
+  "url": "https://gitee.com/SMBU-POLARBEAR/RM2024_SMBU_auto_sentry_ws",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Onboard code for an autonomous sentry, split into decision, vision (modified rm_vision) and sim-to-real navigation modules. The BehaviorTree.CPP 4.5 decision package runs on ROS 2 Humble and can be tested in simulation.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "RM2024_SMBU_auto_sentry_ws",
+  "files": [
+   {
+    "name": "Behavior tree package",
+    "url": "https://gitee.com/SMBU-POLARBEAR/rm_behavior_tree"
+   },
+   {
+    "name": "Simulation environment",
+    "url": "https://gitee.com/SMBU-POLARBEAR/pb_rmsimulation"
+   }
+  ]
+ },
+ {
+  "id": "5981b04f",
+  "title": "PolarBear ROS 2 joystick teleop for chassis and gimbal",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb_teleop_twist_joy",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 node that turns gamepad input into chassis velocity and gimbal joint commands, and can send Nav2 goals. Used in the team's sentry stack. The authors call the code messy and advise against building on it.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "pb_teleop_twist_joy"
+ },
+ {
+  "id": "03a580ce",
+  "title": "Purdue 2023 ROS 2 Nav2 bringup package (PRM_Autobot_2023)",
+  "url": "https://github.com/m-ritika/Robomaster",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "teams/north-america"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 navigation package based on nav2_bringup, with launch, maps, params, RViz, URDF mesh and Gazebo world folders. Its README is the generic nav2_bringup guide with TurtleBot3 examples, so Purdue's own changes are undocumented.",
+  "team": "BoilerBots (Purdue University)",
+  "season": 2023,
+  "lang": "en",
+  "minor": true,
+  "orig": "Robomaster",
+  "files": [
+   {
+    "name": "Package folder (PRM_Autobot_2023)",
+    "url": "https://github.com/m-ritika/Robomaster/tree/main/PRM_Autobot_2023"
+   }
+  ]
+ },
+ {
+  "id": "69547d75",
+  "title": "Python sentry autonomy prototype that runs without hardware",
+  "url": "https://github.com/TimmoTaffy/robomaster-sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Python 3.10+ pipeline joining odometry, occupancy grid and terrain cost mapping, target tracking, path planning and Pure Pursuit or cvxpy MPC. Mock serial input replaces hardware. EKF and turret pose are placeholders. Has tests.",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Sentry 项目：一点说明"
+ },
+ {
+  "id": "4347c14a",
+  "title": "Qingdao University 2025 sentry workspace: vision, behavior and navigation submodules",
+  "url": "https://github.com/QDU-VRobot/qdu_sentry",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "Workspace that pulls in vision, behavior and navigation repos as git submodules over SSH from the qdu-rmcv organization. Adds shell scripts for LIO, mapping, navigation and referee startup. No README; the code is in the submodules.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2025,
+  "lang": "other",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "qdu_sentry",
+  "files": [
+   {
+    "name": "Submodule list (.gitmodules)",
+    "url": "https://github.com/QDU-VRobot/qdu_sentry/blob/main/.gitmodules"
+   }
+  ]
+ },
+ {
+  "id": "1e6e09f1",
+  "title": "RM2026 omni-wheel sentry navigation code",
+  "url": "https://github.com/ECUST-Origin-Sentry-Team/origin_sentry_nav2026",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "C++ workspace for an omni-wheel sentry, with folders for lidar, localization, navigation, perception, decision and serial code. Includes a saved grid map (PGM and YAML) and a sample GeoJSON route graph. The README is one line.",
+  "team": "Origin (East China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2026赛季全向轮哨兵导航"
+ },
+ {
+  "id": "8d2943ac",
+  "title": "RMUL 2027 sentry navigation stack (Nav2 MPPI, Point-LIO)",
+  "url": "https://github.com/1zkq1810/rmul2027-sentry-nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace built on SMBU PolarBear's pb2025_sentry_nav: Livox driver, Point-LIO, small_gicp relocalization, terrain analysis, plus RMUL 2027 task and race manager packages. Bundled README is still the 2025 upstream one.",
+  "season": 2027,
+  "lang": "both",
+  "license": "Apache-2.0 on the bundled upstream navigation package; none stated for the whole repo",
+  "minor": true,
+  "orig": "RMUL 2027 哨兵机器人导航栈 · ROS 2 Humble + Nav2(MPPI) + point_lio",
+  "files": [
+   {
+    "name": "Navigation packages and README",
+    "url": "https://github.com/1zkq1810/rmul2027-sentry-nav/tree/HEAD/pb2027_sentry_nav"
+   },
+   {
+    "name": "Matching Gazebo simulator (PolarBear)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/rmu_gazebo_simulator"
+   },
+   {
+    "name": "Upstream wiki with real-robot setup",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav/wiki"
+   }
+  ]
+ },
+ {
+  "id": "36bc2ff6",
+  "title": "Robo-sentinel: sentry firmware plus ROS2 LiDAR navigation workspace",
+  "url": "https://github.com/louispan6/Robo-sentinel",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Student portfolio with both halves of a sentry: STM32F4 uC/OS-III chassis and gimbal control (Keil), and a ROS2 Humble workspace based on PolarBear's pb2025_sentry_nav with Livox, Point-LIO, small_gicp relocalization and Nav2.",
+  "lang": "both",
+  "minor": true,
+  "files": [
+   {
+    "name": "ROS2 navigation packages",
+    "url": "https://github.com/louispan6/Robo-sentinel/tree/main/ros_ws/src/pb2025_sentry_nav"
+   }
+  ]
+ },
+ {
+  "id": "37cb5511",
+  "title": "RoboMaster sentry navigation and SLAM explained",
+  "url": "https://www.bilibili.com/video/BV1Dwn16cEng",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "video",
+  "desc": "31-minute talk-through of how an operator-free sentry navigates and performs SLAM. The video page gives no outline or code link.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "没有操作手的机器人-RoboMaster哨兵导航与SLAM详解"
+ },
+ {
+  "id": "129270aa",
+  "title": "RoboMaster sentry navigation V2: full-stack RMUC 2026 test",
+  "url": "https://www.bilibili.com/video/BV1CBCizNEUz",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "video",
+  "desc": "Test footage of a rebuilt ROS 2 Jazzy stack on Ubuntu 24.04. Shows 3D terrain segmentation, detection of 5 cm ledges, online relocalization after drift, and a velocity field for multiple moving robots. V1 was open-sourced earlier.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RoboMaster 哨兵导航 V2】RMUC 2026 全栈实测：3D 地形分割 / 5cm 高地判定 / 漂移在线重定位 / 多车动态速度场"
+ },
+ {
+  "id": "21061afa",
+  "title": "RoboRTS-Mas: RMUL 2023 sentry code built on DJI RoboRTS",
+  "url": "https://github.com/BriMonzZY/roborts-mas",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic port of RoboRTS for Ubuntu 20.04 with AMCL localization, costmaps, planning, armor detection and an LSX10 lidar driver. The default behavior spins the chassis and sweeps the gimbal to find targets.",
+  "team": "Mas robot (Hebei University of Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "河北工业大学 RoboMaster 2023赛季 RMUL 哨兵代码",
+  "files": [
+   {
+    "name": "Projectile model PDF",
+    "url": "https://github.com/BriMonzZY/roborts-mas/blob/main/projectile_model.pdf"
+   }
+  ]
+ },
+ {
+  "id": "660b1ddd",
+  "title": "Rogi Nav: ROS 2 navigation stack documentation from Keio's robotics club",
+  "url": "https://keioroboticsassociation.github.io/rogi_nav_documentation/",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "wiki",
+  "desc": "Japanese docs for a ROS 2 Jazzy navigation stack built for robot contests, not RoboMaster. Covers SICK LiDAR scan merging, emcl2 and RANSAC line localization, wheel odometry, pure pursuit, behavior trees and Gazebo simulation.",
+  "team": "Keio Robotics Association (Keio University)",
+  "lang": "other",
+  "minor": true,
+  "files": [
+   {
+    "name": "Documentation source",
+    "url": "https://github.com/KeioRoboticsAssociation/rogi_nav_documentation"
+   }
+  ]
+ },
+ {
+  "id": "07228f08",
+  "title": "ROS 1 navigation workspace for a 2024 mecanum robot (Slamware lidar)",
+  "url": "https://github.com/JingYiZhe/RM2024_Auto_Nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Catkin workspace with Slamware lidar mapping, FDILink IMU, 2D ICP plus EKF localization and move_base global planning. A custom 50 Hz PID path follower sends speeds to an STM32 chassis over serial. Includes RMUC field maps.",
+  "season": 2024,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM2024_Auto_Nav"
+ },
+ {
+  "id": "92ffc53b",
+  "title": "ROS 1 sentry mapping, navigation and decision stack with simulation (2023)",
+  "url": "https://github.com/radiancelin/Sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic simulation on the main branch, ROS Melodic real-robot code on the nuc branch. Scripts cover 3D mapping, 3D to 2D map conversion, localization, navigation and strategy. Map and robot model come from other teams' repos.",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "radiancelin/Sentry 自动哨兵",
+  "files": [
+   {
+    "name": "Hubei University of Technology sentry repo (map source)",
+    "url": "https://github.com/HBUTHUANGPX/Hbut_LC_sentry"
+   },
+   {
+    "name": "NEUQ SI team Gazebo repo (robot model source)",
+    "url": "https://github.com/bkxcyu/neuq_gazebo_rm"
+   }
+  ]
+ },
+ {
+  "id": "22c66793",
+  "title": "ROS 1 sentry workspace with LiDAR navigation, auto-aim and 3v3 decision code",
+  "url": "https://github.com/junyu-code/0glut1",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision",
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic code for a real sentry with Livox MID-360 and Hikvision camera. Has FAST-LIO-SAM, Point-LIO, FAR Planner, armor tracking, serial link, maps and models. Paths are hard-coded to the robot; large files need Git LFS.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster 群星战队哨兵 ROS1 代码"
+ },
+ {
+  "id": "2fd705f3",
+  "title": "ROS 2 sentry model with Gazebo simulation and Nav2",
+  "url": "https://github.com/momoroowala/ros2_sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Single ROS 2 package with a sentry model, meshes, Gazebo worlds, maps and launch files. Localizes with AMCL and plans with Nav2 to goals set in RViz; all navigation parameters sit in one YAML file. Last updated April 2024.",
+  "season": 2024,
+  "lang": "en",
+  "minor": true,
+  "orig": "ros2_sentry"
+ },
+ {
+  "id": "01bf6961",
+  "title": "ROS 2 serial node linking sentry navigation to the MCU",
+  "url": "https://github.com/crabxia/nbut2025_serial",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "C++ node that sends navigation output to the lower controller and receives referee system state over serial. README documents the frame layout (0x5A start byte, CRC8 header check). Needs a separate interfaces package.",
+  "team": "New Legends (Ningbo University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "参考DJI裁判系统协议实现串口通信",
+  "files": [
+   {
+    "name": "Reference project: standard_robot_pp_ros2 (SMBU PolarBear)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/standard_robot_pp_ros2"
+   }
+  ]
+ },
+ {
+  "id": "f2291f1f",
+  "title": "ROS navigation and Gazebo model for a 2021 automatic standard robot",
+  "url": "https://github.com/hwenwur/SlamRobot",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS Melodic workspace with Cartographer mapping, move_base planning, wheel odometry, 2D LiDAR, UWB and STM32 serial drivers. Mapping and navigation worked in Gazebo; match decision code is a stub. Field mesh must be exported from STEP.",
+  "team": "SRM (Shanghai University)",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "hwenwur/SlamRobot 2021 年 RoboMaster 自动步兵机器人",
+  "files": [
+   {
+    "name": "Setup and simulation manual",
+    "url": "https://github.com/hwenwur/SlamRobot/blob/main/docs/manual.md"
+   },
+   {
+    "name": "Gazebo modeling notes",
+    "url": "https://github.com/hwenwur/SlamRobot/blob/main/docs/gazebo.md"
+   },
+   {
+    "name": "Serial protocol",
+    "url": "https://github.com/hwenwur/SlamRobot/blob/main/docs/serial.md"
+   }
+  ]
+ },
+ {
+  "id": "17712f8d",
+  "title": "Sentinel: ROS 2 and Isaac Sim workspace for an RMUL 2026 sentry",
+  "url": "https://github.com/xkddyl/sentry-ros",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/learning",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble, Nav2 and Isaac Sim 6 workspace with a safety supervisor, STM32 bridge and mock referee. The bird's-eye-view Transformer driving policy is an untrained skeleton; real-robot tests are still open.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "Sentinel Workspace",
+  "files": [
+   {
+    "name": "Architecture document",
+    "url": "https://github.com/xkddyl/sentry-ros/blob/main/ARCHITECTURE.md"
+   },
+   {
+    "name": "End-to-end training guide",
+    "url": "https://github.com/xkddyl/sentry-ros/blob/main/training/end_to_end/README.md"
+   },
+   {
+    "name": "Real robot integration steps",
+    "url": "https://github.com/xkddyl/sentry-ros/blob/main/docs/REAL_INTEGRATION.md"
+   },
+   {
+    "name": "Windows and Ubuntu ROS 2 networking",
+    "url": "https://github.com/xkddyl/sentry-ros/blob/main/docs/CROSS_SYSTEM.md"
+   }
+  ]
+ },
+ {
+  "id": "1b4cbf69",
+  "title": "Sentry navigation bring-up with MID360, Point-LIO, ICP and Nav2",
+  "url": "https://github.com/LRaina215/HNU_NHS_SENTRY_UP",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Galactic workspace for a Livox MID360: Point-LIO, ICP matching to a saved map, then Nav2, started by two scripts. Includes a 62-page handover guide that opens with 2D navigation using gmapping.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "HNU_NHS_SENTRY_UP",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/LRaina215/HNU_NHS_SENTRY_UP/blob/main/rm_navi/%E5%8D%97%E6%B5%B7%E9%B2%A8%E5%93%A8%E5%85%B5%E5%AF%BC%E8%88%AA%E8%B0%83%E8%AF%95v1.0.5.pdf"
+   },
+   {
+    "name": "PDF download",
+    "url": "https://raw.githubusercontent.com/LRaina215/HNU_NHS_SENTRY_UP/main/rm_navi/%E5%8D%97%E6%B5%B7%E9%B2%A8%E5%93%A8%E5%85%B5%E5%AF%BC%E8%88%AA%E8%B0%83%E8%AF%95v1.0.5.pdf"
+   }
+  ]
+ },
+ {
+  "id": "81ac8c5b",
+  "title": "Sentry navigation in Gazebo and on real robots (PnX fork of PB_RMSimulation)",
+  "url": "https://github.com/PnX-HKUSTGZ/sentry-navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Fork of the Shenzhen MSU-BIT Polar Bear team's ROS 2 Humble package. Simulates a Livox Mid360 and IMU on 2024 RMUL and RMUC fields in Gazebo Classic, with FAST-LIO or Point-LIO plus Nav2 for mapping and navigation.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "PB_RM_Simulation 哨兵导航仿真/实车包",
+  "files": [
+   {
+    "name": "Original pb_rm_simulation repo",
+    "url": "https://github.com/LihanChen2004/pb_rm_simulation"
+   }
+  ]
+ },
+ {
+  "id": "9b2eef57",
+  "title": "Sentry workspace combining pb2025 navigation and sp_vision_25 auto-aim",
+  "url": "https://github.com/logwhy/lf_sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "C++ workspace that puts the pb2025 sentry navigation, behavior, bringup and robot description packages together with sp_vision_25 auto-aim, rmu_gazebo_simulator and standard_robot_pp_ros2.",
+  "lang": "zh",
+  "access": "No README or setup steps",
+  "minor": true,
+  "orig": "lf_sentry | 重建仓库传输珞珈狐自瞄跟导航"
+ },
+ {
+  "id": "3ddce375",
+  "title": "sentry_ros: ROS1 sentry navigation with Cartographer (2023)",
+  "url": "https://github.com/nobody0know/sentry_ros",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS1 workspace with Cartographer configs, navigation, behavior and robot detection packages, Lakibeam and LSN10 LiDAR drivers and a saved map. Talks to a RoboMaster C board by virtual serial. Readme covers only the vision message.",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "悍匠哨兵——ROS代码部分"
+ },
+ {
+  "id": "6b7a2008",
+  "title": "Shenzhen Technology University 2024 sentry navigation code backup (ROS 1)",
+  "url": "https://github.com/SZTU-hj-Visual-algorithm/sentry_ros_24",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "Catkin workspace with maps and setup scripts for the Livox driver and FAST-LIO. README documents the message fields exchanged with a RoboMaster C board over virtual serial: aim, fire, spin, patrol angles, outpost HP and target points.",
+  "team": "HanJiang (Shenzhen Technology University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "24赛季哨兵的导航代码备份"
+ },
+ {
+  "id": "08cb16e2",
+  "title": "Singularity team 2024 sentry navigation code (ROS1)",
+  "url": "https://github.com/eleven110/qd_shentry2024",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Catkin workspace for a Livox MID-360 sentry: FAST-LIO and Point-LIO mapping, PCD to 2D grid conversion, hdl_localization, a local planner and a Gazebo mecanum car. The README is mostly a list of launch commands.",
+  "team": "Singularity",
+  "season": 2024,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster奇点战队2024年哨兵机器人代码框架"
+ },
+ {
+  "id": "3a63b654",
+  "title": "SPR RM2025 sentry navigation workspace with behavior-tree decisions",
+  "url": "https://github.com/SPR-Algorithm/SPR-Navigation-2025",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "June 2025 workspace with a C++ decision package, BehaviorTree.CPP and launch scripts. The pb2025 navigation and Gazebo simulator folders are bare submodule links with no .gitmodules file, so get that code separately. No README.",
+  "team": "SPR (China University of Petroleum, Beijing)",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "中国石油大学（北京）SPR战队 RoboMaster2025赛季 哨兵导航系统",
+  "files": [
+   {
+    "name": "Earlier version (March 2025, FAST-LIO scripts)",
+    "url": "https://github.com/SPR-Algorithm/SPR-Sentry-nav"
+   }
+  ]
+ },
+ {
+  "id": "1dadb37a",
+  "title": "SPR RM2026 sentry navigation and decision code",
+  "url": "https://github.com/SPR-Algorithm/SPR_Sentry_26",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "C++ sentry code as of the 2026 regional competition. Separate packages for navigation, decision making, serial link, robot description and a mock referee system. The README is empty, so expect to read the source.",
+  "team": "SPR (China University of Petroleum, Beijing)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "中国石油大学（北京）SPR战队RM26赛季哨兵导航代码（截至分区赛）"
+ },
+ {
+  "id": "d302d2b2",
+  "title": "Starter ROS 2 workspace for sentry navigation (FAST-LIO, TEB, MID360)",
+  "url": "https://github.com/Chigz114/rm",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace that collects the Livox driver, FAST-LIO, the TEB local planner and costmap_converter, with build and launch commands. Early stage: robot model, Gazebo world and Nav2 tuning are still on the to-do list.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster Sentry Robot Navigation System"
+ },
+ {
+  "id": "4f22e52c",
+  "title": "Starter URDF and RViz package for a ROS 2 sentry",
+  "url": "https://github.com/fanyaning0312/masurdf",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "Small ROS 2 package with a sentry URDF, EKF and Nav2 parameter files, a world file and an RViz launch file. README covers building it and checking collision shapes and wheel joints. Dimensions are approximate placeholders.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RobotRTS_Mas"
+ },
+ {
+  "id": "911156e5",
+  "title": "terrain_analysis: ROS 2 package that separates obstacles from ground in point clouds",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/terrain_analysis",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "C++ ROS 2 (ament_cmake) node that segments non-ground obstacle points from a point cloud, using PCL. Modified from terrain_analysis in CMU's mecanum-wheel autonomy stack. Has a launch folder; the README is one sentence.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true
+ },
+ {
+  "id": "343a9d95",
+  "title": "Tiangong University 2027 sentry code: auto-aim, LiDAR odometry, motion control",
+  "url": "https://github.com/TGURM304/TGU_Sentry_2027",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "C++ workspace for the 2027 sentry's onboard computer, with folders for auto-aim, LiDAR-inertial odometry, a Mid-360 driver, motion control, robot state and host communication. Started December 2026; the readme has only a title.",
+  "team": "304 (Tiangong University)",
+  "season": 2027,
+  "lang": "zh",
+  "minor": true,
+  "orig": "哨兵上位机代码"
+ },
+ {
+  "id": "664ce565",
+  "title": "TJU RM2025 sentry navigation stack (ROS 1)",
+  "url": "https://github.com/Vae-Pesrine/RM2025_SENTRY",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "C++ catkin workspace for a 2025 sentry, split into bringup, driver, localization, navigation, perception and simulation folders plus third-party code. The readme is empty, so expect to read the source.",
+  "season": 2025,
+  "lang": "en",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "TJU SENTRY"
+ },
+ {
+  "id": "af60aed6",
+  "title": "TUP 2023 sentry navigation: LiDAR odometry, 2.5D elevation map and Nav2",
+  "url": "https://github.com/tup-robomaster/TUP2023-Sentry-Nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Sentry stack with FAST-LIO or LIO-SAM odometry, relocalization, grid_map elevation maps and Nav2. README compares the two odometry options and covers Mid-360 IMU vibration noise, but has no build or run steps. Default branch: lio_WIP.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "TUP2023-Sentry-Nav"
+ },
+ {
+  "id": "768392ab",
+  "title": "TUP 2024 sentry workspace: navigation and decision modules",
+  "url": "https://github.com/tup-robomaster/TUP2024-Sentry-Framework",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "ROS2 C++ workspace tying together iG-LIO SLAM with Nav2 for the Livox Mid-360, a waypoint-based decision node and shared-memory video transfer. The 2024 vision submodule is not public (404). README is minimal; last push May 2024.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "TUP2024-Sentry-Framework",
+  "files": [
+   {
+    "name": "Sentry decision V2",
+    "url": "https://github.com/tup-robomaster/TUP-Sentry-Decision-V2"
+   },
+   {
+    "name": "iG-LIO SLAM and navigation (ROS2)",
+    "url": "https://github.com/INIF-FISH/IG_LIO_SLAM"
+   },
+   {
+    "name": "Shared-memory video transfer",
+    "url": "https://github.com/INIF-FISH/shm_video_transmission"
+   }
+  ]
+ },
+ {
+  "id": "7f712d99",
+  "title": "Workaround for move_base dropping the first /move_base_simple/goal message",
+  "url": "https://blog.csdn.net/weixin_63058762/article/details/137265352",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "article",
+  "desc": "Explains a ROS navigation bug met in RoboMaster: the first single-point goal published to move_base can be lost. Adding a delay fixes it, with C++ and Python examples.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "关于/move_base_simple/goal 发布单点导航bug"
+ },
+ {
+  "id": "0d8a6adb",
+  "title": "Xiamen University RCS 2024 sentry navigation workspace",
+  "url": "https://github.com/XMURCSVision/rm_nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "C++ sentry navigation workspace with FAST_LIO for localization and a local planner folder built on autonomous_exploration_development_environment. Has scripts to record bags and save maps. README is one line, so expect to read the code.",
+  "team": "RCS (Xiamen University)",
+  "season": 2024,
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "orig": "2024RM RCS Sentry robot Navigation"
+ },
+ {
+  "id": "479f6ad1",
+  "title": "Xiangtan University 2025 sentry code: navigation, auto-aim and decision",
+  "url": "https://github.com/geekincode/XTU_Sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "C++ sentry code split into autoaim, judge and navigation folders, with saved maps and a code structure diagram. README is mostly the packet format between onboard computer and lower controller: aim angles, robot HP, game time, nav x/y/z.",
+  "team": "zhuxi (Xiangtan University)",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "XTU_Sentry | Xiangtan University Season 25 Sentry Code"
+ },
+ {
+  "id": "3962a351",
+  "title": "Xingshi sentry navigation and armor prediction technology list",
+  "url": "https://bbs.robomaster.com/wiki/990876/122369",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Sentry stack using a Mid-360 LiDAR, FAST-LIO odometry and mapping, A* global planning and teb_local_planner. Also lists EKF constant-velocity and constant-acceleration armor prediction, with the open problems of each.",
+  "team": "Awakening Lion (Foshan University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "minor": true,
+  "orig": "3.3.1.3 算法技术储备",
+  "files": [
+   {
+    "name": "Robot-specific technology list",
+    "url": "https://bbs.robomaster.com/wiki/990876/66577"
+   }
+  ]
+ },
+ {
+  "id": "e6ea6572",
+  "title": "Zhuo sentry project: depth-camera obstacle avoidance and YOLOv8 person detection",
+  "url": "https://github.com/zhuo001/Zhuo-RM-Main",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Parent repo linking vision and decision code for a Berxel P100R depth camera: obstacle detection, occupancy grid and simple direction output in Python and C++. Detects people, not armor plates.",
+  "lang": "zh",
+  "license": "MIT (stated in README; no license file)",
+  "minor": true,
+  "orig": "卓-RoboMaster 哨兵机器人主项目",
+  "files": [
+   {
+    "name": "Decision and obstacle avoidance repo",
+    "url": "https://github.com/zhuo001/Zhuo-RM-decision"
+   },
+   {
+    "name": "Vision repo",
+    "url": "https://github.com/zhuo001/Zhuo-RM-vision"
+   }
+  ]
+ }
+]

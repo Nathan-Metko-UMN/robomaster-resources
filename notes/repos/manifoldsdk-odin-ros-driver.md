@@ -58,4 +58,4 @@ Vendor driver (v0.14.5) from Manifold Tech for its Odin1 module. It publishes IM
 - Dense depth output is a demo with high computing demand. MindCloud recording used 9.5 GB for 10 minutes in the vendor's test.
 - The README gives no RoboMaster example, sensor range, accuracy figures or price. It says users must optimize and adapt the driver for their own use.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

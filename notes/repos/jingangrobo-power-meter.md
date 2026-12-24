@@ -59,4 +59,4 @@ Firmware for a standalone power meter from team JinGang, not tied to one robot. 
 - No schematic, PCB files or parts list are mentioned, so you must design or wire your own board from the pin table. No accuracy or calibration measurements against a reference meter are given.
 - No license is stated for the repository. The KK_OLED and KK_UI copies and the font are third-party items; the README points to `User/Inc/kk_pm_font.h` for the font license note.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

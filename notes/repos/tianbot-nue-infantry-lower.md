@@ -58,4 +58,4 @@ STM32F407 C firmware for a mecanum-wheel infantry robot, published under the tia
 - The unlicensed Keil toolchain builds firmware of at most 20 KB, per the README. The GNU toolchain is the listed alternative.
 - The README gives no flashing steps, exact build commands, motor or ESC models other than Snail, test results or tuning guide. GitHub does not recognize the license as a standard one.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

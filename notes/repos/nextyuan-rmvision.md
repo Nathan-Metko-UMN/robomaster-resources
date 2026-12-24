@@ -53,4 +53,4 @@ Finds light bars and armor plates in video, reads the plate digit with an SVM an
 - For another camera, replace the values in `General/camera_info.yaml` with your own calibration, or the PnP distance will be wrong. Color thresholds will probably need retuning too.
 - No license is stated, so reuse terms are unclear; ask the author before copying code. The repository was created 2026-01-24 and last changed 2026-01-29.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

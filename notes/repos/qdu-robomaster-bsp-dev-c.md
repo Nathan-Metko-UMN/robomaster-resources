@@ -58,4 +58,8 @@ Firmware project for the RoboMaster Type C board (STM32F407, FreeRTOS) from Qing
 - The README gives no motor list, wiring diagram, tuning guide or measured results, and does not name a season.
 - Apache-2.0 license. Bundled third-party code keeps its own licenses, listed in `NOTICE`. Built `.hex` and `.bin` files are published under Releases.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **SharedTopic stops in libxr_fatal_error at startup with "Topic not found: %s/%s" (domain/name).** The topic must already exist when SharedTopic is constructed. The reply says to create the topic in CMD. No further detail or confirmation is given, but the issue is closed. ([issue 1](https://github.com/QDU-Robomaster/bsp-dev-c/issues/1))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

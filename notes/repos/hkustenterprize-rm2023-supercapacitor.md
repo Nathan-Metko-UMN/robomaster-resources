@@ -57,4 +57,4 @@ KiCad hardware for a digitally controlled supercapacitor module that buffers cha
 - XT30 plugs can be forced in backwards, which happened at least twice. Connecting a charged bank in reverse causes heavy arcing and blows the lower board's TVS or fuse, which must then be replaced.
 - The authors call the lower board oversized: heating was very low, so the paired MOSFETs and heatsink area could shrink. Light-load efficiency is low because of forced PWM. License is GPL-3.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

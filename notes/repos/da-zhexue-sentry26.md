@@ -6,7 +6,7 @@
 
 C firmware for a 2026-season sentry robot, by GitHub user da-zhexue, built on STM32 HAL and FreeRTOS. It covers chassis, gimbal, shooter and the link to the onboard computer. It was refactored after the season; gimbal tuning, the feeder wheel and vision integration are unfinished.
 
-[Repository](https://github.com/da-zhexue/sentry26) · C · 2026 · license: not stated · last change 2026-11-28
+[Repository](https://github.com/da-zhexue/sentry26) · C · 2026 · license: not stated · last change 2026-11-28 · **[Code tour](../code-tours/da-zhexue-sentry26.md)**
 
 ## What you need
 
@@ -56,4 +56,4 @@ C firmware for a 2026-season sentry robot, by GitHub user da-zhexue, built on ST
 - The author points to the `robovolley26` branch and the `da-zhexue/wheelleg_dm` repository for fixed modules and extra ones, such as a WFLY remote and VESC motors. Copy them in and add them to `CMakeLists.txt`.
 - No license is stated. The README gives no wiring diagram, CAN ID list, full parts list or performance figures.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

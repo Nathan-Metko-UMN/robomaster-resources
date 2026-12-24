@@ -56,4 +56,4 @@ C/C++ embedded framework for a campus contest, built on ThreadX. It provides IMU
 - VS Code IntelliSense and the CMake preset are selected separately; keep both on the same board. The README advises disabling the clangd extension in this workspace.
 - MIT license at the top level; check the license of each submodule separately. The repository is very new: created 2026-11-16, last changed 2026-11-18, 0 stars.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

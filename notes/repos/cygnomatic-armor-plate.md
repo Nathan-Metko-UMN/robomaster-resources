@@ -46,4 +46,4 @@ A PCB design and C firmware that turn a scrapped RoboMaster armor plate into a h
 - MIT license: reuse and modification are allowed if the copyright and license notice are kept.
 - The repository was created and last changed on the same day, 2023-08-29, so there is no sign of later maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

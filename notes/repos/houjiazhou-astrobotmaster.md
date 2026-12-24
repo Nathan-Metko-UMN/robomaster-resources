@@ -51,4 +51,4 @@ Unity 6 simulator by an infantry operator for practicing manual aim before a mat
 - Still on the to-do list: the remaining referee system models, game logic, and networked play for simple matches only.
 - No license is stated, so ask the author about reuse terms. The team is not named. Last change was 2025-08-01, so check field and power rune behavior against current rules.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

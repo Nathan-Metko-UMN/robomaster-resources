@@ -59,4 +59,4 @@ Embedded control framework for STM32F407 (DJI C board), rewritten in C++20 from 
 - The README gives no test results, robot photos or competition record, and names no team or season. A ROS driver for an onboard computer is only planned.
 - MIT license. The README and the comments in the algorithm modules are in Chinese. The root folder also holds an unrelated-looking course report on a soy milk maker controller.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

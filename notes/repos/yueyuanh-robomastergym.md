@@ -42,4 +42,4 @@ A demo that connects RoboMaster robot models, assets and rules to the Isaac Gym 
 - Sources credited: the RM2024 engineer mechanical design from Shanghai Jiao Tong University's team, and the official RMU 2025 field drawings and armor plate stickers.
 - The repository is under the MIT license. The README does not state separate terms for the credited third-party models. The last change was on 2025-05-25.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

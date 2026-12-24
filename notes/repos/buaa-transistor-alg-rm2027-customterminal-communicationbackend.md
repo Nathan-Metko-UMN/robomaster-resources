@@ -59,4 +59,4 @@ C++17 server and client for the RoboMaster 2027 custom client protocol V1.0.0, b
 - The project's own code is MIT. Dependencies keep their own terms: PyQt5 is GPL-3.0 or commercial, which matters if you distribute the panels, and FFmpeg is LGPL or GPL depending on the build.
 - The README is in Chinese, and most linked docs have Chinese titles. Only Debian/Ubuntu install steps are given; Windows and macOS are not covered.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

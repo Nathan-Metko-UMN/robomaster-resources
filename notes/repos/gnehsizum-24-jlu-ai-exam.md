@@ -43,4 +43,4 @@ Nine exam tasks for the AI group of Jilin University's 2024 RoboMaster campus co
 - No license is stated, so the terms for reusing the code or tasks are unclear. Ask the authors before redistributing.
 - The last change was on 2024-03-11, and the README recommends ROS 2 Humble. The README text is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

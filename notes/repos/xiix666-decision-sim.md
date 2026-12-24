@@ -57,4 +57,4 @@ Desktop GUI by GitHub user xiix666 that feeds simulated referee, camera and navi
 - The README does not state the ROS 2 distribution, operating system or season, and gives no test results. It says the build script compiles three packages, but the file list shows only two.
 - MIT license. The repository was created and last changed on 2026-08-20.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

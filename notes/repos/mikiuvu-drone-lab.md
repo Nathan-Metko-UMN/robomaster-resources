@@ -59,4 +59,4 @@ A desktop workbench for RoboMaster drone algorithms, by GitHub user mikiuvu (tea
 - Download sources and SHA256 checksums for third-party files are recorded in `docs/archive/download-results.json`.
 - The project is recent: created 2026-10-23, last changed 2026-12-19, with 0 stars. The README and GitHub description are in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -43,4 +43,4 @@ KiCad 8 motor driver boards and STM32G4 FOC firmware for the DJI M3508 (24 V, 20
 - For the GIM6010-8, start with the V2 board: the original is marked as a legacy reference design.
 - MIT license. The repository was created 2026-03-23 and last changed 2026-03-27. An English README is included.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

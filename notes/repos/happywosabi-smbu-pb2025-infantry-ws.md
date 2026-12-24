@@ -58,4 +58,4 @@ ROS 2 Humble workspace that runs auto-aim on an infantry robot: Hikvision camera
 - No license is stated, so reuse terms are unclear. The repository was created 2025-11-18 and last changed 2025-11-19; check the team repository named in the clone command for the original.
 - The README text supplied for this note was cut in the rosbag section, so the debugging, visualization and FAQ chapters were not read. The source code was not checked either.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -48,4 +48,4 @@ Single-header C++ class from Qingdao University's team that does virtual model c
 - For a complete use of the class, see the separate repository `QDU-Robomaster/Wheelleg`, which creates the left and right leg objects.
 - License is Apache-2.0. The repository was created 2025-11-26 and last changed 2026-12-05.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

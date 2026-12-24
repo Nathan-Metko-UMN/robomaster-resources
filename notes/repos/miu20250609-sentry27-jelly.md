@@ -56,4 +56,4 @@ C firmware for a University League sentry robot, on STM32 HAL and FreeRTOS, spli
 - To port to another robot, the stated aim is to change mainly the APP layer and a few modules. Motor data and units are not unified across brands, so swapping motors still takes code edits.
 - No license is stated. For missing or fixed modules (WFLY remote, VESC motor), the author points to `da-zhexue/wheelleg_dm` and the `robovolley26` branch of `da-zhexue/sentry26`. Wiring, to-do and protocol notes have Chinese file names.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

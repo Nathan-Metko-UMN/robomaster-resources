@@ -59,4 +59,4 @@ ROS2 package by team Guoganglong (CUHK-Shenzhen) that decodes referee system MQT
 - The repository includes PDFs of the RMUC 2026 rules V1.0.0 and the communication protocol V1.1.0 (2025-12-17), plus a Word table of client topics and messages. Check message definitions against the current protocol before use.
 - No license is stated, so ask the authors before reusing code. The README is in Chinese, and the last change was on 2026-04-06.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

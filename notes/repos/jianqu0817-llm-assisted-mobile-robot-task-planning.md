@@ -59,4 +59,4 @@ Python agent that turns plain-language requests into validated calls to three sk
 - It has no gimbal, shooter, auto-aim or referee system functions, so it is a task-planning example rather than competition robot code.
 - No license is stated. The README does not list Python package dependencies, and one example uses the author's own `/mnt/d/...` path, which must be changed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

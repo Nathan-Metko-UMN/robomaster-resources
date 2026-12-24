@@ -58,4 +58,4 @@ A Python plugin for the AstrBot chat bot by team CUBOT. In QQ and Feishu group c
 - Match images are experimental and off by default. They use Playwright's own Chromium and ignore the custom Chromium path, which applies only to forum fetching. Without Playwright, replies stay as text.
 - Apache-2.0 license. Created 2026-04-25, last changed 2026-05-14. Better Feishu interaction is still on the to-do list. The README credits RMAnnounce, rm-monitor and robomaster-monitor as references.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -57,4 +57,4 @@ Python tool by GitHub user ezthor that reads the public RMUC 2026 regional SQLit
 - Code is MIT licensed, but the field image and other third-party material are excluded. The dataset and rule manual PDF are not in the repository.
 - A sample replay runs in the browser without installing anything: https://ezthor.github.io/rm-battlescope/replays/north-region-match-90-game-1/. The README and docs are in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

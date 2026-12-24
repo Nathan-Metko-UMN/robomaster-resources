@@ -57,4 +57,4 @@ C++ port of HKU's FAST-LIVO2 LiDAR-inertial-visual odometry to ROS 2 Jazzy, for 
 - No license is stated. The code is based on hku-mars/FAST-LIVO2, so check the terms of both repositories before reuse.
 - The README does not give the exact LiDAR, IMU or camera models, the onboard computer, a full dependency list, a download link for the hikcamera SDK, or a sample dataset.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

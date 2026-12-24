@@ -55,4 +55,4 @@ A 41x39x5 mm board from HKUST team ENTERPRIZE for flashing and debugging robot c
 - Planned for later versions: lithium battery charging and power, a smaller J-Link circuit, and fewer V3S filter capacitors.
 - License is GPL-3.0. The README gives no cost, bill of materials or assembly instructions; check `Hardware/` for these.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

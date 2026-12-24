@@ -59,4 +59,4 @@ C++17 program by team Combat that finds a green circular target with two Hikrobo
 - Use one main green target. Other green objects can cause false matches, and no yaw is sent if the left camera sees several valid targets. HSV limits depend on lighting and exposure.
 - The C board firmware is in a separate control repository that the README does not link. No license is stated. The README also mentions a single-camera calibration tool that is not in the file list.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -36,4 +36,4 @@ A README with pictures and one video describing how the open-source FAPP planner
 - Trajectory work is parameter tuning only: hard and soft obstacle, dynamic feasibility, uniformity and time terms. No values are listed, so the tuning must be redone.
 - The README names AirSim simulation only and mentions no real flight hardware. No license is stated. The last change was 2026-05-05, one day after creation.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

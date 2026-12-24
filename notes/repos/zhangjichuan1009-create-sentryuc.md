@@ -57,4 +57,4 @@ C++ embedded control firmware for a mecanum wheel sentry by Jichuan Zhang. It co
 - To use it on another robot, check at least the motor IDs, gimbal parameters and IMU model.
 - License is GPL-3.0. The repository was created and last changed on 2026-05-02, while the README says last updated 2025.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 Desktop client for RoboMaster operators and the radar station, by team ZHUXI, forked from JNU-SHARK/SharkClient v1.0.0. It shows match data, a HUD and the video link, and sends keyboard and mouse input. It runs on the 2026 protocol; 2027 features are not built.
 
-[Repository](https://github.com/RM-ZHUXI/ZHUXI-Client-lab) · Vue · zhuxi (Xiangtan University) · 2026 · license: GPL-3.0 · last change 2026-10-25
+[Repository](https://github.com/RM-ZHUXI/ZHUXI-Client-lab) · Vue · zhuxi (Xiangtan University) · 2026 · license: GPL-3.0 · last change 2026-10-25 · **[Code tour](../code-tours/rm-zhuxi-zhuxi-client-lab.md)**
 
 ## What you need
 
@@ -60,4 +60,4 @@ Desktop client for RoboMaster operators and the radar station, by team ZHUXI, fo
 - The `internal-ffmpeg` option is off by default and its static libraries are not included. Build them first with `scripts/build-ffmpeg-minimal.ps1` or `.sh`.
 - License is GPL-3.0, inherited from SharkClient, with JNU-Shark attribution kept. Third-party code, fonts and the AI package have their own licenses. Packaging scripts exist, but no verified ZHUXI release is claimed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

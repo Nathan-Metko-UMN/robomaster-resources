@@ -46,4 +46,4 @@ A 2021 copy of the embedded C example set for the RoboMaster Development Board T
 - GitHub does not recognize the license as a standard one. Read `license.txt` before reusing the code; its terms were not checked for this note.
 - The README does not describe any changes from the original example set, and reports no test results.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

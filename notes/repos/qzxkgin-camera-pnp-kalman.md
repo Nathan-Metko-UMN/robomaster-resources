@@ -56,4 +56,4 @@ Python training exercise, the fifth assignment of the Liesun (Falcon) team's alg
 - The filter tracks one plate in the camera frame of a fixed camera. The README describes no gimbal angle input, spinning-target model, trajectory drop compensation or serial output, so it is not a full auto-aim system.
 - No license is stated. The repository was created and last changed on 2026-12-21 and has 0 stars.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ A C++ process by Navigator Vision Team that alone owns the link to the embedded 
 - The team's own code is MIT licensed. `3rdparty/serial` keeps its upstream copyright and license.
 - The README gives no measured latency, test results, supported controller board or matching firmware link. The repository was created 2026-11-16 and last changed 2026-12-16.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

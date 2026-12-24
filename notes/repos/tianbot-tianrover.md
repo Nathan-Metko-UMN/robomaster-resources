@@ -6,7 +6,7 @@
 
 ROS 2 Humble packages from Tianbot that start its TianRover vehicle, show its model, build 2D or 3D maps and drive to goals on them. It targets a rover with the drivers already installed, not a RoboMaster robot. The README covers daily use; a Gazebo simulation covers motion only.
 
-[Repository](https://github.com/tianbot/tianrover) · Python · license: BSD-3-Clause, with Apache-2.0 also listed · last change 2026-10-15
+[Repository](https://github.com/tianbot/tianrover) · Python · license: BSD-3-Clause · last change 2026-10-15
 
 ## What you need
 
@@ -60,4 +60,4 @@ ROS 2 Humble packages from Tianbot that start its TianRover vehicle, show its mo
 - The README gives no measured mapping accuracy, localization error or computer load.
 - GitHub lists the license as BSD-3-Clause. The repository also has `LICENSE.nav2` and `NOTICE`, so read those before reusing code. Created 2026-10-09, last changed 2026-10-15.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

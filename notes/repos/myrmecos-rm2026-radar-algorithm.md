@@ -60,4 +60,4 @@ Radar station software that finds robots in a camera image, identifies them by a
 - The README does not mention ready-to-use trained weights, so check `model/` and `runs/` or plan to train.
 - MIT license. HKUST asks users to credit the ENTERPRIZE RoboMaster 2025 radar station project.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

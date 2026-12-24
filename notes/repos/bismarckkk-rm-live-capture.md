@@ -49,4 +49,4 @@ A Python server with a web admin panel that records the official RoboMaster live
 - No license is stated, so the terms for reuse and modification are unclear. Ask the author before redistributing it.
 - The last change was on 2025-05-28. The README does not say which seasons or events it was tested with.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*
