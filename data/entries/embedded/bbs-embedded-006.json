@@ -1,6 +1,6 @@
 [
  {
-  "title": "Wireless practice power rune with key-switch hit sensing (PowerRune24)",
+  "title": "Wireless practice power rune that scores hits with keyboard switches (PowerRune24)",
   "orig": "【RM AWARD 2024】东南大学3SE 程浩 无线键轴大能量机关系统开源",
   "url": "https://bbs.robomaster.com/wiki/91166/21094",
   "cat": "mechanical/field-props",
@@ -26,12 +26,12 @@
   ]
  },
  {
-  "title": "NUAA client UI designer: guides to generating and deploying the C code",
+  "title": "Referee client UI designer (NUAA): guides to generating and deploying the C code",
   "orig": "南航UI设计器动态版完整使用指南 / 南航UI设计器静态版完整使用指南",
   "url": "https://bbs.robomaster.com/article/580951",
   "cat": "embedded/referee-ui",
   "kind": "manual",
-  "desc": "Draw the operator overlay in a visual editor, then export C code. The static version costs almost no runtime; the dynamic one packs only changed elements. Covers UART sending, robot ID, struct packing and RTOS use. Links a CMake generator.",
+  "desc": "Draw the operator's in-match overlay in a visual editor and export C code. Static code has near-zero runtime cost; dynamic code sends only changes. Guides cover UART, robot ID and RTOS use. A linked repo adds it to CMake builds.",
   "team": "Nanjing University of Aeronautics and Astronautics",
   "season": 2026,
   "lang": "zh",
@@ -74,12 +74,12 @@
   ]
  },
  {
-  "title": "Supercapacitor controller Lite and Plus: C control library and explanation",
+  "title": "Supercapacitor controller Lite and Plus: STM32G4 C library and guide",
   "orig": "[开源]【RM24-25超级电容控制板Lite & Plus「软件篇」】桂林理工大学-群星战队",
   "url": "https://bbs.robomaster.com/article/426424",
   "cat": "electrical/supercapacitors",
   "kind": "code",
-  "desc": "C library for a digitally controlled supercap board that charges as a synchronous buck and discharges as a boost. The article explains duty cycle, inrush current and PID loops for current and power. CubeMX setup is in a companion post.",
+  "desc": "C library for a digital supercap board on STM32G4: 100 kHz buck charging and boost discharging, PI power loops, CAN control and fault protection. The article explains theory and code flow. CubeMX setup is in a companion post.",
   "team": "Stellaris (Guilin University of Technology)",
   "season": 2025,
   "lang": "zh",
@@ -90,11 +90,11 @@
     "url": "https://github.com/DonotFreeze/RM-SuperCapCtrlLib"
    },
    {
-    "name": "Library 1.1.2517 (zip)",
+    "name": "Library 1.1.2517, stable for Lite board (zip)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/874ee3714127460590872645cad066431772333739309/RM-SuperCapCtrlLib-1.1.2517.zip"
    },
    {
-    "name": "Library 1.2.2519 (zip)",
+    "name": "Library 1.2.2519, stable for Plus board (zip)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/0750278b63934e7298922f3f621fe6391772333745855/RM-SuperCapCtrlLib-1.2.2519.zip"
    },
    {
@@ -138,13 +138,16 @@
   "url": "https://bbs.robomaster.com/article/380085",
   "cat": "electrical/debug-tools",
   "kind": "article",
-  "desc": "RM ESCs can be tuned from a PC with a plain USB-serial adapter instead of the Takyon updater. The author finds FT232 and CP2102 more reliable than CH340. Also covers the DJI smart ESC updater (USB to RS-485) and the Snail programmer.",
+  "desc": "Some RM ESCs can be tuned from a PC with a plain USB-serial adapter; FT232 and CP2102 connect better than CH340. An FTDI-based USB to RS-485 adapter replaces DJI's smart ESC updater. The Snail programmer does not support the C615.",
   "lang": "zh",
   "files": [
    {
     "name": "DIY alternative to the DJI smart ESC updater",
     "url": "https://bbs.robomaster.com/article/43567"
    }
+  ],
+  "also": [
+   "electrical/motor-drivers"
   ]
  },
  {

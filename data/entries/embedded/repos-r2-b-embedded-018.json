@@ -1,13 +1,13 @@
 [
  {
-  "title": "NYU Spectre firmware: one STM32H7 binary for hero, standard and sentry",
+  "title": "NYU Spectre firmware: one STM32H7 binary that configures itself per robot",
   "url": "https://github.com/Wafleem/nyu-ultraviolet-controls-spectre-mirror-runtimeconfigs",
   "cat": "embedded/robot-code",
   "also": [
    "embedded/frameworks"
   ],
   "kind": "code",
-  "desc": "FreeRTOS firmware for a custom STM32H743 board. Reads the robot ID from the referee system, then reloads motors, PID gains, shooter, HUD and supercap limits without reflashing. Includes Jetson link code and porting notes.",
+  "desc": "FreeRTOS firmware for a custom STM32H743 board. Reads the robot ID from the referee system, then reloads motors, PID gains, shooter, HUD and supercap limits without reflashing. Configs cover hero and standard; none for sentry.",
   "team": "Team Ultraviolet (New York University)",
   "season": 2026,
   "lang": "en",
@@ -34,7 +34,7 @@
   "url": "https://github.com/UIC-RoboMaster/UICRM-Embedded-zzy",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "Separate copy of the team's CMake firmware project, with board support, example programs and robot programs. English README covers the ARM toolchain, CLion, OpenOCD, clang-format checks and Doxygen.",
+  "desc": "Separate copy of the team's CMake firmware, with board support, examples and per-robot programs including hero, sentry and dart. English README covers the ARM toolchain, CLion flashing and debugging, clang-format and Doxygen.",
   "team": "UIC RoboMaster (BNU-HKBU United International College)",
   "season": 2026,
   "lang": "en",
@@ -71,7 +71,8 @@
   "desc": "ROS Noetic package that sends gimbal or chassis response data to an LLM (MiniMax M2.5 or others) for PID suggestions, with a rule-based fallback and change limits. Works with rm_controllers; has web and rqt views.",
   "season": 2026,
   "lang": "both",
-  "access": "LLM tuning needs your own API key"
+  "access": "LLM tuning needs your own API key",
+  "license": "BSD 3-Clause (per README; no LICENSE file in repo)"
  },
  {
   "title": "ZT_RM2022: STM32 code for sentry, engineer, hero and infantry",
