@@ -1,89 +1,5 @@
 [
  {
-  "title": "YOLOv5 and DeepSORT auto-aim system for the RoboMaster EP",
-  "orig": "Design and Implementation of Automatic Assisted Aiming System For Robomaster EP Based on YOLOv5",
-  "url": "https://arxiv.org/abs/2312.05055",
-  "cat": "papers/vision",
-  "also": [
-   "s1-ep/projects"
-  ],
-  "kind": "paper",
-  "desc": "Detects EP robots and armor with YOLOv5n (mAP0.5 about 0.96), tracks with DeepSORT, then aims with feedforward PID and a Kalman filter. Trained on 20K+ images; compares Jetson Nano, RK3588, RTX 2080 and i7.",
-  "lang": "en",
-  "files": [
-   {
-    "name": "PDF",
-    "url": "https://arxiv.org/pdf/2312.05055"
-   }
-  ]
- },
- {
-  "title": "Auto-aim with YOLOv11n detection and DeepSORT tracking",
-  "orig": "Robomaster Robot Automatic Targeting System Based on YOLOv11n and DeepSORT",
-  "url": "https://stecep.deanfrancis.press/article/view/560",
-  "cat": "papers/vision",
-  "also": [
-   "vision/armor-detection"
-  ],
-  "kind": "paper",
-  "desc": "Six-page 2025 paper pairing YOLOv11n armor detection with DeepSORT and a Kalman filter. Identity switches fall from 98 to 21 against traditional vision plus SORT, with a slight FPS loss. Tested on an RTX 4060 PC.",
-  "lang": "en",
-  "license": "CC BY 4.0",
-  "files": [
-   {
-    "name": "PDF",
-    "url": "https://stecep.deanfrancis.press/article/download/560/560"
-   }
-  ]
- },
- {
-  "title": "SJTU auto-aim paper: 100 fps detection with IMU-fused motion prediction",
-  "orig": "Development of Tracking and Control System Based on Computer Vision for RoboMaster Competition Robot",
-  "url": "https://doi.org/10.1109/icarm49381.2020.9195314",
-  "cat": "papers/vision",
-  "also": [
-   "vision/auto-aim"
-  ],
-  "kind": "paper",
-  "desc": "2020 IEEE ICARM paper on a competition aim-assist system. Mixes classical vision with a neural network to detect targets at over 100 fps, and fuses IMU data to predict motion. Authors report a better hit rate than human players.",
-  "lang": "en",
-  "access": "Full text needs IEEE access; the abstract is free",
-  "star": true
- },
- {
-  "title": "CNN-based tracking and target decision system for a RoboMaster robot",
-  "orig": "Design and Development of Real-Time Automatic Tracking and Decision System for RoboMaster Competition Robot Using Convolutional Neural Networks",
-  "url": "https://doi.org/10.1109/icarm58088.2023.10218979",
-  "cat": "papers/vision",
-  "also": [
-   "vision/auto-aim"
-  ],
-  "kind": "paper",
-  "desc": "2023 IEEE ICARM paper from Shenyang Aerospace University. A convolutional network detects and follows targets and decides on them by position, with changes to detection and motion prediction. Built for complex lighting.",
-  "lang": "en",
-  "access": "Full text needs IEEE access; the abstract is free"
- },
- {
-  "title": "Classical armor detection for infantry robots: light bars, SVM, HOG and PnP",
-  "orig": "Design of moving object detection algorithm based on RoboMaster",
-  "url": "https://doi.org/10.54097/7agh7j60",
-  "cat": "papers/vision",
-  "also": [
-   "vision/armor-detection"
-  ],
-  "kind": "paper",
-  "desc": "2024 Computer Life paper on infantry vision without deep learning. Covers image brightness checks, gamma correction, Otsu thresholding, SVM light-bar selection, HOG features, and PnP for distance and camera pose.",
-  "lang": "en",
-  "license": "CC BY-NC",
-  "access": "Open access, but the journal site shows a bot check first",
-  "files": [
-   {
-    "name": "PDF",
-    "url": "https://drpress.org/ojs/index.php/cpl/article/download/21214/20764"
-   }
-  ]
- },
- {
   "title": "Improved YOLOv4 with GhostNet, trained on the DJI ROCO dataset",
   "orig": "Object Detection Algorithm for Wheeled Mobile Robot Based on an Improved YOLOv4",
   "url": "https://www.mdpi.com/2076-3417/12/9/4769",
@@ -92,9 +8,9 @@
    "vision/deployment"
   ],
   "kind": "paper",
-  "desc": "Swaps the YOLOv4 backbone for a trimmed GhostNet and trains on 2,065 DJI ROCO images. Reports mAP0.5 of 50.91%, near 30 FPS on a PC and near 10 FPS on a DJI Manifold 2-G, where YOLOv4 manages about 2 FPS.",
+  "desc": "Swaps the YOLOv4 backbone for a trimmed GhostNet and trains on 2,065 DJI ROCO images. Reports mAP0.5 of 86.84% in a 42.5 MB model, near 30 FPS on a PC and near 10 FPS on a DJI Manifold 2-G, where YOLOv4 manages about 2 FPS.",
   "lang": "en",
-  "license": "CC BY",
+  "license": "CC BY 4.0",
   "star": true,
   "files": [
    {
@@ -117,39 +33,6 @@
   "access": "Full text needs IEEE access; the abstract is free"
  },
  {
-  "title": "2018 Energy Mechanism: flame digit recognition and 3D pose from one camera",
-  "orig": "Target Recognition and 3D Pose Estimation Based on Prior Knowledge and Convolutional Neural Network for Robots",
-  "url": "https://doi.org/10.1109/cac48633.2019.8996630",
-  "cat": "papers/vision",
-  "also": [
-   "vision/energy-rune"
-  ],
-  "kind": "paper",
-  "desc": "Finds the old nine-digit power rune target using known panel geometry, then reads each flame digit with a CNN. Takes 29 ms per frame with 94.69% digit accuracy. Authors say it won a 2018 RoboMaster technical challenge.",
-  "lang": "en",
-  "access": "Full text needs IEEE access; the abstract is free",
-  "season": 2018,
-  "files": [
-   {
-    "name": "Abstract page (Beijing Institute of Technology)",
-    "url": "https://pure.bit.edu.cn/en/publications/target-recognition-and-3d-pose-estimation-based-on-prior-knowledg/"
-   }
-  ]
- },
- {
-  "title": "Camera-to-gimbal calibration using a laser pointer and a mirror",
-  "orig": "A Visual Calibration Method of Monocular Camera and Pan-Tilt for Mobile Robots",
-  "url": "https://doi.org/10.1109/rcar47638.2019.9044108",
-  "cat": "papers/vision",
-  "also": [
-   "vision/camera-calibration"
-  ],
-  "kind": "paper",
-  "desc": "2019 IEEE RCAR paper for robots with the camera on the chassis and the barrel on a two-axis gimbal. A laser on the barrel is reflected off a plane mirror to recover the camera's pose relative to the gimbal.",
-  "lang": "en",
-  "access": "Full text needs IEEE access; the abstract is free"
- },
- {
   "title": "Automatic aiming with a detector and a binocular depth camera",
   "orig": "Mobile Robot Automatic Aiming Method Based on Binocular Vision",
   "url": "https://doi.org/10.23919/ccc52363.2021.9550047",
@@ -163,112 +46,6 @@
   "access": "Full text needs IEEE access; the abstract is free"
  },
  {
-  "title": "Reinforcement learning for gimbal aim at moving targets in RMUA",
-  "orig": "Moving Target Shooting Control Policy Based on Deep Reinforcement Learning",
-  "url": "https://doi.org/10.1109/iccss53909.2021.9722012",
-  "cat": "papers/control",
-  "also": [
-   "embedded/gimbal-shooter-control",
-   "autonomy/learning"
-  ],
-  "kind": "paper",
-  "desc": "2021 IEEE ICCSS paper. Trains a two-axis gimbal policy with deep reinforcement learning and uses system identification to narrow the simulation gap. Shoots more accurately than a classical controller on an RMUA system.",
-  "lang": "en",
-  "access": "Full text needs IEEE access; the abstract is free"
- },
- {
-  "title": "Neurons perception dataset for the RoboMaster AI Challenge",
-  "orig": "Neurons Perception Dataset for RoboMaster AI Challenge",
-  "url": "https://doi.org/10.1109/ijcnn55064.2022.9892040",
-  "cat": "papers/vision",
-  "also": [
-   "vision/datasets",
-   "autonomy/ai-challenge"
-  ],
-  "kind": "paper",
-  "desc": "2022 IJCNN paper on a dataset with three tasks: monocular depth estimation, lightweight object detection and multi-view 3D detection. Benchmarks existing methods on each. An MIT-licensed loader is on GitHub.",
-  "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
-  "lang": "en",
-  "access": "Paper needs IEEE access; code and dataset links are free",
-  "star": true,
-  "files": [
-   {
-    "name": "Dataset loader and viewer",
-    "url": "https://github.com/DRL-CASIA/NeuronsDataset"
-   },
-   {
-    "name": "Dataset record on ScienceDB",
-    "url": "https://doi.org/10.57760/sciencedb.ai.0000i"
-   }
-  ]
- },
- {
-  "title": "MVM3Det: multi-camera 3D robot detection from sentry post views",
-  "orig": "MVM3Det: A Novel Method for Multi-view Monocular 3D Detection",
-  "url": "https://arxiv.org/abs/2109.10473",
-  "cat": "papers/vision",
-  "also": [
-   "vision/radar",
-   "vision/datasets"
-  ],
-  "kind": "paper",
-  "desc": "Fuses two fixed cameras to get each robot's field position and heading behind obstacles on the ICRA 2021 AI Challenge arena. Dataset of 4,330 image pairs, pretrained models and inference code. Reports 95.9% MODA.",
-  "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
-  "lang": "en",
-  "license": "CC BY 4.0 (paper), MIT (code)",
-  "star": true,
-  "season": 2021,
-  "files": [
-   {
-    "name": "Code and dataset",
-    "url": "https://github.com/DRL-CASIA/MVM3D"
-   },
-   {
-    "name": "MVM3D dataset (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1cL16r0gNa3lVBBdD-BaCTA",
-    "code": "0wp5"
-   },
-   {
-    "name": "Pretrained models (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1Ct57rp9bBUQOQDc15VQzMQ",
-    "code": "09t1"
-   }
-  ]
- },
- {
-  "title": "ABCP: automatic YOLOv3 pruning, tested on RoboMaster robot detection",
-  "orig": "ABCP: Automatic Block-wise and Channel-wise Network Pruning via Joint Search",
-  "url": "https://arxiv.org/abs/2110.03858",
-  "cat": "papers/vision",
-  "also": [
-   "vision/deployment",
-   "vision/datasets"
-  ],
-  "kind": "paper",
-  "desc": "Reinforcement learning picks which YOLOv3 blocks and channels to drop. On about 19,900 images labeled red/blue robot, red/blue armor and dead robot, it runs 37.3 times faster for 2.8% less mAP. Code and data are linked.",
-  "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Code and pruned weights",
-    "url": "https://github.com/DRL-CASIA/ABCP"
-   },
-   {
-    "name": "Dataset description",
-    "url": "https://github.com/DRL-CASIA/Detection-Datasets-for-ABCP"
-   },
-   {
-    "name": "Datasets (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1RmhjxdZqri_V5GCBnrtI5w",
-    "code": "redc"
-   },
-   {
-    "name": "Datasets (OneDrive)",
-    "url": "https://1drv.ms/u/s!Asc-xz451d9bnSpIYWq_qetgJh5y?e=YcaGWM"
-   }
-  ]
- },
- {
   "title": "Fast-Depth-NPP: quick object depth estimates tested on the Neurons dataset",
   "orig": "Fast Depth Estimation of Object via Neural Network Perspective Projection",
   "url": "https://doi.org/10.1109/ddcls55054.2022.9858358",
@@ -277,21 +54,6 @@
   "desc": "2022 IEEE DDCLS paper. A small network learns perspective projection from local image patches, so range does not depend on exact box size. Validated on the Neurons dataset made for the RoboMaster AI Challenge.",
   "lang": "en",
   "access": "Full text needs IEEE access; the abstract is free"
- },
- {
-  "title": "ERA-IITK autonomous shooting robot, third place in the 2022 AI Challenge",
-  "orig": "Towards Autonomous Shooting Rover via Situation Aware Visual-Perception and Dynamic Action Execution",
-  "url": "https://doi.org/10.1109/sii58957.2024.10417488",
-  "cat": "papers/vision",
-  "also": [
-   "autonomy/ai-challenge"
-  ],
-  "kind": "paper",
-  "desc": "2024 IEEE SII system paper from the team ranked 3rd of 83 in RMUA 2022. Describes sensors, communication, the state machine, fast visual target detection and fast self-localization for a fully autonomous robot.",
-  "team": "ERA-IITK (Indian Institute of Technology Kanpur)",
-  "lang": "en",
-  "access": "Full text needs IEEE access; the abstract is free",
-  "season": 2022
  },
  {
   "title": "SWIFT RMUA 2022 technical report: localization, auto-aim, sentry cameras",
@@ -311,96 +73,6 @@
    {
     "name": "Demo video",
     "url": "https://youtube.com/watch?v=H-zGoG78eIw"
-   }
-  ]
- },
- {
-  "title": "Vision-only drone racing system that won the 2022 RoboMaster UAV Championship",
-  "orig": "A Lightweight Visual Navigation and Control Approach to the 2022 RoboMaster Intelligent UAV Championship",
-  "url": "https://www.sciepublish.com/article/pii/122",
-  "cat": "autonomy/drone-autonomy",
-  "also": [
-   "papers/navigation",
-   "vision/dart-drone-vision"
-  ],
-  "kind": "paper",
-  "desc": "Flies through gates without visual-inertial odometry or SLAM: gate detection at 60 Hz, collision checks on depth images, and a velocity planner that also searches for gates out of view. Reached 2.5 m/s and ranked first.",
-  "team": "Reliable Flight Control Group (Beihang University)",
-  "lang": "en",
-  "license": "CC BY 4.0",
-  "season": 2022
- },
- {
-  "title": "YOLOv5s-Z: lightweight ball detector for the RoboMaster EP",
-  "orig": "Lightweight Tennis Ball Detection Algorithm Based on Robomaster EP",
-  "url": "https://www.mdpi.com/2076-3417/13/6/3461",
-  "cat": "papers/vision",
-  "also": [
-   "s1-ep/projects"
-  ],
-  "kind": "paper",
-  "desc": "Trims YOLOv5s with lightweight G-Backbone and G-Neck layers and adds coordinate attention, so a RoboMaster EP can find tennis balls. A worked example of shrinking a detector for embedded hardware.",
-  "lang": "en",
-  "license": "CC BY"
- },
- {
-  "title": "Visual anomaly detection on a RoboMaster S1, with 324,408-frame dataset",
-  "orig": "Hazards&Robots: A dataset for visual anomaly detection in robotics",
-  "url": "https://doi.org/10.1016/j.dib.2023.109264",
-  "cat": "papers/vision",
-  "also": [
-   "vision/datasets",
-   "s1-ep/projects"
-  ],
-  "kind": "dataset",
-  "desc": "Front-camera frames from a RoboMaster S1 driven through university corridors: 145,470 normal and 178,938 anomalous in 20 classes, such as people, objects on the floor and robot defects. A companion paper trains a detector.",
-  "lang": "en",
-  "license": "CC BY",
-  "files": [
-   {
-    "name": "Companion paper",
-    "url": "https://arxiv.org/abs/2209.09786"
-   },
-   {
-    "name": "Dataset and code",
-    "url": "https://github.com/idsia-robotics/hazard-detection"
-   }
-  ]
- },
- {
-  "title": "Camera-only obstacle avoidance on a RoboMaster S1 with Jetson Orin AGX",
-  "orig": "Learning Vision-Based Omnidirectional Navigation: A Teacher-Student Approach Using Monocular Depth Estimation",
-  "url": "https://arxiv.org/abs/2603.01999",
-  "cat": "papers/navigation",
-  "also": [
-   "autonomy/learning",
-   "s1-ep/projects"
-  ],
-  "kind": "paper",
-  "desc": "Trains a student policy that avoids obstacles from four cameras and a fine-tuned Depth Anything V2 model instead of 2D LiDAR. Gives TensorRT speeds on three Jetson boards and runs on a mecanum RoboMaster S1.",
-  "lang": "en",
-  "files": [
-   {
-    "name": "PDF",
-    "url": "https://arxiv.org/pdf/2603.01999"
-   }
-  ]
- },
- {
-  "title": "LLM-driven active perception to find object properties, run on a RoboMaster EP",
-  "orig": "Discovering Object Attributes by Prompting Large Language Models with Perception-Action APIs",
-  "url": "https://arxiv.org/abs/2409.15505",
-  "cat": "papers/vision",
-  "also": [
-   "s1-ep/projects"
-  ],
-  "kind": "paper",
-  "desc": "ICRA 2025 paper from the University of Maryland. A language model writes programs that combine vision models with robot actions to learn things a picture cannot show, such as weight. Run on a RoboMaster EP.",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Code and dataset",
-    "url": "https://github.com/angmavrogiannis/Embodied-Attribute-Detection"
    }
   ]
  }
