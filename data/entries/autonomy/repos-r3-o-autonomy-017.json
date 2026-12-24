@@ -47,7 +47,7 @@
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "June 2025 workspace with BehaviorTree.CPP, a decision package and launch scripts. The pb2025 navigation and Gazebo simulator folders look like submodule links, so their code may be missing. An earlier March version is linked. No README.",
+  "desc": "June 2025 workspace with a C++ decision package, BehaviorTree.CPP and launch scripts. The pb2025 navigation and Gazebo simulator folders are bare submodule links with no .gitmodules file, so get that code separately. No README.",
   "team": "SPR (China University of Petroleum, Beijing)",
   "lang": "zh",
   "season": 2025,
@@ -59,13 +59,16 @@
   ]
  },
  {
-  "title": "SZTU 2022 sentry robot C++ code",
+  "title": "SZTU 2022 sentry vision code with armor detection (C++)",
   "orig": "2022-Team-watcher: 哨兵代码管理",
   "url": "https://github.com/SZTU-hj-Visual-algorithm/2022-Team-watcher",
-  "cat": "mechanical/sentry",
+  "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Sentry code from the SZTU vision algorithm group, split into two projects named for a high and a low sentry unit. The high one is a CMake C++ project with several main files. No README or stated license.",
+  "desc": "Two CMake C++ projects, for a high and a low sentry unit. The high one has armor detection, camera, serial and threading modules, plus a KAL file that is probably a Kalman filter. No README or stated license.",
   "lang": "zh",
+  "also": [
+   "vision/armor-detection"
+  ],
   "season": 2022
  },
  {
@@ -110,39 +113,6 @@
   ]
  },
  {
-  "title": "Texas A&M 2D localization and pathfinding simulator",
-  "url": "https://github.com/TAMU-Robomasters/localization_sim",
-  "cat": "autonomy/simulation",
-  "also": [
-   "autonomy/localization-mapping"
-  ],
-  "kind": "code",
-  "desc": "Pygame simulation of a robot, sensors and map for testing auto-navigation, with NumPy Monte Carlo localization and A* search. Drive by keyboard or click a target. A separate repo has Python bindings for the sentry pathfinding code.",
-  "team": "Texas A&M Robomasters (Texas A&M University)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Python bindings for sentry pathfinding",
-    "url": "https://github.com/TAMU-Robomasters/pathfinding_python"
-   }
-  ]
- },
- {
-  "title": "Texas A&M ROS 2 navigation for a swerve robot with dual LD19 LiDARs",
-  "url": "https://github.com/TAMU-Robomasters/sentry-nav",
-  "cat": "autonomy/sentry-navigation",
-  "kind": "code",
-  "desc": "ROS 2 Humble navigation stack for a swerve-drive robot on a Jetson Orin. Includes LD19 driver configs, udev rules that give each LiDAR a fixed name by USB port, boot service scripts and a saved pose-graph map.",
-  "team": "Texas A&M Robomasters (Texas A&M University)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Architecture, frames and launch notes",
-    "url": "https://github.com/TAMU-Robomasters/sentry-nav/blob/HEAD/CLAUDE.md"
-   }
-  ]
- },
- {
   "title": "TARS_Alignment: find a robot's starting pose by point cloud matching",
   "orig": "tars_alignment: 点云配准功能包，用于获取机器人在已知环境中的初始位姿",
   "url": "https://github.com/TARS-Go-Nav/tars_alignment",
@@ -151,10 +121,9 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble package that matches a live Livox cloud to a saved PCD map. Searches heading in 20-degree steps, then refines with NDT, optional ICP and GICP, and publishes the map-to-odom transform. Shows RMUL and RMUC examples.",
+  "desc": "ROS 2 Humble package that matches a live Livox cloud to a saved PCD map. Searches heading in 20-degree steps, refines with NDT, ICP (optional) and GICP, then publishes the map-to-odom transform. README shows RMUL and RMUC maps.",
   "team": "TARS_Go (Jilin University)",
   "lang": "zh",
-  "license": "MIT",
-  "star": true
+  "license": "MIT"
  }
 ]

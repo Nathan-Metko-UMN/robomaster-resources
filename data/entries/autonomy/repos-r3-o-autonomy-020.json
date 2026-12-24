@@ -18,7 +18,7 @@
     "url": "https://tj-superpower.feishu.cn/file/L1oybir3dogzCBx3pPfc247tnWc"
    },
    {
-    "name": "Original author repo",
+    "name": "Contributor's copy (clone URL in README)",
     "url": "https://github.com/ailiwei17/sp_nav"
    }
   ]
@@ -51,30 +51,6 @@
   "lang": "both"
  },
  {
-  "title": "TR-mbed: Triton Robotics firmware for infantry, hero, sentry and engineer",
-  "orig": "TR-mbed",
-  "url": "https://github.com/Triton-Robotics/TR-mbed",
-  "cat": "embedded/robot-code",
-  "kind": "code",
-  "desc": "C++ firmware on Mbed OS for STM32F4 Nucleo boards. A shared core plus build targets for four robots and a test bench. Includes setup guides for Linux, WSL and macOS, J-Link and Ozone debugging notes, and Doxygen docs.",
-  "team": "Triton Robotics (UC San Diego)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Doxygen documentation",
-    "url": "https://triton-robotics.github.io/TR-mbed/"
-   },
-   {
-    "name": "Ozone debugger guide",
-    "url": "https://github.com/Triton-Robotics/TR-mbed/blob/main/.md/debug/ozone_debugger.md"
-   },
-   {
-    "name": "Troubleshooting guide",
-    "url": "https://github.com/Triton-Robotics/TR-mbed/blob/main/.md/TROUBLESHOOTING.md"
-   }
-  ]
- },
- {
   "title": "Triton Robotics PyBullet robot simulator for ROS 2",
   "orig": "Simulation",
   "url": "https://github.com/Triton-Robotics/Simulation",
@@ -86,10 +62,6 @@
   "license": "Apache-2.0",
   "season": 2025,
   "files": [
-   {
-    "name": "TR-Messages-24 (required messages)",
-    "url": "https://github.com/Triton-Robotics/TR-Messages-24.git"
-   },
    {
     "name": "TR-Autonomy-2024-2025 main repo",
     "url": "https://github.com/Triton-Robotics/TR-Autonomy-2024-2025.git"
@@ -147,11 +119,10 @@
    "autonomy/localization-mapping"
   ],
   "kind": "code",
-  "desc": "Sentry stack with FAST-LIO or LIO-SAM odometry, a relocalization module, grid_map elevation maps and Nav2 planning. README compares the two odometry options and shows Mid-360 vibration noise in the IMU data, with ways to reduce it.",
+  "desc": "Sentry stack with FAST-LIO or LIO-SAM odometry, relocalization, grid_map elevation maps and Nav2. README compares the two odometry options and covers Mid-360 IMU vibration noise, but has no build or run steps. Default branch: lio_WIP.",
   "team": "TUP (Shenyang Aerospace University)",
   "lang": "zh",
   "license": "GPL-3.0",
-  "star": true,
   "season": 2023
  },
  {
@@ -160,7 +131,7 @@
   "url": "https://github.com/tup-robomaster/TUP2023-Sentry-Perception",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "ROS 2 node that finds armor plates around the sentry using left, right and rear USB cameras with OpenVINO inference. Detections are moved to the robot frame and merged with two-stage NMS at 20 Hz. OAK depth camera results can be added.",
+  "desc": "ROS 2 node that finds armor plates around the sentry using left, right and rear USB cameras and OpenVINO. Detections move to the robot frame and pass two-stage NMS at 20 Hz. This branch has the OAK depth camera dependency removed.",
   "team": "TUP (Shenyang Aerospace University)",
   "lang": "zh",
   "season": 2023

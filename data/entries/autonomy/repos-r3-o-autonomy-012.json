@@ -8,7 +8,7 @@
    "strategy/operator-training"
   ],
   "kind": "code",
-  "desc": "Browser simulator for RMUL and RMUC fields on a MuJoCo server, with multiplayer rooms. Covers 2027 RMUL rules, lidar navigation and armor vision. Imports annotated STEP CAD and C/C++ chassis controllers.",
+  "desc": "MuJoCo server with a browser client for RMUL and RMUC fields. Simulates 2027 RMUL rules, lidar navigation and armor vision. Imports annotated STEP CAD and C/C++ chassis code. Handling is not calibrated against real robot logs.",
   "team": "NYUSH Robotics Club (NYU Shanghai)",
   "lang": "zh",
   "star": true,
@@ -41,7 +41,7 @@
   ]
  },
  {
-  "title": "PIP custom operator client for the 2027 season (Qt 6)",
+  "title": "Custom operator client for RMUL 2027, by team PIP (Qt 6)",
   "orig": "pip2027赛季自定义客户端",
   "url": "https://github.com/PIP-AlgorithmGroup/PIP-Client-2027",
   "cat": "embedded/referee-ui",
@@ -93,10 +93,6 @@
     "url": "https://github.com/PnX-HKUSTGZ/sentry_decision_RM27/blob/main/docs/USAGE.md"
    },
    {
-    "name": "Simulation guide",
-    "url": "https://github.com/PnX-HKUSTGZ/sentry_decision_RM27/blob/main/docs/SIMULATION.md"
-   },
-   {
     "name": "Older version (no documentation)",
     "url": "https://github.com/PnX-HKUSTGZ/sentry_DecisionMaking"
    }
@@ -117,8 +113,8 @@
   "license": "MIT",
   "files": [
    {
-    "name": "Original PB_RMSimulation repo",
-    "url": "https://github.com/LihanChen2004/PB_RMSimulation"
+    "name": "Original pb_rm_simulation repo",
+    "url": "https://github.com/LihanChen2004/pb_rm_simulation"
    }
   ]
  },
@@ -128,7 +124,7 @@
   "url": "https://github.com/nusrobomaster/ultralytics_prediction",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Python ROS 2 node that detects targets with YOLOv8n, tracks them with the Supervision library, picks the closest one using RealSense depth, and publishes pitch and yaw to the gimbal. Also runs without ROS 2 for testing.",
+  "desc": "Python ROS 2 node: YOLOv8n detection, Supervision tracking, closest target chosen by camera distance, pitch and yaw sent to the gimbal. A non-ROS test script is included. Topic names still need matching to the sentry's cameras.",
   "team": "Calibur Robotics (National University of Singapore)",
   "lang": "en",
   "season": 2024
@@ -148,19 +144,16 @@
   "files": [
    {
     "name": "Quickstart",
-    "url": "https://github.com/PolySTAR-mtl/formation-ros/blob/main/quickstart.md"
+    "url": "https://github.com/PolySTAR-mtl/formation-ros/blob/master/quickstart.md"
+   },
+   {
+    "name": "ROS Noetic install guide",
+    "url": "https://github.com/PolySTAR-mtl/formation-ros/blob/master/install.md"
+   },
+   {
+    "name": "Slides folder",
+    "url": "https://github.com/PolySTAR-mtl/formation-ros/tree/master/presentation"
    }
   ]
- },
- {
-  "title": "NYU Ultraviolet 2021 standard and sentry firmware (Type C board)",
-  "orig": "ultravilot_CS",
-  "url": "https://github.com/NYU-Robomaster-Ultraviolet/ultravilot_CS",
-  "cat": "embedded/robot-code",
-  "kind": "code",
-  "desc": "Early C firmware. The standard robot uses DJI's official code with minor changes, also used for the hero. The sentry code only does random movement with left and right distance sensors, written before the robot was finished.",
-  "team": "Ultraviolet (New York University)",
-  "lang": "en",
-  "season": 2021
  }
 ]
