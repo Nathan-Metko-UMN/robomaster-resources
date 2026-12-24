@@ -51,12 +51,16 @@
    "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "C firmware repo for a swerve hero on Purdue's shared control base, split into algo, app, bsp, devices and ui folders. README is the generic template guide (Makefile, OpenOCD, VSCode on Linux, Windows, macOS), not swerve notes.",
+  "desc": "C firmware on Purdue's shared control base, pushed as a single commit. Has Swerve_Locomotion.c plus chassis, gimbal, launch and UI tasks. The README is the generic build guide (Makefile, OpenOCD, VSCode), with no swerve notes.",
   "team": "Purdue RoboMaster (Purdue University)",
   "lang": "en",
   "license": "Apache-2.0",
   "season": 2024,
   "files": [
+   {
+    "name": "Algorithm sources (swerve, PID, Kalman filter)",
+    "url": "https://github.com/PurdueRM/swerve_hero/tree/main/src/algo/src"
+   },
    {
     "name": "Shared control-base repo",
     "url": "https://github.com/RoboMaster-Club/control-base"
@@ -68,7 +72,7 @@
   "url": "https://github.com/PurdueRM/wheel-legged-standard",
   "cat": "embedded/balance-control",
   "kind": "code",
-  "desc": "C firmware repo for a wheel-legged standard robot, built on Purdue's shared control base. Last push was April 2024, days after creation. README is the generic template guide, so check src/ for how much leg control exists.",
+  "desc": "C firmware on Purdue's shared control base, with leg.c and wheel_legged_locomotion.c next to chassis, gimbal and launch tasks. Last push April 2024, days after creation. README is a generic build guide.",
   "team": "Purdue RoboMaster (Purdue University)",
   "lang": "en",
   "license": "Apache-2.0",
@@ -76,8 +80,8 @@
   "season": 2024,
   "files": [
    {
-    "name": "Source folder",
-    "url": "https://github.com/PurdueRM/wheel-legged-standard/tree/main/src"
+    "name": "Algorithm sources (leg and wheel-legged locomotion)",
+    "url": "https://github.com/PurdueRM/wheel-legged-standard/tree/main/src/algo/src"
    },
    {
     "name": "Shared control-base repo",
@@ -90,15 +94,9 @@
   "url": "https://github.com/PurdueRM/typec-board-base",
   "cat": "embedded/frameworks",
   "kind": "template",
-  "desc": "Starter project for the RoboMaster Type-C board with a CubeMX .ioc file, HAL drivers, middleware and a Makefile. README explains building and CMSIS-DAP debugging from VSCode on Windows and Apple Silicon Macs.",
+  "desc": "Starter project for the RoboMaster Type-C board: CubeMX .ioc, HAL drivers, FreeRTOS and a Makefile. README covers VSCode builds and CMSIS-DAP debugging on Windows and Mac, but the .vscode folder is not in the repo.",
   "team": "Purdue RoboMaster (Purdue University)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Control_Base_Template repo named in the README",
-    "url": "https://github.com/RoboMaster-Club/Control_Base_Template"
-   }
-  ]
+  "lang": "en"
  },
  {
   "title": "RoboMaster EP multi-robot navigation with ArUco markers",

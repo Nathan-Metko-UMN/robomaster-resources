@@ -30,12 +30,12 @@
   ]
  },
  {
-  "title": "TIL 2023 finals autonomy code for a RoboMaster SDK robot",
+  "title": "Autonomy code for a RoboMaster Python SDK robot (til-23 finals)",
   "orig": "til-23-finals",
   "url": "https://github.com/BRIANWACK/til-23-finals",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Python autonomy stack for the TIL 2023 finals using the RoboMaster Python SDK. Combines vision and speech submodules with a speaker ID notebook, simulator and scoring configs, and notes on reading the ToF distance sensors.",
+  "desc": "Python autonomy stack for a 2023 contest final, built on the RoboMaster Python SDK. Has vision and speech submodules, a speaker ID notebook, simulator and scoring configs, and ToF sensor notes. README does not explain the contest.",
   "lang": "en",
   "season": 2023,
   "files": [
@@ -58,28 +58,18 @@
   "desc": "ROS Noetic package with URDF and meshes for a DynamicX hero robot. Launch arguments switch chassis, gimbal and shooter on or off, and pick realistic or simplified mecanum rollers for faster Gazebo runs. Personal copy of the team package.",
   "team": "DynamicX (Guangdong University of Technology)",
   "lang": "en",
-  "license": "BSD-3-Clause",
-  "files": [
-   {
-    "name": "Original rm_description",
-    "url": "https://github.com/gdut-dynamic-x/rm_description"
-   },
-   {
-    "name": "rm_gazebo dependency",
-    "url": "https://github.com/gdut-dynamic-x/rm_gazebo"
-   }
-  ]
+  "license": "BSD-3-Clause"
  },
  {
   "title": "RMUC 2024 dual-head sentry code (masvision_v3)",
   "orig": "河北工业大学RMUC2024双头哨兵代码",
   "url": "https://github.com/BriMonzZY/masvision_v3",
-  "cat": "autonomy/sentry-navigation",
+  "cat": "vision/auto-aim",
   "also": [
-   "vision/auto-aim"
+   "autonomy/sentry-navigation"
   ],
   "kind": "code",
-  "desc": "ROS 1 sentry code that runs one auto-aim group per head with Hikrobot cameras, plus a script to record video to rosbag. Built on the team's RoboRTS-based 2023 RMUL code, whose README covers setup. USB camera IDs are not fixed.",
+  "desc": "ROS 1 sentry code that runs one auto-aim group per head with Hikrobot cameras, plus a script to record video to rosbag. Built on the team's RoboRTS-based 2023 RMUL code, whose README covers setup. Camera IDs must be matched by hand.",
   "team": "Shanhai MAS (Hebei University of Technology)",
   "lang": "zh",
   "season": 2024,
@@ -87,10 +77,6 @@
    {
     "name": "roborts-mas: 2023 RMUL base code and docs (MIT)",
     "url": "https://github.com/BriMonzZY/roborts-mas"
-   },
-   {
-    "name": "mas-sentry-firmware: matching firmware",
-    "url": "https://github.com/BriMonzZY/mas-sentry-firmware.git"
    }
   ]
  },
@@ -116,7 +102,7 @@
   "season": 2026
  },
  {
-  "title": "Adaptive-LIO for sentry robots on ROS 2 Jazzy",
+  "title": "Adaptive-LIO LiDAR-IMU odometry for sentry robots (ROS 2 Jazzy)",
   "orig": "Adaptive-LIO：面向 RoboMaster 哨兵机器人的 LiDAR–IMU 里程计",
   "url": "https://github.com/ECUST-Origin-Sentry-Team/Adaptive-LIO",
   "cat": "autonomy/localization-mapping",
@@ -124,7 +110,7 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "code",
-  "desc": "Reworked LiDAR-IMU odometry with an inner ESKF corrected by Ceres scan matching and an outer ESKF for high-rate odometry. Has bag playback scripts and a benchmark folder. No navigation or global localization; some options are experimental.",
+  "desc": "LiDAR-IMU odometry with an inner ESKF corrected by Ceres scan matching and an outer ESKF for high-rate output. Supports Livox Mid-360 and bag playback. No global localization. The October 2026 rework was not robot-tested.",
   "team": "Origin (East China University of Science and Technology)",
   "lang": "zh",
   "files": [
@@ -135,30 +121,10 @@
    {
     "name": "Adaptive-LIO paper (IEEE)",
     "url": "https://ieeexplore.ieee.org/document/10806842"
-   }
-  ]
- },
- {
-  "title": "Qingdao University vision and sentry AI code (qdu-rm-ai)",
-  "orig": "青岛大学 RoboMaster 视觉 人工智能 代码开源",
-  "url": "https://github.com/qsheeeeen/qdu-rm-ai",
-  "cat": "vision/auto-aim",
-  "also": [
-   "autonomy/decision"
-  ],
-  "kind": "code",
-  "desc": "C++ code with OpenCV armor detection, optional YOLOv5 with TensorRT, and behavior trees for sentry decisions. Includes a script to convert the DJI ROCO dataset for training. README says only the vision core was finished; archived in 2025.",
-  "team": "Future (Qingdao University)",
-  "lang": "zh",
-  "license": "GPL-3.0",
-  "files": [
-   {
-    "name": "Gitee mirror",
-    "url": "https://gitee.com/qsheeeeen/qdu-rm-ai"
    },
    {
-    "name": "2022 third-party copy",
-    "url": "https://github.com/EricChoLiu/ai-2022"
+    "name": "Adaptive-LIO paper (arXiv)",
+    "url": "https://arxiv.org/abs/2503.05077"
    }
   ]
  },
@@ -189,6 +155,12 @@
   "desc": "C firmware for a 2026 sentry, split into separate chassis and gimbal projects. The repo also holds a PDF of the RoboMaster 2026 communication protocol V1.3.0 (27 March 2026). The README gives no build or design notes.",
   "team": "PKA (Fujian Normal University)",
   "lang": "zh",
-  "season": 2026
+  "season": 2026,
+  "files": [
+   {
+    "name": "RoboMaster 2026 communication protocol V1.3.0 (PDF)",
+    "url": "https://github.com/FJNU-RM-PKA-Electronic-control-group/RM2026_5_Sentry/blob/main/UTF-8RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE%20V1.3.0%EF%BC%8820260327%EF%BC%89.pdf"
+   }
+  ]
  }
 ]

@@ -7,7 +7,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Bare-bones ROS node that acts as the referee for multi-robot Gazebo runs of RoboRTS. Tracks hit points and ammo, takes shoot commands, and blocks damage when a wall cuts line of sight. Known bug: shots pass through other robots.",
+  "desc": "Basic ROS node acting as referee for multi-robot RoboRTS runs in Gazebo. Tracks hit points and takes shoot commands; walls block damage. Ammo limits are off, shots pass through robots, and its protocol does not match the real robot's.",
   "lang": "en",
   "season": 2019
  },
@@ -19,9 +19,8 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble workspace for a Livox MID-360 sentry: mapping, localization, Nav2 and RViz setup, plus a robot model from SolidWorks. The RMUL 2027 3v3 Gazebo field is converted from the official STEP file.",
+  "desc": "ROS 2 Humble workspace for a Livox MID-360 sentry: mapping, localization, Nav2 and a robot model. Has RMUL 2026 and 2027 Gazebo fields, the latter converted from the official STEP file. Hardware guide stops at lidar tests and mapping.",
   "lang": "en",
-  "star": true,
   "season": 2027,
   "files": [
    {
@@ -44,17 +43,11 @@
    "vision/datasets"
   ],
   "kind": "code",
-  "desc": "Rust simulator with infantry, hero, outpost and power rune models. Publishes camera images and TF over ROS 2 or shared memory, takes gimbal commands back, and exports labeled armor plate datasets. Ballistics checks are still planned.",
-  "team": "YueLu (Hunan University)",
+  "desc": "Rust simulator with infantry, hero, outpost and power rune models. ROS 2 carries images, TF and gimbal commands; shared memory carries poses and commands. Exports armor plate datasets. README credits the Actor&Thinker team.",
+  "team": "Actor&Thinker; copy hosted by YueLu (Hunan University)",
   "lang": "zh",
   "license": "AGPL-3.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Talos (shared-memory link)",
-    "url": "https://github.com/Blackjack200/talos"
-   }
-  ]
+  "season": 2026
  },
  {
   "title": "FivePines sentry auto-aim code from before the 2022 season",
@@ -62,7 +55,7 @@
   "url": "https://github.com/JerryAuas/RmEverTo2022",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Sentry auto-aim source code from the FivePines vision group, built with CMake and shell scripts for rebuild and start. The README is one line, so expect to read the code to learn how it works.",
+  "desc": "C++ sentry auto-aim code from the FivePines vision group, with a CMake build and start scripts. Documentation is a single line that does not name the detection method or hardware.",
   "team": "FivePines",
   "lang": "zh",
   "license": "MIT",
@@ -84,10 +77,6 @@
    {
     "name": "RoboRTS-Edu code",
     "url": "https://github.com/SUSTech-Robotics/RoboRTS-Edu"
-   },
-   {
-    "name": "RoboRTS-Edu tutorial",
-    "url": "https://sustech-robotics.github.io/RoboRTS-Edu-Tutorial/#/"
    }
   ]
  },
@@ -110,10 +99,13 @@
   "url": "https://github.com/PnX-HKUSTGZ/sentry_navgation_RM27",
   "cat": "autonomy/sentry-navigation",
   "kind": "code",
-  "desc": "ROS 2 Humble stack based on the PB2025 navigation framework. Uses a Livox Mid360 mounted at 45 degrees roll, Point-LIO odometry, small_gicp relocalization, Nav2 global planning and an omni PID pursuit controller. Has a Dockerfile.",
+  "desc": "ROS 2 Humble stack based on SMBU's PB2025 navigation. Livox Mid360, Point-LIO odometry, small_gicp relocalization, Nav2 planner, omni PID pursuit. Includes an RMUC 2026 Gazebo sim. README setup still pulls SMBU's repo.",
   "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
   "lang": "both",
   "license": "Apache-2.0",
+  "also": [
+   "autonomy/simulation"
+  ],
   "season": 2027,
   "files": [
    {
