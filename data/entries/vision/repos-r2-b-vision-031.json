@@ -1,0 +1,132 @@
+[
+ {
+  "title": "Type C board demo projects with English comments and GCC Makefiles",
+  "url": "https://github.com/macrobomastercontrolteam/Controller_Dev_C_Demo",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "25 STM32F407 demos, from LED blink to CAN motors, gimbal and a full 2026 omni infantry. Comments translated to English; builds with GCC, no Keil license. All compile, but none were tested on hardware. The PDF tutorial is in Chinese.",
+  "team": "McMaster RoboMaster (McMaster University)",
+  "lang": "both",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "Type C embedded software tutorial (Chinese PDF)",
+    "url": "https://github.com/macrobomastercontrolteam/Controller_Dev_C_Demo/blob/main/RoboMaster%E5%BC%80%E5%8F%91%E6%9D%BFC%E5%9E%8B%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E6%95%99%E7%A8%8B%E6%96%87%E6%A1%A3.pdf"
+   },
+   {
+    "name": "Chassis control demo",
+    "url": "https://github.com/macrobomastercontrolteam/Controller_Dev_C_Demo/blob/main/17_chassis_control"
+   },
+   {
+    "name": "Gimbal control demo",
+    "url": "https://github.com/macrobomastercontrolteam/Controller_Dev_C_Demo/blob/main/19_gimbal_control"
+   },
+   {
+    "name": "Complete standard robot",
+    "url": "https://github.com/macrobomastercontrolteam/Controller_Dev_C_Demo/blob/main/20_standard_robot"
+   }
+  ]
+ },
+ {
+  "title": "Dart guide-light tracking in C++ with OpenVINO",
+  "orig": "Dart —— RoboMaster 视觉自瞄系统",
+  "url": "https://github.com/meterCat/Dart",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "Finds the dart guide light with an OpenVINO model on a Hikrobot camera, smooths it with a OneEuro filter and sends yaw error over serial. Lock-free multithreaded pipeline, MCAP recording for Foxglove. Model files included.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "ROS2 auto-aim with classical detection and a 10-state EKF",
+  "orig": "RoboMaster Auto-Aim System (v2)",
+  "url": "https://github.com/lin-messi/Auto-aim-version-2",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "Light-bar matching, IPPE_SQUARE PnP, EKF tracker, anti-spin logic, drag of ballistics and serial output in one ROS2 workspace. README lists the weak points of each module. No digit classifier, so every plate is labeled unknown.",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Version 1 (earlier code)",
+    "url": "https://github.com/lin-messi/Auto-aim-version1"
+   }
+  ]
+ },
+ {
+  "title": "ROS2 armor detector with LibTorch LeNet digit recognition",
+  "orig": "ROS2 裝甲板识别 (ROS2 Armor Detector Project)",
+  "url": "https://github.com/liuyuxi90/ros2-armor-detector",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "Single C++ node for ROS2 Humble: OpenCV light bars, solvePnP position, and a LeNet on CPU to read digits and reject false hits. Takes video or a Hikrobot camera, shows results in RViz2, about 90 fps. Training dataset not included.",
+  "lang": "zh"
+ },
+ {
+  "title": "ROS2 armor detector and image-space EKF tracker based on JLURoboVision",
+  "url": "https://github.com/laoshenshi152/ros2_armor_detector",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "Small C++ ROS2 package modeled on Jilin University's JLURoboVision. Detects plates, tracks them with an EKF in pixel coordinates and publishes a debug image. Demo videos included. No 3D pose or ballistics described.",
+  "lang": "zh"
+ },
+ {
+  "title": "Armor plate detection notebook: HSV filtering versus YOLO",
+  "url": "https://github.com/ku2045/NYU-RM-",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "Jupyter notebook that tries blue HSV filtering with contours (many false positives), then YOLO. Outputs the nearest plate with confidence and angle offsets. Includes weights (best.pt) and a Windows conda environment file.",
+  "lang": "en",
+  "season": 2023
+ },
+ {
+  "title": "MATLAB robot recognition trained on the DJI ROCO dataset",
+  "url": "https://github.com/luyanaa/laughing-train",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Tongji University image processing course project from 2021. MATLAB scripts parse the ROCO XML labels, preprocess images, train and run inference. The author says it is far from production level. Archived.",
+  "lang": "en"
+ },
+ {
+  "title": "Beginner OpenCV guide from Heilongjiang University's team",
+  "orig": "Vision Tutorial | 视觉入门指南",
+  "url": "https://github.com/lab602/docs",
+  "cat": "vision/tutorials",
+  "kind": "wiki",
+  "desc": "Short 2018 summer camp guide: installing OpenCV, setup for Visual Studio and Python, and three demos on color detection and ball tracking. The authors call it a first draft without in-depth theory.",
+  "team": "Heilongjiang University RoboMaster team (Heilongjiang University)",
+  "lang": "zh",
+  "season": 2018,
+  "files": [
+   {
+    "name": "Demo 1: detect objects by color",
+    "url": "https://github.com/lab602/docs/blob/master/demo1.md"
+   },
+   {
+    "name": "Demo 2: detect a ball and draw its track",
+    "url": "https://github.com/lab602/docs/blob/master/demo2.md"
+   },
+   {
+    "name": "Demo 3: track a moving ball in video",
+    "url": "https://github.com/lab602/docs/blob/master/demo3.md"
+   },
+   {
+    "name": "Learning references",
+    "url": "https://github.com/lab602/docs/blob/master/references.md"
+   }
+  ]
+ }
+]

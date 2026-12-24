@@ -1,0 +1,162 @@
+[
+ {
+  "title": "T-DT 2024 radar station: LiDAR and camera late fusion (ROS 2)",
+  "orig": "东北大学2024年雷达代码",
+  "url": "https://github.com/T-DT-Algorithm-2024/T-DT-2024-Radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++ ROS 2 Humble radar code fusing a Livox Avia and one Hikvision camera without joint calibration. YOLOv5s, ResNet18, GICP and Kalman tracking; includes ONNX models and field map. No serial, camera driver or training code.",
+  "team": "T-DT (Northeastern University, China)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Technical report (RoboMaster forum)",
+    "url": "https://bbs.robomaster.com/wiki/260375/27115"
+   },
+   {
+    "name": "Test ROS 2 bag (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1ogRvs3v1OMCVUbAlUsOGQA?pwd=52rm",
+    "code": "52rm"
+   }
+  ]
+ },
+ {
+  "title": "RM2023 radar station YOLO dataset: 53,796 car and 31,001 armor images",
+  "orig": "RM2023_Radar_Dataset",
+  "url": "https://github.com/SCAU-RM-NAV/RM2023_Radar_Dataset",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "dataset",
+  "desc": "Labeled robot images and cropped armor plate images for radar detection, merged from official and other teams' open data plus own match footage. Includes YOLOv5 6.0 for training, 7.0 for ONNX export, and raw radar video.",
+  "team": "Taurus (South China Agricultural University)",
+  "lang": "zh",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Car dataset (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1K8HiVKt4fvO4VwdtXJ58BA",
+    "code": "4xe7"
+   },
+   {
+    "name": "Armor dataset (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1iCPs39cXOXAP-eYByadIag",
+    "code": "zvet"
+   },
+   {
+    "name": "Raw radar station video (Quark)",
+    "url": "https://pan.quark.cn/s/be322b92ff16",
+    "code": "RvqG"
+   }
+  ]
+ },
+ {
+  "title": "HKUST RM2024 chassis power control module with online motor model fitting",
+  "orig": "RM2024-PowerModule",
+  "url": "https://github.com/hkustenterprize/RM2024-PowerModule",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "C++ power limiting for mecanum, omni, swerve and wheel-legged chassis. Fits motor loss terms by recursive least squares, caps torque per wheel, and manages supercap energy. README derives the math and covers link-loss fallbacks.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "lang": "zh",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Wheel-legged power control notes (PDF)",
+    "url": "https://github.com/hkustenterprize/RM2024-PowerModule/blob/main/Balance/balancePower.pdf"
+   },
+   {
+    "name": "Motor model fitting video",
+    "url": "https://github.com/hkustenterprize/RM2024-PowerModule/blob/main/videos/rls.mp4"
+   },
+   {
+    "name": "Recharge mode match video",
+    "url": "https://github.com/hkustenterprize/RM2024-PowerModule/blob/main/videos/recharge.mp4"
+   },
+   {
+    "name": "Boost mode match video",
+    "url": "https://github.com/hkustenterprize/RM2024-PowerModule/blob/main/videos/extra.mp4"
+   }
+  ]
+ },
+ {
+  "title": "Jilin University RM2026 infantry auto-aim framework without ROS",
+  "orig": "吉林大学TARS Go战队26赛季步兵视觉框架",
+  "url": "https://github.com/Fskaaaaaaaa/jlu_vision_26",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ armor and power rune aiming using iceoryx shared memory and a GTSAM factor graph on reprojection error to estimate whole-robot state. Uses OpenVINO and xmake; supports Hikvision and Daheng cameras. Many dependencies to build.",
+  "team": "TARS Go (Jilin University)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026
+ },
+ {
+  "title": "HKUST RM2025 camera radar station with ray-cast 3D localization",
+  "orig": "HKUST ENTERPRIZE RoboMaster 2025 Radar Algorithm",
+  "url": "https://github.com/hkustenterprize/RM2025-Radar-Algorithm",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Python camera radar that intersects pixel rays with a 3D field mesh to locate robots on uneven ground. YOLOv12 and MobileNetV2 detection, Hungarian tracking. Includes report, field meshes, training configs and about 10,000 labeled samples.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2025,
+  "files": [
+   {
+    "name": "Technical report (PDF)",
+    "url": "https://github.com/hkustenterprize/RM2025-Radar-Algorithm/blob/main/docs/HKUST_ENTERPRIZE_RM2025_Radar%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Environment setup guide",
+    "url": "https://github.com/hkustenterprize/RM2025-Radar-Algorithm/blob/main/docs/env.md"
+   },
+   {
+    "name": "Labeled datasets (SharePoint)",
+    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/EvYDNGry-DBBjr9eSzpacGcBPlSS7KpMZmSE3KGzeJMJKw",
+    "code": "987654321"
+   },
+   {
+    "name": "Radar first-person match video (SharePoint)",
+    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/Em-C9pLwhhtJnkbOREwY9C0B37jB_n-zCewAGKSgpXGVSQ?e=MwoMSc",
+    "code": "987654321"
+   }
+  ]
+ },
+ {
+  "title": "rm_auto_aim fork with target switching and fire control (ROS 2)",
+  "orig": "rm_auto_aim",
+  "url": "https://github.com/FaterYU/rm_auto_aim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Extends Chen Jun's armor detector and tracker for ROS 2 Humble. Adds least-squares light bar fitting, switching between targets in view, task triggers for rune mode, and armor selection and fire logic with a C example.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Armor selection example for the control board (C)",
+    "url": "https://gist.github.com/FaterYU/7b5d65d3fb08545b815e6d70d1dbb562"
+   },
+   {
+    "name": "Parent project rm_vision",
+    "url": "https://github.com/FaterYU/rm_vision"
+   }
+  ]
+ }
+]
