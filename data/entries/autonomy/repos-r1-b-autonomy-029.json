@@ -8,11 +8,10 @@
   "desc": "C firmware for a sentry on STM32F407, with CubeMX, Keil AC6 and CMake projects plus a CLion setup guide. The author now advises against learning from it: the two toolchains give incompatible builds.",
   "team": "Chongqing University of Technology",
   "lang": "zh",
-  "license": "GPL-3.0",
-  "access": "Archived; author calls it outdated"
+  "license": "GPL-3.0"
  },
  {
-  "title": "New Legends chassis board firmware with wiring, calibration and key-map notes",
+  "title": "New Legends sentry chassis firmware for the DJI Type C board",
   "orig": "宁波工程学院 New Legends 嵌入式代码",
   "url": "https://github.com/edelweissf/RoboMaster-sentry-chassis",
   "cat": "embedded/robot-code",
@@ -20,7 +19,7 @@
    "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "FreeRTOS C code for the DJI Type C board: chassis, gimbal, shooter, referee and supercap tasks. The README is the team's 2022 mecanum infantry guide with CAN IDs and calibration steps, and lists UI and supercap control as unfinished.",
+  "desc": "FreeRTOS C code for the DJI Type C board in a sentry chassis repo. The README describes the team's 2022 infantry: task list, CAN IDs, calibration and key map. It lists UI and supercap control as unfinished.",
   "team": "New Legends (Ningbo University of Technology)",
   "lang": "zh"
  },
@@ -29,7 +28,7 @@
   "url": "https://github.com/faisalzahid14/RoboMaster/tree/main/Phase-5/Three-Tag-Mapping",
   "cat": "autonomy/localization-mapping",
   "kind": "code",
-  "desc": "Course project in Python: a four-state extended Kalman filter, five recorded trials, calibration logs, tests and a report. Mean tag-distance errors are 1 to 2 mm against tape. The offline analysis runs without a robot or ROS.",
+  "desc": "Course project in Python: four-state extended Kalman filter, five recorded trials, calibration logs, tests and a report. Mean errors are 1.1 to 2.2 mm against tape. Trial data came from another student. Analysis runs without ROS.",
   "lang": "en",
   "files": [
    {
@@ -79,7 +78,7 @@
   "url": "https://github.com/fryhat/rm",
   "cat": "vision/prediction-ballistics",
   "kind": "code",
-  "desc": "Python visualizers and a C++ rollout planner for aiming at moving targets by hit probability. Includes A/B benchmarks at 2 to 8 m, a learned acceleration distribution (CSV), a TinyMPC bridge and long handoff notes.",
+  "desc": "Python visualizers and a C++ rollout planner for probability-based planning against moving targets. Includes benchmarks at 2 to 8 m, a learned acceleration distribution (CSV), a TinyMPC bridge and 18 handoff notes.",
   "lang": "en"
  },
  {
@@ -92,7 +91,7 @@
   ],
   "kind": "code",
   "desc": "Third-party copy of Tongji's C++ auto-aim, described as the version that talks to navigation. Has neural armor detection, a whole-robot EKF, an aim trajectory planner, calibration tools and per-module tests.",
-  "team": "SuperPower (Tongji University), original authors",
+  "team": "SuperPower (Tongji University)",
   "lang": "zh",
   "license": "MIT",
   "season": 2025,
@@ -143,7 +142,14 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "Candid build log with code for ROS 2 Humble. Swaps light-bar matching for YOLOv8n-pose corners, auto-labeled from simulator TF. Reports mAP@0.5 of 0.801, 5 ms INT8 CPU inference and 0.9-2.7% range error. Planning and rune stages unfinished.",
-  "lang": "zh"
+  "desc": "Build log and ROS 2 Humble code. Replaces light-bar matching with YOLOv8n-pose corners auto-labeled from simulator TF. mAP@0.5 is 0.968 on small armor, 0.633 on large, at 5 ms per CPU frame (INT8). Planning and rune stages not done.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "daedalus simulator",
+    "url": "https://github.com/Blackjack200/bevy_robomaster_simulator"
+   }
+  ]
  }
 ]

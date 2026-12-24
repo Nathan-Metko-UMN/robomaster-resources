@@ -40,7 +40,6 @@
   "desc": "Rust simulator (scene, robot motion, virtual camera, hit statistics) paired with a C++ stack for detection, tracking, prediction and fire control. Covers armor plates and both power runes. Targets Ubuntu 24.04 with NVIDIA Vulkan.",
   "team": "SCAU (South China Agricultural University)",
   "lang": "zh",
-  "star": true,
   "files": [
    {
     "name": "Simulator source",
@@ -57,7 +56,7 @@
   "url": "https://github.com/SCNU-PIONEER/scnu_rm_deps",
   "cat": "autonomy/simulation",
   "kind": "code",
-  "desc": "Described as a bundle of rmoss_gazebo (Harmonic), rmoss_interfaces, rmoss_gz_resources and pb2025_robot_description. No README, and the src folder listing showed only robot_description, so check the contents before relying on it.",
+  "desc": "The repo description names rmoss_gazebo (Harmonic), rmoss_interfaces, rmoss_gz_resources and pb2025_robot_description, but the src folder holds only robot_description. There is no README or setup guide.",
   "team": "PIONEER (South China Normal University)",
   "lang": "en"
  },
@@ -70,7 +69,7 @@
    "community/blogs"
   ],
   "kind": "website",
-  "desc": "Profile of a Nanjing team with an RMUL 2027 badge. Links its website, a blog with infantry auto-aim breakdowns, STM32 basics and recruit training notes, and a directory of open-source RoboMaster code and drawings.",
+  "desc": "Nanjing team entering RMUL 2027 infantry 1v1 with a robot adapted from Ambition's open-source omni-wheel infantry. Links a blog on auto-aim and STM32, a directory of open RoboMaster code and drawings, and a small auto-aim lesson.",
   "team": "Solaris (Southeast University Chengxian College)",
   "lang": "zh",
   "season": 2027,
@@ -90,6 +89,10 @@
    {
     "name": "Resource directory source",
     "url": "https://github.com/SEU-CX-RM-Solaris/rm-open-source-leaderboard"
+   },
+   {
+    "name": "simple_aim auto-aim teaching project",
+    "url": "https://atomgit.com/seu-cx-solaris/simple_aim"
    },
    {
     "name": "AtomGit mirror",
@@ -177,21 +180,21 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "code",
-  "desc": "Control project for an automatic sentry, uploaded as three zip files named for the chassis, the gimbal X axis and a CPU Y unit. There is no documentation beyond one line, and the code cannot be browsed online without unzipping.",
+  "desc": "Control code for an automatic sentry, uploaded as three zip files named Chassis_X, Gimbal_X and CPU_Y. The README is one line and does not explain the names, the hardware or the setup. Unzip the files to read the code.",
   "team": "GZHU (Guangzhou University)",
-  "lang": "zh",
+  "lang": "en",
   "season": 2026,
   "files": [
    {
-    "name": "Chassis package v2.0 (zip)",
+    "name": "Chassis_X v2.0 (zip)",
     "url": "https://github.com/SaKuraLiGht2026/GZHU_RoboMaster2026_Sentry_JiuXuan/blob/HEAD/JiuXian_Chassis_X_ver2.0.zip"
    },
    {
-    "name": "Gimbal X package v1.0 (zip)",
+    "name": "Gimbal_X v1.0 (zip)",
     "url": "https://github.com/SaKuraLiGht2026/GZHU_RoboMaster2026_Sentry_JiuXuan/blob/HEAD/JiuXian_Gimbal_X_ver1.0.zip"
    },
    {
-    "name": "CPU Y package v1.0 (zip)",
+    "name": "CPU_Y v1.0 (zip)",
     "url": "https://github.com/SaKuraLiGht2026/GZHU_RoboMaster2026_Sentry_JiuXuan/blob/HEAD/JiuXian_CPU_Y_ver1.0.zip"
    }
   ]
@@ -206,7 +209,7 @@
    "mechanical/gimbal"
   ],
   "kind": "cad",
-  "desc": "SolidWorks assemblies for two infantry chassis and gimbals, a balancing infantry gimbal, omni wheels and a parallelogram wheel mechanism, plus drawings, BOMs and test videos. The uploader has not opened the CAD to check for missing parts.",
+  "desc": "SolidWorks files for two infantry chassis, a first-generation gimbal, a balancing infantry gimbal, omni wheels and a parallelogram wheel mechanism, plus drawings, BOMs and test videos. The CAD is not checked for missing parts.",
   "lang": "both",
   "access": "Uses Git LFS: clone and run git lfs pull, a ZIP download may lack the real files",
   "files": [
@@ -219,8 +222,16 @@
     "url": "https://github.com/SamWongC/robomaster-infantry-mechanical-design/blob/main/source/%E4%BA%8C%E4%BB%A3%E6%AD%A5%E5%85%B5%E5%BA%95%E7%9B%98"
    },
    {
-    "name": "Balancing infantry gimbal",
+    "name": "Second-generation balancing infantry gimbal",
     "url": "https://github.com/SamWongC/robomaster-infantry-mechanical-design/blob/main/source/%E4%BA%8C%E4%BB%A3%E5%B9%B3%E8%A1%A1%E6%AD%A5%E5%85%B5%E4%BA%91%E5%8F%B0"
+   },
+   {
+    "name": "First-generation chassis",
+    "url": "https://github.com/SamWongC/robomaster-infantry-mechanical-design/blob/main/source/%E4%B8%80%E4%BB%A3%E6%AD%A5%E5%85%B5%E5%BA%95%E7%9B%98%E8%A3%85%E9%85%8D11.23"
+   },
+   {
+    "name": "First-generation gimbal",
+    "url": "https://github.com/SamWongC/robomaster-infantry-mechanical-design/blob/main/source/%E4%B8%80%E4%BB%A3%E6%AD%A5%E5%85%B5%E4%BA%91%E5%8F%B0%E8%A3%85%E9%85%8D11.23"
    },
    {
     "name": "Manufacturing drawings and BOM",
@@ -229,10 +240,6 @@
    {
     "name": "Parallelogram wheel mechanism",
     "url": "https://github.com/SamWongC/robomaster-infantry-mechanical-design/blob/main/source/%E5%B9%B3%E5%9B%9B%E8%BD%AE%E7%B3%BB%E4%BF%AE%E6%94%B92.0"
-   },
-   {
-    "name": "Omnidirectional wheel",
-    "url": "https://github.com/SamWongC/robomaster-infantry-mechanical-design/blob/main/source/%E5%85%A8%E5%90%91%E8%BD%AE"
    },
    {
     "name": "Document and video index",

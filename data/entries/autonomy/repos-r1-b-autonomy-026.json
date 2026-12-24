@@ -1,6 +1,6 @@
 [
  {
-  "title": "RMUL 2027 3v3 field simulation in Gazebo Fortress (Diesel simulation)",
+  "title": "RMUL 2027 3v3 field simulation for Gazebo Fortress and ROS 2 Humble",
   "orig": "Diesel 仿真（Foray 战队）：RMUL 2027 3v3 场地资产与「点云→定位→寻路」链路",
   "url": "https://github.com/ZQU-Foray/diesel_simulation",
   "cat": "autonomy/simulation",
@@ -8,17 +8,17 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble package with the RMUL 2027 field as DAE meshes, an SDF world and PGM/PCD maps. Simulates a MID-360 style LiDAR and IMU to test Point-LIO, localization and Nav2. The linked navigation repo has no source on its main page yet.",
+  "desc": "Two ROS 2 Humble packages: the RMUL 2027 field (DAE meshes, SDF world, PGM/PCD maps) and launch scripts. Feeds simulated 32-line LiDAR and IMU data to Point-LIO, localization and Nav2. Localization code is in a separate repo.",
   "team": "Foray (Zhaoqing University)",
   "lang": "zh",
   "season": 2027,
   "files": [
    {
-    "name": "Navigation repo (early stage)",
+    "name": "Navigation repo (README says no source yet)",
     "url": "https://github.com/ZQU-Foray/diesel_navigation"
    },
    {
-    "name": "Team docs repo",
+    "name": "Team architecture and naming docs",
     "url": "https://github.com/ZQU-Foray/foray_docs"
    }
   ]
@@ -28,7 +28,7 @@
   "url": "https://github.com/a79829164/AI_Robomaster-robot",
   "cat": "autonomy/ai-challenge",
   "kind": "code",
-  "desc": "ROS code, two infantry firmware folders, target code and a RoboRTS firmware copy from a team that reports placing 6th internationally. README is only headings and images, several hosted in an original repo that now returns 404.",
+  "desc": "ROS code, firmware folders for two infantry robots and a RoboRTS firmware copy. The team reports placing 6th internationally. README has only headings and images, and the original repo its images point to now returns 404.",
   "team": "Signal Processing Lab (Wuhan University)",
   "lang": "en",
   "season": 2018
@@ -106,25 +106,7 @@
   "season": 2026
  },
  {
-  "title": "CAN bus onboarding project with three simulated RoboMaster A boards",
-  "url": "https://github.com/bernininini/can-bus-onboarding",
-  "cat": "embedded/tutorials",
-  "also": [
-   "team-admin/training"
-  ],
-  "kind": "course",
-  "desc": "Beginner STM32 HAL exercise run in the Renode simulator, no hardware needed. Learners write four functions covering LEDs, CAN start, sending and interrupt receive, checked by automatic tests. Includes a PDF guide and Codespaces setup.",
-  "lang": "en",
-  "star": true,
-  "files": [
-   {
-    "name": "Step-by-step guide (PDF)",
-    "url": "https://github.com/bernininini/can-bus-onboarding/blob/main/docs/CAN-Bus-Onboarding.pdf"
-   }
-  ]
- },
- {
-  "title": "Armor Native Precision: 16-point corner localization for the number 3 plate",
+  "title": "Armor Native Precision: 16-point corner localization for the number 3 armor plate",
   "url": "https://github.com/biqibao112212-bot/armor-native-precision",
   "cat": "vision/armor-detection",
   "also": [
@@ -140,5 +122,18 @@
     "url": "https://github.com/biqibao112212-bot/armor-native-precision/releases/tag/v0.4.1"
    }
   ]
+ },
+ {
+  "title": "McMaster autonomy challenge 2026: path planning simulator and scorer",
+  "url": "https://github.com/macrobomaster/autonomy_challenge_2026",
+  "cat": "autonomy/simulation",
+  "also": [
+   "team-admin/recruiting"
+  ],
+  "kind": "code",
+  "desc": "Application task for an autonomy team: write one Python agent that maps, plans and drives to a goal on a 12 x 8 m field. Has a simulator, scorer, terminal viewer and 12 scenarios. Needs only Python 3.12+, no libraries.",
+  "team": "McMaster RoboMaster (McMaster University)",
+  "lang": "en",
+  "season": 2026
  }
 ]
