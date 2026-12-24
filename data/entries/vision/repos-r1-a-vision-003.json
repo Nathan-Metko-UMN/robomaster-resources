@@ -9,8 +9,8 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "C++ pipeline (no ROS) for armor, energy rune and outpost aiming on infantry, hero, sentry and drone. YOLOv5n on TensorRT runs at 180 fps on Xavier NX and 300 on AGX Orin. Needs the team's OpenRM library. Model weights are not included.",
-  "team": "Peiyang Mecha (Tianjin University)",
+  "desc": "C++ pipeline (no ROS) for armor, energy rune and outpost aiming on infantry, hero, sentry and drone. YOLOv5n on TensorRT: up to 180 fps on Xavier NX, 300 on AGX Orin. Needs the OpenRM library and a Daheng camera. No model weights.",
+  "team": "Peiyang Robot (Tianjin University)",
   "season": 2024,
   "lang": "zh",
   "license": "Apache-2.0",
@@ -89,7 +89,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble building blocks for a vision computer: USB and virtual camera nodes, a serial or UDP packet link to an STM32, and a gimbal angle solver with gravity or approximate drag models. Unit tested. Contributors from several schools.",
+  "desc": "ROS 2 Humble building blocks for a vision computer: USB and virtual camera nodes, a serial or UDP packet link to an STM32, and a gimbal angle solver. Has gravity and air-drag models; the README calls the drag one unstable.",
   "lang": "zh",
   "license": "Apache-2.0",
   "files": [
@@ -116,6 +116,14 @@
    {
     "name": "Forum overview of the whole project (2024)",
     "url": "https://bbs.robomaster.com/article/23156"
+   },
+   {
+    "name": "Camera and lens selection guide (USB vs industrial)",
+    "url": "https://robomaster-oss.github.io/rmoss_tutorials/#/resource/camera_selection"
+   },
+   {
+    "name": "Chinese-English RoboMaster terms table (2019)",
+    "url": "https://robomaster-oss.github.io/rmoss_tutorials/#/developer_guides/rm_terms"
    }
   ],
   "src": "gh:robomaster-oss/rmoss_core"
@@ -127,7 +135,7 @@
   "cat": "vision/datasets",
   "kind": "tool",
   "desc": "Qt5 and OpenCV desktop app for marking armor plate corners, light color and sticker. A bundled model pre-labels images. Saves normalized 4-point TXT labels in 36 classes. Mostly English buttons; Windows and Linux builds. Last updated 2021.",
-  "team": "Jiaolong (Shanghai Jiao Tong University)",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
   "season": 2021,
   "lang": "zh",
   "license": "MIT",
