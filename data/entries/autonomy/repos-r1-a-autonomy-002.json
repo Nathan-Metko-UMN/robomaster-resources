@@ -1,0 +1,207 @@
+[
+ {
+  "title": "HWSentryNav26: ROS 2 navigation stack for a wheel-legged sentry",
+  "orig": "HWSentryNav26: 浙江大学Hello World战队26赛季轮腿哨兵导航",
+  "url": "https://github.com/Polyacetone/HWSentryNav26",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control",
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Full ROS 2 Jazzy stack: GLIM-based lidar odometry, terrain-aware planning and a custom MPC, on one Mid-360 and a NUC. Stairs were stable in field tests, ramp jumps were not. Has a beginner guide and a demo that needs no robot.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Beginner navigation guide",
+    "url": "https://github.com/Polyacetone/HWSentryNav26/blob/main/TUTORIAL.md"
+   },
+   {
+    "name": "Architecture and design notes",
+    "url": "https://github.com/Polyacetone/HWSentryNav26/blob/main/DESIGN.md"
+   },
+   {
+    "name": "Deployment guide for a real robot",
+    "url": "https://github.com/Polyacetone/HWSentryNav26/blob/main/DEPLOY.md"
+   },
+   {
+    "name": "Demo guide (no robot needed)",
+    "url": "https://github.com/Polyacetone/HWSentryNav26/blob/main/DEMO.md"
+   },
+   {
+    "name": "Demo lidar bag and RMUC 2026 maps (Google Drive)",
+    "url": "https://drive.google.com/drive/folders/1FJgEmFS2wcuFFTUjiKikhG14Zo43saoj"
+   },
+   {
+    "name": "HWSentryCommon26: required messages, serial bridge and TF nodes",
+    "url": "https://github.com/Polyacetone/HWSentryCommon26"
+   },
+   {
+    "name": "Forum post with test results",
+    "url": "https://bbs.robomaster.com/article/1938205"
+   }
+  ],
+  "star": true,
+  "src": "gh:Polyacetone/HWSentryNav26"
+ },
+ {
+  "title": "Z-Localization: lidar-inertial odometry and map localization for sentries",
+  "orig": "Z-Localization: 2026年东北大学T-DT实验室 RoboMaster超级对抗赛 哨兵定位开源",
+  "url": "https://github.com/mozihe/z-localization",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble odometry for a Livox Mid-360, plus a GTSAM back end that aligns to a saved map, recovers when lost and can fuse UWB. Normal load is about 15% of one CPU core. Either half works alone. Tools clear most moving robots from maps.",
+  "team": "T-DT (Northeastern University, China)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "GPL-2.0-only",
+  "files": [
+   {
+    "name": "Design write-up with odometry comparison",
+    "url": "https://github.com/mozihe/z-localization/blob/main/docs/design.md"
+   },
+   {
+    "name": "Front-end parameters and tuning guide",
+    "url": "https://github.com/mozihe/z-localization/blob/main/src/frontend/docs/parameters.md"
+   },
+   {
+    "name": "Back-end parameters and tuning guide",
+    "url": "https://github.com/mozihe/z-localization/blob/main/src/backend/docs/parameters.md"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1971759"
+   }
+  ],
+  "src": "gh:mozihe/z-localization"
+ },
+ {
+  "title": "2024 sentry path planner with NMPC tracking and a Gazebo demo",
+  "orig": "哈尔滨工业大学Robomaster 2024赛季烧饼自主导航规划代码",
+  "url": "https://github.com/zzt-180/sentry_planning",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 1 Noetic planner for slopes, steps and tunnels on a 2.5D map: topological search, L-BFGS smoothing, then OCS2 NMPC that tracks the path and avoids obstacles. Has the RMUC 2024 map and a PDF report. Bring your own lidar odometry.",
+  "team": "I Hiter (Harbin Institute of Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Technical report (PDF)",
+    "url": "https://github.com/zzt-180/sentry_planning/blob/master/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%E5%93%A8%E5%85%B5%E5%BC%80%E6%BA%90%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3.pdf"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/810080"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1dkaqzcEaQ"
+   },
+   {
+    "name": "2024 match footage (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1LJHjeDEtM"
+   }
+  ],
+  "src": "gh:zzt-180/sentry_planning"
+ },
+ {
+  "title": "Gazebo simulator for the 2020 ICRA RoboMaster AI Challenge",
+  "url": "https://github.com/yizhengzhang1/RoboMaster-Simulator",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "code",
+  "desc": "ROS Melodic world with the 2020 arena, visual tags, four 2019 AI robots and RoboRTS navigation. A referee node tracks HP, ammo and buff zones. The OpenAI Gym training code is only a skeleton: its observation and reward functions are stubs.",
+  "team": "BayesianBot (ShanghaiTech University)",
+  "season": 2020,
+  "lang": "en",
+  "license": "LGPL-3.0 (README says GPL-3.0)",
+  "files": [
+   {
+    "name": "Project page",
+    "url": "https://yizhengzhang1.github.io/RoboMaster-Simulator/"
+   },
+   {
+    "name": "Referee node documentation",
+    "url": "https://github.com/yizhengzhang1/RoboMaster-Simulator/blob/melodic-devel/src/rm_simulator/README.md"
+   },
+   {
+    "name": "Visual tag models for Gazebo",
+    "url": "https://github.com/yizhengzhang1/robomaster_visualtag_gazebo"
+   },
+   {
+    "name": "Simulator demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1g7411K7ZY"
+   },
+   {
+    "name": "Team technical report video, ICRA 2020 (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1tA411b7kF"
+   }
+  ],
+  "src": "gh:yizhengzhang1/RoboMaster-Simulator"
+ },
+ {
+  "title": "rmu_gazebo_simulator: ROS 2 Gazebo sim of the 2024 and 2025 RMUL and RMUC fields",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/rmu_gazebo_simulator",
+  "cat": "autonomy/simulation",
+  "kind": "code",
+  "desc": "Runs on ROS 2 Humble and Ignition Fortress. Drive a robot with a gimbal, shooter, Mid-360, IMU and camera, or duel from browsers over LAN. Has a Docker image. Fine for navigation tests, but the team got no steady armor detection in it.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Docker image",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/rmu_gazebo_simulator/pkgs/container/rmu_gazebo_simulator"
+   },
+   {
+    "name": "Matching sentry navigation stack",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav"
+   },
+   {
+    "name": "Forum write-up (simulator in section 2.1)",
+    "url": "https://bbs.robomaster.com/article/714072"
+   }
+  ],
+  "src": "gh:SMBU-PolarBear-Robotics-Team/rmu_gazebo_simulator"
+ },
+ {
+  "title": "Daedalus: simulator for testing auto-aim and other vision code",
+  "orig": "Daedalus: RoboMaster 视觉算法验证模拟器",
+  "url": "https://github.com/Blackjack200/bevy_robomaster_simulator",
+  "cat": "autonomy/simulation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Models energy runes, outposts, armor plates and the tech core in Rust and Bevy. Sends camera images, poses and lidar points over ROS 2 and takes gimbal commands back. The team wrote its radar anti-drone code in it, then tuned on real data.",
+  "team": "Actor&Thinker (Hebei University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1887395"
+   },
+   {
+    "name": "Talos auto-aim code that pairs with it",
+    "url": "https://github.com/Blackjack200/talos26"
+   }
+  ],
+  "src": "gh:Blackjack200/bevy_robomaster_simulator"
+ }
+]
