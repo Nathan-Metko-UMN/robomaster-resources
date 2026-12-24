@@ -35,35 +35,29 @@
   ]
  },
  {
-  "title": "TJU RMUC 2021 vision code: armor detection and power rune framework",
+  "title": "TJU RMUC 2021 vision code: Darknet armor detection, unfinished rune module",
   "orig": "Hero2021",
   "url": "https://github.com/Jayden-Cui/TJU_RM_VISION",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "C++ and OpenCV code for DJI Manifold or PC, with Darknet armor detection, PnP ranging, per-robot configs and a dev log. Power rune part is unfinished in the log, TX2 serial is not working, and monocular range is noted as unstable.",
+  "desc": "C++ code for DJI Manifold or PC. Runs a Darknet armor model through OpenCV, with PnP ranging, per-robot configs and a log to January 2021. README says the rune module is unfinished, Jetson TX serial fails and mono range is unstable.",
   "season": 2021,
   "lang": "zh",
-  "license": "MIT",
-  "files": [
-   {
-    "name": "Test videos (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1aZDU3FR5Jb--TCtOlrK4eg",
-    "code": "mlcp"
-   }
-  ]
+  "license": "MIT"
  },
  {
-  "title": "YOLO26 armor plate training and deployment files",
+  "title": "YOLO26 armor plate training files and ROS 2 Hikvision camera package",
   "url": "https://github.com/JingxuGu/rm_vision",
   "cat": "vision/deployment",
   "also": [
-   "vision/armor-detection"
+   "vision/armor-detection",
+   "vision/camera-calibration"
   ],
   "kind": "code",
-  "desc": "YOLO26n base weights, two armor dataset configs, a script for cleaning an SWU dataset, one training run folder and a deploy folder. Single commit with no README, so expect to read the code.",
+  "desc": "YOLO26n weights, two armor dataset configs (one with red and blue classes), an SWU dataset cleaning script and one training run. The deploy folder is a ROS 2 Hikvision camera package with exposure, gain and calibration notes.",
   "season": 2026,
-  "lang": "other",
-  "access": "No README"
+  "lang": "en",
+  "access": "No README at the repo root; the deploy folder has one"
  },
  {
   "title": "UBC classical OpenCV armor plate detector in Python",
@@ -105,15 +99,13 @@
   "cat": "vision/engineer-vision",
   "kind": "code",
   "desc": "Python and OpenCV webcam script that detects seven colors by HSV range, finds minerals above red or blue blocks and sends results over serial. README gives the HSV ranges and filter sizes. Includes about 20 numbered test versions.",
-  "lang": "en"
+  "lang": "en",
+  "license": "No license file; README says open for educational purposes"
  },
  {
   "title": "Tello EDU video feed and QR code reader using the RoboMaster SDK",
   "url": "https://github.com/JaPeterson1/Robomaster-Tello-QR",
   "cat": "s1-ep/projects",
-  "also": [
-   "vision/dart-drone-vision"
-  ],
   "kind": "code",
   "desc": "Small Python example that reads the Tello EDU drone camera through DJI's RoboMaster SDK and decodes QR codes with pyzbar. Tested on Python 3.8.8; the author reports that 3.8.9 and later do not work.",
   "lang": "en",
