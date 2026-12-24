@@ -9,7 +9,7 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "PyTorch LeNet-5 and a small custom CNN for 28x28 armor plate crops, with training code, a trained ONNX model and labels for robots 1-5, sentry, outpost, base and negatives. The rm_vision C++ example is untested and has typos.",
+  "desc": "PyTorch LeNet-5 and a small custom CNN for 28x28 armor plate crops, with training code, a trained ONNX model and labels for robots 1-5, sentry, outpost, base and negatives. The rm_vision C++ example is untested and will not compile as is.",
   "team": "FYT (Central South University)",
   "season": 2023,
   "lang": "both",
@@ -26,7 +26,7 @@
   "src": "gh:baiyeweiguang/Number-Classifier-for-RoboMaster"
  },
  {
-  "title": "rm_vision variant with YOLOv8n armor detection on an Intel GPU",
+  "title": "ROS 2 auto-aim with YOLOv8n armor detection on an Intel GPU",
   "orig": "cque_rm_vision_src | 重庆第二师范学院RoboMaster视觉组仓库",
   "url": "https://github.com/ev3rm0re/cque_rm_vision_src",
   "cat": "vision/auto-aim",
@@ -35,11 +35,11 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "ROS 2 auto-aim based on Chen Jun's rm_vision. An int8 YOLOv8n model runs first in OpenVINO, then the original light-bar matching runs inside each box. README reports stable range up from about 2 m to 6 m. Models are included.",
+  "desc": "Based on Chen Jun's rm_vision. An int8 YOLOv8n model runs first in OpenVINO, then the original light-bar matching runs inside each box. README reports stable range up from about 2 m to 6 m. Includes the models. The repo is archived.",
   "team": "Chongqing University of Education",
   "season": 2024,
   "lang": "zh",
-  "license": "MIT and Apache-2.0, set per package",
+  "license": "Set per package: MIT, Apache-2.0 or GPLv3; the Hikvision camera package states none",
   "files": [
    {
     "name": "OpenVINO on ROS 2 setup guide (Chinese)",
@@ -58,8 +58,8 @@
   "url": "https://github.com/cygnomatic/rmdecis",
   "cat": "vision/prediction-ballistics",
   "kind": "code",
-  "desc": "Takes armor corners from any detector and returns yaw and pitch corrections. Uses PnP, frame transforms, SORT tracking, a Kalman filter and a drag-free ballistic solve. Large rune aiming is unfinished, and the README says it is untested.",
-  "team": "Hongyan (Beijing University of Posts and Telecommunications)",
+  "desc": "Takes armor corners from any detector and returns yaw and pitch corrections. Uses PnP, frame transforms, SORT tracking, a Kalman filter and a drag-free ballistic solve. README warns it is untested. Large rune aiming is unfinished.",
+  "team": "Hongyan, now Cygnomatic (Beijing University of Posts and Telecommunications)",
   "season": 2023,
   "lang": "zh",
   "src": "gh:cygnomatic/rmdecis"
@@ -70,7 +70,7 @@
   "url": "https://github.com/mrwang-19/HNU_RMUT_Vision",
   "cat": "vision/energy-rune",
   "kind": "code",
-  "desc": "Finds the target blade by contour nesting, fits the spin phase with Ceres from 1.5 s of frames, and plots each step in Qt 5. Built for the 2021 Technical Challenge on an Intel NUC and Daheng camera. Assumes that year's fixed speed curve.",
+  "desc": "Finds the target blade by contour nesting, fits the spin phase with Ceres over 1.5 s, and plots angle, phase and speed live in Qt 5. For the 2021 Technical Challenge, on an Intel NUC and Daheng camera. The 2021 speed formula is hard-coded.",
   "team": "Hainan University",
   "season": 2021,
   "lang": "zh",
@@ -93,7 +93,7 @@
   "url": "https://github.com/xuankuzcr/Robomaster_wind",
   "cat": "vision/energy-rune",
   "kind": "code",
-  "desc": "Thresholds red minus blue, straightens each blade contour, and matches it against 8 small templates to pick the one to hit. Runs on a recorded video with no aiming output. Labeled 2018, but the windmill rune first appeared in RM2019.",
+  "desc": "Thresholds red minus blue, straightens each blade and matches it to 8 small templates to pick the one to hit. Runs on a recorded video, no aiming output. Needs OpenCV 3 and a 1.jpg the repo lacks. Labeled 2018, but this rune came in 2019.",
   "season": 2019,
   "lang": "zh",
   "files": [
@@ -111,7 +111,7 @@
   "url": "https://github.com/pesionzhao/Engineer_Vision",
   "cat": "vision/engineer-vision",
   "kind": "code",
-  "desc": "Finds gold or silver ore by HSV color and corner tags, then sends sideways offset and distance over serial to line up the grab. README claims 60 fps at 640x480 with a Daheng camera. stone.cpp uses the variable rate before declaring it.",
+  "desc": "Finds gold or silver ore by HSV color and corner tags, then sends sideways offset and distance over serial. README claims 60 fps at 640x480 with a Daheng camera. Will not compile as is: stone.cpp uses rate before declaring it.",
   "team": "TARS_Go (Jilin University)",
   "season": 2021,
   "lang": "zh",
@@ -126,7 +126,7 @@
    "vision/armor-detection"
   ],
   "kind": "tool",
-  "desc": "Shows a red or blue number 3 armor plate full screen, drawn near real size if the screen is wide enough. Also steps through an editable pre-match check list for power, link, drive and gimbal. Kotlin source and an APK for Android 8 or later.",
+  "desc": "Shows a red or blue number 3 armor plate full screen, near real size if the screen is wide enough. Also steps through an editable pre-match check list. Kotlin source and an APK with Chinese menus. The code needs Android 11 or later.",
   "lang": "zh",
   "files": [
    {
@@ -134,10 +134,11 @@
     "url": "https://github.com/Zengys118/RM-Mobile-Assistant/releases"
    }
   ],
-  "src": "gh:Zengys118/RM-Mobile-Assistant"
+  "src": "gh:Zengys118/RM-Mobile-Assistant",
+  "season": 2026
  },
  {
-  "title": "New vision member task solutions and notes from T-UP",
+  "title": "C++ vision training exercises and notes by a T-UP team trainee",
   "orig": "RM_Vision_Learning_Notes | Sau-Robomaster",
   "url": "https://github.com/YingKang-an/RM_Vision_Learning_Notes",
   "cat": "vision/tutorials",
@@ -145,7 +146,7 @@
    "learning/vision-courses"
   ],
   "kind": "code",
-  "desc": "One trainee's C++ answers to the T-UP vision task list: armor detection, rune tracking with a Kalman filter, projectile counting, a Daheng camera driver, Zhang calibration, threading and ROS 2 topics. Several tasks have written notes.",
+  "desc": "Answers to the team's vision task list: armor detection, rune tracking with a Kalman filter, projectile counting, a Daheng camera driver, Zhang's camera calibration, threading and ROS 2 topics. Has test videos and some written notes.",
   "team": "T-UP (Shenyang Aerospace University)",
   "season": 2026,
   "lang": "zh",
