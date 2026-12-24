@@ -1,0 +1,134 @@
+[
+ {
+  "title": "Wheel-legged infantry chassis firmware (IRobot, 2025)",
+  "orig": "25赛季轮腿底盘控制代码",
+  "url": "https://github.com/XDU-IRobot/balance_chassis",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "STM32H723 firmware for a parallel-leg chassis with Unitree A1 joint motors and Go-8010 wheel motors on RS485. Includes a MATLAB LQR script. Other branches cover serial legs and a legged hero that the authors say barely stands.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "season": 2025
+ },
+ {
+  "title": "RoboMaster Board C as a USB/CAN IMU module with ROS 2 driver",
+  "orig": "把c板变成imu",
+  "url": "https://github.com/XDU-IRobot/boardc-imu",
+  "cat": "electrical/sensors",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "code",
+  "desc": "Firmware sends the attitude quaternion over USB virtual serial and two CAN buses; packet formats are documented. The ROS 2 driver has CI builds from Foxy to Rolling. CubeMX project and library files must be regenerated before building.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "STM32 firmware and packet format",
+    "url": "https://github.com/XDU-IRobot/boardc-imu/blob/main/stm32_firmware/README.md"
+   }
+  ]
+ },
+ {
+  "title": "IRobot shared embedded library (EC_lib)",
+  "orig": "电控库测试使用",
+  "url": "https://github.com/XDU-IRobot/EC_lib",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C library split into algorithm, device and board-support layers, with the team's naming rules in the readme. Labelled as a test version and last updated in August 2024. Credits open code from Hunan University's Yuelu team.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "license": "GPL-3.0"
+ },
+ {
+  "title": "Flysky i6/i6X receiver driver for iBus and SBUS (XRobot module)",
+  "orig": "富斯I6X/I6+IA6B/IA10B/IA6通信协议",
+  "url": "https://github.com/xrobot-org/I6X",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "C++ driver built on the LibXR library. Reads a Flysky receiver over UART, checks iBus or SBUS frames and publishes channels scaled to -1..1. Readme covers receiver support, SBUS signal inversion and transmitter setup.",
+  "lang": "both"
+ },
+ {
+  "title": "SX1281/SX1280 2.4 GHz radio driver (XRobot module)",
+  "url": "https://github.com/xrobot-org/SX1281",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C++ SPI driver for Semtech 2.4 GHz transceivers in LoRa, GFSK (2 Mb/s) or FLRC (1.3 Mb/s) mode. Needs the LibXR library. Polled, with no threads or interrupts; controls the RF switch pins and recovers from receive stalls.",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "XRobot board support for the RMCS Slave Lite (HPM5361)",
+  "url": "https://github.com/xrobot-org/bsp-rmcs-slave-lite",
+  "cat": "embedded/frameworks",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "code",
+  "desc": "Bare-metal LibXR starting project for a RISC-V board with 4 CAN ports (one shared with JTAG), DBUS input and a BMI088 IMU. Has a pin table and build presets. CAN, SPI and DBUS only get pin and clock setup; the default app is empty.",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "LibXR project templates for CH32V307 and CH32V203 RISC-V chips",
+  "url": "https://github.com/xrobot-org/CH32V307_LibXR_Template",
+  "cat": "embedded/frameworks",
+  "kind": "template",
+  "desc": "CMake and FreeRTOS starter projects for the WCH CH32V307VC and CH32V203C8, with OpenOCD configs. Both demos run two USB serial ports; the CH32V307 one adds a button interrupt, I2C and a command terminal.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "CH32V203C8 template",
+    "url": "https://github.com/xrobot-org/CH32V203C8_LibXR_Template"
+   }
+  ]
+ },
+ {
+  "title": "XRobot board support projects for STM32F103 and MSPM0G3519",
+  "url": "https://github.com/xrobot-org/bsp_stm32f103",
+  "cat": "embedded/frameworks",
+  "kind": "template",
+  "desc": "Two starter projects for the XRobot module system: STM32F103RC with FreeRTOS, CubeMX and a USB terminal, and a TI MSPM0G3519 mini board with no OS, set up through SysConfig. The STM32 example blinks a status LED.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "MSPM0G3519 project",
+    "url": "https://github.com/xrobot-org/bsp-mspm0g3519-mini"
+   }
+  ]
+ },
+ {
+  "title": "XRobot and LibXR interactive onboarding guide",
+  "orig": "任务式入门引导",
+  "url": "https://xrobot-org.github.io/XRobot-Onboarding/",
+  "cat": "embedded/tutorials",
+  "kind": "course",
+  "desc": "Task-based web guide with four starting points: first firmware on a microcontroller, first LibXR program on Linux, the OS API (threads, sync, timers, async tasks), and LibXR core parts such as data types, errors, time and I/O.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Source on GitHub",
+    "url": "https://github.com/xrobot-org/XRobot-Onboarding"
+   }
+  ]
+ },
+ {
+  "title": "Prebuilt GoogleTest libraries for Windows with MinGW g++",
+  "url": "https://github.com/uw-advanced-robotics/googletest-gcc-windows-builds",
+  "cat": "embedded/tools",
+  "kind": "tool",
+  "desc": "Static googletest and googlemock libraries for running C++ unit tests on Windows, built with GCC 11.2 on GitHub Actions. Includes the PowerShell script to build them yourself. Last updated January 2022.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "MIT"
+ }
+]
