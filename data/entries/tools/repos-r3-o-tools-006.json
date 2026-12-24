@@ -9,7 +9,7 @@
    "learning/robotics-courses"
   ],
   "kind": "course",
-  "desc": "Syllabus for new vision and navigation members: Linux, C++, OpenCV, ROS2 and Kalman filter basics, then deep learning, SLAM or robot arm tracks with suggested books and courses.",
+  "desc": "Syllabus for new algorithm members: Linux, C++, OpenCV, YOLO, ROS 2 and Kalman filters, then deep learning, SLAM/Nav2 or robot arm tracks with suggested books and courses. README points to notes on Foxglove, GDB, Docker and CAN/serial.",
   "team": "IRobot (Xidian University)",
   "lang": "zh",
   "files": [
@@ -33,17 +33,7 @@
   "lang": "en"
  },
  {
-  "title": "Dart onboard controller firmware on STM32F411 (work in progress)",
-  "orig": "镖体控制器 DartCtrl",
-  "url": "https://github.com/JinGangRobo/DartCtrl",
-  "cat": "embedded/dart-drone-control",
-  "kind": "code",
-  "desc": "Early C firmware project for the controller inside a guided dart, built with CMake and an STM32CubeMX .ioc file. The README marks it as unfinished and does not describe any guidance or control method; only 3 commits.",
-  "team": "JingGang (Hebei Normal University)",
-  "lang": "zh"
- },
- {
-  "title": "ROS wheel kinematics for omni and steered chassis from Keio Robotics",
+  "title": "ROS 2 wheel kinematics for omni and steered chassis from Keio Robotics",
   "orig": "wheelctrl_ros",
   "url": "https://github.com/KeioRoboticsAssociation/wheelctrl_ros",
   "cat": "embedded/chassis-control",
@@ -51,9 +41,37 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "C++ ROS package that turns /cmd_vel into wheel commands and publishes /odom, for 3- and 4-wheel omni and independently steered bases set up in YAML. Mecanum is not done. Sends commands over the club's own RogiLink. Not a RoboMaster project.",
+  "desc": "C++ ROS 2 package that converts /cmd_vel to wheel commands and publishes /odom for 3- and 4-wheel omni and independently steered bases set in YAML. No mecanum yet. Needs the club's RogiLink. Japanese README. Not a RoboMaster project.",
   "team": "Keio Robotics Association (Keio University)",
   "lang": "other",
   "license": "GPL-3.0"
+ },
+ {
+  "title": "Illini RoboMaster C++ motor and CAN code for Jetson",
+  "orig": "irm_jetson",
+  "url": "https://github.com/illini-robomaster/irm_jetson",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "C++ code for driving motors from a Jetson: CAN send/receive, M3508 and UART examples, plus infantry and engineer folders. One doc tables the CAN frames for M3508 (C620) and GM6020 motors. README is a single line.",
+  "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Motor CAN protocol tables (M3508, GM6020)",
+    "url": "https://github.com/illini-robomaster/irm_jetson/blob/main/docs/motor_can_protocol.md"
+   },
+   {
+    "name": "Example programs",
+    "url": "https://github.com/illini-robomaster/irm_jetson/tree/main/src/examples"
+   },
+   {
+    "name": "Infantry and engineer code",
+    "url": "https://github.com/illini-robomaster/irm_jetson/tree/main/src/vehicles"
+   }
+  ]
  }
 ]

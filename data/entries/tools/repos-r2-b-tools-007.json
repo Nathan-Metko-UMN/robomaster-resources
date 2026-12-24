@@ -1,11 +1,11 @@
 [
  {
-  "title": "Bubble ROS2 vision stack: protocol, interface and test-data packages",
+  "title": "Birdiebot Bubble ROS2 vision stack: protocol, message and test-data packages",
   "orig": "Birdiebot/bubble_core",
   "url": "https://github.com/Birdiebot/bubble_core",
-  "cat": "embedded/drivers",
+  "cat": "vision/auto-aim",
   "also": [
-   "vision/auto-aim"
+   "embedded/drivers"
   ],
   "kind": "code",
   "desc": "Support repos for Birdiebot's Bubble stack. bubble_core has a ROS2 robot communication package plus a Python version that runs without ROS. Sister repos hold the message definitions, and the test videos, rosbags and models.",
@@ -49,8 +49,9 @@
    "tools/referee-sim"
   ],
   "kind": "code",
-  "desc": "Reuses the game's Vue HUD components, fed by referee data over MQTT and Protobuf, with HEVC video over UDP. Tauri 2.0 targets desktop and mobile. Runs in a browser on mock data or connects to RMMock for testing.",
+  "desc": "Reuses the game's Vue HUD components, fed by referee data over MQTT and Protobuf (2026 protocol V1.2.0), with HEVC video over UDP. Tauri 2.0 targets desktop and mobile. Runs in a browser on mock data or with RMMock.",
   "lang": "zh",
+  "license": "MIT",
   "season": 2026,
   "files": [
    {
@@ -68,7 +69,7 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "code",
-  "desc": "CMake and CubeMX project for an STM32H723VGT6 board. Has tasks for chassis, gimbal, shooter, supercap, referee and PC link, drivers for DJI and DM motors and the BMI088 IMU, and Mahony and quaternion EKF attitude code.",
+  "desc": "CMake and CubeMX project for an STM32H723VGT6, based on Hunan University's H723 framework. Tasks for mecanum chassis, gimbal, shooter, supercap, referee and PC link; DJI and DM motor drivers; Mahony and quaternion EKF.",
   "lang": "zh"
  },
  {
@@ -104,12 +105,12 @@
   ]
  },
  {
-  "title": "Encrypted UART link between onboard PC and STM32 (HKU, course project)",
+  "title": "Unfinished design for encrypting the PC-to-STM32 UART link on HKU robots",
   "orig": "ECS153/Robotics_Inner_Communication",
   "url": "https://github.com/ECS153/Robotics_Inner_Communication",
   "cat": "electrical/communication",
   "kind": "code",
-  "desc": "Small 2020 course project on securing the PC-to-microcontroller UART link of HKU robots. The README sets out the threat model and a planned scheme: asymmetric key exchange at boot, then symmetric encryption. Only 6 commits.",
+  "desc": "Unfinished 2020 UC Davis course project. README and wiki cover the threat model, a key exchange at boot followed by symmetric encryption, an API sketch and a TCP simulator. Targets STM32F4 with FreeRTOS. The src folder has one file.",
   "team": "HKU RoboMaster (University of Hong Kong)",
   "lang": "en",
   "files": [
@@ -124,7 +125,7 @@
   ]
  },
  {
-  "title": "Setup notes: SLAM and navigation on the RoboMaster 2019 AI Robot",
+  "title": "Student SLAM and navigation plan with setup notes for the RoboMaster 2019 AI Robot",
   "orig": "FURP-2023-2024/Omni-directional-Robot-Collision-Awareness",
   "url": "https://github.com/FURP-2023-2024/Omni-directional-Robot-Collision-Awareness",
   "cat": "autonomy/ai-challenge",

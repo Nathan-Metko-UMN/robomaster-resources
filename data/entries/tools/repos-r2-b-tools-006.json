@@ -1,36 +1,17 @@
 [
  {
-  "title": "VT13 remote control link parser module for LibXR",
+  "title": "VT13 remote control link parser module for LibXR (3SE fork)",
   "orig": "3SE XRobot VT13 module",
   "url": "https://github.com/3SE-xrobot-dev/VT13",
   "cat": "embedded/drivers",
   "kind": "code",
-  "desc": "C++ module that reads 21-byte VT13 frames over UART, checks CRC16 and feeds stick, mouse and keyboard input to a CMD module. Goes offline after 100 ms without a valid frame. Fork of the QDU-Robomaster module with configurable UART settings.",
+  "desc": "C++ module that reads 21-byte VT13 frames over UART, checks CRC16 and feeds stick, mouse and keyboard input to a CMD module. Reports offline after 100 ms without a valid frame. Baud rate, parity and stop bits are configurable.",
   "lang": "both",
   "license": "Apache-2.0",
   "files": [
    {
     "name": "Upstream QDU-Robomaster VT13 module",
     "url": "https://github.com/QDU-Robomaster/VT13"
-   }
-  ]
- },
- {
-  "title": "NYU UltraViolet gimbal packaging: printed flywheel and supercap shell",
-  "orig": "RoboMaster gimbal packaging",
-  "url": "https://github.com/500ft/robomaster-gimbal",
-  "cat": "mechanical/gimbal",
-  "also": [
-   "mechanical/shooter"
-  ],
-  "kind": "report",
-  "desc": "One member's build record: 78 mm PLA launcher wheel held by an M3 fastener instead of press fit only, supercapacitor shell and front armor packaging. Tested only at 500 RPM. Photos and CAD renders; no native CAD files.",
-  "team": "UltraViolet (New York University)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Full case study",
-    "url": "https://www.mergenulziibayar.com/projects/robomaster-launcher"
    }
   ]
  },
@@ -62,9 +43,13 @@
   "url": "https://github.com/AlexGranda/RoboticsProject2022",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Student project where a simulated RoboMaster follows a line using its camera. Has a ROS 2 package with launch files, a CoppeliaSim track scene, a controller node and a notebook of image processing tests, including Hough lines.",
+  "desc": "Student project where a simulated RoboMaster follows a line using its camera. Has a ROS 2 package with launch files, a CoppeliaSim track scene, a controller node and a notebook of camera image processing tests.",
   "lang": "en",
   "files": [
+   {
+    "name": "Presentation slides",
+    "url": "https://docs.google.com/presentation/d/1wU200oONutwZSY4lgjzsHTw78233i9tu06cGSndiVps/edit?usp=sharing"
+   },
    {
     "name": "Video: closed path run",
     "url": "https://www.youtube.com/watch?v=79j3lSkaLQE&ab_channel=AlexandraGranda"
@@ -95,13 +80,7 @@
   "desc": "STM32F407 C firmware for the team's 2024 aerial robot. Built on Hunan University's basic_framework with its bsp, module and app layers and pub-sub messaging. The README describes the shared framework, not the drone itself.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "lang": "zh",
-  "season": 2024,
-  "files": [
-   {
-    "name": "Alliance 2024 base framework",
-    "url": "https://github.com/Alliance-EC/2024_Control_New_Framework_Base/tree/dev-all"
-   }
-  ]
+  "season": 2024
  },
  {
   "title": "Carolus: LED-beacon pose estimation and navigation on a RoboMaster S1",
@@ -112,7 +91,7 @@
    "autonomy/localization-mapping"
   ],
   "kind": "code",
-  "desc": "Finds the 6-DOF pose of a rooted S1 from one camera view of a four-LED beacon, using P4P and Ceres, with wheel odometry fed to an EKF. Holds a ROS 1 version that runs on the robot, a ROS 2 port, launcher tools and reports.",
+  "desc": "Finds the 6-DOF pose of a rooted S1 from a four-LED beacon with P4P and Ceres, then fuses wheel odometry in an EKF. ROS 1 and ROS 2 versions agree to 1.1 mm at 0.7 m, but the beacon is not detected at 2 m. Manuals are LaTeX source.",
   "lang": "en",
   "license": "Apache-2.0"
  },
