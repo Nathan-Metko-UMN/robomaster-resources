@@ -8,7 +8,7 @@
    "vision/datasets"
   ],
   "kind": "code",
-  "desc": "Python radar station: YOLOv12 car and armor detection, MobileNetV2 plate classifier, ray casting onto a 3D field mesh, Hungarian tracking. About 10 fps on an RTX 3060. Links three labeled datasets. This copy drops the rclpy dependency.",
+  "desc": "Python radar code: YOLOv12 car and armor detection, MobileNetV2 plate classifier, ray casting onto a 3D field mesh, Hungarian tracking. About 10 fps on an RTX 3060. Three labeled sets, 3,000+ samples each. Personal copy; rclpy removed.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "lang": "zh",
   "license": "MIT",
@@ -28,37 +28,6 @@
     "name": "Radar first-person match video (SharePoint)",
     "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/Em-C9pLwhhtJnkbOREwY9C0B37jB_n-zCewAGKSgpXGVSQ?e=MwoMSc",
     "code": "987654321"
-   }
-  ]
- },
- {
-  "title": "robot-vision-aim: C++17 auto-aim with whole-robot EKF, no ROS",
-  "orig": "Kisketch/robot-vision-aim (formerly rm-vision)",
-  "url": "https://github.com/Kisketch/robot-vision-aim",
-  "cat": "vision/auto-aim",
-  "also": [
-   "vision/prediction-ballistics"
-  ],
-  "kind": "code",
-  "desc": "OpenCV-only pipeline: light bars, PnP, 13-state robot EKF, drag ballistics, fire control. On two test videos, 67.6% and 68.6% of virtual shots hit, vs 29.6% and 43.1% for a per-plate filter. Offline results only; no power rune code.",
-  "lang": "both",
-  "license": "AGPL-3.0",
-  "files": [
-   {
-    "name": "Chinese README",
-    "url": "https://github.com/Kisketch/robot-vision-aim/blob/main/README.zh-CN.md"
-   },
-   {
-    "name": "Regression baselines",
-    "url": "https://github.com/Kisketch/robot-vision-aim/blob/main/BASELINE.md"
-   },
-   {
-    "name": "Performance charts and data sources",
-    "url": "https://github.com/Kisketch/robot-vision-aim/blob/main/docs/performance_charts.md"
-   },
-   {
-    "name": "Split light bar study",
-    "url": "https://github.com/Kisketch/robot-vision-aim/blob/main/docs/studies/split_light_merge.md"
    }
   ]
  },
@@ -83,7 +52,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "C++ and OpenCV 4.5.0 code that detects armor plates and the power rune, with PnP solving and Kalman prediction. Written for Dahua 1920x1200 cameras at 150 fps with 8 and 12 mm lenses. Tested on Windows, run on Ubuntu 20.04.",
+  "desc": "C++ and OpenCV 4.5.0 armor plate and power rune detection with PnP and Kalman filtering. README explains rune prediction, anti-spin aiming, a neural digit classifier and the serial protocol. Uses Dahua 1920x1200 cameras at 150 fps.",
   "team": "Evolution (Guilin University of Electronic Technology)",
   "lang": "zh",
   "season": 2021
@@ -112,7 +81,7 @@
   "url": "https://www.bilibili.com/video/BV1uM1QzZExe",
   "cat": "mechanical/field-props",
   "kind": "video",
-  "desc": "Assembly walkthrough for a hobby robot's armor plate and light bar, tagged RM and infantry robot. The description links an OSHWHub project and a MakerWorld model. Not official RoboMaster hardware.",
+  "desc": "Assembly walkthrough for a hobby robot's armor plate and light bar, tagged RM and infantry robot. The description links an OSHWHub project and a MakerWorld model. Does not say whether it matches the official plate size.",
   "lang": "zh",
   "files": [
    {
@@ -130,18 +99,6 @@
   ]
  },
  {
-  "title": "HIT Shenzhen talk on point cloud clustering for the radar station",
-  "url": "https://www.bilibili.com/video/BV1NE4m197pm/",
-  "cat": "vision/radar",
-  "also": [
-   "media/talks"
-  ],
-  "kind": "video",
-  "desc": "2024 RoboMaster young engineers conference talk from Harbin Institute of Technology, Shenzhen. Covers clustering point clouds to locate robots, and is linked from the team's radar point cloud module repo.",
-  "lang": "zh",
-  "season": 2024
- },
- {
   "title": "Northeastern University (China) radar station R&D talk",
   "url": "https://www.bilibili.com/video/BV1khD5Y1EQa/",
   "cat": "vision/radar",
@@ -149,19 +106,21 @@
    "media/talks"
   ],
   "kind": "video",
-  "desc": "Official RoboMaster video in which Northeastern University shares its radar station research, including a data model.",
-  "lang": "zh"
+  "desc": "Official video on Northeastern University's radar station research, described as including a data model. Based on the title only; the content was not checked.",
+  "lang": "zh",
+  "access": "Page would not load for our reader; open in a browser"
  },
  {
-  "title": "HIT Shenzhen radar station clip from the official channel",
+  "title": "HIT Shenzhen radar station video (official clip)",
   "url": "https://www.bilibili.com/video/BV1RAmtYhEor/",
   "cat": "vision/radar",
   "also": [
    "media/robot-showcases"
   ],
   "kind": "video",
-  "desc": "Official RoboMaster clip about the radar station built by Harbin Institute of Technology, Shenzhen.",
-  "lang": "zh"
+  "desc": "Official clip about the radar station built by Harbin Institute of Technology, Shenzhen. The content was not checked, so the level of technical detail is unknown.",
+  "lang": "zh",
+  "access": "Page would not load for our reader; open in a browser"
  },
  {
   "title": "RM2022 rules explained: official short video series",

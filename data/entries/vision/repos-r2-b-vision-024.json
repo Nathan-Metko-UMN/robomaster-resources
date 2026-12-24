@@ -10,21 +10,6 @@
   "season": 2027
  },
  {
-  "title": "Hybrid armor plate detector: YOLOv8 plus classic OpenCV",
-  "orig": "rm-armor-detector: 基于 Python + OpenCV + YOLOv8 的 RoboMaster 装甲板视觉识别框架",
-  "url": "https://github.com/T-tj/rm-armor-detector",
-  "cat": "vision/armor-detection",
-  "kind": "code",
-  "desc": "Python scripts for three detectors: HSV light-bar matching, YOLOv8 only, and YOLO crops refined by OpenCV. README explains why fixed thresholds failed and lists pitfalls. Uses Horizon's YOLOv8 weights, downloaded separately.",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Horizon model weights (releases)",
-    "url": "https://github.com/BreCaspian/ROBOMASTER-HORIZON-LiDAR-2025/releases"
-   }
-  ]
- },
- {
   "title": "RM2018 armor detection program from Artinx",
   "orig": "An armor detection program prepared for RM2018 (ROS integration removed)",
   "url": "https://github.com/Sustech-Artinx/CV-ArmorDetection2018",
@@ -41,7 +26,7 @@
   "url": "https://github.com/TRIAuAuAu/RM_Auto_Aim",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Learner's rework of the RV detector. Chinese notes walk through light-bar and armor matching, ONNX number classification, solvePnP and PCA corner correction. The author says the detector node is not finished.",
+  "desc": "Learner's rework of the rm_vision armor detector, with few changes. Chinese notes walk through light-bar and armor matching, ONNX number classification, solvePnP and PCA corner correction. The author says the detector node is unfinished.",
   "lang": "zh"
  },
  {
@@ -50,10 +35,10 @@
   "url": "https://github.com/TOE-Hero/Hero2023",
   "cat": "embedded/robot-code",
   "also": [
-   "embedded/tools"
+   "embedded/tutorials"
   ],
   "kind": "code",
-  "desc": "C firmware for the STM32F407 with FreeRTOS, built with a Makefile in VS Code and debugged with J-Link and Ozone. One project serves two robots through a ROBOT_ID macro. README covers setup, code layout and a learning path.",
+  "desc": "C firmware for the STM32F407 with FreeRTOS: chassis, gimbal, shooter and PC link. Built with a Makefile in VS Code, debugged with J-Link and Ozone. A ROBOT_ID macro switches between two robots. README has a code tour and learning path.",
   "team": "TOE (Dalian Jiaotong University)",
   "lang": "zh",
   "season": 2023,
@@ -70,10 +55,10 @@
   "url": "https://github.com/Semi77/Visual_Exam_24_College_of_EE_HWL",
   "cat": "team-admin/recruiting",
   "also": [
-   "learning/vision-courses"
+   "vision/tutorials"
   ],
   "kind": "code",
-  "desc": "One applicant's work for the vision group test at SCAU (2026). Shows what a team asks of recruits: rules questions, a C++ armor class, ROS 2 text and image topics, OpenCV tasks, camera calibration, LeNet-5 and YOLO detection.",
+  "desc": "2026 entry test answers from one applicant at South China Agricultural University: ROS 2 topics, camera calibration, armor ranging with solvePnP, rune blade detection and LeNet-5 digits. README lists the weak points.",
   "lang": "zh"
  },
  {
@@ -85,9 +70,9 @@
    "embedded/tutorials"
   ],
   "kind": "website",
-  "desc": "Personal blog. The author's GitHub profile counts 87 articles on real-time embedded systems, RoboMaster development, robot perception and deep learning. Recent posts cover RT-Thread sync and messaging and Kalman filter basics.",
+  "desc": "Personal blog in Chinese. The author's GitHub profile counts 87 articles on real-time embedded systems, RoboMaster development, robot perception and deep learning. Listed posts cover RT-Thread sync and messaging and Kalman filter basics.",
   "lang": "zh",
-  "access": "HTTPS connection was refused when checked; try plain HTTP",
+  "access": "HTTPS connection refused when checked; plain HTTP not tested, so the site may be offline",
   "files": [
    {
     "name": "Author's GitHub profile with post list",
@@ -104,13 +89,16 @@
   "orig": "Control de Drones con Reconstrucción 3D en Tiempo Real o Post Vuelo",
   "url": "https://github.com/SiChiTong/proyecto-drones-v4",
   "cat": "s1-ep/projects",
-  "also": [
-   "autonomy/drone-autonomy"
-  ],
   "kind": "code",
-  "desc": "Python system that flies a RoboMaster TT (Tello SDK) indoors or an ArduPilot Hexsoon EDU-450 outdoors from a web page. Adds WebRTC video, 3D reconstruction during or after flight, and YOLO object detection. README is in Spanish.",
+  "desc": "Python web app that flies a RoboMaster TT indoors or an ArduPilot Hexsoon EDU-450 outdoors. WebRTC video, YOLO detection, 3D point clouds from LingBot-Map (live) or Depth Anything 3 (post-flight). Needs NVIDIA GPU. README in Spanish.",
   "lang": "other",
-  "license": "Apache 2.0 (README badge)"
+  "license": "Apache 2.0 badge in README; no top-level LICENSE file, and components have their own terms",
+  "files": [
+   {
+    "name": "Indoor demo video, RoboMaster TT",
+    "url": "https://youtu.be/PsieH0Lce0I"
+   }
+  ]
  },
  {
   "title": "RoboMaster TT / Tello face tracking and preflight check scripts",
@@ -120,15 +108,5 @@
   "kind": "code",
   "desc": "Python bootcamp project using DJITelloPy and OpenCV. Scripts cover battery and temperature checks, streaming, keyboard flight, telemetry overlay, recording, and Haar cascade face tracking with a proximity landing. Prototype only.",
   "lang": "en"
- },
- {
-  "title": "2016 DJI summer camp Q&A log",
-  "orig": "2016DJI-SummerCamp Q&A",
-  "url": "https://github.com/Tyrion-Ts/2016DJI-SummerCamp",
-  "cat": "events/history",
-  "kind": "article",
-  "desc": "Dated questions and answers from May and June 2016, before the DJI summer camp in Shenzhen. Covers travel refunds, leave for exams, housing and the HKUST full-scholarship graduate track for drone research. Historical interest only.",
-  "lang": "zh",
-  "season": 2016
  }
 ]

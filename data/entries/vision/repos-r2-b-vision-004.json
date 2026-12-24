@@ -3,15 +3,25 @@
   "title": "RM2026 engineer robot firmware for STM32H723 (three boards)",
   "orig": "2026中州烛龙工程",
   "url": "https://github.com/no-saying/2026_zzu_engineer",
-  "cat": "embedded/engineer-control",
+  "cat": "embedded/robot-code",
   "also": [
-   "embedded/robot-code"
+   "embedded/engineer-control"
   ],
   "kind": "code",
-  "desc": "FreeRTOS firmware for chassis, remote-receiver and gimbal boards. BSP/module/app layers with publish-subscribe messaging, mecanum kinematics, power limiting, BMI088 EKF, and drivers for DJI, DM, GO, HT04 and LK motors.",
+  "desc": "FreeRTOS firmware for chassis, remote-receiver and gimbal boards, adapted from Hunan University's basic_framework. Adds claw control, power limiting and a buffer that aligns vision data in time. Drives DJI, DM, GO, HT04 and LK motors.",
   "team": "Zhongzhou Zhulong (Zhengzhou University)",
   "lang": "zh",
-  "season": 2026
+  "season": 2026,
+  "files": [
+   {
+    "name": "Base framework (Hunan University basic_framework)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "STM32H723 port of the framework (basic_framework_mc02)",
+    "url": "https://gitee.com/LitzJ/basic_framework_mc02"
+   }
+  ]
  },
  {
   "title": "TUP 2024 auto-aim and power rune vision code (ROS 2)",
@@ -32,10 +42,10 @@
   "url": "https://github.com/yayaxia2023/JF_vision",
   "cat": "vision/auto-aim",
   "also": [
-   "vision/energy-rune"
+   "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "Third-party copy of Central South University's FYT 2024 code, based on rm_vision, with a ros2_hik_camera package. Auto-aim uses g2o yaw optimization; rune code uses OpenVINO and Ceres. Navigation is not included. ROS 2 Humble.",
+  "desc": "Copy of Central South University's FYT 2024 code, based on rm_vision. Has armor detection, tracking with g2o yaw optimization, serial driver and a Hikvision camera package. Rune and navigation packages named in the readme are missing.",
   "lang": "zh",
   "license": "Apache-2.0",
   "season": 2024,
@@ -52,13 +62,13 @@
   "url": "https://github.com/zzz0620/rm2026-handheld-armor-plate",
   "cat": "mechanical/field-props",
   "kind": "code",
-  "desc": "Firmware for a handheld practice armor plate: a button on PA11 toggles the color of two light bars on PB10 and PB14, with 20 ms debounce. Includes CubeMX and Keil projects, a ready-to-flash HEX, pin table and logic tests.",
+  "desc": "Firmware for a handheld armor plate: a button on PA11 toggles the color of two light bars on PB10 and PB14, with 20 ms debounce. Includes CubeMX and Keil projects, a HEX and logic tests. No PCB files listed; not tested on a real board.",
   "lang": "zh",
   "license": "MIT",
   "season": 2026
  },
  {
-  "title": "RCS 2026 hero vision code based on Tongji sp_vision_25",
+  "title": "2026 hero auto-aim code (rcs_vision_26_hero) based on Tongji sp_vision_25",
   "url": "https://github.com/2902hhh/rcs_vision_26_hero",
   "cat": "vision/auto-aim",
   "also": [
@@ -100,30 +110,6 @@
   "desc": "Five ROS 2 and OpenCV warm-up exercises, then a three-week test: detect armor plates and their color in C++ on a supplied rosbag, with number recognition as an extra. Includes the task sheets, the footage archive and submission rules.",
   "lang": "zh",
   "season": 2023
- },
- {
-  "title": "CASIA robot and armor detection datasets for the ABCP pruning paper",
-  "orig": "Detection Datasets for ABCP",
-  "url": "https://github.com/DRL-CASIA/Detection-Datasets-for-ABCP",
-  "cat": "vision/datasets",
-  "also": [
-   "autonomy/ai-challenge"
-  ],
-  "kind": "dataset",
-  "desc": "19,883 robot-camera images from an AI Challenge style setup, labeled red/blue robot, red/blue armor and dead robot. Also a sim-to-real robot set: 7,200 Gazebo and 3,019 real overhead images. Labels suit YOLOv3 on Darknet.",
-  "team": "DRL-CASIA (Institute of Automation, Chinese Academy of Sciences)",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Full data (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1RmhjxdZqri_V5GCBnrtI5w",
-    "code": "redc"
-   },
-   {
-    "name": "Full data (OneDrive)",
-    "url": "https://1drv.ms/u/s!Asc-xz451d9bnSpIYWq_qetgJh5y?e=YcaGWM"
-   }
-  ]
  },
  {
   "title": "Vision-to-MoveIt2 planning bridge for an engineer robot arm",
