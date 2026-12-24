@@ -35,50 +35,17 @@
   ]
  },
  {
-  "title": "SZPU 2026 season firmware monorepo (MechaCore)",
+  "title": "SZPU 2026 firmware for all robots in one repo (MechaCore)",
   "url": "https://github.com/SZPU-RoboMaster-Embedded-Team/2026-RM-MechaCore",
   "cat": "embedded/robot-code",
   "also": [
    "embedded/frameworks"
   ],
   "kind": "code",
-  "desc": "Shared core split into HAL, BSP, algorithm, app and task layers, with a separate folder for robot-specific code. The README lists the planned layout and the team's branch naming, pull request and match-day hotfix rules.",
+  "desc": "C firmware with a shared core (HAL, BSP, algorithm, app and task layers) and folders for hero, engineer, sentry, dart, drone and five infantry builds, one of them balancing. README covers branch naming, pull requests and match-day hotfixes.",
   "team": "RCIA (Shenzhen Polytechnic University)",
   "lang": "zh",
   "season": 2026
- },
- {
-  "title": "XJTLU 2019 infantry control code (robots No. 3 and No. 5)",
-  "url": "https://github.com/MistyMoonR/XJTLU-RM-Infantry",
-  "cat": "embedded/robot-code",
-  "kind": "code",
-  "desc": "C control programs for two RoboMaster 2019 infantry robots, one folder per robot. The README has a demo GIF but does not explain the code. Last updated August 2019.",
-  "team": "Xi'an Jiaotong-Liverpool University",
-  "lang": "zh",
-  "season": 2019
- },
- {
-  "title": "RMMock: mock server for the RoboMaster custom client protocol",
-  "url": "https://github.com/stydxm/RMMock",
-  "cat": "tools/referee-sim",
-  "also": [
-   "embedded/referee-ui"
-  ],
-  "kind": "tool",
-  "desc": "Go program that streams a webcam or video file in the official video link format and sends GameStatus over MQTT, so a custom client can be tested without DJI's match engine. Follows protocol V1.0.0; tested on Linux only.",
-  "lang": "zh",
-  "license": "AGPL-3.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "vixhentx fork",
-    "url": "https://github.com/vixhentx/RMMock"
-   },
-   {
-    "name": "Official protocol manual",
-    "url": "https://bbs.robomaster.com/wiki/20204847/811363"
-   }
-  ]
  },
  {
   "title": "SJTU RM2023 engineer arm: STM32 matrix and robotics library, custom controller design",
@@ -89,7 +56,7 @@
    "mechanical/custom-controller"
   ],
   "kind": "code",
-  "desc": "C++ library on arm_math with DH modeling, forward and inverse kinematics, Jacobian and inverse dynamics. Demo runs on the Type C board (STM32F407) with PUMA560, UR and SCARA arms. The post also covers a custom controller design document.",
+  "desc": "C++ library on arm_math: DH modeling, forward and inverse kinematics, Jacobian, inverse dynamics. Type C board (STM32F407) demo with PUMA560, UR and SCARA arms. README advises writing your own analytic inverse.",
   "team": "Yunhan Jiaolong (Shanghai Jiao Tong University)",
   "lang": "zh",
   "license": "MIT (GitHub library); the post limits use to non-commercial use by RoboMaster teams",
@@ -103,47 +70,26 @@
   ]
  },
  {
-  "title": "SCUT RM2024 engineer robots: SCARA gripper arm and suction robot CAD",
-  "orig": "【RM2024-工程机器人机械结构开源】华南理工大学 华南虎战队",
-  "url": "https://bbs.robomaster.com/article/54106",
-  "cat": "mechanical/engineer",
-  "kind": "cad",
-  "desc": "STEP models of two engineer robots, one with a SCARA arm and gripper and one with suction cups. Also has 2D part drawings, a design report in PDF and Word, and 14 demo videos, including ore exchange with a custom controller.",
-  "team": "South China Tiger (South China University of Technology)",
-  "lang": "zh",
-  "season": 2024,
-  "files": [
-   {
-    "name": "Mechanical design report (PDF)",
-    "url": "https://bbs-web-static.robomaster.com/bbs-prod/41a8202a9b9645aa812c5855f479d805/RM2024-%E5%8D%8E%E5%8D%97%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6-%E5%8D%8E%E5%8D%97%E8%99%8E-%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9C%BA%E6%A2%B0%E7%BB%93%E6%9E%84%E8%AE%BE%E8%AE%A1%E6%8A%A5%E5%91%8A.pdf"
-   },
-   {
-    "name": "Baidu Pan (CAD, drawings, videos)",
-    "url": "https://pan.baidu.com/s/1NywDh3A5lr0XBsMJr25srA?pwd=scut",
-    "code": "scut"
-   }
-  ]
- },
- {
   "title": "Choosing leg layout, body size, wheels and motors for a wheel-legged robot",
   "orig": "RM 轮腿机械选型：构型、车身与电机",
   "url": "https://angst8.github.io/notes/rm-wheel-leg-mechanics/",
   "cat": "mechanical/balance-infantry",
   "kind": "article",
-  "desc": "Short notes comparing serial, four-bar and five-bar legs and large versus small wheels. The author's team runs a five-bar leg with Damiao 8009 motors; he suggests small wheels on a 3508 with a 1:16 gearbox and a short body.",
+  "desc": "Short notes comparing serial, four-bar and five-bar legs and large versus small wheels. The author's team runs a five-bar leg with Damiao 8009 motors. Advice: short body, small wheels, and a 3508 motor with a 1:16 gearbox.",
   "lang": "zh"
  },
  {
-  "title": "SJTU talk on serial-leg infantry mechanical structure, part 2",
+  "title": "SJTU talk on serial-leg infantry mechanical structure, part 2 of 3",
   "url": "https://www.bilibili.com/video/BV1ZoUJYjEtD/",
   "cat": "mechanical/balance-infantry",
   "also": [
    "media/talks"
   ],
   "kind": "video",
-  "desc": "Second of three videos from the Shanghai Jiao Tong University team on the mechanical structure of its serial-leg infantry robot. Part 3 is linked below.",
+  "desc": "Middle part (12 min) of a three-part talk by the Shanghai Jiao Tong University team on the mechanical structure of its serial-leg infantry robot. Posted November 2024 by the Luoma Chequan channel.",
   "team": "Yunhan Jiaolong (Shanghai Jiao Tong University)",
   "lang": "zh",
+  "orig": "上海交通大学云汉交龙战队RM干货分享——串联腿步兵机械结构（中）",
   "files": [
    {
     "name": "Part 3",
@@ -152,12 +98,17 @@
   ]
  },
  {
-  "title": "Why a six-friction-wheel shooter may not be accurate",
+  "title": "NUAA hero design talk: why a six-friction-wheel shooter may not be accurate",
   "url": "https://www.bilibili.com/video/BV1yKqtBkEeg/",
   "cat": "mechanical/shooter",
   "kind": "video",
-  "desc": "Bilibili video on reasons a shooter with six friction wheels can still group poorly.",
-  "lang": "zh"
+  "desc": "First of three videos on the team's hero robot design (20 min), about six-friction-wheel shooters that turn out inaccurate. The other two cover fighting from the trapezoid high ground and a Q&A.",
+  "lang": "zh",
+  "orig": "都说六摩擦准， 怎么我做的不准",
+  "also": [
+   "mechanical/hero"
+  ],
+  "team": "Changkong Yufeng (Nanjing University of Aeronautics and Astronautics)"
  },
  {
   "title": "Damiao motor SDK with C++, C#, Python and MATLAB examples",
