@@ -1,0 +1,155 @@
+[
+ {
+  "title": "Altair Module System: Windows CAN control app with RoboMaster motor support",
+  "orig": "Altair_module_system_control",
+  "url": "https://github.com/Altairu/Altair_module_system_control",
+  "cat": "tools/debugging",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "tool",
+  "desc": "Windows 11 app in Rust and Tauri that drives M3508, M2006 and GM6020 motors, servos and valves over Ethernet-CAN or USB-CAN. Has current, speed and position PID, gamepad input, and Blockly or Python programs. README is in Japanese.",
+  "lang": "other"
+ },
+ {
+  "title": "HERO Home: RM2027 dual C-board infantry dev notes and web serial assistant",
+  "orig": "HERO之家",
+  "url": "https://github.com/CZY-06/czy-06.github.io",
+  "cat": "community/blogs",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "website",
+  "desc": "Source of a personal site on an RM2027 infantry with two Type C boards. Articles cover Git workflow and flashing two boards with one DAP probe. Includes a serial tool with RoboMaster log sorting and live PID plots.",
+  "lang": "zh",
+  "season": 2027
+ },
+ {
+  "title": "C/C++ safety rules for RoboMaster algorithm code",
+  "orig": "创梦之翼算法组C/C++ 安全规则集合1.0.0",
+  "url": "https://github.com/HEU-Wings-of-Dream/c-cpp-rules",
+  "cat": "embedded/tutorials",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "manual",
+  "desc": "Coding rules in Markdown, adapted from the Qihoo 360 safety rule set. Drops rules that do not suit RoboMaster and adds bugs hit by earlier team members. Separate files list undefined behavior in C and in C++.",
+  "team": "Wings of Dream (Harbin Engineering University)",
+  "lang": "zh",
+  "season": 2023
+ },
+ {
+  "title": "Mecanum and omni-wheel chassis firmware for the Type C board",
+  "orig": "工程师计划的底盘代码",
+  "url": "https://github.com/Hrmys3/Engineer_Chassis",
+  "cat": "embedded/chassis-control",
+  "kind": "code",
+  "desc": "C++17 example for a four-wheel chassis with M3508 motors on STM32F407. Covers forward and inverse kinematics, speed PID, FreeRTOS tasks, and DT7 or FlySky i6X remotes. Builds with CMake and GCC. A macro selects remote or gimbal-board input.",
+  "lang": "zh"
+ },
+ {
+  "title": "CMD: command hub module for remote and host PC inputs",
+  "orig": "CMD",
+  "url": "https://github.com/QDU-Robomaster/CMD",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "Single-header C++ module that merges DR16, VT13 and host PC input into chassis, gimbal and launcher command topics. Picks the active source, switches when one goes offline, and raises remote online and offline events. Bilingual README.",
+  "team": "QDU RoboMaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "Gimbal: two-axis gimbal control module for LibXR",
+  "orig": "Gimbal",
+  "url": "https://github.com/QDU-Robomaster/Gimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "Single-header C++ module with cascaded angle and rate loops on pitch and yaw, using IMU feedback and torque output. Adds inertia feedforward, pitch gravity compensation, yaw damping and pitch limits. README gives the control terms.",
+  "team": "QDU RoboMaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "CAN Scope: wireless CAN and UART analyzer on ESP32-S3",
+  "orig": "Wireless-CAN-Analyzer",
+  "url": "https://github.com/QianmoNai/Wireless-CAN-Analyzer",
+  "cat": "electrical/debug-tools",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "tool",
+  "desc": "ESP32-S3 firmware plus Android, Windows and Linux clients over BLE, Wi-Fi or USB. Decodes DJI and Damiao motor feedback and Damiao IMU data, plots live curves, and can bridge two units by ESP-NOW. Classic CAN only, no CAN FD.",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "star": true
+ },
+ {
+  "title": "TEFCtrl: STM32H723 firmware template for the Damiao DM-MC-Board02",
+  "orig": "TEFCtrl_DMstm32h7_template",
+  "url": "https://github.com/Szturin/TEFCtrl_DMstm32h7_template",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "template",
+  "desc": "Mixed C and C++ bare-metal template that builds in Keil or CMake. Includes FDCAN, UART DMA and BMI088 drivers, Damiao and DJI motor modules, PID with VOFA+ tuning, and EKF and Mahony filters. The board manual PDF is in the repo.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "DevACustom: Texas A&M 2020-2021 embedded platform",
+  "orig": "DevACustom",
+  "url": "https://github.com/TAMU-Robomasters/DevACustom",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "Shared C++ firmware base meant for all of the team's 2020-2021 robots, using CubeMX, Keil and FreeRTOS. Covers CAN and UART, remote input, PWM and motor PID, with English comments. README calls it a work in progress.",
+  "team": "TAMU RoboMaster (Texas A&M University)",
+  "lang": "en",
+  "season": 2021,
+  "files": [
+   {
+    "name": "Modified FreeRTOS tasks.c",
+    "url": "https://drive.google.com/file/d/1umCgfmSxtLE7y9QVOBotn8nMz5faw2_-/view?usp=sharing"
+   },
+   {
+    "name": "Arduino motor feedback debug code",
+    "url": "https://drive.google.com/file/d/19vzUYy_eJUgesJvKe_4gClBAT4xIjfzL/view?usp=sharing"
+   }
+  ]
+ },
+ {
+  "title": "HNU embedded framework: RT-Thread on the RoboMaster Type C board",
+  "orig": "HNU_Embedded_Framework",
+  "url": "https://github.com/WwWangGuan/HNU_Embedded_Framework",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "RT-Thread board support package for the STM32F407 Type C board, with robot code in src. Supports GPIO, UART, CAN, PWM, SPI and software I2C; the README lists BMI088 and IST8310 as unsupported. Has Keil MDK5 and IAR projects and GCC support.",
+  "lang": "zh",
+  "season": 2024,
+  "files": [
+   {
+    "name": "RoboMaster Type C board user manual (PDF)",
+    "url": "https://rm-static.djicdn.com/tem/35228/RoboMaster%20%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 hero upper-board firmware for the Type A board",
+  "orig": "Hero_A-A",
+  "url": "https://github.com/XH-1365/Hero_A-A",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "Keil project for the upper board of a 2026 hero, on STM32F427. Has gimbal, shooter, chassis and command modules, DJI and Damiao motor drivers, CH104 IMU, laser ranging, and referee system UI. Includes a tech log and joint test notes.",
+  "lang": "zh",
+  "season": 2026
+ }
+]

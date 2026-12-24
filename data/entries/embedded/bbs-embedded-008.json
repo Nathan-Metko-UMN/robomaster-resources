@@ -1,0 +1,179 @@
+[
+ {
+  "title": "RM2024 wheel-legged infantry chassis firmware and MATLAB model (Reborn)",
+  "orig": "【RM2024-轮腿步兵机器人嵌入式开源】北京科技大学Reborn战队",
+  "url": "https://bbs.robomaster.com/article/17668",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "C++ chassis code for STM32F446 (Damiao MC01) with 4 Unitree A1 hip motors and 2 LK MF9025 wheel motors. LQR and VMC, Kalman speed fusion, jumping, and 1 kHz core tasks. CubeMX, CMake and GCC build.",
+  "team": "Reborn (University of Science and Technology Beijing)",
+  "lang": "zh",
+  "star": true,
+  "season": 2024,
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/JerryGong0911/RM2024_Reborn_LegWheel_Chassis.git"
+   }
+  ]
+ },
+ {
+  "title": "RM2024 mecanum infantry firmware with PVI chassis power control (Shanhai Mas)",
+  "orig": "【RM2024 步兵电控代码开源】河北工业大学山海Mas战队",
+  "url": "https://bbs.robomaster.com/article/83867",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Separate chassis and gimbal board code in bare-metal STM32F4 standard library (Keil), plus a wiring diagram. README derives a power, speed and current loop limiter and lists known bugs. Auto-aim is only a stub.",
+  "team": "Shanhai Mas (Hebei University of Technology)",
+  "lang": "zh",
+  "license": "Non-commercial use only (author's statement)",
+  "season": 2024,
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/zpclyn/Mas2024_Infantry_Control"
+   }
+  ]
+ },
+ {
+  "title": "Balancing infantry simulation files",
+  "orig": "基于韭菜的菜开源模型的平步仿真",
+  "url": "https://bbs.robomaster.com/article/344379",
+  "cat": "autonomy/simulation",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "RAR archive with a balancing infantry simulation built on another forum user's open-source robot model. The post has no instructions; the author says a Simscape tutorial will follow.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Simulation archive (RAR)",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/caebbd9dcc9641b088468183c3ee5969/%E5%B9%B3%E6%AD%A5%E4%BB%BF%E7%9C%9F.rar"
+   }
+  ]
+ },
+ {
+  "title": "Fixing GM6020 speed-loop vibration in cascaded PID",
+  "orig": "关于6020电机串级时速度环精度不够的问题",
+  "url": "https://bbs.robomaster.com/article/558061",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Two fixes for a GM6020 that shakes before speed Kp is high enough: low-pass filter the speed feedback, and retune the motor's internal current loop in DJI's PC tool (Kp 2000, Ki 100). Includes result plots.",
+  "lang": "zh"
+ },
+ {
+  "title": "TPU protective case for the Damiao DM-MC02 (STM32H7) board, V1.6",
+  "orig": "【RM2025-西南石油大学-铁人】达妙DM-MC02 H7开发板TPU保护壳开源",
+  "url": "https://bbs.robomaster.com/article/54715",
+  "cat": "mechanical/cad-parts",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "cad",
+  "desc": "Printable soft case with openings the stock hard case lacks: heatsink, IO expansion board, UART7, UART10 and CAN3. Printed in 95A TPU at 15% infill on a Bambu X1C. Some V1.6 port openings fit too tightly.",
+  "team": "Tieren (Southwest Petroleum University)",
+  "lang": "zh",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Case model V1.6 (ZIP)",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/89838c74eb5a433382169c88a073f7de/CtrBoard-H7%20TPU%E4%BF%9D%E6%8A%A4%E5%A3%B3V1.6.zip"
+   },
+   {
+    "name": "Installation video",
+    "url": "https://player.bilibili.com/player.html?bvid=BV1EN1MYrE7z"
+   }
+  ]
+ },
+ {
+  "title": "Simple barrel heat control: burst first, then fire at the cooling rate",
+  "orig": "【RM2024-同济大学-SuperPower】一版简单的枪口热量控制策略",
+  "url": "https://bbs.robomaster.com/article/630409",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "strategy/gameplay"
+  ],
+  "kind": "article",
+  "desc": "Feedforward fire-rate control for 17 mm barrels. Uses remaining heat and cooling rate from the referee system to set a burst, then a steady rate under the limit. Has C sample code for an M2006 feeder, a heat plot and a PDF.",
+  "team": "SuperPower (Tongji University)",
+  "lang": "zh",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Fire-rate feedforward control (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5f3536f52b004b16aa5797e07347c5881743214044205/枪口射频前馈控制.pdf"
+   }
+  ]
+ },
+ {
+  "title": "RM2025 balancing infantry software design document (Shanhai Mas)",
+  "orig": "[RM2025 平衡步兵电控开源]山海机甲战队完整形态技术文档软件设计开源",
+  "url": "https://bbs.robomaster.com/article/696393",
+  "cat": "embedded/balance-control",
+  "also": [
+   "rules/tech-review"
+  ],
+  "kind": "pdf",
+  "desc": "Software design PDF from the team's full-robot technical review. Mostly follows an earlier open-source balancing design, with the author's own changes and tuning experience, aimed at teams building their first one.",
+  "team": "Shanhai Mas (Hebei University of Technology)",
+  "lang": "zh",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Software design (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/01fb8a80fdd649669b84168e538bb5791743393418916/软件设计plus.pdf"
+   }
+  ]
+ },
+ {
+  "title": "RM2025 serial-leg wheeled biped robot design (Central South University)",
+  "orig": "【RM2025-双轮足式串联机器人开源】中南大学-荷叶饭",
+  "url": "https://bbs.robomaster.com/article/715186",
+  "cat": "mechanical/balance-infantry",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "article",
+  "desc": "Graduation project by a Central South University student. Explains the choice of serial legs, a parallelogram linkage for the knee and 08A chain drive at the hip. Has demo videos and a Baidu download. No gimbal or shooter.",
+  "lang": "zh",
+  "license": "Non-commercial without the author's permission; credit required",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Design files (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1XSkm14EVodf4KP6U5OEo9A?pwd=hyff",
+    "code": "hyff"
+   },
+   {
+    "name": "Bilibili video",
+    "url": "https://www.bilibili.com/video/BV1zBVczpE6d/?spm_id_from=333.337.search-card.all.click"
+   },
+   {
+    "name": "Demo video 1",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/eba699c994894f9c96a93ca545a38b2d1746517588560/视频1.mp4"
+   },
+   {
+    "name": "Demo video 2",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3dcb940bee3248cab8eca24b5be71d9b1746517656091/9fd7412fb9884213e77d7f56b9d369cf.mp4"
+   },
+   {
+    "name": "Demo video 3",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/35d9fe2494f14ed2958c437bc6d40e521746517709483/ddf0d9a8347e67827c2761829df47e16.mp4"
+   },
+   {
+    "name": "Demo video 4",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/aadf2112721e49bf851a9729874ab10e1746517790965/0e2c7f2ab99cea36d170efd19f5e5c3b.mp4"
+   }
+  ]
+ }
+]
