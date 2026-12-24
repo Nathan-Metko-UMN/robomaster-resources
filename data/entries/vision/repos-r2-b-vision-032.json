@@ -1,0 +1,158 @@
+[
+ {
+  "title": "HNURM 2026 radar station code: camera-only, camera plus LiDAR, and drone tracking",
+  "orig": "HNURM Radar 2026 (26赛季雷达站代码仓库,用于优化纯透视方案)",
+  "url": "https://github.com/moonlight-club/tuning-HNURM-radar-2026",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "ROS 2 Humble radar code with three schemes: camera homography, camera plus Livox HAP fusion, and LiDAR-only drone detection with DBSCAN. All feed an EKF, referee serial link and display. This copy is for tuning the camera-only scheme.",
+  "lang": "zh",
+  "license": "MulanPSL-2.0",
+  "season": 2026
+ },
+ {
+  "title": "WolfDataSever: RM2026 custom client test server (UDP video and MQTT)",
+  "orig": "WolfDataSever - RoboMaster 2026 模拟服务器",
+  "url": "https://github.com/pcheng0610/WolfDataSever",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "Node.js server for testing a custom client without match hardware. Loops your own video as HEVC over UDP, and a web page shows and sends 20+ Protobuf message types over MQTT. Has a random-data mode, launch scripts and a protocol doc.",
+  "lang": "zh",
+  "license": "ISC",
+  "team": "MeroT (Jiangnan University, Xiake Bay Campus)",
+  "season": 2026,
+  "files": [
+   {
+    "name": "MQTT protocol document",
+    "url": "https://github.com/pcheng0610/WolfDataSever/blob/main/docs/Protocol.md"
+   },
+   {
+    "name": "Protobuf message definitions",
+    "url": "https://github.com/pcheng0610/WolfDataSever/blob/main/proto/messages.proto"
+   }
+  ]
+ },
+ {
+  "title": "SHARK team vision recruit training and assessment tasks",
+  "orig": "SHARK战队 RoboMaster视觉组培训与考核",
+  "url": "https://github.com/phrolova111/GitTest",
+  "cat": "team-admin/training",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "course",
+  "desc": "Four graded tasks for new vision members: CIFAR-10 CNN in PyTorch, a three-node ROS 2 circle detector, robot detection on video, and A* path planning.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Task overview and submission rules",
+    "url": "https://github.com/phrolova111/GitTest/blob/main/task/README.md"
+   },
+   {
+    "name": "Study links and learning order",
+    "url": "https://github.com/phrolova111/GitTest/blob/main/LEARNING_RESOURCES.md"
+   },
+   {
+    "name": "Environment setup",
+    "url": "https://github.com/phrolova111/GitTest/blob/main/ENV_SETUP.md"
+   },
+   {
+    "name": "Auto-aim task",
+    "url": "https://github.com/phrolova111/GitTest/blob/main/task/Aiming/README.md"
+   },
+   {
+    "name": "Navigation task",
+    "url": "https://github.com/phrolova111/GitTest/blob/main/task/Navigation/README.md"
+   },
+   {
+    "name": "ROS task",
+    "url": "https://github.com/phrolova111/GitTest/blob/main/task/ROS/README.md"
+   },
+   {
+    "name": "Recognition task",
+    "url": "https://github.com/phrolova111/GitTest/blob/main/task/Recognition/README.md"
+   }
+  ]
+ },
+ {
+  "title": "ROS 2 driver for Daheng Galaxy USB 3.0 cameras, for use with rm_vision",
+  "orig": "rm_vision_ros2_galaxy_camera",
+  "url": "https://github.com/pidanm/ros_galaxy_camera",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Camera package adapted from the rm_vision HikVision driver so Daheng Galaxy industrial cameras work in that stack. Bundles the Galaxy SDK, config and launch files. The author calls it experimental and not thoroughly tested on robots.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "HKU 2019 infantry firmware based on RoboRTS-Firmware",
+  "orig": "Infantry-RTOS-2019",
+  "url": "https://github.com/project-herakles/Infantry-RTOS-2019",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "FreeRTOS firmware for the RoboMaster Type A board, modified from DJI's RoboRTS-Firmware. Covers chassis and gimbal tasks, automatic gimbal calibration, buzzer codes for offline motors, a vision-aim mode, and keyboard and remote mappings.",
+  "team": "HKU RoboMaster team (The University of Hong Kong)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "season": 2019
+ },
+ {
+  "title": "HKU 2019 armor plate detector using light-bar matching and PnP",
+  "orig": "RoboMaster-CV",
+  "url": "https://github.com/project-herakles/cv_2019",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "C++ and OpenCV detector that pairs light bars by shape and color, then gets the armor plate position with solvePnP. Takes a camera or recorded video, with optional CUDA, serial output, video recording, single-step and FPS options.",
+  "team": "HKU RoboMaster team (The University of Hong Kong)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "season": 2019
+ },
+ {
+  "title": "Annotated notes on the rm_auto_aim ROS 2 code (serial driver and detector)",
+  "orig": "RV: rm_auto_aim",
+  "url": "https://github.com/pym96/rm_auto_aim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Notes and source for the ROS 2 auto-aim stack released by South China Normal University's PIONEER team. The README annotates the serial driver and armor detector startup code, then stops. Includes a trajectory-solving C++ file.",
+  "lang": "zh"
+ },
+ {
+  "title": "Queen's University armor plate detection experiments (deprecated)",
+  "orig": "Robomaster-AIM",
+  "url": "https://github.com/queens-knights/ai-computer-vision-deprecated",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Jupyter notebooks and scripts from trials of several object detection and labeling methods. Folders cover color thresholding, data labeling, a plate model, plate scripts and onboarding documents.",
+  "team": "Queen's Knights (Queen's University)",
+  "lang": "en"
+ },
+ {
+  "title": "Classical OpenCV armor detector with region-of-interest tracking (Japan)",
+  "orig": "ArmorDetector-Legacy",
+  "url": "https://github.com/rikupo/ArmorDetector-Legacy",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "C++ and OpenCV 4.4 detector that thresholds bright areas and fits rectangles to find armor plates. Searching only near the last hit made it about 30% faster. Thresholds can be changed live by key press.",
+  "lang": "other",
+  "access": "Author says the repo is public only temporarily"
+ },
+ {
+  "title": "RoboMaster app Python script for the OneArena driverless bus challenge",
+  "orig": "OneArena - Driverless Bus Code",
+  "url": "https://github.com/ooixs/OneArena-DriverlessBusCode",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Single script for the RoboMaster app's built-in Python. The robot follows vision markers to turn, pick up a figure with its arm and gripper, and stop at the destination. An infrared distance sensor handles obstacle pauses and pickup range.",
+  "lang": "en"
+ }
+]

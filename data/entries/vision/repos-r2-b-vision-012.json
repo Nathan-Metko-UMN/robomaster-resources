@@ -1,0 +1,179 @@
+[
+ {
+  "title": "NUS power rune auto-aim in Python with English design write-up",
+  "orig": "PowerRune25",
+  "url": "https://github.com/nusrobomaster/PowerRune25",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "YOLO11-nano plus classic CV finds the plates, then Kalman tracking, IPPE PnP, IMU world frame, online sine speed fit, drop correction and fire timing. Has training code and a datasets folder. README explains each stage; no test results.",
+  "team": "NUS RoboMaster (National University of Singapore)",
+  "lang": "en",
+  "star": true,
+  "files": [
+   {
+    "name": "Datasets folder",
+    "url": "https://github.com/nusrobomaster/PowerRune25/tree/main/Datasets"
+   },
+   {
+    "name": "Trainer folder",
+    "url": "https://github.com/nusrobomaster/PowerRune25/tree/main/trainer"
+   },
+   {
+    "name": "Main pipeline code",
+    "url": "https://github.com/nusrobomaster/PowerRune25/tree/main/main"
+   }
+  ]
+ },
+ {
+  "title": "RM_BUFF_V2: ROS 2 power rune tracker sharing one serial link with armor auto-aim",
+  "orig": "RoboMaster 能量机关视觉 (RM_BUFF_V2)",
+  "url": "https://github.com/thekfjie/RM_BUFF_V2",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "C++17, ROS 2 Humble, ONNX Runtime. Detects and predicts small and big runes; a serial bridge switches between armor and rune targets live. Has model, tests and firmware patch. Muzzle offset, bullet drop and fire control are unfinished.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Ubuntu 22.04 / Humble deployment guide",
+    "url": "https://github.com/thekfjie/RM_BUFF_V2/blob/main/docs/DEPLOYMENT_UBUNTU22_HUMBLE.md"
+   },
+   {
+    "name": "Vision messages and coordinates",
+    "url": "https://github.com/thekfjie/RM_BUFF_V2/blob/main/docs/VISUAL_INTERFACE.md"
+   },
+   {
+    "name": "Infantry serial protocol",
+    "url": "https://github.com/thekfjie/RM_BUFF_V2/blob/main/docs/BUFF_INFANTRY_SERIAL.md"
+   },
+   {
+    "name": "Infantry firmware patch",
+    "url": "https://github.com/thekfjie/RM_BUFF_V2/blob/main/integration/infantry/0001-Add-guarded-BUFF-aim-command-to-infantry-controller.patch"
+   },
+   {
+    "name": "Matching infantry firmware",
+    "url": "https://github.com/An-OrangeMan/2026-RoboMaster-Infantry"
+   }
+  ]
+ },
+ {
+  "title": "rm_vision ROS 2 serial driver between vision computer and control board",
+  "orig": "rm_serial_driver",
+  "url": "https://github.com/rm-vision-archive/rm_serial_driver",
+  "cat": "electrical/communication",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 2 Humble node built on transport_drivers. Receives robot color, gimbal pitch/yaw and aim point; sends the armor tracker state. Motion prediction, plate choice and ballistics run on the control board; that side is undocumented.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2023
+ },
+ {
+  "title": "rm_vision auto-aim bundle with trajectory solver and Docker files",
+  "orig": "rm_auto_aim_new",
+  "url": "https://github.com/pym96/rm_auto_aim_new",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "One-repo copy of the C++ ROS 2 rm_vision stack: auto-aim, gimbal description, serial driver and bringup, plus a SolveTrajectory folder, Dockerfile and compose file. README is the upstream one, with Docker and build steps still marked TBD.",
+  "lang": "zh",
+  "license": "MIT (README badge; no license file listed)",
+  "season": 2024
+ },
+ {
+  "title": "Phoenix Robots armor detector for ROS 1: OpenCV and YOLOv5 versions",
+  "orig": "ArmorDetectorROS",
+  "url": "https://github.com/rikupo/ArmorDetectorROS",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "Python nodes for armor detection, camera input, video playback and serial output to the robot controller. The OpenCV version ran at 30 FPS on an Intel NUC; YOLOv5 trained on DJI ROCO handled overexposed video at about 10 FPS.",
+  "team": "Phoenix Robots (Japan)",
+  "lang": "other",
+  "season": 2021,
+  "files": [
+   {
+    "name": "DJI ROCO dataset (zip)",
+    "url": "https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/resources/DJI%20ROCO.zip"
+   }
+  ]
+ },
+ {
+  "title": "Python armor detection and tracking for HuaTeng Vision industrial cameras",
+  "orig": "RoboMaster 视觉识别系统 (dragon_vsion)",
+  "url": "https://github.com/sweetorange5/dragon_vsion",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "Threaded OpenCV pipeline: mvsdk camera capture, light bar matching for red and blue plates, template matching for numbers, and tracking with Mahalanobis distance and IOU. One folder has a commented version. You supply number templates.",
+  "lang": "zh",
+  "license": "MIT (stated in README; no license file listed)",
+  "season": 2026,
+  "files": [
+   {
+    "name": "HuaTeng camera driver downloads",
+    "url": "https://www.huatengvision.com/download/1/"
+   }
+  ]
+ },
+ {
+  "title": "Beginner OpenCV exercises for a vision group, up to armor plate detection",
+  "orig": "OpenCV图像识别测试项目",
+  "url": "https://github.com/numiyo/OpenCV_Test",
+  "cat": "vision/tutorials",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Worked solutions to a vision group skills test in Python: preprocessing, HSV red/blue segmentation, shape and printed digit recognition without OCR, armor plate location and a trackbar tuner. Has lighting and occlusion test images.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026
+ },
+ {
+  "title": "NPU RoboCourse ROS packages for the RoboMaster TT drone",
+  "orig": "npurobocourse_sources",
+  "url": "https://github.com/npu-ius-lab/npurobocourse_sources",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Course workspace for ROS Noetic and Melodic with a TT (Tello Talent) driver, teleop, AprilTag detection, tracker and robot description. The driver publishes camera, IMU and mission pad pose topics.",
+  "team": "Northwestern Polytechnical University",
+  "lang": "en",
+  "access": "Driver supports authorized TT drones only",
+  "files": [
+   {
+    "name": "Original RMTT ROS driver",
+    "url": "https://github.com/tianbot/rmtt_ros"
+   },
+   {
+    "name": "NPU-RoboCourse repo",
+    "url": "https://github.com/cavayangtao/npurobocourse"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster TT drone test scripts: Tello SDK flight, camera and YOLO",
+  "orig": "iaf",
+  "url": "https://github.com/srinjoychakravarty/iaf",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Small Python scripts using djitellopy and YOLOv8n. README confirms takeoff, short moves, landing, grounded photos and single-frame cup detection; live YOLO scripts are present but not covered there. Logs which Python versions worked.",
+  "lang": "en",
+  "season": 2026
+ }
+]
