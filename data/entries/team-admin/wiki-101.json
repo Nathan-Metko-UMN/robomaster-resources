@@ -1,0 +1,333 @@
+[
+ {
+  "title": "RM2026 engineer robot technical report (Tongji SuperPower)",
+  "orig": "RMUC 2026 同济大学 SuperPower 完整形态考核 技术方案",
+  "url": "https://bbs.robomaster.com/wiki/36312070",
+  "cat": "mechanical/engineer",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "wiki",
+  "desc": "Full-form review report for a 25 kg, 580 x 580 x 235 mm engineer with a 6-axis arm, z-axis lift and leadscrew gripper, low enough for the 250 mm tunnel. Covers mechanics, wiring, firmware, control, UI, tests and iterations.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "star": true,
+  "files": [
+   {
+    "name": "Core parameters and motor list",
+    "url": "https://bbs.robomaster.com/article/1638384"
+   },
+   {
+    "name": "Functional requirements",
+    "url": "https://bbs.robomaster.com/article/1638385"
+   },
+   {
+    "name": "Background and goals",
+    "url": "https://bbs.robomaster.com/article/1638389"
+   },
+   {
+    "name": "References",
+    "url": "https://bbs.robomaster.com/article/1638372"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 engineer mechanical design: low chassis, z-axis lift, 6-axis arm",
+  "orig": "2.1 机械结构设计",
+  "url": "https://bbs.robomaster.com/article/1638382",
+  "cat": "mechanical/engineer",
+  "also": [
+   "mechanical/chassis"
+  ],
+  "kind": "article",
+  "desc": "Longest chapter of the Tongji engineer report. Compares routes to the central assembly zone (steps, tunnel, bumpy road), rejects rover-type and add-on track chassis with reasons, and includes robot drawings and photos.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "files": [
+   {
+    "name": "Screen recording 1",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c5939c5cda484cb4ae0246be3cc230ea1773823786896/NG49bMbanoQqqGxnfArcJ0NdnIg/屏幕录制 2026-03-09 141828.mp4"
+   },
+   {
+    "name": "Screen recording 2",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/aabd101980bf4641af757500bd8d60251773823822516/GR3Tbuk3KoYsYux38kUcqWh9nih/屏幕录制 2026-03-09 145749.mp4"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 engineer wiring and power distribution (Tongji SuperPower)",
+  "orig": "2.2 硬件设计",
+  "url": "https://bbs.robomaster.com/article/1638381",
+  "cat": "electrical/wiring",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "article",
+  "desc": "Whole-robot wiring for a 6-axis-arm engineer: battery to relay, power management module, DM-MC-02 controller and three distribution boards (two custom, one official). Has connection tables, diagrams and cable routing.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0"
+ },
+ {
+  "title": "RM2026 engineer firmware architecture on STM32 and FreeRTOS (Tongji SuperPower)",
+  "orig": "2.3 软件设计",
+  "url": "https://bbs.robomaster.com/article/1638380",
+  "cat": "embedded/engineer-control",
+  "kind": "article",
+  "desc": "Explains the sp_engineer code layout: scheduling, application, control and hardware abstraction layers, C++ FreeRTOS tasks, an automation module and sp_middleware. Also explains why an RTOS was chosen over a bare-metal loop.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "files": [
+   {
+    "name": "Attached video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bbfb4087106e4b289eea580ebebdc04d1773677011876/V2Tub3TxhoJFogxQVvhcUQLmnmf/ab21a60bf56bacf7505956a9d3ea94c3.mp4"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 engineer arm control: dual-loop PID, feedforward and tuning",
+  "orig": "2.4 算法设计",
+  "url": "https://bbs.robomaster.com/article/1638379",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "article",
+  "desc": "Sets out the discrete PID used on the arm joints, with dual-loop control, feedforward, integral separation, output limits and per-axis tuning under changing load and gravity. A vision-assisted assembly video is attached.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "files": [
+   {
+    "name": "Vision-assisted assembly video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cc8c0fff78dc42eaba2dd47b1579690b1773676970490/MCRibM8vuoa9KhxfFsAcs84Fngg/视觉辅助装配完整.mp4"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 engineer operator UI design with code (Tongji SuperPower)",
+  "orig": "2.5 其它",
+  "url": "https://bbs.robomaster.com/article/1638378",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Operator screen overlay for an engineer robot, built with the team's own sp_middleware library. Includes a design mind map and C++ definitions for center lines, width guides and per-joint lines.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0"
+ },
+ {
+  "title": "RM2026 engineer test plan and test log (Tongji SuperPower)",
+  "orig": "3.1 测试记录",
+  "url": "https://bbs.robomaster.com/article/1638377",
+  "cat": "team-admin/project-management",
+  "also": [
+   "mechanical/engineer"
+  ],
+  "kind": "article",
+  "desc": "Sorts tests into passed, basic, core competitive and stretch groups. Basic tests run at least weekly with the operator and are scored by time and success rate. Logs dated results with videos, such as passing the 250 mm tunnel.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "files": [
+   {
+    "name": "Chassis driving video 1",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/52620d91016c4061a3929ee2ee49372b1773676715608/JP5ObD0tsoU2kExIHDHcRJhanFe/底盘移动1.mp4"
+   },
+   {
+    "name": "Chassis driving video 2",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9486e3ff2ea54235af740ba35f8ce53b1773676734529/YmAUbSf3aoKXYKxPuIOc2HDDnCe/底盘移动2.mp4"
+   },
+   {
+    "name": "Uphill with energy unit video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/65302ea4bed141019ccccdbb4dc5d5911773676756704/C7BfbHkyuojwaKxAZ3nciwKRnLb/带矿上坡.mp4"
+   },
+   {
+    "name": "Downhill without energy unit video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e534e2b613be4063b6e8198d8885a1381773676762974/Q2XpbMYbtokP3wxIcg6cPBzznNf/不带矿下坡.mp4"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 engineer problem and fix log with version history (Tongji SuperPower)",
+  "orig": "3.3 重点问题解决记录",
+  "url": "https://bbs.robomaster.com/article/1638374",
+  "cat": "mechanical/engineer",
+  "also": [
+   "mechanical/design-skills"
+  ],
+  "kind": "article",
+  "desc": "Table of build failures with cause, fix and result: timing belts that would not fit, a spring gripper that jammed, machined gripper parts that bent, and a leadscrew that sat crooked in its coupling. Linked history covers V0.1 to V2.2.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "files": [
+   {
+    "name": "Version history, V0.1 to V2.2",
+    "url": "https://bbs.robomaster.com/article/1638375"
+   },
+   {
+    "name": "Attached video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/298ad35123c34cc687660df41d4dadfa1773823609306/LI09b1iXDoQrhlxWxK8c7i4Bnoe/e7a6e6c565974186e495993cd0382aae.mp4"
+   }
+  ]
+ },
+ {
+  "title": "Comparison of other teams' engineer robots for the 2026 rules",
+  "orig": "1.2 其他学校机器人分析综述",
+  "url": "https://bbs.robomaster.com/article/1638388",
+  "cat": "mechanical/engineer",
+  "also": [
+   "rules/rule-analysis"
+  ],
+  "kind": "article",
+  "desc": "Pros and cons of arms and chassis from other schools, including SJTU, GDUT and SUSTech. Argues that irregular energy units work against gantries and suction cups, and that 70 mm bumps and a 250 mm tunnel affect chassis choice.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0"
+ },
+ {
+  "title": "RMUC 2025 season plan (NUDT Junlin)",
+  "orig": "RMUC2025 国防科技大学 军临战队 赛季规划",
+  "url": "https://bbs.robomaster.com/wiki/5633245",
+  "cat": "team-admin/season-plans",
+  "kind": "wiki",
+  "desc": "Season plan with a 2024 review, rule reading, resources, team structure, culture and publicity, plus schedule and budget spreadsheets. Most per-robot plan pages gave no readable text when indexed, so check them on the site.",
+  "team": "Junlin (National University of Defense Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "files": [
+   {
+    "name": "Schedule.xlsx",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/8f70e1fb57584836806b11d40cbc568d/RMUC2025-国防科技大学-军临战队-进度安排.xlsx"
+   },
+   {
+    "name": "Team budget.xlsx",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/e6622c4055b14802b259aac19808ff1e/RMUC2025-国防科技大学-军临战队-团队预算.xlsx"
+   },
+   {
+    "name": "Team structure and roles",
+    "url": "https://bbs.robomaster.com/article/375151"
+   },
+   {
+    "name": "Team culture plan",
+    "url": "https://bbs.robomaster.com/article/375207"
+   },
+   {
+    "name": "Publicity plan",
+    "url": "https://bbs.robomaster.com/article/375155"
+   },
+   {
+    "name": "Custom controller concept",
+    "url": "https://bbs.robomaster.com/article/375176"
+   }
+  ]
+ },
+ {
+  "title": "2024 season review: nine problems, root causes and fixes (NUDT Junlin)",
+  "orig": "2.1 上赛季的问题挑战",
+  "url": "https://bbs.robomaster.com/article/375181",
+  "cat": "team-admin/project-management",
+  "also": [
+   "team-admin/season-plans"
+  ],
+  "kind": "article",
+  "desc": "Lists what went wrong in 2024, including machining delays, cautious infantry goals, off-balance gimbals and too little auto-aim tuning time. Linked pages give root causes and fixes tied to review milestones.",
+  "team": "Junlin (National University of Defense Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "files": [
+   {
+    "name": "Root cause conclusions",
+    "url": "https://bbs.robomaster.com/article/375237"
+   },
+   {
+    "name": "Fixes and success measures",
+    "url": "https://bbs.robomaster.com/article/375190"
+   }
+  ]
+ },
+ {
+  "title": "RMUC 2025 rule changes and what they mean for each robot (NUDT Junlin)",
+  "orig": "3.1 新赛季规则解读",
+  "url": "https://bbs.robomaster.com/article/375165",
+  "cat": "rules/rule-analysis",
+  "also": [
+   "strategy/robot-roles"
+  ],
+  "kind": "article",
+  "desc": "Reads the 2025 rules by robot type. Infantry: no resupply of physical projectiles, two tunnels, terrain-crossing buffs and a chassis energy cap. Hero: sniper points replaced by a deployment mode that cuts chassis power.",
+  "team": "Junlin (National University of Defense Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0"
+ },
+ {
+  "title": "RMUC 2025 team budget spreadsheet and resource review (NUDT Junlin)",
+  "orig": "团队预算",
+  "url": "https://bbs.robomaster.com/article/375146",
+  "cat": "team-admin/finance",
+  "kind": "report",
+  "desc": "Budget workbook for the 2025 season. The linked resource review compares planned and actual 2024 spending (infantry ran about 7,000 RMB over) and covers cheap prototype materials, drawing checks and part reuse.",
+  "team": "Junlin (National University of Defense Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "files": [
+   {
+    "name": "Team budget.xlsx",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/e6622c4055b14802b259aac19808ff1e/RMUC2025-国防科技大学-军临战队-团队预算.xlsx"
+   },
+   {
+    "name": "Resource review",
+    "url": "https://bbs.robomaster.com/article/375152"
+   }
+  ]
+ },
+ {
+  "title": "Team meeting and work-group rules for RMUC 2025 (NUDT Junlin)",
+  "orig": "5.2.1 规章制度建设重点分析",
+  "url": "https://bbs.robomaster.com/article/375214",
+  "cat": "team-admin/project-management",
+  "kind": "article",
+  "desc": "Explains switching to weekly robot-lead meetings with a monthly all-hands, and grouping mechanical members by subsystem with veterans mentoring. A linked page sets milestone checks. Weekly reports go in Rain Classroom, a class app.",
+  "team": "Junlin (National University of Defense Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "files": [
+   {
+    "name": "Checks per milestone",
+    "url": "https://bbs.robomaster.com/article/375217"
+   }
+  ]
+ },
+ {
+  "title": "Custom controller built as a scaled-down copy of the engineer arm (NUDT Junlin)",
+  "orig": "3.2.8 人机交互",
+  "url": "https://bbs.robomaster.com/article/375176",
+  "cat": "mechanical/custom-controller",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "article",
+  "desc": "Short design note. Six joint angles, read by three Omron encoders and three motor gearboxes (3508, 2006), map straight to the arm with no inverse kinematics. Lists fixes for ADC noise, referee link faults and lack of damping.",
+  "team": "Junlin (National University of Defense Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0"
+ }
+]
