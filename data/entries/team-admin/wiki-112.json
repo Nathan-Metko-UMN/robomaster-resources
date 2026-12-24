@@ -1,0 +1,307 @@
+[
+ {
+  "title": "RM2024 TDT radar station: LiDAR and camera late fusion",
+  "orig": "RM2024 东北大学 TDT 雷达 开源",
+  "url": "https://bbs.robomaster.com/wiki/260375",
+  "cat": "vision/radar",
+  "kind": "wiki",
+  "desc": "Report on a ROS2 Humble radar station using a Livox Avia and a 12 MP Hikvision camera. Each sensor locates robots on its own and results are fused last, so no joint calibration. Covers hardware, algorithms and tests.",
+  "team": "TDT (Northeastern University, Shenyang)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "star": true,
+  "season": 2024,
+  "files": [
+   {
+    "name": "Project intro (holds the code link)",
+    "url": "https://bbs.robomaster.com/wiki/260375/27115"
+   },
+   {
+    "name": "Hardware and software versions",
+    "url": "https://bbs.robomaster.com/wiki/260375/27119"
+   },
+   {
+    "name": "Design trade-offs",
+    "url": "https://bbs.robomaster.com/wiki/260375/27131"
+   },
+   {
+    "name": "Version history",
+    "url": "https://bbs.robomaster.com/wiki/260375/27125"
+   },
+   {
+    "name": "Problems solved",
+    "url": "https://bbs.robomaster.com/wiki/260375/27126"
+   },
+   {
+    "name": "Match performance",
+    "url": "https://bbs.robomaster.com/wiki/260375/27129"
+   },
+   {
+    "name": "Lessons and future work",
+    "url": "https://bbs.robomaster.com/wiki/260375/27130"
+   }
+  ]
+ },
+ {
+  "title": "TDT 2024 radar: software architecture and timing",
+  "orig": "1.5.2 软件设计",
+  "url": "https://bbs.robomaster.com/wiki/260375/27121",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "ROS2 C++ package layout and data flow for the camera and LiDAR pipelines. Covers 5-point camera calibration, automatic LiDAR registration in the 3-minute setup, and module times such as 20 ms for model inference.",
+  "team": "TDT (Northeastern University, Shenyang)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "season": 2024
+ },
+ {
+  "title": "TDT 2024 radar: GICP registration and dynamic point detection",
+  "orig": "1.5.3 算法设计",
+  "url": "https://bbs.robomaster.com/wiki/260375/27122",
+  "cat": "vision/radar",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "article",
+  "desc": "Aligns the LiDAR to the field model with GICP and no initial guess by adding four walls to the model. Also covers perspective transforms with height zones and KD-tree outlier search at about 1 ms per 10,000 points.",
+  "team": "TDT (Northeastern University, Shenyang)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "season": 2024
+ },
+ {
+  "title": "Comparison of RoboMaster radar station approaches by TDT",
+  "orig": "1.2 其它学校机器人分析综述",
+  "url": "https://bbs.robomaster.com/wiki/260375/27117",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Weighs four designs: camera only, LiDAR-camera joint calibration (SJTU 2021), direct clustering (HIT 2024) and outlier clustering plus camera (HIT Shenzhen 2024). Lists weak points such as frame matching and sparse far points.",
+  "team": "TDT (Northeastern University, Shenyang)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "season": 2024
+ },
+ {
+  "title": "TDT 2024 radar: test log and rosbag replay of real matches",
+  "orig": "1.6.1 测试记录",
+  "url": "https://bbs.robomaster.com/wiki/260375/27124",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Explains testing with rosbags of camera images, point clouds and match data from the 2024 regionals. The team says two 7-minute match recordings are on its GitHub. Also describes a 3 x 2 m calibration board made for 211 RMB.",
+  "team": "TDT (Northeastern University, Shenyang)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "season": 2024
+ },
+ {
+  "title": "TDT 2024 radar: detachable sensor mount with laser alignment",
+  "orig": "1.5.1 机械结构设计",
+  "url": "https://bbs.robomaster.com/wiki/260375/27120",
+  "cat": "vision/radar",
+  "kind": "article",
+  "desc": "Sensor head that splits from a magnetic base for transport. A red-dot laser and yaw/pitch fine-adjust knobs let one person aim it at a fixed field point within the 3-minute setup. Includes a drawing.",
+  "team": "TDT (Northeastern University, Shenyang)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "season": 2024
+ },
+ {
+  "title": "Low-cost camera calibration board and radar double-vulnerability timing",
+  "orig": "1.5.4 其他设计",
+  "url": "https://bbs.robomaster.com/wiki/260375/27194",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "strategy/gameplay"
+  ],
+  "kind": "article",
+  "desc": "Calibrates a 12 MP radar camera with a 1.2 x 0.9 m printed PVC board (97 RMB) at 3 m; intrinsics spread was about 0.1%. Also works out when to trigger the 2024 radar effect that doubles the extra damage marked enemies take.",
+  "team": "TDT (Northeastern University, Shenyang)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "season": 2024
+ },
+ {
+  "title": "RMUL 2026 complete-form technical review template",
+  "orig": "RMUL2026 完整形态考核模板",
+  "url": "https://bbs.robomaster.com/wiki/29357193",
+  "cat": "rules/tech-review",
+  "also": [
+   "rules/rmul"
+  ],
+  "kind": "wiki",
+  "desc": "Technical review template teams fill in with videos to show finished robots. Lists required and optional items for 3v3, infantry duel and engineer events, covering build spec checks, open-source review and function tests.",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "How to use the template",
+    "url": "https://bbs.robomaster.com/wiki/29357193/1316525"
+   },
+   {
+    "name": "Open-source review item",
+    "url": "https://bbs.robomaster.com/wiki/29357193/1316533"
+   },
+   {
+    "name": "Full robot lineup video (3v3)",
+    "url": "https://bbs.robomaster.com/wiki/29357193/1316548"
+   },
+   {
+    "name": "Build spec items: infantry (3v3)",
+    "url": "https://bbs.robomaster.com/wiki/29357193/1316544"
+   },
+   {
+    "name": "Build spec items: hero (3v3)",
+    "url": "https://bbs.robomaster.com/wiki/29357193/1316545"
+   },
+   {
+    "name": "Build spec items: sentry (3v3)",
+    "url": "https://bbs.robomaster.com/wiki/29357193/1316547"
+   },
+   {
+    "name": "Build spec items: infantry duel",
+    "url": "https://bbs.robomaster.com/wiki/29357193/1316535"
+   },
+   {
+    "name": "Build spec items: engineer",
+    "url": "https://bbs.robomaster.com/wiki/29357193/1316537"
+   }
+  ]
+ },
+ {
+  "title": "RMUL 2026 technical review: video filming requirements",
+  "orig": "（必看）拍摄要求",
+  "url": "https://bbs.robomaster.com/wiki/29357193/1316526",
+  "cat": "rules/tech-review",
+  "also": [
+   "rules/robot-spec"
+  ],
+  "kind": "rules",
+  "desc": "Rules for review videos: one uncut take, review backdrop in view, measured values shown and hit-rate proof. Speed module needs drawings with 50 and 100 mm diameter clearance spheres, or tape-measure checks.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "RMUL 2026 review tests for 3v3 infantry and hero robots",
+  "orig": "机器人功能展示：步兵机器人 / 英雄机器人",
+  "url": "https://bbs.robomaster.com/wiki/29357193/1316549",
+  "cat": "rules/tech-review",
+  "kind": "rules",
+  "desc": "Required: a timed lap between 3 m and 5 m squares, and hits on a small armor plate spinning above 0.4 rev/s at 3 m (50 shots infantry, 20 hero). Optional: 200 mm step three times, and auto-aim at a sliding plate.",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Hero tests",
+    "url": "https://bbs.robomaster.com/wiki/29357193/1316550"
+   }
+  ]
+ },
+ {
+  "title": "RMUL 2026 review tests for sentry robots",
+  "orig": "机器人功能展示：哨兵机器人",
+  "url": "https://bbs.robomaster.com/wiki/29357193/1316551",
+  "cat": "rules/tech-review",
+  "kind": "rules",
+  "desc": "Required: a timed lap and 50 shots at a spinning small armor plate 3 m away. Optional: autonomous localization, obstacle avoidance and path planning shown with matching program output, and 30 shots at a sliding plate.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "RMUL 2026 review tests for the infantry duel",
+  "orig": "机器人功能展示-步兵",
+  "url": "https://bbs.robomaster.com/wiki/29357193/1316536",
+  "cat": "rules/tech-review",
+  "kind": "rules",
+  "desc": "Required: a timed lap and two rounds of 50 shots at a large-armor-size target 5 m away. Optional: 50 shots at a spinning small plate at 5 m, and 30 auto-aimed shots at a plate sliding across 5 m.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "RMUL 2026 review tests for the engineer challenge",
+  "orig": "机器人功能展示-工程",
+  "url": "https://bbs.robomaster.com/wiki/29357193/1316538",
+  "cat": "rules/tech-review",
+  "kind": "rules",
+  "desc": "Required: grab an energy unit, spin more than 360 degrees, then drive 3 m forward and 3 m sideways without dropping it. Optional: assemble units into the tech core at the poses set in the rule manual.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Wentian RMUL 2026 complete-form review submission",
+  "orig": "RMUL 2026 北华航天工业学院 问天 完整形态考核",
+  "url": "https://bbs.robomaster.com/wiki/29636472",
+  "cat": "rules/tech-review",
+  "also": [
+   "teams/china-north"
+  ],
+  "kind": "wiki",
+  "desc": "Example of a filled-in review template. Only the infantry duel part is completed, with a reported lap time of 11.32 s. The 3v3 and engineer pages are still blank template text.",
+  "team": "Wentian (North China Institute of Aerospace Engineering)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Infantry function tests",
+    "url": "https://bbs.robomaster.com/wiki/29636472/1329619"
+   },
+   {
+    "name": "Infantry build spec checks",
+    "url": "https://bbs.robomaster.com/wiki/29636472/1329620"
+   }
+  ]
+ },
+ {
+  "title": "Jiuzi RMUL 2026 complete-form review submission",
+  "orig": "RMUL 2026 芜湖职业技术大学 鸠兹 完整形态考核",
+  "url": "https://bbs.robomaster.com/wiki/29732334",
+  "cat": "rules/tech-review",
+  "also": [
+   "teams/china-east"
+  ],
+  "kind": "wiki",
+  "desc": "Example of a filled-in review template. Only the infantry duel part is completed, with a reported lap time of 13.11 s; its optional moving-target tests are blank, as are the 3v3 and engineer pages.",
+  "team": "Jiuzi (Wuhu Vocational and Technical University)",
+  "lang": "zh",
+  "license": "CC0 1.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Infantry function tests",
+    "url": "https://bbs.robomaster.com/wiki/29732334/1340006"
+   },
+   {
+    "name": "Infantry build spec checks",
+    "url": "https://bbs.robomaster.com/wiki/29732334/1340007"
+   }
+  ]
+ },
+ {
+  "title": "Jijia Jinggong RMUL 2026 complete-form review submission",
+  "orig": "RMUL2026 河北工程大学冀甲精工完整形态考核",
+  "url": "https://bbs.robomaster.com/wiki/29997169",
+  "cat": "rules/tech-review",
+  "also": [
+   "teams/china-north"
+  ],
+  "kind": "wiki",
+  "desc": "Example of a filled-in review template. Only the infantry duel part is completed, with a reported lap time of 17.27 s; its optional moving-target tests are blank, as are the 3v3 and engineer pages.",
+  "team": "Jijia Jinggong (Hebei University of Engineering)",
+  "lang": "zh",
+  "license": "CC0 1.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Infantry function tests",
+    "url": "https://bbs.robomaster.com/wiki/29997169/1373450"
+   },
+   {
+    "name": "Infantry build spec checks",
+    "url": "https://bbs.robomaster.com/wiki/29997169/1373451"
+   }
+  ]
+ }
+]
