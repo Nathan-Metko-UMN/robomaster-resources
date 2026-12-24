@@ -21,11 +21,11 @@
    },
    {
     "name": "Robot data logs",
-    "url": "https://github.com/raianerabbani/robomaster-anti-slosh/blob/main/data"
+    "url": "https://github.com/raianerabbani/robomaster-anti-slosh/tree/main/data"
    },
    {
     "name": "Robot and simulation videos",
-    "url": "https://github.com/raianerabbani/robomaster-anti-slosh/blob/main/media/videos"
+    "url": "https://github.com/raianerabbani/robomaster-anti-slosh/tree/main/media/videos"
    }
   ]
  },
@@ -47,48 +47,34 @@
   ]
  },
  {
-  "title": "Neural-network control and system identification of a RoboMaster S1 with VICON",
-  "orig": "Control RNA con el robomaster",
-  "url": "https://github.com/recandano/control-rna-robomaster",
-  "cat": "s1-ep/projects",
-  "also": [
-   "autonomy/planning-control"
-  ],
-  "kind": "code",
-  "desc": "Universidad Iberoamericana course project with Python control code, a training CSV and VICON tracks. The PyTorch-trained controller stopped 1.18 cm from a target and followed a 40 cm circle with 2.25 cm mean radial error.",
-  "lang": "other",
-  "license": "MIT",
-  "access": "Team repo and site are in Spanish; the system identification summary is in English",
-  "files": [
-   {
-    "name": "Project page",
-    "url": "https://recandano.github.io/control-rna-robomaster/"
-   },
-   {
-    "name": "Controller script",
-    "url": "https://github.com/recandano/control-rna-robomaster/blob/main/control_rna_robomaster_corregido.py"
-   },
-   {
-    "name": "Training dataset (CSV)",
-    "url": "https://github.com/recandano/control-rna-robomaster/blob/main/dataset_entrenamiento.csv"
-   },
-   {
-    "name": "System identification summary (English, README only)",
-    "url": "https://github.com/omar-rodriguez-n/robomaster-narx-identification"
-   }
-  ]
- },
- {
   "title": "RoboMaster EP autonomous line following, target recognition and parking",
   "orig": "RoboMaster EP 智能驾驶与识别系统",
   "url": "https://github.com/ogusukunitoki989-svg/robomaster-ep-autonomous-driving",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Python 3.8, OpenCV and YOLOv8 code for a course track: follows yellow borders through bends and T-junctions, stops at 5 stations, aims infrared shots at 3 of 5 targets, then parks. Includes the task PDF and an EP guide PPTX.",
-  "lang": "zh"
+  "desc": "Python 3.8, OpenCV and YOLOv8 code for a course track: follows yellow borders, handles T-junctions, stops at 5 stations, aims infrared at 3 targets, then parks. Includes trained weights, an SDK bug-fix patch, task PDF and slides.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Task brief and scoring (PDF)",
+    "url": "https://github.com/ogusukunitoki989-svg/robomaster-ep-autonomous-driving/blob/main/%E5%AE%9E%E8%B7%B5%E9%A1%B9%E7%9B%AE%E4%B8%80%EF%BC%9A%E6%99%BA%E8%83%BD%E9%A9%BE%E9%A9%B6%E4%B8%8E%E8%AF%86%E5%88%AB.pdf"
+   },
+   {
+    "name": "EP guide slides (PPTX)",
+    "url": "https://github.com/ogusukunitoki989-svg/robomaster-ep-autonomous-driving/blob/main/ep%E5%B0%8F%E8%BD%A6%E6%8C%87%E5%AF%BC.pptx"
+   },
+   {
+    "name": "Line following and targeting code (task04)",
+    "url": "https://github.com/ogusukunitoki989-svg/robomaster-ep-autonomous-driving/tree/main/task04"
+   },
+   {
+    "name": "RoboMaster SDK patches",
+    "url": "https://github.com/ogusukunitoki989-svg/robomaster-ep-autonomous-driving/tree/main/patches"
+   }
+  ]
  },
  {
-  "title": "Genesis simulation of the RoboMaster EP Core for KAN vs MLP reinforcement learning",
+  "title": "Genesis simulation of the RoboMaster EP Core for training KAN and MLP policies",
   "url": "https://github.com/navinash47/robomaster_kan_genesis",
   "cat": "s1-ep/projects",
   "also": [
@@ -96,11 +82,18 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Gym-style EP Core environment in the Genesis simulator with PPO training. Compares Kolmogorov-Arnold and MLP policies on forgetting across sequential tasks. Includes a xacro-to-URDF converter that needs the robomaster_ros repo.",
-  "lang": "en"
+  "desc": "Gym-style EP Core environment in the Genesis simulator: PPO trains MLP or Kolmogorov-Arnold (KAN) policies to reach a goal past one obstacle. The KAN vs MLP forgetting test across tasks is the stated goal; no results are shown.",
+  "lang": "en",
+  "access": "Needs the separate robomaster_ros repo to generate the robot model (URDF)",
+  "files": [
+   {
+    "name": "robomaster_ros (URDF source)",
+    "url": "https://github.com/jeguzzi/robomaster_ros"
+   }
+  ]
  },
  {
-  "title": "ROS2 waypoint navigation and collision avoidance for ten RoboMaster EPs",
+  "title": "ROS2 waypoint navigation and collision avoidance for ten simulated RoboMaster EPs",
   "url": "https://github.com/sadie0925/robomaster_ros_hockey",
   "cat": "s1-ep/projects",
   "also": [
@@ -136,7 +129,7 @@
   "kind": "code",
   "desc": "Python project by students at Prince of Songkla University Demonstration School, supported by Thailand's NSTDA. Has line and marker detection modules, a robot controller, an app and a warehouse database. No setup guide in the README.",
   "lang": "other",
-  "license": "Custom: free for personal or academic non-commercial use, as is"
+  "license": "Custom: unmodified, as-is copies for personal or academic non-commercial use"
  },
  {
   "title": "Minimal Python socket control script for the RoboMaster EP",
