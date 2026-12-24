@@ -35,6 +35,14 @@
   "lang": "zh",
   "files": [
    {
+    "name": "Full trained checkpoints (GitHub release)",
+    "url": "https://github.com/34fdsf232sa/MC02-Infantry-RL/releases/tag/v4-6dof-champ"
+   },
+   {
+    "name": "Training strategy log",
+    "url": "https://github.com/34fdsf232sa/MC02-Infantry-RL/blob/main/docs/training_strategy_log.md"
+   },
+   {
     "name": "Firmware that runs the policy",
     "url": "https://github.com/34fdsf232sa/MC02-Infantry"
    },
@@ -74,12 +82,26 @@
   "url": "https://github.com/521Azusa/infantry_vision",
   "cat": "vision/auto-aim",
   "also": [
-   "vision/energy-rune"
+   "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble packages for a Hikvision camera driver, YOLO plus light-bar armor detection, 9-state EKF tracking, fire control, power rune and serial link. Works without a model using classic detection, or without hardware from a rosbag.",
+  "desc": "ROS 2 Humble packages for a Hikvision camera, YOLO plus light-bar detection, 9-state EKF, fire control and serial link. You train the YOLO model yourself; classic detection is the fallback. Power rune code is a placeholder.",
   "season": 2027,
-  "lang": "zh"
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Architecture notes",
+    "url": "https://github.com/521Azusa/infantry_vision/blob/main/docs/architecture.md"
+   },
+   {
+    "name": "Serial protocol",
+    "url": "https://github.com/521Azusa/infantry_vision/blob/main/docs/serial_protocol.md"
+   },
+   {
+    "name": "Simulation guide",
+    "url": "https://github.com/521Azusa/infantry_vision/blob/main/docs/simulation.md"
+   }
+  ]
  },
  {
   "title": "Sensor_FOC: custom FOC driver firmware for the DJI M3508 motor",
@@ -87,8 +109,27 @@
   "url": "https://github.com/52Violet1314/SensorFOC_M3508",
   "cat": "electrical/motor-drivers",
   "kind": "code",
-  "desc": "FOC firmware for the M3508 on STM32F405 and STM32G431, plus a Simulink model. The G431 version runs a 10 kHz current loop and 1 kHz speed loop from a magnetic encoder. The sliding-mode observer is written but disabled.",
-  "lang": "zh"
+  "desc": "FOC firmware for the M3508 on an STM32F405 with CAN commands and fault protection, an STM32G474 EtherCAT project, and a Simulink model. The README's main version, on the STM32G431, is described but its folder does not open.",
+  "lang": "zh",
+  "access": "The STM32G431 firmware folder returns a 404 on GitHub",
+  "files": [
+   {
+    "name": "STM32F405 firmware",
+    "url": "https://github.com/52Violet1314/SensorFOC_M3508/tree/main/F405_M3508_FOC"
+   },
+   {
+    "name": "STM32G474 EtherCAT project",
+    "url": "https://github.com/52Violet1314/SensorFOC_M3508/tree/main/G474EtherCAT_FOC"
+   },
+   {
+    "name": "Simulink model folder",
+    "url": "https://github.com/52Violet1314/SensorFOC_M3508/tree/main/FOC_Simulation/FOC"
+   },
+   {
+    "name": "F405 CAN command examples (xlsx)",
+    "url": "https://github.com/52Violet1314/SensorFOC_M3508/blob/main/F405_M3508_FOC/CAN_Control_Commands.xlsx"
+   }
+  ]
  },
  {
   "title": "XTYF wheel-legged balancing robot simulation (ROS 2 Jazzy, Gazebo)",
