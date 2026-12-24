@@ -1,0 +1,203 @@
+[
+ {
+  "title": "Gravity compensation for a 6-axis custom controller (operator input arm)",
+  "orig": "【RM2026-自定义控制器重力补偿开源】山东科技大学-SmartRobot战队",
+  "url": "https://bbs.robomaster.com/article/1938243",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "STM32H723 firmware, raw logs, fitting script, 27-page report. The MCU visits 880 poses, each from both directions to reduce friction effects; Python fits trig terms with Ridge and Huber and exports C. Yaw axis sits on a 17.5 degree slope.",
+  "team": "SmartRobot (Shandong University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-SA 4.0 (report), MIT (code)",
+  "star": true,
+  "src": "bbs:1938243",
+  "files": [
+   {
+    "name": "Technical report (27-page PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f63fd81428b94b10b2e80d3bea7cb72f1786445225814/2026%E5%B9%B4%E5%B1%B1%E4%B8%9C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6SmartRobot%E6%88%98%E9%98%9F%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8E%A7%E5%88%B6%E5%99%A8%E9%87%8D%E5%8A%9B%E8%A1%A5%E5%81%BF%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Firmware, logs and fitting script (GitHub)",
+    "url": "https://github.com/Runzelee/open_master_controller"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cbe4e30a5a1e4921b7aaa36c0e4d8c461786376938304/real_video_h264.mp4"
+   },
+   {
+    "name": "Guangxi University method it builds on (forum post)",
+    "url": "https://bbs.robomaster.com/article/1883646"
+   }
+  ]
+ },
+ {
+  "title": "Engineer robot with two 7-axis arms: inverse kinematics and gravity compensation",
+  "orig": "【RM2026 北京理工大学 追梦战队 嵌入式/控制方向】仿人形七轴双臂机械臂控制技术开源",
+  "url": "https://bbs.robomaster.com/article/1941628",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "36-page report, core C++ and a MATLAB model for two 7-axis arms on Damiao motors. Pairs analytic shoulder-elbow-wrist IK with damped least squares. The IK headers (C++20, no Eigen) build alone; the rest depends on unreleased firmware.",
+  "team": "DreamChaser (Beijing Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (report), MIT (code)",
+  "src": "bbs:1941628",
+  "files": [
+   {
+    "name": "Control report (36-page PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/42648d02a50046d3b3d80be41614692a1787496681053/%E4%BB%BF%E4%BA%BA%E5%BD%A2%E4%B8%83%E8%BD%B4%E5%8F%8C%E8%87%82%E6%9C%BA%E6%A2%B0%E8%87%82%E6%8E%A7%E5%88%B6%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "C++ core code: IK, arm control, input router (GitHub)",
+    "url": "https://github.com/NomadJoeviolet/Double7RArm"
+   },
+   {
+    "name": "MATLAB arm model and IK check (GitHub)",
+    "url": "https://github.com/NomadJoeviolet/Double7RArmSim"
+   },
+   {
+    "name": "Inverse kinematics write-up (Feishu)",
+    "url": "https://my.feishu.cn/wiki/Cnjrwa7vWibzEykxFVuc63O8nbf"
+   },
+   {
+    "name": "Gravity compensation write-up (Feishu)",
+    "url": "https://my.feishu.cn/wiki/NBR0wrzq5im2Pukb0FvchLKxnYe"
+   },
+   {
+    "name": "Follow-up post: gravity compensation derived for any center of mass",
+    "url": "https://bbs.robomaster.com/article/1970715"
+   },
+   {
+    "name": "CAD of the robots (separate post)",
+    "url": "https://bbs.robomaster.com/article/1942225"
+   },
+   {
+    "name": "Video: dual-arm assembly run",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4058eafb6a4c487aa63ea3c1846393781787333421698/%E8%A3%85%E9%85%8D2%EF%BC%88fast%EF%BC%89.mp4"
+   }
+  ]
+ },
+ {
+  "title": "Engineer arm link-length study, 7-axis IK and gravity compensation",
+  "orig": "【RM2026-工程机器人嵌入式控制开源】华南农业大学 Taurus 战队",
+  "url": "https://bbs.robomaster.com/article/1969876",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/engineer"
+  ],
+  "kind": "code",
+  "desc": "MATLAB sweep that scores 6-axis link lengths against whole assembly moves, plus C for 7-axis analytic IK with joint 3 fixed (about 92 us on an STM32H723) and gravity compensation. 22-page report. Algorithm files only, not full firmware.",
+  "team": "Taurus (South China Agricultural University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "src": "bbs:1969876",
+  "files": [
+   {
+    "name": "Technical report (22-page PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f5fd2ec19da9417686823bedaa5f81ce1789624913504/%E5%8D%8E%E5%8D%97%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6Taurus%E6%88%98%E9%98%9F2026%E8%B5%9B%E5%AD%A3%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%8E%A7%E5%88%B6%E5%BC%80%E6%BA%90.pdf"
+   },
+   {
+    "name": "MATLAB and C code (GitHub)",
+    "url": "https://github.com/hurry-debugger/TaurusArm"
+   }
+  ]
+ },
+ {
+  "title": "Tuning a step-climbing engineer chassis with front tracks and sprung rear legs",
+  "orig": "【RM2026-工程高通底盘调试思路】大连理工大学-凌Bug战队",
+  "url": "https://bbs.robomaster.com/article/1971612",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "mechanical/chassis"
+  ],
+  "kind": "article",
+  "desc": "Control notes for a 200 mm step climb: cascaded pitch PID at 300 Hz, DM4340 rear legs with gas springs, track motor torque to time the leg retraction. Claims over 90% success and lists failure modes. The zip has 2025 leg math, not firmware.",
+  "team": "LingBUG (Dalian University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "src": "bbs:1971612",
+  "files": [
+   {
+    "name": "Chassis CAD, test videos and design report (separate post)",
+    "url": "https://bbs.robomaster.com/article/1969131"
+   },
+   {
+    "name": "2025 infantry leg linkage: MATLAB and Excel (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c7083be22d1f4406ab2d1978b969d8b41792822005885/data.zip"
+   }
+  ]
+ },
+ {
+  "title": "Step-climbing lifter control for an engineer chassis, with test log",
+  "orig": "【RM2026 北京理工大学 追梦战队 嵌入式方向】工程机器人上台阶机构电控方案与调试经验分享",
+  "url": "https://bbs.robomaster.com/article/2290114",
+  "cat": "embedded/chassis-control",
+  "kind": "article",
+  "desc": "Log of a linkage lifter that climbs one or two steps within 120 W. STM32G474 board, DM3519 wheels, two DM8009 lifters; lasers align, a timed dash triggers the lift. Unloaded prototype: 44 of 56 climbs; team claims ~100% after tuning.",
+  "team": "DreamChaser (Beijing Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "src": "bbs:2290114",
+  "files": [
+   {
+    "name": "Chassis development log (Feishu)",
+    "url": "https://my.feishu.cn/wiki/JrtdwaWaBiQ0FykzPo1cYuaEnlb"
+   },
+   {
+    "name": "Video: step climbing 1",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/845097c9283a46babe569933b4437ec31796213074289/%E4%B8%8A%E5%8F%B0%E9%98%B6%E8%A7%86%E9%A2%91.mp4"
+   },
+   {
+    "name": "Video: step climbing 2",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/25b255d96565479faa2175bdc7434c2e1796213094224/%E4%B8%8A%E5%8F%B0%E9%98%B6%E8%A7%86%E9%A2%912.mp4"
+   },
+   {
+    "name": "CAD of the robots (separate post)",
+    "url": "https://bbs.robomaster.com/article/1942225"
+   }
+  ]
+ },
+ {
+  "title": "Using the Keil AC6 compiler on CubeMX projects with FreeRTOS",
+  "orig": "Keil使用FreeRTOS后 AC6编译器适配指南",
+  "url": "https://bbs.robomaster.com/article/18268",
+  "cat": "embedded/tools",
+  "kind": "pdf",
+  "desc": "Fixes the errors AC6 gives once FreeRTOS is enabled: copy the GCC port files over the RVDS ones, then switch compilers. The author's STM32F407 chassis build went from 40 s on AC5 to 5 s. 4-page PDF with screenshots.",
+  "lang": "zh",
+  "src": "bbs:18268",
+  "files": [
+   {
+    "name": "Guide (4-page PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bbs-prod/88905e020cc449d4882c366910de4de9.pdf"
+   }
+  ]
+ },
+ {
+  "title": "How much the STM32H7 cache speeds up attitude estimation",
+  "orig": "【开源预告】通过STM32H7系列Cache加速陀螺仪解算",
+  "url": "https://bbs.robomaster.com/article/18269",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "One quaternion EKF timed in SystemView: 220-230 us on an STM32F407 at 168 MHz; on an STM32H723, 200-205 us at 480 MHz, 100-105 us with cache on, 93-95 us overclocked to 640 MHz. Timings only; the cache setup guide was promised for later.",
+  "lang": "zh",
+  "src": "bbs:18269",
+  "files": [
+   {
+    "name": "Attitude EKF code used in the test (GitHub)",
+    "url": "https://github.com/WangHongxi2001/RoboMaster-C-Board-INS-Example"
+   },
+   {
+    "name": "Same author: H7 RAM regions and which DMA can reach them (forum post)",
+    "url": "https://bbs.robomaster.com/article/55648"
+   }
+  ]
+ }
+]
