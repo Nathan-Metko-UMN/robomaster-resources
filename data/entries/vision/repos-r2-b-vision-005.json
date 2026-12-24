@@ -1,0 +1,194 @@
+[
+ {
+  "title": "Honglong auto-aim: reworked Tongji sp_vision_25 with TinyMPC planner",
+  "orig": "sp_vision_25-main-plus",
+  "url": "https://github.com/ZHT-1214/sp_vision_25-main-plus",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics",
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "C++ auto-aim, no ROS required: OpenVINO YOLO, whole-robot EKF with Mahalanobis gating, TinyMPC gimbal planning. Adds offline replay, a reprojection calibrator and a tuning guide. Claims 95%+ hits within 3 m on non-spinning targets.",
+  "team": "Honglong (Southwest Petroleum University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "files": [
+   {
+    "name": "Test video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV12zht6MEp3/?p=3"
+   },
+   {
+    "name": "Change notes",
+    "url": "https://github.com/ZHT-1214/sp_vision_25-main-plus/blob/main/readme_changes.md"
+   },
+   {
+    "name": "2026 match version (folder)",
+    "url": "https://github.com/ZHT-1214/sp_vision_25-main-plus/tree/main/%E8%87%AA%E7%9E%84%E4%BB%A3%E7%A0%81"
+   }
+  ]
+ },
+ {
+  "title": "Radar26: RM2026 radar station with three-stage YOLOv11 and height-layer mapping",
+  "orig": "Radar26 Final · 面向 RoboMaster 2026 赛季的全自动雷达视觉与决策辅助系统",
+  "url": "https://github.com/Nidhogg-max/Radar26",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python radar station for Hikrobot or USB cameras. Detects car, armor, then number; tracks with Kalman and Hungarian matching; maps three height layers. Predicts where hidden robots are, sends data over serial, has training scripts.",
+  "team": "NEXT-E",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "access": "README says to supply your own trained model files"
+ },
+ {
+  "title": "ONNX Runtime inference for SJTU's 2021 armor plate model",
+  "orig": "装甲板识别-----onnxruntime推理",
+  "url": "https://github.com/Liang-mt/yolov5_armor",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Single Python script that runs Shanghai Jiao Tong University's open-source 2021 armor detection model with ONNX Runtime. Runs on CPU by default; the author has not tested GPU. Model files and a test video are on Baidu Pan.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Model files (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1qtwrBaqnu3CHkI8d8YpqGA?pwd=0000",
+    "code": "0000"
+   },
+   {
+    "name": "Test video (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1QykXf3QvKQdGDIeRvCxdzw?pwd=0000",
+    "code": "0000"
+   }
+  ]
+ },
+ {
+  "title": "ARTINX RM2021 auto-aim with light-bar matching and SVM number recognition",
+  "orig": "Aimbot2021",
+  "url": "https://github.com/NERanger/aimbot-artinx2021",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "OpenCV armor detection with a pre-trained SVM for numbers, angle solving, a Daheng Galaxy USB3 camera driver and asynchronous serial to an STM32. Each module builds as a static library, with sample apps and setup docs.",
+  "team": "ARTINX (Southern University of Science and Technology)",
+  "season": 2021,
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "TARS_Go 2024 auto-aim based on Chen Jun's rm_auto_aim (ROS 2)",
+  "orig": "吉林大学Tars_Go战队2024赛季君瞄版代码",
+  "url": "https://github.com/TARSGO/JLURoboVision_JUN",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Jilin University's 2024 build on the open-source rm_auto_aim. ROS 2 packages cover armor detection from RGB or RGB-D, tracking with a spinning-target observer, interfaces and launch files. README is mostly the upstream one.",
+  "team": "TARS_Go (Jilin University)",
+  "season": 2024,
+  "lang": "both",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Upstream rm_auto_aim",
+    "url": "https://github.com/chenjunnn/rm_auto_aim"
+   }
+  ]
+ },
+ {
+  "title": "Texas A&M RoboMaster computer vision codebase (cv_dark)",
+  "orig": "cv_dark",
+  "url": "https://github.com/TAMU-Robomasters/cv_dark",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Auto-aim code for an NVIDIA Xavier, split into modeling, aiming and communication steps. Handles color and depth frames, plus IMU data from a D435i camera. Has a setup guide, boot scripts and SD-card cloning commands.",
+  "team": "Texas A&M RoboMaster (Texas A&M University)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Setup guide",
+    "url": "https://github.com/TAMU-Robomasters/cv_dark/blob/master/documentation/setup.md"
+   }
+  ]
+ },
+ {
+  "title": "PnX OpenCV C++ lessons with a light-bar detection exercise",
+  "orig": "OpenCV C++ 教案",
+  "url": "https://github.com/PnX-HKUSTGZ/opencv_cpp_HW",
+  "cat": "vision/tutorials",
+  "also": [
+   "learning/vision-courses"
+  ],
+  "kind": "course",
+  "desc": "Lesson notes with a CMake demo: image basics, video, color spaces, filtering, thresholds, Canny, contours and morphology. Ends with a light-bar detection exercise that pairs bars into armor plates.",
+  "team": "PnX (The Hong Kong University of Science and Technology, Guangzhou)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Previous year's detailed tutorial (Notion)",
+    "url": "https://sugary-honeycup-41c.notion.site/eca6035db1034f0a98fdbfbcce92cd86?v=57f3e63d063a457a9c109446eca8a0db&p=67daf03af7fd4bfd987d91c85be3a19e&pm=s"
+   }
+  ]
+ },
+ {
+  "title": "University of Alberta starter tutorials: computer vision and PID",
+  "orig": "Starter-code",
+  "url": "https://github.com/UofA-Robomasters/Starter-Code",
+  "cat": "learning/getting-started",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "course",
+  "desc": "New-member tutorials from 2017, mostly Jupyter notebooks: computer vision for the software team and PID control for the electrical team. Code is adapted from Udacity courses.",
+  "team": "UofA RoboMasters (University of Alberta)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Starter-Kit environment package",
+    "url": "https://github.com/UofA-Robomasters/Starter-Kit.git"
+   }
+  ]
+ },
+ {
+  "title": "Radish Cup line-following mecanum car: STM32F103 firmware and MaixCAM vision",
+  "orig": "RoboMaster 萝卜杯",
+  "url": "https://github.com/Wenjiajia3326/radish-cup",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "FreeRTOS firmware for a mecanum car that follows lines with grayscale sensors, picks a route from a number sign, handles a ring and stops at traffic lights. MaixCAM sends vision results over serial. Includes PC simulation tests.",
+  "lang": "zh",
+  "also": [
+   "embedded/chassis-control"
+  ]
+ },
+ {
+  "title": "STM32 HAL template for the RoboMaster C board, in a 2023 Robocon robot repo",
+  "orig": "2023年辽宁省大学生机器人大赛RoboCon-“沙排之王”-辽宁科技大学",
+  "url": "https://github.com/ZBYQAQ/2023-RoboCon-USTL-ZBY",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "Layered STM32F407 HAL project for Keil. README covers EKF attitude estimation, USB link to a mini PC, 500 Hz ballistic solving, and referee protocol V1.4 decoding with custom UI. Published for a provincial Robocon contest.",
+  "team": "University of Science and Technology Liaoning",
+  "season": 2023,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Quaternion notes.pdf",
+    "url": "https://github.com/ZBYQAQ/2023-RoboCon-USTL-ZBY/blob/main/Docs/Quaternion.pdf"
+   },
+   {
+    "name": "README.pdf",
+    "url": "https://github.com/ZBYQAQ/2023-RoboCon-USTL-ZBY/blob/main/README.pdf"
+   }
+  ]
+ }
+]
