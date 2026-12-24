@@ -1,0 +1,108 @@
+[
+ {
+  "title": "ROS 2 port of ICP lidar localization in a known map",
+  "orig": "icp_localization_ros2",
+  "url": "https://github.com/baiyeweiguang/icp_localization_ros2",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "C++ package that registers lidar scans against a .pcd map from a given initial pose. Odometry or IMU can fill in the pose between ICP steps. Ported from an ETH Zurich package by a RoboMaster sentry developer.",
+  "lang": "en",
+  "license": "BSD-3-Clause"
+ },
+ {
+  "title": "ROS 2 port of linefit lidar ground segmentation",
+  "orig": "linefit_ground_segmentation_ros2",
+  "url": "https://github.com/baiyeweiguang/linefit_ground_segmentation_ros2",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "Splits ground from obstacles in lidar point clouds using the Himmelsbach 2010 line-fit method. The C++ library also builds without ROS. To adapt it, set the input topic and the sensor mounting height.",
+  "lang": "en",
+  "license": "BSD-3-Clause"
+ },
+ {
+  "title": "T-DT 2026 sentry path planner in plain C++ (A* and minimum snap)",
+  "orig": "TDT哨兵导航前后端 (tdt-nav-kit)",
+  "url": "https://github.com/T-DT-Algorithm-2026/tdt-nav-kit",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Planning modules for 2D grid maps, no ROS needed: A*, kinodynamic A*, minimum-snap smoothing (closed form or OSQP). On the RMUC 2026 map with an AMD 7735H, A* averages 5.4 ms; smoothing averages 3.9 ms but peaks at 127 ms.",
+  "team": "T-DT (Northeastern University, China)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "A* and kinodynamic A* notes",
+    "url": "https://github.com/T-DT-Algorithm-2026/tdt-nav-kit/blob/main/doc/Astar.md"
+   },
+   {
+    "name": "Minimum snap notes",
+    "url": "https://github.com/T-DT-Algorithm-2026/tdt-nav-kit/blob/main/doc/MinimumSnap.md"
+   },
+   {
+    "name": "Usage guide",
+    "url": "https://github.com/T-DT-Algorithm-2026/tdt-nav-kit/blob/main/doc/Usage.md"
+   }
+  ]
+ },
+ {
+  "title": "PolarBear Gazebo simulator, development branch with RMUL 2026 field",
+  "orig": "pb2027_rmu_gazebo_simulator (dev/oyzy/rmul2026update)",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2027_rmu_gazebo_simulator/tree/dev/oyzy/rmul2026update",
+  "cat": "autonomy/simulation",
+  "kind": "code",
+  "desc": "Adds an RMUL 2026 world and STL to the 2024 and 2025 fields. Simulates chassis, gimbal and shooting on ROS 2 Humble and Gazebo Fortress. The README omits the 2026 world and clones a different repo, so check out this branch by hand.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2026
+ },
+ {
+  "title": "Adam team Bilibili channel (Qilu University of Technology)",
+  "orig": "齐鲁工业大学Adam战队",
+  "url": "https://space.bilibili.com/1475529374",
+  "cat": "media/channels",
+  "also": [
+   "teams/china-east"
+  ],
+  "kind": "website",
+  "desc": "Official team channel with about 275 videos, including RoboSouls simulator tutorials and campus contest footage.",
+  "team": "Adam (Qilu University of Technology)",
+  "lang": "zh"
+ },
+ {
+  "title": "Tongji SuperPower sentry design story, 2023 to 2025",
+  "url": "https://rezult-525.github.io/projects/sentry.html",
+  "cat": "mechanical/sentry",
+  "also": [
+   "mechanical/chassis"
+  ],
+  "kind": "article",
+  "desc": "Mechanical lead's account of the 2023, 2024 and 2025 sentries: in-house swerve chassis (called synchro-drive on the page), gimbal mass centered on the yaw axis to stop spin drift, five-camera ring. Renders and photos only, no CAD files.",
+  "team": "SuperPower (Tongji University)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "2025 season page",
+    "url": "https://rezult-525.github.io/projects/sentry2025.html"
+   }
+  ]
+ },
+ {
+  "title": "Tongji SuperPower 2024 infantry redesign",
+  "url": "https://rezult-525.github.io/projects/infantry.html",
+  "cat": "mechanical/infantry",
+  "also": [
+   "mechanical/chassis"
+  ],
+  "kind": "article",
+  "desc": "Replaces a 2019-era mecanum platform with a swerve drive (called synchro-drive on the page), cutting chassis weight about 45%. Magazine moved onto the yaw axis, gimbal inertia down over 40%. Spins at 0.3 s per turn within 100 W.",
+  "team": "SuperPower (Tongji University)",
+  "lang": "en",
+  "season": 2024
+ }
+]
