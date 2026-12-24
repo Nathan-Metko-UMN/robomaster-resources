@@ -1,0 +1,160 @@
+[
+ {
+  "title": "Semi-automatic energy unit assembly for the 2026 Engineer robot",
+  "orig": "【RM2026-工程上位机装配算法开源】香港科技大学ENTERPRIZE战队",
+  "url": "https://bbs.robomaster.com/article/1895855",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "embedded/engineer-control",
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Keypoint vision (YOLO26, LiteHRNet, PnP) finds the assembly station and planners move a six-axis arm; the driver does the insertion. Used in 2026 matches. ROS 2 and MuJoCo sim, training code, 45,400 synthetic images. No real-robot drivers.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2026,
+  "lang": "both",
+  "license": "MIT (code), CC BY 4.0 (dataset), AGPL-3.0 (weights), CC BY-NC-SA 4.0 (post)",
+  "files": [
+   {
+    "name": "GitHub source (guides mostly in English)",
+    "url": "https://github.com/hkustenterprize/RM2026-Engineer-Assembly-Algorithm"
+   },
+   {
+    "name": "Technical report, 25 pages (Chinese PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7215161b04e244e990db66a2604a53471782305635317/RM2026-Engineer-Assembly-Algorithm.pdf"
+   },
+   {
+    "name": "Synthetic image dataset",
+    "url": "https://huggingface.co/datasets/hkustenterprize/RM26_engineer_exchange"
+   },
+   {
+    "name": "Model weights (OpenVINO)",
+    "url": "https://huggingface.co/hkustenterprize/RM26_engineer_exchange_model"
+   },
+   {
+    "name": "Match footage",
+    "url": "https://www.bilibili.com/video/BV11fVB6WEj8"
+   }
+  ],
+  "src": "bbs:1895855"
+ },
+ {
+  "title": "A Practical Guide to Control Theory for robot competition students",
+  "orig": "更适合RM的控制理论",
+  "url": "https://bbs.robomaster.com/article/1883309",
+  "cat": "embedded/tutorials",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "pdf",
+  "desc": "143-page English PDF, also in Chinese: filters, motor models, PID, LQR, MPC, Kalman filters, sliding mode and tuning on real hardware, plus header-only C++ modules. Built from personal notes with AI help, then proofread by the author.",
+  "season": 2026,
+  "lang": "both",
+  "license": "MIT (repo), CC BY-NC-SA 4.0 (post)",
+  "files": [
+   {
+    "name": "English PDF",
+    "url": "https://liuskywalkerjskd.github.io/Control-Note/Control_Theory_Note.pdf"
+   },
+   {
+    "name": "Project site (English and Chinese)",
+    "url": "https://liuskywalkerjskd.github.io/Control-Note/"
+   },
+   {
+    "name": "GitHub source (LaTeX and C++)",
+    "url": "https://github.com/liuskywalkerjskd/Control-Note"
+   },
+   {
+    "name": "Chinese PDF",
+    "url": "https://liuskywalkerjskd.github.io/Control-Note/Control_Theory_Note_cn.pdf"
+   }
+  ],
+  "star": true,
+  "src": "bbs:1883309"
+ },
+ {
+  "title": "Douququ: RMUC 2026 win odds and bracket forecast site",
+  "orig": "[斗蛐蛐 - RoboMaster 胜率预测总控台] -- 华东理工大学起源战队",
+  "url": "https://bbs.robomaster.com/article/1884022",
+  "cat": "strategy/data",
+  "kind": "tool",
+  "desc": "Estimates match odds, regional advancement and title chances from Elo, TrueSkill2 and Monte Carlo runs. Team pages, a zoomable bracket, live and simulated modes. Site is in Chinese; the source uses Next.js and FastAPI.",
+  "team": "Origin (East China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0 (code), CC BY-NC-SA 4.0 (post)",
+  "files": [
+   {
+    "name": "Live site",
+    "url": "https://rm.ecustcic.com/"
+   },
+   {
+    "name": "GitHub source",
+    "url": "https://github.com/superg258/douququ"
+   }
+  ],
+  "src": "bbs:1884022"
+ },
+ {
+  "title": "Feishu task tracker with automatic reminders and a lab dashboard",
+  "orig": "连接飞书的一体化任务提醒及面板-任务管理系统",
+  "url": "https://bbs.robomaster.com/article/1884257",
+  "cat": "team-admin/project-management",
+  "also": [
+   "tools/team-software"
+  ],
+  "kind": "article",
+  "desc": "Step-by-step setup of a task form, four Feishu (Lark) automations that message the assignee, the group and the requester, and a PHP web board with rankings and GitHub data for a lab screen. Both PHP files are attached.",
+  "team": "YueLu (Hunan University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "index.php (dashboard page)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ae87b0ca06b24f758eb93cac71f749c01781327614350/index.php"
+   },
+   {
+    "name": "api.php (reads Feishu and GitHub)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f4d1da99621d4ef79d8f295a7c9a2fe51781327613621/api.php"
+   }
+  ],
+  "src": "bbs:1884257"
+ },
+ {
+  "title": "BOM Manager: electronic parts inventory tool with a chat bot",
+  "orig": "【库存管理系统】电子元器件管理",
+  "url": "https://bbs.robomaster.com/article/1884107",
+  "cat": "tools/team-software",
+  "kind": "tool",
+  "desc": "Python tool that loads Excel or CSV parts lists into SQLite, searches by type, value and package, and exports stock to Excel or CSV. Runs from a terminal or as a Feishu (Lark) bot. Optional LLM step merges duplicates. README in Chinese.",
+  "team": "Duang One (Hubei University of Education)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (post); repo states none",
+  "files": [
+   {
+    "name": "GitHub source",
+    "url": "https://github.com/diting146/bom-manager"
+   }
+  ],
+  "src": "bbs:1884107"
+ },
+ {
+  "title": "RMU 2025 roundtable 4: applying large language models (talk)",
+  "orig": "AI 专题分享——大语言模型应用",
+  "url": "https://www.bilibili.com/video/BV1zf93Y6Eyx",
+  "cat": "media/talks",
+  "kind": "video",
+  "desc": "74-minute recording on the official RoboMaster events channel, published in February 2025. Chinese audio, and the forum post has no slides. Two seasons old, so expect dated tool advice.",
+  "season": 2025,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Forum post (the AI contest it announces has ended)",
+    "url": "https://bbs.robomaster.com/article/555654"
+   }
+  ],
+  "src": "bbs:555654"
+ }
+]
