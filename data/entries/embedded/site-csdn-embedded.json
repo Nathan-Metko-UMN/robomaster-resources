@@ -1,0 +1,190 @@
+[
+ {
+  "title": "Swerve chassis code for GM6020 steering and M3508 drive",
+  "orig": "RoboMaster舵轮底盘代码分享",
+  "url": "https://blog.csdn.net/weixin_73037889/article/details/131052481",
+  "cat": "embedded/chassis-control",
+  "kind": "article",
+  "desc": "Shares code for a four-module swerve chassis with four GM6020 steering motors and four M3508 drive motors. Covers PID, CAN interrupt handling and steering offset initialization.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "BMI088 and IST8310 sensor drivers for the RoboMaster C board",
+  "orig": "【超详细】基于大疆RoboMaster开发板C型的BMI088数据读取",
+  "url": "https://blog.csdn.net/lmh_12138/article/details/128080929",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Two step-by-step posts for the STM32F407IGH6 C board: reading the BMI088 accelerometer and gyro over SPI, and the IST8310 magnetometer over I2C. Both cover CubeMX setup and the core driver functions.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract",
+  "files": [
+   {
+    "name": "IST8310 magnetometer post",
+    "url": "https://blog.csdn.net/lmh_12138/article/details/128163948"
+   }
+  ]
+ },
+ {
+  "title": "DT7 remote and DR16 receiver with the C board: DBUS decoding tutorial",
+  "orig": "Robomaster大疆遥控器DT7&DR16介绍与C型开发板通信教程",
+  "url": "https://blog.csdn.net/2302_80641606/article/details/141711957",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Introduces the DT7 remote and DR16 receiver, how to connect them and the DBUS protocol. Then sets up serial DMA receive in CubeMX, decodes the frame and shows the result for different switch and stick positions.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "DR16 DBUS receive on the C board with one circular DMA buffer",
+  "orig": "RoboMasterC型开发板接收大疆DT7遥控器＆DR16接收机DBUS通信协议：一种环形单缓冲区方案",
+  "url": "https://blog.csdn.net/daoshizym/article/details/163273980",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Receives DT7/DR16 remote data with a single circular DMA buffer that holds five 18-byte frames. The UART idle interrupt and the DMA NDTR register locate the latest frame, which is then copied out with memcpy.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "RoboMaster A board with HAL: M3508 PID control and DR16 remote input",
+  "orig": "大疆开发板A型基于HAL库驱动M3508直流无刷电机及PID控制",
+  "url": "https://blog.csdn.net/weixin_45502838/article/details/128584925",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Two CubeMX posts for the A board. The first sets up CAN for an M3508, turns on the 24 V output and runs PID, with tuning in STM32CubeMonitor or STMStudio. The second receives DT7/DR16 data on USART1 with DMA.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract",
+  "files": [
+   {
+    "name": "DT7/DR16 remote on the A board",
+    "url": "https://blog.csdn.net/weixin_45502838/article/details/128602677"
+   }
+  ]
+ },
+ {
+  "title": "Turning on the switched 24 V outputs of the RoboMaster A board",
+  "orig": "RoboMaster开发板A型24V输出电压开启",
+  "url": "https://blog.csdn.net/weixin_45850927/article/details/121391969",
+  "cat": "embedded/tutorials",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "article",
+  "desc": "Explains why the four outer power outputs on the A board read 0 V by default. Uses the schematic and source code to show how firmware switches them on.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "C610 ESC and M2006 as a servo: three-loop control on STM32F407",
+  "orig": "如何用Robomaster C610/820R电调组成伺服电机控制系统（附STM32F407源码实现及分析）",
+  "url": "https://blog.csdn.net/introver_t/article/details/80103041",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Builds a servo system from the C610 ESC and M2006 P36 gearmotor. Explains three-loop servo control and walks through an STM32F407 source implementation.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "HAL CAN driver files for M3508 and M2006 motors",
+  "orig": "分享一个大疆RoboMaster电机的CAN驱动库文件",
+  "url": "https://blog.csdn.net/2302_81255349/article/details/152140104",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Shares a CAN driver for M3508 and M2006 motors on CAN1 and CAN2. Tracks accumulated angle, calibrates the zero point and provides a PID control interface.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "RoboMaster firmware framework on RT-Thread, built module by module (6 parts)",
+  "orig": "基于 RT-Thread 的 RoboMaster 电控框架（一）",
+  "url": "https://blog.csdn.net/m0_59551305/article/details/132703224",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Six posts on building RoboMaster firmware with RT-Thread: a motor module, IST8310 and BMI088 drivers, Kalman attitude estimation with IMU temperature control, SBUS receive over DMA, and a message module for passing data between threads.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract",
+  "files": [
+   {
+    "name": "Part 2: IST8310 over I2C",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/132996267"
+   },
+   {
+    "name": "Part 3: BMI088 driver",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/132997800"
+   },
+   {
+    "name": "Part 4: attitude and IMU heating",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/132998963"
+   },
+   {
+    "name": "Part 5: SBUS with double-buffered DMA",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/134088948"
+   },
+   {
+    "name": "Part 6: messages between threads",
+    "url": "https://blog.csdn.net/m0_59551305/article/details/134091572"
+   }
+  ]
+ },
+ {
+  "title": "Custom client UI: packet building, CRC checks and testing order",
+  "orig": "Robomatser 画自定义UI界面",
+  "url": "https://blog.csdn.net/dbqwcl/article/details/115518917",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Notes on sending UI graphics: header and tail CRC, sender and receiver IDs, the rate limit and packet loss. Advises checking the referee server first, then the client. Written in April 2021, so check it against the current protocol.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Chassis control report: mecanum, swerve and omni kinematics with force and power control",
+  "orig": "底盘控制技术报告",
+  "url": "https://blog.csdn.net/2503_94100463/article/details/161659576",
+  "cat": "embedded/chassis-control",
+  "kind": "article",
+  "desc": "Derives velocity and torque equations for mecanum, swerve and omni chassis. Also covers coordinate frames, force compensation on slopes, power control and ramp planning.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ },
+ {
+  "title": "Gimbal-frame driving: chassis follow and spinning on a mecanum robot",
+  "orig": "Robomaster小陀螺",
+  "url": "https://blog.csdn.net/qq_38972634/article/details/117171454",
+  "cat": "embedded/chassis-control",
+  "kind": "article",
+  "desc": "Two short posts on motion relative to the gimbal. One splits the commanded speed into chassis axes using the yaw motor angle so the robot can spin while driving. The other makes a mecanum chassis follow the gimbal heading.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract",
+  "files": [
+   {
+    "name": "Mecanum chassis following the gimbal",
+    "url": "https://blog.csdn.net/qq_38972634/article/details/117049542"
+   }
+  ]
+ },
+ {
+  "title": "Damiao motors over CAN: message formats and MIT mode code",
+  "orig": "达妙电机CAN通信及实验",
+  "url": "https://blog.csdn.net/doudou2weiwei/article/details/147439518",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Collects the Damiao CAN message formats (standard frames at 1 Mbps) and shows the code to enable a motor, send MIT-mode commands and read feedback, followed by control experiments.",
+  "lang": "zh",
+  "access": "login may be needed; CSDN blocked our reader, details come from its search abstract"
+ }
+]
