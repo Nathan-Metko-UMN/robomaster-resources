@@ -1,0 +1,220 @@
+[
+ {
+  "title": "CAN and CAN FD bus load calculator with wiring notes",
+  "orig": "【RM2025-西南石油大学-铁人】CAN负载计算器和提高CAN总线利用率技巧分享",
+  "url": "https://bbs.robomaster.com/article/557395",
+  "cat": "electrical/communication",
+  "also": [
+   "tools/calculators"
+  ],
+  "kind": "tool",
+  "desc": "Computes bus load from frame size and rate, bit stuffing included. Excel and web versions, checked against XRobot data. Shows why 1 Mbps fits only 6 or 7 DJI motors at 1 kHz. Advises 60 ohm and under 80% load. Updated July 2026. In Chinese.",
+  "team": "ironSpirit (Southwest Petroleum University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT (web version)",
+  "files": [
+   {
+    "name": "Web calculator",
+    "url": "https://lc6464.github.io/CANbus-Load-Calculator/"
+   },
+   {
+    "name": "Web calculator source (GitHub)",
+    "url": "https://github.com/lc6464/CANbus-Load-Calculator"
+   },
+   {
+    "name": "Excel calculator (Excel 2019 or later)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/405e256403ed4a9fa781daaa271967b21783347334852/CAN%E8%B4%9F%E8%BD%BD%E8%AE%A1%E7%AE%97%E5%99%A8.xlsx"
+   },
+   {
+    "name": "Damiao test of termination resistors and CAN waveforms (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/60a058eb092243aeb62bcc550892b57f1768399534829/5.%20%E7%94%B5%E6%9C%BA%E4%B8%8A%E6%89%8B%E6%B5%81%E7%A8%8B%28%E4%BA%94%29-CAN%E6%80%BB%E7%BA%BF%E6%B3%A2%E5%BD%A2%E7%9A%84%E7%AE%80%E5%8D%95%E6%B5%8B%E8%AF%95.pdf"
+   },
+   {
+    "name": "XRobot CAN throughput measurements (in English)",
+    "url": "https://xrobot.work/en/docs/perf/perf-can"
+   }
+  ],
+  "star": true,
+  "src": "bbs:557395"
+ },
+ {
+  "title": "Supercapacitor module with an LT8708 analog control loop",
+  "orig": "模拟环路超级电容开源【RM2025-同济大学-SuperPower】LT8708方案",
+  "url": "https://bbs.robomaster.com/article/579219",
+  "cat": "electrical/supercapacitors",
+  "kind": "hardware",
+  "desc": "EasyEDA Pro schematics, PCBs and BOMs for a four-switch buck-boost board and its pack of 11 series 50 F cells. The analog loop runs even with no MCU fitted; an STM32F103 adds power control and CAN. 25 A continuous, 40 A peak. No firmware.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "files": [
+   {
+    "name": "GitHub repo (EasyEDA Pro projects and BOMs)",
+    "url": "https://github.com/WeltStalin/RM-SP-LT8708-SuperCapacitor"
+   }
+  ],
+  "src": "bbs:579219"
+ },
+ {
+  "title": "RM2024 Lite supercapacitor controller on STM32G431, with user manual",
+  "orig": "[开源]【RM2024超级电容控制板Lite「硬件篇」】桂林理工大学-群星战队",
+  "url": "https://bbs.robomaster.com/article/54930",
+  "cat": "electrical/supercapacitors",
+  "also": [
+   "electrical/design-skills"
+  ],
+  "kind": "hardware",
+  "desc": "KiCad files and a long write-up on part choice and layout for a 150 W half-bridge board, about 84 RMB. The manual lists CAN messages and fault lights. The author found design flaws and tells builders to use the later Plus board.",
+  "team": "Stellaris (Guilin University of Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "files": [
+   {
+    "name": "Plus board, the version to build",
+    "url": "https://bbs.robomaster.com/article/714505"
+   },
+   {
+    "name": "Lite user manual: CAN protocol, fault codes, troubleshooting",
+    "url": "https://bbs.robomaster.com/article/461626"
+   },
+   {
+    "name": "KiCad project (GitHub)",
+    "url": "https://github.com/DonotFreeze/RM-PCB-SuperCapControlBoard_Lite"
+   },
+   {
+    "name": "CubeMX firmware project (GitHub)",
+    "url": "https://github.com/DonotFreeze/RM-CODE-SuperCapControlBoard_Lite"
+   },
+   {
+    "name": "Control library for Lite and Plus (GitHub)",
+    "url": "https://github.com/DonotFreeze/RM-SuperCapCtrlLib"
+   },
+   {
+    "name": "Firmware code V1.1.2517 (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/16929f65fb004f1e9b467323377079901745724453136/SuperCapPowerBoard_G431_lite_V1_1_2517.zip"
+   },
+   {
+    "name": "3D model with wiring (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/07a8e68665c24f719bc8e36de289e6901745726667899/RM2024%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E6%A8%A1%E7%BB%84Lite%E6%A8%A1%E5%9E%8B%E6%96%87%E4%BB%B6%EF%BC%88%E5%8C%85%E5%90%AB%E8%B5%B0%E7%BA%BF%EF%BC%89.zip"
+   },
+   {
+    "name": "Author's docs site: Lite and Plus manuals, FAQ, capacitor tests",
+    "url": "https://donotfreeze.github.io/"
+   }
+  ],
+  "src": "bbs:54930"
+ },
+ {
+  "title": "DJI Matrice 4D battery in RoboMaster: protection limits and start-up faults",
+  "orig": "RM新电池使用时的若干问题",
+  "url": "https://bbs.robomaster.com/article/445445",
+  "cat": "electrical/power",
+  "kind": "article",
+  "desc": "Overcurrent trips at 85 A for 64 µs (official), or after about 10 s near 40 A (measured). In a series pair, the second pack will not start once the load draws current. Covers LED codes, supercap inrush and fixes such as soft-start boards.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "season": 2025,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Follow-up: soft-start schematic and why batteries burn out",
+    "url": "https://bbs.robomaster.com/article/715739"
+   },
+   {
+    "name": "Video: 35 A discharge for one minute",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cfac01d7d008471ca183d3a933f8983a1747497079872/VID_20250517235045.mp4"
+   }
+  ],
+  "src": "bbs:445445",
+  "also": [
+   "parts/batteries"
+  ]
+ },
+ {
+  "title": "Starting drones on Matrice 4D batteries by pre-charging the 48 V bus",
+  "orig": "【RM2025-空中机器人新电池（Matrice 4D电池）问题现象汇总与预充电使用方案分享】电子科技大学中山学院 RoboBraver战队",
+  "url": "https://bbs.robomaster.com/article/713695",
+  "cat": "electrical/power",
+  "also": [
+   "mechanical/drone"
+  ],
+  "kind": "article",
+  "desc": "Explains why Matrice 4D packs in series trip protection at power-on. The fix: feed the 48 V bus from two worn 6S packs, switch on the drone packs, then unplug the 6S ones. Flew 26.5 min at 13.25 kg. See the linked voltage-gap warning first.",
+  "team": "RoboBraver (University of Electronic Science and Technology of China, Zhongshan Institute)",
+  "season": 2025,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Warning from HIT Shenzhen: keep the pre-charge voltage gap under 2 V",
+    "url": "https://bbs.robomaster.com/article/715739"
+   },
+   {
+    "name": "Pre-charge procedure video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1B1dLYXEqK"
+   }
+  ],
+  "src": "bbs:713695"
+ },
+ {
+  "title": "TPS2491 soft-start board for Matrice 4D drone batteries",
+  "orig": "【RM2025-北方工业大学-DreamTeam战队-新电池缓启动】无人机缓启动模块开源",
+  "url": "https://bbs.robomaster.com/article/713234",
+  "cat": "electrical/power",
+  "also": [
+   "mechanical/drone"
+  ],
+  "kind": "hardware",
+  "desc": "EasyEDA Pro project: one board per battery plus a switch board for all four. A TPS2491 ramps up four parallel NTMFS5C628N MOSFETs so inrush does not trip the battery. No sense resistor, so no current limit. Prototype, about ten flights.",
+  "team": "DreamTeam (North China University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "EasyEDA Pro project (.epro)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ad144b6fda4d4e3985278bf3373cfb111744537597485/%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%BC%93%E5%90%AF%E5%8A%A8_2025-04-13.epro"
+   },
+   {
+    "name": "Circuit walkthrough by another team, with later fixes for MOSFET failures",
+    "url": "https://bbs.robomaster.com/article/813073"
+   }
+  ],
+  "src": "bbs:713234"
+ },
+ {
+  "title": "Guided dart control and power boards V2 with OpenMV and STM32G4",
+  "orig": "【RM2025-飞镖镖体飞控硬件V2.0开源】华南师范大学-PIONEER战队",
+  "url": "https://bbs.robomaster.com/article/714440",
+  "cat": "electrical/main-boards",
+  "also": [
+   "mechanical/dart",
+   "embedded/dart-drone-control"
+  ],
+  "kind": "hardware",
+  "desc": "Two stacked boards: OpenMV4 camera, STM32G4, IMU, 2S charging. V2 swaps 0402 parts for 0603 for easier soldering and adds a DAPLink and USB hub, meant to debug everything over one USB-C cable. Has a soldering guide, no flight results.",
+  "team": "PIONEER (South China Normal University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "GPL 3.0",
+  "files": [
+   {
+    "name": "V2 project on OSHWHub",
+    "url": "https://oshwhub.com/tan7s/vc-vison-control-v2-0"
+   },
+   {
+    "name": "V1 project on OSHWHub",
+    "url": "https://oshwhub.com/tan7s/openmv-stm32g431-dual-controller-open"
+   },
+   {
+    "name": "V1 post with the design reasoning",
+    "url": "https://bbs.robomaster.com/article/713285"
+   },
+   {
+    "name": "ESP32-S3 wireless DAPLink it builds on",
+    "url": "https://oshwhub.com/ylj2000/dap_hs_esp_open"
+   }
+  ],
+  "src": "bbs:714440"
+ }
+]
