@@ -1,26 +1,11 @@
 [
  {
-  "title": "Illini RoboMaster 2022 embedded firmware",
-  "orig": "iRM_Embedded_2022",
-  "url": "https://github.com/illini-robomaster/iRM_Embedded_2022",
-  "cat": "embedded/robot-code",
-  "also": [
-   "teams/north-america"
-  ],
-  "kind": "code",
-  "desc": "Robot firmware built with CMake and the ARM GCC toolchain on Linux or Mac. Has board, shared, vehicle and example folders. English README covers flashing with stlink, gdb debugging through OpenOCD, Doxygen docs and clang-format checks.",
-  "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
-  "season": 2022,
-  "lang": "en",
-  "license": "GPL-3.0"
- },
- {
   "title": "M3508 motor position loop based on DJI's CAN example",
   "orig": "m3508_position_loop-",
   "url": "https://github.com/mxyxbb/m3508_position_loop-",
   "cat": "embedded/drivers",
   "kind": "code",
-  "desc": "Simple closed-loop position control for the M3508 motor, made by modifying DJI's CAN example code. Uses cascaded PID with current as the inner loop. Includes the CubeMX file and Keil MDK project; there is no README.",
+  "desc": "Simple closed-loop position control for the M3508 motor, made by modifying DJI's CAN example code. Cascaded PID with a current inner loop; the author calls the outer loop a voltage loop. CubeMX and Keil MDK projects, no README.",
   "lang": "zh"
  },
  {
@@ -32,7 +17,7 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "code",
-  "desc": "Derives four ballistic models: plain parabola, horizontal-only drag, two-axis drag and fourth-order Runge-Kutta. Says when to use each one. Comes with C++ code and a Python script, solve_k1.py, named for the drag coefficient k1.",
+  "desc": "Derives four ballistic models (parabola, horizontal drag, two-axis drag, Runge-Kutta) and says when to use each. C++ solver plus a Python script that computes the 42 mm drag coefficient and lists reference values for 17 and 42 mm.",
   "lang": "zh",
   "license": "MIT",
   "files": [
@@ -55,7 +40,7 @@
    "embedded/engineer-control"
   ],
   "kind": "code",
-  "desc": "Raspberry Pi Python script reads pose from an Intel RealSense tracking camera plus GPIO buttons, then packs velocity, roll, pitch and yaw into a 30-byte referee system frame (command 0x0302). A C++ UDP-to-UART program is included.",
+  "desc": "Raspberry Pi script reads pose from a RealSense tracking camera and GPIO buttons, and packs velocity, roll, pitch and yaw into a 30-byte payload (command 0x0302). A C++ program adds the CRCs and sends the 39-byte frame over UART.",
   "team": "Changkong Yufeng (Nanjing University of Aeronautics and Astronautics)",
   "season": 2023,
   "lang": "zh",
@@ -63,6 +48,10 @@
    {
     "name": "main.py",
     "url": "https://raw.githubusercontent.com/AbabalaT/robomaster_custom_controller/HEAD/main.py"
+   },
+   {
+    "name": "udp2uart.cpp",
+    "url": "https://github.com/AbabalaT/robomaster_custom_controller/blob/main/udp2uart.cpp"
    }
   ]
  }
