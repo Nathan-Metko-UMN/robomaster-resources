@@ -1,14 +1,15 @@
 [
  {
-  "title": "DJI M3508I motor: RS485 protocol, C driver and adapter board",
+  "title": "RS485 protocol, C driver and adapter board for the DJI M3508I motor (S1 and EP)",
   "orig": "M3508I RS485 Protocol",
   "url": "https://github.com/ChenYehuiCN/m3508i",
   "cat": "embedded/drivers",
   "also": [
+   "s1-ep/hacks",
    "electrical/communication"
   ],
   "kind": "code",
-  "desc": "C code that sends speed commands to up to four M3508I motors at 921600 baud and parses the replies, worked out by reverse engineering. Includes an STM32F407 example and an RS485 adapter PCB. Current and temperature stay as raw counts.",
+  "desc": "Sets the speed of up to four M3508I motors over RS485 at 921600 baud and reads back speed, angle and voltage, using a reverse-engineered protocol. Has an STM32F407 example and adapter PCB. The parser skips current and temperature.",
   "lang": "both",
   "license": "MIT",
   "files": [
@@ -69,7 +70,7 @@
    "embedded/frameworks"
   ],
   "kind": "code",
-  "desc": "Gimbal, chassis, shooter and referee UI control in C++, looping at 1 kHz on the onboard PC while a C board bridges CAN over USB. Has configs for two infantry, a dual-yaw sentry and a hero. The README still marks it as under construction.",
+  "desc": "Gimbal, chassis, shooter and referee UI control in C++, looping at 1 kHz on the onboard PC while C boards bridge CAN over USB. Has configs for two infantry (one dual-yaw), a dual-yaw sentry and a hero. Still marked as under construction.",
   "team": "JinGang (Hebei Normal University)",
   "season": 2026,
   "lang": "zh",
@@ -107,7 +108,7 @@
   "url": "https://github.com/SYi777/Bubing_RMUL",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "Keil and FreeRTOS projects for two STM32F407 boards on a gooseneck-feed infantry: motor-model power limiting, EKF attitude, vision link over CAN, referee UI. Power cap is hard-coded at 113 W and the heat check is commented out. No README.",
+  "desc": "Keil and FreeRTOS projects for two STM32F407 boards on a gooseneck-feed infantry: motor-model power limiting, EKF attitude, vision link over CAN or UART, referee UI. Power cap is fixed at 113 W and barrel heat is not limited. No setup docs.",
   "team": "Zhuyan (Beijing University of Posts and Telecommunications)",
   "season": 2026,
   "lang": "zh",
@@ -172,7 +173,7 @@
   "src": "gh:PennState-RoboX/DJI-Development-Board-C-Examples-"
  },
  {
-  "title": "C++ library to control a RoboMaster robot over its CAN bus",
+  "title": "C++ library to control a RoboMaster S1 or EP over its CAN bus",
   "orig": "Robomaster",
   "url": "https://github.com/Vinx7a/robomaster",
   "cat": "s1-ep/sdk",
@@ -201,7 +202,7 @@
   "url": "https://github.com/83417291HLF/Cybergear-Mechanical-DOG",
   "cat": "embedded/drivers",
   "kind": "code",
-  "desc": "Keil firmware for the STM32F427 A board driving eight CyberGear motors on two CAN buses, with SBUS input, IMU leg-height correction and five-bar leg IK. SolidWorks parts included. Built for ROBOCON 2026; the author lists unfixed bugs.",
+  "desc": "Keil firmware for the STM32F427 A board: eight CyberGear motors on two CAN buses, SBUS input, five-bar leg IK, IMU height correction. SolidWorks parts included. Built for ROBOCON 2026. Known open bugs include a faulty signal-loss stop.",
   "lang": "zh",
   "files": [
    {
@@ -233,7 +234,10 @@
     "url": "https://kcnfo2tfrrb7.feishu.cn/wiki/U4KuwxTH0iZ5T7kToc3cJodHn8d"
    }
   ],
-  "src": "gh:83417291HLF/Cybergear-Mechanical-DOG"
+  "src": "gh:83417291HLF/Cybergear-Mechanical-DOG",
+  "also": [
+   "embedded/robot-code"
+  ]
  },
  {
   "title": "BMI088 attitude estimation on RT-Thread for the DJI C board",
@@ -241,7 +245,7 @@
   "url": "https://github.com/Fredie06/RM_IMU_BMI088",
   "cat": "embedded/state-estimation",
   "kind": "code",
-  "desc": "Drop-in main.c for the RT-Thread C board BSP: reads the BMI088 over SPI, runs a Mahony filter (the README calls it Madgwick) or a complementary filter, and streams angles to VOFA+. The sensor is read only about every 50 ms.",
+  "desc": "Drop-in main.c for the RT-Thread C board BSP: reads the BMI088 over SPI, runs a Mahony filter (the README calls it Madgwick) or a complementary filter, and streams angles to VOFA+. The 200 Hz filter only gets new samples about every 50 ms.",
   "lang": "zh",
   "license": "MIT",
   "files": [
@@ -266,11 +270,15 @@
   "url": "https://github.com/TUT-Robomaster/Robomaster2021-Firmware",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "RT-Thread board support for the STM32F427 A board, extended with DBUS remote input, CAN motor feedback, and basic PID for a mecanum chassis and gimbal. Keil and IAR projects included. Stops there: no IMU, referee or firing code.",
+  "desc": "RT-Thread support for the STM32F427 A board plus DBUS remote input, CAN motor feedback, and PID for a mecanum chassis and gimbal. Keil and IAR projects. No IMU, referee or firing code; the team's later FreeRTOS code adds the last two.",
   "season": 2021,
   "lang": "zh",
   "license": "GPL-3.0",
   "files": [
+   {
+    "name": "Team's later FreeRTOS infantry firmware (April 2021)",
+    "url": "https://github.com/TUT-Robomaster/TUT-Robomaster-ElectronicControl"
+   },
    {
     "name": "RT-Thread's own A board BSP",
     "url": "https://github.com/RT-Thread/rt-thread/tree/master/bsp/stm32/stm32f427-robomaster-a"
