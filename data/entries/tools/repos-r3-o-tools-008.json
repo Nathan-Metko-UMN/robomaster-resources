@@ -1,0 +1,128 @@
+[
+ {
+  "title": "Meta-ROS documentation: running robot control on ROS 2 instead of an STM32",
+  "url": "https://meta-team.github.io/Meta-ROS-Wiki/",
+  "cat": "community/wikis",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "wiki",
+  "desc": "Docs for Meta-ROS, a ROS 2 Humble rewrite of the STM32/ChibiOS Meta-Embedded code for Linux with an RT kernel. Pages on mini PC setup, CAN motors, BRITER encoders, an AHRS driver, and gimbal and omni chassis controllers. Last updated 2024.",
+  "team": "Meta (ZJU-UIUC Institute)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Wiki source repo",
+    "url": "https://github.com/Meta-Team/Meta-ROS-Wiki"
+   }
+  ]
+ },
+ {
+  "title": "Meta-Terminal: MATLAB serial app for gimbal and chassis PID tuning",
+  "orig": "Meta Terminal",
+  "url": "https://github.com/Meta-Team/Meta-Terminal",
+  "cat": "tools/debugging",
+  "kind": "tool",
+  "desc": "MATLAB App Designer app (2018b or later) that talks to robot firmware over a serial shell. Runs timed angle, speed or current targets, plots target against actual, shows error statistics and draws AHRS attitude. Archived in 2020.",
+  "team": "Meta (ZJU-UIUC Institute)",
+  "lang": "zh"
+ },
+ {
+  "title": "LoopMaster: live variable scope for ARM MCUs over SWD",
+  "orig": "LoopMaster",
+  "url": "https://github.com/njupt-robomasters/LoopMaster",
+  "cat": "tools/debugging",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "tool",
+  "desc": "Python GUI that reads variables from a running Cortex-M chip through a CMSIS-DAP/DAPLink probe and plots them at preset rates of 1 to 1000 Hz. Parses ELF/AXF symbols, expands structs and exports CSV. Uses pyOCD and PySide6.",
+  "team": "Potential (Nanjing University of Posts and Telecommunications)",
+  "lang": "zh"
+ },
+ {
+  "title": "C source rebuilt from the RoboMaster C board AHRS.lib attitude library",
+  "orig": "C板 AHRS.lib姿态解算库反编译",
+  "url": "https://github.com/nuaa-rm/mcu_ahrs",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "Plain C99 version of the closed AHRS.lib, rebuilt from its ARM disassembly with the same public API. Quaternion filter with gyro integration and accelerometer correction; magnetometer sets only the initial yaw. Needs no CMSIS.",
+  "team": "ChangKongYuFeng (Nanjing University of Aeronautics and Astronautics)",
+  "lang": "zh"
+ },
+ {
+  "title": "rclgd: Godot plugin for ROS 2 topics, TF2 and camera images",
+  "orig": "一个将ros2与godot连接起来的godot插件",
+  "url": "https://github.com/nuaa-rm/rclgd",
+  "cat": "autonomy/simulation",
+  "also": [
+   "tools/other"
+  ],
+  "kind": "code",
+  "desc": "C++ extension that adds ROS 2 nodes to a Godot scene. Supports publishers and subscribers for custom topics, a TF2 publisher, and an image publisher with camera intrinsics. The authors say some bugs remain.",
+  "team": "ChangKongYuFeng (Nanjing University of Aeronautics and Astronautics)",
+  "lang": "zh",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "NYU Ultraviolet shell scripts for Jetson vision computers",
+  "url": "https://github.com/NYU-Robomaster-Ultraviolet/jetson-scripts",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Shell scripts shared by the computer vision team, in three folders: auto run, code deployment and code integration. Each folder is meant to have its own README. Last updated in December 2022.",
+  "team": "Ultraviolet (New York University)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Team notes (Google Doc)",
+    "url": "https://docs.google.com/document/d/1AWXs5UwTlgPBKBUTwzIPU5BJA5jCB5y6RElMTnKTInU/edit?usp=sharing"
+   }
+  ]
+ },
+ {
+  "title": "Motor CAN debugging skill and notes for AI coding assistants",
+  "orig": "Motor CAN Debug Skill",
+  "url": "https://github.com/NYUSH-Robotics-Club/motor-can-debug",
+  "cat": "tools/debugging",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "tool",
+  "desc": "SKILL.md package for Codex and similar assistants. Covers CAN motor checks through ST-Link RTT on the RoboMaster C board, or a USB-CAN adapter to Damiao motors, plus a fault-finding guide. Tested mainly on the DM-J3507-2EC.",
+  "team": "NYUSH Robotics Club (NYU Shanghai)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Fault-finding guide",
+    "url": "https://github.com/NYUSH-Robotics-Club/motor-can-debug/blob/main/references/troubleshooting.md"
+   },
+   {
+    "name": "C board firmware (Diagnosis branch)",
+    "url": "https://github.com/NYUSH-Robotics-Club/rm-cboard-control/tree/Diagnosis"
+   },
+   {
+    "name": "Damiao motor SDK",
+    "url": "https://github.com/dmBots/motor-sdk"
+   }
+  ]
+ },
+ {
+  "title": "NYU Shanghai Robotics Club technical docs (RoboMaster and VEX)",
+  "url": "https://github.com/NYUSH-Robotics-Club/nyush-robotics-docs",
+  "cat": "community/wikis",
+  "kind": "wiki",
+  "desc": "Source of the club's documentation site, with separate RoboMaster and VEX sections. Chinese is the main version and an English version is derived from it. Builds locally with npm. Last updated in February 2026.",
+  "team": "NYUSH Robotics Club (NYU Shanghai)",
+  "lang": "both",
+  "files": [
+   {
+    "name": "RoboMaster section (Chinese)",
+    "url": "https://github.com/NYUSH-Robotics-Club/nyush-robotics-docs/tree/main/docs/zh/robomaster"
+   },
+   {
+    "name": "English docs folder",
+    "url": "https://github.com/NYUSH-Robotics-Club/nyush-robotics-docs/tree/main/docs/en"
+   }
+  ]
+ }
+]

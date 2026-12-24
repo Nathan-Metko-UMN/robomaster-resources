@@ -1,0 +1,509 @@
+[
+ {
+  "title": "RCIA-vision blog series: a ROS 2 auto-aim stack explained package by package",
+  "orig": "RCIA-vision 全景：一套 RoboMaster 自瞄系统的三年",
+  "url": "https://acmex-cosmos.github.io/blog/rcia-vision-overview/",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Overview and index of about 20 posts on a ten-package, 11,000-line C++ stack: light-bar pairing, ONNX digit classifier, Ceres yaw refinement, 9-state EKF, ballistics, serial link and a UE5 digital twin. Code is on GitHub.",
+  "team": "RCIA (Shenzhen Polytechnic University)",
+  "lang": "zh",
+  "license": "MIT (code repo)",
+  "star": true,
+  "season": 2025,
+  "files": [
+   {
+    "name": "Code: RCIA-Vision-2025",
+    "url": "https://github.com/AcmeX-Cosmos/RCIA-Vision-2025"
+   },
+   {
+    "name": "Serial protocol and double buffer",
+    "url": "https://acmex-cosmos.github.io/blog/serial-protocol-double-buffer/"
+   },
+   {
+    "name": "Component containers and zero copy",
+    "url": "https://acmex-cosmos.github.io/blog/ros2-component-container-zerocopy/"
+   },
+   {
+    "name": "9-state EKF tracker",
+    "url": "https://acmex-cosmos.github.io/blog/ekf9-spintop-tracker"
+   },
+   {
+    "name": "PnP plus reduced bundle adjustment",
+    "url": "https://acmex-cosmos.github.io/blog/pnp-ba-yaw-refine"
+   },
+   {
+    "name": "Ballistics (RK4 and Ceres)",
+    "url": "https://acmex-cosmos.github.io/blog/ballistic-rk4-ceres"
+   }
+  ]
+ },
+ {
+  "title": "Live auto-aim tuning with Foxglove and ROS 2 parameter callbacks",
+  "orig": "Foxglove 在线调参：把 ROS2 参数回调接进比赛现场",
+  "url": "https://acmex-cosmos.github.io/blog/foxglove-dynamic-params/",
+  "cat": "tools/debugging",
+  "kind": "article",
+  "desc": "Uses foxglove_bridge to change thresholds from a slider during match setup instead of restarting nodes. Shows 3D markers for checking the EKF, parameter validation callbacks, and the cost of reading parameters every frame.",
+  "team": "RCIA (Shenzhen Polytechnic University)",
+  "lang": "zh",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Code: RCIA-Vision-2025",
+    "url": "https://github.com/AcmeX-Cosmos/RCIA-Vision-2025"
+   }
+  ]
+ },
+ {
+  "title": "Heartbeat watchdog that restarts a ROS 2 vision stack through tmux",
+  "orig": "心跳看门狗：用 tmux 让视觉节点自己爬起来",
+  "url": "https://acmex-cosmos.github.io/blog/guard-dog-heartbeat-tmux/",
+  "cat": "tools/debugging",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "A separate process checks a heartbeat every 250 ms and restarts the whole vision chain in tmux after 5 s of silence. Explains why the heartbeat sits on the last node, how the timeout was picked, and a flaw in the self-restart logic.",
+  "team": "RCIA (Shenzhen Polytechnic University)",
+  "lang": "zh",
+  "season": 2025
+ },
+ {
+  "title": "Huaray industrial camera driver for ROS 2 with reconnect handling",
+  "orig": "华睿工业相机 ROS2 驱动：回调采图与断线自愈",
+  "url": "https://acmex-cosmos.github.io/blog/huaray-camera-ros2-driver/",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "article",
+  "desc": "Wraps the Huaray IMV SDK frame callback in an image_transport publisher at 1280x1024. Covers sensor-data QoS, keeping only the latest frame, Bayer conversion with row padding, and timed reconnect after the camera drops out.",
+  "team": "RCIA (Shenzhen Polytechnic University)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Code: RCIA-Vision-2025",
+    "url": "https://github.com/AcmeX-Cosmos/RCIA-Vision-2025"
+   }
+  ]
+ },
+ {
+  "title": "Hikvision industrial camera driver for ROS 2 (SMBU PolarBear)",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/hik_camera_ros2_driver",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 node that publishes image and camera_info from Hikvision cameras. The SDK ships in the repo. Exposure, gain, frame rate (165 Hz default), pixel format, ADC bit depth and QoS are all parameters.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "MindVision and Daheng USB3 camera drivers for ROS 2 (RoboMaster-OSS)",
+  "url": "https://github.com/robomaster-oss/rmoss_mindvision_driver",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "code",
+  "desc": "Two sister ROS 2 Humble packages that plug MindVision and Daheng USB 3.0 industrial cameras into the rmoss_cam interface. Each has a launch file and YAML camera settings. The MindVision repo needs git-lfs.",
+  "team": "RoboMaster-OSS",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Daheng driver",
+    "url": "https://github.com/robomaster-oss/rmoss_daheng_driver"
+   }
+  ]
+ },
+ {
+  "title": "Daheng Galaxy camera driver for ROS 2 Humble (BreCaspian)",
+  "url": "https://github.com/BreCaspian/Galaxy-Camera-ROS2",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "code",
+  "desc": "Sets up a Daheng camera through the official Galaxy SDK, converts the Bayer stream to color, and publishes synchronized image_raw and camera_info. Settings and the calibration file live in YAML. Shown with a MER-139-210U3C.",
+  "lang": "en",
+  "license": "GPL-3.0"
+ },
+ {
+  "title": "Daheng Galaxy camera driver made as a drop-in for rm_vision",
+  "url": "https://github.com/TARSGO/rm_vision_ros2_galaxy_camera",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "ROS 2 package that lets rm_vision run on Daheng Galaxy USB 3.0 cameras. Based on the Hikvision package from rm_vision and enabled by changing one value in launch_params.yaml. The authors call it experimental and not well tested.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "TRTInferX: TensorRT inference engine for YOLOv11",
+  "url": "https://github.com/BreCaspian/TRTInferX",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "code",
+  "desc": "C++ and CUDA engine for YOLOv11 detection with FP16 and INT8, static or dynamic batches, and NMS inside or outside the model. Built for radar station and anti-drone laser tracking. About 302 FPS on an RTX 3060 Laptop.",
+  "team": "HORIZON (North China University of Science and Technology)",
+  "lang": "both",
+  "license": "AGPL-3.0",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/BreCaspian/TRTInferX/blob/main/README_EN.md"
+   },
+   {
+    "name": "Performance report",
+    "url": "https://github.com/BreCaspian/TRTInferX/blob/main/docs/PerformanceReport.md"
+   }
+  ]
+ },
+ {
+  "title": "Auto-aim port from Intel OpenVINO to Jetson Orin Nano with TensorRT",
+  "orig": "SP Vision Jetson YOLO11 自瞄系统",
+  "url": "https://github.com/Wsolitary/rm-jetson-auto-aim",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Moves an SP Vision based auto-aim from an Intel NUC to a Jetson Orin Nano 8 GB on JetPack 6. Runs YOLO11s-Pose in TensorRT FP16 with CUDA preprocessing, then PnP, EKF and fire gating. Model weights are not included.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "Armor plate detection on a CPU with OpenVINO: train, convert, deploy",
+  "orig": "[CPU+目标检测+100FPS] openvino遇上robomaster自瞄（开源模型）",
+  "url": "https://github.com/Len-Li/openvino-robomaster",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "article",
+  "desc": "Walkthrough from training an SSD MobileNet with the TensorFlow Object Detection API to OpenVINO conversion and running in Python or C++. Reports over 100 FPS at 400x300 on an i5-8250U. Tool versions date from 2020.",
+  "team": "Ling Bug (Dalian University of Technology)",
+  "lang": "zh",
+  "season": 2020,
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/7325"
+   },
+   {
+    "name": "CSDN version",
+    "url": "https://blog.csdn.net/weixin_42089190/article/details/106835108"
+   },
+   {
+    "name": "Bilibili video",
+    "url": "https://www.bilibili.com/video/BV1fC4y1s7dt"
+   }
+  ]
+ },
+ {
+  "title": "YOLO26-pose armor keypoints: training, ONNX, C++ inference and ROS 2 node",
+  "orig": "RM 装甲板视觉：从 YOLO 训练到 C++ / ROS2 部署",
+  "url": "https://github.com/taozibb23/rm-armor-vision",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Learning project with hand-written letterbox, decoding and NMS on onnxruntime, plus a ROS 2 image node and three write-ups of the problems met. Box mAP50 is 0.842; CPU inference in ROS 2 falls to a few Hz.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Write-ups (docs folder)",
+    "url": "https://github.com/taozibb23/rm-armor-vision/tree/main/docs"
+   },
+   {
+    "name": "CSDN: C++ inference",
+    "url": "https://blog.csdn.net/2604_96052374/article/details/164992742"
+   },
+   {
+    "name": "CSDN: training",
+    "url": "https://blog.csdn.net/2604_96052374/article/details/165122893"
+   },
+   {
+    "name": "CSDN: ROS 2 integration",
+    "url": "https://blog.csdn.net/2604_96052374/article/details/165356050"
+   }
+  ]
+ },
+ {
+  "title": "HNU Yuelu vision operations manual: mini PC setup to auto-aim in ROS 2",
+  "orig": "湖南大学robomaster跃鹿战队视觉运维手册",
+  "url": "https://gitee.com/kai-waang/hnurm_vision",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "README is a setup manual: scripts for ROS 2 Humble and Hikvision MVS, NoMachine remote access, autostart, serial permissions and camera calibration. Code covers serial, camera, detection and prediction, with dual-gimbal support.",
+  "team": "Yuelu (Hunan University)",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "rm_vision Docker images, including an Arm64 build for Jetson Xavier",
+  "url": "https://hub.docker.com/r/lihanchen2004/rm_vision",
+  "cat": "vision/deployment",
+  "kind": "tool",
+  "desc": "Arm64 image of SMBU PolarBear's modified rm_vision on ROS 2 Humble, tested on an Nvidia Xavier, with its Dockerfile. A second image documents development and auto-restart run containers. Both are about 3 years old.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "lang": "both",
+  "files": [
+   {
+    "name": "Second rm_vision image (fateryu)",
+    "url": "https://hub.docker.com/r/fateryu/rm_vision"
+   },
+   {
+    "name": "Upstream rm_vision archive",
+    "url": "https://github.com/rm-vision-archive/rm_vision"
+   }
+  ]
+ },
+ {
+  "title": "Deploying rm_vision auto-aim step by step (Zhuxi algorithm group tutorials)",
+  "orig": "君佬rm_vision装甲板自瞄项目移植部署（视觉部分）（逐曦战队算法组实战教程2）",
+  "url": "https://blog.csdn.net/gen_tic/article/details/136655264",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Installs and runs rm_vision on Ubuntu: ROS 2 setup, Hikvision camera driver, auto-aim, Unity simulation and Foxglove visualization. Sister posts cover SVM digit recognition and a C++ serial library for Windows.",
+  "team": "Zhuxi (Xiangtan University)",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed",
+  "season": 2024,
+  "files": [
+   {
+    "name": "SVM digit recognition in C++",
+    "url": "https://blog.csdn.net/gen_tic/article/details/135934066"
+   },
+   {
+    "name": "Windows C++ serial library",
+    "url": "https://blog.csdn.net/gen_tic/article/details/137630394"
+   }
+  ]
+ },
+ {
+  "title": "High-speed serial link module for ROS 2 with resync and auto-reconnect",
+  "orig": "Robomaster串口通信技术报告",
+  "url": "https://blog.csdn.net/2402_87862217/article/details/153522326",
+  "cat": "electrical/communication",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "article",
+  "desc": "Technical report on a RoboMaster serial module: a V2 protocol with ring-buffer stream parsing, 921600 baud and up, resync after lost frames, routing by ID, automatic reconnect and ROS topic interfaces.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed"
+ },
+ {
+  "title": "RoboMaster vision tutorial series, parts 0 to 11",
+  "orig": "RoboMaster视觉教程（0）绪论",
+  "url": "https://blog.csdn.net/u010750137/article/details/90698203",
+  "cat": "vision/tutorials",
+  "kind": "article",
+  "desc": "2019 beginner series by a graduating member: camera choice and exposure, Manifold setup, program structure, armor detection, serial framing with a Qt serial tool, and target prediction. Refers to Southeast University's open code.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed",
+  "season": 2019,
+  "files": [
+   {
+    "name": "1 Cameras",
+    "url": "https://blog.csdn.net/u010750137/article/details/91344986"
+   },
+   {
+    "name": "2 Manifold setup",
+    "url": "https://blog.csdn.net/u010750137/article/details/94465704"
+   },
+   {
+    "name": "3 Program structure",
+    "url": "https://blog.csdn.net/u010750137/article/details/95302629"
+   },
+   {
+    "name": "4 Armor detection",
+    "url": "https://blog.csdn.net/u010750137/article/details/96428059"
+   },
+   {
+    "name": "8 Serial communication",
+    "url": "https://blog.csdn.net/u010750137/article/details/99995284"
+   },
+   {
+    "name": "10 Target prediction",
+    "url": "https://blog.csdn.net/u010750137/article/details/101562648"
+   },
+   {
+    "name": "11 Summary",
+    "url": "https://blog.csdn.net/u010750137/article/details/102566723"
+   }
+  ]
+ },
+ {
+  "title": "Choosing and using cameras for RoboMaster vision",
+  "orig": "RoboMaster机甲大师——视觉组——摄像头的选型与应用",
+  "url": "https://blog.csdn.net/whl970831/article/details/100713217",
+  "cat": "parts/cameras",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "article",
+  "desc": "Compares USB webcams with industrial cameras and explains drivers and capture calls on different operating systems. A follow-up post lists the OpenCV VideoCapture properties on Ubuntu 16.04 and Windows 10.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed",
+  "files": [
+   {
+    "name": "VideoCapture property list",
+    "url": "https://blog.csdn.net/whl970831/article/details/101714399"
+   }
+  ]
+ },
+ {
+  "title": "Comparing onboard computers: NUC, mini PC, industrial PC and Jetson TX2",
+  "orig": "RoboMaster机甲大师——视觉组——计算平台的选型与感想（主流几款）",
+  "url": "https://blog.csdn.net/whl970831/article/details/103152735",
+  "cat": "parts/compute",
+  "kind": "article",
+  "desc": "A vision member's notes from November 2019 on the onboard computers common in RoboMaster: Intel NUC, mini PCs, industrial PCs and Jetson TX2. The hardware is dated.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed"
+ },
+ {
+  "title": "Autostart and process watchdog script for a vision PC on Ubuntu",
+  "orig": "RoboMaster机甲大师——视觉组——ubuntu开机自启动脚本分析",
+  "url": "https://blog.csdn.net/whl970831/article/details/108168596",
+  "cat": "tools/other",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Explains watchdog.sh, a shell script for Ubuntu 16.04 that keeps the vision program running and restarts it if it is killed.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed"
+ },
+ {
+  "title": "Power rune detection on an RDK X5 with YOLOv8n-Pose",
+  "orig": "RoboMaster- RDK X5能量机关实现案例（一）识别",
+  "url": "https://blog.csdn.net/xiongqi123123/article/details/145386988",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Tests a rune detector on an RDK X5 board: dataset notes, YOLOv8n-Pose training, changes to the output head, ONNX export, and quantization settings.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Second CSDN copy",
+    "url": "https://blog.csdn.net/weixin_55010563/article/details/145391300"
+   }
+  ]
+ },
+ {
+  "title": "CLion and STM32CubeMX setup for the RoboMaster Type C board",
+  "orig": "RoboMaster——配置C型开发板的CLion+STM32CubeMX开发环境",
+  "url": "https://blog.csdn.net/weixin_68190597/article/details/143009084",
+  "cat": "embedded/tools",
+  "kind": "article",
+  "desc": "Installs and configures CLion and STM32CubeMX for DJI's Type C development board, then creates a first project that lights an LED.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed"
+ },
+ {
+  "title": "DJI Manifold 2-G reflash guide, including the move to Ubuntu 18.04",
+  "orig": "妙算2G刷Ubuntu18.04系统",
+  "url": "https://blog.csdn.net/qq_44847636/article/details/115383473",
+  "cat": "parts/compute",
+  "kind": "article",
+  "desc": "Steps for reflashing a Manifold 2-G and moving it from the stock Ubuntu 16.04 to 18.04, with common problems and where to get the beta image. Useful only if you still have this board.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed",
+  "files": [
+   {
+    "name": "Standard reflash steps",
+    "url": "https://blog.csdn.net/qq_44847636/article/details/114707787"
+   },
+   {
+    "name": "RoboMaster vision setup on Manifold 2 (other author)",
+    "url": "https://blog.csdn.net/goretzka/article/details/114125691"
+   },
+   {
+    "name": "Full setup with Hikvision camera (other author)",
+    "url": "https://blog.csdn.net/qq_41834692/article/details/129015910"
+   }
+  ]
+ },
+ {
+  "title": "Running the pb_rm navigation stack in simulation and on a real robot",
+  "orig": "启动pb_rm",
+  "url": "https://blog.csdn.net/april_aa/article/details/146165084",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "article",
+  "desc": "Notes on getting the pb_rm ROS 2 stack going: Livox SDK2 install, mapping while navigating, navigating on a known map, saving point clouds, and which parameters to change for a real robot, such as the LiDAR IP.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed",
+  "files": [
+   {
+    "name": "Launch command notes",
+    "url": "https://blog.csdn.net/april_aa/article/details/146385758"
+   },
+   {
+    "name": "Adding a simulated MID-360 to your own robot (other author)",
+    "url": "https://blog.csdn.net/hbutneymar/article/details/147891293"
+   }
+  ]
+ },
+ {
+  "title": "RoboRTS on a TX2: flashing, building and linking to the Type A board",
+  "orig": "【Robomaster-ICRA-AI挑战赛跳坑篇】（一、软件安装顺序及版本介绍）",
+  "url": "https://blog.csdn.net/qq_30193419/article/details/81842704",
+  "cat": "autonomy/ai-challenge",
+  "kind": "article",
+  "desc": "2018 setup notes for the ICRA AI Challenge: install order for ROS Kinetic, OpenCV 3.2 and YOLOv3 on a TX2, JetPack choice, and RoboRTS build errors. A linked post by another author covers the serial link and keyboard driving.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed",
+  "season": 2018,
+  "files": [
+   {
+    "name": "Part 2: flashing the TX2",
+    "url": "https://blog.csdn.net/qq_30193419/article/details/81221645"
+   },
+   {
+    "name": "TX2 to Type A board link (other author)",
+    "url": "https://blog.csdn.net/gx768233721/article/details/82951709"
+   },
+   {
+    "name": "RoboRTS on Ubuntu 18.04 and Melodic (other author)",
+    "url": "https://blog.csdn.net/qq_40791842/article/details/125624875"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster EP on ROS 2 Foxy with a Raspberry Pi 4B",
+  "orig": "RoboMaster EP 实用功能开发（三）： 基于树莓派的ROS2机器人系统搭建",
+  "url": "https://blog.csdn.net/qq_28372745/article/details/128624861",
+  "cat": "s1-ep/ros",
+  "kind": "article",
+  "desc": "Part 3 of an EP series. Installs Ubuntu 20.04 and ROS 2 Foxy on a Raspberry Pi 4B, adds the RoboMaster SDK, and works through the Python version problems on the way.",
+  "lang": "zh",
+  "access": "Not opened: CSDN blocks scripts. Based on the search summary; login may be needed"
+ }
+]
