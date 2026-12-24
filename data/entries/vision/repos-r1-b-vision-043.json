@@ -1,0 +1,159 @@
+[
+ {
+  "title": "RM-CNN: armor plate number classifier training pipeline",
+  "orig": "rm装甲板识别模型（CNN分类器）",
+  "url": "https://github.com/Kielas520/RM-CNN",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "PyTorch training for an armor number and class CNN. Extracts binarized 20x28 crops from ROS 2 bags, uses CIFAR-100 as negatives, balances and augments data, and exports ONNX for C++. You record your own armor data.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "BISTU RoboMaster 2021 vision code (based on Southeast University)",
+  "url": "https://github.com/Krasjet-Yu/BISTURoboVision",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Vision code derived from Southeast University's open-source release. Covers armor detection, power rune detection, angle solving, drivers and serial link, with a Darknet folder and Qt project file. The README is only a short summary.",
+  "team": "Beijing Information Science and Technology University",
+  "season": 2021,
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "Armor corner bias correction for more accurate PnP",
+  "orig": "corner: 装甲板端点几何偏差补偿",
+  "url": "https://github.com/Kuroneko-avi/corner",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "Predicts light-bar corner pixel bias from an initial PnP pose, subtracts it, then re-solves PnP. Ridge polynomial models fitted from a STEP armor model; JSON coefficients load in C++. Uses assumed camera intrinsics, not a real calibration.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "YOLOv5s four-corner armor detector training code with ONNX export",
+  "orig": "Armor Training — YOLOv5s 四点装甲检测",
+  "url": "https://github.com/L1124sq/Armor-training",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Adds a keypoint head to YOLOv5s for corners, color and class. Reports 87.5% F1 and 1.21 px median corner error on 579 validation images, about 12.3 ms on CPU with OpenVINO. Old 2023 armor plates only; no dataset or weights.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "AGPL-3.0"
+ },
+ {
+  "title": "HKU gimbal control training assignment in Rust (DM-MC02 board)",
+  "orig": "lyf 的第二次求助 (control-training-template)",
+  "url": "https://github.com/HKUAstar/control-training-template",
+  "cat": "team-admin/training",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "template",
+  "desc": "Recruit exercise for a two-axis GM6020 gimbal rig: Embassy firmware skeleton for STM32H723 with CAN, DR16 and watchdog done. Trainees write the cascaded PID, homing, state machine and stall detection. Includes tuning steps and pass checks.",
+  "team": "Herkules (University of Hong Kong)",
+  "season": 2027,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Lecture 0 environment setup",
+    "url": "https://training.herkules.dev/learn/lecture-0"
+   },
+   {
+    "name": "Tuning Studio VS Code extension",
+    "url": "https://marketplace.visualstudio.com/items?itemName=hxyulin.tuning-studio"
+   },
+   {
+    "name": "Previous assignment (Notion)",
+    "url": "https://herkules.notion.site/Reading-Week-lyf-28ac04c2f00e80088b9fcede240d1986?source=copy_link"
+   }
+  ]
+ },
+ {
+  "title": "27-VeryNoisyFans: practice power rune adapted from Southeast University's PowerRune 24",
+  "orig": "基于东南大学能量机关开源代码而改编的适配于我校大符的版本",
+  "url": "https://github.com/LDH114514/27-VeryNoisyFans",
+  "cat": "mechanical/field-props",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "ESP-IDF firmware for a 2024-style large power rune with wirelessly linked parts, plus a Python Bluetooth control panel that starts runs and shows ring scores. Board design files (.eprj2) include an ESP32-C3 motor controller.",
+  "season": 2027,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Hardware folder (board projects, architecture diagram)",
+    "url": "https://github.com/LDH114514/27-VeryNoisyFans/tree/main/Hardware"
+   }
+  ]
+ },
+ {
+  "title": "White Cat 2026 infantry firmware (STM32F427, 3v3 league)",
+  "orig": "TEF科来战队白猫的代码，包含自瞄",
+  "url": "https://github.com/LMBSLM12138/white-cat-2026-main--AUTOSHOOT",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Keil and HAL firmware for a mecanum infantry robot built for the 2026 RMUL Jiangsu stop. Covers gimbal, shooter heat limits, chassis power limiting, VT03 keyboard and mouse input, and an auto-aim switch. The manual is AI-generated.",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Firmware folder and manual",
+    "url": "https://github.com/LMBSLM12138/white-cat-2026-main--AUTOSHOOT/tree/main/white-cat-2026-main"
+   }
+  ]
+ },
+ {
+  "title": "ROS 1 armor detection, PnP and tracking pipeline (vision tryout task)",
+  "orig": "RM 视觉考核：装甲板自瞄感知链路",
+  "url": "https://github.com/Lafite82official/RM-Vision-Final-Test2",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "Tryout submission in C++14 for ROS Noetic and OpenCV 4.2. HSV light-bar pairing, IPPE PnP that picks the pose closest to the last frame, voting on plate size, and an alpha-beta tracker with 0.1 s lead. Test bags are not included.",
+  "season": 2027,
+  "lang": "zh"
+ },
+ {
+  "title": "Classical vs deep learning targeting models benchmarked on CPU",
+  "orig": "RoboMaster Capstone Project",
+  "url": "https://github.com/LaithAlneemy44/RoboMaster-Capstone-Project",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Scripts to compare YOLO11, MobileNet-SSD, Faster R-CNN and an HSV/template detector, with trackers such as SORT, under CPU core limits. One whole match is held out for validation to avoid leakage. Result tables are included.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Detection accuracy and CPU cost table",
+    "url": "https://github.com/LaithAlneemy44/RoboMaster-Capstone-Project/blob/main/results/combined.md"
+   },
+   {
+    "name": "Tracking results report",
+    "url": "https://github.com/LaithAlneemy44/RoboMaster-Capstone-Project/blob/main/results/tracking_report.md"
+   },
+   {
+    "name": "DJI ROCO Central dataset (Roboflow, CC BY 4.0)",
+    "url": "https://universe.roboflow.com/enterprise-9gout/dji-roco-central"
+   }
+  ]
+ }
+]
