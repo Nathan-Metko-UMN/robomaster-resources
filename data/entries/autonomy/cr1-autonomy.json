@@ -1,0 +1,142 @@
+[
+ {
+  "title": "Nav2 documentation: setup, tuning, plugins and behavior trees",
+  "url": "https://docs.nav2.org/rolling/",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "manual",
+  "desc": "Official manual for the ROS 2 navigation framework: first robot setup, tuning guide, MPPI and Smac planner settings, costmap layers, behavior tree nodes, plugin tutorials. This is the Rolling version; Humble settings may differ.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "First-time robot setup",
+    "url": "https://docs.nav2.org/rolling/configuration_and_development/first_time_robot_setup_guide/"
+   },
+   {
+    "name": "Tuning guide",
+    "url": "https://docs.nav2.org/rolling/configuration_and_development/tuning_guide/"
+   },
+   {
+    "name": "MPPI controller settings",
+    "url": "https://docs.nav2.org/rolling/configuration_and_development/configuration_guide/controller_plugins/mppi_controller/configuring_mppic/"
+   },
+   {
+    "name": "Source code",
+    "url": "https://github.com/ros-navigation/navigation2"
+   }
+  ]
+ },
+ {
+  "title": "LI-Init: LiDAR to IMU time offset and extrinsic calibration",
+  "url": "https://github.com/hku-mars/LiDAR_IMU_Init",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "Calibrates time offset, mounting transform, gravity and IMU bias without a target or starting guess, then switches into FAST-LIO. Supports Livox Avia and Mid-360 plus spinning LiDARs. ROS 1, with a Docker option.",
+  "lang": "en",
+  "license": "GPL-2.0",
+  "files": [
+   {
+    "name": "Docker guide",
+    "url": "https://github.com/hku-mars/LiDAR_IMU_Init/blob/main/docker/docker_start.md"
+   },
+   {
+    "name": "Test bags (Google Drive)",
+    "url": "https://drive.google.com/drive/folders/1PVbJ7Tj5FOFE0pkVJ_k3_ata-5j9UwR3?usp=sharing"
+   }
+  ]
+ },
+ {
+  "title": "GCOPTER: trajectory optimizer that introduced MINCO",
+  "url": "https://github.com/ZJU-FAST-Lab/GCOPTER",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Reference code for the MINCO trajectory form, with safe corridor generation and a ROS global planning demo. Written for multicopters. The author's Chinese thesis in the repo explains the method in detail.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Paper (arXiv)",
+    "url": "https://arxiv.org/abs/2103.00190"
+   },
+   {
+    "name": "Thesis in Chinese (PDF)",
+    "url": "https://github.com/ZJU-FAST-Lab/GCOPTER/blob/main/Thesis%20-%20ZhepeiWang%20-%20Chinese%20-%20A%20Geometrical%20Approach%20to%20Multicopter%20Motion%20Planning.pdf"
+   },
+   {
+    "name": "LBFGS-Lite solver",
+    "url": "https://github.com/ZJU-FAST-Lab/LBFGS-Lite"
+   }
+  ]
+ },
+ {
+  "title": "EGO-Planner-v2: drone swarm planning playground",
+  "url": "https://github.com/ZJU-FAST-Lab/EGO-Planner-v2",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Code for the paper on swarms of micro flying robots in the wild, built on MINCO. Workspaces cover the main planner, formation flight, tracking and interlaced flight, each with a video, plus a PDF guide.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Guide (PDF)",
+    "url": "https://github.com/ZJU-FAST-Lab/EGO-Planner-v2/blob/main/swarm-playground/%5BREADME%5D_Brief_Documentation_for_Swarm_Playground.pdf"
+   }
+  ]
+ },
+ {
+  "title": "MARSIM: lightweight LiDAR drone simulator with Mid-360 support",
+  "url": "https://github.com/hku-mars/MARSIM",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Simulates LiDAR scans from real point cloud maps, on CPU or GPU. Has launch files for Livox Avia and Mid-360, moving obstacles and several drones. Ten maps are in the releases, and a separate branch supports ROS 2.",
+  "lang": "en",
+  "license": "GPL-2.0",
+  "files": [
+   {
+    "name": "Paper (arXiv)",
+    "url": "https://arxiv.org/abs/2211.10716"
+   }
+  ]
+ },
+ {
+  "title": "Livox LiDAR plugin for Gazebo, including Mid-360 scan pattern",
+  "url": "https://github.com/Livox-SDK/livox_laser_simulation",
+  "cat": "autonomy/simulation",
+  "kind": "code",
+  "desc": "Official Livox plugin that reproduces the scan patterns of Mid-360, HAP, Avia, Horizon, Mid-40, Mid-70 and Tele from CSV files. Targets ROS Melodic and Gazebo 9 on Ubuntu 18.04, so newer setups need a port.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "Spatio-Temporal Voxel Layer: 3D costmap layer with fading obstacles",
+  "url": "https://github.com/SteveMacenski/spatio_temporal_voxel_layer",
+  "cat": "autonomy/planning-control",
+  "kind": "code",
+  "desc": "Costmap plugin built on OpenVDB whose obstacle voxels expire after a set time, which suits moving obstacles. Supports depth cameras and 3D LiDAR, has a Mid-360 view angle note, and can keep voxels that fall in LiDAR blind spots.",
+  "lang": "en",
+  "license": "LGPL-2.1",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "files": [
+   {
+    "name": "ROSCon 2018 talk",
+    "url": "https://vimeo.com/292699571"
+   }
+  ]
+ }
+]
