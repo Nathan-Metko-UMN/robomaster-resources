@@ -14,7 +14,7 @@
   "url": "https://blog.csdn.net/weixin_26742753/article/details/166244723",
   "cat": "embedded/drivers",
   "kind": "article",
-  "desc": "IMU driver guide for STM32F407: SPI Mode 0 timing, the BMI088's two chip selects, CubeMX and DMA setup, interrupt priorities under FreeRTOS, chip ID check, raw value conversion and waveform troubleshooting.",
+  "desc": "IMU driver guide for STM32F407: SPI Mode 0 timing, handling the BMI088 as two SPI slaves, CubeMX and DMA setup, interrupt priorities under FreeRTOS, chip ID check, raw value conversion and waveform troubleshooting.",
   "lang": "zh"
  },
  {
@@ -89,7 +89,7 @@
    "electrical/power"
   ],
   "kind": "article",
-  "desc": "Works back from faults to hardware causes. Covers ripple measurement, MOSFET avalanche energy, differential impedance, PCB layout, heat and EMC, plus a five-step stress test and a 37-item fault table, per its summary.",
+  "desc": "Works back from faults to hardware causes. Covers ripple measurement, avalanche energy calculation, differential impedance matching, PCB layout, heat and EMC, plus a five-step stress test and a table of 37 match-day faults.",
   "lang": "zh"
  },
  {
@@ -98,11 +98,11 @@
   "url": "https://blog.csdn.net/weixin_29186249/article/details/165224911",
   "cat": "electrical/main-boards",
   "kind": "article",
-  "desc": "Two-part STM32F427 board guide: TVS and fuse protection, USB-C DFU flashing and Windows driver signing, CAN termination, MOSFET derating and IMU drift. Part 2 adds ripple, signal timing, encoder loops and Keil/J-Link fixes.",
+  "desc": "STM32F427 board bring-up: TVS and fuse protection, USB-C DFU flashing, Windows driver signing, CAN termination, MOSFET derating and IMU drift. A companion article adds ripple, signal timing, encoder loops and Keil/J-Link fixes.",
   "lang": "zh",
   "files": [
    {
-    "name": "Part 2: power ripple to CAN debugging",
+    "name": "Companion article: power ripple to CAN debugging (STM32F4/F7)",
     "url": "https://blog.csdn.net/weixin_29186249/article/details/165226336"
    }
   ]
@@ -117,6 +117,30 @@
   ],
   "kind": "article",
   "desc": "Covers power board layout and EMC, a four-layer HAL/Driver/Control/App firmware structure on FreeRTOS, synced PWM and hardware-triggered ADC, PID anti-windup and derivative filtering, and fault diagnosis during integration.",
+  "lang": "zh"
+ },
+ {
+  "title": "Robot hardware basics: power, CAN wiring and motor drive",
+  "orig": "RoboMaster硬件基础讲义：电源、CAN与电机驱动实战",
+  "url": "https://blog.csdn.net/weixin_29163797/article/details/165726010",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "article",
+  "desc": "Battery choice, staged voltage regulation and high-current wiring; CAN termination and routing; brushless ESC matching, servo supply isolation and PID tuning. Includes reset, CAN dropout and runaway motor faults.",
+  "lang": "zh"
+ },
+ {
+  "title": "Trimming lwIP on STM32 for referee system UDP networking",
+  "orig": "嵌入式机器人网络：裁判系统UDP通信与LwIP裁剪实践",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157884178",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Low-latency UDP design with a cut-down lwIP stack on STM32: memory pool sizing, disabled modules, interrupt and task scheduling. Also covers isolating multiple network ports, layered diagnostics and self-recovery.",
   "lang": "zh"
  }
 ]

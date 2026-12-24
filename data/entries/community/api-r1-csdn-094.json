@@ -8,7 +8,7 @@
    "learning/embedded-courses"
   ],
   "kind": "article",
-  "desc": "Guide to a repo of 20 stepwise STM32F407 HAL projects, from blinking an LED to full robot control.",
+  "desc": "Guide to a repo of 20 stepwise STM32F407 HAL projects, from blinking an LED to full robot control. Covers sensors, motors, FreeRTOS, CAN and remote input, plus beginner errors such as mixing HAL with the standard library.",
   "lang": "zh",
   "files": [
    {
@@ -35,9 +35,8 @@
    "mechanical/drone"
   ],
   "kind": "article",
-  "desc": "Fixed-ratio converter on a 60 x 60 mm board for RoboMaster drones. Reports 98.3% peak efficiency and 86.2 °C at full load.",
-  "lang": "zh",
-  "star": true
+  "desc": "Fixed-ratio converter on a 60 x 60 mm board for RoboMaster drones. Reports 98.3% peak efficiency and 86.2 °C junction temperature at full load. Covers flying capacitor choice, power loop layout, MP4541GN drive and protection circuits.",
+  "lang": "zh"
  },
  {
   "title": "Notes on the RoboMaster hardware basics handout V0.2.1",
@@ -48,7 +47,7 @@
    "learning/electrical-courses"
   ],
   "kind": "article",
-  "desc": "Explains voltage sag and buffer capacitor sizing, isolation between controller and motor drives, CAN termination, IMU zero drift, keyed wiring harnesses and issue logs.",
+  "desc": "Covers voltage sag and buffer capacitor sizing, isolation between controller and motor drives, CAN termination, IMU zero drift, keyed wiring harnesses and issue logs. A second post adds ESC ID conflicts, SPI/I2C debugging and tool setup.",
   "lang": "zh",
   "files": [
    {
@@ -93,16 +92,16 @@
   "url": "https://blog.csdn.net/weixin_27064205/article/details/160297893",
   "cat": "vision/armor-detection",
   "kind": "article",
-  "desc": "Third-party analysis of the open-source code: staged dynamic ROI, zero-copy ring buffer threads, HSV versus RGB, compile-time debug modes, and sentry virtual lock with motion prediction.",
+  "desc": "Analysis of the open-source code: staged dynamic ROI, zero-copy ring buffer threads, HSV versus RGB, compile-time debug modes, and sentry virtual lock with motion prediction. Reports 4.2 ms average processing and 98% recognition.",
   "lang": "zh"
  },
  {
-  "title": "Fast stereo dart localization by triangulating keypoints",
+  "title": "Fast 3D dart localization by triangulating keypoints",
   "orig": "别再只做图像识别了！聊聊RM比赛中飞镖检测的‘三角测量’优化思路",
   "url": "https://blog.csdn.net/weixin_30328063/article/details/97605971",
   "cat": "vision/dart-drone-vision",
   "kind": "article",
-  "desc": "Skips dense stereo matching: a modified YOLOv5s finds the dart, only key points are undistorted, then SVD with RANSAC solves the 3D position. Reports 8 ms per frame on a Jetson Xavier NX, down from 68 ms. Includes industrial camera tuning.",
+  "desc": "Skips dense matching: a modified YOLOv5s finds the dart, only key points are undistorted, then SVD with RANSAC solves the 3D position. Reports 8 ms per frame on a Jetson Xavier NX, down from 68 ms. Includes industrial camera tuning.",
   "lang": "zh"
  },
  {
@@ -123,7 +122,19 @@
   "url": "https://blog.csdn.net/weixin_29194255/article/details/170655455",
   "cat": "embedded/referee-ui",
   "kind": "article",
-  "desc": "Compares serial with UDP and Qt with Tauri for PC-side software.",
+  "desc": "Compares serial with UDP and Qt with Tauri for PC-side software. Covers binary protocol design, 60 Hz refresh, layouts usable without looking, reconnection, watchdogs and fallback modes, with a control latency target under 50 ms.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster hardware guide: power, signals, heat and mechanical mounting",
+  "orig": "Robomaster硬件通关地图：供电、信号、热与机械接口四维实战指南",
+  "url": "https://blog.csdn.net/weixin_29188043/article/details/172109019",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/wiring"
+  ],
+  "kind": "article",
+  "desc": "Covers battery ESR modeling, DC-DC oscillation, CAN termination, encoder noise, camera timing sync, MOSFET junction temperature, airflow and thermal materials. Also treats mounting tolerances, resonance and stress relief.",
   "lang": "zh"
  }
 ]
