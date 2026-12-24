@@ -1,0 +1,136 @@
+[
+ {
+  "title": "RM2026 engineer robot firmware for STM32H723 (three boards)",
+  "orig": "2026中州烛龙工程",
+  "url": "https://github.com/no-saying/2026_zzu_engineer",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS firmware for chassis, remote-receiver and gimbal boards, adapted from Hunan University's basic_framework. Adds claw control, power limiting and a buffer that aligns vision data in time. Drives DJI, DM, GO, HT04 and LK motors.",
+  "team": "Zhongzhou Zhulong (Zhengzhou University)",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Base framework (Hunan University basic_framework)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "STM32H723 port of the framework (basic_framework_mc02)",
+    "url": "https://gitee.com/LitzJ/basic_framework_mc02"
+   }
+  ]
+ },
+ {
+  "title": "TUP 2024 auto-aim and power rune vision code (ROS 2)",
+  "orig": "TUP-Vision-2024",
+  "url": "https://github.com/tup-robomaster/tup-infantry-vision-2024",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Shared code for infantry, hero and sentry: armor and rune detection and prediction, anti-spin aiming, serial link, and Daheng, Hikvision and MindVision camera drivers. Uses OpenVINO 2022.1 and Ceres. Tested at 0-7 m with an 8 mm lens.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "lang": "zh",
+  "season": 2024
+ },
+ {
+  "title": "JF_vision: copy of the FYT 2024 ROS 2 vision stack with a Hikvision camera package",
+  "url": "https://github.com/yayaxia2023/JF_vision",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Copy of Central South University's FYT 2024 code, based on rm_vision. Has armor detection, tracking with g2o yaw optimization, serial driver and a Hikvision camera package. Rune and navigation packages named in the readme are missing.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2024,
+  "files": [
+   {
+    "name": "FYT sentry navigation modules (CSU-RM-Sentry)",
+    "url": "https://github.com/baiyeweiguang/CSU-RM-Sentry"
+   }
+  ]
+ },
+ {
+  "title": "Handheld armor plate light bar firmware for STM32F103C8T6",
+  "orig": "RM2026 手持装甲板控制固件",
+  "url": "https://github.com/zzz0620/rm2026-handheld-armor-plate",
+  "cat": "mechanical/field-props",
+  "kind": "code",
+  "desc": "Firmware for a handheld armor plate: a button on PA11 toggles the color of two light bars on PB10 and PB14, with 20 ms debounce. Includes CubeMX and Keil projects, a HEX and logic tests. No PCB files listed; not tested on a real board.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026
+ },
+ {
+  "title": "2026 hero auto-aim code (rcs_vision_26_hero) based on Tongji sp_vision_25",
+  "url": "https://github.com/2902hhh/rcs_vision_26_hero",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "Hero repo built on Tongji SuperPower's 2025 auto-aim; the readme is still Tongji's and lists no changes. C++ without ROS: neural armor detection, EKF tracking, TinyMPC aim planner, rune code, calibration tools and per-module tests.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Original Tongji sp_vision_25",
+    "url": "https://github.com/TongjiSuperPower/sp_vision_25"
+   }
+  ]
+ },
+ {
+  "title": "Power rune target segmentation dataset and YOLOv8n training runs",
+  "orig": "RoboMaster 能量机关分割识别",
+  "url": "https://github.com/3368245943/Newbai_RM",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "dataset",
+  "desc": "Readme describes 1,664 labeled frames of the red rune in dim light (1,223 train, 441 val), each target outlined by 8 points, plus 20 tuning runs.",
+  "lang": "zh"
+ },
+ {
+  "title": "Vanguard vision group recruiting tasks, July 2023",
+  "orig": "Vanguard视觉组考核任务-2023-7",
+  "url": "https://github.com/CodeAlanqian/vision-recruit-task-2023-7",
+  "cat": "team-admin/recruiting",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "template",
+  "desc": "Five ROS 2 and OpenCV warm-up exercises, then a three-week test: detect armor plates and their color in C++ on a supplied rosbag, with number recognition as an extra. Includes the task sheets, the footage archive and submission rules.",
+  "lang": "zh",
+  "season": 2023
+ },
+ {
+  "title": "Vision-to-MoveIt2 planning bridge for an engineer robot arm",
+  "orig": "RoboMaster 2027 工程机器人视觉辅助 MoveIt2 规划接口",
+  "url": "https://github.com/Daisy2048/engineer_vision_moveit_bridge",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 2 Humble node that checks a target pose from vision and has MoveIt2 (RRTConnect) plan a path for the 6-axis Panthera arm, shown in RViz. Planning only: it does not move the real arm, and the vision input is still simulated.",
+  "lang": "zh",
+  "season": 2027
+ },
+ {
+  "title": "Hikvision industrial camera driver for ROS 2 Humble",
+  "orig": "海康威视相机 ROS2 驱动",
+  "url": "https://github.com/Finlenco/XJTU-RMV-Task04",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "C++ wrapper around the Hikvision MVS SDK, written as a training task. Connects by IP or serial number, reconnects after dropouts, changes exposure, gain and frame rate while running, and includes a frame-rate monitor and RViz setup.",
+  "lang": "zh"
+ }
+]

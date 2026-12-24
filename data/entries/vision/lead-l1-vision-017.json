@@ -1,0 +1,160 @@
+[
+ {
+  "title": "HUST LYRM radar station map viewer for serial debugging (2023)",
+  "orig": "RadarDebugger_Monitor",
+  "url": "https://github.com/HUSTLYRM/RadarDebugger_Monitor",
+  "cat": "vision/radar",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "tool",
+  "desc": "Small Python viewer (pygame, pyserial) that draws the map data a radar station sends over serial. Can be tested through a virtual serial port pair. The README says to run watcher.py, but that file is missing; try main.py.",
+  "team": "LYRM (Huazhong University of Science and Technology)",
+  "lang": "en",
+  "license": "MIT",
+  "season": 2023
+ },
+ {
+  "title": "RoboMaster S1/EP Python API reference (Chinese developer guide)",
+  "orig": "3. Python API — RoboMaster Developer Guide 文档",
+  "url": "https://robomaster-dev.readthedocs.io/zh-cn/latest/python/apis.html",
+  "cat": "s1-ep/sdk",
+  "kind": "manual",
+  "desc": "Index of the Python API pages: robot, multi-robot communication, custom UI, blaster, gripper, arm, servo, AI recognition, armor plates, infrared depth sensor, sensor adapter and UART.",
+  "lang": "zh"
+ },
+ {
+  "title": "3SE Rust monorepo: auto-aim, energy rune and learned wheel-legged locomotion",
+  "orig": "se3-mono",
+  "url": "https://github.com/3SE-Competitive-Robotics-Team/se3-mono",
+  "cat": "vision/auto-aim",
+  "also": [
+   "autonomy/learning",
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Rust auto-aim: ONNX armor and energy rune detection, PnP, YPD tracker and 250 Hz fire control over CAN. Also runs a 50 Hz ONNX locomotion policy with a simulation loop and leg meshes. Model weights and videos are not in the repo.",
+  "team": "3SE (Southeast University)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Auto-aim module guide",
+    "url": "https://github.com/3SE-Competitive-Robotics-Team/se3-mono/blob/main/docs/auto_aim/README.md"
+   },
+   {
+    "name": "Auto-aim architecture",
+    "url": "https://github.com/3SE-Competitive-Robotics-Team/se3-mono/blob/main/docs/auto_aim/architecture.md"
+   },
+   {
+    "name": "Monorepo design document",
+    "url": "https://github.com/3SE-Competitive-Robotics-Team/se3-mono/blob/main/docs/robot-monorepo-design.md"
+   }
+  ]
+ },
+ {
+  "title": "livox_camera_calib: targetless LiDAR-camera extrinsic calibration",
+  "orig": "livox_camera_calib",
+  "url": "https://github.com/hku-mars/livox_camera_calib",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "tool",
+  "desc": "C++/ROS tool from HKU MARS Lab that aligns a high-resolution LiDAR such as Livox with a camera using scene edges, with no target. Supports multi-scene calibration. Written for ROS Kinetic/Melodic. Used by the HKU radar station.",
+  "lang": "en",
+  "license": "GPL-2.0",
+  "files": [
+   {
+    "name": "Paper (arXiv)",
+    "url": "http://arxiv.org/abs/2103.01627"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://youtu.be/e6Vkkasc4JI"
+   }
+  ]
+ },
+ {
+  "title": "FAST-Calib: target-based LiDAR-camera extrinsic calibration",
+  "orig": "FAST-Calib",
+  "url": "https://github.com/hku-mars/FAST-Calib",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "tool",
+  "desc": "C++ tool from HKU MARS Lab that uses a target with circular holes. Handles solid-state and mechanical LiDARs, with a Mid360 example, and needs no initial guess. The authors report a result in about one second. Needs PCL 1.8+ and OpenCV 4+.",
+  "lang": "en",
+  "license": "GPL-2.0",
+  "files": [
+   {
+    "name": "Paper (arXiv PDF)",
+    "url": "https://www.arxiv.org/pdf/2507.17210"
+   }
+  ]
+ },
+ {
+  "title": "HKUST RM2026 engineer vision weights: assembly pillar and exchange station keypoints",
+  "orig": "RM26_engineer_exchange_model",
+  "url": "https://huggingface.co/hkustenterprize/RM26_engineer_exchange_model",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "OpenVINO weights that find the assembly pillar and exchange station with 12 keypoints. One-stage YOLO11s-pose (trained on 45,400 synthetic images) or YOLO26s boxes plus LiteHRNet-18/30 heatmaps. Input/output formats are documented.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "Model files",
+    "url": "https://huggingface.co/hkustenterprize/RM26_engineer_exchange_model/tree/main"
+   },
+   {
+    "name": "Training dataset",
+    "url": "https://huggingface.co/datasets/hkustenterprize/RM26_engineer_exchange"
+   }
+  ]
+ },
+ {
+  "title": "Camera-IMU calibration in plain Python for a Hikrobot camera and H7 IMU",
+  "orig": "Camera-IMU 联合标定",
+  "url": "https://github.com/AAAtrucklrx/robowalker-",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "RoboWalker recruit task in numpy, scipy and OpenCV: intrinsics, time offset, hand-eye extrinsics and validation. Has printable boards, a simulator and Hikrobot USB3 fixes. The author has no valid real camera-IMU dataset yet.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Detailed implementation notes",
+    "url": "https://github.com/AAAtrucklrx/robowalker-/blob/main/doc/%E8%AF%A6%E7%BB%86%E5%AE%9E%E7%8E%B0%E8%AF%B4%E6%98%8E.md"
+   },
+   {
+    "name": "H7 IMU serial protocol",
+    "url": "https://github.com/AAAtrucklrx/robowalker-/blob/main/doc/H7_IMU%E5%8D%8F%E8%AE%AE.md"
+   },
+   {
+    "name": "Printable calibration boards",
+    "url": "https://github.com/AAAtrucklrx/robowalker-/tree/main/boards"
+   }
+  ]
+ },
+ {
+  "title": "Basalt: open-source camera and IMU calibration toolkit",
+  "orig": "basalt",
+  "url": "https://gitlab.com/VladyslavUsenko/basalt.git",
+  "cat": "vision/camera-calibration",
+  "kind": "tool",
+  "desc": "General-purpose toolkit for calibrating cameras and camera-IMU pairs. The vision_calibration_tools project uses it. Not specific to RoboMaster.",
+  "lang": "en",
+  "license": "BSD-3-Clause"
+ }
+]
