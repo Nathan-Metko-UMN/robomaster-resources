@@ -1,0 +1,270 @@
+[
+ {
+  "title": "Complete sentry code for RMUL 2026: navigation, decisions, auto-aim and firmware",
+  "orig": "【RM2026-哨兵机器人导航、决策、自瞄、下位机控制全开源】辽宁科技大学-COD战队",
+  "url": "https://bbs.robomaster.com/article/1882897",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision",
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Four repos from a team that came third at its RMUL 2026 regional: Nav2 on ROS 2 Humble with MPPI control, BehaviorTree.CPP decisions, auto-aim based on FYT's code, STM32H723 swerve firmware. Navigation and decisions only suit that field.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0 (auto-aim); none stated for the navigation, decision and firmware repos",
+  "files": [
+   {
+    "name": "Navigation code (Gitee)",
+    "url": "https://gitee.com/codnavgation/cod_-rm2026_-navigation"
+   },
+   {
+    "name": "Behavior tree code (Gitee)",
+    "url": "https://gitee.com/codnavgation/cod_-rm2026_-behavior-tree/tree/feature%2Ffinish/"
+   },
+   {
+    "name": "Auto-aim code (Gitee)",
+    "url": "https://gitee.com/ustl-cod/sentry-auto-aim/tree/tmp/"
+   },
+   {
+    "name": "Chassis and gimbal firmware (Gitee)",
+    "url": "https://gitee.com/cod_-control/rmcod2026_-sentry/tree/dev/"
+   },
+   {
+    "name": "Nav2 loopback simulator for Humble, English README (GitHub)",
+    "url": "https://github.com/qza36/COD_loopback_sim"
+   },
+   {
+    "name": "Waypoint editor with Nav2, English guide (GitHub)",
+    "url": "https://github.com/qza36/waypoint_editor/blob/feature/adaptToNav2/USAGE_WITH_NAV2.md"
+   },
+   {
+    "name": "Navigation walkthrough video, 19 min (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1XSXZBUEYL"
+   },
+   {
+    "name": "Decision logic video, 5 min (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1PRDNBUEQC"
+   }
+  ],
+  "src": "bbs:1882897",
+  "star": true
+ },
+ {
+  "title": "Nav2 loopback simulator ported to ROS 2 Humble",
+  "orig": "COD_loopback_sim",
+  "url": "https://github.com/qza36/COD_loopback_sim",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "tool",
+  "desc": "Runs Nav2 planners, controllers and decision trees without Gazebo by turning velocity commands straight into odometry. The author ported it because Humble has no packaged version. The included Pixi setup targets Apple Silicon Macs only.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2026,
+  "lang": "en",
+  "license": "Apache-2.0 (bundled Nav2 packages); none stated for the repo as a whole",
+  "files": [
+   {
+    "name": "Waypoint editor with Nav2 bridge nodes, English guide (GitHub)",
+    "url": "https://github.com/qza36/waypoint_editor/blob/feature/adaptToNav2/USAGE_WITH_NAV2.md"
+   },
+   {
+    "name": "Video on both tools, 4 min, in Chinese (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1r79cBME6Y"
+   },
+   {
+    "name": "Forum post on the COD sentry code that uses it",
+    "url": "https://bbs.robomaster.com/article/1882897"
+   }
+  ],
+  "src": "gh:qza36/COD_loopback_sim"
+ },
+ {
+  "title": "Energy rune five-keypoint detection model with OpenVINO inference code",
+  "orig": "【RM2026-能量机关五点识别模型】深圳大学-RobotPilots战队",
+  "url": "https://bbs.robomaster.com/article/1939101",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Trained YOLOv8n-pose ONNX file and C++17 test program. Finds four target corners and the R center in about 8.5 ms per frame on an Intel NUC 13 GPU. The activated large-rune class can drop frames. Training images are not included.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT (repo); CC BY-NC-SA 4.0 (post)",
+  "files": [
+   {
+    "name": "Model, code and test video (GitHub)",
+    "url": "https://github.com/SZURPVision/RuneDetectionModel"
+   },
+   {
+    "name": "ONNX model file",
+    "url": "https://github.com/SZURPVision/RuneDetectionModel/blob/master/model/model-0624.onnx"
+   }
+  ],
+  "src": "bbs:1939101"
+ },
+ {
+  "title": "Batch-LIO: Point-LIO lidar odometry with 1 ms batch updates",
+  "orig": "【RM2026-LIO算法开源：Batch-LIO：批量更新加速 Point-LIO 最高 4.7 倍】",
+  "url": "https://bbs.robomaster.com/article/1936372",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "One filter update per 1 ms batch of lidar points. On three public datasets it ran 1.1 to 1.25 times faster than point-wise updates, or 3.9 to 4.9 times with an optional reduced map. ROS 2 Humble and Jazzy. Tested on recordings only.",
+  "season": 2026,
+  "lang": "both",
+  "license": "MIT with BSD-3-Clause parts (code); CC BY-NC-SA 4.0 (post)",
+  "files": [
+   {
+    "name": "Source code (GitHub)",
+    "url": "https://github.com/Functionhx/Batch-LIO"
+   },
+   {
+    "name": "English README",
+    "url": "https://github.com/Functionhx/Batch-LIO/blob/main/README.en.md"
+   },
+   {
+    "name": "CPU benchmark against ground truth (English)",
+    "url": "https://github.com/Functionhx/Batch-LIO/blob/main/docs/CPU_BENCHMARK.md"
+   },
+   {
+    "name": "Jetson AGX Orin results (English)",
+    "url": "https://github.com/Functionhx/Batch-LIO/blob/main/docs/JETSON.md"
+   },
+   {
+    "name": "ROS 1 Noetic version",
+    "url": "https://github.com/Functionhx/Batch-LIO/tree/ros1-noetic"
+   }
+  ],
+  "src": "bbs:1936372"
+ },
+ {
+  "title": "Sentry navigation with fused Odin1 and Livox MID-360 point clouds",
+  "orig": "【RM2026-导航开源】青岛大学未来战队",
+  "url": "https://bbs.robomaster.com/article/1936340",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble Nav2 stack based on SMBU PolarBear's code. A Manifold Odin1 gives odometry and relocalization; a MID-360 covers its blind spots. Known gaps: lidar time sync, cloud rotation while the gimbal scans, no mapping while navigating.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0 (navigation package); CC BY-NC-SA 4.0 (post)",
+  "files": [
+   {
+    "name": "Navigation code (GitHub)",
+    "url": "https://github.com/QDU-VRobot/qdu26_sentry_navigation"
+   },
+   {
+    "name": "ROS 2 to controller serial link (GitHub)",
+    "url": "https://github.com/QDU-VRobot/ROS2_LIBXR"
+   },
+   {
+    "name": "Odin1 ROS driver (GitHub)",
+    "url": "https://github.com/manifoldsdk/odin_ros_driver"
+   },
+   {
+    "name": "Odin1 documentation",
+    "url": "https://manifoldtechltd.github.io/wiki/odin_series/odin1/"
+   },
+   {
+    "name": "PolarBear navigation code it builds on (GitHub)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav"
+   }
+  ],
+  "src": "bbs:1936340"
+ },
+ {
+  "title": "ATOM-IMU: low-drift dual IMU board with camera sync (BMI088 and BMI270)",
+  "orig": "支持外部触发/同步的超低零偏IMU模块开源",
+  "url": "https://bbs.robomaster.com/article/1439490",
+  "cat": "electrical/sensors",
+  "also": [
+   "parts/lidar-imu"
+  ],
+  "kind": "hardware",
+  "desc": "Temperature-controlled board costing about 50 RMB to build. The authors report drift usually under 10 deg/h. Outputs over USB, UART or CAN, and a sync pin can trigger a camera. PCB files, compiled firmware, ROS 2 and STM32 examples.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "GPL 3.0 (hardware page); CC BY-NC-SA 4.0 (post)",
+  "files": [
+   {
+    "name": "PCB project and parts list (OSHWHub)",
+    "url": "https://oshwhub.com/xrobot/dual-6-52"
+   },
+   {
+    "name": "Manual, firmware, examples and case models (GitHub)",
+    "url": "https://github.com/xrobot-org/atom-sdk"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1q9zVBwECq"
+   },
+   {
+    "name": "Web firmware updater",
+    "url": "https://jiu-xiao.github.io/webdfu/dfu-util/"
+   }
+  ],
+  "src": "bbs:1439490"
+ },
+ {
+  "title": "SerialPlotter: browser tool for plotting serial, TCP and UDP data",
+  "orig": "【RM2026-自制串口绘图软件开源】中国科学技术大学 RoboWalker战队",
+  "url": "https://bbs.robomaster.com/article/1883870",
+  "cat": "tools/debugging",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "tool",
+  "desc": "Plots live serial data in Chrome or Edge with no install. Has FFT views, custom frame parsing, Vofa+ JustFloat input and a send panel. TCP and UDP need a local Node.js backend. Later updates add a RoboMaster 2027 referee protocol template.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "access": "interface in Chinese; choose the web trial option in the login pop-up",
+  "files": [
+   {
+    "name": "Live web version",
+    "url": "https://yssickjgd.github.io/serial_plotter/"
+   },
+   {
+    "name": "Source code (GitHub)",
+    "url": "https://github.com/yssickjgd/serial_plotter"
+   },
+   {
+    "name": "RoboMaster 2027 protocol template notes",
+    "url": "https://github.com/yssickjgd/serial_plotter/blob/main/docs/updates/2026-10-29-protocol-editor-rm2027.md"
+   }
+  ],
+  "src": "bbs:1883870"
+ },
+ {
+  "title": "ROS 2 image message latency and CPU benchmark, compared with the LibXR C++ library",
+  "orig": "ROS 2 多种通信方式性能测试开源（附自研消息系统对比）",
+  "url": "https://bbs.robomaster.com/article/856813",
+  "cat": "tools/debugging",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Scripts that time 30 Hz RGB frames on ROS 2 Humble in GitHub Actions. At 1440x1080, separate processes averaged 1.8 and 3.1 ms in two runs, and intra-process about 0.03 ms. LibXR's shared topic took 0.05 ms between processes.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2026,
+  "lang": "both",
+  "license": "CC BY-NC-SA 4.0 (post); none stated in the repo",
+  "files": [
+   {
+    "name": "Benchmark code and results (GitHub)",
+    "url": "https://github.com/Jiu-xiao/FuckingRosLatency"
+   },
+   {
+    "name": "English README",
+    "url": "https://github.com/Jiu-xiao/FuckingRosLatency/blob/master/README_en.md"
+   }
+  ],
+  "src": "bbs:856813"
+ }
+]
