@@ -1,0 +1,195 @@
+[
+ {
+  "title": "Rust no_std library for the RoboMaster S1 CAN bus protocol",
+  "orig": "ProfFan/robomaster-s1-proto",
+  "url": "https://github.com/ProfFan/robomaster-s1-proto",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "code",
+  "desc": "Parses and edits S1 CAN frames: CRCs, module addresses, command IDs, chassis speed, gimbal angle. Knows the IMU, ESC and battery topic IDs but leaves their data as raw bytes. Unit tests and a candump log decoder included. Blaster: IDs only.",
+  "lang": "en",
+  "license": "MIT OR Apache-2.0",
+  "files": [
+   {
+    "name": "API docs (docs.rs)",
+    "url": "https://docs.rs/robomaster-s1-proto/latest/robomaster_s1_proto/"
+   },
+   {
+    "name": "candump decoder example",
+    "url": "https://github.com/ProfFan/robomaster-s1-proto/blob/main/examples/rm-can-decode.rs"
+   },
+   {
+    "name": "S1 command ID list",
+    "url": "https://github.com/ProfFan/robomaster-s1-proto/blob/main/src/duss/cmd_set_rm.rs"
+   },
+   {
+    "name": "Telemetry topic IDs",
+    "url": "https://github.com/ProfFan/robomaster-s1-proto/blob/main/src/duss/vbus/topics.rs"
+   }
+  ],
+  "src": "gh:ProfFan/robomaster-s1-proto"
+ },
+ {
+  "title": "ESP32 replacement for the RoboMaster S1 Intelligent Controller over CAN",
+  "orig": "HayBudden/robomaster_s1_esp32",
+  "url": "https://github.com/HayBudden/robomaster_s1_esp32",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "ESP-IDF 5.2 firmware for two ESP32s: one sends chassis and gimbal frames on the S1's 1 Mbit/s CAN bus, the other relays keyboard input over ESP-NOW. Set your own MAC addresses. Blaster frames are defined but never sent; no wiring guide.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "CAN frame table and sender",
+    "url": "https://github.com/HayBudden/robomaster_s1_esp32/blob/main/robomaster/main/can.c"
+   },
+   {
+    "name": "Keyboard controller source",
+    "url": "https://github.com/HayBudden/robomaster_s1_esp32/blob/main/controller/main/controller.c"
+   }
+  ],
+  "src": "gh:HayBudden/robomaster_s1_esp32"
+ },
+ {
+  "title": "Arduino S-Bus control sketch for the RoboMaster S1",
+  "orig": "aKukolja/arduinomaster",
+  "url": "https://github.com/aKukolja/arduinomaster",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Test sketch: an Arduino MKR1000 drives the S1 chassis back and forth over its S-Bus port through an SN54HCT04N inverter. Comments map the RC channels and note that sending every 16 ms greatly cuts the random freezes seen at 11 ms.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "DJI forum guide: How to Use S-BUS Ports",
+    "url": "https://forum.dji.com/thread-204929-1-1.html"
+   },
+   {
+    "name": "S-Bus on Arduino tutorial the sketch builds on",
+    "url": "https://blog.quadmeup.com/2017/10/25/generate-s-bus-with-arduino-in-a-simple-way/"
+   }
+  ],
+  "src": "gh:aKukolja/arduinomaster"
+ },
+ {
+  "title": "Go client library for the RoboMaster EP plaintext SDK",
+  "orig": "RoboMaster EP SDK (Golang)",
+  "url": "https://github.com/libi/robomaster-go",
+  "cat": "s1-ep/sdk",
+  "kind": "code",
+  "desc": "Finds the EP on the LAN or takes an IP, sends SDK text commands over TCP and returns the reply. Opens raw video and audio streams, no decoding. The program exits after one hour or a lost link. Import as github.com/LibiChai/robomaster-go.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Connection source (the whole library)",
+    "url": "https://github.com/libi/robomaster-go/blob/master/connection/connection.go"
+   }
+  ],
+  "src": "gh:libi/robomaster-go"
+ },
+ {
+  "title": "ROS 1 wrapper for the RoboMaster S1 using DJI's Python SDK",
+  "orig": "DJI Robomaster S1 ROS Driver",
+  "url": "https://github.com/erdemuysalx/robomaster-s1-ros",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "One rospy node publishes 720p camera frames; another turns chassis and gimbal messages into SDK calls. Needs patching: sideways speed is fixed at zero, and the IMU, ESC and battery node crashes on a misspelled attribute. No launch files.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "src": "gh:erdemuysalx/robomaster-s1-ros"
+ },
+ {
+  "title": "ROS node architecture diagrams for an autonomous RoboMaster S1",
+  "orig": "Architecture Design Documentation for the Robomaster S1 Challenge",
+  "url": "https://github.com/RoboMasterS1Challenge/robomaster_architecture",
+  "cat": "s1-ep/ros",
+  "kind": "report",
+  "desc": "Two PlantUML diagrams, design only. They lay out nodes for an S1 with OpenCR, Jetson Nano, two lidars and RealSense T265 and D435: Hough-matching plus EKF localization, depth-cluster and image fusion, enemy finding, hybrid A* planning.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "ROS node graph (PlantUML)",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_architecture/blob/master/ros_nodes.pu"
+   },
+   {
+    "name": "Hardware and cloud modules (PlantUML)",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_architecture/blob/master/modules.pu"
+   },
+   {
+    "name": "Same group's later S1 reference design (hardware, software)",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_ros_reference_design"
+   }
+  ],
+  "src": "gh:RoboMasterS1Challenge/robomaster_architecture"
+ },
+ {
+  "title": "RoboMaster S1 Python scripts for line-following and marker-shooting missions",
+  "orig": "Dji Robomaster S1 Solution",
+  "url": "https://github.com/GHGHGHKO/Dji-Robomaster-S1-python",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Five mission programs plus helpers for the S1 app's Python mode: PID line following, aiming and firing at number markers, and a run that logs marker positions from odometry, then revisits them in number order. Korean comments. Archived.",
+  "lang": "other",
+  "files": [
+   {
+    "name": "3x3 mission demo (YouTube, 1 min)",
+    "url": "https://www.youtube.com/watch?v=474YHBQfMhw"
+   },
+   {
+    "name": "Marker-position mission (fourth_mission.py)",
+    "url": "https://github.com/GHGHGHKO/Dji-Robomaster-S1-python/blob/main/py%20code/fourth_mission.py"
+   },
+   {
+    "name": "Sample run videos",
+    "url": "https://github.com/GHGHGHKO/Dji-Robomaster-S1-python/tree/main/sample%20video"
+   }
+  ],
+  "src": "gh:GHGHGHKO/Dji-Robomaster-S1-python"
+ },
+ {
+  "title": "Two-robot tag game for the RoboMaster S1",
+  "orig": "amandakwong898/robomaster: Senior capstone project Spring '23",
+  "url": "https://github.com/amandakwong898/robomaster",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "S1 app Python: robots start on two claps, patrol, and chase a robot they see. Also a pygame simulator that writes moves to JSON, and OpenCV tracking of recorded video. The firing step and the multi-object tracker need code fixes to run.",
+  "team": "Senior capstone team (University of Massachusetts Boston)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Project poster (PNG)",
+    "url": "https://github.com/amandakwong898/robomaster/blob/main/CSM_Poster.png"
+   },
+   {
+    "name": "Prototype notes (wiki)",
+    "url": "https://github.com/amandakwong898/robomaster/wiki/Prototypes"
+   },
+   {
+    "name": "Tag game program",
+    "url": "https://github.com/amandakwong898/robomaster/blob/main/tagging-game/tagging_game.py"
+   }
+  ],
+  "src": "gh:amandakwong898/robomaster"
+ },
+ {
+  "title": "Chinese voice control script for the RoboMaster EP",
+  "orig": "存放RobomaserEP的语音操纵代码与资料",
+  "url": "https://github.com/549644584/RobomasterEP-",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Windows Python script: records 2-second clips, runs Baidu speech recognition and maps Chinese keywords to EP SDK commands for driving, gimbal and firing. Two Word guides included. Set your own Baidu keys, ffmpeg path and robot IP.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Setup and command guide (DOCX, Chinese)",
+    "url": "https://github.com/549644584/RobomasterEP-/blob/master/Ep%E8%AF%AD%E9%9F%B3%E6%93%8D%E6%8E%A7%E5%B8%AE%E5%8A%A9%E6%96%87%E6%A1%A3.docx"
+   },
+   {
+    "name": "Troubleshooting notes (DOCX, Chinese)",
+    "url": "https://github.com/549644584/RobomasterEP-/blob/master/Ep%E8%AF%AD%E9%9F%B3%E6%93%8D%E7%BA%B5%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94.docx"
+   }
+  ],
+  "src": "gh:549644584/RobomasterEP-"
+ }
+]
