@@ -1,0 +1,150 @@
+[
+ {
+  "title": "Gyroscope Q&A: drift, update rate and gimbal stability (RM Roundtable 17)",
+  "orig": "「2019」「RM圆桌」第十七期 陀螺仪",
+  "url": "https://bbs.robomaster.com/wiki/697214/6229",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "thread",
+  "desc": "17+ answered questions on IMU use in gimbals. Advises 500 Hz or more feedback, averaging still data to remove zero drift, complementary filtering over DMP, mounting near the center axis, and rotating rates when the gimbal pitches.",
+  "season": 2019,
+  "lang": "zh"
+ },
+ {
+  "title": "Remote control receiver driver for RM Board B, with the 12 MHz clock fix",
+  "orig": "【分享帖】RM板遥控器驱动，用山外波形助手显示通道波形",
+  "url": "https://bbs.robomaster.com/article/6281",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Example project that reads the remote and plots its channels in a serial waveform viewer. Explains garbled serial output and unstable PWM: the board has a 12 MHz external crystal, but the clock tree defaults to 8 MHz.",
+  "season": 2019,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "RM_B_3.rar (project)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201907/14/010640qsfziiaaiinnqn6i.rar/RM_B_3.rar"
+   }
+  ]
+ },
+ {
+  "title": "RM Board B self-study part 2: reading the DJI remote with DMA",
+  "orig": "【分享帖】RM B板自学之路（二）————DJI遥控的使用",
+  "url": "https://bbs.robomaster.com/article/6408",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "CubeMX walkthrough for the STM32F105R8T6. Receives remote data on USART3 (PC10/PC11) with DMA, decodes it with code from DJI's official GitHub example, and prints the values on USART2. Has screenshots and a Baidu Pan download.",
+  "season": 2019,
+  "lang": "zh"
+ },
+ {
+  "title": "RM2019 firmware collection (as of July 27, 2019)",
+  "orig": "【分享帖】固件汇总（截止7.27）",
+  "url": "https://bbs.robomaster.com/article/6323",
+  "cat": "parts/referee-parts",
+  "kind": "tool",
+  "desc": "Baidu Pan folder of firmware gathered by a forum user just before the 2019 repechage. The post ties it to the referee system but does not list which devices or versions are inside.",
+  "season": 2019,
+  "lang": "zh"
+ },
+ {
+  "title": "RM2019 drone indoor positioning code to replace DJI Guidance",
+  "orig": "【RM2019-空中机器人Guidance室内定位替代方案开源】",
+  "url": "https://bbs.robomaster.com/article/6336",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "embedded/dart-drone-control"
+  ],
+  "kind": "code",
+  "desc": "Indoor positioning code for the drone the organizers gave teams in 2019, meant to replace DJI Guidance as it neared end of production. The zip holds DJI Onboard SDK examples, a version modified for positioning, and a demo video.",
+  "season": 2019,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "RM2019 Onboard-SDK.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201908/02/175803rxt22ni2lonono70.zip/RM2019%20Onboard-SDK.zip"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster S1 contest code: line following and auto-aim",
+  "orig": "【分享帖】山鹰机器人团队开源",
+  "url": "https://bbs.robomaster.com/article/6363",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "S1 program from a 2019 contest, first built in Scratch and then cut from 400+ to 200+ lines of Python. Covers line following (under 25 s in ideal runs) and auto-aim. Includes a commented version and the tuned match version.",
+  "season": 2019,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "RM_S1.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201908/16/163027d2i5qzijfi5k2fm5.zip/RM_S1.zip"
+   }
+  ]
+ },
+ {
+  "title": "RM2019 infantry gimbal and chassis firmware from Harbin Engineering University",
+  "orig": "【RM2019-哈工程-步兵机器人陀螺仪控制板代码 (已更新)】",
+  "url": "https://bbs.robomaster.com/article/6397",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/gimbal-shooter-control",
+   "embedded/state-estimation"
+  ],
+  "kind": "code",
+  "desc": "CubeMX, HAL and FreeRTOS projects for two boards linked by CAN. Gimbal: two-loop PID, extended Kalman filter, trajectory tracking, shooting. Chassis: four 3508 motors, supercapacitor, NUC and referee links.",
+  "team": "Wings of Dream (Harbin Engineering University)",
+  "season": 2019,
+  "lang": "both",
+  "license": "Custom: for exchange between RoboMaster teams only, no commercial use",
+  "files": [
+   {
+    "name": "GitHub repository",
+    "url": "https://github.com/RichJ233/Embedded-Code-of-HEU-in-2019"
+   }
+  ]
+ },
+ {
+  "title": "RM2019 infantry firmware from Shenzhen University (national finals version)",
+  "orig": "【RM2019-步兵电控全套开源】深圳大学",
+  "url": "https://bbs.robomaster.com/article/6399",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Full FreeRTOS infantry code as run at the 2019 finals, with an MPU6050 module. The README maps CAN, UART and pins for motors, referee system, vision, remote and supercapacitor. No technical write-up, and some comments are outdated.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2019,
+  "lang": "zh",
+  "license": "MIT (README also asks for no commercial use)",
+  "files": [
+   {
+    "name": "GitHub repository",
+    "url": "https://github.com/SZURoshan/Infantry_X"
+   }
+  ]
+ },
+ {
+  "title": "Starting a RoboMaster team at a vocational college: advisor, budget, retention",
+  "orig": "【RM2020 心得分享】广西水利电力职业技术学院-萃芽战队",
+  "url": "https://bbs.robomaster.com/article/6832",
+  "cat": "team-admin/culture",
+  "also": [
+   "team-admin/finance",
+   "team-admin/training"
+  ],
+  "kind": "article",
+  "desc": "Captain's account of founding a team in March 2019 with ten people. Covers how to pitch a senior advisor who can secure funds (slides, sample hardware, budget) and how missing training and team bonding cost them early members.",
+  "team": "Cuiya (Guangxi Vocational College of Water Resources and Electric Power)",
+  "season": 2020,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Earlier copy of the same post",
+    "url": "https://bbs.robomaster.com/article/6831"
+   }
+  ]
+ }
+]
