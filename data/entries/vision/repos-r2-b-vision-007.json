@@ -36,11 +36,10 @@
    "electrical/communication"
   ],
   "kind": "code",
-  "desc": "GNU Radio flowgraphs send and receive GFSK through a Pluto SDR. Python tools build test frames and parse robot position, HP, ammo, economy and the 6-byte noise key over TCP. The README still lists CRC checks as future work.",
+  "desc": "GNU Radio flowgraphs transmit GFSK through a Pluto SDR and demodulate it. Python tools build test frames and parse robot position, HP, ammo, economy and the 6-byte noise key over TCP. Frame slicing and CRC checks are still to do.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "season": 2026,
-  "lang": "zh",
-  "star": true
+  "lang": "zh"
  },
  {
   "title": "Engineer robot vision for locating the ore exchange station",
@@ -125,22 +124,25 @@
   "url": "https://github.com/FanHuaLady/human_detection",
   "cat": "vision/deployment",
   "kind": "code",
-  "desc": "Described as running YOLO on an RK3588 NPU with a Hikrobot camera to detect people. Could help teams moving auto-aim off an Intel PC. The README is Tongji's unchanged sp_vision_25 text, so the RKNN steps are not documented.",
+  "desc": "Runs YOLO on an RK3588 with a Hikrobot camera, according to the repo description. The CMake file sets an RKNN library path but still requires OpenVINO. The README is copied from sp_vision_25 and has no RKNN steps.",
   "season": 2026,
   "lang": "zh",
   "license": "MIT"
  },
  {
-  "title": "HKU 2019 computer vision test bed",
+  "title": "HKU 2019 armor plate detector and vision test bed",
   "orig": "RoboMaster-CV (cv_2019)",
   "url": "https://github.com/HKURoboMaster/cv_2019",
-  "cat": "vision/auto-aim",
+  "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Small C++ proof of concept for trying vision algorithms on a camera or recorded video. Command-line options cover debug windows, single-step, recording, FPS and serial output. Includes calibration and serial protocol source files.",
+  "desc": "C++ detector that thresholds in HSV, pairs light bars into an armor plate and gets its position with solvePnP. Runs on a camera or recorded video, with options for debug windows, single-step, recording and serial output.",
   "team": "HKU RoboMaster (The University of Hong Kong)",
   "season": 2019,
   "lang": "en",
-  "license": "GPL-3.0"
+  "license": "GPL-3.0",
+  "also": [
+   "vision/auto-aim"
+  ]
  },
  {
   "title": "venom_vision: modified rm_vision auto-aim framework for ROS2",
@@ -160,10 +162,6 @@
    {
     "name": "ros2_hik_camera",
     "url": "https://github.com/HY-LiYihan/ros2_hik_camera"
-   },
-   {
-    "name": "rm_serial_driver",
-    "url": "https://github.com/HY-LiYihan/rm_serial_driver"
    },
    {
     "name": "rm_gimbal_description",

@@ -25,7 +25,7 @@
   ]
  },
  {
-  "title": "RM2027 sentry and infantry auto-aim with MPC gimbal control",
+  "title": "RM2027 sentry and infantry auto-aim with MPC aim planning",
   "orig": "RM2027-AutoAim",
   "url": "https://github.com/SHM-white/RM2027-AutoAim",
   "cat": "vision/auto-aim",
@@ -33,7 +33,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "C++ auto-aim for sentry and infantry plus a power rune debug program, with Jetson CUDA build notes. Uses a Unix socket to the decision process and serial to the gimbal. Has a live MPC debug GUI, calibration tools and autostart scripts.",
+  "desc": "Based on Tongji's sp_vision_25. C++ auto-aim for sentry and infantry plus a power rune debug program. Unix socket to the decision process, serial to the gimbal. Has Jetson CUDA notes, a live MPC debug GUI and calibration tools.",
   "season": 2027,
   "lang": "zh",
   "license": "MIT",
@@ -91,7 +91,7 @@
   ]
  },
  {
-  "title": "PentaRune: Bluetooth control app for a practice power rune",
+  "title": "PentaRune: Bluetooth control app for a power rune prop",
   "orig": "PentaRune",
   "url": "https://github.com/SUT-HzMi/PentaRune",
   "cat": "mechanical/field-props",
@@ -99,8 +99,9 @@
    "vision/energy-rune"
   ],
   "kind": "tool",
-  "desc": "Flutter app that drives a team's power rune over BLE: red or blue side, small or big rune, spin direction, LED brightness, motor PID and score history. A simulated device lets you try the interface without the hardware.",
-  "lang": "zh"
+  "desc": "Flutter app that controls the team's power rune over BLE: side, small or big rune, spin direction, LED brightness, motor PID, run logs and scores. Has a simulated device for use without hardware. App only, not the rune itself.",
+  "lang": "zh",
+  "team": "Hertz Matrix"
  },
  {
   "title": "RMYC infantry auto-aim using an add-on NUC",
@@ -127,6 +128,13 @@
   "cat": "autonomy/drone-autonomy",
   "kind": "code",
   "desc": "Python mission code that flies a RoboMaster TT without GPS: finds an open door, enters, locates a person, shows EXIT on its LEDs and returns. Uses YOLO, Depth Anything V2 Small and the front ToF sensor. README is in Korean.",
-  "lang": "other"
+  "lang": "other",
+  "team": "SWUFly2026 (Seoul Women's University)",
+  "files": [
+   {
+    "name": "Operations and calibration guide",
+    "url": "https://github.com/SWUFly2026/Firedrone-SI_Frontier/blob/main/OPERATIONS.md"
+   }
+  ]
  }
 ]
