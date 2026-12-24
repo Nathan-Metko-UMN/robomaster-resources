@@ -1,0 +1,170 @@
+[
+ {
+  "title": "Vernier: auto-aim without YOLO or ROS for Jetson NX and Intel NUC",
+  "orig": "Zerius486/vernier",
+  "url": "https://github.com/Zerius486/vernier",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "C++20 light-bar detector with a small MLP digit classifier, 12-state Singer EKF and linear MPC aim planner. CUDA or AVX2 backends, Hikrobot camera input, offline replay and calibration tools. The dot-matrix armor detector is only a stub.",
+  "lang": "zh",
+  "license": "MITNC-1.0 (MIT + NO CLAUDE), custom",
+  "files": [
+   {
+    "name": "License text",
+    "url": "https://github.com/Zerius486/vernier/blob/main/LICENSE"
+   }
+  ]
+ },
+ {
+  "title": "RM27 auto-aim: sp_vision_25 adapted to Damiao CAN and USB IMU",
+  "orig": "RM27 · 珠海科技学院征途 Uprising 战队视觉自瞄",
+  "url": "https://github.com/abing-coder/RM27",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "C++17 fork of Tongji's sp_vision_25. Adds a DM-USB2FDCAN backend, Damiao IMU input, chessboard intrinsic and hand-eye calibration, an RViz2 bridge and a demo clip for offline replay. Mainly adapted for infantry; no hit-rate data given.",
+  "team": "Uprising (Zhuhai College of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Upstream: Tongji sp_vision_25",
+    "url": "https://github.com/TongjiSuperPower/sp_vision_25"
+   },
+   {
+    "name": "Chessboard calibration tool",
+    "url": "https://github.com/abing-coder/RM27/tree/main/calib_chessboard"
+   },
+   {
+    "name": "Hand-eye calibration guide (circle grid)",
+    "url": "https://github.com/abing-coder/RM27/blob/main/docs/handeye_guide.md"
+   },
+   {
+    "name": "Demo config",
+    "url": "https://github.com/abing-coder/RM27/blob/main/configs/demo.yaml"
+   }
+  ]
+ },
+ {
+  "title": "Drone landing pad detection for RoboMaster 2017",
+  "orig": "anhpngt/landingSite",
+  "url": "https://github.com/anhpngt/landingSite",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "Python script that finds the red or blue circled-cross landing pad from a drone camera. The repo also holds a RANSAC C++ file and several video files. Written for the 2017 competition, so the target may not match current fields.",
+  "lang": "en",
+  "season": 2017
+ },
+ {
+  "title": "BTS-dji: simplified Python library for RoboMaster and Tello lessons",
+  "orig": "bendigo-tech-school/BTS-dji",
+  "url": "https://github.com/bendigo-tech-school/BTS-dji",
+  "cat": "s1-ep/teaching",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "code",
+  "desc": "Python library that gives school students short commands for DJI RoboMaster robots: wheel speeds, arm, gripper, LEDs and camera feed. Also has Tello drone, controller and keyboard modules. Made for Bendigo Tech School.",
+  "lang": "en"
+ },
+ {
+  "title": "RoboMaster S1 driving and auto-aim framework for a campus contest",
+  "orig": "SRM校内赛视觉框架",
+  "url": "https://github.com/chaostheory-Jin/robomaster_S1framework",
+  "cat": "s1-ep/projects",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Python framework (robomaster, OpenCV, pygame) for driving an S1 by keyboard and toggling auto-aim. Contestants write only the armor detector in Armor.py. Debug mode runs on recorded S1 video, so no robot is needed to test.",
+  "lang": "zh",
+  "season": 2021
+ },
+ {
+  "title": "Basic OpenCV armor plate detector with sample images and video",
+  "orig": "初步装甲板识别",
+  "url": "https://github.com/csn1178/detect-armor",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "Small beginner C++ project that finds armor plates with OpenCV and template matching. Includes 16 numbered images and two video files; file paths must be edited before it runs. Detection only, with almost no documentation.",
+  "lang": "zh"
+ },
+ {
+  "title": "NEONFORGE STM32F407 robot firmware for Fuzhou University campus contest",
+  "orig": "基于福州大学2026年ROBOMASTER校内赛NEONFORGE队伍的装甲车代码",
+  "url": "https://github.com/cyymoji/NEONFORGEv1.0",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Beginner C firmware project for the chassis, gimbal and shooter of a campus contest robot. Uses CubeMX, CMake, Ninja and VS Code instead of Keil, with ST-Link debugging. A PDF describes the robot plan.",
+  "team": "NEONFORGE campus contest team (Fuzhou University)",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Robot design plan.pdf",
+    "url": "https://github.com/cyymoji/NEONFORGEv1.0/blob/main/%E8%A3%85%E7%94%B2%E8%BD%A6%E6%96%B9%E6%A1%88%E6%96%87%E6%A1%A3.pdf"
+   }
+  ]
+ },
+ {
+  "title": "Power rune detector with NanoDet-Plus and classical corner extraction",
+  "orig": "五邑大学IMCA战队给辽科的铁子的能量机关分享",
+  "url": "https://github.com/energy-detector/energy-detector",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "C++ package where NanoDet-Plus finds the blade to hit, then classical vision in that region finds light-bar corners for PnP. Has setup guides for OpenVINO, the MindVision camera SDK and model training. You must train your own model.",
+  "team": "IMCA (Wuyi University)",
+  "lang": "zh",
+  "season": 2023
+ },
+ {
+  "title": "XJTU vision group knowledge base for Obsidian",
+  "orig": "西安交通大学笃行战队视觉组的知识库",
+  "url": "https://github.com/ezoiLZH/xjtu-rm-vision-library",
+  "cat": "vision/tutorials",
+  "also": [
+   "team-admin/knowledge"
+  ],
+  "kind": "wiki",
+  "desc": "Markdown notes for new vision members: environment setup, tools, programming tips, computer vision, extended Kalman filter and a guide to reading RoboMaster project code. Opens as an Obsidian vault. Last updated November 2023.",
+  "team": "Duxing (Xi'an Jiaotong University)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2023
+ },
+ {
+  "title": "Practice power rune firmware: light bars and motor drive",
+  "orig": "能量机关 (gao-yun-hai/Energy-agency)",
+  "url": "https://github.com/gao-yun-hai/Energy-agency",
+  "cat": "mechanical/field-props",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C code from 2019 for running a power rune windmill prop, in three folders: light bar control, motor drive and a latest version. The README is empty, so wiring and the target chip must be worked out from the code.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Latest version folder",
+    "url": "https://github.com/gao-yun-hai/Energy-agency/tree/master/%E9%A3%8E%E8%BD%A6%E6%9C%80%E6%96%B0%E7%89%88"
+   },
+   {
+    "name": "Light bar control folder",
+    "url": "https://github.com/gao-yun-hai/Energy-agency/tree/master/%E9%A3%8E%E8%BD%A6%E7%81%AF%E6%9D%A1%E6%8E%A7%E5%88%B6"
+   },
+   {
+    "name": "Motor drive folder",
+    "url": "https://github.com/gao-yun-hai/Energy-agency/tree/master/%E9%A3%8E%E8%BD%A6%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8"
+   }
+  ]
+ }
+]
