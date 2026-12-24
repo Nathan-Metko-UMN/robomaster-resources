@@ -42,7 +42,7 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "PyTorch Lightning code to train and evaluate a U-Net on COCO-format armor plate data, with conda and pip setups and optional W&B logging. Known issue: the small model hits a cuDNN error at batch size 4 or more.",
+  "desc": "PyTorch Lightning code to train a U-Net on COCO-format armor plate data. W&B sweep script tunes small, medium, large and MobileNet models. No dataset included. Known issue: small model hits a cuDNN error at batch size 4 or more.",
   "team": "RoboGrinder (Virginia Tech)",
   "lang": "en",
   "season": 2026
@@ -56,7 +56,7 @@
    "electrical/communication"
   ],
   "kind": "code",
-  "desc": "Header-only packet serializer and parser that handles referee system frames with CRC8/CRC16. No dynamic memory, DMA writes straight into its buffer, and link timeout checks. A web tool generates packet headers. Needs GCC 12 or newer.",
+  "desc": "Header-only packet serializer and parser that handles referee system frames with CRC8/CRC16. No dynamic memory, DMA writes straight into its buffer, optional link timeout checks. A web tool generates headers. Needs C++20 (GCC 12+).",
   "team": "CONE (Dalian Maritime University)",
   "lang": "zh",
   "license": "ISC",
@@ -83,13 +83,7 @@
   "kind": "code",
   "desc": "Python 3.8 template for a campus contest with S1 robots. Supplies control and UI processes, keyboard driving, recording and a debug mode; students fill in the vision files. Uses the robomaster SDK, OpenCV and pygame. Tested on Windows only.",
   "lang": "zh",
-  "season": 2021,
-  "files": [
-   {
-    "name": "Original version of the framework",
-    "url": "https://github.com/superwyq/robomaster_S1framework"
-   }
-  ]
+  "season": 2021
  },
  {
   "title": "RoboMaster EP Core capture the flag with an autonomous defender",
@@ -97,7 +91,7 @@
   "cat": "s1-ep/projects",
   "kind": "code",
   "desc": "Defender robot finds a red marker by HSV color, gets range from a RealSense depth camera and replans with A* on a Jetson Nano. Includes a 10x10 grid simulation and a PDF report. The robot scripts are lab prototypes that need cleanup.",
-  "team": "Lahore University of Management Sciences (course project)",
+  "team": "Lahore University of Management Sciences",
   "lang": "en"
  }
 ]

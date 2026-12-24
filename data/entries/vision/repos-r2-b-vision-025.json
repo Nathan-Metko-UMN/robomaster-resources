@@ -10,7 +10,6 @@
   "desc": "Runs a quantized 320x320 YOLO-style OBB detector on a NUCLEO-N657X0-Q with an IMX219 camera. About 22 FPS for the compute path, 25-32 FPS NN only. Has model conversion and flash scripts. Aiming output is not done yet.",
   "team": "ARC Robotics (New York University)",
   "lang": "en",
-  "star": true,
   "files": [
    {
     "name": "Embedded porting notes",
@@ -71,12 +70,20 @@
    "embedded/referee-ui"
   ],
   "kind": "tool",
-  "desc": "Node.js server for testing a custom client without match hardware. Streams HEVC video over UDP and sends 20+ Protobuf message types over MQTT, with a web page to view and send messages. Modified from SharkDataServer for the Gen-tau client.",
+  "desc": "Node.js server for testing a custom client without match hardware. Streams HEVC video over UDP and 20+ Protobuf message types over MQTT, with a web page to view and send them. The test video is not in the repo; add your own clip.",
   "team": "Taurus (South China Agricultural University)",
   "lang": "zh",
   "license": "ISC per README badge",
   "season": 2026,
   "files": [
+   {
+    "name": "MQTT protocol reference",
+    "url": "https://github.com/VelVenn/Gen-Tau-Mock/blob/gt-mock/docs/Protocol.md"
+   },
+   {
+    "name": "Protobuf message definitions",
+    "url": "https://github.com/VelVenn/Gen-Tau-Mock/blob/gt-mock/proto/messages.proto"
+   },
    {
     "name": "Original SharkDataServer repo",
     "url": "https://github.com/tearncolour/SharkDataSever"
@@ -94,12 +101,12 @@
   "season": 2025
  },
  {
-  "title": "Classical power rune detector modified from HIT's open-source code",
+  "title": "Classical power rune detector based on Harbin Institute of Technology code",
   "orig": "根据哈工大2024年能量机关开源，对ARMOR识别部分进行修改",
   "url": "https://github.com/WYU-IMCA/rune_traditional_detector",
   "cat": "vision/energy-rune",
   "kind": "code",
-  "desc": "C++/OpenCV rune detection and hit-point prediction with a reworked target-panel detection step. Includes sample videos and a YAML config. Needs low-exposure video; camera and serial code are not included. README is mostly HIT's original.",
+  "desc": "C++/OpenCV rune detection and hit-point prediction, with changes to the original's target-panel detection step. Includes sample videos and a YAML config. Needs low-exposure video; no camera or serial code. README is mostly the original's.",
   "lang": "zh",
   "license": "MIT",
   "season": 2025,

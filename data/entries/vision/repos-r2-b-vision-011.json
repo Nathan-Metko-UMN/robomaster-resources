@@ -8,10 +8,9 @@
    "vision/tutorials"
   ],
   "kind": "code",
-  "desc": "C++17 and OpenCV 4 pipeline with no deep learning: HSV team color, light bar detection, pairing, corners, IPPE PnP. Includes sample video, tests and CI. Author reports PnP success on 97 of 100 frames with 0.44 px mean reprojection error.",
+  "desc": "C++17 and OpenCV 4 pipeline without deep learning: HSV team color, light bar pairing, corners, IPPE PnP. Includes sample video and a PnP unit test. No number recognition or tracking. Author reports 97 of 100 frames solved.",
   "lang": "zh",
-  "license": "MIT",
-  "star": true
+  "license": "MIT"
  },
  {
   "title": "DatasetMaker: semi-automatic labeling tool for armor plate datasets",
@@ -24,12 +23,12 @@
   "season": 2025
  },
  {
-  "title": "Notos 2026 auto-aim code",
+  "title": "Notos 2026 auto-aim code with YOLO detection, tracking and aim planning",
   "orig": "2026赛季南風视觉自瞄代码",
   "url": "https://github.com/notos-robomaster/2026_notos_vision_auto_aimer",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "CMake auto-aim project split into io, tasks/auto_aim, tools and configs folders. Ships two ONNX models (best2-sim and tiny_resnet). The README is one line, so expect to read the source.",
+  "desc": "C++ auto-aim project with source files for YOLO detection, armor classification, pose solving, target tracking, aim planning and firing. Ships two ONNX models. The README is one line, with no setup or hardware notes.",
   "team": "Notos",
   "lang": "zh",
   "season": 2026,
@@ -45,14 +44,14 @@
   ]
  },
  {
-  "title": "MacRoboMaster YOLOv5 training and detection code",
+  "title": "MacRoboMaster YOLOv5 armor plate detection and training code",
   "url": "https://github.com/macrobomaster/cv-yolov5",
-  "cat": "vision/deployment",
+  "cat": "vision/armor-detection",
   "also": [
-   "vision/armor-detection"
+   "vision/deployment"
   ],
   "kind": "code",
-  "desc": "YOLOv5 copy used by the team's vision group, with a trained model folder, Kalman filter script, detection scripts and three sample videos. README covers Windows and Conda setup, CUDA checks and splitting a dataset for training.",
+  "desc": "YOLOv5 copy plus a script that finds armor plates, checks red or blue, and predicts position with a Kalman filter. Has test clips and Windows setup notes. Model path is hard-coded; the README clone link points to another repo.",
   "team": "MacRoboMaster (McMaster University)",
   "lang": "en",
   "license": "AGPL-3.0",
@@ -68,25 +67,6 @@
   "team": "HLL",
   "lang": "zh",
   "season": 2022
- },
- {
-  "title": "HKUST ENTERPRIZE 2019 power rune firmware with PCA9685 over I2C",
-  "url": "https://github.com/hkustenterprize/RM2019_Power_Runes",
-  "cat": "mechanical/field-props",
-  "also": [
-   "vision/energy-rune"
-  ],
-  "kind": "code",
-  "desc": "C++ firmware for the RoboMaster Type A board that drives a PCA9685 PWM chip over I2C, in a project named for the 2019 power rune. Builds with make and flashes by ST-Link. No wiring notes or explanation of the rune hardware.",
-  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
-  "lang": "en",
-  "season": 2019,
-  "files": [
-   {
-    "name": "Firmware source folder",
-    "url": "https://github.com/hkustenterprize/RM2019_Power_Runes/tree/master/RM2019_Power_Runes"
-   }
-  ]
  },
  {
   "title": "MiniArmor: half-size light-up armor plate souvenir",

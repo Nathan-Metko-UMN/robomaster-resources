@@ -1,74 +1,11 @@
 [
  {
-  "title": "RoboMaster vision tutorial series, part 4: armor plate detection",
-  "orig": "RoboMaster视觉教程（4）装甲板识别算法",
-  "url": "https://www.jianshu.com/p/3b72023c174e",
-  "cat": "vision/armor-detection",
-  "also": [
-   "vision/prediction-ballistics",
-   "vision/tutorials"
-  ],
-  "kind": "article",
-  "desc": "Walks through Southeast University's 2018 detector and the author's edits: red minus blue channel, contour and ellipse fit, light bar pairing by angle, length and spacing. The other parts cover program layout, PnP and prediction.",
-  "lang": "zh",
-  "star": true,
-  "files": [
-   {
-    "name": "Part 10: target prediction",
-    "url": "https://www.jianshu.com/p/db001ea62af2"
-   },
-   {
-    "name": "CSDN copy of part 4",
-    "url": "https://blog.csdn.net/u010750137/article/details/96428059"
-   },
-   {
-    "name": "Part 0: introduction (CSDN)",
-    "url": "https://blog.csdn.net/u010750137/article/details/90698203"
-   },
-   {
-    "name": "Part 3: program framework (CSDN)",
-    "url": "https://blog.csdn.net/u010750137/article/details/95302629"
-   },
-   {
-    "name": "Part 5: angle from pixel position (CSDN)",
-    "url": "https://blog.csdn.net/u010750137/article/details/97646798"
-   },
-   {
-    "name": "Part 6: PnP position solving (CSDN)",
-    "url": "https://blog.csdn.net/u010750137/article/details/98457477"
-   },
-   {
-    "name": "Part 11: summary (CSDN)",
-    "url": "https://blog.csdn.net/u010750137/article/details/102566723"
-   }
-  ]
- },
- {
-  "title": "Code walkthrough of SJTU's 2019 armor detector and its CNN classifier",
-  "orig": "上交自瞄算法开源代码-装甲板识别功能分析",
-  "url": "https://www.cnblogs.com/zaughtercode/p/17068290.html",
-  "cat": "vision/armor-detection",
-  "kind": "article",
-  "desc": "Follows the SJTU-RM-CV-2019 code from main.cpp through run() to findArmorBox, with flow charts. Explains the hand-written CNN in classifier.h, how candidates under 0.5 probability are rejected, and how light bars become armor boxes.",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "SJTU-RM-CV-2019 source",
-    "url": "https://github.com/xinyang-go/SJTU-RM-CV-2019"
-   },
-   {
-    "name": "CSDN post with the same analysis",
-    "url": "https://blog.csdn.net/qq_42104961/article/details/132515069"
-   }
-  ]
- },
- {
   "title": "Short OpenCV armor detector with every filter step explained",
   "orig": "视觉组考核——装甲板识别",
   "url": "https://www.cnblogs.com/Taunt/p/11723932.html",
   "cat": "vision/armor-detection",
   "kind": "article",
-  "desc": "A vision-group entry test written up with C++ snippets: brightness lookup table, channel subtraction, threshold, dilation, ellipse fit, then light bar pairing by angle, length and width ratios. The Visual Studio project is on GitHub.",
+  "desc": "A vision-group entry test with C++ snippets: brightness table, channel subtraction, threshold, ellipse fit, light bar pairing by angle and size. The author lists its limits, such as false detections and no tracking. Source is on GitHub.",
   "lang": "zh",
   "files": [
    {
@@ -97,20 +34,6 @@
   ]
  },
  {
-  "title": "What went wrong for Southeast University's 2018 vision group",
-  "orig": "关于2018年东南大学Robomaster算法组工作的总结",
-  "url": "https://www.cnblogs.com/eadle/p/9062183.html",
-  "cat": "team-admin/project-management",
-  "also": [
-   "team-admin/knowledge"
-  ],
-  "kind": "article",
-  "desc": "A group lead's review after the 2018 regional. Auto-aim only worked on the last day because of serial protocol errors, a Windows to ARM Linux port, poor Git habits, one-person knowledge and late robots. Lists what to do differently.",
-  "team": "SUPER NOVA (Southeast University)",
-  "lang": "zh",
-  "season": 2018
- },
- {
   "title": "Two-stage armor detection with OpenCV and a small CNN",
   "url": "https://mingzema.github.io/posts/2023-10-26-ArmorClassify-en",
   "cat": "vision/armor-detection",
@@ -127,8 +50,9 @@
    "vision/deployment"
   ],
   "kind": "article",
-  "desc": "English write-up of a NanoDet-Plus head changed to output 8 corner values, with IoU loss dropped and L1 loss used for corners. OpenVINO on an Intel NUC runs 62.5 FPS, or 83.3 FPS with int8. Precision 0.932, recall 0.917.",
+  "desc": "English write-up of a NanoDet-Plus head changed to output 8 corner values, with IoU loss dropped and L1 loss used for corners. OpenVINO on an Intel NUC runs 62.5 FPS, or 83.3 FPS with int8. Precision 0.932, recall 0.917. No code linked.",
   "lang": "en",
+  "license": "CC BY-SA 4.0",
   "season": 2023
  },
  {
@@ -136,8 +60,9 @@
   "url": "https://mingzema.github.io/posts/2023-10-26-Rune-Detection-en",
   "cat": "vision/energy-rune",
   "kind": "article",
-  "desc": "English page on a top-down method: YOLOX with a ShuffleNetV2 backbone finds each fan blade, then RTMPose finds its 4 corners. With OpenVINO int8 on an Intel CPU, five blades take 14 ms (71.4 FPS) against 41 ms without int8.",
+  "desc": "English page on a top-down method: YOLOX with a ShuffleNetV2 backbone finds each fan blade, then RTMPose finds its 4 corners. With OpenVINO int8 on an Intel CPU, five blades take 14 ms, against 41 ms without int8. No code linked.",
   "lang": "en",
+  "license": "CC BY-SA 4.0",
   "season": 2023
  },
  {
@@ -168,29 +93,6 @@
   "season": 2020
  },
  {
-  "title": "YOLOv8n-Pose rune detection on the RDK X5 board",
-  "orig": "RoboMaster- RDK X5能量机关实现案例（一）识别",
-  "url": "https://www.cnblogs.com/SkyXZ/p/18693117",
-  "cat": "vision/energy-rune",
-  "also": [
-   "vision/deployment"
-  ],
-  "kind": "article",
-  "desc": "Trains a 4-class, 5-keypoint rune model on GMaster's open dataset, edits the YOLOv8 Detect and Pose heads for quantization, and gives C++ inference code for the board's BPU. The same head changes should suit 4-point armor models.",
-  "lang": "zh",
-  "season": 2025,
-  "files": [
-   {
-    "name": "CSDN copy",
-    "url": "https://blog.csdn.net/xiongqi123123/article/details/145386988"
-   },
-   {
-    "name": "GMaster dataset and training repo",
-    "url": "https://github.com/zRzRzRzRzRzRzR/YOLO-of-RoboMaster-Keypoints-Detection-2023"
-   }
-  ]
- },
- {
   "title": "Python armor detector with separate near and far methods",
   "orig": "识别装甲板",
   "url": "https://adg.csdn.net/696f24d5437a6b403369754f.html",
@@ -198,98 +100,6 @@
   "kind": "article",
   "desc": "Compares HSV masks with channel thresholds and uses both: HSV for close targets, blue-channel threshold plus ellipse fitting for distant dim light bars. Full Python code with pair limits and an overlap filter to drop duplicate boxes.",
   "lang": "zh"
- },
- {
-  "title": "Auto-aim for the RoboMaster EP with YOLOv5 and DeepSORT (paper)",
-  "url": "https://arxiv.org/abs/2312.05055",
-  "cat": "papers/vision",
-  "also": [
-   "s1-ep/projects"
-  ],
-  "kind": "paper",
-  "desc": "12-page paper on detecting EP robots and their armor with YOLOv5, tracking them with DeepSORT, and moving the gimbal with feedforward PID plus an FIR controller and Kalman filter that predicts the next position.",
-  "lang": "en",
-  "files": [
-   {
-    "name": "PDF",
-    "url": "https://arxiv.org/pdf/2312.05055"
-   }
-  ]
- },
- {
-  "title": "Armor keypoints from YOLO26-pose training to C++ and ROS 2",
-  "orig": "RM 装甲板视觉：从 YOLO 训练到 C++ / ROS2 部署",
-  "url": "https://github.com/taozibb23/rm-armor-vision",
-  "cat": "vision/deployment",
-  "also": [
-   "vision/armor-detection"
-  ],
-  "kind": "code",
-  "desc": "Training config, per-epoch results and hand-written C++ onnxruntime inference (letterbox, decoding, NMS), plus a ROS 2 Humble node. Trained on 6,732 XJTLU images; box mAP50 0.842, corner mAP50 0.675. CPU inference gives only a few Hz.",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Blog post 1 (CSDN)",
-    "url": "https://blog.csdn.net/2604_96052374/article/details/164992742"
-   },
-   {
-    "name": "Blog post 2 (CSDN)",
-    "url": "https://blog.csdn.net/2604_96052374/article/details/165122893"
-   },
-   {
-    "name": "Blog post 3 (CSDN)",
-    "url": "https://blog.csdn.net/2604_96052374/article/details/165356050"
-   }
-  ]
- },
- {
-  "title": "YOLO26n-pose training scripts for four-corner armor detection",
-  "url": "https://github.com/dku-robomaster/infantry-vision-training",
-  "cat": "vision/deployment",
-  "also": [
-   "vision/armor-detection"
-  ],
-  "kind": "code",
-  "desc": "Small Python set for infantry armor corners: converts XJTLU four-corner labels to YOLO26-pose format, splits train and validation sets, trains, and tests with visual output. Dataset and model YAML files included.",
-  "lang": "zh",
-  "license": "Apache-2.0"
- },
- {
-  "title": "GMaster 2023 YOLO keypoint models for armor plates and power runes",
-  "orig": "2023 RoboMaster XJTLU Armor Keypoints Detection",
-  "url": "https://github.com/zRzRzRzRzRzRzR/YOLO-of-RoboMaster-Keypoints-Detection-2023",
-  "cat": "vision/armor-detection",
-  "also": [
-   "vision/datasets",
-   "vision/deployment"
-  ],
-  "kind": "code",
-  "desc": "YOLOv7-based training code for 4-point armor and 5-point rune models, from labeling format and conversion scripts to C++ OpenVINO inference on an 11th-gen Intel NUC. Later armor keypoint projects build on its data. Archived.",
-  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
-  "lang": "zh",
-  "license": "Apache-2.0",
-  "star": true,
-  "season": 2023
- },
- {
-  "title": "Reborn 2024 armor inference code in C++ with OpenVINO",
-  "orig": "北京科技大学Reborn战队RM2024装甲板识别推理全开源",
-  "url": "https://github.com/RebornVision/Reborn-Vision-2024-armor-Inference",
-  "cat": "vision/armor-detection",
-  "also": [
-   "vision/deployment"
-  ],
-  "kind": "code",
-  "desc": "Runs a network that finds color and four light bar points, then classifies the number from the area between the bars. 5.5 to 6 ms per frame on an i7-13620H with video; stable to 7 m with a 6 mm lens. Models included.",
-  "team": "Reborn (University of Science and Technology Beijing)",
-  "lang": "zh",
-  "season": 2024,
-  "files": [
-   {
-    "name": "Training repo for the network",
-    "url": "https://github.com/gaoxinstudent/RM-Armor-Detect"
-   }
-  ]
  },
  {
   "title": "TARS-GO armor detection code for Windows and Linux (2020 season)",
@@ -305,41 +115,12 @@
   "season": 2020
  },
  {
-  "title": "NewMaker 2023 sentry vision design notes with SVM number recognition",
-  "orig": "TYUST-RM2023-NewMaker哨兵视觉代码",
-  "url": "https://github.com/DesperatePencil/TYUST-RM2023-",
-  "cat": "vision/armor-detection",
-  "also": [
-   "vision/auto-aim"
-  ],
-  "kind": "article",
-  "desc": "Illustrated README on a two-camera sentry: channel subtraction, light bar and armor filters, perspective warp, SVM numbers, PnP angles and target priority. The repo holds only the README and license, no source files.",
-  "team": "NewMaker (Taiyuan University of Science and Technology)",
-  "lang": "zh",
-  "license": "GPL-3.0",
-  "season": 2023
- },
- {
-  "title": "NOTOS 2024 auto-aim code: armor, angle solving, camera and serial",
-  "url": "https://github.com/notos-robomaster/NOTOS_RM_AutoAim",
-  "cat": "vision/auto-aim",
-  "also": [
-   "vision/armor-detection"
-  ],
-  "kind": "code",
-  "desc": "Complete C++ vision code without ROS. Separate files for light bars, armor matching and an SVM number classifier, plus calibration, filters, Hikrobot and MindVision camera code, serial link and a watchdog script. README in 3 scripts.",
-  "team": "NOTOS (Guangzhou Nanfang College)",
-  "lang": "both",
-  "license": "MIT",
-  "season": 2024
- },
- {
   "title": "ROS 2 armor detector with OpenCV light bars and LeNet-5 numbers",
   "orig": "RoboMaster Vision Armor",
   "url": "https://github.com/hxfhxy/RoboMaster_vision_Armor",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "ROS 2 Humble package modeled on rm_vision. HSV split, light bar pairing, a pre-trained LeNet-5 through OpenCV DNN, PnP and Kalman-filtered yaw sent over serial. Runs from a Galaxy camera or a video file.",
+  "desc": "ROS 2 Humble package modeled on rm_vision. Light bar pairing, a pre-trained LeNet-5 through OpenCV DNN, PnP angles and a Kalman-filtered yaw. Results go out as a ROS message and over serial. Runs from a Galaxy camera or a video file.",
   "lang": "zh",
   "files": [
    {
@@ -347,28 +128,6 @@
     "url": "https://github.com/baiyeweiguang/Number-Classifier-for-RoboMaster"
    }
   ]
- },
- {
-  "title": "YOLOv5 armor recognition for RoboMaster Youth robots on Jetson",
-  "url": "https://github.com/Robo-pioneer/Armor_Yolov5ver",
-  "cat": "s1-ep/projects",
-  "also": [
-   "vision/armor-detection"
-  ],
-  "kind": "code",
-  "desc": "Python program with a trained best.pt model for the Youth Championship, meant for Jetson TX2 or Nano boards. The team measured 9 ms inference on its Jetson without TensorRT. Installation notes in English and Chinese.",
-  "lang": "both",
-  "license": "AGPL-3.0",
-  "season": 2023
- },
- {
-  "title": "Early OpenCV armor tracker with pixel-offset and angle versions",
-  "orig": "Robomaster装甲板识别",
-  "url": "https://github.com/EinstainBohr/RM-computer-vision",
-  "cat": "vision/armor-detection",
-  "kind": "code",
-  "desc": "Two single-file C++ programs: main.cpp sends pixel offsets to the gimbal, VersionAnger.cpp sends angles after camera calibration. Includes calibration code and a neural network demo the author calls of little match use.",
-  "lang": "zh"
  },
  {
   "title": "RCIA Vision 2025: ROS 2 armor detection, tracking and gimbal control",
@@ -381,7 +140,13 @@
   "desc": "ROS 2 Humble stack with English and Chinese READMEs. Contour detection, ONNX classification, IPPE pose with corner refinement, Ceres yaw refinement and a 9-state EKF, plus Foxglove views and an optional Unreal Engine 5 bridge.",
   "lang": "both",
   "license": "MIT",
-  "season": 2025
+  "season": 2025,
+  "files": [
+   {
+    "name": "Design article: RCIA Vision Overview",
+    "url": "https://acmex-cosmos.github.io/blog/rcia-vision-overview/"
+   }
+  ]
  },
  {
   "title": "Red and blue armor tracking on the RDK S100 with a Hikrobot camera",
@@ -397,74 +162,28 @@
   "license": "MIT"
  },
  {
-  "title": "Tested C++ armor detector with ONNX digits and benchmark results",
-  "orig": "装甲板检测（RM 自瞄考核）",
-  "url": "https://github.com/Kisketch/rm-armor-detection",
-  "cat": "vision/armor-detection",
+  "title": "C++17 auto-aim with whole-robot tracking and measured test results",
+  "orig": "robot-vision-aim",
+  "url": "https://github.com/Kisketch/robot-vision-aim",
+  "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "C++17 and OpenCV pipeline for light bars, matching and digits, written as an entry test. Measured on 5,625 video frames at 1440x1080: 6.8 to 18 ms per frame on one CPU thread. Has build checks, a result checker and notes on accuracy.",
-  "lang": "zh",
+  "desc": "C++17 and OpenCV, no ROS: light bars, PnP, 13-state whole-robot EKF, ballistics, fire control. With reference settings, about 68% of virtual shots hit on two test videos. Results are from video and simulation, not live fire.",
+  "lang": "both",
+  "also": [
+   "vision/prediction-ballistics",
+   "vision/armor-detection"
+  ],
+  "license": "AGPL-3.0",
   "files": [
    {
-    "name": "Follow-up auto-aim project (archived)",
-    "url": "https://github.com/Kisketch/rm-autoaim"
+    "name": "Earlier armor detection entry test",
+    "url": "https://github.com/Kisketch/rm-armor-detection"
    },
    {
-    "name": "Current combined repo",
-    "url": "https://github.com/Kisketch/rm-vision"
+    "name": "Earlier auto-aim project (archived)",
+    "url": "https://github.com/Kisketch/rm-autoaim"
    }
   ]
- },
- {
-  "title": "ArmorCropper: cut armor plates and numbers out of images for datasets",
-  "orig": "基于YOLO裁剪装甲板及装甲板上的图案",
-  "url": "https://github.com/kkk666ttt/ArmorCropper",
-  "cat": "vision/datasets",
-  "kind": "tool",
-  "desc": "Python script with a trained YOLO armor model. Point it at an image folder and it saves the armor crops, straightened color number crops and Otsu black-and-white versions, ready to train a number classifier.",
-  "lang": "zh"
- },
- {
-  "title": "Unity scene that renders and labels RoboMaster training images",
-  "orig": "Robomaster图像标注拟真环境",
-  "url": "https://github.com/Myshrimp/RM_Labeling_Tool",
-  "cat": "vision/datasets",
-  "also": [
-   "autonomy/simulation"
-  ],
-  "kind": "tool",
-  "desc": "Unity 2021.3.42 project for synthetic data. Run the Init scene, press P to start the power rune, and F1 to save a screenshot together with its label file.",
-  "lang": "zh"
- },
- {
-  "title": "Armor detection with classic image processing: step-by-step post",
-  "orig": "Robomaster基于传统算法的视觉识别教程",
-  "url": "https://blog.csdn.net/weixin_45685193/article/details/123112639",
-  "cat": "vision/armor-detection",
-  "kind": "article",
-  "desc": "Popular CSDN tutorial from 2022 covering low exposure, region of interest, color thresholds, contours, morphology, and light bar filtering and matching.",
-  "lang": "zh",
-  "access": "Summary only; CSDN blocked our reader, login may be needed"
- },
- {
-  "title": "OpenCV practice: C++ armor plate detector with code",
-  "orig": "OpenCV学习实践（五）——Robomaster装甲板识别",
-  "url": "https://blog.csdn.net/qq_40403096/article/details/107039702",
-  "cat": "vision/armor-detection",
-  "kind": "article",
-  "desc": "CSDN post from 2020 with a C++ and OpenCV program that uses preprocessing, contour detection and feature matching to output the armor plate's 2D coordinates. Shows code and results.",
-  "lang": "zh",
-  "access": "Summary only; CSDN blocked our reader, login may be needed"
- },
- {
-  "title": "Armor detection ideas in Python and OpenCV",
-  "orig": "Robomaster装甲板识别-基于python+opencv的思路分享",
-  "url": "https://blog.csdn.net/weixin_44885615/article/details/106171686",
-  "cat": "vision/armor-detection",
-  "kind": "article",
-  "desc": "CSDN post from 2020 for Python users: HSV conversion, morphology, then light bar selection by contour, height-to-width ratio, area and position.",
-  "lang": "zh",
-  "access": "Summary only; CSDN blocked our reader, login may be needed"
  },
  {
   "title": "Sentry vision in 2021: armor detection, threads and communication",
@@ -490,101 +209,6 @@
   ],
   "kind": "article",
   "desc": "CSDN walkthrough of the 2019 infantry code for armor plates and power runes. Its summary cites near 100% recognition within 6 m, on Ubuntu 16.04 with OpenCV.",
-  "lang": "zh",
-  "access": "Summary only; CSDN blocked our reader, login may be needed"
- },
- {
-  "title": "CPU-only armor detection with an SSD model and OpenVINO",
-  "orig": "[CPU+目标检测] openvino实现Robomaster自瞄",
-  "url": "https://blog.csdn.net/weixin_42089190/article/details/106835108",
-  "cat": "vision/deployment",
-  "also": [
-   "vision/armor-detection"
-  ],
-  "kind": "article",
-  "desc": "CSDN post on training an SSD armor detector with the TensorFlow Object Detection API, converting it with OpenVINO and running it in real time on a CPU. A later post adds setup fixes for Ubuntu 18.04.",
-  "team": "Ling Bug (Dalian University of Technology)",
-  "lang": "zh",
-  "access": "Summary only; CSDN blocked our reader, login may be needed",
-  "season": 2020,
-  "files": [
-   {
-    "name": "Repost by OpenVINO community account",
-    "url": "https://blog.csdn.net/openvinocc/article/details/108867074"
-   },
-   {
-    "name": "Follow-up setup fixes",
-    "url": "https://blog.csdn.net/yymicro/article/details/122714473"
-   }
-  ]
- },
- {
-  "title": "Training YOLOv3-tiny to find armor plates for the AI Challenge",
-  "orig": "【Robomaster-ICRA-AI挑战赛跳坑篇】（三、YOLOv3-tiny实现装甲板识别）",
-  "url": "https://blog.csdn.net/qq_30193419/article/details/82460870",
-  "cat": "vision/armor-detection",
-  "also": [
-   "autonomy/ai-challenge"
-  ],
-  "kind": "article",
-  "desc": "Part 3 of a 2018 CSDN series on the ICRA AI Challenge: building and labeling the dataset, editing the YOLO config, training tips and fixing out-of-memory errors.",
-  "lang": "zh",
-  "access": "Summary only; CSDN blocked our reader, login may be needed",
-  "season": 2018
- },
- {
-  "title": "List of radar station datasets and open radar code",
-  "orig": "RM雷达站数据集汇总&雷达站开源",
-  "url": "https://blog.csdn.net/m0_74137224/article/details/137094738",
-  "cat": "vision/datasets",
-  "also": [
-   "vision/radar"
-  ],
-  "kind": "article",
-  "desc": "CSDN round-up from 2024. Notes the limits of DJI's official ROCO dataset for detection, then lists open datasets such as SCAU's 2023 radar set and radar station code from several universities.",
-  "lang": "zh",
-  "access": "Summary only; CSDN blocked our reader, login may be needed",
-  "season": 2024
- },
- {
-  "title": "Introduction to computer vision and the RoboMaster vision group (series)",
-  "orig": "了解CV和RoboMaster视觉组（目录和大纲）",
-  "url": "https://blog.csdn.net/neozng/article/details/120624917",
-  "cat": "learning/vision-courses",
-  "also": [
-   "vision/tutorials"
-  ],
-  "kind": "course",
-  "desc": "Table of contents for a finished CSDN series: what vision does on each robot, cameras and computers, software, armor and rune detection, and tracking.",
-  "lang": "zh",
-  "access": "Summary only; CSDN blocked our reader, login may be needed",
-  "files": [
-   {
-    "name": "Whole series list",
-    "url": "https://blog.csdn.net/neozng/category_11397138.html"
-   },
-   {
-    "name": "Part 2: vision on each robot",
-    "url": "https://blog.csdn.net/neozng/article/details/120625077"
-   },
-   {
-    "name": "Part 4: cameras and computers",
-    "url": "https://blog.csdn.net/neozng/article/details/120625406"
-   },
-   {
-    "name": "Series completion post",
-    "url": "https://blog.csdn.net/neozng/article/details/126283713"
-   }
-  ]
- },
- {
-  "title": "Fixing SVM classifier problems when moving from OpenCV 2.4.9 to 3",
-  "orig": "RoboMaster_SWPU铁人战队视觉组工作笔记（二）在opencv3以上中遇到的SVM坑",
-  "url": "https://blog.csdn.net/qq_40501580/article/details/101690881",
-  "cat": "vision/armor-detection",
-  "kind": "article",
-  "desc": "Team notes from 2019 on SVM changes after upgrading to OpenCV 3.0.0: parameter settings, data format, kernel choice and model loading, with code. Useful when porting older number classifiers.",
-  "team": "Southwest Petroleum University (SWPU) RoboMaster team",
   "lang": "zh",
   "access": "Summary only; CSDN blocked our reader, login may be needed"
  },
