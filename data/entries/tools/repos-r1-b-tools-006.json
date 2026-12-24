@@ -8,10 +8,20 @@
    "tools/team-software"
   ],
   "kind": "code",
-  "desc": "Transparent HUD (Wails, Go, Vue 3) over native ffplay video on X11. Switches between the official H.265 feed and a custom H.264 feed sent over 0x0310. Decodes 14 MQTT/protobuf topics into 16 draggable widgets.",
+  "desc": "Transparent HUD (Wails, Go, Vue 3) over ffplay video on X11, for the official H.265 feed or custom H.264 over 0x0310. Shows 14 telemetry topics. Key/mouse control and ammo buying do not work, so it can't replace the official client.",
   "season": 2026,
   "lang": "zh",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Robot-side video bridge firmware and architecture docs",
+    "url": "https://github.com/asterShining/custom_image_bridge_arch"
+   },
+   {
+    "name": "Onboard camera capture and H.264 encoder",
+    "url": "https://github.com/asterShining/Pacific_doorlock_sniper"
+   }
+  ]
  },
  {
   "title": "Referee system serial simulator (Python, 2026 protocol V2.0.0)",
@@ -22,7 +32,7 @@
    "embedded/referee-ui"
   ],
   "kind": "tool",
-  "desc": "Feeds referee frames to a robot controller from a PC through a USB-TTL adapter. Has a GUI and a script that sends valid, oversized, short, flooded and joined frames. Notes cover wiring and OpenOCD/GDB checks on an STM32H7 board.",
+  "desc": "Feeds referee frames to a robot controller over USB-TTL. GUI edits and schedules commands, runs a mock match, injects bad frames, decodes robot UI drawings, replays logs and simulates the custom client over MQTT. Builds a Windows exe.",
   "season": 2026,
   "lang": "zh"
  },
@@ -47,7 +57,7 @@
   "url": "https://github.com/w1year/Auto_attack_robot",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "C++17 program that sweeps the gimbal, locks on to a red or blue target found by YOLO, and fires once it is centered. Uses a Hikvision MVS camera, an ONNX model and a USB-to-CAN adapter. Build steps for Jetson and Windows.",
+  "desc": "C++17 program that sweeps the gimbal, tracks a red or blue target found by YOLO and fires once centered, over USB-to-CAN. Unfinished: the Hikvision camera SDK calls are commented out, and you supply the ONNX model.",
   "lang": "zh"
  },
  {
@@ -55,7 +65,7 @@
   "url": "https://github.com/reinaldomaslim/Project_Bixi",
   "cat": "autonomy/ai-challenge",
   "kind": "code",
-  "desc": "ROS Kinetic packages for a mecanum robot: robot model, Gazebo simulation, control, navigation, vision and strategy, plus Arduino code. This fork is the later version; the original repo is marked inactive. The README is only a stub.",
+  "desc": "ROS Kinetic packages for a mecanum robot: robot model, Gazebo simulation, control, navigation, vision and strategy, plus Arduino code. This fork is the later version of an inactive repo. Its README gives few setup steps.",
   "season": 2017,
   "lang": "en",
   "license": "GPL-3.0",
@@ -71,7 +81,7 @@
   "url": "https://github.com/brunoga/robomaster-control",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Sample Go program that opens a 1280x720 control window using the Engo game engine and the author's robomaster Go library. Enables movement control and sets the chassis speed level. The README is one line, so read the code.",
+  "desc": "Sample Go program that opens a 1280x720 control window with the Engo game engine and the author's robomaster library. Turns on movement control and sets the chassis to fast speed. Has a macOS ARM build script but no usage docs.",
   "lang": "en",
   "license": "Apache-2.0",
   "files": [
@@ -96,11 +106,11 @@
   ]
  },
  {
-  "title": "Arduino sketch for a 2017 aerial robot pickup mechanism",
+  "title": "Arduino servo sketch for a 2017 aerial robot drop mechanism",
   "url": "https://github.com/eleboss/ball_fecher",
   "cat": "embedded/dart-drone-control",
   "kind": "code",
-  "desc": "A single Arduino file (box_fecher.ino) written for the 2017 RoboMaster aerial robot challenge. The README has no wiring, parts list or explanation, so it is mainly of historical interest.",
+  "desc": "An 82-line Arduino sketch for a 2017 RoboMaster aerial robot. Single-byte serial commands at 9600 baud open or close a door servo (pin 9) and hold or release a drop servo (pin 6). No wiring diagram or parts list.",
   "season": 2017,
   "lang": "en",
   "files": [
