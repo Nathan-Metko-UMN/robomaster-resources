@@ -8,7 +8,7 @@
    "tools/calculators"
   ],
   "kind": "tool",
-  "desc": "Excel and web tools for planning motors per bus, with bit stuffing, checked against XRobot tests. Shows that eight DJI motors at 1 kHz fill a 1 Mbps bus. Suggests staying under 80% load and at 60 ohm. Updated July 2026. Chinese interface.",
+  "desc": "Computes bus load from frame size and rate, bit stuffing included. Excel and web versions, checked against XRobot data. Shows why 1 Mbps fits only 6 or 7 DJI motors at 1 kHz. Advises 60 ohm and under 80% load. Updated July 2026. In Chinese.",
   "team": "ironSpirit (Southwest Petroleum University)",
   "season": 2025,
   "lang": "zh",
@@ -31,8 +31,8 @@
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/60a058eb092243aeb62bcc550892b57f1768399534829/5.%20%E7%94%B5%E6%9C%BA%E4%B8%8A%E6%89%8B%E6%B5%81%E7%A8%8B%28%E4%BA%94%29-CAN%E6%80%BB%E7%BA%BF%E6%B3%A2%E5%BD%A2%E7%9A%84%E7%AE%80%E5%8D%95%E6%B5%8B%E8%AF%95.pdf"
    },
    {
-    "name": "XRobot CAN throughput measurements",
-    "url": "https://xrobot-org.github.io/docs/perf/perf-can"
+    "name": "XRobot CAN throughput measurements (in English)",
+    "url": "https://xrobot.work/en/docs/perf/perf-can"
    }
   ],
   "star": true,
@@ -44,14 +44,14 @@
   "url": "https://bbs.robomaster.com/article/579219",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "Schematics, PCB and BOMs for a four-switch buck-boost board joined to an 11S capacitor pack. The loop is analog, so it runs stably even with no MCU fitted; an STM32F103 adds power setting and CAN. 25 A continuous, 40 A peak. No firmware.",
+  "desc": "EasyEDA Pro schematics, PCBs and BOMs for a four-switch buck-boost board and its pack of 11 series 50 F cells. The analog loop runs even with no MCU fitted; an STM32F103 adds power control and CAN. 25 A continuous, 40 A peak. No firmware.",
   "team": "SuperPower (Tongji University)",
   "season": 2025,
   "lang": "zh",
   "license": "CC BY 4.0",
   "files": [
    {
-    "name": "GitHub repo (JLCEDA Pro projects and BOMs)",
+    "name": "GitHub repo (EasyEDA Pro projects and BOMs)",
     "url": "https://github.com/WeltStalin/RM-SP-LT8708-SuperCapacitor"
    }
   ],
@@ -93,18 +93,22 @@
     "url": "https://github.com/DonotFreeze/RM-SuperCapCtrlLib"
    },
    {
-    "name": "Firmware V1.1.2517, source and hex (ZIP)",
+    "name": "Firmware code V1.1.2517 (ZIP)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/16929f65fb004f1e9b467323377079901745724453136/SuperCapPowerBoard_G431_lite_V1_1_2517.zip"
    },
    {
-    "name": "3D model with wiring (STEP in ZIP)",
+    "name": "3D model with wiring (ZIP)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/07a8e68665c24f719bc8e36de289e6901745726667899/RM2024%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E6%A8%A1%E7%BB%84Lite%E6%A8%A1%E5%9E%8B%E6%96%87%E4%BB%B6%EF%BC%88%E5%8C%85%E5%90%AB%E8%B5%B0%E7%BA%BF%EF%BC%89.zip"
+   },
+   {
+    "name": "Author's docs site: Lite and Plus manuals, FAQ, capacitor tests",
+    "url": "https://donotfreeze.github.io/"
    }
   ],
   "src": "bbs:54930"
  },
  {
-  "title": "Matrice 4D battery protection limits and start-up faults, measured",
+  "title": "DJI Matrice 4D battery in RoboMaster: protection limits and start-up faults",
   "orig": "RM新电池使用时的若干问题",
   "url": "https://bbs.robomaster.com/article/445445",
   "cat": "electrical/power",
@@ -123,7 +127,10 @@
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cfac01d7d008471ca183d3a933f8983a1747497079872/VID_20250517235045.mp4"
    }
   ],
-  "src": "bbs:445445"
+  "src": "bbs:445445",
+  "also": [
+   "parts/batteries"
+  ]
  },
  {
   "title": "Starting drones on Matrice 4D batteries by pre-charging the 48 V bus",
@@ -134,7 +141,7 @@
    "mechanical/drone"
   ],
   "kind": "article",
-  "desc": "Explains why series packs trip protection at power-on. The fix: feed the 48 V bus from two old 6S packs, switch on the drone packs, then unplug the old ones. Flew 26.5 min at 13.25 kg. Read the linked voltage-gap warning before trying it.",
+  "desc": "Explains why Matrice 4D packs in series trip protection at power-on. The fix: feed the 48 V bus from two worn 6S packs, switch on the drone packs, then unplug the 6S ones. Flew 26.5 min at 13.25 kg. See the linked voltage-gap warning first.",
   "team": "RoboBraver (University of Electronic Science and Technology of China, Zhongshan Institute)",
   "season": 2025,
   "lang": "zh",
@@ -159,24 +166,24 @@
    "mechanical/drone"
   ],
   "kind": "hardware",
-  "desc": "JLCEDA Pro project: one board per battery plus a four-way switch board. A TPS2491 ramps up four parallel NTMFS5C628N MOSFETs so inrush does not trip the battery. Current limiting is wired off in the file. About ten test flights when posted.",
+  "desc": "EasyEDA Pro project: one board per battery plus a switch board for all four. A TPS2491 ramps up four parallel NTMFS5C628N MOSFETs so inrush does not trip the battery. No sense resistor, so no current limit. Prototype, about ten flights.",
   "team": "DreamTeam (North China University of Technology)",
   "season": 2025,
   "lang": "zh",
   "files": [
    {
-    "name": "JLCEDA Pro project (.epro)",
+    "name": "EasyEDA Pro project (.epro)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ad144b6fda4d4e3985278bf3373cfb111744537597485/%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%BC%93%E5%90%AF%E5%8A%A8_2025-04-13.epro"
    },
    {
-    "name": "Circuit walkthrough, with later fixes for MOSFET failures",
+    "name": "Circuit walkthrough by another team, with later fixes for MOSFET failures",
     "url": "https://bbs.robomaster.com/article/813073"
    }
   ],
   "src": "bbs:713234"
  },
  {
-  "title": "Guided dart control and power boards V2 with OpenMV vision and STM32G431",
+  "title": "Guided dart control and power boards V2 with OpenMV and STM32G4",
   "orig": "【RM2025-飞镖镖体飞控硬件V2.0开源】华南师范大学-PIONEER战队",
   "url": "https://bbs.robomaster.com/article/714440",
   "cat": "electrical/main-boards",
@@ -185,7 +192,7 @@
    "embedded/dart-drone-control"
   ],
   "kind": "hardware",
-  "desc": "Two stacked boards for a guided dart. Control: OpenMV4 camera, STM32G431, IMU, flash log. Power: 2S charging plus wired or wireless DAPLink. One USB-C cable is meant to debug everything. Step-by-step soldering guide; no flight results.",
+  "desc": "Two stacked boards: OpenMV4 camera, STM32G4, IMU, 2S charging. V2 swaps 0402 parts for 0603 for easier soldering and adds a DAPLink and USB hub, meant to debug everything over one USB-C cable. Has a soldering guide, no flight results.",
   "team": "PIONEER (South China Normal University)",
   "season": 2025,
   "lang": "zh",
