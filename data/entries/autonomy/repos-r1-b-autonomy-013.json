@@ -8,7 +8,7 @@
    "vision/auto-aim"
   ],
   "kind": "code",
-  "desc": "C++ sentry code split into autoaim, judge and navigation folders, with saved maps and a code structure diagram. README documents the serial packets to the lower controller, including aim angles, robot HP, game time and navigation x/y/z.",
+  "desc": "C++ sentry code split into autoaim, judge and navigation folders, with saved maps and a code structure diagram. README is mostly the packet format between onboard computer and lower controller: aim angles, robot HP, game time, nav x/y/z.",
   "team": "Xiangtan University",
   "lang": "zh",
   "season": 2025
@@ -41,7 +41,7 @@
   "season": 2026
  },
  {
-  "title": "Auto-aim pipeline tested in a Bevy simulator, with written design notes",
+  "title": "Student auto-aim pipeline tested against ground truth in a Bevy simulator",
   "orig": "RoboMaster 自瞄视觉系统：装甲板检测、PnP 位姿、卡尔曼跟踪预测与弹道解算（仿真验证）",
   "url": "https://github.com/helioose/robomaster-autonomous-aiming",
   "cat": "vision/auto-aim",
@@ -49,24 +49,24 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "First-year student's training project covering image and gimbal time alignment, HSV light bar detection, IPPE PnP, a constant-velocity Kalman filter and ballistics over ROS 2. README explains the scoring weights. Simulation only.",
+  "desc": "First-year student's training project: image and gimbal time alignment, HSV light bar detection, IPPE PnP and a constant-velocity Kalman filter over ROS 2, with error checks against simulator truth. Ballistics and firing are unfinished.",
   "team": "YueLu (Hunan University)",
   "lang": "zh",
-  "license": "MIT",
-  "star": true
+  "license": "MIT"
  },
  {
-  "title": "ROS package that simulates the RoboMaster referee system",
+  "title": "ROS 2 referee system simulator with a PyQt5 interface",
   "orig": "referee_simulator | RM裁判系统仿真",
   "url": "https://github.com/kanade724/referee_simulator",
   "cat": "tools/referee-sim",
   "kind": "code",
-  "desc": "Small Python ROS package with its own message definitions, config and launch files for simulating the referee system. Published as a single commit in April 2026.",
+  "desc": "ROS 2 Humble package with a C++ referee node and game logic plus a Python PyQt5 UI node, config and launch files. Depends on a separate gary_msgs package. Published as a single commit in April 2026.",
   "lang": "zh",
-  "access": "No README or usage notes"
+  "access": "No README; needs the gary_msgs package, which is not in the repo",
+  "license": "Apache-2.0"
  },
  {
-  "title": "lf_sentry: combined sentry navigation, behavior and auto-aim workspace",
+  "title": "Sentry workspace combining pb2025 navigation and sp_vision_25 auto-aim",
   "orig": "lf_sentry | 重建仓库传输珞珈狐自瞄跟导航",
   "url": "https://github.com/logwhy/lf_sentry",
   "cat": "autonomy/sentry-navigation",
@@ -77,20 +77,6 @@
   "desc": "C++ workspace that puts the pb2025 sentry navigation, behavior, bringup and robot description packages together with sp_vision_25 auto-aim, rmu_gazebo_simulator and standard_robot_pp_ros2.",
   "lang": "zh",
   "access": "No README or setup steps"
- },
- {
-  "title": "wiki2docx: export RoboMaster forum wikis to Word",
-  "orig": "RM-Wiki-Docx | 一键将 RoboMaster 论坛 专栏Wiki 导出为 Word 文档",
-  "url": "https://github.com/mc260/RM-Wiki-Docx",
-  "cat": "tools/other",
-  "also": [
-   "tools/translation"
-  ],
-  "kind": "tool",
-  "desc": "Python 3.10+ command-line tool that opens Chrome, expands a forum wiki's sidebar and saves every chapter to .docx with tables, images and headings kept. Can also output JSON, and a browser console script covers scraping without Python.",
-  "lang": "zh",
-  "license": "MIT",
-  "access": "Needs a RoboMaster forum account linked to WeChat"
  },
  {
   "title": "RMUC 2026 field as a Gazebo map, with a drone route planner",
@@ -114,7 +100,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Simulink model of a wheel-legged robot, with virtual model control (VMC) leg calculations, two system models and generated MATLAB functions. Uses MATLAB R2024b and starts from main.m.",
+  "desc": "Simulink model (.slx) of a wheel-legged robot, with virtual model control (VMC) leg calculations, two system models labelled Sjtu and Whx, and generated MATLAB functions. Uses MATLAB R2024b and starts from main.m.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "lang": "en",
   "season": 2026
