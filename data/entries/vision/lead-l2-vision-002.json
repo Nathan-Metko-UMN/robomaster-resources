@@ -5,13 +5,21 @@
   "url": "https://github.com/CarryzhangZKY/pfa_vision_radar",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "Python radar station that needs one camera and no LiDAR. Has ONNX car and armor models, calibration script, blind-spot prediction, two-way referee serial link and two PDF talks. Supports Hikrobot and USB cameras; RTX 3060 or better advised.",
+  "desc": "Python radar station needing one camera and no LiDAR. Includes YOLOv5-based robot and armor ONNX models, manual calibration tool, blind-spot prediction, referee serial link and an algorithm PDF. Supports Hikrobot and USB cameras.",
   "team": "PFA (Xiamen University of Technology)",
   "lang": "zh",
   "license": "GPL-2.0",
   "star": true,
   "season": 2024,
   "files": [
+   {
+    "name": "Radar algorithm explained (PDF)",
+    "url": "https://github.com/CarryzhangZKY/pfa_vision_radar/blob/master/%E5%8E%A6%E9%97%A8%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2-%E5%BC%A0%E5%87%AF%E7%91%9C-%E9%9B%B7%E8%BE%BE%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3.pdf"
+   },
+   {
+    "name": "Radar and engineer vision conference talk (PDF)",
+    "url": "https://github.com/CarryzhangZKY/pfa_vision_radar/blob/master/%E5%8E%A6%E9%97%A8%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%E9%9B%B7%E8%BE%BE%E3%80%81%E5%B7%A5%E7%A8%8B%E8%A7%86%E8%A7%89%E9%9D%92%E5%B7%A5%E4%BC%9A%E5%88%86%E4%BA%AB.pdf"
+   },
    {
     "name": "Radar development overview (video)",
     "url": "https://www.bilibili.com/video/BV1jD421g7ab/"
@@ -23,31 +31,34 @@
   ]
  },
  {
-  "title": "Talos 2026 auto-aim system in C++23",
-  "orig": "Talos - RoboMaster 上位机自瞄",
-  "url": "https://github.com/Blackjack200/talos26",
-  "cat": "vision/auto-aim",
-  "kind": "code",
-  "desc": "Onboard-computer auto-aim split into sensor, perception, estimation, planning and fire-decision stages, run by a scheduler that tracks data dependencies. Includes ONNX models, visualization and a simulator interface. Runs on x86 PCs.",
-  "team": "Actor&Thinker (Hebei University of Science and Technology)",
-  "lang": "zh",
-  "license": "MIT (README badge only; GitHub detects no license)",
-  "season": 2026
- },
- {
-  "title": "RobotPilots 2024 dart launcher guidance firmware",
+  "title": "RobotPilots 2024 dart launcher guidance code (control and vision)",
   "orig": "2024_Dart_Algorithm",
   "url": "https://github.com/Elucidater01/2024_Dart_Algorithm",
   "cat": "embedded/dart-drone-control",
   "also": [
+   "vision/dart-drone-vision",
    "mechanical/dart"
   ],
   "kind": "code",
-  "desc": "Keil C firmware that turns the launcher yaw axis by PID to follow the green light on the base target, using the pixel offset sent by vision. The README describes a neural-network vision part, but only the control code folder is in the repo.",
+  "desc": "Code for a dart launcher that tracks the green light on the base target. Vision finds the light with a neural network and sends the pixel offset; Keil C firmware turns the yaw axis by PID. Includes a guidance design report.",
   "team": "RobotPilots (Shenzhen University)",
   "lang": "zh",
-  "license": "MIT",
-  "season": 2024
+  "license": "MIT (README also asks for no commercial use without permission)",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Dart launcher guidance design report (PDF)",
+    "url": "https://github.com/Elucidater01/2024_Dart_Algorithm/blob/main/%E9%A3%9E%E9%95%96%E9%95%96%E6%9E%B6%E5%88%B6%E5%AF%BC%E8%AE%BE%E8%AE%A1%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Dart operation guide (PDF)",
+    "url": "https://github.com/Elucidater01/2024_Dart_Algorithm/blob/main/%E9%A3%9E%E9%95%96%E6%93%8D%E4%BD%9C.pdf"
+   },
+   {
+    "name": "Vision code folder",
+    "url": "https://github.com/Elucidater01/2024_Dart_Algorithm/tree/main/Vision_Code"
+   }
+  ]
  },
  {
   "title": "I Hiter perception code for the ICRA 2020 AI Challenge",
@@ -58,11 +69,18 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "C++ robot and armor detection with modified TinyYOLOv3, SlimYOLOv2 for the sentry camera, template-matched enemy pose and Kalman prediction. README reports about 100 FPS detection on a GTX 1660 Ti and stable pose results within 2.5 m.",
+  "desc": "PyTorch robot and armor detection (modified TinyYOLOv3, plus SlimYOLOv2 for the sentry-post camera) and C++ enemy pose estimation with Kalman prediction. README reports about 100 FPS detection on a GTX 1660 Ti and stable pose to 2.5 m.",
   "team": "I Hiter (Harbin Institute of Technology)",
   "lang": "zh",
   "license": "GPL-3.0",
-  "season": 2020
+  "season": 2020,
+  "files": [
+   {
+    "name": "Pose demo test video (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1DQnMjTkkXw_xls0mx9HKhQ",
+    "code": "gfhf"
+   }
+  ]
  },
  {
   "title": "SuperPower 2025 vision group training videos",
@@ -73,7 +91,7 @@
    "team-admin/training"
   ],
   "kind": "video",
-  "desc": "Recorded lessons for new vision members, starting with a 51-minute introduction and Linux basics. Later lessons cover CMake, OpenCV, object-oriented C++, coordinate transforms and armor plate pose solving.",
+  "desc": "Recorded lessons for new vision members. Lesson 1 (51 minutes) is an introduction and Linux basics; later lessons cover CMake, OpenCV, object-oriented programming, coordinate transforms and armor plate pose solving.",
   "team": "SuperPower (Tongji University)",
   "lang": "zh",
   "season": 2025,
@@ -141,7 +159,7 @@
   "url": "https://gitlab.com/aruw/controls/huskybot",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "GitLab group for the HuskyBot project's repositories and guides. A linked forum post describes two repositories: robot controller code based on Taproot, and a Python vision pipeline. How complete the code is was not confirmed.",
+  "desc": "GitLab group for ARUW's HuskyBot project. A February 2025 forum post lists two repositories: robot controller code based on Taproot, and a Python vision pipeline. Whether the robot firmware is finished is not confirmed.",
   "team": "ARUW (University of Washington)",
   "lang": "en"
  },
