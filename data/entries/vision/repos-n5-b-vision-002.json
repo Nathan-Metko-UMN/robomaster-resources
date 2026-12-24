@@ -8,7 +8,17 @@
   "desc": "C++20 chain: Daheng camera or video, RM4Point corner model on ONNX or TensorRT, PnP, tracker, aimer, serial. README claims 18/18 hits on a spinning target at 3 m. The V3 absolute-angle protocol still lacks full on-robot testing.",
   "lang": "zh",
   "license": "MIT",
-  "season": 2027
+  "season": 2027,
+  "files": [
+   {
+    "name": "Code learning roadmap",
+    "url": "https://github.com/ThuNder272/Autoaim_v3bubing2027/blob/main/docs/learning_roadmap.md"
+   },
+   {
+    "name": "V3 operation and tuning guide",
+    "url": "https://github.com/ThuNder272/Autoaim_v3bubing2027/blob/main/docs/v3-operation-and-tuning.md"
+   }
+  ]
  },
  {
   "title": "Single-camera robot detection and field map positioning for ROS 2",
@@ -84,7 +94,6 @@
   "desc": "Go MQTT server that publishes mock game status, robot status, position and events, plus H264 video in 300-byte CustomByteBlock messages. Decodes and prints keyboard, mouse and custom controller input.",
   "lang": "en",
   "license": "AGPL-3.0",
-  "star": true,
   "season": 2026
  },
  {
@@ -114,8 +123,15 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "Detects red and blue plates 1 to 3 and gives distance and angles. Ships ONNX and TensorRT models. Reported mAP50 is 0.932, with about 18 fps on an i5 CPU and 193 fps on a Tesla T4. Takes camera, image or video input.",
-  "lang": "zh"
+  "desc": "Detects red and blue plates 1 to 3 with distance and angles. Ships an ONNX model and a TensorRT engine for Tesla T4 only. Reported mAP50 is 0.932, with about 18 fps on an i5 CPU and 193 fps on the T4. Trained on 3,251 RM2025 images.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Original images (Kaggle)",
+    "url": "https://www.kaggle.com/datasets/ethan6666a/robomaster"
+   }
+  ]
  },
  {
   "title": "RoboMonitor: self-hosted team dashboard for tasks, budget and parts",
@@ -126,7 +142,7 @@
    "team-admin/project-management"
   ],
   "kind": "tool",
-  "desc": "Local web app on SQLite with no npm dependencies. Tracks tasks per robot and group, budget, reimbursements, sponsors, machining vendors, printers and pre-match checks. Has a Markdown editor, STEP preview, user roles and Docker sync server.",
+  "desc": "Local web app (Node.js 24, SQLite, no npm packages). Tracks tasks, budget, reimbursements, sponsors, machining vendors, 3D printers and pre-match checks. Adds a Markdown editor, STEP preview and user roles. Docker sync image is untested.",
   "lang": "zh",
   "license": "MIT"
  },
@@ -147,7 +163,7 @@
   "url": "https://github.com/subia-su/rm_vison_Taihe",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "15 ROS 2 Humble packages for armor detection, pose, tracking, gimbal trajectory planning and serial link. YOLO26 runs on CPU through OpenVINO. Has host-side protocol tests that need no hardware.",
+  "desc": "15 ROS 2 Humble packages: armor detection, pose, tracking, TinyMPC gimbal planning and serial link. YOLO26 runs on CPU through OpenVINO. Host-side protocol tests need no hardware. Closed loop on a real robot is not yet verified.",
   "team": "Taihe (Hubei University of Automotive Technology)",
   "lang": "zh"
  },
@@ -160,7 +176,7 @@
    "vision/tutorials"
   ],
   "kind": "code",
-  "desc": "Assessment answer that runs on CPU: light bars, corners, solvePnP, reprojection check. Solved 89 of 104 sampled frames. Notes explain fixes for orange light bars, floor glare and cross-robot mismatches. Adds YOLO auto-labeling scripts.",
+  "desc": "CPU-only assessment answer: light bars, corners, solvePnP, reprojection check. Solves 89 of 104 sampled frames, 34 under 1 px error. Notes cover orange light bars, floor glare and cross-robot mismatches. Adds YOLO auto-label scripts.",
   "lang": "zh"
  }
 ]
