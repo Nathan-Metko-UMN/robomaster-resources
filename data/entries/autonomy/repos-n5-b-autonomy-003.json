@@ -9,10 +9,9 @@
    "autonomy/learning"
   ],
   "kind": "code",
-  "desc": "Renders runes, outposts and armored infantry/hero robots, publishes camera images and TF to ROS 2, and takes gimbal commands back. Models heat, HP and hits. Headless training server is unfinished. README credits Blackjack200 as author.",
+  "desc": "Renders runes, outposts and infantry/hero robots, publishes camera images and TF to ROS 2, and takes gimbal commands back. Models heat, HP and hits. Headless RL server is unfinished and its client is not included. Author: Blackjack200.",
   "lang": "zh",
   "license": "AGPL-3.0",
-  "star": true,
   "season": 2027,
   "files": [
    {
@@ -47,22 +46,26 @@
    "autonomy/drone-autonomy"
   ],
   "kind": "code",
-  "desc": "Paper screening notes and offline Python experiments with go/hold verdicts. In simulation, TinyMPC gave smoother commands than MPPI but worse position RMSE (0.067 vs 0.042 m). No real robot or flight data.",
+  "desc": "Paper screening notes and offline tests in Python (TinyMPC in C++), with go/modify/hold verdicts. In simulation, TinyMPC gave smoother commands than MPPI but worse position RMSE (0.067 vs 0.042 m). No real robot or flight data.",
   "lang": "zh",
   "season": 2027
  },
  {
-  "title": "Team TaiHe sentry perception and navigation stack (ROS 2 Jazzy)",
+  "title": "Team TaiHe sentry perception and path-planning prototype (ROS 2 Jazzy)",
   "orig": "太和哨兵 · 感知与导航",
   "url": "https://github.com/xkddyl/Team-TaiHe-Sentry",
   "cat": "autonomy/sentry-navigation",
   "kind": "code",
-  "desc": "Turns point clouds and TF into an occupancy grid, then plans a path in a separate node. One script checks, builds and tests on synthetic scenes; rosbag replay included.",
+  "desc": "Turns point clouds and TF into an occupancy grid, then plans a path in a separate node; tested on synthetic scenes. Includes KISS-ICP LiDAR odometry trials on KITTI. Robot drivers, live localization and closed-loop motion remain unproven.",
   "lang": "zh",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "team": "TaiHe",
   "season": 2027
  },
  {
-  "title": "rm_bubin: ROS 2 infantry auto-aim for Jetson with offline replay tests",
+  "title": "rm_bubin: ROS 2 auto-aim workspace for Jetson with offline replay tests",
   "orig": "rm_bubin",
   "url": "https://github.com/yan-pyh/rm_bubin",
   "cat": "vision/auto-aim",
@@ -86,7 +89,7 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "code",
-  "desc": "One recruit's two test tasks. C++17/OpenCV detector pairs light bars, matches the digit 3, runs PnP and predicts 0.1 s ahead. A ROS 2 Humble/Gazebo Classic package runs Nav2 waypoints on the RMUL2027 3v3 map, which is included.",
+  "desc": "One recruit's answers to both tryout tracks. A C++17/OpenCV detector pairs light bars, matches the digit 3, runs PnP and predicts 0.1 s ahead. A ROS 2 Humble/Gazebo Classic package runs Nav2 waypoints on the included RMUL2027 3v3 map.",
   "lang": "zh",
   "license": "MIT",
   "season": 2027
