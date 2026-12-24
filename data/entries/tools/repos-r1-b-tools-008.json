@@ -1,0 +1,134 @@
+[
+ {
+  "title": "Web panel for remote config editing and camera video (C++ server, Vue client)",
+  "orig": "remote-backend / remote-frontend",
+  "url": "https://github.com/Aplaoi/remote-backend",
+  "cat": "tools/debugging",
+  "kind": "code",
+  "desc": "C++ server built on cpp-httplib and nlohmann/json that reads and writes a JSON config over HTTP and serves the current OpenCV frame as JPEG. A separate Vue 3 and Element Plus page displays it.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Frontend repo (Vue 3)",
+    "url": "https://github.com/Aplaoi/remote-frontend"
+   }
+  ]
+ },
+ {
+  "title": "Raspberry Pi serial link to a RoboMaster robot with handshake and heartbeat",
+  "orig": "dgzx-robomaster-Pi-robot",
+  "url": "https://github.com/Aunnno/dgzx-robomaster-converstion-Pi-robot",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Python scripts for the robot side and the Raspberry Pi side of a 115200 baud serial link. Covers the handshake, heartbeat, numbered skill triggers and return codes for start, failure and stop. The README explains the main functions.",
+  "team": "Team EOR (DGZX)",
+  "lang": "zh"
+ },
+ {
+  "title": "Crit Robotics ROS 2 workspace: Hikrobot camera, YOLO tracking and UDP bridge",
+  "orig": "crit_robotics",
+  "url": "https://github.com/Ayi914/crit_robotics",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble packages: C++ Hikrobot USB camera driver, OpenVINO YOLO inference with ByteTrack and pose estimation, UDP/protobuf bridge and gimbal command messages. Has a dev container and docs. The combined launch file is still empty.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "season": 2026
+ },
+ {
+  "title": "DJI RM2016 infantry sample firmware v1.6.4 (mirror)",
+  "orig": "RM2016_INFANTRY_OPEN_SOURCEV.1.6.4",
+  "url": "https://github.com/Beck-Sisyphus/RM2016_INFANTRY_OPEN_SOURCEV.1.6.4",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Copy of the C sample code DJI released for the 2016 infantry robot, as a Keil project with app, board support, protocol and MPU6050 folders. Mainly of historical interest. The README is only a short note.",
+  "lang": "en",
+  "season": 2016
+ },
+ {
+  "title": "RHIT script for pushing team files to several sites at once",
+  "orig": "fightn-file-distributer",
+  "url": "https://github.com/Ben-McDaniel/fightn-file-distributer",
+  "cat": "tools/team-software",
+  "also": [
+   "team-admin/knowledge"
+  ],
+  "kind": "tool",
+  "desc": "Python scripts that upload files, mainly documents, from one source to a web server, a website and individual repositories, with some GrabCAD support. The README has no setup steps.",
+  "team": "RHIT RoboMaster (Rose-Hulman Institute of Technology)",
+  "lang": "en",
+  "season": 2022
+ },
+ {
+  "title": "XRobot firmware module index with a two-board CAN heartbeat module (BoardLink)",
+  "orig": "CZU-Robomaster 的 XRobot 模块源与索引",
+  "url": "https://github.com/CDC666-666/czu-robomaster-modules",
+  "cat": "embedded/frameworks",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Module index for XRobot 1.0.1, so far with one module. BoardLink uses LibXR to check the gimbal-to-chassis CAN link both ways at 1 Mbit/s, marking it offline after 20 ms without an echo. Diagnostics only: it does not stop motors.",
+  "team": "CZU-Robomaster",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "BoardLink module and protocol notes",
+    "url": "https://github.com/CDC666-666/BoardLink"
+   },
+   {
+    "name": "Module index (index.yaml)",
+    "url": "https://raw.githubusercontent.com/CDC666-666/czu-robomaster-modules/main/index.yaml"
+   }
+  ]
+ },
+ {
+  "title": "Wheel-legged robot firmware skeleton for STM32H723 (chassis and gimbal boards)",
+  "orig": "Wheeled_Legged_Robot",
+  "url": "https://github.com/CNYL666/Wheeled_Legged_Robot",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Layered STM32H723 firmware skeleton on FreeRTOS, built with CMake and GCC. Only a 1 kHz BMI088 attitude task runs. DM8009P and Unitree motor drivers compile but are not wired in, and there is no balance or gimbal control yet.",
+  "lang": "zh",
+  "access": "No license stated",
+  "also": [
+   "embedded/balance-control",
+   "embedded/state-estimation"
+  ],
+  "files": [
+   {
+    "name": "Chassis project and README",
+    "url": "https://github.com/CNYL666/Wheeled_Legged_Robot/tree/main/Chassis"
+   },
+   {
+    "name": "Gimbal project and README",
+    "url": "https://github.com/CNYL666/Wheeled_Legged_Robot/tree/main/Gimbal"
+   }
+  ]
+ },
+ {
+  "title": "ROBOCON 2021 TR robot firmware on the RoboMaster A board",
+  "orig": "rc2021-tr",
+  "url": "https://github.com/CQUT-NGU/rc2021-tr",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "STM32F427 firmware for an arrow-shooting ROBOCON robot, not a RoboMaster match robot. Reusable parts include CubeMX, Makefile, CMake and Keil builds and a documented serial protocol for speed, position and shot commands. Archived.",
+  "team": "NGU (Chongqing University of Technology)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "season": 2021
+ },
+ {
+  "title": "PyRobotControl: Python wrapper for controlling RoboMaster robots",
+  "orig": "py_robomaster_control",
+  "url": "https://github.com/CSK-Robomaster/py_robomaster_control",
+  "cat": "s1-ep/sdk",
+  "kind": "code",
+  "desc": "Python package that wraps robot movement and camera control behind a simpler interface. Installs from a version 0.1.0 wheel in the repo. The README points to a wiki for usage and does not say which robot models it supports.",
+  "lang": "en",
+  "license": "MIT"
+ }
+]
