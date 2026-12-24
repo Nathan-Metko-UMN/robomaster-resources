@@ -1,0 +1,174 @@
+[
+ {
+  "title": "Cambridge RoboMaster research platform: docs and source",
+  "url": "https://proroklab.github.io/cambridge-robomaster/",
+  "cat": "s1-ep/projects",
+  "also": [
+   "s1-ep/ros",
+   "papers/multi-robot"
+  ],
+  "kind": "website",
+  "desc": "Docs and source for rebuilding Cambridge's RoboMaster research platform: Raspberry Pi and Jetson hardware setup, software setup, RoboMaster bridge, camera drivers. A 2025 copy adds ArUco, car-following and localization folders.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Official source repo",
+    "url": "https://github.com/proroklab/cambridge-robomaster"
+   },
+   {
+    "name": "warehouse-robotics copy with extra folders",
+    "url": "https://github.com/lleosunn/warehouse-robotics"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 engineer robot test firmware on the RM2022CBF C board framework",
+  "url": "https://github.com/llheric/rm2026cb_eng_main_further_development--testing",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "Test code for bringing an engineer robot back up on the DJI C board. Keil and CubeMX project with FreeRTOS. The English README covers the framework (DJI motors on CAN1, PID, PWM, IMU over DMA, USB serial), not the engineer code.",
+  "season": 2026,
+  "lang": "en"
+ },
+ {
+  "title": "Official RM2019 standard (infantry) robot firmware, GitHub copy",
+  "url": "https://github.com/naRobomaster/RM-Standard-Robot-Open-Source-Code",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Firmware for the infantry robot RoboMaster supplied to teams in 2019. Runs on STM32F427IIH6 with the ST standard peripheral library and FreeRTOS. Includes attitude estimation, app tasks, hardware layer and math code. Chinese README.",
+  "team": "RoboMaster (official code, third-party copy)",
+  "season": 2019,
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster S1 Python demo scripts: person tracking, hit response, claps",
+  "url": "https://github.com/nadavsuissa/FinalRobotTask",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Python scripts for the S1, one behavior per file: LED colors, driving a square, moving by clap count, firing at a detected person, firing toward the side that was hit, shooting number markers in order. Slides and demo videos included.",
+  "lang": "en"
+ },
+ {
+  "title": "RoboMaster EP autonomous green block pick and place on A4 paper",
+  "url": "https://github.com/natiisilva438-byte/robot2",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Python state machine that finds a green block by HSV color with the EP camera, grips it, then searches for white paper to place it on. Runs from Windows or a Jetson over USB. Has 27 offline tests; author reports a real-robot check.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "PolarBear 2025 robot description package for ROS 2 (xmacro to URDF/SDF)",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_robot_description",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble package that turns xmacro robot models into URDF or SDF and publishes TF and joint states. The model adds a gimbal camera, RPLIDAR A2 and side-tilted Livox Mid-360 to the rmua19 standard robot. RViz launch included.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "season": 2025,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "2026 copy by another user",
+    "url": "https://github.com/niurunhua/pb2025_robot_description"
+   },
+   {
+    "name": "xmacro tool",
+    "url": "https://github.com/gezp/xmacro"
+   },
+   {
+    "name": "sdformat_tools",
+    "url": "https://github.com/gezp/sdformat_tools"
+   },
+   {
+    "name": "Base model rmua19_standard_robot",
+    "url": "https://github.com/robomaster-oss/rmoss_gz_resources/tree/humble/resource/models/rmua19_standard_robot"
+   }
+  ]
+ },
+ {
+  "title": "rm_serial_driver: ROS 2 serial link between auto-aim PC and robot controller",
+  "url": "https://github.com/chenjunnn/rm_serial_driver",
+  "cat": "vision/auto-aim",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Serial module of rm_vision for ROS 2 Humble, built on transport_drivers. Receives robot color, gimbal pitch/yaw and aim point; sends tracker output. Prediction, plate choice and ballistics are left to the controller side.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "2025 copy by another user",
+    "url": "https://github.com/ouyyyyang/rm_serial_driver"
+   },
+   {
+    "name": "rm_vision (parent project)",
+    "url": "https://github.com/chenjunnn/rm_vision"
+   },
+   {
+    "name": "rm_auto_aim (matching aiming code)",
+    "url": "https://github.com/chenjunnn/rm_auto_aim"
+   },
+   {
+    "name": "transport_drivers",
+    "url": "https://github.com/ros-drivers/transport_drivers"
+   }
+  ]
+ },
+ {
+  "title": "GZRL: Zephyr robot control library for the RoboMaster C board",
+  "url": "https://github.com/popchutty/GZRL",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Zephyr v4.4.1 module with a C board port, control algorithms and CAN drivers for DJI GM6020/M3508/M2006, Damiao and LK MG motors. Set to replace the HAL-based GSRL. Hardware checks are unfinished and there is no full robot example yet.",
+  "team": "GMaster",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "Prompting Robot Teams with Natural Language (RA-L 2026 code)",
+  "url": "https://github.com/proroklab/team-prompting",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "Distills language-model task plans into a small GRU, then trains a graph neural net policy with MAPPO. Has VMAS simulations and a ROS 2 node for RoboMaster EP with Jetson Orin, motion capture and Freyja. No trained weights.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Project page and videos",
+    "url": "https://sites.google.com/view/prompting-teams"
+   }
+  ]
+ },
+ {
+  "title": "slow-loop: control loop for RoboMaster S1 with slow vision models",
+  "url": "https://github.com/qw3rtman/slow-loop",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Small Python loop manager for a reverse-engineered S1 driven over UDP from a laptop CPU. Runs inference and control at the same time, schedules or batches 30 fps frames when perception takes 40-160 ms, and records runs for replay.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Related paper: Domain Adaptation Through Task Distillation",
+    "url": "https://arxiv.org/abs/2008.11911"
+   }
+  ]
+ }
+]
