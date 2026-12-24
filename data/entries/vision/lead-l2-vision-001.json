@@ -1,0 +1,144 @@
+[
+ {
+  "title": "Primer on computer vision and the RoboMaster vision group (PDF)",
+  "url": "https://www.yuque.com/attachments/yuque/0/2025/pdf/60941281/1763988842000-8ffe6b6e-a06f-4604-9116-baf068003bba.pdf",
+  "cat": "learning/vision-courses",
+  "kind": "pdf",
+  "desc": "Introductory PDF on computer vision and what a RoboMaster vision group does. Its GitHub source was reportedly last updated in October 2023, so match details are dated.",
+  "team": "Yuelu (Hunan University)",
+  "lang": "zh",
+  "access": "Yuque login needed"
+ },
+ {
+  "title": "NEXT-E team site with vision, embedded and mechanical training docs",
+  "orig": "西安理工大学NEXT-E机器人战队",
+  "url": "https://xaut-next-e-robotics-team.github.io/",
+  "cat": "community/wikis",
+  "also": [
+   "teams/china-west",
+   "team-admin/training"
+  ],
+  "kind": "wiki",
+  "desc": "Team docs site with separate training sections for the algorithm, control and mechanical groups, plus a blog. Links to manuals for the team's ne_vision auto-aim code and NECCL embedded component library. The team profile is still a stub.",
+  "team": "NEXT-E (Xi'an University of Technology)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Algorithm group training",
+    "url": "https://xaut-next-e-robotics-team.github.io/docs/algorithm_group_tuition/"
+   },
+   {
+    "name": "Control group training",
+    "url": "https://xaut-next-e-robotics-team.github.io/docs/control_group_tuition/"
+   },
+   {
+    "name": "Mechanical group training",
+    "url": "https://xaut-next-e-robotics-team.github.io/docs/machine_group_tuition/"
+   },
+   {
+    "name": "ne_vision auto-aim docs",
+    "url": "https://ne-vision-doc.readthedocs.io/"
+   },
+   {
+    "name": "NECCL embedded library docs",
+    "url": "https://neccl-doc.readthedocs.io/"
+   }
+  ]
+ },
+ {
+  "title": "TOE lab RM2022 vision code",
+  "orig": "RoboMaster2022 TOE 实验室视觉项目",
+  "url": "https://gitee.com/cheakf/RoboMaster2022_visual_program",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "C++ vision project from the TOE lab for the 2022 season, last updated February 2023. It has no README, so expect to read the source to learn what it covers.",
+  "lang": "zh",
+  "season": 2022
+ },
+ {
+  "title": "mrcal camera calibration and modeling toolkit",
+  "url": "https://mrcal.secretsauce.net/index.html",
+  "cat": "vision/camera-calibration",
+  "kind": "tool",
+  "desc": "Calibration toolkit first built at NASA/JPL for long-range stereo. Reports projection and triangulation uncertainty and compares camera models. Has C and Python APIs and command-line tools. CU Robotics wraps it in its mrhive project.",
+  "lang": "en"
+ },
+ {
+  "title": "PnX auto-aim based on sp_vision_25, with trajectory planner and rune debugging",
+  "orig": "Auto Aim New 项目文档",
+  "url": "https://github.com/PnX-HKUSTGZ/auto-aim-27",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ auto-aim and rune code that runs without ROS: neural armor detector, EKF whole-robot tracker, TinyMPC aim planner, calibration tools, Foxglove rune view. Derived from sp_vision_25; README match results appear to come from that project.",
+  "team": "PnX (HKUST Guangzhou)",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Foxglove rune debugging guide",
+    "url": "https://github.com/PnX-HKUSTGZ/auto-aim-27/blob/main/docs/foxglove_buff.md"
+   }
+  ]
+ },
+ {
+  "title": "CoTracker point tracking model, usable for labeling armor plate video",
+  "url": "https://github.com/facebookresearch/co-tracker",
+  "cat": "vision/datasets",
+  "kind": "code",
+  "desc": "Meta AI and Oxford model that tracks any chosen pixel through a video. Xidian University's IRobot team used it to label armor plate footage. Includes a demo notebook, an online demo script and training code.",
+  "lang": "en"
+ },
+ {
+  "title": "IRobot 2022 standard gimbal firmware for STM32",
+  "orig": "Gimbal standared controller of IRobot 2022 ECHG",
+  "url": "https://github.com/QinnyuLan/gimbal-standard",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C firmware (Keil, CubeMX) for gimbal and shooter control, with motor ID and CAN wiring notes. Matches vision data to a 64-sample IMU buffer by timestamp to cancel delay. Handles remote and vision signal loss; heat control is test code.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "season": 2022
+ },
+ {
+  "title": "QD_Vision2026: ROS 2 auto-aim and rune code",
+  "orig": "奇点战队2026赛季视觉项目仓库",
+  "url": "https://github.com/NOMANE-0/QD_Vision2026",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Qidian team's ROS 2 Humble workspace, built on Central South University FYT's 2024 release. Has armor and rune modules with ONNX models (LeNet, MLP, YOLOX), Hikrobot camera and serial drivers, bag replay, and x86 and arm64 Docker images.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Horizon STM32F103 gimbal firmware for a radar laser tracker",
+  "orig": "f1简化版框架，现用于雷达代码",
+  "url": "https://github.com/NCST-Horizon-RM/Horizon_frame_f1",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "code",
+  "desc": "Small FreeRTOS framework for the STM32F103C8T6, used for the two-axis gimbal of Horizon's anti-drone laser tracker. README gives the 22-byte serial packets for pitch, yaw and feedforward, plus fixes for GCC build errors.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "SDR-Zero: software radio decoders for the 2026 radar station",
+  "url": "https://github.com/keqinjian/SDR-Zero",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Python scripts named for decoding radar info and jamming signals, some with ROS 2 versions, plus mock referee and jamming scripts and GNU Radio transmit flowgraphs. Used by SCAU's 2026 radar station (V2 branch). No README.",
+  "lang": "other",
+  "season": 2026
+ }
+]
