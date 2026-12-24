@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # wild wolf (Guangzhou City University of Technology)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 31 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 32 links · China
 
 Shares CAD and test documents for a 2026 lob-shot hero and a 2025 dart launcher, 2025 radar code, 2023 auto-aim code, and CAD, circuit boards, firmware and vision code for 2021 infantry robots. Notes from 2026 cover team handover, training and quality management. Nearly everything is in Chinese, and several items are limited to non-commercial use.
 
@@ -78,6 +78,7 @@ Shares CAD and test documents for a 2026 lob-shot hero and a 2025 dart launcher,
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
+| [GCURobot Wild Wolves team website](https://wolfweb.vercel.app) | website | Chinese team site with history since 2017, goals, photos, videos and results by season. Lists RMUC national first prize in 2022 and second prizes in 2021, 2023 and 2024, plus ROBOCON and RMUA results. | wild wolf (Guangzhou City University of Technology) | [Website source](https://github.com/joyful-jogo/wolfweb) |
 | [GCURobot Wild Wolves team website and source](https://github.com/joyful-jogo/wolfweb) | website | Single-page HTML/CSS/JS site for a team founded in June 2017. Covers team history, goals, photos, social links and awards in Robocon, RMUA and RoboMaster, including a 2022 first-place award and several national second places. | wild wolf (Guangzhou City University of Technology) | [Live site](https://wolfweb.vercel.app) |
 
 ## Videos

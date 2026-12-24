@@ -61,7 +61,7 @@ Something broken? See the [common problems and fixes](guides/troubleshooting/REA
 | Notes on documents that may not be translated in full | [notes/pdfs/](notes/pdfs/README.md) |
 | Notes on Chinese code repositories, with known problems | [notes/repos/](notes/repos/README.md) |
 | Code tours: how the best open code works | [notes/code-tours/](notes/code-tours/README.md) |
-| 681 teams and what each one shares | [Team directory](teams/directory.md) |
+| 671 teams and what each one shares | [Team directory](teams/directory.md) |
 | Chinese search terms | [glossary.md](glossary.md) |
 
 ## Search

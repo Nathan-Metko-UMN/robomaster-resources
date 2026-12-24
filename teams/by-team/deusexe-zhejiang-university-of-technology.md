@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # DeusEXE (Zhejiang University of Technology)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 13 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 14 links · China
 
 ## Rules and official documents
 
@@ -30,6 +30,7 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [RM2027 radar station plan: single camera versus camera-LiDAR fusion](https://bbs.robomaster.com/wiki/84423720/2009064) | article | Starts with a one-camera baseline, then tests a camera plus Mid-70 LiDAR version on the same checkpoints. Fusion is kept only if it fixes weak areas and survives a venue change. Simulation, CAD and model training are done; real tests are pending. | DeusEXE (Zhejiang University of Technology) · 2027 | [Hardware selection and budget](https://bbs.robomaster.com/wiki/84423720/2009060) · [Requirements and acceptance criteria](https://bbs.robomaster.com/wiki/84423720/2009058) · [Core functions](https://bbs.robomaster.com/wiki/84423720/2009054) · [Staffing and schedule](https://bbs.robomaster.com/wiki/84423720/2009065) |
+| [YOLO11 armor plate detection, EKF tracking and PnP demo in C++](https://github.com/Artaue-284/demo_LiuQuan_vision_yolo) | code | Vision tryout project for the 2027 season. Python scripts label, split, train and export YOLO11 to ONNX; a C++17 program runs OpenCV DNN inference, EKF multi-target tracking and solvePnP. Covers six red/blue classes: 1, 3 and sentry. | DeusEXE (Zhejiang University of Technology) · 2027 |  |
 | [Deus Python auto-aim with multiprocessing, YOLO and TensorRT](https://github.com/afunnyhy/Deus-RM-CV) | code | Python auto-aim for Jetson. Shared-memory camera and inference processes, YOLO on TensorRT with an OpenCV fallback, PnP, EKF prediction, drag-aware ballistics, serial link, Hikvision and Daheng drivers, auto-labeling script. | DeusEXE (Zhejiang University of Technology) | [Repo notes](../../notes/repos/afunnyhy-deus-rm-cv.md) |
 
 ## Team administration
