@@ -5,7 +5,7 @@
   "url": "https://bbs.robomaster.com/article/811703",
   "cat": "electrical/wireless-charging",
   "kind": "hardware",
-  "desc": "LCC-S design: 24 V full bridge at 110 kHz, STM32F334 on both boards, RFID wake-up, buck charging stage. Passed 2025 nationals inspection, but missed supply-zone reads and slow alignment made it no help in matches, the report says.",
+  "desc": "LCC-S design: 24 V full bridge at 110 kHz, STM32F334 on both boards, RFID wake-up, buck charging stage. Passed inspection at the 2025 nationals, but slow alignment and missed supply-zone RFID reads meant it gave no benefit in matches.",
   "team": "SmartRobot (Shandong University of Science and Technology)",
   "season": 2025,
   "lang": "zh",
@@ -28,7 +28,7 @@
   "url": "https://bbs.robomaster.com/article/716388",
   "cat": "electrical/communication",
   "kind": "hardware",
-  "desc": "Two-way serial bridge that stood in for the official video link while testing a custom controller without a referee system. EasyEDA project and PlatformIO/Arduino code. As drawn, the GH1.25 pin order is the reverse of DJI's.",
+  "desc": "Two-way serial bridge that replaced the official video link while testing a custom controller. EasyEDA project and PlatformIO/Arduino code; baud rate and peer MAC address are set in code. GH1.25 pin order is the reverse of DJI's.",
   "team": "TARS_Go (Jilin University)",
   "season": 2025,
   "lang": "zh",
@@ -45,7 +45,7 @@
   "src": "bbs:716388"
  },
  {
-  "title": "Engineer custom controllers built from bus servos, 2024 and 2025 versions",
+  "title": "Engineer robot custom controllers built from bus servos, 2024 and 2025 versions",
   "orig": "【RM2025-工程机器人自定义控制器及附属无线串口开源】吉林大学 TARS_Go战队",
   "url": "https://bbs.robomaster.com/article/764351",
   "cat": "mechanical/custom-controller",
@@ -53,7 +53,7 @@
    "embedded/engineer-control"
   ],
   "kind": "cad",
-  "desc": "Mechanical design and control code. Mostly 3D printed, reading joint angles from cheap servos instead of motors: serial-bus servos in 2024 (about 350 RMB in all), used UBTECH CAN servos in 2025 (about 30 RMB each, no faults all season).",
+  "desc": "SolidWorks CAD and STM32F407 code. Mostly 3D printed; cheap servos report the joint angles. 2024: serial-bus servos, about 350 RMB with adapter board. 2025: second-hand UBTECH CAN servos, about 30 RMB each, no faults all season.",
   "team": "TARS_Go (Jilin University)",
   "season": 2025,
   "lang": "zh",
@@ -107,7 +107,7 @@
   "cat": "electrical/debug-tools",
   "kind": "hardware",
   "desc": "STM32F103CBU6 board with SWD and a virtual serial port. Both plugs can be connected at once: data and power switch automatically, behind an eFuse. Built and tested. EasyEDA source, Gerbers and BOM; you must find the firmware yourself.",
-  "team": "OmniX (XJTLU Entrepreneur College, Taicang)",
+  "team": "OmniX (Xi'an Jiaotong-Liverpool University, Taicang)",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
   "files": [
@@ -141,7 +141,7 @@
   "cat": "electrical/communication",
   "kind": "hardware",
   "desc": "CH335 hub feeding three STM32F072 USB-CAN channels (canable firmware, SocketCAN) and a CH344Q for UART and DR16. Ran at RMUL and RMUC, but the author advises reusing single blocks, not the whole board. No flashing header.",
-  "team": "OmniX (XJTLU Entrepreneur College, Taicang)",
+  "team": "OmniX (Xi'an Jiaotong-Liverpool University, Taicang)",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
   "files": [
@@ -186,10 +186,10 @@
   "url": "https://bbs.robomaster.com/article/1883324",
   "cat": "electrical/main-boards",
   "also": [
-   "electrical/power"
+   "electrical/communication"
   ],
   "kind": "hardware",
-  "desc": "Adds three CAN2, four CAN3, two UART, 3.3 V and 5 V connectors. EasyEDA Pro project and shell STEP files. Needs a short hand-soldered wire to the MC02 CAN2 port. Check CAN pin order: Damiao and M3508 motors differ.",
+  "desc": "Adds three CAN2, four CAN3, two UART, 3.3 V and 5 V connectors. EasyEDA Pro project and case STEP files. Needs a short hand-soldered wire to the MC02 CAN2 port. Check CAN pin order: Damiao and M3508 motors differ.",
   "season": 2026,
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
@@ -199,12 +199,16 @@
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/415ef8e7e7134a66af836fdf3daf5fe31775741257175/ProPrj_THU_V5-2%20260305_2026-04-07.epro2"
    },
    {
-    "name": "Front shell (STEP)",
+    "name": "Front case (STEP)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3ae5fc283284412c935334c8b294710c1775742010571/%E5%89%8D%E5%A3%B3.STEP"
    },
    {
-    "name": "Back shell (STEP)",
+    "name": "Back case (STEP)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/10752cf402c943d9b7c4670be65b67951775742009486/%E5%90%8E%E5%A3%B3.STEP"
+   },
+   {
+    "name": "Damiao MC02 board manual, schematic and examples (Gitee)",
+    "url": "https://gitee.com/kit-miao/dm-mc02"
    }
   ],
   "src": "bbs:1883324"
@@ -215,7 +219,7 @@
   "url": "https://bbs.robomaster.com/article/1884180",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "Python code for one PlutoSDR, with GUIs, 2-GFSK demodulation and test transmitters, plus notes on SDR boards and cables. At the East regional it reliably decoded two jamming keys but caught only a few information-wave frames.",
+  "desc": "Python receiver for one PlutoSDR. Reads enemy positions (information wave) and jamming keys from the referee system's radio signals. Has GUIs and test transmitters. At the East regional it decoded two keys but few information-wave frames.",
   "team": "Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
   "season": 2026,
   "lang": "zh",
@@ -233,12 +237,12 @@
   "src": "bbs:1884180"
  },
  {
-  "title": "RM2026 one-camera radar positioning program",
+  "title": "RM2026 single-camera radar positioning program",
   "orig": "南京理工大学江阴校区Combat战队2026赛季雷达定位主程序",
   "url": "https://github.com/KellenCevo122/CombatRadar2026",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "Built on 2024 code from PFA (Xiamen University of Technology). YOLOv5 finds cars and armor plates, ONNX models included; points clicked at three heights map them to the field. Links to the referee serial port and the team's SDR.",
+  "desc": "Built on 2024 code from PFA (Xiamen University of Technology). YOLOv5 finds robots and armor plates, ONNX models included; points clicked at three heights map them to the field. Talks to the referee serial port and the team's SDR.",
   "team": "Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
   "season": 2026,
   "lang": "zh",
