@@ -1,0 +1,382 @@
+[
+ {
+  "title": "PIE RM2024 sentry robot technical report (wiki)",
+  "orig": "技术报告 首都师范大学 PIE战队 RM2024技术报告开源",
+  "url": "https://bbs.robomaster.com/wiki/34959",
+  "cat": "mechanical/sentry",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "wiki",
+  "desc": "22-page sentry report: strategy, swerve chassis, dual then single gimbal, HPM6750 board, auto-aim, version logs and match review. Robot is 24.78 kg without referee parts and carries a MID360 and two LakiBeam1 lidars.",
+  "team": "PIE (Capital Normal University)",
+  "lang": "zh",
+  "license": "CC BY-ND 4.0",
+  "season": 2024
+ },
+ {
+  "title": "PIE 2024 sentry mechanical design: swerve chassis and gimbal rework",
+  "orig": "1.5.1 机械结构设计",
+  "url": "https://bbs.robomaster.com/wiki/34959/18499",
+  "cat": "mechanical/sentry",
+  "also": [
+   "mechanical/chassis"
+  ],
+  "kind": "article",
+  "desc": "Explains the four-wheel swerve chassis, thin-wall aluminum gantry frame and chassis-mounted magazine. Also covers why the team dropped the upper gimbal after the league stage: high inertia, blocked view and wasted ammo.",
+  "team": "PIE (Capital Normal University)",
+  "lang": "zh",
+  "license": "CC BY-ND 4.0",
+  "access": "Direct link may return 404; if so, open the page from the wiki's menu",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Parent wiki",
+    "url": "https://bbs.robomaster.com/wiki/34959"
+   }
+  ]
+ },
+ {
+  "title": "PIE 2024 sentry electronics: HPM6750 controller and supercapacitor module",
+  "orig": "1.5.2 硬件设计",
+  "url": "https://bbs.robomaster.com/wiki/34959/18498",
+  "cat": "electrical/main-boards",
+  "also": [
+   "electrical/supercapacitors"
+  ],
+  "kind": "article",
+  "desc": "Self-made controller with a 6-layer HPM6750 core board and 4-layer base: 4 CAN, 4 UART, 4 PWM, 24 V input protection. Also shows the sentry power tree and a three-board supercap module for up to 9 cells in series.",
+  "team": "PIE (Capital Normal University)",
+  "lang": "zh",
+  "license": "CC BY-ND 4.0",
+  "access": "Direct link may return 404; if so, open the page from the wiki's menu",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Parent wiki",
+    "url": "https://bbs.robomaster.com/wiki/34959"
+   }
+  ]
+ },
+ {
+  "title": "PIE 2024 sentry firmware structure (C board and HPM6750)",
+  "orig": "1.5.3 软件设计",
+  "url": "https://bbs.robomaster.com/wiki/34959/18497",
+  "cat": "embedded/robot-code",
+  "kind": "article",
+  "desc": "Describes firmware split over three controllers: C boards run the two gimbals, an HPM6750 runs the swerve chassis. Uses HAL and FreeRTOS with BSP, module and application layers. Design write-up, with no code link in the text.",
+  "team": "PIE (Capital Normal University)",
+  "lang": "zh",
+  "license": "CC BY-ND 4.0",
+  "access": "Direct link may return 404; if so, open the page from the wiki's menu",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Parent wiki",
+    "url": "https://bbs.robomaster.com/wiki/34959"
+   }
+  ]
+ },
+ {
+  "title": "PIE 2024 auto-aim design with a whole-robot Kalman filter",
+  "orig": "1.5.4 算法设计",
+  "url": "https://bbs.robomaster.com/wiki/34959/18496",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Long write-up of an auto-aim built to hit spinning robots. Models the full target motion in one Kalman filter, building on rm_vision and Shanghai Jiao Tong's 2023 talk. Written in plain C++ without ROS.",
+  "team": "PIE (Capital Normal University)",
+  "lang": "zh",
+  "license": "CC BY-ND 4.0",
+  "access": "Direct link may return 404; if so, open the page from the wiki's menu",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Parent wiki",
+    "url": "https://bbs.robomaster.com/wiki/34959"
+   }
+  ]
+ },
+ {
+  "title": "PIE 2024 sentry match review, problem log and lessons learned",
+  "orig": "1.8.1 赛场性能表现情况分析",
+  "url": "https://bbs.robomaster.com/wiki/34959/18488",
+  "cat": "strategy/match-analysis",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "report",
+  "desc": "Reviews match performance: navigation at 1.4 m/s, program restarts that broke navigation, and swerve suspension and boards needing the most repairs. Linked pages list each fault with its cause and fix, plus lessons for next season.",
+  "team": "PIE (Capital Normal University)",
+  "lang": "zh",
+  "license": "CC BY-ND 4.0",
+  "access": "Direct link may return 404; if so, open the page from the wiki's menu",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Parent wiki",
+    "url": "https://bbs.robomaster.com/wiki/34959"
+   },
+   {
+    "name": "Problem and fix log",
+    "url": "https://bbs.robomaster.com/wiki/34959/18491"
+   },
+   {
+    "name": "Version history",
+    "url": "https://bbs.robomaster.com/wiki/34959/18492"
+   },
+   {
+    "name": "Results compared with the plan",
+    "url": "https://bbs.robomaster.com/wiki/34959/18487"
+   },
+   {
+    "name": "Lessons learned",
+    "url": "https://bbs.robomaster.com/wiki/34959/18486"
+   }
+  ]
+ },
+ {
+  "title": "GMaster motor power model and chassis power control",
+  "orig": "【RM2023-电机功率模型与功率控制开源】西交利物浦大学",
+  "url": "https://bbs.robomaster.com/wiki/4574/9438",
+  "cat": "embedded/chassis-control",
+  "kind": "code",
+  "desc": "Predicts motor power from speed and torque so a chassis can draw a set power while using a supercap. Includes C code for STM32F4, MATLAB fitting code with datasets, a report and English slides. Also explains C620 current values.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "lang": "both",
+  "license": "MIT",
+  "season": 2023,
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/MaxwellDemonLin/Motor-modeling-and-power-control"
+   },
+   {
+    "name": "English slides (PDF)",
+    "url": "https://github.com/MaxwellDemonLin/Motor-modeling-and-power-control/blob/master/ElectricVehiclePowerControl.pdf"
+   },
+   {
+    "name": "Video explanation (Chinese)",
+    "url": "https://www.bilibili.com/video/BV1tu41177wm/"
+   }
+  ]
+ },
+ {
+  "title": "Jiaolong 2023 balancing infantry control system design document",
+  "orig": "【RM2023-平衡步兵控制系统开源】上海交通大学-云汉交龙",
+  "url": "https://bbs.robomaster.com/wiki/4574/9430",
+  "cat": "embedded/balance-control",
+  "kind": "report",
+  "desc": "Control system design document for Shanghai Jiao Tong University's balancing infantry, with test videos for reference. Shared as a Baidu Pan folder. The post limits use to exchange between RoboMaster teams.",
+  "team": "Jiaolong (Shanghai Jiao Tong University)",
+  "lang": "zh",
+  "access": "Baidu Pan download",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Baidu Pan",
+    "url": "https://pan.baidu.com/s/1NB5SsvsCr_wN1dC2P69CEw",
+    "code": "sjtu"
+   }
+  ]
+ },
+ {
+  "title": "GMaster 2023 coaxial mecanum balancing infantry CAD",
+  "orig": "【RM2023-共轴麦轮平衡步兵开源】西交利物浦大学",
+  "url": "https://bbs.robomaster.com/wiki/4574/9515",
+  "cat": "mechanical/balance-infantry",
+  "kind": "cad",
+  "desc": "Mechanical files for a balancing infantry on coaxial mecanum wheels. Independent suspension replaces the 2022 adaptive design, cutting 2.5 kg and adding 200% travel. The chassis needs no custom machined parts.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "lang": "zh",
+  "access": "Baidu Pan download",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Baidu Pan",
+    "url": "https://pan.baidu.com/s/1Yv0_LSqg4Z8FwitEWrTaTQ?pwd=2023",
+    "code": "2023"
+   },
+   {
+    "name": "Demo video",
+    "url": "http://www.bilibili.com/video/BV1MF411D7di"
+   },
+   {
+    "name": "2022 version with adaptive suspension",
+    "url": "https://bbs.robomaster.com/article/9091"
+   }
+  ]
+ },
+ {
+  "title": "PID library in C with optional improvement stages",
+  "orig": "【分享帖】包含多种优化环节的PID C语言实现",
+  "url": "https://bbs.robomaster.com/wiki/4574/7418",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "Small PID library (PID.c, PID.h, example main.c). Options you can switch on: integral limit, variable-rate and trapezoidal integration, derivative on measurement, output filter and motor stall protection. V1.0.5, May 2020.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/CharlesW1970/PID_Library"
+   },
+   {
+    "name": "Author's blog series",
+    "url": "https://www.cnblogs.com/HongxiWong/category/1660415.html"
+   }
+  ]
+ },
+ {
+  "title": "RPS RMUC 2025 wheel-legged infantry technical report (wiki)",
+  "orig": "RMUC 中石大（华东）RPS战队 完整形态考核 技术方案开源",
+  "url": "https://bbs.robomaster.com/wiki/20223328",
+  "cat": "mechanical/balance-infantry",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "wiki",
+  "desc": "26-page design report for a 22.1 kg serial-leg balancing infantry built to climb steps. Covers mechanics, boards, firmware, auto-aim, power rune, test logs and fixes. Uses four MG8016 joint motors and two M3508 wheel motors.",
+  "team": "RPS (China University of Petroleum, East China)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "star": true,
+  "season": 2025
+ },
+ {
+  "title": "RPS serial-leg mechanical design with chain drive",
+  "orig": "2.1 机械结构设计",
+  "url": "https://bbs.robomaster.com/wiki/20223328/804663",
+  "cat": "mechanical/balance-infantry",
+  "kind": "article",
+  "desc": "Design reasoning for a leg that turns 360 degrees around a nested coaxial shaft set, and why gears and belts were ruled out. Frame is aluminum tube and carbon plate. Linked logs cover loose chains, sheared bolts and gearbox failures.",
+  "team": "RPS (China University of Petroleum, East China)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "access": "Direct link may return 404; if so, open the page from the wiki's menu",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Parent wiki",
+    "url": "https://bbs.robomaster.com/wiki/20223328"
+   },
+   {
+    "name": "Mechanical problem and fix log",
+    "url": "https://bbs.robomaster.com/wiki/20223328/804671"
+   },
+   {
+    "name": "Mechanical test log",
+    "url": "https://bbs.robomaster.com/wiki/20223328/804669"
+   }
+  ]
+ },
+ {
+  "title": "RPS survey of step-climbing robot designs",
+  "orig": "1.2 其它学校机器人分析综述",
+  "url": "https://bbs.robomaster.com/wiki/20223328/804659",
+  "cat": "mechanical/chassis",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "article",
+  "desc": "Compares ways to climb steps across teams: lifting frames, rover-style chassis, five-bar wheel legs that jump, and robots that drive into the step and over it. Weighs rollover risk and self-righting, with named school examples.",
+  "team": "RPS (China University of Petroleum, East China)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "access": "Direct link may return 404; if so, open the page from the wiki's menu",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Parent wiki",
+    "url": "https://bbs.robomaster.com/wiki/20223328"
+   }
+  ]
+ },
+ {
+  "title": "RPS 2025 self-made electronics: STM32F405 controller and modules",
+  "orig": "2.2 硬件设计",
+  "url": "https://bbs.robomaster.com/wiki/20223328/804664",
+  "cat": "electrical/main-boards",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "article",
+  "desc": "Walks through the team's own boards, starting with a stacked two-board STM32F405RGT6 controller. Covers the MAX823 watchdog, reverse, overcurrent and overvoltage protection, and pin-compatible 24 V buck chips (ME3121, RY8411, JW5026).",
+  "team": "RPS (China University of Petroleum, East China)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "access": "Direct link may return 404; if so, open the page from the wiki's menu",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Parent wiki",
+    "url": "https://bbs.robomaster.com/wiki/20223328"
+   }
+  ]
+ },
+ {
+  "title": "RPS balancing robot control faults and fixes",
+  "orig": "3.2.3 重点问题解决记录",
+  "url": "https://bbs.robomaster.com/wiki/20223328/804637",
+  "cat": "embedded/balance-control",
+  "kind": "report",
+  "desc": "Five faults with causes and fixes: joint motor jitter from high LQR gains, leg-length bounce, roll while turning, and wheel slip on projectiles. Slip fix fuses IMU and wheel encoders in a Kalman filter and cuts wheel torque.",
+  "team": "RPS (China University of Petroleum, East China)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "access": "Direct link may return 404; if so, open the page from the wiki's menu",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Parent wiki",
+    "url": "https://bbs.robomaster.com/wiki/20223328"
+   },
+   {
+    "name": "Control test records",
+    "url": "https://bbs.robomaster.com/wiki/20223328/804639"
+   },
+   {
+    "name": "Software design",
+    "url": "https://bbs.robomaster.com/wiki/20223328/804665"
+   }
+  ]
+ },
+ {
+  "title": "RPS 2025 auto-aim algorithm and test results",
+  "orig": "2.4 算法设计",
+  "url": "https://bbs.robomaster.com/wiki/20223328/804666",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "article",
+  "desc": "Detector, tracker and solver design, with Gaussian filtering to steady light-bar corners. Logs report all hits on a static plate at 7 m, about 50% at 4 m on a 6 rad/s spinning target, and large rune activation in 15 s.",
+  "team": "RPS (China University of Petroleum, East China)",
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "access": "Direct link may return 404; if so, open the page from the wiki's menu",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Parent wiki",
+    "url": "https://bbs.robomaster.com/wiki/20223328"
+   },
+   {
+    "name": "Vision test log",
+    "url": "https://bbs.robomaster.com/wiki/20223328/804629"
+   },
+   {
+    "name": "Vision version history",
+    "url": "https://bbs.robomaster.com/wiki/20223328/804631"
+   },
+   {
+    "name": "Vision problem and fix log",
+    "url": "https://bbs.robomaster.com/wiki/20223328/804635"
+   }
+  ]
+ }
+]
