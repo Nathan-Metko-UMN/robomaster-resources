@@ -1,0 +1,125 @@
+[
+ {
+  "title": "ROS 2 framework that runs a whole engineer robot from the onboard PC",
+  "orig": "【RM2026-工程机器人ROS2上位机控制框架开源】香港科技大学（广州）PnX",
+  "url": "https://bbs.robomaster.com/article/1889188",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "C++ source and 11-chapter report for ROS 2 Jazzy and ros2_control at 1 kHz: DJI and DM motor plugins over SocketCAN, Pinocchio arm gravity compensation, chassis power limiting, referee link. Authors say arm tracking accuracy is still weak.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (forum post); the repo has no license file",
+  "files": [
+   {
+    "name": "GitHub repo (source and report)",
+    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/UpperComputerControlOpenSourceDoc"
+   },
+   {
+    "name": "Report start page",
+    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/UpperComputerControlOpenSourceDoc/blob/main/report/README.md"
+   },
+   {
+    "name": "Report chapter 9: arm control and chassis power",
+    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/UpperComputerControlOpenSourceDoc/blob/main/report/09_arm_and_chassis_power_features.md"
+   },
+   {
+    "name": "Matching EtherCAT-to-CAN board (forum post)",
+    "url": "https://bbs.robomaster.com/article/1345989"
+   },
+   {
+    "name": "EtherCAT-to-CAN board repo (PCB, firmware)",
+    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/ECAT2CAN_OpenSource"
+   }
+  ],
+  "src": "bbs:1889188"
+ },
+ {
+  "title": "Radar station SDR notes, part 2: coax loss, AGC overload and filter setup",
+  "orig": "Navigator RMUC 2026雷达开发小记【应该不止第二章】",
+  "url": "https://bbs.robomaster.com/article/1884176",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Fixes for PlutoSDR receivers: 50-5 coax or an LNA at the antenna for 10 m runs, cable strain relief, hardware AGC so a source 0.5-1 m away cannot overload the AD936x, manual filter setup in GNU Radio. Adds an untested anti-drone laser idea.",
+  "team": "Navigator (Beijing Normal-Hong Kong Baptist University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Part 1: SDR, antenna and filter basics (forum post)",
+    "url": "https://bbs.robomaster.com/article/1882741"
+   },
+   {
+    "name": "Radar RF repo: GNU Radio flows, Python, hardware (GPL-3.0)",
+    "url": "https://github.com/dfdtc/RMUC2026_RF"
+   },
+   {
+    "name": "LNA board with SAW band-pass filter (KiCad)",
+    "url": "https://github.com/dfdtc/RMUC2026_RF/tree/main/Hardware/BPF_LNA"
+   },
+   {
+    "name": "Antenna connector bracket (STEP)",
+    "url": "https://github.com/dfdtc/IC_705_CNC_Shield/blob/main/Accessories/M%E5%A4%B4%E5%A4%A9%E7%BA%BF%E6%9E%B6.STEP"
+   },
+   {
+    "name": "PIP coaxial laser mount that the laser idea builds on",
+    "url": "https://bbs.robomaster.com/article/1883343"
+   }
+  ],
+  "src": "bbs:1884176"
+ },
+ {
+  "title": "Quadruped walking policy training for ROBOCON 2026 (Isaac Lab, PPO)",
+  "orig": "【RC2026 福州大学浮舟湿地实验室 马术强化学习运控训练开源】",
+  "url": "https://bbs.robomaster.com/article/1938225",
+  "cat": "autonomy/learning",
+  "kind": "code",
+  "desc": "Trains a 12-joint quadruped that senses only IMU and joint data (45 inputs). Reports 3 m/s on rough ground and stable stairs under 15 cm. README explains rewards, curriculum and an actuator network fitted to real motor data for sim-to-real.",
+  "team": "FZSD ROBOCON team (Fuzhou University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0 (code), CC BY-NC-SA 4.0 (forum post)",
+  "files": [
+   {
+    "name": "GitHub repo (built on robot_lab)",
+    "url": "https://github.com/Taojunfeng123/quadruped_robot_lab"
+   },
+   {
+    "name": "Match video (mp4, 14 MB)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9281863ddf4a444bad9710c1896bde121786270366162/mmexport1786270308320.mp4"
+   },
+   {
+    "name": "On-robot deployment post (its GitHub link is dead)",
+    "url": "https://bbs.robomaster.com/article/1941477"
+   }
+  ],
+  "src": "bbs:1938225"
+ },
+ {
+  "title": "GM6020 speed estimate from a Kalman filter with speed-dependent noise",
+  "orig": "【电控小巧思】6020的神秘速度反馈和奇妙变噪卡尔曼",
+  "url": "https://bbs.robomaster.com/article/1938355",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Fuses encoder position with the motor's coarse (1 RPM) speed feedback, trusting position more at low speed. No-load bench test against an E6B2 encoder: jitter down 16-49%, error down 3-7%, worse at standstill. Author calls it a toy project.",
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "files": [
+   {
+    "name": "C source (needs the author's own headers, not attached)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b7c209d6745649c8bdf6cb004ee04d2e1786770627727/chassis_task.c"
+   }
+  ],
+  "src": "bbs:1938355"
+ }
+]
