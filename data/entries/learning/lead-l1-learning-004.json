@@ -1,24 +1,9 @@
 [
  {
-  "title": "Reading RoboMaster S1 CAN bus data with a Jetson TX2",
-  "orig": "ROBOMASTER S1 の CAN データを受信してみる",
-  "url": "https://wazalabo.com/robomaster_s1_jetson_can_connection.html",
-  "cat": "s1-ep/hacks",
-  "also": [
-   "electrical/communication"
-  ],
-  "kind": "article",
-  "desc": "Japanese write-up from 2019. Finds CANH, CANL, VDD and GND on a spare S1 4-pin port, measures 1 Mbps, and logs frames 201 to 203 with candump. Gives the Linux CAN commands and transceiver circuit. The frames are not decoded.",
-  "lang": "other"
- },
- {
   "title": "PID library and basic PID optimizations, four-part blog series",
   "orig": "PID库与PID基本优化（一）至（四）",
   "url": "https://www.cnblogs.com/HongxiWong/category/1660415.html",
   "cat": "embedded/tutorials",
-  "also": [
-   "embedded/gimbal-shooter-control"
-  ],
   "kind": "article",
   "desc": "Four posts from March 2020 that use the author's own PID library to explain basic improvements to a PID controller. Assumes you already know how PID works and points to MATLAB Tech Talks for the theory.",
   "lang": "zh",
@@ -60,8 +45,18 @@
   "url": "http://www.starlino.com/dcm_tutorial.html",
   "cat": "embedded/state-estimation",
   "kind": "article",
-  "desc": "Explains direction cosine matrices, then fuses gyroscope and accelerometer data to estimate orientation. Includes an Arduino example with a 6DOF IMU. Follows the author's IMU Guide; read parts 1 and 2 first if MEMS sensors are new to you.",
-  "lang": "en"
+  "desc": "Derives the direction cosine matrix, then a complementary filter that fuses gyroscope, accelerometer and optional magnetometer data. Code is linked on Google Code, not shown in the article. Needs basic matrix math.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Tutorial PDF (Rev 0.1 draft)",
+    "url": "https://www.starlino.com/wp-content/uploads/data/dcm_tutorial/Starlino_DCM_Tutorial_01.pdf"
+   },
+   {
+    "name": "IMU Guide (read first)",
+    "url": "https://www.starlino.com/imu_guide.html"
+   }
+  ]
  },
  {
   "title": "Paper: Multi-Robot Real-time Game Strategy Learning with Deep RL",
@@ -72,7 +67,7 @@
    "autonomy/learning"
   ],
   "kind": "paper",
-  "desc": "IEEE conference paper on learning real-time game strategy for several robots with deep reinforcement learning. Cited as a reference in RoboMaster material. Abstract not read for this index, so check the method and results yourself.",
+  "desc": "IEEE conference paper on learning real-time strategy for multi-robot games with deep reinforcement learning. Found as a reference in a RoboMaster source. Only the title was checked, not the abstract.",
   "lang": "en",
   "access": "IEEE Xplore; full text may need a subscription"
  },
@@ -98,12 +93,18 @@
   "title": "Michigan Control Tutorials for MATLAB and Simulink (CTMS)",
   "url": "https://ctms.engin.umich.edu/CTMS/",
   "cat": "learning/robotics-courses",
-  "also": [
-   "papers/control"
-  ],
   "kind": "course",
   "desc": "University of Michigan tutorials on control engineering with MATLAB and Simulink. General background for robot control, not specific to RoboMaster. Page content not checked.",
   "lang": "en",
   "access": "Bot check on first visit; open in a browser"
+ },
+ {
+  "title": "AI Robot beginner learning guide, Chinese version (Zhihu)",
+  "url": "https://zhuanlan.zhihu.com/p/44117460?utm_source=wechat_timeline&utm_medium=social&utm_oi=54575335735296&from=timeline&isappinstalled=0",
+  "cat": "learning/getting-started",
+  "kind": "article",
+  "desc": "Chinese version of a beginner learning guide for the AI Robot, linked from a RoboMaster source. Article text not checked.",
+  "lang": "zh",
+  "access": "Zhihu blocks automated access; open in a browser, login may be needed"
  }
 ]
