@@ -1,0 +1,176 @@
+[
+ {
+  "title": "EtherCAT slave firmware for an STM32H723 and AX58100 control board",
+  "orig": "EcatV2_AX58100_H723_Universal",
+  "url": "https://github.com/AIMEtherCAT/EcatV2_AX58100_H723_Universal",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS and SOES firmware. The master picks tasks at startup, so no recompiling. Tested with DJI GM, Damiao and LKTECH CAN motors, DSHOT600, PWM, DBUS and SBUS. Actuators go to a safe state if the link drops. No PCB files listed.",
+  "team": "AIM (University of Nottingham)",
+  "season": 2026,
+  "lang": "en",
+  "license": "LGPL-2.1"
+ },
+ {
+  "title": "ROS2 serial node that sends auto-aim targets to an STM32",
+  "orig": "comm_node",
+  "url": "https://github.com/AMwhisper/comm_node",
+  "cat": "vision/auto-aim",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Small Python package for ROS2 Humble. Subscribes to AutoaimData messages, packs them into a custom frame in pack.py and sends them over USART to the lower controller. Covers only the link, not detection or tracking.",
+  "lang": "en",
+  "license": "MIT (README badge only, no license file)"
+ },
+ {
+  "title": "Radar station SDR link: GFSK signal and jamming-key decoding with GNU Radio",
+  "orig": "alliance_radar_sdr",
+  "url": "https://github.com/Alliance-Algorithm/alliance_radar_sdr",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "GNU Radio flowgraphs transmit GFSK through a Pluto SDR and demodulate it. Python tools build test frames and parse robot position, HP, ammo, economy and the 6-byte noise key over TCP. Frame slicing and CRC checks are still to do.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh"
+ },
+ {
+  "title": "Engineer robot vision for locating the ore exchange station",
+  "orig": "TJURM Engineering - 工程机器人视觉系统",
+  "url": "https://github.com/Alyaloale/TJURM-Engineering",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "C++ code that finds 4 or 12 corner points and the side V marks, then solves pose with PnP checked against RealSense depth. Supports a Daheng camera, ArUco arm location and CUDA. Also holds a PDF of SCUT's RM2023 engineer vision release.",
+  "team": "TJURM (Tianjin University)",
+  "season": 2025,
+  "lang": "zh"
+ },
+ {
+  "title": "2025 hero robot vision stack on ROS2 Humble",
+  "orig": "河北科大 AT 视觉系统 (2025英雄视觉)",
+  "url": "https://github.com/AovoT/2025_hero_vision",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Armor plate auto-aim built on rm_vision and SMBU's PB_RM_Vision. Has a Hikrobot camera driver, detector, serial driver, gimbal URDF, Dockerfile and launch files. The repo is archived, and its clone steps point to the SMBU original.",
+  "team": "AT (Hebei University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "PB_RM_Vision (upstream, Gitee)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/PB_RM_Vision"
+   },
+   {
+    "name": "rm_vision (upstream archive)",
+    "url": "https://github.com/rm-vision-archive/rm_vision"
+   },
+   {
+    "name": "rm_vision deployment guide",
+    "url": "https://flowus.cn/lihanchen/share/0d472992-f136-4e0e-856f-89328e99c684"
+   },
+   {
+    "name": "Camera calibration guide",
+    "url": "https://flowus.cn/lihanchen/share/02a518a0-f1bb-47a5-8313-55f75bab21b5"
+   }
+  ]
+ },
+ {
+  "title": "RM2024 single-camera radar station with two-stage YOLO",
+  "orig": "福建师范大学Pikachu战队2024Robomaster雷达组源码",
+  "url": "https://github.com/B737MAX10/RM-Radar",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Python code that detects robots, then reads armor numbers inside each box. Four clicked point pairs give a homography from the camera to the 2D map, and positions go out over serial. The team reports a top-10 finish and second prize.",
+  "team": "Pikachu (Fujian Normal University)",
+  "season": 2024,
+  "lang": "zh"
+ },
+ {
+  "title": "RM2018 power rune digit recognition demo with a CNN",
+  "orig": "MarkDemo",
+  "url": "https://github.com/Csm1010/MarkDemo",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "The rune library from an infantry robot, split out to run on still images. Reads the small and large rune digits with a CNN. Includes pictures taken at the 2018 finals. Built for Ubuntu 16.04, OpenCV 3.0 and TensorFlow 1.4.",
+  "team": "UESTC (University of Electronic Science and Technology of China)",
+  "season": 2018,
+  "lang": "zh",
+  "license": "GPL-3.0 (stated in README)"
+ },
+ {
+  "title": "Steering infantry test code on the RM2022CBF framework for the C board",
+  "orig": "Steering_Test (RM2022CBF)",
+  "url": "https://github.com/Dai-DY/Steering_Test",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Keil and CubeMX project for the RoboMaster C board. The README documents the base framework: FreeRTOS threads, DJI CAN motors, PID, PWM, IMU over DMA, USB serial and battery monitoring. It does not explain the steering code itself.",
+  "season": 2026,
+  "lang": "en"
+ },
+ {
+  "title": "YOLO person detection on RK3588 with RKNN, built on Tongji's sp_vision_25",
+  "orig": "RK3588上部署YOLO模型，启用RKNN加速，实现海康摄像头识别人类",
+  "url": "https://github.com/FanHuaLady/human_detection",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Runs YOLO on an RK3588 with a Hikrobot camera, according to the repo description. The CMake file sets an RKNN library path but still requires OpenVINO. The README is copied from sp_vision_25 and has no RKNN steps.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "HKU 2019 armor plate detector and vision test bed",
+  "orig": "RoboMaster-CV (cv_2019)",
+  "url": "https://github.com/HKURoboMaster/cv_2019",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "C++ detector that thresholds in HSV, pairs light bars into an armor plate and gets its position with solvePnP. Runs on a camera or recorded video, with options for debug windows, single-step, recording and serial output.",
+  "team": "HKU RoboMaster (The University of Hong Kong)",
+  "season": 2019,
+  "lang": "en",
+  "license": "GPL-3.0",
+  "also": [
+   "vision/auto-aim"
+  ]
+ },
+ {
+  "title": "venom_vision: modified rm_vision auto-aim framework for ROS2",
+  "orig": "venom_vision",
+  "url": "https://github.com/HY-LiYihan/venom_vision",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Derivative of chenjunnn/rm_vision for ROS2 Humble and Iron. This repo holds the launch package and Dockerfile. The auto-aim, Hikrobot camera, serial and gimbal URDF modules are in separate repos. Changes from the original are not listed.",
+  "season": 2026,
+  "lang": "both",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "rm_auto_aim",
+    "url": "https://github.com/HY-LiYihan/rm_auto_aim"
+   },
+   {
+    "name": "ros2_hik_camera",
+    "url": "https://github.com/HY-LiYihan/ros2_hik_camera"
+   },
+   {
+    "name": "rm_gimbal_description",
+    "url": "https://github.com/HY-LiYihan/rm_gimbal_description"
+   },
+   {
+    "name": "Original rm_vision",
+    "url": "https://github.com/chenjunnn/rm_vision"
+   }
+  ]
+ }
+]

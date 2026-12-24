@@ -1,0 +1,148 @@
+[
+ {
+  "title": "Closed-loop auto-aim simulator and benchmark tool (Rust, Bevy)",
+  "orig": "RoboMaster 自瞄闭环仿真与 Benchmark 工具",
+  "url": "https://github.com/Ecust-origin-vision/rm_aim_benchmark_sim",
+  "cat": "autonomy/simulation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "tool",
+  "desc": "Tests any auto-aim program against a spinning, moving 4-plate target. Sends JPEG frames and pose, takes yaw/pitch/fire. Sweeps distance, spin and speed; exports hit rate, DPS and kill time to CSV. ROS 2 bridge. Ubuntu and Windows.",
+  "team": "Origin (East China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "files": [
+   {
+    "name": "Protocol and coordinate frames",
+    "url": "https://github.com/Ecust-origin-vision/rm_aim_benchmark_sim/blob/main/docs/protocol.md"
+   },
+   {
+    "name": "Operator controls and scoring rules",
+    "url": "https://github.com/Ecust-origin-vision/rm_aim_benchmark_sim/blob/main/docs/operator.md"
+   }
+  ]
+ },
+ {
+  "title": "HKUST 2025 radar station code, repackaged by Combat Algorithm Team for 2026",
+  "orig": "HKUST ENTERPRIZE RoboMaster 2025 Radar Algorithm",
+  "url": "https://github.com/Combat-Algorithm-Team/Combat_radar2026",
+  "cat": "vision/radar",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Copy of HKUST's 2025 radar code with Docker files, WSL scripts and training notebooks. YOLOv12 finds robots and plates, MobileNetV2 reads plate IDs, ray casting on a field mesh gives 3D position. About 10 fps on an RTX 3060.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "HKUST RM2025 radar report (PDF)",
+    "url": "https://github.com/Combat-Algorithm-Team/Combat_radar2026/blob/main/docs/HKUST_ENTERPRIZE_RM2025_Radar%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Environment setup guide",
+    "url": "https://github.com/Combat-Algorithm-Team/Combat_radar2026/blob/main/docs/env.md"
+   },
+   {
+    "name": "HKUST labeled dataset: robots, plates, plate patterns",
+    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/EvYDNGry-DBBjr9eSzpacGcBPlSS7KpMZmSE3KGzeJMJKw",
+    "code": "987654321"
+   },
+   {
+    "name": "HKUST 2025 radar first-person video",
+    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/Em-C9pLwhhtJnkbOREwY9C0B37jB_n-zCewAGKSgpXGVSQ?e=MwoMSc",
+    "code": "987654321"
+   }
+  ]
+ },
+ {
+  "title": "Power rune 3D motion fitting and ballistic solver for ROS 2",
+  "orig": "rm_buff — 能量机关三维运动学建模与预测系统",
+  "url": "https://github.com/Destiny-Peng/rm_buff",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "Back end only; no detector. RANSAC drops outliers, Ceres fits the rune's 3D circle, and RK4 ballistics include air drag. ROS 2 Humble serial node with time sync, plus a virtual serial port and simulated rune for testing.",
+  "team": "HERO (Harbin Institute of Technology, Weihai)",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Fitting, prediction and ballistics README",
+    "url": "https://github.com/Destiny-Peng/rm_buff/blob/main/buff/README.md"
+   },
+   {
+    "name": "Serial link and time sync README",
+    "url": "https://github.com/Destiny-Peng/rm_buff/blob/main/usart/README.md"
+   },
+   {
+    "name": "Forum post the method is based on",
+    "url": "https://bbs.robomaster.com/article/371982"
+   }
+  ]
+ },
+ {
+  "title": "YOLOv8n armor plate weights and training log",
+  "orig": "2026 百花机甲 - RoboMaster 训练数据",
+  "url": "https://github.com/Christinemiu/RM-Training-Data",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Trained YOLOv8n weights (best.pt, last.pt) for armor plates: 100 epochs, 640x640 input, batch size 16. Includes the training arguments, a results CSV and sample batch images. The dataset itself is not in the repo.",
+  "season": 2026,
+  "lang": "zh"
+ },
+ {
+  "title": "Practice power rune firmware with SK6812 LEDs (STM32F4)",
+  "orig": "RM2019-IFR-BIGBUFF_STDIO_BASEON_RM2018",
+  "url": "https://github.com/Code-Cats/RM2019-IFR-BIGBUFF_STDIO_BASEON_REFEREE2018",
+  "cat": "mechanical/field-props",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Keil project for a home-built power rune: SK6812 LED strips on five blades, hit detection and rune motor control. The README lists timer pins and LED index ranges. Two IFR coding-standard PDFs included; no CAD files.",
+  "team": "IFR (North China University of Technology)",
+  "season": 2019,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "IFR 2019 code naming standard (PDF)",
+    "url": "https://github.com/Code-Cats/RM2019-IFR-BIGBUFF_STDIO_BASEON_REFEREE2018/blob/master/2019IFR%E4%BB%A3%E7%A0%81%E5%91%BD%E5%90%8D%E8%A7%84%E8%8C%83V1.0.pdf"
+   },
+   {
+    "name": "IFR embedded coding standard appendix (PDF)",
+    "url": "https://github.com/Code-Cats/RM2019-IFR-BIGBUFF_STDIO_BASEON_REFEREE2018/blob/master/IFR%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%BC%96%E7%A8%8B%E8%A7%84%E8%8C%83%E8%A1%A5%E5%85%85%E9%99%84%E5%BD%95.pdf"
+   },
+   {
+    "name": "Related repo: imitation armor plate firmware (no README)",
+    "url": "https://github.com/Code-Cats/Armor_ImitationControl"
+   }
+  ]
+ },
+ {
+  "title": "Daheng camera hardware trigger example (Windows, C++)",
+  "orig": "RM2019 DaHengMAVISION HardwareTrigger_Test",
+  "url": "https://github.com/Code-Cats/DH_HardwareTrigger_Test",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Windows C++ test program using Daheng's GxIAPI SDK and OpenCV. Sets the camera to capture one frame per external trigger on Line 2, then shows the live image and a frame count. One commented main.cpp; no setup guide.",
+  "season": 2019,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "main.cpp",
+    "url": "https://github.com/Code-Cats/DH_HardwareTrigger_Test/blob/master/DH_HardwareTrigger_Test/main.cpp"
+   }
+  ],
+  "team": "IFR (North China University of Technology)"
+ }
+]
