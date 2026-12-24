@@ -1,0 +1,195 @@
+[
+ {
+  "title": "Northstar Taproot tutorial: chassis, agitator and flywheel tasks",
+  "url": "https://github.com/Northstar-Advanced-Robotics/northstar-edu",
+  "cat": "embedded/tutorials",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "Fill-in-the-code C++ exercises on Taproot. Search the code for \"Chassis task 1\" and follow the comments; agitator and flywheel have their own tracks. README covers setup, scons builds, unit tests and ST-Link debugging.",
+  "team": "Northstar (University of Minnesota)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Taproot wiki",
+    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/home"
+   },
+   {
+    "name": "aruw-edu tutorial (University of Washington)",
+    "url": "https://gitlab.com/aruw/controls/aruw-edu"
+   },
+   {
+    "name": "Taproot API docs",
+    "url": "https://aruw.gitlab.io/controls/taproot/"
+   }
+  ]
+ },
+ {
+  "title": "Northstar intro project: spin a GM6020 with a joystick",
+  "url": "https://github.com/Northstar-Advanced-Robotics/northstar-intro",
+  "cat": "embedded/tutorials",
+  "also": [
+   "learning/getting-started"
+  ],
+  "kind": "course",
+  "desc": "First firmware exercise for new members: write a subsystem and a command that turn one GM6020 motor over CAN. Explains the command scheduler on a stripped-down C++ codebase. The toolchain comes in a Docker dev container.",
+  "team": "Northstar (University of Minnesota)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "star": true,
+  "files": [
+   {
+    "name": "Docker setup guide",
+    "url": "https://github.com/Northstar-Advanced-Robotics/resources/blob/main/setup/docker_setup.md"
+   }
+  ]
+ },
+ {
+  "title": "LateralRoot (old): Northstar's fork of the Taproot control library",
+  "url": "https://github.com/Northstar-Advanced-Robotics/LateralRoot-old",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "C++20 library for RoboMaster Type A and C boards: CAN motor, DR16 and referee drivers, command scheduler, power limiting, unit tests. README is still upstream Taproot's and does not list the fork's changes.",
+  "team": "Northstar (University of Minnesota)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "access": "Archived and read-only since October 2026",
+  "files": [
+   {
+    "name": "Upstream Taproot (University of Washington)",
+    "url": "https://gitlab.com/aruw/controls/taproot"
+   },
+   {
+    "name": "Taproot template project",
+    "url": "https://gitlab.com/aruw/controls/taproot-template-project"
+   },
+   {
+    "name": "Taproot examples",
+    "url": "https://gitlab.com/aruw/controls/taproot-examples"
+   }
+  ]
+ },
+ {
+  "title": "Ballistic lookup table generator with GPU RK4 integration",
+  "orig": "弹道查表项目 (Ballistic LUT Project)",
+  "url": "https://github.com/P1ne4pp1e/ballistic_lut_project",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "tools/calculators"
+  ],
+  "kind": "code",
+  "desc": "Python tool that precomputes 281,101 drag trajectories (10-30 m/s, -10 to 60 deg) and returns pitch for a distance, height and muzzle speed. Author claims 1 mm error and 2000+ Hz. Defaults are 8.5 mm radius and 5.0 g; set your own mass.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "ROS 2 serial driver linking auto-aim to the control board (PnX copy)",
+  "url": "https://github.com/PnX-HKUSTGZ/rm_serial_driver",
+  "cat": "electrical/communication",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble node from the rm_vision stack. Receives robot color, gimbal pitch/yaw and aim point, and sends armor tracker output. Prediction, plate choice and ballistics run on the control board. The control-side guide is still marked TBD.",
+  "team": "PnX (HKUST Guangzhou)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Packet definitions",
+    "url": "https://github.com/PnX-HKUSTGZ/rm_serial_driver/blob/main/include/rm_serial_driver/packet.hpp"
+   },
+   {
+    "name": "rm_vision (parent project)",
+    "url": "https://github.com/chenjunnn/rm_vision"
+   },
+   {
+    "name": "rm_auto_aim",
+    "url": "https://github.com/chenjunnn/rm_auto_aim"
+   }
+  ]
+ },
+ {
+  "title": "Webots launcher and referee simulation modules for LibXR",
+  "url": "https://github.com/QDU-Robomaster/WebotsReferee",
+  "cat": "tools/referee-sim",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Two C++ modules for testing firing logic in Webots. WebotsFireNotify applies fire rate, delay and heat limits to fire requests; WebotsReferee publishes a referee packet laid out as on the MCU, with 17 mm heat, HP and power limit.",
+  "team": "QDU RoboMaster (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "WebotsFireNotify",
+    "url": "https://github.com/QDU-Robomaster/WebotsFireNotify"
+   }
+  ]
+ },
+ {
+  "title": "RPLC: generate C++ packet headers from JSON",
+  "url": "https://github.com/RoboMaster-DLMU-CONE/rplc",
+  "cat": "embedded/tools",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "tool",
+  "desc": "Rust command-line tool that checks a JSON packet description and writes a packed C++ header for the team's RPL project. Runs on Windows, Linux and macOS, with prebuilt releases and a WebAssembly build for browsers or Node.js.",
+  "team": "CONE (Dalian Maritime University)",
+  "lang": "zh",
+  "license": "ISC",
+  "files": [
+   {
+    "name": "Releases",
+    "url": "https://github.com/RoboMaster-DLMU-CONE/rplc/releases"
+   },
+   {
+    "name": "JSON schema doc",
+    "url": "https://github.com/RoboMaster-DLMU-CONE/rplc/blob/main/doc/schema.md"
+   },
+   {
+    "name": "RPL library",
+    "url": "https://github.com/RoboMaster-DLMU-CONE/rpl"
+   }
+  ]
+ },
+ {
+  "title": "Purdue RoboMaster firmware template (engineer arm repo)",
+  "url": "https://github.com/QuackingBob/Robot-Arm-Engineer",
+  "cat": "embedded/frameworks",
+  "kind": "template",
+  "desc": "C starter project with chassis, gimbal, launch, motor and debug task files on a control-base submodule. README covers Arm GCC, OpenOCD and VS Code setup on Windows, macOS and Linux. Despite the name, app/src has no arm-specific file.",
+  "team": "Purdue RoboMaster (Purdue University)",
+  "lang": "en"
+ },
+ {
+  "title": "Drone-guided path planning for a RoboMaster S1",
+  "url": "https://github.com/RonBlachar/RoboticsWorkshop",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "A DJI Mini 3 photographs a floor course from above, then the software processes the image, plans a route around obstacles and drives an S1 to the target. Needs an Android phone, a second phone and a laptop on one hotspot.",
+  "lang": "en"
+ },
+ {
+  "title": "RoboCup soccer robot firmware ported from DJI's 2020 standard robot",
+  "url": "https://github.com/RuitaoShu/standard-robot-CBoard",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Type C board firmware (Keil, FreeRTOS) that turns DJI's open infantry code into a RoboCup middle-size soccer robot: four chassis motors, two ball-holding motors, kicker link and PC control. Documents wiring and beeper fault codes.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Protocol doc",
+    "url": "https://github.com/RuitaoShu/standard-robot-CBoard/blob/main/doc/ch/protocol.md"
+   },
+   {
+    "name": "DJI original: 20.standard_robot",
+    "url": "https://github.com/RoboMaster/Development-Board-C-Examples/tree/master/20.standard_robot"
+   }
+  ]
+ }
+]
