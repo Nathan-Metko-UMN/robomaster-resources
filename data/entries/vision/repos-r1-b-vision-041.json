@@ -1,0 +1,121 @@
+[
+ {
+  "title": "Horizon RM2026 auto-aim for all robot types (sp_vision_25 fork)",
+  "orig": "Horizon RM26赛季全车型通用自瞄仓库",
+  "url": "https://github.com/Horizon-Rm-Vision/Horizon_Rm_Vision_26",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "C++ auto-aim built on Tongji's sp_vision_25. Adds TensorRT 10 next to OpenVINO, Daheng cameras, arm64 support, new outpost logic, hero ballistics, a simple gimbal simulator and an optional ROS 2 link to sentry navigation.",
+  "team": "Horizon",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026
+ },
+ {
+  "title": "Horizon RM2026 ROS 2 vision stack (based on FYT_Vision_2024)",
+  "orig": "Horizon RM26赛季ROS自瞄仓库",
+  "url": "https://github.com/Horizon-Rm-Vision/Horizon_Rm_Vision_26_ROS",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble packages for auto-aim, power rune, Daheng camera and serial link, from Central South University's FYT code. Uses G2O for armor yaw, OpenVINO and Ceres for the rune. Navigation and decision code is in a separate repo.",
+  "team": "Horizon",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "CSU-RM-Sentry (localization, navigation, decision)",
+    "url": "https://github.com/baiyeweiguang/CSU-RM-Sentry"
+   }
+  ]
+ },
+ {
+  "title": "Jasper: Queen's Knights computer vision tool",
+  "url": "https://github.com/HunterCoker/Jasper",
+  "cat": "vision/auto-aim",
+  "also": [
+   "teams/north-america"
+  ],
+  "kind": "code",
+  "desc": "C++ vision project from summer 2023, split into engine, GUI and Jetson folders. The README is one line, with no build steps or feature list, so expect to read the source.",
+  "team": "Queen's Knights",
+  "lang": "en",
+  "season": 2023
+ },
+ {
+  "title": "RoboVision: 2018 winter camp armor auto-aim for infantry",
+  "url": "https://github.com/HuskyRye/RoboVision",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Small C++ and OpenCV 3 program that finds enemy armor and sends rotation angles to the gimbal over UART. Ran on a DJI Manifold with a 90-degree USB camera. Includes a demo video and an angle calculation diagram.",
+  "lang": "en",
+  "license": "MIT",
+  "season": 2018
+ },
+ {
+  "title": "Python Kalman filter tracker for armor plate pose",
+  "url": "https://github.com/HusseinHanafy207/robomaster-ekf-tracker",
+  "cat": "vision/prediction-ballistics",
+  "kind": "code",
+  "desc": "FilterPy tracker that smooths SolvePnP x, y, z and yaw with an 8-state constant-velocity model. Handles variable time steps and yaw wrap, estimates R from recorded data, and has a synthetic test that reports RMSE and plots.",
+  "lang": "en",
+  "season": 2026
+ },
+ {
+  "title": "Power rune detection and sine speed fitting exercise",
+  "orig": "能量机关识别",
+  "url": "https://github.com/Huyudan/RM_four",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "Worked solution to a training task on a simulated rune. Finds the target blade and center R by thresholding and connected-region pixel counts, then fits the sine speed parameters with Ceres from 300 samples. C++ and OpenCV.",
+  "lang": "zh",
+  "season": 2024
+ },
+ {
+  "title": "RM2026 dart vision guidance program",
+  "orig": "26赛季飞镖自瞄方案",
+  "url": "https://github.com/Insely/26_Dart_Vision",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "Dart aiming program using HSV thresholds and a minimum-area filter, with serial output. YAML files set camera, detector and serial options. Has a demo video mode, a run script and a yaw offset calibration step for the outpost.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "RM2026 radar station armor aiming program",
+  "orig": "26赛季雷达自瞄方案",
+  "url": "https://github.com/Insely/26_Radar_Vision",
+  "cat": "vision/radar",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Multithreaded C++17 and OpenCV program that pairs armor light bars from a Hikvision industrial camera, then sends yaw and pitch error plus a fire command over serial. YAML config, demo video mode and Ubuntu 22.04 setup steps.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "ROS 2 armor detector nodes in Python and C++",
+  "orig": "python版robomaster装甲板识别ros2节点",
+  "url": "https://github.com/JJJ1204/ros2_armor_detector",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "ROS 2 workspace with a Python armor detector, a C++ version, an image provider and message definitions. The README only notes that the C++ version cannot run YOLO inference; there are no setup steps.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "WLXRoboVision: armor auto-aim for the 2022 XBOTCON mecha contest",
+  "orig": "华南理工大学超星五灵侠队XBOTCON无限机甲杯视觉代码WLXRoboVision",
+  "url": "https://github.com/JQKA233/RoboMaster-Vision",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "C++ code for XBOTCON, a separate contest with similar armor targets. Classic OpenCV armor detection, Kalman filter on x, y, z, P4P angle solving with gravity compensation, and serial link. Ran on a Manifold 2-G with a USB camera.",
+  "team": "Chaoxing Wulingxia (South China University of Technology)",
+  "lang": "zh",
+  "season": 2022
+ }
+]
