@@ -1,6 +1,6 @@
 [
  {
-  "title": "RoboSouls simulator: RM2026 custom client data over MQTT, plus replay tools",
+  "title": "RoboSouls match simulator: RM2026 custom client data over MQTT, plus replay tools",
   "orig": "立刻使用 RoboSouls 打通自定义客户端和真实赛场！",
   "url": "https://bbs.robomaster.com/article/1887144",
   "cat": "tools/referee-sim",
@@ -8,12 +8,12 @@
    "embedded/referee-ui"
   ],
   "kind": "tool",
-  "desc": "The RoboSouls game publishes the custom client protocol V1.3.1 over MQTT and streams robot video, so a client can be tested without referee hardware. Adds a Rust replay server and three protobuf recordings from real matches.",
-  "team": "SouthChinaTiger (South China University of Technology)",
+  "desc": "A RoboMaster match game that sends custom client protocol V1.3.1 data over MQTT and streams robot video, so a team can test its own client without referee hardware. Adds a Rust replay server and three recordings from real matches.",
+  "team": "South China Tiger (South China University of Technology)",
   "season": 2026,
   "lang": "zh",
-  "license": "Apache-2.0 (the two GitHub tools)",
-  "access": "The post has no download link for the game itself; it points to a QQ group",
+  "license": "Apache-2.0 (replay server and video player)",
+  "access": "The post has no link to the game; it sends readers to a RoboMaster simulator chat group",
   "files": [
    {
     "name": "rmproto-replay-server: replays recordings to MQTT and Foxglove (Rust)",
@@ -24,16 +24,24 @@
     "url": "https://github.com/OpenRoboSouls/vtstream-ffplay"
    },
    {
+    "name": "rmproto: .proto file for the client protocol, plus Go code",
+    "url": "https://github.com/OpenRoboSouls/rmproto"
+   },
+   {
     "name": "Match recording 1: 21 min, 23 topics (MCAP, 25 MB)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bcb341618cca4424852921acd77627461780987020404/protocap%281%29.mcap"
    },
    {
-    "name": "Match recording 3: 34 min (MCAP, 11 MB, file has no end footer)",
+    "name": "Match recording 3: 34 min, 23 topics (MCAP, 11 MB, unfinished file, no footer)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7180877648864317892c605b511076751780987017328/protocap%283%29.mcap"
    },
    {
-    "name": "Match recording 8: 5 min (MCAP, 2 MB, file has no end footer)",
+    "name": "Match recording 8: 5 min, 22 topics (MCAP, 2 MB, unfinished file, no footer)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/dd08f759e65a4d818224ebebb68824f31780987024247/protocap%288%29.mcap"
+   },
+   {
+    "name": "Video: downloading and using RoboSouls (Adam team, October 2026)",
+    "url": "https://www.bilibili.com/video/BV1tGHY6fETm"
    }
   ],
   "star": true,
@@ -45,11 +53,19 @@
   "url": "https://bbs.robomaster.com/article/1883472",
   "cat": "rules/referee-system",
   "kind": "article",
-  "desc": "Covers firmware updates, video link drivers, an RM_SERVER router at 192.168.1.1 and a server PC at 192.168.1.2. Three ping tests locate faults such as a blocking firewall. Written for server 12.0.088 and client 12.0.0.111.",
+  "desc": "Covers firmware updates, video link drivers, an RM_SERVER router at 192.168.1.1 and a server PC at 192.168.1.2. Three ping tests locate faults such as a blocking firewall. Written in April 2026 for server 12.0.0.88 and client 12.0.0.111.",
   "season": 2026,
   "lang": "zh",
   "license": "CC BY 4.0",
   "files": [
+   {
+    "name": "Official RMUC 2026 server, player client and manuals (download page)",
+    "url": "https://bbs.robomaster.com/wiki/20204847/804784"
+   },
+   {
+    "name": "Official server networking manual, April 2026 (PDF, Chinese)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7e0383f768f947b0a79e5e4d404199401776680893885/RoboMaster%E8%B5%9B%E4%BA%8B%E5%BC%95%E6%93%8E%E8%81%94%E7%BD%91%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C%EF%BC%88202604%EF%BC%89.pdf"
+   },
    {
     "name": "DJI Assistant 2 (RoboMaster Series) download, on the VT03 product page",
     "url": "https://www.robomaster.com/zh-CN/products/components/detail/6137"
@@ -111,11 +127,15 @@
   "desc": "Python app that finds variables in the ELF file, reads them from a running STM32 through OpenOCD, plots them live and exports CSV. It can also flash the ELF. Made because Ozone read variables at only 5 Hz. Mostly written with ChatGPT.",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
+  "license": "CC BY-NC-ND 4.0 (post)",
   "files": [
    {
     "name": "Daplink_reader source and Windows launcher (GitHub)",
     "url": "https://github.com/jx2xvgv57m-ai/Daplink_reader"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV18qQEBhE5t"
    }
   ],
   "src": "bbs:1883438"
@@ -123,25 +143,24 @@
  {
   "title": "Lissio (formerly VOFA-Next): open-source serial and CAN plotter in Rust and Tauri",
   "orig": "VOFA-Next 基于 Tauri 重构遥遥领先的「开源」串口助手",
-  "url": "https://bbs.robomaster.com/article/1936324",
+  "url": "https://codeberg.org/lissio-industries/Lissio",
   "cat": "tools/debugging",
   "also": [
    "embedded/tools"
   ],
   "kind": "tool",
-  "desc": "Desktop tool for live waveforms, node-based data flows, custom frame decoding and CAN load estimates with CANable (SLCAN) adapters. Reads VOFA+ JustFloat and FireWater data. Beta installers for Windows, macOS and Linux.",
+  "desc": "Desktop tool for live waveforms, node-based data flows, custom frame decoding and CAN load estimates with CANable (SLCAN) adapters. Reads VOFA+ JustFloat and FireWater data. English README. Beta installers for Windows, macOS and Linux.",
   "season": 2026,
-  "lang": "zh",
-  "license": "Apache-2.0 (software)",
-  "access": "The GitHub link in the post is dead; the project moved to Codeberg",
+  "lang": "both",
+  "license": "Apache-2.0",
   "files": [
-   {
-    "name": "Lissio source and English README (Codeberg)",
-    "url": "https://codeberg.org/lissio-industries/Lissio"
-   },
    {
     "name": "Lissio beta installers",
     "url": "https://codeberg.org/lissio-industries/Lissio/releases"
+   },
+   {
+    "name": "Forum post on the first VOFA-Next version (Chinese, its GitHub link is dead)",
+    "url": "https://bbs.robomaster.com/article/1936324"
    }
   ],
   "src": "bbs:1936324"
@@ -152,7 +171,7 @@
   "url": "https://bbs.robomaster.com/article/1296491",
   "cat": "electrical/debug-tools",
   "kind": "hardware",
-  "desc": "Redraw of the ACE team's mini J-Link V9 on an STM32F205RGT6. Single-sided 0603 parts, through-hole USB-C, active oscillator, fuses, USB ESD protection. Virtual COM pins are not routed. No firmware in the zip; flash it as in the ACE post.",
+  "desc": "Redraw of the ACE team's mini J-Link V9 on an STM32F205RGT6. Single-sided 0603 parts, through-hole USB-C, active oscillator, fuses, USB ESD protection. The virtual COM port is in the schematic but not on the board. No firmware included.",
   "season": 2026,
   "lang": "zh",
   "files": [
@@ -161,11 +180,13 @@
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1a462693e6dd47cfb1c38547c34f11501764666422881/GARNET-2026-tp.zip"
    },
    {
-    "name": "Original ACE mini J-Link V9 post, with flashing steps",
+    "name": "Original ACE mini J-Link V9 post (EasyEDA project, Chinese)",
     "url": "https://bbs.robomaster.com/article/814763"
    }
   ],
-  "src": "bbs:1296491"
+  "src": "bbs:1296491",
+  "team": "T-DT (Northeastern University, China)",
+  "access": "SEGGER's terms prohibit using its J-Link software with clones"
  },
  {
   "title": "RM_Labeling_Tool: Unity scene that makes labeled energy rune images",
@@ -178,10 +199,10 @@
   ],
   "kind": "tool",
   "desc": "Unity 2021.3 rune and field scene. F1 saves an image with class and keypoint labels, but no boxes. Post reports 92.3% mAP@0.5 with YOLOv5 on synthetic images. Training code and the random camera and light setup are not in the repo.",
-  "team": "TARS Go (Jilin University)",
+  "team": "TARS_Go (Jilin University)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
+  "license": "CC BY-NC-SA 4.0 (post)",
   "files": [
    {
     "name": "RM_Labeling_Tool Unity project (GitHub)",
@@ -200,7 +221,7 @@
   "team": "SHARK (Jiangnan University, Xiakewan Campus)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
+  "license": "CC BY-NC-SA 4.0 (post)",
   "files": [
    {
     "name": "Python source and formulas (GitHub)",
