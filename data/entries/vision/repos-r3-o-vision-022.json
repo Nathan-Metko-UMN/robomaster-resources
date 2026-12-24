@@ -1,0 +1,128 @@
+[
+ {
+  "title": "Armor plate video auto-labeling with CoTracker",
+  "orig": "利用了co_tracker开源的模型进行装甲板的视频数据集转变为多帧图像数据集",
+  "url": "https://github.com/XDU-IRobot/co_tracker---",
+  "cat": "vision/datasets",
+  "kind": "code",
+  "desc": "Python scripts that turn armor plate video into a multi-frame image dataset. Mark eight points on one frame and Meta's pretrained CoTracker follows them, with no training. Runs on CPU by default because the model needs a lot of GPU memory.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "CoTracker upstream (setup and weights)",
+    "url": "https://github.com/facebookresearch/co-tracker"
+   }
+  ]
+ },
+ {
+  "title": "Xiamen University RCS vision group training course (2024)",
+  "url": "https://github.com/XMURCSVision/tutorial",
+  "cat": "learning/vision-courses",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "Course folders on Linux basics, C++, OpenCV, intro robot kinematics and camera models, plus coordinate transforms, convolutional neural networks, ROS 2, environment setup and an A* example in Python.",
+  "team": "RCS (Xiamen University)",
+  "lang": "zh"
+ },
+ {
+  "title": "Xiamen University RCS vision group training materials (2025)",
+  "url": "https://github.com/XMURCSVision/XMU-RCS-VISION-Tutorial",
+  "cat": "learning/vision-courses",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "course",
+  "desc": "Lesson folders numbered 2 to 7: ROS 2 in C++, robotics, camera calibration, OpenCV, PnP pose estimation and advanced ROS 2. Also has a ROS 2 debugging task and common VS Code configurations. There is no README.",
+  "team": "RCS (Xiamen University)",
+  "lang": "zh"
+ },
+ {
+  "title": "RCS16 summer course: Linux desktop, CMake and ROS 2 setup",
+  "url": "https://github.com/XMURCSVision/RCS16-summer-course",
+  "cat": "learning/robotics-courses",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "Three Markdown lessons: using a Linux desktop, CMake basics and installing ROS 2 Humble. The ROS 2 lesson stops after setup and sources Foxy paths, so correct those. Has three CMake example projects, one for OpenCV.",
+  "team": "RCS (Xiamen University)",
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "files": [
+   {
+    "name": "Lessons folder",
+    "url": "https://github.com/XMURCSVision/RCS16-summer-course/tree/main/lesson"
+   },
+   {
+    "name": "CMake examples",
+    "url": "https://github.com/XMURCSVision/RCS16-summer-course/tree/main/examples/cmake"
+   }
+  ]
+ },
+ {
+  "title": "DatasetViewer: view, prune and count YOLO-style labeled images",
+  "url": "https://github.com/XMURCSVision/DatasetViewer",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Two Python scripts for datasets with an images folder and YOLO-style txt labels. view.py draws boxes and keypoints and can delete bad images with their labels; cnt.py counts labels per class and plots a bar chart.",
+  "team": "RCS (Xiamen University)",
+  "lang": "en",
+  "license": "AGPL-3.0"
+ },
+ {
+  "title": "XRobot SharedTopic: send and receive LibXR topics over UART",
+  "url": "https://github.com/xrobot-org/SharedTopicClient",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Pair of C++ modules for LibXR firmware. SharedTopicClient packs several topics and sends them over UART; SharedTopic parses the stream and republishes it with the original timestamps. Packets are dropped when all send slots are full.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "SharedTopic (receiver)",
+    "url": "https://github.com/xrobot-org/SharedTopic"
+   }
+  ]
+ },
+ {
+  "title": "XRobot QMI8658 IMU driver with heater control",
+  "url": "https://github.com/xrobot-org/QMI8658",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "C++ LibXR module for the QST QMI8658 6-axis IMU over SPI. Interrupt-driven reads, gyro offset calibration by terminal command, and PID heating to hold chip temperature. Heating is off until PID gains are set.",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "XRobot W25Qxx SPI flash driver",
+  "url": "https://github.com/xrobot-org/W25QXX",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "C++ LibXR template driver for Winbond W25Qxx NOR flash, 2 to 128 MB, sized from the JEDEC ID. Includes a key-value database in the last 128 KB. Uses 3-byte addresses, so only the first 16 MB of larger chips is directly reachable.",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "XRobot RadioLink R9DS SBUS receiver driver",
+  "url": "https://github.com/xrobot-org/R9DS",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/dart-drone-control"
+  ],
+  "kind": "code",
+  "desc": "C++ LibXR module that decodes SBUS from a RadioLink R9DS receiver over UART. Converts 10 channels to microseconds, detects failsafe and signal loss, and maps sticks and switches to roll, pitch, yaw, throttle and flight modes.",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "XRobot FreeRTOS template for the Lichee RV Nano C906L core",
+  "url": "https://github.com/xrobot-org/bsp-lichee-rvnano-c906l",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Board support package for running LibXR firmware on the C906L coprocessor of the Sipeed Lichee RV Nano (SG2002, RISC-V). Has platform drivers, a pinned vendor SDK with patches, and build and deployment scripts.",
+  "lang": "en"
+ }
+]

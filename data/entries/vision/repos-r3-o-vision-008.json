@@ -1,0 +1,147 @@
+[
+ {
+  "title": "ROS 2 gimbal and chassis control on the onboard computer (Vision_Control)",
+  "orig": "视控一体的控制代码",
+  "url": "https://github.com/IRobot-Algorithm/Vision_Control",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Runs gimbal and chassis control as ROS 2 Galactic nodes on a real-time Linux kernel. Motors sit on two CAN buses; an STM32 C board sends IMU and remote data over USB. Includes Dockerfiles and CAN/USB setup scripts.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "season": 2024,
+  "files": [
+   {
+    "name": "STM32 firmware (submodule repo)",
+    "url": "https://github.com/IRobot-EC-2024/vec_gimbal_control_demo/tree/dd499189d1039e327ff54049c325b49fe328e6a8"
+   },
+   {
+    "name": "Gimbal framework the firmware is based on",
+    "url": "https://github.com/Qylann/gimbal-standard"
+   }
+  ]
+ },
+ {
+  "title": "Serial telemetry monitor and recorder for auto-aim tuning (rm_serial_monitor)",
+  "url": "https://github.com/JNU-SHARK/serial_vision",
+  "cat": "tools/debugging",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "tool",
+  "desc": "Python tool forwards raw serial frames (SP protocol) from a Jetson over UDP to a Windows plotting GUI. Records and decodes .bin logs, shows EKF data, and analyzes tracking error, step response and delay. Demo mode needs no robot.",
+  "team": "Shark (Jiangnan University)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Protocol notes",
+    "url": "https://github.com/JNU-SHARK/serial_vision/blob/main/docs/protocol.md"
+   },
+   {
+    "name": "Installation guide",
+    "url": "https://github.com/JNU-SHARK/serial_vision/blob/main/docs/installation.md"
+   },
+   {
+    "name": "Usage guide",
+    "url": "https://github.com/JNU-SHARK/serial_vision/blob/main/docs/usage.md"
+   }
+  ]
+ },
+ {
+  "title": "Python serial link between vision computer and control board, with time sync",
+  "url": "https://github.com/macrobomastercontrolteam/CV_Interface",
+  "cat": "vision/auto-aim",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Python 3.6 API that sends target positions to the control board over UART. The README has sequence diagrams for clock sync and delay estimation, camera-to-IMU frame notes and wiring. Packet format section is unfinished.",
+  "team": "MAC RoboMaster (McMaster University)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "API source (CvCmdApi.py)",
+    "url": "https://github.com/macrobomastercontrolteam/CV_Interface/blob/main/CvCmdApi.py"
+   },
+   {
+    "name": "Demo notebook",
+    "url": "https://github.com/macrobomastercontrolteam/CV_Interface/blob/main/Demo.ipynb"
+   },
+   {
+    "name": "Keyboard test script",
+    "url": "https://github.com/macrobomastercontrolteam/CV_Interface/blob/main/keyboard_test.py"
+   }
+  ]
+ },
+ {
+  "title": "Armor plate detection in Python and OpenCV, with step-by-step write-up (McMaster)",
+  "url": "https://github.com/macrobomaster/cv-python",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "Finds red and blue light bars by HSV color, pairs them and reads the number by template matching. The write-up explains the code step by step. Still images only; video is a to-do. An older C++ version for Raspberry Pi is linked.",
+  "team": "MAC RoboMaster (McMaster University)",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Armor detection algorithm write-up",
+    "url": "https://github.com/macrobomaster/cv-python/blob/main/Robomaster%20Armor%20Detection%20Algorithm.md"
+   },
+   {
+    "name": "Vision docs repo (cv-doc)",
+    "url": "https://github.com/macrobomaster/cv-doc"
+   },
+   {
+    "name": "JetPack install page (Jetson TX2 only)",
+    "url": "https://github.com/macrobomaster/cv-doc/blob/master/install-jetpack.md"
+   },
+   {
+    "name": "Raspberry Pi C++ version (cv-pi)",
+    "url": "https://github.com/macrobomaster/cv-pi"
+   }
+  ]
+ },
+ {
+  "title": "YOLOv5 robot detector with trained weights (UC Irvine)",
+  "url": "https://github.com/Legacy-Robotics/computer-vision",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "Includes YOLOv5 weights (detect_robot.pt), a detection script, a requirements file and a test image. The README gives the command for still images. From November 2022; the README has no training notes or accuracy figures.",
+  "team": "Legacy Robotics (University of California, Irvine)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Weights (detect_robot.pt)",
+    "url": "https://github.com/Legacy-Robotics/computer-vision/blob/main/Robot%20Detection/detect_robot.pt"
+   },
+   {
+    "name": "Detection script (detect_robot.py)",
+    "url": "https://github.com/Legacy-Robotics/computer-vision/blob/main/Robot%20Detection/detect_robot.py"
+   }
+  ]
+ },
+ {
+  "title": "USB gamepad to CAN bridge on a Nucleo F446RE",
+  "url": "https://github.com/KeioRoboticsAssociation/gamepad-receiver-f446",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "STM32 firmware that reads a USB HID gamepad and sends sticks and buttons over CAN at 500 kbps, ID 0x334. Lists pins, frame layout and tested gamepads, with an mbed example. General robotics, not RoboMaster-specific. README in Japanese.",
+  "team": "Keio Robotics Association (Keio University)",
+  "lang": "other",
+  "files": [
+   {
+    "name": "Firmware releases",
+    "url": "https://github.com/KeioRoboticsAssociation/gamepad-receiver-f446/releases"
+   },
+   {
+    "name": "mbed receiver example",
+    "url": "https://github.com/KeioRoboticsAssociation/gamepad-receiver-f446/tree/master/example"
+   }
+  ]
+ }
+]

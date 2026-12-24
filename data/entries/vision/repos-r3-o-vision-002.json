@@ -1,0 +1,165 @@
+[
+ {
+  "title": "Alliance LiDAR and camera localization stack for the radar station",
+  "url": "https://github.com/Alliance-Algorithm/alliance_radar_location_lidar",
+  "cat": "vision/radar",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Jazzy workspace with GICP scan-to-map registration, TensorRT camera detection, sensor fusion and a ZMQ bridge. Covers Livox, Odin and WS_30PCD_ET3 LiDARs, automatic camera extrinsic calibration, a field map and a Docker image.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "ROS 2 workspace",
+    "url": "https://github.com/Alliance-Algorithm/alliance_radar_location_lidar/tree/master/ros_ws"
+   },
+   {
+    "name": "Models and field maps",
+    "url": "https://github.com/Alliance-Algorithm/alliance_radar_location_lidar/tree/master/model"
+   },
+   {
+    "name": "SLAM study notes",
+    "url": "https://github.com/Alliance-Algorithm/alliance_radar_location_lidar/tree/master/docs"
+   }
+  ]
+ },
+ {
+  "title": "Laser guidance system for countering drones with a galvo mirror",
+  "url": "https://github.com/Alliance-Algorithm/laser_guidance",
+  "cat": "vision/radar",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "C++ system that steers a laser galvo onto a moving target. ONNX or TensorRT detection, EKF tracking, Ceres rotation calibration and FT4222H USB-to-SPI output. Tracks hit progress under the 2026 rules; has a mock referee tool and Docker.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "FAST-LIVO2 port to ROS 2 Jazzy for solid-state LiDAR",
+  "url": "https://github.com/Alliance-Algorithm/radar_fast_livo2",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "code",
+  "desc": "C++ port of FAST-LIVO2 LiDAR-inertial-visual odometry. LiDAR-IMU mode closed a 40 m loop with 19.4 mm error on real hardware; the visual part is untested with a real camera. README explains the timing, filter and map fixes made.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Original FAST-LIVO2",
+    "url": "https://github.com/hku-mars/FAST-LIVO2"
+   }
+  ]
+ },
+ {
+  "title": "Alliance auto-aim plugin for armor and power rune (RMCS framework)",
+  "url": "https://github.com/Alliance-Algorithm/rmcs_auto_aim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS package with model files for armor and power rune targets, plus settings for a second omnidirectional camera. The README explains each parameter: exposure, prediction time, aim offsets, camera intrinsics, recording and debug modes.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "Alliance standalone auto-aim library in C++",
+  "url": "https://github.com/Alliance-Algorithm/alliance_auto_aim",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Auto-aim library with swappable interfaces, such as the armor PnP solver. Builds as a CMake subproject or system install. Has models, configs, tests and setup scripts; ROS bindings are separate. Archived, and the usage section is a TODO.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "ROS bindings and debug tools",
+    "url": "https://github.com/Alliance-Algorithm/alliance_ros_auto_aim"
+   }
+  ]
+ },
+ {
+  "title": "UGAS: early Alliance gimbal auto-aim system",
+  "url": "https://github.com/Alliance-Algorithm/UGAS",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "C++ gimbal aiming code started in 2022, with source, model files and shell scripts on a ros2 branch. The README is one line, so expect to read the code.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "en",
+  "license": "GPL-3.0"
+ },
+ {
+  "title": "C++23 wrapper for the Hikrobot MV-CS016-10UC camera",
+  "url": "https://github.com/Alliance-Algorithm/ros2-hikcamera",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "code",
+  "desc": "Ament CMake package that configures the USB camera and returns OpenCV frames, with errors reported through std::expected. README covers building, a usage example and the udev rule needed when the camera is not found.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Video streaming example",
+    "url": "https://github.com/Alliance-Algorithm/rmcs_auto_aim_v2/blob/main/test/streaming.cpp"
+   }
+  ]
+ },
+ {
+  "title": "Hikrobot MVS camera client as a Linux AppImage, with SDK mirror",
+  "url": "https://github.com/Alliance-Algorithm/hik-mvs",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "tool",
+  "desc": "Unofficial mirror of the MVS SDK for x86_64 and aarch64, handy for CI downloads. The portable client avoids the system changes made by the official installer. AppImage supports USB3 Vision cameras only, not GigE.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh"
+ },
+ {
+  "title": "ROS and ROS 2 driver for the Oradar MS200 LiDAR",
+  "url": "https://github.com/Alliance-Algorithm/oradar_ros2_driver",
+  "cat": "embedded/drivers",
+  "also": [
+   "parts/lidar-imu"
+  ],
+  "kind": "code",
+  "desc": "Serial driver that publishes LaserScan data from the MS200. Includes the SDK, launch files, RViz configs and a udev rules file. README lists build steps for catkin and colcon plus port, angle and range parameters.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "librmcspy: control robot hardware from a PC in Python",
+  "url": "https://github.com/Alliance-Algorithm/librmcspy",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Python bindings (pybind11) for librmcs, the communication core of Alliance's PC-based control system RMCS. Lets non-firmware members write test scripts on Windows or Linux without STM32 code, such as logging gimbal data to CSV.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/Alliance-Algorithm/librmcspy/blob/main/README.en-us.md"
+   },
+   {
+    "name": "RMCS (full control system)",
+    "url": "https://github.com/Alliance-Algorithm/RMCS"
+   }
+  ]
+ }
+]
