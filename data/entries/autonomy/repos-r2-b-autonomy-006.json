@@ -11,7 +11,18 @@
   "desc": "ROS 2 Humble C++ stack using a Livox MID-360. small_point_lio gives odometry and mapping, A* plus a safe corridor and MINCO builds the trajectory, and an MPC node sends velocity commands over serial.",
   "team": "Yiheng (Beijing Institute of Technology, Zhuhai)",
   "season": 2026,
-  "lang": "zh"
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "small_point_lio (Point-LIO odometry submodule)",
+    "url": "https://www.yanceymc.cn/gitea/Yancey/small_point_lio"
+   },
+   {
+    "name": "livox_ros_driver2 (LiDAR driver submodule)",
+    "url": "https://github.com/Livox-SDK/livox_ros_driver2"
+   }
+  ]
  },
  {
   "title": "QKRT sentry navigation on ROS 2 Nav2 with two LD19 LiDARs",
@@ -21,11 +32,10 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Nav2 stack for a mecanum sentry with turret-mounted LiDARs: scan merging, EKF, SLAM Toolbox or AMCL, custom pursuit controller, Gazebo sim. README lists known bugs; newest code is untested on hardware and chassis spinning fails.",
+  "desc": "Nav2 stack for a mecanum sentry with turret-mounted LiDARs: scan merging, EKF, SLAM Toolbox or AMCL, custom pursuit controller, Gazebo sim. Works in simulation; newest code is untested on the robot, and chassis rotation is not handled.",
   "team": "QKRT (Queen's University)",
   "season": 2026,
-  "lang": "en",
-  "star": true
+  "lang": "en"
  },
  {
   "title": "RM2026 sentry firmware based on HNU basic_framework (Jiangsu University)",
@@ -95,7 +105,7 @@
   "url": "https://github.com/AlanZuo06/labelRightnow",
   "cat": "vision/datasets",
   "kind": "tool",
-  "desc": "Qt5 and OpenCV app for marking 4 armor corners, light color and sticker class. A bundled ONNX model pre-labels images on CPU through OpenVINO. Adds box interpolation and low-light enhancement. Based on SJTU's LabelRoboMaster.",
+  "desc": "Qt5 and OpenCV app for marking 4 armor corners, light color and sticker class. A bundled ONNX model pre-labels images on CPU through OpenVINO. Has box interpolation and a low-light view. Modified from SJTU's LabelRoboMaster.",
   "season": 2026,
   "lang": "zh",
   "license": "MIT",
@@ -127,7 +137,7 @@
   "url": "https://github.com/AndyYang12345/mygo_ros",
   "cat": "embedded/engineer-control",
   "kind": "code",
-  "desc": "ROS 2 Jazzy code for a small contest robot, usable as an engineer arm reference. Raspberry Pi 4B runs MoveIt2 and a state machine; STM32 boards drive the tracks and bus-servo arm. The exact contest is not stated.",
+  "desc": "ROS 2 Jazzy code for a tracked robot, aimed at RoboMaster or similar contests. A Raspberry Pi 4B runs MoveIt2 and a state machine, STM32 boards drive the tracks and bus-servo arm, and a MaixCam2 tracks colored blocks.",
   "season": 2026,
   "lang": "zh",
   "license": "Apache-2.0",
