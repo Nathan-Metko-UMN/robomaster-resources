@@ -1,6 +1,6 @@
 [
  {
-  "title": "Engineer exchange-target pose estimation demo with YOLO, LiteHRNet and Blender data",
+  "title": "Pose estimation of the engineer exchange target (tech core) with YOLO and LiteHRNet",
   "orig": "tech_core_estimate_demo",
   "url": "https://github.com/PnX-HKUSTGZ/tech_core_estimate_demo",
   "cat": "vision/engineer-vision",
@@ -8,9 +8,10 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "Python code to train and export YOLO and LiteHRNet, render synthetic data in Blender 4.5, and run OpenVINO inference. Solves separate poses for the fixed shell and moving pillar from 12 keypoints. A script downloads the public weights.",
+  "desc": "Python code to train YOLO and LiteHRNet, render synthetic data in Blender 4.5 and run OpenVINO inference. Finds 12 keypoints, then solves the housing and moving pillar poses separately. Weights download by script; no training data.",
   "team": "PnX (HKUST Guangzhou)",
   "lang": "zh",
+  "season": 2026,
   "files": [
    {
     "name": "Perception and pose solver README",
@@ -41,26 +42,12 @@
   "lang": "both"
  },
  {
-  "title": "NEUQ Gazebo simulation of infantry, sentry and match fields",
-  "orig": "neuq_gazebo_rm",
-  "url": "https://github.com/bkxcyu/neuq_gazebo_rm",
-  "cat": "autonomy/simulation",
-  "also": [
-   "vision/auto-aim"
-  ],
-  "kind": "code",
-  "desc": "ROS Kinetic packages with infantry, rail sentry, 2v2 field and single-event field models. Simulated camera and gimbal topics let you test auto-aim on a moving rune and spinning target. Ramp driving is unreliable due to a drift bug.",
-  "team": "SI (Northeastern University at Qinhuangdao)",
-  "lang": "zh",
-  "season": 2020
- },
- {
   "title": "Hunan University Yuelu 2025 sentry navigation for ROS 2",
   "orig": "HNUNAVIGATION_ROS2",
   "url": "https://gitee.com/hnuyuelurm/hnunavigation_-ros2",
   "cat": "autonomy/sentry-navigation",
   "kind": "code",
-  "desc": "Sentry navigation repo credited as an upstream of hx_Sentry_2025. The README is only a task list: TF tree cleanup, rear camera perception and removal of robot-body points are marked done. No setup guide.",
+  "desc": "Sentry navigation repo credited as an upstream of hx_Sentry_2025. README is only a task list with no setup guide: TF tree, rear camera and robot-body point removal are done; target chasing and tilt-safe obstacle filtering are open.",
   "team": "Yuelu (Hunan University)",
   "lang": "zh",
   "license": "MIT",
@@ -91,7 +78,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Python robot control library, simulator, sample configs, map data and participant code stubs from the TIL 2022 organizers. Docs build locally with Sphinx. The DJI RoboMaster SDK must be installed separately.",
+  "desc": "Python robot control library, simulator, sample configs, simulator sample data and participant code stubs from the TIL 2022 organizers. Docs build locally with Sphinx. The DJI RoboMaster SDK must be installed separately.",
   "lang": "en",
   "license": "MIT",
   "season": 2022
@@ -124,7 +111,7 @@
   "url": "https://github.com/SEU-SuperNova-CVRA/Robomaster2018-SEU-OpenSource/tree/master/Armor",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "C++ detector that extracts light bars by brightness threshold and color, pairs them into armor plates, then classifies the pattern. Includes three SVM model files and a README on each filter step. Tuned for low exposure within 3 m.",
+  "desc": "C++ detector that finds light bars by brightness and color, pairs them into armor plates and classifies the pattern with an SVM. Includes three SVM model files. Tuned for low exposure within 3 m; README says fast targets fail.",
   "team": "SEU-SuperNova-CVRA (Southeast University)",
   "lang": "zh",
   "season": 2018,

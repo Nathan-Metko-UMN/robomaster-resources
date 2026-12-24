@@ -30,7 +30,7 @@
    "vision/radar"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble and Gazebo Classic scene with a LiDAR stand, a drone and a standard robot, plus keyboard control nodes. Includes plugins, models and a start script. The plain launch file needs dependencies on other packages removed first.",
+  "desc": "ROS 2 Humble and Gazebo Classic scene with a LiDAR stand, a drone and a standard robot, plus keyboard control nodes. Includes plugins, models and a start script. Direct launch requires removing its dependencies on other packages.",
   "lang": "zh",
   "license": "Apache-2.0 for code (per README); third-party models keep their own licenses",
   "season": 2026
@@ -49,12 +49,12 @@
   "season": 2026
  },
  {
-  "title": "RoboMaster EP Python template with PID waypoints, ToF grid SLAM and web dashboard",
+  "title": "RoboMaster EP Python template with PID waypoints, ToF grid mapping and web dashboard",
   "orig": "RoboMaster EP TemplateProject (SLAM_LAB)",
   "url": "https://github.com/YABYABuwu/SLAM_LAB",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Python 3.8 project on the robomaster SDK: PID waypoint driving, sensor logging, live dashboard, run review page, occupancy-grid SLAM with scan matching, and a DFS explorer using ToF. Tests run without a robot. Docs are in Thai.",
+  "desc": "Python 3.8 code on the robomaster SDK: PID waypoints, CSV logging, live dashboard, run review page, and DFS exploration that maps walls with one gimbal ToF sensor and odometry. Exports ROS maps. No drift correction. Docs in Thai.",
   "lang": "other"
  },
  {
@@ -74,29 +74,9 @@
   "url": "https://github.com/a79829164/WUST-Chongshi-2021",
   "cat": "autonomy/ai-challenge",
   "kind": "code",
-  "desc": "Complete C++ competition package built on DJI's official one for the 2020 standard AI robot, with the vision part also in its own folder.",
+  "desc": "Complete C++ competition package built on DJI's official one for the 2020 standard AI robot. The vision code, which the team calls its most developed part, also has its own folder. The team says overall completeness is limited.",
   "team": "Chongshi (Wuhan University of Science and Technology)",
   "lang": "zh",
   "season": 2021
- },
- {
-  "title": "Single-file A* navigation agent for the McMaster 2026 autonomy challenge",
-  "orig": "robomaster-autonomy-project",
-  "url": "https://github.com/abdulghanchi/robomaster-autonomy-project",
-  "cat": "autonomy/planning-control",
-  "kind": "code",
-  "desc": "Python 3.12 agent with no other dependencies. Filters noisy position, keeps a 0.1 m grid map, replans with A* when walls change, and follows a smoothed path. Scored 74.52/100 on the public harness: 12 of 12 goals, no collisions.",
-  "lang": "en",
-  "season": 2026,
-  "files": [
-   {
-    "name": "agent.py",
-    "url": "https://github.com/abdulghanchi/robomaster-autonomy-project/blob/main/agent.py"
-   },
-   {
-    "name": "Challenge harness (McMaster)",
-    "url": "https://github.com/macrobomaster/autonomy_challenge_2026"
-   }
-  ]
  }
 ]

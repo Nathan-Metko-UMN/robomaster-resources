@@ -25,39 +25,6 @@
   ]
  },
  {
-  "title": "rm-simulator: first-person RMUC and RMUL 2027 field simulator in Rust",
-  "url": "https://github.com/trident-rm/rm-simulator",
-  "cat": "autonomy/simulation",
-  "also": [
-   "strategy/operator-training"
-  ],
-  "kind": "tool",
-  "desc": "Drivable match simulator built with Bevy on 2027 field CAD, with solo and LAN play, a headless server and a referee panel. An optional ROS 2 adapter publishes LiDAR as Livox Driver 2 messages. Some rules are approximated.",
-  "team": "Trident RoboMaster",
-  "lang": "en",
-  "license": "MIT or Apache-2.0",
-  "star": true,
-  "season": 2027,
-  "files": [
-   {
-    "name": "Project site",
-    "url": "https://trident-rm.github.io/rm-simulator/"
-   },
-   {
-    "name": "2027 rules reference",
-    "url": "https://github.com/trident-rm/rm-simulator/blob/main/docs/rules-2027.md"
-   },
-   {
-    "name": "ROS 2 adapter guide",
-    "url": "https://github.com/trident-rm/rm-simulator/blob/main/integrations/ros2/README.md"
-   },
-   {
-    "name": "Capability overview",
-    "url": "https://github.com/trident-rm/rm-simulator/blob/main/docs/capabilities.md"
-   }
-  ]
- },
- {
   "title": "Venom VNV: ROS 2 Humble workspace for navigation, auto-aim and simulation",
   "orig": "Venom_VNV",
   "url": "https://github.com/Venom-Algorithm/Venom_VNV",
@@ -66,7 +33,7 @@
    "vision/auto-aim"
   ],
   "kind": "code",
-  "desc": "General robot workspace with Livox and Hikvision drivers, Point-LIO, Fast-LIO, a Nav2 TEB controller, rm_auto_aim, a PX4 bridge and a MID360 Gazebo simulation. Includes an infantry auto-aim launch file and an English docs site.",
+  "desc": "General robot workspace, not RoboMaster only. Has Livox and Hikvision drivers, Point-LIO, Fast-LIO, a Nav2 TEB controller, rm_auto_aim, a PX4 bridge and a MID360 Gazebo simulation. Includes an infantry auto-aim launch file.",
   "lang": "both",
   "license": "Varies by submodule",
   "files": [
@@ -85,7 +52,7 @@
   ]
  },
  {
-  "title": "IST 2025 sentry navigation with MINCO trajectories and NMPC tracking",
+  "title": "2025 sentry navigation with A*, MINCO trajectories and NMPC tracking",
   "orig": "IST哨兵导航代码",
   "url": "https://github.com/PeiXinYang-IST/IST_2025_SENTRY_",
   "cat": "autonomy/planning-control",
@@ -108,24 +75,14 @@
   ]
  },
  {
-  "title": "COD RMUL 2026 sentry navigation on Nav2 with MPPI and MID-360",
-  "orig": "COD_RM2026_Navigation",
-  "url": "https://gitee.com/codnavgation/cod_-rm2026_-navigation",
-  "cat": "autonomy/sentry-navigation",
-  "kind": "code",
-  "desc": "Nav2 packages for ROS 2 Humble and a Livox MID-360: Point-LIO odometry, slam_toolbox mapping while driving, MPPI control, a speed limiter near goals, self-point filtering, serial link and a multi-waypoint editor.",
-  "lang": "zh",
-  "season": 2026
- },
- {
   "title": "RM2026 engineer robot code: STM32H723 firmware and ROS 2 arm control",
   "orig": "RM_PRIME_Engine",
   "url": "https://github.com/PP-Algernon/RM_PRIME_Engine_ROS2",
   "cat": "embedded/engineer-control",
   "kind": "code",
-  "desc": "Two repos for one engineer robot. The ROS 2 side offers a MoveIt planning path and a direct-drive path, with arm dynamics and gravity compensation. The STM32H723 side handles motor drive, attitude estimation and closed-loop control.",
-  "team": "Wuhan University of Technology",
-  "lang": "zh",
+  "desc": "Two repos. ROS 2: MoveIt planning or direct drive with inverse kinematics, plus PD and impedance scripts; simulation is a placeholder. STM32H723: 8-motor arm on HighTorque motors, DJI chassis and gimbal, custom controller input.",
+  "team": "PRIME (Wuhan University of Technology)",
+  "lang": "both",
   "season": 2026,
   "files": [
    {
@@ -135,13 +92,13 @@
   ]
  },
  {
-  "title": "RM2026 infantry firmware on STM32F407 with HAL",
+  "title": "RM2026 infantry firmware in C++ on STM32F407 and FreeRTOS",
   "orig": "26赛季步兵机器人代码",
   "url": "https://github.com/PP-Algernon/RM_PRIME_f407_Template",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "C control code for a 2026 season infantry robot, built on the STM32F407 and the HAL library. This copy is a fork; the original repo is linked in the files.",
-  "team": "Wuhan University of Technology",
+  "desc": "CubeMX C base with a C++ layer split into BSP, Component, Device and Tasks. Covers DJI and DM4310 motors, BMI088 IMU, referee data, client UI and supercap link. This is a fork; the original repo is in the files.",
+  "team": "PRIME (Wuhan University of Technology)",
   "lang": "zh",
   "season": 2026,
   "files": [
@@ -152,14 +109,28 @@
   ]
  },
  {
-  "title": "STM32H723 project template for the Damiao controller board",
+  "title": "STM32H723 firmware template for the Damiao MC02 controller board",
   "orig": "达妙喵板模板",
   "url": "https://github.com/PP-Algernon/RM_Miao_h723_Template",
   "cat": "embedded/frameworks",
   "kind": "code",
-  "desc": "Starter firmware project for the Damiao STM32H723 board. Code is layered into Application, Boards, Core, Device and Drivers folders and builds with CMake and Make.",
-  "team": "Wuhan University of Technology",
-  "lang": "zh"
+  "desc": "FreeRTOS and HAL starter project taken from a 2026 engineer robot. Includes DJI, Damiao and HighTorque motor drivers, VT03 and DT7 input, and notes on DMA, MPU and cache setup. Builds with CMake and Ninja.",
+  "team": "PRIME (Wuhan University of Technology)",
+  "lang": "zh",
+  "also": [
+   "embedded/drivers"
+  ],
+  "season": 2026,
+  "files": [
+   {
+    "name": "COD H7 template it draws on",
+    "url": "https://github.com/GrassFanWang/COD-H7-Template"
+   },
+   {
+    "name": "2025 engineer code it draws on",
+    "url": "https://gitee.com/omg22212/rtos-engineering-code-edition"
+   }
+  ]
  },
  {
   "title": "SRML: SCUT Robotlab embedded middleware library",
@@ -190,7 +161,7 @@
    "embedded/frameworks"
   ],
   "kind": "code",
-  "desc": "C and C++ firmware on ChibiOS/RT where each robot is a CMake target. The README names the RM 2017 and 2018 A boards. This maintained fork adds scripts to set up, build and flash from an Apple Silicon Mac.",
+  "desc": "C and C++ firmware on ChibiOS/RT where each robot is a CMake target. The README names the RM 2017 and 2018 A boards and also shows a C board build. Includes scripts to set up, build and flash from an Apple Silicon Mac.",
   "team": "Meta (ZJU-UIUC Institute)",
   "lang": "both",
   "season": 2021,
@@ -206,7 +177,7 @@
   "url": "https://github.com/illini-robomaster/iRM_Embedded_2018/tree/master/tutorials",
   "cat": "embedded/tutorials",
   "kind": "article",
-  "desc": "Four short Markdown guides stored with the team's 2018 firmware. They cover the ARM toolchain, compiling, flashing and debugging.",
+  "desc": "Four Markdown guides kept with the team's 2018 firmware. They cover the ARM toolchain, compiling, flashing and debugging.",
   "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
   "lang": "en",
   "season": 2018,
@@ -214,6 +185,59 @@
    {
     "name": "2018 firmware repo",
     "url": "https://github.com/illini-robomaster/iRM_Embedded_2018"
+   }
+  ]
+ },
+ {
+  "title": "Venom algorithm training: C++, ROS 2, wheel-legged control and Nav2 exercises",
+  "orig": "Venom 算法组培训作业与示例程序",
+  "url": "https://github.com/Venom-Algorithm/training",
+  "cat": "learning/robotics-courses",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "Four units with starter code: Linux, C++ debugging and Git; a 10-chapter ROS 2 tutorial with LQR/VMC wheel-legged balancing; coordinate transforms; and Nav2 in simulation. Targets Ubuntu 22.04; the Nav2 unit uses ROS 2 Humble.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Unit 1: C++ and Git",
+    "url": "https://github.com/Venom-Algorithm/training/blob/main/01-first-assignment/README.md"
+   },
+   {
+    "name": "Unit 2: ROS 2 and wheel-legged control",
+    "url": "https://github.com/Venom-Algorithm/training/blob/main/02-ros2-wheelleg/README.md"
+   },
+   {
+    "name": "Unit 3: Robotics basics",
+    "url": "https://github.com/Venom-Algorithm/training/tree/main/03-robotics-basics"
+   },
+   {
+    "name": "Unit 4: Nav2",
+    "url": "https://github.com/Venom-Algorithm/training/blob/main/04-nav2/README.md"
+   }
+  ]
+ },
+ {
+  "title": "Engineer arm reach and link-length calculator that runs in a browser",
+  "orig": "Mathmatic-Robotic-Arm-Fast-Iterators",
+  "url": "https://github.com/trident-rm/Mathmatic-Robotic-Arm-Fast-Iterators",
+  "cat": "tools/calculators",
+  "also": [
+   "mechanical/engineer"
+  ],
+  "kind": "tool",
+  "desc": "Offline HTML tool that models an arm as joints and links, plots the reachable space within joint limits, and checks it against the rulebook's three assembly levels and size limits. No collision or dynamics checks. MATLAB code included.",
+  "team": "Trident RoboMaster",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Built HTML tool folder",
+    "url": "https://github.com/trident-rm/Mathmatic-Robotic-Arm-Fast-Iterators/tree/main/build"
+   },
+   {
+    "name": "MATLAB code",
+    "url": "https://github.com/trident-rm/Mathmatic-Robotic-Arm-Fast-Iterators/tree/main/matlab"
    }
   ]
  }

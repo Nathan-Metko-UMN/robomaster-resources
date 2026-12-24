@@ -1,22 +1,5 @@
 [
  {
-  "title": "NYU Shanghai sentry stack: Nav2 navigation, behavior tree and serial bridge",
-  "orig": "NYUSH RM Sentry",
-  "url": "https://github.com/NYUSH-Robotics-Club/nyush_rm_sentry",
-  "cat": "autonomy/sentry-navigation",
-  "also": [
-   "autonomy/decision",
-   "autonomy/simulation"
-  ],
-  "kind": "code",
-  "desc": "ROS 2 Humble sentry workspace built on the SMBU PolarBear stack: Livox Mid-360, FAST-LIO, Nav2, BehaviorTree.CPP with Groot2, and one USB link shared by vision and navigation. Has Gazebo sim, RMUL2026 field STEP/STL and English docs.",
-  "team": "NYUSH Robotics (NYU Shanghai)",
-  "lang": "both",
-  "license": "MIT",
-  "star": true,
-  "season": 2026
- },
- {
   "title": "PolarBear 2025 sentry workspace with sp_vision_25 auto-aim and Nav2",
   "orig": "PB2025 哨兵机器人开发手册",
   "url": "https://github.com/happywosabi/pb2025_sentry_ws",
@@ -26,7 +9,7 @@
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble sentry code with a multi-part Chinese manual. Uses Point-LIO, small_gicp relocalization, Nav2 and BehaviorTree.CPP. sp_vision_25 (YOLO, EKF, MPC planning) replaces the older armor detector. Includes install and build scripts.",
+  "desc": "ROS 2 Humble sentry code on a personal account, with a Chinese manual. Uses Point-LIO, small_gicp relocalization, Nav2 and BehaviorTree.CPP. sp_vision_25 (YOLO, EKF, MPC) replaces the older armor detector. Has install scripts.",
   "team": "PolarBear (Shenzhen MSU-BIT University)",
   "lang": "zh",
   "season": 2025
@@ -37,13 +20,13 @@
   "url": "https://github.com/happywosabi/SMBU_pb2025_infantry_ws",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "ROS 2 Humble infantry vision: OpenCV and OpenVINO armor detectors, EKF tracker, ballistic compensation with drag, Hikvision camera driver and serial link. A long Chinese manual covers nodes, topics, setup, debugging and common faults.",
+  "desc": "ROS 2 Humble infantry vision on a personal account: OpenCV and OpenVINO armor detectors, EKF tracker, ballistics with drag, Hikvision camera driver, serial link. Long Chinese manual covers nodes, topics, setup, debugging and FAQ.",
   "team": "PolarBear (Shenzhen MSU-BIT University)",
   "lang": "zh",
   "season": 2025
  },
  {
-  "title": "Sentry vision code adapted from the FYT 2024 project (older version)",
+  "title": "Sentry vision build from a mid-season video, based on FYT 2024 auto-aim code",
   "orig": "哨兵中期视频版本，跑通，效果不佳",
   "url": "https://github.com/WAN-37/fyt_sentry_old",
   "cat": "vision/auto-aim",
@@ -51,10 +34,16 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Personal copy of Central South University's FYT 2024 ROS 2 Humble vision code: auto-aim with G2O yaw optimization, rune detection with OpenVINO and Ceres. Navigation is not included. The author says it runs but performs poorly.",
+  "desc": "FYT 2024 ROS 2 Humble vision code (Central South University), reused for a sentry: auto-aim with G2O yaw optimization, rune detection with OpenVINO and Ceres. Navigation is in a separate repo. Author says it runs but performs poorly.",
   "lang": "zh",
   "license": "Apache-2.0",
-  "season": 2026
+  "season": 2026,
+  "files": [
+   {
+    "name": "CSU-RM-Sentry (navigation, localization and decision modules)",
+    "url": "https://github.com/baiyeweiguang/CSU-RM-Sentry"
+   }
+  ]
  },
  {
   "title": "2026 mecanum infantry firmware with extending legs, gimbal and chassis boards",
@@ -65,12 +54,12 @@
    "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "Two FreeRTOS Keil projects: gimbal on STM32F407, chassis on STM32H723. Covers BMI088 attitude, yaw/pitch control, USB auto-aim link, board-to-board link and DM and Unitree motor drivers.",
+  "desc": "FreeRTOS Keil firmware for two boards: gimbal on STM32F407 (three folders), chassis on STM32H723. Covers BMI088 attitude, USB auto-aim link, two-board link, DM and Unitree motor drivers. Leg control is basic; no wiring or tuning notes.",
   "lang": "zh",
   "season": 2026
  },
  {
-  "title": "RMUC 2026 hero firmware on the HNU YueLu basic_framework",
+  "title": "RMUC 2026 hero robot firmware built on Hunan University's basic_framework",
   "orig": "new Hero code for RMUC2026",
   "url": "https://github.com/lcy-998/RM2026-Hero",
   "cat": "embedded/robot-code",
@@ -78,7 +67,7 @@
    "embedded/frameworks"
   ],
   "kind": "code",
-  "desc": "STM32F407 C firmware in bsp, module and app layers with publish/subscribe messaging, built with CMake. The README is carried over from NJUST Alliance's 2024 omni infantry and explains the framework, not the hero-specific changes.",
+  "desc": "STM32F407 C firmware in bsp, module and app layers with publish/subscribe messaging and a CMake build. One commit. README is copied from NJUST Alliance's 2024 omni infantry and explains the framework, not the hero.",
   "lang": "zh",
   "season": 2026
  },
@@ -91,7 +80,7 @@
    "teams/north-america"
   ],
   "kind": "code",
-  "desc": "C++ project started from ARUW's Taproot template for the RoboMaster Type A board, with 116 commits. Has build targets for hardware, simulator and unit tests. The README is still the stock template guide and does not describe NYU's own code.",
+  "desc": "C++ project started from ARUW's Taproot template for the RoboMaster Type A board. Has build targets for hardware, simulator and unit tests. The README is still the stock template guide and does not describe NYU's own code.",
   "team": "Ultraviolet (New York University)",
   "lang": "en",
   "license": "GPL-3.0",
@@ -155,9 +144,6 @@
   "orig": "RDK-X5-ROS2-SLAM-Car",
   "url": "https://github.com/chencheng-debug/RDK-X5-ROS2-SLAM-Car",
   "cat": "autonomy/localization-mapping",
-  "also": [
-   "learning/robotics-courses"
-  ],
   "kind": "code",
   "desc": "Two-wheel hobby robot, not a competition robot. Includes STM32F427 FreeRTOS firmware, ROS 2 Humble workspace, Android Bluetooth app, parts list and wiring. Builds 2D maps with SLAM Toolbox from a YDLIDAR X2 and IMU-assisted odometry.",
   "lang": "both"
