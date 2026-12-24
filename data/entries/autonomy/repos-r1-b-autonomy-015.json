@@ -1,6 +1,6 @@
 [
  {
-  "title": "C++ class exercise: RoboMaster match simulator in the terminal",
+  "title": "C++ classes exercise: terminal simulator of a RoboMaster match",
   "orig": "作业：RoboMaster 赛场模拟器",
   "url": "https://github.com/xiongchengjun217115/simulator_student",
   "cat": "team-admin/training",
@@ -25,14 +25,11 @@
   "title": "HUST Langya 2018 sentry robot firmware",
   "url": "https://github.com/yaoyaolll/Sentry_2018",
   "cat": "embedded/robot-code",
-  "also": [
-   "mechanical/sentry"
-  ],
   "kind": "code",
   "desc": "C firmware for the 2018 sentry, with a separate gimbal and feeder test project, a communication protocol spreadsheet and STM32F1 reference PDFs. The README only lists credits, so expect to read the code.",
   "team": "Langya (Huazhong University of Science and Technology)",
   "season": 2018,
-  "lang": "zh"
+  "lang": "both"
  },
  {
   "title": "RoboMaster UI-Studio: browser-based client UI designer and simulator",
@@ -43,7 +40,7 @@
    "tools/referee-sim"
   ],
   "kind": "tool",
-  "desc": "Draw the operator UI in a browser, check it against 0x0301 protocol limits and export C code. Also replays UI from other teams' C projects, ELF files, .bin captures or live serial. Works offline.",
+  "desc": "Draw the operator UI in a browser, check it against 2027 protocol (0x0301) limits and export C code. Replays UI from C projects, ELF files, .bin captures or live serial. Works offline. Official client test still pending.",
   "lang": "zh",
   "license": "GPL-3.0",
   "star": true,
@@ -53,10 +50,15 @@
     "url": "https://youyucat.github.io/RoboMaster-UI-Studio/"
    },
    {
+    "name": "Illustrated tutorial",
+    "url": "https://github.com/youyucat/RoboMaster-UI-Studio/blob/main/docs/post/RoboMaster-UI-Studio-%E4%BB%8B%E7%BB%8D%E5%B8%96.md"
+   },
+   {
     "name": "Forum post",
     "url": "https://bbs.robomaster.com/article/2290091?source=8"
    }
-  ]
+  ],
+  "season": 2027
  },
  {
   "title": "Nav2 sentry navigation with Super-LIO relocalization and MPPI",
@@ -75,7 +77,7 @@
    "mechanical/custom-controller"
   ],
   "kind": "code",
-  "desc": "Two-way transparent bridge between a custom controller's DB9 port (RS232, 115200) and the robot's video link UART (TTL, 921600). STM32F103C8T6 with DMA receive. Includes CubeMX and Keil projects and PC debug scripts.",
+  "desc": "Two-way transparent bridge between a custom controller's DB9 port (RS232, 115200) and the robot's video link UART (TTL, 921600). STM32F103C8T6, CubeMX and Keil projects, PC test scripts. Only loopback results are reported.",
   "season": 2026,
   "lang": "zh"
  },
@@ -100,7 +102,7 @@
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "Post-match C++ code for ROS Kinetic: AMCL localization with AprilTag alignment at the supply zone, Lazy Theta* and TEB planning, armor detection and behavior tree decisions. The README lists known bugs and lessons.",
+  "desc": "Final 2019 C++ code for ROS Kinetic: AMCL localization, Lazy Theta* and TEB planning, armor detection and behavior tree decisions. The README lists known bugs and why AprilTag docking was dropped for planner-based docking.",
   "season": 2019,
   "lang": "zh"
  },
@@ -112,7 +114,13 @@
   "kind": "code",
   "desc": "Edited copy of Tongji SuperPower's 2025 C++ auto-aim, with neural four-point armor detection, EKF target tracking and a trajectory planner. The README is Tongji's and does not list what was changed.",
   "lang": "zh",
-  "license": "MIT"
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Original Tongji sp_vision_25 repo",
+    "url": "https://github.com/TongjiSuperPower/sp_vision_25"
+   }
+  ]
  },
  {
   "title": "Auto-aim tracker simulator for the Helios 2026 framework",
@@ -123,7 +131,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "tool",
-  "desc": "Command-line C++ tool that tests the Helios team's trackers on simulated targets. Presets cover translating, spinning, height-changing and outpost targets, with five disturbance levels for noise, dropped frames and robot drift.",
+  "desc": "Command-line C++ tool that tests the Helios team's trackers on moving, spinning and outpost targets with noise and frame drops. Outputs CSV and SVG plots. No ROS, but it needs tracker source from the separate Helios framework.",
   "season": 2026,
   "lang": "zh"
  },

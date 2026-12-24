@@ -1,6 +1,6 @@
 [
  {
-  "title": "RoboMaster 2027 auto-aim workspace: modified sp_vision_25 plus Bevy simulator",
+  "title": "RoboMaster 2027 auto-aim workspace: Tongji auto-aim fork plus Bevy simulator",
   "orig": "RobotMaster_2027",
   "url": "https://github.com/jeoor/RobotMaster_2027",
   "cat": "vision/auto-aim",
@@ -8,7 +8,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Fork of Tongji's sp_vision_25 wired to the Daedalus Rust simulator over shared memory. Adds maneuver-aware EKF tracking, ego-motion compensation and a geometric fire window, with ablation reports. Tested on synthetic data, not a real robot.",
+  "desc": "Fork of Tongji's sp_vision_25 wired to the Daedalus Rust simulator over shared memory. Adds maneuver-aware EKF tracking, ego-motion compensation and a geometric fire window. Tested in simulation only, not on a robot.",
   "season": 2027,
   "lang": "zh",
   "license": "MIT (vision), AGPL-3.0 (simulator)",
@@ -47,7 +47,7 @@
   ]
  },
  {
-  "title": "STM32H723 mecanum chassis and dual-axis gimbal firmware with LQR",
+  "title": "RoboMaster STM32H723 mecanum chassis and two-axis gimbal firmware with LQR",
   "orig": "GimbalJointDebugging — STM32H723 麦轮底盘与双轴云台联合控制固件",
   "url": "https://github.com/iceandwatersoul0104/GimbalJointDebugging",
   "cat": "embedded/robot-code",
@@ -56,18 +56,49 @@
   ],
   "kind": "code",
   "desc": "FreeRTOS 1 kHz firmware for the CtrBoard-H7: M3508 mecanum wheels, DM-J8006 360-degree yaw, GM6020 pitch, HI14R2 IMU. Uses LQR+PID+MIT control, USB-C links for auto-aim and navigation, and a gain auto-tuning tool. Protocol docs included.",
-  "lang": "zh"
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Auto-aim USB protocol",
+    "url": "https://github.com/iceandwatersoul0104/GimbalJointDebugging/blob/main/STM32_PROTOCOL_SPEC.md"
+   },
+   {
+    "name": "Navigation USB protocol V2",
+    "url": "https://github.com/iceandwatersoul0104/GimbalJointDebugging/blob/main/RADAR_NAV_PROTOCOL_V2.md"
+   },
+   {
+    "name": "Auto-tuning tool guide",
+    "url": "https://github.com/iceandwatersoul0104/GimbalJointDebugging/blob/main/_tools/autotune_mcp/README.md"
+   },
+   {
+    "name": "CtrBoard-H7 board PDF",
+    "url": "https://github.com/iceandwatersoul0104/GimbalJointDebugging/blob/main/CtrBoard-H7_V1.0-240124.pdf"
+   }
+  ]
  },
  {
-  "title": "North Star 2025 computer vision code (RealSense, YOLO, EKF)",
+  "title": "North Star 2025 armor detection and tracking code (YOLO, EKF)",
   "orig": "North-Star-2025-CV",
   "url": "https://github.com/jaredschultz214/North-Star-2025-CV",
-  "cat": "vision/auto-aim",
+  "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Python vision code run on an Intel RealSense camera. Holds a YOLO model, armor number classifier, Kalman and EKF tracking scripts, UART test mode, benchmarks, a dataset folder and test videos. Setup notes cover CUDA install.",
+  "desc": "Python armor detection: YOLO model, trainable number classifier, Kalman/EKF tracking scripts, dataset and test videos. process_frame.py runs the pipeline on a video. README says Main.py (live RealSense, UART) does not run yet.",
   "team": "North Star (University of Minnesota)",
   "season": 2025,
-  "lang": "en"
+  "lang": "en",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "files": [
+   {
+    "name": "Video pipeline script",
+    "url": "https://github.com/jaredschultz214/North-Star-2025-CV/blob/main/process_frame.py"
+   },
+   {
+    "name": "Number classifier (train and evaluate)",
+    "url": "https://github.com/jaredschultz214/North-Star-2025-CV/blob/main/Number_Net.py"
+   }
+  ]
  },
  {
   "title": "Browser control panel and design notes for the Daedalus simulator",
