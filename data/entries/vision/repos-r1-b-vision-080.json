@@ -1,0 +1,140 @@
+[
+ {
+  "title": "Armor detection, tracking and PnP on RDK S100 with ROS 2 and a Hikrobot camera",
+  "orig": "RDK：ROS 2 红蓝装甲检测、跟踪与 PnP 初版",
+  "url": "https://github.com/zhuge-Tom/RDK",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 2 Humble nodes for an MV-CS016-10UC camera: red/blue light bar pairing, PnP, tracking, browser debug view and calibration scripts. Static range tests logged at 1 to 2.5 m; moving targets not yet tested.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Red armor guide",
+    "url": "https://github.com/zhuge-Tom/RDK/blob/main/docs/red-armor.md"
+   },
+   {
+    "name": "Light bar geometry notes",
+    "url": "https://github.com/zhuge-Tom/RDK/blob/main/docs/armor-geometry.md"
+   },
+   {
+    "name": "Static range measurements",
+    "url": "https://github.com/zhuge-Tom/RDK/blob/main/docs/measurements/2026-11-static/README.md"
+   },
+   {
+    "name": "Branch for a camera wired to a PC",
+    "url": "https://github.com/zhuge-Tom/RDK/tree/pc-direct-hikrobot"
+   }
+  ]
+ },
+ {
+  "title": "Offline auto-aim pipeline that runs on recorded armor plate video",
+  "orig": "robomaster-vision",
+  "url": "https://github.com/zhuiming-rnb/robomaster-vision",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "C++17 chain from video to simulated gimbal: light bar detection, tiny_resnet ONNX digit classifier, IPPE PnP, four-plate EKF and prediction. Writes CSV, overlay video and protocol frames. Has unit tests and stage docs; no real robot used.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster 2027 infantry armor auto-aim with a beginner setup guide",
+  "orig": "步兵装甲板自瞄",
+  "url": "https://github.com/zy-2006-08/27zm_zy_20260826",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Trimmed single-camera C++ stack: neural detection on OpenVINO, PnP, Kalman tracking, ballistics and serial output to the C board. Weights included. Linux only (x86_64 or aarch64), no ROS, no power rune. Step-by-step install guide.",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2027
+ },
+ {
+  "title": "SP-Vision based auto-aim with calibration tools and a Chinese debug menu",
+  "orig": "SP-Vision 自瞄与标定调试工程",
+  "url": "https://github.com/zzyhp1-code/sp-vision-autoaim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "Personal fork of an SP-Vision 2026 archive. Adds a Hikrobot Bayer red/blue channel fix, intrinsic and hand-eye calibration, and a terminal debug menu. Uses OpenVINO 2024.6, Ceres and ROS 2 Humble. Also holds firmware and simulation source.",
+  "lang": "zh",
+  "license": "MIT",
+  "access": "Model weights and camera SDK libraries are not included"
+ },
+ {
+  "title": "QianLi team ROS 2 auto-aim with OpenVINO four-point detection",
+  "orig": "属于千里战队的自瞄",
+  "url": "https://github.com/zyicome/qianli_auto_aim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 workspace using a 640x640 OpenVINO network that outputs light bar corners, a projection method to fix PnP yaw, and two-model prediction.",
+  "team": "QianLi",
+  "lang": "zh"
+ },
+ {
+  "title": "Copy of the PIE team's 2025 season auto-aim code",
+  "orig": "RM2025--AutoAim",
+  "url": "https://github.com/zhxwxylkygy/auto",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "C++ workspace built with colcon, with module, param and src folders plus autostart and watchdog scripts. The README gives only the build and autostart commands. Uploaded to a personal account, so it may not be the team's own repo.",
+  "team": "PIE",
+  "lang": "zh",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Source folder",
+    "url": "https://github.com/zhxwxylkygy/auto/tree/main/rm2025-autoaim-master"
+   }
+  ]
+ },
+ {
+  "title": "Classical OpenCV armor plate detector for drone-view video",
+  "orig": "装甲板视频视觉识别系统",
+  "url": "https://github.com/zishanx2026/armor_scan",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "Single-threaded C++ pipeline: B/R channel difference, morphology, light bar filtering, scored pairing and nearest-neighbor tracking that fills missed frames. README lists every threshold for red and blue, and the pairing score formula.",
+  "lang": "zh"
+ },
+ {
+  "title": "Power rune detection and motion prediction in Python",
+  "orig": "RoboMaster",
+  "url": "https://github.com/zslrmhb/RoboMaster",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Three Python scripts that compare angle matching and contour hierarchy matching, each with a Kalman filter, plus two Jupyter notebooks for the power rune. Written in 2020-2021, with a very short README.",
+  "lang": "en"
+ },
+ {
+  "title": "Campus contest infantry auto-aim in C++",
+  "orig": "RM校赛步兵自瞄系统",
+  "url": "https://github.com/zhongxy-gif/Campus_Competition",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Small CMake project for a campus contest infantry robot, split into camera, comm, core and tools folders. No README or license, so expect to read the source.",
+  "lang": "zh"
+ },
+ {
+  "title": "Beginner example of YOLO on TensorRT inside ROS 2",
+  "orig": "robomaster_yolo",
+  "url": "https://github.com/zyitom/ros2tensorrt",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "C++ ROS 2 code for running a RoboMaster YOLO model with TensorRT. The author calls it a first deployment attempt. The README is one line, with no setup steps.",
+  "lang": "zh"
+ }
+]

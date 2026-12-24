@@ -1,0 +1,85 @@
+[
+ {
+  "title": "Climber 2026 17 mm auto-aim for infantry, sentry and drone",
+  "orig": "Climber战队26年，17mm弹丸自瞄开源",
+  "url": "https://github.com/CCZU-Climber/Climber_Vision_26",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune",
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "C++ code built on Tongji's sp_vision_25. Adds an outpost EKF for plates at different heights, a YOLO pose rune model, five-blade tracking and an air-drag trajectory model. Runs OpenVINO on an i7 NUC with a Hikrobot camera and a C board.",
+  "team": "Climber (Changzhou University)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "Rune keypoint model training code",
+    "url": "https://github.com/Misaka21/ultralytics-climber"
+   },
+   {
+    "name": "Upstream project: sp_vision_25",
+    "url": "https://github.com/TongjiSuperPower/sp_vision_25.git"
+   }
+  ]
+ },
+ {
+  "title": "rm_buff: ROS 2 power rune detection and prediction module",
+  "orig": "RoboMaster能量机关自动瞄准算法模块",
+  "url": "https://github.com/FaterYU/rm_buff",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 C++ packages that find rune blades, solve their 3D position and track the rune. Fits the large rune's speed curve with Gauss-Newton. Plugs into FaterYU's rm_vision or runs alone. Includes a C example for the gimbal controller.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2024,
+  "files": [
+   {
+    "name": "2024 rune notes",
+    "url": "https://github.com/FaterYU/rm_buff/blob/main/docs/2024EnergyGain.md"
+   },
+   {
+    "name": "Model training branch",
+    "url": "https://github.com/FaterYU/rm_buff/tree/train"
+   },
+   {
+    "name": "Controller-side C example",
+    "url": "https://github.com/FaterYU/rm_buff/blob/main/example/buff_calculate.c"
+   },
+   {
+    "name": "rm_vision framework",
+    "url": "https://github.com/FaterYU/rm_vision"
+   },
+   {
+    "name": "rm_serial_driver",
+    "url": "https://github.com/FaterYU/rm_serial_driver"
+   }
+  ]
+ },
+ {
+  "title": "BamThriving sentry auto-aim using classical vision",
+  "orig": "robomaster欣竹战队视觉",
+  "url": "https://github.com/Joshua-ych/BamThriving-VISION",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Small C++ project, the version the team ran on its sentry in matches. Uses OpenCV 4.5 without neural networks: SVM plate number classification, Kalman motion prediction and target holding across frames. Needs a Dahua camera.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Dahua camera driver and SVM model (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/19Uu3tTASkkz1Mb11fvGDkQ",
+    "code": "1024"
+   },
+   {
+    "name": "Project repo named in the README",
+    "url": "https://github.com/Lostye/BamThriving-VISION.git"
+   }
+  ]
+ }
+]
