@@ -79,41 +79,6 @@
   "season": 2026
  },
  {
-  "title": "RMUC 2025 LiDAR point cloud recordings from a 128-line sensor",
-  "orig": "ROBOMASTER-2025-华北理工大学HORIZON战队-雷达组-点云数据集",
-  "url": "https://github.com/BreCaspian/ROBOMASTER-2025-LiDAR-ROSBAG",
-  "cat": "vision/datasets",
-  "also": [
-   "vision/radar"
-  ],
-  "kind": "dataset",
-  "desc": "Two ROS 1 bags (11.2 and 12.9 GB, about 13-14 min each) recorded at the 2025 southern regional with a LeiShen CH128X1 at 10 Hz. PointCloud2 only: the matching RGB video was corrupted and is not released.",
-  "team": "HORIZON (North China University of Science and Technology)",
-  "lang": "zh",
-  "license": "MIT",
-  "star": true,
-  "season": 2025,
-  "files": [
-   {
-    "name": "Hugging Face download",
-    "url": "https://huggingface.co/datasets/BreCaspian/ROBOMASTER-2025-LiDAR-ROSBAG"
-   },
-   {
-    "name": "Baidu Pan download",
-    "url": "https://pan.baidu.com/s/1ICSTLdOVVyqMbhYS6CnErQ?pwd=RMer",
-    "code": "RMer"
-   },
-   {
-    "name": "Preview video (Bilibili)",
-    "url": "https://www.bilibili.com/video/BV1s6tnz9Enr/?spm_id_from=333.337.search-card.all.click&vd_source=3c76eab145811dc6a99e9691ce7f2384"
-   },
-   {
-    "name": "Team radar code (RoboMaster-Lidar-Lab)",
-    "url": "https://github.com/BreCaspian/RoboMaster-Lidar-Lab"
-   }
-  ]
- },
- {
   "title": "Armor detection, tracking and pose measured against 218 hand-labeled frames",
   "orig": "robomaster-vision: Finding a robot in video: detection, tracking, pose, and how far off each one is",
   "url": "https://github.com/CLHITw/robomaster-vision",
@@ -122,7 +87,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "Python test harness around 2021 C++ detectors. Small MLP and CNN models raise correct plates from 40.3% to 82.0% of target frames. Has labels, a sample clip, ONNX models, PnP, Kalman tracking and floor path code. Tested on one robot only.",
+  "desc": "Python test harness around 2021 C++ detectors. MLP and CNN models raise correct plates from 40.3% to 82.0% of target frames. Has labels, a 6 s clip, ONNX models, PnP, Kalman tracking and floor path code. Models only know plates 2-4.",
   "team": "HITCRT (Harbin Institute of Technology)",
   "lang": "en",
   "access": "Non-standard license; read the LICENSE file before reuse",
@@ -168,9 +133,12 @@
   "url": "https://github.com/Chr0mium24/robomaster-cv",
   "cat": "vision/deployment",
   "kind": "code",
-  "desc": "Modified YOLOv5 with RoboMaster configs for the n, s and m sizes, scripts to split, convert and augment data, and class activation maps for checking a model. README covers uv and CUDA setup and training commands. Bring your own dataset.",
+  "desc": "Modified YOLOv5 with RoboMaster configs for the n, s and m sizes. Adds scripts to split, convert and augment data, an HTML label viewer and editor, class activation maps and ONNX export steps. Bring your own dataset.",
   "lang": "both",
   "license": "AGPL-3.0",
+  "also": [
+   "vision/datasets"
+  ],
   "season": 2025
  }
 ]

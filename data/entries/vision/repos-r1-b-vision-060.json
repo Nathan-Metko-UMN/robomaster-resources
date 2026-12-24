@@ -1,6 +1,6 @@
 [
  {
-  "title": "RM2026 custom client video link over 0x0310: Rust viewer and Hikrobot camera sender",
+  "title": "RM2026 custom client video link: Rust viewer and Hikrobot camera sender",
   "orig": "rm-native-viewer / minimal_hik_gimbal_bridge",
   "url": "https://github.com/dkjsiogu/rm-native-viewer",
   "cat": "embedded/referee-ui",
@@ -53,7 +53,7 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "Trainee final project on ROS Noetic, OpenCV 4.2 and ONNX Runtime. Covers light bar detection, pose solving, TF and tracking, with a side-by-side view of both detectors. README explains filter rules, false-plate handling and bag replay.",
+  "desc": "Trainee final project on ROS Noetic with PnP, Kalman tracking and lead prediction. Author's timings average 8.6 ms for classical detection and 47 to 61 ms for the ONNX network on CPU. Spinning-target tracking is unfinished.",
   "lang": "zh"
  },
  {
@@ -65,7 +65,7 @@
    "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "Verilog for two boards: one handles the camera ISP, target detection and HDMI overlay, the other gets targets over gigabit UDP and drives two GM6020 motors by CAN. Template tracking and servo control are described as interfaces.",
+  "desc": "Verilog for two PH1P35 FPGA boards. One runs camera ISP and HDMI overlay, the other gets targets over gigabit UDP and drives two GM6020 motors by CAN. Detection and tracking are listed as interfaces. This release was not retested.",
   "lang": "zh"
  },
  {
@@ -100,20 +100,22 @@
    "vision/auto-aim"
   ],
   "kind": "code",
-  "desc": "First-version armor detection project built with CMake. Has folders for detector, prediction, serial, camera calibration, model and training code, plus sample images. No README, so expect to read the source.",
+  "desc": "First-version armor detection project built with CMake. Has folders for detector, prediction, serial, camera calibration, model and training code, plus image folders. No README or stated results, so expect to read the source.",
   "lang": "zh"
  },
  {
-  "title": "Qingcheng team vision knowledge base (site source)",
+  "title": "Qingcheng team vision group onboarding site (source)",
   "orig": "青橙战队视觉知识库",
   "url": "https://github.com/dRcLoD/robomaster_vision_site_of_qcu",
-  "cat": "vision/tutorials",
+  "cat": "team-admin/training",
   "also": [
+   "vision/tutorials",
    "community/wikis"
   ],
   "kind": "wiki",
-  "desc": "Source of a documentation site holding the Qingcheng team's vision group notes. Pages sit in the docs folder. The repo has no README and shows no link to a hosted copy.",
-  "lang": "zh"
+  "desc": "VitePress source for the Qingcheng vision group's internal guide. Has separate tracks for new and returning members, a 2027 season recruit task, a progress page and past-season results. No hosted link shown; read the pages in docs/guide.",
+  "lang": "zh",
+  "season": 2027
  },
  {
   "title": "Two-robot cooperative box pushing in Python",
