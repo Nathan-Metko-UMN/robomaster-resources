@@ -1,6 +1,6 @@
 [
  {
-  "title": "C-board firmware set with bootloader, omni infantry apps and motor test page",
+  "title": "RoboMaster C-board firmware: bootloader, omni-wheel infantry apps and motor tester",
   "orig": "DJI RoboMaster C板控制系统",
   "url": "https://github.com/Junglece/dji-dev",
   "cat": "embedded/robot-code",
@@ -9,9 +9,8 @@
    "embedded/tools"
   ],
   "kind": "code",
-  "desc": "Seven Keil projects for the STM32F407 C-board: serial bootloader, blank starter app, gimbal and chassis apps for two omni infantry, and a motor tester. Adds a Python tuning/update tool. Dec 2026 snapshot; full-robot testing is not finished.",
+  "desc": "Seven Keil projects for the STM32F407 C-board: serial bootloader, starter app, gimbal and chassis apps for two omni-wheel infantry, and a motor tester. Python tuning tool included. CAN1 dropouts and full-robot tests remain open.",
   "lang": "zh",
-  "star": true,
   "files": [
    {
     "name": "Architecture and development guide",
@@ -40,9 +39,6 @@
   "orig": "Robomaster 2024赛季北京科技大学Reborn战队轮腿步兵云台控制代码开源",
   "url": "https://github.com/JerryGong0911/RM2024_Reborn_LegWheel_Gimbal",
   "cat": "embedded/gimbal-shooter-control",
-  "also": [
-   "embedded/balance-control"
-  ],
   "kind": "code",
   "desc": "Gimbal-side C/C++ code only, for a C-board (STM32F407, BMI088) with two GM6020 gimbal motors, two 3508-rotor friction wheels and a 2006 feeder. Builds with CubeMX, CMake, GCC and OpenOCD; structure draws on Hunan University's YueLu code.",
   "team": "Reborn (University of Science and Technology Beijing)",
@@ -50,16 +46,26 @@
   "season": 2024
  },
  {
-  "title": "RoboRTS infantry control firmware (2018 copy)",
+  "title": "RoboRTS infantry control firmware for STM32F427 (2018)",
   "url": "https://github.com/Jax8964/zjui-insouled-roborts-firmware",
   "cat": "embedded/robot-code",
   "also": [
    "autonomy/ai-challenge"
   ],
   "kind": "code",
-  "desc": "STM32F4 infantry firmware for the RoboRTS platform, using FreeRTOS, CubeMX and Keil MDK v5. Has manual and full-auto modes driven by an onboard PC, module offline alarms, and protocol docs in the repo.",
+  "desc": "Firmware for a mecanum-wheel infantry robot on an STM32F427, using FreeRTOS, CubeMX and Keil MDK v5. An onboard PC can take over chassis, gimbal and shooter in full-auto mode. Includes module offline alarms and protocol docs.",
   "lang": "both",
-  "season": 2018
+  "season": 2018,
+  "files": [
+   {
+    "name": "Communication protocol",
+    "url": "https://github.com/Jax8964/zjui-insouled-roborts-firmware/blob/master/Doc/protocol/readme.md"
+   },
+   {
+    "name": "Chinese documentation",
+    "url": "https://github.com/Jax8964/zjui-insouled-roborts-firmware/blob/master/Doc/ch/readme.md"
+   }
+  ]
  },
  {
   "title": "STM32F405 test firmware for GM6020, M3508, M2006 and Damiao motors",
@@ -75,11 +81,11 @@
   "license": "MIT"
  },
  {
-  "title": "RoboMaster motor library in C++ from Kobe Kosen Robotics",
+  "title": "RoboMaster motor library for Teensy (Arduino) from Kobe Kosen Robotics",
   "url": "https://github.com/KobeKosenRobotics/robomaster_motor_lib",
   "cat": "embedded/drivers",
   "kind": "code",
-  "desc": "Small C++ library with a motor class and a handler class, plus examples and docs folders and a library.json package file. The README is only a title, so check the source for supported motors and boards.",
+  "desc": "Arduino-framework C++ library for Teensy boards, with a motor class, a motor handler class and example code. The README is only a title, so check the source for supported motor models.",
   "team": "Kobe Kosen Robotics",
   "lang": "en",
   "license": "Apache-2.0"
