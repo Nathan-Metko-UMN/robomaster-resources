@@ -8,11 +8,11 @@
    "embedded/drivers"
   ],
   "kind": "article",
-  "desc": "CubeMX and HAL steps for driving Damiao 4310 motors from the MC02 board (STM32H723). Gives tested bit timing for a 120 MHz clock, message RAM offsets, FIFO sizes, and the filter count that blocks receive interrupts if left at 0.",
+  "desc": "CubeMX and HAL steps for running Damiao J4310 motors from a Damiao MC02 board (STM32H723). Gives tested bit timing for a 120 MHz clock, message RAM offsets, FIFO sizes, and the filter count that blocks receive interrupts if left at 0.",
   "lang": "zh",
   "files": [
    {
-    "name": "Sample project code (CAN driver is BSP/Src/bsp_can.c)",
+    "name": "Sample code: Damiao swerve chassis (CAN driver is BSP/Src/bsp_can.c)",
     "url": "https://gitee.com/kit-miao/agv/tree/master/src/%E4%BB%A3%E7%A0%81"
    },
    {
@@ -20,7 +20,43 @@
     "url": "https://zhuanlan.zhihu.com/p/714301640"
    }
   ],
-  "src": "bbs:18270"
+  "src": "bbs:18270",
+  "team": "COD (University of Science and Technology Liaoning)"
+ },
+ {
+  "title": "Damiao swerve (four-wheel-steer) chassis: CAD, parts lists and STM32H7 firmware",
+  "orig": "达妙科技开源四转四驱",
+  "url": "https://gitee.com/kit-miao/agv",
+  "cat": "mechanical/chassis",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "cad",
+  "desc": "Motor maker's demo: four DM6215 hub motors, each steered by a hollow DM6220. A 3D-printed version and a machined one shown carrying 6 kg, in SolidWorks 2022 and STEP with BOMs. HAL and FreeRTOS code for the STM32H723 MC02 board.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Machined version SP2.0: models, machining files, BOM, build notes",
+    "url": "https://gitee.com/kit-miao/agv/tree/master/%E7%A1%AC%E4%BB%B6/model/Four%20wheels%20and%20four%20turns%20SP2.0"
+   },
+   {
+    "name": "3D-printed version SP1.0: models, print files, BOM, build notes",
+    "url": "https://gitee.com/kit-miao/agv/tree/master/%E7%A1%AC%E4%BB%B6/model/Four%20wheels%20and%20four%20turns%20SP1.0"
+   },
+   {
+    "name": "Firmware (CubeMX and Keil project)",
+    "url": "https://gitee.com/kit-miao/agv/tree/master/src/%E4%BB%A3%E7%A0%81"
+   },
+   {
+    "name": "Video: machined version with a 6 kg load (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1RFHKeQECn/"
+   },
+   {
+    "name": "Video: first printed version (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1kvvbeNEfa/"
+   }
+  ],
+  "src": "gitee:kit-miao/agv"
  },
  {
   "title": "Priority UI: scheduler for the referee client's custom graphics",
@@ -41,12 +77,16 @@
    {
     "name": "UI configuration example",
     "url": "https://github.com/IsaacZH/Priority_UI/blob/master/UI_Configuration_Example.md"
+   },
+   {
+    "name": "Latest release: only the six files you need to port",
+    "url": "https://github.com/IsaacZH/Priority_UI/releases/latest"
    }
   ],
   "src": "bbs:43365"
  },
  {
-  "title": "Receiving DJI DT7 remote data on STM32H7 with double-buffered DMA",
+  "title": "Reading the DJI DT7 remote control on STM32H7 with double-buffered DMA",
   "orig": "STM32H7系列教程2 使用DMA双缓冲区接收大疆DT7遥控器数据 (SBUS/DBUS协议)",
   "url": "https://bbs.robomaster.com/article/49254",
   "cat": "embedded/drivers",
@@ -54,7 +94,7 @@
    "embedded/tutorials"
   ],
   "kind": "pdf",
-  "desc": "26-page PDF for the Damiao MC02 board. Board C's 8-bit UART setting gave shifted data on the H7; 9-bit words with even parity fixed it. Then sets up the DMA double buffer by register and reads 18-byte frames in the idle-line callback.",
+  "desc": "26-page PDF for the Damiao MC02 board. Copying Board C's 8-bit UART setting gave shifted data; 9-bit words with even parity fixed it. Sets up the DMA double buffer by register, reads 18-byte frames on idle line, and moves data out of DTCM.",
   "lang": "zh",
   "files": [
    {
@@ -66,7 +106,8 @@
     "url": "https://zhuanlan.zhihu.com/p/720966722"
    }
   ],
-  "src": "bbs:49254"
+  "src": "bbs:49254",
+  "team": "COD (University of Science and Technology Liaoning)"
  },
  {
   "title": "STM32H7 notes: WS2812 LED over SPI6 with BDMA, and faster Keil builds",
@@ -86,7 +127,8 @@
     "url": "https://blog.csdn.net/wallace89/article/details/117233443"
    }
   ],
-  "src": "bbs:54142"
+  "src": "bbs:54142",
+  "team": "ironSpirit (Southwest Petroleum University)"
  },
  {
   "title": "Building STM32 HAL projects in VS Code with EIDE and CubeMX",
@@ -97,7 +139,7 @@
    "embedded/tutorials"
   ],
   "kind": "article",
-  "desc": "Screenshot guide with GCC and an STM32F334: create a CubeMX Makefile project, add an EIDE project in the same folder, copy in the linker script, macros and include paths, and turn on the FPU. Keil users can build from the same folder.",
+  "desc": "Screenshot guide to EIDE, a VS Code extension, with GCC on an STM32F334: make a CubeMX Makefile project, add an EIDE project in the same folder, set the linker script, macros and include paths, turn on the FPU. Keil can share the folder.",
   "lang": "zh",
   "license": "CC BY 4.0",
   "files": [
@@ -114,7 +156,8 @@
     "url": "https://discuss.em-ide.com/d/356"
    }
   ],
-  "src": "bbs:54983"
+  "src": "bbs:54983",
+  "team": "Stellaris (Guilin University of Technology)"
  },
  {
   "title": "Manuals for discontinued RoboMaster motors and drivers: RM6623, EC60 and HG900",
@@ -125,11 +168,11 @@
    "embedded/drivers"
   ],
   "kind": "manual",
-  "desc": "For teams reusing old stock. Has the RM6623 manual, its CAN protocol with the recalibration command, J-Link reflash steps (firmware file not included), EC60 ratings with sample PID gains, and the HG900 CAN protocol. Links old 6025 threads.",
+  "desc": "For teams reusing old stock: RM6623 ESC manual, CAN protocol with the recalibration command, J-Link reflash steps (firmware file not included), EC60 ratings with sample PID gains, HG900 CAN protocol, and pointers for 2310 and 6025 motors.",
   "lang": "zh",
   "files": [
    {
-    "name": "RM6623 motor and ESC manual V1.0, DIP-switch version (PDF)",
+    "name": "RM6623 ESC manual V1.0, DIP-switch version (PDF)",
     "url": "https://bbs-web-static.robomaster.com/bbs-prod/8adb0609dba84c90974e29bdcb4f2cc2/RM2017_%206623%E4%BA%91%E5%8F%B0%E7%94%B5%E6%9C%BA%E7%94%B5%E8%B0%83%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6(V1.0)%20.pdf"
    },
    {
@@ -168,7 +211,7 @@
    "embedded/tutorials"
   ],
   "kind": "article",
-  "desc": "Beginner notes on every STM32G431 setting behind a digital half-bridge converter: timer-triggered ADC with DMA, VREFBUF, op-amp follower, TIM1 PWM with dead time and break, and CAN. Covers Lite; the linked web version covers Plus.",
+  "desc": "Beginner walkthrough of the STM32G431 CubeMX setup behind a digital half-bridge converter: timer-triggered ADC with DMA, VREFBUF, op-amp follower, TIM1 PWM with dead time and break, CAN. Covers Lite; the linked web version covers Plus.",
   "team": "Stellaris (Guilin University of Technology)",
   "season": 2025,
   "lang": "zh",
@@ -197,6 +240,10 @@
    {
     "name": "ST note LAT1444: ADC input impedance matching (Chinese PDF)",
     "url": "https://bbs-web-static.robomaster.com/bbs-prod/eae02f651dc74fbe8f0ceb40bfc25db4/LAT1444ADC%E9%87%87%E6%A0%B7%E4%B8%AD%E7%9A%84%E9%98%BB%E6%8A%97%E5%8C%B9%E9%85%8D%E8%AE%A1%E7%AE%97%E6%96%B9%E6%B3%95_v1.0.pdf"
+   },
+   {
+    "name": "English series on the Arduino PID library, which this firmware adapts",
+    "url": "http://brettbeauregard.com/blog/2011/04/improving-the-beginners-pid-introduction/"
    }
   ],
   "src": "bbs:343669"
