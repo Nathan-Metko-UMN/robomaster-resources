@@ -1,6 +1,6 @@
 [
  {
-  "title": "GM6020 input power model with raw logs and validation",
+  "title": "DJI GM6020 motor input power model with raw logs and validation",
   "orig": "GM6020 输入功率模型、原始 VOFA+ 日志与可复算验证结果",
   "url": "https://github.com/YuanFangCH/gm6020-power-model",
   "cat": "embedded/chassis-control",
@@ -8,17 +8,20 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "dataset",
-  "desc": "Six-term formula for GM6020 input power, with coefficients, fitting script and 11 raw VOFA+ logs. Mean error falls from 1.362 W to 0.511 W on 12,147 samples. Forward rotation in voltage mode only; no independent bench retest yet.",
+  "desc": "Six-term GM6020 input power formula with coefficients, fitting script and 11 raw logs. Mean error drops from 1.362 to 0.511 W over 12,147 rows, but not on the 60 steady-speed windows. Forward voltage mode only; no bench retest.",
   "lang": "zh",
-  "star": true,
   "files": [
    {
     "name": "Formula and validation method",
     "url": "https://github.com/YuanFangCH/gm6020-power-model/blob/main/GM6020PowerValidation/README.md"
    },
    {
+    "name": "Validation report (Word)",
+    "url": "https://github.com/YuanFangCH/gm6020-power-model/blob/main/GM6020PowerValidation/GM6020%E6%96%B0%E5%8A%9F%E7%8E%87%E5%85%AC%E5%BC%8F%E4%B8%8E%E9%AA%8C%E8%AF%81%E6%8A%A5%E5%91%8A.docx"
+   },
+   {
     "name": "Raw VOFA+ logs (CSV)",
-    "url": "https://github.com/YuanFangCH/gm6020-power-model/blob/main/raw_vofa"
+    "url": "https://github.com/YuanFangCH/gm6020-power-model/tree/main/raw_vofa"
    },
    {
     "name": "Per-sample results (CSV)",
@@ -57,15 +60,6 @@
   "season": 2026
  },
  {
-  "title": "SegLabel: web tool for instance segmentation labeling",
-  "orig": "SegLabel · BiRefNet 高精度实例分割与视频推理服务",
-  "url": "https://github.com/YuhangNie/seg-label",
-  "cat": "vision/datasets",
-  "kind": "tool",
-  "desc": "FastAPI web app that pre-segments images and video with BiRefNet_HR, then trims glow around lit targets at sub-pixel level. Supports batch auto-labeling, several users on one GPU, and YOLO-seg export. Python 3.10+.",
-  "lang": "zh"
- },
- {
   "title": "ARES hero gimbal firmware (STM32F407, lead-screw pitch)",
   "orig": "在ares战队中调试重装机器人的项目管理",
   "url": "https://github.com/Wangfuhen/robomaster_heavy_robot",
@@ -98,13 +92,13 @@
   "season": 2021
  },
  {
-  "title": "YSU RM2018 robot firmware (Keil project)",
+  "title": "Yanshan University RM2018 robot firmware (Keil project)",
   "orig": "The robots' projects for Robomaster2018 ——YSU",
   "url": "https://github.com/ViEqqedf/Robomaster_RefreeSystem",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "Older Keil C project with CAN, remote control (DBUS), IMU, friction wheel and task code, plus compiled files and a pitch document. Almost no documentation, so mainly of historical interest.",
-  "team": "YSU (Yanshan University)",
+  "desc": "Keil C project from 2018 with source folders for hardware, IMU and tasks, and build output for CAN, DBUS remote and friction wheel modules. Includes a Word file named pitch.docx. The README is one line, so expect to read the code.",
+  "team": "Yanshan University",
   "lang": "zh",
   "season": 2018
  },

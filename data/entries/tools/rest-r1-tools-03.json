@@ -7,10 +7,9 @@
    "vision/auto-aim"
   ],
   "kind": "hardware",
-  "desc": "STEP and Fusion CAD, BOM, gear drawings and firmware for a 2 m rail target with four armor plates. Three M3508 motors; tested to 2 m/s and 4 rev/s. Cost about 4000 RMB. Lists design mistakes and fixes.",
+  "desc": "STEP and Fusion CAD, BOM, gear drawings and firmware for a 2 m rail target with four armor plates. Three M3508 motors; tested to 2 m/s and 4 rev/s. Cost about 4000 RMB with trial and error. Lists design mistakes and fixes.",
   "lang": "both",
   "license": "MIT",
-  "star": true,
   "files": [
    {
     "name": "English README",
@@ -31,10 +30,6 @@
    {
     "name": "Translation assembly (STEP)",
     "url": "https://github.com/cailikelog/Robomaster-Track-AA-Training-Robot/blob/main/01-hardware/%E7%A7%BB%E5%8A%A8%E9%83%A8%E5%88%86%E6%80%BB%E8%A3%85.step"
-   },
-   {
-    "name": "Main control file Robo_Chassis.c",
-    "url": "https://github.com/cailikelog/Robomaster-Track-AA-Training-Robot/blob/main/02-firmware/SEML/App/Robo/Robo_Chassis.c"
    }
   ]
  },
@@ -57,7 +52,7 @@
    "mechanical/engineer"
   ],
   "kind": "code",
-  "desc": "ROS 2 packages for an engineer arm: FreeCAD model, URDF, MoveIt configuration, an RViz demo launch file and a node that subscribes to target poses. README covers only build and run commands.",
+  "desc": "ROS 2 packages for an engineer arm: FreeCAD model, URDF, MoveIt configuration, an RViz demo launch file and a pose subscriber node. README covers only build and run commands.",
   "team": "Meta",
   "lang": "en",
   "season": 2026
@@ -67,12 +62,12 @@
   "url": "https://github.com/Bright-Crest/rm_eng_2024",
   "cat": "vision/engineer-vision",
   "kind": "code",
-  "desc": "ROS 2 workspace with Hikvision and RGB-D camera packages and a conda environment. A separate Chinese notes file collects engineer vision problems. The README is one line, so expect to read the code.",
+  "desc": "ROS 2 Foxy workspace with Hikvision and RGB-D camera packages and a conda environment. Chinese notes cover OpenCV 4.8 on Jetson, OAK depth camera setup, YOLOv8 pose training and ONNX export. README is one line.",
   "lang": "zh",
   "season": 2024,
   "files": [
    {
-    "name": "Engineer vision problem notes (Chinese)",
+    "name": "Setup and troubleshooting notes (Chinese)",
     "url": "https://github.com/Bright-Crest/rm_eng_2024/blob/master/%E5%B7%A5%E7%A8%8B%E8%A7%86%E8%A7%89%E9%97%AE%E9%A2%98%E6%B1%87%E6%80%BB.md"
    }
   ]
@@ -90,81 +85,34 @@
   "lang": "en"
  },
  {
-  "title": "RoboMasterOSS (rmoss) tutorials site",
-  "url": "https://robomaster-oss.github.io/rmoss_tutorials/",
-  "cat": "learning/robotics-courses",
-  "also": [
-   "community/wikis"
-  ],
-  "kind": "wiki",
-  "desc": "Docs for the RoboMasterOSS robot software stack (rmoss_core, rmoss_contrib): getting started, tutorials, design and developer guides. Last updated in 2023; the authors say to trust each project's own README first.",
-  "lang": "zh",
-  "license": "MIT",
-  "files": [
-   {
-    "name": "Site source (GitHub)",
-    "url": "https://github.com/robomaster-oss/rmoss_tutorials"
-   }
-  ]
- },
- {
-  "title": "2017 ground robot challenge firmware and SolidWorks files",
+  "title": "RoboMaster 2017 ground robot challenge firmware and SolidWorks files",
   "url": "https://github.com/eleboss/DJI_robomaster_car",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "C control program for a 2017 ground robot challenge entry, with tested SPI, I2C and CAN bus code and cascaded position PID. Also holds SolidWorks files and the RM development board manual and schematic PDFs.",
+  "desc": "C control program for a 2017 ground robot challenge entry, with tested SPI, I2C and CAN drivers and positional cascaded PID. Also holds SolidWorks files, the RM development board manual and schematic PDFs, and an STM32F429 HAL guide.",
   "lang": "zh",
-  "season": 2017
- },
- {
-  "title": "Tongji University SuperPower team website",
-  "orig": "同济SuperPower",
-  "url": "https://fentaiiii.github.io/SuperPower-Website/",
-  "cat": "teams/china-east",
-  "kind": "website",
-  "desc": "Team site with history, group structure, season news, a robot archive, past matches, an open-source page and sponsor information. Reports fourth place at the 2026 national finals, the team's best result.",
-  "team": "SuperPower (Tongji University)",
-  "lang": "zh",
+  "season": 2017,
   "files": [
    {
-    "name": "Open-source page",
-    "url": "https://fentaiiii.github.io/SuperPower-Website/archive/open-source/"
+    "name": "RM development board user manual (PDF)",
+    "url": "https://github.com/eleboss/DJI_robomaster_car/blob/master/RM%E5%BC%80%E5%8F%91%E6%9D%BF-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf"
    },
    {
-    "name": "Robot archive",
-    "url": "https://fentaiiii.github.io/SuperPower-Website/archive/robots/"
-   },
-   {
-    "name": "Team GitHub",
-    "url": "https://github.com/TongjiSuperPower"
-   },
-   {
-    "name": "Team Bilibili channel",
-    "url": "https://space.bilibili.com/651837546"
-   },
-   {
-    "name": "2026 season documentary post",
-    "url": "https://www.bilibili.com/opus/1257824298446356484"
-   },
-   {
-    "name": "Site files (GitHub)",
-    "url": "https://github.com/FENTAIIII/SuperPower-Website"
+    "name": "RM development board schematic (PDF)",
+    "url": "https://github.com/eleboss/DJI_robomaster_car/blob/master/RM%E5%BC%80%E5%8F%91%E6%9D%BF-%E7%A1%AC%E4%BB%B6%E5%8E%9F%E7%90%86%E5%9B%BE.pdf"
    }
   ]
  },
  {
-  "title": "Thornbots (Rose-Hulman) team website source and links",
+  "title": "Thornbots (Rose-Hulman) team website source and social links",
   "url": "https://github.com/Ben-McDaniel/thornbots.net",
   "cat": "teams/north-america",
-  "kind": "website",
-  "desc": "Plain HTML, CSS and JavaScript source for the Rose-Hulman team site, with about, competition, support and contact pages. README links the team's YouTube, Instagram and Discord. Last updated in 2023.",
+  "kind": "code",
+  "desc": "HTML, CSS and JavaScript source for the Rose-Hulman team site, with about, competition, support and contact pages. README links the team's YouTube, Instagram and Discord. Last updated in 2023.",
   "team": "Thornbots (Rose-Hulman Institute of Technology)",
   "lang": "en",
+  "access": "Live site fightn.net did not resolve when checked in December 2026",
   "files": [
-   {
-    "name": "Live site address",
-    "url": "https://fightn.net"
-   },
    {
     "name": "YouTube channel",
     "url": "https://www.youtube.com/channel/UCGW1ZwIHp_8FW-VaD9GT_aw"
