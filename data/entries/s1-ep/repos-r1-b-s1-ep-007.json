@@ -1,0 +1,151 @@
+[
+ {
+  "title": "Browser driving console for a stock RoboMaster S1 with local vision models",
+  "url": "https://github.com/DWestbury-PP/dji-robomaster-s1",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Go server drives an unmodified S1 (firmware 00.06.0518) from a browser on a Mac: 720p video at 30 fps, 250 ms deadman, e-stop, drive logs, two-robot switching. YOLO11n boxes and Gemma captions are display only.",
+  "lang": "en",
+  "license": "MIT",
+  "star": true,
+  "files": [
+   {
+    "name": "Setup guide",
+    "url": "https://github.com/DWestbury-PP/dji-robomaster-s1/blob/main/docs/SETUP.md"
+   },
+   {
+    "name": "Architecture and safety rules",
+    "url": "https://github.com/DWestbury-PP/dji-robomaster-s1/blob/main/docs/ARCHITECTURE.md"
+   },
+   {
+    "name": "Hardware and transport paths",
+    "url": "https://github.com/DWestbury-PP/dji-robomaster-s1/blob/main/docs/HARDWARE.md"
+   },
+   {
+    "name": "Design decisions",
+    "url": "https://github.com/DWestbury-PP/dji-robomaster-s1/blob/main/docs/DECISIONS.md"
+   },
+   {
+    "name": "Vision model comparison",
+    "url": "https://github.com/DWestbury-PP/dji-robomaster-s1/blob/main/docs/BAKEOFF.md"
+   }
+  ]
+ },
+ {
+  "title": "Rust library for controlling the RoboMaster S1 over CAN",
+  "url": "https://github.com/IkuoShige/robomaster_s1_rust",
+  "cat": "s1-ep/sdk",
+  "also": [
+   "s1-ep/hacks"
+  ],
+  "kind": "code",
+  "desc": "Async Rust (Tokio, SocketCAN) control of S1 chassis motion, gimbal and LEDs on a 1 Mbit/s CAN bus. Includes a CAN setup script and basic, joystick and sensor examples. Sensor data support is only a basic framework.",
+  "lang": "other",
+  "license": "MIT"
+ },
+ {
+  "title": "EP Core connection probe and web client design for replacing the RoboMaster app",
+  "url": "https://github.com/Deepmind-hub777/robomaster-web-community",
+  "cat": "s1-ep/projects",
+  "also": [
+   "s1-ep/teaching"
+  ],
+  "kind": "code",
+  "desc": "Python probe on DJI's SDK that checks EP Core connection, video decoding and chassis telemetry, plus field-test guides, an Android 16 audit of the old app and a web client proposal. The web client itself is not built.",
+  "lang": "both",
+  "files": [
+   {
+    "name": "EP Core probe folder",
+    "url": "https://github.com/Deepmind-hub777/robomaster-web-community/tree/main/robomaster-epcore-probe"
+   },
+   {
+    "name": "Bilingual field guide (HTML)",
+    "url": "https://github.com/Deepmind-hub777/robomaster-web-community/blob/main/robomaster-epcore-probe/epcore-field-guide-bilingual.html"
+   },
+   {
+    "name": "Python 3.8 setup on Windows",
+    "url": "https://github.com/Deepmind-hub777/robomaster-web-community/blob/main/robomaster-epcore-probe/python-38-setup.md"
+   },
+   {
+    "name": "Web client design proposal",
+    "url": "https://github.com/Deepmind-hub777/robomaster-web-community/blob/main/robomaster-community-web-design.md"
+   }
+  ]
+ },
+ {
+  "title": "Raspberry Pi control library and setup guide for the RoboMaster SDK",
+  "url": "https://github.com/Aunnno/dgzx-robomaster-raspi",
+  "cat": "s1-ep/sdk",
+  "kind": "code",
+  "desc": "Python control code plus steps for running the RoboMaster SDK on 64-bit Raspberry Pi OS: building Python 3.7.8 from source because the system ships 3.11, enlarging swap, and installing OpenCV dependencies and a TFLite wheel.",
+  "team": "Team EOR (DGZX)",
+  "lang": "zh",
+  "license": "GPL-3.0"
+ },
+ {
+  "title": "Forward Clear: RoboMaster EP pushes obstacles off its path using only a camera",
+  "url": "https://github.com/InnocentKisoka/Forward-Clear",
+  "cat": "s1-ep/projects",
+  "also": [
+   "s1-ep/ros"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Python package that follows a white path, finds yellow cubes by HSV color at about 30 FPS, pushes them clear and resumes. Includes vision, planner and arm/plow nodes, a CoppeliaSim scene, launch files and a demo clip.",
+  "lang": "en"
+ },
+ {
+  "title": "Robo Roomba: ROS 2 wall-avoidance controllers for a simulated RoboMaster EP",
+  "url": "https://github.com/InnocentKisoka/Robo-Roomba",
+  "cat": "s1-ep/projects",
+  "also": [
+   "s1-ep/ros"
+  ],
+  "kind": "code",
+  "desc": "Python nodes that use ToF range sensors and odometry to approach walls, back off and explore a room in CoppeliaSim. Has open-loop, wall-avoidance and combined controllers. Needs the USI robotics lab base project.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "USI lab base project",
+    "url": "https://github.com/idsia-robotics/robotics-lab-usi-robomaster"
+   }
+  ]
+ },
+ {
+  "title": "Fixed-point pick and place: Gazebo simulation moved to a RoboMaster EP arm",
+  "url": "https://github.com/HesterWang0419/E5-fixed-pick-place",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Student project with a ROS 2 Humble and Gazebo simulation of a mechArm 270 M5, an EP arm runner on the DJI SDK, and a PDF report. The author reports five straight successful hardware trials. Code is in zip files.",
+  "lang": "en"
+ },
+ {
+  "title": "Android and iOS apps that send commands to a RoboMaster S1 through a PC",
+  "url": "https://github.com/Aradon267/RobomasterS1-Android",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "High school project in Java with a Swift copy. The phone app sends LED, timed wheel motion and firing commands by socket to a Python server on a PC, which types them into DJI's own S1 app. Users can save programs.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "iOS version",
+    "url": "https://github.com/Aradon267/RobomasterS1-IOS"
+   },
+   {
+    "name": "Python server folder",
+    "url": "https://github.com/Aradon267/RobomasterS1-Android/tree/main/RobomasterPython"
+   }
+  ]
+ },
+ {
+  "title": "Lab exercises for the RoboMaster Tello Talent drone in Python",
+  "url": "https://github.com/HumbertoBM2/UAVLabExercises",
+  "cat": "s1-ep/teaching",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Four short script sets: connection check and 5-second hover, square and triangle flights, a circular flight with video recording, and following a green object with OpenCV. Includes an Anaconda environment file.",
+  "lang": "en",
+  "license": "MIT"
+ }
+]
