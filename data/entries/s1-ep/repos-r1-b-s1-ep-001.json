@@ -1,0 +1,252 @@
+[
+ {
+  "title": "DJI RoboMaster Python SDK ported to newer Python on macOS and Linux",
+  "orig": "RamessesN/Robomaster-SDK-Ultra",
+  "url": "https://github.com/RamessesN/Robomaster-SDK-Ultra",
+  "cat": "s1-ep/sdk",
+  "kind": "code",
+  "desc": "Fork of DJI's Python SDK with a rebuilt H.264/Opus decoder (pybind11, FFmpeg 4). README claims Python 3.7 to 3.13, but setup.py needs SciPy 1.15, so 3.10 or later. Use x.12 patch releases; video fails on x.20. No Windows support.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "DJI SDK documentation (English)",
+    "url": "https://robomaster-dev.readthedocs.io/en/latest/"
+   },
+   {
+    "name": "Original DJI SDK",
+    "url": "https://github.com/dji-sdk/RoboMaster-SDK"
+   }
+  ],
+  "src": "gh:RamessesN/Robomaster-SDK-Ultra"
+ },
+ {
+  "title": "ROS workspace for an EP and drone delivery task, with Gazebo and PX4 simulation",
+  "orig": "RnalU/Dji_EP_ws",
+  "url": "https://github.com/RnalU/Dji_EP_ws",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic packages: an EP driver over DJI's Python SDK (cmd_vel, wheel speeds, set-distance moves), a delivery state machine, a Gazebo world and PX4 drone flight with QR-code landing. Its task list leaves shelf-item recognition open.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Simulation setup guide",
+    "url": "https://github.com/RnalU/Dji_EP_ws/blob/master/README_SIMULATION.md"
+   },
+   {
+    "name": "Simulated flight without an RC transmitter",
+    "url": "https://github.com/RnalU/Dji_EP_ws/blob/master/AUTONOMOUS_FLIGHT_GUIDE.md"
+   },
+   {
+    "name": "Task status list",
+    "url": "https://github.com/RnalU/Dji_EP_ws/blob/master/TODO.md"
+   }
+  ],
+  "src": "gh:RnalU/Dji_EP_ws"
+ },
+ {
+  "title": "Early Go client that controls the S1 and EP the way DJI's app does",
+  "orig": "brunoga/robomaster2",
+  "url": "https://github.com/brunoga/robomaster2",
+  "cat": "s1-ep/sdk",
+  "also": [
+   "s1-ep/hacks"
+  ],
+  "kind": "code",
+  "desc": "Unfinished 2023 prototype on DJI's closed UnityBridge libraries for Windows, macOS, Android and iOS, plus Linux through Wine. Covers gimbal moves, video frames and SD card recording. The author's later app-based SDK is brunoga/robomaster.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Example program",
+    "url": "https://github.com/brunoga/robomaster2/blob/main/example/example.go"
+   },
+   {
+    "name": "Later Go SDK by the same author",
+    "url": "https://github.com/brunoga/robomaster"
+   }
+  ],
+  "src": "gh:brunoga/robomaster2"
+ },
+ {
+  "title": "Brain-computer control of a RoboMaster EP with an EMOTIV headset",
+  "orig": "leehananne/cortex-dji-bci",
+  "url": "https://github.com/leehananne/cortex-dji-bci",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Python scripts that turn EMOTIV mental commands into EP moves over DJI's plaintext SDK: push, pull, left and right shift the chassis 0.1 m, neutral turns it 10 degrees. Includes a live video window. Needs a Cortex licence and Python 3.8.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "EP control scripts and guide",
+    "url": "https://github.com/leehananne/cortex-dji-bci/tree/master/cortex_dji"
+   },
+   {
+    "name": "EMOTIV Cortex API documentation",
+    "url": "https://emotiv.gitbook.io/cortex-api/"
+   }
+  ],
+  "src": "gh:leehananne/cortex-dji-bci"
+ },
+ {
+  "title": "ROS 2 driver for the RoboMaster S1 over its internal CAN bus",
+  "orig": "proroklab/robomaster_ros2_can",
+  "url": "https://github.com/proroklab/robomaster_ros2_can",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/hacks"
+  ],
+  "kind": "code",
+  "desc": "Two C++ nodes. One takes cmd_vel or per-wheel speeds and offers LED and emergency-stop services; the other publishes attitude, velocity, wheel speed and battery. The Cambridge RoboMaster platform builds it on ROS 2 Humble. No README.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "S1 CAN library (submodule)",
+    "url": "https://github.com/janblumenkamp/robomaster_sdk_can"
+   },
+   {
+    "name": "ROS 2 message package (submodule)",
+    "url": "https://github.com/proroklab/ros2_robomaster_msgs"
+   },
+   {
+    "name": "Cambridge RoboMaster platform",
+    "url": "https://github.com/proroklab/cambridge-robomaster"
+   }
+  ],
+  "src": "gh:proroklab/robomaster_ros2_can"
+ },
+ {
+  "title": "STM32F4 library that drives the RoboMaster S1 over S.BUS",
+  "orig": "0xcyc/SBUS-Communication-Library-for-DJI-RoboMaster-S1",
+  "url": "https://github.com/0xcyc/SBUS-Communication-Library-for-DJI-RoboMaster-S1",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Two-file HAL library (sbus.c, sbus.h) that sends S.BUS frames from a UART to set the S1's drive, strafe, gimbal pitch, yaw, speed level and chassis mode. Only the send side was tested; the receive decoder is unverified.",
+  "lang": "both",
+  "files": [
+   {
+    "name": "S1 user manual (English PDF)",
+    "url": "https://dl.djicdn.com/downloads/robomaster-s1/20220429UM/RoboMaster_S1_User_Manual_v1.8_EN.pdf"
+   }
+  ],
+  "src": "gh:0xcyc/SBUS-Communication-Library-for-DJI-RoboMaster-S1"
+ },
+ {
+  "title": "Person-following script for the RoboMaster S1",
+  "orig": "JeanBaptisteMOULET/People-Tracking-RoboMaster",
+  "url": "https://github.com/JeanBaptisteMOULET/People-Tracking-RoboMaster",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "One 48-line Python script to load onto the S1. The gimbal sweeps until the robot detects a person, then the chassis follows, setting its speed from the height of the detection box to hold about 1 m. No README; names in the code are French.",
+  "lang": "en",
+  "src": "gh:JeanBaptisteMOULET/People-Tracking-RoboMaster"
+ },
+ {
+  "title": "Tennis ball collecting robot on a RoboMaster EP chassis",
+  "orig": "RamessesN/CourtSweeper",
+  "url": "https://github.com/RamessesN/CourtSweeper",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Student build with a Jetson Orin NX, RPLidar A1M8 and an Arduino-driven two-roller intake. Has trained YOLO26 ball-detection weights, slam_toolbox and Nav2 configs, a basic iOS app and PDF reports. Reuse needs the author's permission.",
+  "team": "Group 13 (Ocean University of China)",
+  "lang": "en",
+  "license": "Not open source; written permission needed to use or copy",
+  "files": [
+   {
+    "name": "Design report (PDF)",
+    "url": "https://github.com/RamessesN/CourtSweeper/blob/main/paper/final_report/HSDD/output/paper.pdf"
+   },
+   {
+    "name": "User guide (PDF)",
+    "url": "https://github.com/RamessesN/CourtSweeper/blob/main/paper/final_report/UG/user_guide.pdf"
+   },
+   {
+    "name": "Theory manual (PDF)",
+    "url": "https://github.com/RamessesN/CourtSweeper/blob/main/paper/final_report/TM/theory_manual.pdf"
+   },
+   {
+    "name": "Presentation (PPTX)",
+    "url": "https://github.com/RamessesN/CourtSweeper/blob/main/doc/Group13%20Presentation.pptx"
+   },
+   {
+    "name": "SLAM and Nav2 launch steps (Chinese)",
+    "url": "https://github.com/RamessesN/CourtSweeper/blob/main/src/map/workflow.md"
+   }
+  ],
+  "src": "gh:RamessesN/CourtSweeper"
+ },
+ {
+  "title": "Rmepy: unofficial Python wrapper for the RoboMaster EP plaintext SDK",
+  "orig": "deltazefiro/Rmepy",
+  "url": "https://github.com/deltazefiro/Rmepy",
+  "cat": "s1-ep/sdk",
+  "kind": "code",
+  "desc": "Wraps chassis, gimbal and blaster commands, status push messages and the video stream, with a keyboard-driving example. On PyPI as rmepy 0.1.0. Archived, last updated July 2020; DJI's h264decoder must be installed by hand.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "PyPI package",
+    "url": "https://pypi.org/project/rmepy/"
+   },
+   {
+    "name": "DJI h264decoder source",
+    "url": "https://github.com/dji-sdk/RoboMaster-SDK/tree/master/examples/plaintext_sample_code/RoboMasterEP/stream/decoder"
+   }
+  ],
+  "src": "gh:deltazefiro/Rmepy"
+ },
+ {
+  "title": "ROS Melodic packages for a RoboMaster EP with a Jetson Nano",
+  "orig": "izh20/ros_rmep",
+  "url": "https://github.com/izh20/ros_rmep",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Publishes EP odometry and takes cmd_vel over USB, maps with gmapping and an RPLidar A3, and follows faces with Baidu's API and a KCF tracker. Camera and gimbal code is commented out, and rplidar_ros must be cloned separately. 2020 code.",
+  "lang": "zh",
+  "src": "gh:izh20/ros_rmep"
+ },
+ {
+  "title": "S1 autonomy course project: target following, line following and marker search",
+  "orig": "liavweiss/RoboMaster-S1",
+  "url": "https://github.com/liavweiss/RoboMaster-S1",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Eight Python scripts for the S1 that track and fire at people, robots or markers, follow a red line, keep distance from another robot and react to claps. In tests it took 2.8 to 5.2 s to detect a target and about 10 s to reach it.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Project report (PDF)",
+    "url": "https://github.com/liavweiss/RoboMaster-S1/blob/main/Project%20report.pdf"
+   },
+   {
+    "name": "Presentation (PPTX)",
+    "url": "https://github.com/liavweiss/RoboMaster-S1/blob/main/RoboMaster%20-%20presentation.pptx"
+   },
+   {
+    "name": "Video: follow a robot",
+    "url": "https://youtube.com/shorts/uaK8NHYSVts"
+   },
+   {
+    "name": "Video: find a marker",
+    "url": "https://youtube.com/shorts/iSgHYdhswEE"
+   },
+   {
+    "name": "Video: follow a line",
+    "url": "https://youtube.com/shorts/tX8VVClE-zo"
+   },
+   {
+    "name": "Video: keep distance from a robot",
+    "url": "https://youtu.be/QBBMWX5md80"
+   }
+  ],
+  "src": "gh:liavweiss/RoboMaster-S1"
+ }
+]
