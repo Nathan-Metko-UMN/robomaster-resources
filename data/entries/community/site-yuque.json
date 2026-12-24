@@ -1,0 +1,407 @@
+[
+ {
+  "title": "RoboMaster embedded control notebook: gimbal, supercap, balancing robot, motor tests",
+  "orig": "科创生涯 (AddisionHarry)",
+  "url": "https://www.yuque.com/addisionharry/technologycompetition",
+  "cat": "community/wikis",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "wiki",
+  "desc": "About 130 public documents by one RoboMaster control engineer. The RoboMaster part covers gimbal control, two supercapacitor generations, wheel-legged infantry and motor bench tests; the rest is smart-car, STM32, RT-Thread and ROS2 notes.",
+  "lang": "zh"
+ },
+ {
+  "title": "Infantry and hero gimbal controller design notes, from motor model to setpoint planning",
+  "orig": "步兵/英雄云台控制器设计总结",
+  "url": "https://www.yuque.com/addisionharry/technologycompetition/gimbalctrllerdesign",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "article",
+  "desc": "Long write-up after a season of gimbal tuning: GM6020 voltage-to-current linearization, axis decoupling, gravity and friction compensation, a modified Madgwick filter, cascaded feedforward control, setpoint planning and tuning order.",
+  "lang": "zh",
+  "star": true,
+  "season": 2023,
+  "files": [
+   {
+    "name": "Controller test files (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1692980264868-7ba8fc39-66d0-44f9-b1b4-73a6405771d6.7z"
+   },
+   {
+    "name": "Setpoint planning files (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1693327546738-1ddc3dac-1e48-4ca3-819c-d46dab8fbbe8.7z"
+   }
+  ]
+ },
+ {
+  "title": "Supercapacitor controller notes: H-bridge math, state observers, HRTIM and ADC setup",
+  "orig": "第三代超级电容 / 超级电容状态观测器设计",
+  "url": "https://www.yuque.com/addisionharry/technologycompetition/pwexg4bmt4rhot92",
+  "cat": "electrical/supercapacitors",
+  "kind": "article",
+  "desc": "Linked pages on two generations of RoboMaster supercap boards: inductor current limits, buck and boost linearization, average current conversion, charge observers compared in simulation, HRTIM and ADC setup, and bring-up faults.",
+  "lang": "zh",
+  "star": true,
+  "season": 2023,
+  "files": [
+   {
+    "name": "Inductor current analysis",
+    "url": "https://www.yuque.com/addisionharry/technologycompetition/gzw2rm14b3mxsdgd"
+   },
+   {
+    "name": "Actuator linearization",
+    "url": "https://www.yuque.com/addisionharry/technologycompetition/qbsbse578xzty975"
+   },
+   {
+    "name": "H-bridge average current conversion",
+    "url": "https://www.yuque.com/addisionharry/technologycompetition/fhnampnzy30anq9v"
+   },
+   {
+    "name": "Second-generation charge observer",
+    "url": "https://www.yuque.com/addisionharry/technologycompetition/rxda1s4rynv69c14"
+   },
+   {
+    "name": "Peripheral setup (ADC, HRTIM, fault)",
+    "url": "https://www.yuque.com/addisionharry/technologycompetition/zlq7rbzkppchzh01"
+   },
+   {
+    "name": "ADC sampling notes",
+    "url": "https://www.yuque.com/addisionharry/technologycompetition/vuw1huoilaqgecx3"
+   },
+   {
+    "name": "Software bring-up log",
+    "url": "https://www.yuque.com/addisionharry/technologycompetition/ydtpfmmpxbdh4nzw"
+   },
+   {
+    "name": "Test results",
+    "url": "https://www.yuque.com/addisionharry/technologycompetition/kgr0sbka18bztqc1"
+   }
+  ]
+ },
+ {
+  "title": "GM6020 motor bench test: feedback current units and torque constant",
+  "orig": "6020参数转矩测试",
+  "url": "https://www.yuque.com/addisionharry/technologycompetition/6020motorparamtest",
+  "cat": "parts/motors",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "report",
+  "desc": "Measures what the GM6020 manual leaves out, using a coupled M3508 as the torque meter. Finds about 0.2 mA per feedback count and that the 0.741 Nm/A constant refers to q-axis phase current. Phase inductance could not be fitted.",
+  "lang": "zh",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Ozone sample data (CSV)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/csv/2676561/1694258416504-7b91bf68-8dfc-43e4-a84e-a70e0e1308c2.csv"
+   },
+   {
+    "name": "Test firmware project (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1694264479472-f780ec45-1595-47f6-8a16-f71bfb218b4e.7z"
+   }
+  ]
+ },
+ {
+  "title": "M2006 and C610 stall test: when the ESC cuts out and how it recovers",
+  "orig": "2006电机堵转测试",
+  "url": "https://www.yuque.com/addisionharry/technologycompetition/kqgaicyut3qdb4t2",
+  "cat": "parts/motors",
+  "also": [
+   "mechanical/feeder"
+  ],
+  "kind": "report",
+  "desc": "Bench test of the beeping stall fault. Stall protection trips near a current command of 4700, feedback drops from about 1 kHz to 200 Hz, and control returns about 3 s after the beeps end. Advises against holding commands above 4.5 A.",
+  "lang": "zh"
+ },
+ {
+  "title": "M3508 power model for chassis power control, with test data",
+  "orig": "电机功率公式验证",
+  "url": "https://www.yuque.com/addisionharry/technologycompetition/zk0355eiallawfd6",
+  "cat": "embedded/chassis-control",
+  "kind": "report",
+  "desc": "Derives motor input power from torque current and speed with copper and iron loss terms, then tests it on an M3508. Covers ADC noise, two-stage FIR filtering and MATLAB fitting. The author stopped before the final parameter fit.",
+  "lang": "zh",
+  "season": 2023,
+  "files": [
+   {
+    "name": "First data set (CSV)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/csv/2676561/1694921980505-d6a76b27-b26c-4f96-beb1-32a25e27c9bb.csv"
+   },
+   {
+    "name": "Second data set (CSV)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/csv/2676561/1695485864044-0e6dfbaf-ff9a-43a5-ad6d-1cb9e8ef0d8f.csv"
+   },
+   {
+    "name": "Attached archive (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1695737599161-7f888833-1a6c-44cb-b3ba-cde2dca05a74.7z"
+   }
+  ]
+ },
+ {
+  "title": "Wheel-legged infantry motor selection: joint and hub torque, backlash and gear ratio",
+  "orig": "轮腿步兵电机选型文档",
+  "url": "https://www.yuque.com/addisionharry/technologycompetition/imyfswhyregqsxdd",
+  "cat": "mechanical/balance-infantry",
+  "also": [
+   "parts/motors"
+  ],
+  "kind": "article",
+  "desc": "Sizing for a 25.2 kg robot: joint motors need 15 Nm, or 22 Nm to jump; hub motors need 5 Nm, or 7 Nm for a 35.5 degree slope, at about 600 rpm. Follow-up pages simulate backlash and argue against a stock M3508 as hub motor.",
+  "lang": "zh",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Hub motor analysis",
+    "url": "https://www.yuque.com/addisionharry/technologycompetition/xrp0fw9rz0iymgkn"
+   },
+   {
+    "name": "Second hub motor selection",
+    "url": "https://www.yuque.com/addisionharry/technologycompetition/ppyvgrfhal7sxool"
+   },
+   {
+    "name": "M3508 inertia measurement",
+    "url": "https://www.yuque.com/addisionharry/technologycompetition/dp5hwlb9eim15p2a"
+   },
+   {
+    "name": "Leg calculation files (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1684416026933-a99b05c6-f134-4c88-92e1-1e5e15131779.7z"
+   },
+   {
+    "name": "Second selection simulation files (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1684416171697-c7593b6a-86ab-4519-91ee-8f02bbb96aef.7z"
+   }
+  ]
+ },
+ {
+  "title": "Balancing infantry five-bar leg force analysis and chassis control concept",
+  "orig": "平衡步兵受力分析结果",
+  "url": "https://www.yuque.com/addisionharry/technologycompetition/xhlshqht7p08uc3t",
+  "cat": "embedded/balance-control",
+  "kind": "article",
+  "desc": "Maps wanted body forces to joint and hub motor torques for a five-bar leg, with MATLAB files; about 3% CPU load at 1 kHz on a 72 MHz MCU. A second page covers slip, lift-off, jumps and falls, but that controller was abandoned.",
+  "lang": "zh",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Chassis control concept",
+    "url": "https://www.yuque.com/addisionharry/technologycompetition/oof4feecgz2gnhhh"
+   },
+   {
+    "name": "Force analysis (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1684416094687-145d0bcd-6211-464f-8ad4-0360efbdace7.7z"
+   },
+   {
+    "name": "Leg model (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1684416094697-0352c344-43c9-48c6-93fa-c2bae7892616.7z"
+   },
+   {
+    "name": "Leg force analysis (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1684416094698-d3e39897-7bc5-4c75-9ee1-d4965f4edd73.7z"
+   }
+  ]
+ },
+ {
+  "title": "Why use an RTOS: introduction for new control members, with RT-Thread robot examples",
+  "orig": "【电控软件入门】操作系统入门",
+  "url": "https://www.yuque.com/addisionharry/technologycompetition/hg5qs7gi5vpg0tlq",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Explains threads, priorities, time slices and semaphores against a bare-metal loop. Works through real robot code: a multi-threaded gimbal IMU program, the RT-Thread CAN driver, and a power rune display program kept as a bad example.",
+  "lang": "zh",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Attached archive 1 (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1684416246080-9e9ce550-61aa-4fea-a6c7-3f2dd0c926f5.7z"
+   },
+   {
+    "name": "Attached archive 2 (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1684416246089-c18f3b15-9471-46b4-bcf0-077023ad6ca0.7z"
+   }
+  ]
+ },
+ {
+  "title": "Unitree GO motor bring-up on STM32F4 over 4 Mbps RS-485",
+  "orig": "宇树GO电机调试",
+  "url": "https://www.yuque.com/addisionharry/technologycompetition/oqnq3uyimkhk3bgp",
+  "cat": "embedded/drivers",
+  "also": [
+   "parts/motors"
+  ],
+  "kind": "article",
+  "desc": "Short debugging notes from a wheel-legged robot project: checking that an STM32F40x UART can run at 4 Mbps, adding that rate to the RT-Thread serial driver, RS-485 wire order, protocol parsing and byte order.",
+  "lang": "zh",
+  "season": 2023
+ },
+ {
+  "title": "Accelerometer integration simulation: estimating speed and position from IMU data",
+  "orig": "加速度计数据积分仿真",
+  "url": "https://www.yuque.com/addisionharry/technologycompetition/kipck4rpnp6cgxwk",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Simulates a motion source, actuator and virtual accelerometer, then compares direct integration, removing the DC part, band-pass filtering before integration, and fusing the results. An archive is attached.",
+  "lang": "zh",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Attached archive (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1684415620016-4e8aa7c0-07cd-4ea0-9c1d-3166b8d54ba9.7z"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster Youth (RMYC) coach's resource page for EP and Tello Talent teams",
+  "orig": "分享资源-to队员（RMYC）",
+  "url": "https://www.yuque.com/bruceleng/hti2nh/vvxuwa",
+  "cat": "events/rmyc",
+  "also": [
+   "s1-ep/teaching"
+  ],
+  "kind": "wiki",
+  "desc": "Link page a youth coach keeps for students: rule notices, engineer arm and gripper builds, infantry auto-aim, rune sorting code, drone drop mechanisms, Fusion 360 lessons, tactics, match recordings and documentary notes.",
+  "lang": "zh",
+  "access": "Some linked pages in the same notebook are private",
+  "files": [
+   {
+    "name": "2024 practice match recordings (Aliyun Drive)",
+    "url": "https://www.alipan.com/s/A3dhGnb4LJU"
+   },
+   {
+    "name": "RMYC 2024 match recordings (Aliyun Drive)",
+    "url": "https://www.alipan.com/s/T311vto8A9c"
+   },
+   {
+    "name": "DJI AI module course files (Weiyun)",
+    "url": "https://share.weiyun.com/tHL53YIz"
+   }
+  ]
+ },
+ {
+  "title": "RMYC coach's engineering log: EP auto-aim, ballistics, cargo box and drone drops",
+  "orig": "RMYC工程日志-Bruce",
+  "url": "https://www.yuque.com/bruceleng/ggiu12/brzkia",
+  "cat": "s1-ep/projects",
+  "also": [
+   "events/rmyc"
+  ],
+  "kind": "article",
+  "desc": "Dated work log from 2023 to January 2025 on RoboMaster EP and Tello Talent robots: AI module dataset relabeling and training runs, target search and selection, ballistic curve fitting, rune code, and an engineer cargo box build.",
+  "lang": "zh"
+ },
+ {
+  "title": "DJI AI module basics: data collection, labeling and training for EP auto-aim",
+  "orig": "AI模块基础-数据训练\\算法",
+  "url": "https://www.yuque.com/bruceleng/hti2nh/shpn47",
+  "cat": "s1-ep/teaching",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Notes on DJI's K210-based AI education kit with the RoboMaster EP: fixes for camera link and firmware upgrade failures, how to shoot training images, label types, and links to DJI specs, downloads and training guides.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "DJI AI module downloads",
+    "url": "https://www.dji.com/cn/ai-module/downloads"
+   },
+   {
+    "name": "DJI AI module specs",
+    "url": "https://www.dji.com/cn/ai-module/specs"
+   }
+  ]
+ },
+ {
+  "title": "Youth training field layouts and event supply list",
+  "orig": "训练场、赛场布置案例",
+  "url": "https://www.yuque.com/bruceleng/hti2nh/dk5gf7",
+  "cat": "mechanical/field-props",
+  "also": [
+   "events/rmyc"
+  ],
+  "kind": "article",
+  "desc": "Examples of RoboMaster youth training rooms and match fields in several Chinese provinces, plus one organizer's packing list for running an event: glue and tape, network gear, inspection tools, goggles and recording gear.",
+  "lang": "zh"
+ },
+ {
+  "title": "Ubuntu setup for vision programmers: OpenCV with contrib, OpenVINO, autostart",
+  "orig": "Ubuntu - 配置一个视觉程序员使用的Ubuntu",
+  "url": "https://www.yuque.com/ajiong-hwcyf/geap87",
+  "cat": "vision/deployment",
+  "kind": "wiki",
+  "desc": "Five short guides linked from the Wildwolf team's 2023 auto-aim README. Covers building OpenCV 4.5.0 with contrib, installing OpenVINO with GPU drivers, and starting a program at boot through a GNOME autostart script.",
+  "team": "Wildwolf",
+  "lang": "zh",
+  "access": "The serial port permission page needs a login",
+  "files": [
+   {
+    "name": "OpenCV and contrib build",
+    "url": "https://www.yuque.com/ajiong-hwcyf/geap87/gxogq1"
+   },
+   {
+    "name": "OpenVINO setup",
+    "url": "https://www.yuque.com/ajiong-hwcyf/geap87/uw0vkg"
+   },
+   {
+    "name": "Autostart script",
+    "url": "https://www.yuque.com/ajiong-hwcyf/geap87/qgxghi"
+   },
+   {
+    "name": "WolfVision_2023 code",
+    "url": "https://github.com/wildwolf-team/WolfVision_2023"
+   }
+  ]
+ },
+ {
+  "title": "XTDrone manual: PX4 and Gazebo drone simulation with SLAM and motion planning",
+  "orig": "XTDrone使用文档",
+  "url": "https://www.yuque.com/xtdrone/manual_cn",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "manual",
+  "desc": "General drone simulator manual, not RoboMaster specific. Steps for PX4 setup, Docker, visual and lidar SLAM, simulated Livox lidars, 2D and 3D motion planning, YOLO tracking, precision landing, ground vehicles and drone formations.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Livox lidar SLAM page",
+    "url": "https://www.yuque.com/xtdrone/manual_cn/livox_lio"
+   },
+   {
+    "name": "Basic setup",
+    "url": "https://www.yuque.com/xtdrone/manual_cn/basic_config"
+   }
+  ]
+ },
+ {
+  "title": "DF-WOLF RMYC 2023 auto-aim code: YOLOv5, RKNN and classic OpenCV versions",
+  "orig": "DF-WOLF2023 视觉开源汇总",
+  "url": "https://gitee.com/Gavin_xiang666/df-wolf2023",
+  "cat": "vision/auto-aim",
+  "also": [
+   "events/rmyc"
+  ],
+  "kind": "code",
+  "desc": "Python auto-aim from a youth championship team in three forms: a YOLOv5 version for CUDA or CPU, one for boards with a Rockchip NPU, and one using classic OpenCV. Includes PyTorch and RKNN model files and test images and video.",
+  "team": "DF-WOLF (RMYC youth team)",
+  "lang": "zh",
+  "license": "MulanPSL-2.0",
+  "season": 2023
+ },
+ {
+  "title": "Robo-pioneer armor detection for RMYC based on YOLOv5",
+  "url": "https://github.com/Robo-pioneer/Armor_Yolov5ver",
+  "cat": "vision/armor-detection",
+  "also": [
+   "events/rmyc"
+  ],
+  "kind": "code",
+  "desc": "Python armor detector for the youth championship, built on the DF-WOLF author's earlier code and model. Ships trained weights and an autorun script. The README reports 9 ms inference on a Jetson TX2 NX without TensorRT.",
+  "team": "Robo-pioneer (RMYC youth team)",
+  "lang": "both",
+  "license": "AGPL-3.0",
+  "season": 2023
+ }
+]
