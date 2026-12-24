@@ -1,6 +1,6 @@
 [
  {
-  "title": "AIM EtherCAT: control motors and sensors from ROS 2 without writing MCU code",
+  "title": "AIM EtherCAT: ROS 2 control framework that needs no custom slave firmware",
   "orig": "【诺丁汉大学联队】基于 EtherCAT&ROS2 的无(轻)下位机方案开源",
   "url": "https://bbs.robomaster.com/article/1327134",
   "cat": "electrical/communication",
@@ -8,7 +8,7 @@
    "embedded/frameworks"
   ],
   "kind": "code",
-  "desc": "ROS 2 master node plus schematics and firmware for an STM32H750 + AX58100 slave board. Motors, sensors and remotes show up as ROS topics, also usable from Simulink. Needs this custom board, not a DJI C board. No clock sync yet.",
+  "desc": "ROS 2 master, slave board design and STM32H750 + AX58100 firmware. Motors, sensors and remotes appear as ROS topics, also usable from Simulink. Needs its own board (no DJI C board). No clock sync at time of posting.",
   "team": "AIM (University of Nottingham Ningbo China)",
   "season": 2026,
   "lang": "both",
@@ -42,7 +42,7 @@
   "url": "https://bbs.robomaster.com/article/1639001",
   "cat": "parts/motors",
   "also": [
-   "electrical/wiring"
+   "electrical/motor-drivers"
   ],
   "kind": "article",
   "desc": "Photo steps for opening a GM6020, desoldering the phase and NTC wires, and swapping broken connectors. Lists the parts: XT30PW-M for power, GH1.25 3-pin for PWM, GH1.25 2-pin for CAN. Suggests official repair first.",
@@ -90,7 +90,7 @@
   "url": "https://bbs.robomaster.com/article/1672757",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "Firmware archive and JLC EDA Pro project for an STM32G474RE supercap controller used on the team's 2023 robots. No write-up; the author cites their 2021 award-winning controller as the reference.",
+  "desc": "Firmware archive and JLC EDA Pro project for an STM32G474RE supercap controller that ran on the team's 2023 robots. The author provides no documentation, so expect to read the schematic and code directly.",
   "team": "Jiaolong (Shanghai Jiao Tong University)",
   "season": 2023,
   "lang": "zh",
@@ -137,7 +137,7 @@
    "mechanical/custom-controller"
   ],
   "kind": "code",
-  "desc": "Firmware for a teaching-arm controller with four DJI motors and two potentiometers. PD hold with damping; sends a 39-byte 0x0302 frame every 35 ms. Covers video link faults (needs an FT232 cable). Code only; based on FYT's mechanism.",
+  "desc": "Firmware for a teaching-arm controller with four DJI motors and two potentiometers. Covers PD hold with damping, the 39-byte 0x0302 frame sent every 35 ms, and fixes for video link problems such as needing an FT232 USB-RS232 cable.",
   "team": "Jinnan Tiger (Tianjin University of Technology and Education)",
   "season": 2026,
   "lang": "zh",
@@ -188,7 +188,7 @@
   ]
  },
  {
-  "title": "Compact AX650 computer for auto-aim (carrier board design)",
+  "title": "AX650 auto-aim computer carrier board",
   "orig": "【RM2026-AX650自瞄部署平台硬件开源】上海科技大学-magician",
   "url": "https://bbs.robomaster.com/article/1883967",
   "cat": "parts/compute",
@@ -202,7 +202,7 @@
   "season": 2026,
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
-  "access": "PCB project file has a password; message the authors with your school and team name to get it",
+  "access": "Hardware project files are password-protected; message the authors with your school and team to get it",
   "files": [
    {
     "name": "Carrier board project (epro2)",
