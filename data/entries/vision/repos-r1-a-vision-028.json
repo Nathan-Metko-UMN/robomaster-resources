@@ -1,0 +1,81 @@
+[
+ {
+  "title": "LiDAR and camera ranging to the base guide light for darts and hero lob shots",
+  "orig": "ROBOMASTER-2026-华北理工大学HORIZON战队-激光测距方案",
+  "url": "https://github.com/BreCaspian/LaserGuidance",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "ROS 2 Humble C++ node. Finds the green light by HSV threshold, fits a RANSAC plane to Livox Mid-70 points and intersects the camera ray, then applies a 3D Kalman filter. About 1 cm jitter in short indoor tests; 28 m not tested.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "season": 2026
+ },
+ {
+  "title": "HDU PHOENIX 2024 auto-aim for armor plates and power rune",
+  "orig": "RM_AUTO_AIM 2024",
+  "url": "https://github.com/HDU-PHOENIX/rm_auto_aim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 C++ workspace. Armor detector does light-bar matching, number recognition and PnP; tracker uses an extended Kalman filter. Separate power rune, camera and shooter packages, plus setup and debug scripts. Archived December 2024.",
+  "team": "PHOENIX (Hangzhou Dianzi University)",
+  "lang": "zh",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Armor detector README",
+    "url": "https://github.com/HDU-PHOENIX/rm_auto_aim/blob/main/armor_auto_aim/armor_detector/README.md"
+   },
+   {
+    "name": "Armor tracker README",
+    "url": "https://github.com/HDU-PHOENIX/rm_auto_aim/blob/main/armor_auto_aim/armor_tracker/README.md"
+   },
+   {
+    "name": "Power rune README",
+    "url": "https://github.com/HDU-PHOENIX/rm_auto_aim/blob/main/rune_auto_aim/README.md"
+   }
+  ]
+ },
+ {
+  "title": "Meta-Vision-SolaisNG: modular ROS 2 auto-aim for Jetson Orin Nano",
+  "orig": "Meta-Vision-SolaisNG",
+  "url": "https://github.com/Meta-Team/Meta-Vision-SolaisNG",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "ROS 2 Humble rewrite of the team's Solais system. Submodules supply rm_auto_aim, rm_vision and Hikvision/MindVision drivers; own packages cover serial and bringup. Wiki has Jetson (Ubuntu 20.04) and WSL setup; JetPack 6 notes are blank.",
+  "team": "Meta (ZJU-UIUC Institute)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Project wiki",
+    "url": "https://github.com/Meta-Team/Meta-Vision-SolaisNG/wiki"
+   },
+   {
+    "name": "Jetson Orin Nano setup (Ubuntu 20.04)",
+    "url": "https://github.com/Meta-Team/Meta-Vision-SolaisNG/wiki/Setup-on-Jetson-Orin-Nano-(Ubuntu-20.04)"
+   },
+   {
+    "name": "WSL setup (Ubuntu 22.04)",
+    "url": "https://github.com/Meta-Team/Meta-Vision-SolaisNG/wiki/Setup-on-WSL-(Ubuntu-22.04)"
+   },
+   {
+    "name": "Original Meta-Vision-Solais",
+    "url": "https://github.com/Meta-Team/Meta-Vision-Solais"
+   }
+  ]
+ },
+ {
+  "title": "HBUT ROS 2 auto-aim with reprojection-based yaw refinement",
+  "orig": "HBUT2025视觉代码",
+  "url": "https://github.com/Spaaaace-yyj/RM_vision_HBUT",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "ROS 2 Humble C++ stack with detector, solver, gimbal control and MindVision camera nodes. Rebuilds yaw by reprojection, after Tongji's 2024 code, because PnP is noisy at 4-5 m with an 8 mm lens; yaw improved in 5 m tests. Updated in 2026.",
+  "team": "HBUT (Hubei University of Technology)",
+  "lang": "zh",
+  "season": 2026
+ }
+]

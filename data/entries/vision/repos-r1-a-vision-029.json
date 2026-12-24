@@ -1,0 +1,79 @@
+[
+ {
+  "title": "RM2026 counter-drone visual servo aiming system (CUAS)",
+  "orig": "CUAS —— RM2026 反无人机视觉伺服系统",
+  "url": "https://github.com/TheDude-Nio/CUAS",
+  "cat": "vision/auto-aim",
+  "also": [
+   "embedded/gimbal-shooter-control",
+   "vision/dart-drone-vision"
+  ],
+  "kind": "code",
+  "desc": "PC and STM32F405 code for tracking enemy drones. INT8 YOLO runs in about 5 ms on CPU; firmware fuses camera, gyro and encoder in an ESKF and drives GM6020 motors at 1 kHz. Includes a virtual-target tuner and a PDF report.",
+  "team": "South China Tiger (South China University of Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Forum post with demo videos",
+    "url": "https://bbs.robomaster.com/article/1941689?source=1"
+   },
+   {
+    "name": "Full open-source report (PDF)",
+    "url": "https://github.com/TheDude-Nio/CUAS/blob/HEAD/docs/华南虎开源报告.pdf"
+   },
+   {
+    "name": "Gimbal control architecture",
+    "url": "https://github.com/TheDude-Nio/CUAS/blob/HEAD/docs/gimbal_control_architecture.md"
+   },
+   {
+    "name": "Firmware and control docs",
+    "url": "https://github.com/TheDude-Nio/CUAS/blob/HEAD/cuas-fw/README.md"
+   },
+   {
+    "name": "Tracking demo video (65 s)",
+    "url": "https://github.com/TheDude-Nio/CUAS/blob/HEAD/docs/assets/demo_tracking.mp4"
+   }
+  ]
+ },
+ {
+  "title": "2021 auto-aim code for infantry and sentry robots",
+  "orig": "2021自瞄代码",
+  "url": "https://github.com/frezcirno/armor",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ auto-aim with a digit classifier model and power rune code. Branches cover infantry with MindVision or Dahua cameras, plus upper and lower sentry. TensorFlow headers and libraries are not in the repo and must be copied in by hand.",
+  "lang": "zh",
+  "season": 2021
+ },
+ {
+  "title": "Beginner armor plate detector with classic OpenCV steps",
+  "orig": "视觉组考核——装甲板识别",
+  "url": "https://github.com/Taunt-hyj/Armor-recognition",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Small 2019 C++ program written as a vision-group entry test. README covers channel subtraction, light-bar ellipse fitting, pair matching and plate filtering, with code and thresholds. Author notes false positives and no digit check.",
+  "lang": "zh"
+ },
+ {
+  "title": "PowerOCRApp: read robot power values from RM2025 video and plot them",
+  "orig": "一个用于RM2025功率识别并计算相关曲线的程序",
+  "url": "https://github.com/nssmd/OCR_robomaster",
+  "cat": "tools/other",
+  "also": [
+   "strategy/data"
+  ],
+  "kind": "tool",
+  "desc": "Python desktop app that reads on-screen power numbers from video with PaddleOCR. Pick a region, tune HSV thresholds, plot power and cumulative energy, and export CSV. Invalid readings are replaced by interpolation or a 120 W default.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2025
+ }
+]
