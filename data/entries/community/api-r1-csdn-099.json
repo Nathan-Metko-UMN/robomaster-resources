@@ -1,0 +1,122 @@
+[
+ {
+  "title": "RT-Thread on STM32F427: RoboMaster firmware startup and debugging",
+  "orig": "RT-Thread与STM32F427：RoboMaster电控工程的启动流程与调试实战",
+  "url": "https://blog.csdn.net/weixin_29175469/article/details/166121678",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Walks an STM32F427IIH6 RT-Thread project from Reset_Handler to scheduler start. Covers BSP version matching, CAN/DMA motor control, SBUS, referee and IMU drivers, stack overflow and priority inheritance.",
+  "lang": "zh"
+ },
+ {
+  "title": "20 STM32 example projects for the RoboMaster C board",
+  "orig": "从零到机器人专家：20个STM32实战例程完整指南",
+  "url": "https://blog.csdn.net/gitblog_00820/article/details/162628603",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Guide to 20 step-by-step examples for the Type C board: LED, PWM motor drive, ADC supply monitoring, CAN, SPI sensors, FreeRTOS tasks, IMU attitude estimation and full robot integration.",
+  "lang": "zh"
+ },
+ {
+  "title": "How to read 25 Keil example projects for the RoboMaster C board",
+  "orig": "【无套路自取】25 个例程工程怎么读：Robomaster C 型开发板从点亮 LED 到跑通底盘",
+  "url": "https://blog.csdn.net/gitblog_00591/article/details/168334572",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Reading order for 25 buildable STM32F407 projects, from LED to CAN motors, attitude estimation and chassis control. Notes that they build only in Keil MDK, have Chinese comment encoding issues and need real hardware.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster C board setup with CubeMX, Keil and HAL peripherals",
+  "orig": "STM32嵌入式开发实战：RoboMaster开发板C型环境搭建与外设驱动",
+  "url": "https://blog.csdn.net/weixin_32349093/article/details/168876296",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Toolchain setup for the STM32F407IG board, then HAL drivers for GPIO, timers, PWM, ADC, UART and external interrupts. Explains the 168 MHz clock tree, PWM math, UART idle interrupts and VREFINT calibration.",
+  "lang": "zh"
+ },
+ {
+  "title": "Gimbal feedforward for friction, gravity and acceleration, plus cascade PID",
+  "orig": "云台多维补偿：阻力、重力与加速度的嵌入式解耦实现",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157883698",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "STM32F407 gimbal compensation using a friction lookup table, attitude-based gravity feedforward and acceleration feedforward in a 1 ms interrupt. A companion article covers cascade PID, Kalman filtering and safety interlocks.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Companion article: gimbal closed loop and real-time PID",
+    "url": "https://blog.csdn.net/weixin_33072399/article/details/157883629"
+   }
+  ]
+ },
+ {
+  "title": "Omnidirectional chassis comparison: 3-wheel, 4-wheel and mecanum",
+  "orig": "机器人全向移动底盘选型实战指南：三轮/四轮/麦克纳姆轮深度对比",
+  "url": "https://blog.csdn.net/weixin_32496547/article/details/166279071",
+  "cat": "mechanical/chassis",
+  "kind": "article",
+  "desc": "Compares kinematics and practical limits of three- and four-omni-wheel and mecanum chassis. Covers geometry and encoder demands, load spread, roller fatigue and roller angle error, and argues for choosing by task.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster hardware design notes: main board to motor driver",
+  "orig": "RoboMaster硬件设计实战：从主控到电机驱动的系统讲义",
+  "url": "https://blog.csdn.net/weixin_29166013/article/details/168432306",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/motor-drivers"
+  ],
+  "kind": "article",
+  "desc": "Covers the robot power tree, STM32 minimum system, MOSFET selection, gate drive, current sensing, stall protection, IMU mounting, DC-DC and LDO design, heat and wiring harness reliability.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster hardware basics V0.2.1: power tree, buses and debugging",
+  "orig": "Robomaster硬件基础讲义V0.2.1：从电源树到CAN总线的实战避坑指南",
+  "url": "https://blog.csdn.net/weixin_33461476/article/details/165702199",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "article",
+  "desc": "Hardware notes for new members: bidirectional buck-boost calculations, ADC filtering, single-point grounding, CAN termination, SPI chip select, and fault finding with an oscilloscope and logic analyzer.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster hardware primer: power supplies to closed-loop motor control",
+  "orig": "Robomaster硬件入门讲义：从电源到闭环的实战指南",
+  "url": "https://blog.csdn.net/weixin_34252686/article/details/94210686",
+  "cat": "learning/electrical-courses",
+  "kind": "article",
+  "desc": "Beginner notes on STM32F407 hardware: battery, DC-DC and LDO selection, CAN termination, encoder signals, motor driver dead time and PID tuning. Also covers solder checks, BOM trade-offs and DMA conflicts.",
+  "lang": "zh"
+ },
+ {
+  "title": "CAN and SBUS on STM32: M3508 motor control and remote parsing",
+  "orig": "从STM32到RoboMaster电控实战：CAN总线与SBUS协议解析指南",
+  "url": "https://blog.csdn.net/weixin_42525264/article/details/165609758",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Beginner guide to M3508 control over 1 Mbps CAN and SBUS remote parsing at 100 kbps with DMA and idle interrupt. Covers CubeMX setup, sample point, FIFO receive, stick deadband, termination and a 1 ms loop.",
+  "lang": "zh"
+ },
+ {
+  "title": "YOLOv5 object detection on DJI Tello video with the robomaster SDK",
+  "orig": "【手把手教程】大疆Tello无人机+YOLOv5目标检测实战：从环境配置到推理演示全流程",
+  "url": "https://blog.csdn.net/weixin_33812391/article/details/170975597",
+  "cat": "s1-ep/projects",
+  "kind": "article",
+  "desc": "Uses Python 3.8.9 and the robomaster SDK to pull Tello H.264 video, then runs YOLOv5 locally with OpenCV. Includes script parameters and fixes for PosixPath errors, frozen video and weight loading failures.",
+  "lang": "zh"
+ },
+ {
+  "title": "DT7 remote and DR16 receiver DBUS protocol on STM32",
+  "orig": "RoboMaster电控入门：DT7遥控器与DR16接收机DBUS通信协议详解",
+  "url": "https://blog.csdn.net/weixin_29190573/article/details/166194873",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Explains the 18-byte DBUS frame: 11-bit stick channels, switches, mouse and keyboard. Covers USART1 at 100000 baud 8E1, DMA with idle-line receive, a parsing struct, stick deadband and signal-loss protection.",
+  "lang": "zh"
+ }
+]
