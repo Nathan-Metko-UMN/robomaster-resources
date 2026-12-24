@@ -16,20 +16,6 @@
   "star": true
  },
  {
-  "title": "ROSE Navigation: ROS 2 stack for sentries with LiDAR odometry, ESDF and MPC",
-  "orig": "ROSE NAVIGATION 面向地面机器人与 RoboMaster 哨兵机器人的 ROS 2 导航栈",
-  "url": "https://github.com/hyheiyue/rose_navigation",
-  "cat": "autonomy/sentry-navigation",
-  "also": [
-   "autonomy/planning-control",
-   "autonomy/localization-mapping"
-  ],
-  "kind": "code",
-  "desc": "C++20 stack for ROS 2 Humble and the Livox MID-360. Three nodes cover LiDAR-inertial odometry, local occupancy and ESDF maps, and A* search with trajectory optimization and MPC that outputs /cmd_vel. Still in development.",
-  "lang": "zh",
-  "license": "MIT"
- },
- {
   "title": "Gym environments for multi-agent RL with a RoboMaster S1 and Tello drone",
   "url": "https://github.com/JacopoPan/gym-marl-reconnaissance",
   "cat": "autonomy/learning",
@@ -37,7 +23,7 @@
    "s1-ep/projects"
   ],
   "kind": "code",
-  "desc": "PyBullet simulation of a ground robot and drone team doing task assignment or target tracking against moving targets. Trains A2C or PPO with stable-baselines3 and includes configs and replay scripts. Archived, last updated in 2022.",
+  "desc": "PyBullet simulation of a ground robot and drone doing task assignment or target tracking; targets can be set to evade. Trains A2C or PPO with stable-baselines3, with configs and replay scripts. Archived, last updated in 2022.",
   "lang": "en",
   "license": "MIT",
   "files": [
@@ -56,14 +42,18 @@
    "s1-ep/projects"
   ],
   "kind": "code",
-  "desc": "Baseline client for a RoboMaster EP with arm, NUC, LiDAR and RGB-D camera. Docker scripts launch a ROS master, a Habitat-based digital twin server and the client, with Cartographer and camera views. ROS topics are documented.",
+  "desc": "Baseline client for a RoboMaster EP (arm, NUC, LiDAR, RGB-D camera) on a mineral-placing task. ROS Noetic in Docker; scripts start the ROS master, a Habitat digital twin and the client. Includes keyboard control and topic docs.",
   "season": 2023,
   "lang": "en",
   "license": "GPL-2.0",
   "files": [
    {
     "name": "ROS topic interface reference",
-    "url": "https://github.com/AIR-DISCOVER/ICRA-RM-Sim2Real-Baseline/blob/main/reference.md"
+    "url": "https://github.com/AIR-DISCOVER/ICRA-RM-Sim2Real-Baseline/blob/master/reference.md"
+   },
+   {
+    "name": "Commands for individual baseline components",
+    "url": "https://github.com/AIR-DISCOVER/ICRA-RM-Sim2Real-Baseline/blob/master/routines.md"
    },
    {
     "name": "Client base image repo",
