@@ -1,12 +1,12 @@
 # RMUL 2025 Operator Client Screen Guide, Student Version (February 2025)
 
-<!-- source: https://bbs.robomaster.com/article/814759 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/814759 -->
 <!-- section: events/rmul -->
 <!-- about: Picture guide to the RMUL 2025 operator client: match screen, heat ring colors, hotkeys, projectile purchase, settings and custom UI area. -->
 
 A 19-page picture guide to the operator client used in the 2025 RoboMaster University League, dated February 2025. It labels each part of the match screen, the pop-up panels and the result screen. Later seasons may differ, and the guide itself says the latest client takes priority.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/16c721b47533482f8d31d46dcd8b0fd11761220983957/RoboMaster%202025%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%E9%80%89%E6%89%8B%E7%AB%AF%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C-%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%8820250219%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/814759) · 19 pages · RoboMaster Organizing Committee (DJI) · 2025
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/16c721b47533482f8d31d46dcd8b0fd11761220983957/RoboMaster%202025%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%E9%80%89%E6%89%8B%E7%AB%AF%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C-%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%8820250219%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/814759) · 19 pages · RoboMaster Organizing Committee (DJI) · 2025
 
 ## Key points
 

@@ -1,12 +1,12 @@
 # RM2019 Referee System User Manual v1.1 (RoboMaster Organizing Committee, March 2019)
 
-<!-- source: https://bbs.robomaster.com/article/804679 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/804679 -->
 <!-- section: rules/referee-system -->
 <!-- about: Official 2019 manual for setting up referee system modules, video links, firmware updates and a private match server; outdated for current seasons. -->
 
 Official DJI user manual for the 2019 referee system: on-robot modules, main controller menus, video link pairing, and the PC client and server for private matches. It is old: later seasons changed modules, software and rules, so use it only for 2018-2019 era hardware.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8530159c4070451da1a1521449dc74361756990269213/RM2019%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C%20%28%E4%B8%AD%29%20%E5%8F%91%E5%B8%83%E7%89%88%20v1.1.pdf) · [Forum post](https://bbs.robomaster.com/article/804679) · 36 pages · RoboMaster Organizing Committee (DJI) · 2019
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8530159c4070451da1a1521449dc74361756990269213/RM2019%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C%20%28%E4%B8%AD%29%20%E5%8F%91%E5%B8%83%E7%89%88%20v1.1.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/804679) · 36 pages · RoboMaster Organizing Committee (DJI) · 2019
 
 ## Key points
 

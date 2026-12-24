@@ -4,7 +4,7 @@
 <!-- section: embedded/drivers -->
 <!-- about: C++ LibXR module that drives M2006, M3508 and GM6020 motors over CAN with torque or current commands, feedback decoding and a 75 C output cutoff. -->
 
-A single-header C++ module for the LibXR firmware framework that drives DJI M2006, M3508 and GM6020 motors over CAN. It sends torque or current commands and decodes feedback. From QDU-Robomaster (Qingdao University); not tied to one robot type.
+A single-header C++ module for the LibXR firmware framework that drives DJI M2006, M3508 and GM6020 motors over CAN. It sends torque or current commands and decodes feedback. From WEILAI (Qingdao University); not tied to one robot type.
 
 [Repository](https://github.com/QDU-Robomaster/RMMotor) · C++ · WEILAI (Qingdao University) · license: Apache-2.0 · last change 2026-12-06
 

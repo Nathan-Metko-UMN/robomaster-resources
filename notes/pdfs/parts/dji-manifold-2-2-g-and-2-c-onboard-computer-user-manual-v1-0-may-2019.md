@@ -1,12 +1,12 @@
 # DJI Manifold 2 (2-G and 2-C) onboard computer user manual, v1.0, May 2019
 
-<!-- source: https://bbs.robomaster.com/article/814506 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/814506 -->
 <!-- section: parts/compute -->
 <!-- about: DJI's 2019 manual for the Manifold 2-G and 2-C onboard computers: pinouts, power limits, default login, recovery steps and mounting dimensions. -->
 
 DJI's official Chinese user manual for the Manifold 2 onboard computers: 2-G (Jetson TX2) and 2-C (Intel i7-8550U). It covers ports, pinouts, power, setup and system recovery. It dates from 2019 and describes Ubuntu 16.04 software, so it mainly helps teams that own or inherit one.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/2d9a920fc454467b870359dd727878ea1760865888557/Manifold_2_%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E_v1.0_CHS.pdf) · [Forum post](https://bbs.robomaster.com/article/814506) · 16 pages · DJI
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/2d9a920fc454467b870359dd727878ea1760865888557/Manifold_2_%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E_v1.0_CHS.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/814506) · 16 pages · DJI
 
 ## Key points
 

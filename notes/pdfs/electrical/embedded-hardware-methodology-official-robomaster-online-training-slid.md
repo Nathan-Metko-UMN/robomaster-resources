@@ -1,12 +1,12 @@
 # Embedded Hardware Methodology: official RoboMaster online training slides (Nov 2018)
 
-<!-- source: https://bbs.robomaster.com/article/4999 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/4999 -->
 <!-- section: electrical/design-skills -->
 <!-- about: Official 2018 training slides outlining hardware skills to learn and a board design process from requirements to bring-up, testing and review. -->
 
 A 15-slide deck from RoboMaster's official online training for the 2019 season, dated 2018-11-07. It outlines which skills a hardware engineer should learn and how a circuit board project runs from idea to review. It is an outline with no worked design; tool and chip suggestions date from 2018.
 
-[Chinese PowerPoint file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201811/19/121617g4zijr4vffr1uguf.attach/%E8%90%9D%E5%8D%9C%E5%BC%80%E4%BC%9A-%E7%A1%AC%E4%BB%B6%E7%94%B5%E8%B7%AF%E6%96%B9%E6%B3%95%E8%AE%BA.pptx) · [Forum post](https://bbs.robomaster.com/article/4999) · 15 slides · RoboMaster (official training) · 2019
+[Chinese PowerPoint file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201811/19/121617g4zijr4vffr1uguf.attach/%E8%90%9D%E5%8D%9C%E5%BC%80%E4%BC%9A-%E7%A1%AC%E4%BB%B6%E7%94%B5%E8%B7%AF%E6%96%B9%E6%B3%95%E8%AE%BA.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/4999) · 15 slides · RoboMaster (official training) · 2019
 
 ## Key points
 

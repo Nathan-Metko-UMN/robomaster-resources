@@ -1,12 +1,12 @@
 # Perfect-Balance Gravity Compensation for a Gimbal Pitch Axis, GDUT DynamicX, 2021
 
-<!-- source: https://bbs.robomaster.com/article/8561 -->
+<!-- source: https://bbs.robomaster.com/wiki/4571/8561 -->
 <!-- section: mechanical/gimbal -->
 <!-- about: How GDUT DynamicX cancelled gravity torque on a hero gimbal's pitch axis with a zero-free-length spring, including the spring rate formula and parts used. -->
 
 A 6-page design paper by the DynamicX team of Guangdong University of Technology, dated 31 August 2021. It shows how a zero-free-length spring cancels the gravity torque on a hero gimbal's pitch axis at every angle, with theory and a built example.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202108/31/224030a0tzjjta7z0w05jy.attach/%E5%AE%8C%E7%BE%8E%E5%B9%B3%E8%A1%A1%E9%87%8D%E5%8A%9B%E8%A1%A5%E5%81%BF.pdf) · [Forum post](https://bbs.robomaster.com/article/8561) · 6 pages · DynamicX, Guangdong University of Technology · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202108/31/224030a0tzjjta7z0w05jy.attach/%E5%AE%8C%E7%BE%8E%E5%B9%B3%E8%A1%A1%E9%87%8D%E5%8A%9B%E8%A1%A5%E5%81%BF.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4571/8561) · 6 pages · DynamicX, Guangdong University of Technology · 2021
 
 ## Key points
 

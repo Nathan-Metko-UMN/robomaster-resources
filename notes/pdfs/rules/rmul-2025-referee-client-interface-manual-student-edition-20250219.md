@@ -1,12 +1,12 @@
 # RMUL 2025 Referee Client Interface Manual, Student Edition (20250219)
 
-<!-- source: https://bbs.robomaster.com/article/814759 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/814759 -->
 <!-- section: rules/referee-system -->
 <!-- about: Guide to the student edition of the RMUL 2025 referee client: match stages, pauses, penalties, robot power control, fault panel and logs. -->
 
 Screen-by-screen guide to the referee client in the student edition of the RMUL 2025 match engine, dated 2025-02-19. Useful to teams running practice matches or their own scrimmages with the referee system. It describes 2025 software; later seasons may differ.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d0a9640be3924aceb701eb2e6e6888ae1761220986013/RoboMaster%202025%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%E8%A3%81%E5%88%A4%E7%AB%AF%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C-%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%8820250219%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/814759) · 27 pages · 2025
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d0a9640be3924aceb701eb2e6e6888ae1761220986013/RoboMaster%202025%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%E8%A3%81%E5%88%A4%E7%AB%AF%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C-%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%8820250219%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/814759) · 27 pages · 2025
 
 ## Key points
 

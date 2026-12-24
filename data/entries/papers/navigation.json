@@ -47,6 +47,24 @@
   ]
  },
  {
+  "id": "374f0c5e",
+  "title": "Camera-only omnidirectional navigation on a RoboMaster with Jetson Orin AGX",
+  "url": "https://arxiv.org/pdf/2603.01999",
+  "cat": "papers/navigation",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "paper",
+  "desc": "PPO teacher trained in Isaac Lab on 2D LiDAR is distilled into a student using Depth Anything V2 depth from four RGB cameras. Runs fully onboard. Simulated success is 82-96.5% versus 50-89% for the LiDAR teacher.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "arXiv DOI",
+    "url": "https://doi.org/10.48550/arxiv.2603.01999"
+   }
+  ]
+ },
+ {
   "id": "d3b3fe09",
   "title": "Chasing enemy robots while avoiding their aim, using reinforcement learning",
   "url": "https://doi.org/10.1109/cbs55922.2023.10115383",
@@ -61,6 +79,65 @@
   "lang": "en",
   "access": "may need payment",
   "orig": "An active pursuit strategy for autonomous mobile robots based on deep reinforcement learning"
+ },
+ {
+  "id": "8eb410f3",
+  "title": "DVM-SLAM: decentralized single-camera SLAM for robot teams, tested on Cambridge RoboMasters",
+  "url": "https://proroklab.github.io/DVM-SLAM",
+  "cat": "papers/navigation",
+  "also": [
+   "papers/multi-robot",
+   "autonomy/localization-mapping"
+  ],
+  "kind": "paper",
+  "desc": "Robots build a shared map from one camera each, with no central server. Two RoboMasters crossed an intersection four times with no collisions; RMS trajectory error was 7.4 cm over 50 m. Paper, code and Jetson Dockerfile.",
+  "lang": "en",
+  "license": "GPL-3.0 (code)",
+  "files": [
+   {
+    "name": "Paper PDF (arXiv)",
+    "url": "https://arxiv.org/pdf/2503.04126.pdf"
+   },
+   {
+    "name": "Code (Prorok Lab)",
+    "url": "https://github.com/proroklab/DVM-SLAM"
+   },
+   {
+    "name": "Code (link on project page)",
+    "url": "https://github.com/jyjblrd/DVM-SLAM"
+   }
+  ]
+ },
+ {
+  "id": "5f94b0ff",
+  "title": "EZMap: indoor floor plans from Wi-Fi and inertial tracking on a RoboMaster S1",
+  "url": "https://doi.org/10.1109/jiot.2022.3228740",
+  "cat": "papers/navigation",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "paper",
+  "desc": "Fuses RF-based inertial tracking with inertial and magnetic sensing to build floor plans without LiDAR, using one Wi-Fi access point. An S1 collected the trajectories in three buildings. Shows an alternative source of position data.",
+  "lang": "en",
+  "access": "may need payment"
+ },
+ {
+  "id": "c571bda7",
+  "title": "FAST-LIO2: LiDAR-inertial odometry paper",
+  "url": "https://arxiv.org/abs/2107.06829",
+  "cat": "papers/navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "paper",
+  "desc": "General SLAM paper, not RoboMaster-specific. Matches raw LiDAR points to an incremental k-d tree map with an iterated Kalman filter. Up to 100 Hz outdoors, handles 1000 deg/s rotation, runs on Intel and ARM.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "PDF",
+    "url": "https://arxiv.org/pdf/2107.06829"
+   }
+  ]
  },
  {
   "id": "4c86223d",
@@ -145,6 +222,24 @@
   ]
  },
  {
+  "id": "a292f1f0",
+  "title": "Map generators for training LiDAR navigation policies, tested on a RoboMaster",
+  "url": "https://arxiv.org/pdf/2605.02528",
+  "cat": "papers/navigation",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "paper",
+  "desc": "Tests four map generators for training LiDAR navigation by reinforcement learning. Using all four gave 91.5% success; A* subgoals raised 90.2% to 98.9%. Also run on a real RoboMaster, where a maze-like layout still caused failures.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Published version (IEEE ETFA)",
+    "url": "https://doi.org/10.1109/etfa68377.2026.11725096"
+   }
+  ]
+ },
+ {
   "id": "ba9298fb",
   "title": "Map generators that make RL navigation policies robust, tested on a RoboMaster",
   "url": "https://arxiv.org/abs/2605.02528",
@@ -159,6 +254,44 @@
   "season": 2026,
   "lang": "en",
   "orig": "Beyond Specialization: Robust Reinforcement Learning Navigation via Procedural Map Generators"
+ },
+ {
+  "id": "74a44a79",
+  "title": "Monocular indoor navigation on the RoboMaster TT using vanishing points",
+  "url": "https://dl.acm.org/doi/pdf/10.1145/3627341.3630364",
+  "cat": "papers/navigation",
+  "also": [
+   "autonomy/drone-autonomy",
+   "s1-ep/projects"
+  ],
+  "kind": "paper",
+  "desc": "Steers a TT drone indoors by using the vanishing point in the camera image as its target, with a cascaded RBF neural network PID controller. Checked in repeated autonomous flights. An example of navigation with one camera.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "DOI page",
+    "url": "https://doi.org/10.1145/3627341.3630364"
+   }
+  ]
+ },
+ {
+  "id": "4f6940fa",
+  "title": "NeuronsGym: simulator, real robots and benchmark for sim-to-real navigation",
+  "url": "https://arxiv.org/pdf/2302.03385",
+  "cat": "papers/navigation",
+  "also": [
+   "autonomy/simulation",
+   "autonomy/learning"
+  ],
+  "kind": "paper",
+  "desc": "Pairs a training simulator with agile physical robots, proposes a safety-weighted path metric and compares sim-to-real methods. Basis of the 2022 IEEE CoG RoboMaster sim2real challenge. The authors say the code is released.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "IEEE journal page",
+    "url": "https://doi.org/10.1109/tetci.2024.3488732"
+   }
+  ]
  },
  {
   "id": "b48cbf0f",
@@ -220,6 +353,48 @@
    {
     "name": "Patent PDF",
     "url": "https://patentimages.storage.googleapis.com/d9/fa/95/93da6d4ecb4c7e/CN119668154A.pdf"
+   }
+  ]
+ },
+ {
+  "id": "125c5aec",
+  "title": "Polynomial online replanning for drone racing among moving obstacles",
+  "url": "https://arxiv.org/pdf/2306.14461",
+  "cat": "papers/navigation",
+  "also": [
+   "autonomy/drone-autonomy",
+   "autonomy/planning-control"
+  ],
+  "kind": "paper",
+  "desc": "IROS 2023 planner that replans polynomial trajectories in flight, treats racing waypoints as hard constraints and plans several topologies in parallel. Won the DJI RoboMaster Intelligent UAV Championship in under half the runner-up's time.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "IROS version",
+    "url": "https://doi.org/10.1109/iros55552.2023.10342456"
+   }
+  ]
+ },
+ {
+  "id": "d60cad1b",
+  "title": "small_gicp: fast point cloud registration library (JOSS paper)",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.06948",
+  "cat": "papers/navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "paper",
+  "desc": "General paper, not RoboMaster-specific. Describes parallel algorithms for aligning point clouds, with a C++ and Python library. Peer reviewed and published in August 2024 by Kenji Koide.",
+  "lang": "en",
+  "license": "CC BY 4.0 (paper)",
+  "files": [
+   {
+    "name": "Paper PDF",
+    "url": "https://joss.theoj.org/papers/10.21105/joss.06948.pdf"
+   },
+   {
+    "name": "Code",
+    "url": "https://github.com/koide3/small_gicp"
    }
   ]
  },

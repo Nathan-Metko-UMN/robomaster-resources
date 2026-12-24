@@ -1,12 +1,12 @@
 # RMUL 2026 online team-leader meeting: match-day procedures
 
-<!-- source: https://bbs.robomaster.com/article/1683766 -->
+<!-- source: https://bbs.robomaster.com/wiki/39853612/1683766 -->
 <!-- section: rules/rmul -->
 <!-- about: Organizer briefing on RMUL 2026 match-day procedures: inspection, firmware, technical pauses, unloading and appeals. -->
 
 Slides from the RoboMaster organizing committee's online team-leader meeting for the 2026 University League (RMUL), dated 2026-03-17. They cover inspection, setup, match and appeal procedures for the 3V3, infantry and engineer events. The official rule documents take priority over the slides.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/07865c962f5e4b438446926e701a913c1773744824609/RMUL%202026%20%E9%A2%86%E9%98%9F%E4%BC%9A%E8%AE%AE%EF%BC%88%E7%BA%BF%E4%B8%8A%E9%83%A8%E5%88%86%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/1683766) · 47 pages · RoboMaster Organizing Committee · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/07865c962f5e4b438446926e701a913c1773744824609/RMUL%202026%20%E9%A2%86%E9%98%9F%E4%BC%9A%E8%AE%AE%EF%BC%88%E7%BA%BF%E4%B8%8A%E9%83%A8%E5%88%86%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/39853612/1683766) · 47 pages · RoboMaster Organizing Committee · 2026
 
 ## Key points
 

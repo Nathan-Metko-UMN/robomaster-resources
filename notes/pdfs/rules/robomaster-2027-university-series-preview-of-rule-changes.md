@@ -1,12 +1,12 @@
 # RoboMaster 2027 University Series: Preview of Rule Changes
 
-<!-- source: https://bbs.robomaster.com/article/1969149 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/1969149 -->
 <!-- section: rules/rmuc -->
 <!-- about: Official preview of the 2027 rule changes: merged heavy robot, modular 42 mm shooter, small automatic drones, custom terminal and tunnel. -->
 
 Official 19-page preview by the RoboMaster Organizing Committee of the main 2027 rule changes against 2026, for RMUC with some RMUL notes. It covers only some key changes; several values are undecided, and the later formal rulebook overrides it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/0b660624a64f49b78e8dbd2edb3093191788939340801/RoboMaster%202027%20%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%89%8D%E7%9E%BB%E6%89%8B%E5%86%8C%EF%BC%8820260909%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/1969149) · 19 pages · RoboMaster Organizing Committee (DJI) · 2027
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/0b660624a64f49b78e8dbd2edb3093191788939340801/RoboMaster%202027%20%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%89%8D%E7%9E%BB%E6%89%8B%E5%86%8C%EF%BC%8820260909%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/1969149) · 19 pages · RoboMaster Organizing Committee (DJI) · 2027
 
 ## Key points
 

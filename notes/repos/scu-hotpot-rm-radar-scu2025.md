@@ -1,8 +1,8 @@
-# RM_Radar_SCU2025: camera-based radar station, Hotpot (Sichuan University), 2025
+# RM_Radar_SCU2025: camera-based radar station, Hot Pot (Sichuan University), 2025
 
 <!-- source: https://github.com/SCU-Hotpot/RM_Radar_SCU2025 -->
 <!-- section: vision/radar -->
-<!-- about: Python camera radar station from Hotpot (Sichuan University), 2025, with two-stage TensorRT detection at about 20 fps, blind-spot prediction and double-vulnerability triggers. -->
+<!-- about: Python camera radar station from Hot Pot (Sichuan University), 2025, with two-stage TensorRT detection at about 20 fps, blind-spot prediction and double-vulnerability triggers. -->
 
 Python radar station program by team Hotpot of Sichuan University for season 2025, modified from the PFA team's single-camera radar. It detects robots with two neural networks, maps them to field coordinates and sends them to the referee system. Multi-robot messaging is incomplete.
 

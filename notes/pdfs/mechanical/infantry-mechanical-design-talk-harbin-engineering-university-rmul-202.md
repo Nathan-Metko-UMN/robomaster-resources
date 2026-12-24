@@ -1,12 +1,12 @@
 # Infantry Mechanical Design Talk, Harbin Engineering University, RMUL 2022 Heilongjiang
 
-<!-- source: https://bbs.robomaster.com/article/8814 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/8814 -->
 <!-- section: mechanical/infantry -->
 <!-- about: Harbin Engineering University slides on infantry gimbal and chassis design, with target angles, feed trade-offs, motor placement and protection tips. -->
 
 Slides from a talk by Harbin Engineering University's team at the RMUL 2022 Heilongjiang regional exchange, covering infantry gimbal and chassis design. The chassis half is mostly headings in the extracted text. It dates from the 2022 season, so check speed limits and field details against current rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/24/210821tdqmnfboq6zbqbqb.attach/2.17%E6%AD%A5%E5%85%B5%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E5%90%88%E5%B9%B6%E7%89%88.pdf) · [Forum post](https://bbs.robomaster.com/article/8814) · 25 pages · Chuangmeng Zhiyi, Harbin Engineering University · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/24/210821tdqmnfboq6zbqbqb.attach/2.17%E6%AD%A5%E5%85%B5%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E5%90%88%E5%B9%B6%E7%89%88.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/8814) · 25 pages · Chuangmeng Zhiyi, Harbin Engineering University · 2022
 
 ## Key points
 

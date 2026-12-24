@@ -1,12 +1,12 @@
 # How to Write the RoboMaster 2020 Design Report: official livestream slides, session 10
 
-<!-- source: https://bbs.robomaster.com/article/7058 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7058 -->
 <!-- section: rules/tech-review -->
 <!-- about: Official 2020 slides on what technical reviewers wanted in each design report chapter, with format rules and common mistakes. -->
 
 Slides from an official RoboMaster livestream in February 2020, given by the head of technical review. They explain what judges wanted in each chapter of the 2020 mid-season design report. The format rules and scoring role apply to 2020 only; check the current season's requirements.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/17/134832pzamu3cbzzx6z696.attach/RM2020%20%E7%9B%B4%E6%92%AD%E9%97%B4%E7%AC%AC%E5%8D%81%E6%9C%9F%20%E8%AE%BE%E8%AE%A1%E6%8A%A5%E5%91%8A%E6%92%B0%E5%86%99%E8%AE%B2%E8%A7%A3.pdf) · [Forum post](https://bbs.robomaster.com/article/7058) · 14 pages · RoboMaster Organizing Committee (DJI) · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/17/134832pzamu3cbzzx6z696.attach/RM2020%20%E7%9B%B4%E6%92%AD%E9%97%B4%E7%AC%AC%E5%8D%81%E6%9C%9F%20%E8%AE%BE%E8%AE%A1%E6%8A%A5%E5%91%8A%E6%92%B0%E5%86%99%E8%AE%B2%E8%A7%A3.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7058) · 14 pages · RoboMaster Organizing Committee (DJI) · 2020
 
 ## Key points
 

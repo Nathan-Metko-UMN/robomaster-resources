@@ -1,12 +1,12 @@
 # Astra: Complete-Form Review Checklist for Documents and Videos (RM2025)
 
-<!-- source: https://bbs.robomaster.com/article/567283 -->
+<!-- source: https://bbs.robomaster.com/wiki/8563833/567283 -->
 <!-- section: rules/tech-review -->
 <!-- about: Team Astra's internal checklist for writing the documents and filming the videos for the RM2025 complete-form review. -->
 
 Internal 7-page guide by team Astra, dated 2025-03-14, telling members how to write the project document and film the videos for the RoboMaster 2025 complete-form review. It relies on 2025 rules, so check the current season's review rules first.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/78fd07f3bc754936a85793421c5479671743241590549/%E5%AE%8C%E6%95%B4%E5%BD%A2%E6%80%81%E4%B8%80%E5%9B%BE%E6%B5%81.pdf) · [Forum post](https://bbs.robomaster.com/article/567283) · 7 pages · Astra · 2025
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/78fd07f3bc754936a85793421c5479671743241590549/%E5%AE%8C%E6%95%B4%E5%BD%A2%E6%80%81%E4%B8%80%E5%9B%BE%E6%B5%81.pdf) · [Forum post](https://bbs.robomaster.com/wiki/8563833/567283) · 7 pages · Astra · 2025
 
 ## Key points
 

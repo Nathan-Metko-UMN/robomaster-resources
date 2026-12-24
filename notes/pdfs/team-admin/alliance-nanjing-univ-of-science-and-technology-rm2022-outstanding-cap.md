@@ -1,4 +1,4 @@
-# Alliance (Nanjing Univ. of Science and Technology): RM2022 outstanding captain's lessons
+# Alliance (Nanjing University of Science and Technology): RM2022 outstanding captain's lessons
 
 <!-- source: https://bbs.robomaster.com/article/9249 -->
 <!-- section: team-admin/project-management -->

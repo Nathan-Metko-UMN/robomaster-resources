@@ -1,12 +1,12 @@
-# Early-Season Planning Talk, T-DT (Northeastern University, China), RMUL Liaoning Exchange 2020
+# Early-Season Planning Talk, TDT (Northeastern University, China), RMUL Liaoning Exchange 2020
 
-<!-- source: https://bbs.robomaster.com/article/7614 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7614 -->
 <!-- section: team-admin/season-plans -->
 <!-- about: Slides by the T-DT captain on planning a season: timeline, recruiting, role-based courses, attendance, practice match review and knowledge handover. -->
 
 Slides from a November 2020 talk by the captain of T-DT, the 2019 RoboMaster champion team, on how the lab runs a season from recruiting to handover. Mostly short bullets; the talk itself is not included. The calendar follows the event dates of that time, so check it against the current season.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202011/12/202141w0jmhpg09lg000cg.attach/%E7%AC%AC%E4%B8%80%E6%9C%9F%E5%86%85%E5%AE%B9.pdf) · [Forum post](https://bbs.robomaster.com/article/7614) · 27 pages · T-DT, Northeastern University (China) · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202011/12/202141w0jmhpg09lg000cg.attach/%E7%AC%AC%E4%B8%80%E6%9C%9F%E5%86%85%E5%AE%B9.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7614) · 27 pages · T-DT, Northeastern University (China) · 2021
 
 ## Key points
 

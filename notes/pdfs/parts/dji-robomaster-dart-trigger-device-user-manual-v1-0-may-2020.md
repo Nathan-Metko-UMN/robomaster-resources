@@ -1,12 +1,12 @@
 # DJI RoboMaster Dart Trigger Device User Manual V1.0 (May 2020)
 
-<!-- source: https://bbs.robomaster.com/article/810120 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/810120 -->
 <!-- section: parts/referee-parts -->
 <!-- about: DJI's 2020 manual for the dart trigger: dimensions, mounting, 5 V wiring, keep-out areas, light states and mode switching. -->
 
 DJI's official manual for the dart trigger, the soft nose unit that identifies a dart to the dart detection module by infrared. Version 1.0 dates from May 2020, so check the current season's rules and build specs before relying on its dimensions or behavior.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/936b6f8cf6ba4d35abcdf886208403f11760846178645/RoboMaster%E9%A3%9E%E9%95%96%E8%A7%A6%E5%8F%91%E8%A3%85%E7%BD%AE%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/article/810120) · 6 pages · DJI RoboMaster (official) · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/936b6f8cf6ba4d35abcdf886208403f11760846178645/RoboMaster%E9%A3%9E%E9%95%96%E8%A7%A6%E5%8F%91%E8%A3%85%E7%BD%AE%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/810120) · 6 pages · DJI RoboMaster (official) · 2020
 
 ## Key points
 

@@ -1,12 +1,12 @@
 # RoboMaster official livestream slides: rule changes from V1.0 to V1.1, 2019 season
 
-<!-- source: https://bbs.robomaster.com/article/4999 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/4999 -->
 <!-- section: rules/rule-analysis -->
 <!-- about: Official 2018 slides on the V1.1 rule update for the 2019 season: hero heat, 42 mm damage, shell finish, drone energy, field changes and power rune. -->
 
 Slides from an official RoboMaster online training stream (7 Nov 2018) explaining what changed in version 1.1 of the 2019 season rules. Historical only: later seasons changed these rules, so do not design to these numbers.
 
-[Chinese PowerPoint file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201812/06/232342dpwtwql7ek7w7vle.attach/%E8%90%9D%E5%8D%9C%E5%BC%80%E4%BC%9A-%E8%A7%84%E5%88%991.1.pptx) · [Forum post](https://bbs.robomaster.com/article/4999) · 20 slides · RoboMaster Organizing Committee (DJI) · 2019
+[Chinese PowerPoint file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201812/06/232342dpwtwql7ek7w7vle.attach/%E8%90%9D%E5%8D%9C%E5%BC%80%E4%BC%9A-%E8%A7%84%E5%88%991.1.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/4999) · 20 slides · RoboMaster Organizing Committee (DJI) · 2019
 
 ## Key points
 

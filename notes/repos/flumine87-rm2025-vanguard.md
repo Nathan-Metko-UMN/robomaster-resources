@@ -2,7 +2,7 @@
 
 <!-- source: https://github.com/FLumine87/RM2025_VANGUARD -->
 <!-- section: vision/auto-aim -->
-<!-- about: ROS 2 Humble workspace from Vanguard (South China Normal University), 2025 season, with auto-aim, power rune detection, fire control, serial and Hikvision camera packages. -->
+<!-- about: ROS 2 Humble workspace from VANGUARD (South China Normal University, Foshan Campus), 2025 season, with auto-aim, power rune detection, fire control, serial and Hikvision camera packages. -->
 
 ROS 2 Humble vision workspace for the 2025 season by team Vanguard of South China Normal University. It holds packages for auto-aim, power rune detection, fire control, serial link and a Hikvision camera. The README does not say which robot it targets and gives no test results.
 

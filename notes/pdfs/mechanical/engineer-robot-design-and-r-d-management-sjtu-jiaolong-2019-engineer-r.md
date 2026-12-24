@@ -1,12 +1,12 @@
 # Engineer robot design and R&D management: SJTU Jiaolong 2019 engineer (RM2020 livestream 18)
 
-<!-- source: https://bbs.robomaster.com/article/7232 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7232 -->
 <!-- section: mechanical/engineer -->
 <!-- about: Livestream slides on the Jiaolong 2019 engineer robot: ammo box pickup, island climbing, pneumatics, suspension, and how the project was planned and tested. -->
 
 Slides from an official RoboMaster livestream (April 2020) in which a member of the Jiaolong team explains its 2019 engineer robot. That robot collected ammo boxes, climbed the resource island and towed robots. Later seasons replaced these tasks, so use it for mechanisms and project method, not rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202004/14/142343u0sg9puu9190apea.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC18%E6%9C%9F%20%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E7%BB%93%E6%9E%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E7%A0%94%E5%8F%91%E7%AE%A1%E7%90%86.pdf) · [Forum post](https://bbs.robomaster.com/article/7232) · 46 pages · Jiaolong, Shanghai Jiao Tong University · 2019
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202004/14/142343u0sg9puu9190apea.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC18%E6%9C%9F%20%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E7%BB%93%E6%9E%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E7%A0%94%E5%8F%91%E7%AE%A1%E7%90%86.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7232) · 46 pages · Jiaolong, Shanghai Jiao Tong University · 2019
 
 ## Key points
 

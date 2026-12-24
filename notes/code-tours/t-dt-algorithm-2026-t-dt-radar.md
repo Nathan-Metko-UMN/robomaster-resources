@@ -6,7 +6,7 @@
 
 ROS 2 C++ code for the radar station PC (NVIDIA GPU required). It tracks robots with a Livox Avia LiDAR, identifies them with camera 1, prefers radio positions when present, and steers a gimbal that aims a laser at the enemy drone. Mostly complete, but the camera driver, serial node and training code are not included.
 
-[Repository](https://github.com/T-DT-Algorithm-2026/T-DT_Radar) · TDT (Northeastern University) · 2026 · license: MIT · commit `0bc3e37` of 2026-09-13 · [README notes](../repos/t-dt-algorithm-2026-t-dt-radar.md)
+[Repository](https://github.com/T-DT-Algorithm-2026/T-DT_Radar) · TDT (Northeastern University, China) · 2026 · license: MIT · commit `0bc3e37` of 2026-09-13 · [README notes](../repos/t-dt-algorithm-2026-t-dt-radar.md)
 
 ## How it runs
 

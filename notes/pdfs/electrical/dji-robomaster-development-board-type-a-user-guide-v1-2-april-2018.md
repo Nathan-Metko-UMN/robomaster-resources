@@ -1,12 +1,12 @@
 # DJI RoboMaster Development Board Type A User Guide, V1.2 (April 2018)
 
-<!-- source: https://bbs.robomaster.com/article/814345 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/814345 -->
 <!-- section: electrical/main-boards -->
 <!-- about: DJI's 2018 trilingual quick guide to the STM32F427-based Type A controller board: ports, power rails, dimensions and limits. -->
 
 DJI's short in-box guide for the RoboMaster Development Board Type A, an STM32F427 robot main controller. It is printed in English, Chinese and Japanese, so no translation is needed. It dates from 2018; check current rules and stock before designing around it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/065570548cef41f18e81b6f7af1299371760801966260/RoboMaster%20%E5%BC%80%E5%8F%91%E6%9D%BFA%E5%9E%8B%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/814345) · 21 pages · DJI RoboMaster (manufacturer) · 2018
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/065570548cef41f18e81b6f7af1299371760801966260/RoboMaster%20%E5%BC%80%E5%8F%91%E6%9D%BFA%E5%9E%8B%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/814345) · 21 pages · DJI RoboMaster (manufacturer) · 2018
 
 ## Key points
 

@@ -4,7 +4,7 @@
 <!-- section: mechanical/shooter -->
 <!-- about: KiCad design and fabrication files for a 14.3 x 17.5 mm PT4115 constant-current driver (6-30 V in, about 0.56 A total) for LEDs that charge fluorescent projectiles. -->
 
-A small KiCad board from team Future (Qingdao University) that drives blue-violet LED strings to charge fluorescent projectiles. It is a buck constant-current driver with two LED outputs. Design files and exported fabrication data are included; no test results are given.
+A small KiCad board from team WEILAI (Qingdao University) that drives blue-violet LED strings to charge fluorescent projectiles. It is a buck constant-current driver with two LED outputs. Design files and exported fabrication data are included; no test results are given.
 
 [Repository](https://github.com/QDU-Robomaster/Bullet_Charger) · WEILAI (Qingdao University) · license: not stated · last change 2026-09-16
 

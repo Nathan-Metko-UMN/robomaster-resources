@@ -1,12 +1,12 @@
 # RMUC 2025 Player Client Interface Manual, Student Version (July 2025)
 
-<!-- source: https://bbs.robomaster.com/article/814757 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/814757 -->
 <!-- section: rules/referee-system -->
 <!-- about: Illustrated 2025 guide to the RMUC player client: screen layout, hotkeys, purchases, ore exchange, darts, map commands and settings. -->
 
 RoboMaster's illustrated guide to the 2025 University Championship player client: every on-screen element, hotkey and menu operators use. It follows the 2025 rules, so check later seasons. The PDF's text layer is garbled; this note rests on partly recovered text, so verify details against the pages.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c5a335fb8a33442da27d23e3c11f52951761220347762/RoboMaster%202025%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E9%80%89%E6%89%8B%E7%AB%AF%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C-%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%88202507%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/814757) · 29 pages · 2025
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c5a335fb8a33442da27d23e3c11f52951761220347762/RoboMaster%202025%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E9%80%89%E6%89%8B%E7%AB%AF%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C-%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%88202507%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/814757) · 29 pages · 2025
 
 ## Key points
 

@@ -6,7 +6,7 @@
 
 C++ code from Harbin Institute of Technology's I Hiter team for the ICRA 2020 AI Challenge robots. One module finds the robot's pose on a known map from 2D lidar and odometry; the other plans and follows collision-free paths in ROS, with a Gazebo demo. It covers localization and planning only.
 
-[Repository](https://github.com/MengXiangBo/ICRA2020_RM_IHiter_Planning) · C++ · I Hiter (Harbin Institute of Technology) · 2020 · license: GPL-3.0 · last change 2020-08-23
+[Repository](https://github.com/MengXiangBo/ICRA2020_RM_IHiter_Planning) · C++ · I Hiter (Harbin Institute of Technology) · 2020 · license: GPL-3.0 · last change 2020-08-23 · **[Code tour](../code-tours/mengxiangbo-icra2020-rm-ihiter-planning.md)**
 
 ## What you need
 

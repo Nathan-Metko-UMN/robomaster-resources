@@ -1,4 +1,4 @@
-# Cangqiong vision group archive: trainee plan, radar station, automatic infantry
+# SKY Team vision group archive: trainee plan, radar station, automatic infantry
 
 <!-- source: https://github.com/DoongLi/Robomaster-skyteam -->
 <!-- section: team-admin/training -->

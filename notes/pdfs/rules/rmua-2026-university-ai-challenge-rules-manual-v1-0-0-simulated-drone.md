@@ -1,12 +1,12 @@
 # RMUA 2026 University AI Challenge Rules Manual V1.0.0 (simulated drone race)
 
-<!-- source: https://bbs.robomaster.com/article/809873 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809873 -->
 <!-- section: rules/rmua -->
 <!-- about: Official 2026 RMUA rules for the online simulated drone contest: route, time limits, scoring, sensors, Docker submission and appeals. -->
 
 Official RoboMaster rules for the 2026 University AI Challenge, an online contest in which a team's software flies a simulated drone through a city. Its change log dates V1.0.0 to 2026-01-30. It covers the course, scoring, simulator sensors, submission process, penalties and appeals.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3e1c7a2859654326ac7d7b70205536e51769767756927/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%8C%91%E6%88%98%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8CV1.0.0.pdf) · [Forum post](https://bbs.robomaster.com/article/809873) · 15 pages · RoboMaster Organizing Committee (DJI) · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3e1c7a2859654326ac7d7b70205536e51769767756927/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%8C%91%E6%88%98%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8CV1.0.0.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809873) · 15 pages · RoboMaster Organizing Committee (DJI) · 2026
 
 ## Key points
 

@@ -273,6 +273,18 @@
   "orig": "拆解RoboMaster冠军视觉系统：OpenCV相机标定+激光雷达融合的5个关键步骤"
  },
  {
+  "id": "4931de68",
+  "title": "Camera calibration best practices: 12-point checklist from calib.io",
+  "url": "https://calib.io/blogs/knowledge-base/calibration-best-practices",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "learning/vision-courses"
+  ],
+  "kind": "article",
+  "desc": "Practical advice from a calibration target maker: target size, working distance, locked focus, tilts up to 45 degrees, lighting, at least 6 images, ChArUco boards, and why low reprojection error is not proof.",
+  "lang": "en"
+ },
+ {
   "id": "396f3d00",
   "title": "Camera calibration package for Hikrobot and MindVision cameras in ROS 2",
   "url": "https://github.com/zyicome/ros2-hik-or-mindvision-camera-calibration",
@@ -317,6 +329,17 @@
   "desc": "Walks through camera intrinsic calibration and then hand-eye calibration for the sp_vision_25 code.",
   "lang": "zh",
   "orig": "RoboMaster手眼标定一篇就够：sp_vision_25相机内参与手眼标定全流程"
+ },
+ {
+  "id": "c52e88d3",
+  "title": "Camera intrinsics and camera-IMU hand-eye calibration for a Hikvision MV-CA016-10UC",
+  "url": "https://github.com/mindu101/-",
+  "cat": "vision/camera-calibration",
+  "kind": "tool",
+  "desc": "Python scripts for chessboard capture, intrinsics, hand-eye and multi-run joint solving, plus a 3D view. Solving runs on a PC. Capture needs a Radxa board and Hikvision SDK; hand-eye recording also needs auto-aim code not included here.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "zh",
+  "orig": "Q8B 相机与 IMU 标定工具"
  },
  {
   "id": "a00cd6e4",
@@ -492,7 +515,7 @@
   "cat": "vision/camera-calibration",
   "kind": "tool",
   "desc": "C++17 and OpenCV program that grabs live frames, finds checkerboard corners and writes the camera matrix and distortion to YAML. Board size, gain, exposure and image count are set in a config file. Needs the MVS SDK and OpenVINO.",
-  "team": "GKD (University of Chinese Academy of Sciences)",
+  "team": "GKD (Southwest University)",
   "lang": "zh",
   "orig": "GKD 相机标定工具"
  },
@@ -535,6 +558,27 @@
   "desc": "Unofficial mirror of the MVS SDK for x86_64 and aarch64, handy for CI downloads. The portable client avoids the system changes made by the official installer. AppImage supports USB3 Vision cameras only, not GigE.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "lang": "zh"
+ },
+ {
+  "id": "cbe071a8",
+  "title": "Hikvision camera calibration tools: OpenCV, ROS 2 and extrinsics",
+  "url": "https://github.com/Yasin4088/Hikcamera_calibration",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Separate folders for single-camera calibration with OpenCV and with ROS 2, Mid-70 LiDAR-camera calibration with a sample recording, and radar camera extrinsics. Includes a spreadsheet of camera SDK parameters. README is minimal.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "标定相机各种参数的仓库",
+  "files": [
+   {
+    "name": "Related dart auto-aim repo",
+    "url": "https://github.com/Shawn061003/DartAutoAim.git"
+   },
+   {
+    "name": "Related Hikvision ROS 2 driver",
+    "url": "https://github.com/LemperorD/hik_camera_ros2_driver.git"
+   }
+  ]
  },
  {
   "id": "c7214fcf",
@@ -592,6 +636,41 @@
    {
     "name": "Walkthrough PDF",
     "url": "https://raw.githubusercontent.com/ailuree/RoboMaster-learn/main/%E7%9B%B8%E6%9C%BA%E6%A0%87%E5%AE%9A/%E4%BD%BF%E7%94%A8opencv%E6%A0%87%E5%AE%9A%E5%B7%A5%E4%B8%9A%E7%9B%B8%E6%9C%BA.pdf"
+   }
+  ]
+ },
+ {
+  "id": "7b473429",
+  "title": "Industrial cameras and calibration with OpenCV and MATLAB (Xiangtan University lesson 3)",
+  "url": "https://blog.csdn.net/gen_tic/article/details/145245311",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "learning/vision-courses"
+  ],
+  "kind": "article",
+  "desc": "Notes from a team winter course.",
+  "team": "zhuxi (Xiangtan University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "工业相机介绍及相机标定（opencv和matlab）（湘潭大学机甲大师逐曦寒假第3次课程记录）"
+ },
+ {
+  "id": "19b3bd1c",
+  "title": "Kalibr: multi-camera and camera-IMU calibration toolbox",
+  "url": "https://github.com/ethz-asl/kalibr",
+  "cat": "vision/camera-calibration",
+  "kind": "tool",
+  "desc": "Calibrates camera intrinsics, multi-camera extrinsics, camera-to-IMU pose and time offset, and rolling shutter cameras. Runs in ROS 1, with Dockerfiles for Ubuntu 16.04, 18.04 and 20.04.",
+  "lang": "en",
+  "license": "BSD",
+  "files": [
+   {
+    "name": "Wiki",
+    "url": "https://github.com/ethz-asl/kalibr/wiki"
+   },
+   {
+    "name": "Installation guide",
+    "url": "https://github.com/ethz-asl/kalibr/wiki/installation"
    }
   ]
  },
@@ -667,7 +746,7 @@
   ],
   "kind": "article",
   "desc": "Calibrates a large-image camera with a 1.2 x 0.9 m PVC board (97 RMB) at 3 m; intrinsics from any 15 photos spread about 0.1%. Advises firing the radar's double extra damage while the enemy has an energy rune active: it then adds 20%, not 10%.",
-  "team": "TDT (Northeastern University)",
+  "team": "TDT (Northeastern University, China)",
   "season": 2024,
   "lang": "zh",
   "orig": "1.5.4 其他设计"
@@ -717,6 +796,19 @@
   "lang": "zh",
   "license": "MIT",
   "orig": "USB相机驱动代码"
+ },
+ {
+  "id": "b090cebd",
+  "title": "Porting Dahua camera capture code into an OpenCV project",
+  "url": "https://blog.csdn.net/qq_43570528/article/details/102924687",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "2019 notes on building a C++11 CMake project around the Dahua camera SDK. Covers adding the library folders, porting shm.cpp, subscribing to the camera topic for image data, and showing frames in a loop with OpenCV.",
+  "lang": "zh",
+  "orig": "Robomaster相机部分代码移植"
  },
  {
   "id": "819ad161",

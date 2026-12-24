@@ -6,7 +6,7 @@
 
 C and C++ firmware for RoboMaster robots by Potential, Nanjing University of Posts and Telecommunications. One CMake project holds a separate app for each robot type, including infantry, plus examples, all built on shared motor, PID, IMU, remote control and referee system code. The README does not say how complete each app is.
 
-[Repository](https://github.com/njupt-robomasters/rmpp) · C · PoTenTial (Nanjing University of Posts and Telecommunications) · license: not stated · last change 2026-12-22
+[Repository](https://github.com/njupt-robomasters/rmpp) · C · PoTenTial (Nanjing University of Posts and Telecommunications) · license: not stated · last change 2026-12-22 · **[Code tour](../code-tours/njupt-robomasters-rmpp.md)**
 
 ## What you need
 

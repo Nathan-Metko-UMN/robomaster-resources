@@ -1,12 +1,12 @@
 # Northeastern University (China): syllabus for a 32-hour RoboMaster robot design course
 
-<!-- source: https://bbs.robomaster.com/article/714499 -->
+<!-- source: https://bbs.robomaster.com/wiki/16692194/714499 -->
 <!-- section: team-admin/training -->
 <!-- about: Outline of a 32-hour, 2-credit university course teaching RoboMaster mechanical, STM32 and vision basics, with hours per topic and grading. -->
 
 Undergraduate course syllabus from Northeastern University's innovation and entrepreneurship school (file dated April 2025). The 2-credit course uses robot competition examples to teach mechanical, embedded control and vision basics. It is an outline only, with no lesson material.
 
-[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/81bb561c1aed4669a5927a9a5e18f6f11745414410445/%E8%AF%BE%E7%A8%8B%E5%A4%A7%E7%BA%B2-%E6%99%BA%E8%83%BD%E5%AF%B9%E6%8A%97%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80.docx) · [Forum post](https://bbs.robomaster.com/article/714499) · Northeastern University (China)
+[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/81bb561c1aed4669a5927a9a5e18f6f11745414410445/%E8%AF%BE%E7%A8%8B%E5%A4%A7%E7%BA%B2-%E6%99%BA%E8%83%BD%E5%AF%B9%E6%8A%97%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80.docx) · [Forum post](https://bbs.robomaster.com/wiki/16692194/714499) · Northeastern University (China)
 
 ## Key points
 

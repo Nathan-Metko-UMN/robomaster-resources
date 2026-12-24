@@ -1,12 +1,12 @@
 # DJI RoboMaster GM3510 Brushless DC Motor User Manual, V1.0 (Feb 2018)
 
-<!-- source: https://bbs.robomaster.com/article/811033 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811033 -->
 <!-- section: parts/motors -->
 <!-- about: Official DJI manual for the GM3510 brushless motor: wiring, ID switches, CAN frames, torque and speed ratings, and motor constants. -->
 
 DJI's official 10-page manual for the GM3510, a small 24 V brushless servo motor with built-in FOC drive, absolute encoder and CAN control. It dates from February 2018, so check that the motor is still sold and allowed before designing around it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5eecd9be2f574308b26ee1a8f2f2ea091760867585881/GM3510%20%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/811033) · 10 pages · DJI RoboMaster (manufacturer) · 2018
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5eecd9be2f574308b26ee1a8f2f2ea091760867585881/GM3510%20%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811033) · 10 pages · DJI RoboMaster (manufacturer) · 2018
 
 ## Key points
 

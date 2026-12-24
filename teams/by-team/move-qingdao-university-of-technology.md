@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # MOVE (Qingdao University of Technology)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 5 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 6 links · China
 
 ## Electrical
 
@@ -13,7 +13,8 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [MRobot mini-class: STM32-style firmware work in VS Code, CMake, J-Link and Ozone instead of Keil](https://www.bilibili.com/video/BV1AbnYzNEdE/) | video | Shows microcontroller development without Keil, using VS Code, CMake, a J-Link probe and the Ozone debugger. Runs about 7 minutes, in Chinese. Part of a six-video MRobot firmware series. The RoboGrinder manual recommends it. | MOVE (Qingdao University of Technology) |  |
+| [MRobot mini-class: microcontroller firmware with VS Code, CMake, J-Link and Ozone](https://www.bilibili.com/video/BV1AbnYzNEdE/) | video | Shows microcontroller development without Keil, using VS Code, CMake, a J-Link probe and the Ozone debugger. Runs about 7 minutes, in Chinese. Part of a six-video MRobot firmware series. The RoboGrinder manual recommends it. | MOVE (Qingdao University of Technology) |  |
+| [Video lesson: controlling DJI motors with MRobot (10 min)](https://www.bilibili.com/video/BV1f7nFzYEQU/) | video | A 10-minute lesson from September 2025 on driving DJI motors with the MRobot tool. Part 2 of a 6-video series that also covers installing Keil and CubeMX, and moving from Keil to VS Code, CMake and Ozone. | MOVE (Qingdao University of Technology) | [VS Code, Ozone, J-Link and CMake setup](https://www.bilibili.com/video/BV1AbnYzNEdE/) · [VS Code setup for C](https://www.bilibili.com/video/BV1oCnYz9Ep2/) |
 
 ## Autonomy and simulation
 

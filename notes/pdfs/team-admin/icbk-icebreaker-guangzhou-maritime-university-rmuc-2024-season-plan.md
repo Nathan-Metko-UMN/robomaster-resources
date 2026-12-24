@@ -1,4 +1,4 @@
-# ICBK Icebreaker (Guangzhou Maritime University) RMUC 2024 season plan
+# IceBreaker (Guangzhou Maritime University) RMUC 2024 season plan
 
 <!-- source: https://bbs.robomaster.com/article/9560 -->
 <!-- section: team-admin/season-plans -->

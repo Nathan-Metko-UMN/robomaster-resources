@@ -1,12 +1,12 @@
 # DJI RoboMaster Development Board User Manual V1.0 (Type A, Type B, OLED), April 2018
 
-<!-- source: https://bbs.robomaster.com/article/814345 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/814345 -->
 <!-- section: electrical/main-boards -->
 <!-- about: DJI's 2018 manual for the RoboMaster Type A and Type B controller boards and OLED module, with ports, ratings, schematics and pinouts. -->
 
 DJI's official hardware manual for three 2018 boards: the Type A main controller, the smaller Type B sensor and actuator board, and the OLED display module. It covers ports, ratings and partial schematics. It is an old document, so check current rules and stock before designing around these boards.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c08a953a794c452ea842674db68066a71760802029651/RoboMaster%E5%BC%80%E5%8F%91%E7%89%88%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/article/814345) · 35 pages · DJI RoboMaster (official) · 2018
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c08a953a794c452ea842674db68066a71760802029651/RoboMaster%E5%BC%80%E5%8F%91%E7%89%88%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/814345) · 35 pages · DJI RoboMaster (official) · 2018
 
 ## Key points
 

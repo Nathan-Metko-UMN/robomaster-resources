@@ -1,12 +1,12 @@
 # Budget Control and Workshop Tool Advice for New Teams, Harbin Engineering University, Nov 2020
 
-<!-- source: https://bbs.robomaster.com/article/7628 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7628 -->
 <!-- section: mechanical/manufacturing -->
 <!-- about: One-page advice from Harbin Engineering University on purchase approvals, starter workshop machines with 2020 prices, hand tools, fasteners and suppliers. -->
 
 One-page handout from Harbin Engineering University's Chuangmeng Zhiyi team for a Heilongjiang regional RMUL exchange, dated November 2020. It covers how the team approves spending and which tools and machines it suggests to new mechanical groups. Prices are from 2020.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202011/16/164042j72a44602m6547z7.attach/%E7%AC%AC%E4%B8%80%E6%9C%9F%E2%80%94%E5%93%88%E5%B7%A5%E7%A8%8B_%E5%88%9B%E6%A2%A6%E4%B9%8B%E7%BF%BC_%E5%94%90%E6%BB%A8.pdf) · [Forum post](https://bbs.robomaster.com/article/7628) · 1 page · Chuangmeng Zhiyi, Harbin Engineering University · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202011/16/164042j72a44602m6547z7.attach/%E7%AC%AC%E4%B8%80%E6%9C%9F%E2%80%94%E5%93%88%E5%B7%A5%E7%A8%8B_%E5%88%9B%E6%A2%A6%E4%B9%8B%E7%BF%BC_%E5%94%90%E6%BB%A8.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7628) · 1 page · Chuangmeng Zhiyi, Harbin Engineering University · 2021
 
 ## Key points
 

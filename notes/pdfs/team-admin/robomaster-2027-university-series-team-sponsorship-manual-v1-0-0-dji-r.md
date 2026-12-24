@@ -1,12 +1,12 @@
 # RoboMaster 2027 University Series Team Sponsorship Manual V1.0.0 (DJI RMOC)
 
-<!-- source: https://bbs.robomaster.com/article/811002 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811002 -->
 <!-- section: team-admin/finance -->
 <!-- about: Official 2027 rules and advice for team sponsorship: logo placement on robots and uniforms, barred sponsors, filing deadlines, sponsor tiers and contracts. -->
 
 Official manual from the RoboMaster Organizing Committee (RMOC), first released 2026-10-15 for the 2027 season. It sets what teams may promise sponsors, where logos may appear, and how sponsors are reported and approved. Deadlines follow the University League, regional and national finals stages.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/818ad61d56f94d689de62bee26a54e791792054391536/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E6%8B%9B%E5%95%86%E6%89%8B%E5%86%8CV1.0.0%EF%BC%8820261015%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/811002) · 21 pages · 2027
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/818ad61d56f94d689de62bee26a54e791792054391536/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E6%8B%9B%E5%95%86%E6%89%8B%E5%86%8CV1.0.0%EF%BC%8820261015%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811002) · 21 pages · 2027
 
 ## Key points
 

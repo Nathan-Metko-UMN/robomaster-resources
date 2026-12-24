@@ -14,13 +14,13 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [MECATRON RMUC 2018 season plan (NTU Singapore)](https://bbs.robomaster.com/article/4006) | PDF | Season plan PDF from an overseas team with two earlier RoboMaster entries, revised after organizer feedback. Covers culture, project analysis, team structure, knowledge sharing, review process, funding and business plan. | MECATRON (Nanyang Technological University) · 2018 | [English notes](../../notes/pdfs/team-admin/ntu-mecatron-singapore-season-plan-for-robomaster-2018.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201801/19/125439mkaa7zyd9y999569.attach/南洋理工大学MECATRON战队赛季规划_20180119.pdf) |
+| [MECATRON RMUC 2018 season plan (NTU Singapore)](https://bbs.robomaster.com/article/4006) | PDF | Season plan PDF from an overseas team with two earlier RoboMaster entries, revised after organizer feedback. Covers culture, project analysis, team structure, knowledge sharing, review process, funding and business plan. | MECATRON (Nanyang Technological University) · 2018 | [English notes](../../notes/pdfs/team-admin/ntu-mecatron-singapore-season-plan-for-robomaster-2018.md) · [MECATRON season plan, 19 Jan 2018 (PDF)](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201801/19/125439mkaa7zyd9y999569.attach/南洋理工大学MECATRON战队赛季规划_20180119.pdf) |
 
 ## Learning paths
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [RM2018 vision tutorial slides: Python, TensorFlow and CNN basics](https://github.com/ddddwee1/Robomaster_NTU_2018/blob/master/tutorial/TUT1_3.pptx) `EN` | slides | Three English decks from the team's software group: a week-by-week plan from NumPy to CNNs, convolution basics, and TensorFlow practice with linear regression, logistic regression and MNIST. Uses the old session-style TensorFlow API. | MECATRON (Nanyang Technological University) · 2018 | [PPTX](https://raw.githubusercontent.com/ddddwee1/Robomaster_NTU_2018/master/tutorial/TUT1_3.pptx) · [PPTX 2](https://raw.githubusercontent.com/ddddwee1/Robomaster_NTU_2018/master/tutorial/conv.pptx) · [PPTX 3](https://raw.githubusercontent.com/ddddwee1/Robomaster_NTU_2018/master/tutorial/practice.pptx) |
+| [RM2018 vision tutorial slides: Python, TensorFlow and CNN basics](https://github.com/ddddwee1/Robomaster_NTU_2018/blob/master/tutorial/TUT1_3.pptx) `EN` | slides | Three English decks from the team's software group: a week-by-week plan from NumPy to CNNs, convolution basics, and TensorFlow practice with linear regression, logistic regression and MNIST. Uses the old session-style TensorFlow API. | MECATRON (Nanyang Technological University) · 2018 | [Week plan and basics (PPTX)](https://raw.githubusercontent.com/ddddwee1/Robomaster_NTU_2018/master/tutorial/TUT1_3.pptx) · [Convolution slides (PPTX)](https://raw.githubusercontent.com/ddddwee1/Robomaster_NTU_2018/master/tutorial/conv.pptx) · [TensorFlow practice (PPTX)](https://raw.githubusercontent.com/ddddwee1/Robomaster_NTU_2018/master/tutorial/practice.pptx) |
 
 ## Teams
 

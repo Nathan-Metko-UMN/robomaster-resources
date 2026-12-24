@@ -1,4 +1,4 @@
-# SentryProtocol: sentry decision sender module, QDU-Robomaster (Qingdao University), 2026
+# SentryProtocol: sentry decision sender module, WEILAI (Qingdao University), 2026
 
 <!-- source: https://github.com/QDU-Robomaster/SentryProtocol -->
 <!-- section: embedded/referee-ui -->

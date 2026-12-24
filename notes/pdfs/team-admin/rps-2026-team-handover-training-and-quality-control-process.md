@@ -33,4 +33,4 @@ Chapter 4 of the RPS team's 2026 season open-source report, posted September 202
 | 6-7 | Quality rules, past mistakes, failure limits and accountability |
 | 7-8 | Radar station anti-drone case and its responsibility matrix |
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-NC-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

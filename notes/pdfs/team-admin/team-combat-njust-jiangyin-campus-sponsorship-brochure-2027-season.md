@@ -1,12 +1,12 @@
 # Team COMBAT (NJUST Jiangyin Campus) sponsorship brochure, 2027 season
 
-<!-- source: https://bbs.robomaster.com/article/2017330 -->
+<!-- source: https://bbs.robomaster.com/wiki/103325896/2017330 -->
 <!-- section: team-admin/finance -->
 <!-- about: Two-page 2027 sponsorship pitch from Team COMBAT, NJUST Jiangyin, with results, media reach, sponsor returns and accepted types of support. -->
 
 A two-page pitch to company sponsors from Team COMBAT at the Jiangyin campus of Nanjing University of Science and Technology, for the 2027 season. It covers the team's record, its audience, what sponsors get back and what support it accepts.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/06951e83a75c43efb8a264ea36e926361794937156298/PDscbzARLogdZKxwPzlckTornBc/COMBAT%E6%88%98%E9%98%9F27%E8%B5%9B%E5%AD%A3%20%E8%B5%9E%E5%8A%A9%E8%B5%84%E6%96%99.pdf) · [Forum post](https://bbs.robomaster.com/article/2017330) · 2 pages · Team COMBAT, Nanjing University of Science and Technology (Jiangyin Campus) · 2027
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/06951e83a75c43efb8a264ea36e926361794937156298/PDscbzARLogdZKxwPzlckTornBc/COMBAT%E6%88%98%E9%98%9F27%E8%B5%9B%E5%AD%A3%20%E8%B5%9E%E5%8A%A9%E8%B5%84%E6%96%99.pdf) · [Forum post](https://bbs.robomaster.com/wiki/103325896/2017330) · 2 pages · Team COMBAT, Nanjing University of Science and Technology (Jiangyin Campus) · 2027
 
 ## Key points
 

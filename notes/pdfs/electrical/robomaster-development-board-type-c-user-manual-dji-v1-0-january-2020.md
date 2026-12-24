@@ -1,12 +1,12 @@
 # RoboMaster Development Board Type C User Manual (DJI, v1.0, January 2020)
 
-<!-- source: https://bbs.robomaster.com/article/809947 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809947 -->
 <!-- section: electrical/main-boards -->
 <!-- about: DJI's manual for the STM32F407 Type C board: connector pinouts, power limits, IMU heater, DFU flashing and the full pin table. -->
 
 DJI's official 21-page manual for the Type C development board, an STM32F407 main controller with a built-in IMU. It covers connectors, wire order, power, partial schematics and a full pin table. This is v1.0 from January 2020, so check DJI's site for later revisions.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b7beb8e2bcee4f97a60955446c08fb0e1760799046394/RoboMaster%20%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/article/809947) · 21 pages · DJI RoboMaster (official)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b7beb8e2bcee4f97a60955446c08fb0e1760799046394/RoboMaster%20%20%E5%BC%80%E5%8F%91%E6%9D%BF%20C%20%E5%9E%8B%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809947) · 21 pages · DJI RoboMaster (official)
 
 ## Key points
 

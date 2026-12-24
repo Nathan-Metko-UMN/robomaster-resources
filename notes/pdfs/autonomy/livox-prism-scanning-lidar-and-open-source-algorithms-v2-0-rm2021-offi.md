@@ -1,12 +1,12 @@
 # Livox prism-scanning lidar and open-source algorithms V2.0, RM2021 official livestream 8
 
-<!-- source: https://bbs.robomaster.com/article/7917 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7917 -->
 <!-- section: autonomy/localization-mapping -->
 <!-- about: Livox slides from an RM2021 livestream on prism-scanning lidar, its open-source mapping and detection code, and how to choose a matching method. -->
 
 Slides by lidar maker Livox for the eighth official RM2021 livestream (January 2021). They cover how its prism-scanning lidars work and which mapping, calibration and detection code supports them. Product and software details date from early 2021, so check for newer versions.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202102/01/152041qmrq1xcsctmpmtxs.attach/Livox%20%E6%97%8B%E9%95%9C%E5%BC%8F%E7%B1%BB%E5%9B%BA%E6%80%81%E6%BF%80%E5%85%89%E9%9B%B7%E8%BE%BE%E5%BA%94%E7%94%A8%E5%8F%8A%E7%AE%97%E6%B3%95%E7%94%9F%E6%80%81V2.0.pdf) · [Forum post](https://bbs.robomaster.com/article/7917) · 55 pages · Livox · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202102/01/152041qmrq1xcsctmpmtxs.attach/Livox%20%E6%97%8B%E9%95%9C%E5%BC%8F%E7%B1%BB%E5%9B%BA%E6%80%81%E6%BF%80%E5%85%89%E9%9B%B7%E8%BE%BE%E5%BA%94%E7%94%A8%E5%8F%8A%E7%AE%97%E6%B3%95%E7%94%9F%E6%80%81V2.0.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7917) · 55 pages · Livox · 2021
 
 ## Key points
 

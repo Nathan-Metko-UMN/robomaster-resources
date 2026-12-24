@@ -1,12 +1,12 @@
 # DJI RoboMaster C615 Brushless ESC User Manual, V1.0 (October 2019)
 
-<!-- source: https://bbs.robomaster.com/article/811031 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811031 -->
 <!-- section: parts/escs-boards -->
 <!-- about: Official DJI manual for the C615 brushless ESC: wiring, PWM calibration, beep codes, DJI Assistant 2 setup and electrical limits. -->
 
 DJI's official 6-page manual for the C615, a small PWM-controlled brushless ESC meant to pair with the Snail 2305 motor. It covers wiring, setup, beep codes and ratings. It dates from 2019, so check the current season's rules before choosing this ESC.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/533606c5dddd448da2c6c508b088b0e51760862240171/RoboMaster%20C615%20%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E8%B0%83%E9%80%9F%E5%99%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/811031) · 6 pages · DJI RoboMaster
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/533606c5dddd448da2c6c508b088b0e51760862240171/RoboMaster%20C615%20%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E8%B0%83%E9%80%9F%E5%99%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811031) · 6 pages · DJI RoboMaster
 
 ## Key points
 

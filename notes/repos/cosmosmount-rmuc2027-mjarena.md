@@ -6,7 +6,7 @@
 
 Python library that loads the RMUC 2027 field in MuJoCo, attaches your own robot MJCF, and runs it headless or in a browser view. It is not tied to any robot type. The field is included; robot models, controllers and policies are not. The README does not name a team.
 
-[Repository](https://github.com/CosmosMount/rmuc2027_mjarena) · Python · 2027 · license: MIT · last change 2026-10-27
+[Repository](https://github.com/CosmosMount/rmuc2027_mjarena) · Python · 2027 · license: MIT · last change 2026-10-27 · **[Code tour](../code-tours/cosmosmount-rmuc2027-mjarena.md)**
 
 ## What you need
 

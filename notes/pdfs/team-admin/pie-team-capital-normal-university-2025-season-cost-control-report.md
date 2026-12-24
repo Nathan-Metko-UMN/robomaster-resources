@@ -1,12 +1,12 @@
 # PIE Team (Capital Normal University): 2025 season cost control report
 
-<!-- source: https://bbs.robomaster.com/article/803779 -->
+<!-- source: https://bbs.robomaster.com/wiki/684887/803779 -->
 <!-- section: team-admin/finance -->
 <!-- about: A Chinese university team's 2025 season budget review, with spending per robot, causes of overruns, and its purchasing and inventory rules. -->
 
 End-of-season budget review by the PIE team at Capital Normal University, Beijing, dated August 2025. It compares a March 2025 budget with actual spending, explains each overrun, and describes the purchasing, approval and inventory rules the team adopted. Some sponsor figures are hidden.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/2220f882a5f746d4874ef6f9a87ace2b1756311384864/PIE%E6%88%98%E9%98%9F%E5%BC%80%E6%BA%90-2025%E8%B5%9B%E5%AD%A3%E6%88%90%E6%9C%AC%E6%8E%A7%E5%88%B6.pdf) · [Forum post](https://bbs.robomaster.com/article/803779) · 22 pages · PIE, Capital Normal University · 2025
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/2220f882a5f746d4874ef6f9a87ace2b1756311384864/PIE%E6%88%98%E9%98%9F%E5%BC%80%E6%BA%90-2025%E8%B5%9B%E5%AD%A3%E6%88%90%E6%9C%AC%E6%8E%A7%E5%88%B6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/684887/803779) · 22 pages · PIE, Capital Normal University · 2025
 
 ## Key points
 

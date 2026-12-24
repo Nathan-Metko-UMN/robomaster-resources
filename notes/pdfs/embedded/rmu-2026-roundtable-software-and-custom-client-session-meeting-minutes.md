@@ -1,12 +1,12 @@
 # RMU 2026 Roundtable: Software and Custom Client Session, Meeting Minutes
 
-<!-- source: https://bbs.robomaster.com/article/1316488 -->
+<!-- source: https://bbs.robomaster.com/wiki/8348066/1316488 -->
 <!-- section: embedded/referee-ui -->
 <!-- about: Minutes of a December 2025 roundtable on the RoboMaster custom client: scope, data link limits, workflow, framework choices and software careers. -->
 
 Three-page minutes, dated 2025-12-19, of the software and client session of the RMU 2026 technical roundtable. A guest expert explains the new custom client topic, and DJI client software careers are covered. The file warns that parts may be AI-generated, and some tool names are garbled.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f5aa8f1acdf5401cb86c14a12342df7d1770303474226/2026%20%E6%8A%80%E6%9C%AF%E5%9C%86%E6%A1%8C%EF%BC%9A%E8%BD%AF%E4%BB%B6&%E5%AE%A2%E6%88%B7%E7%AB%AF-%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81.pdf) · [Forum post](https://bbs.robomaster.com/article/1316488) · 3 pages · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f5aa8f1acdf5401cb86c14a12342df7d1770303474226/2026%20%E6%8A%80%E6%9C%AF%E5%9C%86%E6%A1%8C%EF%BC%9A%E8%BD%AF%E4%BB%B6&%E5%AE%A2%E6%88%B7%E7%AB%AF-%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81.pdf) · [Forum post](https://bbs.robomaster.com/wiki/8348066/1316488) · 3 pages · 2026
 
 ## Key points
 

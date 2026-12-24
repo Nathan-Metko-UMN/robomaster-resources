@@ -6,7 +6,7 @@
 
 Materials for hosting a campus shooting match between student-built small cars that fire water gel balls: rules, a homemade referee system, trophies and graphics. Made by the Potential team at Nanjing University of Posts and Telecommunications, which has already run the event.
 
-[Repository](https://github.com/njupt-robomasters/SmallMaster) · Python · PoTenTial (Nanjing University of Posts and Telecommunications) · 2026 · license: not stated · last change 2026-07-01
+[Repository](https://github.com/njupt-robomasters/SmallMaster) · Python · PoTenTial (Nanjing University of Posts and Telecommunications) · 2026 · license: not stated · last change 2026-07-01 · **[Code tour](../code-tours/njupt-robomasters-smallmaster.md)**
 
 ## What you need
 

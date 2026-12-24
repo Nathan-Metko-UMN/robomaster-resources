@@ -1,12 +1,12 @@
 # Referee System Serial Port Protocol Appendix V1.9.0 (DJI, 3 July 2025)
 
-<!-- source: https://bbs.robomaster.com/article/811363 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811363 -->
 <!-- section: rules/referee-system -->
 <!-- about: DJI's V1.9.0 (July 2025) specification of referee system serial messages: packet format, command IDs, operator screen drawing, sentry and radar station commands, and CRC code. -->
 
 DJI's official specification of the serial messages between the referee system and team robots, dated 3 July 2025 (2025 season). It covers packet format, every command ID, custom client drawing and CRC code. Later versions may change IDs and lengths, so check for a newer one before coding.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3760caf4c3f6463a981d9dcb58f4fbc71764044485377/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E4%B8%B2%E5%8F%A3%E5%8D%8F%E8%AE%AE%E9%99%84%E5%BD%95%20V1.9.0%EF%BC%8820250703%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/811363) · 52 pages · DJI RoboMaster (organizer) · 2025
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3760caf4c3f6463a981d9dcb58f4fbc71764044485377/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E4%B8%B2%E5%8F%A3%E5%8D%8F%E8%AE%AE%E9%99%84%E5%BD%95%20V1.9.0%EF%BC%8820250703%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811363) · 52 pages · DJI RoboMaster (organizer) · 2025
 
 ## Key points
 

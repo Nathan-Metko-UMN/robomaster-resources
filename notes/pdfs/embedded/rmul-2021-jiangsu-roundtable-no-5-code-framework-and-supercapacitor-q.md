@@ -1,12 +1,12 @@
 # RMUL 2021 Jiangsu Roundtable No. 5: Code Framework and Supercapacitor Q&A Notes
 
-<!-- source: https://bbs.robomaster.com/article/7850 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7850 -->
 <!-- section: embedded/tutorials -->
 <!-- about: Short 2021 Jiangsu roundtable notes on FreeRTOS task layout, vision communication frames, supercapacitor buck converters and embedded training. -->
 
 Two-page summary of an exchange session for Jiangsu teams in the 2021 University League, dated 2021-01-05: a 50 min guest talk and 25 min of Q&A on FreeRTOS code structure and supercapacitor controllers. The speaker's team is not stated outright. Outline only, no code or schematics; check current capacitor rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202101/05/174808pw4vauaeu88oz2pp.attach/RMUL2021%E6%B1%9F%E8%8B%8F%E5%9C%86%E6%A1%8C%E4%BC%9A%E8%AE%AE%E7%AC%AC%E4%BA%94%E6%9C%9F%E9%97%AE%E7%AD%94%E6%91%98%E5%BD%95.pdf) · [Forum post](https://bbs.robomaster.com/article/7850) · 2 pages · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202101/05/174808pw4vauaeu88oz2pp.attach/RMUL2021%E6%B1%9F%E8%8B%8F%E5%9C%86%E6%A1%8C%E4%BC%9A%E8%AE%AE%E7%AC%AC%E4%BA%94%E6%9C%9F%E9%97%AE%E7%AD%94%E6%91%98%E5%BD%95.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7850) · 2 pages · 2021
 
 ## Key points
 

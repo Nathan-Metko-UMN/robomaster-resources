@@ -1,12 +1,12 @@
 # Changkong Yufeng (NUAA) RM2022 dart system: spring launcher, guided and unguided darts
 
-<!-- source: https://bbs.robomaster.com/article/9124 -->
+<!-- source: https://bbs.robomaster.com/wiki/4571/9124 -->
 <!-- section: mechanical/dart -->
 <!-- about: 2022 NUAA dart system report covering a spring and pulley launcher, automatic loading, guided and unguided darts, electronics, simulation, calibration and costs. -->
 
 Open-source design report from Changkong Yufeng, the team of Nanjing University of Aeronautics and Astronautics, on its 2022 dart launcher and two dart types, built from scratch by two students. It relies on 2022 dart limits (250x150x150 mm, 0.22 kg, no launch speed cap), so check current rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202210/06/115925zk86imv1livu8v0v.attach/2022%E5%8D%97%E4%BA%AC%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%A4%A7%E5%AD%A6%E9%95%BF%E7%A9%BA%E5%BE%A1%E9%A3%8E%E6%88%98%E9%98%9F%E9%A3%9E%E9%95%96%E7%B3%BB%E7%BB%9F%E5%BC%80%E6%BA%90%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3.pdf) · [Forum post](https://bbs.robomaster.com/article/9124) · 49 pages · Changkong Yufeng, Nanjing University of Aeronautics and Astronautics (NUAA) · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202210/06/115925zk86imv1livu8v0v.attach/2022%E5%8D%97%E4%BA%AC%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%A4%A7%E5%AD%A6%E9%95%BF%E7%A9%BA%E5%BE%A1%E9%A3%8E%E6%88%98%E9%98%9F%E9%A3%9E%E9%95%96%E7%B3%BB%E7%BB%9F%E5%BC%80%E6%BA%90%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4571/9124) · 49 pages · Changkong Yufeng, Nanjing University of Aeronautics and Astronautics (NUAA) · 2022
 
 ## Key points
 

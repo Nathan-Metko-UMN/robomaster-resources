@@ -83,7 +83,7 @@
   "cat": "vision/armor-detection",
   "kind": "code",
   "desc": "Finds red and blue light bars by HSV color, pairs them and reads the number by template matching. The write-up explains the code step by step. Still images only; video is a to-do. An older C++ version for Raspberry Pi is linked.",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "lang": "en",
   "license": "MIT",
   "best": true,
@@ -160,6 +160,7 @@
   "team": "FYT (Central South University)",
   "season": 2023,
   "lang": "both",
+  "license": "license not stated",
   "best": true,
   "orig": "Number-Classifier-for-RoboMaster | 一个用于装甲板数字识别的简单卷积神经网络",
   "files": [
@@ -341,7 +342,7 @@
   ],
   "kind": "code",
   "desc": "Python code and weights for a small convolution and attention network that finds five armor plate keypoints, color and number. Trained on synthetic images, aims for 120 Hz on a Jetson Orin Nano, and uses ZeroMQ in place of ROS.",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "season": 2025,
   "lang": "en",
   "license": "Apache-2.0",
@@ -665,6 +666,21 @@
   ]
  },
  {
+  "id": "0e29a392",
+  "title": "2019 finals vision code: SVM armor detection, ranging and power rune (C++)",
+  "url": "https://gitee.com/jiaoboy96/Robomaster",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ with OpenCV 3.4.2 on Windows 10 and Visual Studio 2017. Finds light bars by brightness and color, checks plates with an SVM, then ranges by pinhole model instead of PnP. README lists test videos and armor samples.",
+  "season": 2019,
+  "lang": "zh",
+  "license": "MulanPSL-1.0",
+  "orig": "2019RM视觉相关算法"
+ },
+ {
   "id": "a23dc9fc",
   "title": "3SE VisionMaster2024: YOLOv8-pose training and export code",
   "url": "https://github.com/TTiannaiTT/VisionMaster2024-v1.0",
@@ -759,6 +775,19 @@
   "orig": "RoboMaster装甲板识别实战：从ZIP部署到频闪鲁棒检测"
  },
  {
+  "id": "c7e25366",
+  "title": "Armor light bar detection and box drawing in OpenCV C++",
+  "url": "https://blog.csdn.net/captaindrake/article/details/123835372",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Finds the light bars on an armor plate and draws a rectangle around them that is tuned to stay steady and follow the target. Written in C++ with OpenCV, with detailed code comments. Updated April 2023.",
+  "lang": "zh",
+  "orig": "机甲大师：矩形框选(23/4/23已更新)"
+ },
+ {
   "id": "df07dabf",
   "title": "Armor number classifier: LeNet-5 in PyTorch with ONNX export",
   "url": "https://github.com/douhaoYaz/PyTorch-ArmorNumber-Classify",
@@ -811,6 +840,19 @@
   "season": 2023,
   "lang": "zh",
   "orig": "RM视觉组考核-装甲板识别（Opencv和C++实现)"
+ },
+ {
+  "id": "f8dd8873",
+  "title": "Armor plate detection and ranging with Jetson NX and RealSense (AI Challenge)",
+  "url": "https://blog.csdn.net/weixin_39298885/article/details/120207053",
+  "cat": "vision/armor-detection",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "article",
+  "desc": "Detects armor plates with YOLOv4-tiny on a Jetson NX, uses RealSense depth data to compute the target's 3D position, and sends it to the gimbal through rospy. Links a video demo and the technical plan.",
+  "lang": "zh",
+  "orig": "RoboMasterAI挑战赛-装甲板识别与测距 jetsonNX+realsense"
  },
  {
   "id": "465b98c2",
@@ -889,7 +931,7 @@
    "vision/deployment"
   ],
   "kind": "article",
-  "desc": "Cross-compiles OpenCV-mobile for the CV1800B dual-core RISC-V chip with 64 MB of memory. Uses HSV thresholding, morphology and contour features, with a multithreaded pipeline and dynamic ROI, to target 30 fps.",
+  "desc": "Cross-compiles OpenCV-mobile for the CV1800B dual-core RISC-V chip with 64 MB of memory. Uses HSV thresholding, morphology and contour features. Targets 30 fps with a multithreaded pipeline and capture tuning; dynamic ROI helps with lighting and blur.",
   "lang": "zh",
   "orig": "RoboMaster装甲板识别在Milk-V Duo上的实现与优化"
  },
@@ -1439,7 +1481,7 @@
   "cat": "vision/armor-detection",
   "kind": "code",
   "desc": "Python code for a modified YOLOv5-face model that finds armor plates and also returns light bar positions, which helps pose solving. Includes convert.py, label.py and a runs folder. The five-point armor dataset is in a separate repo.",
-  "team": "GKD (University of Chinese Academy of Sciences)",
+  "team": "GKD (Southwest University)",
   "season": 2023,
   "lang": "en",
   "files": [
@@ -1459,7 +1501,7 @@
   ],
   "kind": "code",
   "desc": "C++ YOLO keypoint detector on an Intel integrated GPU. Finds 4 armor corners, then solves PnP. About 23 ms per frame on an older NUC. Includes model files, camera calibration, and GPU driver, OpenCV and OpenVINO 2024.6 setup.",
-  "team": "GKD (University of Chinese Academy of Sciences)",
+  "team": "GKD (Southwest University)",
   "lang": "zh",
   "orig": "使用GPU加速的自瞄前端，依赖opencl和openvino接口"
  },
@@ -1521,6 +1563,19 @@
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201603/21/222817zvwttdsfwttfsj7o.zip/HSV.zip"
    }
   ]
+ },
+ {
+  "id": "05117523",
+  "title": "IPPE: fast pose from a flat target, with both possible solutions",
+  "url": "https://github.com/tobycollins/IPPE",
+  "cat": "vision/armor-detection",
+  "also": [
+   "papers/vision"
+  ],
+  "kind": "code",
+  "desc": "General method, not RoboMaster-specific. Solves the 3D pose of a flat object from 4 or more points and returns two candidates with errors. README explains why the pose flips and four ways to resolve it. Now part of OpenCV.",
+  "lang": "en",
+  "license": "BSD-3-Clause"
  },
  {
   "id": "693183d9",
@@ -1871,6 +1926,19 @@
   "lang": "en"
  },
  {
+  "id": "576e7e5e",
+  "title": "Python and OpenCV armor plate pose exercise with detailed tuning notes",
+  "url": "https://github.com/zby31over/rm-armor",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "CPU-only assessment answer: light bars, corners, solvePnP, reprojection check. Solves 89 of 104 sampled frames, 34 under 1 px error. Notes cover orange light bars, floor glare and cross-robot mismatches. Adds YOLO auto-label scripts.",
+  "lang": "zh",
+  "orig": "RoboMaster 装甲板视觉考核 · 答卷工程"
+ },
+ {
   "id": "201c7665",
   "title": "Python armor detection and tracking for HuaTeng Vision industrial cameras",
   "url": "https://github.com/sweetorange5/dragon_vsion",
@@ -2063,6 +2131,21 @@
   ]
  },
  {
+  "id": "9a9f71d0",
+  "title": "RM2027 vision tryout solutions: OpenCV armor detection and Nav2 on the RMUL map",
+  "url": "https://github.com/wuruiyuan79-oss/rm",
+  "cat": "vision/armor-detection",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "One recruit's answers to both tryout tracks. A C++17/OpenCV detector pairs light bars, matches the digit 3, runs PnP and predicts 0.1 s ahead. A ROS 2 Humble/Gazebo Classic package runs Nav2 waypoints on the included RMUL2027 3v3 map.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "雲笈 RM2027 视觉组考核（自瞄组 / 导航组）"
+ },
+ {
   "id": "82e0104c",
   "title": "Robot and armor detection in C++ with YOLO, OpenCV DNN and light-bar matching",
   "url": "https://github.com/bret46/RoboMaster-Armor-Detection",
@@ -2114,6 +2197,19 @@
   ]
  },
  {
+  "id": "bf708ab8",
+  "title": "ROS 2 armor plate detection and pose node with model and test video",
+  "url": "https://github.com/ikun582/111",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Small C++ practice project from a team assessment. YOLO ONNX model outputs four corners, then IPPE PnP, reprojection error check, TF transform and EMA smoothing. Includes the model, a test video and Foxglove viewing steps.",
+  "lang": "zh",
+  "orig": "装甲板识别与位姿解算（ROS2）"
+ },
+ {
   "id": "a3478ad8",
   "title": "ROS 2 armor plate detector with light-bar matching and PnP pose (Task 5)",
   "url": "https://github.com/apspsk/Task_05",
@@ -2149,7 +2245,7 @@
    "teams/asia-pacific"
   ],
   "kind": "code",
-  "desc": "Launch files and config for an autonomous robot in CoRE, a Japanese shooting league. ROS 2 Humble. Sister repos hold the panel detector, YOLOX on OpenVINO, ByteTrack, 2D-to-3D boxes and a behavior tree server. Can run from a rosbag.",
+  "desc": "Launch files and config only; the other packages are imported with vcs. ROS 2 Humble setup with a RealSense camera, 2D detector, 2D-to-3D boxes and an optional AprilTag detector. Can run from a rosbag without the robot hardware.",
   "team": "StrayedCats (Japan, CoRE-1)",
   "season": 2024,
   "lang": "en",
@@ -2310,6 +2406,54 @@
   "desc": "C++ detector for Ubuntu 22.04: YOLOv8 finds the rough area, a second step extracts the plate, an MLP reads its number and PnP gives yaw and pitch. Has a Hikvision camera wrapper. ID tracking still makes errors. Repo archived.",
   "lang": "zh",
   "orig": "装甲板检测简单实现，基于YOLOv8(openvino推理)"
+ },
+ {
+  "id": "a886d904",
+  "title": "StrayedCats code for an autonomous robot in Japan's CoRE-1 2024 contest",
+  "url": "https://github.com/strayedcats",
+  "cat": "vision/armor-detection",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "GitHub organization with 21 public repos; the contest is not RoboMaster. Has a ROS 2 plugin-based 2D detector, a panel detector, YOLOX on OpenVINO, 2D-to-3D boxes, a ByteTrack fork, a behavior tree action server and robot bringup.",
+  "team": "StrayedCats (Japan)",
+  "season": 2024,
+  "lang": "other",
+  "files": [
+   {
+    "name": "Robot bringup and configuration",
+    "url": "https://github.com/StrayedCats/CoRE1-2024-main"
+   },
+   {
+    "name": "2D detection node",
+    "url": "https://github.com/StrayedCats/detector2d"
+   },
+   {
+    "name": "Panel detector",
+    "url": "https://github.com/StrayedCats/core1_panel_detector"
+   },
+   {
+    "name": "YOLOX OpenVINO",
+    "url": "https://github.com/StrayedCats/yolox_openvino"
+   },
+   {
+    "name": "2D box to 3D",
+    "url": "https://github.com/StrayedCats/bbox2d_to_3d"
+   },
+   {
+    "name": "ByteTrack ROS 2 fork",
+    "url": "https://github.com/StrayedCats/bytetrack_ros"
+   },
+   {
+    "name": "Behavior tree action server",
+    "url": "https://github.com/StrayedCats/core1_bt_server"
+   },
+   {
+    "name": "Zenn blog (Japanese)",
+    "url": "https://zenn.dev/p/strayed_cats"
+   }
+  ]
  },
  {
   "id": "d7a53df1",
@@ -2567,6 +2711,17 @@
   "orig": "RM-YOLO"
  },
  {
+  "id": "e2e8297e",
+  "title": "YOLOv5-Face modified for four-corner armor plate detection",
+  "url": "https://github.com/Liang-mt/yolov5-face_armor",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "Training, test, detection and export scripts that swap YOLOv5-Face's 5 face landmarks for 4 armor corners and 36 plate classes. Includes label converters, n/s/m/l and MobileNetV3 configs, and a guide to each code change.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "YOLOv5-Face 装甲板四点检测"
+ },
+ {
   "id": "2ffff685",
   "title": "YOLOv5s armor plate detector with a 1,200-image dataset",
   "url": "https://github.com/armaansingla14/Robot-Detection-yolov5",
@@ -2679,6 +2834,26 @@
   "desc": "Adds a lightweight super-resolution distillation module to YOLOv8. Reports 45 FPS at 640x480 and 96% accuracy on a Jetson Xavier NX. Covers a dataset with glare and blur, the loss function, TensorRT and memory tuning.",
   "lang": "zh",
   "orig": "YOLOv8-SRFD视觉检测系统在RoboMaster竞赛中的实战应用"
+ },
+ {
+  "id": "783d227d",
+  "title": "YOLOv8n armor plate detector with tracking and PnP, C++ core and Python binding",
+  "url": "https://github.com/patient-Zero-0/rm-armor-detect",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Detects red and blue plates 1 to 3 with distance and angles. Ships an ONNX model and a TensorRT engine for Tesla T4 only. Reported mAP50 is 0.932, with about 18 fps on an i5 CPU and 193 fps on the T4. Trained on 3,251 RM2025 images.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster 装甲板识别 (rm-armor-detect)",
+  "files": [
+   {
+    "name": "Original images (Kaggle)",
+    "url": "https://www.kaggle.com/datasets/ethan6666a/robomaster"
+   }
+  ]
  },
  {
   "id": "78c3e789",
@@ -3601,7 +3776,7 @@
   ],
   "kind": "code",
   "desc": "YOLOv5 copy plus a script that finds armor plates, checks red or blue, and predicts position with a Kalman filter. Has test clips and Windows setup notes. Model path is hard-coded; the README clone link points to another repo.",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "season": 2023,
   "lang": "en",
   "license": "AGPL-3.0",
@@ -3614,7 +3789,7 @@
   "cat": "vision/armor-detection",
   "kind": "code",
   "desc": "Python experiments from February 2019 for an NVIDIA Jetson: a YOLO demo script with config files and a separate blue color masking folder. Small and undocumented, mainly of historical interest.",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "season": 2019,
   "lang": "en",
   "license": "MIT",
@@ -3630,7 +3805,7 @@
   ],
   "kind": "code",
   "desc": "Small tinygrad network with a ShuffleNetV2 backbone that outputs one object score and one image position directly. Has annotation, training, ONNX export and camera display scripts, plus a model.onnx file. No readme.",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "lang": "en",
   "minor": true,
   "files": [

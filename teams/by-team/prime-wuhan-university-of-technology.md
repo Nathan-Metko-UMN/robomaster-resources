@@ -28,7 +28,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [WUT PRIME team training plans for control, mechanical and vision members](https://github.com/nuitar/robomaster-prime-site) | website | MkDocs source with training plans by intake year. The control plan covers C, STM32, PID and Kalman filters, with video links. The vision plan covers Linux, C++, OpenCV, industrial cameras, armor detection and PnP. | PRIME (Wuhan University of Technology) | [GitHub](https://github.com/nuitar/robomaster-prime-site/blob/main/docs/tutorial/23%E7%BA%A7/%E7%AE%97%E6%B3%95/%E5%A4%A7%E7%BA%B2.md) · [GitHub 2](https://github.com/nuitar/robomaster-prime-site/blob/main/docs/tutorial/22%E7%BA%A7/%E7%94%B5%E6%8E%A7%E7%BB%84.md) |
+| [WUT PRIME team training plans for control, mechanical and vision members](https://github.com/nuitar/robomaster-prime-site) | website | MkDocs source with training plans by intake year. The control plan covers C, STM32, PID and Kalman filters, with video links. The vision plan covers Linux, C++, OpenCV, industrial cameras, armor detection and PnP. | PRIME (Wuhan University of Technology) | [Vision group summer course outline (2023 intake)](https://github.com/nuitar/robomaster-prime-site/blob/main/docs/tutorial/23%E7%BA%A7/%E7%AE%97%E6%B3%95/%E5%A4%A7%E7%BA%B2.md) · [Control group training plan (2022 and 2021 intakes)](https://github.com/nuitar/robomaster-prime-site/blob/main/docs/tutorial/22%E7%BA%A7/%E7%94%B5%E6%8E%A7%E7%BB%84.md) |
 
 ## Teams
 

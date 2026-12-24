@@ -1,12 +1,12 @@
 # DJI RoboMaster RL35 Red Dot Laser: user manual v1.0 (June 2020)
 
-<!-- source: https://bbs.robomaster.com/article/811035 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811035 -->
 <!-- section: parts/referee-parts -->
 <!-- about: DJI manual for the RL35 red aiming laser: 5 V wiring, 16 x 30 mm mounting pattern, pitch adjustment, specifications and Class IIIB safety warnings. -->
 
 DJI's short manual for the RL35, a red laser that mounts on a robot (for example on the referee system's speed-measuring module) as an aiming aid. It dates from June 2020, so check the current season's rules on lasers before using it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/60520b88844e4bb58d82f1a34170b5ab1760868251029/RoboMaster%20RL35%20%E7%BA%A2%E7%82%B9%E6%BF%80%E5%85%89%E5%99%A8%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%EF%BC%88%E4%B8%AD%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/811035) · 6 pages · DJI RoboMaster · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/60520b88844e4bb58d82f1a34170b5ab1760868251029/RoboMaster%20RL35%20%E7%BA%A2%E7%82%B9%E6%BF%80%E5%85%89%E5%99%A8%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%EF%BC%88%E4%B8%AD%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811035) · 6 pages · DJI RoboMaster · 2020
 
 ## Key points
 

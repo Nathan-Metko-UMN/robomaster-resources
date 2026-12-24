@@ -1,12 +1,12 @@
 # Qingflow user manual: how teams handle event paperwork at RoboMaster competitions
 
-<!-- source: https://bbs.robomaster.com/article/2153126 -->
+<!-- source: https://bbs.robomaster.com/wiki/103459077/2153126 -->
 <!-- section: rules/announcements -->
 <!-- about: How teams use the Qingflow system for inspection booking, sign-offs, results, appeals and referee system requests. -->
 
 A 9-page manual, apparently from the RoboMaster organizing committee, on Qingflow, the web and WeChat form system teams use for event procedures. It uses the University League (RMUL) as its example. The file is dated 2026-11-18, but no season is stated.
 
-[Chinese PDF](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E8%BD%BB%E6%B5%81%E5%8F%82%E8%B5%9B%E9%98%9F%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.pdf) · [Forum post](https://bbs.robomaster.com/article/2153126) · 9 pages
+[Chinese PDF](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E8%BD%BB%E6%B5%81%E5%8F%82%E8%B5%9B%E9%98%9F%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.pdf) · [Forum post](https://bbs.robomaster.com/wiki/103459077/2153126) · 9 pages
 
 ## Key points
 

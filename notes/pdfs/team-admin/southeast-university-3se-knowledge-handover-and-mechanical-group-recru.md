@@ -1,12 +1,12 @@
 # Southeast University 3SE: knowledge handover and mechanical group recruiting and training (RMUL 2022)
 
-<!-- source: https://bbs.robomaster.com/article/8878 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/8878 -->
 <!-- section: team-admin/knowledge -->
 <!-- about: Slides from Southeast University's 3SE on passing a team on between seasons and on interviewing, training and tasking new mechanical members. -->
 
 Two slide decks in one PDF from Southeast University's team 3SE, given at the RMUL 2022 Jiangsu regional exchange. The first covers handing a team over between seasons; the second covers interviewing, training and tasking new mechanical members. Slides are brief, with little detail behind each point.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/23/215613sfwbpufdyf6u9jfu.attach/%E7%AC%AC%E4%B8%80%E6%9C%9F%20%E4%B8%9C%E5%8D%97%E5%A4%A7%E5%AD%A63SE%E6%88%98%E9%98%9F%E5%88%86%E4%BA%AB.pdf) · [Forum post](https://bbs.robomaster.com/article/8878) · 47 pages · 3SE, Southeast University · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/23/215613sfwbpufdyf6u9jfu.attach/%E7%AC%AC%E4%B8%80%E6%9C%9F%20%E4%B8%9C%E5%8D%97%E5%A4%A7%E5%AD%A63SE%E6%88%98%E9%98%9F%E5%88%86%E4%BA%AB.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/8878) · 47 pages · 3SE, Southeast University · 2022
 
 ## Key points
 

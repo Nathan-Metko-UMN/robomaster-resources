@@ -1,12 +1,12 @@
 # DJI RoboMaster Referee System RFID Interaction Module FI01 User Guide (V1.0, Feb 2018)
 
-<!-- source: https://bbs.robomaster.com/article/811837 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811837 -->
 <!-- section: parts/referee-parts -->
 <!-- about: DJI guide to the FI01 RFID module: wiring, chassis mounting, metal clearance, LED status codes and basic specifications. -->
 
 DJI's short user guide for the FI01, the chassis-mounted referee system module that reads and writes field IC cards. It is version 1.0 from February 2018, so check the current season's rules and referee system manual before relying on it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ff145b8481a44b45ab42d6845c075ee81758944312877/RoboMaster%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E5%9C%BA%E5%9C%B0%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%9D%97FI01%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/811837) · 6 pages · DJI RoboMaster (official) · 2018
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ff145b8481a44b45ab42d6845c075ee81758944312877/RoboMaster%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E5%9C%BA%E5%9C%B0%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%9D%97FI01%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811837) · 6 pages · DJI RoboMaster (official) · 2018
 
 ## Key points
 

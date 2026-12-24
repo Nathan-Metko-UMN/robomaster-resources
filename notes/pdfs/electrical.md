@@ -52,6 +52,7 @@
 
 ## Controller boards
 
+- [BIT DreamChaser RM2025: balancing infantry chassis controller board, schematic, layout and BOM](electrical/bit-dreamchaser-rm2025-balancing-infantry-chassis-controller-board-sch.md): Schematics, PCB view and parts list of an STM32G473 board with BMI088, three CAN buses and a separate 5 V output for a balancing infantry chassis.
 - [Damiao DM-MC-Board02 (STM32H723) controller board manual V1.0, 2024](electrical/damiao-dm-mc-board02-stm32h723-controller-board-manual-v1-0-2024.md): Manual for Damiao's STM32H723 controller board with three CAN FD buses, two RS485 ports, a BMI088 IMU, switched XT30 outputs and a full pin map.
 - [Damiao DM-MC-Board02 (STM32H723) controller board manual, V1.1](electrical/damiao-dm-mc-board02-stm32h723-controller-board-manual-v1-1.md): Vendor manual for Damiao's STM32H723 robot controller board, with specs, power limits and connector pinouts.
 - [DJI RoboMaster Development Board OLED User Guide, V1.2 (June 2018)](electrical/dji-robomaster-development-board-oled-user-guide-v1-2-june-2018.md): Official 2018 DJI guide, with an English section, to the OLED and 5-way button module for Type A and B boards: pinout, dimensions and button voltages.

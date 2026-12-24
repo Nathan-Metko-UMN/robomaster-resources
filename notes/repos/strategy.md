@@ -11,7 +11,7 @@
 
 ## Match strategy
 
-- [rm_simulator: 2D RMUL 2026 3v3 match simulator, T-DT (Northeastern University, China)](t-dt-algorithm-2026-rm-simulator.md): 2D Pygame simulator from T-DT for trying RMUL 2026 3v3 tactics, single-player or over LAN, with robot stats and rules editable in a YAML file.
+- [rm_simulator: 2D RMUL 2026 3v3 match simulator, TDT (Northeastern University, China)](t-dt-algorithm-2026-rm-simulator.md): 2D Pygame simulator from T-DT for trying RMUL 2026 3v3 tactics, single-player or over LAN, with robot stats and rules editable in a YAML file.
 
 ## Match reviews
 

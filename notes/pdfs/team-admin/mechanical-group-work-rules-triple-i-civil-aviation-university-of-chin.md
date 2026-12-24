@@ -1,12 +1,12 @@
 # Mechanical Group Work Rules, Triple i (Civil Aviation University of China), Nov 2025
 
-<!-- source: https://bbs.robomaster.com/article/997969 -->
+<!-- source: https://bbs.robomaster.com/wiki/24969388/997969 -->
 <!-- section: team-admin/project-management -->
 <!-- about: Short work rules for a mechanical group: shift logs, reports on delays, drawing changes and repairs, weekly reviews, and the group lead's duties. -->
 
 A 3-page internal process note from Triple i, the Civil Aviation University of China team, dated 2025-11-27. It sets out how mechanical group members report work, log problems and hand over tasks, and what the mechanical group lead is responsible for.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8573db964e3747758e8333015820bc701764226011860/1_%E6%9C%BA%E6%A2%B0%E7%BB%84%E5%B7%A5%E4%BD%9C%E8%A7%84%E8%8C%83.pdf) · [Forum post](https://bbs.robomaster.com/article/997969) · 3 pages · Triple i, Civil Aviation University of China · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8573db964e3747758e8333015820bc701764226011860/1_%E6%9C%BA%E6%A2%B0%E7%BB%84%E5%B7%A5%E4%BD%9C%E8%A7%84%E8%8C%83.pdf) · [Forum post](https://bbs.robomaster.com/wiki/24969388/997969) · 3 pages · Triple i, Civil Aviation University of China · 2026
 
 ## Key points
 

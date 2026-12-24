@@ -6,7 +6,7 @@
 
 C++ node for ROS 2 Humble that aligns a live registered point cloud to a prior map with small_gicp and publishes the map-to-odom correction. The prior map can come from Point-LIO or similar tools.
 
-[Repository](https://github.com/SMBU-PolarBear-Robotics-Team/small_gicp_relocalization) · C++ · Polar bear (Shenzhen MSU-BIT University) · license: Apache-2.0 · last change 2026-12-21
+[Repository](https://github.com/SMBU-PolarBear-Robotics-Team/small_gicp_relocalization) · C++ · Polar bear (Shenzhen MSU-BIT University) · license: Apache-2.0 · last change 2026-12-21 · **[Code tour](../code-tours/smbu-polarbear-robotics-team-small-gicp-relocalization.md)**
 
 ## Known problems and fixes
 

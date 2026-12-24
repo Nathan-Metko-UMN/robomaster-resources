@@ -6,7 +6,7 @@
 
 Python pipeline that trains a YOLO11n-pose model to find armor plates in 14 classes and locate their four corners for PnP pose solving in auto-aim. It covers data preparation, augmentation, training and export. The README also lists trained weights and a 16,753-image raw dataset.
 
-[Repository](https://github.com/alectimison-maker/Yolo_RM) · Python · 2026 · license: not stated · last change 2026-03-15 · **[Code tour](../code-tours/alectimison-maker-yolo-rm.md)**
+[Repository](https://github.com/alectimison-maker/Yolo_RM) · Python · 2026 · license: license not stated · last change 2026-03-15 · **[Code tour](../code-tours/alectimison-maker-yolo-rm.md)**
 
 ## What you need
 

@@ -1,12 +1,12 @@
 # DJI RoboMaster M2006 P36 brushless gearmotor user manual, v1.0 (March 2019)
 
-<!-- source: https://bbs.robomaster.com/article/809956 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809956 -->
 <!-- section: parts/motors -->
 <!-- about: Official DJI manual for the M2006 P36 gearmotor: mounting dimensions, C610 wiring, load curves, rated performance and motor constants. -->
 
 DJI's official 10-page manual for the M2006 P36, a small 36:1 brushless gearmotor with a built-in position sensor, normally paired with the C610 ESC. It covers mounting dimensions, wiring, load curves and motor constants. Version 1.0, dated March 2019.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9d603c401183455eb7891344d83c2a101760806490524/RM%20M2006%20P36%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E5%87%8F%E9%80%9F%E7%94%B5%E6%9C%BA%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/809956) · 10 pages · DJI RoboMaster (manufacturer)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9d603c401183455eb7891344d83c2a101760806490524/RM%20M2006%20P36%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E5%87%8F%E9%80%9F%E7%94%B5%E6%9C%BA%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809956) · 10 pages · DJI RoboMaster (manufacturer)
 
 ## Key points
 

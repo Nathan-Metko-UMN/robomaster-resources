@@ -1,12 +1,12 @@
 # RoboBraver (UESTC Zhongshan) 2025 Season Plan: Robot Priorities and Opening Tactics
 
-<!-- source: https://bbs.robomaster.com/article/814308 -->
+<!-- source: https://bbs.robomaster.com/wiki/91166/814308 -->
 <!-- section: team-admin/season-plans -->
 <!-- about: RoboBraver's 2025 season plan setting requirements for each robot from expected match tactics, with an opening attack plan for the new map. -->
 
 Personal 2025 season plan (V1.1) from project management at RoboBraver, written by someone who drove a swerve infantry the season before. It sets robot requirements from expected match tactics on the new RMUC map. It is opinion without test data, and later rule changes may date it.
 
-[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/fca1d086b6d44e94ae8a05cd374c52fe1760764673059/RoboBraver2025%E8%B5%9B%E5%AD%A3%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E4%B8%AA%E4%BA%BA%E8%B5%9B%E5%AD%A3%E8%A7%84%E5%88%92.docx) · [Forum post](https://bbs.robomaster.com/article/814308) · RoboBraver, University of Electronic Science and Technology of China, Zhongshan Institute · 2025
+[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/fca1d086b6d44e94ae8a05cd374c52fe1760764673059/RoboBraver2025%E8%B5%9B%E5%AD%A3%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E4%B8%AA%E4%BA%BA%E8%B5%9B%E5%AD%A3%E8%A7%84%E5%88%92.docx) · [Forum post](https://bbs.robomaster.com/wiki/91166/814308) · RoboBraver, University of Electronic Science and Technology of China, Zhongshan Institute · 2025
 
 ## Key points
 

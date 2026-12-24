@@ -4,7 +4,7 @@
 <!-- section: embedded/drivers -->
 <!-- about: LibXR C++ module from Qingdao University that parses DR16 receiver DBUS data into chassis, gimbal and fire commands, with key, switch and mouse events. -->
 
-A single-header C++ module from QDU RoboMaster (Qingdao University) that reads DBUS frames from a DR16 receiver over UART and turns them into chassis, gimbal and fire commands for the team's CMD module. It is built on LibXR and also publishes key, switch and mouse events.
+A single-header C++ module from WEILAI (Qingdao University) that reads DBUS frames from a DR16 receiver over UART and turns them into chassis, gimbal and fire commands for the team's CMD module. It is built on LibXR and also publishes key, switch and mouse events.
 
 [Repository](https://github.com/QDU-Robomaster/DR16) · C++ · WEILAI (Qingdao University) · license: Apache-2.0 · last change 2026-12-24
 

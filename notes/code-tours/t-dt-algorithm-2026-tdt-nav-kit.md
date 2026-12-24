@@ -6,7 +6,7 @@
 
 C++ planning library for 2D grid maps, written for the T-DT sentry. It finds a path, simplifies it and smooths it into a curve. It runs on a Linux PC (README: Ubuntu 22.04) without ROS. The algorithms and an OpenCV demo are there; localization, path following and robot communication are not.
 
-[Repository](https://github.com/T-DT-Algorithm-2026/tdt-nav-kit) · TDT (Northeastern University) · 2026 · license: MIT · commit `b85e90d` of 2026-12-04 · [README notes](../repos/t-dt-algorithm-2026-tdt-nav-kit.md)
+[Repository](https://github.com/T-DT-Algorithm-2026/tdt-nav-kit) · TDT (Northeastern University, China) · 2026 · license: MIT · commit `b85e90d` of 2026-12-04 · [README notes](../repos/t-dt-algorithm-2026-tdt-nav-kit.md)
 
 ## How it runs
 

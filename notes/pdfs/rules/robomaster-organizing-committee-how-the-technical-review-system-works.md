@@ -1,12 +1,12 @@
 # RoboMaster Organizing Committee: How the Technical Review System Works (RMU 2023 Salon 06)
 
-<!-- source: https://bbs.robomaster.com/article/9292 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/9292 -->
 <!-- section: rules/tech-review -->
 <!-- about: Organizer slides from March 2023 on why RoboMaster technical reviews exist, how reports relate to coins and results, and how to write a better season plan. -->
 
 Slides from a March 2023 course salon by the RoboMaster Organizing Committee, explaining why technical reviews exist, how reports are judged and how they relate to coins. Written for the 2023 season; review items and coin rules may have changed since.
 
-[Chinese PDF](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2023/%E8%A7%A3%E8%AF%BB%E6%8A%80%E6%9C%AF%E8%AF%84%E5%AE%A1%E4%BD%93%E7%B3%BBPPT.pdf) · [Forum post](https://bbs.robomaster.com/article/9292) · 38 pages · RoboMaster Organizing Committee (DJI) · 2023
+[Chinese PDF](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2023/%E8%A7%A3%E8%AF%BB%E6%8A%80%E6%9C%AF%E8%AF%84%E5%AE%A1%E4%BD%93%E7%B3%BBPPT.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/9292) · 38 pages · RoboMaster Organizing Committee (DJI) · 2023
 
 ## Key points
 

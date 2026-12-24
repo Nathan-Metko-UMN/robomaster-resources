@@ -1,12 +1,12 @@
 # Hardware wiring standard, Tiangong University (Triple i), 2026 season
 
-<!-- source: https://bbs.robomaster.com/article/931709 -->
+<!-- source: https://bbs.robomaster.com/wiki/24969388/931709 -->
 <!-- section: electrical/wiring -->
 <!-- about: Short team wiring standard with wire gauges, XT connector rules, soldering steps, cable routing by robot section and referee system hookup. -->
 
 An 11-page internal wiring standard from Tiangong University's RoboMaster team, dated November 2025. It covers wire and connector choice, soldering, routing on each part of the robot, and referee system hookup. For referee parts it defers to the official manuals of the current season.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6bb6435aee53452fa707ebe890e14aa91764219740723/%E7%A1%AC%E4%BB%B6%E5%B8%83%E7%BA%BF%E8%A7%84%E8%8C%83%E6%96%87%E6%A1%A3.pdf) · [Forum post](https://bbs.robomaster.com/article/931709) · 11 pages · Triple i, Tiangong University · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6bb6435aee53452fa707ebe890e14aa91764219740723/%E7%A1%AC%E4%BB%B6%E5%B8%83%E7%BA%BF%E8%A7%84%E8%8C%83%E6%96%87%E6%A1%A3.pdf) · [Forum post](https://bbs.robomaster.com/wiki/24969388/931709) · 11 pages · Triple i, Tiangong University · 2026
 
 ## Key points
 

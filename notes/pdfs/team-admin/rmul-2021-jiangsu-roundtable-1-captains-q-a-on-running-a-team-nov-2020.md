@@ -1,12 +1,12 @@
 # RMUL 2021 Jiangsu roundtable 1: captains' Q&A on running a team (Nov 2020)
 
-<!-- source: https://bbs.robomaster.com/article/7651 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7651 -->
 <!-- section: team-admin/project-management -->
 <!-- about: Short Q&A from a 2020 Jiangsu captains' roundtable on team roles, work hours, training tiers, motivation and lab discipline. -->
 
 Two-page Q&A excerpt from the first roundtable for the Jiangsu region of the 2021 University League, dated 2020-11-23. Invited guests share experience and answer questions on roles, training, motivation and discipline. It has no technical content and does not depend on that season's rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202012/23/183438heu65l6l1d9zdh5h.attach/RMUL2021%E6%B1%9F%E8%8B%8F%E5%9C%86%E6%A1%8C%E4%BC%9A%E8%AE%AE%E7%AC%AC%E4%B8%80%E6%9C%9F%E9%97%AE%E7%AD%94%E6%91%98%E5%BD%95.pdf) · [Forum post](https://bbs.robomaster.com/article/7651) · 2 pages · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202012/23/183438heu65l6l1d9zdh5h.attach/RMUL2021%E6%B1%9F%E8%8B%8F%E5%9C%86%E6%A1%8C%E4%BC%9A%E8%AE%AE%E7%AC%AC%E4%B8%80%E6%9C%9F%E9%97%AE%E7%AD%94%E6%91%98%E5%BD%95.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7651) · 2 pages · 2021
 
 ## Key points
 

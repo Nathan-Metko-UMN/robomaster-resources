@@ -1,12 +1,12 @@
 # SJTU RM2023 mechanical onboarding assignment: illustrated CAD part guide
 
-<!-- source: https://bbs.robomaster.com/article/9486 -->
+<!-- source: https://bbs.robomaster.com/wiki/4571/9486 -->
 <!-- section: team-admin/training -->
 <!-- about: Step-by-step illustrated SolidWorks assignment that SJTU used to train new mechanical members in laser-cut parts, 3D prints and assembly. -->
 
 A 33-page picture guide from Shanghai Jiao Tong University's RoboMaster team for its RM2023 mechanical onboarding assignment. New members model standard, laser-cut and 3D-printed parts in SolidWorks, then assemble them into what appears to be a small model of the base with an opening mechanism.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/22/175235fn3auwpz8aqpipmu.attach/%E4%BD%9C%E4%B8%9A%E9%93%BE%E9%9B%B6%E4%BB%B6%E5%9B%BE%E7%A4%BA.pdf) · [Forum post](https://bbs.robomaster.com/article/9486) · 33 pages · Shanghai Jiao Tong University · 2023
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/22/175235fn3auwpz8aqpipmu.attach/%E4%BD%9C%E4%B8%9A%E9%93%BE%E9%9B%B6%E4%BB%B6%E5%9B%BE%E7%A4%BA.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4571/9486) · 33 pages · Shanghai Jiao Tong University · 2023
 
 ## Key points
 

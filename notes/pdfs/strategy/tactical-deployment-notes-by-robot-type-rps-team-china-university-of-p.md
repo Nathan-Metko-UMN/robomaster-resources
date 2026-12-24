@@ -23,4 +23,4 @@ A short tactics summary by the RPS (RoboPioneers) team of China University of Pe
 - Infantry: radar shows where an enemy hero is lobbing, so a serial-leg infantry can ramp jump or take the tunnel to disrupt it. Its UI shows supercapacitor charge, an auto-aim box that turns yellow on a target, and real projectiles left (about 800 loaded minus shots fired), so operators do not overbuy.
 - Engineer: a light structure that fits through the tunnel shortens the time to the first ore exchange, so early income arrives sooner. A custom controller is used for exchange speed, accuracy and stability.
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

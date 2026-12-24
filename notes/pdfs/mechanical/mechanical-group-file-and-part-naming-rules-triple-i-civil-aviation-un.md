@@ -1,12 +1,12 @@
 # Mechanical group file and part naming rules, Triple i (Civil Aviation University of China), 2025
 
-<!-- source: https://bbs.robomaster.com/article/997969 -->
+<!-- source: https://bbs.robomaster.com/wiki/24969388/997969 -->
 <!-- section: mechanical/design-skills -->
 <!-- about: Short CAD rule sheet covering three-field part names, assembly folder structure, sub-assembly splitting and backups before edits. -->
 
 A 4-page internal rule sheet from the Triple i team at Civil Aviation University of China, dated 2025-11-27. It sets how the mechanical group names CAD parts, sorts assembly folders and backs up files.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ba1c3cd015e04d8d82082d363c1b925f1764226032093/%E6%9C%BA%E6%A2%B0%E7%BB%84%E6%96%87%E4%BB%B6%E5%8F%8A%E5%85%B6%E9%9B%B6%E4%BB%B6%E5%91%BD%E5%90%8D%E8%A7%84%E8%8C%83.pdf) · [Forum post](https://bbs.robomaster.com/article/997969) · 4 pages · Triple i, Civil Aviation University of China · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ba1c3cd015e04d8d82082d363c1b925f1764226032093/%E6%9C%BA%E6%A2%B0%E7%BB%84%E6%96%87%E4%BB%B6%E5%8F%8A%E5%85%B6%E9%9B%B6%E4%BB%B6%E5%91%BD%E5%90%8D%E8%A7%84%E8%8C%83.pdf) · [Forum post](https://bbs.robomaster.com/wiki/24969388/997969) · 4 pages · Triple i, Civil Aviation University of China · 2026
 
 ## Key points
 

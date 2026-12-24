@@ -1,12 +1,12 @@
 # DJI RoboMaster Referee System FAQ V2.0 (March 2024): fault symptoms and fixes
 
-<!-- source: https://bbs.robomaster.com/article/555609 -->
+<!-- source: https://bbs.robomaster.com/wiki/8337157/555609 -->
 <!-- section: rules/referee-system -->
 <!-- about: Official DJI FAQ that matches referee system light codes and faults to causes and fixes, module by module, with a video link channel table. -->
 
 DJI's official troubleshooting list for referee system modules, V2.0 dated 2024-03-13, also handed out with the RMUL 2025 self-inspection guide. It predates later seasons, so check light codes, video link channels and rule limits against the current manuals.
 
-[Chinese PDF](https://bbs-web-static.robomaster.com/bbs-prod/2dc65035885248c79c2f71f40d958926/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%20FAQ%20V2.0%EF%BC%8820240313%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/555609) · 17 pages · DJI RoboMaster (organizer) · 2024
+[Chinese PDF](https://bbs-web-static.robomaster.com/bbs-prod/2dc65035885248c79c2f71f40d958926/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%20FAQ%20V2.0%EF%BC%8820240313%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/8337157/555609) · 17 pages · DJI RoboMaster (organizer) · 2024
 
 ## Key points
 

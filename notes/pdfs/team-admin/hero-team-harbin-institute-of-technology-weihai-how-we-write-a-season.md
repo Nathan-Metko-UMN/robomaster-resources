@@ -1,12 +1,12 @@
 # HERO team (Harbin Institute of Technology, Weihai): how we write a season plan, RMU 2024 talk
 
-<!-- source: https://bbs.robomaster.com/article/9598 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/9598 -->
 <!-- section: team-admin/season-plans -->
 <!-- about: Short slides on how the HERO team sets season goals, ranks infantry work, organizes groups and controls spending, with admitted mistakes. -->
 
 21 slides from the HERO team at Harbin Institute of Technology, Weihai, dated December 2023, for an RMU 2024 roundtable on season plans. They cover goals, project analysis, team structure and budget control. The text is brief, and the rule reasoning applies to the 2024 season.
 
-[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%EF%BC%88%E5%A8%81%E6%B5%B7%EF%BC%89.pptx) · [Forum post](https://bbs.robomaster.com/article/9598) · 21 slides · HERO, Harbin Institute of Technology (Weihai) · 2024
+[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%EF%BC%88%E5%A8%81%E6%B5%B7%EF%BC%89.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/9598) · 21 slides · HERO, Harbin Institute of Technology (Weihai) · 2024
 
 ## Key points
 

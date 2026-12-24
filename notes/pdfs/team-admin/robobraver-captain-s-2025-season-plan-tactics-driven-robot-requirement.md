@@ -1,12 +1,12 @@
 # RoboBraver captain's 2025 season plan: tactics-driven robot requirements
 
-<!-- source: https://bbs.robomaster.com/article/814308 -->
+<!-- source: https://bbs.robomaster.com/wiki/91166/814308 -->
 <!-- section: team-admin/season-plans -->
 <!-- about: A team captain's 2025 RMUC plan that turns map and rule changes into requirements for each robot type and match phase. -->
 
 Version 1.0 of the RoboBraver captain's personal plan for the 2025 RMUC season. It derives robot requirements from the new map and rules, and complements the project manager's plan. It is a pre-season prediction with no test data, and later seasons may have changed the rules it relies on.
 
-[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/785a347b21314e238ada8d73dc2529d71760764667731/RoboBraver2025%E8%B5%9B%E5%AD%A3%E9%98%9F%E9%95%BF%E4%B8%AA%E4%BA%BA%E8%B5%9B%E5%AD%A3%E8%A7%84%E5%88%92.docx) · [Forum post](https://bbs.robomaster.com/article/814308) · RoboBraver, University of Electronic Science and Technology of China, Zhongshan Institute · 2025
+[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/785a347b21314e238ada8d73dc2529d71760764667731/RoboBraver2025%E8%B5%9B%E5%AD%A3%E9%98%9F%E9%95%BF%E4%B8%AA%E4%BA%BA%E8%B5%9B%E5%AD%A3%E8%A7%84%E5%88%92.docx) · [Forum post](https://bbs.robomaster.com/wiki/91166/814308) · RoboBraver, University of Electronic Science and Technology of China, Zhongshan Institute · 2025
 
 ## Key points
 

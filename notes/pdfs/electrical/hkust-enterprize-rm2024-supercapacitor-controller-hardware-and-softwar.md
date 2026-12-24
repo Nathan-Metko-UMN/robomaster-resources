@@ -1,12 +1,12 @@
 # HKUST ENTERPRIZE RM2024 supercapacitor controller: hardware and software report (V1.1)
 
-<!-- source: https://bbs.robomaster.com/article/54127 -->
+<!-- source: https://bbs.robomaster.com/wiki/4580/54127 -->
 <!-- section: electrical/supercapacitors -->
 <!-- about: HKUST ENTERPRIZE's RM2024 report on a compact bidirectional buck-boost supercapacitor controller, covering circuit design, parts, firmware, control loops and fault protection. -->
 
 Open-source design report from HKUST team ENTERPRIZE for the digital bidirectional supercapacitor controller on its RM2024 infantry and hero robots. It doubles as a tutorial for new members and builds on the team's RM2023 release. Check power and supercapacitor rules against the current season.
 
-[Chinese PDF](https://bbs-web-static.robomaster.com/bbs-prod/f694ab72149a4f6fa2279accd2b49044/RM2024-SuperCap-%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A-V1.1.pdf) · [Forum post](https://bbs.robomaster.com/article/54127) · 48 pages · ENTERPRIZE, Hong Kong University of Science and Technology · 2024
+[Chinese PDF](https://bbs-web-static.robomaster.com/bbs-prod/f694ab72149a4f6fa2279accd2b49044/RM2024-SuperCap-%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A-V1.1.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4580/54127) · 48 pages · ENTERPRIZE, Hong Kong University of Science and Technology · 2024
 
 ## Key points
 

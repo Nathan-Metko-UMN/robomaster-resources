@@ -1,12 +1,12 @@
 # Mechanical Group Trainee Training and Assessment, Civil Aviation University of China, 2025
 
-<!-- source: https://bbs.robomaster.com/article/997969 -->
+<!-- source: https://bbs.robomaster.com/wiki/24969388/997969 -->
 <!-- section: team-admin/training -->
 <!-- about: Short procedure for selecting, training and grading mechanical group trainees, with stage order, test formats and score weights. -->
 
 A 4-page internal procedure from the ITL (Triple i) team at Civil Aviation University of China. It sets out how mechanical group applicants are tested, trained, graded and picked as full members. The title says 2025 and the file is dated 2025-11-27.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/67f944f0ec3841c68104343c77e0580e1764226100376/2025%E5%B9%B4%E4%B8%AD%E5%9B%BD%E6%B0%91%E8%88%AA%E5%A4%A7%E5%AD%A6ITL%E6%88%98%E9%98%9F%E6%9C%BA%E6%A2%B0%E7%BB%84%E9%A2%84%E5%A4%87%E9%98%9F%E5%91%98%E5%9F%B9%E8%AE%AD%E5%8F%8A%E5%85%B6%E8%80%83%E6%A0%B8%E6%96%B9%E6%B3%95.pdf) · [Forum post](https://bbs.robomaster.com/article/997969) · 4 pages · ITL (Triple i), Civil Aviation University of China
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/67f944f0ec3841c68104343c77e0580e1764226100376/2025%E5%B9%B4%E4%B8%AD%E5%9B%BD%E6%B0%91%E8%88%AA%E5%A4%A7%E5%AD%A6ITL%E6%88%98%E9%98%9F%E6%9C%BA%E6%A2%B0%E7%BB%84%E9%A2%84%E5%A4%87%E9%98%9F%E5%91%98%E5%9F%B9%E8%AE%AD%E5%8F%8A%E5%85%B6%E8%80%83%E6%A0%B8%E6%96%B9%E6%B3%95.pdf) · [Forum post](https://bbs.robomaster.com/wiki/24969388/997969) · 4 pages · ITL (Triple i), Civil Aviation University of China
 
 ## Key points
 

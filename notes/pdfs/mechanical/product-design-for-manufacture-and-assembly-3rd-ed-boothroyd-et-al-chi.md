@@ -1,12 +1,12 @@
 # Product Design for Manufacture and Assembly, 3rd ed. (Boothroyd et al.), Chinese edition
 
-<!-- source: https://bbs.robomaster.com/article/9619 -->
+<!-- source: https://bbs.robomaster.com/wiki/4571/9619 -->
 <!-- section: mechanical/design-skills -->
 <!-- about: Chinese edition of a standard textbook on designing parts that are cheap to make and quick to assemble, with time data, wiring and circuit board chapters. -->
 
 Chinese translation of an engineering textbook, shared on the RoboMaster forum in February 2024. It is not about robots. English readers should get the original English edition. Based on PDF pages 3-269 of 603, partly shortened; later chapters cover machining, molding, sheet metal, casting and forging.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202402/29/152048scypiy8kcyjnpqqk.attach/%E9%9D%A2%E5%90%91%E5%88%B6%E9%80%A0%E5%8F%8A%E8%A3%85%E9%85%8D%E7%9A%84%E4%BA%A7%E5%93%81%E8%AE%BE%E8%AE%A1.pdf) · [Forum post](https://bbs.robomaster.com/article/9619) · 603 pages
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202402/29/152048scypiy8kcyjnpqqk.attach/%E9%9D%A2%E5%90%91%E5%88%B6%E9%80%A0%E5%8F%8A%E8%A3%85%E9%85%8D%E7%9A%84%E4%BA%A7%E5%93%81%E8%AE%BE%E8%AE%A1.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4571/9619) · 603 pages
 
 ## Key points
 

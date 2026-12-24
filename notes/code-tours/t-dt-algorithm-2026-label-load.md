@@ -6,7 +6,7 @@
 
 Flutter desktop app for Ubuntu 22.04+ that draws YOLO-format labels and pre-labels images with YOLOv8 ONNX models on CPU or CUDA. Version 1.0.6, with CI, tests and DEB packaging. The Dart source was not shown for this tour, so Dart notes rest on file names and the README.
 
-[Repository](https://github.com/T-DT-Algorithm-2026/label-load) · TDT (Northeastern University) · 2026 · license: MIT · commit `d8c133b` of 2026-02-04
+[Repository](https://github.com/T-DT-Algorithm-2026/label-load) · TDT (Northeastern University, China) · 2026 · license: MIT · commit `d8c133b` of 2026-02-04
 
 ## How it runs
 

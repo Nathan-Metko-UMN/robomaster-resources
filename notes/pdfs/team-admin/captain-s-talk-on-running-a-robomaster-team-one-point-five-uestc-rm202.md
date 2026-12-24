@@ -1,12 +1,12 @@
 # Captain's talk on running a RoboMaster team, One Point Five (UESTC), RM2020 livestream 7
 
-<!-- source: https://bbs.robomaster.com/article/7045 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7045 -->
 <!-- section: team-admin/project-management -->
 <!-- about: Slides by the UESTC team captain on recruiting, training, attendance, meetings, reviews and finance, plus robot priorities and advice for new teams. -->
 
 Slides from an official RM2020 livestream (February 2020) by the captain of One Point Five, University of Electronic Science and Technology of China. Covers team policies, robot priorities and advice for new teams. Bullet points only; the robot advice reflects 2020 rules, which later seasons changed.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/14/112203sggsr27z6576572i.attach/RM2020%20%E7%9B%B4%E6%92%AD%E9%97%B4%E7%AC%AC%E4%B8%83%E6%9C%9F%20%E9%98%9F%E9%95%BF%E5%88%86%E4%BA%AB%E7%89%B9%E8%BE%91%E2%80%94%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/7045) · 21 pages · One Point Five, University of Electronic Science and Technology of China (UESTC) · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/14/112203sggsr27z6576572i.attach/RM2020%20%E7%9B%B4%E6%92%AD%E9%97%B4%E7%AC%AC%E4%B8%83%E6%9C%9F%20%E9%98%9F%E9%95%BF%E5%88%86%E4%BA%AB%E7%89%B9%E8%BE%91%E2%80%94%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7045) · 21 pages · One Point Five, University of Electronic Science and Technology of China (UESTC) · 2020
 
 ## Key points
 

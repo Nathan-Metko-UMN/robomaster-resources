@@ -1,12 +1,12 @@
 # Team WMJ (Northwestern Polytechnical University): season budget planning talk, 2024
 
-<!-- source: https://bbs.robomaster.com/article/9598 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/9598 -->
 <!-- section: team-admin/finance -->
 <!-- about: Short talk by Team WMJ on building a season budget, approving purchases and tracking spending with an online form. -->
 
 An 18-slide talk by Team WMJ of Northwestern Polytechnical University on setting and tracking a team budget, given at a January 2024 RoboMaster roundtable on season plans. The budget breakdown is a chart from the 2023 season; its figures are not in the extracted text.
 
-[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E8%A5%BF%E5%8C%97%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6.pptx) · [Forum post](https://bbs.robomaster.com/article/9598) · 18 slides · WMJ, Northwestern Polytechnical University · 2024
+[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E8%A5%BF%E5%8C%97%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/9598) · 18 slides · WMJ, Northwestern Polytechnical University · 2024
 
 ## Key points
 

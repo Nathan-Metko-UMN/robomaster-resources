@@ -5,6 +5,7 @@
 
 ## Central China
 
+- [Hunan University Decepticon: RoboMaster 2019 Design Report (V1.0)](teams/hunan-university-decepticon-robomaster-2019-design-report-v1-0.md): Hunan University's 2019 design report: chassis power tests, wireless PID tuning, armor detection, a drone gimbal bracket and an engineer pillar climber.
 - [HUST Langya (Wolf Fang) Team: RM2022 Technical Report, All Robots](teams/hust-langya-wolf-fang-team-rm2022-technical-report-all-robots.md): Full 2022 technical report from HUST's Langya team on seven robot types, with design reasons, chip lists, aiming math and problem logs.
 
 ## East China

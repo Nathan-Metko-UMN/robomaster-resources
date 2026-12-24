@@ -1,12 +1,12 @@
 # DJI Supercapacitor Management Module CM01 User Guide v1.0 (July 2020)
 
-<!-- source: https://bbs.robomaster.com/article/804781 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/804781 -->
 <!-- section: parts/referee-parts -->
 <!-- about: Official DJI manual for the CM01 supercapacitor monitoring module: ports, wiring, LED codes, dimensions and current limits, with an English half. -->
 
 DJI's official manual, v1.0 from July 2020, for the referee system module that monitors a robot's supercapacitor bank. The first half is already in English. It is an old document, so check the current season's rules and referee system manual before relying on it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ed6ca026879443fe85e9696797a513911758944400885/RoboMaster%20%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E7%AE%A1%E7%90%86%E6%A8%A1%E5%9D%97%20CM01%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/804781) · 18 pages · DJI RoboMaster (official) · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ed6ca026879443fe85e9696797a513911758944400885/RoboMaster%20%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E7%AE%A1%E7%90%86%E6%A8%A1%E5%9D%97%20CM01%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/804781) · 18 pages · DJI RoboMaster (official) · 2020
 
 ## Key points
 

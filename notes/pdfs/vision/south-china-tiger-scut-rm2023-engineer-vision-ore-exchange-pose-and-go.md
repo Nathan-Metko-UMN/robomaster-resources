@@ -1,12 +1,12 @@
 # South China Tiger (SCUT) RM2023 engineer vision: ore exchange pose and gold ore 6D pose
 
-<!-- source: https://bbs.robomaster.com/article/9478 -->
+<!-- source: https://bbs.robomaster.com/wiki/4577/9478 -->
 <!-- section: vision/engineer-vision -->
 <!-- about: SCUT's 2023 engineer vision notes: exchange slot pose from four corners, hand calibration of a wide lens, and building a 6D pose dataset for gold ore. -->
 
 Engineer robot vision write-up from South China Tiger (SCUT) for the 2023 season. It covers exchange slot pose by classic vision and gold ore pose by neural network. The slot code is not released, but the author says low-exposure match video will be shared. Check current rules, as the exchange station may have changed.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/21/164708mm1rx1b42b1209ub.attach/RM2023-%E5%8D%8E%E5%8D%97%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6-%E5%8D%8E%E5%8D%97%E8%99%8E-%E5%B7%A5%E7%A8%8B%E8%A7%86%E8%A7%89%E5%BC%80%E6%BA%90.pdf) · [Forum post](https://bbs.robomaster.com/article/9478) · 24 pages · South China Tiger, South China University of Technology · 2023
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202309/21/164708mm1rx1b42b1209ub.attach/RM2023-%E5%8D%8E%E5%8D%97%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6-%E5%8D%8E%E5%8D%97%E8%99%8E-%E5%B7%A5%E7%A8%8B%E8%A7%86%E8%A7%89%E5%BC%80%E6%BA%90.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4577/9478) · 24 pages · South China Tiger, South China University of Technology · 2023
 
 ## Key points
 

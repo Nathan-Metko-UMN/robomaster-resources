@@ -1,12 +1,12 @@
 # Publicity and Operations Learning Framework, North University of China Team 606, 2025 training
 
-<!-- source: https://bbs.robomaster.com/article/94544 -->
+<!-- source: https://bbs.robomaster.com/wiki/2871763/94544 -->
 <!-- section: team-admin/media -->
 <!-- about: Checklist of publicity and operations skills for a RoboMaster team, from photography and design to event planning and sponsorship, with links to Chinese courses. -->
 
 An 11-page outline of the skills a RoboMaster publicity and operations member should learn, with links to Chinese courses and forum posts. Written by a retired publicity manager at North University of China and shared in the 2025 new-member training pack. It is a checklist, not a full tutorial.
 
-[Chinese PDF](https://bbs-web-static.robomaster.com/bbs-prod/142ad40007184835a80acaa1bcd2ef5e/%E5%AE%A3%E4%BC%A0%E8%BF%90%E8%90%A5%E5%AD%A6%E4%B9%A0%E6%A1%86%E6%9E%B6.pdf) · [Forum post](https://bbs.robomaster.com/article/94544) · 11 pages · Team 606, North University of China · 2025
+[Chinese PDF](https://bbs-web-static.robomaster.com/bbs-prod/142ad40007184835a80acaa1bcd2ef5e/%E5%AE%A3%E4%BC%A0%E8%BF%90%E8%90%A5%E5%AD%A6%E4%B9%A0%E6%A1%86%E6%9E%B6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/2871763/94544) · 11 pages · Team 606, North University of China · 2025
 
 ## Key points
 

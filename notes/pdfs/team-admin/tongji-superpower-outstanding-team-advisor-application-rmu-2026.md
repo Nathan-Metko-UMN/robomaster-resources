@@ -34,4 +34,4 @@ A 6-page award application by the student advisor of Tongji University's SuperPo
 | 4-5 | Linking competition work with thesis and research |
 | 5-6 | Captain's recommendation |
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-NC-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

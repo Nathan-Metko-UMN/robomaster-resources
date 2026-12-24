@@ -1,12 +1,12 @@
 # Referee System Serial Protocol Appendix V1.4: Supplementary Revision Notes (30 March 2023)
 
-<!-- source: https://bbs.robomaster.com/article/811363 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811363 -->
 <!-- section: rules/referee-system -->
 <!-- about: DJI's March 2023 changes to the V1.4 referee serial protocol: custom controller, sentry position, radar marking and minimap path commands. -->
 
 DJI's 10-page amendment to the V1.4 referee system serial protocol for the 2023 season. It replaces or adds single commands, with separate sections for RMUL and RMUC. It is old: check IDs, lengths and rates against the current season's protocol before coding.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9e16463d441e49a38be13830d164db501764044352826/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E4%B8%B2%E5%8F%A3%E5%8D%8F%E8%AE%AE%E9%99%84%E5%BD%95%20V1.4%20%E5%A2%9E%E8%A1%A5%E4%BF%AE%E8%AE%A2%E8%AF%B4%E6%98%8E%EF%BC%8820230330%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/811363) · 10 pages · DJI RoboMaster Organizing Committee · 2023
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9e16463d441e49a38be13830d164db501764044352826/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E4%B8%B2%E5%8F%A3%E5%8D%8F%E8%AE%AE%E9%99%84%E5%BD%95%20V1.4%20%E5%A2%9E%E8%A1%A5%E4%BF%AE%E8%AE%A2%E8%AF%B4%E6%98%8E%EF%BC%8820230330%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811363) · 10 pages · DJI RoboMaster Organizing Committee · 2023
 
 ## Key points
 

@@ -1,12 +1,12 @@
 # HALCON Blob Analysis with Worked Examples, RoboMaster 2021 Livestream Slides (Daheng)
 
-<!-- source: https://bbs.robomaster.com/article/7853 -->
+<!-- source: https://bbs.robomaster.com/wiki/4577/7853 -->
 <!-- section: vision/tutorials -->
 <!-- about: Daheng slides from a RoboMaster 2021 livestream on blob analysis in HALCON: thresholding, morphology and shape features, with industrial examples. -->
 
 Slides by the Beijing imaging branch of China Daheng Group for episode 6 (machine vision and algorithms) of the official RoboMaster 2021 livestreams, dated December 2020. A general course on blob analysis in HALCON, a commercial vision library. The examples are industrial or medical, not RoboMaster robots.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202101/08/185810r1h411kyh4zoextc.attach/BLOB%E5%88%86%E6%9E%90%E4%B8%8E%E5%AE%9E%E4%BE%8B%E6%BC%94%E7%A4%BA.pdf) · [Forum post](https://bbs.robomaster.com/article/7853) · 63 pages · China Daheng Group, Beijing Image Vision Technology Branch (company, not a team) · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202101/08/185810r1h411kyh4zoextc.attach/BLOB%E5%88%86%E6%9E%90%E4%B8%8E%E5%AE%9E%E4%BE%8B%E6%BC%94%E7%A4%BA.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4577/7853) · 63 pages · China Daheng Group, Beijing Image Vision Technology Branch (company, not a team) · 2021
 
 ## Key points
 

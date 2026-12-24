@@ -1,12 +1,12 @@
 # SJTU Jiaolong captain's talk: team systems, culture and 2020 rule reading (RM2020 livestream 8)
 
-<!-- source: https://bbs.robomaster.com/article/7045 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7045 -->
 <!-- section: team-admin/project-management -->
 <!-- about: Captain's slides on how Shanghai Jiao Tong University's team recruits, trains, manages projects and builds culture, plus a dated reading of the 2020 rules. -->
 
 Slides from a February 2020 RoboMaster livestream by the captain of Shanghai Jiao Tong University's Jiaolong team. They cover how the team is run, its culture, the 2020 rules and advice to new teams. Many slides are headings only, and the rule section is out of date.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/15/111601ptzth0vnh3nillbb.attach/RM2020%20%E7%9B%B4%E6%92%AD%E9%97%B4%E7%AC%AC%E5%85%AB%E6%9C%9F%20%E9%98%9F%E9%95%BF%E5%88%86%E4%BA%AB%E7%89%B9%E8%BE%91%E2%80%94%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/7045) · 49 pages · Jiaolong, Shanghai Jiao Tong University · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/15/111601ptzth0vnh3nillbb.attach/RM2020%20%E7%9B%B4%E6%92%AD%E9%97%B4%E7%AC%AC%E5%85%AB%E6%9C%9F%20%E9%98%9F%E9%95%BF%E5%88%86%E4%BA%AB%E7%89%B9%E8%BE%91%E2%80%94%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7045) · 49 pages · Jiaolong, Shanghai Jiao Tong University · 2020
 
 ## Key points
 

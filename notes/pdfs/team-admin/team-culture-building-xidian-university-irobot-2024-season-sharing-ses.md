@@ -1,12 +1,12 @@
 # Team Culture Building, Xidian University IRobot, 2024 season sharing session
 
-<!-- source: https://bbs.robomaster.com/article/9599 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/9599 -->
 <!-- section: team-admin/culture -->
 <!-- about: Xidian University's IRobot team explains how it surveyed members, ran monthly progress defenses and tracked tasks to build team culture in 2024. -->
 
 Slides by the 2024 season project manager of IRobot (Xidian University) for a RoboMaster online roundtable on team culture. They show how the team surveyed its members, what it did to bring values into line, and how to write the culture part of a season report.
 
-[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E6%96%87%E5%8C%96%E5%BB%BA%E8%AE%BE.pptx) · [Forum post](https://bbs.robomaster.com/article/9599) · 31 slides · IRobot, Xidian University · 2024
+[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E6%96%87%E5%8C%96%E5%BB%BA%E8%AE%BE.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/9599) · 31 slides · IRobot, Xidian University · 2024
 
 ## Key points
 

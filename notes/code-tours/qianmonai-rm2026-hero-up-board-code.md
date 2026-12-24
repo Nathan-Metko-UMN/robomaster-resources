@@ -1,4 +1,4 @@
-# Code tour: RM2026 hero gimbal board firmware for DM-MC02, Fuzhou Wetland (Fuzhou University)
+# Code tour: RM2026 hero gimbal board firmware for DM-MC02, FZSD (Fuzhou University)
 
 <!-- source: https://github.com/QianmoNai/RM2026_hero_up_board_code -->
 <!-- section: embedded/robot-code -->

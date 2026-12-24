@@ -1,12 +1,12 @@
 # RoboMaster Competition Engine networking manual (DJI RoboMaster, 2025-09, RMUL 2026)
 
-<!-- source: https://bbs.robomaster.com/article/804785 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/804785 -->
 <!-- section: rules/referee-system -->
 <!-- about: Official guide to networking the referee PC for the RoboMaster Competition Engine: router or two-adapter setup, IP addresses, metric fix and login. -->
 
 Official 13-page setup guide for the referee-side PC program of the RoboMaster Competition Engine, the software used to run matches with the referee system. Dated 2025-09-02, listed with the RMUL 2026 student version. Covers networking and login only; other setup is in the Referee System User Manual.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/227344157e864bd8a0998235a840ee661765359746798/RoboMaster%E8%B5%9B%E4%BA%8B%E5%BC%95%E6%93%8E%E8%81%94%E7%BD%91%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/article/804785) · 13 pages · DJI RoboMaster Organizing Committee · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/227344157e864bd8a0998235a840ee661765359746798/RoboMaster%E8%B5%9B%E4%BA%8B%E5%BC%95%E6%93%8E%E8%81%94%E7%BD%91%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/804785) · 13 pages · DJI RoboMaster Organizing Committee · 2026
 
 ## Key points
 

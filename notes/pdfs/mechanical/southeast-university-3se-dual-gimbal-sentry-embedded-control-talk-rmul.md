@@ -1,12 +1,12 @@
 # Southeast University 3SE: Dual-Gimbal Sentry Embedded Control Talk (RMUL 2022 Jiangsu)
 
-<!-- source: https://bbs.robomaster.com/article/8880 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/8880 -->
 <!-- section: mechanical/sentry -->
 <!-- about: Slides on dual-gimbal sentry control: sharing referee data between gimbals over CAN, and avoiding bus overload that makes motors lose control. -->
 
 Short slide deck from Southeast University's team 3SE on moving a sentry from one gimbal to two, seen from embedded control. Shared at the RMUL 2022 Jiangsu regional exchange, dated March 2022. It assumes the old rail-mounted sentry, so its tactics may not fit later rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/24/161206l3sazsbmtg7bbbgu.attach/%E4%B8%9C%E5%8D%97%E5%A4%A7%E5%AD%A63SE%E5%93%A8%E5%85%B5%20%E7%94%B5%E6%8E%A7.pdf) · [Forum post](https://bbs.robomaster.com/article/8880) · 14 pages · 3SE, Southeast University · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/24/161206l3sazsbmtg7bbbgu.attach/%E4%B8%9C%E5%8D%97%E5%A4%A7%E5%AD%A63SE%E5%93%A8%E5%85%B5%20%E7%94%B5%E6%8E%A7.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/8880) · 14 pages · 3SE, Southeast University · 2022
 
 ## Key points
 

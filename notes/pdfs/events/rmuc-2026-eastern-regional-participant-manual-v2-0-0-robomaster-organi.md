@@ -1,12 +1,12 @@
 # RMUC 2026 Eastern Regional Participant Manual V2.0.0 (RoboMaster Organizing Committee)
 
-<!-- source: https://bbs.robomaster.com/article/809871 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809871 -->
 <!-- section: events/rmuc -->
 <!-- about: Official handbook for the RMUC 2026 eastern regional in Jinan: Swiss format, tie-breakers, prizes, robot award formulas, schedule and inspection logistics. -->
 
 Official event handbook from the RoboMaster organizers for the 2026 University Championship eastern regional in Jinan, 18-25 May 2026. It covers format, tie-breakers, awards, schedule and on-site logistics. It is not the rulebook, and the event is over.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c6601265aae840559ad4ca7bb2c7cb0d1777532319174/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8C%EF%BC%88%E4%B8%9C%E9%83%A8%E8%B5%9B%E5%8C%BA%EF%BC%89V2.0.0.pdf) · [Forum post](https://bbs.robomaster.com/article/809871) · 28 pages · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c6601265aae840559ad4ca7bb2c7cb0d1777532319174/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8C%EF%BC%88%E4%B8%9C%E9%83%A8%E8%B5%9B%E5%8C%BA%EF%BC%89V2.0.0.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809871) · 28 pages · 2026
 
 ## Key points
 

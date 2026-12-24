@@ -1,12 +1,12 @@
 # Friction-Wheel Dart System Design Guide, Harbin Engineering University, RM2025
 
-<!-- source: https://bbs.robomaster.com/article/715236 -->
+<!-- source: https://bbs.robomaster.com/wiki/4571/715236 -->
 <!-- section: mechanical/dart -->
 <!-- about: Guide to unguided friction-wheel darts: launch and flight models, causes of spread, launcher and dart design, print quality control and match-day tuning. -->
 
 A 78-page guide from Harbin Engineering University's Chuangmeng Zhiyi team, dated May 2025, on unguided friction-wheel darts and their launcher. It is based on the 2022-2024 system that hit the base in 2024. No CAD is released, and some aiming advice predates the ban on visible lasers.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8ed4105b79c94dea8197dd422473f5ae1747286243614/%E6%91%A9%E6%93%A6%E8%BD%AE%E9%A3%9E%E9%95%96%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97--%E4%BB%8E%E7%90%86%E8%AE%BA%E5%88%B0%E5%AE%9E%E6%88%98.pdf) · [Forum post](https://bbs.robomaster.com/article/715236) · 78 pages · Chuangmeng Zhiyi, Harbin Engineering University · 2025
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8ed4105b79c94dea8197dd422473f5ae1747286243614/%E6%91%A9%E6%93%A6%E8%BD%AE%E9%A3%9E%E9%95%96%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97--%E4%BB%8E%E7%90%86%E8%AE%BA%E5%88%B0%E5%AE%9E%E6%88%98.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4571/715236) · 78 pages · Chuangmeng Zhiyi, Harbin Engineering University · 2025
 
 ## Key points
 

@@ -31,4 +31,4 @@ An 8-page user manual for a small STM32H723VGH6 main controller made by Critical
 | 7 | Voltage sensing, IMU pins and heater, crystal |
 | 7-8 | Full pin assignment table, useful for STM32CubeMX setup |
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-NC-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

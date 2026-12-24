@@ -1,12 +1,12 @@
 # RMUC 2026 National Finals Participant Manual V2.1.0 (RoboMaster Organizing Committee)
 
-<!-- source: https://bbs.robomaster.com/article/809871 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809871 -->
 <!-- section: events/rmuc -->
 <!-- about: Official handbook for the RMUC 2026 national finals: Swiss and knockout format, tie-breakers, seeding, schedule, inspection, referee system loans and staffing limits. -->
 
 Official event handbook for the RMUC 2026 repechage and national finals in Shenzhen, 29 July to 10 August 2026. V2.1.0 is dated 16 July 2026. It covers format, draw, schedule, venue and logistics, not robot build rules. The event is over, so it now serves as a format and planning reference.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1faec94eda6e4304a234ab225c8ac0731784189010856/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%C2%B7%E5%85%A8%E5%9B%BD%E6%80%BB%E5%86%B3%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.1.0%EF%BC%8820260716%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/809871) · 31 pages · RoboMaster Organizing Committee (DJI) · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1faec94eda6e4304a234ab225c8ac0731784189010856/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%C2%B7%E5%85%A8%E5%9B%BD%E6%80%BB%E5%86%B3%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.1.0%EF%BC%8820260716%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809871) · 31 pages · RoboMaster Organizing Committee (DJI) · 2026
 
 ## Key points
 

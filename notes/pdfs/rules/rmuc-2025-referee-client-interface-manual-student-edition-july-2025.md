@@ -1,12 +1,12 @@
 # RMUC 2025 Referee Client Interface Manual, Student Edition (July 2025)
 
-<!-- source: https://bbs.robomaster.com/article/814757 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/814757 -->
 <!-- section: rules/referee-system -->
 <!-- about: Screen-by-screen guide to the referee client in the RMUC 2025 student event engine, for teams running their own practice matches. -->
 
 A 33-page screen guide to the referee client in the student edition of the RMUC 2025 event engine, the software used to run a match. The PDF's text layer is garbled, so this note is partly inferred from recoverable text; check details against the screenshots.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c358c3216ee94ad28096d78d18c290031761220353360/RoboMaster%202025%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E8%A3%81%E5%88%A4%E7%AB%AF%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C-%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%88202507%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/814757) · 33 pages · 2025
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c358c3216ee94ad28096d78d18c290031761220353360/RoboMaster%202025%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E8%A3%81%E5%88%A4%E7%AB%AF%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C-%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%88202507%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/814757) · 33 pages · 2025
 
 ## Key points
 

@@ -1,12 +1,12 @@
-# Sensorless "fake radar" station, COD (Univ. of Science and Technology Liaoning), 2024
+# Sensorless "fake radar" station, COD (University of Science and Technology Liaoning), 2024
 
-<!-- source: https://bbs.robomaster.com/article/9649 -->
+<!-- source: https://bbs.robomaster.com/wiki/4577/9649 -->
 <!-- section: vision/radar -->
 <!-- about: How a C board with no sensors can mark enemy robots by guessing positions and reading referee system feedback, under 2024 rules. -->
 
 Short design note from the COD team, dated May 2024, for a RoboMaster 2024 radar station with no camera or LiDAR: a C board guesses enemy positions and checks the referee system's replies. It depends on the 2024 marking rules and message IDs, so check the current rules before copying it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202405/20/151018qv8az1d1ucd1ucv4.attach/RM_Radar%20%E6%80%9D%E8%B7%AF.pdf) · [Forum post](https://bbs.robomaster.com/article/9649) · 6 pages · COD, University of Science and Technology Liaoning · 2024
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202405/20/151018qv8az1d1ucd1ucv4.attach/RM_Radar%20%E6%80%9D%E8%B7%AF.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4577/9649) · 6 pages · COD, University of Science and Technology Liaoning · 2024
 
 ## Key points
 

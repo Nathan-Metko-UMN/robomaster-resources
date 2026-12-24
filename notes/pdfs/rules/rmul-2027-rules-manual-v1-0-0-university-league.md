@@ -1,12 +1,12 @@
 # RMUL 2027 Rules Manual V1.0.0 (University League)
 
-<!-- source: https://bbs.robomaster.com/article/1969150 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/1969150 -->
 <!-- section: rules/rmul -->
 <!-- about: Official 2027 University League rules: new heavy robot with a modular 42 mm shooter, 3V3 control zones, infantry 1V1, penalties and appeals. -->
 
 The official RoboMaster Organizing Committee (DJI) rules manual for the 2027 University League, first release V1.0.0 dated 2026-10-15. It covers the 3V3 and infantry 1V1 events: robots, field, mechanics, match flow, penalties and appeals. Check for later versions and official Q&A.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7d9d3af15fb94e9a9b29589a40dba80c1792049408959/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8C%20V1.0.0%EF%BC%8820261015%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/1969150) · 68 pages · RoboMaster Organizing Committee (DJI) · 2027
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7d9d3af15fb94e9a9b29589a40dba80c1792049408959/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8C%20V1.0.0%EF%BC%8820261015%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/1969150) · 68 pages · RoboMaster Organizing Committee (DJI) · 2027
 
 ## Key points
 

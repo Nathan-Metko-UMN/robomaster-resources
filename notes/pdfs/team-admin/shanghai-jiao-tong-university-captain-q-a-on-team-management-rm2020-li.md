@@ -1,12 +1,12 @@
 # Shanghai Jiao Tong University captain Q&A on team management, RM2020 livestream session 8
 
-<!-- source: https://bbs.robomaster.com/article/7045 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7045 -->
 <!-- section: team-admin/project-management -->
 <!-- about: Short 2020 Q&A in which Shanghai Jiao Tong University's team explains recruiting, promotion, management time, team building and operator selection. -->
 
 Written Q&A from episode 8 of the official RM2020 livestream series, dated February 2020, answered by Dong Yong of Shanghai Jiao Tong University. It covers recruiting, promotion, staffing, time use and operator selection. The robot advice is based on the 2019 season, so check it against current rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/17/205641h0hpu8se8nhulnni.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC%E5%85%AB%E6%9C%9F%E9%97%AE%E7%AD%94%E5%86%85%E5%AE%B9-%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/7045) · 3 pages · Shanghai Jiao Tong University · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/17/205641h0hpu8se8nhulnni.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC%E5%85%AB%E6%9C%9F%E9%97%AE%E7%AD%94%E5%86%85%E5%AE%B9-%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7045) · 3 pages · Shanghai Jiao Tong University · 2020
 
 ## Key points
 

@@ -1,12 +1,12 @@
 # RMUL 2023 match-day procedure briefing (pre-match inspection, setup, match, post-match)
 
-<!-- source: https://bbs.robomaster.com/article/9296 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/9296 -->
 <!-- section: events/rmul -->
 <!-- about: Match-day walkthrough for RMUL 2023: inspection, staffing limits, setup timing, timeouts, sentry and hero requirements, result signing and projectile unloading. -->
 
 Slide deck dated March 2023 from an RMU 2023 course salon, walking teams through a University League (RMUL) match day from the pit area to projectile unloading. It is tied to the 2023 rules, so check times, limits and robot requirements against the current manuals.
 
-[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2023/RMUL2023%E6%B5%81%E7%A8%8B%E5%AE%A3%E5%AF%BCPPT.pptx) · [Forum post](https://bbs.robomaster.com/article/9296) · 29 slides · 2023
+[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2023/RMUL2023%E6%B5%81%E7%A8%8B%E5%AE%A3%E5%AF%BCPPT.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/9296) · 29 slides · 2023
 
 ## Key points
 

@@ -6,7 +6,7 @@
 
 Firmware, KiCad control and power boards, and a calibration spreadsheet for a robot supercapacitor module that works with chassis power limiting over CAN. GKD adapted it from the HKUST ENTERPRIZE design. The README calls the design verified and gives a bring-up order; no robot type is named.
 
-[Repository](https://github.com/GKD-RM-Lab/SuperCap_GKD) · C · GKD (University of Chinese Academy of Sciences) · 2025 · license: GPL-3.0 · last change 2025-03-24
+[Repository](https://github.com/GKD-RM-Lab/SuperCap_GKD) · C · GKD (Southwest University) · 2025 · license: GPL-3.0 · last change 2025-03-24 · **[Code tour](../code-tours/gkd-rm-lab-supercap-gkd.md)**
 
 ## What you need
 

@@ -1,12 +1,12 @@
 # DJI RoboMaster VT03 and VT13 Video Transmission Module User Guide (v1.0, April 2025)
 
-<!-- source: https://bbs.robomaster.com/article/811832 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811832 -->
 <!-- section: rules/referee-system -->
 <!-- about: Official bilingual DJI manual for the VT03 and VT13 video link: mounting, linking, UART remote control frame, sync mode, LED codes and specs. -->
 
 DJI's official manual for the referee system camera video link: the robot-side transmitter and the handheld receiver, which also works as a remote controller. It is bilingual, with a full English version on PDF pages 2-12, so no translation is needed.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/02d72d7a99744eb29acc62b0225601611758943517302/RoboMaster%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%9B%B8%E6%9C%BA%E5%9B%BE%E4%BC%A0%E6%A8%A1%E5%9D%97VT03&VT13%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6-CN&EN.pdf) · [Forum post](https://bbs.robomaster.com/article/811832) · 22 pages · DJI RoboMaster · 2025
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/02d72d7a99744eb29acc62b0225601611758943517302/RoboMaster%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%9B%B8%E6%9C%BA%E5%9B%BE%E4%BC%A0%E6%A8%A1%E5%9D%97VT03&VT13%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6-CN&EN.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811832) · 22 pages · DJI RoboMaster · 2025
 
 ## Key points
 

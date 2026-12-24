@@ -69,7 +69,7 @@
 - [SuperCap_Control: STM32G474 supercapacitor controller firmware, Alliance (NJUST), 2026](alliance-hardware-supercap-control.md): STM32G474 firmware for a supercapacitor board with PID current and power loops, CAN power targets and fault protection; no hardware files.
 - [SuperCap_GKD: STM32F334 supercapacitor controller, GKD (UCAS), RM2025](gkd-rm-lab-supercap-gkd.md): RM2025 supercapacitor controller from GKD, based on the HKUST design, with STM32F334 firmware, KiCad boards, a calibration spreadsheet and bring-up steps.
 - [SuperCapControl: two-board RoboMaster supercapacitor controller (team not stated, 2022)](rodeson-supercapcontrol.md): Two-board STM32 supercapacitor controller from 2022 with a four-switch buck-boost stage, cascaded PID power control, CAN link and on-board OLED tuning.
-- [WEILAI_SuperCap_software: supercapacitor module firmware, Future (Qingdao University), 2026](www666www6661-weilai-supercap.md): STM32G474 firmware from Qingdao University for a three-phase bidirectional buck-boost supercapacitor module, with a documented CAN protocol but no board files or build guide.
+- [WEILAI_SuperCap_software: supercapacitor module firmware, WEILAI (Qingdao University), 2026](www666www6661-weilai-supercap.md): STM32G474 firmware from Qingdao University for a three-phase bidirectional buck-boost supercapacitor module, with a documented CAN protocol but no board files or build guide.
 
 ## Wireless charging
 

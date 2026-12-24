@@ -1,12 +1,12 @@
 # RoboBraver post-regional review by robot type, 2025 Southern Regional (UESTC Zhongshan)
 
-<!-- source: https://bbs.robomaster.com/article/814308 -->
+<!-- source: https://bbs.robomaster.com/wiki/91166/814308 -->
 <!-- section: strategy/match-analysis -->
 <!-- about: RoboBraver's robot-by-robot list of failures and fixes after the 2025 Southern Regional, with targets for the national finals. -->
 
 Short internal review by a RoboBraver team member who was both project manager and operator, written after the 2025 Southern Regional. It lists what failed on each robot and what to fix in the two months before the national finals.
 
-[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a392a8aefa1a4059bac2878f5b7edd471760765006388/%E5%8D%97%E9%83%A8%E8%B5%9B%E5%8C%BA%E8%B5%9B%E5%90%8E%E5%85%B5%E7%A7%8D%E5%A4%8D%E7%9B%98.docx) · [Forum post](https://bbs.robomaster.com/article/814308) · RoboBraver, University of Electronic Science and Technology of China, Zhongshan Institute · 2025
+[Chinese Word file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a392a8aefa1a4059bac2878f5b7edd471760765006388/%E5%8D%97%E9%83%A8%E8%B5%9B%E5%8C%BA%E8%B5%9B%E5%90%8E%E5%85%B5%E7%A7%8D%E5%A4%8D%E7%9B%98.docx) · [Forum post](https://bbs.robomaster.com/wiki/91166/814308) · RoboBraver, University of Electronic Science and Technology of China, Zhongshan Institute · 2025
 
 ## Key points
 

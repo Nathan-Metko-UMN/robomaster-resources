@@ -6,7 +6,7 @@
 
 ROS 2 code for the 2024 University Championship (RMUC) radar station of team T-DT. It locates robots with a Livox LiDAR and one camera and fuses the two results without joint calibration. It covers the full radar station except serial communication, camera driver and model training.
 
-[Repository](https://github.com/T-DT-Algorithm-2024/T-DT-2024-Radar) · C++ · TDT (Northeastern University) · 2024 · license: MIT · last change 2024-11-12
+[Repository](https://github.com/T-DT-Algorithm-2024/T-DT-2024-Radar) · C++ · TDT (Northeastern University, China) · 2024 · license: MIT · last change 2024-11-12
 
 ## What you need
 

@@ -4,7 +4,7 @@
 <!-- section: embedded/drivers -->
 <!-- about: C++ module for XRobot/LibXR that shares up to 8 topics each way between two boards over CAN-FD, up to 252 B per packet, with stale-data handling and a diagnostic command. -->
 
-A single-header C++ module by Vanguard (South China Normal University) that mirrors LibXR topics between two boards over CAN-FD, in both directions. It is not tied to one robot; the example config carries sentry, chassis and launcher topics. The protocol is fully documented, but no test results are given.
+A single-header C++ module by VANGUARD (South China Normal University, Foshan Campus) that mirrors LibXR topics between two boards over CAN-FD, in both directions. It is not tied to one robot; the example config carries sentry, chassis and launcher topics. The protocol is fully documented, but no test results are given.
 
 [Repository](https://github.com/SCNU-Vanguard/SharedTopicFDCAN) · C++ · VANGUARD (South China Normal University, Foshan Campus) · 2026 · license: Apache-2.0 · last change 2026-12-06
 

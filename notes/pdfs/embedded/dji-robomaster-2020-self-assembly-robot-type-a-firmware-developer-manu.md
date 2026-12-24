@@ -1,12 +1,12 @@
 # DJI RoboMaster 2020 Self-Assembly Robot Type A: Firmware Developer Manual V1.0
 
-<!-- source: https://bbs.robomaster.com/article/811010 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811010 -->
 <!-- section: embedded/robot-code -->
 <!-- about: DJI's 2019 developer manual for its 2020 self-assembly robot firmware: code layout, control modes, and how to add devices and behaviors. -->
 
 DJI RoboMaster's developer manual (V1.0, December 2019) for the STM32F4 and FreeRTOS firmware of its 2020 self-assembly robot. It covers code layout, features and how to add devices and modes. It is old: referee parsing targets the 2019 system, so check it against current protocol.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7935be207d724e5cb60cf1f3af26135a1758958261376/RoboMaster%20%E7%AB%9E%E8%B5%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%202020%E8%87%AA%E7%BB%84%E8%A3%85%E7%89%88%20A%E5%9E%8B-%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3.pdf) · [Forum post](https://bbs.robomaster.com/article/811010) · 16 pages · DJI RoboMaster (official) · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7935be207d724e5cb60cf1f3af26135a1758958261376/RoboMaster%20%E7%AB%9E%E8%B5%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%202020%E8%87%AA%E7%BB%84%E8%A3%85%E7%89%88%20A%E5%9E%8B-%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811010) · 16 pages · DJI RoboMaster (official) · 2020
 
 ## Key points
 

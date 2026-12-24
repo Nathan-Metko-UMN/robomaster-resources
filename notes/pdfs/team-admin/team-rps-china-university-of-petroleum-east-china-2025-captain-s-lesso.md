@@ -1,4 +1,4 @@
-# Team RPS (China University of Petroleum, East China): 2025 captain's lessons on running a team
+# Team RoboPioneers (China University of Petroleum, East China): 2025 captain's lessons on running a team
 
 <!-- source: https://bbs.robomaster.com/article/813324 -->
 <!-- section: team-admin/project-management -->

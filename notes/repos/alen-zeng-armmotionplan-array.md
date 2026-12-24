@@ -4,7 +4,7 @@
 <!-- section: embedded/engineer-control -->
 <!-- about: C++ class for microcontrollers that drives a RoboMaster engineer arm through timed joint waypoints, with spline or linear interpolation, joint speed limits and abort. -->
 
-A small C++ class that moves the joints of an engineer robot's arm through timed waypoints on a microcontroller. Written by the embedded control side of South China Tiger (South China University of Technology) for the 2023 season. It is a drop-in module, not full robot firmware.
+A small C++ class that moves the joints of an engineer robot's arm through timed waypoints on a microcontroller. Written by the embedded control side of SouthChinaTiger (South China University of Technology) for the 2023 season. It is a drop-in module, not full robot firmware.
 
 [Repository](https://github.com/Alen-Zeng/ArmMotionPlan_array) · C++ · SouthChinaTiger (South China University of Technology) · 2023 · license: No license file; readme bars commercial use without the author's permission · last change 2023-09-09
 

@@ -7,7 +7,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [Gazebo simulation of RoboMaster infantry, sentry and fields](https://bbs.robomaster.com/article/7327) | code | ROS Kinetic package with a URDF infantry (gimbal, camera), a rail sentry, and 2v2 and speed-shooting fields with power rune. Model drift makes ramp-jump tests unusable. Post compares Gazebo with Webots and others. | SI (Northeastern University at Qinhuangdao) · 2020 | [GitHub: neuq_gazebo_rm](https://github.com/bkxcyu/neuq_gazebo_rm.git) · [GitHub](https://github.com/bkxcyu/neuq_gazebo_rm) · [CSDN](https://blog.csdn.net/neuqrm_si/article/details/106886994) |
+| [Gazebo simulation of RoboMaster infantry, sentry and fields](https://bbs.robomaster.com/article/7327) | code | ROS Kinetic package with a URDF infantry (gimbal, camera), a rail sentry, and 2v2 and speed-shooting fields with power rune. Model drift makes ramp-jump tests unusable. Post compares Gazebo with Webots and others. | SI (Northeastern University at Qinhuangdao) · 2020 | [GitHub: neuq_gazebo_rm](https://github.com/bkxcyu/neuq_gazebo_rm.git) · [GitHub](https://github.com/bkxcyu/neuq_gazebo_rm) · [CSDN introduction post (login may be needed)](https://blog.csdn.net/neuqrm_si/article/details/106886994) |
 | [Sentry task planning compared: state machines (SMACH), PDDL and answer set programming](https://bbs.robomaster.com/article/7394) | article | Student paper comparing ROS SMACH state machines, PDDL and answer set programming for sentry task planning. Favors SMACH as quick and efficient, and finds PDDL a poor fit. Based on literature only, with no robot tests. | SI (Northeastern University at Qinhuangdao) · 2020 |  |
 
 ## Team administration

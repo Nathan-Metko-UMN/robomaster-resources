@@ -4,9 +4,9 @@
 <!-- section: learning/electrical-courses -->
 <!-- about: Seven-stage study outline from GKD for new hardware and embedded members: STM32, PCB design, soldering, PID, then advanced branches; no code or board files. -->
 
-A single-page, seven-stage study outline for new hardware and embedded control members, by GKD (University of Chinese Academy of Sciences). It goes from first STM32 programs to PCB design, PID and advanced options. It is a reading guide, with no code, schematics or board files, and is not tied to one robot.
+A single-page, seven-stage study outline for new hardware and embedded control members, by GKD (Southwest University). It goes from first STM32 programs to PCB design, PID and advanced options. It is a reading guide, with no code, schematics or board files, and is not tied to one robot.
 
-[Repository](https://github.com/GKD-RM-Lab/GKD_HardwareLearning) · GKD (University of Chinese Academy of Sciences) · license: not stated · last change 2025-04-20
+[Repository](https://github.com/GKD-RM-Lab/GKD_HardwareLearning) · GKD (Southwest University) · license: not stated · last change 2025-04-20
 
 ## What you need
 

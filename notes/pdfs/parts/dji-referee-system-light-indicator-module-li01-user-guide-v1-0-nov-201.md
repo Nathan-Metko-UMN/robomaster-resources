@@ -1,12 +1,12 @@
 # DJI Referee System Light Indicator Module LI01 User Guide v1.0 (Nov 2018, 2019 season)
 
-<!-- source: https://bbs.robomaster.com/article/811452 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811452 -->
 <!-- section: parts/referee-parts -->
 <!-- about: Bilingual DJI guide to the LI01 referee system light bar: mounting, dimensions, 12 V supply and current draw, with a screw-size translation error noted. -->
 
 DJI's short official guide to the LI01 light bar, the referee system part that shows a robot's HP and status. It is already bilingual: English first, then Chinese. It dates from November 2018 and points to the 2019 referee system manual, so check current rules and manuals before relying on it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/88b379724f324db78d9bf731998839a81758944511141/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%81%AF%E6%9D%A1%E6%A8%A1%E5%9D%97%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88CN&EN%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/811452) · 10 pages · DJI RoboMaster (official) · 2019
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/88b379724f324db78d9bf731998839a81758944511141/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%81%AF%E6%9D%A1%E6%A8%A1%E5%9D%97%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88CN&EN%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811452) · 10 pages · DJI RoboMaster (official) · 2019
 
 ## Key points
 

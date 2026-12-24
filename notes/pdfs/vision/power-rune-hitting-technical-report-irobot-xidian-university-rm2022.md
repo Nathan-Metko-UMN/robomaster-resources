@@ -1,12 +1,12 @@
 # Power Rune Hitting Technical Report, IRobot (Xidian University), RM2022
 
-<!-- source: https://bbs.robomaster.com/article/9080 -->
+<!-- source: https://bbs.robomaster.com/wiki/4577/9080 -->
 <!-- section: vision/energy-rune -->
 <!-- about: Xidian IRobot's 2022 power rune method: contour-based blade detection, phase fitting by correlation, DFT frequency estimate and interpolated sampling, with its weaknesses. -->
 
 Short report by one author from Xidian University's IRobot team on detecting the 2022 power rune and predicting the large rune's motion. It relies on 2022 rune rules and visuals, so check the current manual before reusing timings, buffs or detection features.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202209/11/180243c4mqkw6hrohwhi1s.attach/IRobot%E8%83%BD%E9%87%8F%E6%9C%BA%E5%85%B3%E5%87%BB%E6%89%93%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.pdf) · [Forum post](https://bbs.robomaster.com/article/9080) · 4 pages · IRobot, Xidian University · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202209/11/180243c4mqkw6hrohwhi1s.attach/IRobot%E8%83%BD%E9%87%8F%E6%9C%BA%E5%85%B3%E5%87%BB%E6%89%93%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4577/9080) · 4 pages · IRobot, Xidian University · 2022
 
 ## Key points
 

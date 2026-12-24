@@ -1,12 +1,12 @@
 # DJI Matrice 100 Intelligent Flight Battery safety guidelines (V1.0, Sept 2015)
 
-<!-- source: https://bbs.robomaster.com/article/811014 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811014 -->
 <!-- section: parts/batteries -->
 <!-- about: DJI's 2015 safety sheet for the Matrice 100 smart battery, with limits for use, charging, storage, transport and disposal. -->
 
 DJI's official 4-page safety sheet for the smart battery of the Matrice 100 drone, V1.0 from September 2015, filed with RoboMaster AI Robot 2019 material. It covers use, charging, storage, transport and disposal. It is old, so check current DJI and airline rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/31f24c49e1ea463fadbbe59782b5124f1761020227134/DJI%20MATRICE%20100%E6%99%BA%E8%83%BD%E7%94%B5%E6%B1%A0%E5%AE%89%E5%85%A8%E4%BD%BF%E7%94%A8%E6%8C%87%E5%BC%95.pdf) · [Forum post](https://bbs.robomaster.com/article/811014) · 4 pages · DJI
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/31f24c49e1ea463fadbbe59782b5124f1761020227134/DJI%20MATRICE%20100%E6%99%BA%E8%83%BD%E7%94%B5%E6%B1%A0%E5%AE%89%E5%85%A8%E4%BD%BF%E7%94%A8%E6%8C%87%E5%BC%95.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811014) · 4 pages · DJI
 
 ## Key points
 

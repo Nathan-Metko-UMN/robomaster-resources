@@ -4,7 +4,7 @@
 <!-- section: embedded/drivers -->
 <!-- about: LibXR C++ CAN driver for Damiao DM4310 and DM8009 motors with MIT, torque, position and velocity modes, from QDU RoboMaster. -->
 
-C++ driver module from QDU RoboMaster (Qingdao University) that runs Damiao DM4310 and DM8009 motors over CAN through the team's shared `Motor` interface. It is one building block for LibXR firmware, not a full robot program, and is not tied to one robot type.
+C++ driver module from WEILAI (Qingdao University) that runs Damiao DM4310 and DM8009 motors over CAN through the team's shared `Motor` interface. It is one building block for LibXR firmware, not a full robot program, and is not tied to one robot type.
 
 [Repository](https://github.com/QDU-Robomaster/DMMotor) · C++ · WEILAI (Qingdao University) · license: Apache-2.0 · last change 2026-12-20
 

@@ -31,4 +31,4 @@ A 9-page write-up, dated July 2026, of the control algorithm for Zhejiang Univer
 | 6-7 | State transition table and capacitor current limiting |
 | 7-8 | Six-step bring-up procedure and safety advice |
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-NC-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

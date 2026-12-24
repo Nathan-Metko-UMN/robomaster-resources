@@ -1,12 +1,12 @@
 # RMUL 2026 Shanghai Station Participant Manual V2.0 (format, awards, schedule)
 
-<!-- source: https://bbs.robomaster.com/article/809872 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809872 -->
 <!-- section: events/rmul -->
 <!-- about: Organizer's manual for the RMUL 2026 Shanghai stop: entrants, group and knockout format, tie-breaks, award counts, daily schedule and venue rules. -->
 
 Event manual from the RoboMaster organizing committee for the Shanghai stop of the 2026 University League, held April 2-5 at Shanghai University of Engineering Science. It covers one stop only: teams, draw, format, awards, schedule and venue. It contains no robot build rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1ed159971dea4c15a71abd42a2a39e6e1773836213886/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%EF%BC%88%E4%B8%8A%E6%B5%B7%E7%AB%99%EF%BC%89%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.0.pdf) · [Forum post](https://bbs.robomaster.com/article/809872) · 29 pages · RoboMaster Organizing Committee · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1ed159971dea4c15a71abd42a2a39e6e1773836213886/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%EF%BC%88%E4%B8%8A%E6%B5%B7%E7%AB%99%EF%BC%89%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV2.0.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809872) · 29 pages · RoboMaster Organizing Committee · 2026
 
 ## Key points
 

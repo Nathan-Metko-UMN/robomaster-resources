@@ -1,12 +1,12 @@
 # Binocular stereo vision with HALCON: slides from the RM2021 official livestream, session 6
 
-<!-- source: https://bbs.robomaster.com/article/7853 -->
+<!-- source: https://bbs.robomaster.com/wiki/4577/7853 -->
 <!-- section: vision/tutorials -->
 <!-- about: Slide outline of stereo camera calibration, rectification, matching and depth reconstruction in HALCON, from an RM2021 official livestream. -->
 
 A 37-page slide deck from the Beijing image vision branch of China Daheng Group, used in the sixth RM2021 official livestream (machine vision and algorithms, December 2020). It introduces 3D measurement and two-camera depth reconstruction with the commercial HALCON library.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202101/08/185805jz2f675axhtuzwzx.attach/%E5%8F%8C%E7%9B%AE%E7%AB%8B%E4%BD%93%E8%A7%86%E8%A7%89.pdf) · [Forum post](https://bbs.robomaster.com/article/7853) · 37 pages · China Daheng Group, Beijing image vision branch (company, not a team) · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202101/08/185805jz2f675axhtuzwzx.attach/%E5%8F%8C%E7%9B%AE%E7%AB%8B%E4%BD%93%E8%A7%86%E8%A7%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4577/7853) · 37 pages · China Daheng Group, Beijing image vision branch (company, not a team) · 2021
 
 ## Key points
 

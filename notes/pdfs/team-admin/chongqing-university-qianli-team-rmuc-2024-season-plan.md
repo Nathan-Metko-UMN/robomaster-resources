@@ -6,7 +6,7 @@
 
 Season plan by Chongqing University's Qianli team for RMUC 2024, published December 2023. It covers goals, rule analysis, a plan for each robot, staffing, budget and sponsorship. It contains plans, not results, and its rule analysis applies to 2024 only; check current rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202312/06/190013a8j1uco86zjub36o.attach/重庆大学%2B千里%2B规划文档.pdf) · [Forum post](https://bbs.robomaster.com/article/9550) · 103 pages · Qianli (Chongqing University) · 2024
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202312/06/190013a8j1uco86zjub36o.attach/重庆大学%2B千里%2B规划文档.pdf) · [Forum post](https://bbs.robomaster.com/article/9550) · 103 pages · MechaX (Chongqing University) · 2024
 
 ## Key points
 

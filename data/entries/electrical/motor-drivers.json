@@ -132,6 +132,57 @@
   ]
  },
  {
+  "id": "d833652b",
+  "title": "AM32: open ESC firmware for drone-type brushless speed controllers",
+  "url": "https://github.com/am32-firmware/AM32",
+  "cat": "electrical/motor-drivers",
+  "kind": "code",
+  "desc": "Firmware for ARM-based ESCs with servo PWM, DShot 300/600, bidirectional DShot and KISS telemetry. Runs on STM32F051, STM32G071, GD32E230, AT32F415/F421 and others. Set up from a web browser.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Web configurator",
+    "url": "https://am32.ca"
+   },
+   {
+    "name": "Bootloader",
+    "url": "https://github.com/am32-firmware/AM32-bootloader"
+   },
+   {
+    "name": "Supported targets",
+    "url": "https://github.com/am32-firmware/AM32/blob/main/Inc/targets.h"
+   }
+  ]
+ },
+ {
+  "id": "f36a77b3",
+  "title": "Ben Katz 3-phase motor controller with built-in position sensor, plus firmware",
+  "url": "https://github.com/bgkatz/3phase_integrated",
+  "cat": "electrical/motor-drivers",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "hardware",
+  "desc": "Eagle project and gerbers for a compact motor drive, in old and new versions; newer ones use the DRV8323 gate driver. The separate motorcontrol repo has STM32F446 firmware with a CAN bootloader for updates over the bus.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Current firmware (motorcontrol)",
+    "url": "https://github.com/bgkatz/motorcontrol"
+   },
+   {
+    "name": "Usage document",
+    "url": "https://docs.google.com/document/d/1dzNVzblz6mqB3eZVEMyi2MtSngALHdgpTaDJIW_BpS4/edit?usp=sharing"
+   },
+   {
+    "name": "Older mbed firmware for DRV8323 boards",
+    "url": "https://os.mbed.com/users/benkatz/code/HKC_MiniCheetah/"
+   }
+  ]
+ },
+ {
   "id": "590013cc",
   "title": "Custom M2006 ESC on STM32G431: KiCad board and firmware",
   "url": "https://github.com/EMakerDragon/G431_M2006_ESC",
@@ -294,6 +345,17 @@
   ]
  },
  {
+  "id": "2eb3b5c3",
+  "title": "FOC driver board for 3505 motors with off-axis encoder and center hole",
+  "url": "https://qianmo.icu/index.php/2026/05/11/3505-%e6%97%a0%e5%88%b7%e7%94%b5%e6%9c%ba%e7%a6%bb%e8%bd%b4%e7%a3%81%e7%bc%96-foc-%e9%a9%b1%e5%8a%a8%e6%9d%bf/",
+  "cat": "electrical/motor-drivers",
+  "kind": "article",
+  "desc": "Design notes for a 12 V board whose center hole lets a slip ring pass through. Uses STM32F103C8T6, DRV8313, KTH7823 encoder, two INA240A2 current sensors and CAN. Lists the fixes from V1.0 to V1.5. No test results given.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "3505 无刷电机离轴磁编 foc 驱动板"
+ },
+ {
   "id": "bd88b2bc",
   "title": "How brushed and brushless motors work, with FOC basics",
   "url": "https://bbs.robomaster.com/wiki/697214/5818",
@@ -390,7 +452,7 @@
  },
  {
   "id": "ec780960",
-  "title": "M3508 encoder pinout and driving it from VESC or ODrive instead of the C620",
+  "title": "M3508 encoder pinout and driving it from a VESC 6 instead of the C620",
   "url": "https://discourse.odriverobotics.com/t/odrive-with-dji-rm-m3508-p19/2702",
   "cat": "electrical/motor-drivers",
   "also": [
@@ -438,6 +500,62 @@
   ]
  },
  {
+  "id": "5b2ac22f",
+  "title": "miniFOC function manual and automatic firmware builds",
+  "url": "https://zhuyanzhen1.github.io/miniFOC/",
+  "cat": "electrical/motor-drivers",
+  "kind": "manual",
+  "desc": "Doxygen reference in English and Chinese for the functions, variables and structs of a low-cost GD32 brushless FOC driver. Also hosts automatic .hex builds, which the author warns may be unstable; use the Releases page for stable ones.",
+  "lang": "both",
+  "orig": "miniFOC: Function manual / 函数手册",
+  "files": [
+   {
+    "name": "GitHub repository",
+    "url": "https://github.com/ZhuYanzhen1/miniFOC"
+   }
+  ]
+ },
+ {
+  "id": "55993350",
+  "title": "moteus: open brushless servo controller with CAN-FD (firmware and PCBs)",
+  "url": "https://github.com/mjbots/moteus",
+  "cat": "electrical/motor-drivers",
+  "kind": "hardware",
+  "desc": "PCB designs, firmware and client library for STM32G4 FOC servo boards. Five versions (r4.11, r5, c1, n1, x1) take 10 V up to 34-54 V, with 20-120 A peak phase current and 5 Mbps CAN-FD.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Documentation",
+    "url": "https://mjbots.github.io/moteus/"
+   },
+   {
+    "name": "Quick start",
+    "url": "https://mjbots.github.io/moteus/quick-start"
+   }
+  ]
+ },
+ {
+  "id": "40a79ca6",
+  "title": "Open Motor Driver Initiative: FOC motor driver boards on TI TMS320F2838x",
+  "url": "https://github.com/open-dynamic-robot-initiative/open-motor-driver-initiative",
+  "cat": "electrical/motor-drivers",
+  "kind": "hardware",
+  "desc": "KiCad boards, firmware, 3D models and LTspice simulations for sensored FOC, built for legged-robot research. Includes the uOmodri board and an EtherCAT extension board. The README says off-the-shelf drivers are often easier and cheaper.",
+  "lang": "en",
+  "license": "BSD-3-Clause",
+  "files": [
+   {
+    "name": "Hardware folder",
+    "url": "https://github.com/open-dynamic-robot-initiative/open-motor-driver-initiative/tree/master/hardware"
+   },
+   {
+    "name": "Firmware folder",
+    "url": "https://github.com/open-dynamic-robot-initiative/open-motor-driver-initiative/tree/master/firmware"
+   }
+  ]
+ },
+ {
   "id": "12c3180c",
   "title": "QDrive dual brushless FOC motor driver with CAN",
   "url": "https://oshwhub.com/logeexpluoqi/qdrive",
@@ -480,7 +598,7 @@
   ],
   "kind": "hardware",
   "desc": "STM32F405 board that sits between the main controller (CAN1) and C620 ESCs (CAN2). Runs 1 ms cascaded position and speed PID with ramps, deadbands and homing. Includes Keil firmware plus Altium schematic and PCB.",
-  "team": "ACTION (Northeastern University)",
+  "team": "ACTION (Northeastern University, China)",
   "lang": "zh",
   "license": "Apache-2.0",
   "orig": "RM3508转接板程序开源",
@@ -581,6 +699,40 @@
   "orig": "从PID到FOC：10个电机控制开源项目盘点"
  },
  {
+  "id": "89a39191",
+  "title": "TI DRV8323 three-phase gate driver: datasheet, layout guides and reference designs",
+  "url": "https://www.ti.com/product/DRV8323",
+  "cat": "electrical/motor-drivers",
+  "also": [
+   "electrical/design-skills"
+  ],
+  "kind": "manual",
+  "desc": "Product page for a 6-60 V gate driver with three current-sense amplifiers and up to 1 A source / 2 A sink drive. Links notes on motor driver board layout, high-power design and smart gate drive, plus a 1 kW reference design.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Datasheet",
+    "url": "https://www.ti.com/lit/gpn/DRV8323"
+   },
+   {
+    "name": "Best practices for motor driver board layout",
+    "url": "https://www.ti.com/lit/pdf/SLVA959"
+   },
+   {
+    "name": "High-power motor driver design considerations",
+    "url": "https://www.ti.com/lit/pdf/SLVAF66"
+   },
+   {
+    "name": "DRV832x layout guide",
+    "url": "https://www.ti.com/lit/pdf/SLVA951"
+   },
+   {
+    "name": "Understanding smart gate drive",
+    "url": "https://www.ti.com/lit/pdf/SLVA714"
+   }
+  ]
+ },
+ {
   "id": "c73ebcd3",
   "title": "Tutorial: open-source six-step brushless driver with TC264 and Hall sensors",
   "url": "https://mp.weixin.qq.com/s/Yj9qk-grzYMF6nZA5bIi0Q",
@@ -598,6 +750,19 @@
     "url": "https://gitee.com/seekfree/TC264_BLDC_Project"
    }
   ]
+ },
+ {
+  "id": "0d81b46b",
+  "title": "Updating C610/C620 ESC firmware and changing the feedback rate",
+  "url": "https://blog.csdn.net/scarecrow_sun/article/details/119883881",
+  "cat": "electrical/motor-drivers",
+  "also": [
+   "parts/escs-boards"
+  ],
+  "kind": "article",
+  "desc": "Steps for connecting a C620 ESC to a PC through a USB-to-TTL adapter, upgrading its firmware and setting the feedback frequency. Covers wire order and what to check when the computer does not detect the ESC.",
+  "lang": "zh",
+  "orig": "robomaster机甲大师大疆C610,C620电调升级、更改反馈频率方法"
  },
  {
   "id": "7cc48adb",

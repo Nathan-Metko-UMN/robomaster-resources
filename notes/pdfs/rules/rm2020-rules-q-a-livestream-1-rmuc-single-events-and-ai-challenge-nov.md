@@ -1,12 +1,12 @@
 # RM2020 Rules Q&A, Livestream 1: RMUC, single events and AI Challenge (Nov 2019)
 
-<!-- source: https://bbs.robomaster.com/article/6618 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/6618 -->
 <!-- section: rules/announcements -->
 <!-- about: Official November 2019 livestream Q&A with 67 short answers on RM2020 main competition, single event and AI Challenge rules; now outdated. -->
 
 Written record of 67 questions answered in the first official RoboMaster 2020 rules livestream, dated 2019-11-20. It covers the main competition, single events and AI Challenge. It is old: many answers were provisional even then, and later seasons changed the rules, so use it as history only.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201911/25/160155xb7ylyc05byb06fn.attach/%E7%AC%AC%E4%B8%80%E6%9C%9F%E7%9B%B4%E6%92%AD%E9%97%B4%E8%A7%84%E5%88%99%E7%AD%94%E7%96%91_%E9%97%AE%E7%AD%94%E5%90%88%E9%9B%86.pdf) · [Forum post](https://bbs.robomaster.com/article/6618) · 8 pages · RoboMaster Organizing Committee (DJI) · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201911/25/160155xb7ylyc05byb06fn.attach/%E7%AC%AC%E4%B8%80%E6%9C%9F%E7%9B%B4%E6%92%AD%E9%97%B4%E8%A7%84%E5%88%99%E7%AD%94%E7%96%91_%E9%97%AE%E7%AD%94%E5%90%88%E9%9B%86.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/6618) · 8 pages · RoboMaster Organizing Committee (DJI) · 2020
 
 ## Key points
 

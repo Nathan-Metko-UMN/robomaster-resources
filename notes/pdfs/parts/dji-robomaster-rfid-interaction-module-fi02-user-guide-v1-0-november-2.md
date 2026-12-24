@@ -1,12 +1,12 @@
 # DJI RoboMaster RFID Interaction Module FI02 user guide (v1.0, November 2018)
 
-<!-- source: https://bbs.robomaster.com/article/811837 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811837 -->
 <!-- section: parts/referee-parts -->
 <!-- about: DJI manual for the FI02 referee system RFID module: mounting, wiring, LED codes and specs, with a full English half. -->
 
 DJI's short manual for the FI02 module, the chassis-mounted RFID card reader of the referee system. The file already has a full English half. It is dated 2018 and points to the 2019 referee manual, so check the current season's rules and referee manual before relying on it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d415f43785264149bcdbba451859b4d41758944248657/RoboMaster%20%E5%9C%BA%E5%9C%B0%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%9D%97%20FI02%202020%20%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/811837) · 11 pages · 2019
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d415f43785264149bcdbba451859b4d41758944248657/RoboMaster%20%E5%9C%BA%E5%9C%B0%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%9D%97%20FI02%202020%20%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811837) · 11 pages · 2019
 
 ## Key points
 

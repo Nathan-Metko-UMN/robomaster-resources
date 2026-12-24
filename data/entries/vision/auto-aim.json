@@ -524,7 +524,7 @@
    "learning/getting-started"
   ],
   "kind": "code",
-  "desc": "Beginner Python pipeline: camera capture, armor detection with HUST's open model, target choice, position estimate and serial output. Runs at 90 FPS on a Jetson AGX Xavier. The thread also plans a starter robot for about $1,200.",
+  "desc": "Beginner Python pipeline: camera capture, armor detection with HUST's open model, target choice, position estimate and serial output. 90 FPS on a Jetson AGX Xavier. The thread plans a robot on DJI's Standard A kit (about $1,200).",
   "team": "ARUW (University of Washington)",
   "season": 2025,
   "lang": "en",
@@ -1031,7 +1031,7 @@
  },
  {
   "id": "6a695ca8",
-  "title": "rm_vision: ROS 2 auto-aim framework by Chen Jun (GitLab archive)",
+  "title": "rm_vision: ROS 2 auto-aim framework by Chen Jun",
   "url": "https://github.com/chenjunnn/rm_vision",
   "cat": "vision/auto-aim",
   "also": [
@@ -1040,11 +1040,11 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "GitLab group for Chen Jun's rm_vision, first released on GitHub. Holds the armor auto-aim, camera driver, serial and gimbal model packages. Auto-aim code from teams FYT, NEXT E and CSU builds on it.",
+  "desc": "Entry repo of a ROS 2 vision framework: Dockerfile, bringup package and links to separate repos for armor auto-aim, MindVision and HikVision cameras, serial driver, gimbal description and a simulator. The build-from-source section is still TBD.",
   "team": "PIONEER (South China Normal University)",
   "season": 2023,
   "lang": "zh",
-  "license": "MIT (some modules Apache-2.0)",
+  "license": "MIT",
   "best": true,
   "orig": "RoboMaster 视觉 ROS2 框架",
   "files": [
@@ -1216,7 +1216,7 @@
    "vision/tutorials"
   ],
   "kind": "code",
-  "desc": "C++ aiming chain for the AX650 board: detection, light-bar corners, PnP, tracking and gimbal planning. States 300 fps and 12 ms latency. Has models, a test video and little-tested TensorRT and MIGraphX backends.",
+  "desc": "C++ aiming chain for the AX650 board: detection, light-bar corners, PnP, tracking and gimbal planning. Has models, a test video, little-tested TensorRT and MIGraphX backends, and a list of known unfixed bugs. README gives no speed or hit-rate figures.",
   "team": "Magician (ShanghaiTech University)",
   "season": 2026,
   "lang": "zh",
@@ -1546,6 +1546,7 @@
   ],
   "kind": "code",
   "desc": "ROS 2 armor detector, EKF whole-robot tracker, rune detector, Hikrobot camera and serial packages, run in Docker. The report covers the OpenVINO armor model, delay sources and what went wrong on each robot in 2024.",
+  "team": "Huoxian (Taiyuan Institute of Technology)",
   "season": 2024,
   "lang": "zh",
   "files": [
@@ -1827,7 +1828,7 @@
   "url": "https://github.com/PraySky1337/at_vision",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "C++ ROS2 workspace for x86-64 Linux with Docker dev and runtime images for an Intel NUC. Uses OpenVINO, a tuned UKF and ballistics that account for the muzzle frame. README lists unfinished work, including usage docs.",
+  "desc": "C++ ROS2 workspace for x86-64 Linux with Docker dev and runtime images, deployed to a NUC. Runs OpenVINO on an Intel GPU. Still in development: the README's to-do list includes UKF tuning, muzzle-frame ballistics and usage docs.",
   "lang": "zh",
   "orig": "PraySky1337/at_vision",
   "files": [
@@ -2061,6 +2062,47 @@
   ]
  },
  {
+  "id": "fb8649e5",
+  "title": "C++ infantry auto-aim with four-point detector, tracker and serial output (2027)",
+  "url": "https://github.com/ThuNder272/Autoaim_v3bubing2027",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "C++20 chain: Daheng camera or video, RM4Point corner model on ONNX or TensorRT, PnP, tracker, aimer, serial. README claims 18/18 hits on a spinning target at 3 m. The V3 absolute-angle protocol still lacks full on-robot testing.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "ThuNder272/Autoaim_v3bubing2027",
+  "files": [
+   {
+    "name": "Code learning roadmap",
+    "url": "https://github.com/ThuNder272/Autoaim_v3bubing2027/blob/main/docs/learning_roadmap.md"
+   },
+   {
+    "name": "V3 operation and tuning guide",
+    "url": "https://github.com/ThuNder272/Autoaim_v3bubing2027/blob/main/docs/v3-operation-and-tuning.md"
+   }
+  ]
+ },
+ {
+  "id": "18d38b06",
+  "title": "Chen Jun auto-aim code walkthrough (stream replay)",
+  "url": "https://www.bilibili.com/video/BV1oX4y167RP/",
+  "cat": "vision/auto-aim",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "Livestream recording, uploaded April 2023, in which Chen Jun explains his auto-aim code. The QIQI team handbook points to 1:50:00 for armor drawing and 1:56:00 for the control side. A second replay covers deployment.",
+  "lang": "zh",
+  "orig": "4.9君直播录屏",
+  "files": [
+   {
+    "name": "Deployment stream replay (FlowUs)",
+    "url": "https://flowus.cn/lihanchen/share/8e866082-3758-447d-a034-aa1ab813a417"
+   }
+  ]
+ },
+ {
   "id": "52fc4ceb",
   "title": "Classical auto-aim pipeline: light bars, armor matching, Kalman filter",
   "url": "https://blog.csdn.net/weixin_29069131/article/details/158311407",
@@ -2072,6 +2114,36 @@
   "desc": "Walks through color channel split, dynamic threshold, ROI, light bar filtering and score-based armor matching. Adds a 4-state Kalman filter with Q/R tuning, a multithreaded pipeline, PnP ranging, ballistic compensation and a state machine.",
   "lang": "zh",
   "orig": "RoboMaster自瞄系统实战：从预处理到卡尔曼滤波优化"
+ },
+ {
+  "id": "3c3cedab",
+  "title": "Climber 2026 auto-aim for 17 mm robots, based on Tongji sp_vision_25",
+  "url": "https://github.com/LX-HMKK/Climber_Vision_26",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Reworks Tongji's 2025 auto-aim with a three-plate EKF for outposts, a YOLO pose model for the power rune and an air-drag ballistic model. Has infantry, sentry and drone programs and two ONNX models. Runs OpenVINO on an Intel NUC.",
+  "team": "Climber (Changzhou University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "Climber_Vision_2026 自瞄工作空间",
+  "files": [
+   {
+    "name": "Team repository this was forked from",
+    "url": "https://github.com/CCZU-Climber/Climber_Vision_26"
+   },
+   {
+    "name": "Rune model training code (ultralytics-climber)",
+    "url": "https://github.com/Misaka21/ultralytics-climber"
+   },
+   {
+    "name": "Upstream project: Tongji sp_vision_25",
+    "url": "https://github.com/TongjiSuperPower/sp_vision_25.git"
+   }
+  ]
  },
  {
   "id": "899ae7b7",
@@ -2111,6 +2183,40 @@
    {
     "name": "Upstream: sp_vision_25 (Tongji SuperPower)",
     "url": "https://github.com/TongjiSuperPower/sp_vision_25.git"
+   }
+  ]
+ },
+ {
+  "id": "c3c1f0b4",
+  "title": "COD auto-aim and power rune code, a modified fork of the FYT 2024 ROS 2 vision project",
+  "url": "https://gitee.com/han-yu050625/github",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble fork of CSU FYT's rm_vision-based stack. COD's change log covers a rewritten PnP solution picker, 5-frame G2O yaw refinement, EKF noise fixes and a stricter fire check, mostly untested. Rune code uses OpenVINO and Ceres.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "辽宁科技大学Cod战队基于中南大学FYT战队24赛季视觉项目开发主仓库",
+  "files": [
+   {
+    "name": "COD change log",
+    "url": "https://gitee.com/han-yu050625/github/blob/master/%E4%BF%AE%E6%94%B9%E8%AE%B0%E5%BD%95.md"
+   },
+   {
+    "name": "CSU-RM-Sentry navigation (separate repo)",
+    "url": "https://github.com/baiyeweiguang/CSU-RM-Sentry"
+   },
+   {
+    "name": "TUP infantry vision 2022 (credited reference)",
+    "url": "https://github.com/tup-robomaster/TUP-InfantryVision-2022"
+   },
+   {
+    "name": "TUP keypoint training (credited reference)",
+    "url": "https://github.com/tup-robomaster/TUP-NN-Train-2"
    }
   ]
  },
@@ -2733,28 +2839,6 @@
   "orig": "GKD2026 RMUL 视觉代码"
  },
  {
-  "id": "75ff8b27",
-  "title": "Guangzhou University QYG auto-aim based on Tongji's 2025 code",
-  "url": "https://github.com/wlc2452282501/QYG_vision",
-  "cat": "vision/auto-aim",
-  "also": [
-   "vision/energy-rune"
-  ],
-  "kind": "code",
-  "desc": "Copy of Tongji SuperPower's 2025 C++ code: neural armor detection, EKF tracking, trajectory-planned aiming and power rune modules. README and hit-rate figures are Tongji's. CODE_OVERVIEW.md explains each folder and gives a learning path.",
-  "team": "QYG (Guangzhou University)",
-  "season": 2026,
-  "lang": "zh",
-  "license": "MIT",
-  "orig": "广州大学庆园阁战队自瞄算法--基于同济大学2025的自瞄算法",
-  "files": [
-   {
-    "name": "Code overview and learning path",
-    "url": "https://github.com/wlc2452282501/QYG_vision/blob/main/CODE_OVERVIEW.md"
-   }
-  ]
- },
- {
   "id": "d8bedc0e",
   "title": "Harbin Institute of Technology, Shenzhen 2021 auto-aim and rune code (YOLOv5, Xavier NX)",
   "url": "https://github.com/cxnaive/HITSZ_RMVISION_YOLOV5",
@@ -3064,7 +3148,7 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "Port of Tongji SuperPower's sp_vision_25 to Jetson, moving inference to CUDA and TensorRT. Has auto-aim, power rune and omni-perception tasks. The English README covers only MindVision camera setup; the full one is in Chinese.",
+  "desc": "Port of Tongji SuperPower's sp_vision_25 to Jetson, moving inference to CUDA and TensorRT. The power rune code still needs OpenVINO and does not compile yet. The English README covers only MindVision camera setup; the full one is in Chinese.",
   "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
   "season": 2026,
   "lang": "both",
@@ -3745,7 +3829,7 @@
   ],
   "kind": "code",
   "desc": "Python 3.6 API that sends target positions to the control board over UART. The README has sequence diagrams for clock sync and delay estimation, camera-to-IMU frame notes and wiring. Packet format section is unfinished.",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "lang": "en",
   "files": [
    {
@@ -4387,6 +4471,23 @@
   ]
  },
  {
+  "id": "ac46d2eb",
+  "title": "rm_bubin: ROS 2 auto-aim workspace for Jetson with offline replay tests",
+  "url": "https://github.com/yan-pyh/rm_bubin",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace with armor detector, solver, Hikvision camera and serial drivers, and a simulated MCU script. Adds video replay and on-robot closed-loop test tools. Auto-aim part derives from rm_vision. Scripts use hard-coded paths.",
+  "lang": "zh",
+  "license": "Apache-2.0 (rm_auto_aim part only)",
+  "orig": "rm_bubin",
+  "files": [
+   {
+    "name": "rm_vision (upstream)",
+    "url": "https://gitlab.com/rm_vision"
+   }
+  ]
+ },
+ {
   "id": "70194ee9",
   "title": "RM_PKA_vision: ROS2 Humble auto-aim with EKF tracking and anti-spin logic",
   "url": "https://github.com/qjhvlp460/RM_PKA_vision",
@@ -4470,6 +4571,31 @@
   "desc": "YOLO finds the region, then light-bar matching, IPPE PnP and lead and drop compensation give yaw and pitch. Falls back to classical vision without a model. Builds on Windows and Ubuntu. Default model path is local, so supply your own.",
   "lang": "zh",
   "orig": "RM_Vision"
+ },
+ {
+  "id": "2edfdc0b",
+  "title": "RMCS Auto Aim v2 documentation site",
+  "url": "https://autoaim.creeper5820.com/",
+  "cat": "vision/auto-aim",
+  "kind": "website",
+  "desc": "Project hub for the Alliance team's auto-aim code, with sections for docs, CI results and build logs, contributor activity, and test images and videos. Menus are in English. The docs load by script; their language is unconfirmed.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "en",
+  "files": [
+   {
+    "name": "GitHub source",
+    "url": "https://github.com/Alliance-Algorithm/rmcs_auto_aim_v2"
+   },
+   {
+    "name": "Docs section",
+    "url": "https://autoaim.creeper5820.com/docs"
+   },
+   {
+    "name": "Test images and videos",
+    "url": "https://autoaim.creeper5820.com/resources"
+   }
+  ]
  },
  {
   "id": "be03c4de",
@@ -5104,11 +5230,11 @@
  },
  {
   "id": "8158edc9",
-  "title": "Solaris auto-aim code (solaris_vision_26)",
+  "title": "Solaris infantry auto-aim (solaris_vision_26), rewritten from Tongji's sp_vision",
   "url": "https://atomgit.com/seu-cx-solaris/solaris_vision_26",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Auto-aim split into two processes that share memory, with OpenVINO inference, PnP pose solving and EKF tracking.",
+  "desc": "Infantry auto-aim rewritten from Tongji's sp_vision. A C++ core does PnP, EKF tracking and firing; a Python process runs YOLO over shared memory. Demo video runs offline at 59.6 fps without camera or board. Serial and CAN not yet tested on real hardware.",
   "team": "Solaris (Southeast University Chengxian College)",
   "season": 2027,
   "lang": "zh",
@@ -5315,7 +5441,7 @@
    "community/chat"
   ],
   "kind": "code",
-  "desc": "C++ auto-aim for infantry, hero and sentry with OpenVINO 2021.4, a particle filter, and Daheng or Hikvision cameras. Includes ONNX models, network training code and module READMEs.",
+  "desc": "C++ auto-aim for infantry, hero and sentry with OpenVINO 2021.4, a particle filter, and Daheng or Hikvision cameras. Accurate to about 7 m with an 8 mm lens. Has ONNX models and module READMEs; network training code is in a separate repo.",
   "team": "TUP (Shenyang Aerospace University)",
   "season": 2022,
   "lang": "zh",
@@ -5349,6 +5475,17 @@
   ]
  },
  {
+  "id": "3e87198a",
+  "title": "Taihe ROS 2 vision workspace with classical and YOLO26 detection",
+  "url": "https://github.com/subia-su/rm_vison_Taihe",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "15 ROS 2 Humble packages: armor detection, pose, tracking, TinyMPC gimbal planning and serial link. YOLO26 runs on CPU through OpenVINO. Host-side protocol tests need no hardware. Closed loop on a real robot is not yet verified.",
+  "team": "Taihe (Hubei University of Automotive Technology)",
+  "lang": "zh",
+  "orig": "RM Vision · 太和机甲战队视觉系统"
+ },
+ {
   "id": "7202b2d1",
   "title": "Talk: target detection, multithreading and hitting spinning robots (Alliance, 2022)",
   "url": "https://bbs.robomaster.com/wiki/697214/8877",
@@ -5373,6 +5510,21 @@
     "url": "https://www.bilibili.com/video/BV1SG411n737/"
    }
   ]
+ },
+ {
+  "id": "fa9d3a7f",
+  "title": "TALOS auto-aim on AXERA 8850 / 650N hardware (demo video)",
+  "url": "https://www.bilibili.com/video/BV1JconBaEkC/",
+  "cat": "vision/auto-aim",
+  "also": [
+   "parts/compute"
+  ],
+  "kind": "video",
+  "desc": "Joint auto-aim solution: ShanghaiTech supplies an AXERA 8850/650N compute platform and Hebei University of Science and Technology supplies the TALOS auto-aim software. The video page lists no code or hardware files.",
+  "team": "Hebei University of Science and Technology and ShanghaiTech University",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "河北科技大学 X 上海科技大学 RoboMaster自动瞄准解决方案"
  },
  {
   "id": "7d38be2b",
@@ -5437,7 +5589,7 @@
   ],
   "kind": "code",
   "desc": "Both halves of a Tianbot gimbal: Hikvision camera driver, armor detection node and serial bridge in ROS 2/TROS, and STM32 yaw/pitch control in C. UART is the stable link; USB CDC is still being tested. Aiming uses P/PI, no prediction yet.",
-  "lang": "both",
+  "lang": "zh",
   "orig": "机甲大师自瞄云台 上下位机综合工程"
  },
  {
@@ -5468,6 +5620,18 @@
     "url": "https://www.bilibili.com/video/BV1jApUe1EPT/"
    }
   ]
+ },
+ {
+  "id": "34b0421f",
+  "title": "TOE 2023 infantry auto-aim code",
+  "url": "https://github.com/pitlst/toe_aimbot_2023",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "C++ vision program for infantry robots, with separate folders for camera, CUDA extension, detection, target decision and serial code. The README gives only authors and version V0.1. Archived, last updated July 2023.",
+  "team": "TOE (Dalian Jiaotong University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "大连交通大学TOE战队2023赛季步兵视觉识别程序"
  },
  {
   "id": "77f7af83",
@@ -6831,7 +6995,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Catkin packages in Python named for aiming, armor vision, rune vision, ArUco markers, base motion and navigation startup. The README has a block diagram and run steps for the main nodes. Last updated January 2017.",
+  "desc": "Catkin packages in Python named for aiming, computer vision, rune vision, ArUco markers, base motion, drone servo control and navigation startup. The README has a block diagram and run steps for the trapezoid, aimbot and rm_cv nodes. Last updated January 2017.",
   "lang": "en",
   "minor": true,
   "orig": "robomasters_ros"
@@ -6959,10 +7123,33 @@
   "cat": "vision/auto-aim",
   "kind": "code",
   "desc": "C++ program built with CMake. Source folders include attack, kalman, model, solver, send_control, threads and video, plus config, data and run scripts. README is a single character, so features and hardware are undocumented.",
-  "team": "GKD (University of Chinese Academy of Sciences)",
+  "team": "GKD (Southwest University)",
   "lang": "zh",
   "minor": true,
   "orig": "gkd_vision_25"
+ },
+ {
+  "id": "75ff8b27",
+  "title": "Guangzhou University QYG auto-aim based on Tongji's 2025 code",
+  "url": "https://github.com/wlc2452282501/QYG_vision",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Copy of Tongji SuperPower's 2025 C++ code: neural armor detection, EKF tracking, trajectory-planned aiming and power rune modules. README and hit-rate figures are Tongji's. CODE_OVERVIEW.md explains each folder and gives a learning path.",
+  "team": "QYG (Guangzhou University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "广州大学庆园阁战队自瞄算法--基于同济大学2025的自瞄算法",
+  "files": [
+   {
+    "name": "Code overview and learning path",
+    "url": "https://github.com/wlc2452282501/QYG_vision/blob/main/CODE_OVERVIEW.md"
+   }
+  ]
  },
  {
   "id": "e064367e",
@@ -8587,7 +8774,7 @@
   "url": "https://github.com/PnX-HKUSTGZ/vision_bringup",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Launch package, Dockerfile, WSL setup script and Hikvision MVS installer. README is upstream rm_vision text: it warns against production use and marks source builds TBD. PnX's armor, target and rune messages are linked.",
+  "desc": "ROS 2 Humble launch and config package, Dockerfile, WSL setup script and Hikvision MVS installer. The Dockerfile clones the upstream rm_vision repos from GitLab. README is upstream text: it warns against production use and marks source builds TBD.",
   "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
   "lang": "zh",
   "license": "MIT",
@@ -9573,7 +9760,7 @@
   ],
   "kind": "code",
   "desc": "Python OpenCV armor detection based on light bar geometry, with test images and video. Separate folders hold a C++ PnP solver, camera calibration and OpenCV tutorials, plus a YOLOv1 notebook. The main README only links to a notes file.",
-  "team": "UW-Madison RoboMaster team (University of Wisconsin-Madison)",
+  "team": "WISCEEE (University of Wisconsin-Madison)",
   "lang": "both",
   "minor": true,
   "orig": "RM_AutoAim",

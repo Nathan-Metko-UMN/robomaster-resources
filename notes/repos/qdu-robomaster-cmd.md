@@ -4,7 +4,7 @@
 <!-- section: embedded/frameworks -->
 <!-- about: Single-header LibXR module from Qingdao University that merges DR16, VT13 and host input into chassis, gimbal and launcher command topics. -->
 
-A single-header C++ module by QDU-Robomaster (Qingdao University) for robots built on the LibXR framework. It takes input from the DR16 and VT13 remote controllers and from a host or automatic control source, then publishes chassis, gimbal and launcher commands. It is one building block, not full robot firmware.
+A single-header C++ module by WEILAI (Qingdao University) for robots built on the LibXR framework. It takes input from the DR16 and VT13 remote controllers and from a host or automatic control source, then publishes chassis, gimbal and launcher commands. It is one building block, not full robot firmware.
 
 [Repository](https://github.com/QDU-Robomaster/CMD) · C++ · WEILAI (Qingdao University) · license: Apache-2.0 · last change 2026-12-20
 

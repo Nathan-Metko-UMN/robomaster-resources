@@ -6,7 +6,7 @@
 
 C++ library by team HXC of Chongqing University of Posts and Telecommunications that drives M3508, M2006 and GM6020 motors over CAN from an ESP32. It provides closed-loop speed and position control. It is a motor driver only, not robot firmware. The README describes V2.4.0.
 
-[Repository](https://github.com/CQUPTHXC/DJIMotorCtrlESP) · C++ · HXC (Chongqing University of Posts and Telecommunications) · license: GPL-3.0 · last change 2025-12-15
+[Repository](https://github.com/CQUPTHXC/DJIMotorCtrlESP) · C++ · HXC (Chongqing University of Posts and Telecommunications) · license: GPL-3.0 · last change 2025-12-15 · **[Code tour](../code-tours/cqupthxc-djimotorctrlesp.md)**
 
 ## What you need
 

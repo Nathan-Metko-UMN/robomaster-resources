@@ -38,4 +38,4 @@ Manufacturer manual, V1.3 dated 2026-09-10, for Damiao's DM-J8009P-2EC geared mo
 | 10-11 | MIT command frame and conversion code |
 | 11 | Position-speed, speed and hybrid command frames |
 
-*Short notes in our own words, written and checked by AI. The original has no open license, so it is not translated in full.*
+*Short notes in our own words, written and checked by AI. The original is under CC BY-NC-ND 4.0, which does not allow sharing changed versions, so these are notes instead of a full translation.*

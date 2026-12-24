@@ -4,9 +4,9 @@
 <!-- section: embedded/tools -->
 <!-- about: Windows motor simulator for training embedded control recruits, using a simple packet format over TCP, with UART support for a real microcontroller. -->
 
-Teaching tool for RoboMaster embedded control training, not robot firmware. Trainees close a control loop on a simulated motor on Windows over TCP, or work with a physical microcontroller over UART. Written by a retired embedded control member of Dream Chaser (Beijing Institute of Technology).
+Teaching tool for RoboMaster embedded control training, not robot firmware. Trainees close a control loop on a simulated motor on Windows over TCP, or work with a physical microcontroller over UART. Written by a retired embedded control member of DreamChaser (Beijing Institute of Technology).
 
-[Repository](https://github.com/Santerc/Controlry) · ShaderLab · DreamChaser (Beijing Institute of Technology) · license: MIT · last change 2025-06-21
+[Repository](https://github.com/Santerc/Controlry) · ShaderLab · DreamChaser (Beijing Institute of Technology) · license: MIT · last change 2025-06-21 · **[Code tour](../code-tours/santerc-controlry.md)**
 
 ## What you need
 

@@ -1,12 +1,12 @@
 # Tiangong University TGU304 Lab: Fall 2025 Recruiting Follow-up Plan (2026 Season)
 
-<!-- source: https://bbs.robomaster.com/article/931709 -->
+<!-- source: https://bbs.robomaster.com/wiki/24969388/931709 -->
 <!-- section: team-admin/recruiting -->
 <!-- about: Short notice showing how one Chinese team filters recruits through holiday self-study, homework, a final project and an interview. -->
 
 A 2-page notice to new recruits from the embedded control joint lab behind Tiangong University's TGU304 team. It lays out what happens after the first month of fall 2025 training: holiday self-study, homework, Q&A, a final project and an interview.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/fda243f86c07446b85b5744d5cdf467d1764236815483/TGU304%E6%88%98%E9%98%9F26%E8%B5%9B%E5%AD%A3%E7%A7%8B%E5%AD%A3%E6%8B%9B%E6%96%B0%E5%90%8E%E7%BB%AD%E5%AE%89%E6%8E%92.pdf) · [Forum post](https://bbs.robomaster.com/article/931709) · 2 pages · TGU304, Tiangong University · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/fda243f86c07446b85b5744d5cdf467d1764236815483/TGU304%E6%88%98%E9%98%9F26%E8%B5%9B%E5%AD%A3%E7%A7%8B%E5%AD%A3%E6%8B%9B%E6%96%B0%E5%90%8E%E7%BB%AD%E5%AE%89%E6%8E%92.pdf) · [Forum post](https://bbs.robomaster.com/wiki/24969388/931709) · 2 pages · TGU304, Tiangong University · 2026
 
 ## Key points
 

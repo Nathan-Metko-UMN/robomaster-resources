@@ -1,4 +1,4 @@
-# Code tour: RM_sdr: radar station SDR receiver and decoder, T-DT (Northeastern University), 2026
+# Code tour: RM_sdr: radar station SDR receiver and decoder, T-DT (Northeastern University, China), 2026
 
 <!-- source: https://github.com/T-DT-Algorithm-2026/RM_sdr -->
 <!-- section: vision/radar -->
@@ -6,7 +6,7 @@
 
 Receives the information wave and two jamming waves with one SDR, demodulates GFSK in GNU Radio C++ blocks, and publishes decoded referee data and keys as ROS 2 messages. Runs on a PC with GNU Radio and ROS 2 (README uses Jazzy). The receive chain looks complete; the test flowgraph the README lists is missing.
 
-[Repository](https://github.com/T-DT-Algorithm-2026/RM_sdr) · TDT (Northeastern University) · 2026 · license: MIT · commit `0b8aa69` of 2026-09-13 · [README notes](../repos/t-dt-algorithm-2026-rm-sdr.md)
+[Repository](https://github.com/T-DT-Algorithm-2026/RM_sdr) · TDT (Northeastern University, China) · 2026 · license: MIT · commit `0b8aa69` of 2026-09-13 · [README notes](../repos/t-dt-algorithm-2026-rm-sdr.md)
 
 ## How it runs
 

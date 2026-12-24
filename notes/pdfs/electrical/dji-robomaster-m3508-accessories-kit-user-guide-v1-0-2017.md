@@ -1,12 +1,12 @@
 # DJI RoboMaster M3508 Accessories Kit User Guide V1.0 (2017)
 
-<!-- source: https://bbs.robomaster.com/article/809954 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809954 -->
 <!-- section: electrical/power -->
 <!-- about: Official DJI guide, with English section, to the M3508/C620 cable kit and terminal board: port current ratings, cable lengths, mounting and wiring steps. -->
 
 DJI's official guide, V1.0 of August 2017, to the cable and terminal board kit that wires four M3508 P19 gear motors and C620 ESCs into one drive system. It already contains a full English section on pages 3-7, so no translation is needed.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/23e578c26093477394efc821f8122c9b1760804489254/RoboMaster%20M3508%E9%99%84%E4%BB%B6%E5%8C%85%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8EV1.0%EF%BC%88%E4%B8%AD%E8%8B%B1%E6%97%A5%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/809954) · 20 pages · DJI RoboMaster
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/23e578c26093477394efc821f8122c9b1760804489254/RoboMaster%20M3508%E9%99%84%E4%BB%B6%E5%8C%85%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8EV1.0%EF%BC%88%E4%B8%AD%E8%8B%B1%E6%97%A5%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809954) · 20 pages · DJI RoboMaster
 
 ## Key points
 

@@ -1,12 +1,12 @@
 # RMUC 2027 Competition Rules Manual V1.0.0 (first release)
 
-<!-- source: https://bbs.robomaster.com/article/1969149 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/1969149 -->
 <!-- section: rules/rmuc -->
 <!-- about: Official RMUC 2027 rulebook V1.0.0: merged hero/engineer robot, automatic drones, adaptive armor, field, damage, economy and penalties. -->
 
 The official 144-page rulebook for the RMUC 2027 University Championship, V1.0.0, first released 15 October 2026. It covers robots, field, match mechanics, match flow, penalties and appeals. Later versions may change values, and a few are still marked as pending.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/451e5737ba5d4463909a3013456a4e551792055647969/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8CV1.0.0%EF%BC%8820261015%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/1969149) · 144 pages · RoboMaster Organizing Committee (DJI) · 2027
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/451e5737ba5d4463909a3013456a4e551792055647969/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8CV1.0.0%EF%BC%8820261015%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/1969149) · 144 pages · RoboMaster Organizing Committee (DJI) · 2027
 
 ## Key points
 

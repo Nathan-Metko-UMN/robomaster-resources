@@ -1,12 +1,12 @@
 # DJI Referee System Main Controller Module MC01 user guide (V1.0, February 2018)
 
-<!-- source: https://bbs.robomaster.com/article/804782 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/804782 -->
 <!-- section: parts/referee-parts -->
 <!-- about: DJI's 2018 guide to the MC01 referee system main controller: ports, current limits, mounting, armor plate brackets and indicator lights. -->
 
 DJI's short hardware guide for the MC01 main controller module of the RoboMaster referee system: ports, mounting, indicator lights and basic specs. It is V1.0 from February 2018 and points to the 2018 referee system manual, so check current manuals before relying on it for a newer season.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e8aa87ce77ce4404b118e0a7f99fd3941757045657052/RoboMaster%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E4%B8%BB%E6%8E%A7%E6%A8%A1%E5%9D%97MC01%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/804782) · 9 pages · DJI RoboMaster (official) · 2018
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e8aa87ce77ce4404b118e0a7f99fd3941757045657052/RoboMaster%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E4%B8%BB%E6%8E%A7%E6%A8%A1%E5%9D%97MC01%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/804782) · 9 pages · DJI RoboMaster (official) · 2018
 
 ## Key points
 

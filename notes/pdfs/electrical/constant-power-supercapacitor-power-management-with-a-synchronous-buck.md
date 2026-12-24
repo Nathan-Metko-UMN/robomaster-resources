@@ -1,12 +1,12 @@
 # Constant-power supercapacitor power management with a synchronous buck (forum post, 2019)
 
-<!-- source: https://bbs.robomaster.com/article/5701 -->
+<!-- source: https://bbs.robomaster.com/wiki/4574/5701 -->
 <!-- section: electrical/supercapacitors -->
 <!-- about: Design note on a synchronous buck controller that holds battery power constant while supercapacitors feed the chassis directly, with simulation, a hardware test and buck formulas. -->
 
 An 11-page design note shared on the RoboMaster forum in March 2019 by an individual author; no team is named. It explains a supercapacitor controller that holds battery draw constant for an infantry chassis. It is old: check its 80 W figure and capacitor size against current rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201903/25/133825pgqvpv0pq0vwpda9.attach/%E4%B8%80%E7%A7%8D%E6%B3%95%E6%8B%89%E7%94%B5%E5%AE%B9%E6%81%92%E5%8A%9F%E7%8E%87%E7%94%B5%E6%BA%90%E7%AE%A1%E7%90%86%E6%96%B9%E6%A1%88.pdf) · [Forum post](https://bbs.robomaster.com/article/5701) · 11 pages · 2019
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201903/25/133825pgqvpv0pq0vwpda9.attach/%E4%B8%80%E7%A7%8D%E6%B3%95%E6%8B%89%E7%94%B5%E5%AE%B9%E6%81%92%E5%8A%9F%E7%8E%87%E7%94%B5%E6%BA%90%E7%AE%A1%E7%90%86%E6%96%B9%E6%A1%88.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4574/5701) · 11 pages · 2019
 
 ## Key points
 

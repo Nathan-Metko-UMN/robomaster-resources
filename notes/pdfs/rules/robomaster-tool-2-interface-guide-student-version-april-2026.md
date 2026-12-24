@@ -1,12 +1,12 @@
 # RoboMaster Tool 2 interface guide, student version (April 2026)
 
-<!-- source: https://bbs.robomaster.com/article/811111 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811111 -->
 <!-- section: rules/referee-system -->
 <!-- about: Guide to the RMTool2 PC program for updating referee system firmware, writing and checking RFID cards, and upgrading dart heads. -->
 
 Short screenshot guide to RoboMaster Tool 2 (RMTool2), the PC program that configures and updates referee system modules. Student version, issued April 2026. It warns that the latest client may look or behave differently.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6f0e467f9cd74247a4d2798fc0e34b3b1775201409182/RoboMaster%20Tool%202%20%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%88202604%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/811111) · 12 pages · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6f0e467f9cd74247a4d2798fc0e34b3b1775201409182/RoboMaster%20Tool%202%20%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%88202604%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811111) · 12 pages · 2026
 
 ## Key points
 

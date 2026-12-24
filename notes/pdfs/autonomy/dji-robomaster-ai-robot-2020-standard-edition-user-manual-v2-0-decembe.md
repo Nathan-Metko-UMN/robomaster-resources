@@ -1,12 +1,12 @@
 # DJI RoboMaster AI Robot 2020 Standard Edition: User Manual V2.0 (December 2020)
 
-<!-- source: https://bbs.robomaster.com/article/811013 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811013 -->
 <!-- section: autonomy/ai-challenge -->
 <!-- about: DJI's official manual for the RoboMaster AI Robot 2020 Standard Edition: specifications, motors, wiring topology, battery, remote control and parts list. -->
 
 DJI's official 32-page manual for its mecanum AI Robot, a programmable platform for autonomous 17 mm shooting matches. V2.0, December 2020. It covers hardware, wiring, battery, remote and driving. It is old: check referee modules, muzzle speed and other limits against current rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cc8efd6d453045469781b1b33911ae701758957432579/RoboMaster%20AI%E6%9C%BA%E5%99%A8%E4%BA%BA%202020%E6%A0%87%E5%87%86%E7%89%88%20%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C%20V2.pdf) · [Forum post](https://bbs.robomaster.com/article/811013) · 32 pages · DJI RoboMaster (official) · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cc8efd6d453045469781b1b33911ae701758957432579/RoboMaster%20AI%E6%9C%BA%E5%99%A8%E4%BA%BA%202020%E6%A0%87%E5%87%86%E7%89%88%20%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C%20V2.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811013) · 32 pages · DJI RoboMaster (official) · 2020
 
 ## Key points
 

@@ -1,12 +1,12 @@
 # RMU 2024 Roundtable 02: Finding the Balance in Team Culture Building (session summary)
 
-<!-- source: https://bbs.robomaster.com/article/9599 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/9599 -->
 <!-- section: team-admin/culture -->
 <!-- about: Summary of a January 2024 RoboMaster roundtable on team culture: surveys, member talks, promoting values, and what to put in the culture report. -->
 
 Short summary, apparently machine-generated, of a roughly 34-minute online roundtable from January 2024 on building team culture. An AROBOTA team speaker presents the main case; other schools' habits are mentioned briefly. It holds takeaways only, with no slides or survey form.
 
-[Chinese Word file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E6%96%87%E5%8C%96%E5%BB%BA%E8%AE%BE.docx) · [Forum post](https://bbs.robomaster.com/article/9599) · AROBOTA · 2024
+[Chinese Word file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E6%96%87%E5%8C%96%E5%BB%BA%E8%AE%BE.docx) · [Forum post](https://bbs.robomaster.com/wiki/697214/9599) · AROBOTA · 2024
 
 ## Key points
 

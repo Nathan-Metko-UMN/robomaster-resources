@@ -1,4 +1,4 @@
-# RM_sdr: radar station radio receiver and decoder, T-DT (Northeastern University), 2026
+# RM_sdr: radar station radio receiver and decoder, T-DT (Northeastern University, China), 2026
 
 <!-- source: https://github.com/T-DT-Algorithm-2026/RM_sdr -->
 <!-- section: vision/radar -->
@@ -6,7 +6,7 @@
 
 Software-defined radio receiver by team T-DT for RoboMaster. One SDR captures the information wave and the jamming waves at once, GNU Radio demodulates them, and a ROS 2 node checks and publishes the decoded match data. The README says it was used at matches with an ANTSDR.
 
-[Repository](https://github.com/T-DT-Algorithm-2026/RM_sdr) · Python · TDT (Northeastern University) · 2026 · license: MIT · last change 2026-09-13 · **[Code tour](../code-tours/t-dt-algorithm-2026-rm-sdr.md)**
+[Repository](https://github.com/T-DT-Algorithm-2026/RM_sdr) · Python · TDT (Northeastern University, China) · 2026 · license: MIT · last change 2026-09-13 · **[Code tour](../code-tours/t-dt-algorithm-2026-rm-sdr.md)**
 
 ## What you need
 

@@ -1,12 +1,12 @@
 # RoboMaster 2026 University Series Robot Building Specifications Manual V1.0.0 (21 Oct 2025)
 
-<!-- source: https://bbs.robomaster.com/article/809871 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809871 -->
 <!-- section: rules/robot-spec -->
 <!-- about: Official 2026 build rules for RMUC and RMUL robots: size, weight, power, shooter, drone, dart and radar limits, plus referee system mounting. -->
 
 The organizing committee's official build and inspection rules for all 2026 RMUC and RMUL robots, plus how to mount every referee system module. This is the first release, V1.0.0; some items are still marked as pending, so check for a later version before freezing a design.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/57e95b804bd0428da573a67932c7f1831761039232691/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%88%B6%E4%BD%9C%E8%A7%84%E8%8C%83%E6%89%8B%E5%86%8CV1.0.0%EF%BC%8820251021%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/809871) · 103 pages · RoboMaster Organizing Committee (DJI) · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/57e95b804bd0428da573a67932c7f1831761039232691/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%88%B6%E4%BD%9C%E8%A7%84%E8%8C%83%E6%89%8B%E5%86%8CV1.0.0%EF%BC%8820251021%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809871) · 103 pages · RoboMaster Organizing Committee (DJI) · 2026
 
 ## Key points
 

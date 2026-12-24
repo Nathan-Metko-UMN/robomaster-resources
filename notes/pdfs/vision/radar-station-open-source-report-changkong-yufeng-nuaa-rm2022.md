@@ -1,12 +1,12 @@
 # Radar station open-source report, Changkong Yufeng (NUAA), RM2022
 
-<!-- source: https://bbs.robomaster.com/article/9107 -->
+<!-- source: https://bbs.robomaster.com/wiki/4577/9107 -->
 <!-- section: vision/radar -->
 <!-- about: NUAA's 2022 radar station: LiDAR-camera positioning, two-stage YOLOv5 detection, calibration steps, operator UI and measured accuracy, with a code link. -->
 
 Open-source report on the 2022 RMUC radar station of team Changkong Yufeng, Nanjing University of Aeronautics and Astronautics. Covers hardware, ROS software, positioning math, neural networks and operator UI. It relies on 2022 rules and serial protocol V1.3, so check both against the current season.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202209/24/105128vy1l24z4uuu2envy.attach/%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.pdf) · [Forum post](https://bbs.robomaster.com/article/9107) · 28 pages · Changkong Yufeng, Nanjing University of Aeronautics and Astronautics (NUAA) · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202209/24/105128vy1l24z4uuu2envy.attach/%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.pdf) · [Forum post](https://bbs.robomaster.com/wiki/4577/9107) · 28 pages · Changkong Yufeng, Nanjing University of Aeronautics and Astronautics (NUAA) · 2022
 
 ## Key points
 

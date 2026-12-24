@@ -1,12 +1,12 @@
 # RMUC 2026 Referee Client Interface Manual, Student Edition (April 2026)
 
-<!-- source: https://bbs.robomaster.com/article/804784 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/804784 -->
 <!-- section: rules/referee-system -->
 <!-- about: Guide to the referee client in the RMUC 2026 student match engine: match flow, penalties, robot and prop controls, error alerts, virtual props and logs. -->
 
 Screen-by-screen guide to the referee client in the student edition of the RMUC 2026 match engine, the software teams can use to run their own practice matches. It covers match flow, penalties, robot and field prop controls, error alerts and simulated props. The file name is marked 202604.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ca2327df576f47c0bd0055485ad0800e1775103720851/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E8%A3%81%E5%88%A4%E7%AB%AF%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C-%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%88202604%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/804784) · 36 pages · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ca2327df576f47c0bd0055485ad0800e1775103720851/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E8%A3%81%E5%88%A4%E7%AB%AF%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C-%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%88202604%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/804784) · 36 pages · 2026
 
 ## Key points
 

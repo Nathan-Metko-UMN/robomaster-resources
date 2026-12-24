@@ -1,12 +1,12 @@
 # RoboMaster 2023 rule changes explained, by the RM rules group (salon slides V1.1, Jan 2023)
 
-<!-- source: https://bbs.robomaster.com/article/9264 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/9264 -->
 <!-- section: rules/rule-analysis -->
 <!-- about: Rules group slides explaining the main RoboMaster 2023 rule changes and the reason for each, from ore exchange and revival to the ground sentry and power rune. -->
 
 Slides from a January 2023 course salon in which the RoboMaster rules group lists the main 2023 rule changes and the intent behind each. Mostly about the University Championship, with one slide on the University League sentry. Later seasons changed the rules, so read it for design intent, not current values.
 
-[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2022/CURC%E8%A7%84%E5%88%99%E8%A7%A3%E8%AF%BBV1.1.pptx) · [Forum post](https://bbs.robomaster.com/article/9264) · 24 slides · RoboMaster rules group (organizer) · 2023
+[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2022/CURC%E8%A7%84%E5%88%99%E8%A7%A3%E8%AF%BBV1.1.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/9264) · 24 slides · RoboMaster rules group (organizer) · 2023
 
 ## Key points
 

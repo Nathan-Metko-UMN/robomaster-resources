@@ -1,12 +1,12 @@
 # Vision algorithm talk: armor, rune, Kalman and spinning targets (RMUL 2022 Jiangsu exchange)
 
-<!-- source: https://bbs.robomaster.com/article/8877 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/8877 -->
 <!-- section: vision/auto-aim -->
 <!-- about: 2022 slides outlining a classical auto-aim pipeline: armor and rune detection, drag trajectory model, Kalman prediction and spinning targets. -->
 
 Slides from a vision talk at the RMUL 2022 Jiangsu regional exchange, dated 2022-03-23; the team is not stated. They outline a classical auto-aim pipeline, mostly as flowcharts and formulas with little explanation. This is 2022 material, so check rune and armor details against current rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/23/211123ep6mz6yzmbkykgce.attach/%E7%AC%AC%E4%BA%8C%E6%9C%9F%20%E8%A7%86%E8%A7%89%E7%AE%97%E6%B3%95%E5%88%86%E4%BA%AB.pdf) · [Forum post](https://bbs.robomaster.com/article/8877) · 33 pages · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/23/211123ep6mz6yzmbkykgce.attach/%E7%AC%AC%E4%BA%8C%E6%9C%9F%20%E8%A7%86%E8%A7%89%E7%AE%97%E6%B3%95%E5%88%86%E4%BA%AB.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/8877) · 33 pages · 2022
 
 ## Key points
 

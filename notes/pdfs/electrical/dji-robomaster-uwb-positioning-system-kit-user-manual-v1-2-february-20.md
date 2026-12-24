@@ -1,12 +1,12 @@
 # DJI RoboMaster UWB Positioning System Kit: user manual V1.2 (February 2022)
 
-<!-- source: https://bbs.robomaster.com/article/811028 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811028 -->
 <!-- section: electrical/sensors -->
 <!-- about: DJI manual for the RoboMaster UWB positioning kit: station setup, tag mounting, CAN and USB data format, status lights and accuracy specs. -->
 
 DJI's official manual for its ultra-wideband indoor positioning kit: 4 fixed base stations plus 2 tags that ride on robots. Covers setup, mounting, LED codes and the data output format. It dates from February 2022, so check current rules before relying on it in a match.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/879c58ed94b34cce922700035a6c1d4a1760866638713/RoboMaster_UWB%E5%9F%BA%E7%AB%99%E5%AE%9A%E4%BD%8D%E5%A5%97%E8%A3%85%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/811028) · 12 pages · DJI RoboMaster (official) · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/879c58ed94b34cce922700035a6c1d4a1760866638713/RoboMaster_UWB%E5%9F%BA%E7%AB%99%E5%AE%9A%E4%BD%8D%E5%A5%97%E8%A3%85%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811028) · 12 pages · DJI RoboMaster (official) · 2022
 
 ## Key points
 

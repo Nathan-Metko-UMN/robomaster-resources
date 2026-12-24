@@ -18,7 +18,7 @@ A 237-page Chinese textbook, version 1.0 (November 2026), by the algorithm group
 - Tuning method: record a bag, reproduce the fault offline, check data and calibration, then change one parameter and re-measure. Algorithm parameters stay untouched until the data checks pass.
 - Cartographer fixes: for double walls, try lowering min_score to 0.5. If the map then tears from false loops, raise min_score and reduce huber_scale. Loops only close if the robot really returns near its old path.
 - Nav2 starting values: inflation radius of robot radius plus 0.2-0.4 m and cost scaling factor of 2-5. The map-to-odom transform may jump, but odom-to-base must stay continuous.
-- Chapter 23 dissects Z-Localization, the 2026 open-source stack from T-DT (Northeastern University, China): a LiDAR-inertial front end, a factor-graph back end on a prior map, optional UWB and a five-state status machine.
+- Chapter 23 dissects Z-Localization, the 2026 open-source stack from TDT (Northeastern University, China): a LiDAR-inertial front end, a factor-graph back end on a prior map, optional UWB and a five-state status machine.
 - Match-prep targets: map loop error under 10 cm, field alignment under 5 cm, pose error under 10 cm and 1 degree, 10 of 10 navigation runs without collision, and a 1 hour stress test with hits and occlusion.
 
 ## Where to look

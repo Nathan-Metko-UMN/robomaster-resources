@@ -1,4 +1,4 @@
-# rm_behavior: sentry behavior tree decision system, Weilai (Qingdao University), 2025
+# rm_behavior: sentry behavior tree decision system, WEILAI (Qingdao University), 2025
 
 <!-- source: https://github.com/QDU-VRobot/rm_behavior -->
 <!-- section: autonomy/decision -->

@@ -1,12 +1,12 @@
 # DJI RoboMaster Battery Rack (Compatible Version) User Guide v1.2, May 2020
 
-<!-- source: https://bbs.robomaster.com/article/811050 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/811050 -->
 <!-- section: electrical/power -->
 <!-- about: Official DJI guide to the TB47/TB48 battery rack: mounting dimensions, screw limits, power-on steps and the 35 A continuous rating. -->
 
 DJI's official manual for the RoboMaster battery rack that holds and switches TB47 and TB48 series batteries on a robot. Dated May 2020, v1.2. The first half is already in English, so no translation is needed. Check current rules for which batteries are allowed.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a5a29cd4c83b43829e24b16874614f031760861778960/RoboMaster%E7%94%B5%E6%B1%A0%E6%9E%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/811050) · 15 pages · DJI RoboMaster · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a5a29cd4c83b43829e24b16874614f031760861778960/RoboMaster%E7%94%B5%E6%B1%A0%E6%9E%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/811050) · 15 pages · DJI RoboMaster · 2020
 
 ## Key points
 

@@ -4,7 +4,7 @@
 <!-- section: tools/debugging -->
 <!-- about: PC program in Go and Vue that plots up to 10 STM32 global variables and edits them over UART from a web browser, by SCUTRobotLab. -->
 
-PC debugging tool by SCUTRobotLab (South China University of Technology). It plots and edits global variables of a running STM32 program over UART, shown in a web browser. It is not tied to one robot type. Releases are available. The README warns of one known bug and jokes that features are incomplete.
+PC debugging tool by SouthChinaTiger (South China University of Technology). It plots and edits global variables of a running STM32 program over UART, shown in a web browser. It is not tied to one robot type. Releases are available. The README warns of one known bug and jokes that features are incomplete.
 
 [Repository](https://github.com/scutrobotlab/asuwave) · Go · SouthChinaTiger (South China University of Technology) · license: GPL-3.0 · last change 2023-09-23
 

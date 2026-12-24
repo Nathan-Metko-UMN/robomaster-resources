@@ -6,7 +6,7 @@
 
 ROS 2 software for the RMUC 2026 radar station by T-DT, Northeastern University (Shenyang). It locates robots with a LiDAR and one camera, can switch to radio positions, and has an anti-drone lock module. Camera driver, serial link and model training are not included.
 
-[Repository](https://github.com/T-DT-Algorithm-2026/T-DT_Radar) · C++ · TDT (Northeastern University) · 2026 · license: MIT · last change 2026-09-13 · **[Code tour](../code-tours/t-dt-algorithm-2026-t-dt-radar.md)**
+[Repository](https://github.com/T-DT-Algorithm-2026/T-DT_Radar) · C++ · TDT (Northeastern University, China) · 2026 · license: MIT · last change 2026-09-13 · **[Code tour](../code-tours/t-dt-algorithm-2026-t-dt-radar.md)**
 
 ## What you need
 

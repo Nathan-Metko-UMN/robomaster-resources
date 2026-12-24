@@ -202,7 +202,7 @@
   "cat": "embedded/robot-code",
   "kind": "code",
   "desc": "FreeRTOS firmware in C for the STM32F407 Type C board, based on DJI's 2020 standard robot code. One codebase has configs for 2023 and 2024 mecanum infantry, 2023 swerve infantry, a biped infantry and a 2023 mecanum sentry.",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "lang": "en",
   "best": true,
   "files": [
@@ -345,7 +345,7 @@
    "embedded/frameworks"
   ],
   "kind": "code",
-  "desc": "STM32F407 (Type C board) FreeRTOS firmware for infantry, hero and sentry, chosen by compile-time config. Chassis code covers mecanum and sentry swerve. English guides cover setup on Mac, Windows and Linux, flashing, and GM6020/C620 CAN.",
+  "desc": "STM32F407 (Type C board) FreeRTOS firmware for infantry and sentry; the hero file is unfinished. No power or barrel heat limits. English guides cover setup, flashing, and GM6020/C620 CAN.",
   "team": "NYUSH Robotics (New York University Shanghai)",
   "season": 2026,
   "lang": "en",
@@ -1399,20 +1399,6 @@
   "orig": "RM2027_Foot_Soldier"
  },
  {
-  "id": "0070c38a",
-  "title": "2027 RMUL sentry firmware for STM32F407 with layered code and beginner guides",
-  "url": "https://github.com/miu20250609/sentry27-jelly",
-  "cat": "embedded/robot-code",
-  "also": [
-   "embedded/frameworks"
-  ],
-  "kind": "code",
-  "desc": "C firmware on STM32 HAL and FreeRTOS, built with CMake in CLion. Has beginner guides, wiring notes and onboard-computer protocol docs. README lists open faults: large yaw motor limited to 20 rpm, feeder jams, gimbal friction.",
-  "season": 2027,
-  "lang": "zh",
-  "orig": "RMUL哨兵"
- },
- {
   "id": "21fd1ae6",
   "title": "2027 sentry firmware based on StandardRobot++ (omni chassis, dual C boards)",
   "url": "https://github.com/TUT-TeamNirvana/up",
@@ -1585,6 +1571,21 @@
   "team": "ARUW (University of Washington)",
   "lang": "en",
   "orig": "HuskyBot"
+ },
+ {
+  "id": "4f8ee502",
+  "title": "ATS-27 swerve sentry: gimbal and chassis code for the C board",
+  "url": "https://github.com/ycy-eat/ATS-27-Sentry-Swerve",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Keil projects (STM32F407) for a four-steering-wheel sentry from a Nanjing exchange match.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "All rights reserved",
+  "orig": "ATS-27 哨兵舵轮"
  },
  {
   "id": "4cd4ec11",
@@ -1854,24 +1855,29 @@
   ]
  },
  {
-  "id": "98855911",
-  "title": "Fengxinzi (CUIT) 2021 infantry firmware on RT-Thread Nano",
-  "url": "https://github.com/CUIT-SIRB/infantry-2021",
+  "id": "9a6cb13b",
+  "title": "Firmware and docking plan for an RMUL 2027 heavy robot (Board A, STM32F427)",
+  "url": "https://github.com/ZONTIX6/NSE_onlu_A-Heavy-Engineer",
   "cat": "embedded/robot-code",
-  "also": [
-   "teams/china-west"
-  ],
   "kind": "code",
-  "desc": "STM32F4 infantry code in C for Keil and CubeMX. Timers run the closed-loop control while logic threads only set targets, synchronized with event sets. README includes system architecture and hardware block diagrams.",
-  "team": "Hyacinth (Chengdu University of Information Technology)",
-  "season": 2021,
+  "desc": "Port of YueLu's basic_framework (Hunan University) with MPU6500 as the IMU. Notes cover CAN load, ESC IDs and docking the detachable 42 mm launcher it picks up at the workbench. Docking is a design only; Board A tests are incomplete.",
+  "team": "NSE",
+  "season": 2027,
   "lang": "zh",
-  "license": "Apache-2.0",
-  "orig": "成都信息工程大学 风信子战队 RoboMaster 2021 赛季步兵电控代码",
+  "license": "MIT",
+  "orig": "NSE战队27赛季重装",
   "files": [
    {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/8425"
+    "name": "ESC ID and gimbal docking plan",
+    "url": "https://github.com/ZONTIX6/NSE_onlu_A-Heavy-Engineer/blob/main/RMUL2027%E9%87%8D%E8%A3%85_%E7%94%B5%E8%B0%83ID%E4%B8%8E%E4%BA%91%E5%8F%B0%E7%9B%B2%E6%8F%92%E5%AF%B9%E6%8E%A5%E6%96%B9%E6%A1%88.md"
+   },
+   {
+    "name": "CAN scheduling plan",
+    "url": "https://github.com/ZONTIX6/NSE_onlu_A-Heavy-Engineer/blob/main/RMUL2027%E9%87%8D%E8%A3%85_CAN%E5%88%86%E9%98%B6%E6%AE%B5%E8%B0%83%E5%BA%A6%E4%B8%8E%E5%9B%9B%E8%BD%AE%E5%90%8C%E6%80%BB%E7%BA%BF%E6%96%B9%E6%A1%88.md"
+   },
+   {
+    "name": "Original Board A framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework_atype"
    }
   ]
  },
@@ -1938,7 +1944,7 @@
   ],
   "kind": "code",
   "desc": "C firmware for the DJI C board (STM32F407) with FreeRTOS, modified from DJI's standard robot code. M3508 chassis, GM6020 gimbal, M2006 feeder. CMake and Makefile builds. README explains gimbal and chassis tasks and key bindings.",
-  "team": "GKD (University of Chinese Academy of Sciences)",
+  "team": "GKD (Southwest University)",
   "season": 2023,
   "lang": "zh",
   "orig": "RM2023-infantry",
@@ -2205,6 +2211,44 @@
    {
     "name": "Handoff notes",
     "url": "https://github.com/3Fish3/2026_hushi_ec_sentinel/tree/main/docs/handoffs"
+   }
+  ]
+ },
+ {
+  "id": "b06eb30a",
+  "title": "HUST Langya 2022 infantry firmware with fuzzy PID gimbal and power control",
+  "url": "https://github.com/LANGYA-HUST/Infantry2022",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/chassis-control",
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS infantry code in C with an F405 chassis project. README explains feedforward plus feedback chassis power limiting and two-axis fuzzy PID gimbal tuning. Also has referee UI drawing and device-offline detection.",
+  "team": "LANGYA (Huazhong University of Science and Technology)",
+  "season": 2022,
+  "lang": "zh",
+  "orig": "华中科技大学狼牙战队2022年国赛代码开源"
+ },
+ {
+  "id": "98855911",
+  "title": "Hyacinth (CUIT) 2021 infantry firmware on RT-Thread Nano",
+  "url": "https://github.com/CUIT-SIRB/infantry-2021",
+  "cat": "embedded/robot-code",
+  "also": [
+   "teams/china-west"
+  ],
+  "kind": "code",
+  "desc": "STM32F4 infantry code in C for Keil and CubeMX. Timers run the closed-loop control while logic threads only set targets, synchronized with event sets. README includes system architecture and hardware block diagrams.",
+  "team": "Hyacinth (Chengdu University of Information Technology)",
+  "season": 2021,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "成都信息工程大学 风信子战队 RoboMaster 2021 赛季步兵电控代码",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/8425"
    }
   ]
  },
@@ -3339,7 +3383,7 @@
   ],
   "kind": "code",
   "desc": "Keil code for two STM32F405 boards, gimbal and swerve chassis (four GM6020 steering, four M3508 drive). README derives the swerve math. Friction wheel, referee and supercap functions are left as interfaces to fill in.",
-  "team": "TDT (Northeastern University)",
+  "team": "TDT (Northeastern University, China)",
   "season": 2021,
   "lang": "zh",
   "license": "RoboMaster teams only, non-commercial",
@@ -4184,14 +4228,16 @@
  },
  {
   "id": "f8a7af95",
-  "title": "Solaris STM32 firmware for gimbal, shooter and mecanum chassis",
+  "title": "Solaris 2027 STM32 firmware for gimbal, shooter and mecanum chassis",
   "url": "https://atomgit.com/seu-cx-solaris/solaris-stm32",
   "cat": "embedded/robot-code",
   "also": [
    "embedded/gimbal-shooter-control"
   ],
   "kind": "code",
-  "desc": "Team firmware for a gimbal, shooter and mecanum chassis on STM32. Comes with host-side scripts and regression tests that run offline.",
+  "desc": "Two C projects for the Type C board (STM32F407) with FS-i6X S.BUS remote: gimbal with shooter, and mecanum chassis. Includes Python host scripts and offline regression tests. Remote drive of the gimbal is still locked out.",
+  "team": "Solaris (Southeast University Chengxian College)",
+  "season": 2027,
   "lang": "zh",
   "orig": "solaris-stm32"
  },
@@ -4218,6 +4264,19 @@
   "season": 2020,
   "lang": "zh",
   "orig": "RM_Engineering_Zcd"
+ },
+ {
+  "id": "44e6fa37",
+  "title": "STM32F405 firmware for a small mecanum gripper car with DR16 remote",
+  "url": "https://github.com/forwarding-py/RM_catch_car",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C code for a pick-up robot: DR16 receiver parsing over USART3 with DMA, PWM mecanum drive and lift on three DRV8833 drivers, and two MG996R servos for arm pitch and gripper. README lists pins, timer settings and stick mapping.",
+  "lang": "zh",
+  "orig": "RM_catch_car"
  },
  {
   "id": "6d688728",
@@ -4366,6 +4425,24 @@
   ]
  },
  {
+  "id": "3b4e8806",
+  "title": "TOE RM2021 infantry firmware with reading guide",
+  "url": "https://gitee.com/toe_202/infantry_embedded2021",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Match code from infantry No. 5, nearly the same as the team's other two infantry apart from vision data parsing. The README maps the BSP, APP and thread folders.",
+  "team": "TOE (Dalian Jiaotong University)",
+  "season": 2021,
+  "lang": "zh",
+  "orig": "Infantry_embedded",
+  "files": [
+   {
+    "name": "IMU code for the DJI C board",
+    "url": "https://gitee.com/toe_202/c-board-collection"
+   }
+  ]
+ },
+ {
   "id": "d9754132",
   "title": "Tongji SuperPower 2025 hero firmware, friction-wheel and pneumatic versions",
   "url": "https://github.com/TongjiSuperPower/2025_HERO_DOG",
@@ -4396,6 +4473,41 @@
    {
     "name": "Pneumatic shooter state notes",
     "url": "https://github.com/TongjiSuperPower/2025_Reconstruct_PNEUMATIC/blob/main/%E9%87%8D%E6%9E%84%E6%AF%94%E5%AF%B9.md"
+   }
+  ]
+ },
+ {
+  "id": "e2a855b3",
+  "title": "Tracked robot firmware with 5-axis servo arm (STM32F407, RMCC)",
+  "url": "https://github.com/YGshepherd/RMCC_robot",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS firmware built with CMake and GCC for a tracked chassis and 5-axis hobby-servo arm with gripper. Has arm kinematics, gamepad control, a Python calibration GUI, wiring and protocol docs, and a technical review report.",
+  "lang": "zh",
+  "orig": "rmcc_robot",
+  "files": [
+   {
+    "name": "Technical review report (DOCX)",
+    "url": "https://github.com/YGshepherd/RMCC_robot/blob/main/docs/RoboMaster%E6%8A%80%E6%9C%AF%E8%AF%84%E5%AE%A1%E6%8A%A5%E5%91%8A.docx"
+   },
+   {
+    "name": "Arm module notes",
+    "url": "https://github.com/YGshepherd/RMCC_robot/blob/main/Hiwonder/Arm/README.md"
+   },
+   {
+    "name": "Arm serial protocol",
+    "url": "https://github.com/YGshepherd/RMCC_robot/blob/main/docs/%E6%9C%BA%E6%A2%B0%E8%87%82%E4%B8%B2%E5%8F%A3%E5%8D%8F%E8%AE%AE.md"
+   },
+   {
+    "name": "Arm calibration manual",
+    "url": "https://github.com/YGshepherd/RMCC_robot/blob/main/docs/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E6%A0%87%E5%AE%9A%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C.md"
+   },
+   {
+    "name": "PCA9685 wiring",
+    "url": "https://github.com/YGshepherd/RMCC_robot/blob/main/docs/PCA9685%E6%8E%A5%E7%BA%BF%E8%AF%B4%E6%98%8E.md"
    }
   ]
  },
@@ -4698,7 +4810,7 @@
   ],
   "kind": "code",
   "desc": "C firmware for an infantry robot on an STM32F407, with FreeRTOS, a Keil project and chassis, gimbal, shooter and mini-PC tasks. A second repo has CubeMX, Keil and Git guides, plus LED, interrupt, FreeRTOS and UART lessons.",
-  "team": "UW-Madison RoboMaster team (University of Wisconsin-Madison)",
+  "team": "WISCEEE (University of Wisconsin-Madison)",
   "season": 2026,
   "lang": "en",
   "license": "MIT",
@@ -4813,6 +4925,27 @@
   "season": 2027,
   "lang": "zh",
   "orig": "2027 哨兵电控工程与公共库"
+ },
+ {
+  "id": "b4cc65d8",
+  "title": "Y-Crane infantry firmware: omni chassis, dual DM4310 gimbal, single C board",
+  "url": "https://github.com/starpang888/WDU-Y-Crane-Infantry",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "STM32F407 + FreeRTOS firmware based on Hunan University's basic_framework, built with CMake. Covers power control, spin mode, FS-i6X or DT7 remotes and a documented USB auto-aim protocol. Vision test mode is on by default.",
+  "team": "Y-Crane (Wuhan Donghu University)",
+  "lang": "zh",
+  "orig": "东湖学院Y-Crane黄鹤战队步兵电控仓库",
+  "files": [
+   {
+    "name": "Gimbal system identification explained (PDF)",
+    "url": "https://github.com/starpang888/WDU-Y-Crane-Infantry/blob/main/docs/RM2027_Reborn_%E4%BA%91%E5%8F%B0%E7%B3%BB%E7%BB%9F%E8%BE%A8%E8%AF%86%E6%96%B9%E6%A1%88%E5%8E%9F%E7%90%86%E8%AF%A6%E8%A7%A3.pdf"
+   },
+   {
+    "name": "Main robot settings (robot_def.h)",
+    "url": "https://github.com/starpang888/WDU-Y-Crane-Infantry/blob/main/application/robot_def.h"
+   }
+  ]
  },
  {
   "id": "729d32a0",
@@ -6070,7 +6203,7 @@
   ],
   "kind": "code",
   "desc": "STM32F407 and FreeRTOS code based on DJI's official infantry firmware. Adds auto-aim control over CAN, spin mode and CAN friction wheels. README has a dated change log and a walkthrough of the gimbal and chassis tasks.",
-  "team": "GKD (University of Chinese Academy of Sciences)",
+  "team": "GKD (Southwest University)",
   "season": 2022,
   "lang": "zh",
   "minor": true,
@@ -6708,7 +6841,7 @@
   "cat": "embedded/robot-code",
   "kind": "code",
   "desc": "C control firmware for a standard (infantry) robot, built on FreeRTOS with separate AHRS, DSP, hardware and application folders. Last pushed November 2019 and now read-only. No documentation in the readme.",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "lang": "en",
   "minor": true
  },

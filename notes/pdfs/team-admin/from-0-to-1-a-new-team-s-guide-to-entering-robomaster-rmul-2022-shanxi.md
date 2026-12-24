@@ -1,12 +1,12 @@
 # From 0 to 1: a new team's guide to entering RoboMaster (RMUL 2022 Shanxi online session)
 
-<!-- source: https://bbs.robomaster.com/article/8888 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/8888 -->
 <!-- section: team-admin/project-management -->
 <!-- about: Talk slides for first-year RoboMaster teams on design research, cost control, testing, schedules, recruiting and event travel, from the RMUL 2022 Shanxi online session. -->
 
 Slides from an online talk of 27 March 2022 for teams entering the RMUL 2022 Shanxi event. A fourth-year student, in RoboMaster since late 2019, covers a new team's development work, operations and event travel. The team is not named. Many slides rely on pictures, and rules have changed since.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/27/174759u4tgj4m4n4448rn8.attach/%E5%B1%B1%E8%A5%BF%E7%AB%99%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB%E4%BC%9A%E2%80%94%E2%80%94%E4%BB%8E0%E5%88%B01%E7%9A%84%E5%8F%82%E8%B5%9B%E6%95%99%E7%A8%8B---%E5%88%9D%E5%88%9B%E6%88%98%E9%98%9F%E7%A0%94%E5%8F%91%E5%8F%82%E8%B5%9B%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB.pdf.pdf) · [Forum post](https://bbs.robomaster.com/article/8888) · 33 pages · 2022
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/27/174759u4tgj4m4n4448rn8.attach/%E5%B1%B1%E8%A5%BF%E7%AB%99%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB%E4%BC%9A%E2%80%94%E2%80%94%E4%BB%8E0%E5%88%B01%E7%9A%84%E5%8F%82%E8%B5%9B%E6%95%99%E7%A8%8B---%E5%88%9D%E5%88%9B%E6%88%98%E9%98%9F%E7%A0%94%E5%8F%91%E5%8F%82%E8%B5%9B%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB.pdf.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/8888) · 33 pages · 2022
 
 ## Key points
 

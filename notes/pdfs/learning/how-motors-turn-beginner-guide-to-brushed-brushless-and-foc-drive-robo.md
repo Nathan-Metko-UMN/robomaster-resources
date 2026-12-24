@@ -1,12 +1,12 @@
 # How motors turn: beginner guide to brushed, brushless and FOC drive (RoboMaster, April 2019)
 
-<!-- source: https://bbs.robomaster.com/article/5818 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/5818 -->
 <!-- section: learning/electrical-courses -->
 <!-- about: Beginner article on how brushed and brushless motors work, how ESCs drive them, and why FOC runs smoother than square-wave drive. -->
 
 Illustrated beginner article from the RoboMaster Technical Think Tank, dated April 2019. The author was in the embedded control group of the UESTC 2017 team. It covers motor and ESC principles only, with no code, wiring or motor models, and does not depend on any season's rules.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201904/20/112501pg8wq22dzdwqdg8d.attach/%E8%BD%AE%E5%AD%90%E9%83%BD%E6%98%AF%E6%80%8E%E4%B9%88%E8%BD%AC%E8%B5%B7%E6%9D%A5%E7%9A%84%EF%BC%9F%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0%E5%B8%A6%E4%BD%A0%E6%8F%AD%E5%BC%80%E7%94%B5%E6%9C%BA%E7%9A%84%E4%B8%96%E7%95%8C.pdf) · [Forum post](https://bbs.robomaster.com/article/5818) · 19 pages · RoboMaster Technical Think Tank (author from UESTC, University of Electronic Science and Technology of China) · 2019
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201904/20/112501pg8wq22dzdwqdg8d.attach/%E8%BD%AE%E5%AD%90%E9%83%BD%E6%98%AF%E6%80%8E%E4%B9%88%E8%BD%AC%E8%B5%B7%E6%9D%A5%E7%9A%84%EF%BC%9F%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0%E5%B8%A6%E4%BD%A0%E6%8F%AD%E5%BC%80%E7%94%B5%E6%9C%BA%E7%9A%84%E4%B8%96%E7%95%8C.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/5818) · 19 pages · RoboMaster Technical Think Tank (author from UESTC, University of Electronic Science and Technology of China) · 2019
 
 ## Key points
 

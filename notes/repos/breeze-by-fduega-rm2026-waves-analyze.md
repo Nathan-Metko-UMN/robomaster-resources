@@ -1,4 +1,4 @@
-# RM2026 dual-Pluto radar station radio wave decoder, Xingyun EGA (Fudan University)
+# RM2026 dual-Pluto radar station radio wave decoder, EGA (Fudan University)
 
 <!-- source: https://github.com/Breeze-by/FDUEGA_RM2026_Waves_Analyze -->
 <!-- section: vision/radar -->

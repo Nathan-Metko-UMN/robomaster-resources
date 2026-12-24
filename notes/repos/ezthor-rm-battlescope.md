@@ -6,7 +6,7 @@
 
 Python tool by GitHub user ezthor that reads the public RMUC 2026 regional SQLite dataset, rebuilds robot paths and makes HTML replays of single games showing HP, barrel heat, heading, shots, buffs, penalties, deaths and respawns. It runs on a PC, not on a robot. Early-stage: some combat links and rule states are inferred.
 
-[Repository](https://github.com/ezthor/rm-battlescope) · Python · 2026 · license: MIT · last change 2026-07-18
+[Repository](https://github.com/ezthor/rm-battlescope) · Python · 2026 · license: MIT · last change 2026-07-18 · **[Code tour](../code-tours/ezthor-rm-battlescope.md)**
 
 ## What you need
 

@@ -1,12 +1,12 @@
 # Xiumi Editor Guide for WeChat Articles: Publicity Training Handout (September 2025)
 
-<!-- source: https://bbs.robomaster.com/article/809862 -->
+<!-- source: https://bbs.robomaster.com/wiki/684887/809862 -->
 <!-- section: team-admin/media -->
 <!-- about: Beginner guide to laying out and publishing WeChat articles with the Xiumi editor, with recommended text and image sizes, written for RoboMaster publicity training. -->
 
 A 14-page beginner handout on Xiumi, a web layout editor used to build WeChat public account articles. It was written as training material for a RoboMaster publicity group and shared in September 2025; the team is not stated. It has no robot engineering content.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4e563c258d4c402da05bcbee05957f4e1756959818813/%E6%8B%BF%E6%8D%8F%E7%A7%80%E7%B1%B3%E7%9A%84%E8%B6%85%E5%85%A8%E6%94%BB%E7%95%A5.pdf) · [Forum post](https://bbs.robomaster.com/article/809862) · 14 pages
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4e563c258d4c402da05bcbee05957f4e1756959818813/%E6%8B%BF%E6%8D%8F%E7%A7%80%E7%B1%B3%E7%9A%84%E8%B6%85%E5%85%A8%E6%94%BB%E7%95%A5.pdf) · [Forum post](https://bbs.robomaster.com/wiki/684887/809862) · 14 pages
 
 ## Key points
 

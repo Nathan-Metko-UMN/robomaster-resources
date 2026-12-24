@@ -1,12 +1,12 @@
 # Running a campus robot contest as a recruiting channel, SJTU Jiaolong team, RMU 2024 salon
 
-<!-- source: https://bbs.robomaster.com/article/9450 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/9450 -->
 <!-- section: team-admin/recruiting -->
 <!-- about: How SJTU's Jiaolong team runs a 200-student campus robot contest to recruit members, with timeline, rule design, staffing and publicity. -->
 
 Slides from a September 2023 RoboMaster course salon on recruiting. Shanghai Jiao Tong University's Jiaolong team explains how it plans, staffs and promotes its yearly campus robot contest and uses it to find new members. The slides are brief outlines without the spoken detail.
 
-[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2023/RMU2024%E6%8B%9B%E6%96%B0%E4%B8%93%E9%A2%98%E8%AF%BE%E7%A8%8B%E6%B2%99%E9%BE%9904-%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6%20%E6%A0%A1%E5%86%85%E8%B5%9B%E7%9A%84%E4%B8%BE%E5%8A%9E%E4%B8%8E%E6%84%8F%E4%B9%89.pptx) · [Forum post](https://bbs.robomaster.com/article/9450) · 38 slides · Jiaolong, Shanghai Jiao Tong University · 2024
+[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2023/RMU2024%E6%8B%9B%E6%96%B0%E4%B8%93%E9%A2%98%E8%AF%BE%E7%A8%8B%E6%B2%99%E9%BE%9904-%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6%20%E6%A0%A1%E5%86%85%E8%B5%9B%E7%9A%84%E4%B8%BE%E5%8A%9E%E4%B8%8E%E6%84%8F%E4%B9%89.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/9450) · 38 slides · Jiaolong, Shanghai Jiao Tong University · 2024
 
 ## Key points
 

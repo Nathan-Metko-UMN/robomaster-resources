@@ -1,12 +1,12 @@
 # RMUC 2026 Competition Rules Manual V2.1.0 (RoboMaster Organizing Committee, July 2026)
 
-<!-- source: https://bbs.robomaster.com/article/809871 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/809871 -->
 <!-- section: rules/rmuc -->
 <!-- about: Official RMUC 2026 rulebook, V2.1.0 of July 2026: robot limits, field dimensions, damage, heat and power rules, tech core, power rune, radar signals, match procedure and penalties. -->
 
 Official 159-page rulebook for the 2026 RoboMaster University Championship, issued by the organizing committee at DJI. V2.1.0 is dated 2026-07-16; V1.0.0 came out 2025-10-21. It covers robots, field, match mechanics, match procedure, penalties and appeals. Build limits are in a separate robot specification manual.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/67d5112fe6e44707b86937dc0951b9621784184185704/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8CV2.1.0%EF%BC%8820260716%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/809871) · 159 pages · RoboMaster Organizing Committee (DJI) · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/67d5112fe6e44707b86937dc0951b9621784184185704/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8CV2.1.0%EF%BC%8820260716%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/809871) · 159 pages · RoboMaster Organizing Committee (DJI) · 2026
 
 ## Key points
 

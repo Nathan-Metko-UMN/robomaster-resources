@@ -1,12 +1,12 @@
 # RM2021 official livestream 5: how the publicity section of a season plan is judged (slides)
 
-<!-- source: https://bbs.robomaster.com/article/7807 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7807 -->
 <!-- section: team-admin/media -->
 <!-- about: Official 2021-season slides on writing the publicity part of a season plan: what reviewers look for, common mistakes and sample plans from six schools. -->
 
 Slides from an official RoboMaster livestream for team publicity managers, dated 17 December 2020 (2021 season). The speakers go through what they look for in the publicity part of a season plan, common mistakes, and sample plans from several schools. Scoring details are from 2021 and may have changed.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202101/08/191423tlrlxukzkzknfphp.attach/12-23%20%E5%AE%A3%E4%BC%A0%E7%BB%8F%E7%90%86.pdf) · [Forum post](https://bbs.robomaster.com/article/7807) · 63 pages · RoboMaster Organizing Committee (DJI) · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202101/08/191423tlrlxukzkzknfphp.attach/12-23%20%E5%AE%A3%E4%BC%A0%E7%BB%8F%E7%90%86.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7807) · 63 pages · RoboMaster Organizing Committee (DJI) · 2021
 
 ## Key points
 

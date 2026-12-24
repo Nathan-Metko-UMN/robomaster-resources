@@ -1,12 +1,12 @@
 # RMUC 2026 Player Client Interface Guide, Student Version (July 2026)
 
-<!-- source: https://bbs.robomaster.com/article/804784 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/804784 -->
 <!-- section: rules/referee-system -->
 <!-- about: Guide to the RMUC 2026 operator client: screen elements, hotkeys, purchases, engineer assembly, hero deployment, dart, drone and sentry commands. -->
 
 Illustrated guide to the operator client (match engine, student version) for the RMUC 2026 season. It explains each on-screen element, hotkey and panel, and marks what was added or changed for the V2.0 rules. It says the latest client version takes precedence over the guide.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cf180b8481fb42c1b00caa9ce642707d1783394580519/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E9%80%89%E6%89%8B%E7%AB%AF%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C-%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%88202607%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/804784) · 30 pages · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cf180b8481fb42c1b00caa9ce642707d1783394580519/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E9%80%89%E6%89%8B%E7%AB%AF%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8C-%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%88202607%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/804784) · 30 pages · 2026
 
 ## Key points
 

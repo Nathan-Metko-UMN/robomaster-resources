@@ -1,12 +1,12 @@
 # Drone Battery Pack Advice: TB48S Series/Parallel Use (RMU 2024 Roundtable 03 slides)
 
-<!-- source: https://bbs.robomaster.com/article/9606 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/9606 -->
 <!-- section: electrical/power -->
 <!-- about: Short slides on safe multi-battery drone packs: TB48S wiring order, matching old and new batteries, and node voltage monitoring. -->
 
 Four slides from an RMU 2024 roundtable, dated 2024-02-07, on why multi-battery drone packs shut down or overheat in flight and how to prevent it. The example is a TB48S pack, two in series by three in parallel. No author team is named; check current drone battery rules before copying it.
 
-[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%94%B5%E6%B1%A0%E5%88%86%E4%BA%ABPPT.pptx) · [Forum post](https://bbs.robomaster.com/article/9606) · 4 slides · not stated · 2024
+[Chinese PowerPoint file](https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2024/%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%94%B5%E6%B1%A0%E5%88%86%E4%BA%ABPPT.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/9606) · 4 slides · not stated · 2024
 
 ## Key points
 

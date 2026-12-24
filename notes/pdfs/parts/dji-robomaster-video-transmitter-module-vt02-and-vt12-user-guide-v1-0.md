@@ -1,12 +1,12 @@
 # DJI RoboMaster Video Transmitter Module VT02 and VT12 User Guide v1.0 (2019)
 
-<!-- source: https://bbs.robomaster.com/article/817329 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/817329 -->
 <!-- section: parts/referee-parts -->
 <!-- about: Official 2019 bilingual guide to the VT02/VT12 referee system video link: mounting, linking, status lights and specifications. -->
 
 DJI's official guide, dated February 2019, to the VT02/VT12 camera video link of the referee system. It is bilingual: pages 2-9 are in English, so no translation is needed. It is old and tied to the 2019 referee system, so check the current season's manuals before relying on it.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/25ab7521c8ee4032b9db8d55f92626b01762411518318/RoboMaster%20%E5%9B%BE%E4%BC%A0%E6%A8%A1%E5%9D%97%20VT02&12%202019%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6-CN&EN.pdf) · [Forum post](https://bbs.robomaster.com/article/817329) · 16 pages · DJI RoboMaster (official) · 2019
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/25ab7521c8ee4032b9db8d55f92626b01762411518318/RoboMaster%20%E5%9B%BE%E4%BC%A0%E6%A8%A1%E5%9D%97%20VT02&12%202019%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6-CN&EN.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/817329) · 16 pages · DJI RoboMaster (official) · 2019
 
 ## Key points
 

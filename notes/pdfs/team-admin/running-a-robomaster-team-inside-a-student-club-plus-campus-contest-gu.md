@@ -1,12 +1,12 @@
 # Running a RoboMaster Team Inside a Student Club, plus Campus Contest Guide (Ambition, 2020)
 
-<!-- source: https://bbs.robomaster.com/article/7903 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7903 -->
 <!-- section: team-admin/project-management -->
 <!-- about: How a Shenyang Ligong University club runs its RoboMaster team through the year, with a practical plan for beginner training and a campus robot contest. -->
 
 Talk notes dated October 2020 by a member of the Ambition team, Shenyang Ligong University, for a Liaoning regional exchange. They cover running a team inside a university-wide club and hosting a campus robot contest, using the club's 2018 event as the example. Check the 2020 dates against the current season.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202101/19/140907pcu6hg5kfadu6yyh.attach/%E7%A4%BE%E5%9B%A2%E4%BD%93%E5%88%B6%E4%B8%8B%E7%9A%84%E6%88%98%E9%98%9F%E8%BF%90%E8%90%A5%E9%80%BB%E8%BE%91%E5%92%8C%E6%A0%A1%E5%86%85%E8%B5%9B%E4%BF%9D%E5%A7%86%E7%BA%A7%E6%95%99%E7%A8%8B.pdf) · [Forum post](https://bbs.robomaster.com/article/7903) · 18 pages · Ambition, Shenyang Ligong University
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202101/19/140907pcu6hg5kfadu6yyh.attach/%E7%A4%BE%E5%9B%A2%E4%BD%93%E5%88%B6%E4%B8%8B%E7%9A%84%E6%88%98%E9%98%9F%E8%BF%90%E8%90%A5%E9%80%BB%E8%BE%91%E5%92%8C%E6%A0%A1%E5%86%85%E8%B5%9B%E4%BF%9D%E5%A7%86%E7%BA%A7%E6%95%99%E7%A8%8B.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7903) · 18 pages · Ambition, Shenyang Ligong University
 
 ## Key points
 

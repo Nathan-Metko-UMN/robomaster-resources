@@ -4,7 +4,7 @@
 <!-- section: embedded/frameworks -->
 <!-- about: C firmware framework on ThreadX for RoboMaster robots, supporting the DJI C board and Damiao H7 board in single, gimbal and chassis board roles. -->
 
-Embedded control framework in C on the ThreadX RTOS from team MAS (Hebei University of Technology), built for several RoboMaster robot types and two main controllers. The README documents the structure, build, flashing and contribution rules, but does not say how complete each robot's code is.
+Embedded control framework in C on the ThreadX RTOS from team Mas robot (Hebei University of Technology), built for several RoboMaster robot types and two main controllers. The README documents the structure, build, flashing and contribution rules, but does not say how complete each robot's code is.
 
 [Repository](https://github.com/HebutMas/mas_embedded_threadx) · C · Mas robot (Hebei University of Technology) · license: not stated · last change 2026-11-13
 

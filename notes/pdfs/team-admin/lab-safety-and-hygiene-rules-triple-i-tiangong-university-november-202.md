@@ -1,12 +1,12 @@
 # Lab Safety and Hygiene Rules, Triple i (Tiangong University), November 2025
 
-<!-- source: https://bbs.robomaster.com/article/931709 -->
+<!-- source: https://bbs.robomaster.com/wiki/24969388/931709 -->
 <!-- section: team-admin/safety -->
 <!-- about: Short lab rulebook from a Chinese team: power-off checks, battery charging, machine training, cleaning shifts and tracking of items over 200 yuan. -->
 
 A 4-page set of house rules for the RoboMaster lab of team Triple i at Tiangong University, dated 2025-11-26. It covers power-off, battery charging, machine access, cleaning duty, seating and inventory. It holds rules only, with no reasons or incident history.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/403b3de8149b45c69c768cac27de15251764173264317/%E5%AE%9E%E9%AA%8C%E5%AE%A4%E5%AE%89%E5%85%A8%E4%B8%8E%E5%8D%AB%E7%94%9F%E6%9D%A1%E4%BE%8B.pdf) · [Forum post](https://bbs.robomaster.com/article/931709) · 4 pages · Triple i, Tiangong University · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/403b3de8149b45c69c768cac27de15251764173264317/%E5%AE%9E%E9%AA%8C%E5%AE%A4%E5%AE%89%E5%85%A8%E4%B8%8E%E5%8D%AB%E7%94%9F%E6%9D%A1%E4%BE%8B.pdf) · [Forum post](https://bbs.robomaster.com/wiki/24969388/931709) · 4 pages · Triple i, Tiangong University · 2026
 
 ## Key points
 

@@ -1,12 +1,12 @@
 # DJI RoboMaster M3508 Brushless DC Motor User Guide, v1.0 (October 2025)
 
-<!-- source: https://bbs.robomaster.com/article/817322 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/817322 -->
 <!-- section: parts/motors -->
 <!-- about: Official DJI bilingual manual for the M3508 motor with C620 ESC: wiring, mounting drawing, load curves, motor constants and output gear data. -->
 
 DJI's official 12-page manual for the M3508 motor used with the C620 ESC. It is bilingual: the full English text is on pages 4-7, so no translation is needed. It covers wiring, mounting dimensions, performance curves, electrical constants and output gear data.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/049ed37ac59a4dd4a2ef16876a9dae761764130946066/RoboMaster%20M3508%20%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA_%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%EF%BC%88%E4%B8%AD%E8%8B%B1%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/817322) · 12 pages · DJI RoboMaster (manufacturer)
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/049ed37ac59a4dd4a2ef16876a9dae761764130946066/RoboMaster%20M3508%20%E7%9B%B4%E6%B5%81%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA_%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%EF%BC%88%E4%B8%AD%E8%8B%B1%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/817322) · 12 pages · DJI RoboMaster (manufacturer)
 
 ## Key points
 

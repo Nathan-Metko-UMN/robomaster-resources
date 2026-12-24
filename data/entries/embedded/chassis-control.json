@@ -1102,7 +1102,7 @@
   "cat": "embedded/chassis-control",
   "kind": "code",
   "desc": "C firmware for a DJI Type A board running PID on four GM6020 steering motors, kept on CAN separate from other devices. A Type C main board sends target angles on CAN ID 0x112 and switches an ammo-stirring servo on 0x113.",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "season": 2023,
   "lang": "en",
   "orig": "Infantry_3_4Steer",
@@ -1780,6 +1780,19 @@
   "lang": "zh"
  },
  {
+  "id": "ac2f9ee4",
+  "title": "STM32F427 mecanum chassis control written from scratch",
+  "url": "https://github.com/Ricardo-Chen-123/stm32-chassis-control",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Small C example of the full chain: DBUS receiver, mecanum inverse kinematics, four wheel-speed PI loops, CAN current commands, signal-loss protection. Application code only; needs the RoboVigor team's training template to build.",
+  "lang": "zh",
+  "orig": "STM32F427 麦轮底盘电控（自写控制链路）"
+ },
+ {
   "id": "b267d5e9",
   "title": "Swerve chassis code debugging: CAN checks, encoder zeroing and PID tuning",
   "url": "https://blog.csdn.net/weixin_33733810/article/details/85855107",
@@ -1894,6 +1907,20 @@
   "orig": "深入解析RoboMaster舵轮运动学：如何用C语言实现‘螃蟹走’和原地旋转？"
  },
  {
+  "id": "15df60b7",
+  "title": "Swerve-drive infantry robot portfolio: hollow-shaft encoder and gimbal control",
+  "url": "https://huangjkpersonal.vercel.app/projects/robomaster-infantry",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "embedded/gimbal-shooter-control",
+   "electrical/sensors"
+  ],
+  "kind": "article",
+  "desc": "Embedded lead's project page with photos, no code or CAD. STM32H7 and FreeRTOS firmware, swerve control that limits wheel slip, an MA600 hollow-shaft encoder (under 0.1 degree error) and a gimbal step under 100 ms to 0.1 rad.",
+  "season": 2025,
+  "lang": "en"
+ },
+ {
   "id": "1cc4358a",
   "title": "Telescoping mecanum chassis firmware with Unitree leg motors",
   "url": "https://github.com/ActorThinker/Flex_Mc_Chassis",
@@ -1953,6 +1980,59 @@
    {
     "name": "2025 infantry leg linkage: MATLAB and Excel (zip)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c7083be22d1f4406ab2d1978b969d8b41792822005885/data.zip"
+   }
+  ]
+ },
+ {
+  "id": "acec4bf4",
+  "title": "WPILib (FRC) swerve drive kinematics guide",
+  "url": "https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/swerve-drive-kinematics.html",
+  "cat": "embedded/chassis-control",
+  "kind": "manual",
+  "desc": "Explains conversion between chassis and module velocities, shortest-turn optimization, cosine scaling to reduce skew, field-oriented driving and a custom rotation center. Java, C++ and Python. Mecanum and odometry pages sit alongside.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Swerve odometry",
+    "url": "https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/swerve-drive-odometry.html"
+   },
+   {
+    "name": "Mecanum kinematics",
+    "url": "https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.html"
+   }
+  ]
+ },
+ {
+  "id": "886b62b1",
+  "title": "WPILib docs: mecanum, swerve and differential drive kinematics and odometry",
+  "url": "https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/index.html",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "manual",
+  "desc": "FIRST robotics documentation chapter with separate kinematics and odometry pages for mecanum, swerve and differential drives. Written around WPILib classes, so RoboMaster teams would need to port the ideas to their own firmware.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Mecanum kinematics",
+    "url": "https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.html"
+   },
+   {
+    "name": "Mecanum odometry",
+    "url": "https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/mecanum-drive-odometry.html"
+   },
+   {
+    "name": "Swerve kinematics",
+    "url": "https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/swerve-drive-kinematics.html"
+   },
+   {
+    "name": "Swerve odometry",
+    "url": "https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/swerve-drive-odometry.html"
+   },
+   {
+    "name": "Introduction to kinematics",
+    "url": "https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.html"
    }
   ]
  },
@@ -2846,7 +2926,7 @@
   "cat": "embedded/chassis-control",
   "kind": "code",
   "desc": "C++ firmware for a rail sentry driven by one M3508. Two ultrasonic sensors detect blocked sides; a four-state machine adds random back-and-forth motion. The attack-mode trigger (ENEMY_DETECT) is left for other modules. Archived repo.",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "season": 2020,
   "lang": "both",
   "minor": true,

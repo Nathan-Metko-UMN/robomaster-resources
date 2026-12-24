@@ -50,7 +50,7 @@ A C++17 program that captures Daheng USB3 camera frames, crops and x264-encodes 
 - The README gives no measured latency, bitrate, frame rate or image quality, and no match results.
 - The README does not describe gimbal board firmware or a receiver program for the operator's PC, and neither is visible in the top-level file list. Plan to supply both.
 - Fake mode encodes a synthetic moving target and decodes the H.264 again as a check. The launch script switches to it when it finds no hardware, so seeing that target can mean the camera or board was not detected.
-- The original at github.com/wele0612/Pacific_doorlock_sniper uses ROS 2 Humble and Hikrobot cameras, and has a decoder package. Compare it first if you use that hardware.
+- The original at github.com/wele0612/Pacific_doorlock_sniper uses ROS 2 Kilted and Hikrobot cameras, and has a decoder package. Compare it first if you use that hardware.
 - If `libgxiapi.so` is not found, add `Galaxy_camera/lib/x86_64` to `LD_LIBRARY_PATH`. The README gives only this x86 path, so check that ARM libraries are present before choosing a Jetson.
 - MIT license. The repository was created and last changed on 2026-07-15, has 0 stars, and does not name the modifying team.
 

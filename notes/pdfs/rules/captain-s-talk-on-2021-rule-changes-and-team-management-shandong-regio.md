@@ -1,12 +1,12 @@
 # Captain's talk on 2021 rule changes and team management, Shandong regional exchange (Dec 2020)
 
-<!-- source: https://bbs.robomaster.com/article/7840 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7840 -->
 <!-- section: rules/rule-analysis -->
 <!-- about: Captain's slides reading the 2021 rules, with coin and projectile estimates, robot build types and short advice on running a team. -->
 
 Slides from a team captain's talk at an online Shandong regional exchange, dated 2020-12-24. The first half reads the 2021 season rules (field, robots, economy); the second gives advice on running a team. The team is not named. Old: later seasons changed these rules, so check current manuals.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202012/24/201313jdb6sv4sys10bd3v.attach/%E7%BA%BF%E4%B8%8A%E4%BA%A4%E6%B5%81%20-%E9%98%9F%E9%95%BFppt.pdf) · [Forum post](https://bbs.robomaster.com/article/7840) · 23 pages · 2021
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202012/24/201313jdb6sv4sys10bd3v.attach/%E7%BA%BF%E4%B8%8A%E4%BA%A4%E6%B5%81%20-%E9%98%9F%E9%95%BFppt.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7840) · 23 pages · 2021
 
 ## Key points
 

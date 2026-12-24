@@ -1,12 +1,12 @@
 # DJI Match Engine Networking Manual for the Referee Client, RMUC 2026 (April 2026)
 
-<!-- source: https://bbs.robomaster.com/article/804784 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/804784 -->
 <!-- section: rules/referee-system -->
 <!-- about: DJI guide to connecting the 2026 match engine referee client to the referee LAN and the internet, with router, IP and adapter settings. -->
 
 DJI's 13-page setup guide for getting the RoboMaster match engine's referee client (RoboMasterEngine.exe, student edition, 2026 season) onto the referee system LAN and the internet at once. Other engine setup is left to the separate Referee System User Manual.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7e0383f768f947b0a79e5e4d404199401776680893885/RoboMaster%E8%B5%9B%E4%BA%8B%E5%BC%95%E6%93%8E%E8%81%94%E7%BD%91%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C%EF%BC%88202604%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/article/804784) · 13 pages · DJI RoboMaster Organizing Committee · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7e0383f768f947b0a79e5e4d404199401776680893885/RoboMaster%E8%B5%9B%E4%BA%8B%E5%BC%95%E6%93%8E%E8%81%94%E7%BD%91%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C%EF%BC%88202604%EF%BC%89.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/804784) · 13 pages · DJI RoboMaster Organizing Committee · 2026
 
 ## Key points
 

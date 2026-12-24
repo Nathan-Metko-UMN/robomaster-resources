@@ -6,7 +6,7 @@
 
 ROS2 software for the RMUC 2025 radar station by the T-DT lab at Northeastern University (China). It locates robots with a Livox LiDAR and one camera, then merges both results with a Kalman filter. It covers the full radar station except serial communication, the camera driver and model training.
 
-[Repository](https://github.com/T-DT-Algorithm-2025/T-DT_Radar) · C++ · TDT (Northeastern University) · 2025 · license: MIT · last change 2025-09-02 · **[Code tour](../code-tours/t-dt-algorithm-2025-t-dt-radar.md)**
+[Repository](https://github.com/T-DT-Algorithm-2025/T-DT_Radar) · C++ · TDT (Northeastern University, China) · 2025 · license: MIT · last change 2025-09-02 · **[Code tour](../code-tours/t-dt-algorithm-2025-t-dt-radar.md)**
 
 ## What you need
 

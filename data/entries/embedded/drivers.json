@@ -1061,6 +1061,7 @@
   "desc": "Embassy (async Rust) firmware for three STM32F042F6 CAN boards: an A1333 magnetic encoder sent at 600 Hz, a voltage and current sensor at 500 Hz, and an analog input board at 5 Hz. No schematics or board files are included.",
   "team": "ARUW (University of Washington)",
   "lang": "en",
+  "license": "GPL-3.0-or-later",
   "files": [
    {
     "name": "Voltage and current sensor firmware",
@@ -1259,6 +1260,58 @@
   ]
  },
  {
+  "id": "4b8c0d19",
+  "title": "Bosch BMI088 driver ported to the RoboMaster Type C board",
+  "url": "https://github.com/SourceLizi/RoboMaster-Borard-C-BMI088",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "code",
+  "desc": "Fork of Bosch's BMI08x driver with pins already set for the C board. Copy the listed source files into a project and follow the read-sensor example. Gyro bias and accelerometer scale and bias may need calibrating per board.",
+  "lang": "both",
+  "license": "BSD-3-Clause",
+  "orig": "RoboMaster开发板C型 - BMI088官方驱动"
+ },
+ {
+  "id": "3531ec92",
+  "title": "Bosch BMI08x Sensor API: official C driver for the BMI088 IMU",
+  "url": "https://github.com/boschsensortec/BMI08x_SensorAPI",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "code",
+  "desc": "Vendor C driver for the BMI085, BMI088 and BMI088_MM IMUs, with examples. Covers accelerometer and gyro data synchronization, any-motion and other interrupt features.",
+  "lang": "en",
+  "license": "BSD-3-Clause",
+  "files": [
+   {
+    "name": "Data synchronization notes",
+    "url": "https://github.com/boschsensortec/BMI08x_SensorAPI/blob/master/DataSync.md"
+   }
+  ]
+ },
+ {
+  "id": "78e9d1d7",
+  "title": "Buzzer songs in C for the RoboMaster Type C board",
+  "url": "https://github.com/Casual-IQ/sheet_music",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Small 2024 repo with two C files of songs for an STM32 buzzer: the Godfather love theme and See You Again. Linked from a video of a Type C board playing music. The README has only a title, so expect no setup notes.",
+  "lang": "en",
+  "orig": "STM_sheet_music"
+ },
+ {
+  "id": "e9b710b4",
+  "title": "Buzzer tunes in C++ (Canon, Castle in the Sky, Unity)",
+  "url": "https://gitee.com/jin_0koto/beep_music",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Three C++ files, one per buzzer tune. Credited in a video about the RoboMaster Type C board, but the repo page does not say which board the code targets, and the README is one line.",
+  "lang": "zh"
+ },
+ {
   "id": "c7cf5226",
   "title": "C Board control and test project for four M3508 motors with C620 ESCs",
   "url": "https://github.com/CHAOSvoid1/CBoard_4xM3508_C620",
@@ -1316,7 +1369,7 @@
   "url": "https://blog.csdn.net/weixin_29179311/article/details/169751849",
   "cat": "embedded/drivers",
   "kind": "article",
-  "desc": "CubeMX and Keil5 walkthrough with FreeRTOS: CAN1 and TIM5 setup, CAN filters, positional PID on a 10 ms loop, and a macro to switch modes. Covers wiring and common faults. A second author's STM32F427 version is linked.",
+  "desc": "CubeMX and Keil5 walkthrough with FreeRTOS: CAN1 and TIM5 setup, CAN filters, positional PID on a 10 ms loop, and a macro to switch modes. Covers wiring, termination resistors and faults such as back-EMF damage, wrong filter setup or PWM not started.",
   "lang": "zh",
   "orig": "C620电调驱动M3508：CAN与PWM双模式闭环控制实战",
   "files": [
@@ -1402,6 +1455,19 @@
   "orig": "【RoboMaster】从零开始控制RM电机（2）-CAN通信原理及电调通信协议"
  },
  {
+  "id": "559bb62a",
+  "title": "CAN bus on the STM32F407 with CubeMX and HAL: example code",
+  "url": "https://blog.csdn.net/m0_51756449/article/details/135120441",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Practical CAN setup for an STM32F407IGHx board in a RoboMaster project: baud rate, filter configuration, send and receive code, the CAN_RxHeaderTypeDef fields, and two ways to handle received data.",
+  "lang": "zh",
+  "orig": "基于CUBEMX的HAL库can通信实操代码（非理论）"
+ },
+ {
   "id": "0b372053",
   "title": "CAN communication and closed-loop control of DJI motors",
   "url": "https://blog.csdn.net/weixin_33072399/article/details/157882682",
@@ -1442,6 +1508,25 @@
   "lang": "both",
   "license": "Apache-2.0",
   "orig": "SharedTopicFDCAN"
+ },
+ {
+  "id": "57eb36f3",
+  "title": "CherryUSB: USB device and host stack for microcontrollers",
+  "url": "https://github.com/cherry-embedded/CherryUSB",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Portable C USB stack with CDC serial, HID, mass storage, DFU and Linux gs_usb device classes. Useful for board-to-PC links and USB-CAN adapters. Lists flash and RAM use per class; English and Chinese docs.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Documentation",
+    "url": "https://cherryusb.readthedocs.io/en/latest/"
+   }
+  ]
  },
  {
   "id": "eee4947f",
@@ -1548,6 +1633,18 @@
     "url": "https://github.com/GUET-PLDX/Motor"
    }
   ]
+ },
+ {
+  "id": "bd499446",
+  "title": "Damiao motor control examples for STM32, ROS1, SocketCAN and Orin",
+  "url": "https://github.com/dmBots/motor-control-routine",
+  "cat": "embedded/drivers",
+  "also": [
+   "parts/motors"
+  ],
+  "kind": "code",
+  "desc": "Vendor sample code for driving Damiao motors: STM32 projects including a bare-metal F4 example for the DM4310, ROS1 examples, SocketCAN control, and CAN control from an Orin carrier board. PC-side USB2CAN SDK examples are kept elsewhere.",
+  "lang": "both"
  },
  {
   "id": "aa1944d0",
@@ -1767,6 +1864,26 @@
   "orig": "RM专用赛事c型板IMU9轴解算(1)（对于IST8310和BMI088的直接使用）"
  },
  {
+  "id": "a0243687",
+  "title": "DJIMotorAlgoESP: control algorithms for DJI motors on ESP32",
+  "url": "https://registry.platformio.org/libraries/peomcherry/DJIMotorAlgoESP",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "PlatformIO library that collects control algorithms for DJI M3508, M2006 and GM6020 motors on ESP32. The registry summary does not name the algorithms.",
+  "lang": "en",
+  "orig": "DJIMotorAlgoESP"
+ },
+ {
+  "id": "a4a9e860",
+  "title": "DJIMotorCtrlESP: ESP32 library for M3508, M2006 and GM6020 motors",
+  "url": "https://registry.platformio.org/libraries/qingmeijiupiao/DJIMotorCtrlESP",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "PlatformIO library for controlling DJI M3508, M2006 and GM6020 motors from an ESP32. The same publisher also has DMMotorCtrl for Damiao motors and HXC_CAN, a CAN base class for ESP32.",
+  "lang": "en",
+  "orig": "DJIMotorCtrlESP"
+ },
+ {
   "id": "6204fa7b",
   "title": "DM-J8009P-2EC motor CAN protocol and STM32 driver notes",
   "url": "https://blog.csdn.net/2511_94585370/article/details/155780940",
@@ -1813,12 +1930,22 @@
   ]
  },
  {
+  "id": "0b4de65e",
+  "title": "DMMotorCtrl: PlatformIO library for Damiao motors",
+  "url": "https://registry.platformio.org/libraries/qingmeijiupiao/DMMotorCtrl",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "PlatformIO library for controlling Damiao motors. The registry summary does not say which motor models or control modes it covers. The same publisher also has ESP32 libraries for DJI motors and CAN.",
+  "lang": "en",
+  "orig": "DMMotorCtrl"
+ },
+ {
   "id": "f9c85aaa",
   "title": "Does an M3508 with a C620 need SimpleFOC? Short beginner answer",
   "url": "https://community.simplefoc.com/t/can-communication-on-simplefoc/3937",
   "cat": "embedded/drivers",
   "kind": "thread",
-  "desc": "SimpleFOC forum members explain that the C620 already runs field-oriented control, so a microcontroller only has to send it CAN or PWM commands. Writing your own motor control means using a different driver board.",
+  "desc": "A SimpleFOC forum reply explains that the C620 already runs field-oriented control, so a microcontroller only has to send it CAN or PWM commands. Writing your own motor control means using a different driver or getting your own software onto the C620.",
   "lang": "en",
   "orig": "CAN communication on SimpleFOC"
  },
@@ -2683,6 +2810,32 @@
   "orig": "大疆 RoboMaster 3508/2006/GM6020 电机使用教程"
  },
  {
+  "id": "c221c279",
+  "title": "HXC DMMotorCtrl: C++ library for Damiao motors on ESP32",
+  "url": "https://github.com/CQUPTHXC/DMMotorCtrl",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Drives Damiao (DM) motors over CAN from an ESP32 plus an external transceiver. Classes cover MIT, speed and speed-position modes, and a PID class adds position hold and position-to-torque mapping.",
+  "team": "HXC (Chongqing University of Posts and Telecommunications)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "DMMotorCtrl 达妙电机封装库"
+ },
+ {
+  "id": "798f7358",
+  "title": "HXC_CAN: CAN base class for ESP32",
+  "url": "https://registry.platformio.org/libraries/qingmeijiupiao/HXC_CAN",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "PlatformIO library with the standard CAN base class used by CQUPT's HXC team on ESP32. Published by the author of the DJIMotorCtrlESP and DMMotorCtrl libraries.",
+  "team": "HXC (Chongqing University of Posts and Telecommunications)",
+  "lang": "en",
+  "orig": "HXC_CAN"
+ },
+ {
   "id": "0ab6b807",
   "title": "HyCAN: Linux C++ CAN library with a daemon for interface setup",
   "url": "https://github.com/RoboMaster-DLMU-CONE/HyCAN",
@@ -3188,7 +3341,7 @@
   "cat": "embedded/drivers",
   "kind": "code",
   "desc": "Small C projects: GM6020 swing demo and four-M3508 sumobot on the Type A board, and 2024 joint motor helper functions on the Type C board, tested with DaMiao DM-J8006-2EC, KTech MG6012E-i36 and MyActuator RMD-L-9015-35T.",
-  "team": "MAC RoboMaster (McMaster University)",
+  "team": "MacFalcons (McMaster University)",
   "lang": "en"
  },
  {
@@ -3241,6 +3394,22 @@
   ]
  },
  {
+  "id": "8786ebe5",
+  "title": "mcu-rc: DR16, SBUS and CRSF/ELRS receiver library for STM32 and ESP32",
+  "url": "https://github.com/JonasAtelier/mcu-rc",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "C library that reads stick positions and link status from DJI DR16, SBUS and CRSF/ExpressLRS receivers through one API. Targets STM32 HAL and ESP-IDF 5.2+. STM32 examples cover DR16 and SBUS only. Not yet tested on real hardware.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Wiring guide",
+    "url": "https://github.com/JonasAtelier/mcu-rc/blob/stable/docs/hardware.md"
+   }
+  ]
+ },
+ {
   "id": "270c20fb",
   "title": "Modular cascade PID on STM32F407, with RTTView and Linkscope debug tools",
   "url": "https://github.com/TUT-TeamNirvana/2006test",
@@ -3275,6 +3444,17 @@
   "lang": "both",
   "license": "Apache-2.0",
   "orig": "QDU-Robomaster/Motor"
+ },
+ {
+  "id": "8f8e1988",
+  "title": "MRP_MotorLib: STM32 library for M2006/M3508 and DC motors",
+  "url": "https://github.com/strife-rm/MRP_MotorLib",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "C library for STM32 G4/F3 with cascaded PID, ramps, travel limits and stall detection. Drives up to 8 M2006/M3508 motors over FDCAN or bxCAN, plus DC motors. Adds a CRC-8 UART protocol, example code and CubeIDE setup steps in Japanese.",
+  "lang": "other",
+  "license": "MIT",
+  "orig": "STM32 モータ制御・UART通信ライブラリ (MRP_MotorLib)"
  },
  {
   "id": "96473ae2",
@@ -4524,7 +4704,7 @@
    "learning/embedded-courses"
   ],
   "kind": "video",
-  "desc": "31-minute STM32 lesson with timestamps: environment setup, remote-control hardware care, tuning software demo, pairing, protocol breakdown, wiring and writing the receiver code. Materials are in the uploader's pinned post.",
+  "desc": "31-minute STM32 lesson with timestamps: environment setup, remote-control hardware care, tuning software demo, pairing, protocol breakdown, interface and writing the receiver code. Materials are in the uploader's pinned post.",
   "team": "RoboWalker (University of Science and Technology of China)",
   "season": 2025,
   "lang": "zh",
@@ -6230,7 +6410,7 @@
   ],
   "kind": "code",
   "desc": "GitHub page of a Robocon team, not a RoboMaster team. Most relevant here: firmware for an RM3508 adapter board, an Altium Designer component library and a 2019 master controller PCB. Also has Robocon 2016 and 2019 robot code.",
-  "team": "ACTION (Northeastern University)",
+  "team": "ACTION (Northeastern University, China)",
   "lang": "zh",
   "minor": true,
   "orig": "NEU-ACTION",

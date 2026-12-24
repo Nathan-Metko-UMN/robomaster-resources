@@ -1,12 +1,12 @@
 # Captain Q&A on team management, UESTC, RM2020 livestream episode 7
 
-<!-- source: https://bbs.robomaster.com/article/7045 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7045 -->
 <!-- section: team-admin/project-management -->
 <!-- about: UESTC speaker answers 24 questions on recruiting, choosing leaders, attendance, robot priorities and advisor relations for the 2020 season. -->
 
 Written record of 24 audience questions answered by a speaker from UESTC (University of Electronic Science and Technology of China) in an official RoboMaster livestream dated February 2020. It covers recruiting, leadership, attendance and priorities. The advice is from the 2020 season; rules have changed since.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/17/205622d5qjtf6qmtloezty.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC%E4%B8%83%E6%9C%9F%E9%97%AE%E7%AD%94%E5%86%85%E5%AE%B9-%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6.pdf) · [Forum post](https://bbs.robomaster.com/article/7045) · 5 pages · University of Electronic Science and Technology of China (UESTC) · 2020
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/17/205622d5qjtf6qmtloezty.attach/RM2020%20%E7%9B%B4%E6%92%AD%E5%B0%8F%E8%AE%B2%E5%A0%82%20%E7%AC%AC%E4%B8%83%E6%9C%9F%E9%97%AE%E7%AD%94%E5%86%85%E5%AE%B9-%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6.pdf) · [Forum post](https://bbs.robomaster.com/wiki/697214/7045) · 5 pages · University of Electronic Science and Technology of China (UESTC) · 2020
 
 ## Key points
 

@@ -1,12 +1,12 @@
 # RMUC 2026 Regionals Young Engineers Conference: match data and rule changes
 
-<!-- source: https://bbs.robomaster.com/article/1889487 -->
+<!-- source: https://bbs.robomaster.com/wiki/39853612/1889487 -->
 <!-- section: rules/announcements -->
 <!-- about: Slides with RMUC 2026 regional match statistics, rule changes for the repechage and national finals, and a 2027 preview. -->
 
 A 62-page slide deck dated 2026-06-12 from the conference held around the RMUC 2026 regionals. It reviews regional match statistics, announces rule changes for the 2026 repechage and national finals, and previews 2027 ideas. Check the final rule manual before relying on any number.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b8b7256673f24b7d8c25dcf39e20100e1781264906726/RMUC%202026%E5%8C%BA%E5%9F%9F%E8%B5%9B%E9%9D%92%E5%B7%A5%E4%BC%9APPT.pdf) · [Forum post](https://bbs.robomaster.com/article/1889487) · 62 pages · 2026
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b8b7256673f24b7d8c25dcf39e20100e1781264906726/RMUC%202026%E5%8C%BA%E5%9F%9F%E8%B5%9B%E9%9D%92%E5%B7%A5%E4%BC%9APPT.pdf) · [Forum post](https://bbs.robomaster.com/wiki/39853612/1889487) · 62 pages · 2026
 
 ## Key points
 

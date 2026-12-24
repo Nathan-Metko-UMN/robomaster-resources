@@ -1,12 +1,12 @@
 # DJI RoboMaster Development Board Type B User Guide, V1.0 (April 2018)
 
-<!-- source: https://bbs.robomaster.com/article/814345 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/814345 -->
 <!-- section: electrical/main-boards -->
 <!-- about: DJI's 2018 leaflet for the STM32F105-based Development Board Type B, with ports, power limits, mounting size and pin diagrams, including an English section. -->
 
 DJI's quick-start leaflet for the RoboMaster Development Board Type B, an STM32F105 board for sensors, motors and actuators. It has full English, Chinese and Japanese sections. It dates from 2018, so check that the board is still sold and suits current robots.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4c947e611f654f0d8caa860a6e50c2261760801897603/RoboMaster%20%E5%BC%80%E5%8F%91%E6%9D%BFB%E5%9E%8B%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/article/814345) · 24 pages · DJI RoboMaster (official) · 2018
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4c947e611f654f0d8caa860a6e50c2261760801897603/RoboMaster%20%E5%BC%80%E5%8F%91%E6%9D%BFB%E5%9E%8B%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/814345) · 24 pages · DJI RoboMaster (official) · 2018
 
 ## Key points
 

@@ -89,7 +89,7 @@
   ],
   "kind": "code",
   "desc": "Planning modules for 2D grid maps, no ROS needed: A*, kinodynamic A*, minimum-snap smoothing (closed form or OSQP). On the RMUC 2026 map with an AMD 7735H, A* averages 5.4 ms; smoothing averages 3.9 ms but peaks at 127 ms.",
-  "team": "TDT (Northeastern University)",
+  "team": "TDT (Northeastern University, China)",
   "season": 2026,
   "lang": "zh",
   "license": "MIT",
@@ -176,6 +176,20 @@
   ]
  },
  {
+  "id": "360680d3",
+  "title": "Algorithm trials for RM2027 navigation and drones: TinyMPC, CBF, GNC",
+  "url": "https://github.com/qiheiouo/algorithm_lab",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Paper screening notes and offline tests in Python (TinyMPC in C++), with go/modify/hold verdicts. In simulation, TinyMPC gave smoother commands than MPPI but worse position RMSE (0.067 vs 0.042 m). No real robot or flight data.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "Robotics Algorithm Research"
+ },
+ {
   "id": "ca6e455a",
   "title": "Alliance 2025 sentry planner: safe corridors and 4th-order B-spline optimization",
   "url": "https://bbs.robomaster.com/article/716494",
@@ -253,6 +267,33 @@
   "desc": "Compares the Dynamic Window Approach on TurtleBot-style and mecanum robots: 3D velocity sampling cost, collision checks with a rectangular footprint, and scoring for smoothness, energy and free heading. Adds RoboMaster tuning tips.",
   "lang": "zh",
   "orig": "差速底盘VS全向轮：DWA算法在不同运动模型下的实现差异详解"
+ },
+ {
+  "id": "d4bac120",
+  "title": "GCOPTER: trajectory optimizer that introduced MINCO",
+  "url": "https://github.com/ZJU-FAST-Lab/GCOPTER",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Reference code for the MINCO trajectory form, with safe corridor generation and a ROS global planning demo. Written for multicopters. The author's Chinese thesis in the repo explains the method in detail.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Paper (arXiv)",
+    "url": "https://arxiv.org/abs/2103.00190"
+   },
+   {
+    "name": "Thesis in Chinese (PDF)",
+    "url": "https://github.com/ZJU-FAST-Lab/GCOPTER/blob/main/Thesis%20-%20ZhepeiWang%20-%20Chinese%20-%20A%20Geometrical%20Approach%20to%20Multicopter%20Motion%20Planning.pdf"
+   },
+   {
+    "name": "LBFGS-Lite solver",
+    "url": "https://github.com/ZJU-FAST-Lab/LBFGS-Lite"
+   }
+  ]
  },
  {
   "id": "daefcf11",
@@ -375,6 +416,36 @@
   "orig": "ROS2_GNN_Robomaster"
  },
  {
+  "id": "218a66c0",
+  "title": "Nav2 documentation: setup, tuning, plugins and behavior trees",
+  "url": "https://docs.nav2.org/rolling/",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "manual",
+  "desc": "Official manual for the ROS 2 navigation framework: first robot setup, tuning guide, MPPI and Smac planner settings, costmap layers, behavior tree nodes, plugin tutorials. This is the Rolling version; Humble settings may differ.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "First-time robot setup",
+    "url": "https://docs.nav2.org/rolling/configuration_and_development/first_time_robot_setup_guide/"
+   },
+   {
+    "name": "Tuning guide",
+    "url": "https://docs.nav2.org/rolling/configuration_and_development/tuning_guide/"
+   },
+   {
+    "name": "MPPI controller settings",
+    "url": "https://docs.nav2.org/rolling/configuration_and_development/configuration_guide/controller_plugins/mppi_controller/configuring_mppic/"
+   },
+   {
+    "name": "Source code",
+    "url": "https://github.com/ros-navigation/navigation2"
+   }
+  ]
+ },
+ {
   "id": "9792137f",
   "title": "NHK Robocon ROS packages: Bezier path following and swerve simulation",
   "url": "https://github.com/KeioRoboticsAssociation/nhk2021_ilias",
@@ -409,6 +480,25 @@
   ]
  },
  {
+  "id": "35bd7b3b",
+  "title": "OCS2: C++ toolbox for real-time model predictive control",
+  "url": "https://github.com/leggedrobotics/ocs2",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Solves nonlinear optimal control problems with DDP, SQP, IPM and SLP modules. Builds dynamics and constraints from a URDF, and includes ROS interfaces and robot examples. The I Hiter sentry planner uses it as its NMPC solver.",
+  "lang": "en",
+  "license": "BSD-3-Clause",
+  "files": [
+   {
+    "name": "Documentation",
+    "url": "https://leggedrobotics.github.io/ocs2"
+   }
+  ]
+ },
+ {
   "id": "d48da922",
   "title": "Planning, decision and control notes for ground, aerial and legged robots",
   "url": "https://github.com/Michael-Jetson/Planning_Decision_and_Control_Note",
@@ -418,7 +508,7 @@
    "learning/robotics-courses"
   ],
   "kind": "article",
-  "desc": "Index of Feishu notes on Apollo, path search, ROS 1/2 navigation, classic quadruped control and legged reinforcement learning (PPO, SAC, RMA). Not RoboMaster-specific. The author is a learner and warns of errors.",
+  "desc": "Index of Feishu notes on Apollo, path search, ROS 1/2 navigation, classic quadruped control and legged reinforcement learning (PPO, SAC, RMA). Not RoboMaster-specific. The author is a learner and warns of errors. Will merge into Robotics_Tutorial.",
   "lang": "zh",
   "orig": "规划决策与控制方面的笔记",
   "files": [
@@ -461,6 +551,34 @@
   "team": "Polar bear (Shenzhen MSU-BIT University)",
   "lang": "en",
   "license": "Apache-2.0"
+ },
+ {
+  "id": "c3ee1f2f",
+  "title": "PUTN: plane-fitting navigation for uneven terrain (ROS Melodic)",
+  "url": "https://github.com/jianzhuozhuTHU/putn",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "papers/navigation"
+  ],
+  "kind": "code",
+  "desc": "Code for an IROS paper on driving ground robots over uneven outdoor terrain. PF-RRT* plans the global path and NMPC the local one. ROS Melodic with two Gazebo scenes; needs A-LOAM or other 3D SLAM. General robotics, not RM-specific.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "orig": "PUTN: A Plane-fitting based Uneven Terrain Navigation Framework",
+  "files": [
+   {
+    "name": "Paper (arXiv PDF)",
+    "url": "https://arxiv.org/pdf/2203.04541.pdf"
+   },
+   {
+    "name": "Demo video (YouTube)",
+    "url": "https://www.youtube.com/watch?v=3ZK-Ut29hLI"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1bZ4y1r7na?spm_id_from=333.337.search-card.all.click&vd_source=e11d8557ce1350ea4930d15280abb7e2"
+   }
+  ]
  },
  {
   "id": "f9458c8f",
@@ -561,6 +679,40 @@
   ]
  },
  {
+  "id": "5e8cd0a6",
+  "title": "Spatio-Temporal Voxel Layer: 3D costmap layer with fading obstacles",
+  "url": "https://github.com/SteveMacenski/spatio_temporal_voxel_layer",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Costmap plugin built on OpenVDB whose obstacle voxels expire after a set time, which suits moving obstacles. Supports depth cameras and 3D LiDAR, has a Mid-360 view angle note, and can keep voxels that fall in LiDAR blind spots.",
+  "lang": "en",
+  "license": "LGPL-2.1",
+  "files": [
+   {
+    "name": "ROSCon 2018 talk",
+    "url": "https://vimeo.com/292699571"
+   }
+  ]
+ },
+ {
+  "id": "61227d60",
+  "title": "TARE exploration planner for ground vehicles",
+  "url": "https://github.com/caochao39/tare_planner",
+  "cat": "autonomy/planning-control",
+  "kind": "code",
+  "desc": "C++ ROS planner for autonomous exploration: detailed paths near the vehicle, coarse paths at global scale. Tested on ROS Melodic and Noetic, runs on AMD64 and ARM. Not RoboMaster-specific; a CMU mecanum navigation stack builds on it.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Project page and instructions",
+    "url": "https://www.cmu-exploration.com/tare-planner"
+   }
+  ]
+ },
+ {
   "id": "536d5fd9",
   "title": "Tianracer: ROS autonomous race car stack with Gazebo simulation",
   "url": "https://github.com/tianbot/tianracer",
@@ -600,7 +752,7 @@
   "kind": "code",
   "desc": "Alliance's top-layer sentry controller. The main branch README says ROS 2 Humble with C#, for loops under about 300 Hz, and gives no tutorial. The v2 branch has Kernel, Map, Planner and TrajectoryTracker folders but no README.",
   "team": "Alliance (Nanjing University of Science and Technology)",
-  "lang": "other",
+  "lang": "en",
   "files": [
    {
     "name": "Main branch with README",

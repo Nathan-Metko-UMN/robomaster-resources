@@ -1,12 +1,12 @@
 # AIR Team (Harbin Univ. of Science and Technology): team management lessons, 2021 season
 
-<!-- source: https://bbs.robomaster.com/article/7733 -->
+<!-- source: https://bbs.robomaster.com/wiki/697214/7733 -->
 <!-- section: team-admin/project-management -->
 <!-- about: Slides on how the AIR team in Harbin diagnosed its decline and rebuilt its training pipeline, robot groups, scheduling and discipline for the 2021 season. -->
 
 Slides from a December 2020 RMUL Heilongjiang regional exchange, given by the 2021 captain of the AIR team at Harbin University of Science and Technology. They cover why the team declined after 2015 and how it reorganized its club, lab and team.
 
-[Chinese PowerPoint file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202101/08/190240s0jhgbu0kp7jtiut.attach/%E5%93%88%E7%90%86%E5%B7%A5AIR%E6%88%98%E9%98%9F%E7%AE%A1%E7%90%86%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB.pptx) · [Forum post](https://bbs.robomaster.com/article/7733) · 15 slides · AIR, Harbin University of Science and Technology · 2021
+[Chinese PowerPoint file](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202101/08/190240s0jhgbu0kp7jtiut.attach/%E5%93%88%E7%90%86%E5%B7%A5AIR%E6%88%98%E9%98%9F%E7%AE%A1%E7%90%86%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB.pptx) · [Forum post](https://bbs.robomaster.com/wiki/697214/7733) · 15 slides · AIR, Harbin University of Science and Technology · 2021
 
 ## Key points
 

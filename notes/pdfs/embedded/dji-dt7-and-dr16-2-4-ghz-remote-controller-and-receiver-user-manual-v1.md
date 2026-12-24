@@ -1,12 +1,12 @@
 # DJI DT7 and DR16 2.4 GHz Remote Controller and Receiver User Manual, V1.0 (2016.09)
 
-<!-- source: https://bbs.robomaster.com/article/814505 -->
+<!-- source: https://bbs.robomaster.com/wiki/20204847/814505 -->
 <!-- section: embedded/drivers -->
 <!-- about: DJI manual for the DT7 remote and DR16 receiver, with specifications, the 18-byte DBUS frame layout and STM32F4 receive code. -->
 
 DJI's manual for the DT7 transmitter and DR16 receiver used to drive RoboMaster robots, with the DBUS frame layout and STM32F4 sample code. It dates from September 2016, so check the current rules and referee system documents for which control links are allowed.
 
-[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/be9e263d6eb94f3c8e493499ece0ca8b1760865062497/4.RoboMaster%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%93%E7%94%A8%E9%81%A5%E6%8E%A7%E5%99%A8%EF%BC%88%E6%8E%A5%E6%94%B6%E6%9C%BA%EF%BC%89%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/article/814505) · 12 pages · DJI
+[Chinese PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/be9e263d6eb94f3c8e493499ece0ca8b1760865062497/4.RoboMaster%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%93%E7%94%A8%E9%81%A5%E6%8E%A7%E5%99%A8%EF%BC%88%E6%8E%A5%E6%94%B6%E6%9C%BA%EF%BC%89%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf) · [Forum post](https://bbs.robomaster.com/wiki/20204847/814505) · 12 pages · DJI
 
 ## Key points
 
