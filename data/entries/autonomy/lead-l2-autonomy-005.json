@@ -7,7 +7,7 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "code",
-  "desc": "C++ planner that fits planes to 3D point clouds and plans with RRT on a 3D grid map. Planning only: you supply the SLAM, such as FAST-LIO2 or A-LOAM. README covers ROS1 Melodic and Noetic, with a separate ROS2 readme. Wants an 11th-gen i7.",
+  "desc": "C++ planner: plane fitting on point clouds, PF-RRT* global path, DWA local control. You supply SLAM and a prebuilt map. ROS1 Melodic/Noetic; author of the ROS2 Humble port calls it unfit for real use. Used by NEXTE_Sentry_Nav3D.",
   "lang": "zh",
   "license": "No license file; README says research and testing only, no commercial use",
   "files": [
@@ -37,7 +37,7 @@
    "electrical/design-skills"
   ],
   "kind": "wiki",
-  "desc": "Onboarding steps for electrical recruits: install KiCad 10 and Git, read the Bash, Git and electrical system pages, then do a guided project that takes a PCB from requirements to ordering. Page last edited August 2026.",
+  "desc": "Onboarding steps for electrical recruits: install KiCad 10 and Git, read the Bash, Git and electrical system pages, then design a boost converter PCB from requirements to Gerber files (3-4 hours). Page last edited August 2026.",
   "team": "UT RoboMasters (University of Texas at Austin)",
   "lang": "en",
   "access": "Discord, Google Drive and Canvas links are for team members only",
@@ -61,15 +61,17 @@
   ]
  },
  {
-  "title": "Sentry robot talk, 2021 RoboMaster Young Engineers Conference",
-  "url": "https://www.bilibili.com/video/BV1nq4y1n7JV?p=7",
+  "title": "2021 RoboMaster Young Engineers Conference: 14 team presentations",
+  "url": "https://www.bilibili.com/video/BV1nq4y1n7JV",
   "cat": "media/talks",
   "also": [
-   "mechanical/sentry"
+   "vision/auto-aim",
+   "mechanical/engineer"
   ],
   "kind": "video",
-  "desc": "Part 7 of a Bilibili series from the 2021 Young Engineers Conference, covering a sentry robot. Linked from the README of the BTP&DM sentry decision project.",
+  "desc": "DJI livestream recordings in 14 parts, one school each, 22 to 57 minutes. Topics include auto-aim, power rune, swerve infantry, engineer, sentry, dart and radar robots. Uploaded by Jilin University's TARS-Go team.",
   "lang": "zh",
+  "orig": "2021机甲大师青年工程师大会答辩",
   "season": 2021
  },
  {
@@ -80,7 +82,7 @@
    "embedded/tutorials"
   ],
   "kind": "wiki",
-  "desc": "About 29 pages for new members: Keil and STM32CubeMX setup, flashing dev boards, HAL code, RTOS, RoboRTS gimbal calibration, remote protocol, referee system, supercaps and a glossary. Covers 2019 and 2020 systems; last edited October 2020.",
+  "desc": "29 pages for new members: Keil and STM32CubeMX setup, flashing dev boards, HAL code, RTOS, RoboRTS gimbal calibration, remote protocol, supercaps and a glossary. Based on the 2019 referee system. Home page last edited October 2020.",
   "team": "QRM (Queen's University)",
   "lang": "en",
   "access": "Publicly viewable, but the home page calls the material confidential and not for public distribution",
@@ -105,15 +107,16 @@
   ]
  },
  {
-  "title": "XJTLU chassis power control using a fitted motor power model",
+  "title": "Chassis power control using a fitted motor power model",
   "orig": "西交利物浦大学功率控制开源",
   "url": "https://github.com/Ambition-control-code/2025-RMUC-infantry4/tree/master/%E8%A5%BF%E4%BA%A4%E5%88%A9%E7%89%A9%E6%B5%A6%E5%A4%A7%E5%AD%A6%E5%8A%9F%E7%8E%87%E6%8E%A7%E5%88%B6%E5%BC%80%E6%BA%90",
   "cat": "embedded/chassis-control",
   "kind": "code",
-  "desc": "Computes the torque that makes the motors draw a set power, so supercap energy can be released on demand. Has STM32F4 C code, a MATLAB fitting script with motor data, English slides and C620 current notes.",
+  "desc": "Computes the motor torque that draws a chosen power, so supercap energy can be released on demand. STM32F4 C code, MATLAB fitting script with motor data, and a report that explains C620 current values. Copy in the Ambition team's repo.",
   "team": "Xi'an Jiaotong-Liverpool University",
   "lang": "both",
   "star": true,
+  "license": "MIT",
   "files": [
    {
     "name": "Slides in English (PDF)",
@@ -150,41 +153,29 @@
    "parts/referee-parts"
   ],
   "kind": "manual",
-  "desc": "Folder of DJI PDFs: C615 and C620 ESCs, M3508 (use, maintenance, mixing control), 6623 and Snail 2305 motors, the MC02 referee main controller (2019) and dev board schematics. The C620 and M3508 user guides include English.",
+  "desc": "Folder of DJI PDFs: Type A and B boards with schematics, C615 and C620 ESCs, M3508, 6623 and Snail 2305 motors, MC02 referee controller (2019), remote control, battery rack and the 2019 AI robot. C620 and M3508 guides include English.",
   "lang": "both"
  },
  {
-  "title": "Beginner tutorials for RoboRTS and ROS from an ICRA 2019 team",
+  "title": "RoboRTS base node and ROS topic tutorials from an ICRA 2019 team",
   "url": "https://github.com/yikangGu/ICRA2019/blob/master/Docs/README.md",
   "cat": "autonomy/ai-challenge",
   "also": [
    "learning/robotics-courses"
   ],
   "kind": "article",
-  "desc": "Index page linking four short Chinese tutorials: RoboRTS, its roborts_base package, ROS, and ROS topics. Sits in the team's ICRA 2019 AI Challenge repository.",
+  "desc": "Two short Chinese tutorials: a code walk-through of the RoboRTS roborts_base node (chassis and gimbal classes, topics, services), and how to write ROS1 publishers and subscribers in Python.",
   "team": "Kinetic Robotics",
   "lang": "zh",
-  "season": 2019
- },
- {
-  "title": "Unity simulator for the rm_vision auto-aim project",
-  "url": "https://github.com/chenjunnn/rm_vision_simulator",
-  "cat": "autonomy/simulation",
-  "also": [
-   "vision/auto-aim"
-  ],
-  "kind": "code",
-  "desc": "Unity project that gives the rm_vision pipeline a simulated scene to test against. Setup steps are for Windows with Unity 2021.3.11f1c1, ROS 2 Humble and ros2-for-unity 1.2.0. Small repo with three commits.",
-  "lang": "zh",
-  "license": "Apache-2.0",
+  "season": 2019,
   "files": [
    {
-    "name": "Archived fork (bismarckkk)",
-    "url": "https://github.com/bismarckkk/rm_vision_simulator"
+    "name": "roborts_base walk-through",
+    "url": "https://github.com/yikangGu/ICRA2019/blob/master/Docs/roborts_base.md"
    },
    {
-    "name": "ros2-for-unity 1.2.0 (Humble, Windows)",
-    "url": "https://github.com/RobotecAI/ros2-for-unity/releases/download/1.2.0/Ros2ForUnity_humble_windows10.zip"
+    "name": "ROS topic tutorial (Python)",
+    "url": "https://github.com/yikangGu/ICRA2019/blob/master/Docs/topic.md"
    }
   ]
  }
