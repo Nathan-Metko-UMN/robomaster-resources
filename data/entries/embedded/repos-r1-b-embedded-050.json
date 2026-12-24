@@ -1,6 +1,6 @@
 [
  {
-  "title": "GM6020 motor control from a PC over USB-to-CAN (C++ demo)",
+  "title": "GM6020 motor control from a Linux PC over USB-to-CAN (C++ demo)",
   "orig": "usb2can 控制6020 demo",
   "url": "https://github.com/gaoxinstudent/GM6020_demo",
   "cat": "embedded/drivers",
@@ -8,7 +8,7 @@
    "electrical/communication"
   ],
   "kind": "code",
-  "desc": "C++ CMake project that drives a DJI GM6020 through a USB-to-CAN adapter. Has a main program, two mouse demo programs, a Python PID script, an IDL folder, tests and the Chinese GM6020 manual (2023-10-13). No README.",
+  "desc": "C++17 Linux programs that drive a DJI GM6020 over SocketCAN. One maps mouse movement to motor angle through a position loop; others split input, control and output into CycloneDDS nodes. Has a mock CAN mode and tests. No README.",
   "lang": "zh",
   "files": [
    {
@@ -36,14 +36,24 @@
   "lang": "zh"
  },
  {
-  "title": "RoboMaster 2025 infantry firmware in C",
+  "title": "RM2025 infantry firmware with separate gimbal and chassis programs",
   "orig": "[RoboMaster 2025] Infantry",
   "url": "https://github.com/gyj0415/RM_robomaster_2025",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "C firmware for a 2025 infantry robot, split into a gimbal folder and a second project folder. Last updated May 2025. No README, so expect to read the source to find the board and features.",
+  "desc": "Separate gimbal (STM32F407, FreeRTOS) and chassis programs based on basic_framework. Changelogs cover GM6020 yaw, Damiao motor control, dual-board CAN and firing; spin mode and gimbal follow were still unfinished.",
   "season": 2025,
-  "lang": "zh"
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Chassis program and README",
+    "url": "https://github.com/gyj0415/RM_robomaster_2025/tree/main/project"
+   },
+   {
+    "name": "Gimbal program and README",
+    "url": "https://github.com/gyj0415/RM_robomaster_2025/tree/main/gimbal/project"
+   }
+  ]
  },
  {
   "title": "60-day STM32 study plan web app with a RoboMaster phase",
@@ -54,7 +64,7 @@
    "team-admin/training"
   ],
   "kind": "course",
-  "desc": "Checklist web page that maps a 54-part Chinese STM32 video course to daily tasks: peripherals, PID, balancing car, FreeRTOS, then gimbal and chassis control on days 50-60. Has short standard-library code snippets.",
+  "desc": "Checklist page: a 54-part Chinese STM32 video course covers days 1-17, then task lists for PID, a balancing car, FreeRTOS, electronics contest practice and RoboMaster gimbal and chassis control (days 50-60). Short code snippets.",
   "lang": "zh",
   "files": [
    {
