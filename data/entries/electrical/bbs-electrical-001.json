@@ -8,7 +8,7 @@
    "vision/energy-rune"
   ],
   "kind": "hardware",
-  "desc": "Full rune electronics for about 2,565 RMB, frame not included: second-hand HUB75 LED panels, official pressure sheets, and STM32F105, F334 and H750 boards on CAN. Schematics, PCBs and firmware. Peak draw is under 80 W.",
+  "desc": "Full rune electronics for about 2,565 RMB without the frame: second-hand HUB75 LED panels, official pressure sheets, an STM32F105 main board, and blade boards with an STM32F334 and H750. Schematics, PCBs and firmware. Peak draw under 80 W.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "season": 2026,
   "lang": "zh",
@@ -94,7 +94,7 @@
   "url": "https://g6ursaxeei.feishu.cn/docx/XSLbdlpAvoO49exOgVvcQmD5nVc",
   "cat": "electrical/wireless-charging",
   "kind": "hardware",
-  "desc": "Phase-shifted full-bridge transmitter, resonant rectifier and digital four-switch buck-boost receiver for a 10-cell 2.7 V 50 F pack. Notes cover derivations, parts and code. Idle draw can reach 1.1 W, which fails inspection.",
+  "desc": "Phase-shifted full-bridge transmitter, resonant rectifier and digital four-switch buck-boost receiver for a 10-cell 2.7 V 50 F pack. Notes cover math, parts, code. Idles at 1.1 W if it sends nonstop, which fails inspection; bursts lower it.",
   "team": "Hello World (Zhejiang University)",
   "season": 2026,
   "lang": "zh",
@@ -109,7 +109,7 @@
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5838189c3edb40b595659d90a53d9b711786194171613/ProDoc_TransmitterFinal2_2026-08-08.epro2"
    },
    {
-    "name": "Receiver coil and rectifier board (EasyEDA)",
+    "name": "Receiver resonant rectifier board (EasyEDA)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ff885e69f5b94ae6a324d84194570a811786194189324/ProDoc_CoilReceiver3_2026-08-08.epro2"
    },
    {
@@ -133,7 +133,7 @@
    "mechanical/drone"
   ],
   "kind": "hardware",
-  "desc": "LM25145 buck giving 5 V at 10 A with 94% efficiency on a 4 x 4 cm board, a 48 V drone supply with 24, 12 and 5 V outputs, and two 24 x 12 mm USB serial adapters. Altium and EasyEDA files, plus loop and MOSFET loss sheets.",
+  "desc": "LM25145 buck giving 5 V at 10 A with 94% efficiency on a 4 x 4 cm board, a 48 V drone supply with 24, 12 and 5 V outputs, and two 24 x 12 mm USB serial adapters. Altium and EasyEDA files, plus Excel sheets for loop tuning and MOSFET loss.",
   "team": "Hello World (Zhejiang University)",
   "season": 2026,
   "lang": "zh",
@@ -197,10 +197,6 @@
    {
     "name": "2025 version (EasyEDA project)",
     "url": "https://oshwhub.com/tanjunyi/mp2980gr_upgrade_2-0_jlc_no"
-   },
-   {
-    "name": "MPS China university sample program",
-    "url": "https://www.monolithicpower.cn/cn/support/mps-cn-university.html"
    }
   ],
   "src": "bbs:43211"
@@ -214,7 +210,7 @@
    "parts/batteries"
   ],
   "kind": "manual",
-  "desc": "Community PDF, now at V2.4 (June 2024). Gathers DJI's official instructions and adds protection board details, teardown and repair notes, checks for buying used packs, and how to dispose of old ones.",
+  "desc": "Unofficial 9-page guide to TB47 and TB48 packs, V2.4 (June 2024): current limits, opening the case, protection board repair, charging faults and used-pack checks. Says to read DJI's manual first and that opened packs may fail inspection.",
   "lang": "zh",
   "files": [
    {
@@ -222,7 +218,8 @@
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202406/07/163246jgbz5sj5y77n7i8s.attach/%E7%94%B5%E6%B1%A0%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8CV2.4.pdf"
    }
   ],
-  "src": "bbs:9289"
+  "src": "bbs:9289",
+  "license": "Non-commercial use only"
  },
  {
   "title": "Reading TB47S and TB48S battery data without an M600 drone",
@@ -284,26 +281,26 @@
   "url": "https://bbs.robomaster.com/article/1662382",
   "cat": "mechanical/field-props",
   "kind": "hardware",
-  "desc": "Old armor plates rebuilt for the 2026 outpost. Piezo sensing with two LM393 thresholds separates 17 mm and 42 mm hits, a key switch covers the 10 x 10 mm center, and Bluetooth links plates to a phone. Firmware has a known bug.",
+  "desc": "EasyEDA board and STM32F030 code to rebuild old armor plates. Two LM393 thresholds on a piezo disc tell 17 mm from 42 mm hits, a key switch senses the center, and Bluetooth links to a phone. Known code bug; center cap not drawn yet.",
   "team": "Awakening Lion (Foshan University)",
   "season": 2026,
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
   "files": [
    {
-    "name": "Armor plate V1.0 files (94 MB zip)",
+    "name": "EasyEDA project, STM32F030 code and notes (94 MB zip)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ebc5f632fad44b4094051e9e8bb8afc11773075491896/%E8%A3%85%E7%94%B2%E6%9D%BFV1.0.zip"
    }
   ],
   "src": "bbs:1662382"
  },
  {
-  "title": "Handheld target board for retired referee system armor plates",
+  "title": "Battery board that turns retired armor plates into handheld targets",
   "orig": "【手持装甲板】老版本裁判系统改装--硬件开源",
   "url": "https://bbs.robomaster.com/article/54524",
   "cat": "mechanical/field-props",
   "kind": "hardware",
-  "desc": "Replaces the main board in an old armor module so it lights red or blue from its own battery. IP5306 charger, STC8 MCU, 104080 LiPo. Schematic, Gerbers, BOM and STC8 program file. No editable PCB or source code.",
+  "desc": "Replaces the main board in an old armor module so it lights red or blue from its own battery. IP5306 charger, STC8 MCU, 104080 LiPo. Schematic, Gerbers, BOM and a compiled STC8 hex file. No editable PCB or source code.",
   "lang": "zh",
   "files": [
    {
@@ -331,7 +328,7 @@
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bead75dc871d4aeea27693658338778f1754702469151/PickAndPlace_PCB_5306_board_2025-08-09.xlsx"
    },
    {
-    "name": "STC8 program file",
+    "name": "STC8 program (hex)",
     "url": "https://bbs-web-static.robomaster.com/bbs-prod/c0261319700746cf880d8422acc2e517/stc8%E7%A8%8B%E5%BA%8F.zip"
    }
   ],
