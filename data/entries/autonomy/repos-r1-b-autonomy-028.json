@@ -1,0 +1,143 @@
+[
+ {
+  "title": "Lucifer_nav: sentry navigation workspace for ROS 2 Humble and Mid-360",
+  "orig": "RoboMaster 哨兵机器人自主导航系统",
+  "url": "https://github.com/colacondition/Lucifer_nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation",
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Simulation and real-robot stack: trimmed GLIM LiDAR-inertial odometry, prior-map localization, A* planning, MINCO smoothing and MPC. Adds tunnel-aware gimbal lowering, dual-LiDAR merging, calibration scripts and Gazebo fields.",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "files": [
+   {
+    "name": "Dual-LiDAR test and calibration workspace (Gitee)",
+    "url": "https://gitee.com/colacondition/dual_lidar_test"
+   }
+  ]
+ },
+ {
+  "title": "RM2027 sentry: STM32F407 firmware and ROS 2 navigation while spinning",
+  "orig": "RoboMaster 2027 哨兵 · STM32 电控与 ROS 2 实车导航",
+  "url": "https://github.com/czself/rm2027-sentry",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Code for a 15.9 kg omni-wheel sentry with an inverted Mid-360. Uses Point-LIO and small_gicp, with about 5-6 cm median first-fix error. A mixer node adds spin to Nav2 commands under a 100 W limit. Includes host tests and a map.",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Project write-up",
+    "url": "https://czself.github.io/resume/#/projects/rm2027-sentinel"
+   }
+  ]
+ },
+ {
+  "title": "GM6020 sine position and speed tracking on STM32F4, tested on a C board",
+  "orig": "GM6020 正弦位置/速度跟随（RoboMaster 电控考核 · 第一部分）",
+  "url": "https://github.com/dan-n0103/GM6020-sin-track",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Assessment project driving a GM6020 over CAN with cascaded position PID or a speed loop, plus a watchdog. Has a Python simulation, 59 PC-side checks and notes from C board tests, where current mode (0x1FE) forced a retune.",
+  "lang": "zh"
+ },
+ {
+  "title": "Mecanum hero chassis controller plugin for ROS Noetic and Gazebo",
+  "url": "https://github.com/danzai1111/hero_chassis_controller",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ros_control plugin that turns /cmd_vel into four wheel torques with one PID per wheel, in body or global frame, and publishes odometry and TF. Simulation needs the separate rm_description_for_task model. Has design and validation notes.",
+  "lang": "zh",
+  "license": "BSD-3-Clause"
+ },
+ {
+  "title": "RMUC rules test question bank plugin (dsh-rmuc-qbank)",
+  "orig": "为RMUC规则测评准备的题库框架",
+  "url": "https://github.com/darkttsave/dsh-rmuc-qbank",
+  "cat": "tools/other",
+  "also": [
+   "rules/rule-analysis"
+  ],
+  "kind": "tool",
+  "desc": "DSH plugin for collecting RMUC rules-test questions from screenshots, text or JSONL. It searches five bundled RMUC manuals for supporting text, has several models propose an answer, then exports CSV after human review.",
+  "lang": "zh",
+  "license": "MIT",
+  "access": "Needs the DSH host app and your own AI model setup"
+ },
+ {
+  "title": "Isaac Gym RoboMaster reinforcement learning environment",
+  "url": "https://github.com/des-zhong/isaacgym_robomaster",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Python project with an isaacgymenvs folder and a RobomasterFull task. The README gives only the training and inference commands, so the robot model, rewards and results must be read from the code. Last updated July 2024.",
+  "lang": "zh"
+ },
+ {
+  "title": "Chassis power control built on HNU basic_framework",
+  "orig": "基于跃鹿框架下做的功率控制",
+  "url": "https://github.com/difficult-one/robomaster",
+  "cat": "embedded/chassis-control",
+  "kind": "code",
+  "desc": "STM32F407 firmware that its author describes as power control added to Hunan University's basic_framework. The README is the original framework's and does not explain the changes, so compare it with the upstream code.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Upstream basic_framework (GitHub)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   }
+  ]
+ },
+ {
+  "title": "DKU RoboMaster AI assistant skill with bundled rule PDFs",
+  "orig": "DKU RoboMaster 战队 Skill",
+  "url": "https://github.com/dku-robomaster/darkuro-robomaster-skill",
+  "cat": "tools/other",
+  "also": [
+   "rules/robot-spec",
+   "team-admin/knowledge"
+  ],
+  "kind": "tool",
+  "desc": "Skill for Codex or Claude Code that points the assistant to original documents: 19 rule, manual, build-spec and protocol PDFs, with 2026 and 2027 files, plus the 2027 official rules Q&A spreadsheet. About 97 MiB; needs Python 3.9+.",
+  "team": "DKU RoboMaster (Duke Kunshan University)",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Team resource site",
+    "url": "https://rm.mimihuka.space/"
+   }
+  ]
+ },
+ {
+  "title": "DKU infantry vision framework for PC and Jetson",
+  "orig": "RoboMaster 步兵机器人视觉框架",
+  "url": "https://github.com/dku-robomaster/vision_frame1",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/deployment",
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "Capture, calibration, YOLO pose detection, PnP, EKF, ballistics and MPC for a Hikvision MV-CS016-10UC. Has a C++ TensorRT pipeline for Jetson, a Blender simulator and 2027 dot-matrix armor notes. Repo lists unfinished work.",
+  "team": "DKU RoboMaster (Duke Kunshan University)",
+  "lang": "zh",
+  "season": 2027
+ }
+]
