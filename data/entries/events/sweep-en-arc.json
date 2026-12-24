@@ -309,6 +309,10 @@
    {
     "name": "2024 tournament structure (PDF)",
     "url": "https://drive.google.com/file/d/1CCicfpW34z2KodCrYacP6VCZKOOM2vcu/view"
+   },
+   {
+    "name": "2026 bids from McMaster, Purdue and Rose-Hulman (links)",
+    "url": "https://docs.google.com/document/d/1FMt2EuntFUfpmUPJabVLmkhEotuU3KfaWuowjrkTTJE/edit"
    }
   ]
  },
@@ -452,7 +456,7 @@
     "url": "https://drive.google.com/drive/folders/199EHJSaHymo0ULwWRHMSB-QfK6My7KYw"
    },
    {
-    "name": "Recording, 84 minutes",
+    "name": "Conference recording",
     "url": "https://www.youtube.com/watch?v=BU_9xv1eGQI"
    },
    {
@@ -578,7 +582,7 @@
   "license": "GPL-3.0-or-later (Project Otto)",
   "files": [
    {
-    "name": "Project Otto code (newest branch: 2026-Comp-Branch)",
+    "name": "Project Otto code (2026 match code is on 2026-Comp-Branch)",
     "url": "https://gitlab.com/aruw/vision/project-otto"
    },
    {
@@ -605,16 +609,12 @@
     "url": "https://aruw.gitlab.io/controls/aruw-mcb/"
    },
    {
-    "name": "Taproot wiki",
-    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/home"
+    "name": "Turret board firmware (IMU fusion, sent over CAN)",
+    "url": "https://gitlab.com/aruw/controls/aruw-turret-mcb"
    },
    {
-    "name": "Hands-on Taproot tutorials (aruw-edu)",
-    "url": "https://aruw.gitlab.io/controls/aruw-edu/"
-   },
-   {
-    "name": "Blank Taproot starter project",
-    "url": "https://gitlab.com/aruw/controls/taproot-template-project"
+    "name": "MCB Lite firmware",
+    "url": "https://gitlab.com/aruw/controls/aruw-mcb-lite"
    }
   ]
  },
@@ -641,7 +641,7 @@
   ]
  },
  {
-  "title": "Running the 2025 3v3 server with 2026 ARC rules",
+  "title": "Running DJI's 2025 3v3 referee server with 2026 health and heat values",
   "url": "https://forums.arc-robotics.org/t/setting-up-25-server-and-changing-it-to-26-rules/269",
   "cat": "tools/referee-sim",
   "also": [
@@ -738,7 +738,7 @@
   "lang": "en",
   "season": 2025,
   "team": "ARUW (University of Washington)",
-  "license": "AGPL-3.0",
+  "license": "AGPL-3.0 (license file); the README says GPL-3.0",
   "files": [
    {
     "name": "Announcement and parts list (forum)",
@@ -833,15 +833,14 @@
   ]
  },
  {
-  "title": "NYU Spectre control board, supercap controller and firmware",
+  "title": "NYU Spectre control board and supercap controller schematics",
   "url": "https://github.com/nuv203/ARCTIC-2025-2026-Schematics-",
   "cat": "electrical/main-boards",
   "also": [
-   "electrical/supercapacitors",
-   "embedded/robot-code"
+   "electrical/supercapacitors"
   ],
   "kind": "hardware",
-  "desc": "PDF schematics, no board layouts, for an STM32H743 control board and an STM32F405 supercap controller with a BQ25756 buck-boost chip. The linked firmware reads the referee robot ID to load Hero, Standard or Sentry settings.",
+  "desc": "PDF schematics, no board layouts, for two boards: an STM32H743 robot controller with an ICM-42688 IMU, and an STM32F405 supercap controller built around a BQ25756 buck-boost charge controller. Slides explain both designs.",
   "lang": "en",
   "season": 2026,
   "team": "NYU Ultraviolet (New York University)",
@@ -978,7 +977,7 @@
    "rules/referee-system"
   ],
   "kind": "article",
-  "desc": "How to pair DJI's newer video transmitter and receiver, install the driver and open the stream in the 2025 RMUC client on a PC. Includes a checklist for a missing picture: driver, .NET 7, VC runtime and USB cable.",
+  "desc": "Install the driver for DJI's newer video transmitter and receiver, then open the stream in the 2025 RMUC client on a PC. Has a checklist for a missing picture: driver, .NET 7, VC runtime and USB cable. Pairing is left to DJI's manuals.",
   "lang": "en",
   "season": 2025,
   "files": [
@@ -1025,6 +1024,245 @@
    {
     "name": "Online rooms",
     "url": "https://arcc-match-sim.vercel.app/?online"
+   }
+  ]
+ },
+ {
+  "title": "Taproot: C++ control framework for RoboMaster robots",
+  "url": "https://gitlab.com/aruw/controls/taproot",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "C++20 library for DJI Type A and Type C boards: CAN motor, DR16 remote and referee system drivers, command scheduling, power limiting, and tests that need no hardware. The release branch dates from May 2025; newer fixes are on develop.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "GPL-3.0-or-later",
+  "star": true,
+  "files": [
+   {
+    "name": "Wiki: setup and concepts",
+    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/home"
+   },
+   {
+    "name": "API docs",
+    "url": "https://aruw.gitlab.io/controls/taproot/"
+   },
+   {
+    "name": "Hands-on tutorials (aruw-edu)",
+    "url": "https://aruw.gitlab.io/controls/aruw-edu/"
+   },
+   {
+    "name": "Blank starter project",
+    "url": "https://gitlab.com/aruw/controls/taproot-template-project"
+   },
+   {
+    "name": "Discord invite",
+    "url": "https://discord.gg/jjDrGhrjMy"
+   }
+  ]
+ },
+ {
+  "title": "Nickdexer two-way ball indexer",
+  "url": "https://drive.google.com/drive/folders/1LxUPgT_8Msryyb08q1Md3eTA6mdgukkg",
+  "cat": "mechanical/feeder",
+  "kind": "cad",
+  "desc": "3D-printed indexer, about 96 x 90 x 40 mm, that feeds balls both ways and mounts with four bolts. The motor swaps from the top in 10 minutes. Includes slides, STEP and Onshape files. Known fault: bolts work loose and balls jam.",
+  "team": "Triton Robotics (UC San Diego)",
+  "season": 2026,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Slides (PPTX)",
+    "url": "https://drive.google.com/file/d/1Oyo2Gi3Cq3bVXXyjAbycEGL0jEDA7Ulg/view"
+   },
+   {
+    "name": "Assembly (STEP)",
+    "url": "https://drive.google.com/file/d/1Vd2XWLo36j90-Bgy2VL0O9n8iBo6ndtT/view"
+   },
+   {
+    "name": "Onshape model",
+    "url": "https://tritonrobotics.onshape.com/documents/b6a0bde6ff6f5556e8a665e6/w/7ac11cc764d04227a2ad9b2a/e/c5531b479176926c30d02eb2"
+   }
+  ]
+ },
+ {
+  "title": "Particle flow filter for tracking whole robots",
+  "url": "https://drive.google.com/file/d/1we92zr42ZIPnYil7wT8mBBGwvc56kIQF/view",
+  "cat": "vision/prediction-ballistics",
+  "kind": "article",
+  "desc": "Seven-page article on a filter that moves particles along a computed flow instead of resampling them, for full-robot tracking on CPU-only computers. How to detect convergence is left open. Slides and a Python script are linked.",
+  "team": "ARUW (University of Washington)",
+  "season": 2025,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Slides",
+    "url": "https://docs.google.com/presentation/d/1Q3gdUbmULrV8maRMXKpKuyc7NsDQ_GaMsDMSr2SF--Y/edit"
+   },
+   {
+    "name": "Python script (one file)",
+    "url": "https://github.com/MarcusYim/MappingParticleFlowFilter"
+   }
+  ]
+ },
+ {
+  "title": "Project Mahjong: synthetic armor plate images for training",
+  "url": "https://gitlab.com/aruw/vision/project-mahjong/-/tree/largeframe",
+  "cat": "vision/datasets",
+  "kind": "code",
+  "desc": "Python and Blender tool that renders 0 to 12 armor plates onto Open Images photos and saves four keypoints per plate with occlusion values. Adds glow, motion blur, noise and plates without numbers. Red and blue plate models are included.",
+  "team": "ARUW (University of Washington)",
+  "season": 2027,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Settings for a 10,000-image set",
+    "url": "https://gitlab.com/aruw/vision/project-mahjong/-/blob/largeframe/configs/platesv1_prod.toml"
+   },
+   {
+    "name": "Plate models (GLB)",
+    "url": "https://gitlab.com/aruw/vision/project-mahjong/-/tree/largeframe/assets/plates/models"
+   },
+   {
+    "name": "Guide to adding a pipeline",
+    "url": "https://gitlab.com/aruw/vision/project-mahjong/-/blob/largeframe/docs/adding-a-pipeline.md"
+   }
+  ]
+ },
+ {
+  "title": "Pilot screen recordings from the 2025 North American championship",
+  "url": "https://drive.google.com/drive/folders/12m6WizgZ26VvBSkFg_kC-Ngb2EyHwe_a",
+  "cat": "strategy/operator-training",
+  "also": [
+   "media/match-replays"
+  ],
+  "kind": "video",
+  "desc": "Screen captures from two 1v1 and four 3v3 pilot computers, June 25 to 28, 2025, showing the RoboMaster client as pilots saw it: teams, module status and referee messages. Files run from 1.6 to 17.7 hours, so expect idle stretches.",
+  "season": 2025,
+  "lang": "en",
+  "access": "Google Drive blocks playback of some files when their view limit is reached",
+  "files": [
+   {
+    "name": "3v3 computer 1",
+    "url": "https://drive.google.com/drive/folders/1PXi3VCGN7uZgksU5FlCYSqLK_CV5R6kR"
+   },
+   {
+    "name": "3v3 computer 2",
+    "url": "https://drive.google.com/drive/folders/1DMNYN4w9pGADcsn-DXPhbzhyEofbcW6j"
+   },
+   {
+    "name": "3v3 computer 3",
+    "url": "https://drive.google.com/drive/folders/1e4gDnMRS-88Ezo44PUs8uKMeu0hLrp9g"
+   },
+   {
+    "name": "3v3 computer 4",
+    "url": "https://drive.google.com/drive/folders/11UDI-qOGokEfj3hGcwrYBjxXc9MRWbZ5"
+   },
+   {
+    "name": "1v1 computer 1",
+    "url": "https://drive.google.com/drive/folders/1NL0n6KSzpuKQyYePuGrv-o2wFVYcOcKO"
+   },
+   {
+    "name": "1v1 computer 2",
+    "url": "https://drive.google.com/drive/folders/1BW4rayeQNRD1DwkmgUqWQMvmXLnJNrBv"
+   }
+  ]
+ },
+ {
+  "title": "ARC championship event files, 2024 to 2026",
+  "url": "https://drive.google.com/drive/folders/1-e9dxPNFfKneOmHQTX7x0Z2M7qEQabUr",
+  "cat": "events/arc",
+  "also": [
+   "rules/arc"
+  ],
+  "kind": "report",
+  "desc": "The organizers' Google Drive folders for each year: host bids, schedules, tournament structure, inspection forms, field models, rule reminders, referee firmware and technical conference files.",
+  "season": 2026,
+  "lang": "en",
+  "files": [
+   {
+    "name": "2026 event folder",
+    "url": "https://drive.google.com/drive/folders/1ehndIG6RI0USVFMJGgVDYYY-gkfVF3yK"
+   },
+   {
+    "name": "2025 event folder",
+    "url": "https://drive.google.com/drive/folders/1ZDMP0VkGnSBok97ALZX4p6tUVJMk9hO8"
+   },
+   {
+    "name": "2024 event folder",
+    "url": "https://drive.google.com/drive/folders/18otMm--wnSClKHfG9od9kbmWUcnfXV81"
+   },
+   {
+    "name": "2025 3v3 and 1v1 tournament structure",
+    "url": "https://docs.google.com/document/d/1hpJFAGcHqnzBd3UtQoJeZN_2qYmTYFWS0JB6gNLHtIo/edit"
+   },
+   {
+    "name": "2025 rule exceptions and reminders",
+    "url": "https://docs.google.com/document/d/1xOKyjooF-dJqet__k0_b1IoKIyZyeadRi59AepoIaL4/edit"
+   },
+   {
+    "name": "Policy on team-run conferences, 2026",
+    "url": "https://docs.google.com/document/d/139TjA1MxvTzzMchjS_z1PabwFo3_Rak2Ng1CMLPnZj0/edit"
+   },
+   {
+    "name": "Logos and style guide",
+    "url": "https://drive.google.com/drive/folders/1V3Co6En4RxhdCUSNCWFi9cGoS0-tkqrW"
+   }
+  ]
+ },
+ {
+  "title": "Referee module firmware files for 2026 and 2025",
+  "url": "https://drive.google.com/drive/folders/15i68MFIGZYNOf0zGPjdEpcsAxsoLJt51",
+  "cat": "rules/referee-system",
+  "also": [
+   "parts/referee-parts"
+  ],
+  "kind": "tool",
+  "desc": "DJI firmware from ARC's 2026 event folder: main controller (MC02), power management (PM01), small armor module (AM03), 17 mm speed monitor (SM01), RFID (FI02), video transmitter (VT03), CM02 and LB01. A 2025 ZIP holds 21 files.",
+  "season": 2026,
+  "lang": "en",
+  "files": [
+   {
+    "name": "2025 firmware (ZIP)",
+    "url": "https://drive.google.com/file/d/1PzYaH_IMydoAsNCHAqDJyAjboKaziD_M/view"
+   },
+   {
+    "name": "RoboMaster Tool 2, DJI's module upgrade tool",
+    "url": "https://bbs.robomaster.com/wiki/20204847/811111"
+   }
+  ]
+ },
+ {
+  "title": "ARUW grid path planner for sentries, in Rust with Python bindings",
+  "url": "https://gitlab.com/aruw/vision/pathfinding",
+  "cat": "autonomy/planning-control",
+  "kind": "code",
+  "desc": "A* planner called from Python with a start, a goal and blocked grid squares. The recommended AStarV2 handles fixed and moving obstacles and can run in a background thread. The README calls its D* version buggy. Last updated October 2024.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "ARUW CAN sensor firmware in Rust: encoder, power and analog",
+  "url": "https://gitlab.com/aruw/public-firmware/can-encoder-firmware",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "code",
+  "desc": "Embassy (async Rust) firmware for three STM32F042F6 CAN boards: an A1333 magnetic encoder sent at 600 Hz, a voltage and current sensor at 500 Hz, and an analog input board at 5 Hz. No schematics or board files are included.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Voltage and current sensor firmware",
+    "url": "https://gitlab.com/aruw/public-firmware/aruw-current-voltage-sensor"
+   },
+   {
+    "name": "Analog input board firmware",
+    "url": "https://gitlab.com/aruw/public-firmware/aruw-analog-can-board"
    }
   ]
  }
