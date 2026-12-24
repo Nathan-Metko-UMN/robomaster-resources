@@ -28,9 +28,6 @@
   "orig": "RM2025传奇导航出家门烧饼",
   "url": "https://github.com/HDU-PHOENIX/RM2025_Sentry",
   "cat": "embedded/robot-code",
-  "also": [
-   "mechanical/sentry"
-  ],
   "kind": "code",
   "desc": "STM32 C code for the 2025 sentry, developed with CubeMX and Keil 5. The README covers the tools only; its software and hardware architecture sections are unfinished.",
   "team": "PHOENIX (Hangzhou Dianzi University)",
@@ -73,13 +70,17 @@
   "url": "https://github.com/ILovewin/uav_racer",
   "cat": "autonomy/drone-autonomy",
   "kind": "code",
-  "desc": "ROS packages that find rings in camera images, convert them to 3D waypoints with tf2, match them to a reference path and fly with PID velocity control. Includes keyboard control and notes on a Windows plus Linux setup.",
+  "desc": "ROS packages that find rings in camera images, turn depth pixels into 3D waypoints with tf2, match them to a reference path and fly with proportional velocity control. The README also tests a full PID version, which was less stable.",
   "lang": "zh",
   "season": 2022,
   "files": [
    {
     "name": "Official UAV racing simulator",
     "url": "https://github.com/RoboMaster/IntelligentUAVChampionshipSimulator"
+   },
+   {
+    "name": "Contest rules and technical links",
+    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1461"
    }
   ]
  },
@@ -110,7 +111,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Personal variant of PB_RMSimulation: Livox Mid360, FAST-LIO or Point-LIO and Nav2 on ROS 2 Humble. Adds a Dockerfile and scripts for RealSense, bag recording and map saving. The README is still the original project's.",
+  "desc": "Personal variant of PB_RMSimulation: Livox Mid360, FAST-LIO or Point-LIO and Nav2 on ROS 2 Humble. Includes a Dockerfile and scripts for RealSense, bag recording and map saving. The README is still the original project's.",
   "lang": "zh",
   "files": [
    {
@@ -137,23 +138,23 @@
  {
   "title": "OmniWhegPro: stair-climbing robot with wheels that open into legs",
   "url": "https://github.com/Guj2023/OmniWhegPro",
-  "cat": "mechanical/chassis",
+  "cat": "embedded/chassis-control",
   "also": [
-   "embedded/chassis-control"
+   "mechanical/chassis"
   ],
   "kind": "code",
   "desc": "Not a match robot, but it runs on a RoboMaster A board and remote. Has CAN motor and PWM servo control plus ROS 2 Humble serial packages for a NUC. Climbs stairs; the author calls it unfinished, with a weak frame.",
   "lang": "both"
  },
  {
-  "title": "Two-robot RoboMaster hockey controller and ROS simulator",
+  "title": "Two-robot RoboMaster hockey controller and ROS 2 simulator",
   "url": "https://github.com/JaidenD/ECE687_Project",
   "cat": "s1-ep/projects",
   "also": [
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "Python course project in which two DJI RoboMaster robots pick up sticks and pass a puck. Uses a CLF-CBF quadratic program to reach targets and avoid obstacles. The Docker simulator adds noise and fake motion-capture topics.",
+  "desc": "Python course project: two RoboMaster robots pick up sticks, pass a puck and score. A CLF-CBF quadratic program steers them around obstacles. Runs on ROS 2 Humble in a Docker simulator with noisy fake motion capture, or on real robots.",
   "lang": "en"
  }
 ]

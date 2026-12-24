@@ -1,74 +1,20 @@
 [
  {
-  "title": "RoboWalker embedded control course: code, slides and videos",
-  "orig": "RoboMaster机甲大师机器人大赛中国科大RoboWalker战队电控组培训教学资料",
-  "url": "https://github.com/yssickjgd/robowalker_train",
-  "cat": "learning/embedded-courses",
-  "also": [
-   "embedded/tutorials",
-   "team-admin/training"
-  ],
-  "kind": "course",
-  "desc": "Step-by-step STM32 lessons that need only basic C: CubeMX, CAN, PID, DJI and Damiao motors, chassis power control, gimbal, shooter heat limits and referee protocol. Keil and CLion setups. Some advanced chapters are still unwritten.",
-  "team": "RoboWalker (University of Science and Technology of China)",
-  "lang": "zh",
-  "license": "CC BY-NC; README limits use to exchange within RoboMaster teams",
-  "star": true,
-  "files": [
-   {
-    "name": "Video lessons (Bilibili)",
-    "url": "https://space.bilibili.com/337732684/lists/1043942"
-   },
-   {
-    "name": "Slides (USTC cloud drive)",
-    "url": "https://pan.ustc.edu.cn/share/index/e7cdb46b48f44cdd8bff"
-   },
-   {
-    "name": "Environment setup installers",
-    "url": "http://home.ustc.edu.cn/~yssickjgd"
-   },
-   {
-    "name": "USTC GitLab mirror",
-    "url": "https://git.ustc.edu.cn/yssickjgd/robowalker_train"
-   },
-   {
-    "name": "Older partial copy (Oct 2023)",
-    "url": "https://github.com/Dearyuwan/RM_Study"
-   }
-  ]
- },
- {
-  "title": "T-DT 2023 sentry software in ROS 2 Humble (third-party copy)",
-  "orig": "T-DT 2023 Algorithm",
-  "url": "https://github.com/Forrest-Z/tdt2023algorithm",
-  "cat": "autonomy/sentry-navigation",
-  "also": [
-   "vision/auto-aim",
-   "autonomy/decision"
-  ],
-  "kind": "code",
-  "desc": "C++ packages for navigation, localization, perception, vision, decision, serial link and Gazebo simulation. Uses Livox SDK2, TensorRT and OSQP, with arm64 Docker files. Some libraries come from the team's own apt server.",
-  "team": "T-DT (Northeastern University, Shenyang)",
-  "lang": "zh",
-  "license": "README badge says \"Secrecy\"; read the LICENSE file before reuse",
-  "access": "Copy on a personal account; some dependencies need the team's apt server",
-  "season": 2023
- },
- {
   "title": "RM2021 rail sentry firmware with upper and lower gimbals",
   "orig": "RM2021_Sentry",
   "url": "https://github.com/GodsheepYao/RM2021_Sentry",
   "cat": "embedded/robot-code",
   "also": [
-   "mechanical/sentry"
+   "embedded/gimbal-shooter-control"
   ],
   "kind": "code",
   "desc": "Keil C projects for both gimbals of a rail-mounted sentry. README lists motor CAN IDs (RM3508, GM6020, M2006) and features: jam and overheat protection, motor watchdog, fiber-sensor rail positioning, pillar-hit detection, ammo counting.",
   "lang": "zh",
+  "access": "Needs two git submodules (RM_LIB and RM2021Referee) hosted on kdrobot.top; not checked whether they still download",
   "season": 2021
  },
  {
-  "title": "RM2026 hero firmware built on the Alliance 2024 and HNU basic_framework code",
+  "title": "RM2026 hero firmware based on Hunan University's basic_framework (STM32F407)",
   "orig": "RM2026-Hero-develop",
   "url": "https://github.com/FengTianYu233/RM2026-Hero-develop",
   "cat": "embedded/robot-code",
@@ -76,8 +22,9 @@
    "embedded/frameworks"
   ],
   "kind": "code",
-  "desc": "STM32F407 C code with BSP, module and app layers, FreeRTOS and pub-sub messages between chassis, gimbal, shooter and command apps. The README is carried over from Alliance's 2024 omni infantry and does not describe the hero changes.",
+  "desc": "STM32F407 C code on FreeRTOS with BSP, module and app layers and pub-sub messaging. README is carried over from the 2024 omni infantry of Alliance (Nanjing Univ. of Science and Technology) and does not describe the hero.",
   "lang": "zh",
+  "access": "LICENSE file is empty, so no reuse terms are stated",
   "season": 2026
  },
  {
@@ -86,7 +33,7 @@
   "url": "https://github.com/For1220/RM_task5_project",
   "cat": "autonomy/simulation",
   "kind": "code",
-  "desc": "Playable infantry sim at 1:1 scale with outpost, base, power rune, darts and leveling based on 2026 rules V2.2.0. Streams 640x360 JPEG frames at 30 Hz plus JSON state over TCP to a Python OpenCV receiver.",
+  "desc": "Playable infantry sim at 1:1 scale with outpost, base, darts, leveling and a power rune based on 2026 rules V2.2.0. Streams 640x360 JPEG frames (30 Hz target) and JSON state over TCP to a Python OpenCV receiver. Clone needs Git LFS.",
   "lang": "zh",
   "season": 2026
  },
@@ -96,11 +43,11 @@
   "url": "https://github.com/Fastfish-online/RMFIVE10086",
   "cat": "autonomy/simulation",
   "kind": "code",
-  "desc": "Single-player sim on a 12 x 8 m field with barrel heat, armor hit checks, outpost, base shield, supply zone and power rune. Serves 640x360 gimbal frames and JSON status on localhost, with a sample Python receiver.",
+  "desc": "Single-player sim with barrel heat, armor hit checks, outpost, base shield, supply zone and power rune. Serves 640x360 gimbal frames and JSON status over local HTTP, with a Python receiver. Coursework; needs Godot 4.7.",
   "lang": "zh"
  },
  {
-  "title": "Feishu team operations case: tasks, BOM stock, purchasing and sponsor contracts",
+  "title": "Feishu (Lark) team operations case: tasks, BOM stock, purchasing, sponsor contracts",
   "orig": "飞书运营系统案例：多维表格 + 机器人 + 面板",
   "url": "https://github.com/EARTH-subo/feishu-ops-case",
   "cat": "team-admin/project-management",
@@ -108,7 +55,7 @@
    "tools/team-software"
   ],
   "kind": "report",
-  "desc": "Case study of a 16-person team running tasks and proposals in one Feishu table with 2 forms, 6 automations, chat bots and a Flask lab dashboard. 5-page PDF and Markdown source.",
+  "desc": "Case study of a 16-person team running tasks and proposals in Feishu (Lark) with 2 forms, 6 automations, chat bots and a Flask dashboard. 5-page PDF plus Markdown. States its limits: few real tasks so far, purchasing bot not live.",
   "team": "Singularity Blueprint (Liaoning Technical University)",
   "lang": "zh",
   "access": "Documents and screenshots only; the bot and dashboard code is not included",
