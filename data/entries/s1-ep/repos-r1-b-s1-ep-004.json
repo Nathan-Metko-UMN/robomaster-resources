@@ -7,9 +7,9 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble package: a simulated EP follows a white-line track, spots colored cubes and pushes them aside with a plow arm. Compares OpenCV HSV (under 20 ms per frame) with YOLOv8 (about 80 ms on CPU). Simulation only.",
+  "desc": "ROS 2 Humble package: a simulated EP follows a white-line track, spots colored cubes and pushes them aside with a plow arm. Control uses OpenCV HSV (under 20 ms per frame); YOLOv8 was only benchmarked (about 80 ms on CPU).",
   "lang": "en",
-  "license": "Apache-2.0 per README badge; no license file in the repo"
+  "license": "Apache-2.0 per README; no license file in the repo"
  },
  {
   "title": "RoboMaster S1 maze simulation in Webots",
@@ -19,9 +19,15 @@
    "s1-ep/projects"
   ],
   "kind": "code",
-  "desc": "Webots R2023b world with an S1 model, a ready-made maze and a depth-first-search maze generator. You fill in a Python controller class to solve it. Includes Chinese slides. Windows only; may have problems on Linux.",
+  "desc": "Webots R2023b world with an S1 model, a ready-made maze and a depth-first-search maze generator. You write the Python controller that solves it. The S1 must be pasted into generated mazes by hand. Windows only.",
   "lang": "both",
-  "license": "MIT"
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Experiment guide slides (Chinese)",
+    "url": "https://github.com/OroChippw/RoboMasterS1-MazeSimulation/blob/master/%E5%9F%BA%E4%BA%8EWebot%E7%9A%84S1%E8%BF%B7%E5%AE%AB%E4%BB%BF%E7%9C%9F%E5%AE%9E%E9%AA%8C%E8%AF%B4%E6%98%8E.pptx"
+   }
+  ]
  },
  {
   "title": "neorm: RoboMaster EP robot program built on the SDK",
@@ -54,13 +60,7 @@
   "cat": "s1-ep/sdk",
   "kind": "code",
   "desc": "Python API files for the EP and Tello EDU, with samples that drive both at once and show both video streams. You must first compile DJI's h264 and opus decoder libraries. Last updated April 2020.",
-  "lang": "en",
-  "files": [
-   {
-    "name": "DJI h264 and opus decoder source",
-    "url": "https://github.com/dji-sdk/RoboMaster-SDK/tree/master/sample_code/RoboMasterEP/stream/decoder"
-   }
-  ]
+  "lang": "en"
  },
  {
   "title": "Go Mobile wrapper for the RoboMaster SDK (Android and iOS)",
@@ -82,19 +82,28 @@
   "license": "MIT"
  },
  {
-  "title": "RoboMaster EP Core robotics experiments: RRT, tracking and object detection",
+  "title": "RoboMaster EP Core experiments: RRT, object detection and reinforcement learning",
   "url": "https://github.com/dfernandez33/robotics-play-ground",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Python scripts for the EP Core, with an RRT folder and files for feature detection, tracking, PyTorch object detection and robot connection. No README, so the code is the only guide. Last updated April 2021.",
-  "lang": "en"
+  "desc": "Python scripts for the EP Core: an RRT folder, feature detection, tracking, PyTorch object detection, and a course project folder with DDPG and TAMER reinforcement learning code. No README. Last updated April 2021.",
+  "lang": "en",
+  "also": [
+   "autonomy/learning"
+  ]
  },
  {
-  "title": "RobomasterExample: 2018 C firmware example project",
+  "title": "Infantry robot firmware in C built on rm_hal_lib 1.2 (2018)",
   "url": "https://github.com/lifuguan/RobomasterExample",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "C firmware project from July 2018 with user code split into algorithm, app and driver folders, plus a Doc folder. No README and no stated robot type or license. Mainly useful as an older code layout to read.",
-  "lang": "zh"
+  "desc": "Keil project for an infantry robot, built on rm_hal_lib 1.2. Chinese notes in Doc/readme.txt cover remote and keyboard controls, gimbal calibration and fault LED codes. Uses a C610 on the feeder. July 2018, no license.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Doc/readme.txt (setup and operating notes)",
+    "url": "https://github.com/lifuguan/RobomasterExample/blob/master/Doc/readme.txt"
+   }
+  ]
  }
 ]
