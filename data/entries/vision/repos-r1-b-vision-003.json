@@ -1,0 +1,180 @@
+[
+ {
+  "title": "Armor plate number classifier with a 14,827-image labeled dataset",
+  "orig": "Number-Classifier-for-RoboMaster | 一个用于装甲板数字识别的简单卷积神经网络",
+  "url": "https://github.com/baiyeweiguang/Number-Classifier-for-RoboMaster",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/datasets",
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "PyTorch LeNet-5 and a small custom CNN for 28x28 armor plate crops, with training code, a trained ONNX model and labels for robots 1-5, sentry, outpost, base and negatives. The rm_vision C++ example is untested and has typos.",
+  "team": "FYT (Central South University)",
+  "season": 2023,
+  "lang": "both",
+  "files": [
+   {
+    "name": "Labeled dataset (armors.zip, 16.7 MB)",
+    "url": "https://github.com/baiyeweiguang/Number-Classifier-for-RoboMaster/blob/main/dataset/armors.zip"
+   },
+   {
+    "name": "Trained ONNX model",
+    "url": "https://github.com/baiyeweiguang/Number-Classifier-for-RoboMaster/blob/main/output/Zenet-%E5%B7%B2%E8%AE%AD%E7%BB%83%E5%A5%BD.onnx"
+   }
+  ],
+  "src": "gh:baiyeweiguang/Number-Classifier-for-RoboMaster"
+ },
+ {
+  "title": "rm_vision variant with YOLOv8n armor detection on an Intel GPU",
+  "orig": "cque_rm_vision_src | 重庆第二师范学院RoboMaster视觉组仓库",
+  "url": "https://github.com/ev3rm0re/cque_rm_vision_src",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/armor-detection",
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 auto-aim based on Chen Jun's rm_vision. An int8 YOLOv8n model runs first in OpenVINO, then the original light-bar matching runs inside each box. README reports stable range up from about 2 m to 6 m. Models are included.",
+  "team": "Chongqing University of Education",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT and Apache-2.0, set per package",
+  "files": [
+   {
+    "name": "OpenVINO on ROS 2 setup guide (Chinese)",
+    "url": "https://github.com/ev3rm0re/cque_rm_vision_src/blob/main/ROS2%E4%B8%8B%E7%9A%84OpenVINO%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97.md"
+   },
+   {
+    "name": "YOLOv8n and YOLOv5n armor models (OpenVINO)",
+    "url": "https://github.com/ev3rm0re/cque_rm_vision_src/tree/main/rm_auto_aim/armor_detector/model"
+   }
+  ],
+  "src": "gh:ev3rm0re/cque_rm_vision_src"
+ },
+ {
+  "title": "rmdecis: C++ auto-aim tracking and prediction library without ROS",
+  "orig": "rmdecis | 北京邮电大学鸿雁战队 RoboMaster 自瞄预测部分功能库",
+  "url": "https://github.com/cygnomatic/rmdecis",
+  "cat": "vision/prediction-ballistics",
+  "kind": "code",
+  "desc": "Takes armor corners from any detector and returns yaw and pitch corrections. Uses PnP, frame transforms, SORT tracking, a Kalman filter and a drag-free ballistic solve. Large rune aiming is unfinished, and the README says it is untested.",
+  "team": "Hongyan (Beijing University of Posts and Telecommunications)",
+  "season": 2023,
+  "lang": "zh",
+  "src": "gh:cygnomatic/rmdecis"
+ },
+ {
+  "title": "Large energy rune auto-aim with a live Qt tuning screen",
+  "orig": "HNU_RMUT_Vision | 海南大学 RMUT 2021 步兵竞速与智能射击 视觉开源",
+  "url": "https://github.com/mrwang-19/HNU_RMUT_Vision",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "Finds the target blade by contour nesting, fits the spin phase with Ceres from 1.5 s of frames, and plots each step in Qt 5. Built for the 2021 Technical Challenge on an Intel NUC and Daheng camera. Assumes that year's fixed speed curve.",
+  "team": "Hainan University",
+  "season": 2021,
+  "lang": "zh",
+  "license": "MIT (bundled QCustomPlot is GPL)",
+  "files": [
+   {
+    "name": "Match video (mp4)",
+    "url": "https://user-images.githubusercontent.com/20651205/128491776-7a804bce-841f-401e-9bf7-5d5873efabbd.mp4"
+   },
+   {
+    "name": "Rune test video, 100 fps",
+    "url": "https://github.com/mrwang-19/HNU_RMUT_Vision/blob/main/imgs/%E5%AE%98%E6%96%B9_100fps.mp4"
+   }
+  ],
+  "src": "gh:mrwang-19/HNU_RMUT_Vision"
+ },
+ {
+  "title": "OpenCV demo that finds the target blade on the windmill energy rune",
+  "orig": "Robomaster_wind | 2018Robomaster风车能量机关识别",
+  "url": "https://github.com/xuankuzcr/Robomaster_wind",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "Thresholds red minus blue, straightens each blade contour, and matches it against 8 small templates to pick the one to hit. Runs on a recorded video with no aiming output. Labeled 2018, but the windmill rune first appeared in RM2019.",
+  "season": 2019,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Test video (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/10OBx8SRBw7SDZxL7xJgeRA",
+    "code": "n2sq"
+   }
+  ],
+  "src": "gh:xuankuzcr/Robomaster_wind"
+ },
+ {
+  "title": "Engineer robot ore alignment vision for a Jetson Nano",
+  "orig": "Engineer_Vision | 2021吉林大学tarsgo战队工程视觉代码",
+  "url": "https://github.com/pesionzhao/Engineer_Vision",
+  "cat": "vision/engineer-vision",
+  "kind": "code",
+  "desc": "Finds gold or silver ore by HSV color and corner tags, then sends sideways offset and distance over serial to line up the grab. README claims 60 fps at 640x480 with a Daheng camera. stone.cpp uses the variable rate before declaring it.",
+  "team": "TARS_Go (Jilin University)",
+  "season": 2021,
+  "lang": "zh",
+  "src": "gh:pesionzhao/Engineer_Vision"
+ },
+ {
+  "title": "Android app that shows an armor plate target for testing auto-aim",
+  "orig": "RM-Mobile-Assistant | 一款为 RoboMaster 比赛设计的 Android 辅助工具",
+  "url": "https://github.com/Zengys118/RM-Mobile-Assistant",
+  "cat": "tools/other",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "tool",
+  "desc": "Shows a red or blue number 3 armor plate full screen, drawn near real size if the screen is wide enough. Also steps through an editable pre-match check list for power, link, drive and gimbal. Kotlin source and an APK for Android 8 or later.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "APK v1.0.0 (releases page)",
+    "url": "https://github.com/Zengys118/RM-Mobile-Assistant/releases"
+   }
+  ],
+  "src": "gh:Zengys118/RM-Mobile-Assistant"
+ },
+ {
+  "title": "New vision member task solutions and notes from T-UP",
+  "orig": "RM_Vision_Learning_Notes | Sau-Robomaster",
+  "url": "https://github.com/YingKang-an/RM_Vision_Learning_Notes",
+  "cat": "vision/tutorials",
+  "also": [
+   "learning/vision-courses"
+  ],
+  "kind": "code",
+  "desc": "One trainee's C++ answers to the T-UP vision task list: armor detection, rune tracking with a Kalman filter, projectile counting, a Daheng camera driver, Zhang calibration, threading and ROS 2 topics. Several tasks have written notes.",
+  "team": "T-UP (Shenyang Aerospace University)",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Camera calibration notes (Chinese)",
+    "url": "https://github.com/YingKang-an/RM_Vision_Learning_Notes/blob/master/task013_%E5%BC%A0%E6%AD%A3%E5%8F%8B%E6%A0%87%E5%AE%9A/notes/notes.md"
+   }
+  ],
+  "src": "gh:YingKang-an/RM_Vision_Learning_Notes"
+ },
+ {
+  "title": "RoboMaster EP Python SDK cheat sheet in German",
+  "orig": "RobomasterCheatsheet | Robomaster Python API Cheatsheet",
+  "url": "https://github.com/timschneeb/RobomasterCheatsheet",
+  "cat": "s1-ep/sdk",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "manual",
+  "desc": "Tables and short commented scripts for the EP Python SDK: chassis, arm, gripper, distance sensor, vision and LEDs. Also has a PID line follower that can undo moves back to a checkpoint, though it was tested only on recorded data.",
+  "lang": "other",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Line follower code and write-up (German)",
+    "url": "https://github.com/timschneeb/RobomasterCheatsheet/tree/main/vision/follow-line"
+   }
+  ],
+  "src": "gh:timschneeb/RobomasterCheatsheet"
+ }
+]
