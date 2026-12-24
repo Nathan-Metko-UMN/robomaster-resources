@@ -9,12 +9,42 @@
    "vision/dart-drone-vision"
   ],
   "kind": "wiki",
-  "desc": "74-page report on a 23.8 kg rubber-band dart launcher plus unguided and guided darts. Covers rule analysis, other schools' designs, mechanics, STM32/OpenMV boards, vision, autopilot, guidance laws, tests and version history.",
+  "desc": "Report split over 74 wiki pages: a 23.8 kg rubber-band dart launcher plus unguided and guided darts. Covers rule analysis, other schools' designs, mechanics, STM32/OpenMV boards, vision, autopilot, guidance laws and tests.",
   "team": "Duxing (Xi'an Jiaotong University)",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
   "star": true,
-  "season": 2026
+  "season": 2026,
+  "files": [
+   {
+    "name": "Launcher guide-light aiming (75 mm lens, HSV filter)",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699760"
+   },
+   {
+    "name": "Dart landing-spot detection",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699758"
+   },
+   {
+    "name": "Live vision parameter tuning UI",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699759"
+   },
+   {
+    "name": "Launcher software architecture",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699784"
+   },
+   {
+    "name": "Launcher software test results",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1699780"
+   },
+   {
+    "name": "Test log",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1636495"
+   },
+   {
+    "name": "Problems and fixes log",
+    "url": "https://bbs.robomaster.com/wiki/36213326/1636492"
+   }
+  ]
  },
  {
   "title": "Rubber-band aging compensation model for dart launchers",
@@ -39,11 +69,11 @@
  },
  {
   "title": "Guided dart flight control: 6-DOF model and three-loop autopilots",
-  "orig": "2.4.4 制导镖弹体控制算法",
+  "orig": "2.4.4.1 制导镖动力学建模",
   "url": "https://bbs.robomaster.com/wiki/36213326/1699749",
   "cat": "embedded/dart-drone-control",
   "also": [
-   "papers/control"
+   "mechanical/dart"
   ],
   "kind": "article",
   "desc": "Derives the 6-DOF dart dynamics. Linked pages design a three-loop roll autopilot and pseudo-angle-of-attack pitch/yaw autopilots, tune them by pole placement with CFD-based parameters, and simulate stability margins and step response.",
@@ -80,7 +110,7 @@
   "url": "https://bbs.robomaster.com/wiki/36213326/1699750",
   "cat": "vision/dart-drone-vision",
   "kind": "article",
-  "desc": "Optimizes guide-light detection on a low-power OpenMV camera, where the light is under 5 px at about 15 m. Includes a sliding-window median filter to protect frame rate. A separate page reports 91% average recognition with an OV5640.",
+  "desc": "Optimizes guide-light detection on a slow OpenMV camera, where the light is under 5 px at about 15 m. Uses a sliding-window median filter to protect frame rate. Handheld tests on a linked page: 91% average recognition with an OV5640.",
   "team": "Duxing (Xi'an Jiaotong University)",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
@@ -105,7 +135,7 @@
    "mechanical/dart"
   ],
   "kind": "article",
-  "desc": "Design notes for a dart board combining an STM32F103C8T6, an STM32H750 running OpenMV firmware, a BMI088 IMU, TF card slot and camera connector. Components cost under 40 RMB, excluding the TF card. Part selection is on a linked page.",
+  "desc": "Design notes for a guided-dart control board with an STM32F103C8T6, an STM32H750 running OpenMV firmware, a BMI088 IMU, TF card slot and camera connector. Parts cost under 40 RMB without the TF card. Part selection is on a linked page.",
   "team": "Duxing (Xi'an Jiaotong University)",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
@@ -127,7 +157,7 @@
  },
  {
   "title": "Guided dart airframes: flying-wing glider, X-tail and ducted-fan designs",
-  "orig": "2.1.2.2 制导飞镖镖体设计",
+  "orig": "2.1.2.2.1 无动力制导飞镖",
   "url": "https://bbs.robomaster.com/wiki/36213326/1699901",
   "cat": "mechanical/dart",
   "kind": "article",
@@ -179,7 +209,7 @@
   "url": "https://bbs.robomaster.com/wiki/36213326/1699978",
   "cat": "mechanical/dart",
   "kind": "article",
-  "desc": "Sorts dart launchers into two classes and weighs friction-wheel simplicity against wear and sensitivity to temperature and humidity. Linked pages compare loaders, bases, aiming axes, and guided dart layouts from other schools.",
+  "desc": "Splits dart launchers into two classes, judged on exit speed consistency. Friction wheels are simple but wear and drift with temperature and humidity. Linked pages compare loaders, bases, aiming axes and guided darts by school.",
   "team": "Duxing (Xi'an Jiaotong University)",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
