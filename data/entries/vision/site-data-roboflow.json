@@ -1,30 +1,5 @@
 [
  {
-  "title": "RMUC 2026 regional match data: per-second robot states and events (official)",
-  "orig": "【RMUC 2026区域赛部分赛事数据发布】",
-  "url": "https://bbs.robomaster.com/article/1936220",
-  "cat": "strategy/data",
-  "also": [
-   "autonomy/decision"
-  ],
-  "kind": "dataset",
-  "desc": "SQLite file from the East, South and North regionals: match index, per-second HP, position, muzzle heading, chassis power, heat, shots and coins, plus hit, rune, dart and assembly events. For strategy training; not valid for rulings.",
-  "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
-  "star": true,
-  "season": 2026,
-  "files": [
-   {
-    "name": "Field guide (Markdown, Chinese)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b4feb6d9af244291898a349588f4d6b21784290403624/RMUC 2026 区域赛数据集使用说明.md"
-   },
-   {
-    "name": "rmuc_2026_region_dataset.7z (113 MB)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/389ecbb646434455af545a78bd2926fe1784290926981/rmuc_2026_region_dataset.7z"
-   }
-  ]
- },
- {
   "title": "RM2023 radar station dataset: 53,796 car and 31,001 armor images",
   "orig": "RM2023_Radar_Dataset",
   "url": "https://github.com/SCAU-RM-NAV/RM2023_Radar_Dataset",
@@ -57,37 +32,6 @@
   ]
  },
  {
-  "title": "HKUST ENTERPRIZE RM2025 radar code with labeled three-stage dataset",
-  "orig": "HKUST ENTERPRIZE RoboMaster 2025 Radar Algorithm",
-  "url": "https://github.com/hkustenterprize/RM2025-Radar-Algorithm",
-  "cat": "vision/radar",
-  "also": [
-   "vision/datasets"
-  ],
-  "kind": "code",
-  "desc": "Camera radar using YOLOv12 robot and armor detectors, a MobileNetV2 pattern classifier, ray casting to 3D and Hungarian tracking. Open labels: 3,022 robot, 3,504 armor and 3,528 pattern samples, plus first-person radar video.",
-  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2025,
-  "files": [
-   {
-    "name": "Labeled dataset (SharePoint)",
-    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/EvYDNGry-DBBjr9eSzpacGcBPlSS7KpMZmSE3KGzeJMJKw",
-    "code": "987654321"
-   },
-   {
-    "name": "Radar first-person video (SharePoint)",
-    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/Em-C9pLwhhtJnkbOREwY9C0B37jB_n-zCewAGKSgpXGVSQ?e=MwoMSc",
-    "code": "987654321"
-   },
-   {
-    "name": "5,900+ radar-view frames (Hugging Face)",
-    "url": "https://huggingface.co/datasets/hkustenterprize/images_car_detection_2025-rmuc-regional-radar_fpv"
-   }
-  ]
- },
- {
   "title": "I Hiter 2025 armor plate keypoint dataset (21,156 images)",
   "orig": "I Hiter Armor Plate Detection Dataset (2025)",
   "url": "https://www.modelscope.cn/datasets/wangyicheng2/RM2025_ArmorDetect",
@@ -96,11 +40,12 @@
    "vision/armor-detection"
   ],
   "kind": "dataset",
-  "desc": "21,156 images with matching YOLO Pose labels, four corner keypoints per plate, about 13 GB in 78 folders. Footage comes from 2025 practice, regional and national final matches plus older seasons. README is in English.",
+  "desc": "21,156 images with matching YOLO Pose labels from the 2025 season, about 13 GB in 78 folders. Each plate has four corner keypoints, ordered top-left, bottom-left, bottom-right, top-right.",
   "team": "I Hiter (Harbin Institute of Technology)",
   "lang": "en",
   "license": "Research and education only; no commercial use or redistribution",
   "star": true,
+  "access": "Page needs JavaScript; login may be needed",
   "season": 2025
  },
  {
@@ -164,15 +109,16 @@
   ]
  },
  {
-  "title": "HORIZON 2026 radar car and armor detection weights (YOLOv8 Ghost-P2)",
+  "title": "HORIZON 2026 radar detection weights and training dataset (YOLOv8 Ghost-P2)",
   "orig": "【RM2026-Car&Armor检测模型部分原始权重先行开源】华北理工大学Horizon战队",
   "url": "https://bbs.robomaster.com/article/1883640",
-  "cat": "vision/radar",
+  "cat": "vision/datasets",
   "also": [
+   "vision/radar",
    "vision/deployment"
   ],
-  "kind": "tool",
-  "desc": "Pretrained 1280-input radar detectors: car (YOLOv8s-ghost-p2, mAP50 0.956) trained on about 100,000 images and 7-class armor (YOLOv8n-ghost-p2, mAP50 0.847) on 50,000+. Armor classes ignore color. The post does not release the dataset.",
+  "kind": "dataset",
+  "desc": "Car (mAP50 0.956) and 7-class armor (mAP50 0.847, ignores color) detectors at 1280 input. The release page added the training dataset in November 2026; the team describes it as about 100,000 images and 120 GB after filtering.",
   "team": "HORIZON (North China University of Science and Technology)",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0 (post); AGPL-3.0 (models)",
@@ -181,6 +127,11 @@
    {
     "name": "Weights release 2026.04.24",
     "url": "https://github.com/BreCaspian/ROBOMASTER-HORIZON-LiDAR-2025/releases/tag/2026.04.24"
+   },
+   {
+    "name": "Training dataset (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1txnwiRhaagbzC4SFumfbfw?pwd=h6ky",
+    "code": "h6ky"
    }
   ]
  },
@@ -204,7 +155,7 @@
   ]
  },
  {
-  "title": "YOLO11n-pose armor keypoint trainer with 16,753 labeled images",
+  "title": "YOLO11n-pose armor keypoint trainer with a 16,753-image raw dataset",
   "orig": "RM YOLO11n-pose 装甲板关键点检测",
   "url": "https://github.com/alectimison-maker/Yolo_RM",
   "cat": "vision/datasets",
@@ -212,7 +163,7 @@
    "vision/deployment"
   ],
   "kind": "dataset",
-  "desc": "Raw set (16,753 images, 14 armor classes, four corners) and an 8:2 split as release zips, plus augmentation and training scripts. Best weights in PyTorch, ONNX and OpenVINO reach box mAP50 0.970 and pose mAP50 0.925.",
+  "desc": "Raw set of 16,753 images in 14 armor classes, mixing box-only and four-corner labels; the prep script keeps only images with corners. Has augmentation and training scripts. Reported box mAP50 0.970, pose mAP50 0.925.",
   "lang": "zh",
   "season": 2026,
   "files": [
@@ -261,7 +212,7 @@
   "url": "https://github.com/TAber-W/RobomasterDataset",
   "cat": "vision/datasets",
   "kind": "dataset",
-  "desc": "About 1,266 labeled images in three groups, stored in the repo. Labels hold class plus four normalized corners using the SJTU class table (sticker by color, including unlit and purple). Scripts extract video frames and drop empty images.",
+  "desc": "About 1,266 images in three groups, stored in the repo. Labels give class plus four normalized corners using the SJTU class table (sticker by color, including unlit and purple). A separate folder holds a bounding-box format.",
   "lang": "zh",
   "season": 2022
  },
@@ -290,7 +241,7 @@
   "url": "https://github.com/ZeroGerms/Robomaster_OCR_Set",
   "cat": "vision/datasets",
   "kind": "dataset",
-  "desc": "Train, valid and test zip files, named successful_ocr, sampled from the NYU RoboMaster set on Roboflow. Small helper set for number recognition; the README names the parent dataset and its license.",
+  "desc": "Train, valid and test zip files named successful_ocr, a preprocessed sample of NYU's RoboMaster set on Roboflow. The README is four lines long and gives no image count or label format, so inspect the zips before relying on it.",
   "lang": "en",
   "license": "CC BY 4.0",
   "files": [
@@ -328,100 +279,13 @@
   "season": 2022
  },
  {
-  "title": "MVM3D: two-camera 3D robot detection dataset and code (AI Challenge)",
-  "orig": "MVM3Det: A Novel Framework for Multi-view Monocular 3D Object Detection",
-  "url": "https://github.com/DRL-CASIA/MVM3D",
-  "cat": "vision/datasets",
-  "also": [
-   "autonomy/ai-challenge",
-   "papers/vision"
-  ],
-  "kind": "dataset",
-  "desc": "Synchronized 640x480 frames from two sentry cameras on the ICRA 2021 AI Challenge field, with robot position, heading, 2D/3D/BEV boxes and calibration. Partial data release, plus MVM3Det inference code and weights (95.9% MODA).",
-  "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
-  "lang": "en",
-  "license": "MIT",
-  "season": 2021,
-  "files": [
-   {
-    "name": "Dataset (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1cL16r0gNa3lVBBdD-BaCTA",
-    "code": "0wp5"
-   },
-   {
-    "name": "Dataset (OneDrive)",
-    "url": "https://anu365-my.sharepoint.com/:u:/g/personal/u7170273_anu_edu_au/EZMfq2ku37NGtTTPK0Yn6ZEBjcaw-RTVqomjFp7W60NPUw?e=3v5muZ"
-   },
-   {
-    "name": "Model weights (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1Ct57rp9bBUQOQDc15VQzMQ",
-    "code": "09t1"
-   },
-   {
-    "name": "Paper (arXiv)",
-    "url": "https://arxiv.org/abs/2109.10473"
-   },
-   {
-    "name": "Loader and viewer tools",
-    "url": "https://github.com/DRL-CASIA/NeuronsDataset"
-   }
-  ]
- },
- {
-  "title": "CASIA robot-mounted detection dataset and ABCP pruned YOLOv3",
-  "orig": "Detection Datasets for ABCP",
-  "url": "https://github.com/DRL-CASIA/Detection-Datasets-for-ABCP",
-  "cat": "vision/datasets",
-  "also": [
-   "autonomy/ai-challenge"
-  ],
-  "kind": "dataset",
-  "desc": "Describes a set of 13,914 train and 5,969 test images from cameras on AI Challenge robots, with red/blue robot, red/blue armor and dead robot classes, plus a sim2real set. Pruning code and compressed YOLOv3 weights sit in a sister repo.",
-  "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
-  "lang": "en",
-  "access": "Repo holds sample data; check the README for full sets",
-  "season": 2021,
-  "files": [
-   {
-    "name": "ABCP pruning code and weights",
-    "url": "https://github.com/DRL-CASIA/ABCP"
-   }
-  ]
- },
- {
-  "title": "RM vision data station by Sichuan and Shenyang Aerospace universities",
-  "orig": "【RM2021-CV视觉数据站开源】川大&沈航大-数据集开源网站",
-  "url": "https://bbs.robomaster.com/article/8587",
-  "cat": "vision/datasets",
-  "kind": "article",
-  "desc": "Announces rmcv.52pika.cn, a shared image and label pool where contributing teams got access to everyone's data. Later team datasets cite it as a source. Useful mostly as background, since the site did not respond when checked.",
-  "team": "Sichuan University and Shenyang Aerospace University",
-  "lang": "zh",
-  "license": "CC BY-NC-SA 3.0",
-  "access": "Data site did not respond in December 2026",
-  "season": 2021,
-  "files": [
-   {
-    "name": "Data station (offline when checked)",
-    "url": "https://rmcv.52pika.cn/"
-   }
-  ]
- },
- {
   "title": "YOLOv3 weights and YOLO-format copy of the official RoboMaster data",
   "orig": "【分享帖】基于darknet53的yolov3权重文件及数据集分享",
   "url": "https://bbs.robomaster.com/article/8729",
   "cat": "vision/datasets",
   "kind": "dataset",
   "desc": "Baidu Pan package with Darknet-53 YOLOv3 config, checkpoints up to 25,000 batches and training data: the official set as revised by Dalian University of Technology, converted to YOLO labels. The author found 5,000 batches already usable.",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Weights and dataset (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1S-2OBippa_tDORDmFaOS3A",
-    "code": "9IH3"
-   }
-  ]
+  "lang": "zh"
  },
  {
   "title": "Armor27: Blender add-on that renders labeled 2027 armor images",
@@ -505,22 +369,6 @@
   ]
  },
  {
-  "title": "SegLabel: web tool for precise light-bar segmentation labels",
-  "orig": "SegLabel · BiRefNet 高精度实例分割与视频推理服务",
-  "url": "https://github.com/YuhangNie/seg-label",
-  "cat": "vision/datasets",
-  "kind": "tool",
-  "desc": "FastAPI web labeler that pre-segments with BiRefNet_HR at 2048 px, trims LED glow using a half-maximum edge search and exports Ultralytics YOLO-seg data. Also runs on video to check frame-to-frame stability.",
-  "lang": "zh",
-  "season": 2027,
-  "files": [
-   {
-    "name": "User guide",
-    "url": "https://github.com/YuhangNie/seg-label/blob/HEAD/docs/USER_GUIDE.md"
-   }
-  ]
- },
- {
   "title": "UESTC 2020 auto-labeling tool for radar maps and engineer docking",
   "orig": "【RM2020-电科算法--工程对位与自动标注软件开源】",
   "url": "https://github.com/elevenjiang1/RoboMaster2020-OnePointFive",
@@ -545,7 +393,7 @@
   ]
  },
  {
-  "title": "RMUC 2025 East regional radar station footage, 255 minutes",
+  "title": "RMUC 2025 East regional radar station footage in ten or more parts",
   "orig": "[RoboMaster·2025]东部区域赛-南京理工大学-雷达站录像-1",
   "url": "https://www.bilibili.com/video/BV1PtTjz9ER6",
   "cat": "vision/datasets",
@@ -553,10 +401,44 @@
    "vision/radar"
   ],
   "kind": "video",
-  "desc": "First part of an unlabeled radar-view recording from the 2025 East regional, 255 minutes in total at 1920x1080 and 60 fps. Good for testing detection and tracking on real field footage; the uploader does not allow reposting.",
+  "desc": "Part 1 of an unlabeled radar-view recording from the 2025 East regional, listed as 255 minutes in total at 1920x1080 and 60 fps. Parts 2 to 10 are on the same channel. The uploader does not allow reposting.",
   "team": "Nanjing University of Science and Technology",
   "lang": "zh",
-  "season": 2025
+  "season": 2025,
+  "files": [
+   {
+    "name": "Part 2",
+    "url": "https://www.bilibili.com/video/BV1cHTJzxEhC/"
+   },
+   {
+    "name": "Part 3",
+    "url": "https://www.bilibili.com/video/BV1ihTJzEEBy/"
+   },
+   {
+    "name": "Part 4",
+    "url": "https://www.bilibili.com/video/BV1EsTJzWEdf/"
+   },
+   {
+    "name": "Part 5",
+    "url": "https://www.bilibili.com/video/BV1XoTEzrEiu/"
+   },
+   {
+    "name": "Part 6",
+    "url": "https://www.bilibili.com/video/BV19KTxzfEB2/"
+   },
+   {
+    "name": "Part 7",
+    "url": "https://www.bilibili.com/video/BV1uLTxz9E4f/"
+   },
+   {
+    "name": "Part 8",
+    "url": "https://www.bilibili.com/video/BV1TzTszEEJv/"
+   },
+   {
+    "name": "Part 9",
+    "url": "https://www.bilibili.com/video/BV1gYTszpETc/"
+   }
+  ]
  },
  {
   "title": "RMUC 2026 East regional radar station footage",
@@ -567,7 +449,7 @@
    "vision/radar"
   ],
   "kind": "video",
-  "desc": "About 34 minutes of radar camera footage from the 2026 East regional. The uploader warns of playback-speed problems and low dynamic range, and suggests adjusting exposure and aperture. The team credits HKUST's open radar code.",
+  "desc": "Two matches from the 2026 East regional, about 34 minutes: against Nanjing University of Science and Technology and Taiyuan University of Science and Technology. The uploader warns of playback-speed problems and low dynamic range.",
   "team": "Capital Normal University",
   "lang": "zh",
   "season": 2026
@@ -581,9 +463,15 @@
    "vision/radar"
   ],
   "kind": "video",
-  "desc": "Raw match video shot from the radar position with an Intel RealSense D435i at 1280x720 and 10 fps, offered by the uploader for testing radar algorithms. This part runs about 23 minutes, and at least one more part is on the channel.",
+  "desc": "Raw match video shot from the radar position with an Intel RealSense D435i at 1280x720 and 10 fps, offered by the uploader for testing radar algorithms. A second part is on the same channel. No reposting without permission.",
   "team": "Jilin University",
   "lang": "zh",
-  "season": 2022
+  "season": 2022,
+  "files": [
+   {
+    "name": "Radar view, part 1",
+    "url": "https://www.bilibili.com/video/BV1YY4y1n7kF/"
+   }
+  ]
  }
 ]
