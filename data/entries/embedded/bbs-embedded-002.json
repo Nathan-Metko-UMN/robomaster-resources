@@ -56,11 +56,11 @@
    "embedded/robot-code"
   ],
   "kind": "code",
-  "desc": "ROS 2 arm controller with IKFast inverse kinematics, a state machine, rosbag-replayed auto pickup and a MuJoCo view, plus STM32F427 robot firmware and STM32F446 custom controller firmware. Includes a technical report.",
+  "desc": "ROS 2 arm control (IKFast kinematics, state machine, ore moves replayed from rosbags, MuJoCo view), STM32F427 robot and STM32F446 controller firmware. Also a 38-page report, a mechanical design guide and controller CAD; no robot CAD.",
   "team": "RoboWalker (University of Science and Technology of China)",
   "season": 2024,
   "lang": "zh",
-  "license": "MIT",
+  "license": "MIT (code); CAD and guide for RoboMaster teams, non-commercial",
   "files": [
    {
     "name": "ROS 2 arm controller (GitHub)",
@@ -75,15 +75,24 @@
     "url": "https://github.com/RoboWalker/Engineer2024_Custom_Contoller"
    },
    {
-    "name": "Technical report (PDF)",
+    "name": "Technical report, 38 pages (PDF)",
     "url": "https://github.com/RoboWalker/Engineer2024_Custom_Contoller/blob/main/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E5%A4%A7%E5%AD%A6RoboWalker_2024%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3.pdf"
+   },
+   {
+    "name": "Engineer robot design guide, 21 pages (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bbs-prod/415f6e0f3afd4491a4fa570d8667d3cd/RM%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E8%AE%A1%E6%80%9D%E8%B7%AF%E4%B8%8E%E8%AE%BE%E8%AE%A1%E7%BB%8F%E9%AA%8C.pdf"
+   },
+   {
+    "name": "Custom controller CAD (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1i8kiBtVvxTool5SlhtEpjw?pwd=ardn",
+    "code": "ardn"
    },
    {
     "name": "Custom controller demo (Bilibili)",
     "url": "https://www.bilibili.com/video/BV1DT421D7zu/"
    },
    {
-    "name": "Later post that adds the CAD files",
+    "name": "Later summary post (its robot CAD link is dead)",
     "url": "https://bbs.robomaster.com/article/43210"
    }
   ],
@@ -132,7 +141,7 @@
    "embedded/dart-drone-control"
   ],
   "kind": "code",
-  "desc": "C++ program for Linux or WSL that plays a match over a USB serial port: countdown, dart gate opening, launch command, target choice and results, with random data and 1% packet loss. Written for protocol V1.8.0; no extra libraries.",
+  "desc": "C++ program for Linux or WSL that plays a shortened match over USB serial: countdown, dart gate opening, launch command, target choice and results, with random data and 1% packet loss. Follows protocol V1.8.0 for dart messages only.",
   "team": "3SE (Southeast University)",
   "season": 2025,
   "lang": "zh",
@@ -161,7 +170,7 @@
   "desc": "Covers buying, binding, S.BUS wiring and menu setup for a 200+ RMB pair the author calls match-legal, with a C decoder scaled to DT7 ranges and a receiver CAD model. No keyboard or mouse link, so it suits sentries and darts.",
   "team": "WDR (Hefei University of Technology, Xuancheng)",
   "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
+  "license": "CC BY-NC-SA 4.0 (post); code header says MIT",
   "files": [
    {
     "name": "Usage guide with C code (PDF)",
@@ -180,7 +189,7 @@
   "url": "https://bbs.robomaster.com/article/716796",
   "cat": "embedded/drivers",
   "kind": "code",
-  "desc": "Two minimal CubeMX and Keil projects that read CRSF frames from an ExpressLRS module: UART2 on the STM32F4 C board, USART10 on the Damiao H7. To port it, copy Devices/ELRS and call its init and UART callback functions.",
+  "desc": "Two minimal CubeMX and Keil projects that read CRSF frames from an ExpressLRS receiver, on the C board port marked UART2 (USART1 in code) or the Damiao H7's USART10. To port, copy Devices/ELRS and call its init and UART callback functions.",
   "team": "RCS (Xiamen University)",
   "season": 2025,
   "lang": "zh",
@@ -201,7 +210,7 @@
    "embedded/tools"
   ],
   "kind": "tool",
-  "desc": "Enter the CAN clock, baud rate and sample point to list workable prescaler and segment values for classic CAN, FDCAN and CAN FD with bit rate switching. The post also explains the CubeMX options, including H7 FIFO settings.",
+  "desc": "Enter the CAN clock, baud rate, sample point and your chip's segment limits to list workable prescaler and segment values for classic CAN, FDCAN and CAN FD with bit rate switching. The post explains the CubeMX options, including H7 FIFOs.",
   "season": 2026,
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0 (post)",
@@ -223,7 +232,7 @@
   "url": "https://bbs.robomaster.com/article/1634359",
   "cat": "media/talks",
   "kind": "video",
-  "desc": "A DJI embedded engineer and former competitor on planning parallel work, small tested changes in git, fallback logic, repeatable test rigs and training recruits. Much of the rest is career advice. Minutes may be partly AI-written.",
+  "desc": "59-minute video. A former competitor, now a DJI embedded engineer, covers parallel work, incremental changes in git, fallback logic, test rigs and training recruits. The rest is mostly careers. Minutes may be partly AI-written.",
   "season": 2026,
   "lang": "zh",
   "files": [
