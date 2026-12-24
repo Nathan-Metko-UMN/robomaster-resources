@@ -1,37 +1,5 @@
 [
  {
-  "title": "Dual-gimbal sentry design talk and technical report",
-  "orig": "RMUL2022江苏区域交流会04-双云台哨兵技术分享",
-  "url": "https://bbs.robomaster.com/wiki/697214/8880",
-  "cat": "mechanical/sentry",
-  "also": [
-   "media/talks"
-  ],
-  "kind": "slides",
-  "desc": "Recorded RMUL 2022 Jiangsu session on a two-gimbal sentry: key structures, buffer mechanism and control. Comes with PDFs on the overall structure and electrical control, plus a mechanical technical report.",
-  "team": "3SE (Southeast University)",
-  "lang": "zh",
-  "season": 2022,
-  "files": [
-   {
-    "name": "Talk recording (Bilibili)",
-    "url": "https://www.bilibili.com/video/BV1vF411N79T/"
-   },
-   {
-    "name": "Mechanical technical report.pdf",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/24/161207mzd4ez4gnpeuxmu4.attach/技术报告_东南大学哨兵机器人机械技术说明文档.pdf"
-   },
-   {
-    "name": "Overall structure.pdf",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/24/163902gbisxyo312sn1ig8.attach/东南大学3SE哨兵 总体 结构.pdf"
-   },
-   {
-    "name": "Electrical control.pdf",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202203/24/161206l3sazsbmtg7bbbgu.attach/东南大学3SE哨兵 电控.pdf"
-   }
-  ]
- },
- {
   "title": "Talk: quick-release chassis design and gimbal system identification",
   "orig": "RMUL2022山西站线上交流会04-北京工业大学专场",
   "url": "https://bbs.robomaster.com/wiki/697214/8913",
@@ -67,35 +35,13 @@
   "season": 2022,
   "files": [
    {
-    "name": "Slides and readme (Baidu Pan)",
+    "name": "Baidu Pan (course slides; see readme for recordings)",
     "url": "https://pan.baidu.com/s/1O9Vk60Qd5W7gbtrx926QHw",
     "code": "jxpx"
    },
    {
     "name": "Duplicate forum post",
     "url": "https://bbs.robomaster.com/article/8916"
-   }
-  ]
- },
- {
-  "title": "Pneumatic-launch hero robot: model and technical documents",
-  "orig": "【RM2022-气动发射英雄机器人开源】桂林电子科技大学",
-  "url": "https://bbs.robomaster.com/wiki/4571/8978",
-  "cat": "mechanical/hero",
-  "also": [
-   "mechanical/shooter"
-  ],
-  "kind": "cad",
-  "desc": "Hero that fires with compressed air instead of friction wheels, aimed at more accurate long-range lob shots. The team argues steady air pressure is the main factor in accuracy. Includes the robot model and technical documents.",
-  "team": "Evolution (Guilin University of Electronic Technology)",
-  "lang": "zh",
-  "star": true,
-  "season": 2022,
-  "files": [
-   {
-    "name": "Model and technical documents (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/11DPzwJsLSKPlSKu_IrJ9PQ",
-    "code": "vh4t"
    }
   ]
  },
@@ -125,7 +71,7 @@
    "vision/auto-aim"
   ],
   "kind": "code",
-  "desc": "For infantry hitting sentries and for sentry auto-aim. Covers camera-trigger time sync, a current statistical motion model, joint vision and firmware prediction, and gimbal control. Has a report and Visual Studio predictor test code.",
+  "desc": "Report on camera-trigger time sync, current-statistical motion estimation and joint vision-firmware prediction. Visual Studio code (OpenCV 3, Eigen) tests Singer and current-statistical Kalman filters on the plate's pixel x position.",
   "team": "Junlin (National University of Defense Technology)",
   "lang": "zh",
   "license": "Custom: RoboMaster team exchange only, no commercial use, reposting needs author consent and credit",
@@ -136,17 +82,16 @@
     "url": "https://github.com/djfijj/ArmorPredict"
    },
    {
-    "name": "Technical report (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1YdQkF6iGtERLtojO_NChCA",
-    "code": "k5wl"
-   },
-   {
-    "name": "Video: infantry auto-aim on sentry",
+    "name": "Infantry auto-aim on sentry (video)",
     "url": "https://www.bilibili.com/video/BV1qG411x7A4/"
    },
    {
-    "name": "Video: sentry auto-aim",
+    "name": "Sentry auto-aim (video)",
     "url": "https://www.bilibili.com/video/BV1af4y1Z7P2/"
+   },
+   {
+    "name": "Prediction code demo (video)",
+    "url": "https://www.bilibili.com/video/BV1B3411u7gh?spm_id_from=333.999.list.card_archive.click"
    }
   ]
  },
@@ -168,17 +113,10 @@
   "also": [
    "mechanical/dart"
   ],
-  "kind": "hardware",
-  "desc": "Prototype on a Zynq-7020 with a color MT9V034 global-shutter camera at 240x240 and 132 fps. A streaming pipeline does Bayer to RGB, color threshold and target center. Uses a custom camera PCB. Not yet ported to a dart-sized board.",
+  "kind": "code",
+  "desc": "Pipelined FPGA design on a Zynq-7020 with a color MT9V034 global-shutter camera (240x240, 132 fps). Thresholds RGB to find the green guide light and outputs its position. Tested on a bench; a dart-sized board was still planned.",
   "lang": "zh",
-  "season": 2022,
-  "files": [
-   {
-    "name": "Project files (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1yT6X-8ZSO-BhuysknCTe-A",
-    "code": "1234"
-   }
-  ]
+  "season": 2022
  },
  {
   "title": "Drone gimbal firmware framework for the RoboMaster C board",
