@@ -1,0 +1,223 @@
+[
+ {
+  "title": "RM2026 power rune algorithm with hardware-free demo (RP-26Rune)",
+  "orig": "【RM2026-能量机关算法开源】深圳大学-RobotPilots战队",
+  "url": "https://bbs.robomaster.com/article/1942229",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "C++20 code from contour refinement and 3D pose to LM-IRLS motion fitting, RK4 ballistics and auto fire. Runs on bundled video without hardware. Team reports ring averages above 5.0 (infantry) and 7.3 (drone) over 14 large rune runs.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "GitHub: RP-26Rune",
+    "url": "https://github.com/SZURPVision/RP-26Rune"
+   },
+   {
+    "name": "Integration docs (README)",
+    "url": "https://github.com/SZURPVision/RP-26Rune/blob/main/src/core/algorithm/power_rune/docs/README.md"
+   },
+   {
+    "name": "Annotated parameter file (power_rune.jsonc)",
+    "url": "https://github.com/SZURPVision/RP-26Rune/blob/main/src/core/algorithm/power_rune/docs/power_rune.jsonc"
+   },
+   {
+    "name": "Interface header (power_rune_interface.hpp)",
+    "url": "https://github.com/SZURPVision/RP-26Rune/blob/main/src/core/algorithm/power_rune/interface/power_rune_interface.hpp"
+   },
+   {
+    "name": "First-person match clip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3daaa590ace34c8f855c47080c8ea9491787513739706/competition_first_person_16m24s_16m39s.mp4"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 wheel-legged infantry reinforcement learning: training and deployment code",
+  "orig": "【RM2026 华南理工大学 华南虎战队】轮足步兵强化学习运动控制训练与部署框架开源",
+  "url": "https://bbs.robomaster.com/article/1942489",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Isaac Lab training for flat and rough terrain with spinning (PPO, DreamWaQ, HimLoco, NP3O), plus ROS 2 control and MuJoCo sim2sim/sim2real code. Covers closed-chain leg models, system identification, reward design and compute cost.",
+  "team": "South China Tiger (South China University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Post: CC BY-NC-SA 4.0. Deployment repo: MIT",
+  "star": true,
+  "files": [
+   {
+    "name": "GitHub: training repo (wheeled-legged_RL)",
+    "url": "https://github.com/scutrobotlab/wheeled-legged_RL.git"
+   },
+   {
+    "name": "GitHub: deployment repo (wheelbipe_ros2_sim2sim)",
+    "url": "https://github.com/scutrobotlab/wheelbipe_ros2_sim2sim.git"
+   },
+   {
+    "name": "Guide: exporting models from SolidWorks",
+    "url": "https://scutrobotlab.feishu.cn/wiki/MDApwghO5ichLckV2gGcB4xynRg"
+   },
+   {
+    "name": "Guide: exporting models from SolidWorks, V2.0",
+    "url": "https://scutrobotlab.feishu.cn/wiki/NgrPwkZ5Ji07u7kHo18c5vRgnGh?renamingWikiNode=false"
+   },
+   {
+    "name": "Network architecture comparison",
+    "url": "https://scutrobotlab.feishu.cn/wiki/W69bwboo7ixYtOkMcUvcKQXcnkc?from=from_copylink"
+   },
+   {
+    "name": "Real vs simulated joint curves after identification (video)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f5af1d0a25f84726a2ddd29a56957d491787594414535/calibration.mp4"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 auto-aim for ground robots, outpost and power rune (rmcs_auto_aim_v2)",
+  "orig": "【RM2026 自瞄开源 地面 | 前哨 | 大小符】南京理工大学 Alliance 战队",
+  "url": "https://bbs.robomaster.com/article/1942651",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "EKF fed by 2D pixel corners for ground robots, 6-point PnP for the outpost, rune detection with no neural network. Runs inside the team's RMCS framework. Reports a 36.5% average 17 mm hit rate and 6.4 rings on the large rune.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Post: CC BY-NC-SA 4.0. Code: MIT",
+  "files": [
+   {
+    "name": "GitHub: rmcs_auto_aim_v2",
+    "url": "https://github.com/Alliance-Algorithm/rmcs_auto_aim_v2"
+   },
+   {
+    "name": "Blue large rune stream recording (video)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/2c57bcf8770d4609b0c84e64948cb70c1787585412847/蓝色大符.mp4"
+   }
+  ]
+ },
+ {
+  "title": "Ballistics and gimbal angle solver with quadratic air drag",
+  "orig": "弹道解算及云台角度求解算法",
+  "url": "https://bbs.robomaster.com/article/1969699",
+  "cat": "vision/prediction-ballistics",
+  "kind": "article",
+  "desc": "Derives a fast method that keeps drag proportional to velocity squared and solves gimbal angles and the projectile intercept point together. Also outputs reference angles over a future time window, to feed an MPC gimbal controller.",
+  "team": "PIP (Beijing University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Feishu version of the article (easier to read)",
+    "url": "https://mcns8dt9m0cm.feishu.cn/wiki/HbUwwTzLiihnoGk8bDvcEFVinBd?from=from_copylink"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 serial-leg wheel-legged infantry chassis control design (PDF)",
+  "orig": "【RM2026-串联腿步兵底盘控制系统设计与实现开源】同济大学SuperPower战队",
+  "url": "https://bbs.robomaster.com/article/1969880",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "pdf",
+  "desc": "PDF write-up of the control design, implementation and whole-robot tuning lessons for a serial-leg infantry chassis. The authors say parts are incomplete and that documents and code will be added later; the post attaches only the PDF.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Design document.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/98e50e79c0974be69d4dce6b8c6ee79d1789627986297/【RM2026-串联腿步兵底盘控制系统设计与实现开源】同济大学SuperPower战队.pdf"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 modular cross-platform robot software framework on LibXR and XRobot",
+  "orig": "【RM2026】青岛大学 面向全兵种的模块化跨平台机器人软件框架开源",
+  "url": "https://bbs.robomaster.com/article/1970668",
+  "cat": "embedded/frameworks",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "Explains how one module system serves STM32 firmware, Linux auto-aim and Webots simulation. YAML files list modules, a tool generates C++ entry code, and CI builds firmware per robot. Code is in the QDU-Robomaster repositories.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "LibXR STM32 C++ code generator (forum post)",
+    "url": "https://bbs.robomaster.com/article/572435"
+   }
+  ]
+ },
+ {
+  "title": "RM2024 auto-aim system and OpenRM vision library",
+  "orig": "【RM2024-自瞄开源】天津大学北洋机甲-自瞄系统&OpenRM 算法库开源",
+  "url": "https://bbs.robomaster.com/article/20426",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Armor, rune and outpost aiming split into a shared algorithm library (CMake find_package) and a pipelined app. Reports YOLOv5n at 180 fps on Xavier NX and 300 fps on AGX Orin. Built around a Daheng USB3 camera at 1280x1024.",
+  "team": "Beiyang Jijia (Tianjin University)",
+  "season": 2024,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "GitHub: OpenRM-2024 (algorithm library)",
+    "url": "https://github.com/HHgzs/OpenRM-2024"
+   },
+   {
+    "name": "GitHub: TJURM-2024 (auto-aim app)",
+    "url": "https://github.com/HHgzs/TJURM-2024"
+   },
+   {
+    "name": "Bilibili demo video",
+    "url": "https://www.bilibili.com/video/BV1jApUe1EPT/"
+   }
+  ]
+ },
+ {
+  "title": "RM2024 anti-spin aiming, model predictive control and power rune fitting code",
+  "orig": "【RM2024赛季-反陀螺及能量机关算法开源】西北工业大学",
+  "url": "https://bbs.robomaster.com/wiki/4577/9508",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Three repos: modeling and control for hitting spinning robots, model predictive control tests, and motion-equation fitting for the large rune. The first and third include project reports. Work began in 2022 and was used in the 2023 season.",
+  "team": "WMJ (Northwestern Polytechnical University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "Custom: for use between RoboMaster teams only, no commercial use",
+  "files": [
+   {
+    "name": "GitHub: WMJAimer (anti-spin aiming and report)",
+    "url": "https://github.com/SnocrashWang/WMJAimer"
+   },
+   {
+    "name": "GitHub: MPC (control test code)",
+    "url": "https://github.com/SnocrashWang/MPC"
+   },
+   {
+    "name": "GitHub: RuneLab (rune fitting and report)",
+    "url": "https://github.com/SnocrashWang/RuneLab"
+   }
+  ]
+ }
+]
