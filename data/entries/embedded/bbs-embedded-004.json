@@ -8,7 +8,7 @@
    "mechanical/custom-controller"
   ],
   "kind": "code",
-  "desc": "Full STM32H723 firmware, raw logs, fitting script, 27-page report. The MCU steps the controller through 880 poses from two directions; Python fits trig terms with Ridge and Huber and exports C. Handles a yaw axis on a 17.5 degree slope.",
+  "desc": "STM32H723 firmware, raw logs, fitting script, 27-page report. The MCU visits 880 poses, each from both directions to reduce friction effects; Python fits trig terms with Ridge and Huber and exports C. Yaw axis sits on a 17.5 degree slope.",
   "team": "SmartRobot (Shandong University of Science and Technology)",
   "season": 2026,
   "lang": "zh",
@@ -35,7 +35,7 @@
   ]
  },
  {
-  "title": "7-axis dual-arm engineer control: inverse kinematics and gravity compensation",
+  "title": "Engineer robot with two 7-axis arms: inverse kinematics and gravity compensation",
   "orig": "【RM2026 北京理工大学 追梦战队 嵌入式/控制方向】仿人形七轴双臂机械臂控制技术开源",
   "url": "https://bbs.robomaster.com/article/1941628",
   "cat": "embedded/engineer-control",
@@ -139,7 +139,7 @@
   "url": "https://bbs.robomaster.com/article/2290114",
   "cat": "embedded/chassis-control",
   "kind": "article",
-  "desc": "Development log for a linkage lifter that climbs one or two steps on 120 W. STM32G474 board, four DM3519 wheel motors, two DM8009 lift motors. Lasers square up the robot and a timed dash triggers the lift. Early prototype: 44 of 56 climbs.",
+  "desc": "Log of a linkage lifter that climbs one or two steps within 120 W. STM32G474 board, DM3519 wheels, two DM8009 lifters; lasers align, a timed dash triggers the lift. Unloaded prototype: 44 of 56 climbs; team claims ~100% after tuning.",
   "team": "DreamChaser (Beijing Institute of Technology)",
   "season": 2026,
   "lang": "zh",
@@ -186,7 +186,7 @@
   "url": "https://bbs.robomaster.com/article/18269",
   "cat": "embedded/state-estimation",
   "kind": "article",
-  "desc": "One quaternion EKF timed on two chips: 220-230 us on an STM32F407 at 168 MHz, 200-205 us on an STM32H723 at 480 MHz, and 100-105 us with the H723 cache on. Timings only; the setup guide was promised for later.",
+  "desc": "One quaternion EKF timed in SystemView: 220-230 us on an STM32F407 at 168 MHz; on an STM32H723, 200-205 us at 480 MHz, 100-105 us with cache on, 93-95 us overclocked to 640 MHz. Timings only; the cache setup guide was promised for later.",
   "lang": "zh",
   "src": "bbs:18269",
   "files": [
@@ -195,7 +195,7 @@
     "url": "https://github.com/WangHongxi2001/RoboMaster-C-Board-INS-Example"
    },
    {
-    "name": "Same author: STM32H7 RAM regions and DMA limits (forum post)",
+    "name": "Same author: H7 RAM regions and which DMA can reach them (forum post)",
     "url": "https://bbs.robomaster.com/article/55648"
    }
   ]
