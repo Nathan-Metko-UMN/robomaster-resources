@@ -1,6 +1,6 @@
 [
  {
-  "title": "RM2026 radar info-wave decoder with dual Pluto SDRs",
+  "title": "RM2026 radar station decoder for enemy-data radio signals, using two Pluto SDRs",
   "orig": "【RM2026-复旦大学-星云EGA战队】局均易伤「全国第一」的雷达解析信息波算法及其应用-保姆级开源",
   "url": "https://bbs.robomaster.com/article/1941833",
   "cat": "vision/radar",
@@ -8,7 +8,7 @@
    "embedded/referee-ui"
   ],
   "kind": "code",
-  "desc": "MATLAB decoder for the RMUC info wave and level 1-3 jamming waves, using two Pluto-compatible SDRs (E310 in matches). Includes a web spectrum tool and Linux guide; relays enemy HP, ammo and invincibility to sentry and operator UI.",
+  "desc": "Decodes RMUC's enemy-data radio signal (info wave) and level 1-3 jamming waves in MATLAB with two Pluto-compatible SDRs. Sends enemy HP, ammo and invincibility to the sentry and operator UI. Has a web spectrum tool and Linux guide.",
   "team": "EGA (Fudan University)",
   "season": 2026,
   "lang": "zh",
@@ -104,7 +104,7 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "code",
-  "desc": "LiDAR-inertial odometry front end plus a factor-graph back end that fuses prior-map registration and UWB. Can start while the robot is moving and recover a lost position. Both parts together use about 15% of one CPU core.",
+  "desc": "LiDAR-inertial odometry front end plus a factor-graph back end that fuses prior-map registration and UWB. Can start while moving and recover a lost position. Uses about 15% of one CPU core in normal tracking, more during recovery.",
   "team": "TDT (Northeastern University, China)",
   "season": 2026,
   "lang": "zh",
@@ -184,7 +184,7 @@
    "embedded/balance-control"
   ],
   "kind": "code",
-  "desc": "End-to-end reinforcement learning policy for a serial-leg wheeled robot, adapted from AME-2. Senses terrain with one Mid-360 LiDAR and ToF sensors, and crosses obstacles from speed, heading and mode commands. Has an online driving demo.",
+  "desc": "Reinforcement learning policy that lets a serial-leg wheel-legged robot cross obstacles using a Mid-360 LiDAR and ToF sensors. Takes speed, heading and mode commands. Based on the AME-2 method; has an online driving demo.",
   "lang": "zh",
   "license": "CC BY-NC-SA 4.0",
   "files": [
