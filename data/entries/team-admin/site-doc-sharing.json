@@ -8,10 +8,11 @@
    "embedded/tutorials"
   ],
   "kind": "course",
-  "desc": "Lesson-by-lesson firmware course: STM32CubeMX, CAN, DJI and Damiao motors, multi-loop PID, feedforward, chassis power control, swerve and omni drive, gimbal compensation. Code is in C, with linked videos and slides.",
+  "desc": "Lesson-by-lesson firmware course: STM32CubeMX, CAN, DJI and Damiao motors, PID and feedforward, chassis power control, swerve and omni drive, gimbal, shooter and referee system. LQR and wheel-legged chapters are not out yet.",
   "team": "RoboWalker (University of Science and Technology of China)",
   "lang": "zh",
   "star": true,
+  "license": "CC BY-NC, stated as for use within RoboMaster teams",
   "files": [
    {
     "name": "Lesson videos (Bilibili list)",
@@ -44,6 +45,10 @@
   "lang": "zh",
   "season": 2023,
   "files": [
+   {
+    "name": "Compare report (PDF)",
+    "url": "https://archive.org/download/20230728_20230728_0024/%5B%E6%AF%94%E8%BE%83%E6%8A%A5%E5%91%8A%5D%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%88%B6%E4%BD%9C%E8%A7%84%E8%8C%83.pdf"
+   },
    {
     "name": "Machine-read text (OCR)",
     "url": "https://archive.org/download/20230728_20230728_0024/%5B%E6%AF%94%E8%BE%83%E6%8A%A5%E5%91%8A%5D%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%88%B6%E4%BD%9C%E8%A7%84%E8%8C%83_djvu.txt"
@@ -86,7 +91,7 @@
    "mechanical/shooter"
   ],
   "kind": "paper",
-  "desc": "Models and tests a dual friction wheel launcher with polyurethane wheels. Compares 95 to 99 mm center distance; 95 mm jams, and 97 mm gives the highest and steadiest exit speed at 5000, 6000 and 7000 rpm.",
+  "desc": "Models and tests a dual friction wheel launcher with polyurethane wheels. In simulation, 95 mm center distance jams. In tests of 96 to 99 mm at 5000, 6000 and 7000 rpm, 97 mm gave the highest and steadiest exit speed.",
   "team": "Shenyang Ligong University",
   "lang": "en",
   "license": "CC BY 4.0",
@@ -127,7 +132,7 @@
    "papers/multi-robot"
   ],
   "kind": "code",
-  "desc": "Source for a fleet of modified RoboMaster S1 robots: ROS 2 bridge, camera drivers, ad-hoc networking, Docker setup, joystick control and emergency stop. The paper covers onboard estimation, control and learned multi-robot policies.",
+  "desc": "Source for a fleet of modified RoboMaster S1 robots: ROS 2 bridge, camera drivers, ad-hoc networking, Docker setup and emergency stop. The site has Raspberry Pi and Jetson setup pages; the parts list is still marked TBD.",
   "team": "Prorok Lab (University of Cambridge)",
   "lang": "en",
   "files": [
@@ -235,7 +240,7 @@
    "vision/radar"
   ],
   "kind": "dataset",
-  "desc": "Images from two synced 640x480 cameras over the ICRA 2021 AI Challenge field (4.49 x 8 m), 1 to 4 robots per frame. Labels give position, heading, class and 2D, 3D and top-view boxes. Includes detector code; part of the data is public.",
+  "desc": "Images from two synced 640x480 cameras over the ICRA 2021 AI Challenge field (4.49 x 8 m), 1 to 4 robots per frame, with position, heading, class and box labels. Part of the data is public. Inference code included; no training guide yet.",
   "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
   "lang": "en",
   "license": "MIT",
@@ -245,6 +250,11 @@
     "name": "Dataset (Baidu Pan)",
     "url": "https://pan.baidu.com/s/1cL16r0gNa3lVBBdD-BaCTA",
     "code": "0wp5"
+   },
+   {
+    "name": "Trained models (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1Ct57rp9bBUQOQDc15VQzMQ",
+    "code": "09t1"
    },
    {
     "name": "Paper (arXiv)",
@@ -261,21 +271,30 @@
   ]
  },
  {
-  "title": "ABCP: pruning YOLOv3 for robot detection",
-  "orig": "Automatic Block-wise and Channel-wise Network Pruning",
-  "url": "https://github.com/DRL-CASIA/ABCP",
-  "cat": "vision/deployment",
+  "title": "Robot and armor detection dataset (19,883 images) with YOLOv3 pruning code",
+  "orig": "Detection Datasets for ABCP",
+  "url": "https://github.com/DRL-CASIA/Detection-Datasets-for-ABCP",
+  "cat": "vision/datasets",
   "also": [
-   "vision/datasets"
+   "vision/deployment"
   ],
-  "kind": "code",
-  "desc": "Uses reinforcement learning to pick which YOLOv3 blocks and channels to cut. Ships compressed weights for a robot dataset and a sim-to-real set, plus sample data. Built on TensorFlow YOLOv3 code.",
+  "kind": "dataset",
+  "desc": "19,883 images from robot-mounted cameras, labeled red or blue robot, red or blue armor, and dead robot. Also a Gazebo sim-to-real robot set. The linked ABCP repo has YOLOv3 pruning code and compressed weights.",
   "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
   "lang": "en",
   "files": [
    {
-    "name": "Detection datasets",
-    "url": "https://github.com/DRL-CASIA/Detection-Datasets-for-ABCP"
+    "name": "Datasets (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1RmhjxdZqri_V5GCBnrtI5w",
+    "code": "redc"
+   },
+   {
+    "name": "Datasets (OneDrive)",
+    "url": "https://1drv.ms/u/s!Asc-xz451d9bnSpIYWq_qetgJh5y?e=YcaGWM"
+   },
+   {
+    "name": "ABCP pruning code and weights",
+    "url": "https://github.com/DRL-CASIA/ABCP"
    },
    {
     "name": "Paper (IEEE)",
@@ -329,8 +348,10 @@
    "s1-ep/projects"
   ],
   "kind": "paper",
-  "desc": "Raises PD gains as tracking error grows and compares this with plain PD on circle, figure-eight and square paths. Runs MATLAB/Simulink with Python and the EP SDK; the fully nonlinear version performs best overall.",
+  "desc": "Raises PD gains as tracking error grows. Tested against plain PD with Simulink, Python and the EP SDK. Nonlinear PD tracked best on figure-eight and square paths; a hybrid with plain PD heading control won on the circle.",
   "lang": "en",
+  "team": "Universidad San Francisco de Quito",
+  "license": "CC BY 4.0",
   "files": [
    {
     "name": "PDF",
@@ -347,7 +368,7 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "paper",
-  "desc": "Derives a gimbal model covering the structure, motor and gyro, studies PID control in Simulink, then checks it on a RoboMaster platform. Measures how disturbance size and input speed affect stability, transient response and tracking.",
+  "desc": "Models the structure, motor and gyro of a gimbal, simulates PID control in Simulink and checks it on a RoboMaster platform. Larger disturbances and faster inputs lengthen settling time and raise steady-state error.",
   "lang": "en",
   "license": "CC BY 4.0",
   "files": [
@@ -385,7 +406,7 @@
    "autonomy/learning"
   ],
   "kind": "paper",
-  "desc": "Trains a LiDAR teacher with PPO in Isaac Lab, then a student using depth estimated from four RGB cameras, all onboard a Jetson Orin AGX. Simulated success is 82 to 96.5% for the student, 50 to 89% for the teacher.",
+  "desc": "Trains a LiDAR teacher with PPO in Isaac Lab, then a student that uses depth estimated from four RGB cameras. The student runs onboard a Jetson Orin AGX. Simulated success: 82 to 96.5% for the student, 50 to 89% for the teacher.",
   "lang": "en",
   "files": [
    {
@@ -406,6 +427,7 @@
   "desc": "Front camera frames from an S1 driven through university corridors: 145,470 normal and 178,938 abnormal across 20 classes such as people, objects on the floor and robot faults. Also supplies feature vectors. Not match footage.",
   "lang": "en",
   "license": "CC BY",
+  "access": "The site may show a browser check first",
   "files": [
    {
     "name": "Publisher page",
@@ -427,20 +449,9 @@
   ],
   "kind": "paper",
   "desc": "Conference paper that compares RoboMaster with Japan's Robocon culture, describes technical points of the team's robots, and discusses what engineering students gain by entering. Has an English abstract.",
-  "team": "National Institute of Technology, Sasebo College",
+  "team": "Kyushu University and National Institute of Technology, Sasebo College",
   "lang": "other",
-  "access": "Listed in Japanese, with an English abstract"
- },
- {
-  "title": "Robot contests as international project learning: RoboMaster and open source",
-  "orig": "開発者中心の国際PBLとしてのロボット競技 —ROBOMASTER，CURC，オープンソース教育に見る技術共有と人材育成—",
-  "url": "https://www.jstage.jst.go.jp/article/jrsj/44/9/44_44_876/_article/-char/ja/",
-  "cat": "papers/education",
-  "kind": "article",
-  "desc": "Four-page article in the Journal of the Robotics Society of Japan (2026). Looks at technology sharing and talent training through RoboMaster, CURC and open-source education.",
-  "team": "Kanazawa University",
-  "lang": "other",
-  "access": "In Japanese; the PDF needs a subscriber login"
+  "access": "In Japanese, with an English abstract"
  },
  {
   "title": "3D printable S1 mecanum wheels, standard and 130 mm",
