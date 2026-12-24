@@ -1,0 +1,113 @@
+[
+ {
+  "title": "Sentinel: ROS 2 and Isaac Sim workspace for an RMUL 2026 sentry",
+  "orig": "Sentinel Workspace",
+  "url": "https://github.com/xkddyl/sentry-ros",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/learning",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble, Nav2 and Isaac Sim 6 workspace with a safety supervisor, STM32 bridge and mock referee. BEV + Transformer policy outputs chassis velocity but is only a skeleton; no trained model, and real-robot tests are still open.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Architecture document",
+    "url": "https://github.com/xkddyl/sentry-ros/blob/main/ARCHITECTURE.md"
+   },
+   {
+    "name": "End-to-end training guide",
+    "url": "https://github.com/xkddyl/sentry-ros/blob/main/training/end_to_end/README.md"
+   },
+   {
+    "name": "Real robot integration steps",
+    "url": "https://github.com/xkddyl/sentry-ros/blob/main/docs/REAL_INTEGRATION.md"
+   },
+   {
+    "name": "Windows and Ubuntu ROS 2 networking",
+    "url": "https://github.com/xkddyl/sentry-ros/blob/main/docs/CROSS_SYSTEM.md"
+   }
+  ]
+ },
+ {
+  "title": "Sentry firmware on STM32F407 with omni chassis and USB link to the onboard computer",
+  "orig": "RM Sentry · 哨兵机器人嵌入式电控系统",
+  "url": "https://github.com/yz-0609/rm-sentry",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "C and FreeRTOS code built on Hunan University's basic_framework. Runs M3508, GM6020 and M2006 motors, BMI088 EKF attitude and a CRC-checked USB protocol. Four-wheel swerve code is included but off by default and not yet integrated.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Swerve kinematics (steering.c)",
+    "url": "https://github.com/yz-0609/rm-sentry/blob/main/application/chassis/steering.c"
+   },
+   {
+    "name": "USB protocol code",
+    "url": "https://github.com/yz-0609/rm-sentry/blob/main/modules/master_machine/master_process.c"
+   },
+   {
+    "name": "Mode and command control",
+    "url": "https://github.com/yz-0609/rm-sentry/blob/main/application/cmd/robot_cmd.c"
+   },
+   {
+    "name": "Drive power control",
+    "url": "https://github.com/yz-0609/rm-sentry/blob/main/modules/motor/power_control.c"
+   }
+  ]
+ },
+ {
+  "title": "RC_02: layered C++ Robocon firmware for STM32H723 with arm and chassis kinematics",
+  "orig": "RC_02",
+  "url": "https://github.com/yxming66/RC_02",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "Robocon firmware whose author says the design also suits RoboMaster. C++17 layers over HAL and FreeRTOS, with mecanum kinematics, serial-arm FK, IK and gravity compensation, plus arm checks that run on a PC. Still being migrated from C.",
+  "lang": "both",
+  "access": "No license; README says to treat it as private project code",
+  "files": [
+   {
+    "name": "Serial arm algorithm library",
+    "url": "https://github.com/yxming66/RC_02/blob/main/User/robotics/arm/README.md"
+   },
+   {
+    "name": "PC communication protocol",
+    "url": "https://github.com/yxming66/RC_02/blob/main/docs/pccomm_protocol.md"
+   },
+   {
+    "name": "Command center API design",
+    "url": "https://github.com/yxming66/RC_02/blob/main/docs/cmd_center_cpp_api_design.md"
+   }
+  ]
+ },
+ {
+  "title": "FEVER team recruiting-talk website, reusable as a template (Next.js)",
+  "orig": "FEVER · RoboMaster 宣讲会官网",
+  "url": "https://github.com/xixi1456/studio-main",
+  "cat": "team-admin/recruiting",
+  "also": [
+   "team-admin/media"
+  ],
+  "kind": "template",
+  "desc": "Next.js 13 and Tailwind site made to be projected at a recruiting talk. Covers the contest, team, five technical groups, training path and sign-up, with pages for six robots. Text sits in data files; some copy is still placeholder.",
+  "team": "FEVER (Hebei Vocational University of Industry and Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Live site",
+    "url": "https://studio-main-gold.vercel.app"
+   }
+  ]
+ }
+]

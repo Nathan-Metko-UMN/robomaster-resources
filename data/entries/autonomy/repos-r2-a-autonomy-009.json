@@ -1,0 +1,153 @@
+[
+ {
+  "title": "Tongji sp_vision_25 auto-aim bridged to the Gestalt match simulator",
+  "orig": "同济大学SuperPower战队25赛季视觉框架 - 格式塔系统仿真器桥接",
+  "url": "https://github.com/ChangeClock/sp_vision_25_gestalt_system_bridge",
+  "cat": "autonomy/simulation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Fork of Tongji SuperPower's 2025 auto-aim that runs its YOLO, PnP, EKF and aiming code in closed loop with a Windows game simulator. Logged hit rates: 42-57% in sentry bench tests at 5.5-6.5 m, 11% over a full match.",
+  "lang": "zh",
+  "license": "MIT",
+  "access": "Needs the separate gestalt_system simulator to run the closed loop",
+  "files": [
+   {
+    "name": "Launch and command guide",
+    "url": "https://github.com/ChangeClock/sp_vision_25_gestalt_system_bridge/blob/main/docs/ai-cookbook-command-guide.md"
+   },
+   {
+    "name": "Original Tongji sp_vision_25 repo",
+    "url": "https://github.com/TongjiSuperPower/sp_vision_25"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster 2019 Summer Camp robot code (Group 7, all-ROS control)",
+  "url": "https://github.com/qiayuanl/RM2019SummerCamp",
+  "cat": "autonomy/planning-control",
+  "kind": "code",
+  "desc": "ROS catkin workspaces for a camp robot run from a Manifold 2 on real-time Linux instead of an MCU. Has motion control, mid-level control, a planner, AprilTag vision and backup embedded code for remote control.",
+  "team": "RM2019 Summer Camp Group 7 (RC Big Car)",
+  "lang": "en",
+  "license": "MIT",
+  "season": 2019
+ },
+ {
+  "title": "PinyRadioV2: GNU Radio transmit and receive chain for the RM2026 radar station",
+  "orig": "gr-roboframeV2",
+  "url": "https://github.com/Kamie1103/PinyRadioV2",
+  "cat": "vision/radar",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Decodes the RM2026 information and jamming waves (2-GFSK) into referee frames 0x0A01-0x0A06. PlutoSDR transmits, USRP B210 receives. Has GUIs, a ROS 2 serial bridge and a simulation mode that needs no radio.",
+  "lang": "zh",
+  "license": "GPL-3.0-or-later",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "Algorithm and architecture notes",
+    "url": "https://github.com/Kamie1103/PinyRadioV2/blob/main/resources/docs/ALGORITHM_AND_ARCHITECTURE.md"
+   },
+   {
+    "name": "Test and run records",
+    "url": "https://github.com/Kamie1103/PinyRadioV2/blob/main/resources/docs/TEST_AND_RECORDS.md"
+   },
+   {
+    "name": "Hardware setup guide",
+    "url": "https://github.com/Kamie1103/PinyRadioV2/blob/main/applications/README.hardware.md"
+   },
+   {
+    "name": "Recorded regional match radio captures (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/19fn84IklqiVtDng5ARjyeQ?pwd=2026",
+    "code": "2026"
+   }
+  ]
+ },
+ {
+  "title": "Serial wheel-legged robot modeling and LQR gain generation in MATLAB",
+  "orig": "【RM2026-串联腿机器人建模与控制开源】",
+  "url": "https://github.com/Particlela/WBR_simulation",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Derives the full dynamics of a serial-leg balancing robot, sweeps leg length for LQR gains, and exports fitted tables as a C++ header for firmware. Adds a Simulink check and leg-swing feedforward tuning. R2024a or later advised.",
+  "team": "Hello World (Zhejiang University)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Forum post with the full write-up",
+    "url": "https://bbs.robomaster.com/article/1946523?source=4"
+   }
+  ]
+ },
+ {
+  "title": "ASTRA quadruped with Damiao motors, STM32H7 CAN-FD bridge and ROS 2",
+  "url": "https://github.com/fedecomi04/opensource-spinal-quadruped",
+  "cat": "embedded/drivers",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "hardware",
+  "desc": "TU Munich thesis robot, not a RoboMaster entry. Reusable parts: STM32H723 USB to CAN-FD firmware for DM6006 and DM4010 motors, ROS 2 motor nodes, a MuJoCo model and STEP CAD. Walks at only about 4 cm/s.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Thesis (PDF)",
+    "url": "https://github.com/fedecomi04/opensource-spinal-quadruped/blob/main/docs/thesis_ASTRA_quadruped.pdf"
+   },
+   {
+    "name": "Full robot CAD (STEP)",
+    "url": "https://github.com/fedecomi04/opensource-spinal-quadruped/blob/main/cad/ASTRA_quadruped.step"
+   },
+   {
+    "name": "Fusion 360 model",
+    "url": "https://a360.co/3KbGvEp"
+   },
+   {
+    "name": "STM32 firmware",
+    "url": "https://github.com/fedecomi04/opensource-spinal-quadruped/tree/main/firmware"
+   },
+   {
+    "name": "MuJoCo model",
+    "url": "https://github.com/fedecomi04/opensource-spinal-quadruped/blob/main/ros2_ws/src/mujoco_interface/model"
+   }
+  ]
+ },
+ {
+  "title": "STM32G474 energy-feedback power converter built on a RoboMaster firmware framework",
+  "orig": "2025年全国大学生电子设计竞赛TI杯A题省一作品",
+  "url": "https://github.com/yagami-light7/2025_TI_electronic_source_A",
+  "cat": "electrical/power",
+  "also": [
+   "electrical/design-skills"
+  ],
+  "kind": "hardware",
+  "desc": "Guangxi University entry for the 2025 national electronics contest, not a RoboMaster part. EasyEDA boards for gate drive (UCC21520), current sensing (INA240) and inverters, plus HRTIM control code, Simulink models and design lessons.",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (badge in the hardware section)",
+  "files": [
+   {
+    "name": "Schematics and PCB projects (.epro)",
+    "url": "https://github.com/yagami-light7/2025_TI_electronic_source_A/tree/main/hardware"
+   },
+   {
+    "name": "Firmware",
+    "url": "https://github.com/yagami-light7/2025_TI_electronic_source_A/tree/main/code"
+   },
+   {
+    "name": "Simulink models",
+    "url": "https://github.com/yagami-light7/2025_TI_electronic_source_A/tree/main/simulink"
+   }
+  ]
+ }
+]
