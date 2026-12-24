@@ -7,7 +7,6 @@
   "kind": "pdf",
   "desc": "Spec tables and dimension drawings for Hikrobot cameras, C-mount lenses, cables and SDK. Lists the MV-CS016-10UC as IMX273, 1440 x 1080, 249.1 fps, 3.3 W at 5 V, and gives field of view for 6, 8 and 12 mm lenses. The CA series is not in it.",
   "lang": "en",
-  "star": true,
   "access": "Large PDF (9.9 MB), hosted by a reseller"
  },
  {
@@ -42,37 +41,27 @@
    "tools/calculators"
   ],
   "kind": "tool",
-  "desc": "Works out the focal length from object size and distance. Sensor choice is limited to LUCID cameras.",
+  "desc": "Works out the focal length from object size and distance. Sensor choice is limited to LUCID cameras, including a 1.6 MP 1/2.9 inch format like the MV-CS016. Notes cover vignetting and the C, CS and NF mount flange distances.",
   "lang": "en"
  },
  {
-  "title": "Edmund Optics imaging system calculator: field of view and resolution",
+  "title": "Edmund Optics imaging system calculator: focal length, field of view and resolution",
   "url": "https://www.edmundoptics.co.uk/knowledge-center/tech-tools/imaging-system-parameter-calculator/",
   "cat": "parts/cameras",
   "also": [
    "tools/calculators"
   ],
   "kind": "tool",
-  "desc": "Online calculator for matching a lens to a camera. Beyond focal length and working distance, it gives angular field of view and object-space resolution, which help estimate how many pixels a distant armor plate covers.",
-  "lang": "en",
-  "access": "not opened"
- },
- {
-  "title": "DJI Matrice 4D battery: official store page with specs and charger list",
-  "url": "https://store.dji.com/uk/product/dji-matrice-4d-series-battery?set_region=GB",
-  "cat": "parts/batteries",
-  "kind": "product",
-  "desc": "Specs for the 6S Li-ion pack: 6768 mAh, 149.9 Wh, 240 W maximum charging power, charging at 5 to 45 C. Works with the Matrice 4D 240 W charging hub or DJI Dock 3. UK price was 270 GBP, out of stock when checked in December 2026.",
+  "desc": "Pick a sensor size, then enter working distance and horizontal field of view. Returns focal length, angular field of view, object-space resolution and magnification, which help estimate how many pixels an armor plate covers.",
   "lang": "en"
  },
  {
-  "title": "DJI TB48S battery: retail listing with specs (Dronefly)",
-  "url": "https://www.dronefly.com/dji-m600-tb48s-intelligent-flight-battery-6-pack.html",
+  "title": "DJI Matrice 4D battery: official UK store page with specs",
+  "url": "https://store.dji.com/uk/product/dji-matrice-4d-series-battery?set_region=GB",
   "cat": "parts/batteries",
   "kind": "product",
-  "desc": "Retail page for the Matrice 600 battery used on older RoboMaster robots. Lists 5700 mAh, 22.8 V, 6S LiPo, 180 W maximum charging power and charging at 5 to 40 C. Current stock was not checked.",
-  "lang": "en",
-  "access": "not opened"
+  "desc": "6S Li-ion pack: 6768 mAh, 149.9 Wh, 240 W maximum charging power, charging at 5 to 45 C. Charge it with the Matrice 4D 240 W hub or DJI Dock 3. Listed at 270 GBP and out of stock in December 2026. Check the current rules before buying.",
+  "lang": "en"
  },
  {
   "title": "Seeed A607 carrier board for Jetson Orin NX and Nano, 12 to 36 V input (data sheet)",
@@ -81,7 +70,7 @@
   "kind": "pdf",
   "desc": "Data sheet for a 115 x 105 mm Jetson carrier that takes 12 to 36 V DC, a range that includes a 24 V robot supply. The related A603 board accepts only 9 to 20 V, so it needs a regulator on a 24 V robot.",
   "lang": "en",
-  "access": "not opened",
+  "access": "Mouser blocks automated visits; figures come from a search result and were not checked in the PDF",
   "files": [
    {
     "name": "A603 data sheet (9 to 20 V input)",
@@ -98,18 +87,9 @@
   "url": "https://static6.arrow.com/aropdfconversion/ec5369cc04b2a4c281fc0b4039d8385c05ae74ca/ngx012hadron.pdf",
   "cat": "parts/compute",
   "kind": "pdf",
-  "desc": "Product PDF for the NGX012 carrier board. Its 9 to 60 V DC input (12 to 48 V nominal) is the widest of the Jetson Orin carriers found in this batch and includes a 24 V robot supply.",
+  "desc": "Product PDF for the NGX012 carrier board. Lists a 9 to 60 V DC input (12 to 48 V nominal), which covers a 24 V robot supply with room for voltage spikes.",
   "lang": "en",
-  "access": "not opened"
- },
- {
-  "title": "Forecr DSBOARD-ORNX carrier for Jetson Orin NX, 9 to 28 V input (data sheet)",
-  "url": "https://hs.forecr.io/hubfs/DATASHEETS/DSBOARD-ORNX.pdf",
-  "cat": "parts/compute",
-  "kind": "pdf",
-  "desc": "Data sheet for a Jetson Orin NX carrier with a 9 to 28 V DC input. Compare the 28 V limit with your battery's full-charge voltage and any motor braking spikes before connecting it straight to robot power.",
-  "lang": "en",
-  "access": "not opened"
+  "access": "Link timed out in our checks; voltage figures come from a search result"
  },
  {
   "title": "Livox Mid-360S user manual as a web page (English)",
@@ -120,16 +100,26 @@
   "desc": "Full manual text on one page: M12 12-pin connector pinout, 9 to 27 V supply (12 V recommended), 18 W start-up peak, default IP addresses, mounting, coordinates and troubleshooting. The 27 V limit matters on 24 V robots.",
   "lang": "en",
   "star": true,
-  "access": "Copy on the AIFITLAB wiki, not Livox's own site"
+  "access": "Copy on the AIFITLAB wiki, not Livox's own site",
+  "files": [
+   {
+    "name": "Official Livox Mid-360S downloads (3D model)",
+    "url": "https://www.livoxtech.com/mid-360s/downloads"
+   },
+   {
+    "name": "Livox SDK2 on GitHub",
+    "url": "https://github.com/Livox-SDK/Livox-SDK2"
+   }
+  ]
  },
  {
   "title": "AndyMark 6 inch DuraOmni omni wheel",
   "url": "https://www.andymark.com/products/6-in-duraomni-wheel-with-1-2-in-bearings",
   "cat": "parts/wheels-mechanical",
   "kind": "product",
-  "desc": "6 inch omni wheel sold for competition robots. Listed load capacity is 120 lb, and the hub has a 6-hole pattern on a 1.875 inch bolt circle, so an M3508 drive needs an adapter hub. Also sold with 3/8 inch bearings.",
+  "desc": "6 inch omni wheel with 1/2 inch bearings. Listed load capacity is 120 lb, and the hub has a 6-hole pattern on a 1.875 inch bolt circle; compare that with your motor hub before ordering. Also sold with 3/8 inch bearings.",
   "lang": "en",
-  "access": "not opened",
+  "access": "Site limits automated visits; figures come from a search result and were not checked on the page",
   "files": [
    {
     "name": "Version with 3/8 inch bearings",
@@ -148,6 +138,6 @@
   "kind": "product",
   "desc": "Set of four 6 inch Nexus mecanum wheels with ball-bearing rollers. Listed load capacity is 60 kg for the set, or 15 kg per wheel. Close in size to the 152.5 mm RoboMaster wheel; compare hub patterns before swapping.",
   "lang": "en",
-  "access": "not opened"
+  "access": "Load figures come from a search result and were not checked on the page"
  }
 ]
