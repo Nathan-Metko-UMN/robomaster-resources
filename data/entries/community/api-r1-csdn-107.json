@@ -1,0 +1,127 @@
+[
+ {
+  "title": "Starting vision nodes at boot on Ubuntu and Jetson with systemd and udev",
+  "orig": "Ubuntu机器人开机自启动：systemd+udev精准控制视觉节点启动",
+  "url": "https://blog.csdn.net/weixin_32349093/article/details/167889087",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Uses a custom systemd unit plus udev rules to start vision nodes at power-on. Covers GPU context setup, USB camera permissions, ROS 2 domain ID and start order. Claims inference is ready within 8 seconds of power-on.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster hardware basics handout V0.2.1: power tree to fault finding",
+  "orig": "RoboMaster硬件基础讲义V0.2.1：从电源树到故障排查的实战指南",
+  "url": "https://blog.csdn.net/weixin_26742753/article/details/165548624",
+  "cat": "learning/electrical-courses",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "article",
+  "desc": "Covers DC-DC selection and margin, analog/digital supply isolation, CAN and serial interfaces, and motor drive waveforms. Gives checks before power-on, staged power-up, and steps for shorts, jitter and lost communication.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Similar handout by another author: wiring order and fault checks",
+    "url": "https://blog.csdn.net/weixin_42566424/article/details/168001296"
+   }
+  ]
+ },
+ {
+  "title": "EKF attitude estimation with the 9-axis IMU on the RoboMaster C board",
+  "orig": "RM赛事C型板九轴IMU卡尔曼滤波姿态解算实战",
+  "url": "https://blog.csdn.net/weixin_31476015/article/details/168093227",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Quaternion extended Kalman filter for STM32. Covers gyro bias modeling, asynchronous accelerometer and magnetometer updates, covariance adjustment, rejection of motion and magnetic disturbance, and parameter tuning.",
+  "lang": "zh"
+ },
+ {
+  "title": "Low-latency UDP networking on robot microcontrollers with LwIP and FreeRTOS",
+  "orig": "机器人实时网络通信：面向确定性服务的嵌入式网络设计",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157884074",
+  "cat": "electrical/communication",
+  "kind": "article",
+  "desc": "Design notes for predictable millisecond-level networking: UDP broadcast, a trimmed LwIP stack with zero-copy, static memory, time sync and jitter control, FreeRTOS network task scheduling, and fault recovery.",
+  "lang": "zh"
+ },
+ {
+  "title": "News: Northeastern University's T-DT wins the RoboMaster 2026 final",
+  "orig": "RoboMaster 2026总决赛收官，东北大学夺冠，赛事成高校与产业间人才培养桥梁",
+  "url": "https://blog.csdn.net/techforward/article/details/163642058",
+  "cat": "events/results",
+  "also": [
+   "events/rmuc"
+  ],
+  "kind": "article",
+  "desc": "Report on the 2026 national final in Shenzhen, won by T-DT. Also links the competition's technical work to industrial inspection and warehousing, and says over 1,000 participants have gone on to jobs at DJI and other companies.",
+  "team": "T-DT (Northeastern University, China)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Mixed-actuator gimbal design: coreless motors, gearmotors and solenoids",
+  "orig": "异构型云台系统设计：多执行器协同控制与硬件-算法联合优化",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157883832",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Coordinates several actuator types on one gimbal. Covers isolated power domains, a four-layer control structure, CAN FD time sync, FreeRTOS scheduling, EMC, and use of the open-source SRML and UIML frameworks.",
+  "lang": "zh"
+ },
+ {
+  "title": "Infantry robot hardware selection, assembly and power-up guide",
+  "orig": "RoboMaster步兵机器人硬件选型与装车调试全指南",
+  "url": "https://blog.csdn.net/weixin_29168675/article/details/168539326",
+  "cat": "electrical/wiring",
+  "also": [
+   "mechanical/infantry"
+  ],
+  "kind": "article",
+  "desc": "Walks through the power budget, CAN layout, controller and motor driver choice, staged voltage regulation and protection, cable and connector selection, and power-up in stages with troubleshooting.",
+  "lang": "zh"
+ },
+ {
+  "title": "Controlling a GM6020 motor from the C board over CAN at 1 kHz",
+  "orig": "RoboMaster电控入门：C板与GM6020的CAN总线精准控制",
+  "url": "https://blog.csdn.net/weixin_42524226/article/details/166543706",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Beginner walkthrough on STM32F407: 1 Mbps CAN with 120 ohm termination, message parsing, multi-turn angle tracking, cascaded position and speed PID, and anti-windup. Check its feedback IDs against the GM6020 manual.",
+  "lang": "zh"
+ },
+ {
+  "title": "RT-Thread on the STM32F427 RoboMaster board: startup to motor control",
+  "orig": "RT-Thread与STM32F427 RoboMaster开发板实战：从启动到电机控制",
+  "url": "https://blog.csdn.net/weixin_31858171/article/details/166121704",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Explains the RT-Thread boot flow, board support package and auto-initialization, then a multithreaded motor control task over CAN. Also covers TIM, SPI and IMU drivers, stack use, HardFault tracing and the MSH shell.",
+  "lang": "zh"
+ },
+ {
+  "title": "Probability and Kalman filter basics for RoboMaster control programmers",
+  "orig": "从概率统计到卡尔曼滤波：RM电控状态估计基础",
+  "url": "https://blog.csdn.net/weixin_42628941/article/details/165761865",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "article",
+  "desc": "Builds from Gaussian distributions and Bayes updates to a hand-derived 1D Kalman filter and its matrix form. Explains what Q and R mean, with data collection and tuning advice for gimbal, chassis and vision signals.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster circuit design basics: STM32 minimum system to motor interfaces",
+  "orig": "RoboMaster硬件基础：从最小系统到电机驱动的实战设计指南",
+  "url": "https://blog.csdn.net/weixin_28721917/article/details/165589961",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "article",
+  "desc": "Covers the STM32 minimum system, a 24 V to 12/5 V to 3.3 V power tree, CAN termination and ground isolation, and referee system level matching. Includes schematic checks, current-limited power-up and common faults.",
+  "lang": "zh"
+ }
+]
