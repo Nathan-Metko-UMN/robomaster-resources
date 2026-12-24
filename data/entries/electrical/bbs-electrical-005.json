@@ -5,7 +5,7 @@
   "url": "https://bbs.robomaster.com/article/54238",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "Altium schematics and PCB (STM32G474, LM5109), manuals and a PC tool for a 200 RMB board rated 20 A continuous, 60 A peak. Test report shows over 96.5% efficiency above 60% load. Firmware is an encrypted binary, not source.",
+  "desc": "Altium schematics and PCB (STM32G474, LM5109), manuals and a PC tool for a 200 RMB board rated 20 A continuous, 60 A peak. Test report shows over 96.5% efficiency above 60% load. No firmware source: the PC tool flashes a locked build.",
   "team": "Evolution (Guilin University of Electronic Technology)",
   "season": 2024,
   "lang": "zh",
@@ -37,7 +37,7 @@
   "url": "https://bbs.robomaster.com/article/18505",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "Altium PCBs and STM32 code. One board (STM32G473) charges through an LT3790 and talks FDCAN; the other (STM32F042) discharges at up to 12 A. Ran at the 2024 Central Regional with no faults or over-power, per the team.",
+  "desc": "Altium boards and Keil firmware. One board charges through an LT3790, the other (STM32F042) discharges at up to 12 A. Charge board files use an STM32G431CB, not the G473 the post names. Team reports no faults at the 2024 Central Regional.",
   "team": "DreamChaser (Beijing Institute of Technology)",
   "season": 2024,
   "lang": "zh",
@@ -46,11 +46,6 @@
    {
     "name": "GitHub repo: PCB and code",
     "url": "https://github.com/ZHUOZHUOO/Dream_Chaser_SuperCap"
-   },
-   {
-    "name": "Baidu Pan copy (zip)",
-    "url": "https://pan.baidu.com/s/1rK3eRvmFQtqSrBcHeCvEZw?pwd=pex2",
-    "code": "pex2"
    }
   ],
   "src": "bbs:18505"
@@ -61,7 +56,7 @@
   "url": "https://bbs.robomaster.com/article/17424",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "Altium PCB, STEP model, BOM, part-selection notes and STM32F334 firmware, about 180 RMB a set. Measured 94% efficient on the robot. The author stopped early: v1.6 current sensing is unverified and the firmware is unfinished.",
+  "desc": "Altium PCB, STEP model, BOM, part-selection notes and STM32F334 firmware, about 180 RMB a set. 94% efficient on the robot, with LM5050 ideal diodes in place of this version's Schottky. Current sensing is unverified, firmware unfinished.",
   "team": "TOE (Dalian Jiaotong University)",
   "season": 2023,
   "lang": "zh",
@@ -106,18 +101,27 @@
   "src": "bbs:9487"
  },
  {
-  "title": "Supercapacitor controller outline: 250 kHz current loop in STM32G4 FMAC hardware",
+  "title": "Supercapacitor controller with a 250 kHz current loop in STM32G4 FMAC hardware",
   "orig": "【开源】基于硬件补偿器的250kHz电流环计算频率的超级电容控制器",
   "url": "https://bbs.robomaster.com/article/55528",
   "cat": "electrical/supercapacitors",
+  "also": [
+   "papers/mechanical-electrical"
+  ],
   "kind": "article",
-  "desc": "Bidirectional buck-boost at 500 kHz. The FMAC runs the 2p2z current compensator, HRTIM triggers mid-cycle ADC sampling, and on-chip comparators handle faults. Figures show timing and the control loop; no schematic or code released.",
-  "lang": "zh",
-  "license": "All rights reserved",
+  "desc": "Bidirectional buck-boost switching at 500 kHz. The FMAC runs the 2p2z current compensator and on-chip comparators trip on faults. The post is key points and figures, with no schematic or code; the author's 2025 paper in English is linked.",
+  "lang": "both",
+  "license": "Post: all rights reserved. Paper: CC BY-NC 4.0",
+  "files": [
+   {
+    "name": "English paper, IET Power Electronics 2025 (open access)",
+    "url": "https://doi.org/10.1049/pel2.70043"
+   }
+  ],
   "src": "bbs:55528"
  },
  {
-  "title": "Matrice 4D battery: terminal pinout, direct discharge and bench charging",
+  "title": "RoboMaster battery (DJI Matrice 4D): connector pinout and bench charging",
   "orig": "RM新电池(Matrice 4D电池)充放电及端子相关说明",
   "url": "https://bbs.robomaster.com/article/431100",
   "cat": "electrical/power",
@@ -125,7 +129,8 @@
    "parts/batteries"
   ],
   "kind": "article",
-  "desc": "Photo labels the dock's three VCC and three GND pins. Wired there without the dock, the battery powers a load and charges from a 25.5 V supply limited to about 10 A. Unofficial January 2025 tests; same terminal as the DJI Air 3.",
+  "desc": "Photo of the dock's 9 pins: 3 VCC, 4 GND, 2 unlabeled. Wiring 3 VCC and 3 GND to a bare connector powers a load, or charges from a 25.5 V supply limited to about 10 A. Unofficial January 2025 test. Same connector as the DJI Air 3.",
+  "team": "Wings of Dream (Harbin Engineering University)",
   "season": 2025,
   "lang": "zh",
   "src": "bbs:431100"
@@ -136,13 +141,17 @@
   "url": "https://bbs.robomaster.com/article/9638",
   "cat": "electrical/design-skills",
   "kind": "article",
-  "desc": "Compares DFM and DRC checks in a table, then walks through a one-click check in Huaqiu DFM, a free tool that opens Gerber, Altium, PADS and Allegro files. Explains the red, yellow and green results and where to set the rules.",
+  "desc": "Compares DFM and DRC checks in a table, then runs a one-click check in Huaqiu DFM, a free tool that opens Gerber, Altium, PADS and Allegro files. Explains the red, yellow and green results. The maker's English edition is linked too.",
   "team": "DynamicX (Guangdong University of Technology)",
   "lang": "zh",
   "files": [
    {
-    "name": "Huaqiu DFM tool",
+    "name": "Huaqiu DFM tool (Chinese)",
     "url": "https://dfm.hqpcb.com/"
+   },
+   {
+    "name": "HQDFM, English edition for Windows (free account)",
+    "url": "https://www.nextpcb.com/dfm"
    }
   ],
   "src": "bbs:9638"
