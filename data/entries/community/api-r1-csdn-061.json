@@ -30,7 +30,7 @@
    "electrical/communication"
   ],
   "kind": "article",
-  "desc": "STM32F407 walkthrough: 1 Mbps CAN setup in CubeMX, ID filters, current commands, parsing feedback frames 0x201 to 0x204, control loop and termination resistors. Check command IDs against the C620 manual.",
+  "desc": "STM32F407 walkthrough: 1 Mbps CAN setup in CubeMX, ID filters, current commands, feedback frames 0x201 to 0x204, control loop and termination. The summary cites command frame 0x1FF; check it against the C620 manual.",
   "lang": "zh"
  },
  {
@@ -42,16 +42,7 @@
    "embedded/drivers"
   ],
   "kind": "article",
-  "desc": "Works through termination, signal quality, clock accuracy, init order, TX FIFO setup, motor states and current units, with a 12-minute check routine. It calls the A board an STM32H743, so confirm your own chip first.",
-  "lang": "zh"
- },
- {
-  "title": "C board soft-start circuit: three PMOS parts compared",
-  "orig": "RoboMaster C板缓启动电路实测：对比3种PMOS选型方案对启动电流的抑制效果",
-  "url": "https://blog.csdn.net/weixin_42657024/article/details/162675885",
-  "cat": "electrical/power",
-  "kind": "article",
-  "desc": "Compares AO3401, SI2301 and IRLML6402 for limiting inrush current at 24 V / 15 A. Looks at on-resistance, gate charge, SOA, rise time and heating, then gives selection and thermal advice. Check ratings in the datasheets.",
+  "desc": "Works through termination, signal quality, clock accuracy, init order, TX FIFO setup, motor states and current units, with a 12-minute check routine. It assumes an STM32H743, but DJI's Type A board uses an STM32F427.",
   "lang": "zh"
  },
  {
@@ -109,6 +100,19 @@
   ],
   "kind": "article",
   "desc": "Explains the handout's topics: STM32F4 controllers, M3508 motors with ESCs on CAN, IMU sensing and power design. Includes a minimal chassis build, closed-loop gimbal control and a three-layer troubleshooting method.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster beginner path: STM32 control and OpenCV vision",
+  "orig": "RoboMaster竞赛技术入门：从STM32电控到OpenCV视觉的实战指南",
+  "url": "https://blog.csdn.net/weixin_29170327/article/details/164240022",
+  "cat": "learning/getting-started",
+  "also": [
+   "embedded/tutorials",
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Starts with blinking an LED, then covers closed-loop motor PID, color blob detection and parsing the referee system serial protocol. Also covers Git, modular design and unit testing for new members.",
   "lang": "zh"
  }
 ]

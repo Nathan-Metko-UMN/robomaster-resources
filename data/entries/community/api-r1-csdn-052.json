@@ -4,9 +4,6 @@
   "orig": "RoboMaster机甲大师：从零搭建裁判系统局域网的实战指南",
   "url": "https://blog.csdn.net/weixin_29210759/article/details/158059674",
   "cat": "rules/referee-system",
-  "also": [
-   "embedded/referee-ui"
-  ],
   "kind": "article",
   "desc": "Steps for a practice referee LAN: MySQL 5.6.51 install, 2.4 GHz router hotspot, static server IP and client connection. Also covers server/firmware/MySQL version matching, firewall problems and common connection faults.",
   "lang": "zh"
@@ -50,7 +47,7 @@
    "embedded/drivers"
   ],
   "kind": "article",
-  "desc": "Incremental PID on STM32F4: sample period, data types, anti-windup, trial-and-error and critical-gain tuning, and feedforward. Compares it with positional PID on overshoot, disturbance recovery and CPU load.",
+  "desc": "Incremental PID on STM32F4: sample period, data types, anti-windup, trial-and-error and critical-gain tuning, and feedforward. Tests against positional PID report less overshoot, faster disturbance recovery and about 30% less CPU use.",
   "lang": "zh"
  },
  {
@@ -59,7 +56,7 @@
   "url": "https://blog.csdn.net/weixin_30240349/article/details/97681689",
   "cat": "embedded/referee-ui",
   "kind": "article",
-  "desc": "Explains memory alignment of graphic_data_struct_t, custom character layout, little-endian CRC-16, double buffering and serial waveform debugging. Check frame lengths against the current official protocol.",
+  "desc": "Explains how to build the 60-byte UI data frame: memory alignment of graphic_data_struct_t, custom character layout with bit fields, little-endian CRC-16, a double-buffered memory pool and serial waveform debugging.",
   "lang": "zh"
  },
  {
@@ -83,7 +80,7 @@
    "electrical/wiring"
   ],
   "kind": "article",
-  "desc": "Covers STM32 F4/F7/H7 choice, power isolation, 1 Mbps CAN, C620 tuning, BMI088 IMU, camera interfaces and wiring. A companion article adds battery C rating, harness rules, staged power-up and common faults.",
+  "desc": "Covers STM32 F4/F7/H7 choice, power isolation, 1 Mbps CAN, C620 ESC PID tuning, BMI088 IMU, camera interfaces and wiring. A companion article adds battery C rating, harness rules, staged power-up and common faults.",
   "lang": "zh",
   "files": [
    {
@@ -111,6 +108,18 @@
   "cat": "vision/datasets",
   "kind": "article",
   "desc": "Uses the EasyDate platform to set up a labeling team, tiered labeling rules and quality checks. Includes Python code for physical-simulation and adversarial augmentation, plus shortcut and AI-assisted labeling tips.",
+  "lang": "zh"
+ },
+ {
+  "title": "Armor plate detection on a Milk-V Duo RISC-V board with OpenCV-mobile",
+  "orig": "RoboMaster装甲板识别在Milk-V Duo上的实现与优化",
+  "url": "https://blog.csdn.net/angzhan5306/article/details/102167107",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Cross-compiles OpenCV-mobile for the CV1800B dual-core RISC-V chip with 64 MB of memory. Uses HSV thresholding, morphology and contour features, with a multithreaded pipeline and dynamic ROI, to target 30 fps.",
   "lang": "zh"
  }
 ]
