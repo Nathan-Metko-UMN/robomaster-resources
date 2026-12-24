@@ -9,11 +9,10 @@
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "Builds on PolarBear's pb2025_sentry_nav with Point-LIO and small_gicp relocalization. Adds planning through narrow passages for a shape-changing chassis, a Qt passage editor, an FSM decision node, and sim and real-robot launch scripts.",
+  "desc": "Built on PolarBear's pb2025_sentry_nav with Point-LIO and small_gicp relocalization. Adds passage routing for a shape-changing chassis (TDT global planner), a Qt passage editor and an FSM decision node. Sim and real-robot scripts.",
   "team": "Lichuang / LCRM (Hubei University of Technology)",
   "lang": "zh",
   "license": "Apache-2.0",
-  "star": true,
   "season": 2027,
   "files": [
    {
@@ -53,9 +52,9 @@
   "title": "Ultrasonic obstacle sensing and random motion for a rail sentry",
   "orig": "Sentry Ultrasonic Sensor Module",
   "url": "https://github.com/macrobomastercontrolteam/Sentry_1_Rail",
-  "cat": "embedded/robot-code",
+  "cat": "embedded/chassis-control",
   "kind": "code",
-  "desc": "C++ firmware for a rail sentry driven by one M3508. Two ultrasonic sensors detect blocked sides, and a four-state machine adds random back-and-forth motion in normal and attack modes. README gives pins and timing. Archived repo.",
+  "desc": "C++ firmware for a rail sentry driven by one M3508. Two ultrasonic sensors detect blocked sides; a four-state machine adds random back-and-forth motion. The attack-mode trigger (ENEMY_DETECT) is left for other modules. Archived repo.",
   "team": "MacFalcon (McMaster University)",
   "lang": "both",
   "season": 2020
@@ -69,10 +68,16 @@
    "mechanical/cad-parts"
   ],
   "kind": "cad",
-  "desc": "89 SolidWorks files, no README. Covers the rail, gimbal, magazine and feeder wheel, plus models of M3508, M2006 and GM6020 motors and 2019 referee system modules.",
+  "desc": "89 SolidWorks files, no README, including one named sentry assembly 2.1. Covers the rail, chassis, gimbal, magazine and feeder wheel, plus models of M3508, M2006 and GM6020 motors and 2019 referee system modules.",
   "team": "Meta (ZJU-UIUC Institute)",
-  "lang": "other",
-  "season": 2019
+  "lang": "both",
+  "season": 2019,
+  "files": [
+   {
+    "name": "Sentry assembly 2.1 (SLDASM)",
+    "url": "https://github.com/Meta-Team/Sentry-SW/blob/master/%E5%93%A8%E5%85%B5%E8%A3%85%E9%85%8D%E4%BD%932.1.SLDASM"
+   }
+  ]
  },
  {
   "title": "Meta-Nav: Nav2 navigation stack for Meta team robots",

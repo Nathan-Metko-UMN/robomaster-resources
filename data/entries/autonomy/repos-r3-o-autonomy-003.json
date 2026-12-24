@@ -1,25 +1,28 @@
 [
  {
-  "title": "Aurora RM2026 sentry auto-aim code in C++20",
+  "title": "Aurora RM2026 sentry armor detection code in C++20",
   "orig": "AURORA_AIM",
   "url": "https://github.com/Aurora-UJS/sentry_aim_26",
-  "cat": "vision/auto-aim",
+  "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Sentry aiming code split into detector, PnP, tracker and serial modules behind abstract interfaces. Built with clang 19, CMake, Ninja and vcpkg; uses YAML/TOML config, spdlog logs and Catch2 tests. The README is mainly a developer guide.",
+  "desc": "Early C++20 code with an armor detector, models, ONNX Runtime and tests. The README also plans PnP, tracker and serial modules, which are not in the source folders yet. Built with clang 19, CMake, Ninja and vcpkg.",
   "team": "Aurora (Jiangsu University)",
   "lang": "zh",
+  "also": [
+   "vision/auto-aim"
+  ],
   "season": 2026
  },
  {
-  "title": "Forestry Wolves RM2026 sentry firmware for a steering-wheel chassis",
+  "title": "Forestry Wolves RM2026 sentry firmware for a swerve-drive chassis",
   "orig": "舵轮哨兵-你应该为舵轮的诞生感到喜悦",
   "url": "https://github.com/BJFU-Forestry-Wolves/AGVSentinel",
   "cat": "embedded/robot-code",
   "also": [
-   "mechanical/sentry"
+   "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "STM32 HAL firmware in C with CubeMX and Keil project files. Notes describe a 16-byte, CRC8-checked UART6 packet for commands from the vision computer. That link replaces the referee system receiver on UART6.",
+  "desc": "STM32 HAL firmware in C with CubeMX and Keil project files. Notes document a 16-byte UART6 packet from the vision computer, with CRC8 and a user-defined payload. That link takes over the UART6 port the referee system used.",
   "team": "Forestry Wolves (Beijing Forestry University)",
   "lang": "zh",
   "season": 2026,
@@ -35,9 +38,6 @@
   "orig": "车载鸟类摄影跟踪云台",
   "url": "https://github.com/BUAA-Transistor-alg/TorqueControllerForRollGimbal",
   "cat": "embedded/gimbal-shooter-control",
-  "also": [
-   "papers/control"
-  ],
   "kind": "code",
   "desc": "C++17 MPC running at 200 Hz for big yaw, small yaw and pitch, with a chassis motion filter, offline simulation, Python bindings and tests.",
   "team": "Transistor (Beihang University)",
@@ -55,14 +55,14 @@
  },
  {
   "title": "Climber sentry SLAM and navigation workspace, RM2025 to RM2026",
-  "orig": "感谢FYT战队的开源",
+  "orig": "RM2025_SLAM",
   "url": "https://github.com/CCZU-Climber/SLAM",
   "cat": "autonomy/sentry-navigation",
   "also": [
    "autonomy/localization-mapping"
   ],
   "kind": "code",
-  "desc": "Workspace with localization, navigation, perception, sensor and communication packages, plus mapping and navigation scripts, a sentry URDF and saved 3v3/7v7 maps (PGM, PCD). Credits team FYT's open-source code. Almost no documentation.",
+  "desc": "Packages for localization, navigation, perception, sensors and communication, plus mapping and navigation scripts, a sentry URDF and saved maps (PGM, PCD), some labeled 7v7. Credits team FYT's open-source code. Almost no documentation.",
   "team": "Climber (Changzhou University)",
   "lang": "zh",
   "season": 2026,
@@ -74,17 +74,17 @@
   ]
  },
  {
-  "title": "Combat Robotics sentry navigation workspace and ROS 2 behavior tree",
+  "title": "COMBAT RM2026 sentry navigation and behavior tree workspace (ROS 2)",
   "url": "https://github.com/Combat-Algorithm-Team/sentry_nav_ws",
   "cat": "autonomy/sentry-navigation",
   "also": [
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "Workspace linking the team's navigation, robot interface, message and behavior packages, with launch notes and terminal start scripts. The behavior package holds behavior trees, plugins and parameters for sentry decisions. No README.",
-  "team": "Combat Robotics Team",
-  "lang": "other",
-  "license": "Apache-2.0 (behavior package only)",
+  "desc": "ROS 2 Humble workspace for a sentry with Livox MID-360 and Odin1 sensors. Navigation is forked from SMBU PolarBear's Nav2-based pb2025_sentry_nav, with point cloud fusion. Includes behavior trees and Chinese launch notes.",
+  "team": "COMBAT (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "Apache-2.0 (navigation and behavior packages), MIT (message package)",
   "season": 2026,
   "files": [
    {
@@ -106,42 +106,6 @@
    {
     "name": "Launch notes",
     "url": "https://github.com/Combat-Algorithm-Team/sentry_nav_ws/blob/main/launch.md"
-   }
-  ]
- },
- {
-  "title": "CU Robotics robot-agnostic firmware for Teensy 4.1",
-  "url": "https://github.com/CU-Robotics/firmware",
-  "cat": "embedded/frameworks",
-  "also": [
-   "embedded/robot-code"
-  ],
-  "kind": "code",
-  "desc": "Microcontroller firmware from a US team, running on a PJRC Teensy 4.1 and talking to a computer running the team's hive software. Has a Makefile build and upload flow, unit tests, Doxygen docs and written contribution rules.",
-  "team": "CU Robotics (University of Colorado Boulder)",
-  "lang": "en",
-  "license": "MIT",
-  "star": true,
-  "files": [
-   {
-    "name": "Online documentation",
-    "url": "https://cu-robotics.github.io/firmware/"
-   }
-  ]
- },
- {
-  "title": "Waggle: CU Robotics live telemetry dashboard",
-  "url": "https://github.com/CU-Robotics/waggle",
-  "cat": "tools/debugging",
-  "kind": "tool",
-  "desc": "Rust/Axum server and React dashboard showing live graphs, images, SVG overlays and robot pose in a browser. Robots POST JSON to /batch; clients stream over WebSocket at up to 100 Hz. Has a data simulator and replay script. Archived in 2026.",
-  "team": "CU Robotics (University of Colorado Boulder)",
-  "lang": "en",
-  "license": "MIT",
-  "files": [
-   {
-    "name": "API schema",
-    "url": "https://github.com/CU-Robotics/waggle/blob/HEAD/docs/api.md"
    }
   ]
  },

@@ -1,40 +1,6 @@
 [
  {
-  "title": "HKU Astar 2026 sentry navigation stack (ROS 1, MID360, D*-Lite)",
-  "orig": "HKU_Astar_Nav_26",
-  "url": "https://github.com/HKUAstar/HKU_Astar_Nav_26",
-  "cat": "autonomy/sentry-navigation",
-  "also": [
-   "autonomy/decision",
-   "autonomy/localization-mapping"
-  ],
-  "kind": "code",
-  "desc": "ROS Noetic sentry stack: Livox MID360, NDT localization in a prior map, optional ROG-Map 3D occupancy, D*-Lite planner with PID velocity tracking, behavior-tree strategy and MCU serial bridge.",
-  "team": "Astar (University of Hong Kong)",
-  "lang": "en",
-  "star": true,
-  "season": 2026,
-  "files": [
-   {
-    "name": "Navigation pipeline report",
-    "url": "https://github.com/HKUAstar/HKU_Astar_Nav_26/blob/main/Navigation_Pipeline_Super_Detailed_Report.md"
-   },
-   {
-    "name": "PID integration report",
-    "url": "https://github.com/HKUAstar/HKU_Astar_Nav_26/blob/main/PID_Navigation_Integration_Report.md"
-   },
-   {
-    "name": "DecisionNode submodule (behavior tree, MCU link)",
-    "url": "https://github.com/HKUAstar/DecisionNode/tree/7f3cdf82366a694e53fb9d96beacab4071762544"
-   },
-   {
-    "name": "Navigation filter test submodule",
-    "url": "https://github.com/HKUAstar/Navigation-filter-test/tree/f07630f7ce72e2dae611d2ea0090178e9b035886"
-   }
-  ]
- },
- {
-  "title": "HKU Astar vision training assignment: armor detection or aiming simulator",
+  "title": "HKU Astar vision training assignment: armor detection or aim prediction",
   "orig": "vision-training-assignment",
   "url": "https://github.com/HKUAstar/vision-training-assignment",
   "cat": "learning/vision-courses",
@@ -43,7 +9,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "course",
-  "desc": "Recruit task with two paths. Detection: find armor in match clips and recover 3D corners with PnP, using a supplied ONNX model and calibration. Aiming: predict plates and time shots in Rust with a 3D simulator and MCAP replay.",
+  "desc": "Training task with two paths. Detection: find armor in match clips and recover 3D corners with PnP, using a supplied ONNX model and calibration. Aiming: predict plates and time shots in Rust with a 3D simulator. No robot needed.",
   "team": "Astar (University of Hong Kong)",
   "lang": "both",
   "files": [
@@ -65,9 +31,9 @@
   "title": "MAS custom operator client and referee system simulator (Qt6)",
   "orig": "RoboMaster 自定义客户端 (mas_selfclient)",
   "url": "https://github.com/HebutMas/mas_selfclient",
-  "cat": "tools/referee-sim",
+  "cat": "embedded/referee-ui",
   "also": [
-   "embedded/referee-ui"
+   "tools/referee-sim"
   ],
   "kind": "code",
   "desc": "C++17 custom client with a full-screen HUD plus a local referee simulator, built on the official 2026 V2.0.0 protobuf protocol. Uses MQTT (Paho) for data and FFmpeg to decode UDP video, with VAAPI/NVDEC. Builds on Linux and Windows.",
@@ -76,7 +42,7 @@
   "season": 2026
  },
  {
-  "title": "XRobot chassis and command-arbitration modules from GUET-PLDX",
+  "title": "Chassis and command-arbitration modules for the XRobot framework (PLDX)",
   "orig": "GUET-PLDX/Chassis, GUET-PLDX/CMD",
   "url": "https://github.com/GUET-PLDX/Chassis",
   "cat": "embedded/chassis-control",
@@ -84,7 +50,7 @@
    "embedded/frameworks"
   ],
   "kind": "code",
-  "desc": "Two C++ XRobot modules. Chassis covers omni, mecanum and steered wheels with power limiting, spin mode and slope feedforward. CMD arbitrates ET08A remote, referee-link and AI commands, with fallback when a source drops.",
+  "desc": "Two C++ modules for the XRobot framework. Chassis runs omni, mecanum or steered wheels with power limiting and spin mode; slope feedforward is omni only. CMD picks between remote, referee-link and AI commands, with fallback on signal loss.",
   "team": "PLDX (Guilin University of Electronic Technology)",
   "lang": "zh",
   "files": [
@@ -95,7 +61,7 @@
   ]
  },
  {
-  "title": "PHOENIX 2025 omni-wheel infantry firmware (top-fed 17 mm)",
+  "title": "PHOENIX 2025 omnidirectional infantry firmware (top-fed)",
   "orig": "2025赛季大头步兵电控代码",
   "url": "https://github.com/HDU-PHOENIX/PHOENIX_2025_Infantry_DaTou",
   "cat": "embedded/robot-code",
@@ -115,7 +81,7 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "code",
-  "desc": "Sentry code split over two C boards: small gimbal and large gimbal/chassis. main is only a template; use branches Gimbal_IMU_dev and Chassis_powerlimit. SMC_test tries sliding-mode control.",
+  "desc": "Sentry code split over two C boards: small gimbal, and large gimbal/chassis. main is only a template; use branches Gimbal_IMU_dev and Chassis_powerlimit. SMC_test tries sliding-mode control. Chassis rewrite is in repo Sentry_Clean_Down.",
   "team": "PHOENIX (Hangzhou Dianzi University)",
   "lang": "zh",
   "season": 2026
@@ -125,13 +91,10 @@
   "orig": "Robomaster2018-sentry",
   "url": "https://github.com/LSS5773/Robomaster2018-sentry",
   "cat": "embedded/robot-code",
-  "also": [
-   "mechanical/sentry"
-  ],
   "kind": "code",
   "desc": "Keil MDK5 project for an STM32F427 sentry, with code for the first-generation robot and the later one. Includes a technical PDF and test videos of shooting at stationary, rotating and moving targets. Old rules, so mainly of historical use.",
   "team": "Hello World (Zhejiang University)",
-  "lang": "zh",
+  "lang": "both",
   "license": "MIT",
   "season": 2018,
   "files": [
@@ -167,7 +130,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "TensorFlow baselines for robot decision making: PPO and DDPG pass the simple test environment; TD3 and SAC are not marked as passing. A second repo has a 1v1 robot simulation on mujoco-py and Gym.",
+  "desc": "TensorFlow baselines for robot decision making: PPO and DDPG pass the simple test environment; TD3 and SAC are unverified. A second repo has a 1v1 robot simulation on mujoco-py and Gym. Last updated in 2019; no team-specific algorithm.",
   "team": "HKU ICRA team (University of Hong Kong)",
   "lang": "en",
   "files": [

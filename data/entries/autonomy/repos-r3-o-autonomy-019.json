@@ -1,6 +1,6 @@
 [
  {
-  "title": "Thornbots ARC 2026 sentry ROS 2 package: robot model, target tracking and MCB link",
+  "title": "Thornbots ARC 2026 sentry ROS 2 package: robot model, target tracking, control board link",
   "orig": "thornbots_pkg",
   "url": "https://github.com/Thornbots/thornbots_pkg",
   "cat": "autonomy/sentry-navigation",
@@ -9,11 +9,10 @@
    "teams/north-america"
   ],
   "kind": "code",
-  "desc": "C++ nodes for a Jetson-based sentry: URDF and meshes, odometry and TF, armor target selection, EKF armor tracker, and relay to the control board. Uses RPLIDAR A2M8 with AMCL or slam_toolbox. README explains design choices and tests.",
-  "team": "Thornbots",
+  "desc": "C++ ROS 2 nodes linking a Jetson to the control board: URDF and meshes, odometry, armor target selection, EKF tracker. Uses an RPLIDAR A2M8; AMCL and slam_toolbox live in a sister repo. Some latency and noise values are unmeasured.",
+  "team": "Thornbots (Rose-Hulman Institute of Technology)",
   "lang": "en",
   "license": "Apache-2.0",
-  "star": true,
   "season": 2026,
   "files": [
    {
@@ -29,7 +28,11 @@
     "url": "https://github.com/Thornbots/ros2_dji_serial_bridge"
    },
    {
-    "name": "Control board firmware (MCBV3)",
+    "name": "UART protocol reference",
+    "url": "https://github.com/Thornbots/ros2_dji_serial_bridge/blob/main/UART_PROTOCOL.md"
+   },
+   {
+    "name": "Control board firmware (MCBV3, GPL-3.0)",
     "url": "https://github.com/Thornbots/MCBV3"
    }
   ]
@@ -43,20 +46,38 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble packages for a commercial rover on a Jetson NX: bringup, 2D/3D mapping, laser-inertial odometry, navigation, calibration and Gazebo. The base can move sideways. Not a RoboMaster robot, but a reference for sentry navigation.",
+  "desc": "ROS 2 Humble packages for Tianbot's rover on a Jetson NX: 2D mapping (SLAM Toolbox, Gmapping, Cartographer), 3D with FAST-LIO2 or KISS-ICP plus RTAB-Map, Nav2. Gazebo simulates motion only. Not a RoboMaster robot.",
   "lang": "zh",
-  "license": "BSD-3-Clause"
+  "license": "BSD-3-Clause, with Apache-2.0 also listed",
+  "files": [
+   {
+    "name": "3D mapping guide",
+    "url": "https://github.com/tianbot/tianrover/blob/main/docs/guides/THREED.md"
+   },
+   {
+    "name": "FAST-LIO2 guide",
+    "url": "https://github.com/tianbot/tianrover/blob/main/docs/guides/FASTLIO.md"
+   },
+   {
+    "name": "2D mapping guide",
+    "url": "https://github.com/tianbot/tianrover/blob/main/docs/guides/SLAM_2D.md"
+   },
+   {
+    "name": "Deployment guide",
+    "url": "https://github.com/tianbot/tianrover/blob/main/docs/development/DEPLOYMENT.md"
+   }
+  ]
  },
  {
   "title": "Tianracer: ROS autonomous race car stack with Gazebo simulation",
   "orig": "tianbot/tianracer",
   "url": "https://github.com/tianbot/tianracer",
-  "cat": "learning/robotics-courses",
+  "cat": "autonomy/planning-control",
   "also": [
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "ROS 1 packages for Tianbot's Jetson-based cars: SLAM, navigation, GPS, teleop, Gazebo simulation and a simulated referee. Steering is car-like, so motion control needs changes for an omnidirectional RoboMaster chassis.",
+  "desc": "ROS 1 packages for Tianbot's Jetson race cars: Gmapping, Hector and Cartographer SLAM, AMCL, TEB and L1 planners, Gazebo worlds. The race-timing referee is a closed binary. Steering is car-like, not omnidirectional.",
   "lang": "both",
   "license": "GPL-3.0",
   "files": [
@@ -71,25 +92,6 @@
    {
     "name": "ROS Wiki page",
     "url": "https://wiki.ros.org/tianracer"
-   }
-  ]
- },
- {
-  "title": "Mobile Robot Theory and Practice: open book on lidar SLAM and navigation",
-  "orig": "《移动机器人理论与实践》",
-  "url": "https://github.com/tianbot/amr_book",
-  "cat": "learning/books",
-  "also": [
-   "learning/robotics-courses"
-  ],
-  "kind": "manual",
-  "desc": "Technical book on lidar mapping, localization and navigation, based on the author's ROS teaching. The repo looks unfinished: 11 commits, last push January 2024, with folders for a preface, a mobile robot overview and ROS architecture.",
-  "lang": "zh",
-  "license": "CC BY-SA 4.0",
-  "files": [
-   {
-    "name": "Table of contents",
-    "url": "https://github.com/tianbot/amr_book/blob/main/SUMMARY.md"
    }
   ]
  }

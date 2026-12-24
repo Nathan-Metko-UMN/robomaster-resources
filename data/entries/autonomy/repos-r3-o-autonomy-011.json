@@ -9,7 +9,7 @@
    "team-admin/training"
   ],
   "kind": "course",
-  "desc": "MkDocs site for new navigation members: weekly tasks, ROS 2, TF, LIO and Nav2 lessons, source-reading labs with answers, a practice workspace with synthetic rosbag2 data, and a debug runbook. Follows the team's 2027 navigation code.",
+  "desc": "MkDocs site for new navigation members: weekly tasks, TF, LIO and Nav2 lessons, source-reading labs with answers, a ROS 2 Humble practice workspace with synthetic rosbag2 data, and a debug runbook. Follows the team's 2027 code.",
   "team": "Navigator Vision Team",
   "lang": "zh",
   "season": 2027,
@@ -38,21 +38,21 @@
   "url": "https://github.com/Navigator-Vision-Algorithm-Team/Navigation-2027-Jazzy",
   "cat": "autonomy/sentry-navigation",
   "kind": "code",
-  "desc": "Ubuntu 24.04 workspace for a gimbal-mounted MID-360S: Point-LIO odometry, small_gicp relocalization, Nav2 planning on 2D costmaps. Includes parameter and interface docs. Recovery and fault-stop behavior were not yet accepted on the robot.",
+  "desc": "Ubuntu 24.04 workspace for a gimbal-mounted MID-360S: Point-LIO odometry, small_gicp relocalization, Nav2 planning on 2D costmaps. Includes parameter and interface docs. Blocked recovery and fault stop not signed off as of Nov 2026.",
   "team": "Navigator Vision Team",
   "lang": "zh",
   "season": 2027
  },
  {
-  "title": "info_relay: serial/CAN to iceoryx2 bridge between robot computer and MCU",
+  "title": "info_relay: serial/CAN relay that shares MCU data with vision and navigation programs",
   "orig": "info_relay",
   "url": "https://github.com/Navigator-Vision-Algorithm-Team/info_relay",
-  "cat": "electrical/communication",
+  "cat": "embedded/drivers",
   "also": [
-   "embedded/drivers"
+   "electrical/communication"
   ],
   "kind": "code",
-  "desc": "C++ process that alone owns the MCU link over serial or SocketCAN. Handles framing, CRC, parsing and reconnects, publishes data through iceoryx2 0.10 and sends commands back. Independent of ROS 2; includes an IPC self-test.",
+  "desc": "C++ process that alone owns the MCU link over serial or SocketCAN. Handles framing, CRC, parsing and reconnects, publishes data through iceoryx2 0.10 shared memory and sends commands back. Independent of ROS 2; includes an IPC self-test.",
   "team": "Navigator Vision Team",
   "lang": "zh",
   "license": "MIT"
@@ -84,37 +84,13 @@
   "lang": "zh"
  },
  {
-  "title": "northstar-sim: hardware-in-the-loop auto-aim test harness on the ARC field",
-  "orig": "northstar-sim",
-  "url": "https://github.com/Northstar-Advanced-Robotics/northstar-sim",
-  "cat": "autonomy/simulation",
-  "also": [
-   "vision/auto-aim"
-  ],
-  "kind": "code",
-  "desc": "Python harness that simulates the camera, control board and enemy robots for the Northstar-CV auto-aim, then compares detections, particle filter state and aim with ground truth. Renders in SAPIEN; the CV code runs in Docker or on a Jetson.",
-  "team": "Northstar Advanced Robotics (University of Minnesota)",
-  "lang": "en",
-  "star": true,
-  "files": [
-   {
-    "name": "Northstar-CV auto-aim code",
-    "url": "https://github.com/Northstar-Advanced-Robotics/Northstar-CV"
-   },
-   {
-    "name": "Triton Robotics ARCTIC 2026 simulator",
-    "url": "https://github.com/Triton-Robotics/TR-Simulation-ARCTIC-2026"
-   }
-  ]
- },
- {
   "title": "Northstar sentry ROS 2 stack with AprilTag localization",
   "orig": "northstar_sentry_ros",
   "url": "https://github.com/Northstar-Advanced-Robotics/northstar_sentry_ros",
   "cat": "autonomy/sentry-navigation",
   "kind": "code",
   "desc": "Dockerized ROS 2 workspace for a sentry: localizes from AprilTags, plans Bezier-curve paths to a point and talks to the control board over UART. The README is only a few lines. A newer ARC season 2 repo, also barely documented, is linked.",
-  "team": "Northstar Advanced Robotics (University of Minnesota)",
+  "team": "Northstar Advanced Robotics",
   "lang": "en",
   "license": "GPL-3.0",
   "files": [
@@ -134,7 +110,7 @@
   ],
   "kind": "course",
   "desc": "Onboarding exercises for sentry programmers: ROS 2 introduction, package setup, a basic publisher, a listener and a launch file. Ships a Dockerfile and dev container. The team's separate sentry setup guide must be done first.",
-  "team": "Northstar Advanced Robotics (University of Minnesota)",
+  "team": "Northstar Advanced Robotics",
   "lang": "en",
   "license": "MIT",
   "files": [
@@ -153,7 +129,7 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "code",
-  "desc": "ROS 2 code using Point-LIO and Nav2 to send the hero its x/y/z offset to the enemy base armor, save a firing spot and drive back to it. Reports about 1 cm ranging error near walls; tested on a sentry, not yet on the hero.",
+  "desc": "ROS 2 code using Point-LIO and Nav2 to send the hero its x/y/z offset to the enemy base armor, save a spot and drive back to it. Reports about 1 cm ranging error near walls, 10-20 cm on return. Run on a sentry, not yet on the hero.",
   "team": "ChangKongYuFeng (Nanjing University of Aeronautics and Astronautics)",
   "lang": "zh",
   "season": 2026
