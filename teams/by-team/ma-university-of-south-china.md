@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # MA (University of South China)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 7 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 8 links · China
 
 ## Rules and official documents
 
@@ -15,6 +15,12 @@
 |---|---|---|---|---|
 | [Removing the motor mount from a Hobbywing X6 Plus to save drone weight](https://bbs.robomaster.com/article/119919) | article | How to free the ESC from the X6 Plus motor mount to help meet the 13 kg limit. The Feb 2025 update says the PDF and video method often fails, and advises hand-filing the rear shell away, then loosening the potted board. | MA (University of South China) · 2025 | [English notes](../../notes/pdfs/mechanical/removing-the-motor-mount-and-esc-from-a-hobbywing-x6-plus-ma-team-univ.md) · [PDF](https://bbs-web-static.robomaster.com/bbs-prod/0d90056204e84dbd9e148bc050cc1001/x6plus_%E6%8B%86%E5%8D%B8%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3.pdf) · [Bilibili disassembly video](https://b23.tv/OodBbVg) |
 | [University of South China RM2025 drone: X6 Plus gooseneck CAD and design report](https://bbs.robomaster.com/article/803903) | CAD | SolidWorks 2024 assembly with design tree (main file named "X6PLUS gooseneck"), a matching STEP file, and a PDF report on requirements, concept choice, specs and structural design. | MA (University of South China) · 2025 | [English notes](../../notes/pdfs/mechanical/university-of-south-china-ma-team-rm2025-drone-structural-design-repor.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/da11bf2397ea49f68138448f71e47d611756486147210/RM2025-南华大学%20-MA战队-空中机器人结构设计报告.pdf) |
+
+## Embedded and control
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [MA balancing infantry with serial-parallel legs and wheel-slip compensation](https://www.bilibili.com/video/BV1Lf421o7At) | video | One-minute demo of a balancing infantry with a combined serial-parallel leg. A Kalman filter fuses predicted and measured motion, and the resulting position and speed feed an LQR controller to compensate for wheel slip. | MA (University of South China) · 2024 |  |
 
 ## Vision and auto-aim
 

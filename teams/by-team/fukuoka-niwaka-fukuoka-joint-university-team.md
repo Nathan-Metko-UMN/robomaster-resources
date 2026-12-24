@@ -3,12 +3,14 @@
 
 [Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 20 links · Japan
 
+Shares CAD for every robot it ran at the 2018 finals and for its 2019 infantry, hero and engineer, plus a write-up of its ICRA 2019 AI Challenge software. It reached the top 16 in 2018 and took third prize in that 2019 challenge. Expect mostly Japanese or Chinese text, with CAD licensed to RoboMaster teams for non-commercial use.
+
 ## Mechanical
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [Fukuoka Niwaka infantry, hero and engineer CAD (2019)](https://bbs.robomaster.com/article/6396) | CAD | Parts, assemblies and technical documents for three robots from a Japanese team, hosted on Google Drive. The infantry and engineer robots won a best appearance design award at the international qualifier. | FUKUOKA NIWAKA (Fukuoka joint university team) · 2019 |  |
-| [RM2018 finals CAD for all robots from FUKUOKA NIWAKA](https://bbs.robomaster.com/article/4815) | CAD | Mechanical designs for every robot the team ran at the 2018 finals, plus a PDF machine report. The first Japanese team at RoboMaster reached the top 16, and this release won a third prize in the 2018 open-source awards. | FUKUOKA NIWAKA (Fukuoka joint university team) · 2018 | [Baidu Pan](https://pan.baidu.com/s/1zXk36PM3pbHiA4ny8P5Fmg) |
+| [RM2018 finals CAD for all robots from FUKUOKA NIWAKA](https://bbs.robomaster.com/article/4815) | CAD | Mechanical design files for every robot the team ran at the 2018 finals, on Google Drive and Baidu Pan, plus a PDF machine report. The team was a first-time entrant and the only one from Japan, and reached the top 16. | FUKUOKA NIWAKA (Fukuoka joint university team) · 2018 | [Baidu Pan](https://pan.baidu.com/s/1zXk36PM3pbHiA4ny8P5Fmg) |
 
 ## Autonomy and simulation
 
@@ -37,7 +39,7 @@
 | [Interview with Fukuoka Niwaka, Japan's first RoboMaster team, part 2](https://bbs.robomaster.com/article/5056) | article | Chinese version of a Japanese interview after RoboMaster 2018. Members compare it with Kosen Robocon, describe two weeks of constant repairs, and recall reaching the round of 16 and losing to Northeastern University (China). | FUKUOKA NIWAKA (Fukuoka joint university team) · 2018 | [Interview part 1 (Chinese)](https://bbs.robomaster.com/article/5034?extra=page%3D1%26filter%3Dtypeid%26typeid%3D5) |
 | [Japanese team FUKUOKA NIWAKA qualifies for the RoboMaster 2018 main event](https://robotstart.info/article/2018/07/23/115204.html) | article | Japanese news story on a team of about 40 students, robot contest alumni and working adults from Fukuoka that finished second in the 12-team international qualifier. Explains the match format and how the team began. | FUKUOKA NIWAKA (Fukuoka joint university team) · 2018 |  |
 | [Post-season interview with FUKUOKA NIWAKA, part 1](https://bbs.robomaster.com/article/5034) | article | Chinese translation of a DEVICE PLUS interview with the leads of Japan's first RoboMaster team after its top-16 finish in 2018. Covers feature scoping, referee system text in Chinese, and a first loss to HKUST. | FUKUOKA NIWAKA (Fukuoka joint university team) · 2018 |  |
-| [FUKUOKA NIWAKA, the first Japanese RoboMaster team](https://projectrm.niwakasoft.jp/) | website | Site of a Fukuoka team of students and company engineers. Has a results page for 2018 onward (top 16 in the 2018 finals, third prize in the 2019 ICRA AI Challenge), a Japanese rules primer for 2019, and team news. | FUKUOKA NIWAKA (Fukuoka joint university team) | [Battle history](https://projectrm.niwakasoft.jp/battle-history) · [About the team](https://projectrm.niwakasoft.jp/about-fukuokaniwaka) · [RoboMaster rules primer (2019)](https://projectrm.niwakasoft.jp/what-is-robomaster/) |
+| [FUKUOKA NIWAKA, the first Japanese RoboMaster team](https://projectrm.niwakasoft.jp/) | website | Site of a Fukuoka team of students and company engineers. Has a results page for 2018 onward (top 16 in the 2018 finals, third prize in the 2019 ICRA AI Challenge), a Japanese rules primer for 2019, and team news up to January 2023. | FUKUOKA NIWAKA (Fukuoka joint university team) | [Battle history](https://projectrm.niwakasoft.jp/battle-history) · [About the team](https://projectrm.niwakasoft.jp/about-fukuokaniwaka) · [RoboMaster rules primer (2019)](https://projectrm.niwakasoft.jp/what-is-robomaster/) |
 | [FUKUOKA NIWAKA team news archive (Japan)](https://projectrm.niwakasoft.jp/news/) | website | Japanese-language posts from 2017 to 2023. Reports a top-16 finish in 2018, First Prize and 1st of 22 international teams in 2020, and Second Prize and 2nd of 34 in 2021. The last post says China travel limits made activity difficult. | FUKUOKA NIWAKA (Fukuoka joint university team) |  |
 
 ## Events and results

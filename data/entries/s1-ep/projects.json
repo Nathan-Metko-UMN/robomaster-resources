@@ -1094,6 +1094,38 @@
   "orig": "RMYC工程日志-Bruce"
  },
  {
+  "id": "fedccb87",
+  "title": "ABC Swarm: RoboMaster TT drones and ground robots working together in ROS",
+  "url": "https://www.bilibili.com/video/BV1o44y1J7nc",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "video",
+  "desc": "57-minute Tianbot lecture on air-ground swarms and visualization, using RoboMaster TT drones and Tianbot Mini ground robots. The repo targets ROS Noetic and has a manual; demos added later need motion capture.",
+  "lang": "zh",
+  "license": "BSD-3-Clause (abc_swarm)",
+  "orig": "【开源】ROS机器人集群的仿真与实践详解二：ROS无人机机器人空地协同集群与可视化",
+  "files": [
+   {
+    "name": "abc_swarm code",
+    "url": "https://github.com/tianbot/abc_swarm"
+   },
+   {
+    "name": "RoboMaster TT ROS driver",
+    "url": "https://github.com/tianbot/rmtt_ros"
+   },
+   {
+    "name": "Tianbot Mini driver",
+    "url": "https://github.com/tianbot/tianbot_mini"
+   },
+   {
+    "name": "ABC Swarm manual",
+    "url": "https://abc-swarm.readthedocs.io/"
+   }
+  ]
+ },
+ {
   "id": "b568a84a",
   "title": "AprilTag mapping with a RoboMaster robot using bearing, range and an EKF",
   "url": "https://github.com/AhmedKhan01/robomaster-mapping-tags-using-bearing-and-range",
@@ -1234,7 +1266,8 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "ROS 2 Python code: EP robots pick up a stick, avoid obstacles, pass a puck and shoot. A quadratic program (CLF-CBF-QP) handles goals and safety limits. Needs VRPN motion capture poses. Has a simulator, PDF report and video.",
+  "desc": "ROS 2 Humble Python code: EP robots pick up a stick, avoid obstacles, pass a puck and shoot. A quadratic program (CLF-CBF-QP) handles goals and safety limits. Needs VRPN motion capture poses or the included simulator. Has a PDF report and video.",
+  "team": "University of Waterloo, ECE 687",
   "lang": "en"
  },
  {
@@ -1281,7 +1314,7 @@
    "s1-ep/ros"
   ],
   "kind": "code",
-  "desc": "Raspberry Pi (ROS Noetic) exposes the RoboMaster chassis over USB as cmd_vel, odom and IMU topics. Jetson (ROS Melodic) runs light seeking, BLE soil and light sensing, and return to a charging dock using OptiTrack motion capture.",
+  "desc": "Raspberry Pi (ROS Noetic) exposes the RoboMaster chassis over USB as cmd_vel, odom and IMU topics. Jetson (ROS Melodic) runs light seeking, reads BLE sensors, checks soil moisture and battery, and returns to a charging dock using OptiTrack.",
   "lang": "en",
   "license": "Apache 2.0 (stated in README)",
   "orig": "BOTanica",
@@ -1333,7 +1366,7 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "Python code from a Singapore AI contest, tagged for DJI RoboMaster. Covers A* planning on a distance-based cost map, PID driving, VarifocalNet detection of standing or fallen people, and Wav2Vec2 speech emotion recognition.",
+  "desc": "Python code for a target-finding robot: A* on a distance-transform cost map, PID driving, VarifocalNet detection of standing or fallen people, and a Wav2Vec2 speech emotion classifier (99.1% validation accuracy). The repo is tagged robomaster.",
   "team": "8000SGD_CAT (Hwa Chong Institution)",
   "season": 2022,
   "lang": "en",
@@ -1367,8 +1400,9 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Winning Novice entry with code for object detection (YOLOv6), re-identification, speaker ID and speech recognition. Includes the contest's simulator and SDK, built on the RoboMaster Python SDK.",
+  "desc": "Winning Novice entry: YOLOv6 detection, ResNet152 re-identification, TitaNet-L speaker ID and ContextNet speech recognition; weights on Google Drive. Includes the contest's simulator and SDK, which use the RoboMaster SDK (Python 3.6.6 to 3.8.10).",
   "team": "welovejingyu",
+  "season": 2023,
   "lang": "en",
   "license": "MIT",
   "files": [
@@ -1441,14 +1475,14 @@
  },
  {
   "id": "7afe2682",
-  "title": "Command-line controller and Python wrapper for the RoboMaster SDK",
+  "title": "Command-line controller and Python wrapper for the RoboMaster S1",
   "url": "https://github.com/afa5e/dji",
   "cat": "s1-ep/projects",
   "also": [
    "s1-ep/sdk"
   ],
   "kind": "code",
-  "desc": "One-file Python library and interactive prompt for chassis, gimbal, blaster, LEDs and video over Wi-Fi or USB. Written for the S1 on DJI's official SDK, which may not support a stock S1, so test the connection first.",
+  "desc": "One-file Python library and interactive prompt for the S1, built on DJI's official SDK. Moves chassis and gimbal, fires the blaster or infrared, sets LEDs and starts 720p video over Wi-Fi (router or hotspot) or USB. Includes a demo sequence.",
   "lang": "en",
   "access": "Official SDK may not support a stock S1"
  },
@@ -1607,7 +1641,7 @@
   "url": "https://github.com/DroneBotGiorgi/DroneBotGiorgi",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Italian school project. A drone finds a fire target with YOLOv8, then steers a rover to it by tracking an ArUco marker with solvePnP. Rover backends: RoboMaster EP Core through the DJI SDK (with a simulator), PiCar-X and an Arduino 4WD.",
+  "desc": "Italian school project. A drone finds a fire target with YOLOv8, then steers a rover to it from an ArUco marker in its video: solvePnP for distance, 8 image zones for direction. Rovers: RoboMaster EP Core (DJI SDK, plus simulator), PiCar-X, Arduino 4WD.",
   "lang": "other",
   "orig": "DroneBotGiorgi/DroneBotGiorgi",
   "files": [
@@ -1626,7 +1660,7 @@
    "s1-ep/ros"
   ],
   "kind": "code",
-  "desc": "ROS nodes and simulation for a real-world Pong game with two S1 robots and one Tello Talent drone, used to teach control engineering. Includes launch files, meshes and RViz configs. Marked work in progress; README cites an ECC 2024 paper.",
+  "desc": "ROS nodes and simulation for a Pong game with two RoboMaster S1 robots and one Tello Talent drone. Has launch files, meshes and RViz configs. Marked work in progress; the short README cites an ECC 2024 paper on the game for teaching control engineering.",
   "team": "L2S (CentraleSupelec, Universite Paris-Saclay)",
   "lang": "en"
  },
@@ -1695,7 +1729,7 @@
    "autonomy/localization-mapping"
   ],
   "kind": "code",
-  "desc": "Course experiment where an EP Core follows a curve to a tagged box. The EKF predicts from ROS odometry and corrects with camera bearing to the tag. Has code, filter settings, logs of ten runs, a PDF report and a video.",
+  "desc": "Course experiment: an EP Core follows a curve to a tagged box. The EKF predicts from ROS odometry and corrects with camera bearing. Mean endpoint error over ten runs: 2.37 cm, against 10.01 cm for odometry alone. Has code, run logs, PDF report and video.",
   "lang": "en"
  },
  {
@@ -1707,7 +1741,7 @@
    "autonomy/localization-mapping"
   ],
   "kind": "code",
-  "desc": "Python EKF fusing wheel odometry, IMU heading and camera bearing to one AprilTag on a 1 m run, with trial logs and tests. The linked earlier phase has a 50 Hz Kalman filter, mecanum wheel RPM control, a sim mode and 10 robot trials.",
+  "desc": "Python EKF that fuses wheel odometry, IMU heading and the camera bearing to one AprilTag while an EP Core drives 1 m straight. Has robot, trial and analysis scripts, filter settings, one log per trial and tests. Tested on Ubuntu 24.04, Python 3.12.",
   "lang": "en",
   "files": [
    {
@@ -1749,7 +1783,7 @@
   "url": "https://cloud.tencent.com/developer/article/1807776",
   "cat": "s1-ep/projects",
   "kind": "article",
-  "desc": "Short Python example: read the EP video stream, find a face with an OpenCV cascade, then turn yaw and pitch at a speed proportional to the pixel error, with a 10-pixel dead zone. A simple first lesson in visual gimbal control.",
+  "desc": "Short Python example: read the EP video, find a face with an OpenCV cascade, and turn yaw and pitch at a speed proportional to pixel error, with a 10-pixel dead zone. The printed code lacks the robomaster import and the camera and gimbal objects.",
   "lang": "zh",
   "orig": "基于大疆EP和opencv完成人脸跟随项目"
  },
@@ -1762,7 +1796,7 @@
    "s1-ep/teaching"
   ],
   "kind": "article",
-  "desc": "Introduces the TT education drone and its ESP32 expansion module: LED matrix, ToF sensor, and I2C, SPI, UART and GPIO pins. Compares direct control with control through the module over serial, then moves on to small flight tasks.",
+  "desc": "Builds a phone remote for the TT education drone with Mind+ block code and the Blynk app over Bluetooth: two joysticks, takeoff, landing, live sensor data, auto-landing on lost link. Also explains the ESP32 module and its serial flight commands.",
   "lang": "zh",
   "orig": "大疆TT无人机编程初体验，教你对拥抱开源的无人机为所欲为！"
  },
@@ -1856,6 +1890,16 @@
   "orig": "RoboMaster EP — Grid SLAM และ DFS"
  },
  {
+  "id": "da62078b",
+  "title": "Hand gesture control of a RoboMaster TT drone with ROS",
+  "url": "https://www.bilibili.com/video/BV1mb411D7dM",
+  "cat": "s1-ep/projects",
+  "kind": "video",
+  "desc": "31-minute walkthrough of how a gesture-controlled drone project is structured. Combines Tianbot's ROS driver for the RoboMaster TT with the tello-gesture-control project for recognition.",
+  "lang": "zh",
+  "orig": "【RoboMaster TT】1.伸手就能控制机器人？无人机的手势识别控制项目！"
+ },
+ {
   "id": "6f03845a",
   "title": "Hand gesture driving for RoboMaster EP and S1 with Ultraleap tracking",
   "url": "https://github.com/jojungwhan/robomaster-gesture-control",
@@ -1893,18 +1937,17 @@
  },
  {
   "id": "f18c564c",
-  "title": "Hogwarts: web dashboard for remote-controlled robot studies with children",
+  "title": "Hogwarts: web GUI for remote operation of a RoboMaster EP over ROS 2",
   "url": "https://github.com/frovaaa/hogwarts",
   "cat": "s1-ep/projects",
   "also": [
    "s1-ep/ros"
   ],
   "kind": "code",
-  "desc": "Lets a hidden operator drive a RoboMaster EP or TIAGo during a human-robot study, with event logging. Web front end plus ROS2 nodes for navigation, arm poses and a panic stop. Released with an HRI 2026 short paper.",
+  "desc": "Next.js web interface plus ROS 2 nodes to operate a RoboMaster EP remotely: navigation, arm poses and a panic stop, with commands for gripper and sounds. Has CoppeliaSim and OptiTrack startup notes. The README is mostly a list of run commands.",
   "team": "Università della Svizzera italiana",
   "season": 2026,
   "lang": "en",
-  "license": "CC BY 4.0 (Zenodo release)",
   "files": [
    {
     "name": "Archived release (Zenodo)",
@@ -1913,6 +1956,22 @@
    {
     "name": "Source zip v0.1.0",
     "url": "https://zenodo.org/records/18039147/files/frovaaa/hogwarts-v0.1.0.zip?download=1"
+   }
+  ]
+ },
+ {
+  "id": "bc228c96",
+  "title": "Infrared remote control of a RoboMaster TT drone with Mind+",
+  "url": "https://www.bilibili.com/video/BV1zp4y1Y7Zu",
+  "cat": "s1-ep/projects",
+  "kind": "video",
+  "desc": "4.5-minute DFRobot project video on flying the RoboMaster TT by infrared remote. Uses Mind+, which has built-in TT modules and can also program the drone live.",
+  "lang": "zh",
+  "orig": "如何红外遥控一台大疆无人机？| RoboMaster TT试飞 | 去改造",
+  "files": [
+   {
+    "name": "Mind+ download page",
+    "url": "http://mindplus.cc/download.html"
    }
   ]
  },
@@ -2329,11 +2388,11 @@
  },
  {
   "id": "33b0c63c",
-  "title": "NUS web remote control for RoboMaster robots over WebRTC",
+  "title": "NUS website frontend for driving RoboMaster robots remotely over WebRTC",
   "url": "https://github.com/nusrobomaster/NUS_RoboMaster_Interactive_Showcase",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Lets visitors queue on a website and drive a robot from home. React frontend plus a Node.js signalling server that handles WebRTC offers, robot logins and the user queue. Full setup also needs a coTURN server.",
+  "desc": "React frontend where users log in with a nickname, queue for a free robot and drive it from home over WebRTC. This repo is only the website: the signalling server and the RoboMaster S1 robot control code are in two separate linked repos.",
   "team": "Calibur Robotics (National University of Singapore)",
   "lang": "en",
   "files": [
@@ -2390,7 +2449,7 @@
    "papers/vision"
   ],
   "kind": "paper",
-  "desc": "Shrinks YOLOv5s for embedded use with lighter G-Backbone and G-Neck layers, and adds convolutional coordinate attention to the backbone. Detects tennis balls, not RoboMaster armor plates.",
+  "desc": "Shrinks YOLOv5s for embedded use with G-Backbone and G-Neck layers, coordinate attention and W-BiFPN feature fusion. Versus YOLOv5s: 42% fewer parameters, 44% less computation, 39% smaller model, 2% higher mean accuracy. Detects tennis balls only.",
   "lang": "en",
   "orig": "Lightweight Tennis Ball Detection Algorithm Based on Robomaster EP",
   "files": [
@@ -2477,6 +2536,7 @@
   "kind": "code",
   "desc": "Command-line control of the RoboMaster TT (Tello) over Wi-Fi: flight commands, video and photo capture, and 50 Hz sensor logging to 18 columns. Adds time-of-flight vs barometer height comparison and height control experiments. Python 3.11+.",
   "lang": "zh",
+  "license": "MIT",
   "orig": "RMTT - RoboMaster TT创造力套装控制系统"
  },
  {
@@ -2537,14 +2597,14 @@
  },
  {
   "id": "407d5abf",
-  "title": "RMYC full match program and reusable function blocks for RoboMaster EP",
+  "title": "RMYC full match program and modular function code (2023)",
   "url": "https://github.com/Hertza21/RMYC-basic-program",
   "cat": "s1-ep/projects",
   "also": [
    "events/rmyc"
   ],
   "kind": "code",
-  "desc": "Complete RMYC robot program plus a folder of packaged single-function modules. The README is empty, but the author's Bilibili videos cover the release, the power rune program and attacking the base.",
+  "desc": "Two folders of RMYC robot code published in July 2023: a complete match program and packaged single-function modules to reuse in your own program. No README text; a Chinese .txt file in the repo is marked as required reading before download.",
   "season": 2023,
   "lang": "zh",
   "orig": "RMYC全套程序开源",
@@ -2643,6 +2703,40 @@
   "kind": "code",
   "desc": "Python SDK and OpenCV scripts that square the chassis to a wall using ToF, sweep the gimbal for chosen HSV colors and shapes, and fire IR once at each. The target map is estimated from angles, not measured range. Run map_scan.py.",
   "lang": "other"
+ },
+ {
+  "id": "03c64a3d",
+  "title": "RoboMaster EP 4 x 4 cost-map navigation comparing BFS and A*",
+  "url": "https://github.com/remin-dot/Shortest-Path-Finding-Classwork-Group-14-9-69",
+  "cat": "s1-ep/projects",
+  "also": [
+   "s1-ep/teaching"
+  ],
+  "kind": "code",
+  "desc": "Student code that builds on the PhaiPiBud_Thang_Si EP grid project and adds a 4 x 4 cost map: BFS (6 steps, cost 15) against A* (6 steps, cost 12), in simulation or on a real EP. Has a calibration screen and saves runs as Jupyter notebooks. Thai docs.",
+  "lang": "other",
+  "files": [
+   {
+    "name": "Step 1: sensor calibration",
+    "url": "https://github.com/remin-dot/Shortest-Path-Finding-Classwork-Group-14-9-69/blob/main/docs/STEP1_CALIBRATION.md"
+   },
+   {
+    "name": "Step 2: multithreading",
+    "url": "https://github.com/remin-dot/Shortest-Path-Finding-Classwork-Group-14-9-69/blob/main/docs/STEP2_MULTITHREADING.md"
+   },
+   {
+    "name": "Step 3: PID centering",
+    "url": "https://github.com/remin-dot/Shortest-Path-Finding-Classwork-Group-14-9-69/blob/main/docs/STEP3_PID.md"
+   },
+   {
+    "name": "Step 4: gripper",
+    "url": "https://github.com/remin-dot/Shortest-Path-Finding-Classwork-Group-14-9-69/blob/main/docs/STEP4_GRIPPER.md"
+   },
+   {
+    "name": "Step 5: map and pathing",
+    "url": "https://github.com/remin-dot/Shortest-Path-Finding-Classwork-Group-14-9-69/blob/main/docs/STEP5_MAP_AND_PATHING.md"
+   }
+  ]
  },
  {
   "id": "537edc9d",
@@ -2841,7 +2935,7 @@
   "url": "https://github.com/JoeyShotts/DJI-Robomaster",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Python demos launched from a pygame menu: voice control with vosk, a follow-me mode and dance routines. Includes a 6-page voice control guide. Needs the RoboMaster SDK, Python 3.7.8 and a separate vosk model.",
+  "desc": "Python demos launched from a pygame menu: voice control with vosk, a follow-me mode and dance routines set to music, including a bee dance. Needs the RoboMaster SDK, Python 3.7.8 and a separate vosk model. The linked demo video predates the current menu.",
   "lang": "en",
   "license": "MIT",
   "files": [
@@ -2915,7 +3009,7 @@
    "autonomy/localization-mapping"
   ],
   "kind": "code",
-  "desc": "Python code and phase 3 to 5 reports from a KFUPM course (SCE 672): teleop, AprilTag chase, odometry, an extended Kalman filter fusing odometry with tag bearings, and mapping of three tags.",
+  "desc": "Code and reports from KFUPM course SCE 672: SDK teleop, ROS 2 AprilTag chase, EKF fusing odometry with tag bearings, three-tag mapping. Fused odometry and camera distance: 21.0 mm MAE over 10 trials, against 31.3 mm for odometry alone.",
   "team": "King Fahd University of Petroleum and Minerals, SCE 672",
   "lang": "en",
   "files": [
@@ -3009,7 +3103,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Course archive with a ROS 2/Gazebo controller and models, a Python SDK pick-and-place program, logs, videos and a LaTeX report. Reports 5/5 successful runs in simulation and 5/5 on the robot, with no measured position error.",
+  "desc": "Course archive with a ROS 2/Gazebo controller and models, a Python SDK pick-and-place program, logs, videos and a LaTeX report. Reports 5/5 successful runs in simulation and 5/5 on the robot; no position error was recorded for the hardware runs.",
   "lang": "en",
   "orig": "robomaster-ep-fixed-point-grasping",
   "files": [
@@ -3086,40 +3180,6 @@
   "kind": "code",
   "desc": "Python code that drives an EP over a 7x7 grid of 0.6 m cells with A* paths, nearest-target-first ordering and PID heading lock. Has unit tests and an ASCII simulation mode that needs no robot. README is in Thai.",
   "lang": "other"
- },
- {
-  "id": "03c64a3d",
-  "title": "RoboMaster EP grid navigation with BFS/A*, PID wall centering and gripper",
-  "url": "https://github.com/remin-dot/Shortest-Path-Finding-Classwork-Group-14-9-69",
-  "cat": "s1-ep/projects",
-  "also": [
-   "s1-ep/teaching"
-  ],
-  "kind": "code",
-  "desc": "Student project for driving an EP through a 60 cm grid. Has a Pygame map planner, simulation mode, Sharp IR and ToF sensor calibration, PID centering between walls, pick and drop, run logs and five step-by-step guides in Thai.",
-  "lang": "other",
-  "files": [
-   {
-    "name": "Step 1: sensor calibration",
-    "url": "https://github.com/remin-dot/Shortest-Path-Finding-Classwork-Group-14-9-69/blob/main/docs/STEP1_CALIBRATION.md"
-   },
-   {
-    "name": "Step 2: multithreading",
-    "url": "https://github.com/remin-dot/Shortest-Path-Finding-Classwork-Group-14-9-69/blob/main/docs/STEP2_MULTITHREADING.md"
-   },
-   {
-    "name": "Step 3: PID centering",
-    "url": "https://github.com/remin-dot/Shortest-Path-Finding-Classwork-Group-14-9-69/blob/main/docs/STEP3_PID.md"
-   },
-   {
-    "name": "Step 4: gripper",
-    "url": "https://github.com/remin-dot/Shortest-Path-Finding-Classwork-Group-14-9-69/blob/main/docs/STEP4_GRIPPER.md"
-   },
-   {
-    "name": "Step 5: map and pathing",
-    "url": "https://github.com/remin-dot/Shortest-Path-Finding-Classwork-Group-14-9-69/blob/main/docs/STEP5_MAP_AND_PATHING.md"
-   }
-  ]
  },
  {
   "id": "ed812bef",
@@ -3200,7 +3260,7 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "Two-round Python system for the EP: maps a grid maze with DFS, then plans with BFS/Dijkstra to revisit targets. Includes PID motion, ToF and IR sensing, color and shape detection, aiming and a GUI.",
+  "desc": "Two-round Python system: maps a grid maze with DFS, then plans with BFS/Dijkstra to revisit targets and aim. PID motion, ToF and IR sensing, color and shape detection, GUI. The README says this 8-file version is untested on a real robot.",
   "lang": "other",
   "access": "README is in Thai"
  },
@@ -3210,7 +3270,7 @@
   "url": "https://github.com/kkshaolin/mission_robot",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Python SDK program that explores a maze in 0.6 m cells using ToF, IR, IMU and position data. DFS handles backtracking, PID controls turns and forward moves, and Matplotlib draws the wall map. README in Thai.",
+  "desc": "Python SDK program for mapping a maze in 0.6 m cells with ToF, IR, IMU and position data, DFS backtracking, PID moves and a Matplotlib wall map. README (Thai) warns the main loop in main.py runs only once, so it does not yet explore a full maze.",
   "lang": "other"
  },
  {
@@ -3421,7 +3481,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "ROS 2 and OpenCV controller for a simulated EP that scans for colored spheres, picks the reddest one, drives to it, grasps it and stores it. Includes the CoppeliaSim scene, a pixi environment and a 4-page report.",
+  "desc": "ROS 2 and OpenCV controller for a simulated EP that scans for colored spheres, selects the \"ripest\" red one, drives to it, grasps it and stores it. Includes the CoppeliaSim scene, a pixi environment and a report folder.",
   "lang": "en",
   "orig": "Project G: Farming Simulator",
   "files": [
@@ -3482,8 +3542,9 @@
    "s1-ep/ros"
   ],
   "kind": "code",
-  "desc": "Sorts yogurt, chips and blocks with the EP arm and gripper. Includes trained YOLO11s weights, sample camera frames, a pick-and-place state machine, ROS 2 detection and action nodes, offline tests and an experiment report.",
-  "lang": "zh"
+  "desc": "Sorts yogurt, chips and blocks with the EP arm. Trained YOLO11s weights (test mAP@0.5 86.4%), sample frames, state machine, ROS 2 nodes, offline tests and report. No logged full real-robot run with YOLO; MIT covers code and docs, not the weights.",
+  "lang": "zh",
+  "license": "MIT"
  },
  {
   "id": "26f07bdc",
@@ -3636,7 +3697,8 @@
   "url": "https://bbs.robomaster.com/article/6363",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "S1 program from a 2019 contest, first built in Scratch and then cut from 400+ to 200+ lines of Python. Covers line following (under 25 s in ideal runs) and auto-aim. Includes a commented version and the tuned match version.",
+  "desc": "S1 program from a 2019 contest, first built in Scratch, then cut from 400+ to 200+ lines of Python. Line following (under 25 s in ideal runs) and auto-aim, which froze in the team's second round. Includes a commented version and the tuned match version.",
+  "team": "Shanying Robot Team (school not stated)",
   "season": 2019,
   "lang": "zh",
   "orig": "【分享帖】山鹰机器人团队开源",
@@ -3728,7 +3790,7 @@
    "s1-ep/ros"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble setup for an S1 with Livox Mid-360, G60 GNSS, USB camera and an N305 mini PC. The model runs on a separate GPU server over HTTP. Includes hardware notes and a VLN survey. README says it is still at the environment setup stage.",
+  "desc": "ROS 2 Humble stack for an S1 with Livox Mid-360, G60 GNSS, USB camera and an N305 mini PC. The model runs on a GPU server over HTTP (0.2 to 0.5 s per step). Includes hardware notes, a VLN survey and a web console. Not yet driven closed loop.",
   "lang": "zh"
  },
  {
@@ -3837,7 +3899,7 @@
   "url": "https://github.com/AyemonBaraka/Precision_Landing_Tello_Drone_mission_pad",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Python scripts using djitellopy and DroneBlocks. The drone finds an ArUco marker on a rover, approaches it, lands on a mission pad and shows status on its LED matrix. Includes camera calibration. Not a competition drone.",
+  "desc": "Three Python scripts: image capture, camera calibration and marker distance. The drone finds an ArUco marker on a rover, approaches it, detects a mission pad and lands on it, showing status on its display matrix. Demo video linked.",
   "lang": "en",
   "orig": "Precision_Landing_Tello_Drone_mission_pad",
   "files": [
@@ -3938,7 +4000,7 @@
    "autonomy/drone-autonomy"
   ],
   "kind": "article",
-  "desc": "Beginner series for the TT (Tello Talent) drone: install Python 3.8 and the robomaster SDK on Windows, read the 320x240 downward camera, threshold the image and steer along the line with PID.",
+  "desc": "Summary article (part 5) of a beginner series on the TT drone: install Python 3.8 and the robomaster SDK on Windows 10, read the 320x240 downward camera, binarize it, sample five pixel columns for the line error and steer with PID. Has Python code.",
   "lang": "zh",
   "orig": "ROBOMASTER TT巡线.5(汇总）",
   "files": [
@@ -3964,6 +4026,26 @@
   "lang": "en"
  },
  {
+  "id": "4250c93c",
+  "title": "RoboMaster TT drone: face tracking and gesture control tutorials",
+  "url": "https://www.bilibili.com/video/BV19T411Y7jt",
+  "cat": "s1-ep/projects",
+  "kind": "video",
+  "desc": "19-minute TIANBOT walkthrough of setting up a face-tracking project on the RoboMaster TT drone, tagged Python, Linux and ROS. The previous part covers gesture control, and a setup document is linked.",
+  "lang": "zh",
+  "orig": "【RoboMaster TT】2.使用人脸追踪控制无人机",
+  "files": [
+   {
+    "name": "Part 1: gesture control",
+    "url": "https://www.bilibili.com/video/BV1mb411D7dM"
+   },
+   {
+    "name": "TT setup document",
+    "url": "https://doc.tianbot.com/tianbot_mini/3035408"
+   }
+  ]
+ },
+ {
   "id": "9546b0f1",
   "title": "RoboMaster TT drone: shape detection with visual centering",
   "url": "https://github.com/AnakMor7328/UAV-figure-detection",
@@ -3972,7 +4054,7 @@
    "autonomy/drone-autonomy"
   ],
   "kind": "code",
-  "desc": "Two Python scripts for the RoboMaster TT (Tello Talent), one vision-only and one for flight. Finds five colored shapes by HSV mask and contour, centers with a PD controller (gains listed), then flies a set maneuver.",
+  "desc": "Two Python scripts for the RoboMaster TT (Tello Talent): vision-only and full flight. Finds five colored shapes by HSV mask and contour, centers with a PD controller (gains listed), then flies a maneuver. Three of five maneuvers were validated in flight.",
   "lang": "en",
   "orig": "UAV Visual Figure Detection & Reactive Maneuvers"
  },
@@ -3985,7 +4067,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Unity 6.3 simulator for the RoboMaster TT (Tello Talent) with a Python driver that keeps DJITelloPy scripts unchanged, plus a Windows app showing live drone state. 11 Python tests pass; the README says the Unity build was not verified.",
+  "desc": "Unity 6.3 simulator for the RoboMaster TT (Tello Talent) with a Python driver that keeps DJITelloPy scripts unchanged, plus a Windows app showing live drone state. 11 Python tests pass; Unity Editor run and C# compile are unverified. Korean README.",
   "lang": "other",
   "access": "Documentation is in Korean"
  },
@@ -4035,7 +4117,7 @@
   ],
   "kind": "code",
   "desc": "ROS 2 Galactic workspace from Tsinghua SIGS for mixed teams of S1, EP and Yanshee robots. Uses Nokov motion capture, RVO2 obstacle avoidance and a strategy node. Also holds a YOLOv8-format soccer vision dataset.",
-  "lang": "both",
+  "lang": "en",
   "files": [
    {
     "name": "Detailed guide in Chinese (Jianshu)",
@@ -4277,7 +4359,7 @@
   "url": "https://github.com/musabali314/self-supervised-traversability",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "ROS 2 pipeline that turns the gap between commanded and EKF-estimated speed into RGB-D traversability labels. Uses a RealSense D455 and Jetson Nano. Training was never run: the EP's speed controller made the labels inconsistent.",
+  "desc": "ROS 2 pipeline that turns the ratio of EKF-estimated to commanded speed into RGB-D traversability labels. Uses a RealSense D455 and Jetson Nano. Training was never run: the EP's speed controller made the labels inconsistent.",
   "lang": "en",
   "orig": "Indoor Traversability Prediction with Self-Supervised Learning"
  },
@@ -4434,7 +4516,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Python robot control library, simulator, sample configs, simulator sample data and participant code stubs from the TIL 2022 organizers. Docs build locally with Sphinx. The DJI RoboMaster SDK must be installed separately.",
+  "desc": "Python SDK and simulator packages for the TIL 2022 Robotics Challenge, with sample configs, simulator sample data, code stubs for participants and Sphinx docs you build locally. The DJI RoboMaster SDK must be installed separately.",
   "season": 2022,
   "lang": "en",
   "license": "MIT",
@@ -4450,6 +4532,7 @@
   ],
   "kind": "code",
   "desc": "Python challenge SDK built on the RoboMaster SDK, with a simulator, sample maps, configs, sample audio and images, and participant code stubs. This archived fork changes the web server so the simulator runs faster on Windows.",
+  "season": 2023,
   "lang": "en",
   "license": "MIT",
   "files": [
@@ -4732,6 +4815,23 @@
   "desc": "Uses Python 3.8.9 and the robomaster SDK to pull Tello H.264 video, then runs YOLOv5 locally with OpenCV. Includes script parameters and fixes for PosixPath errors, frozen video and weight loading failures.",
   "lang": "zh",
   "orig": "【手把手教程】大疆Tello无人机+YOLOv5目标检测实战：从环境配置到推理演示全流程"
+ },
+ {
+  "id": "d1cbaaeb",
+  "title": "YOLOv5 object detection on Tello video with the RoboMaster SDK",
+  "url": "https://gitee.com/wsy-yjys/yolov5_-tello_-demo",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Python demo that pulls the Tello camera stream through the robomaster SDK and runs YOLOv5 on it. Needs Python 3.8.0-3.8.9. The default model detects shared bikes, so set your own model path in tello_infer_v2.py.",
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "orig": "大疆Tello无人机图传+使用YOLOv5目标检测实战 | 附完整代码",
+  "files": [
+   {
+    "name": "Demo video",
+    "url": "https://www.bilibili.com/video/BV1ZvytYZEqM"
+   }
+  ]
  },
  {
   "id": "83bc0fed",

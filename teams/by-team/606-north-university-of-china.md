@@ -47,4 +47,4 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [North University of China 606 studio lesson on chassis suspension](https://www.bilibili.com/video/BV166N8edEgD/) | video | Suspension lesson from the studio's early 2025 winter mechanical training for new members. Other lessons cover hero shooters, theoretical mechanics and strength of materials, and using the RoboMaster site and forum. | 606 (North University of China) · 2025 | [Hero shooter](https://www.bilibili.com/video/BV1PYN8ehEFt/) · [Bilibili](https://www.bilibili.com/video/BV13UNGe4ETM/) · [Bilibili 2](https://www.bilibili.com/video/BV1JqfRYVE5v/) |
+| [North University of China 606 studio lesson on chassis suspension](https://www.bilibili.com/video/BV166N8edEgD/) | video | Recorded lesson on chassis suspension from the studio's winter mechanical training for students who enrolled in 2024. Posted in February 2025. | 606 (North University of China) · 2025 | [Hero shooter](https://www.bilibili.com/video/BV1PYN8ehEFt/) · [Bilibili](https://www.bilibili.com/video/BV13UNGe4ETM/) · [Bilibili 2](https://www.bilibili.com/video/BV1JqfRYVE5v/) |

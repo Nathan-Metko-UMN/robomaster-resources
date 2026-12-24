@@ -4,7 +4,7 @@
 <!-- section: tools/translation -->
 <!-- about: Known problems and fixes from the issue threads of PDFMathTranslate/PDFMathTranslate. -->
 
-Translates whole PDFs and writes a translated and a side-by-side file. Uses Google by default, with DeepL, Ollama and OpenAI as options. Runs as a CLI, local GUI, Docker image or Windows EXE. Set source and target with -li and -lo.
+Translates whole PDFs and writes a translated and a side-by-side file. Google by default; DeepL, Ollama and OpenAI optional. CLI (-li source, -lo target), local GUI, Docker or Windows EXE. Version 2.0 has its own repo, PDFMathTranslate-next.
 
 [Repository](https://github.com/PDFMathTranslate/PDFMathTranslate) · Python · license: AGPL-3.0 · last change 2026-12-24
 

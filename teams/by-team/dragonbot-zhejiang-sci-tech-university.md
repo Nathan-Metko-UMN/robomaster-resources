@@ -28,14 +28,14 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [RM2025 radar station plan and open-source survey](https://bbs.robomaster.com/wiki/2436481/113465) | article | Lists LiDAR plus camera, camera-only and ultrasonic options, and sums up open-source radar work from four universities. Plans a modular ROS2 system with Docker and better detection and tracking. | DragonBot (Zhejiang Sci-Tech University) · 2025 · CC BY 4.0 |  |
+| [RM2025 radar station plan and open-source survey](https://bbs.robomaster.com/wiki/2436481/113465) | article | Lists LiDAR plus camera, camera-only and ultrasonic options and sums up open-source radar work from four universities. Plans a ROS 2 system with a Mid-70 LiDAR, MindVision camera, YOLOv8 and SORT tracking. Has a timeline and parts prices, no results. | DragonBot (Zhejiang Sci-Tech University) · 2025 |  |
 | [C++ auto-aim code from Zhejiang Sci-Tech University](https://github.com/ZSTU-Robotics/cv) | code | C++ CMake auto-aim project uploaded in April 2023, with init and start scripts and an SVM model file named for the rune (windcar). The README has only the two script commands, so expect to read the source. | DragonBot (Zhejiang Sci-Tech University) · GPL-3.0 |  |
 
 ## Team administration
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [Qiantangjiao 2025 resource and funding review from a small team](https://bbs.robomaster.com/wiki/2436481/113487) | article | Breaks down last season's spend of about 60,000 RMB, half on robots and travel and half on reusable equipment. Covers losses from poor parts tracking and 3D printer downtime, then lists 2025 funding and resources. | DragonBot (Zhejiang Sci-Tech University) · 2025 · CC BY 4.0 | [XLSX](https://bbs-web-static.robomaster.com/bbs-prod/80edce0694f64f2abef7df70a0b99ef1/团队预算.xlsx) |
+| [Qiantangjiao 2025 resource review and budget by robot](https://bbs.robomaster.com/wiki/2436481/113487) | article | Breaks down last season's spend of about 60,000 RMB, half on robots and travel, half on reusable equipment, and losses from poor parts tracking and 3D printer downtime. Lists 2025 funding and resources and a 204,000 RMB budget by robot. | DragonBot (Zhejiang Sci-Tech University) · 2025 | [XLSX](https://bbs-web-static.robomaster.com/bbs-prod/80edce0694f64f2abef7df70a0b99ef1/团队预算.xlsx) |
 | [Zhejiang Sci-Tech University RM2025 season plan](https://bbs.robomaster.com/wiki/2436481) | wiki | 33-page plan from a young team moving from RMUL to RMUC. Covers a 2024 review, rule analysis, a plan per robot, staffing, team rules and sponsorship, with schedule and budget spreadsheets attached. | DragonBot (Zhejiang Sci-Tech University) · 2025 · CC BY 4.0 | [XLSX](https://bbs-web-static.robomaster.com/bbs-prod/81b6b1bc669e44deaa27ec47bc15326c/进度安排.xlsx) · [XLSX 2](https://bbs-web-static.robomaster.com/bbs-prod/80edce0694f64f2abef7df70a0b99ef1/团队预算.xlsx) · [2024 season review](https://bbs.robomaster.com/wiki/2436481/113490) · [2025 rule analysis](https://bbs.robomaster.com/wiki/2436481/113474) · [Sentry plan](https://bbs.robomaster.com/wiki/2436481/113468) · [Team structure and roles](https://bbs.robomaster.com/wiki/2436481/113488) |
 
 ## Community

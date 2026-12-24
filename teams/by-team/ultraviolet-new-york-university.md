@@ -3,6 +3,8 @@
 
 [Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 24 links · USA
 
+Shares 2026 season firmware that runs hero and standard robots from one STM32H743 binary, plus schematics for the control board and supercap controller. Older links cover 2022 and 2023 Taproot robot code and YOLO armor detection in Python. The team placed 4th at the 2022 RMUL Lone Star event, and nearly all material is in English.
+
 ## Mechanical
 
 | Resource | Type | What you get | Team · season · license | More |
@@ -53,7 +55,7 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [NYU UltraViolet team profile with computer vision notes](https://medium.com/nyu-ds-review/nyu-robomaster-7bef3f9f1dfd) `EN` | article | Profile of a team in its third year, with 64 active members in 7 subteams and a 4th place at the 2022 RMUL Lone Star event. Also covers its computer vision work with YOLOv5. | Ultraviolet (New York University) · 2023 | [NYU RoboMaster website](https://www.nyurobomaster.com/) |
-| [NYU ARC Robotics / Team UltraViolet site](https://nyu-arc-robotics.com/) `EN` | website | New York University team started in fall 2020 and run as a Vertically Integrated Project. Site describes its robots, subteams and a year-by-year competition record: 3rd in 2021, 5th in 2022 and tied 5th in 2023. | Ultraviolet (New York University) | [Competition record](https://nyu-arc-robotics.com/competition) · [GitHub](https://github.com/NYU-Robomaster-Ultraviolet) · [GitHub 2](https://github.com/NYU-Robomaster-Ultraviolet/robomasters_2022) · [Instagram](https://www.instagram.com/nyurobomaster/) · [Project page](https://www.linkedin.com/company/nyu-robomaster) · [TikTok](https://www.tiktok.com/@nyuarcrobotics) |
+| [NYU ARC Robotics / Team UltraViolet site](https://nyu-arc-robotics.com/) `EN` | website | New York University team started in fall 2020 and run as a Vertically Integrated Project. Home page covers its Standard, Hero, Sentry and Engineer (6 DOF arm) robots, subteams and software: STM32 with FreeRTOS, Jetson with ROS, YOLO-based auto-aim. | Ultraviolet (New York University) | [Competition record](https://nyu-arc-robotics.com/competition) · [GitHub](https://github.com/NYU-Robomaster-Ultraviolet) · [GitHub 2](https://github.com/NYU-Robomaster-Ultraviolet/robomasters_2022) · [Instagram](https://www.instagram.com/nyurobomaster/) · [Project page](https://www.linkedin.com/company/nyu-robomaster) · [TikTok](https://www.tiktok.com/@nyuarcrobotics) |
 | [NYU course page for Team Ultraviolet: sub-teams, tools and partners](https://engineering.nyu.edu/research-innovation/student-research/vertically-integrated-projects/vip-teams/robomaster-team-ultraviolet) `EN` | website | Shows how NYU runs its team as a Vertically Integrated Projects course. Lists mechanical, CSE (vision and controls) and operations sub-teams, tools such as SolidWorks, Altium and ROS on custom Linux, plus partners like Viam and Roboflow. | Ultraviolet (New York University) | [NYU fundraising page](https://risingviolets.nyu.edu/project/39476) |
 
 ## Community

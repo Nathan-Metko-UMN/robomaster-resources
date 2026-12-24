@@ -3,6 +3,8 @@
 
 [Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 25 links · China
 
+Shares C++ libraries for CAN, motor control, PID and referee packets that run on Linux, Zephyr or both, plus engineer robot arm control code from 2024 and 2026. Also shares a 2026 mecanum Nav2 simulation and a 237-page localization and navigation handbook. Most material is in Chinese, and these libraries carry ISC, BSD-3-Clause or MIT licenses.
+
 ## Electrical
 
 | Resource | Type | What you get | Team · season · license | More |
@@ -40,7 +42,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [RM2026 league stories thread, with a first story from the C·ONE team captain](https://bbs.robomaster.com/wiki/37978347/1883344) | discussion | Collects personal stories from the 2026 league. In the first, a captain in a second season tells of keeping a team going with no event funding, a skills gap between member generations, no media staff and self-funded first-years. | C ONE (Dalian Minzu University) · 2026 |  |
+| [RM2026 league stories thread, with a first story from the C·ONE team captain](https://bbs.robomaster.com/wiki/37978347/1883344) | discussion | Collects personal stories from the 2026 league. In the first, a second-time captain tells of keeping a team going with no event funding, a skills gap between member generations, no dedicated operations staff and first-years who paid their own travel. | C ONE (Dalian Minzu University) · 2026 |  |
 | [Mistakes from a first RoboMaster season](https://bbs.robomaster.com/article/7825) | article | What went wrong in year one: groups staffed mostly by untrained freshmen, build rules not read closely, an overweight infantry robot, and no dedicated operations lead. Advises new teams to get their own lab and vet recruits over time. | C ONE (Dalian Minzu University) · 2021 |  |
 | [Dalian Minzu University C·ONE RMUC 2022 season plan](https://bbs.robomaster.com/article/8731) | PDF | RMUC 2022 planning document from Dalian Minzu University, as one PDF in Chinese. The team was only one year old and describes its experience as limited. | C ONE (Dalian Minzu University) · 2022 | [English notes](../../notes/pdfs/team-admin/dalian-minzu-university-c-one-2022-rmuc-season-plan.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202112/12/143141dfifz8aa8yzy469a.attach/大连民族大学%20C·ONE战队%20赛季规划.pdf) |
 
@@ -48,8 +50,8 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
+| [C.ONE team Gitee organization with 83 public repositories](https://gitee.com/dlmu-cone) | code | Control and algorithm repos from an RMUL team, mostly C/C++, plus a team profile. Featured: a CubeMX2 and FreeRTOS framework for the DM-MC01 V2.0 board (CMake, GCC), and navigation simulation, referee client and target driver for a 2026 campus contest. | C ONE (Dalian Minzu University) | [TronOneC5 framework (DM-MC01 V2.0)](https://gitee.com/dlmu-cone/tron-one-c5-scaffold) · [Gitee](https://gitee.com/dlmu-cone/irc2026-ros2sim-nav) · [Gitee 2](https://gitee.com/dlmu-cone/irc2026-ref-client) |
 | [C-ONE team introduction (Dalian Minzu University)](https://github.com/RoboMaster-DLMU-CONE/.github) | website | Profile of an undergraduate team that competes in RMUL and had not yet entered RMUC. Lists Liaoning regional results from 2021 to 2024 and the duties of its mechanical, hardware, embedded, algorithm and operations groups. | C ONE (Dalian Minzu University) |  |
-| [C.ONE team Gitee organization with 83 public repositories](https://gitee.com/dlmu-cone) | code | Firmware and algorithm repos from an RMUL team. Includes a CubeMX2 and FreeRTOS framework for the DM-MC01 V2.0 board, an H7 framework, a referee UI designer, CAN and motor libraries, and a campus contest navigation simulation. | C ONE (Dalian Minzu University) | [TronOneC5 framework (DM-MC01 V2.0)](https://gitee.com/dlmu-cone/tron-one-c5-scaffold) · [Gitee](https://gitee.com/dlmu-cone/irc2026-ros2sim-nav) · [Gitee 2](https://gitee.com/dlmu-cone/irc2026-ref-client) |
 
 ## Software tools
 

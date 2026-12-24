@@ -4,7 +4,7 @@
 <!-- section: vision/engineer-vision -->
 <!-- about: Known problems and fixes from the issue threads of NVlabs/FoundationPose. -->
 
-Official NVIDIA code for the CVPR 2024 paper. Estimates and tracks 6D pose from a CAD model or a few reference images, with no fine-tuning. RoboMaster teams have tried it for locating RM2026 energy units.
+Official code for the CVPR 2024 paper. Estimates and tracks 6D pose from a CAD model or a few reference images, with no fine-tuning. Weights, demo data and a Docker image are linked. No. 1 on the BOP model-based novel-object leaderboard as of March 2024.
 
 [Repository](https://github.com/NVlabs/FoundationPose) · Python · license: see repository · last change 2026-04-29
 

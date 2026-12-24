@@ -6,7 +6,7 @@
 
 A one-page introduction to the Solaris RoboMaster team in Nanjing, with links to its website, blog, open-source directory and teaching code. It holds no robot code, CAD or schematics. The team plans to enter RMUL 2027 infantry 1v1 first.
 
-[Repository](https://github.com/SEU-CX-RM-Solaris/SEU-CX-RM-Solaris) · Solaris (Southeast University Chengxian College) · 2027 · license: MIT (code only; images belong to their owners) · last change 2026-11-07
+[Repository](https://github.com/SEU-CX-RM-Solaris/SEU-CX-RM-Solaris) · Solaris (Southeast University Chengxian College) · 2027 · license: not stated · last change 2026-11-07
 
 ## Where things are
 

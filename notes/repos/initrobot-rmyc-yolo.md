@@ -6,7 +6,7 @@
 
 Python code and a setup guide for detecting armor plates with YOLOv8 in the RoboMaster EP video stream, running on an Orange Pi 5 Plus. By GitHub user InitRobot for RMYC. Marked as in development: the guide ends at NPU setup and describes no aiming or firing step.
 
-[Repository](https://github.com/InitRobot/RMYC-yolo) · Python · 2024 · license: AGPL-3.0 · last change 2024-07-18
+[Repository](https://github.com/InitRobot/RMYC-yolo) · Python · 2024 · license: AGPL-3.0 (README says GPLv3) · last change 2024-07-18
 
 ## What you need
 

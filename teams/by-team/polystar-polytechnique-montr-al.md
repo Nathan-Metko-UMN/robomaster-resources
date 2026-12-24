@@ -1,13 +1,14 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # PolySTAR (Polytechnique Montréal)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 11 links · Canada
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 12 links · Canada
 
 ## Embedded and control
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [PolySTAR robot firmware built on Taproot](https://github.com/PolySTAR-mtl/PolySTAR-Taproot) `EN` | code | C++ robot code for the RoboMaster Development Board, based on ARUW's Taproot library. The robot type is chosen at compile time. The readme covers setup on Linux, macOS, Windows and Docker, scons builds, and ST-Link or J-Link debugging. | PolySTAR (Polytechnique Montréal) · GPL-3.0 | [Repo notes](../../notes/repos/polystar-mtl-polystar-taproot.md) · [Taproot wiki](https://gitlab.com/aruw/controls/taproot/-/wikis/home) · [Taproot API documentation](https://aruw.gitlab.io/controls/taproot/) |
+| [PolySTAR Taproot wiki: command-based programming and referee system setup](https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki) `EN` | wiki | Explains command-based programming in Taproot (ARUW's C++ library), walks through a standard robot's control file, documents the feeder classes, and covers referee server and client setup. Intro text is mostly from WPILib, setup from ARUW. | PolySTAR (Polytechnique Montréal) | [Command-based programming overview](https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/Intro-to-CBP_Overview) · [Subsystems](https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/Intro-to-CBP_Subsystems) · [Commands](https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/Intro-to-CBP_Commands) · [Robot control file walkthrough](https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/Code-Examples_Robot-Control) · [Feeder pages index](https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/Feeder) · [Feeder unjam command](https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/FeederMoveUnjamCommand) |
 | [PolySTAR shared Board A firmware for all robots](https://github.com/PolySTAR-mtl/CS-allRobots) | code | One STM32F4 HAL code base (CubeMX and Keil project) for every robot's Board A. Has source files for motors, PID, shooter, radio receiver, referee system, Jetson link and OLED debugging. No readme; archived in 2022. | PolySTAR (Polytechnique Montréal) | [Source folder](https://github.com/PolySTAR-mtl/CS-allRobots/tree/master/Src) |
 
 ## Vision and auto-aim
@@ -30,7 +31,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [PolySTAR (Polytechnique Montreal) LinkedIn page](https://www.linkedin.com/company/polystar-polymtl) | community | French-language page of a student robotics society on the ARC team list. It runs four programs: mentoring, workshops, competition and the StarHACK event. | PolySTAR (Polytechnique Montréal) | login may be needed |
+| [PolySTAR (Polytechnique Montreal) LinkedIn page](https://www.linkedin.com/company/polystar-polymtl) | community | Mostly French page of a student robotics society founded in 2019. Runs four programs: mentoring, workshops, competition and the StarHACK event. Posts cover the Standard, Hero and Sentry it designed for ARC 2026 at Purdue University. | PolySTAR (Polytechnique Montréal) | login may be needed |
 
 ## Videos
 

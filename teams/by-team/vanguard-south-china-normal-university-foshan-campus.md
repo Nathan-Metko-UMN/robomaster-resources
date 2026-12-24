@@ -3,6 +3,8 @@
 
 [Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 35 links · China
 
+Shares a VESC-based sensorless ESC design for friction wheels, Apache-2.0 XRobot/LibXR C++ modules for retracting-head infantry and dual-board sentries, and ROS 2 code for sentry navigation and 2025 auto-aim. The 2026 C firmware for infantry and drone robots states no license, and the dart code is reserved for the team. Documentation is mostly Chinese, with bilingual C++ modules.
+
 ## Mechanical
 
 | Resource | Type | What you get | Team · season · license | More |
@@ -58,7 +60,7 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [Vanguard RM2025 ROS 2 vision workspace with auto-aim and fire control](https://github.com/FLumine87/RM2025_VANGUARD) | code | ROS 2 Humble packages for armor auto-aim, power rune detection, fire control, serial link and Hikvision camera. Branch release/v1.0 is the 2025 season base and release/v2.0 adds a new fire control system. C++17, OpenCV 4.5+. | VANGUARD (South China Normal University, Foshan Campus) · 2025 · MIT (stated in README) | [Repo notes](../../notes/repos/flumine87-rm2025-vanguard.md) |
-| [Dual-head sentry auto-aim based on rm_vision](https://bbs.robomaster.com/article/9636) | code | ROS 2 auto-aim for a two-headed sentry. Two detector nodes, one per camera, feed a selection node that passes the chosen armor plates to one tracker. Includes Hikvision and MindVision camera drivers, serial driver and gimbal URDF. | VANGUARD (South China Normal University, Foshan Campus) · 2024 | [GitHub: Double-headed-Sentinel](https://github.com/jiduowang/Double-headed-Sentinel) |
+| [VANGUARD 2024 dual-head sentry vision code](https://bbs.robomaster.com/article/9636) | code | 2024 RMUC post that links the team's GitHub repository Double-headed-Sentinel, vision code for a two-headed sentry. The post itself gives no documentation, results or license, and the author warns that the code is poorly organized. | VANGUARD (South China Normal University, Foshan Campus) · 2024 | [GitHub: Double-headed-Sentinel](https://github.com/jiduowang/Double-headed-Sentinel) |
 | [Tongji SP25 auto-aim ported to Raspberry Pi 5 with a Hailo-8L accelerator](https://github.com/SCNU-Vanguard/sp25_qdu_pi) | code | Infantry auto-aim based on Tongji University's SP25 code, with a Hikrobot MV-CS016 camera and USB serial to Qingdao University firmware. Works on the bench; on-robot tests remain. Default branch may lag the docs. | VANGUARD (South China Normal University, Foshan Campus) · MIT | [Repo notes](../../notes/repos/scnu-vanguard-sp25-qdu-pi.md) · [Original SP25 vision code (Tongji)](https://github.com/TongjiSuperPower/sp_vision_25) |
 
 ## Autonomy and simulation

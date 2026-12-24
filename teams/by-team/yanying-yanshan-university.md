@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # Yanying (Yanshan University)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 11 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 12 links · China
 
 ## Embedded and control
 
@@ -21,7 +21,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [Yanshan University RoboMaster campus contest notice with rules and schedule](https://notice.ysu.edu.cn/info/2264/23979.htm) | article | Fifth contest to pick new members. Teams of 4-5 design in SolidWorks, build in 12 days with part of the cost refunded, then race a wheeled robot over obstacles and shoot gel balls at vision targets 5 m away. Also a mascot track. | Yanying (Yanshan University) · 2026 | login may be needed |
+| [Yanshan University RoboMaster campus contest notice: format and schedule](https://notice.ysu.edu.cn/info/2264/23979.htm) | article | Fifth contest to pick new members. Teams of 4-5 design in SolidWorks, build in 12 days with part of the cost refunded, then drive over obstacles and shoot gel balls at targets 5 m away. Also a mascot track. Full rule manuals are only in a QQ group. | Yanying (Yanshan University) · 2026 | login may be needed |
 | [Yanshan University RMUC 2021 season plan](https://bbs.robomaster.com/article/7755) | PDF | RM2021 season planning document as a PDF. It is the first plan this team released, posted by a new captain asking for feedback. The post does not summarize the contents. | Yanying (Yanshan University) · 2021 | [English notes](../../notes/pdfs/team-admin/yanshan-university-yanying-yan-eagle-rmuc-2021-season-plan.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202012/07/072925gfl67uuxdufru62r.attach/燕山大学%20燕鹰战队%20规划文档.pdf) |
 | [RMUC 2019 season plan: Yanshan University Yanying team](https://bbs.robomaster.com/article/5113) | PDF | First-round 2019 season plan as a PDF. The team says writing it clarified how to prepare for the season and exposed some long-held wrong assumptions. | Yanying (Yanshan University) · 2019 |  |
 
@@ -30,6 +30,7 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [Yanshan University 2026 training videos: hardware, control, algorithms, mechanical](https://www.bilibili.com/video/BV1E54UzHEX9) | course | Beginner lectures for all four technical groups. The linked one covers resistors, capacitors, inductors, diodes, multimeter use, transistors and MOSFETs. Others cover C and pointers, Keil, interrupts, PWM, vision basics and SolidWorks. | Yanying (Yanshan University) · 2026 |  |
+| [Yanying team 2026 training: electrical control overview](https://www.bilibili.com/video/BV1KY4gzREHY) | video | First lecture of the electrical control group's 2026-season training, 49 minutes, covering general background knowledge for the group. No topic list or slides are given. | Yanying (Yanshan University) · 2026 |  |
 | [Yanshan University algorithm group knowledge base and training path](https://kychen-bit.github.io/ysu-eagle-algorithm-hub/) | wiki | Four-stage path for new members: C++, Ubuntu, CMake and Git; then OpenCV, camera models and PnP; then ROS 2 with vision and navigation tracks; then deployment. Also has a project handbook, blog and resource list. | Yanying (Yanshan University) | [Site source on GitHub](https://github.com/kychen-bit/ysu-eagle-algorithm-hub) · [Learning path](https://kychen-bit.github.io/ysu-eagle-algorithm-hub/learning-path/) · [Knowledge base](https://kychen-bit.github.io/ysu-eagle-algorithm-hub/knowledge/) · [Project handbook](https://kychen-bit.github.io/ysu-eagle-algorithm-hub/projects/) · [Resource list](https://kychen-bit.github.io/ysu-eagle-algorithm-hub/resources/) |
 | [Yanshan University short video course introducing RoboMaster](https://cxcy.ysu.edu.cn/info/1027/2141.htm) | video | University innovation center page from October 2022 with an embedded lesson video and a text outline: who runs the competition, the event families, and the calendar at that time, from October sign-up to nationals in August. | Yanying (Yanshan University) |  |
 

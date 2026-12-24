@@ -3,6 +3,8 @@
 
 [Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 38 links · China
 
+Shares a 2022 wheel-legged balancing infantry control design and CAD, a 2025 friction-wheel dart guide, full 2024 drone CAD, and training videos for 2024 and 2027. Won the 2022 East Regional and took one national first prize and three seconds in 2025. Nearly everything is in Chinese, with some CAD, code and board files limited to non-commercial RoboMaster use.
+
 ## Mechanical
 
 | Resource | Type | What you get | Team · season · license | More |
@@ -41,7 +43,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [PID versus Kalman filter for auto-aim gimbal control](https://bbs.robomaster.com/article/7166) | article | Post on PID and Kalman filtering for auto-aim gimbal control, linked with the team's RM2019 open-source index. Cites a Zhihu article on Kalman filters as background. | WINGS OF DREAM (Harbin Engineering University) · 2019 | [Team's RM2019 open-source index](https://bbs.robomaster.com/article/6398) · [Zhihu](https://zhuanlan.zhihu.com/p/38745950) |
+| [PID versus Kalman filter for auto-aim gimbal control](https://bbs.robomaster.com/article/7166) | article | Unfinished post by the 2019 team captain. PID on a 330 fps camera hit spinning robots well at mid range but cannot lead a target. Kalman prediction ran at 1 kHz on an STM32F405 (FreeRTOS, DSP library). No code or filter equations. | WINGS OF DREAM (Harbin Engineering University) · 2019 | [Team's RM2019 open-source index](https://bbs.robomaster.com/article/6398) · [Zhihu](https://zhuanlan.zhihu.com/p/38745950) |
 | [Radar station perception pipeline with monocular camera and LiDAR (project page)](https://chuan7one.github.io/portfolio/radar-station/) `EN` | article | Short write-up with no code or files linked. Three-stage target detection on camera images, ray-based matching to LiDAR measurements, then tracks that give each robot's class and estimated position. | WINGS OF DREAM (Harbin Engineering University) |  |
 
 ## Team administration

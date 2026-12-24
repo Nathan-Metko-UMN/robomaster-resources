@@ -537,14 +537,14 @@
  },
  {
   "id": "d59d9077",
-  "title": "2027 practice power rune firmware: main controller and blade light boards",
+  "title": "2027 practice power rune firmware: main controller board",
   "url": "https://gitee.com/cod_-hardware/rm27-main-controller-unit",
   "cat": "mechanical/field-props",
   "also": [
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Firmware for a practice rune. The main board drives an M3508, reads a DT7 remote and runs small and large rune logic. Five STM32F103RC blade boards drive WS2812 LEDs and sense 10 target rings. CAN protocol documented; no PCB files.",
+  "desc": "Main board firmware in C. Drives an M3508, reads a DT7 remote and runs small and large rune logic with three difficulty levels. Talks over CAN to five blade boards that handle lights and 10-ring hit sensing; the protocol is documented.",
   "team": "COD (University of Science and Technology Liaoning)",
   "season": 2027,
   "lang": "zh",
@@ -585,7 +585,7 @@
    "parts/projectiles"
   ],
   "kind": "cad",
-  "desc": "STEP and SolidWorks part files for a tool that collects small projectiles from the floor. Printed parts have clearance built in and press together. Split side guards stop balls rolling out; wheels can be wrapped with thin material for grip.",
+  "desc": "STEP and SLDPRT files for a tool that collects small projectiles from the floor, saved as solid bodies. Printed parts have clearance built in and fit together. Split guards stop balls rolling out; wheels can be wrapped with thin material for grip.",
   "team": "Team Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
   "season": 2026,
   "lang": "zh",
@@ -743,6 +743,17 @@
     "url": "https://bbs-web-static.robomaster.com/bbs-prod/c0261319700746cf880d8422acc2e517/stc8%E7%A8%8B%E5%BA%8F.zip"
    }
   ]
+ },
+ {
+  "id": "c6900f9a",
+  "title": "Building a low-budget practice field in under a week",
+  "url": "https://www.bilibili.com/video/BV1DY1RzMEdP",
+  "cat": "mechanical/field-props",
+  "kind": "video",
+  "desc": "2 min video of students assembling a test field for the new season from loose parts. With little money, they designed, bought and put it together themselves. No drawings are linked.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "老大 我们这样搭场地真的行吗"
  },
  {
   "id": "156c5a21",
@@ -949,7 +960,7 @@
    "electrical/debug-tools"
   ],
   "kind": "hardware",
-  "desc": "EasyEDA version of a Bilibili maker's handheld armor plate that reacts to hits. The original was Altium only, so this copy can be ordered directly from JLCPCB. The original author's files are on Baidu Pan.",
+  "desc": "EasyEDA version of a Bilibili maker's handheld armor plate with hit feedback. The original was Altium only; this copy lets you order boards directly. The page has no 3D model or attachments, but links the original files on Baidu Pan.",
   "lang": "zh",
   "license": "Public Domain",
   "orig": "RoboMaster机甲大师 手持装甲板 击打反馈",
@@ -1051,7 +1062,7 @@
    "electrical/sensors"
   ],
   "kind": "hardware",
-  "desc": "Practice plate that fits old official shells. An STM32F103C8T6 reads four pressure sensors via HX710B ADCs, tells small from large projectile hits, and tracks HP, DPS and kill time over CAN. PCB files and firmware for plate and HUD board.",
+  "desc": "Practice plate that fits old official shells. An STM32F103C8T6 reads four pressure sensors via HX710B ADCs, tells small from large projectile hits, and tracks HP, DPS and kill time over CAN. PCB project and firmware; plate IDs are set by hand in code.",
   "team": "COD (University of Science and Technology Liaoning)",
   "season": 2026,
   "lang": "zh",
@@ -1123,7 +1134,7 @@
   "url": "https://bbs.robomaster.com/article/7357",
   "cat": "mechanical/field-props",
   "kind": "article",
-  "desc": "Five-step photo guide: print the plate with the light bar area cut out, fit red and blue 12 V strips (12 LEDs), and use the cover of a ceiling lamp as the diffuser. Costs under 150 RMB. For looks only, with no hit sensing.",
+  "desc": "Five-step photo guide: print two plates with the light bar area cut out, fold in red and blue 12 V strips (12 LEDs per plate), take the cover off a ceiling lamp and trim the edges. Costs under 150 RMB, about 100 of it printing. No hit sensing.",
   "team": "SKY Team (Hefei University of Technology)",
   "season": 2020,
   "lang": "zh",
@@ -1275,7 +1286,7 @@
   "url": "https://bbs.robomaster.com/article/9266",
   "cat": "mechanical/field-props",
   "kind": "cad",
-  "desc": "STEP version of a practice outpost model, re-uploaded because many readers could not open the author's earlier files in their CAD version.",
+  "desc": "STEP version of the author's earlier outpost model, shared on Baidu Netdisk. Reposted because software version problems kept readers from opening the first drawings. The post has no pictures, dimensions or build notes.",
   "team": "NewMaker (Taiyuan University of Science and Technology)",
   "season": 2023,
   "lang": "zh",
@@ -1466,7 +1477,6 @@
   "team": "Wandering (Hefei University of Technology, Xuancheng)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.8.3 技术方案设计（道具研发）",
   "files": [
    {
@@ -1492,7 +1502,7 @@
    "electrical/power"
   ],
   "kind": "article",
-  "desc": "Upgrade notes for a team-built practice power rune: new controller module, redrawn main LED panel, and hit detection with pressure-sensitive resistors. Also covers a step-down power module.",
+  "desc": "Write-up of a team-built practice power rune: WS2812B main panel, pressure-sensitive resistors for ring detection, an F103C8T6 per blade, a 3508 motor and CAN between boards. Also covers a step-down power module. No files attached.",
   "team": "Storm (University of Emergency Management)",
   "season": 2026,
   "lang": "zh",
@@ -1604,6 +1614,7 @@
   "team": "RobotPilots (Shenzhen University)",
   "season": 2023,
   "lang": "zh",
+  "license": "non-commercial, exchange only",
   "orig": "【RM2023-可环数检测能量机关开源】深圳大学-RobotPilots战队",
   "files": [
    {
@@ -1640,6 +1651,17 @@
     "url": "https://makerworld.com/en/models/769077"
    }
   ]
+ },
+ {
+  "id": "6da093cc",
+  "title": "Projectile pickup tool prototype",
+  "url": "https://www.bilibili.com/video/BV1y6rzBXEGr",
+  "cat": "mechanical/field-props",
+  "kind": "video",
+  "desc": "34-second demo of a tool the Combat team made for collecting fired projectiles from the floor. The team calls it a prototype with room to improve. No CAD is linked.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "【Combat小制作】“弹丸回家”"
  },
  {
   "id": "4d8224f7",
@@ -1778,7 +1800,7 @@
   "url": "https://bbs.robomaster.com/article/8843",
   "cat": "mechanical/field-props",
   "kind": "cad",
-  "desc": "Homemade outpost design shared as one 18.7 MB RAR file. The author says the explanation is inside the archive, so the post itself has almost no text.",
+  "desc": "Outpost mechanical structure design shared as one RAR file. The author says the explanation is inside the archive because of the post size limit; the post itself has no pictures and almost no text.",
   "season": 2022,
   "lang": "zh",
   "orig": "【RM2022-前哨站机械结构设计开源】",
@@ -1813,7 +1835,7 @@
   "url": "https://bbs.robomaster.com/article/54087",
   "cat": "mechanical/field-props",
   "kind": "cad",
-  "desc": "Drawings for a practice small resource island sized to the RM2024 rules. CNC-cut wood panels on aluminum tube with rivet nuts, about 400 RMB. One person can take it down or rebuild it in under an hour, and it packs into a flight case.",
+  "desc": "Files for a small resource island sized to the RM2024 rules. CNC-cut wood panels on aluminum tube with rivet nuts, cost about 400 (currency not stated). One person can take it down or rebuild it in under an hour, and it packs into a flight case.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "season": 2024,
   "lang": "zh",
@@ -1839,7 +1861,6 @@
   "team": "Helios (Southwest Jiaotong University)",
   "season": 2025,
   "lang": "zh",
-  "license": "GPL-3.0",
   "orig": "【RM2025-手持装甲板场地道具开源】西南交通大学Helios战队",
   "files": [
    {
@@ -1895,29 +1916,6 @@
   ]
  },
  {
-  "id": "8412f0cd",
-  "title": "RMUC 2025 exchange station URDF models",
-  "url": "https://github.com/ShihanTang2005/exchange_station_whole4_description",
-  "cat": "mechanical/field-props",
-  "also": [
-   "autonomy/simulation"
-  ],
-  "kind": "cad",
-  "desc": "ROS description packages for the RMUC exchange station, the field prop engineer robots deliver ore to. Each has URDF, meshes, config and launch files. Three versions from March 2025 sit in separate repos; none has a README.",
-  "season": 2025,
-  "lang": "en",
-  "files": [
-   {
-    "name": "First version",
-    "url": "https://github.com/ShihanTang2005/exchange_station_whole_description"
-   },
-   {
-    "name": "Second version",
-    "url": "https://github.com/ShihanTang2005/exchange_station_whole2_description"
-   }
-  ]
- },
- {
   "id": "83ace84b",
   "title": "RMUC 2026 field tabletop model, multicolor print",
   "url": "https://makerworld.com/en/models/1988595",
@@ -1930,6 +1928,29 @@
   "season": 2026,
   "lang": "zh",
   "orig": "RMUC2026场地沙盘(细节优化+AMS多色)"
+ },
+ {
+  "id": "8412f0cd",
+  "title": "RMUC exchange station URDF model (March 2025)",
+  "url": "https://github.com/ShihanTang2005/exchange_station_whole4_description",
+  "cat": "mechanical/field-props",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "cad",
+  "desc": "ROS description package for the RMUC exchange station, the field prop engineer robots deliver ore to. Contains URDF, meshes, config and launch files. Created in March 2025; no README.",
+  "season": 2025,
+  "lang": "en",
+  "files": [
+   {
+    "name": "First version",
+    "url": "https://github.com/ShihanTang2005/exchange_station_whole_description"
+   },
+   {
+    "name": "Second version",
+    "url": "https://github.com/ShihanTang2005/exchange_station_whole2_description"
+   }
+  ]
  },
  {
   "id": "e9d400e7",

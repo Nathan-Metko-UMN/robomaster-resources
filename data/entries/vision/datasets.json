@@ -407,7 +407,7 @@
    "vision/engineer-vision"
   ],
   "kind": "code",
-  "desc": "Renders up to about 1,000 armor images per run with random HDR lighting and distractors, and writes four-corner, BOP and COCO labels. The authors warn that the energy unit script is unverified and its 6D pose training failed.",
+  "desc": "Renders up to about 1,000 armor images per run with random HDR lighting and distractors; writes four-corner, BOP and COCO labels. The armor .blend models it needs are not in the repo root. Energy unit script is unverified and its 6D pose training failed.",
   "team": "IRobot (Xidian University)",
   "season": 2026,
   "lang": "zh",
@@ -562,7 +562,7 @@
   "url": "https://github.com/alectimison-maker/LabelMaster-for-Yuelu",
   "cat": "vision/datasets",
   "kind": "tool",
-  "desc": "Linux labeling app that finds armor boxes and classes with bundled models, then lets you drag corners. Saves 9- or 13-point labels. A rune mode pre-labels blades still to be hit with four corners plus the R mark as LabelMe JSON.",
+  "desc": "Linux app that finds armor boxes and classes with bundled models, then lets you drag corners. Saves four-corner txt labels with 9 or 13 values per line. Rune mode pre-labels blades still to be hit (four corners plus R mark) as LabelMe JSON.",
   "team": "YueLu (Hunan University)",
   "season": 2026,
   "lang": "zh",
@@ -580,7 +580,7 @@
   "url": "https://github.com/zyitom/label",
   "cat": "vision/datasets",
   "kind": "tool",
-  "desc": "Qt and OpenCV tool for four-point armor labels, plus power rune and engineer ore modes. Auto-labels with a model, then corrects class and color with classical vision. Includes a Chinese labeling standard with good and bad examples.",
+  "desc": "Modified LabelMaster 1.3.6 (Qt, OpenCV) for armor, power rune and engineer ore labels. Adds a larger canvas, undo, model choice and classical vision to correct class and color. The author labeled 600 images in an hour. Includes a labeling standard.",
   "season": 2024,
   "lang": "zh",
   "license": "MIT",
@@ -648,7 +648,7 @@
    "vision/deployment"
   ],
   "kind": "tool",
-  "desc": "Python GUI that speeds up labeling with SAM 2, SAM 3 and YOLO pose models. Version 3.0.0 adds one-click YOLO training with live metrics and resume. General tool; base of bit-auto-label from Beijing Institute of Technology.",
+  "desc": "Python GUI that speeds up box, polygon, rotated-box and keypoint labeling with SAM 2, SAM 3 and YOLO models. Version 3.0.0 adds one-click YOLO training with live metrics and resume. General tool; base of bit-auto-label from Beijing Institute of Technology.",
   "lang": "both",
   "license": "GPL-3.0"
  },
@@ -689,7 +689,7 @@
    "vision/armor-detection"
   ],
   "kind": "tool",
-  "desc": "Qt5 and OpenCV desktop app for marking armor plate corners, light color and sticker. A bundled model pre-labels images. Saves normalized 4-point TXT labels in 36 classes. Mostly English buttons; Windows and Linux builds. Last updated 2021.",
+  "desc": "Qt5 and OpenCV app for marking the four light-bar end points of armor plates, light color and sticker. A bundled model pre-labels one image or the whole folder. Saves normalized 4-point TXT labels in 36 classes. English buttons; last updated 2021.",
   "team": "Jiaoloong (Shanghai Jiao Tong University)",
   "season": 2021,
   "lang": "zh",
@@ -760,7 +760,7 @@
  },
  {
   "id": "af10783d",
-  "title": "Neurons perception dataset: loader, viewer and paper for CASIA robot detection data",
+  "title": "Neurons Dataset API: loader and viewer for CASIA robot detection data",
   "url": "https://github.com/DRL-CASIA/NeuronsDataset",
   "cat": "vision/datasets",
   "also": [
@@ -768,7 +768,7 @@
    "autonomy/ai-challenge"
   ],
   "kind": "tool",
-  "desc": "Python/PyTorch loader for sentry-view (MVM3D) and onboard (ABCP) detection data, with small samples. The 2022 paper adds baselines and monocular depth; the README lists depth data as in progress.",
+  "desc": "Python/PyTorch package that loads and visualizes the team's open datasets: sentry-view detection (MVM3D) and vehicle-mounted detection (ABCP). Small samples included. Depth data is listed as in progress. Tested on Ubuntu and Mac with torch 1.7.1.",
   "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
   "season": 2022,
   "lang": "en",
@@ -825,7 +825,7 @@
    "vision/energy-rune"
   ],
   "kind": "dataset",
-  "desc": "Readme describes 1,664 labeled frames of the red rune in dim light (1,223 train, 441 val), each target outlined by 8 points, plus 20 tuning runs.",
+  "desc": "Readme describes 1,664 labeled frames, mostly the red rune in dim light (1,223 train, 441 val), with each target outlined by 8 points, plus 20 tuning runs. Mask mAP50 reaches 0.995 on the validation set, but there is no separate test set.",
   "lang": "zh",
   "orig": "RoboMaster 能量机关分割识别"
  },
@@ -1077,14 +1077,14 @@
  },
  {
   "id": "b21d3066",
-  "title": "RMUC 2025 East regional radar station footage in ten or more parts",
+  "title": "RMUC 2025 East regional radar station footage, part 1 of at least 10",
   "url": "https://www.bilibili.com/video/BV1PtTjz9ER6",
   "cat": "vision/datasets",
   "also": [
    "vision/radar"
   ],
   "kind": "video",
-  "desc": "Part 1 of an unlabeled radar-view recording from the 2025 East regional, listed as 255 minutes in total at 1920x1080 and 60 fps. Parts 2 to 10 are on the same channel. The uploader does not allow reposting.",
+  "desc": "Part 1 of an unlabeled radar-view recording from the 2025 East regional, listed as 255 minutes in total at 1920x1080 and 60 fps. Parts 2 to 10 are on the same channel. Reposting needs the uploader's permission.",
   "team": "Alliance (Nanjing University of Science and Technology)",
   "season": 2025,
   "lang": "zh",
@@ -1133,7 +1133,7 @@
    "vision/energy-rune"
   ],
   "kind": "dataset",
-  "desc": "163 images, 1.29 GB; the dataset name points to Blender renders. Labels give a box and three keypoints for rune targets that are inactive, being aimed at or already hit, plus a box for the center R.",
+  "desc": "163 image files, 1.29 GB, some of them in a folder named UV. Labels give a box and three keypoints for rune targets that are inactive, being aimed at or already hit, plus a box for the center R. The card names the set rune_blender_hkust.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "season": 2025,
   "lang": "zh",
@@ -1249,14 +1249,14 @@
  },
  {
   "id": "26478c11",
-  "title": "Robot and armor detection dataset (19,883 images) with YOLOv3 pruning code",
+  "title": "Robot and armor detection dataset from CASIA (19,883 images)",
   "url": "https://github.com/DRL-CASIA/Detection-Datasets-for-ABCP",
   "cat": "vision/datasets",
   "also": [
    "vision/deployment"
   ],
   "kind": "dataset",
-  "desc": "19,883 images from robot-mounted cameras, labeled red or blue robot, red or blue armor, and dead robot. Also a Gazebo sim-to-real robot set. The linked ABCP repo has YOLOv3 pruning code and compressed weights.",
+  "desc": "19,883 images from robot-mounted cameras, labeled red or blue robot, red or blue armor, and dead robot. Also a one-class robot set for sim-to-real tests: 7,200 Gazebo and 3,019 real images. Labels for YOLOv3 on Darknet; data on Baidu and OneDrive.",
   "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
   "lang": "en",
   "orig": "Detection Datasets for ABCP",
@@ -1362,7 +1362,7 @@
  },
  {
   "id": "24ce0b61",
-  "title": "Synthetic power rune dataset made with Blender",
+  "title": "Synthetic RM2025 power rune dataset and report, made with Blender",
   "url": "https://bbs.robomaster.com/article/714430",
   "cat": "vision/datasets",
   "also": [
@@ -1437,7 +1437,7 @@
   "url": "https://github.com/Damon2019/RM-DATASET",
   "cat": "vision/datasets",
   "kind": "dataset",
-  "desc": "57,111 images at 416x416: 25,795 from DJI ROCO, 31,316 from match video, venues, the web and a lab field. Labels cover cars, sentries and armor by color. Includes a Windows rotated-box labeling tool with a guide.",
+  "desc": "57,111 images at 416x416: 25,795 from DJI ROCO, 31,316 from match video, venues, the web and a lab field. Labels cover cars, sentries and armor by color. Baidu Netdisk download. Includes a LabelImg-based rotated-box tool that saves JSON.",
   "season": 2020,
   "lang": "zh",
   "orig": "YNU-RMOD(RoboMaster Object Detection) Dataset",
@@ -1467,9 +1467,9 @@
   "url": "https://bbs.robomaster.com/article/1449988",
   "cat": "vision/datasets",
   "kind": "tool",
-  "desc": "Qt app that reads and writes YOLO .txt labels directly, with no import or export step. Pre-labels images with your own ONNX model on CPU, OpenCL or OpenVINO. Also splits datasets and extracts video frames. Runs on Windows, macOS and Linux.",
+  "desc": "App for Windows, macOS and Linux that reads and writes YOLO .txt labels directly, with no import or export step. Handles detection boxes and pose keypoints. Pre-labels one image or a batch with your own ONNX model on CPU, OpenCL, OpenVINO or CUDA.",
   "lang": "zh",
-  "license": "MIT",
+  "license": "CC BY-NC 4.0",
   "access": "Menus are in Chinese.",
   "orig": "YOLO数据集自动标注工具",
   "files": [
@@ -2069,7 +2069,7 @@
   ],
   "kind": "code",
   "desc": "AutoLabel proposes boxes from a neural network, object tracking or background subtraction, adds augmentation and exports formats such as COCO. Also has RealSense D435 depth code to align an engineer robot with the resource island.",
-  "team": "University of Electronic Science and Technology of China",
+  "team": "UESTC RoboMaster (University of Electronic Science and Technology of China)",
   "season": 2020,
   "lang": "zh",
   "minor": true,

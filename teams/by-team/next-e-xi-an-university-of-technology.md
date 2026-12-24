@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # NEXT E (Xi'an University of Technology)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 12 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 13 links · China
 
 ## Embedded and control
 
@@ -35,8 +35,9 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [NEXT-E vision group training plan for the 2025 season](https://www.cnblogs.com/ziyulab/p/18428150) | article | One-page schedule with dates and homework: Ubuntu and CMake setup, a month of C++, then a month of OpenCV ending in a project. ROS 2 and core vision algorithms are left for winter. A sister post is the summer self-study guide. | NEXT E (Xi'an University of Technology) · 2025 | [File](https://www.cnblogs.com/ziyulab/p/18323951) |
+| [NEXT-E vision group training plan for the 2025 season](https://www.cnblogs.com/ziyulab/p/18428150) | article | One-page schedule with homework for 27 September to 1 December: Ubuntu and CMake setup by livestream, a month of C++, then a month of OpenCV ending in a detection and positioning project. ROS 2 and core vision algorithms are tentative, for winter break. | NEXT E (Xi'an University of Technology) · 2025 | [File](https://www.cnblogs.com/ziyulab/p/18323951) |
 | [Xi'an University of Technology NEXT E: RMUC 2024 season plan](https://bbs.robomaster.com/article/9573) | PDF | The team's season planning document for RMUC 2024, released as a single PDF. | NEXT E (Xi'an University of Technology) · 2024 | [English notes](../../notes/pdfs/team-admin/xi-an-university-of-technology-next-e-rmuc-2024-season-plan.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202312/11/173157ogjvazjdy1zubjqz.attach/西安理工大学NEXT%20E规划文档.pdf) |
+| [NEXT-E (Xi'an Univ. of Technology) 2023 online recruiting session, 86 min](https://www.bilibili.com/video/BV1YD4y1k7wo) | video | Recording of the team's online information session for 2023 season recruiting, posted October 2022. Also links the team's 1:26 promo video for 2024 season recruiting. | NEXT E (Xi'an University of Technology) · 2023 | [2024 recruiting promo](https://www.bilibili.com/video/BV1f14y1r7bx) |
 
 ## Software tools
 

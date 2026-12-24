@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # Season plans: small or older items
 
-[Home](../README.md) › [Team administration](README.md) › [Season plans](season-plans.md) · 241 links
+[Home](../README.md) › [Team administration](README.md) › [Season plans](season-plans.md) · 242 links
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
@@ -246,3 +246,4 @@
 | [Nanjing University 2018 RMUC season plan](https://bbs.robomaster.com/article/4036) | PDF | Season plan PDF for RMUC 2018 from Nanjing University. The post does not describe what the plan covers. | Nanjing University · 2018 | [English notes](../notes/pdfs/team-admin/nanjing-university-dva-2018-rmuc-season-plan.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201801/22/112514sti0xjtyycljy4ru.attach/南京大学DVa赛季规划.pdf) |
 | [SuperPower 2018 RMUC season plan](https://bbs.robomaster.com/article/4046) | PDF | Season plan PDF for RMUC 2018 from the Tongji RoboMaster club, revised after suggestions from the organizers. | SuperPower (Tongji University) · 2018 | [English notes](../notes/pdfs/team-admin/tongji-university-super-power-team-rmuc-2018-season-plan.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201801/23/125644zjy52ttpphtqq25f.attach/同济大学Robomaster俱乐部赛季规划.pdf) |
 | [WMJ 2018 RMUC season plan](https://bbs.robomaster.com/article/4004) | PDF | Season plan PDF for RMUC 2018, shared after the team revised it from review feedback. The team says it was its first season plan. | WMJ (Northwestern Polytechnical University) · 2018 | [English notes](../notes/pdfs/team-admin/northwestern-polytechnical-university-wmj-team-rmuc-2018-season-plan-v.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201801/19/124228kt0gz7uyffrfg9uy.attach/西北工业大学%20WMJ赛季规划.pdf) |
+| [RM-CV: beginner notes on C++ and OpenCV for vision members](https://github.com/kLiHz/RM-CV) | article | Short notes for new RoboMaster vision programmers: color spaces, the OpenCV Mat class, C macros, multi-file C++ projects, lambdas and UML class diagrams. Also has a partly filled 2021 vision group season plan with a training outline. |  | [Tutorial index](https://github.com/kLiHz/RM-CV/blob/main/tutorials/readme.md) · [2021 vision group season plan](https://github.com/kLiHz/RM-CV/blob/main/RM-CV-2021.md) · [GitHub](https://github.com/tsagaanbar/Newly-Programmer-ABC) |

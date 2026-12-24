@@ -6,7 +6,7 @@
 
 Python and OpenCV program by Illini RoboMaster that finds a glowing red dart head in an industrial camera image, draws its flight path and records video. It works in 2D pixel coordinates; the README describes no 3D position, landing prediction or link to a dart launcher.
 
-[Repository](https://github.com/illini-robomaster/dart_2025_trajectory) · Python · Illini RoboMaster (University of Illinois Urbana-Champaign) · license: not stated · last change 2026-01-23
+[Repository](https://github.com/illini-robomaster/dart_2025_trajectory) · Python · Illini RoboMaster (University of Illinois Urbana-Champaign) · license: MIT · last change 2026-01-23
 
 ## What you need
 

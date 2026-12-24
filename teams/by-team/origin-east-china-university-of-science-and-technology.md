@@ -1,7 +1,9 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # Origin (East China University of Science and Technology)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 26 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 27 links · China
+
+The team shares sentry firmware from 2025 and 2026, navigation code, LiDAR map tools and a posture-decision simulator. It also shares 2025 auto-aim code, an auto-aim benchmark, and 2026 CAD for a dart launcher and a wheel-legged hero. It placed third at the RMUC 2026 finals; material is in Chinese, mostly with no stated license.
 
 ## Mechanical
 
@@ -43,7 +45,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [Douququ: RMUC 2026 win odds and bracket forecast site](https://bbs.robomaster.com/article/1884022) | tool | Estimates match odds, regional advancement and title chances from Elo, TrueSkill2 and Monte Carlo runs. Team pages, a zoomable bracket, live and simulated modes. Site is in Chinese; the source uses Next.js and FastAPI. | Origin (East China University of Science and Technology) · 2026 | [Live site](https://rm.ecustcic.com/) · [GitHub source](https://github.com/superg258/douququ) |
+| [Douququ: RMUC 2026 win odds and bracket forecast site](https://bbs.robomaster.com/article/1884022) | tool | Estimates match odds, regional advancement and title chances from Elo, TrueSkill2 and Monte Carlo runs. Has team pages, a schedule canvas, and live and simulated modes; it falls back to simulation when the live source is down. For reference only. | Origin (East China University of Science and Technology) · 2026 · CC BY-NC-SA 4.0 (post) | [Live site](https://rm.ecustcic.com/) · [GitHub source](https://github.com/superg258/douququ) |
 
 ## Team administration
 
@@ -71,7 +73,8 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [ECUST low-profile serial-leg infantry passing under the tunnel](https://www.bilibili.com/video/BV1CSG26BENT/) | video | Official clip of a serial-leg infantry from East China University of Science and Technology that lowers its body to pass through the field tunnel. | Origin (East China University of Science and Technology) · 2026 |  |
+| [ECUST low-profile serial-leg infantry passing under the tunnel](https://www.bilibili.com/video/BV1CSG26BENT/) | video | Official 48-second clip of a serial-leg infantry from East China University of Science and Technology that passes through the field tunnel in a low posture. | Origin (East China University of Science and Technology) · 2026 |  |
+| [Origin team's serial-leg infantry robot: 2026 nationals video edit](https://www.bilibili.com/video/BV1xRbY61Eyc) | video | 2.5-minute edit using official footage. Tags identify a serial-leg infantry robot and the national competition. Showcase only; no design files are linked. | Origin (East China University of Science and Technology) · 2026 |  |
 
 ## Software tools
 

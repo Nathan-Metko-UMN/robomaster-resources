@@ -1,14 +1,14 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # IceBreaker (Guangzhou Maritime University)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 8 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 9 links · China
 
 ## Mechanical
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [RM2024 hero robot technical report with two-stage friction wheel tests](https://bbs.robomaster.com/article/28660) | PDF | PDF report on a young team's first bottom-fed hero. The shooter uses two friction wheel stages and three bearings to position the ball. Includes test data on first-stage wheel spacing, 3508 motor speed and pitch angle. | IceBreaker (Guangzhou Maritime University) · 2024 | [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bbs-prod/d6140a9204f84a9ba05da92deb936bb5/%E5%B9%BF%E5%B7%9E%E8%88%AA%E6%B5%B7%E5%AD%A6%E9%99%A2%20ICBK%E7%A0%B4%E5%86%B0%E8%88%B9%E6%88%98%E9%98%9F%20%E8%8B%B1%E9%9B%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88.pdf) |
-| [UV projectile charger board with PT4115 driver](https://bbs.robomaster.com/wiki/4580/9543) | electronics | Constant-current UV light board for charging fluorescent 17 mm projectiles, under 6 RMB per set. Takes 5 to 30 V. Needs a finned heatsink. No enable switch, dimming or reverse-polarity protection. | IceBreaker (Guangzhou Maritime University) · 2023 | [GitHub repository](https://github.com/darin86/RoboMaster_ICBK_UV_Light) · [GitHub](https://github.com/on99darlin/RoboMaster_ICBK_UV_Light) |
+| [UV projectile charger board with PT4115 driver](https://bbs.robomaster.com/wiki/4580/9543) | electronics | Constant-current UV light board for charging fluorescent projectiles, under 6 RMB per set. Takes 5 to 30 V and connects directly to the shooter's power board. Big capacitors resist motor back-EMF. No enable switch, dimming or reverse-polarity protection. | IceBreaker (Guangzhou Maritime University) · 2023 | [GitHub repository](https://github.com/darin86/RoboMaster_ICBK_UV_Light) · [GitHub](https://github.com/on99darlin/RoboMaster_ICBK_UV_Light) |
 
 ## Embedded and control
 
@@ -40,3 +40,4 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [ICBK Space: team web app for assets, expenses and tasks](https://bbs.robomaster.com/article/2299182) | code | Web app for equipment and filament records with QR labels, expense claims, task tracking and a read-only RoboMaster article library. React 18 and NestJS 11 on Feishu (Lark) Miaoda, an app platform; docs list what to replace to self-host. | IceBreaker (Guangzhou Maritime University) · 2027 | [Source code (Gitee)](https://gitee.com/tomato073/icbk-space) · [Deployment guide](https://gitee.com/tomato073/icbk-space/blob/main/docs/DEPLOY.md) · [Design notes](https://gitee.com/tomato073/icbk-space/blob/main/docs/DESIGN.md) · [Member guide](https://gitee.com/tomato073/icbk-space/blob/main/docs/icbk-space-member-guide.md) · [Article library integration notes](https://gitee.com/tomato073/icbk-space/blob/main/docs/rm-wenku-integration-handoff.md) |
+| [ICBK Team Space: a Feishu-based team management website](https://www.bilibili.com/video/BV1aTkdzPEYx) | video | Project manager demos an internal site that ties Feishu-based team systems together, starting from a 3D-printing filament tracker. Built in under 20 hours after earlier project and expense tools went unused. | IceBreaker (Guangzhou Maritime University) · 2027 |  |

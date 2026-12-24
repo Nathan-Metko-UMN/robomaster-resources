@@ -19,7 +19,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [Learning a robot's pose from its LED states: papers, code and S1 datasets](https://arxiv.org/abs/2407.10661) `EN` | paper | Two S1 robots drive at random, toggle their LEDs and film each other. Guessing the LED states teaches a network to locate the other robot with few or no pose labels. The code repo links the datasets. | IDSIA (USI-SUPSI, Lugano) · 2024 | [Code](https://github.com/idsia-robotics/ssl-pretext-multi-led) · [Heading estimation paper](https://arxiv.org/abs/2410.04536) · [Label-free pose paper (2025)](https://arxiv.org/abs/2509.10405) · [Training dataset](https://drive.switch.ch/index.php/s/Ck05KNJcblCUaXd) · [Validation dataset](https://drive.switch.ch/index.php/s/i7fUIk1mhIIHpbs) · [Testing dataset](https://drive.switch.ch/index.php/s/wSUQrmhJZWoJC4F) |
+| [Learning a robot's pose in camera images from its LED states (IROS 2024)](https://arxiv.org/abs/2407.10661) `EN` | paper | Two wheeled robots drive at random, toggle their LEDs and share the states by radio. Predicting LED states teaches a network to find the other robot in the image; a few pose labels then improve 6D pose estimates. IROS 2024. | IDSIA (USI-SUPSI, Lugano) · 2024 | [Code](https://github.com/idsia-robotics/ssl-pretext-multi-led) · [Heading estimation paper](https://arxiv.org/abs/2410.04536) · [Label-free pose paper (2025)](https://arxiv.org/abs/2509.10405) · [Training dataset](https://drive.switch.ch/index.php/s/Ck05KNJcblCUaXd) · [Validation dataset](https://drive.switch.ch/index.php/s/i7fUIk1mhIIHpbs) · [Testing dataset](https://drive.switch.ch/index.php/s/wSUQrmhJZWoJC4F) |
 
 ## RoboMaster S1 and EP
 

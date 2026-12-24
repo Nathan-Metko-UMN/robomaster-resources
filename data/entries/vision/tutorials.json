@@ -563,7 +563,7 @@
    "team-admin/training"
   ],
   "kind": "course",
-  "desc": "Exercise for new members: complete a C++ ROS 2 Foxy node that finds the red light bars on an armor plate with OpenCV. README gives hints and a pass mark (90% of frames detected). The autograder runs on Purdue's own server.",
+  "desc": "Exercise for new members: complete a C++ ROS 2 Foxy node that finds the red light bars on an armor plate with OpenCV. README gives hints and a pass mark (90% of frames detected, loss under 3). The autograder runs on Purdue's own server.",
   "team": "BoilerBots (Purdue University)",
   "lang": "en",
   "orig": "Algorithm Onboarding Project: Armor Detection"
@@ -635,7 +635,7 @@
    "vision/auto-aim"
   ],
   "kind": "article",
-  "desc": "Written Q&A from an official February 2019 livestream. Walks through HSV color split, light-bar pairing and gimbal offset control, then camera and compute choices. The speaker's team ran 640x480 at 60 FPS. Hardware advice is dated.",
+  "desc": "Q&A from an official livestream, posted February 2019. Walks through HSV color split, light-bar pairing and gimbal offset control, plus camera and compute choices. The speaker's team ran 640x480 at 60 FPS, about 20 ms per frame. Hardware advice is dated.",
   "season": 2019,
   "lang": "zh",
   "orig": "RM圆桌005 | 抢人头要靠自瞄"
@@ -684,14 +684,14 @@
  },
  {
   "id": "276b9cf7",
-  "title": "Auto-aim training notes, from detection to the ROS2 node pipeline",
+  "title": "Auto-aim training notes by stage, from detection to nodes (RM-ITL)",
   "url": "https://github.com/RM-ITL/aim-training-system",
   "cat": "vision/tutorials",
   "also": [
    "team-admin/training"
   ],
   "kind": "course",
-  "desc": "Study notes in a set reading order: project overview, detection, corner points, PnP solving, target tracking, planner and shooter, hardware I/O, then the ROS2 node pipeline and the auto-aim parameter file. One folder per stage.",
+  "desc": "Study notes in a set reading order, one folder per stage: project overview, detection, points, PnP solving, target tracking, planner and shooter, hardware I/O, then nodes. The README itself only shows this order.",
   "team": "ITL (Civil Aviation University of China)",
   "season": 2026,
   "lang": "zh",
@@ -732,14 +732,14 @@
  },
  {
   "id": "2e802309",
-  "title": "Beginner armor tracking exercises: Kalman filter and ROS 2 pipeline",
+  "title": "Beginner armor tracking exercise: Kalman filter smoothing in Python (CQJTU 2026)",
   "url": "https://github.com/sail1106/CQJTU_RM2026_phase_4",
   "cat": "vision/tutorials",
   "also": [
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "Two staged exercises. Phase 4 smooths armor-plate centers with a 4-state OpenCV Kalman filter on a sample detections.csv and plots the result. Phase 5 links YOLOv8n detection and tracking in ROS 2 Humble and needs a trained best.pt.",
+  "desc": "Python script that smooths armor plate centers from a sample detections.csv with a 4-state constant-velocity OpenCV Kalman filter and plots raw against filtered tracks. README explains the noise settings (Q = 0.01, R = 25).",
   "team": "Chongqing Jiaotong University",
   "season": 2026,
   "lang": "zh",
@@ -770,7 +770,8 @@
   "url": "https://bbs.robomaster.com/article/3518",
   "cat": "vision/tutorials",
   "kind": "article",
-  "desc": "RoboMaster's own primer on classical vision. Explains images as matrices, the core, imgproc and highgui modules, and the preprocessing and detection steps, with three C++ ways to loop over pixels and replace a color.",
+  "desc": "2017 primer from a South China University of Technology robotics lab, edited by RoboMaster. Covers images as matrices, three C++ pixel loops and their trade-offs, median blur, and fitting light bars with findContours and minAreaRect.",
+  "team": "SCUT Robotics Lab (South China University of Technology)",
   "lang": "zh",
   "orig": "【分享帖】无论你走到天涯海角，我都能找到你",
   "files": [
@@ -1020,7 +1021,7 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "Vision trainee project: a small gimbal follows an ore block using YOLO26n on OpenVINO (CPU) and proportional control. Includes the trained model, Galaxy camera driver, serial protocol code, gains and calibration values.",
+  "desc": "Aurora vision trainee project: a small gimbal follows an ore block using YOLO26n on OpenVINO CPU (mAP50 0.995) and proportional control. Includes the trained model, Galaxy camera driver, serial protocol code, gains and calibration values.",
   "season": 2027,
   "lang": "zh",
   "license": "MIT",
@@ -1169,22 +1170,6 @@
   "orig": "按技术栈组织的 OpenCV 计算机视觉实践：图像处理、相机标定与 PnP 解算、RoboMaster 装甲板识别与运动预测"
  },
  {
-  "id": "3df55975",
-  "title": "OpenCV-Python tutorials PDF",
-  "url": "https://bbs.robomaster.com/article/4339",
-  "cat": "vision/tutorials",
-  "kind": "pdf",
-  "desc": "PDF of the OpenCV-Python tutorials, shared as a reference for moving C++ vision code to Python. The poster notes that most calls match the C++ API and uses the PDF to check the few that differ. Dates from 2018 or earlier.",
-  "lang": "en",
-  "orig": "【分享帖】pyopencv 官方手册",
-  "files": [
-   {
-    "name": "opencv-python-tutroals.pdf",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201803/23/005452ortrokkraq5ksazq.attach/opencv-python-tutroals.pdf"
-   }
-  ]
- },
- {
   "id": "e183143e",
   "title": "Overview of computer vision tasks across RoboMaster robots",
   "url": "https://blog.csdn.net/e3f4g5/article/details/151667514",
@@ -1276,7 +1261,7 @@
    "vision/auto-aim"
   ],
   "kind": "code",
-  "desc": "A recruit's full auto-aim submission on ROS 2 Humble, run against the Daedalus simulator. The README explains design choices, tuning, measured results and known failure cases. Scripts replay bags, record data and run the demo.",
+  "desc": "Detection, observer, estimator and planner nodes on ROS 2 Humble, started by one launch file. README covers design choices, tuning, results and failure cases, and notes that its test bags miss some required distances and speeds. Has a 37 s demo video.",
   "team": "Wandering (Hefei University of Technology, Xuancheng)",
   "season": 2027,
   "lang": "zh",
@@ -1294,33 +1279,6 @@
   "desc": "Python and OpenCV answer to a campus contest task: find cubes by HSV color, then get distance from cube size and a pinhole model. Targets 1 cm error at 20 to 44 cm. Has checkerboard calibration, an HSV picker, tests and a tuning guide.",
   "lang": "zh",
   "orig": "RoboMaster 校内赛 · 红色/黄色方块识别与实时测距"
- },
- {
-  "id": "b08308c5",
-  "title": "RM-CV: beginner notes on C++ and OpenCV for vision members",
-  "url": "https://github.com/kLiHz/RM-CV",
-  "cat": "vision/tutorials",
-  "also": [
-   "team-admin/season-plans"
-  ],
-  "kind": "article",
-  "desc": "Short notes for new RoboMaster vision programmers: color spaces, the OpenCV Mat class, C macros, multi-file C++ projects, lambdas and UML class diagrams. Also has a partly filled 2021 vision group season plan with a training outline.",
-  "lang": "zh",
-  "orig": "RM-CV",
-  "files": [
-   {
-    "name": "Tutorial index",
-    "url": "https://github.com/kLiHz/RM-CV/blob/main/tutorials/readme.md"
-   },
-   {
-    "name": "2021 vision group season plan",
-    "url": "https://github.com/kLiHz/RM-CV/blob/main/RM-CV-2021.md"
-   },
-   {
-    "name": "Newly-Programmer-ABC (basics guide)",
-    "url": "https://github.com/tsagaanbar/Newly-Programmer-ABC"
-   }
-  ]
  },
  {
   "id": "189eb4a3",
@@ -1576,7 +1534,7 @@
  },
  {
   "id": "1e1f3243",
-  "title": "RoboMaster vision tutorial in 11 parts by a graduating member (camera to prediction)",
+  "title": "RoboMaster vision tutorial in 11 parts, from camera choice to target prediction",
   "url": "https://hejiangda.github.io/robomaster/2020/01/15/RoboMaster%E8%A7%86%E8%A7%89%E6%95%99%E7%A8%8B-0-%E7%BB%AA%E8%AE%BA.html",
   "cat": "vision/tutorials",
   "also": [
@@ -1671,7 +1629,7 @@
    "learning/robotics-courses"
   ],
   "kind": "code",
-  "desc": "A C++ OpenCV example and a ROS 2 homework on converting Euler angles to quaternions, for Ubuntu 22.04. Also provides VS Code templates and clang-format, clang-tidy and Black settings that a new team could copy.",
+  "desc": "A C++ OpenCV example and a ROS 2 Humble homework on converting Euler angles to quaternions, for Ubuntu 22.04. Also has VS Code templates plus clang-format and clang-tidy configs to copy into a workspace. Python is formatted with Black.",
   "team": "Polar bear (Shenzhen MSU-BIT University)",
   "season": 2025,
   "lang": "zh",
@@ -1692,7 +1650,7 @@
    "learning/robotics-courses"
   ],
   "kind": "video",
-  "desc": "Explains why nine numbers can describe any rotation in 3D space. Posted October 2026 as part of a RoboMaster series that also covers camera calibration, PnP pose solving, Kalman filters and homogeneous coordinates.",
+  "desc": "26-minute animated explanation of why nine numbers can describe any rotation in 3D space. Posted October 2026 in a RoboMaster series that also covers camera calibration, PnP pose solving, Kalman filters and homogeneous coordinates.",
   "lang": "zh",
   "orig": "旋转矩阵：凭什么9个数字，就能描述三维空间中的任意旋转| Robomaster"
  },
@@ -1730,7 +1688,7 @@
   "kind": "article",
   "desc": "Written for recruits of the 2020 season. Walks through the 2019 infantry vision code (light bar search, matching, tracking, anti-spin) in call order and sets three tasks, including porting it to OpenCV 4.",
   "team": "Jiaoloong (Shanghai Jiao Tong University)",
-  "season": 2019,
+  "season": 2020,
   "lang": "zh",
   "orig": "上海交通大学RoboMaster交龙战队视觉教程",
   "files": [
@@ -1796,28 +1754,6 @@
   ]
  },
  {
-  "id": "3205cf23",
-  "title": "Tongji SuperPower 2026 vision recruit course code",
-  "url": "https://github.com/TongjiSuperPower/sp_vision_tutorial_26",
-  "cat": "vision/tutorials",
-  "also": [
-   "team-admin/training"
-  ],
-  "kind": "course",
-  "desc": "Code for five lectures given to new vision members: Ubuntu and git, C++, object-oriented programming, armor detection and Kalman filtering. Includes a small ResNet ONNX model.",
-  "team": "SuperPower (Tongji University)",
-  "season": 2026,
-  "lang": "zh",
-  "license": "MIT",
-  "orig": "2026赛季视觉组招新代码仓库",
-  "files": [
-   {
-    "name": "Team Bilibili channel",
-    "url": "https://space.bilibili.com/651837546"
-   }
-  ]
- },
- {
   "id": "5bb44601",
   "title": "Tongji SuperPower 2027 algorithm training, auto-aim lecture 4: Armor and Solver",
   "url": "https://www.bilibili.com/video/BV1fwYw6sEZ5",
@@ -1826,7 +1762,7 @@
    "team-admin/training"
   ],
   "kind": "video",
-  "desc": "56-minute lecture from the team's algorithm group training for the 2027 season. Fourth in its auto-aim series, covering the Armor and Solver parts of the pipeline.",
+  "desc": "56-minute lecture, fourth in the algorithm group's 2027 training and first of its auto-aim track, on the Armor and Solver parts. Follows shared lectures on Git, C++ OOP and modern C++; the next one covers Kalman filtering and whole-robot modeling.",
   "team": "SuperPower (Tongji University)",
   "season": 2027,
   "lang": "zh",
@@ -1842,7 +1778,7 @@
    "learning/vision-courses"
   ],
   "kind": "course",
-  "desc": "Five lectures: C++ and OOP, modern C++, then armor plates with PnP and Kalman tracking, or ROS2 and navigation. The main branch is for auto-aim and nav for navigation. Each track has its own final project branch.",
+  "desc": "Five lectures: an intro, C++ and OOP, modern C++, then two on armor plates, PnP and Kalman filtering, or two on ROS 2 and navigation. The main branch is for auto-aim, nav for navigation. Each track has its own final project branch.",
   "team": "SuperPower (Tongji University)",
   "season": 2027,
   "lang": "zh",
@@ -1854,6 +1790,17 @@
     "url": "https://space.bilibili.com/651837546"
    }
   ]
+ },
+ {
+  "id": "ab69ab87",
+  "title": "Ubuntu install and OpenCV setup, BJFU RM2023 vision training",
+  "url": "https://www.bilibili.com/video/BV1Rj411X7fq",
+  "cat": "vision/tutorials",
+  "kind": "video",
+  "desc": "50-minute recording from the Beijing Forestry University vision group. Walks new members through installing Ubuntu and configuring an OpenCV environment.",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "BJFU RM2023视觉组培训-Ubuntu安装与OpenCV环境配置"
  },
  {
   "id": "2d813139",
@@ -1923,31 +1870,6 @@
    {
     "name": "RV1126 NPU environment setup (Markdown)",
     "url": "https://github.com/flairziv/Visual-Group-Training/blob/main/rv1126_env_setup.md"
-   }
-  ]
- },
- {
-  "id": "7fcf518f",
-  "title": "Vision group training notes and paper collection (2023)",
-  "url": "https://github.com/VannilaCat/RoboMaster-2023-Vision-Controller",
-  "cat": "vision/tutorials",
-  "also": [
-   "vision/prediction-ballistics"
-  ],
-  "kind": "course",
-  "desc": "Training PDF and notes on ROS 2 packages, ros_control, serial ports and arm control, plus reference PDFs on Kalman, EKF, IEKF and unscented filters, EPro-PnP, Point-LIO, CMake and a ballistic model.",
-  "season": 2023,
-  "lang": "both",
-  "license": "MIT",
-  "orig": "RoboMaster-2023-Vision-Controller",
-  "files": [
-   {
-    "name": "Power rune homework referenced in the notes",
-    "url": "https://github.com/jssyzsfzy/robomaster_big_homework"
-   },
-   {
-    "name": "Official power rune reference page",
-    "url": "https://www.robomaster.com/zh-CN/resource/pages/activities/1015"
    }
   ]
  },
@@ -2253,7 +2175,7 @@
    "vision/armor-detection"
   ],
   "kind": "code",
-  "desc": "One applicant's solutions to five vision recruiting tasks. The final task joins a HikRobot camera node, light bar matching, PnP and a LeNet number classifier in ROS2 Humble, with training scripts and ONNX models.",
+  "desc": "Index of one applicant's five vision recruiting tasks. This repo holds only the first (Ubuntu); four linked repos cover OpenCV basics, the Ceres solver, a ROS2 HikCamera wrapper, and a final task with calibration, armor detection and ROS2 streaming.",
   "lang": "zh",
   "orig": "笃行 Robomaster Vision",
   "files": [
@@ -2859,6 +2781,23 @@
   ]
  },
  {
+  "id": "3df55975",
+  "title": "OpenCV-Python tutorials PDF",
+  "url": "https://bbs.robomaster.com/article/4339",
+  "cat": "vision/tutorials",
+  "kind": "pdf",
+  "desc": "PDF of the OpenCV-Python tutorials, shared as a reference for moving C++ vision code to Python. The poster notes that most calls match the C++ API and uses the PDF to check the few that differ. Dates from 2018 or earlier.",
+  "lang": "en",
+  "minor": true,
+  "orig": "【分享帖】pyopencv 官方手册",
+  "files": [
+   {
+    "name": "opencv-python-tutroals.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201803/23/005452ortrokkraq5ksazq.attach/opencv-python-tutroals.pdf"
+   }
+  ]
+ },
+ {
   "id": "41faa2eb",
   "title": "OpenMV line and junction detection for a campus contest car",
   "url": "https://github.com/WangTingZheng/robomaster-OpenMV",
@@ -2947,6 +2886,34 @@
    {
     "name": "Kalman filter for gimbal control (Zhihu, linked in post)",
     "url": "https://zhuanlan.zhihu.com/p/38745950"
+   }
+  ]
+ },
+ {
+  "id": "b08308c5",
+  "title": "RM-CV: beginner notes on C++ and OpenCV for vision members",
+  "url": "https://github.com/kLiHz/RM-CV",
+  "cat": "vision/tutorials",
+  "also": [
+   "team-admin/season-plans"
+  ],
+  "kind": "article",
+  "desc": "Short notes for new RoboMaster vision programmers: color spaces, the OpenCV Mat class, C macros, multi-file C++ projects, lambdas and UML class diagrams. Also has a partly filled 2021 vision group season plan with a training outline.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM-CV",
+  "files": [
+   {
+    "name": "Tutorial index",
+    "url": "https://github.com/kLiHz/RM-CV/blob/main/tutorials/readme.md"
+   },
+   {
+    "name": "2021 vision group season plan",
+    "url": "https://github.com/kLiHz/RM-CV/blob/main/RM-CV-2021.md"
+   },
+   {
+    "name": "Newly-Programmer-ABC (basics guide)",
+    "url": "https://github.com/tsagaanbar/Newly-Programmer-ABC"
    }
   ]
  },
@@ -3295,6 +3262,29 @@
   ]
  },
  {
+  "id": "3205cf23",
+  "title": "Tongji SuperPower 2026 vision recruit course code",
+  "url": "https://github.com/TongjiSuperPower/sp_vision_tutorial_26",
+  "cat": "vision/tutorials",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "Code for five lectures given to new vision members: Ubuntu and git, C++, object-oriented programming, armor detection and Kalman filtering. Includes a small ResNet ONNX model.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "2026赛季视觉组招新代码仓库",
+  "files": [
+   {
+    "name": "Team Bilibili channel",
+    "url": "https://space.bilibili.com/651837546"
+   }
+  ]
+ },
+ {
   "id": "b8677187",
   "title": "TsingYun team auto-aim training repo with ArUco task and simulator",
   "url": "https://github.com/youyuchang-gmail/TsingYun_Tutorial_Vision-Aiming",
@@ -3330,6 +3320,32 @@
   "lang": "zh",
   "minor": true,
   "orig": "RM战队视觉组培训Day6——传统视觉，图像处理"
+ },
+ {
+  "id": "7fcf518f",
+  "title": "Vision group training notes and paper collection (2023)",
+  "url": "https://github.com/VannilaCat/RoboMaster-2023-Vision-Controller",
+  "cat": "vision/tutorials",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "course",
+  "desc": "Training PDF and notes on ROS 2 packages, ros_control, serial ports and arm control, plus reference PDFs on Kalman, EKF, IEKF and unscented filters, EPro-PnP, Point-LIO, CMake and a ballistic model.",
+  "season": 2023,
+  "lang": "both",
+  "license": "MIT",
+  "minor": true,
+  "orig": "RoboMaster-2023-Vision-Controller",
+  "files": [
+   {
+    "name": "Power rune homework referenced in the notes",
+    "url": "https://github.com/jssyzsfzy/robomaster_big_homework"
+   },
+   {
+    "name": "Official power rune reference page",
+    "url": "https://www.robomaster.com/zh-CN/resource/pages/activities/1015"
+   }
+  ]
  },
  {
   "id": "55031c19",

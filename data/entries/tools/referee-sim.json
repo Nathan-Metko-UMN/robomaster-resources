@@ -210,23 +210,6 @@
   ]
  },
  {
-  "id": "758ed0fd",
-  "title": "2025 RMUC and RMUL match server and client archive, student edition",
-  "url": "https://bbs.robomaster.com/wiki/20204847/814757",
-  "cat": "tools/referee-sim",
-  "kind": "tool",
-  "desc": "Official 2025 match software, kept for teams with 2025 firmware. The RMUC page has server 11.0.0.210, client 11.0.1.128, player and referee manuals from July 2025 and a network guide. RMUL 2025 has its own page.",
-  "season": 2025,
-  "lang": "zh",
-  "orig": "RMUC 2025 赛事引擎学生版 RoboMaster Champion",
-  "files": [
-   {
-    "name": "RMUL 2025 match software page",
-    "url": "https://bbs.robomaster.com/wiki/20204847/814759"
-   }
-  ]
- },
- {
   "id": "c1ec4a60",
   "title": "Campus contest scoring and score display system (HUST)",
   "url": "https://github.com/baolq01/robot-judging-system",
@@ -423,6 +406,23 @@
   "season": 2024,
   "lang": "both",
   "orig": "2024 RMUC Champion"
+ },
+ {
+  "id": "758ed0fd",
+  "title": "RMUC 2025 match server and player client, student edition",
+  "url": "https://bbs.robomaster.com/wiki/20204847/814757",
+  "cat": "tools/referee-sim",
+  "kind": "tool",
+  "desc": "Official RMUC 2025 match software: server 11.0.0.210, player client 11.0.1.128, player and referee manuals (July 2025, Chinese only), network guide and tutorials. The student build lets a single robot enter match mode and reload without an RFID card.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "RMUC 2025 赛事引擎学生版 RoboMaster Champion",
+  "files": [
+   {
+    "name": "RMUL 2025 match software page",
+    "url": "https://bbs.robomaster.com/wiki/20204847/814759"
+   }
+  ]
  },
  {
   "id": "761e2a22",
@@ -663,7 +663,7 @@
    "rules/referee-system"
   ],
   "kind": "tool",
-  "desc": "Official referee server and player client for running practice league matches. Separate builds for 3v3, infantry 1v1 and the engineer challenge. Referee, player and network setup manuals plus tutorials, all in Chinese.",
+  "desc": "Official referee server and player client for practice league matches, with builds for 3v3, infantry 1v1 and the engineer challenge. Works with VT03 video links, not VT02. Includes referee, player and network setup manuals plus tutorials, in Chinese.",
   "season": 2026,
   "lang": "zh",
   "orig": "RMUL 2026 赛事引擎学生版 RoboMaster Champion",
@@ -695,11 +695,10 @@
    "embedded/referee-ui"
   ],
   "kind": "tool",
-  "desc": "A RoboMaster match game that sends custom client protocol V1.3.1 data over MQTT and streams robot video, so a team can test its own client without referee hardware. Adds a Rust replay server and three recordings from real matches.",
+  "desc": "A RoboMaster match game that publishes custom client protocol V1.3.1 data over MQTT and streams robot video, for testing a team's own client. Chassis and buffer energy are not sent. Adds a replay server and three recordings from real matches.",
   "team": "SouthChinaTiger (South China University of Technology)",
   "season": 2026,
   "lang": "zh",
-  "license": "Apache-2.0 (replay server and video player)",
   "orig": "立刻使用 RoboSouls 打通自定义客户端和真实赛场！",
   "files": [
    {
@@ -784,7 +783,7 @@
  },
  {
   "id": "b1e6900c",
-  "title": "SimulatorX: playable RMUC match simulator with code, design report and videos",
+  "title": "SimulatorX 2022: RMUC match simulator, technical report and links",
   "url": "https://bbs.robomaster.com/wiki/4571/9145",
   "cat": "tools/referee-sim",
   "also": [
@@ -793,7 +792,7 @@
    "community/chat"
   ],
   "kind": "report",
-  "desc": "Unity match simulator for driver practice and tactics. Links the 2022 design report, code, wikis, and launch videos for the 2022 and 2023 versions and the 2024 field preview. Public source covers 2023.",
+  "desc": "Technical report on a match simulator for driver practice, online battles and tactics. The post covers the 2022 development history and links the GitHub wiki, manual, downloads and launch video. 25 versions came out in one season.",
   "team": "SouthChinaTiger (South China University of Technology)",
   "season": 2022,
   "lang": "zh",
@@ -848,14 +847,14 @@
  },
  {
   "id": "045a7ccd",
-  "title": "Webots modules that simulate firing limits and referee data, for LibXR",
+  "title": "WebotsReferee: simulated referee data for Webots, as a LibXR module",
   "url": "https://github.com/QDU-Robomaster/WebotsReferee",
   "cat": "tools/referee-sim",
   "also": [
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Two C++ modules for testing firing logic in Webots. WebotsFireNotify applies fire rate, delay and heat limits to fire requests; WebotsReferee publishes a referee packet laid out as on the MCU, with 17 mm heat, HP and power limit.",
+  "desc": "C++ LibXR module that publishes a referee packet laid out as on the MCU, every 100 ms by default, with 17 mm heat, HP and chassis power limit. Takes launcher state and shots from the separate WebotsFireNotify module. HP stays at its set maximum.",
   "team": "WEILAI (Qingdao University)",
   "lang": "both",
   "license": "Apache-2.0",

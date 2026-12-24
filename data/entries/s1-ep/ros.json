@@ -179,6 +179,29 @@
   "lang": "en"
  },
  {
+  "id": "675f593b",
+  "title": "Driving a RoboMaster S1 from ROS",
+  "url": "https://www.bilibili.com/video/BV1me411c7qP",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/hacks"
+  ],
+  "kind": "video",
+  "desc": "Short demo (under 3 minutes) of an S1 driven through ROS. ROS runs in WSL, so Unity on Windows reads the gamepad and passes input over rosbridge. The linked ROS1 Noetic driver covers S1 and EP; an S1 must be rooted first.",
+  "lang": "zh",
+  "orig": "用ROS来试试RobomasterS1",
+  "files": [
+   {
+    "name": "ROS driver (GitHub fork used in video)",
+    "url": "https://github.com/geturin/robomaster_ros"
+   },
+   {
+    "name": "Upstream ROS driver (GitHub)",
+    "url": "https://github.com/jukindle/robomaster_ros"
+   }
+  ]
+ },
+ {
   "id": "ad7704f8",
   "title": "EP Core Teleop: ROS 2 and PyQt5 control panel for RoboMaster EP",
   "url": "https://github.com/tejbindu/robomaster_teleop",
@@ -312,7 +335,7 @@
    "s1-ep/projects"
   ],
   "kind": "article",
-  "desc": "Step-by-step build: an M5Stack Core2 with a CAN unit plugs into the S1 and runs micro-ROS from the Arduino IDE. Covers parts, flashing, ROS 2 agent and wiring. The repo has base, avatar and micro-ROS versions.",
+  "desc": "Step-by-step build: an M5Stack Core2 with a CAN unit plugs into the S1 and links it to ROS 2 through micro-ROS. No soldering, but needs a crimping tool; author tested only ROS 2 Foxy. The repo also has PS4 gamepad and avatar versions.",
   "season": 2022,
   "lang": "other",
   "orig": "M5Stackを使ってDJI RoboMaster S1を半田付けなしでROS2対応ロボットにする",
@@ -430,9 +453,10 @@
    "autonomy/drone-autonomy"
   ],
   "kind": "code",
-  "desc": "Course workspace for ROS Noetic and Melodic with a TT (Tello Talent) driver, teleop, AprilTag detection, tracker and robot description. The driver publishes camera, IMU and mission pad pose topics.",
+  "desc": "Course workspace for ROS Noetic and Melodic with a TT (Tello Talent) driver, AprilTag detection, teleop, tracker and robot description. The driver publishes camera, IMU and mission pad pose topics, is proprietary and supports only authorized drones.",
   "team": "Northwestern Polytechnical University",
   "lang": "en",
+  "license": "ROS driver proprietary; other packages BSD-3-Clause; RoboMaster SDK Apache-2.0",
   "access": "Driver supports authorized TT drones only",
   "orig": "npurobocourse_sources",
   "files": [
@@ -513,7 +537,7 @@
    "s1-ep/projects"
   ],
   "kind": "code",
-  "desc": "3D screen showing robot poses and UWB (ultra-wideband) anchors. Box-select robots and right-click to move them in formation over cmd_vel. Supports the S1, a quadruped and Iris drones. Demo mode runs without ROS.",
+  "desc": "3D screen showing robot poses and UWB (ultra-wideband) anchors. Box-select robots and right-click to move them in formation: cmd_vel for the S1 and a quadruped, 3D goal poses for Iris drones. Needs ROS 2 Humble; demo mode runs without ROS.",
   "team": "MohismLab",
   "lang": "zh"
  },

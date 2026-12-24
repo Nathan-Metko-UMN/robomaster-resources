@@ -382,7 +382,7 @@
   ],
   "kind": "course",
   "desc": "Eight chapters on programming a RoboMaster robot with Taproot: setup, command-based structure, DJI motor abstractions, input mapping, advanced features, chassis power limiting and control algorithms. Published in September 2026.",
-  "team": "Michigan ARC (University of Michigan)",
+  "team": "MARC (University of Michigan)",
   "lang": "en",
   "best": true,
   "files": [
@@ -1127,6 +1127,29 @@
   ]
  },
  {
+  "id": "fffd70a8",
+  "title": "Build an infantry robot from scratch: TIANBOT video series on the Type C board",
+  "url": "https://www.bilibili.com/video/BV1E24y1C7ER",
+  "cat": "embedded/tutorials",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "course",
+  "desc": "Beginner STM32F407 series of 21+ parts with open code, based on the Type C board tutorial document. The main link is part 21: configuring and updating C620, C610 and GM6020 in RoboMaster Assistant. Also linked: servo PWM and DT7/DR16.",
+  "lang": "zh",
+  "orig": "从零开始制作RoboMaster步兵机器人 (天之博特TIANBOT)",
+  "files": [
+   {
+    "name": "Part 9: PWM servo control",
+    "url": "https://www.bilibili.com/video/BV1NV4y137cC"
+   },
+   {
+    "name": "Part 14: DT7/DR16 remote protocol with DMA",
+    "url": "https://www.bilibili.com/video/BV1MG4y1d7wm"
+   }
+  ]
+ },
+ {
   "id": "81f2c953",
   "title": "C board beginner tutorial: GPIO, PWM, ADC and serial on STM32F407",
   "url": "https://blog.csdn.net/weixin_29168153/article/details/169387734",
@@ -1626,6 +1649,19 @@
   "lang": "zh",
   "access": "site blocks some visitors",
   "orig": "Robomaster大疆遥控器DT7&DR16介绍与C型开发板通信教程"
+ },
+ {
+  "id": "d5bde7fa",
+  "title": "DT7 remote DBUS vs SBUS and WBUS on Dev Board C (Tianbot infantry course, ep. 26)",
+  "url": "https://www.bilibili.com/video/BV1ER4y1y7zN",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "video",
+  "desc": "Compares the DT7 remote's DBUS protocol with SBUS and WBUS, then tests with a RoboMaster Type C board and a WFLY ET16 transmitter. Part of Tianbot's beginner STM32 series on building an infantry robot; the series code is open source.",
+  "lang": "zh",
+  "orig": "从零开始制作RoboMaster步兵机器人-26.RoboMaster DT7遥控器Dbus协议和Sbus Wbus的区别及实战 开发板C 天地飞ET16 08"
  },
  {
   "id": "574c4703",
@@ -2515,6 +2551,53 @@
   ]
  },
  {
+  "id": "961d7409",
+  "title": "Owlware wiki: CAN, SPI, UART, timers and motor basics for driver writers",
+  "url": "https://github.com/RobomasterOwltech/owlware/wiki",
+  "cat": "embedded/tutorials",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "wiki",
+  "desc": "Background notes for writing STM32 drivers: CAN wiring and transceivers, SPI clock modes, UART framing, polling vs interrupts, timers, CPU architecture and ESC parameters. Mostly English; the timer page and some notes are in Spanish.",
+  "lang": "en",
+  "orig": "Owlware wiki",
+  "files": [
+   {
+    "name": "CAN bus",
+    "url": "https://github.com/RobomasterOwltech/owlware/wiki/CAN-BUS"
+   },
+   {
+    "name": "UART and USART",
+    "url": "https://github.com/RobomasterOwltech/owlware/wiki/UART-&-USART-Protocol"
+   },
+   {
+    "name": "SPI",
+    "url": "https://github.com/RobomasterOwltech/owlware/wiki/SPI-Protocol"
+   },
+   {
+    "name": "Serial signals, polling and interrupts",
+    "url": "https://github.com/RobomasterOwltech/owlware/wiki/Serial-Protocols"
+   },
+   {
+    "name": "Timers and PWM (Spanish)",
+    "url": "https://github.com/RobomasterOwltech/owlware/wiki/Timers"
+   },
+   {
+    "name": "Motors and ESCs",
+    "url": "https://github.com/RobomasterOwltech/owlware/wiki/Motors"
+   },
+   {
+    "name": "Processor architecture",
+    "url": "https://github.com/RobomasterOwltech/owlware/wiki/Processor-architecture"
+   },
+   {
+    "name": "Control theory reading list",
+    "url": "https://github.com/RobomasterOwltech/owlware/wiki/Control-Theory"
+   }
+  ]
+ },
+ {
   "id": "4931a275",
   "title": "PHOENIX embedded handbook: wiring rules, code style, Git and Cortex-M notes",
   "url": "https://github.com/HDU-PHOENIX/PHOENIX_Embedded_Document",
@@ -2615,6 +2698,53 @@
   "desc": "Beginner notes on CAN setup, choosing Kp/Ki/Kd, and viewing waveforms in Vofa+. Also covers cascaded PID, feedforward, and protection against CAN timeout and motor stall.",
   "lang": "zh",
   "orig": "给RoboMaster新手的电机调试笔记：如何用PID让M2006/C610电机乖乖听话"
+ },
+ {
+  "id": "d154b1b1",
+  "title": "PolySTAR Taproot wiki: command-based programming and referee system setup",
+  "url": "https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki",
+  "cat": "embedded/tutorials",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "wiki",
+  "desc": "Explains command-based programming in Taproot (ARUW's C++ library), walks through a standard robot's control file, documents the feeder classes, and covers referee server and client setup. Intro text is mostly from WPILib, setup from ARUW.",
+  "team": "PolySTAR (Polytechnique Montréal)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Command-based programming overview",
+    "url": "https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/Intro-to-CBP_Overview"
+   },
+   {
+    "name": "Subsystems",
+    "url": "https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/Intro-to-CBP_Subsystems"
+   },
+   {
+    "name": "Commands",
+    "url": "https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/Intro-to-CBP_Commands"
+   },
+   {
+    "name": "Robot control file walkthrough",
+    "url": "https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/Code-Examples_Robot-Control"
+   },
+   {
+    "name": "Feeder pages index",
+    "url": "https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/Feeder"
+   },
+   {
+    "name": "Feeder unjam command",
+    "url": "https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/FeederMoveUnjamCommand"
+   },
+   {
+    "name": "RoboMaster server setup (Windows)",
+    "url": "https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/Ref-System-Setup_Server"
+   },
+   {
+    "name": "RoboMaster client setup",
+    "url": "https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/Ref-System-Setup_Client"
+   }
+  ]
  },
  {
   "id": "56570a67",
@@ -2924,25 +3054,6 @@
   "desc": "Beginner path for the STM32F407-based C board. Describes 21 runnable Keil projects, from LEDs, I2C, SPI and CAN to the BMI088 and IST8310 sensors, OLED display, FreeRTOS tasks and robot motion control.",
   "lang": "zh",
   "orig": "从零开始：RoboMaster开发板C型嵌入式编程完全指南"
- },
- {
-  "id": "ed11ebef",
-  "title": "RoboMaster Development Board Type C embedded software tutorial, PDF with bookmarks",
-  "url": "https://bbs.robomaster.com/article/9544",
-  "cat": "embedded/tutorials",
-  "also": [
-   "learning/embedded-courses"
-  ],
-  "kind": "pdf",
-  "desc": "Copy of the embedded software tutorial for the RoboMaster Type C controller board, shared because this version has clickable PDF bookmarks for jumping between chapters.",
-  "lang": "zh",
-  "orig": "【分享帖】有书签的C板教程文档",
-  "files": [
-   {
-    "name": "Type C board embedded software tutorial.pdf",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202312/05/212942k01113z230s4x80x.attach/RoboMaster开发板C型嵌入式软件教程文档.pdf"
-   }
-  ]
  },
  {
   "id": "78a85aa0",
@@ -3781,41 +3892,6 @@
   "orig": "STM32F427+C620电调+M3508电机开发环境搭建与避坑指南"
  },
  {
-  "id": "64156a3d",
-  "title": "STM32F4xx reference manual (English PDF)",
-  "url": "https://bbs.robomaster.com/article/2811",
-  "cat": "embedded/tutorials",
-  "also": [
-   "electrical/main-boards"
-  ],
-  "kind": "manual",
-  "desc": "One PDF of the English STM32F4xx reference manual, shared on the forum in November 2016 with no further text.",
-  "lang": "both",
-  "orig": "【分享帖】STM32F4xx中文参考手册 / STM32F4xx英文参考手册 / STM32F3与F4系列Cortex M4内核编程手册",
-  "files": [
-   {
-    "name": "STM32F4xx reference manual, English.pdf",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201611/01/095655tjh43ni88gjj8imn.attach/STM32F4xx英文参考手册.pdf"
-   },
-   {
-    "name": "STM32F4xx reference manual, Chinese.pdf",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201611/01/095445enkq7bd9qmcty5pb.attach/STM32F4xx中文参考手册.pdf"
-   },
-   {
-    "name": "STM32F3/F4 Cortex-M4 programming manual.pdf",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201611/01/095757rdpvb0lbiv7fozfi.attach/STM32F3与F4系列Cortex M4内核编程手册.pdf"
-   },
-   {
-    "name": "Forum post: Chinese reference manual",
-    "url": "https://bbs.robomaster.com/article/2810"
-   },
-   {
-    "name": "Forum post: Cortex-M4 manual",
-    "url": "https://bbs.robomaster.com/article/2812"
-   }
-  ]
- },
- {
   "id": "217b3db7",
   "title": "STM32H7 notes: driving a WS2812 LED over SPI6 with BDMA",
   "url": "https://bbs.robomaster.com/article/54142",
@@ -4098,6 +4174,16 @@
   "orig": "RoboMaster C型板STM32F407IG环境搭建与例程避坑"
  },
  {
+  "id": "b243e5da",
+  "title": "Type C board first steps: toolchain setup and lighting an LED",
+  "url": "https://www.bilibili.com/video/BV1tTdBBtEJL",
+  "cat": "embedded/tutorials",
+  "kind": "video",
+  "desc": "14-minute beginner video from the V-CTIM team on configuring the development environment for the RoboMaster Type C board and lighting its LED.",
+  "lang": "zh",
+  "orig": "电控小白必看 Robomaster C板基础环境配置，点亮LED灯"
+ },
+ {
   "id": "3768482c",
   "title": "UART basics: frame format, sampling and baud rate",
   "url": "https://bbs.robomaster.com/article/5877",
@@ -4239,7 +4325,7 @@
   ],
   "kind": "course",
   "desc": "Swerve lesson (11 min) from an 88-video STM32 and C++ firmware course: shortest-path steering (00:17) and a virtual gimbal that stops rollovers (04:28). Other lessons cover CAN, PID, power control, gimbals and shooters.",
-  "team": "University of Science and Technology of China",
+  "team": "RoboWalker (University of Science and Technology of China)",
   "season": 2025,
   "lang": "zh",
   "orig": "【中科大RM电控合集】舵轮的适配算法",
@@ -4279,7 +4365,7 @@
   ],
   "kind": "article",
   "desc": "Windows install guides for CubeMX and Keil MDK with Arm Compiler 5, a GitHub workflow page, and STM32 lessons on LEDs, interrupts, FreeRTOS and UART. macOS and Linux sections are stubs. Also has a 2025 infantry RAR.",
-  "team": "University of Wisconsin-Madison",
+  "team": "UW-Madison RoboMaster team (University of Wisconsin-Madison)",
   "lang": "en",
   "files": [
    {
@@ -4338,7 +4424,7 @@
   ],
   "kind": "article",
   "desc": "Beginner explanation of PID using a RoboMaster gimbal aimed at the power rune. Covers feedback, open versus closed loop, what each term does, pseudocode, and Simulink plots showing the effect of changing Kp, Ki and Kd.",
-  "team": "RoboMaster team (University of Electronic Science and Technology of China)",
+  "team": "UESTC RoboMaster (University of Electronic Science and Technology of China)",
   "season": 2019,
   "lang": "zh",
   "orig": "「2019-1」【每周分享】什么是机器人比赛中的PID控制？",
@@ -6027,6 +6113,26 @@
   ]
  },
  {
+  "id": "ed11ebef",
+  "title": "RoboMaster Development Board Type C embedded software tutorial, PDF with bookmarks",
+  "url": "https://bbs.robomaster.com/article/9544",
+  "cat": "embedded/tutorials",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "pdf",
+  "desc": "Copy of the embedded software tutorial for the RoboMaster Type C controller board, shared because this version has clickable PDF bookmarks for jumping between chapters.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】有书签的C板教程文档",
+  "files": [
+   {
+    "name": "Type C board embedded software tutorial.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202312/05/212942k01113z230s4x80x.attach/RoboMaster开发板C型嵌入式软件教程文档.pdf"
+   }
+  ]
+ },
+ {
   "id": "40daaa1d",
   "title": "RoboMaster Development Board Type C firmware guide (STM32F407)",
   "url": "https://blog.csdn.net/gitblog_01058/article/details/154560565",
@@ -6488,6 +6594,42 @@
   "lang": "zh",
   "minor": true,
   "orig": "STM32F407开发板C型嵌入式教程：CubeMX到FreeRTOS外设实战"
+ },
+ {
+  "id": "64156a3d",
+  "title": "STM32F4xx reference manual (English PDF)",
+  "url": "https://bbs.robomaster.com/article/2811",
+  "cat": "embedded/tutorials",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "manual",
+  "desc": "One PDF of the English STM32F4xx reference manual, shared on the forum in November 2016 with no further text.",
+  "lang": "both",
+  "minor": true,
+  "orig": "【分享帖】STM32F4xx中文参考手册 / STM32F4xx英文参考手册 / STM32F3与F4系列Cortex M4内核编程手册",
+  "files": [
+   {
+    "name": "STM32F4xx reference manual, English.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201611/01/095655tjh43ni88gjj8imn.attach/STM32F4xx英文参考手册.pdf"
+   },
+   {
+    "name": "STM32F4xx reference manual, Chinese.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201611/01/095445enkq7bd9qmcty5pb.attach/STM32F4xx中文参考手册.pdf"
+   },
+   {
+    "name": "STM32F3/F4 Cortex-M4 programming manual.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201611/01/095757rdpvb0lbiv7fozfi.attach/STM32F3与F4系列Cortex M4内核编程手册.pdf"
+   },
+   {
+    "name": "Forum post: Chinese reference manual",
+    "url": "https://bbs.robomaster.com/article/2810"
+   },
+   {
+    "name": "Forum post: Cortex-M4 manual",
+    "url": "https://bbs.robomaster.com/article/2812"
+   }
+  ]
  },
  {
   "id": "1da3c00f",

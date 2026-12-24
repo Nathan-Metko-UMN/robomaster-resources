@@ -340,7 +340,7 @@
  },
  {
   "id": "b9847d7a",
-  "title": "3SE RM2022 dual-gimbal sentry: structure, buffering and control",
+  "title": "3SE dual-gimbal sentry talk (2022): structure, buffering and control",
   "url": "https://bbs.robomaster.com/wiki/697214/8880",
   "cat": "mechanical/sentry",
   "also": [
@@ -396,18 +396,17 @@
  },
  {
   "id": "ecaf1200",
-  "title": "Ambition 2025 sentry upgrade plan: belt-driven pitch, bigger magazine",
+  "title": "Ambition 2025 sentry upgrade plan: belt-driven pitch, shooter, auto-aim, supercapacitor",
   "url": "https://bbs.robomaster.com/wiki/986348/69140",
   "cat": "mechanical/sentry",
   "also": [
    "mechanical/gimbal"
   ],
   "kind": "article",
-  "desc": "Plans to replace the pitch linkage with a timing belt and the GM6020 motor with an M3508, for more pitch range and less mass. Linked requirements page asks for at least 800 rounds. Goals, not test results.",
+  "desc": "Plan to swap the pitch linkage for a timing belt and the GM6020 for an M3508, for more pitch range and a lighter motor. Also targets 8 x 8 cm groups at 5 m, Kalman prediction for spinning robots and a buck-boost supercapacitor. Goals, not test results.",
   "team": "Ambition (Shenyang Ligong University)",
   "season": 2025,
   "lang": "zh",
-  "license": "CC0 1.0",
   "orig": "3.2.4.3 改进方案及技术难点分析",
   "files": [
    {
@@ -430,15 +429,14 @@
  },
  {
   "id": "eae5182c",
-  "title": "Combat 2026 sentry design choices: chassis type and dual-yaw gimbal",
+  "title": "Combat 2026 sentry design choices: chassis, gimbal, feed, auto-aim, navigation",
   "url": "https://bbs.robomaster.com/wiki/23121970/872461",
   "cat": "mechanical/sentry",
   "kind": "article",
-  "desc": "Compares mecanum, swerve and omni chassis. Related pages cover the dual-yaw gimbal (M6020 and DM6006 motors), a localization drift goal under 5 cm after 7 minutes without a prior map, and Docker for auto-aim and navigation.",
+  "desc": "Compares mecanum, swerve and omni chassis, gimbals and feeds by cost and risk, then picks omni, dual yaw, gooseneck and center feed (28 Hz for 3 minutes without jams). Also outlines auto-aim and Mid-360 navigation with point_lio, small_gicp and NAV2.",
   "team": "Team Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.4.5方案选型设计",
   "files": [
    {
@@ -478,14 +476,14 @@
  },
  {
   "id": "e45f53fd",
-  "title": "CoRE auto turret: CAD, ROS 2 code and Raspberry Pi board using RoboMaster motors",
+  "title": "CoRE 2024 auto turret: CAD, specs and assembly guide using RoboMaster motors",
   "url": "https://github.com/scramble-robot/CoRE_AutoRobot_2024_general",
   "cat": "mechanical/sentry",
   "also": [
    "mechanical/shooter"
   ],
   "kind": "hardware",
-  "desc": "Automatic turret from Japan's CoRE organizers. GM6020 motors drive yaw and pitch by belt, and M3508 motors with C620 ESCs spin the launch rollers. Has a RealSense D455 and Hokuyo UST-30LX, CAD links, KiCad files and ROS 2 sample code.",
+  "desc": "Auto turret, 550 x 670 x 1000 mm, with a Japanese README. GM6020 motors drive pitch and yaw by belt; M3508 motors with C620 ESCs spin 40 mm urethane rollers. Has a RealSense D455, a UST-30LX, assembly steps and links to CAD, firmware and sample code.",
   "team": "Scramble (Next Generation Robotics Engineer Support Organization)",
   "season": 2024,
   "lang": "other",
@@ -526,7 +524,6 @@
   "team": "Mosasaurus (Northeastern University at Qinhuangdao)",
   "season": 2025,
   "lang": "zh",
-  "license": "CC BY 4.0",
   "orig": "6.1 哨兵-机械结构设计"
  },
  {
@@ -542,7 +539,6 @@
   "team": "ride the wind (Jiangxi University of Science and Technology)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY 4.0",
   "orig": "3.2.3.3 技术方案设计（哨兵机器人）",
   "files": [
    {
@@ -568,7 +564,6 @@
   "team": "Hyacinth (Chengdu University of Information Technology)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY-ND 4.0",
   "orig": "3.2.2.3 技术方案设计"
  },
  {
@@ -584,7 +579,6 @@
   "team": "Nautilus (Wuhan Institute of Technology)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "2.5.4 方案选型落地验证"
  },
  {
@@ -596,11 +590,10 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "article",
-  "desc": "Four omni wheels, two offset yaw axes and a gimbal that folds in roll to fit the tunnel. Explains the choice over last year's swerve sentry: lower weight and cost, a steady LiDAR mount on the big yaw and a light small yaw for aiming.",
+  "desc": "Four omni wheels replace last year's swerve modules to save weight and cost. The big yaw gives the Mid-360 LiDAR a steady mount, the small yaw stays light for aiming, and the gimbal folds in roll to fit the tunnel. Also covers control and navigation.",
   "team": "SKY Team (Hefei University of Technology)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.1.3 技术方案设计（哨兵机器人）",
   "files": [
    {
@@ -622,6 +615,20 @@
   ]
  },
  {
+  "id": "0660559f",
+  "title": "Fudan sentry pushing forward through the tunnel, RMUC 2026",
+  "url": "https://www.bilibili.com/video/BV1Jx7668E2W",
+  "cat": "mechanical/sentry",
+  "also": [
+   "media/match-replays"
+  ],
+  "kind": "video",
+  "desc": "3-minute clip of a sentry that fits through the field tunnel and presses forward. From game 2 of a best-of-three between Fudan University and Northeastern University at Qinhuangdao, Northern regional.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "【RM2026】沉浸式体验过洞哨兵前压"
+ },
+ {
   "id": "97e85b48",
   "title": "FYT RM2024 sentry lessons: testing time, compute limits and localization",
   "url": "https://bbs.robomaster.com/wiki/420785/42994",
@@ -630,11 +637,10 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "report",
-  "desc": "Long mechanical work cut into testing time. Limited compute led the team to pick FAST-LIO2 over Point-LIO and relocalize only at match start. Linked pages cover outpost shooting tests and failed slope climbing at nearly 30 kg.",
+  "desc": "Long mechanical work cut into testing time. Limited compute led the team to pick FAST-LIO2 over Point-LIO and relocalize only once at match start, which failed at nationals. Control code faults often stopped the sentry receiving the start signal.",
   "team": "FYT (Central South University)",
   "season": 2024,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.3.8 经验总结",
   "files": [
    {
@@ -698,7 +704,6 @@
   "team": "LANGYA (Huazhong University of Science and Technology)",
   "season": 2025,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.4 哨兵机器人"
  },
  {
@@ -714,7 +719,6 @@
   "team": "V ctim (Chengdu College of University of Electronic Science and Technology of China)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC0 1.0",
   "orig": "3.2.4.7可靠性测试方案",
   "files": [
    {
@@ -773,11 +777,10 @@
    "autonomy/decision"
   ],
   "kind": "article",
-  "desc": "Relates the 2024 sentry rule changes to the robot PIE built. Linked pages cover the four-wheel steering chassis, the move from two gimbals to one, 90% small-armor hits within 5 m, behavior-tree decisions and NUC link dropouts.",
+  "desc": "Relates the 2024 sentry rule changes to what PIE built: a swerve chassis with independent suspension, two gimbals cut to one by the regional, a return to classical armor detection in dim light, and a move from 2D to 3D LiDAR localization.",
   "team": "PIE (Capital Normal University)",
   "season": 2024,
   "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
   "orig": "3.3.1 赛季初目标功能需求与实际实现功能的对比（哨兵机器人）",
   "files": [
    {
@@ -808,7 +811,7 @@
  },
  {
   "id": "bb5c8fbb",
-  "title": "PIP sentry function tests for RMUL 2026",
+  "title": "PIP sentry function tests, RM2026 season",
   "url": "https://bbs.robomaster.com/wiki/29447469/1319813",
   "cat": "mechanical/sentry",
   "also": [
@@ -819,7 +822,6 @@
   "team": "PIP (Beijing University of Technology)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC0 1.0",
   "orig": "哨兵机器人"
  },
  {
@@ -828,11 +830,10 @@
   "url": "https://bbs.robomaster.com/wiki/21484196/1184476",
   "cat": "mechanical/sentry",
   "kind": "article",
-  "desc": "Compares omni-wheel and swerve chassis on terrain, efficiency and complexity. The risk list says omni wheels got stuck on the bumpy road, prompting a move to swerve. The parts page picks a DM5060 yaw motor for a 7 kg gimbal.",
+  "desc": "Picks swerve over omni wheels after tests showed omni modules could not cross the 70 mm bumpy road smoothly. Also compares center and side feed (side chosen) and direct-drive and linkage pitch (4310 direct drive chosen), with cost estimates.",
   "team": "RCIA (Shenzhen Polytechnic University)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
   "orig": "3.2.4.5 方案选型设计（哨兵机器人）",
   "files": [
    {
@@ -866,11 +867,10 @@
    "team-admin/season-plans"
   ],
   "kind": "article",
-  "desc": "Weighs several sentry layouts, including a standard gimbal that skips the tunnel, a single-yaw short gooseneck, a lifting gimbal and a folding gimbal. Linked pages list required functions and risks such as chassis ground clearance.",
+  "desc": "Weighs five sentry layouts and picks an omni-wheel chassis with a folding dual-yaw gimbal for the 250 mm tunnel. Also compares friction wheels, barrels, hub gearboxes, auto-aim code and navigation planners, with pros, cons and reasons.",
   "team": "RCS (Xiamen University)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY-ND 4.0",
   "orig": "3.2.2.3 技术方案设计",
   "files": [
    {
@@ -1089,44 +1089,6 @@
   ]
  },
  {
-  "id": "24814699",
-  "title": "RM2026 fully automatic sentry: gimbal design, hardware and test results",
-  "url": "https://bbs.robomaster.com/wiki/39659128/1724172",
-  "cat": "mechanical/sentry",
-  "also": [
-   "mechanical/gimbal"
-  ],
-  "kind": "report",
-  "desc": "Sentry gimbal with GM6020 yaw, linkage-driven DM4310 pitch (-20 to 45 degrees) and carbon plates. Uses a Livox Mid-360 and an i9-13900HK. Linked tests report tracking error under 0.5 degrees and 20 impacts at 2 m/s.",
-  "team": "SKY Team (Hefei University of Technology)",
-  "season": 2026,
-  "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
-  "orig": "2.5.4 方案选型落地验证（哨兵机器人）",
-  "files": [
-   {
-    "name": "Role and automatic control choice",
-    "url": "https://bbs.robomaster.com/wiki/39659128/1724124"
-   },
-   {
-    "name": "Requirements against measured results",
-    "url": "https://bbs.robomaster.com/wiki/39659128/1724144"
-   },
-   {
-    "name": "Hardware changes and reasons",
-    "url": "https://bbs.robomaster.com/wiki/39659128/1724165"
-   },
-   {
-    "name": "Reliability tests",
-    "url": "https://bbs.robomaster.com/wiki/39659128/1724652"
-   },
-   {
-    "name": "Issue and risk log",
-    "url": "https://bbs.robomaster.com/wiki/39659128/1724658"
-   }
-  ]
- },
- {
   "id": "d78dfe36",
   "title": "RM2026 half-swerve, half-omni sentry CAD",
   "url": "https://bbs.robomaster.com/article/1883272",
@@ -1169,7 +1131,6 @@
   "team": "SKY Team (Hefei University of Technology)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.4.7可靠性测试方案",
   "files": [
    {
@@ -1179,6 +1140,43 @@
    {
     "name": "Sentry chassis options",
     "url": "https://bbs.robomaster.com/wiki/23894663/926614"
+   }
+  ]
+ },
+ {
+  "id": "24814699",
+  "title": "RM2026 swerve sentry build check: gimbal, chassis and test results (Cangqiong)",
+  "url": "https://bbs.robomaster.com/wiki/39659128/1724172",
+  "cat": "mechanical/sentry",
+  "also": [
+   "mechanical/gimbal"
+  ],
+  "kind": "report",
+  "desc": "Build check of a swerve sentry (25 kg design weight) with offset dual yaw, linkage-driven DM4310 pitch (-20 to 45 degrees) and a Mid-360 tilted 30 degrees on the big yaw. Reports 20 impacts at 2 m/s and ten 500 mm drops without failure.",
+  "team": "SKY Team (Hefei University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2.5.4 方案选型落地验证（哨兵机器人）",
+  "files": [
+   {
+    "name": "Role and automatic control choice",
+    "url": "https://bbs.robomaster.com/wiki/39659128/1724124"
+   },
+   {
+    "name": "Requirements against measured results",
+    "url": "https://bbs.robomaster.com/wiki/39659128/1724144"
+   },
+   {
+    "name": "Hardware changes and reasons",
+    "url": "https://bbs.robomaster.com/wiki/39659128/1724165"
+   },
+   {
+    "name": "Reliability tests",
+    "url": "https://bbs.robomaster.com/wiki/39659128/1724652"
+   },
+   {
+    "name": "Issue and risk log",
+    "url": "https://bbs.robomaster.com/wiki/39659128/1724658"
    }
   ]
  },
@@ -1243,7 +1241,6 @@
   "team": "IRobot (Xidian University)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.2.1 战术定位分析（哨兵机器人）",
   "files": [
    {
@@ -1278,7 +1275,6 @@
   "team": "Polar Dragon (Shenzhen University of Information Technology; Shenzhen MSU-BIT University)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.2 哨兵机器人",
   "files": [
    {
@@ -1308,11 +1304,10 @@
    "mechanical/gimbal"
   ],
   "kind": "article",
-  "desc": "Compares lifting, double-pitch folding, single-roll folding and non-folding gimbals for the 250 mm tunnel, then picks single-roll. Linked pages give target specs (about 240 mm folded height) and risks. Not yet proven on a real robot.",
+  "desc": "Compares lifting, double-pitch, single-roll and non-folding gimbals for tunnel crossing and picks single-roll, with chain drive. Omni wheels, 43 mm chassis height, 7 mm margin on 23-degree slopes. Drawings done, robot not yet assembled.",
   "team": "SuperPower (Tongji University)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.2.3 技术方案设计（哨兵机器人）",
   "files": [
    {
@@ -1338,11 +1333,10 @@
    "mechanical/infantry"
   ],
   "kind": "article",
-  "desc": "Compares omni, mecanum and four-steered-wheel chassis, then picks two steered plus two omni wheels. Sentry adds a folding roll axis for tunnels and dual LiDAR. Steered infantry uses the same chassis; a wheel-legged one is also planned.",
+  "desc": "Picks two steered plus two omni wheels over omni, mecanum or four steered. Sentry adds a folding roll axis for tunnels and weighs a second LiDAR against depth cameras. Steered infantry uses the same chassis; a wheel-legged one is also planned.",
   "team": "Team Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "哨兵机器人 技术方案设计",
   "files": [
    {
@@ -1377,7 +1371,7 @@
    "media/robot-showcases"
   ],
   "kind": "video",
-  "desc": "13-minute record of the 2026 season of a sentry built on serial wheel-legs. Tags cover ramp jumps in both directions and navigation.",
+  "desc": "Video record of the 2026 season of a sentry built on serial wheel-legs. Tags cover ramp jumps in both directions and navigation. No design files are mentioned.",
   "team": "Hello World (Zhejiang University)",
   "season": 2026,
   "lang": "zh",
@@ -1396,7 +1390,6 @@
   "team": "PIP (Beijing University of Technology)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC0 1.0",
   "orig": "2.5.4 方案选型落地验证（哨兵机器人）"
  },
  {
@@ -1408,11 +1401,10 @@
    "mechanical/gimbal"
   ],
   "kind": "article",
-  "desc": "Compares one GM6020 yaw motor (about 1,100 RMB) with a coaxial dual yaw using two (about 2,000 RMB, 75-degree fine axis). The linked issue log traces a 10-degree drift in straight driving to a crossed-tube chassis frame.",
+  "desc": "Compares one GM6020 yaw motor (about 1,100 RMB) with a coaxial dual yaw using two (about 2,000 RMB, 75-degree fine axis) and picks the dual yaw. Also lists navigation choices: Point-LIO, omni_controller and a Livox Mid-360.",
   "team": "MSE STAR (Wenhua College)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-ND 4.0",
   "orig": "3.2.4.5方案选型设计",
   "files": [
    {
@@ -1439,11 +1431,10 @@
   "url": "https://bbs.robomaster.com/wiki/24617704/868023",
   "cat": "mechanical/sentry",
   "kind": "article",
-  "desc": "Compares sentry design options, starting with mecanum, swerve and omni wheel chassis. The project calls for a swerve chassis that crosses the bumpy road section within 10 s and a gooseneck gimbal able to hit the power rune.",
+  "desc": "Compares chassis, suspension, ammo feed and gimbal options. Picks swerve wheels (about 4,000 RMB, against 2,000 for mecanum or omni), suspension below the steering unit, a magazine in the chassis and a gooseneck gimbal shared with the infantry.",
   "team": "SuperPower (Tongji University)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.4.5 方案选型设计",
   "files": [
    {
@@ -1474,11 +1465,10 @@
   "url": "https://bbs.robomaster.com/wiki/87269098/1995948",
   "cat": "mechanical/sentry",
   "kind": "article",
-  "desc": "Compares four-wheel swerve, two swerve plus two unpowered omni wheels, and all-omni chassis. The linked risk page picks the half-swerve: about 3200 RMB and 40 days for the mechanics. It may fail to climb if the swerve wheels slip.",
+  "desc": "Compares full swerve (4,400 RMB), two swerve plus two unpowered omni wheels (3,200) and all-omni (3,000) chassis. Picks the half-swerve because the roll-folding head needs space, with tangential feed and two 3508 friction wheels.",
   "team": "COD (University of Science and Technology Liaoning)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.1.3 技术方案设计",
   "files": [
    {
@@ -1500,11 +1490,10 @@
    "mechanical/chassis"
   ],
   "kind": "article",
-  "desc": "Compares swerve (about 6,000 RMB) and omni-wheel (about 4,000 RMB) sentry chassis on terrain, control, wear and risk. Linked pages cover motor choices, a dual-yaw gimbal holding 850+ rounds, and test targets.",
+  "desc": "Compares swerve (about 6,000 RMB) and omni (about 4,000 RMB) chassis, and dual against single yaw gimbals. Picks swerve with longer slide rails for the bumpy road and a dual yaw. Covers slip ring wiring and the move from ROS 2 to Tongji's C++ auto-aim.",
   "team": "Born of Fire (Nanjing University of Aeronautics and Astronautics Jincheng College)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-SA 4.0",
   "orig": "3.2.4.5方案选型设计",
   "files": [
    {
@@ -1534,11 +1523,10 @@
    "mechanical/chassis"
   ],
   "kind": "article",
-  "desc": "Compares omni-wheel and four-module swerve chassis. The team's requirements call for swerve that crosses five 70 mm bumps in a row without contact. Linked pages cover M3508 and DM-J4310 motor choices and tests.",
+  "desc": "Tables compare an omni-wheel chassis (about 10,000 CNY) with swerve (about 13,000 CNY), and gooseneck with center ammo feed. The team picks swerve for 70 mm bumps and center feed for balance. Also covers CAN wiring and firmware layers.",
   "team": "JunLin (National University of Defense Technology)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY 4.0",
   "orig": "3.2.4.5 方案选型设计",
   "files": [
    {
@@ -1565,7 +1553,6 @@
   "team": "VGD (Chang'an University)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.3.3技术方案设计 (哨兵机器人)",
   "files": [
    {
@@ -1595,7 +1582,6 @@
   "team": "SRM (Shanghai University)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY 4.0",
   "orig": "3.2.2.3 技术方案设计（哨兵机器人）",
   "files": [
    {
@@ -1617,47 +1603,15 @@
   ]
  },
  {
-  "id": "1b3455d5",
-  "title": "Storm RM2026 sentry test results: auto-aim hit rate, scan angle and navigation",
-  "url": "https://bbs.robomaster.com/wiki/29772139/1443705",
-  "cat": "mechanical/sentry",
-  "also": [
-   "vision/auto-aim",
-   "autonomy/sentry-navigation"
-  ],
-  "kind": "report",
-  "desc": "Auto-aim hits over 70% against an 80% goal, and target scanning covers 120 degrees instead of the planned 360. Navigation along a set route works, and the chassis climbs steps without tipping but needs more speed.",
-  "team": "Storm (University of Emergency Management)",
-  "season": 2026,
-  "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
-  "orig": "2.5.6可靠性测试进展",
-  "files": [
-   {
-    "name": "Hardware list (camera, computer, boards)",
-    "url": "https://bbs.robomaster.com/wiki/29772139/1443703"
-   },
-   {
-    "name": "Aim tracking, frame rate and LiDAR point cloud",
-    "url": "https://bbs.robomaster.com/wiki/29772139/1443702"
-   },
-   {
-    "name": "Issue log (blind spots, worn wiring)",
-    "url": "https://bbs.robomaster.com/wiki/29772139/1443707"
-   }
-  ]
- },
- {
   "id": "b87e5c28",
   "title": "Storm RM2026 sentry: design trade-offs for a tunnel-capable folding robot",
   "url": "https://bbs.robomaster.com/wiki/36418838/1670911",
   "cat": "mechanical/sentry",
   "kind": "report",
-  "desc": "Trade-off tables compare mecanum, swerve and omni chassis, gooseneck and side ammo chains, and top, middle and bottom feeds for a sentry that changes shape to pass the tunnel. Linked pages cover tactics and requirements.",
+  "desc": "Trade-off tables and photos of a swerve sentry whose gimbal folds to pass the 250 mm tunnel, with top feed and a side ammo chain. Also covers an STM32G474 supercapacitor board (435 W theoretical) and neural armor detection at 90+ FPS.",
   "team": "Storm (University of Emergency Management)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
   "orig": "2.5.4方案选型落地验证",
   "files": [
    {
@@ -1688,7 +1642,6 @@
   "team": "SuperPower (Tongji University)",
   "season": 2025,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.4 哨兵机器人",
   "files": [
    {
@@ -1699,14 +1652,14 @@
  },
  {
   "id": "def85ef7",
-  "title": "SWPU Iron Man 2021 sentry with spring direction change, and full-function engineer",
+  "title": "SWPU Iron Man 2021 sentry with spring-powered direction change",
   "url": "https://bbs.robomaster.com/article/8468",
   "cat": "mechanical/sentry",
   "also": [
    "mechanical/engineer"
   ],
   "kind": "cad",
-  "desc": "The sentry stores energy in a spring to reverse quickly without hitting the end posts; files include the report, mechanism close-ups and SolidWorks 2018 models. The engineer share has SolidWorks and STEP models with ore pickup videos.",
+  "desc": "SolidWorks 2018 and STEP models, technical report and test videos. The sentry stores energy in a spring to reverse quickly without hitting the end posts. The team says it also fixed the double-barrel feed jams of its previous sentry.",
   "team": "ironSpirit (Southwest Petroleum University)",
   "season": 2021,
   "lang": "zh",
@@ -1741,18 +1694,17 @@
  },
  {
   "id": "37686309",
-  "title": "T-DT 2025 sentry review: dropped steering-wheel chassis and yaw layouts",
+  "title": "T-DT 2025 sentry review: planned features that were dropped, and why",
   "url": "https://bbs.robomaster.com/wiki/20760989/812785",
   "cat": "mechanical/sentry",
   "also": [
    "mechanical/chassis"
   ],
   "kind": "report",
-  "desc": "A chassis with two steering and two omni wheels was dropped over unstable encoders, a high center of gravity, messy wiring and power use. Linked pages compare three yaw and ammo feed layouts and list the season goals.",
+  "desc": "Short list of failed attempts. A two-swerve, two-omni chassis was dropped over unstable encoders, tipping, messy wiring, power use and poor gearing. Power-model control gained little, and an external odometry IMU also failed.",
   "team": "TDT (Northeastern University)",
   "season": 2025,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.2 已规划未实现功能及原因",
   "files": [
    {
@@ -1801,6 +1753,7 @@
   "desc": "58-minute replay of a livestreamed university talk on sentry chassis design, from the RM2021 salon series. The description links a forum thread with earlier salons and slides.",
   "season": 2021,
   "lang": "zh",
+  "license": "No reposting without the author's permission",
   "orig": "【直播回放】RM2021高校课程沙龙-辽宁03：哨兵底盘设计分享",
   "files": [
    {
@@ -1811,18 +1764,17 @@
  },
  {
   "id": "9fa872ae",
-  "title": "TARS Go 2026 sentry design options: swerve, omni-wheel or mecanum chassis",
+  "title": "TARS Go 2026 sentry design trade-offs: chassis, feed, gimbal, LiDAR and vision",
   "url": "https://bbs.robomaster.com/wiki/28979283/1297175",
   "cat": "mechanical/sentry",
   "also": [
    "mechanical/chassis"
   ],
   "kind": "article",
-  "desc": "Weighs swerve, omni-wheel and mecanum chassis by strengths and drawbacks. Linked pages cover the dual-yaw gimbal, clearing 70 mm bumps, motor choices (DJI 3508, Damiao 4310) and localization now that the rules drop mapping.",
+  "desc": "Comparison tables with pros and cons for chassis, ammo feed, gimbal drive, LiDAR, odometry, cameras and armor detection. The team picks swerve, center feed, dual yaw, two LiDARs with FastLIO, multi-target tracking and edge-based detection.",
   "team": "TARS Go (Jilin University)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.4.5方案规划设计",
   "files": [
    {
@@ -1848,46 +1800,15 @@
   ]
  },
  {
-  "id": "c66ddf28",
-  "title": "TCN 2026 sentry with dual yaw axes: design choice and tests",
-  "url": "https://bbs.robomaster.com/wiki/21488369/860329",
-  "cat": "mechanical/sentry",
-  "also": [
-   "mechanical/gimbal"
-  ],
-  "kind": "article",
-  "desc": "Main yaw uses a side-mounted LK MF9025 with a timing belt, after the GM6020 ran hot on long runs. Small yaw is a direct-drive GM6020 with center ammo feed. Linked pages compare single and dual yaw, list parts and set endurance tests.",
-  "team": "TCN (Liaoning Petrochemical University)",
-  "season": 2026,
-  "lang": "zh",
-  "license": "CC BY 4.0",
-  "orig": "3.2.4.2 核心研发功能点",
-  "files": [
-   {
-    "name": "Single yaw vs dual yaw comparison",
-    "url": "https://bbs.robomaster.com/wiki/21488369/865218"
-   },
-   {
-    "name": "Sentry hardware selection",
-    "url": "https://bbs.robomaster.com/wiki/21488369/865209"
-   },
-   {
-    "name": "Sentry reliability tests",
-    "url": "https://bbs.robomaster.com/wiki/21488369/865352"
-   }
-  ]
- },
- {
   "id": "1f64d626",
-  "title": "TCN 2026 sentry: requirements versus match performance",
+  "title": "TCN 2026 sentry review: from omni to swerve chassis, and match problems",
   "url": "https://bbs.robomaster.com/wiki/46351571/1892611",
   "cat": "mechanical/sentry",
   "kind": "report",
-  "desc": "Sets sentry goals for the 2026 field: cross 70 mm bumps or fit a 260 mm tunnel, hit a quarter of a small armor plate from beyond 5 m, and give quick access to wiring and the NUC. Related pages cover the move from omni to swerve wheels.",
+  "desc": "A belt-track add-on for the omni chassis failed bump tests, so the team designed a first swerve chassis in 16 days. Covers wheel grip and glue problems, serial link faults, odometry drift after two bump crossings, and a NUC failure in matches.",
   "team": "TCN (Liaoning Petrochemical University)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY 4.0",
   "orig": "3.1.2 核心需求与赛场数据闭环",
   "files": [
    {
@@ -1905,6 +1826,35 @@
   ]
  },
  {
+  "id": "c66ddf28",
+  "title": "TCN 2026 sentry: dual yaw axes, center ammo feed and power control",
+  "url": "https://bbs.robomaster.com/wiki/21488369/860329",
+  "cat": "mechanical/sentry",
+  "also": [
+   "mechanical/gimbal"
+  ],
+  "kind": "article",
+  "desc": "The main yaw uses a side-mounted LK 9025 motor (5.8 N·m peak) with a timing belt, after the 6020 ran hot on long runs. The small yaw is a direct-drive 6020. Also covers a spiral center feed, dual serial links and chassis power control.",
+  "team": "TCN (Liaoning Petrochemical University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "3.2.4.2 核心研发功能点",
+  "files": [
+   {
+    "name": "Single yaw vs dual yaw comparison",
+    "url": "https://bbs.robomaster.com/wiki/21488369/865218"
+   },
+   {
+    "name": "Sentry hardware selection",
+    "url": "https://bbs.robomaster.com/wiki/21488369/865209"
+   },
+   {
+    "name": "Sentry reliability tests",
+    "url": "https://bbs.robomaster.com/wiki/21488369/865352"
+   }
+  ]
+ },
+ {
   "id": "7c249465",
   "title": "Tunnel-crossing sentry design for RMUC 2027: folding head, control and vision",
   "url": "https://bbs.robomaster.com/wiki/78938361/2012706",
@@ -1918,7 +1868,6 @@
   "team": "PHOENIX (Hangzhou Dianzi University)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.2.3 技术方案设计",
   "files": [
    {
@@ -1936,11 +1885,10 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "report",
-  "desc": "Omni-wheel chassis, folding dual-yaw gimbal and three-friction-wheel shooter, with an RDK X5 for vision and an AT32F456 chassis controller. Uses RLS power control and LQR yaw. Navigation reuses Point-LIO and Nav2 (see risk page).",
+  "desc": "Omni-wheel chassis, folding dual-yaw gimbal and three-friction-wheel shooter. Uses an AT32F456 chassis controller, RLS power control, LQR yaw, and Point-LIO with Nav2. The page names both an RDK X5 and a NUC 15 as the vision computer.",
   "team": "HERO (Harbin Institute of Technology, Weihai)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY-NC 4.0",
   "orig": "3.2.2.3技术方案设计",
   "files": [
    {
@@ -1962,11 +1910,10 @@
    "mechanical/chassis"
   ],
   "kind": "article",
-  "desc": "Compares omni, swerve and half-swerve, half-omni chassis; the staffing plan is for the hybrid. Targets on linked pages: cross 70 mm bumps, 500+ rounds, pitch beyond +30 and -25 degrees, 25 Hz feed for 2 hours without a jam.",
+  "desc": "Compares omni, swerve and hybrid chassis and picks the hybrid: two swerve and two omni wheels, about 1,000 CNY without motors. Also chooses dual yaw, lists firmware modules, and plans LiDAR and IMU navigation without pre-match mapping.",
   "team": "TUP (Shenyang Aerospace University)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC0 1.0",
   "orig": "3.2.4.5方案选型设计",
   "files": [
    {
@@ -2007,11 +1954,10 @@
   "url": "https://bbs.robomaster.com/wiki/22675807/972948",
   "cat": "mechanical/sentry",
   "kind": "article",
-  "desc": "Weighs an adaptive omni-wheel chassis against steering wheels on terrain, control difficulty and cost. Linked requirements give dual-yaw gimbal targets: small-yaw inertia under 0.002 kg·m² and at least 620 rad/s² acceleration.",
+  "desc": "Picks an adaptive omni-wheel chassis (about 2,000 CNY) over swerve (about 4,000 CNY) and a dual-yaw gimbal over single yaw. Also compares 12 mm and 8 mm lenses, two MPC solvers, Point-LIO and FAST-LIO, and relocalization and loop closure.",
   "team": "Wandering (Hefei University of Technology, Xuancheng)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.4.5 方案选型设计（哨兵机器人）",
   "files": [
    {
@@ -2037,11 +1983,10 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "article",
-  "desc": "Sentry that folds to under 250 mm to fit through tunnels. Covers hinged electronics mounts, reinforced aluminum frame sections and a feeder tilted 10 degrees to cut height. Links the ROG-Map mapping library.",
+  "desc": "Design plan for a sentry that folds below 250 mm to pass tunnels: feeder tilted 10 degrees, about 750 rounds, 150 N gas spring on the fold joint. Also covers DM-MC02 boards, LibXR firmware, Point-LIO odometry and tunnel-passing logic.",
   "team": "Wandering (Hefei University of Technology, Xuancheng)",
   "season": 2027,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.2.3 技术方案设计（哨兵机器人）",
   "files": [
    {
@@ -2091,11 +2036,10 @@
   "url": "https://bbs.robomaster.com/wiki/26543070/1130797",
   "cat": "mechanical/sentry",
   "kind": "article",
-  "desc": "Compares mecanum, swerve and omni-wheel sentry chassis. Linked pages explain reusing the 2025 omni chassis to save money, the dual-yaw gimbal goal, and an Intel NUC11 (i7-1165G7) chosen to run navigation and auto-aim together.",
+  "desc": "Compares mecanum, swerve and omni-wheel chassis at about 5,000 to 8,500 yuan, then keeps the 2025 omni base. Splits yaw into a slow scanning stage and an aiming stage under 2 kg. A linked page picks an Intel NUC11 (i7-1165G7) for navigation and auto-aim.",
   "team": "zhuxi (Xiangtan University)",
   "season": 2026,
   "lang": "zh",
-  "license": "CC BY-NC-ND 4.0",
   "orig": "3.2.4.5方案选型设计（哨兵机器人）",
   "files": [
    {
@@ -2644,6 +2588,37 @@
    {
     "name": "Sentry assembly 2.1 (SLDASM)",
     "url": "https://github.com/Meta-Team/Sentry-SW/blob/master/%E5%93%A8%E5%85%B5%E8%A3%85%E9%85%8D%E4%BD%932.1.SLDASM"
+   }
+  ]
+ },
+ {
+  "id": "1b3455d5",
+  "title": "Storm RM2026 sentry test results: auto-aim hit rate, scan angle and navigation",
+  "url": "https://bbs.robomaster.com/wiki/29772139/1443705",
+  "cat": "mechanical/sentry",
+  "also": [
+   "vision/auto-aim",
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "report",
+  "desc": "Auto-aim hits over 70% against an 80% goal, and target scanning covers 120 degrees instead of the planned 360. Navigation along a set route works, and the chassis climbs steps without tipping but needs more speed.",
+  "team": "Storm (University of Emergency Management)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2.5.6可靠性测试进展",
+  "files": [
+   {
+    "name": "Hardware list (camera, computer, boards)",
+    "url": "https://bbs.robomaster.com/wiki/29772139/1443703"
+   },
+   {
+    "name": "Aim tracking, frame rate and LiDAR point cloud",
+    "url": "https://bbs.robomaster.com/wiki/29772139/1443702"
+   },
+   {
+    "name": "Issue log (blind spots, worn wiring)",
+    "url": "https://bbs.robomaster.com/wiki/29772139/1443707"
    }
   ]
  },

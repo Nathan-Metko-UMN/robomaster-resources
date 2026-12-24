@@ -1,7 +1,9 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # Peiyang Robot (Tianjin University)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 25 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 26 links · China
+
+Shares hero shooter design notes and engineer robot CAD from the 2025 season, a 2024 auto-aim app with its vision library, and mechanical training lectures from 2023, 2024 and 2026. Its 2026 docs cover the PYRo firmware framework module by module, with embedded tutorials. Most material is in Chinese, and most items state no license.
 
 ## Mechanical
 
@@ -60,6 +62,7 @@
 |---|---|---|---|---|
 | ⭐ [Tianjin University Peiyang Mecha mechanical training lectures, 2026 season](https://www.bilibili.com/video/BV1LF4wzLEcp/) | course | The 2026 list has ten lectures: general intro, standard parts, shafts, drives, materials and machining, light weight, wiring, mechanics, FEA, and tolerances, linked by video ID in the description. This link opens FEA, two 26-minute parts. | Peiyang Robot (Tianjin University) · 2026 | [2026: transmissions](https://www.bilibili.com/video/BV15p4xzmERA/) · [2026: materials and machining](https://www.bilibili.com/video/BV1jo4czEEvy/) · [2026: tolerances and fits](https://www.bilibili.com/video/BV15F4wzLEPm/) · [2023: drone and dart body design](https://www.bilibili.com/video/BV1rd4y1k7W4/) · [2023: shafts and linkages](https://www.bilibili.com/video/BV1Y44y1f7Hd/) · [Bilibili](https://www.bilibili.com/video/BV1ySai64Ekc/) |
 | [Tianjin University RoboMaster team videos and member training, 2024 season](https://space.bilibili.com/520634089/channel/collectiondetail?sid=1641333) | video | Bilibili collection of 38 videos from the 2024 season, including member training on shafts and linkages, transmissions, wiring and lightweight structures. | Peiyang Robot (Tianjin University) · 2024 |  |
+| [RMUL 2023 infantry 1v1 from the robot's view, Tianjin University](https://www.bilibili.com/video/BV1gM411L7Kr) | video | 7-minute first-person vlog following a team through the whole 1v1 infantry event at the 2023 University League. | Peiyang Robot (Tianjin University) · 2023 |  |
 | [Tianjin University team films from the 2022 season](https://www.bilibili.com/video/BV1vt4y1p7n2) | video | Four-minute team film inside a 12-video 2022 playlist: travel and match-day vlogs plus a 1 to 3 min clip for each of several robots. Also linked: a 2025 graduation film built on member interviews. | Peiyang Robot (Tianjin University) · 2022 | [Match-day vlog, days 3 to 7](https://www.bilibili.com/video/BV1Pv4y1371B) · [Dart clip](https://www.bilibili.com/video/BV1SB4y1W7HV) · [2025 graduation film](https://www.bilibili.com/video/BV1r9ezzEEqC) |
 
 ## Community

@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # OmniX Team (XJTLU Entrepreneur College, Taicang)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 17 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 18 links · China
 
 ## Mechanical
 
@@ -44,3 +44,9 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [XJTLU OmniX: a young team's move from bought kits to its own shared platform](https://www.xjtlu.edu.cn/zh/news/2026/10/omnix-robomaster) | article | Feature on a team founded in 2024 that grew from 5 to about 20 members. By year two it had retired purchased kits for one in-house main board, supercap controller and shared code, and adopted Gantt charts. Names its funding sources. | OmniX Team (XJTLU Entrepreneur College, Taicang) · 2026 |  |
+
+## Videos
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [OmniX highlights from RMUL 2026](https://www.bilibili.com/video/BV14LQPBJEig) | video | 4-minute highlight reel from the team's second competition year. OmniX reports a top-16 finish in 3v3 and first place in the engineer event. | OmniX Team (XJTLU Entrepreneur College, Taicang) · 2026 |  |

@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # Pacific Spirit (University of British Columbia)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 15 links · Canada
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 16 links · Canada
 
 ## Electrical
 
@@ -17,6 +17,7 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | ⭐ [UBC robot firmware for STM32H7: hero, balancing infantry, omni infantry, sentry](https://github.com/wele0612/RM25_firmware) `EN` | code | C firmware for STM32H723/733 with an ICM42688P IMU, covering four robot types from the team that won ARCC 2026. Includes wheel-legged LQR parameter sheets. The README is empty; see the forum post for an introduction. | Pacific Spirit (University of British Columbia) · 2026 | [Code tour](../../notes/code-tours/wele0612-rm25-firmware.md) · [Forum introduction](https://forums.arc-robotics.org/t/open-source-ubc-embedded-system-code-repository/284) · [Matching control board thread](https://forums.arc-robotics.org/t/open-source-pacific-spirit-control-board-pcb-design/283) |
+| [UBC robot firmware for hero, balancing infantry, omni infantry and sentry](https://forums.arc-robotics.org/t/open-source-ubc-embedded-system-code-repository/284) `EN` | code | Forum post linking UBC's GitHub firmware for four robot types. Runs on STM32H723/733 with an ICM42688P IMU, on UBC's own control board, which is also open source. The post has no build or setup guide. | Pacific Spirit (University of British Columbia) · 2025 | [Code tour](../../notes/code-tours/wele0612-rm25-firmware.md) · [GitHub: RM25_firmware](https://github.com/wele0612/RM25_firmware) · [Control board PCB thread](https://forums.arc-robotics.org/t/open-source-pacific-spirit-control-board-pcb-design/283) |
 | [UBC 2020 infantry firmware for STM32](https://github.com/ubcrm/embed) `EN` | code | C code for a 2020 standard robot with separate FreeRTOS tasks for inertial navigation, chassis, gimbal, shooter and vision. A separate 2019 archive also holds power rune vision code in Python. Little documentation. | Pacific Spirit (University of British Columbia) · 2020 | [Repo notes](../../notes/repos/ubcrm-embed.md) · [2019 code archive](https://github.com/Rainerino/robomaster-core) · [Team GitHub](https://github.com/ubcrm) |
 | [UBC RoboMaster standard infantry code, summer 2019 archive](https://github.com/Rainerino/robomaster-core) `EN` | code | Keil C firmware modified from DJI's official standard robot code, with gimbal position control and USART vision tracking. Also has a Python OpenCV power rune folder and an embedded test suite. Changelog runs to July 2019. | Pacific Spirit (University of British Columbia) · 2019 | [GitHub](https://github.com/Rainerino/robomaster-core/tree/master/archive/standard-infantry-20190114) · [File](https://docs.google.com/document/d/19cvIZilfux3r4_W7IBOViRhD_JSUb53r_CtSJ3eYy1E/edit?usp=sharing) · [File 2](https://docs.google.com/document/d/125cNgk1NbFqwFEMUcOG53Q9k7h3AweMsF87ulM5lq9g/edit?usp=sharing) · [Embedded folder with test suite](https://github.com/Rainerino/robomaster-core/tree/master/embedded) · [Vision folder (power rune, Python)](https://github.com/Rainerino/robomaster-core/tree/master/vision) |
 
@@ -38,7 +39,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [Pacific Spirit (UBC RoboMaster) LinkedIn pages](https://www.linkedin.com/company/pacific-spirit-ubc-robomaster) `EN` | community | New student-led team from Vancouver that designs, builds and programs robots for the ARC (RoboMaster) competition. A second LinkedIn page named UBC RoboMaster also exists. | Pacific Spirit (University of British Columbia) | [File](https://ca.linkedin.com/company/ubcrobomaster) · login may be needed |
+| [Pacific Spirit (UBC RoboMaster) LinkedIn page](https://www.linkedin.com/company/pacific-spirit-ubc-robomaster) `EN` | community | New student-led team from Vancouver that designs, builds and programs robots for the ARC (RoboMaster) competition. A second LinkedIn page named UBC RoboMaster also exists. | Pacific Spirit (University of British Columbia) | [File](https://ca.linkedin.com/company/ubcrobomaster) · login may be needed |
 
 ## Videos
 

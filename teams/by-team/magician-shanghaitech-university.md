@@ -3,6 +3,8 @@
 
 [Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 23 links · China
 
+Auto-aim material from the 2026 season includes a step-by-step guide and C++ code for the AX650 board. Mechanical files cover a 2025 six-friction-wheel hero and a 2026 folding drone, and training courses cover embedded, vision and deep learning basics. Most material is in Chinese, and most items state no license.
+
 ## Mechanical
 
 | Resource | Type | What you get | Team · season · license | More |
@@ -58,7 +60,7 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [Compact AX650 computer for auto-aim (carrier board design)](https://bbs.robomaster.com/article/1883967) | electronics | Carrier board meant to replace a Jetson NX: 18 TOPS INT8 NPU, 300+ FPS detection claimed, about 60 g, 9-48 V input, USB 3.2, MIPI CSI and M.2. About 1600 RMB before memory prices rose. The fixed revision had not been built or tested. | Magician (ShanghaiTech University) · 2026 · CC BY-NC-SA 4.0 | [EPRO2](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f8bb7b82ec9949409a1a27ea44af472d1778200391601/量产版.epro2) · [Design and usage docs (Feishu)](https://fcn47qghdcqf.feishu.cn/wiki/K6OWwgKPxiy1CBklLCzcy9S2n3b?table=tblaEQLli7CWFIXi&view=vewNhBX7cO) · [Forum post](https://bbs.robomaster.com/article/1883871?source=8) |
+| [Compact AX650 computer for auto-aim (carrier board design)](https://bbs.robomaster.com/article/1883967) | electronics | Carrier board meant to replace a Jetson NX: 18 TOPS INT8 NPU, 300+ FPS claimed, about 60 g, 9-48 V, USB 3.2, MIPI CSI, M.2. About 1600 RMB before memory prices rose. 20 boards built; fixed revision untested. Project files need a password, requested by QQ. | Magician (ShanghaiTech University) · 2026 · CC BY-NC-SA 4.0 | [EPRO2](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f8bb7b82ec9949409a1a27ea44af472d1778200391601/量产版.epro2) · [Design and usage docs (Feishu)](https://fcn47qghdcqf.feishu.cn/wiki/K6OWwgKPxiy1CBklLCzcy9S2n3b?table=tblaEQLli7CWFIXi&view=vewNhBX7cO) · [Forum post](https://bbs.robomaster.com/article/1883871?source=8) |
 
 ## Community
 

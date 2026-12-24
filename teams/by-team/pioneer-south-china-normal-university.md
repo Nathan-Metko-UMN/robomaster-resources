@@ -1,7 +1,9 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # PIONEER (South China Normal University)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 30 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 31 links · China
+
+Shares 2026 radar radio and laser gimbal code, engineer robot firmware, custom controller files and flip-folding drone CAD, plus 2025 guided dart and mini controller boards. In 2019, its first season, it won two single-robot first prizes and a team battle third prize at the southern regional. Most material is in Chinese, and most entries list no license.
 
 ## Mechanical
 
@@ -66,6 +68,12 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [South China Normal University PIONEER team: first RoboMaster season, 2019](http://ioe.scnu.edu.cn/a/20190522/1362.html) | article | School news on a team founded in October 2018 with circuit, vision and mechanical groups. In its first southern regional it won two first prizes in single-robot events and a third prize in the team battle. | PIONEER (South China Normal University) · 2019 |  |
+
+## Videos
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [PIONEER 2023 robot review videos: mid-term and complete-form](https://www.bilibili.com/video/BV14Y411B7ho) | video | Two robot assessment videos from the 2023 season: the mid-term check (4:39) and the complete-form check (5:49). The second was posted in 2025 from a member's archive. No design files are linked. | PIONEER (South China Normal University) · 2023 | [Complete-form review video](https://www.bilibili.com/video/BV1iE7VzbE6r) |
 
 ## Community
 

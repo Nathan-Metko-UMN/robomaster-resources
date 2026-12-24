@@ -654,7 +654,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "Training code, PyTorch/ONNX weights and a C++ EKF predictor. Finds 4 light-bar ends and 12 digit points. Reports 95% of corner errors under 0.148 px at 3-5 m (v0.3), in simulation only; no real-camera test.",
+  "desc": "Training code, PyTorch/ONNX weights, TensorRT runtime and C++ EKF predictor. Finds 4 light-bar ends and 12 digit points. v0.4.1: 95% of corner errors under 0.132 px at 3-5 m, 7.4 ms mean on a T4 GPU. Simulator only, no real-camera test.",
   "lang": "zh",
   "license": "AGPL-3.0",
   "files": [
@@ -718,7 +718,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "Five C++ detect-then-track variants plus a CUDA/OpenCL cascade speed test. Notes compare speed and failure modes; template matching reached 1300 fps on the author's test video. The Staple version builds only on Windows.",
+  "desc": "Five C++ detect-then-track variants plus a standalone cascade detector using CUDA/OpenCL acceleration. Notes compare speed and failure modes; template matching reached 1300 fps on the author's test video. The Staple version builds only on Windows.",
   "lang": "zh",
   "orig": "RMVision"
  },
@@ -870,18 +870,15 @@
   "orig": "Robomaster装甲板识别实战：从OpenCV图像预处理到灯条筛选的Python实现"
  },
  {
-  "id": "8fe01457",
-  "title": "Armor plate detection on a Maix Bit board for RMYC EP robots",
-  "url": "https://github.com/hqy1433/-RMYC-MAIXBIT-",
+  "id": "d58e80a0",
+  "title": "Armor plate detection on a Milk-V Duo board with OpenCV",
+  "url": "https://www.bilibili.com/video/BV1gz4y1t7QB",
   "cat": "vision/armor-detection",
-  "also": [
-   "s1-ep/projects"
-  ],
-  "kind": "code",
-  "desc": "Trained weights (best.pt and k.kmodel) for red and blue armor plates on a Maix Bit with an OV5642 camera, wired to an EP robot for under 300 RMB. README cites 3,000 labeled images per color, but the file list shows only the two models.",
+  "kind": "video",
+  "desc": "Short demo of armor plate detection on the small Milk-V Duo board, using an OpenCV build optimized by T-Head. The author planned to post the code on the elecfans forum; no code link is given.",
   "season": 2023,
   "lang": "zh",
-  "orig": "[RMYC]基于MAIXBIT开发的装甲板识别[数据集/模型文件/程序]"
+  "orig": "使用Milk-V Duo实现RoboMaster机甲大师机器人装甲板识别"
  },
  {
   "id": "5b47f94d",
@@ -915,7 +912,7 @@
   "url": "https://github.com/diyanqi/rm_armor",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Python code for color segmentation and light-bar pairing with PnP pose, plus a separate YOLO26-OBB (rotated bounding box) pipeline: dataset build, augmentation, training, inference and viewer.",
+  "desc": "Python code for color segmentation and light-bar pairing with PnP pose, plus a YOLO26-OBB (rotated box) pipeline from dataset build to viewer, trained on 1,790 images in 24 color and robot classes. Images, weights and test video are not included.",
   "lang": "zh",
   "orig": "rm_armor — RoboMaster 装甲板检测"
  },
@@ -1091,6 +1088,7 @@
   ],
   "kind": "code",
   "desc": "Classical (non-neural) red/blue armor detection written to teach new vision members. Has versions for 8 mm and 12 mm lenses, and setup notes for NUC mini PCs and USB-TTL serial. Ballistics and prediction were only planned.",
+  "team": "Tianlu (school not stated)",
   "season": 2024,
   "lang": "zh",
   "orig": "LinchCHN/RoboMaster_OpenCV"
@@ -1421,7 +1419,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "C++ armor_detector and armor_solver packages from the FYT vision group's 2024 season, based mainly on rm_vision. Hosted on a personal account with 25 commits, so it may differ from the team's own release. The readme has no build steps.",
+  "desc": "C++ armor_detector and armor_solver packages for ROS 2 from the FYT vision group's 2024 season, based mainly on rm_vision. Hosted on a personal account, so it may differ from the team's own release. The README has no build steps or results.",
   "team": "FYT (Central South University)",
   "season": 2024,
   "lang": "zh",
@@ -1668,7 +1666,7 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "Python training code that adds four corner points to NanoDet-Plus, with Wing and polygon IoU losses, YOLO-format labels and an OpenVINO demo.",
+  "desc": "Python training code that adds four corner points to NanoDet-Plus, with Wing and polygon IoU losses, YOLO-format labels and an OpenVINO demo. Includes a PDF guide that is incomplete. README warns that the built-in data augmentation is not enough.",
   "team": "LANGYA (Huazhong University of Science and Technology)",
   "lang": "zh",
   "license": "Apache-2.0",
@@ -1689,7 +1687,7 @@
    "vision/auto-aim"
   ],
   "kind": "code",
-  "desc": "Personal learning project with classical armor detection, pose solving, a 2D Kalman tracker, Hikvision camera driver and STM32 serial link. Includes demo clips against spinning and moving targets.",
+  "desc": "Personal learning project that the author now calls outdated. Classical armor detection, angle solving, 2D Kalman tracker, Hikvision camera driver and STM32 serial link. Has demo clips on spinning and moving targets. Rune detection is not finished.",
   "season": 2023,
   "lang": "en",
   "orig": "NEXTEVision"
@@ -1768,22 +1766,6 @@
   "desc": "Beginner C++ project for Windows and OpenCV 4: HSV light-bar matching, SVM digits, KLT optical flow to hold plates between frames, PnP distance. Includes 3 test videos. The author says digit accuracy is limited.",
   "lang": "zh",
   "orig": "NextYuan/RMvision: RM装甲板识别与数字识别系统"
- },
- {
-  "id": "a3478ad8",
-  "title": "OpenCV light-bar armor detector, plus a ROS 2 version with PnP",
-  "url": "https://github.com/apspsk/Task_05",
-  "cat": "vision/armor-detection",
-  "kind": "code",
-  "desc": "Two training tasks by one author. The first pairs light bars by width, length and angle scores on still images. The second is a ROS 2 node with PnP pose, red, blue and white plates, RViz frame conversion and tunable parameters.",
-  "lang": "zh",
-  "orig": "装甲板识别系统 / Armor Detector",
-  "files": [
-   {
-    "name": "Task 2: OpenCV still-image detector",
-    "url": "https://github.com/apspsk/DXRMV-task02"
-   }
-  ]
  },
  {
   "id": "9c54dd68",
@@ -1883,7 +1865,7 @@
    "vision/camera-calibration"
   ],
   "kind": "code",
-  "desc": "Uses two Basler Ace 2 cameras and OpenCV block matching to get depth, then picks the PnP armor pose that fits best. Includes capture scripts and a ROS 2 pipeline that replays recorded stereo video and outputs disparity and depth maps.",
+  "desc": "Two Basler Ace 2 cameras and OpenCV StereoSGBM, meant to pick the right PnP armor pose by depth. Has capture scripts, sample recordings and a ROS 2 Humble replay pipeline for disparity and depth maps. No calibration, rectification or PnP link yet.",
   "team": "BoilerBots (Purdue University)",
   "season": 2027,
   "lang": "en"
@@ -1982,7 +1964,7 @@
    "vision/datasets"
   ],
   "kind": "article",
-  "desc": "Steps to train SSD MobileNetV2 in TensorFlow 1.14 and convert it to OpenVINO. Over 100 FPS at 400x300 on an i5-8250U, AP50 0.974. Links the model and a cropped COCO-format version of DJI's dataset.",
+  "desc": "Short post linking the GitHub repo Len-Li/openvino-robomaster. Object detection for auto-aim with OpenVINO and a modified dataset reaches 100+ FPS on an i5 CPU. The method and details are in the repo, not in the post.",
   "team": "LingBUG (Dalian University of Technology)",
   "season": 2020,
   "lang": "zh",
@@ -2028,7 +2010,7 @@
   "url": "https://github.com/DesperatePencil/TYUST-RM2023-",
   "cat": "vision/armor-detection",
   "kind": "article",
-  "desc": "Explains light-bar filtering, SVM digit recognition, PnP angle solving, target priority and serial output. Runs on an Intel NUC11 and an industrial camera with an 8 mm lens. Authors report a low hit rate on moving targets.",
+  "desc": "Explains light-bar filtering, SVM digit recognition, PnP angle solving, target priority and serial output. Hardware: Intel NUC11, industrial camera with 8 mm lens. Authors report a low hit rate on moving targets. The repo has only this README, no code.",
   "team": "NewMaker (Taiyuan University of Science and Technology)",
   "season": 2023,
   "lang": "zh",
@@ -2122,11 +2104,28 @@
   "kind": "code",
   "desc": "ROS 2 Humble package modeled on rm_vision. Light bar pairing, a pre-trained LeNet-5 through OpenCV DNN, PnP angles and a Kalman-filtered yaw. Results go out as a ROS message and over serial. Runs from a Galaxy camera or a video file.",
   "lang": "zh",
+  "license": "Apache-2.0",
   "orig": "RoboMaster Vision Armor",
   "files": [
    {
     "name": "LeNet-5 number classifier it uses",
     "url": "https://github.com/baiyeweiguang/Number-Classifier-for-RoboMaster"
+   }
+  ]
+ },
+ {
+  "id": "a3478ad8",
+  "title": "ROS 2 armor plate detector with light-bar matching and PnP pose (Task 5)",
+  "url": "https://github.com/apspsk/Task_05",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "ROS 2 and OpenCV package that matches light bars, finds red, blue and white armor plates, ranks them by match score and solves PnP pose. Includes OpenCV to RViz frame conversion and tunable ROS 2 parameters. README has no build steps or results.",
+  "lang": "zh",
+  "orig": "装甲板识别系统 / Armor Detector",
+  "files": [
+   {
+    "name": "Task 2: OpenCV still-image detector",
+    "url": "https://github.com/apspsk/DXRMV-task02"
    }
   ]
  },
@@ -2208,7 +2207,7 @@
   "url": "https://github.com/mimimi-6/armorPlate-aim",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "About 540 lines of C++: HSV color masks, light bar extraction and geometric pairing. Seeded random scenes add decoys near each threshold, and a batch mode reports recall, precision and F1 across minimum-area settings.",
+  "desc": "About 540 lines of C++: HSV color masks, light bar extraction and geometric pairing. Seeded random scenes add four decoy types near the thresholds. The README says the batch recall/precision/F1 test does not work yet. No tracking, digits or PnP.",
   "lang": "zh",
   "orig": "OpenCV 装甲板识别 Demo：HSV 颜色分割 + 灯条提取 + 几何配对（无神经网络）",
   "files": [
@@ -2318,7 +2317,7 @@
   "url": "https://github.com/QunShanHe/TarsGoVision",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Daheng camera driver, OpenCV light bar matching, SVM number recognition and angle solving, taken from JLURoboVision. Claims 98% detection at 1 to 7 m and about 340 FPS at 640x480. Long README explains the method and tuning.",
+  "desc": "Daheng camera driver, OpenCV light bar matching, SVM number recognition and angle solving, improved from JLURoboVision, with pthread replaced by C++11 threads. Claims 98% detection at 1 to 7 m and about 340 FPS at 640x480.",
   "team": "TARS Go (Jilin University)",
   "season": 2020,
   "lang": "zh",
@@ -2378,6 +2377,21 @@
   "lang": "en"
  },
  {
+  "id": "ea636043",
+  "title": "UC Berkeley fast neural detector on the ROCO match dataset",
+  "url": "https://www.bilibili.com/video/BV17a4y1e71p",
+  "cat": "vision/armor-detection",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "video",
+  "desc": "Test-set detections from a network the team built for the ICRA AI Challenge, quoted at 5 ms, then fine-tuned on DJI's ROCO match dataset. Results only, with no code linked.",
+  "team": "Bear Dynamics (University of California, Berkeley)",
+  "season": 2020,
+  "lang": "zh",
+  "orig": "机甲大师超快神经网络ROCO数据集检测展示 加州伯克利大学 Robomaster"
+ },
+ {
   "id": "a94921aa",
   "title": "USTB Reborn 2024 armor plate inference in C++ with OpenVINO",
   "url": "https://github.com/RebornVision/Reborn-Vision-2024-armor-Inference",
@@ -2433,6 +2447,7 @@
   ],
   "kind": "code",
   "desc": "Vision tryout project for the 2027 season. Python scripts label, split, train and export YOLO11 to ONNX; a C++17 program runs OpenCV DNN inference, EKF multi-target tracking and solvePnP. Covers six red/blue classes: 1, 3 and sentry.",
+  "team": "Deus",
   "season": 2027,
   "lang": "zh",
   "orig": "RoboMaster 2027 视觉组考核 — 装甲板检测与跟踪系统"
@@ -2501,7 +2516,7 @@
    "events/rmyc"
   ],
   "kind": "code",
-  "desc": "Python armor detector for the youth championship, built on the DF-WOLF author's code and model. Ships trained weights and an autorun script. README reports 9 ms inference but 8 FPS overall on a Jetson TX2 NX without TensorRT.",
+  "desc": "Python armor detector for the youth championship, built on Gavin_xiang's published code and model. Ships trained weights and an autorun script. README reports 9 ms inference but 8 FPS overall on a Jetson TX2 NX without TensorRT.",
   "team": "RoboPioneer (SZSY)",
   "season": 2023,
   "lang": "both",
@@ -2593,6 +2608,31 @@
   "orig": "RoboMaster-Perception-Module"
  },
  {
+  "id": "57196644",
+  "title": "YOLOv8 armor and vehicle detector, Chongqing Jiaotong vision training task (phase 2)",
+  "url": "https://github.com/sail1106/CQJTU_RM2026_phase_2",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Trained YOLOv8 weights (best.pt) for 8 classes: red and blue 1, 3, 4 and sentry. Includes the training config, a Python inference script for images and video, and loss/mAP curves. No dataset; the training report named in the README is missing.",
+  "team": "Chongqing Jiaotong University",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "CQJTU_RM2026_phase_2 / CQJTU_RM2026_phase_3",
+  "files": [
+   {
+    "name": "Phase 3: ROS 2 detection nodes",
+    "url": "https://github.com/sail1106/CQJTU_RM2026_phase_3"
+   },
+   {
+    "name": "Trained weights (best.pt)",
+    "url": "https://github.com/sail1106/CQJTU_RM2026_phase_2/blob/main/best.pt"
+   }
+  ]
+ },
+ {
   "id": "e0328293",
   "title": "YOLOv8 armor detector with corner, color and pattern outputs (FLY316, 2026)",
   "url": "https://github.com/Yangyoung2019/FLY316-customYOLOV8-26RM",
@@ -2624,31 +2664,6 @@
    {
     "name": "coco-annotator labeling tool",
     "url": "https://github.com/jsbroks/coco-annotator"
-   }
-  ]
- },
- {
-  "id": "57196644",
-  "title": "YOLOv8 armor detector with ROS 2 nodes, from Chongqing Jiaotong training tasks",
-  "url": "https://github.com/sail1106/CQJTU_RM2026_phase_2",
-  "cat": "vision/armor-detection",
-  "also": [
-   "vision/deployment"
-  ],
-  "kind": "code",
-  "desc": "Trained YOLOv8 weights for 8 classes (red/blue 1, 3, 4 and sentry), training config and video inference script. Phase 3 wraps the model in ROS 2 camera and detection nodes with one launch file. Publishes annotated images only; no dataset.",
-  "team": "Chongqing Jiaotong University",
-  "season": 2026,
-  "lang": "zh",
-  "orig": "CQJTU_RM2026_phase_2 / CQJTU_RM2026_phase_3",
-  "files": [
-   {
-    "name": "Phase 3: ROS 2 detection nodes",
-    "url": "https://github.com/sail1106/CQJTU_RM2026_phase_3"
-   },
-   {
-    "name": "Trained weights (best.pt)",
-    "url": "https://github.com/sail1106/CQJTU_RM2026_phase_2/blob/main/best.pt"
    }
   ]
  },
@@ -2874,6 +2889,21 @@
   "season": 2023,
   "lang": "en",
   "minor": true
+ },
+ {
+  "id": "8fe01457",
+  "title": "Armor plate detection on a Maix Bit board for RMYC EP robots",
+  "url": "https://github.com/hqy1433/-RMYC-MAIXBIT-",
+  "cat": "vision/armor-detection",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Trained weights (best.pt and k.kmodel) for red and blue armor plates on a Maix Bit with an OV5642 camera, wired to an EP robot for under 300 RMB. README cites 3,000 labeled images per color, but the file list shows only the two models.",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "[RMYC]基于MAIXBIT开发的装甲板识别[数据集/模型文件/程序]"
  },
  {
   "id": "ed897105",
@@ -3854,7 +3884,7 @@
   "cat": "vision/armor-detection",
   "kind": "code",
   "desc": "Python armor plate detection. V1.0.1 (August 2019) can find several small plates in one frame. Includes two example images, for one plate and two plates. Last updated September 2019, with no setup instructions.",
-  "team": "Chongqing Three Gorges University",
+  "team": "LionHeart (Chongqing Three Gorges University)",
   "season": 2020,
   "lang": "zh",
   "minor": true,
@@ -4390,7 +4420,7 @@
   ],
   "kind": "code",
   "desc": "ROS2 Humble node running YOLOv8n at 640x640 with FP16 TensorRT and GPU pre- and postprocessing. About 5 ms per image on a Jetson Orin Nano 8GB in its own benchmark. Uses unified memory for zero-copy; needs JetPack 6 and CUDA 12.",
-  "team": "Meta",
+  "team": "Meta (ZJU-UIUC Institute, Zhejiang University)",
   "lang": "en",
   "license": "MIT",
   "minor": true,

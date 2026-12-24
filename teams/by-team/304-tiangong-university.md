@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # 304 (Tiangong University)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 17 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 16 links · China
 
 ## Mechanical
 
@@ -37,17 +37,11 @@
 |---|---|---|---|---|
 | [Tiangong University 2027 sentry code: auto-aim, LiDAR odometry, motion control](https://github.com/TGURM304/TGU_Sentry_2027) | code | C++ workspace for the 2027 sentry's onboard computer, with folders for auto-aim, LiDAR-inertial odometry, a Mid-360 driver, motion control, robot state and host communication. Started December 2026; the readme has only a title. | 304 (Tiangong University) · 2027 |  |
 
-## Team administration
-
-| Resource | Type | What you get | Team · season · license | More |
-|---|---|---|---|---|
-| [Tiangong University team rules: lab safety, wiring standard, new-member schedule](https://bbs.robomaster.com/wiki/24969388/931709) | article | Working rules of the 304 team and the reasons for them: lab safety, cleaning rota, workstation and equipment use. Three PDFs attached: lab safety rules, hardware wiring standard and the plan for autumn recruits. | 304 (Tiangong University) · 2026 · CC BY-NC-ND 4.0 | [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/403b3de8149b45c69c768cac27de15251764173264317/实验室安全与卫生条例.pdf) · [PDF 2](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6bb6435aee53452fa707ebe890e14aa91764219740723/硬件布线规范文档.pdf) · [PDF 3](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/fda243f86c07446b85b5744d5cdf467d1764236815483/TGU304战队26赛季秋季招新后续安排.pdf) |
-
 ## Teams
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
-| [Tiangong University wins two events at the RMUL 2025 Shandong station](https://news.tiangong.edu.cn/2025/0410/c675a103396/page.htm) | article | Champions in both infantry 1V1 and the engineer challenge. Explains how the automation, electrical and aerospace students split up auto-aim, gimbal control, light body design and ballistic stability. | 304 (Tiangong University) · 2025 |  |
+| [Tiangong University wins two events at the RMUL 2025 Shandong station](https://news.tiangong.edu.cn/2025/0410/c675a103396/page.htm) | article | University news on winning the infantry match and the engineer challenge in Jinan. Says briefly who did what: automation students target recognition, electrical students gimbal control, aerospace students light body design and ballistic stability. | 304 (Tiangong University) · 2025 |  |
 
 ## Community
 

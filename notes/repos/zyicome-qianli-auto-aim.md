@@ -6,7 +6,7 @@
 
 ROS 2 auto-aim workspace by one developer of the QianLi team. A 640x640 neural network run with OpenVINO finds the four light bar corners of an armor plate, then a two-model method predicts target motion. The README does not name a target robot. Trajectory correction and fire control tuning are still open.
 
-[Repository](https://github.com/zyicome/qianli_auto_aim) · C · QianLi · license: not stated · last change 2025-04-20
+[Repository](https://github.com/zyicome/qianli_auto_aim) · C · MechaX (Chongqing University) · license: not stated · last change 2025-04-20
 
 ## What you need
 

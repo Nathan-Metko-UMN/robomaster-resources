@@ -1,7 +1,9 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # SAS (University of Chinese Academy of Sciences)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 20 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 21 links · China
+
+Shares wheel-legged infantry reinforcement learning code with STM32 export, a 2027 ROS 2 sentry navigation stack, and auto-aim code from the 2025 to 2027 seasons, plus training handbooks for new vision and navigation members. Took second prize at RMUL 2023 with three robots. Nearly all material is in Chinese, and most items state no license.
 
 ## Mechanical
 
@@ -61,4 +63,5 @@
 
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
+| [UCAS SAS complete-form review video, RMUL 2023](https://www.bilibili.com/video/BV1j54y1M7fw) | video | 3-minute submission for the league's complete-form review, showing the infantry and sentry robots built for the 1v1 and 3v3 events. A reference for teams filming their own review video. | SAS (University of Chinese Academy of Sciences) · 2023 |  |
 | [UCAS-SAS teaching playlist with an introduction to RoboMaster robot structure](https://space.bilibili.com/3546890259925351/lists/6497873?type=season) | video | 10-video Bilibili teaching playlist from the UCAS-SAS team. One part introduces how a RoboMaster robot is built. | SAS (University of Chinese Academy of Sciences) |  |

@@ -6,7 +6,7 @@
 
 Python scripts to train, fine-tune, benchmark and run a YOLOv5 detector that finds drones in RoboMaster arena video. It includes a keyboard review tool and a dataset builder for retraining. The README names no team and covers image detection only, not a full radar station.
 
-[Repository](https://github.com/Gentle-Lijie/aim-drone-radar) · Python · 2026 · license: MIT (stated in README) · last change 2026-01-30
+[Repository](https://github.com/Gentle-Lijie/aim-drone-radar) · Python · 2026 · license: MIT · last change 2026-01-30
 
 ## What you need
 

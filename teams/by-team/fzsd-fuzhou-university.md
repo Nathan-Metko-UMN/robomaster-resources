@@ -1,7 +1,7 @@
 <!-- Built by tools/build.py from data/. Edit the data, not this page. -->
 # FZSD (Fuzhou University)
 
-[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 6 links · China
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 7 links · China
 
 ## Mechanical
 
@@ -23,3 +23,9 @@
 | Resource | Type | What you get | Team · season · license | More |
 |---|---|---|---|---|
 | [Reinforcement learning for a walking quadruped, ROBOCON 2026 (Isaac Lab, PPO)](https://bbs.robomaster.com/article/1938225) | code | Trains a 12-joint robot that senses only IMU and joint data. Reports 3 m/s on rough ground and stable stairs under 15 cm. Includes a motor model fitted to real motor data but no trained policy. README explains rewards and curriculum. | FZSD (Fuzhou University) · 2026 | [GitHub repo (built on robot_lab)](https://github.com/Taojunfeng123/quadruped_robot_lab) · [Match video (mp4, 14 MB)](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9281863ddf4a444bad9710c1896bde121786270366162/mmexport1786270308320.mp4) · [Forum post](https://bbs.robomaster.com/article/1941477) |
+
+## Videos
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Fuzhou Shidi team hardware lessons, 2027 season: PCB layout and datasheets](https://www.bilibili.com/video/BV1ddJk6YEgC/) | course | The link opens lesson 5, nearly three hours on PCB layout and using datasheets and manuals. Lessons 1 to 4 are in the same 23-video playlist, along with mechanical, control, algorithm and operations classes. | FZSD (Fuzhou University) · 2027 |  |
