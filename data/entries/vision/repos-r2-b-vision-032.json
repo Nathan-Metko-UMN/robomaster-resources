@@ -19,10 +19,21 @@
    "embedded/referee-ui"
   ],
   "kind": "tool",
-  "desc": "Node.js server for testing a custom client without match hardware. Streams HEVC video over UDP and sends 20+ Protobuf message types over MQTT, with a web page to view and send messages.",
+  "desc": "Node.js server for testing a custom client without match hardware. Loops your own video as HEVC over UDP, and a web page shows and sends 20+ Protobuf message types over MQTT. Has a random-data mode, launch scripts and a protocol doc.",
   "lang": "zh",
-  "license": "ISC (README badge)",
-  "season": 2026
+  "license": "ISC",
+  "team": "MeroT (Jiangnan University, Xiake Bay Campus)",
+  "season": 2026,
+  "files": [
+   {
+    "name": "MQTT protocol document",
+    "url": "https://github.com/pcheng0610/WolfDataSever/blob/main/docs/Protocol.md"
+   },
+   {
+    "name": "Protobuf message definitions",
+    "url": "https://github.com/pcheng0610/WolfDataSever/blob/main/proto/messages.proto"
+   }
+  ]
  },
  {
   "title": "SHARK team vision recruit training and assessment tasks",
@@ -83,25 +94,25 @@
   "cat": "embedded/robot-code",
   "kind": "code",
   "desc": "FreeRTOS firmware for the RoboMaster Type A board, modified from DJI's RoboRTS-Firmware. Covers chassis and gimbal tasks, automatic gimbal calibration, buzzer codes for offline motors, a vision-aim mode, and keyboard and remote mappings.",
-  "team": "Herakles (The University of Hong Kong)",
+  "team": "HKU RoboMaster team (The University of Hong Kong)",
   "lang": "zh",
   "license": "GPL-3.0",
   "season": 2019
  },
  {
-  "title": "HKU 2019 minimal computer vision test bed",
+  "title": "HKU 2019 armor plate detector using light-bar matching and PnP",
   "orig": "RoboMaster-CV",
   "url": "https://github.com/project-herakles/cv_2019",
-  "cat": "vision/auto-aim",
+  "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Small C++ proof of concept for trying recognition algorithms on a camera or recorded video. Command-line options cover serial output, intermediate image display, video recording, single-step mode and FPS. Includes a calibration source file.",
-  "team": "Herakles (The University of Hong Kong)",
+  "desc": "C++ and OpenCV detector that pairs light bars by shape and color, then gets the armor plate position with solvePnP. Takes a camera or recorded video, with optional CUDA, serial output, video recording, single-step and FPS options.",
+  "team": "HKU RoboMaster team (The University of Hong Kong)",
   "lang": "en",
   "license": "GPL-3.0",
   "season": 2019
  },
  {
-  "title": "Annotated walkthrough of the rm_auto_aim ROS 2 auto-aim code",
+  "title": "Annotated notes on the rm_auto_aim ROS 2 code (serial driver and detector)",
   "orig": "RV: rm_auto_aim",
   "url": "https://github.com/pym96/rm_auto_aim",
   "cat": "vision/auto-aim",
@@ -109,7 +120,7 @@
    "vision/tutorials"
   ],
   "kind": "code",
-  "desc": "Study notes and source for the auto-aim stack open-sourced by South China Normal University's PIONEER team. The README explains the code almost line by line, starting with the serial driver node.",
+  "desc": "Notes and source for the ROS 2 auto-aim stack released by South China Normal University's PIONEER team. The README annotates the serial driver and armor detector startup code, then stops. Includes a trajectory-solving C++ file.",
   "lang": "zh"
  },
  {
@@ -132,7 +143,8 @@
   "cat": "vision/armor-detection",
   "kind": "code",
   "desc": "C++ and OpenCV 4.4 detector that thresholds bright areas and fits rectangles to find armor plates. Searching only near the last hit made it about 30% faster. Thresholds can be changed live by key press.",
-  "lang": "other"
+  "lang": "other",
+  "access": "Author says the repo is public only temporarily"
  },
  {
   "title": "RoboMaster app Python script for the OneArena driverless bus challenge",

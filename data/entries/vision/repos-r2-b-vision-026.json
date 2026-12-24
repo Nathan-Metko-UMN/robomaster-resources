@@ -9,7 +9,7 @@
    "strategy/operator-training"
   ],
   "kind": "tool",
-  "desc": "Python server with no third-party packages, built to protocol V1.0.0. MQTT broker on port 3333 (23 downlink, 9 uplink topics), HEVC video over UDP 3334, automatic or manual match flow, fault injection and a web control panel.",
+  "desc": "Python server with no third-party packages, built to RM2027 protocol V1.0.0. MQTT on port 3333, HEVC video on UDP 3334, automatic or manual match flow, fault injection, web control panel. MP4 input needs GStreamer or ffmpeg.",
   "lang": "zh",
   "license": "MIT",
   "star": true,
@@ -22,6 +22,10 @@
    {
     "name": "Deployment guide",
     "url": "https://github.com/Z1396/rm2027-sim-server-main/blob/main/docs/DEPLOYMENT.md"
+   },
+   {
+    "name": "Troubleshooting guide",
+    "url": "https://github.com/Z1396/rm2027-sim-server-main/blob/main/docs/TROUBLESHOOTING.md"
    },
    {
     "name": "Example config",
@@ -67,18 +71,18 @@
   "url": "https://github.com/Xkylele/NJIT_Vision",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Debug copy of Tongji SuperPower's 2025 C++ auto-aim code, with separate hero, infantry and sentry start scripts and a camera setup script. The README is still Tongji's, so local changes are not documented.",
+  "desc": "Debug copy of Tongji SuperPower's 2025 C++ auto-aim code with hero, infantry and sentry start scripts. Added README notes cover a systemd service and telling left and right sentry USB cameras apart by sharpness value.",
   "lang": "zh",
   "license": "MIT",
   "season": 2026
  },
  {
-  "title": "Qianli tuning copies of the Tongji 2025 auto-aim code",
+  "title": "Two Qianli copies of the Tongji 2025 auto-aim code",
   "orig": "qianli_vision",
   "url": "https://github.com/Ylris/qianli_vision",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Two member copies of Tongji SuperPower's 2025 C++ auto-aim project. The first adds a py_tests folder; the second is a tuning log for a member assessment and adds a backend folder. Both keep Tongji's README, so changes are not explained.",
+  "desc": "Two copies of Tongji SuperPower's 2025 C++ auto-aim project on personal accounts. One adds a py_tests folder; the other records robot tuning for a member assessment and adds a backend folder. Neither README explains the changes.",
   "team": "Qianli (Chongqing University)",
   "lang": "zh",
   "license": "MIT",
@@ -96,17 +100,17 @@
   "url": "https://github.com/Zachary-it-dev/rm_armor_detection",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Small learning project with YOLOv8 training, dataset split and video detection scripts, a test video, and a classical OpenCV detector as a Visual Studio project. The XJTLU_2023_Detection_ALL dataset it uses is not included.",
+  "desc": "YOLOv8 training, dataset split and video detection scripts, a test video, and a classical OpenCV detector as a Visual Studio project. The XJTLU_2023_Detection_ALL dataset it uses is not included.",
   "lang": "zh",
   "season": 2026
  },
  {
-  "title": "VGD 2022 classical vision code",
+  "title": "VGD 2022 classical vision code in C++ and OpenCV",
   "orig": "CHD VGD战队 2022传统视觉",
   "url": "https://github.com/ZeraTttul/rm2022",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "C++ code using classical, non-neural vision from the 2022 season, built with CMake. The README holds only the team name, so expect to read the source to learn what it covers.",
+  "desc": "C++20 and OpenCV code using classical, non-neural vision. Headers include a PnP solver and a Kalman filter, but the CMake target lists only the main, rgb and Solution sources. The README holds only the team name.",
   "team": "VGD (Chang'an University)",
   "lang": "zh",
   "season": 2022

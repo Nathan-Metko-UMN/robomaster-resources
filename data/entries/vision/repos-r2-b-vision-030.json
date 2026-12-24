@@ -32,32 +32,6 @@
   ]
  },
  {
-  "title": "RM CONTROL: lab-screen task dashboard for a RoboMaster team, fed by Feishu/Lark",
-  "orig": "RM CONTROL — RoboMaster 战队任务总控台",
-  "url": "https://github.com/kswlt/Open_Lark_vision",
-  "cat": "tools/team-software",
-  "also": [
-   "team-admin/project-management"
-  ],
-  "kind": "tool",
-  "desc": "Flask and React dashboard for tasks, overdue items, event countdowns, work hours and duty rota, read from Feishu/Lark Bitable. Set up through .env and team.yaml. Has a mock-data mode, Windows/Linux scripts and optional face check-in.",
-  "team": "Adam",
-  "lang": "zh",
-  "license": "PolyForm Noncommercial 1.0.0",
-  "access": "Live data needs a Feishu/Lark app. README clone commands name a different repo, kswlt/Lark_vision.",
-  "star": true,
-  "files": [
-   {
-    "name": "Dashboard screenshot",
-    "url": "https://github.com/kswlt/Open_Lark_vision/blob/main/docs/screenshots/dashboard.png"
-   },
-   {
-    "name": "Commercial license terms",
-    "url": "https://github.com/kswlt/Open_Lark_vision/blob/main/COMMERCIAL_LICENSE.md"
-   }
-  ]
- },
- {
   "title": "Minimal C++ armor detector with ONNX Runtime and PnP",
   "orig": "armor_detector",
   "url": "https://github.com/hyq666210/armor_detector",
@@ -81,7 +55,7 @@
   "url": "https://github.com/kkvn11/vehicle-vision-tracking",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Finds red or blue targets by color, tracks them with OpenCV CamShift, and sends gimbal angles over Windows serial with a checksum. The author reports about 25 FPS. Includes a design write-up comparing detection-only with tracking.",
+  "desc": "Detects red or blue targets, tracks them with CamShift, and sends gimbal angles over Windows serial with a checksum byte. The author reports about 25 FPS. The README compares detection-only with detection plus tracking.",
   "lang": "en",
   "license": "Educational and research use; README asks reusers to cite the authors",
   "files": [
@@ -96,7 +70,7 @@
   ]
  },
  {
-  "title": "Beginner OpenCV light bar detection example in C++",
+  "title": "Beginner OpenCV light bar detection examples in C++ (image and video)",
   "orig": "RoboMaster 装甲板灯条识别模块 (Light Bar Detection)",
   "url": "https://github.com/key993/opencv",
   "cat": "vision/armor-detection",
@@ -104,9 +78,20 @@
    "vision/tutorials"
   ],
   "kind": "code",
-  "desc": "Short single-image example: grayscale, fixed threshold, morphological closing, contours, then aspect ratio and area filters to box armor light bars. The code is printed in the README. It does not pair bars into plates or solve pose.",
+  "desc": "Two short examples. The image version uses grayscale, a fixed threshold and shape filters. The video version uses an HSV blue mask and contour hierarchy, and saves an MP4. Neither pairs bars into plates or solves pose.",
   "lang": "zh",
-  "access": "The main.cpp, CMake file and test images described in the README are not in the repo's top level."
+  "access": "The image code is only printed in the README. Its main.cpp, CMake file and test media are not in the repo.",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Video version source",
+    "url": "https://github.com/key993/opencv/blob/main/VIDEOCODE"
+   },
+   {
+    "name": "Video version notes",
+    "url": "https://github.com/key993/opencv/blob/main/VEDIOREADME.md"
+   }
+  ]
  },
  {
   "title": "Fall detection with a RoboMaster Tello Talent drone (Python)",
@@ -116,7 +101,6 @@
   "kind": "code",
   "desc": "Honours project that reads Tello TT video through djitellopy and classifies falls from body landmarks. Compares KNN, logistic regression and SVM on two public Kaggle datasets, with scripts to tune C. Not competition code.",
   "lang": "en",
-  "season": 2025,
   "files": [
    {
     "name": "Fall detection dataset (method 1)",

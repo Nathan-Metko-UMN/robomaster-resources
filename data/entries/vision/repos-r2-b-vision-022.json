@@ -21,7 +21,7 @@
    "vision/camera-calibration"
   ],
   "kind": "code",
-  "desc": "C++ module that pulses a GPIO to trigger the camera, using IMU message timestamps as its clock. Reports the time of each trigger edge so the host can time-match images. Has start/stop commands with ACK, a documented protocol and tests.",
+  "desc": "C++ module for LibXR that pulses a GPIO to trigger the camera, clocked by IMU message timestamps. Reports each trigger edge's time so the host can match images. Start/stop commands with ACK, documented protocol, state machine tests.",
   "team": "QDU RoboMaster (Qingdao University)",
   "lang": "both",
   "license": "Apache-2.0",
@@ -33,7 +33,7 @@
   "url": "https://github.com/QDU-Robomaster/LegVmc",
   "cat": "embedded/balance-control",
   "kind": "code",
-  "desc": "C++ library that turns hip joint angles into virtual leg length and swing angle, and leg thrust and swing torque into joint torques. Also estimates ground support force, models spring force and interpolates LQR gains by leg length.",
+  "desc": "C++ header, standard library only. Turns hip angles into virtual leg length and swing angle, and leg thrust and swing torque into joint torques. Estimates ground force and interpolates LQR gains by leg length. Spring values are built in.",
   "team": "QDU RoboMaster (Qingdao University)",
   "lang": "both",
   "license": "Apache-2.0",
@@ -54,8 +54,9 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "PyTorch and OpenCV pipeline: frame extraction, color-based pseudo-labels instead of hand-drawn masks, training and video inference. A Gauss-Newton circle fit gives rune center, radius, angle and angular speed. Tests use synthetic data.",
+  "desc": "PyTorch and OpenCV pipeline: frame extraction, color-based pseudo-labels instead of hand-drawn masks, training, video inference. Gauss-Newton circle fit gives rune center, radius, angle and speed. No videos, dataset or weights included.",
   "lang": "zh",
+  "license": "MIT",
   "files": [
    {
     "name": "README",
@@ -107,7 +108,7 @@
   ]
  },
  {
-  "title": "RM2026 sentry upper-board firmware on STM32H723",
+  "title": "RM2026 sentry gimbal-board firmware on STM32H723",
   "orig": "RM2026_sentinel_up_board_code",
   "url": "https://github.com/QianmoNai/RM2026_sentinel_up_board_code",
   "cat": "embedded/robot-code",
@@ -115,14 +116,20 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "code",
-  "desc": "C and FreeRTOS firmware for the sentry gimbal board (STM32H723VGT6), based on Hunan University's basic_framework. Runs the command, gimbal and shooter apps plus INS and vision sending. README documents tasks and build macros.",
+  "desc": "C and FreeRTOS firmware for the sentry gimbal board (STM32H723VGT6), built on Hunan University's basic_framework. Covers a dual-yaw gimbal (GM6020, DM8006), M3508/M2006 shooter, USB vision link, auto-scan and tracking.",
   "team": "Fuzhou Wetland (Fuzhou University)",
   "lang": "both",
   "license": "MIT",
-  "season": 2026
+  "season": 2026,
+  "files": [
+   {
+    "name": "Upstream HNU basic_framework",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   }
+  ]
  },
  {
-  "title": "Hero upper-board firmware for the DM-MC02 board",
+  "title": "Hero gimbal-board firmware for the DM-MC02 (STM32H723)",
   "orig": "RM_hero_code",
   "url": "https://github.com/QianmoNai/RM_hero_code",
   "cat": "embedded/robot-code",
@@ -151,10 +158,11 @@
    "mechanical/chassis"
   ],
   "kind": "code",
-  "desc": "HKUST final-year project, not a match robot. STM32G473 at 500 Hz drives 4 M3508 wheels and 4 HT8115 legs with variable-impedance suspension, leveling and torque-based step detection. Climbed about 6.5 cm. Has a technical report.",
+  "desc": "HKUST final-year project for a step-climbing chair, not a match robot. STM32G473 at 500 Hz drives 4 M3508 wheels and 4 HT8115 legs with variable-impedance suspension, leveling and torque-based step detection. Climbed about 6.5 cm.",
   "lang": "both",
   "license": "MIT (application code)",
   "access": "Building needs the private RM2025-Core library",
+  "team": "REACHABLE / QuadCirc (HKUST)",
   "season": 2026,
   "files": [
    {
@@ -176,12 +184,12 @@
   ]
  },
  {
-  "title": "Queens Knights robot code project built on Taproot",
+  "title": "Queens Knights robot code starter built on Taproot",
   "orig": "aim_repo",
   "url": "https://github.com/Queens-Knights-Robotics-Team/aim_repo",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "C++ project for the RoboMaster Development Board using ARUW's Taproot library, with build targets for standard, hero, engineer, sentry and drone. README is mostly a Taproot setup, build and debugging guide. Last push March 2024.",
+  "desc": "Small C++ project for the RoboMaster Development Board on ARUW's Taproot library: main, drivers and a control folder. Build targets for standard, hero, engineer, sentry and drone. README is mostly generic Taproot setup and build steps.",
   "team": "Queens Knights Robotics Team",
   "lang": "en",
   "license": "GPL-3.0",

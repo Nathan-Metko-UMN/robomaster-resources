@@ -8,18 +8,18 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "Modified YOLOv5 6.0 that predicts four plate corners, with separate color and tag classes. Adds background removal and COCO negatives. Exports ONNX for TensorRT and OpenVINO; author reports a steady 100 fps on Jetson AGX and NX.",
+  "desc": "Modified YOLOv5 6.0 that predicts four plate corners, with separate color and tag classes. Adds COCO negatives and background removal. Exports ONNX for TensorRT and OpenVINO. Author reports 100 fps on AGX and NX; val.py does not work.",
   "lang": "zh",
   "license": "GPL-3.0",
   "season": 2022
  },
  {
-  "title": "RoboMaster Tello Talent precision landing on a moving rover helipad",
+  "title": "RoboMaster Tello Talent precision landing on a rover-mounted mission pad",
   "orig": "Precision_Landing_Tello_Drone_mission_pad",
   "url": "https://github.com/AyemonBaraka/Precision_Landing_Tello_Drone_mission_pad",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Python scripts for camera calibration and ArUco marker distance. The drone finds a marker on a rover, approaches it, then lands on a mission pad and shows status on its LED matrix. Not a competition drone.",
+  "desc": "Python scripts using djitellopy and DroneBlocks. The drone finds an ArUco marker on a rover, approaches it, lands on a mission pad and shows status on its LED matrix. Includes camera calibration. Not a competition drone.",
   "lang": "en",
   "files": [
    {
@@ -38,7 +38,7 @@
    "vision/camera-calibration"
   ],
   "kind": "code",
-  "desc": "Two C++ modules split out of the Bubble stack. The detector repo holds armor and power rune packages. The camera repo supports V4L, Daheng and Hikrobot cameras, each on its own branch.",
+  "desc": "Two C++ modules split out of the ROS 2 Bubble stack. Per the README, armor detection uses classical vision and rune detection uses a neural network. The camera repo supports V4L, Daheng and Hikrobot cameras, each on its own branch.",
   "team": "Birdiebot (Shanghai University of Engineering Science)",
   "lang": "en",
   "license": "GPL-3.0 license file; README says AGPL-3.0",
@@ -71,12 +71,20 @@
   "lang": "zh",
   "files": [
    {
+    "name": "Thesis PDF (rm_paper.pdf)",
+    "url": "https://github.com/Bob0817912/Chen_jun/blob/main/rm_paper.pdf"
+   },
+   {
     "name": "Original rm_auto_aim code",
     "url": "https://github.com/chenjunnn/rm_auto_aim"
    },
    {
     "name": "Original rm_vision project",
     "url": "https://github.com/chenjunnn/rm_vision"
+   },
+   {
+    "name": "Serial driver at the linked commit",
+    "url": "https://github.com/rm-vision-archive/rm_serial_driver/tree/794f4ec4534b3af2fd93d3f37337a6d4329b748f"
    }
   ]
  },
@@ -102,7 +110,7 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "Third-party copy of the ROS-free C++ auto-aim with a trajectory planner built on TinyMPC. Adds an infer folder and hero aimer tuning notes, but the README is still Tongji's and does not explain the CUDA changes. Start with the original.",
+  "desc": "Third-party copy of the ROS-free C++ auto-aim with its TinyMPC planner. Adds an infer module and a hero tuning guide for slow gimbals (hold yaw on target center, fire as plates pass). The README is Tongji's and omits the CUDA work.",
   "lang": "zh",
   "license": "MIT",
   "season": 2025,
@@ -126,7 +134,7 @@
    "parts/referee-parts"
   ],
   "kind": "cad",
-  "desc": "18 MB STEP assembly with tray housing, two light bars, LED board and dot-matrix screen. Housing is 141.34 x 125.34 x 18.45 mm. The author split it from the outpost model as a prediction, so check sizes against official drawings.",
+  "desc": "18 MB STEP assembly: tray housing (141.34 x 125.34 x 18.45 mm), two light bars, LED board and dot-matrix screen. Named Official, but the author calls it a prediction split from the outpost model. Check against DJI drawings.",
   "lang": "both",
   "license": "MIT",
   "season": 2027
@@ -140,7 +148,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "C++ code for Hikrobot cameras: four-point network on OpenVINO plus PnP for armor, HSV and contour filtering for the rune. README documents the 23-byte serial packet and rune tuning. Known bugs are listed; inference code is another team's.",
+  "desc": "C++ for Hikrobot cameras: four-point network on OpenVINO plus PnP for armor, HSV and contours for the rune. README covers the 23-byte serial packet and rune tuning, and lists known bugs. Inference code is Shenyang Aerospace's.",
   "lang": "zh",
   "season": 2023
  },
@@ -150,7 +158,7 @@
   "url": "https://github.com/ChenYouYuan0413/yq_drone_vision",
   "cat": "vision/dart-drone-vision",
   "kind": "code",
-  "desc": "Source for a competition drone's auto-aim, based mainly on FaterYU's rm_vision. The README has no build steps or algorithm notes, and the repo has only two commits.",
+  "desc": "ROS 2 packages for a competition drone: auto-aim, Hikrobot camera, serial driver, gimbal description, recording and classifier training. Based mainly on FaterYU's rm_vision. README has no build steps or algorithm notes.",
   "lang": "zh",
   "season": 2026,
   "files": [

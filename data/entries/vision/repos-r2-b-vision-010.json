@@ -11,12 +11,12 @@
   "season": 2023
  },
  {
-  "title": "HERO 2021 sentry vision code",
+  "title": "Team HERO sentry robot auto-aim code (RM2021)",
   "orig": "HERO-RoboMaster 团队 2021 赛季哨兵视觉代码",
   "url": "https://github.com/dannydxj/HERO21-VISION-SENTINEL-CODE",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "C++ sentry auto-aim on OpenCV 3.4: armor detection, darknet number classifier, motion prediction, 3D target solving, MindVision camera wrapper, CAN link and a restart script. The linked team framework adds power rune and anti-spin modules.",
+  "desc": "C++ auto-aim for the sentry on OpenCV 3.4: armor detection, darknet number classifier, motion prediction, 3D target solving, MindVision camera and CAN link. Linked team framework covers all robots and adds anti-spin code.",
   "team": "HERO",
   "lang": "zh",
   "season": 2021,
@@ -28,12 +28,12 @@
   ]
  },
  {
-  "title": "Armor plate detection two ways: classical OpenCV and YOLO26-OBB",
+  "title": "Armor plate detection two ways: light-bar matching and YOLO26-OBB",
   "orig": "rm_armor — RoboMaster 装甲板检测",
   "url": "https://github.com/diyanqi/rm_armor",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Python scripts for light-bar pairing with PnP pose, plus a separate YOLO26-OBB pipeline: dataset build, augmentation, training, inference and viewer. Trained on 1,790 images in 24 classes; images and weights are not in the repo.",
+  "desc": "Python code for color segmentation and light-bar pairing with PnP pose, plus a separate YOLO26-OBB pipeline: dataset build, augmentation, training, inference and viewer.",
   "lang": "zh"
  },
  {
@@ -47,7 +47,25 @@
   ],
   "kind": "course",
   "desc": "Three PDFs cover VMware and Ubuntu setup, MATLAB camera calibration, and YOLOv8 detection for RoboMaster. A Markdown guide sets up rknn-toolkit 1.7.5 for running models on the RV1126 NPU.",
-  "lang": "zh"
+  "lang": "zh",
+  "files": [
+   {
+    "name": "VMware and Ubuntu setup (PDF)",
+    "url": "https://github.com/flairziv/Visual-Group-Training/blob/main/VMware_Ubuntu_Visual_Project_Template.pdf"
+   },
+   {
+    "name": "MATLAB camera calibration (PDF)",
+    "url": "https://github.com/flairziv/Visual-Group-Training/blob/main/MATLAB_Camera_Calibration_Training.pdf"
+   },
+   {
+    "name": "YOLOv8 for RoboMaster (PDF)",
+    "url": "https://github.com/flairziv/Visual-Group-Training/blob/main/YOLOv8_RoboMaster_Training.pdf"
+   },
+   {
+    "name": "RV1126 NPU environment setup (Markdown)",
+    "url": "https://github.com/flairziv/Visual-Group-Training/blob/main/rv1126_env_setup.md"
+   }
+  ]
  },
  {
   "title": "HKUST ENTERPRIZE RM2025 radar station camera auto-calibration",
@@ -57,7 +75,7 @@
    "vision/camera-calibration"
   ],
   "kind": "code",
-  "desc": "Python scripts that extract 2D edges from a camera frame (Canny, Hough) and 3D edges from a field point cloud (Open3D Poisson mesh). Also has PnP, corner detection and Livox scripts. No README, and input paths are hard-coded.",
+  "desc": "Python scripts to find a radar camera's pose. Matches Canny/Hough image edges to edges from a field point cloud with a rotation search, then ICP and RANSAC PnP. No README; file paths and intrinsics are hard-coded.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "lang": "zh",
   "season": 2025
