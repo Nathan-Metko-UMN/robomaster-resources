@@ -1,0 +1,133 @@
+[
+ {
+  "title": "Single-axis GM6020 gimbal control with live PID tuning over serial",
+  "orig": "单轴云台闭环控制系统",
+  "url": "https://github.com/Liu1511409/can-gimbal-control",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 + FreeRTOS Keil project: cascaded PID on a GM6020, BMI088 quaternion EKF, gains set over UART and plotted in VOFA+. Includes tuning guide and pitfall notes. The refactored version has not been retested on hardware.",
+  "lang": "zh",
+  "license": "MIT for the author's code; third-party parts listed separately",
+  "files": [
+   {
+    "name": "Protocol and tuning docs",
+    "url": "https://github.com/Liu1511409/can-gimbal-control/tree/main/docs"
+   },
+   {
+    "name": "Offline check script and command examples",
+    "url": "https://github.com/Liu1511409/can-gimbal-control/tree/main/tools"
+   }
+  ]
+ },
+ {
+  "title": "STM32F427 mecanum chassis control written from scratch",
+  "orig": "STM32F427 麦轮底盘电控（自写控制链路）",
+  "url": "https://github.com/Ricardo-Chen-123/stm32-chassis-control",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Small C example of the full chain: DBUS receiver, mecanum inverse kinematics, four wheel-speed PI loops, CAN current commands, signal-loss protection. Application code only; needs the RoboVigor team's training template to build.",
+  "lang": "zh"
+ },
+ {
+  "title": "RM Motor Studio: USB-CAN debugging app for DJI, Damiao and other motors",
+  "orig": "Just A Frame · RM 战队通用 USB-CAN 多电机调试上位机",
+  "url": "https://github.com/jeffrey070318/RM_MotorStudio",
+  "cat": "tools/debugging",
+  "also": [
+   "embedded/tools",
+   "electrical/debug-tools"
+  ],
+  "kind": "tool",
+  "desc": "Windows app to scan, jog, zero and plot motors from DJI, Damiao, RobStride, CyberGear, LK and others. Works with Damiao USB2CAN, SLCAN/CANable and candleLight adapters, plus a simulated bus. Python and Rust versions.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "Y-Crane infantry firmware: omni chassis, dual DM4310 gimbal, single C board",
+  "orig": "东湖学院Y-Crane黄鹤战队步兵电控仓库",
+  "url": "https://github.com/starpang888/WDU-Y-Crane-Infantry",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "STM32F407 + FreeRTOS firmware based on Hunan University's basic_framework, built with CMake. Covers power control, spin mode, FS-i6X or DT7 remotes and a documented USB auto-aim protocol. Vision test mode is on by default.",
+  "team": "Y-Crane (Wuhan Donghu University)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Gimbal system identification explained (PDF)",
+    "url": "https://github.com/starpang888/WDU-Y-Crane-Infantry/blob/main/docs/RM2027_Reborn_%E4%BA%91%E5%8F%B0%E7%B3%BB%E7%BB%9F%E8%BE%A8%E8%AF%86%E6%96%B9%E6%A1%88%E5%8E%9F%E7%90%86%E8%AF%A6%E8%A7%A3.pdf"
+   },
+   {
+    "name": "Main robot settings (robot_def.h)",
+    "url": "https://github.com/starpang888/WDU-Y-Crane-Infantry/blob/main/application/robot_def.h"
+   }
+  ]
+ },
+ {
+  "title": "MRP_MotorLib: STM32 library for M2006/M3508 and DC motors",
+  "orig": "STM32 モータ制御・UART通信ライブラリ (MRP_MotorLib)",
+  "url": "https://github.com/strife-rm/MRP_MotorLib",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "C library for STM32 G4/F3 with cascaded PID, ramps, travel limits and stall detection. Drives up to 8 M2006/M3508 motors over FDCAN or bxCAN, plus DC motors. Adds a CRC-8 UART protocol, example code and CubeIDE setup steps in Japanese.",
+  "lang": "other",
+  "license": "MIT"
+ },
+ {
+  "title": "Cortex Kit: VS Code live plotting, flashing and debugging for Cortex-M",
+  "orig": "Cortex Kit",
+  "url": "https://github.com/CosmosMount/cortex-kit",
+  "cat": "embedded/tools",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "tool",
+  "desc": "VS Code extension with a Rust probe-rs backend for ST-Link and DAPLink. Watches variables, draws time and FFT plots, logs CSV, flashes and debugs without OpenOCD. Early version, Windows x64 only; checked on an STM32H723VG.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "RM2027 electrical tryout: layered BSP for the DJI C board (STM32F407)",
+  "orig": "RM 2027 电控考核 · 任务 01 Frameworks（重写版）",
+  "url": "https://github.com/Noble3339/new-electrical-exam",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "A recruit's answer to a framework task: UART, CAN, I2C and SPI drivers plus GM6020 and OLED modules on the C board; the STM32F103 port has UART and timer only. Bare metal, 120 PC-side assertions. Latest changes not rerun on hardware.",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Architecture notes",
+    "url": "https://github.com/Noble3339/new-electrical-exam/blob/main/docs/architecture.md"
+   },
+   {
+    "name": "Porting guide (F1 to F4)",
+    "url": "https://github.com/Noble3339/new-electrical-exam/blob/main/docs/porting.md"
+   },
+   {
+    "name": "Test results and board checks",
+    "url": "https://github.com/Noble3339/new-electrical-exam/blob/main/docs/testing.md"
+   }
+  ]
+ },
+ {
+  "title": "Drone PID simulator that runs in the browser",
+  "orig": "RoboMaster PID Simulator",
+  "url": "https://github.com/iamhade2/Drone-PID-Dashboard",
+  "cat": "embedded/dart-drone-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "tool",
+  "desc": "Offline web page for learning PID on roll, pitch and yaw. Change gains, replay the response on a 3D drone, inspect P, I and D contributions and save setups. Parameters are illustrative; the gains are not for real aircraft.",
+  "lang": "en"
+ }
+]
