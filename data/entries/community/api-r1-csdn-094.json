@@ -1,0 +1,140 @@
+[
+ {
+  "title": "Walkthrough of 20 open-source example projects for the RoboMaster C board",
+  "orig": "【零门槛免费】Robomaster C型开发板入门实战：20 个开源例程带你跑通机器人控制",
+  "url": "https://blog.csdn.net/gitblog_00064/article/details/172104706",
+  "cat": "embedded/tutorials",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "article",
+  "desc": "Guide to a repo of 20 stepwise STM32F407 HAL projects, from blinking an LED to full robot control. Covers sensors, motors, FreeRTOS, CAN and remote input, plus beginner errors such as mixing HAL with the standard library.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Second article on a 20-example C board set",
+    "url": "https://blog.csdn.net/gitblog_00320/article/details/162628611"
+   }
+  ]
+ },
+ {
+  "title": "C board setup guide: CubeMX, Keil, CAN and closed-loop chassis motor control",
+  "orig": "RoboMaster C型板嵌入式实战：从环境搭建到电机闭环控制全攻略",
+  "url": "https://blog.csdn.net/weixin_29195615/article/details/168016953",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "STM32F407IG walkthrough from toolchain setup to PID speed control of chassis motors. Covers UART ring-buffer parsing, CAN bit rate and IDs, HardFault tracing, integral limits and five common faults.",
+  "lang": "zh"
+ },
+ {
+  "title": "48 V to 24 V inductorless charge pump module for drones (LTC7820)",
+  "orig": "LTC7820电荷泵降压模块：48V转24V无电感高功率密度方案",
+  "url": "https://blog.csdn.net/weixin_32389853/article/details/159061611",
+  "cat": "electrical/power",
+  "also": [
+   "mechanical/drone"
+  ],
+  "kind": "article",
+  "desc": "Fixed-ratio converter on a 60 x 60 mm board for RoboMaster drones. Reports 98.3% peak efficiency and 86.2 °C junction temperature at full load. Covers flying capacitor choice, power loop layout, MP4541GN drive and protection circuits.",
+  "lang": "zh"
+ },
+ {
+  "title": "Notes on the RoboMaster hardware basics handout V0.2.1",
+  "orig": "《RoboMaster硬件基础讲义V0.2.1》核心知识点与踩坑经验详解",
+  "url": "https://blog.csdn.net/weixin_29188043/article/details/168228836",
+  "cat": "electrical/design-skills",
+  "also": [
+   "learning/electrical-courses"
+  ],
+  "kind": "article",
+  "desc": "Covers voltage sag and buffer capacitor sizing, isolation between controller and motor drives, CAN termination, IMU zero drift, keyed wiring harnesses and issue logs. A second post adds ESC ID conflicts, SPI/I2C debugging and tool setup.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Second post on V0.2.1: STM32, CAN and power debugging",
+    "url": "https://blog.csdn.net/weixin_29171129/article/details/165547238"
+   }
+  ]
+ },
+ {
+  "title": "PCB layout, ADC noise and board ordering guide for RoboMaster hardware",
+  "orig": "RoboMaster硬件实战指南：PCB设计、ADC抗噪与EDA交付全流程",
+  "url": "https://blog.csdn.net/weixin_30342363/article/details/165598225",
+  "cat": "electrical/design-skills",
+  "kind": "article",
+  "desc": "Covers trace modeling, ADC/DAC clock jitter, VREF layout, analog and digital ground connection, and copper cutouts. Also shows moving work between JLCEDA and AD20: odd board outlines, DRC fixes and a Gerber checklist.",
+  "lang": "zh"
+ },
+ {
+  "title": "Power, signal and thermal design notes for RoboMaster control boards",
+  "orig": "RoboMaster电控硬件实战讲义：电源/信号/热管理三大生死线",
+  "url": "https://blog.csdn.net/weixin_34208283/article/details/89766819",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/wiring"
+  ],
+  "kind": "article",
+  "desc": "Covers DC-DC selection, star power routing, decoupling placement, CAN transceivers, differential encoder wiring and MOSFET heat. Includes a 10-item PCB review list, BOM supply checks and a 30-minute method for finding faults at the venue.",
+  "lang": "zh"
+ },
+ {
+  "title": "Fault-tree method for debugging RoboMaster electronics",
+  "orig": "RoboMaster硬件实战讲义：故障树驱动的嵌入式调试指南",
+  "url": "https://blog.csdn.net/weixin_28256233/article/details/165304020",
+  "cat": "electrical/debug-tools",
+  "kind": "article",
+  "desc": "Organizes hardware debugging by fault tree instead of by topic. Covers baseline records for new parts, solder checks, signal integrity tests, supply ripple, CAN grounding, MOSFET switching loss and a diagnostic kit for match venues.",
+  "lang": "zh"
+ },
+ {
+  "title": "ROI and multithreading speedups in Shenzhen University's armor detection code",
+  "orig": "RoboMaster视觉算法实战：深大开源方案中装甲板识别的ROI优化与多线程加速技巧解析",
+  "url": "https://blog.csdn.net/weixin_27064205/article/details/160297893",
+  "cat": "vision/armor-detection",
+  "kind": "article",
+  "desc": "Analysis of the open-source code: staged dynamic ROI, zero-copy ring buffer threads, HSV versus RGB, compile-time debug modes, and sentry virtual lock with motion prediction. Reports 4.2 ms average processing and 98% recognition.",
+  "lang": "zh"
+ },
+ {
+  "title": "Fast 3D dart localization by triangulating keypoints",
+  "orig": "别再只做图像识别了！聊聊RM比赛中飞镖检测的‘三角测量’优化思路",
+  "url": "https://blog.csdn.net/weixin_30328063/article/details/97605971",
+  "cat": "vision/dart-drone-vision",
+  "kind": "article",
+  "desc": "Skips dense matching: a modified YOLOv5s finds the dart, only key points are undistorted, then SVD with RANSAC solves the 3D position. Reports 8 ms per frame on a Jetson Xavier NX, down from 68 ms. Includes industrial camera tuning.",
+  "lang": "zh"
+ },
+ {
+  "title": "Vision recruiting task: light bar detection, AprilTag pose and serial output",
+  "orig": "嵌入式视觉链路工程实践：从灯条检测到串口实时位姿输出",
+  "url": "https://blog.csdn.net/weixin_29189373/article/details/168320498",
+  "cat": "vision/tutorials",
+  "also": [
+   "team-admin/recruiting"
+  ],
+  "kind": "article",
+  "desc": "Works through a RoboMaster recruiting test on a Cortex-A7 board at 10 Hz: blue light bar detection in HSV, wide-angle calibration with Zhang's method, 6-DoF AprilTag pose and a serial frame format sent over DMA.",
+  "lang": "zh"
+ },
+ {
+  "title": "Building a RoboMaster operator client: protocol, UI refresh and fault handling",
+  "orig": "RoboMaster上位机开发实战：通信协议、界面刷新与异常处理避坑指南",
+  "url": "https://blog.csdn.net/weixin_29194255/article/details/170655455",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Compares serial with UDP and Qt with Tauri for PC-side software. Covers binary protocol design, 60 Hz refresh, layouts usable without looking, reconnection, watchdogs and fallback modes, with a control latency target under 50 ms.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster hardware guide: power, signals, heat and mechanical mounting",
+  "orig": "Robomaster硬件通关地图：供电、信号、热与机械接口四维实战指南",
+  "url": "https://blog.csdn.net/weixin_29188043/article/details/172109019",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/wiring"
+  ],
+  "kind": "article",
+  "desc": "Covers battery ESR modeling, DC-DC oscillation, CAN termination, encoder noise, camera timing sync, MOSFET junction temperature, airflow and thermal materials. Also treats mounting tolerances, resonance and stress relief.",
+  "lang": "zh"
+ }
+]
