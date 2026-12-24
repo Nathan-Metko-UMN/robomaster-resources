@@ -1,77 +1,5 @@
 [
  {
-  "title": "RoboMaster forum algorithm open-source column (34 pages)",
-  "orig": "算法开源专栏",
-  "url": "https://bbs.robomaster.com/wiki/4577",
-  "cat": "community/lists",
-  "also": [
-   "vision/auto-aim",
-   "vision/radar"
-  ],
-  "kind": "wiki",
-  "desc": "Forum-admin collection of team algorithm posts from 2019 to 2025: auto-aim, power rune, radar station, sentry navigation, engineer vision, AI Challenge code, labeling tools and recorded talks. Most pages are short and point to GitHub.",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "SJTU 2019 infantry vision code",
-    "url": "https://github.com/xinyang-go/SJTU-RM-CV-2019"
-   },
-   {
-    "name": "Birdiebot Bubble ROS2 vision stack (2022)",
-    "url": "https://github.com/Birdiebot/bubble"
-   },
-   {
-    "name": "HIT Shenzhen RMUA 2022 code",
-    "url": "https://github.com/Critical-HIT-hitsz/RMUA2022"
-   },
-   {
-    "name": "NUAA radar station 2022",
-    "url": "https://github.com/nuaa-rm/radar_station2022"
-   },
-   {
-    "name": "TUP sentry framework 2023",
-    "url": "https://github.com/tup-robomaster/TUP2023-Sentry-Framework"
-   },
-   {
-    "name": "NUAA sentry navigation 2023",
-    "url": "https://github.com/AbabalaT/autosentry"
-   },
-   {
-    "name": "HUST hero aiming 2023",
-    "url": "https://github.com/HUSTLYRM/HUST_HeroAim_2023"
-   },
-   {
-    "name": "HUST sentry SLAM 2023",
-    "url": "https://github.com/HUSTLYRM/Hust_Sentry_SLAM"
-   }
-  ]
- },
- {
-  "title": "RM2025 sentry navigation stack and robot model for sim-to-real work",
-  "orig": "【RM2025-深圳北理莫斯科大学-北极熊战队】Sim2Real 导航及整车建模开源分享",
-  "url": "https://bbs.robomaster.com/wiki/4577/714072",
-  "cat": "autonomy/sentry-navigation",
-  "also": [
-   "autonomy/simulation"
-  ],
-  "kind": "code",
-  "desc": "ROS navigation module and full onboard workspace, with a long write-up. Covers a simulation, semi-physical, then real robot workflow, and how to fix TF frames when the LiDAR is off the gimbal axis so auto-aim and navigation can share data.",
-  "team": "PolarBear (Shenzhen MSU-BIT University)",
-  "season": 2025,
-  "lang": "zh",
-  "star": true,
-  "files": [
-   {
-    "name": "Navigation module (GitHub)",
-    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav"
-   },
-   {
-    "name": "Full sentry workspace (GitHub)",
-    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_ws"
-   }
-  ]
- },
- {
   "title": "RM2025 single-camera radar station: detection, 3D positioning and tracking",
   "orig": "[局均易伤时间1618.3s, 单局易伤时间最高1912.1s !] RM2025-香港科技大学-ENTERPRIZE战队单目雷达站算法开源",
   "url": "https://bbs.robomaster.com/wiki/4577/761138",
@@ -80,7 +8,7 @@
    "vision/datasets"
   ],
   "kind": "code",
-  "desc": "Code, PDF report and car and armor detector datasets. Uses one camera, a projection method for 3D position and Hungarian-matching tracking. The team reports an average of 1618.3 s of vulnerability time per match, with a best of 1912.1 s.",
+  "desc": "Python code, PDF report and labeled datasets. YOLOv12 detection, ray casting onto a 3D field mesh for position, and Hungarian-matching tracking. The team reports 1618.3 s average enemy vulnerability time per game (best 1912.1 s).",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "season": 2025,
   "lang": "zh",
@@ -94,42 +22,12 @@
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/46bab51e5a444271a3f4e10fb86e8d081754315293521/HKUST_ENTERPRIZE_RM2025_Radar开源报告-1.pdf"
    },
    {
-    "name": "Team SharePoint folder",
-    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/EvYDNGry-DBBjr9eSzpacGcBPlSS7KpMZmSE3KGzeJMJKw"
+    "name": "Labeled datasets (SharePoint)",
+    "url": "https://hkustconnect-my.sharepoint.com/:f:/g/personal/zguobd_connect_ust_hk/EvYDNGry-DBBjr9eSzpacGcBPlSS7KpMZmSE3KGzeJMJKw",
+    "code": "987654321"
    }
-  ]
- },
- {
-  "title": "RM2024 rm_vision fork with armor auto-aim and power rune modules",
-  "orig": "【RM2024赛季-视觉算法开源】华南师范大学-PIONEER战队",
-  "url": "https://bbs.robomaster.com/wiki/4577/9665",
-  "cat": "vision/auto-aim",
-  "also": [
-   "vision/energy-rune"
   ],
-  "kind": "code",
-  "desc": "Framework, armor and rune repos plus a Docker image. Changes include least-squares light bar fitting, target switching in the tracker, tuned EKF process noise, fire control logic, serial timestamps for latency and automatic bag recording.",
-  "team": "PIONEER (South China Normal University)",
-  "season": 2024,
-  "lang": "zh",
-  "files": [
-   {
-    "name": "rm_vision framework (GitHub)",
-    "url": "https://github.com/FaterYU/rm_vision"
-   },
-   {
-    "name": "rm_auto_aim armor module (GitHub)",
-    "url": "https://github.com/FaterYU/rm_auto_aim"
-   },
-   {
-    "name": "Docker image",
-    "url": "https://github.com/FaterYU/rm_vision/pkgs/container/rm_vision"
-   },
-   {
-    "name": "Demo video (Bilibili)",
-    "url": "https://www.bilibili.com/video/BV1Rb421J7ZV/?spm_id_from=333.1007.top_right_bar_window_dynamic.content.click&vd_source=c9d592161f525c7aa67c7cf8616208f5"
-   }
-  ]
+  "license": "MIT (code)"
  },
  {
   "title": "RM2023 engineer vision and arm control for automatic ore pickup and exchange",
@@ -161,31 +59,6 @@
    {
     "name": "Second forum post with the PDF",
     "url": "https://bbs.robomaster.com/wiki/4577/9478"
-   }
-  ]
- },
- {
-  "title": "LabelMaster: keypoint labeling tool for armor, rune and ore datasets",
-  "orig": "【RM2023-数据集标注工具开源】哈尔滨工业大学（深圳）",
-  "url": "https://bbs.robomaster.com/wiki/4577/9526",
-  "cat": "vision/datasets",
-  "kind": "tool",
-  "desc": "Labels the 4 corners of armor plates, power rune points (4 or 5), ore and the exchange station in one program. Comes with a manual and an armor labeling standard. Built on the Qt5 labeling tool from Shanghai Jiao Tong University.",
-  "team": "Harbin Institute of Technology, Shenzhen",
-  "season": 2023,
-  "lang": "zh",
-  "files": [
-   {
-    "name": "LabelMaster (GitHub)",
-    "url": "https://github.com/MonthMoonBird/LabelRoboMaster"
-   },
-   {
-    "name": "Original SJTU tool (GitHub)",
-    "url": "https://github.com/xinyang-go/LabelRoboMaster"
-   },
-   {
-    "name": "Original SJTU forum post",
-    "url": "https://bbs.robomaster.com/wiki/4577/8234"
    }
   ]
  },
