@@ -1,6 +1,6 @@
 [
  {
-  "title": "RoboMaster CAD RAG: local search over 2,617 open-source CAD files",
+  "title": "RoboMaster CAD RAG: search and download 2,617 open-source CAD files",
   "orig": "RoboMaster CAD RAG",
   "url": "https://github.com/haku-nomisugiru/robomaster-RAG",
   "cat": "mechanical/cad-parts",
@@ -8,14 +8,13 @@
    "tools/other"
   ],
   "kind": "tool",
-  "desc": "Finds chassis, swerve, leg, arm, gripper and gearbox CAD by function, part number, size or a reference STEP. Covers 14 forum posts; one command fetches the original files (6.24 GB). A separate report links 23 popular CAD posts.",
+  "desc": "Finds chassis, swerve, leg, arm and gearbox CAD from 14 forum posts by function, part number, size or a reference STEP. One command fetches the originals (6.24 GB). Shooters and feeders are left out. A report links 23 posts with 40+ likes.",
   "lang": "zh",
   "license": "MIT (code only; CAD terms vary by author)",
-  "access": "Windows package; cards and example searches are in Chinese",
-  "star": true,
+  "access": "No search page: query by HTTP or command line. Windows package; cards and examples are in Chinese",
   "files": [
    {
-    "name": "Report: 23 popular CAD posts since 2025, with direct links",
+    "name": "Report: 23 popular mechanical posts since 2025, with direct links",
     "url": "https://github.com/haku-nomisugiru/robomaster-RAG/blob/main/reports/OPEN-CAD-2025.md"
    },
    {
@@ -43,14 +42,14 @@
    "mechanical/cad-parts"
   ],
   "kind": "tool",
-  "desc": "Codex skill that gives an AI agent RoboMaster SolidWorks habits: materials, fasteners, lightening, loads and referee module fitting. Bundles 14 official referee-system CAD models and the 2027 rule, build and protocol PDFs.",
+  "desc": "Codex skill that teaches an AI agent RoboMaster SolidWorks habits: materials, fasteners, lightening, fitting referee modules. Bundles 14 official referee CAD models and 2027 rule PDFs. Author rates it good at local edits, weak at layouts.",
   "team": "ARTINX (Southern University of Science and Technology)",
   "season": 2027,
   "lang": "zh",
   "license": "MIT (skill text and scripts only)",
   "files": [
    {
-    "name": "Referee system CAD folder (STEP)",
+    "name": "Referee system CAD folder (13 STEP, 1 PRT)",
     "url": "https://github.com/dongnewman/RoboMaster-Mechanical-Skill/tree/main/rm-mechanical-design/assets/2027/cad"
    },
    {
@@ -93,7 +92,7 @@
    "mechanical/custom-controller"
   ],
   "kind": "cad",
-  "desc": "SolidWorks 2024 files for a mecanum engineer: chassis, lift axis, arm, gripper and the small master arm that steers it, plus 45 DXF plate cuts. The firmware upload has only the arm task and encoder parser; DJI base code must be added.",
+  "desc": "SolidWorks 2024 files for a mecanum engineer: chassis, lift axis, arm, gripper and a small master arm to steer it, plus 45 DXF plate files. Firmware is only the arm task (two 9025 motors, one MIT-mode joint) and an encoder parser.",
   "team": "Mengma",
   "season": 2026,
   "lang": "zh",
@@ -123,7 +122,7 @@
   "src": "gh:talent-mark/mengma-26rm-engineer-robot"
  },
  {
-  "title": "SRM campus-contest ore car: mecanum base, five-servo arm, full build files",
+  "title": "SRM campus-contest ore car: mecanum base, five-servo arm, CAD, boards and code",
   "orig": "不晦启明 SRM小车",
   "url": "https://github.com/AIYAA-1011/buhuiqiming_srm-car",
   "cat": "mechanical/engineer",
@@ -132,18 +131,18 @@
    "embedded/engineer-control"
   ],
   "kind": "hardware",
-  "desc": "Small engineer for a 2027 campus contest: SolidWorks and STEP parts, JLC EDA boards, BOM and FreeRTOS code for STM32F103. The team reports a level-2 ore exchange in the match, plus radio dropouts and a gripper link that broke.",
+  "desc": "Small 2027 contest engineer with SolidWorks parts, JLCEDA boards, BOM and STM32F103 FreeRTOS code. The team reports a level-2 ore exchange, unstable radio control and a broken gripper link. CAD is a mid-project version, assembly unfinished.",
   "team": "SRM (Shanghai University)",
   "season": 2027,
   "lang": "zh",
   "license": "MIT",
   "files": [
    {
-    "name": "SolidWorks and STEP parts (ZIP)",
+    "name": "SolidWorks parts, mid-project version (ZIP; STEP only for servo and horns)",
     "url": "https://github.com/AIYAA-1011/buhuiqiming_srm-car/raw/main/structure/%E6%95%B4%E8%BD%A6%E5%9B%BE%E7%BA%B8.zip"
    },
    {
-    "name": "Board A, used in the match (JLC EDA project)",
+    "name": "Board A, used in the match (JLCEDA project)",
     "url": "https://github.com/AIYAA-1011/buhuiqiming_srm-car/blob/main/hardware/A-competition/%E4%B8%8D%E6%99%A6%E5%90%AF%E6%98%8E_srm%20A.eprj"
    },
    {
@@ -174,7 +173,7 @@
   "src": "gh:AIYAA-1011/buhuiqiming_srm-car"
  },
  {
-  "title": "CNC design rules, calculator and STEP checker for the Quanzhou Zhizao service",
+  "title": "CNC design rules, calculator and STEP checker for the Chinese shop Quanzhou Zhizao",
   "orig": "铨洲智造 CNC 智能打样可制造性设计 (DFM) AI Agent Skill",
   "url": "https://github.com/yaohuihu2222/quanzhou-cnc-dfm-skill",
   "cat": "mechanical/manufacturing",
@@ -182,7 +181,7 @@
    "tools/calculators"
   ],
   "kind": "tool",
-  "desc": "Unofficial 38-rule guide for a Chinese online CNC shop, with Python scripts that size threads, holes, fits and pocket corners and flag problem STEP parts before upload. Some limits, such as 30 mm maximum plate, apply only to that shop.",
+  "desc": "Unofficial 38-rule guide for an online CNC shop, packaged as an AI-agent skill. Python scripts size threads, holes, fits and pocket corners and flag problem STEP files before upload. Limits such as 30 mm maximum plate are shop-specific.",
   "lang": "both",
   "license": "MIT",
   "files": [
@@ -201,12 +200,16 @@
    {
     "name": "STEP checker script",
     "url": "https://github.com/yaohuihu2222/quanzhou-cnc-dfm-skill/blob/main/skills/quanzhou-cnc-dfm/scripts/qz_cnc_check.py"
+   },
+   {
+    "name": "Reference video on designing parts for CNC (Bilibili, Chinese)",
+    "url": "https://www.bilibili.com/video/BV1wJ4m1L7fh/"
    }
   ],
   "src": "gh:yaohuihu2222/quanzhou-cnc-dfm-skill"
  },
  {
-  "title": "Huoxian AI assistant setup for mechanical and vision work (DeepSeek Harness)",
+  "title": "Huoxian AI desktop kit for mechanical work: DeepSeek Harness with CAD plugins",
   "orig": "太原工业学院 · 火线战队 DSH Desktop 整合包",
   "url": "https://github.com/zhuxi99/Robomaster-DSH-Fire",
   "cat": "tools/other",
@@ -214,10 +217,10 @@
    "mechanical/design-skills"
   ],
   "kind": "tool",
-  "desc": "Installer that sets up DeepSeek Harness Desktop with 17 plugins, including a DXF rule checker, an OpenCascade parametric modeler and a team prompt editor. Its prompt makes the AI tag claims as rule, fact, test data or guess.",
+  "desc": "Windows installer for DeepSeek Harness Desktop with 17 plugins, including a DXF rule checker, an OpenCascade modeler and a prompt editor. Its mechanical prompt makes the AI label claims as rule, fact, measurement, inference or assumption.",
   "team": "Huoxian (Taiyuan Institute of Technology)",
   "lang": "zh",
-  "access": "Windows only; most plugins are repackaged third-party copies",
+  "access": "Main kit is Windows only; most plugins are repackaged third-party copies",
   "files": [
    {
     "name": "Mechanical prompt rules (YAML)",
@@ -232,11 +235,11 @@
     "url": "https://github.com/zhuxi99/Robomaster-DSH-Fire/blob/main/third-party/dsh-cad/README.md"
    },
    {
-    "name": "Guide for vision and navigation groups",
+    "name": "Guide to the separate vision and navigation kit (Chinese)",
     "url": "https://github.com/zhuxi99/RoboMaster-DSH-Vision-Nav"
    },
    {
-    "name": "Full kit (Baidu Pan)",
+    "name": "Vision and navigation kit, bash install; rename .txt to .tar (Baidu Pan)",
     "url": "https://pan.baidu.com/s/1KiMcEniXDyrCK3-jsLx78g?pwd=4ivr",
     "code": "4ivr"
    }
@@ -249,11 +252,11 @@
   "url": "https://github.com/34fdsf232sa/MC02-DS5-Remote",
   "cat": "tools/debugging",
   "also": [
-   "embedded/drivers",
-   "embedded/balance-control"
+   "electrical/communication",
+   "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "Pico 2 W firmware links a DualSense pad to a DM-MC02 (STM32H723) by UART and sends 50 Hz telemetry to an Android app for 3D pose, plots and CSV logs. Built around a wheel-legged infantry. Release 3.1.4 still awaits testing on the robot.",
+  "desc": "Pico 2 W firmware links a PS5 pad to a DM-MC02 (STM32H723) by UART and sends 50 Hz telemetry over Wi-Fi or BLE to an Android app (pose, plots, CSV). For wheel-legged and omni robots; robot firmware is separate. v3.1.4 not robot-tested.",
   "lang": "zh",
   "files": [
    {
@@ -281,11 +284,11 @@
   "url": "https://github.com/NGC2237plus/RoboMaster_UI",
   "cat": "embedded/referee-ui",
   "kind": "tool",
-  "desc": "Windows app for laying out static operator graphics. Draw lines, boxes, circles, arcs and text on a background image, then export calls for bsp_ui.c or your own function format. Numbers export only as fixed text. No source code.",
+  "desc": "Windows app for laying out static operator graphics. Draw lines, boxes, circles, arcs and text over a match-screen background, then export calls for bsp_ui.c or your own function format. Numbers export only as fixed text. No source code.",
   "team": "Ultra (Chengdu University)",
   "season": 2025,
   "lang": "zh",
-  "access": "Needs a display larger than 1920x1080",
+  "access": "Interface is in Chinese; README asks for a display above 1920x1080",
   "files": [
    {
     "name": "UltraApp v1.1.3 (ZIP, 40 MB)",
@@ -313,7 +316,7 @@
   "src": "gh:HAO-DR/fourfire-robomaster-interview-system"
  },
  {
-  "title": "Beginner electronics notes from the SJTU campus contest (M3508, M2006, servos)",
+  "title": "Beginner motor and servo control notes from a Shanghai Jiao Tong campus contest",
   "orig": "SJTU-RM-Experience",
   "url": "https://github.com/no-code-comments/SJTU-RM-Experience",
   "cat": "embedded/tutorials",
@@ -354,7 +357,7 @@
   "url": "https://github.com/BlankyShi/m3508",
   "cat": "embedded/drivers",
   "kind": "code",
-  "desc": "Four ROS 1 C++ demos that command up to four M3508 motors from a Linux computer on a 1 Mbit/s CAN bus. They cover feedback, speed PI, position hold, gain tuning over topics and a travel-limit scan. Last updated in 2021.",
+  "desc": "Four small ROS 1 C++ nodes for M3508 motors on a Linux computer's CAN port (1 Mbit/s). They read feedback, tune a speed PI loop over topics, hold position and scan the travel limits of four motors. Last updated in 2021.",
   "lang": "zh",
   "files": [
    {
