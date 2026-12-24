@@ -11,7 +11,7 @@
   "desc": "Training code and weights built on Ultralytics YOLO26 plus YOLO-ULM blocks. One forward pass gives the box, 7 robot classes, 3 colors and 4 corners. Ships .pt and dynamic-size ONNX (fp32, opset 17), with the output layout documented.",
   "team": "DreamChaser (Beijing Institute of Technology)",
   "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
+  "license": "AGPL-3.0 (code and weights); CC BY-NC-SA 4.0 (forum post)",
   "files": [
    {
     "name": "GitHub: armor-ulm",
@@ -29,7 +29,7 @@
   "url": "https://bbs.robomaster.com/article/43538",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "Locates robots with one USB or Hikvision camera and no LiDAR. Includes robot and armor models, blind-spot prediction, mark progress display, automatic double-vulnerability trigger and two-way referee system link. Base for later team forks.",
+  "desc": "Locates robots with one USB or Hikvision camera and no LiDAR, using YOLOv5. Has robot and armor models, blind-spot prediction, automatic double-vulnerability trigger and referee link. README reports a national first prize for marking.",
   "team": "PFA (Xiamen University of Technology)",
   "season": 2024,
   "lang": "zh",
@@ -43,6 +43,10 @@
     "url": "https://gitee.com/Carryzhangzky/pfa_vision_radar"
    },
    {
+    "name": "Radar algorithm explained.pdf",
+    "url": "https://github.com/CarryzhangZKY/pfa_vision_radar/blob/master/%E5%8E%A6%E9%97%A8%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2-%E5%BC%A0%E5%87%AF%E7%91%9C-%E9%9B%B7%E8%BE%BE%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3.pdf"
+   },
+   {
     "name": "Video: radar development overview",
     "url": "https://www.bilibili.com/video/BV1jD421g7ab/"
    },
@@ -50,7 +54,9 @@
     "name": "Video: 2024 Young Engineers Conference talk",
     "url": "https://www.bilibili.com/video/BV1uJ4m137uh/"
    }
-  ]
+  ],
+  "license": "GPL-2.0",
+  "star": true
  },
  {
   "title": "PFA 2025 single-camera radar station update",
@@ -63,7 +69,6 @@
   "season": 2025,
   "lang": "zh",
   "license": "GPL-2.0",
-  "star": true,
   "files": [
    {
     "name": "GitHub: PFA_radar-2025",
@@ -85,7 +90,7 @@
   "url": "https://bbs.robomaster.com/wiki/4577/9649",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "Python script that sends guessed positions at common robot spots and searches using the referee system's mark-progress feedback. The author says an official patch in May 2024 ended the trick, but the idea still suits blind-spot guessing.",
+  "desc": "Python script that sends guessed positions at common robot spots, guided by the referee system's mark-progress feedback. An official May 2024 patch cut that feedback to 0 or 1, ending the method; authors suggest it for blind spots only.",
   "team": "COD (University of Science and Technology Liaoning)",
   "season": 2024,
   "lang": "zh",
@@ -106,7 +111,7 @@
   ]
  },
  {
-  "title": "HITCRT 2024 radar station: camera and LiDAR fusion in C++",
+  "title": "I Hiter 2024 radar station: camera and LiDAR fusion in C++",
   "orig": "哈尔滨工业大学 I Hiter 战队 2024 年雷达站算法开源",
   "url": "https://bbs.robomaster.com/article/18691",
   "cat": "vision/radar",
@@ -166,7 +171,7 @@
   "url": "https://bbs.robomaster.com/article/759225",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "Builds on PFA's single-camera code for the 2025 map and serial protocol. Adds PyQt5 test tools, video recording, map view and blind-spot guesses ranked by distance and heading. Team reports first in its RMUC 2025 region for radar marking.",
+  "desc": "Builds on PFA's single-camera code for the 2025 map and serial protocol. Adds PyQt5 test tools, video recording, map view and blind-spot guesses ranked by distance and heading. Reports 1101.9 s vulnerable time per round, top in its region.",
   "team": "Ultra (Chengdu University)",
   "season": 2025,
   "lang": "zh",
@@ -175,7 +180,8 @@
     "name": "GitHub: ultra_radar",
     "url": "https://github.com/NGC2237plus/ultra_radar"
    }
-  ]
+  ],
+  "license": "GPL-2.0"
  },
  {
   "title": "Ultra 2025 radar station match video dataset",

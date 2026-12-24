@@ -25,25 +25,6 @@
   ]
  },
  {
-  "title": "RM-Ballistic-Analysis: hero shot dispersion scoring tool",
-  "url": "https://github.com/MicDZ/RM-Ballistic-Analysis",
-  "cat": "tools/calculators",
-  "also": [
-   "mechanical/shooter"
-  ],
-  "kind": "tool",
-  "desc": "Scores shot dispersion for hero robots from impact points you mark by hand, so a team can compare shooter tests with numbers. The author calls it a simple, rough tool.",
-  "team": "Langya (Huazhong University of Science and Technology)",
-  "season": 2024,
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Forum post that introduces it",
-    "url": "https://bbs.robomaster.com/article/41998"
-   }
-  ]
- },
- {
   "title": "RobotPilots armor plate detection model (RM2024, updated 2025)",
   "orig": "【RM2024赛季-识别模型】深圳大学 -RobotPilots",
   "url": "https://bbs.robomaster.com/article/54091",
@@ -74,9 +55,6 @@
   "orig": "【RM2026】英雄部署模式图传开源 五大湖联合大学",
   "url": "https://bbs.robomaster.com/article/1883295",
   "cat": "embedded/referee-ui",
-  "also": [
-   "vision/auto-aim"
-  ],
   "kind": "code",
   "desc": "ROS 2 demo that sends a low-bandwidth view of the impact point to the hero operator in deployment mode. Includes a PDF report. Needs Ubuntu, ROS 2 Kilted and a Hikrobot camera with the MVS SDK. Other RM2026 clients build on it.",
   "team": "The Great Lakes (joint team: McMaster, UIUC, Purdue, Virginia Tech)",
@@ -135,7 +113,7 @@
   "url": "https://bbs.robomaster.com/article/1884164",
   "cat": "embedded/referee-ui",
   "kind": "code",
-  "desc": "Ubuntu client plus robot-side code that shows a Hikrobot camera view for hero lob shots. Images are compressed into 300-byte blocks for the video link, based on the Great Lakes code. Has markable aiming lines and IP setup steps.",
+  "desc": "Rust client for Ubuntu plus robot-side code that shows a Hikrobot camera view for hero lob shots. Sends H.264 in 300-byte blocks over the 0x0310 link, based on the Great Lakes code. Has markable aiming lines and IP setup steps.",
   "team": "PFA (Xiamen University of Technology)",
   "season": 2026,
   "lang": "zh",
@@ -204,7 +182,7 @@
    "tools/referee-sim"
   ],
   "kind": "code",
-  "desc": "C++20 client on Dear ImGui, Asio and a trimmed FFmpeg (H.264/HEVC, software or NVIDIA decoding), plus the NUC video encoder. Used in matches from the regionals on. Logs all traffic for review and sends enemy HP to the robot.",
+  "desc": "C++20 client on Dear ImGui, Asio and a trimmed FFmpeg (H.264/HEVC), plus the NUC video encoder and a match simulator screen. Used in matches from the regionals on. Logs all traffic for review and sends enemy HP to the robot.",
   "team": "ACE (Dongguan University of Technology)",
   "season": 2026,
   "lang": "zh",
