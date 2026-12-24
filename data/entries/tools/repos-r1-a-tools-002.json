@@ -8,7 +8,7 @@
    "embedded/referee-ui"
   ],
   "kind": "tool",
-  "desc": "Go stand-in for the RM2026 match server, so client work needs no Windows PC or video-link hardware. Sends webcam or file video as HEVC over UDP, plus MQTT. Follows protocol V1.0.0: 33 messages are defined, but only GameStatus is sent.",
+  "desc": "Go stand-in for the match server, so no Windows PC or video link is needed. Sends webcam or file video as HEVC over UDP, plus MQTT. Of 33 messages defined, only GameStatus is sent. Follows RM2026 protocol V1.0.0, not the later V2.0.0.",
   "season": 2026,
   "lang": "zh",
   "license": "AGPL-3.0",
@@ -22,7 +22,7 @@
     "url": "https://github.com/stydxm/RMMock/blob/main/pkg/rmcp/rmcp.proto"
    },
    {
-    "name": "Official protocol manual (forum wiki)",
+    "name": "Official RM2026 protocol manual, all versions (Chinese and English PDFs)",
     "url": "https://bbs.robomaster.com/wiki/20204847/811363"
    }
   ],
@@ -37,7 +37,7 @@
    "mechanical/shooter"
   ],
   "kind": "tool",
-  "desc": "Click the hits on a photo of a paper target to get average ring score, spread, and hit rates for small armor, large armor and dart-target sizes. The web version handles A3 to A5, Letter and Legal paper; a Python desktop app is included.",
+  "desc": "Click the hits on a photo of a paper target to get ring score, mean distance from center (in pixels) and hit rates for small armor, large armor and dart-target sizes. Web version takes A3 to A5, Letter and Legal; the Python app is A4 only.",
   "team": "Langya (Huazhong University of Science and Technology)",
   "season": 2024,
   "lang": "zh",
@@ -107,7 +107,7 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "code",
-  "desc": "C++ code that holds a laser on a drone: Hikvision camera, TensorRT YOLO, GM6020 gimbal, boresight calibration tool. Sample models track a ping-pong ball; drone weights are a separate release. The team reports lag from its 19 fps camera.",
+  "desc": "C++ code that keeps a laser on a drone: Hikvision camera, TensorRT YOLO, GM6020 gimbal, boresight tool. Demo models track a ping-pong ball; drone weights are separate. Lags at 19 fps; the improved match version was unreleased in June 2026.",
   "team": "Horizon (North China University of Science and Technology)",
   "season": 2026,
   "lang": "zh",
@@ -118,11 +118,15 @@
     "url": "https://bbs.robomaster.com/article/1883301"
    },
    {
-    "name": "Drone detection weights (April 2026)",
+    "name": "Four drone-detection models with test scores (April 2026)",
     "url": "https://github.com/BreCaspian/LaserTracking-2026/releases/tag/2026.04.05"
    },
    {
-    "name": "Drone image dataset, about 50 GB (Baidu Pan)",
+    "name": "Demo detector models, ONNX and TensorRT (January 2026)",
+    "url": "https://github.com/BreCaspian/LaserTracking-2026/releases/tag/2026.01.09"
+   },
+   {
+    "name": "Drone image dataset, over 30,000 images, about 50 GB (Baidu Pan)",
     "url": "https://pan.baidu.com/s/1S1_69TW8DKxkilbdVH6cXg?pwd=rmer",
     "code": "rmer"
    },
@@ -131,7 +135,7 @@
     "url": "https://github.com/NCST-Horizon-RM/Horizon_frame_f1"
    },
    {
-    "name": "TRTInferX TensorRT engine",
+    "name": "TRTInferX TensorRT engine (has an English README)",
     "url": "https://github.com/BreCaspian/TRTInferX"
    },
    {
@@ -150,7 +154,7 @@
   "orig": "关于机甲大师RoboMaster大赛，以及机器人开发相关开源项目汇总合集",
   "url": "https://github.com/robomaster-oss/awesome-robomaster",
   "cat": "community/lists",
-  "kind": "article",
+  "kind": "community",
   "desc": "Nine links with one-line notes: vision, radar, engineer vision, embedded frameworks and a beginner vision tutorial, most dated 2021 to 2024. The mechanical, hardware and dataset sections are still empty. Last updated August 2024.",
   "lang": "both",
   "license": "CC0-1.0",
