@@ -1,0 +1,106 @@
+[
+ {
+  "title": "ArmorDatasetConverter: synthetic YOLO-Pose armor plate dataset generator",
+  "orig": "ArmorDatasetConverter",
+  "url": "https://github.com/BUAA-Transistor-alg/ArmorDatasetConverter",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "tool",
+  "desc": "Python tool that finds armor plates in photos with an ONNX model, erases them and pastes new target images using a homography, then writes YOLO-Pose labels. Optional LED dot-matrix rendering adds moire. Includes a dataset viewer.",
+  "team": "Transistor (Beihang University)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Source of the bundled 0726.onnx detector (Shenzhen University RobotPilots)",
+    "url": "https://bbs.robomaster.com/article/1942761?source=4"
+   }
+  ]
+ },
+ {
+  "title": "Purdue auto-aiming suite for ROS 2 and Jetson Orin",
+  "orig": "auto-aiming",
+  "url": "https://github.com/PurdueRM/auto-aiming",
+  "cat": "vision/auto-aim",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 2 Humble pipeline: plate detection, PnP pose, pitch and yaw output to an STM32 over UART. Lists a 120 Hz rate and 95% detection at 3 m as met; Kalman filter, yaw prediction and robot ID are unchecked. Also has a navigation stack.",
+  "team": "Purdue RoboMaster Club (Purdue University)",
+  "season": 2025,
+  "lang": "en",
+  "license": "GPL-3.0"
+ },
+ {
+  "title": "YolovX-face four-point armor plate detector on OpenVINO",
+  "orig": "基于 YolovX-face 关键点检测实现的端到端装甲板目标检测",
+  "url": "https://github.com/Derkai52/YolovX-face-armor-detect",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "C++ detector that outputs four light-bar corners, robot class, color and confidence in one network pass, including partly blocked plates. Runs in 9 to 11 ms at 412x412 on an Intel NUC 10 i5 iGPU. Credits Shenyang Aerospace's 2022 code.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "TUP-InfantryVision-2022 (credited upstream project)",
+    "url": "https://github.com/tup-robomaster/TUP-InfantryVision-2022.git"
+   }
+  ]
+ },
+ {
+  "title": "nano_RMVision: lightweight OpenVINO armor detector with corner refinement",
+  "orig": "nano_RMVision",
+  "url": "https://github.com/zuquanzhi/nano_RMVision",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "Armor plate detection using an MVSDK industrial camera, OpenCV and OpenVINO. Refines plate corners from light-bar contours, reads YAML settings, and has GUI and headless modes plus fixes for SSH X11 display. Detection only, no aiming.",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT (stated in README, no license file)",
+  "files": [
+   {
+    "name": "Demo video",
+    "url": "https://github.com/user-attachments/assets/65117674-6d6c-4003-b971-d7896e906313"
+   }
+  ]
+ },
+ {
+  "title": "WIT Radar: camera-only laser aiming at drones for the radar station",
+  "orig": "武汉工程大学Nautilus战队26赛季雷达反制无人机代码",
+  "url": "https://github.com/AuroraFYH/wit_radar",
+  "cat": "vision/radar",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "C++ code that aims a gimbal laser at a drone's laser detection module without LiDAR. Uses a Hikrobot camera, TensorRT region detection, red-light extraction, cylinder PnP, tracking and serial output. Needs recalibration for your hardware.",
+  "team": "Nautilus (Wuhan Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Model location named in the README (RM-Radar-Vision-Framework)",
+    "url": "https://github.com/hyris188/RM-Radar-Vision-Framework"
+   }
+  ]
+ },
+ {
+  "title": "RobotVision_Sirius: 2023 vision code with a documented serial protocol",
+  "orig": "RobotVision_Sirius",
+  "url": "https://github.com/CCongCirno/RobotVision_Sirius",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ vision project whose README gives byte-by-byte serial packets between vision and control boards. Mode table covers auto-aim, power rune, anti-spin, sentry, drone and radar. Also notes the 2023 rune changes and axis conventions.",
+  "season": 2023,
+  "lang": "zh",
+  "license": "MIT"
+ }
+]
