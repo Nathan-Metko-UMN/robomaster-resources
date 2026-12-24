@@ -1,18 +1,5 @@
 [
  {
-  "title": "Balancing infantry control design: LQR with leg-length gain fitting, VMC and off-ground detection",
-  "orig": "RoboMaster平衡步兵机器人控制系统设计",
-  "url": "https://zhuanlan.zhihu.com/p/563048952",
-  "cat": "embedded/balance-control",
-  "kind": "article",
-  "desc": "Widely cited five-bar wheel-legged control write-up. Relinearizes the model every 10 mm of leg length, fits each LQR gain with a cubic, maps forces to joints with VMC, and detects lift-off from wheel support force.",
-  "team": "Harbin Engineering University",
-  "lang": "zh",
-  "star": true,
-  "access": "Zhihu blocked guest access (403); login may be needed",
-  "season": 2022
- },
- {
   "title": "Wheel-legged robot modeling notes: Newton-Euler models, VMC, LQR gain fitting, jumping, odometry",
   "orig": "轮腿平衡机器人建模",
   "url": "https://github.com/CosmosMount/wbr_modeling",
@@ -61,27 +48,6 @@
   ]
  },
  {
-  "title": "Wheel motor parameter identification and Kalman filter notes for slip detection",
-  "orig": "轮毂电机参数辨识",
-  "url": "https://xianmengxi.github.io/2023/10/15/lun-gu-dian-ji-can-shu-bian-shi/",
-  "cat": "embedded/state-estimation",
-  "also": [
-   "embedded/balance-control"
-  ],
-  "kind": "article",
-  "desc": "Identifies inertia and damping of an MF9025 wheel motor from Ozone logs with MATLAB System Identification (88.56% fit), then estimates load torque to detect slip or lift-off. A linked post derives the Kalman filter from a low-pass filter.",
-  "team": "Langya (Huazhong University of Science and Technology)",
-  "lang": "zh",
-  "license": "CC BY 4.0",
-  "season": 2023,
-  "files": [
-   {
-    "name": "From low-pass filter to Kalman filter",
-    "url": "https://xianmengxi.github.io/2023/10/15/qia-er-man-lu-bo-xi-lie-jiao-cheng-cong-yi-jie-di-tong-lu-bo-dao-qia-er-man-lu-bo/"
-   }
-  ]
- },
- {
   "title": "Five-bar wheel-legged infantry development log with MPC-on-MCU and leg selection notes",
   "orig": "轮腿平衡步兵开发日志：五连杆建模到赛场",
   "url": "https://angst8.github.io/notes/wheel-leg-devlog/",
@@ -117,20 +83,6 @@
   ]
  },
  {
-  "title": "Beginner wheel-legged biped kit: LQR and VMC derivations, Simulink models, C-board firmware",
-  "orig": "轮腿式双足机器人",
-  "url": "https://github.com/FIyChan/wheel-legged-biped-robot",
-  "cat": "embedded/balance-control",
-  "also": [
-   "autonomy/simulation"
-  ],
-  "kind": "code",
-  "desc": "Aimed at beginners. Goes from Lagrangian modeling and link-length optimization through Simulink simulation of LQR and VMC to Keil firmware for the RoboMaster C board (STM32F407) driving joint and wheel motors over CAN in torque mode.",
-  "lang": "zh",
-  "license": "MIT",
-  "star": true
- },
- {
   "title": "Desktop simulator running wheel-legged chassis C firmware against MuJoCo physics",
   "orig": "WheelLeg 仿真上位机：C 底盘算法 + Python 物理对象",
   "url": "https://github.com/1772631792/WheelLeg_LQR",
@@ -156,36 +108,6 @@
   "season": 2027
  },
  {
-  "title": "Wheel-legged chassis firmware with VMC, EKF, supercap power sharing and jumping (STM32F407)",
-  "orig": "轮腿平衡步兵机器人 - 底盘控制系统",
-  "url": "https://github.com/keil101er/chassis_code",
-  "cat": "embedded/balance-control",
-  "also": [
-   "embedded/chassis-control"
-  ],
-  "kind": "code",
-  "desc": "FreeRTOS chassis code that balances with cascaded PID instead of LQR. VMC maps virtual spring forces to DM8009 joints in MIT mode, a laser rangefinder supports jumps for 200 mm steps, and referee data feeds the power and supercap split.",
-  "lang": "zh"
- },
- {
-  "title": "Dual DM-MC02 wheel-legged infantry: firmware plus MuJoCo reinforcement learning kit",
-  "orig": "MC02-Infantry / MC02-Infantry-RL",
-  "url": "https://github.com/34fdsf232sa/MC02-Infantry-RL",
-  "cat": "autonomy/learning",
-  "also": [
-   "embedded/balance-control"
-  ],
-  "kind": "code",
-  "desc": "URDFs for a 15.97 kg robot with 20 guide rollers, a five-terrain MuJoCo 3.4 scene, PPO training and trained weights. The companion STM32H723 firmware uses LibXR and has five-bar VMC done, but its README marks many modules as not built yet.",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Firmware repo",
-    "url": "https://github.com/34fdsf232sa/MC02-Infantry"
-   }
-  ]
- },
- {
   "title": "Serial-leg balancing infantry: MATLAB/Simulink six-state model with STEP parts",
   "orig": "RoboMaster 串联腿平衡步兵的建模与仿真工程",
   "url": "https://github.com/jeffrey070318/infantry_balance_test",
@@ -196,23 +118,6 @@
   "kind": "code",
   "desc": "Single-side six-state model with LQR, closed-chain leg kinematics, VMC and actuator limits, plus a simple 3D animation. Ships STEP parts for a serial leg, including DM8009 and M3508 motor models. The ten-state model is not started.",
   "lang": "zh"
- },
- {
-  "title": "Zhongzhou Zhulong wheel-legged infantry chassis code on DM-MC02",
-  "orig": "中州烛龙战队 · 2026 步兵轮腿",
-  "url": "https://github.com/no-saying/2027_legged_infantry_mc02",
-  "cat": "embedded/balance-control",
-  "kind": "code",
-  "desc": "Wheel-leg chassis control with LQR, adapted from the Nanchang Hangkong University and Hunan University (Yuelu) open frameworks. Adds chassis power limiting and a 0 to 20 cycle history buffer that corrects vision-to-control delay.",
-  "team": "Zhongzhou Zhulong",
-  "lang": "zh",
-  "license": "MIT",
-  "files": [
-   {
-    "name": "Base framework (Nanchang Hangkong University)",
-    "url": "https://gitee.com/LitzJ/basic_framework_mc02"
-   }
-  ]
  },
  {
   "title": "BananaBot: 3.9 kg five-bar wheel-legged robot firmware and MATLAB LQR model",
@@ -230,32 +135,12 @@
   ]
  },
  {
-  "title": "TUP 2024 wheel-legged infantry: embedded code and Webots simulation",
-  "orig": "TUP战队2024赛季轮腿平衡步兵嵌入式程序",
-  "url": "https://github.com/Yueyuanh/TUP_Wheelleg_2024",
-  "cat": "embedded/balance-control",
-  "also": [
-   "autonomy/simulation"
-  ],
-  "kind": "code",
-  "desc": "C firmware for the team's 2024 wheel-legged infantry, with a separate Webots project used to check the control program. Neither repo has a real README, so expect to read the source.",
-  "team": "TUP (Shenyang Aerospace University)",
-  "lang": "zh",
-  "season": 2024,
-  "files": [
-   {
-    "name": "Webots simulation repo",
-    "url": "https://github.com/Yueyuanh/WheellegRobot_Simution_2024"
-   }
-  ]
- },
- {
   "title": "LQR and VMC wheel-legged robot on the DAMIAO kit: code, model and algorithm PDFs",
   "orig": "Wheel-legged Robot",
   "url": "https://zihanwang0422.github.io/projects/wheel-legged-robot.html",
   "cat": "embedded/balance-control",
   "kind": "article",
-  "desc": "Project page with a repo based on DAMIAO's open wheel-leg kit. Links separate PDFs for the robot model and the control algorithm. The repo targets four DM4310 joints, two DM wheel motors and a DM-MC02 board, with zeroing and flashing steps.",
+  "desc": "Repo based on DAMIAO's open kit: four DM4310 joints, two wheel motors and a DM-MC02 board, with wiring, zeroing and flashing steps. The page also links model and control PDFs, and describes a different STM32F103 board.",
   "lang": "both",
   "license": "MIT",
   "files": [
@@ -285,7 +170,7 @@
    "embedded/state-estimation"
   ],
   "kind": "report",
-  "desc": "English project page on designing an open-chain leg that can right itself after a fall. Covers goals, milestones and a test-cart comparison of raw, complementary and adaptive complementary filters for tilt sensing.",
+  "desc": "English project page on an open-chain leg meant to recover from falls. Covers SolidWorks design, CNC parts, MATLAB LQR simulation, USB-CAN motor control and IMU filter tests. The result is a leg test bench, not a full robot.",
   "team": "Duke University",
   "lang": "en",
   "season": 2025
@@ -374,16 +259,6 @@
   "access": "CSDN blocked guest access (error 521); login may be needed"
  },
  {
-  "title": "Five-bar leg forward kinematics in Cartesian and polar form",
-  "orig": "轮腿机器人-五连杆正运动学解算",
-  "url": "https://blog.csdn.net/weixin_44223883/article/details/137712455",
-  "cat": "embedded/balance-control",
-  "kind": "article",
-  "desc": "Derives the leg end point from the two motor angles and link lengths, using the closed-chain equations. Gives the position in both x/y and polar form, which is the input VMC needs.",
-  "lang": "zh",
-  "access": "CSDN blocked guest access (error 521); login may be needed"
- },
- {
   "title": "Two-wheeled balancing robot model with LQR and Simscape simulation",
   "orig": "二轮平衡机器人数学模型分析以及Simuscape下的LQR仿真",
   "url": "https://blog.csdn.net/cccnz/article/details/136567750",
@@ -435,7 +310,7 @@
   "url": "https://blog.csdn.net/2301_79339219/article/details/163307124",
   "cat": "autonomy/learning",
   "kind": "article",
-  "desc": "Announces an open project built on Isaac Lab and RSL-RL PPO that trains balance, driving, height control and several jump types. A follow-up post adds jumping over 0.02 to 0.08 m obstacles, keyboard control and curriculum training.",
+  "desc": "Announces an open project that trains balance, driving, height control and several jump types with Isaac Lab and RSL-RL PPO. A follow-up post adds jumping over 0.02 to 0.08 m obstacles. Not RoboMaster-specific.",
   "lang": "zh",
   "access": "CSDN blocked guest access (error 521); login may be needed",
   "files": [
@@ -467,42 +342,6 @@
   "desc": "Overview of chassis power limiting. Main idea: hold battery output to the load plus capacitor at a constant power, so the capacitor helps out when the motors ask for more. Also posted on the RoboMaster forum.",
   "lang": "zh",
   "access": "CSDN blocked guest access (error 521); login may be needed"
- },
- {
-  "title": "Constant-power supercapacitor scheme with the capacitor directly across the motors",
-  "orig": "Robomaster 法拉电容恒功率 控制的一种方案",
-  "url": "https://blog.csdn.net/az19940414/article/details/88700240",
-  "cat": "electrical/supercapacitors",
-  "also": [
-   "embedded/chassis-control"
-  ],
-  "kind": "article",
-  "desc": "Puts the capacitor straight on the motor supply and controls a synchronous buck so input power stays constant. Explains how supply and charging adjust automatically with load, and why the author prefers it to a boost design.",
-  "lang": "zh",
-  "access": "CSDN blocked guest access (error 521); login may be needed",
-  "season": 2019
- },
- {
-  "title": "Swerve chassis code walkthrough with GM6020 steering and M3508 drive",
-  "orig": "RoboMaster舵轮底盘代码分享",
-  "url": "https://blog.csdn.net/weixin_73037889/article/details/131052481",
-  "cat": "embedded/chassis-control",
-  "kind": "article",
-  "desc": "Explains steering-angle and wheel-speed solving for a four-module swerve chassis (four GM6020, four M3508) and shares code covering the kinematics, PID control and CAN interrupt handling.",
-  "lang": "zh",
-  "access": "CSDN blocked guest access (error 521); login may be needed",
-  "season": 2023
- },
- {
-  "title": "Chassis control report: mecanum, swerve and omni kinematics and dynamics",
-  "orig": "底盘控制技术报告",
-  "url": "https://blog.csdn.net/2503_94100463/article/details/161659576",
-  "cat": "embedded/chassis-control",
-  "kind": "article",
-  "desc": "Covers kinematic and dynamic solving for three common RoboMaster drive types in one place: mecanum, swerve and omni wheels. Useful for comparing the equations before writing chassis code.",
-  "lang": "zh",
-  "access": "CSDN blocked guest access (error 521); login may be needed",
-  "season": 2026
  },
  {
   "title": "Mecanum chassis kinematics explained with code notes",
