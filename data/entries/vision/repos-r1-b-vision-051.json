@@ -57,8 +57,14 @@
   "url": "https://github.com/T-tj/rm-armor-detector",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Three pipelines to compare: HSV light-bar matching, YOLOv8 only, and YOLO for coarse location with OpenCV refinement. The README explains what failed in the classical version, such as overexposed light bars and fixed pixel thresholds.",
-  "lang": "zh"
+  "desc": "Three runnable pipelines: HSV light-bar matching, YOLOv8, and YOLOv8 boxes refined by OpenCV on the crop. The README explains why the classic version failed under changing light. Weights must be downloaded from the Horizon team's repo.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Model weights (Horizon team releases)",
+    "url": "https://github.com/BreCaspian/ROBOMASTER-HORIZON-LiDAR-2025/releases"
+   }
+  ]
  },
  {
   "title": "Armor detection two ways: OpenCV light bars (C++) and YOLOv8 (Python)",
@@ -69,7 +75,7 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "C++ light-bar detector using OTSU thresholding and shape filters, with source notes, plus a YOLOv8n project trained for 100 epochs. Has training, BoT-SORT tracking and ONNX/TensorRT export scripts, result curves and test video.",
+  "desc": "C++ light-bar detector (OTSU threshold, contour filters) with source notes, plus YOLOv8n training files, BoT-SORT video tracking and ONNX/TensorRT export. Reported results are weak: mAP50 0.597, recall 0.489. The dataset is not included.",
   "lang": "zh"
  },
  {
@@ -90,7 +96,7 @@
   "url": "https://github.com/TianranWu888/robomaster_auto_aim",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Small C++ workspace with two packages, armor_detector and hikvision_ros2_driver. No tracker or ballistics package is present, the README is one line, and build output is committed alongside the source.",
+  "desc": "Vue web app for following DJI RoboMaster matches, adapted to the 2019 season. The repo is archived, was last updated in 2021, and its website no longer loads, so it is only useful as source code for building your own tracker.",
   "lang": "en",
   "license": "MIT"
  },
@@ -98,12 +104,12 @@
   "title": "RoboMaster match tracker web app (2019 season, archived)",
   "orig": "robomaster-status",
   "url": "https://github.com/TinkoLiu/robomaster-status",
-  "cat": "strategy/data",
+  "cat": "vision/armor-detection",
   "also": [
-   "tools/other"
+   "vision/auto-aim"
   ],
   "kind": "tool",
-  "desc": "Vue web app for following RoboMaster matches, adapted to the 2019 season. The repo is archived, so treat it as a front-end reference for building a match tracker.",
+  "desc": "2019 detector for an industrial camera and Jetson TX2. A small MobileNetV3 variant distilled from DenseNet121 sorts light bars; PCA reads digits. README reports 4 ms with ROI, 8 ms without. PnP ranging is not done. Needs TensorFlow 1.8.",
   "lang": "en",
   "access": "Archived; last updated 2021",
   "season": 2019,
@@ -120,6 +126,7 @@
   "url": "https://github.com/Travisxw/SRM-Vision",
   "cat": "vision/auto-aim",
   "also": [
+   "vision/energy-rune",
    "vision/armor-detection"
   ],
   "kind": "code",

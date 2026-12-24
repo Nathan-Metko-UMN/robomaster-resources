@@ -18,7 +18,7 @@
   "url": "https://github.com/SRM-Vision/multi_camera_demo",
   "cat": "vision/camera-calibration",
   "kind": "code",
-  "desc": "Three small C++ CMake projects from December 2021: one for Daheng industrial cameras, one for Hikrobot, and a test of a shared multi-camera interface that includes a PDF manual. None has a README.",
+  "desc": "Three small C++ CMake projects from December 2021 to January 2022: one for Daheng industrial cameras, one for Hikrobot, and a multi-camera interface test with a PDF manual in the repo. None has a README.",
   "lang": "other",
   "season": 2022,
   "files": [
@@ -37,14 +37,17 @@
   ]
  },
  {
-  "title": "SZTU Hanjiang rewritten vision detection code (2022-2023)",
+  "title": "SZTU Hanjiang auto-aim code, newer version (2022-2023)",
   "orig": "新的识别代码",
   "url": "https://github.com/SZTU-hj-Visual-algorithm/new_detection",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Newer detection code from the SZTU vision group, developed September 2022 to May 2023. CMake project with separate main programs for normal running, debugging and recording, plus model and template folders. No README.",
+  "desc": "C++ auto-aim project from September 2022 to May 2023. Files cover armor detection and tracking, number recognition, Kalman and Singer prediction, spin tracking, power rune, gimbal control and serial link. Two ONNX models; no README.",
   "team": "Hanjiang (Shenzhen Technology University)",
   "lang": "zh",
+  "also": [
+   "vision/energy-rune"
+  ],
   "season": 2023
  },
  {
@@ -56,7 +59,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "C++ code for armor plate detection, power rune state recognition and prediction, Kalman filter tracking, camera capture, CRC8-checked serial link and multithreading. Includes autostart scripts and a file-by-file guide in Chinese.",
+  "desc": "C++ code for armor plate detection, power rune recognition and prediction, Kalman filter prediction, camera capture, a serial link with CRC8 and multithreading. Has autostart scripts and a file-by-file guide in Chinese. Radar is separate.",
   "team": "Hanjiang (Shenzhen Technology University)",
   "lang": "zh",
   "season": 2022,
@@ -73,7 +76,7 @@
   "url": "https://github.com/SZTU-hj-Visual-algorithm/2022-Team-layer",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "Radar station program from the 2022 season as a CMake C++ project. Two ONNX model files (best.onnx, fix.onnx) and a class name list are in the repo. No README, so expect to read the source.",
+  "desc": "Small C++ CMake program from the 2022 season with two source modules, camera capture and YOLO detection. Includes two ONNX models (best.onnx, fix.onnx) and a class name list. No README.",
   "team": "Hanjiang (Shenzhen Technology University)",
   "lang": "zh",
   "season": 2022
@@ -83,9 +86,6 @@
   "orig": "25赛季前哨站代码",
   "url": "https://github.com/SZTU-RoboMaster/25_Outpost",
   "cat": "mechanical/field-props",
-  "also": [
-   "embedded/drivers"
-  ],
   "kind": "code",
   "desc": "STM32F407 firmware that spins a practice outpost with a GM6020 motor at the rulebook speed of 0.8π rad/s. The C board KEY button starts, stops and alternates direction; the LED shows stopped, spinning up or at speed. CubeMX and CMake files.",
   "team": "Hanjiang (Shenzhen Technology University)",
@@ -101,9 +101,15 @@
    "vision/radar"
   ],
   "kind": "tool",
-  "desc": "ROS catkin C++ tool that projects LiDAR points onto the camera image so you can hand-tune the transform after a rough calibration. Needs a PCD file, matching image and camera intrinsics.",
+  "desc": "ROS catkin C++ tool that projects LiDAR points onto the camera image so you can hand-tune the transform after a rough calibration. Needs a PCD file, matching image and intrinsics. Unmaintained; the author no longer recalls how to run it.",
   "team": "RobotPilots (Shenzhen University)",
-  "lang": "both"
+  "lang": "both",
+  "files": [
+   {
+    "name": "direct_visual_lidar_calibration (rough calibration step)",
+    "url": "https://github.com/koide3/direct_visual_lidar_calibration"
+   }
+  ]
  },
  {
   "title": "MasterPilot VTR: HEVC video link receiver for a Godot custom client",

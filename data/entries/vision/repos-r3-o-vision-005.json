@@ -16,12 +16,12 @@
   ]
  },
  {
-  "title": "Docker setup for DT46 KielasVision (ROS 2 Humble)",
+  "title": "Docker setup for DT46's KielasVision armor vision stack (ROS 2 Humble)",
   "orig": "DT-46-Docker-KielasVision",
   "url": "https://github.com/DT46-Vision/DT-46-Docker-KielasVision",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Makefile and Compose setup to build and run the team's vision stack in a container, with separate builder and user guides. The user guide covers rqt, RViz, Foxglove and camera faults, and warns the Hikvision SDK may be x86_64 only.",
+  "desc": "Makefile and Compose files to build, export and run the team's vision stack in a container. Its source is cloned from a separate repo. Guides cover rqt, RViz, Foxglove and camera faults; the Hikvision SDK is likely x86_64 only.",
   "team": "DT46 (Huizhou University)",
   "lang": "zh",
   "license": "MIT",
@@ -56,9 +56,9 @@
   "url": "https://github.com/DT46-Vision/Armor_transform",
   "cat": "vision/armor-detection",
   "kind": "code",
-  "desc": "Small Python source folder for perspective transformation of armor plate images. No README or usage notes, so expect to read the code.",
+  "desc": "Python package in ROS layout (package.xml, setup.py) for perspective transformation of armor plates. Three commits, no README or usage notes, so expect to read the code.",
   "team": "DT46 (Huizhou University)",
-  "lang": "other"
+  "lang": "en"
  },
  {
   "title": "Hikvision and Dahua camera packages with SDKs and drivers",
@@ -112,13 +112,37 @@
   "lang": "zh"
  },
  {
-  "title": "GKD vision code (gkd_vision_25)",
+  "title": "GKD robot vision program in C++ (gkd_vision_25)",
   "orig": "gkd_vision_25",
   "url": "https://github.com/GKD-RM-Lab/gkd_vision_25",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "C++ vision program built with CMake, with source, config, data and library folders plus build and run scripts. The README is effectively empty, so features and hardware are undocumented.",
+  "desc": "C++ program built with CMake. Source folders include attack, kalman, model, solver, send_control, threads and video, plus config, data and run scripts. README is a single character, so features and hardware are undocumented.",
   "team": "GKD (University of Chinese Academy of Sciences)",
   "lang": "zh"
+ },
+ {
+  "title": "GKD vision training assignments: aiming logic, then OpenCV target detection",
+  "orig": "gkd_vision_learning_27",
+  "url": "https://github.com/GKD-RM-Lab/gkd_vision_learning_27",
+  "cat": "learning/vision-courses",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "Two Markdown assignments. Week 1: C++ crosshair control and nearest-armor target selection on typed-in boxes. Week 2: OpenCV HSV masks, contour filtering, a Detector class and video detection with FPS. No solutions.",
+  "team": "GKD (University of Chinese Academy of Sciences)",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Week 1 assignment",
+    "url": "https://github.com/GKD-RM-Lab/gkd_vision_learning_27/blob/main/week1/1.md"
+   },
+   {
+    "name": "Week 2 assignment",
+    "url": "https://github.com/GKD-RM-Lab/gkd_vision_learning_27/blob/main/week2/week2.md"
+   }
+  ]
  }
 ]

@@ -5,7 +5,7 @@
   "url": "https://github.com/SZURPVision/UsbCamerasDriver",
   "cat": "vision/camera-calibration",
   "kind": "code",
-  "desc": "C++17/OpenCV driver that runs one or many USB cameras from an XML config. Supports threaded capture, video recording and photo capture. README shows udev rules that give identical cameras fixed names, plus v4l2 commands.",
+  "desc": "C++17/OpenCV driver, forked from szumia/UsbCamerasDriver, that runs one or many USB cameras from an XML config. Supports threaded capture and saving video or photos. README covers udev rules for fixed camera names and v4l2 commands.",
   "team": "RobotPilots (Shenzhen University)",
   "lang": "zh",
   "license": "MIT"
@@ -34,10 +34,9 @@
    "rules/referee-system"
   ],
   "kind": "code",
-  "desc": "C library that splits Protobuf messages into slices for the referee link: 300-byte CustomByteBlock at 50 Hz and 30-byte CustomControl at 75 Hz. README covers the header layout, Keil setup and a C encoding example.",
+  "desc": "Splits Protobuf messages into slices for the referee system's custom data: 300-byte CustomByteBlock (50 Hz) and 30-byte CustomControl (75 Hz). C, C++ and C# code; README has Keil setup and send examples, but receiving is marked TODO.",
   "team": "RobotPilots (Shenzhen University)",
   "lang": "zh",
-  "star": true,
   "season": 2026
  },
  {
@@ -46,7 +45,7 @@
   "url": "https://github.com/SZURPVision/Godot-Video-HUD-Test",
   "cat": "embedded/referee-ui",
   "kind": "code",
-  "desc": "Prototype operator client in Godot 4.5 with an FFmpeg stream module. A C++ sender plays back a recorded drone video to port 9999 and other data to port 9998, so the HUD can be tried without a robot.",
+  "desc": "Prototype operator client in Godot 4.5 with an FFmpeg stream module. A C++ sender streams a drone recording you supply (test.avi) to port 9999 and other data to port 9998.",
   "team": "RobotPilots (Shenzhen University)",
   "lang": "zh",
   "season": 2026
@@ -67,29 +66,12 @@
   "season": 2024
  },
  {
-  "title": "Texas A&M autonomy interview challenge: LED detection and PnP",
-  "orig": "Autonomy-Interview-Challenge",
-  "url": "https://github.com/TAMU-Robomasters/Autonomy-Interview-Challenge",
-  "cat": "team-admin/recruiting",
-  "also": [
-   "learning/vision-courses"
-  ],
-  "kind": "code",
-  "desc": "Applicant task for the autonomy subteam: find red LEDs in a supplied video with OpenCV, draw rotated boxes, then get the panel position with solvePnP. Includes the video, a sample PnP script and tutorial links.",
-  "team": "TAMU Robomasters (Texas A&M University)",
-  "lang": "en",
-  "season": 2027
- },
- {
   "title": "Goose-Eyes: Texas A&M autonomy code base for 2026-27",
   "orig": "Goose-Eyes",
   "url": "https://github.com/TAMU-Robomasters/Goose-Eyes",
-  "cat": "autonomy/sentry-navigation",
-  "also": [
-   "vision/auto-aim"
-  ],
+  "cat": "teams/north-america",
   "kind": "code",
-  "desc": "Early-stage dora-rs dataflow project for Jetson Orin (JetPack 7), with pixi-managed environments. The docs site says only a camera publish/subscribe demo runs so far; ROS 2 Jazzy is installed for later navigation work.",
+  "desc": "Early-stage dora-rs dataflow project for Jetson Orin (JetPack 7), with pixi-managed environments. The docs site says only a camera publish/subscribe demo runs so far; ROS 2 Jazzy is installed for later navigation work but not used yet.",
   "team": "TAMU Robomasters (Texas A&M University)",
   "lang": "en",
   "season": 2027,
@@ -99,20 +81,6 @@
     "url": "https://tamu-robomasters.github.io/Goose-Eyes/"
    }
   ]
- },
- {
-  "title": "ESP32 sketches: power sensor, custom controller, VTM-to-CAN, CAN audio",
-  "orig": "Aimbots-ESP32-Devices",
-  "url": "https://github.com/TAMU-Robomasters/Aimbots-ESP32-Devices",
-  "cat": "embedded/drivers",
-  "also": [
-   "electrical/communication"
-  ],
-  "kind": "code",
-  "desc": "Four ESP32 projects: an INA260 power sensor, a flight-stick custom controller, a converter from video link module (VTM) UART to CAN, and a sound player on the CAN bus.",
-  "team": "TAMU Robomasters (Texas A&M University)",
-  "lang": "en",
-  "license": "GPL-3.0"
  },
  {
   "title": "JLURoboVision: TARS_GO handover vision code, 2024 season",
@@ -140,7 +108,7 @@
   "season": 2024
  },
  {
-  "title": "TUP 2023 vision code, modified and tuned by TARS_GO",
+  "title": "TUP 2023 auto-aim and power rune code, modified and tuned by TARS_GO",
   "orig": "23沈航视觉代码改进+调参版本",
   "url": "https://github.com/TARSGO/2023-TUP-Vision-JLU-Fix",
   "cat": "vision/auto-aim",
@@ -148,7 +116,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "ROS 2 Galactic stack for armor and power rune detection and prediction, using OpenVINO 2023.1. Based on Shenyang Aerospace University's code; adds absolute angles, time alignment, new armor selection and rune compensation.",
+  "desc": "ROS 2 Galactic stack for armor and power rune detection and prediction with OpenVINO 2023.1. Built on Shenyang Aerospace University's TUP code; adds an IMU topic, timestamp alignment, new armor selection and fixed small-rune speed.",
   "team": "TARS_GO (Jilin University)",
   "lang": "zh",
   "season": 2024

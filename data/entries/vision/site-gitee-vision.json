@@ -71,7 +71,7 @@
   "url": "https://gitee.com/ucas-sas-robot-team/suanfazu2027daimaku/tree/master/sp_vision_25",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Adapted copy of Tongji's no-ROS auto-aim. The long README adds the team's own notes: CAN protocol V1.2 with absolute angles, feedforward frames 0x108/0x109, timing measurements, known issues, a fault-finding order and live-fire tuning.",
+  "desc": "Adapted copy of Tongji's no-ROS auto-aim. The long README adds the team's draft CAN protocol V1.2 (absolute angles, feedforward frames 0x108/0x109), timing measurements, known issues, a fault-finding order and live-fire tuning.",
   "team": "SAS (University of Chinese Academy of Sciences)",
   "lang": "zh",
   "season": 2027
@@ -139,21 +139,6 @@
   "season": 2027
  },
  {
-  "title": "HNU YueLu 2025 sentry: navigation, perception, decision and auto-aim",
-  "orig": "HNUNAVIGATION_ROS2: YueLu2025 RoboMaster sentry",
-  "url": "https://gitee.com/hnuyuelurm/hnunavigation_-ros2",
-  "cat": "autonomy/sentry-navigation",
-  "also": [
-   "autonomy/decision"
-  ],
-  "kind": "code",
-  "desc": "ROS 2 sentry workspace with packages for navigation, perception, decision, armor detection, tracking, camera and UART, plus mapping and relocalization test scripts. Extra branches hold LIO and LIVO work. README is only a TODO list.",
-  "team": "YueLu (Hunan University)",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2025
- },
- {
   "title": "HNU YueLu ROS 2 auto-aim and vision setup manual",
   "orig": "HNUVISION_ROS2 湖南大学robomaster跃鹿战队视觉运维手册",
   "url": "https://gitee.com/hnuyuelurm/hnuvision_ros2",
@@ -188,47 +173,6 @@
    {
     "name": "ROS 2 camera node (hnurm_camera)",
     "url": "https://gitee.com/hnuyuelurm/hnurm_camera"
-   }
-  ]
- },
- {
-  "title": "Radar station radio receiver and decoder for RMUC (AD9361 SDR)",
-  "orig": "RoboMaster 雷达站无线电工程",
-  "url": "https://gitee.com/SMBU-POLARBEAR/robo-master-radar-station-radio-engineering",
-  "cat": "vision/radar",
-  "also": [
-   "electrical/communication"
-  ],
-  "kind": "code",
-  "desc": "Decodes the radar station radio links on an AD9361 + ZYNQ7020 two-channel SDR. Parses commands 0x0A01 to 0x0A06 and forwards positions and jamming keys to the referee UART. Has a Qt interface, editable band rules and Orin NX setup.",
-  "team": "PolarBear (Shenzhen MSU-BIT University)",
-  "lang": "zh",
-  "license": "CC BY-SA 4.0",
-  "star": true,
-  "season": 2027
- },
- {
-  "title": "SMBU PolarBear 2024 sentry software: decision, vision, navigation",
-  "orig": "RM2024_SMBU_auto_sentry_ws",
-  "url": "https://gitee.com/SMBU-POLARBEAR/RM2024_SMBU_auto_sentry_ws",
-  "cat": "autonomy/sentry-navigation",
-  "also": [
-   "autonomy/decision"
-  ],
-  "kind": "code",
-  "desc": "Parent repo that ties together three workspaces: a BehaviorTree.CPP decision tree, a sentry version of rm_vision, and Sim2Real navigation. The decision module can be developed in simulation with a script that fakes referee topics.",
-  "team": "PolarBear (Shenzhen MSU-BIT University)",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2024,
-  "files": [
-   {
-    "name": "Decision tree (rm_behavior_tree)",
-    "url": "https://gitee.com/SMBU-POLARBEAR/rm_behavior_tree"
-   },
-   {
-    "name": "Navigation simulation (pb_rm_simulation)",
-    "url": "https://gitee.com/SMBU-POLARBEAR/pb_rm_simulation"
    }
   ]
  },
@@ -308,6 +252,7 @@
   "team": "PFA (Xiamen University of Technology)",
   "lang": "zh",
   "license": "GPL-2.0",
+  "star": true,
   "season": 2024,
   "files": [
    {
@@ -424,7 +369,7 @@
    "parts/lidar-imu"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble tools to check and calibrate two Mid-360 units before use on a robot: guided recording, extrinsic calibration, PTP time sync, merged cloud, metrics and a fake-sensor mode. Warns that facing LiDARs can damage each other.",
+  "desc": "ROS 2 Humble tools to check and calibrate two Mid-360s before use on a RoboMaster sentry: guided recording, extrinsic calibration, PTP time sync, merged cloud, metrics and a fake-sensor mode. Warns that facing LiDARs can damage each other.",
   "lang": "zh",
   "license": "MIT",
   "files": [
@@ -435,29 +380,18 @@
   ]
  },
  {
-  "title": "Armor number classifier: PyTorch training, LibTorch C++ deployment",
-  "orig": "Robomaster装甲板数字识别",
-  "url": "https://gitee.com/starrysky9959/Digital-recognition",
-  "cat": "vision/deployment",
-  "also": [
-   "vision/datasets"
-  ],
-  "kind": "code",
-  "desc": "Small worked example from the 2020 season: armor number images, a labeling script, model training and testing in PyTorch, and a C++ program that loads the exported model with LibTorch and OpenCV. Uses PyTorch 1.4 and CUDA 10.1.",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2020
- },
- {
-  "title": "FYT 2022 classic auto-aim in C++ with OpenCV",
+  "title": "FYT 2022 auto-aim and power rune code in C++ with OpenCV",
   "orig": "RM2022_FYT_Vision RoboMaster2022赛季FYT战队视觉组源码",
   "url": "https://gitee.com/zyn-gitee/rm2022_-fyt_-vision",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "Non-ROS auto-aim for Windows or Ubuntu with MindVision and Daheng cameras. Numbers are read by template matching. The dated change log gives test results, such as about 50 fps on a DJI Manifold G, and lists serial and ballistic fixes.",
+  "desc": "Non-ROS code for Windows or Ubuntu with MindVision and Daheng cameras. Number reading moved from template matching to KNN, and a CNN was merged later. Has power rune detection and a dated change log (about 50 fps on a Manifold G).",
   "team": "FYT (Central South University)",
   "lang": "zh",
   "license": "BSD-3-Clause",
+  "also": [
+   "vision/energy-rune"
+  ],
   "season": 2022
  }
 ]
