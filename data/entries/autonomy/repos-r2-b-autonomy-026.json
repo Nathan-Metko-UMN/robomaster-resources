@@ -1,92 +1,5 @@
 [
  {
-  "title": "Awakening: multi-task vision stack for auto-aim, power rune, sentry and radar",
-  "orig": "AWAKENING 武汉科技大学 RoboMaster 崇实战队视觉算法代码仓库",
-  "url": "https://github.com/WUST-RM/awakening",
-  "cat": "vision/auto-aim",
-  "also": [
-   "vision/radar",
-   "vision/energy-rune"
-  ],
-  "kind": "code",
-  "desc": "C++23 code with OpenVINO and TensorRT backends, sentry decision logic, a hero video link and browser-based debugging. Team reports 2-6 ms per frame on Orin NX 8G and 6-8 ms on an Intel 1240P NUC, at 250 Hz. ROS 2 is optional.",
-  "team": "Chongshi (Wuhan University of Science and Technology)",
-  "lang": "zh",
-  "license": "MIT",
-  "star": true,
-  "files": [
-   {
-    "name": "Whole-robot state estimation notes",
-    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/estimation.md"
-   },
-   {
-    "name": "Trajectory optimization notes",
-    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/traj_opt.md"
-   },
-   {
-    "name": "Detection notes",
-    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/detect.md"
-   },
-   {
-    "name": "Concurrent inference notes",
-    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/concurrent_inference.md"
-   },
-   {
-    "name": "Predecessor: wust_vision",
-    "url": "https://github.com/WUST-RM/wust_vision"
-   }
-  ]
- },
- {
-  "title": "Talos: C++23 auto-aim with a five-stage fire-control pipeline",
-  "orig": "Talos RoboMaster 上位机自瞄",
-  "url": "https://github.com/Blackjack200/talos26",
-  "cat": "vision/auto-aim",
-  "kind": "code",
-  "desc": "Splits aiming into sensor, perception, estimation, planning and firing stages, run by a data-driven scheduler. Uses ONNX Runtime or TensorRT, Ceres and Foxglove. Tested on x86, Orin NX, AX650N and Mac; can link to the Daedalus simulator.",
-  "team": "Actor&Thinker (Hebei University of Science and Technology)",
-  "lang": "zh",
-  "license": "MIT (README badge; no license file in the repo listing)",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Daedalus simulator",
-    "url": "https://github.com/Blackjack200/bevy_robomaster_simulator"
-   },
-   {
-    "name": "omni: another team's adaptation, adds learning and deployment guides",
-    "url": "https://github.com/dan-qu/omni"
-   }
-  ]
- },
- {
-  "title": "XRobot: module manager and main-function generator for LibXR firmware",
-  "orig": "XRobot: LibXR 模块管理与主函数生成工具",
-  "url": "https://github.com/xrobot-org/XRobot",
-  "cat": "embedded/frameworks",
-  "also": [
-   "embedded/tools"
-  ],
-  "kind": "tool",
-  "desc": "Python command-line tool that fetches driver and algorithm modules (BMI088, Madgwick AHRS and others), locks versions and generates C++ startup code from YAML. Includes CI for STM32 projects. The 2024 copy is the older C/C++ framework.",
-  "lang": "both",
-  "license": "Apache-2.0",
-  "files": [
-   {
-    "name": "Documentation",
-    "url": "https://xrobot.work/"
-   },
-   {
-    "name": "LibXR library",
-    "url": "https://github.com/xrobot-org/libxr"
-   },
-   {
-    "name": "March 2024 copy of the older framework",
-    "url": "https://github.com/ceilyx/xr"
-   }
-  ]
- },
- {
   "title": "RM 3D Camera Simulator for a mecanum robot with a 4-DOF arm",
   "orig": "RM 3D Camera Simulator (RM2026-ARMTest)",
   "url": "https://github.com/cjy20080109/RM2026-ARMTest",
@@ -95,7 +8,7 @@
    "vision/engineer-vision"
   ],
   "kind": "code",
-  "desc": "Windows OpenGL simulator for testing vision code on a 12 x 5 m campus contest field. Has four body cameras, one gripper camera, depth queries, 26 ore cubes, collisions and ramps. Includes the field STEP file and robot CAD.",
+  "desc": "Windows OpenGL simulator for testing vision code on a 12 x 5 m campus contest field. Five cameras, depth queries, 26 ore cubes, ramps and collisions, but no grasping physics. Includes the field STEP file and SolidWorks robot parts.",
   "lang": "zh",
   "season": 2026
  },
@@ -105,13 +18,21 @@
   "url": "https://github.com/da-zhexue/sentry26",
   "cat": "embedded/robot-code",
   "also": [
-   "mechanical/sentry"
+   "embedded/frameworks"
   ],
   "kind": "code",
   "desc": "Post-season rewrite on STM32 HAL and FreeRTOS with BSP, module and app layers. Builds with CMake in CLion and has beginner guides. The README lists open problems, including a slow MS9025 gimbal motor, feeder jams and gimbal friction.",
   "lang": "zh",
   "season": 2026,
   "files": [
+   {
+    "name": "Beginner guide: getting started",
+    "url": "https://github.com/da-zhexue/sentry26/blob/main/Guide_for_Beginner/readme_%E6%96%B0%E4%BA%BA%E5%A6%82%E4%BD%95%E4%B8%8A%E6%89%8B.md"
+   },
+   {
+    "name": "Beginner guide: how to read the code",
+    "url": "https://github.com/da-zhexue/sentry26/blob/main/Guide_for_Beginner/readme_%E5%A6%82%E4%BD%95%E9%98%85%E8%AF%BB%E8%AF%A5%E4%BB%A3%E7%A0%81.md"
+   },
    {
     "name": "Same author's wheel-legged robot code",
     "url": "https://github.com/da-zhexue/wheelleg_dm"
@@ -158,7 +79,7 @@
    "learning/embedded-courses"
   ],
   "kind": "wiki",
-  "desc": "Link list kept by the hardware group of a Guangdong University of Technology makerspace. Covers STM32 and FreeRTOS video courses, RTOSes, HAL libraries such as LibXR, and sections on motor control, robotics, EDA and debugging tools.",
+  "desc": "Link list kept by the hardware group of a Guangdong University of Technology makerspace. Covers STM32 and FreeRTOS courses, RTOSes, HALs, EDA and debug tools, plus DynamicX's rm_controls and miniFOC. Several sections are empty.",
   "lang": "zh"
  },
  {

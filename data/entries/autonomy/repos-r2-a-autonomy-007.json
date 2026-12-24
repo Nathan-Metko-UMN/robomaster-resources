@@ -34,11 +34,6 @@
    {
     "name": "Base client image repo",
     "url": "https://github.com/AIR-DISCOVER/ICRA-RM-Sim2Real-Client"
-   },
-   {
-    "name": "Docker image mirror (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1HNFMIsmFSRPm3V-WuuzJfw",
-    "code": "486A"
    }
   ]
  },
@@ -52,15 +47,11 @@
    "vision/datasets"
   ],
   "kind": "dataset",
-  "desc": "Five indoor drone rosbags (50 to 113 s) with multi-camera images, IMU, calibration and motion-capture ground truth. A ROS node scores pose estimates by APE/RPE RMSE with a 70 ms latency limit. Useful for testing visual-inertial odometry.",
+  "desc": "Five indoor drone rosbags (50 to 113 s): four 680x400 cameras, two IMUs, calibration, motion-capture ground truth. ROS node scores poses by APE/RPE RMSE with a 70 ms limit. Sequences 1-3 and 4-5 use different calibration.",
   "team": "ViSYS (Shanghai Jiao Tong University)",
   "lang": "zh",
   "season": 2023,
   "files": [
-   {
-    "name": "Dataset home page",
-    "url": "https://drone.sjtu.edu.cn/dataset/"
-   },
    {
     "name": "Sequence 1 (Google Drive)",
     "url": "https://drive.google.com/file/d/1oWS038f2ckRZygXCYVXzWnqU_79Cwu8q/view?usp=sharing"
@@ -80,6 +71,14 @@
    {
     "name": "Sequence 5 (Google Drive)",
     "url": "https://drive.google.com/file/d/1xi4O8bt1hBaBO2UWRcxdob7vTRGzjxZU/view?usp=sharing"
+   },
+   {
+    "name": "Camera and onboard IMU calibration, sequences 1-3 (zip)",
+    "url": "https://intelligentuav2023.oss-cn-hangzhou.aliyuncs.com/cali_data/oak_imu.zip"
+   },
+   {
+    "name": "Camera and onboard IMU calibration, sequences 4-5 (zip)",
+    "url": "https://intelligentuav2023.oss-cn-hangzhou.aliyuncs.com/cali_data/oak_imu_new.zip"
    }
   ]
  },
@@ -89,10 +88,20 @@
   "url": "https://github.com/SadMei/SMC_Controller",
   "cat": "embedded/gimbal-shooter-control",
   "kind": "code",
-  "desc": "C++ sliding mode class for GM6020 yaw with C-board gyro feedback, plus a design PDF. Three gains to tune. Team reports under 4 deg tracking and 0.1 deg steady-state error. Not used on pitch; noisy auto-aim targets need filtering.",
+  "desc": "C++ sliding mode class for GM6020 yaw with C-board gyro feedback, plus design PDF and demo video. Three main parameters. Team reports errors under 4 deg tracking and 0.1 deg steady-state. Not for pitch; filter noisy auto-aim targets.",
   "team": "Nebula EGA (Fudan University)",
   "lang": "zh",
-  "season": 2025
+  "season": 2025,
+  "files": [
+   {
+    "name": "Controller design (PDF)",
+    "url": "https://github.com/SadMei/SMC_Controller/blob/master/%E9%99%84%E4%BB%B6/%E6%BB%91%E6%A8%A1%E6%8E%A7%E5%88%B6%E5%99%A8%E8%AE%BE%E8%AE%A1.pdf"
+   },
+   {
+    "name": "Demo video (MP4)",
+    "url": "https://github.com/SadMei/SMC_Controller/blob/master/%E9%99%84%E4%BB%B6/%E8%A7%86%E9%A2%911.mp4"
+   }
+  ]
  },
  {
   "title": "GKD software group learning path for new members",

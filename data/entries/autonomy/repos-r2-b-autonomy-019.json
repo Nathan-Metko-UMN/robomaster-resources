@@ -8,7 +8,7 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "C++17 ROS 2 Humble nodes for a Hikvision camera and a four-keypoint ONNX armor model from SZURPVision. Adds IPPE PnP pose, reprojection checks and bench angle output. Bench-test stage; meant as a baseline before BPU deployment.",
+  "desc": "C++17 ROS 2 Humble nodes for a Hikvision camera and a four-keypoint ONNX armor model, with IPPE PnP distance and a live debug window. Runs on the board's CPU; BPU backend is not written yet. The model file is not in the repo listing.",
   "lang": "zh",
   "files": [
    {
@@ -22,11 +22,8 @@
   "orig": "Manipulator Engineer",
   "url": "https://github.com/MickyFlowers/Manipulator",
   "cat": "embedded/engineer-control",
-  "also": [
-   "mechanical/engineer"
-  ],
   "kind": "code",
-  "desc": "ROS Noetic control code for a 2023 engineer arm: MoveIt planning, custom gimbal, suction and ore-bin controllers, Damiao and Unitree motor drivers, serial link to a C board, YAML-defined motion groups, and URDF files for Gazebo.",
+  "desc": "ROS Noetic control code for a 2023 engineer arm: MoveIt planning, gimbal, suction and ore-bin controllers, Damiao and Unitree motor drivers, YAML motion groups, Gazebo URDF. README lists faults such as servo stalls near singularities.",
   "team": "HelloWorld (Zhejiang University)",
   "lang": "zh",
   "season": 2023
@@ -50,14 +47,14 @@
    "strategy/gameplay"
   ],
   "kind": "code",
-  "desc": "Python and Rust snapshot of the Arena-1 engine that runs headless 420-second matches with a scripted TDT 2027 strategy. Adds step, ramp and tunnel terrain tests. Sentry decision tools need a separate codebase that is not included.",
+  "desc": "Python and Rust snapshot of the Arena-1 engine that runs headless 420-second mirror matches with an exported TDT 2027 strategy. Adds step, ramp and tunnel terrain tests. Most sentry decision tools need a separate codebase, not included.",
   "lang": "en",
   "license": "MIT",
   "access": "README says upstream engine and strategy data terms still apply; check before reuse",
   "season": 2027
  },
  {
-  "title": "STM32 and Jetson Nano firmware for standard, sentry and balancing robots",
+  "title": "STM32 firmware with Jetson link for standard, sentry and balancing robots",
   "orig": "Robot Control System",
   "url": "https://github.com/MahadiAlif/Robot-Control-System",
   "cat": "embedded/robot-code",
@@ -65,7 +62,7 @@
    "embedded/balance-control"
   ],
   "kind": "code",
-  "desc": "FreeRTOS C firmware (Keil project) for the RoboMaster Type C board. Covers chassis, gimbal, shooter, referee and IMU tasks, a cascade PID balancing loop, and Python scripts that send Jetson target offsets over UART.",
+  "desc": "FreeRTOS C firmware (Keil project) for the RoboMaster Type C board: chassis, gimbal, shooter, referee and IMU tasks, plus a triple-cascade PID balancing loop. The Jetson folder holds only Python UART scripts, with no detection model.",
   "lang": "en"
  },
  {
