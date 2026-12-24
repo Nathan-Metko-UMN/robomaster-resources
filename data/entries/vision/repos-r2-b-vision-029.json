@@ -1,47 +1,5 @@
 [
  {
-  "title": "Awakening: multi-task vision stack for auto-aim, power rune, sentry and radar",
-  "orig": "武汉科技大学 RoboMaster 崇实战队视觉算法代码仓库",
-  "url": "https://github.com/WUST-RM/awakening",
-  "cat": "vision/auto-aim",
-  "also": [
-   "vision/radar",
-   "vision/energy-rune"
-  ],
-  "kind": "code",
-  "desc": "C++23 code with OpenVINO and TensorRT backends, model files, algorithm docs and a web debug view. README reports 250 Hz (camera limit) at 6-8 ms on an Intel 1240P NUC and 2-6 ms on Orin NX 8G. ROS 2 is optional.",
-  "team": "Chongshi (Wuhan University of Science and Technology)",
-  "lang": "zh",
-  "license": "MIT",
-  "star": true,
-  "files": [
-   {
-    "name": "Whole-robot state estimation doc",
-    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/estimation.md"
-   },
-   {
-    "name": "Trajectory optimization doc",
-    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/traj_opt.md"
-   },
-   {
-    "name": "Detection doc",
-    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/detect.md"
-   },
-   {
-    "name": "Concurrent inference doc",
-    "url": "https://github.com/WUST-RM/awakening/blob/main/docs/algorithm/concurrent_inference.md"
-   },
-   {
-    "name": "Personal copy with added camera and hand-eye calibration tools",
-    "url": "https://github.com/helenhanxerrr/awakening-vision"
-   },
-   {
-    "name": "Predecessor: wust_vision",
-    "url": "https://github.com/WUST-RM/wust_vision"
-   }
-  ]
- },
- {
   "title": "RM2027 custom client notes, protocol file and mock referee server",
   "orig": "RoboMaster 2027 自定义终端开发与调试归档",
   "url": "https://github.com/herrymen/custom-terminal-ui",
@@ -55,7 +13,7 @@
   "lang": "zh",
   "files": [
    {
-    "name": "Full build, UI and protocol migration notes",
+    "name": "Q&A log: build fixes, UI choices, RM2027 protocol migration",
     "url": "https://github.com/herrymen/custom-terminal-ui/blob/main/docs/conversation.md"
    },
    {
@@ -70,7 +28,7 @@
   "url": "https://github.com/fsns777/mine",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "ROS 2 Humble workspace built on the FYT 2024 vision release from Central South University. Covers auto-aim, Dahua camera and serial drivers, URDF, PnP, ballistics and auto-start, with step-by-step Ceres, Sophus and G2O setup notes.",
+  "desc": "ROS 2 Humble workspace built on the FYT 2024 vision release from Central South University. Has auto-aim, Dahua camera and serial drivers, auto-start, and library setup and EKF tuning notes. Power rune is marked as not in use yet.",
   "team": "Pikachu (Fujian Normal University)",
   "season": 2025,
   "lang": "zh",
@@ -84,7 +42,7 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Tianjin University's edit of the SJTU 2019 armor and power rune code. Swaps the camera class for a KS2A17 and disables serial so it runs from a video file. The original README cites 120 fps and about 8 m range with a 5 mm lens.",
+  "desc": "Tianjin University's edit of the SJTU 2019 armor and power rune code. Swaps in a KS2A17 camera class and drops serial, so it can be tested on video files without a USB-TTL adapter. SJTU cites 120 fps and about 8 m range (5 mm lens).",
   "team": "PeiYang Robot (Tianjin University)",
   "season": 2019,
   "lang": "both",
@@ -135,8 +93,14 @@
   "url": "https://github.com/gbaruffa/liquid-edge-microservices-inference-public",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Research demo that refits a RoboMaster S1 with a Raspberry Pi 4, camera and 60 GHz WiGig turret. Video goes to GPU edge servers running Python and OpenCV microservices on Docker and Kubernetes, and the robot follows a target.",
-  "lang": "en"
+  "desc": "Research demo that refits a RoboMaster S1 with a Raspberry Pi 4, camera and 60 GHz WiGig turret. Frames go over gRPC to GPU edge servers running YOLOv3 on Docker and Kubernetes, and the robot follows the chosen target.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Demo video (YouTube)",
+    "url": "https://youtu.be/6E6Q6mm6gV0"
+   }
+  ]
  },
  {
   "title": "YOLO11n armor detector weights and training scripts (6 classes)",
