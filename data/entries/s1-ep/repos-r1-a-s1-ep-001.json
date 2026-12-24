@@ -1,6 +1,6 @@
 [
  {
-  "title": "DJI RoboMaster Python SDK for the EP robot and Tello EDU drones",
+  "title": "DJI RoboMaster Python SDK for the EP robot and Tello EDU and Talent drones",
   "url": "https://github.com/dji-sdk/RoboMaster-SDK",
   "cat": "s1-ep/sdk",
   "kind": "code",
@@ -25,7 +25,7 @@
     "url": "https://pypi.org/project/robomaster/"
    },
    {
-    "name": "Community fork with wheels for newer Python versions",
+    "name": "Community fork: fixes, plus video codec wheels for Python 3.11 to 3.14",
     "url": "https://github.com/jeguzzi/RoboMaster-SDK"
    },
    {
@@ -35,6 +35,28 @@
   ],
   "star": true,
   "src": "gh:dji-sdk/RoboMaster-SDK"
+ },
+ {
+  "title": "DJI's RoboMaster S1 programming guide: coding blocks and Python functions",
+  "url": "https://www.dji.com/robomaster-s1/programming-guide",
+  "cat": "s1-ep/sdk",
+  "also": [
+   "s1-ep/teaching"
+  ],
+  "kind": "manual",
+  "desc": "Explains about 120 blocks from the coding lab in DJI's app, with examples and the matching Python function for each robot command. Covers chassis, gimbal, blaster, LEDs, vision, armor hits, PWM ports and PID.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "S1 tutorial videos, specs and FAQ",
+    "url": "https://www.dji.com/robomaster-s1/video-courses"
+   },
+   {
+    "name": "EP version of the onboard Python API (English)",
+    "url": "https://robomaster-dev.readthedocs.io/en/latest/python/apis.html"
+   }
+  ],
+  "src": "gh:open-ai-robot/awesome-dji-robomaster"
  },
  {
   "title": "ROS 2 driver, messages and URDF models for the RoboMaster EP and S1",
@@ -60,6 +82,10 @@
    {
     "name": "Author's note on S1 support (issue 19)",
     "url": "https://github.com/jeguzzi/robomaster_ros/issues/19"
+   },
+   {
+    "name": "Same author's CoppeliaSim simulator for the EP and S1",
+    "url": "https://github.com/jeguzzi/robomaster_sim"
    }
   ],
   "src": "gh:jeguzzi/robomaster_ros"
@@ -72,7 +98,7 @@
    "s1-ep/ros"
   ],
   "kind": "code",
-  "desc": "STM32F415 firmware and a ROS node that stand in for the S1's main controller on its CAN bus. Drives chassis, gimbal, LEDs and blaster; reads wheel, IMU, gimbal and battery data. The README's board wiring section is blank.",
+  "desc": "STM32F415 firmware and a ROS node that stand in for the S1's Intelligent Controller on its CAN bus. Drives chassis, gimbal, LEDs and blaster; reads wheel, IMU, gimbal and battery data. The README's board wiring section is blank.",
   "lang": "en",
   "license": "MIT",
   "files": [
@@ -126,11 +152,8 @@
   "orig": "大疆机甲大师的Python SDK和编程框架",
   "url": "https://github.com/nanmu42/robomasterpy",
   "cat": "s1-ep/sdk",
-  "also": [
-   "s1-ep/projects"
-  ],
   "kind": "code",
-  "desc": "Wraps the EP plain-text protocol for chassis, gimbal, blaster, LEDs, video and telemetry, and adds a multi-process framework for robot apps. Sample apps: keyboard driving and an OpenCV ball goalkeeper. Last PyPI release was 2020.",
+  "desc": "Wraps the EP plain-text protocol for chassis, gimbal, blaster, LEDs, video and telemetry, but not the arm or gripper. Adds a multi-process app framework. Samples: keyboard driving and an OpenCV ball goalkeeper. Last PyPI release: 2020.",
   "lang": "both",
   "license": "MIT",
   "files": [
@@ -157,21 +180,10 @@
   "title": "Short 2019 link list for the RoboMaster S1",
   "url": "https://github.com/open-ai-robot/awesome-dji-robomaster",
   "cat": "community/lists",
-  "also": [
-   "s1-ep/teaching"
-  ],
-  "kind": "wiki",
-  "desc": "A handful of S1 links: DJI's programming guide, video courses, forum section and app page, plus a Chinese summary of the onboard Python API. Not updated since October 2019, but the guide and course pages still open.",
+  "kind": "community",
+  "desc": "Nine links: DJI's S1 programming guide, tutorial videos, app page and forum, a partial Chinese list of the onboard Python functions, and a YouTube review. Last updated October 2019, but DJI's guide and video pages still open.",
   "lang": "both",
   "files": [
-   {
-    "name": "DJI S1 programming guide (English)",
-    "url": "https://www.dji.com/robomaster-s1/programming-guide"
-   },
-   {
-    "name": "DJI S1 video courses",
-    "url": "https://www.dji.com/robomaster-s1/video-courses"
-   },
    {
     "name": "S1 onboard Python API list (Chinese, partial)",
     "url": "https://github.com/program-in-chinese/overview/wiki/%E5%A4%A7%E7%96%86Python-API%E5%88%97%E8%A1%A8"
