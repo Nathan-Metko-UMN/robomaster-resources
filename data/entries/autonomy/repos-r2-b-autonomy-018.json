@@ -1,0 +1,216 @@
+[
+ {
+  "title": "Wheel-legged balancing infantry firmware on DM-MC02 (LQR + VMC)",
+  "orig": "轮腿平衡步兵（RoboMaster）",
+  "url": "https://github.com/JackChen070421/AI-LegWheel-Program",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "STM32H723 FreeRTOS code with a 1 kHz loop: LQR, VMC, LESO and quaternion EKF, plus jump and recovery states. Drives 4 DM-8009P joints and 2 M3508 wheels. Work in progress: the live LQR gain set is unconfirmed.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "System architecture doc",
+    "url": "https://github.com/JackChen070421/AI-LegWheel-Program/blob/main/docs/02-architecture/system.md"
+   },
+   {
+    "name": "Parameter list",
+    "url": "https://github.com/JackChen070421/AI-LegWheel-Program/blob/main/docs/04-parameters/parameters.md"
+   }
+  ]
+ },
+ {
+  "title": "MuJoCo RL environments for RoboMaster S1/EP and an Apollo car",
+  "url": "https://github.com/Johnny-Zhang92/inspection_rl",
+  "cat": "autonomy/learning",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Python gym-style environments with MuJoCo scenes for the EP (gripper) and S1 (turret), using models from jeguzzi/robomaster_ros. The car environment takes throttle and steering, but its reward is left for the user to define.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Source of the robot models (robomaster_ros)",
+    "url": "https://github.com/jeguzzi/robomaster_ros"
+   }
+  ]
+ },
+ {
+  "title": "Qingdao University 2025 sentry navigation stack (ROS 2)",
+  "orig": "青岛大学未来战队 25 赛季哨兵",
+  "url": "https://github.com/Jquarker/rm_navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 navigation for a Livox Mid-360 sentry: Point-LIO or FAST-LIO odometry, ICP relocalization, terrain analysis and PCD-to-grid maps. One script starts the full stack. Reliable navigation in scan mode is still a to-do.",
+  "team": "Future (Qingdao University)",
+  "lang": "zh",
+  "season": 2025
+ },
+ {
+  "title": "Tihu (Pelican) 2027 sentry swerve chassis firmware",
+  "orig": "2027哨兵机器人工程，四舵轮底盘双yaw轴折叠云台，named 鹈鹕",
+  "url": "https://github.com/Kanyuuuu/RM-Tihu-Sentinel",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C++20 FreeRTOS firmware for an STM32F407 four-module swerve chassis: 4 GM6020 steering, 4 M3508 drive, drive power limiting, odometry and VOFA+ tuning. Gimbal and shooter task files are still empty placeholders.",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Hardware map and architecture notes (AGENTS.md)",
+    "url": "https://github.com/Kanyuuuu/RM-Tihu-Sentinel/blob/main/AGENTS.md"
+   }
+  ]
+ },
+ {
+  "title": "ICRA 2023 RoboMaster Sim2Real Challenge client baseline (personal copy)",
+  "url": "https://github.com/KejianCui9/ICRA-Editing",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Dockerized ROS Noetic client baseline for the Sim2Real challenge, in which a RoboMaster EP with arm, lidar and RGB-D camera places minerals. Runs against a habitat-sim server. Includes keyboard control and a ROS topic reference.",
+  "lang": "en",
+  "license": "GPL-2.0",
+  "season": 2023,
+  "files": [
+   {
+    "name": "ROS topic reference",
+    "url": "https://github.com/KejianCui9/ICRA-Editing/blob/main/reference.md"
+   },
+   {
+    "name": "Organizer's client repo (base image)",
+    "url": "https://github.com/AIR-DISCOVER/ICRA-RM-Sim2Real-Client"
+   },
+   {
+    "name": "Organizer's 2022 Sim2Real repo",
+    "url": "https://github.com/AIR-DISCOVER/ICRA-RM-Sim2Real"
+   }
+  ]
+ },
+ {
+  "title": "Unity RoboMaster match simulator for Windows (2021)",
+  "url": "https://github.com/Kwyper/Simulation",
+  "cat": "strategy/operator-training",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "tool",
+  "desc": "Playable match build with no source code. Controls listed for v1.1 cover ammo resupply, hero artillery mode, mineral pickup and drone flight. The older build in this repo has unrealistic drone physics and overly accurate shots.",
+  "lang": "en",
+  "access": "Repo files are an older build; the README links v1.1 on SharePoint and calls it outdated",
+  "season": 2021
+ },
+ {
+  "title": "QHXD sentry firmware on RT-Thread for the RoboMaster C board",
+  "orig": "QHXD 琼海芯动 —— 基于 RT-Thread 的 RoboMaster 哨兵机器人电控系统",
+  "url": "https://github.com/LRaina215/RT-Thread-Electronic-Control",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "RT-Thread 4.1.1 firmware for STM32F407 with chassis, gimbal, shooter, INS, referee and host-link tasks joined by publish/subscribe messaging. Mecanum drive, spin mode, BMI088 + IST8310 fusion. Builds in MDK5 or CLion.",
+  "team": "QHXD",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Build environment setup",
+    "url": "https://github.com/LRaina215/RT-Thread-Electronic-Control/blob/main/ENV_SETUP.md"
+   }
+  ]
+ },
+ {
+  "title": "STM32F407 sentry firmware with navigation and auto-aim serial links",
+  "orig": "26赛季填坑部分，用于跑通导航",
+  "url": "https://github.com/LTGBLSN/RM2025_sentinel_robot",
+  "cat": "embedded/robot-code",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "STM32CubeMX and CMake project used to get sentry navigation running for the 2026 season. Includes notes on the cmd_vel UART link and on the FYT and RMvision auto-aim protocols. The README is a single line.",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "cmd_vel UART protocol",
+    "url": "https://github.com/LTGBLSN/RM2025_sentinel_robot/blob/main/cmd_vel_uart.md"
+   },
+   {
+    "name": "FYT auto-aim protocol",
+    "url": "https://github.com/LTGBLSN/RM2025_sentinel_robot/blob/main/FYT%E8%87%AA%E7%9E%84%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE.md"
+   },
+   {
+    "name": "RMvision auto-aim protocol",
+    "url": "https://github.com/LTGBLSN/RM2025_sentinel_robot/blob/main/RMvision%E8%87%AA%E7%9E%84%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE.md"
+   }
+  ]
+ },
+ {
+  "title": "NEXTE sentry navigation with Livox Mid-360 on ROS Noetic",
+  "url": "https://github.com/66Lau/NEXTE_Sentry_Nav",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Step-by-step guide and code for 2D navigation on an omnidirectional robot: FAST-LIO mapping, ICP relocalization, PCD-to-grid conversion, move_base planning and serial cmd_vel output. READMEs in English and Chinese.",
+  "lang": "both",
+  "license": "MIT",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Inverted lidar branch",
+    "url": "https://github.com/66Lau/NEXTE_Sentry_Nav/tree/invert_lidar"
+   },
+   {
+    "name": "3D navigation version",
+    "url": "https://github.com/66Lau/NEXTE_Sentry_Nav_3D"
+   },
+   {
+    "name": "Simulation environment",
+    "url": "https://github.com/66Lau/sentry_sim"
+   },
+   {
+    "name": "March 2024 copy by Linoo0",
+    "url": "https://github.com/Linoo0/rm_nav_sentry"
+   }
+  ]
+ },
+ {
+  "title": "COD RMUL 2026 sentry navigation (Nav2, MPPI, Mid-360)",
+  "orig": "COD_RMUL2026_Navigation",
+  "url": "https://gitee.com/codnavgation/cod_-rm2026_-navigation",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble stack using Nav2 with the MPPI controller, small_point_lio odometry and slam_toolbox mapping while driving. Runs single goals or CSV waypoint routes, with a waypoint editor and a speed limit near the goal.",
+  "team": "COD",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "GitHub copy with added launch and setup scripts",
+    "url": "https://github.com/Logic-Wzj/learn_cod_rm2026"
+   },
+   {
+    "name": "Video 1: navigation walkthrough",
+    "url": "https://www.bilibili.com/video/BV1XSXZBUEYL/"
+   },
+   {
+    "name": "Video 2: loopback sim and waypoint editor",
+    "url": "https://www.bilibili.com/video/BV1r79cBME6Y/"
+   }
+  ]
+ }
+]
