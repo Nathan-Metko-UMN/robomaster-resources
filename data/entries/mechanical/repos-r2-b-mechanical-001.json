@@ -8,73 +8,10 @@
    "mechanical/chassis"
   ],
   "kind": "cad",
-  "desc": "SolidWorks and STEP models, PDF drawings, videos and a design document for a ROBOCON robot with RS02 motors. Notes failures: over-tight belts overheated rear calf motors, and printed PETG outer hubs broke at the motor shaft.",
+  "desc": "SolidWorks and STEP models, PDF drawings, videos and a design document for a ROBOCON robot dog with RS02 motors. Tight belts and a rear-heavy body overheated the rear calf motors; PETG outer hubs broke at the motor shaft.",
   "team": "HYNova (Shandong Huayu University of Technology)",
   "lang": "zh",
   "season": 2026
- },
- {
-  "title": "Matrix and robotics toolbox for STM32 arm control (SJTU)",
-  "orig": "Matrix and Robotics toolbox on STM32",
-  "url": "https://github.com/SJTU-RoboMaster-Team/Matrix_and_Robotics_on_STM32",
-  "cat": "embedded/engineer-control",
-  "also": [
-   "embedded/drivers"
-  ],
-  "kind": "code",
-  "desc": "C++ templates over arm_math: DH models, forward and inverse kinematics, Jacobian, inverse dynamics. Type-C board demo covers PUMA560, UR and SCARA arms, with MATLAB code. 6-axis FK takes 0.14 ms; iterative IK takes 3-20 ms.",
-  "team": "Jiaolong (Shanghai Jiao Tong University)",
-  "lang": "zh",
-  "license": "MIT",
-  "star": true,
-  "season": 2023,
-  "files": [
-   {
-    "name": "Fork by Q1anWan",
-    "url": "https://github.com/Q1anWan/Matrix_and_Robotics_on_STM32"
-   }
-  ]
- },
- {
-  "title": "HKUST ENTERPRIZE RM2027 recruit tutorial site",
-  "orig": "HKUST ENTERPRIZE RM2027 Tutorial",
-  "url": "https://tutorial.robomaster.hk/",
-  "cat": "learning/embedded-courses",
-  "also": [
-   "team-admin/training"
-  ],
-  "kind": "course",
-  "desc": "Recruit training site with mechanical, hardware and embedded sections. The embedded part has toolchain setup for Windows, macOS and Linux, two assignments, and a CAN communication PDF. Built with MkDocs; source is on GitHub.",
-  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2027,
-  "files": [
-   {
-    "name": "Site source on GitHub",
-    "url": "https://github.com/hkustenterprize/RM2027-Tutorial-Pages"
-   },
-   {
-    "name": "Embedded section",
-    "url": "https://tutorial.robomaster.hk/Embedded/"
-   },
-   {
-    "name": "Mechanical section",
-    "url": "https://tutorial.robomaster.hk/Mechanical/"
-   },
-   {
-    "name": "Hardware section",
-    "url": "https://tutorial.robomaster.hk/Hardware/"
-   },
-   {
-    "name": "Embedded assignment 1",
-    "url": "https://tutorial.robomaster.hk/Embedded/Assignments/Assignment1/"
-   },
-   {
-    "name": "Embedded assignment 2",
-    "url": "https://tutorial.robomaster.hk/Embedded/Assignments/Assignment2/"
-   }
-  ]
  },
  {
   "title": "Four-finger gripper for ore, with CAD and STM32F427 firmware",
@@ -89,47 +26,12 @@
   "lang": "en"
  },
  {
-  "title": "SEASKY PCB collection: RoboMaster control board, motor drivers, INA226, OpenMV",
-  "orig": "SEASKY_DIYer",
-  "url": "https://github.com/vseasky/diyer",
-  "cat": "electrical/main-boards",
-  "also": [
-   "electrical/motor-drivers",
-   "electrical/power"
-  ],
-  "kind": "hardware",
-  "desc": "Hardware files for a RoboMaster control board, STM32F429 board, single and dual BTN7971 motor drivers, LM25116 board, remote controller and OpenMV3/4 clones. The INA226 current sensor board includes sample code.",
-  "lang": "zh",
-  "license": "MIT",
-  "files": [
-   {
-    "name": "RoboMaster control board folder",
-    "url": "https://github.com/vseasky/diyer/tree/master/9.0%20RoboMaster%E6%8E%A7%E5%88%B6%E6%9D%BF"
-   },
-   {
-    "name": "INA226 folder",
-    "url": "https://github.com/vseasky/diyer/tree/master/1.0%20ina226"
-   },
-   {
-    "name": "LM25116 folder",
-    "url": "https://github.com/vseasky/diyer/tree/master/6.0%20LM25116"
-   },
-   {
-    "name": "Older project index (copy)",
-    "url": "https://github.com/witsoft001/SEASKY-Master"
-   }
-  ]
- },
- {
   "title": "QDU dart launcher control module (LibXR, C++)",
   "orig": "Dart: 飞镖系统模块",
   "url": "https://github.com/QDU-Robomaster/Dart",
   "cat": "embedded/dart-drone-control",
-  "also": [
-   "mechanical/dart"
-  ],
   "kind": "code",
-  "desc": "Runs a launcher with a yaw gimbal, four friction wheels and a pusher. Finds end stops by motor torque, scans in yaw until the vision computer sends an offset, and fires single shots when the referee system reports the dart gate open.",
+  "desc": "Runs a launcher with a yaw gimbal, four friction wheels and a pusher. Finds end stops by motor torque, sweeps yaw until the host computer sends an offset, and fires one dart per command once the referee system reports the gate open.",
   "team": "QDU-Robomaster (Qingdao University)",
   "lang": "both",
   "license": "Apache-2.0",
@@ -145,5 +47,19 @@
   "team": "QDU-Robomaster (Qingdao University)",
   "lang": "both",
   "license": "Apache-2.0"
+ },
+ {
+  "title": "COD HAL firmware template for the RoboMaster Type-C board",
+  "orig": "COD EC HAL Template",
+  "url": "https://github.com/ZBYQAQ/2023-USTL-ZBY",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "Keil project for the Type-C board (STM32F407) with IMU EKF, USB link to rm_serial_driver, 500 Hz ballistics, and referee V1.4 decoding plus custom UI. Posted as spinach harvester code, but the README is the COD team template.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "lang": "zh",
+  "season": 2023
  }
 ]
