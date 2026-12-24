@@ -1,0 +1,195 @@
+[
+ {
+  "title": "Alliance Simulator: Unity aim trainer for infantry operators",
+  "orig": "ASTROBOTMaster / Alliance Simulator",
+  "url": "https://github.com/HoujiaZhou/ASTROBOTMaster",
+  "cat": "strategy/operator-training",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "tool",
+  "desc": "Unity 6 project for practicing manual aim on spinning targets and small and large power runes. Target spin, speed and health are adjustable. README explains how to import your own robot as FBX and set PID, supercap and gimbal values.",
+  "lang": "zh",
+  "season": 2025
+ },
+ {
+  "title": "RM2026 infantry firmware for the DJI C board (STM32F407)",
+  "orig": "RM2025步兵电控代码",
+  "url": "https://github.com/LTGBLSN/RM2026_infantry_robot",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Infantry control code in C, built with CubeMX, CLion, GCC and OpenOCD, using the C board's onboard IMU. Includes two auto-aim protocol notes (FYT and RMvision) and the C board manual. README is only a few lines and still says RM2025.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "RM2026 engineer custom controller firmware with gravity compensation",
+  "orig": "RoboMaster 2026 工程机器人自定义控制器开源",
+  "url": "https://github.com/Runzelee/open_master_controller",
+  "cat": "mechanical/custom-controller",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "STM32H723 firmware for left and right 6-axis controllers matching the robot arm, using GM6020 and DM4310 motors plus a JY-ME02 encoder. Samples poses automatically, then Python scripts fit gravity compensation and export C. No CAD.",
+  "team": "SmartRobot (Shandong University of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2026
+ },
+ {
+  "title": "PolarBear 2025 infantry ROS 2 workspace (vision and serial)",
+  "orig": "pb2025_infantry_ws",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_infantry_ws",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Top-level ROS 2 Humble workspace that pulls in the team's Hikvision camera driver, serial link and vision packages through dependencies.repos. Needs Ubuntu 22.04 and OpenVINO 2023.3. Has a Dockerfile and launch commands.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "lang": "zh",
+  "season": 2025
+ },
+ {
+  "title": "Multi-robot formation control on RoboMaster EP Core",
+  "orig": "Proportional Formation Control",
+  "url": "https://github.com/synonymous01/multiagent_formation_control",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "MATLAB simulations and Python SDK programs that drive several EP Core robots into square, triangle, trapezium and line formations using proportional control and graph theory. Control is centralized over one router. Has demo videos.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Follow-up distributed control research code",
+    "url": "https://github.com/synonymous01/multiagent_control"
+   },
+   {
+    "name": "multi_formation_control.py",
+    "url": "https://github.com/synonymous01/multiagent_formation_control/blob/main/robomaster-programs/multi_formation_control.py"
+   },
+   {
+    "name": "moving_formation.py",
+    "url": "https://github.com/synonymous01/multiagent_formation_control/blob/main/robomaster-programs/moving_formation.py"
+   }
+  ]
+ },
+ {
+  "title": "Alllspark RM2018 infantry firmware framework",
+  "orig": "Alllspark-RM2018-Infantry-Framework",
+  "url": "https://github.com/Comp1exBoyan/Alllspark-RM2018-Infantry-Framework",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "2018-season infantry control code in C on FreeRTOS, described as the base framework for all of the team's robots. Uploaded in 2022 with no documentation, so it is mainly useful as an older code sample.",
+  "lang": "zh",
+  "season": 2018
+ },
+ {
+  "title": "ROS 2 referee system serial receiver node",
+  "orig": "Referee_System",
+  "url": "https://github.com/EEEEEatWhat/RefereeSystem",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "ROS 2 Humble node in C++ that reads the referee serial port with boost::asio and returns raw struct bytes by command ID through a service. Written for protocol V1.6.1; the repo also holds the V1.6.4 PDF. Usage notes are unfinished.",
+  "lang": "zh",
+  "season": 2024
+ },
+ {
+  "title": "SharkClient: custom competition client in Electron and Vue 3",
+  "orig": "SharkClientVue",
+  "url": "https://github.com/JNU-SHARK/SharkClientVue",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "tool",
+  "desc": "Desktop client with live video, UDP and MQTT data, crosshair presets, barrel heat display and a CAN load calculator. An optional Python and ONNX Runtime server overlays detected robots and armor. The team also has a Rust rewrite.",
+  "team": "SHARK (Jiangnan University, Xiakewan)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "SharkClient (Rust rewrite)",
+    "url": "https://github.com/JNU-SHARK/SharkClient"
+   },
+   {
+    "name": "SharkDataSever (MQTT and UDP test server)",
+    "url": "https://github.com/JNU-SHARK/SharkDataSever"
+   },
+   {
+    "name": "Detection quick start",
+    "url": "https://github.com/JNU-SHARK/SharkClientVue/blob/vue/docs/QUICKSTART.md"
+   },
+   {
+    "name": "Detection integration guide",
+    "url": "https://github.com/JNU-SHARK/SharkClientVue/blob/vue/docs/DETECTION_INTEGRATION.md"
+   }
+  ]
+ },
+ {
+  "title": "ROS 2 to LibXR two-way serial bridge",
+  "orig": "ROS2 与 LibXR 融合串口通信框架",
+  "url": "https://github.com/QDU-VRobot/ROS2_LIBXR",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "Colcon workspace linking a ROS 2 computer to a control board over UART by mapping LibXR topics to ROS 2 topics both ways. Includes message packages for referee data and auto-aim. USB VID/PID and baud rate are set in the source code.",
+  "team": "VRobot (Qingdao University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "LibXR library",
+    "url": "https://github.com/Jiu-xiao/libxr"
+   }
+  ]
+ },
+ {
+  "title": "Deformable infantry code based on the RMCS ROS 2 control system",
+  "orig": "deformable-infantry",
+  "url": "https://github.com/Yukikaze2233/deformable-infantry",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "C++ codebase for a deformable infantry robot, built on Alliance's RMCS, which runs robot control in ROS 2 on a mini PC. README is the general RMCS guide to Docker setup, builds and deployment, and does not explain the deformable parts.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Upstream RMCS",
+    "url": "https://github.com/Alliance-Algorithm/RMCS"
+   },
+   {
+    "name": "RMCS quick start wiki",
+    "url": "https://github.com/Alliance-Algorithm/RMCS/wiki/Quick-Start"
+   },
+   {
+    "name": "RMCS lower-board firmware",
+    "url": "https://github.com/Alliance-Algorithm/rmcs_slave"
+   }
+  ]
+ },
+ {
+  "title": "TUP team website and its Jekyll source",
+  "orig": "沈阳航空航天大学 SH 智能机器人俱乐部 TUP 战队官网",
+  "url": "https://tup-robomaster.github.io/tup-lab-website",
+  "cat": "teams/china-northeast",
+  "also": [
+   "team-admin/media"
+  ],
+  "kind": "website",
+  "desc": "Site of a team founded in 2015, with pages for projects (auto-aim, power rune, radar), yearly history and results, stories and photos. The Jekyll source has Docker preview scripts and a maintenance guide for reuse as a template.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "lang": "zh",
+  "license": "BSD-3-Clause",
+  "files": [
+   {
+    "name": "Website source on GitHub",
+    "url": "https://github.com/tup-robomaster/tup-lab-website"
+   }
+  ]
+ }
+]
