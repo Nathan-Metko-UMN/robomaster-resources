@@ -1,0 +1,109 @@
+[
+ {
+  "title": "Architecture walkthrough of Tongji's sp_vision_25 auto-aim code",
+  "orig": "SP Vision 25 系统架构分析（作业）",
+  "url": "https://github.com/Taconana886/TongjiCV",
+  "cat": "vision/tutorials",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "Third-party notes and an Xmind map tracing sp_vision_25 from camera to YOLO11 detector, pose solver, EKF tracker, TinyMPC planner and control board. Covers differences from rm_vision and Hikrobot camera setup. No code.",
+  "season": 2025,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Analyzed project: sp_vision_25",
+    "url": "https://github.com/TongjiSuperPower/sp_vision_25"
+   }
+  ]
+ },
+ {
+  "title": "YOLO armor detection and side identification for the AI Challenge",
+  "url": "https://github.com/Team-Ausdroid-Unimelb/rm_ai_challenge_2020s2_koala",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Colab notebooks train YOLO (v4-tiny in release 2.0) to find armor plates and identify their type in robot and outpost camera images. A GUI loads the weights, runs image batches and exports text results. Test documents included.",
+  "team": "Ausdroid (University of Melbourne)",
+  "season": 2020,
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "ROS 2 node that runs a reinforcement learning drive policy on a RoboMaster",
+  "url": "https://github.com/Thilaksan10/rm_publisher",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble Python package that uses a trained policy to offset the linear and angular velocities sent to the robot. Position comes from Vicon motion capture. Includes a pretrained model and observation/action data.",
+  "lang": "en",
+  "license": "MIT",
+  "access": "Needs a Vicon system; some dependencies are on a Fraunhofer GitLab",
+  "files": [
+   {
+    "name": "Policy training repo (Robomaster RL)",
+    "url": "https://gitlab.cc-asp.fraunhofer.de/robomaster_rl/robomaster_rl/"
+   },
+   {
+    "name": "Vicon Subscriber ROS2",
+    "url": "https://gitlab.cc-asp.fraunhofer.de/iml/oe130/software/pace-lab/vicon/vicon-subscriber-ros2"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster EP mapping and navigation workspace for ROS Noetic",
+  "orig": "RoboMaster EP 建图与导航工作空间",
+  "url": "https://github.com/UEM-Embodied-AI-Lab/EP_navigation_Ros1",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "EP driver, URDF and launch files for gmapping SLAM, AMCL and the TEB planner with an RPLIDAR A2. An EKF fuses wheel odometry with an external HiPNUC HI12 IMU to counter odometry drift. RealSense D435i is optional.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "RoboMaster EP mapping and navigation workspace for ROS 2 Humble",
+  "orig": "EP_navigation_v1.1 — RoboMaster EP 自主导航系统",
+  "url": "https://github.com/UEM-Embodied-AI-Lab/EP_navigation_Ros2",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Runs slam_toolbox and Nav2 with an RPLIDAR A2, A1 or LD19 on an EP or EP Core. An EKF fuses chassis speed with an external HI12 IMU. Includes URDF and a Jetson Dockerfile. README says map quality and saving are not yet signed off.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Operating guide (remote control and RViz)",
+    "url": "https://github.com/UEM-Embodied-AI-Lab/EP_navigation_Ros2/blob/hi12-ros2/docs/usage_guide.md"
+   },
+   {
+    "name": "Reference driver: robomaster_ros",
+    "url": "https://github.com/jeguzzi/robomaster_ros"
+   }
+  ],
+  "license": "MIT"
+ },
+ {
+  "title": "Ursaworks sentry firmware built on Taproot",
+  "url": "https://github.com/UrsaworksRM/ursaworks-sentry-control",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "C++ sentry control code for the RoboMaster Development Board, with a bundled copy of ARUW's Taproot library. Has SCons builds, automated tests, a dev container and VSCode steps for flashing by ST-Link.",
+  "team": "Ursaworks",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Taproot setup on Windows",
+    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/Windows-Setup"
+   }
+  ]
+ }
+]
