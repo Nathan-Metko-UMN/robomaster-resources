@@ -1,11 +1,11 @@
 [
  {
-  "title": "RM2024 two-phase supercapacitor controller, rated 1200 W",
+  "title": "RM2024 two-phase supercapacitor controller with firmware and design report",
   "orig": "【Robomaster 2024】超级电容固件代码及开源报告 - 五大湖联合/英属哥伦比亚大学Pacific Spirit战队",
   "url": "https://github.com/wele0612/PSP_supercapacitor",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "STM32G474 firmware and a 21-page Chinese report for an interleaved buck-boost board (PCB on OSHWHUB): 350 kHz loop, CAN, proven on a robot. Match V_REF in dcdc.h to the fitted REF3030 or REF3033; several teams hit this mismatch.",
+  "desc": "STM32G474 firmware, PCB and a 21-page Chinese report. 350 kHz loop, CAN, tested on a robot. The 1200 W figure is a calculated limit; firmware caps capacitor current at 13.8 A. Match V_REF in dcdc.h to the fitted REF3030 or REF3033.",
   "team": "Pacific Spirit (University of British Columbia)",
   "season": 2024,
   "lang": "both",
@@ -25,6 +25,10 @@
     "url": "https://bbs.robomaster.com/article/21138"
    },
    {
+    "name": "English thread on ARC Forums, author replies there",
+    "url": "https://forums.arc-robotics.org/t/open-source-ubc-supercapacitor-system-hardware-software/285"
+   },
+   {
     "name": "Demo video (Bilibili)",
     "url": "https://www.bilibili.com/video/BV1VtHreHE9r"
    },
@@ -40,12 +44,12 @@
   "src": "github:wele0612/PSP_supercapacitor"
  },
  {
-  "title": "RM2023 compact supercapacitor controller and capacitor balance board",
+  "title": "RM2023 supercapacitor controller and nine-cell balance board",
   "orig": "SP_Ultra_CAP：Robomaster超级电容充放电管理方案（河北工业大学_山海Mas战队）",
   "url": "https://github.com/Sirius-RX/SP_Ultra_CAP",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "Altium files for a 76 x 76 mm six-layer STM32G474 controller and nine-cell balance board, plus firmware, Simulink models and a 35-page report. 200 kHz loop, up to 300 W claimed but no test data logged. Each board needs current calibration.",
+  "desc": "Altium files for a 76 x 76 mm six-layer STM32G474 board that doubles as an ESC hub, plus balance board, firmware, Simulink models and a 35-page report. 200 kHz loop; 300 W claimed, no test data kept. Each board needs current calibration.",
   "team": "Shanhai Mas (Hebei University of Technology)",
   "season": 2023,
   "lang": "zh",
@@ -81,44 +85,6 @@
    }
   ],
   "src": "github:Sirius-RX/SP_Ultra_CAP"
- },
- {
-  "title": "First-year study plan for electrical group members",
-  "orig": "RoboMaster硬件组学习路线指南",
-  "url": "https://github.com/DonotFreeze/RoboMaster-hardware-group-learning-guide",
-  "cat": "learning/electrical-courses",
-  "also": [
-   "team-admin/training",
-   "electrical/design-skills"
-  ],
-  "kind": "article",
-  "desc": "Lists what an electrical group builds, then a learning order with rough timing: C, soldering, STM32 with CubeMX, transistor, buck and op-amp circuits, and JLCEDA. Links a short video per circuit and open boards like wireless debug probes.",
-  "team": "Stellaris (Guilin University of Technology)",
-  "lang": "zh",
-  "license": "CC0-1.0",
-  "files": [
-   {
-    "name": "GY-H1 IMU with CAN, cited project (GitHub)",
-    "url": "https://github.com/Q1anWan/GY-H1"
-   },
-   {
-    "name": "Wireless DAPLink, CH32 version, cited project (OSHWHUB)",
-    "url": "https://oshwhub.com/ylj2000/dap_hs_wl_v0-4"
-   },
-   {
-    "name": "Wireless DAPLink, ESP32 version, cited project (OSHWHUB)",
-    "url": "https://oshwhub.com/ylj2000/dap_hs_esp_open"
-   },
-   {
-    "name": "TB47 bench battery holder, cited project (OSHWHUB)",
-    "url": "https://oshwhub.com/rmqun-xing-zhan-dui-ying-jian-zu/dian-chi-jia-jin-shou-zhi-lian-jie-qi"
-   },
-   {
-    "name": "Mini USB-to-serial board, cited project (OSHWHUB)",
-    "url": "https://oshwhub.com/dontfreeze/mi-ni-ch340"
-   }
-  ],
-  "src": "github:DonotFreeze/RoboMaster-hardware-group-learning-guide"
  },
  {
   "title": "Low-cost omni-wheel infantry robot for recruit training",
@@ -178,12 +144,16 @@
    "learning/embedded-courses"
   ],
   "kind": "code",
-  "desc": "Keil project with 20 short FreeRTOS exercises that follow the Harbin Institute of Technology RoboMaster course: LEDs, PWM, UART, CAN, IMU, remote, then PID chassis driving. Low-level code is a prebuilt .lib. The original repo is offline.",
+  "desc": "Keil project with 20 short FreeRTOS exercises that follow the Harbin Institute of Technology RoboMaster course: LEDs, PWM, UART, CAN, IMU, remote, chassis. Low-level code is a prebuilt .lib. The standalone PID exercise is buggy; use pid.c.",
   "lang": "zh",
   "files": [
    {
     "name": "Exercise source file (study_task.c)",
     "url": "https://github.com/sikaxn/RoboMentors_Board/blob/master/User/app/study_task.c"
+   },
+   {
+    "name": "Working PID code used by the chassis exercises (pid.c)",
+    "url": "https://github.com/sikaxn/RoboMentors_Board/blob/master/User/algorithm/pid.c"
    },
    {
     "name": "Matching course, RoboMaster Robot Basics (icourse163)",
@@ -201,7 +171,7 @@
   "src": "github:sikaxn/RoboMentors_Board"
  },
  {
-  "title": "RM2022 infantry and hero firmware for the C board",
+  "title": "RM2022 infantry and hero firmware for the DJI Type C board",
   "orig": "青岛大学 RoboMaster 嵌入式 代码开源",
   "url": "https://github.com/qsheeeeen/qdu-rm-mcu",
   "cat": "embedded/robot-code",
@@ -213,7 +183,7 @@
   "license": "GPL-3.0",
   "files": [
    {
-    "name": "Later version from the same team, C++ (GitHub)",
+    "name": "Later C++ version, adds sentry and balancing robots (GitHub)",
     "url": "https://github.com/Jiu-xiao/qdu-rm-mcu"
    },
    {
@@ -234,5 +204,25 @@
    }
   ],
   "src": "github:qsheeeeen/qdu-rm-mcu"
+ },
+ {
+  "title": "Wireless SWD/JTAG debug probes for STM32, in ESP32-S3 and CH32V307 versions",
+  "orig": "高速无线DAP调试器Lite / 高速无线DAP调试器",
+  "url": "https://oshwhub.com/ylj2000/dap_hs_esp_open",
+  "cat": "electrical/debug-tools",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "hardware",
+  "desc": "Paired DAPLink boards for flashing a robot without a cable: PCB files, BOM, prebuilt firmware. The ESP32-S3 pair costs about 30-40 RMB and loads at 43 KB/s; the 100 RMB CH32V307 pair does 48 KB/s and copes better with venue Wi-Fi.",
+  "lang": "zh",
+  "license": "GPL-3.0 (ESP32-S3), public domain (CH32V307); author bars commercial use",
+  "files": [
+   {
+    "name": "CH32V307 and SX1281 version (OSHWHUB)",
+    "url": "https://oshwhub.com/ylj2000/dap_hs_wl_v0-4"
+   }
+  ],
+  "src": "oshwhub:ylj2000/dap_hs_esp_open"
  }
 ]
