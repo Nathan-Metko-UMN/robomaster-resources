@@ -20,40 +20,6 @@
   ]
  },
  {
-  "title": "Power rune tracker and predictor using classical vision (Python)",
-  "orig": "RM_Buff_Tracker",
-  "url": "https://github.com/DH13768095744/RM_Buff_Tracker_GUT",
-  "cat": "vision/energy-rune",
-  "also": [
-   "vision/prediction-ballistics"
-  ],
-  "kind": "code",
-  "desc": "OpenCV tracker with no learned models: follows the center R and blades by box overlap, labels blade states, and predicts big and small rune motion. About 86 FPS on an i5-8300H. Needs correct starting boxes and cannot recover from bad ones.",
-  "team": "Qunxing (Guilin University of Technology)",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2023,
-  "files": [
-   {
-    "name": "Prediction method notes",
-    "url": "https://github.com/DH13768095744/RM_Buff_Tracker_GUT/blob/main/predict.md"
-   },
-   {
-    "name": "Test videos (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1YdAHzPlLhCSI6rkbgHV1gA?pwd=6666",
-    "code": "6666"
-   },
-   {
-    "name": "Detection demo video",
-    "url": "https://www.bilibili.com/video/BV1Ug4y1P7bS/?spm_id_from=333.1007.top_right_bar_window_history.content.click&vd_source=1f5d064eea850d16e47b622112a8445b"
-   },
-   {
-    "name": "Prediction demo video",
-    "url": "https://www.bilibili.com/video/BV1zm4y1x7dC/?p=1&spm_id_from=pageDriver"
-   }
-  ]
- },
- {
   "title": "Wireless CAN Analyzer v2 (CAN Scope) on ESP32-C5",
   "url": "https://github.com/QianmoNai/Wireless-CAN-Analyzer-v2",
   "cat": "electrical/debug-tools",
@@ -88,13 +54,13 @@
   ]
  },
  {
-  "title": "DJI ROCO dataset direct download",
+  "title": "DJI ROCO dataset: direct zip download (10.4 GB)",
   "url": "https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/resources/DJI%20ROCO.zip",
   "cat": "vision/datasets",
   "kind": "dataset",
-  "desc": "Direct link to the DJI ROCO dataset as one zip file on DJI's download server. The archive is about 10.4 GB and the link was live when checked.",
+  "desc": "Single zip of the DJI ROCO dataset on DJI's download server, about 10.4 GB. The link was live when checked. The archive was not opened, so its contents and label format are not described here.",
   "lang": "other",
-  "access": "10.4 GB download"
+  "access": "Large download, 10.4 GB"
  },
  {
   "title": "AprilTag fork with RoboMaster 2021, 2022 and RMUS 2022 tag families",
@@ -125,7 +91,7 @@
   "url": "https://captainkaz.github.io/hajimi/",
   "cat": "embedded/tools",
   "kind": "tool",
-  "desc": "Browser version of VS Code that builds, flashes and debugs Zephyr apps. The RoboMaster C board (robomaster_board_c) is one of its board options. Linked from the leg_robot project.",
+  "desc": "Browser version of VS Code that builds, flashes and debugs Zephyr apps. The RoboMaster C board (robomaster_board_c) is one of its board options. Named in the Earache0102/leg_robot project.",
   "lang": "en"
  },
  {
@@ -138,6 +104,7 @@
   "kind": "tool",
   "desc": "Fork of MCU-Debug for microcontrollers. Adds a command line that joins a running VS Code debug session, so AI agents see the same GDB, RTT and UART streams. Also has live watch, snapshots, recording and graphs. The CLI needs Node.js 22+.",
   "lang": "en",
+  "license": "Mixed, set per component (repo includes MIT and Apache-2.0 texts)",
   "files": [
    {
     "name": "Upstream MCU-Debug",
@@ -153,8 +120,17 @@
    "electrical/communication"
   ],
   "kind": "code",
-  "desc": "C++ ROS 2 packages for sending and receiving serial and UDP data, built on standalone ASIO. Includes ready-made bridge nodes and libraries that work without ROS 2. Useful as a base for a link between onboard computer and control board.",
+  "desc": "C++ ROS 2 packages for sending and receiving serial and UDP data, built on standalone ASIO. Includes ready-made bridge nodes and libraries that work without ROS 2. Noted as the base of a driver in a RoboMaster project.",
   "lang": "en",
   "license": "Apache-2.0"
+ },
+ {
+  "title": "Quaternion EKF attitude update algorithm (Zhihu article)",
+  "url": "https://zhuanlan.zhihu.com/p/454155643",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Chinese article on updating attitude with a quaternion extended Kalman filter. Zhihu returned a 403 error to our script, so this summary rests on the note of the agent that found the link.",
+  "lang": "zh",
+  "access": "Zhihu blocks scripts; open it in a browser, login may be needed"
  }
 ]

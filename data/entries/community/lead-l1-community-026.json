@@ -13,7 +13,7 @@
   "url": "https://github.com/tatsuyai713/robomaster_ros",
   "cat": "s1-ep/ros",
   "kind": "code",
-  "desc": "Fork of robomaster_ros that drives an S1 over Wi-Fi via app-compatible UDP or an on-robot Lab bridge; EP uses DJI's official SDK. Has keyboard and PS5 DualSense teleop, URDF models and Docker files. README in Japanese.",
+  "desc": "Fork of jeguzzi's robomaster_ros for ROS 2 Humble and Jazzy. Drives an S1 over Wi-Fi by app-compatible UDP or an on-robot Lab bridge; EP uses DJI's SDK. Keyboard and PS5 DualSense teleop, URDF. No IMU on S1 Wi-Fi. Japanese README.",
   "lang": "other",
   "license": "MIT",
   "files": [
@@ -32,8 +32,14 @@
    "electrical/communication"
   ],
   "kind": "article",
-  "desc": "Japanese walkthrough with parts list, wiring and termination notes, and the C620 CAN protocol: 1 Mbps, 8-byte frames, current commands within +/-20 A, four motors per CAN ID and up to eight on one bus.",
-  "lang": "other"
+  "desc": "Arduino Mega sketch using the mcp_can library, plus parts list, wiring photos and termination notes. Covers C620 CAN frames at 1 Mbps: current commands within +/-20 A and angle, rpm, current and temperature feedback. In Japanese.",
+  "lang": "other",
+  "files": [
+   {
+    "name": "mcp_can Arduino library",
+    "url": "https://github.com/coryjfowler/MCP_CAN_lib"
+   }
+  ]
  },
  {
   "title": "Critical HIT RMUA 2022 AI Challenge season recap video",
@@ -64,7 +70,7 @@
    "events/rmua"
   ],
   "kind": "website",
-  "desc": "Official RoboMaster announcement of award winners in the 2022 University AI Challenge, dated 2022-06-13.",
+  "desc": "Official RoboMaster announcement of award winners in the 2022 University AI Challenge, dated 2022-06-13. The list is posted as two images, so its text cannot be searched or copied.",
   "lang": "zh",
   "season": 2022
  },
@@ -85,5 +91,24 @@
   "desc": "Python tools for using Gazebo SDF models in ROS: xmacro4sdf for modular SDF files, sdf2urdf for conversion (with some limits), and a URDF generator class. Used by the Polar Bear team's robot description package.",
   "lang": "en",
   "license": "Apache-2.0"
+ },
+ {
+  "title": "Demo of an open-source video link for the RoboMaster custom client",
+  "orig": "【RM】自定义客户端图传开源演示视频 - 五大湖联合大学",
+  "url": "https://www.bilibili.com/video/BV12aDMBcEob",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "media/robot-showcases"
+  ],
+  "kind": "video",
+  "desc": "Demo video for the Pacific_doorlock_sniper project, which sends video to the RoboMaster custom client. Posted 2026-04-04; the description links the source code on GitHub.",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Pacific_doorlock_sniper code",
+    "url": "https://github.com/wele0612/Pacific_doorlock_sniper"
+   }
+  ]
  }
 ]
