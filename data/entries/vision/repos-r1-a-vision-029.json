@@ -1,0 +1,114 @@
+[
+ {
+  "title": "RM2026 counter-drone visual servo aiming system (CUAS)",
+  "orig": "CUAS —— RM2026 反无人机视觉伺服系统",
+  "url": "https://github.com/TheDude-Nio/CUAS",
+  "cat": "vision/auto-aim",
+  "also": [
+   "embedded/gimbal-shooter-control",
+   "vision/dart-drone-vision"
+  ],
+  "kind": "code",
+  "desc": "PC and STM32F405 code for tracking enemy drones. INT8 YOLO runs in about 5 ms on CPU; firmware fuses camera, gyro and encoder in an ESKF and drives GM6020 motors at 1 kHz. Includes a virtual-target tuner and a PDF report.",
+  "team": "South China Tiger (South China University of Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Forum post with demo videos",
+    "url": "https://bbs.robomaster.com/article/1941689?source=1"
+   },
+   {
+    "name": "Full open-source report (PDF)",
+    "url": "https://github.com/TheDude-Nio/CUAS/blob/HEAD/docs/华南虎开源报告.pdf"
+   },
+   {
+    "name": "Gimbal control architecture",
+    "url": "https://github.com/TheDude-Nio/CUAS/blob/HEAD/docs/gimbal_control_architecture.md"
+   },
+   {
+    "name": "Firmware and control docs",
+    "url": "https://github.com/TheDude-Nio/CUAS/blob/HEAD/cuas-fw/README.md"
+   },
+   {
+    "name": "Tracking demo video (65 s)",
+    "url": "https://github.com/TheDude-Nio/CUAS/blob/HEAD/docs/assets/demo_tracking.mp4"
+   }
+  ]
+ },
+ {
+  "title": "rm_serial_driver: ROS 2 serial link between vision PC and control board",
+  "orig": "RoboMaster 视觉系统与电控系统的串口通讯模块",
+  "url": "https://github.com/chenjunnn/rm_serial_driver",
+  "cat": "vision/auto-aim",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble serial module of the rm_vision project. Receives robot color, gimbal pitch/yaw and aim point; sends armor_tracker output. Prediction, plate choice and ballistics are left to the control board, and that side is undocumented.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Packet definitions",
+    "url": "https://github.com/chenjunnn/rm_serial_driver/blob/HEAD/include/rm_serial_driver/packet.hpp"
+   },
+   {
+    "name": "Parent project rm_vision",
+    "url": "https://github.com/chenjunnn/rm_vision"
+   },
+   {
+    "name": "rm_auto_aim",
+    "url": "https://github.com/chenjunnn/rm_auto_aim"
+   }
+  ]
+ },
+ {
+  "title": "2021 auto-aim code for infantry and sentry robots",
+  "orig": "2021自瞄代码",
+  "url": "https://github.com/frezcirno/armor",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ auto-aim with a TensorFlow digit classifier and power rune code. Separate branches cover infantry with MindVision or Dahua cameras and the upper and lower sentry gimbals. TensorFlow headers and libraries must be added by hand.",
+  "lang": "zh",
+  "season": 2021,
+  "files": [
+   {
+    "name": "Regional competition recordings (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1v0JMzAExDN5rjNb27RgtRg",
+    "code": "ult8"
+   }
+  ]
+ },
+ {
+  "title": "Beginner armor plate detector with classic OpenCV steps",
+  "orig": "视觉组考核——装甲板识别",
+  "url": "https://github.com/Taunt-hyj/Armor-recognition",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Small 2019 C++ program written as a vision-group entry test. The README walks through channel subtraction, thresholding, light-bar ellipse fitting, pair matching and plate filtering, with code and default thresholds.",
+  "lang": "zh"
+ },
+ {
+  "title": "PowerOCRApp: read chassis power values from RM2025 video and plot them",
+  "orig": "一个用于RM2025功率识别并计算相关曲线的程序",
+  "url": "https://github.com/nssmd/OCR_robomaster",
+  "cat": "tools/other",
+  "also": [
+   "strategy/data"
+  ],
+  "kind": "tool",
+  "desc": "Python desktop app that reads on-screen power numbers from video with PaddleOCR. Pick a region, tune HSV thresholds, plot power and cumulative energy, and export CSV. Invalid readings are replaced by interpolation or a 120 W default.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2025
+ }
+]

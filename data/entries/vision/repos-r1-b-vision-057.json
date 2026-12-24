@@ -1,0 +1,72 @@
+[
+ {
+  "title": "DIY practice referee system: armor board and main controller firmware",
+  "orig": "RoboMaster 裁判系统装甲受击小闭环",
+  "url": "https://github.com/angle136/referee-system",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "STM32G030 armor board counts hits; STM32F105 ThreadX main board reads 4 plates over UART, deducts HP and sends RoboMaster referee frames. Protocol documented, with tests. The 42 mm hit threshold is still a placeholder.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Hit algorithm and board protocol doc",
+    "url": "https://github.com/angle136/referee-system/blob/main/docs/%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E5%B0%8F%E9%97%AD%E7%8E%AF%E5%B7%A5%E7%A8%8BREADME.md"
+   }
+  ]
+ },
+ {
+  "title": "Low-bandwidth H.264 video link without ROS 2 (Daheng camera port)",
+  "orig": "Pacific_doorlock_sniper",
+  "url": "https://github.com/asterShining/Pacific_doorlock_sniper",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Single-process C++17 rework of a ROS 2 project. Crops and x264-encodes Daheng USB3 camera frames, then sends rate-limited H.264 over USB CDC to the gimbal board. Has YAML config, auto-reconnect and a fake mode for tests without hardware.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Original ROS 2 project (Hikvision camera)",
+    "url": "https://github.com/wele0612/Pacific_doorlock_sniper"
+   }
+  ]
+ },
+ {
+  "title": "Referee system basic test question bank, 2027 season (49 questions)",
+  "orig": "RM 裁判系统基础测评 · 题库",
+  "url": "https://github.com/baijiazheng/rm-judge-system-qbank",
+  "cat": "rules/referee-system",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "dataset",
+  "desc": "Answers to 49 questions from the online referee system test teams must pass, 42 with official explanations. Searchable HTML page, XLSX, JSON and DOCX.",
+  "lang": "zh",
+  "season": 2027
+ },
+ {
+  "title": "RoboMaster 2017 base robot vision package for ROS",
+  "url": "https://github.com/anhpngt/base_vision",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "ROS 1 catkin package in C++ from the 2017 season. Launch files for armor detection by LED color and circle stickers, 3x3 green board detection and red ball targeting, with color tuning configs. Uses usb_cam for input.",
+  "lang": "en",
+  "season": 2017
+ },
+ {
+  "title": "Power rune digit recognition code from 2017",
+  "orig": "Robomasters 大神符数字识别代码",
+  "url": "https://github.com/bcapzc/DaShenFuCode",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "Small C++ OpenCV program for the old digit-based power rune. Loads a digit training file, preprocesses frames in a loop and shows the regions of interest. Four source files, no README; mainly of historical interest.",
+  "lang": "zh",
+  "season": 2017
+ }
+]

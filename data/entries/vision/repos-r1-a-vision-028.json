@@ -1,0 +1,124 @@
+[
+ {
+  "title": "Kalman filter tutorial built around 2D armor plate tracking",
+  "orig": "基于RoboMaster比赛自瞄系统的卡尔曼滤波器教程",
+  "url": "https://github.com/yyyyymzzzzz/Kalman-Filter-Tutorial",
+  "cat": "vision/tutorials",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "course",
+  "desc": "PDF lesson plus Jupyter notebooks in fill-in-the-blank and solved versions. Builds a constant-velocity filter in Python on supplied armor corner data and videos, with noise tuning advice and a Singer model extra task.",
+  "lang": "zh",
+  "star": true,
+  "files": [
+   {
+    "name": "Tutorial PDF",
+    "url": "https://github.com/yyyyymzzzzz/Kalman-Filter-Tutorial/blob/main/Kalman-Filter-Tutorial.pdf"
+   }
+  ]
+ },
+ {
+  "title": "LiDAR and camera ranging to the base guide light for darts and hero lob shots",
+  "orig": "ROBOMASTER-2026-华北理工大学HORIZON战队-激光测距方案",
+  "url": "https://github.com/BreCaspian/LaserGuidance",
+  "cat": "vision/dart-drone-vision",
+  "kind": "code",
+  "desc": "ROS 2 Humble C++ node. Finds the green light by HSV threshold, fits a RANSAC plane to Livox Mid-70 points and intersects the camera ray, then applies a 3D Kalman filter. About 1 cm jitter in short indoor tests; 28 m not tested.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "season": 2026
+ },
+ {
+  "title": "HDU PHOENIX 2024 auto-aim for armor plates and power rune",
+  "orig": "RM_AUTO_AIM 2024",
+  "url": "https://github.com/HDU-PHOENIX/rm_auto_aim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 C++ workspace with armor detection, number recognition, armor tracking and prediction, a separate power rune module, and sensor and shooter packages. Includes setup, run and debug scripts. Archived in December 2024.",
+  "team": "PHOENIX (Hangzhou Dianzi University)",
+  "lang": "zh",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Armor detector README",
+    "url": "https://github.com/HDU-PHOENIX/rm_auto_aim/blob/main/armor_auto_aim/armor_detector/README.md"
+   },
+   {
+    "name": "Armor tracker README",
+    "url": "https://github.com/HDU-PHOENIX/rm_auto_aim/blob/main/armor_auto_aim/armor_tracker/README.md"
+   }
+  ]
+ },
+ {
+  "title": "HKUST ENTERPRIZE 2022 hardware tutorial: KiCad and STM32CubeMX",
+  "orig": "HKUST RoboMaster Team ENTERPRIZE Season 2022 Hardware Division Tutorial",
+  "url": "https://github.com/Ikemura-kei/RM2022-Hardware-Tutorial",
+  "cat": "learning/electrical-courses",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "README linking session recordings, slides and STM32 reading for a four-week new-member course, two 1.5 h sessions a week. The final assignment is a KiCad board with Gerber and drill files plus a CubeMX .ioc file. Uses KiCad 5.1.10.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "lang": "en",
+  "season": 2022,
+  "files": [
+   {
+    "name": "Tutorial recordings (Google Drive)",
+    "url": "https://drive.google.com/drive/folders/1KR181GV-rQo-z9qhRv9n5vZgEeNifd1O?usp=sharing"
+   },
+   {
+    "name": "Tutorial slides (Google Slides)",
+    "url": "https://docs.google.com/presentation/d/1eNKeg0weFjI3N1QsjsbHIeXe29N73lWkxeL8JBTqNpQ/edit#slide=id.p"
+   },
+   {
+    "name": "STM32 learning material (Google Drive)",
+    "url": "https://drive.google.com/drive/u/0/folders/1ZPf3cifBkrkoUY6o3QlE3-l5VoCi3KcQ"
+   }
+  ]
+ },
+ {
+  "title": "Meta-Vision-SolaisNG: modular ROS 2 auto-aim for Jetson Orin Nano",
+  "orig": "Meta-Vision-SolaisNG",
+  "url": "https://github.com/Meta-Team/Meta-Vision-SolaisNG",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "ROS 2 Humble rewrite of the team's earlier Solais system. Pulls in rm_auto_aim, rm_vision, and Hikvision and MindVision camera drivers as submodules, and adds its own serial, interface and bringup packages. Wiki covers Jetson and WSL setup.",
+  "team": "Meta (ZJU-UIUC Institute)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Project wiki",
+    "url": "https://github.com/Meta-Team/Meta-Vision-SolaisNG/wiki"
+   },
+   {
+    "name": "Jetson Orin Nano setup (Ubuntu 20.04)",
+    "url": "https://github.com/Meta-Team/Meta-Vision-SolaisNG/wiki/Setup-on-Jetson-Orin-Nano-(Ubuntu-20.04)"
+   },
+   {
+    "name": "WSL setup (Ubuntu 22.04)",
+    "url": "https://github.com/Meta-Team/Meta-Vision-SolaisNG/wiki/Setup-on-WSL-(Ubuntu-22.04)"
+   },
+   {
+    "name": "Original Meta-Vision-Solais",
+    "url": "https://github.com/Meta-Team/Meta-Vision-Solais"
+   }
+  ]
+ },
+ {
+  "title": "HBUT ROS 2 auto-aim with reprojection-based yaw refinement",
+  "orig": "HBUT2025视觉代码",
+  "url": "https://github.com/Spaaaace-yyj/RM_vision_HBUT",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "ROS 2 Humble C++ stack with detector, solver, gimbal control and MindVision camera. Rebuilds target yaw by reprojection, after Tongji's 2024 code, to steady PnP at 4-5 m with an 8 mm lens. README covers calibration and start on boot.",
+  "team": "HBUT (Hubei University of Technology)",
+  "lang": "zh",
+  "season": 2025
+ }
+]
