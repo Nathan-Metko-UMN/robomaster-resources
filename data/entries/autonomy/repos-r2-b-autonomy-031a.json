@@ -1,0 +1,107 @@
+[
+ {
+  "title": "RM2023 sentry decision code based on the HIT Shenzhen solution",
+  "orig": "RM2023 哨兵决策（基于哈工深解决方案）",
+  "url": "https://github.com/openhe-hub/RM2023-decision",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "C++ sentry decision-making code adapted from the approach of Harbin Institute of Technology, Shenzhen. The README has only a title and an empty build section, so expect to read the source. Pushed once, in January 2023.",
+  "season": 2023,
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "Two-board sentry firmware: STM32F407 chassis board and STM32H723 gimbal board",
+  "orig": "哨兵（Sentry）嵌入式工程",
+  "url": "https://github.com/panyan940/-",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Keil projects for both sentry boards. The F407 runs the chassis, power limiting, referee link and DBUS remote; the H723 drives 2006/3508/4310/6020 motors and VTM03 input. An earlier version has dual-IMU gimbal hold and spin mode.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Earlier version (friend_competition), STM32F4 on both boards",
+    "url": "https://github.com/panyan940/friend_competition"
+   }
+  ]
+ },
+ {
+  "title": "Fusion add-in that exports STEP files and uploads them to the machining shop Quanzhou for a quote",
+  "orig": "Fusion 铨洲 6.8 活动报价",
+  "url": "https://github.com/petershe1by/fusion-quanzhou-quote",
+  "cat": "mechanical/manufacturing",
+  "also": [
+   "parts/suppliers"
+  ],
+  "kind": "tool",
+  "desc": "Windows Fusion add-in plus Edge/Chrome extension. Sends up to 100 selected parts as STEP to the Quanzhou machining site's low-cost prototype page, set to 6061 aluminum. The author has not yet tested the full path to a live quote.",
+  "lang": "zh",
+  "license": "MIT",
+  "access": "Needs a Quanzhou account to get quotes",
+  "files": [
+   {
+    "name": "Latest release",
+    "url": "https://github.com/petershe1by/fusion-quanzhou-quote/releases/latest"
+   },
+   {
+    "name": "Quanzhou prototype order page",
+    "url": "https://www.gy2025.com/#/home/proofing"
+   }
+  ]
+ },
+ {
+  "title": "Delay-aware MPC for gimbal auto-aim: simulation, paper draft and C++ solver",
+  "orig": "视觉延迟补偿的移动目标跟踪预测控制（RoboMaster 云台自瞄为载体）",
+  "url": "https://github.com/prep0227/research",
+  "cat": "papers/control",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "Estimates vision-to-fire latency online and feeds it to an MPC with an ADMM solver. Has Python simulations, a header-only C++17 solver, latency profiling tools and an unpublished draft paper. Simulation only; robot tests are planned.",
+  "season": 2026,
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "SLAM exploration and sign detection for DJI RoboMaster robots over Wi-Fi",
+  "orig": "SLAM และตรวจจับป้าย RoboMaster",
+  "url": "https://github.com/punkrub/SLAM-DETECT",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Python 3.8 program using the RoboMaster SDK. The robot explores, maps the area and marks detected signs in one run, then saves the map as JSON and PNG. Setup steps are for Windows; the README is in Thai.",
+  "lang": "other",
+  "files": [
+   {
+    "name": "SLAM submodule (separate repo, needed to run)",
+    "url": "https://github.com/nathon-aie/SLAM/tree/39ce16fcddbdc63b2b7d20152386cf748d892527"
+   }
+  ]
+ },
+ {
+  "title": "Patched PolarBear sentry navigation stack with Gazebo simulator",
+  "orig": "北极熊导航落地",
+  "url": "https://github.com/qing199822/ZZZL_gazebo_really_useful",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Repackaged copy of two SMBU PolarBear projects: the pb2025_sentry_nav stack, with 22 code fixes, and rmu_gazebo_simulator. The uploader calls it a runnable version. Uses Ubuntu 22.04, ROS 2 Humble and Ignition Fortress.",
+  "season": 2025,
+  "lang": "zh"
+ },
+ {
+  "title": "RM2027-EC: layered firmware with PC-side tests for a campus contest robot (unfinished)",
+  "orig": "RM2027-EC · 电控组主仓库",
+  "url": "https://github.com/qingchunxiangbei/RM2027-EC",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Unfinished C/C++ code in strict layers: hardware-free PID, mecanum and gimbal math, HAL wrappers for AT8236 motors, encoders and servos, and PC-side tests. Board drivers are only declared and app logic is a skeleton.",
+  "season": 2027,
+  "lang": "zh"
+ }
+]

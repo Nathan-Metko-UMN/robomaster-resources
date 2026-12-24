@@ -1,0 +1,136 @@
+[
+ {
+  "title": "RM2027 sentry navigation workspace (ROS 2 Humble, Nav2 MPPI, FAST-LIO)",
+  "orig": "rm27_navigation",
+  "url": "https://github.com/qiheiouo/rm2027_navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Nav2 stack with MPPI control, MID360 bridge, AMCL and GICP relocalization, BehaviorTree.CPP missions and Gazebo tests, plus interface contracts and test reports. FAST-LIO is off by default and the stack is not yet match-accepted.",
+  "season": 2027,
+  "lang": "both"
+ },
+ {
+  "title": "Sentry enemy-chasing node for Nav2",
+  "orig": "enemy_tracking",
+  "url": "https://github.com/qza36/enemy_tracking",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble C++ package that turns an auto-aim target into a Nav2 goal. By default samples 36 points on a 3 m circle around the enemy, drops blocked ones using the costmap, and drives to the nearest while facing the target.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Reference: pb2025_sentry_behavior (SMBU PolarBear)",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_behavior"
+   }
+  ]
+ },
+ {
+  "title": "RM2027 custom operator client in Qt 6 with local simulator",
+  "orig": "RM2027 自定义终端",
+  "url": "https://github.com/rgzrj/Custom_Client",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Windows Qt 6.9+/QML/C++ client with a HUD over video, team health bars, map and gauges. A Python simulator feeds it over local UDP and MQTT. Official RM2027 protocols are not connected, so it only does local simulation and playback.",
+  "season": 2027,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Simulator guide",
+    "url": "https://github.com/rgzrj/Custom_Client/blob/main/simulator/README.md"
+   }
+  ]
+ },
+ {
+  "title": "Two-wheel mobile robot (AMR) navigation with STM32, Jetson and MID360",
+  "orig": "Car_AMR",
+  "url": "https://github.com/wdxzf/Car_AMR",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "General mobile robot, not a RoboMaster robot. STM32F103 chassis firmware, ROS navigation workspace and a web control app. Localizes on a 3D point cloud map and plans on a 2D map. README is mostly notes on LIO and SLAM choices.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster team website source code from Southwest Minzu University",
+  "orig": "西南民族大学新竹战队官网",
+  "url": "https://github.com/woxihuanyousa/XinZhuwangzhan",
+  "cat": "teams/china-west",
+  "also": [
+   "team-admin/media",
+   "team-admin/recruiting"
+  ],
+  "kind": "code",
+  "desc": "Static HTML, CSS and JavaScript site with pages for robots, daily work, five technical and operations groups, advisors and recruiting. Needs no build step. README explains which file to edit for each section and how to preview it.",
+  "team": "Xinzhu (Southwest Minzu University)",
+  "lang": "zh"
+ },
+ {
+  "title": "Attitude estimation collection: Mahony, Madgwick, PSINS and RoboMaster EKF",
+  "orig": "AHRS-航姿解算资料汇总",
+  "url": "https://github.com/wxr-npu/AHRS_collect",
+  "cat": "embedded/state-estimation",
+  "kind": "code",
+  "desc": "Mahony and Madgwick filters in C, the PSINS C++ inertial navigation library, an STM32F4 project with quaternion EKF and Mahony (gyro bias, chi-square test, IMU heating), and the RoboMaster C Board INS example. Has a PDF guide.",
+  "lang": "zh"
+ },
+ {
+  "title": "Heihe University LBT sentry auto-aim with classical vision",
+  "orig": "RoboMaster 黑河学院LBT战队视觉组",
+  "url": "https://github.com/xiaorui3/HHXY-LBT",
+  "cat": "vision/auto-aim",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Sentry vision code in C++ with OpenCV 4.5 and classical methods only: number classification, Kalman motion prediction and target holding across frames. Setup steps cover Ubuntu 18 and a Dahua camera driver. Has a control code folder.",
+  "team": "LBT (Heihe University)",
+  "season": 2023,
+  "lang": "zh"
+ },
+ {
+  "title": "Decentralized multi-robot formation control with a vision transformer",
+  "orig": "Learning Decentralized Formation Using Transformer codes",
+  "url": "https://github.com/xinchihuang/vit_formation_control",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic code with a pretrained model that runs 7 simulated RoboMaster robots in Gazebo; the robot count can be changed. Includes a training script, a link to the training data, and notes for customized real robots.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Training data (Google Drive)",
+    "url": "https://drive.google.com/file/d/1W7qcYFSZWF3qwU3ZK7PjQT3_lXx_Qk4P/view?usp=sharing"
+   }
+  ]
+ },
+ {
+  "title": "SCUT RobotLab full robot stack for the ICRA 2021 AI Challenge",
+  "orig": "Robo_ICRA - RMUA 2021 Robot System",
+  "url": "https://github.com/ytWangCN/Robo_ICRA",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "autonomy/decision",
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "ROS Melodic/Noetic stack on RoboRTS packages: armor detection with KCF tracking, AMCL, A* and TEB planning, and behavior trees for master and wing robots. Adds an A3C policy trainer that ships with only a mock environment.",
+  "team": "SCUT RobotLab (South China University of Technology)",
+  "season": 2021,
+  "lang": "en"
+ }
+]
