@@ -1,0 +1,144 @@
+[
+ {
+  "title": "Whole-robot EKF armor tracking demo in C++ and OpenCV",
+  "orig": "RM_Vision_Architecture —— 装甲板识别、位姿解算与整车运动预测",
+  "url": "https://github.com/322160/RM_Vision_Architecture",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "HSV light-bar detection, IPPE PnP and an EKF over all four plates, predicting 0.1 s ahead. Author reports 6.8 px mean error on a spinning target and 10.6 px on a moving one, scored against its own detections. About 7 ms per frame.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Earlier lab repo: OpenCV and YOLOv8 light-bar detection",
+    "url": "https://github.com/322160/rm-vision-lab"
+   },
+   {
+    "name": "First learning repo with day-by-day log",
+    "url": "https://github.com/322160/RM_Vision_Learning"
+   }
+  ]
+ },
+ {
+  "title": "3SE YOLO training configs for armor, power rune, robots and the 2027 H marker",
+  "orig": "基于 Ultralytics YOLO 的 RoboMaster 目标检测模型训练仓库（装甲板 / 能量机关 / 机器人）",
+  "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_yolo",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Ultralytics YOLO26 train and ONNX export configs. A Blender script renders and auto-labels 768 images of the RMUC 2027 hangar platform H marker from field CAD. Datasets and trained weights are not in the repo.",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Firefly (source of the field CAD meshes)",
+    "url": "https://github.com/3SE-Competitive-Robotics-Team/firefly"
+   }
+  ]
+ },
+ {
+  "title": "ROS 2 auto-aim package tested in the RoboMaster Aim Lab simulator",
+  "orig": "RoboMaster 二轮考核：自动瞄准与射击",
+  "url": "https://github.com/25icsgaojiaqi/robomaster-auto-aim-assessment",
+  "cat": "vision/auto-aim",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Jazzy C++ node that aims and fires from armor corner points and gimbal feedback. Reports 18 of 18 simulated kills on fixed, moving and spinning targets at 4 to 10 m. Includes tests and raw logs. Mostly written by OpenAI Codex.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Results report",
+    "url": "https://github.com/25icsgaojiaqi/robomaster-auto-aim-assessment/blob/main/RESULTS.md"
+   },
+   {
+    "name": "Aim Lab simulator and ROS bridge (required)",
+    "url": "https://github.com/Supzj9998/rm_aim_sim_training"
+   }
+  ]
+ },
+ {
+  "title": "Godot shooting range game with a C++ interface for testing auto-aim",
+  "orig": "RM 急停射击训练场（适用于RM视觉组入门的自瞄检测游戏）",
+  "url": "https://github.com/1546742976/RM-small_autoaim_game",
+  "cat": "autonomy/simulation",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "tool",
+  "desc": "Windows first-person target game with three maps. A LAN interface streams JPEG frames to a C++ program and accepts view-angle, fire and reload commands. The SDK has an OpenCV template with an empty detector.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "Beginner armor plate detection demo from Nanhai Shark",
+  "orig": "rm_armor_detection_demo（南海鲨视觉 / 算法组新人训练）",
+  "url": "https://github.com/23YDY/rm_armor_detection_demo",
+  "cat": "vision/tutorials",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Small C++17 and OpenCV project for new members: reads a video, finds armor candidates with HSV and geometry filters, and writes an annotated video. Settings are in YAML. No pose solving or tracking.",
+  "lang": "zh",
+  "license": "MIT",
+  "access": "Training video is not included; it comes with the team's own handbook pack"
+ },
+ {
+  "title": "Copy of the rm_vision bringup repo with Docker setup and module links",
+  "orig": "rm_vision",
+  "url": "https://github.com/3208247128/rm_chenjun_vision",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Personal 2024 copy of the rm_vision ROS 2 launch package, with a Dockerfile and container commands. The README links the GitLab modules for auto-aim, cameras, serial and simulation. Its authors warn it is for study, not production.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Auto-aim module",
+    "url": "https://gitlab.com/rm_vision/rm_auto_aim"
+   },
+   {
+    "name": "MindVision camera driver",
+    "url": "https://gitlab.com/rm_vision/ros2_mindvision_camera"
+   },
+   {
+    "name": "HikVision camera driver",
+    "url": "https://gitlab.com/rm_vision/ros2_hik_camera"
+   },
+   {
+    "name": "Gimbal description",
+    "url": "https://gitlab.com/rm_vision/rm_gimbal_description"
+   },
+   {
+    "name": "Serial driver",
+    "url": "https://gitlab.com/rm_vision/rm_serial_driver"
+   },
+   {
+    "name": "Vision simulator",
+    "url": "https://gitlab.com/rm_vision/rm_vision_simulator"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster EP scripts for person following, obstacle avoidance and grabbing",
+  "orig": "DJI Robomaster 项目",
+  "url": "https://github.com/17662153280/DJI-Robomaster",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Three Python scripts using the DJI SDK: person tracking with MediaPipe and PID, sensor-based obstacle avoidance, and arm grabbing. A demo video is linked.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Demo video",
+    "url": "https://youtu.be/OEfw6ntx-3c?si=LfANBxGEqTOP47U9"
+   }
+  ]
+ }
+]

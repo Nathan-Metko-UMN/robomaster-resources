@@ -1,0 +1,179 @@
+[
+ {
+  "title": "Hero lob-shot trajectory imaging by long-exposure video synthesis",
+  "orig": "Hero-Lob",
+  "url": "https://github.com/floatpigeon/Meteor-Long-Exposure",
+  "cat": "vision/prediction-ballistics",
+  "kind": "code",
+  "desc": "C++/OpenCV pipeline that turns fixed-view video into one image of projectile trails. Uses ORB registration, frame differencing and connected-component tracking. Marked as in development.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "ShanghaiTech AX650 auto-aim environment setup script",
+  "orig": "AX650一键展开工具",
+  "url": "https://github.com/Astra-Whale/SHtech_auto_aim_AX650-EnvCfg",
+  "cat": "vision/deployment",
+  "kind": "tool",
+  "desc": "Shell installer and source files that prepare an AX650 board for ShanghaiTech University's auto-aim code. The short README covers only loading the rtl8xxxu Wi-Fi driver at boot and joining the network by hand.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "rmcv armor plate dataset with corner keypoints",
+  "orig": "rmcv/armor",
+  "url": "https://huggingface.co/datasets/rmcv/armor",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "Armor images from several sources, including Qingdao University (QDU) subsets and a 5,635-image mixed set. JSON labels hold four corners or a box, plus color, size and sticker. An export script writes YOLO pose or COCO.",
+  "lang": "other",
+  "license": "Per source; tools and docs MIT",
+  "files": [
+   {
+    "name": "Dataset files",
+    "url": "https://huggingface.co/datasets/rmcv/armor/tree/main"
+   }
+  ]
+ },
+ {
+  "title": "FoundationPose: 6D pose estimation and tracking of new objects",
+  "url": "https://github.com/NVlabs/FoundationPose",
+  "cat": "vision/engineer-vision",
+  "also": [
+   "papers/vision"
+  ],
+  "kind": "code",
+  "desc": "Official NVIDIA code for the CVPR 2024 paper. Estimates and tracks 6D pose from a CAD model or a few reference images, with no fine-tuning. Two teams tried it for locating RM2026 energy units with engineer robots.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Paper (arXiv)",
+    "url": "https://arxiv.org/abs/2312.08344"
+   },
+   {
+    "name": "Project website",
+    "url": "https://nvlabs.github.io/FoundationPose/"
+   }
+  ]
+ },
+ {
+  "title": "DJI ROCO Central: labeled match images on Roboflow",
+  "url": "https://universe.roboflow.com/enterprise-9gout/dji-roco-central",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "dataset",
+  "desc": "2,655 RoboMaster match images labeled in 5 classes for object detection, with export to YOLO and COCO formats.",
+  "lang": "en",
+  "license": "CC BY 4.0",
+  "access": "Blocks automated access; open in a normal browser"
+ },
+ {
+  "title": "TUP TensorRT inference module for YOLOX and YOLOv5",
+  "orig": "TRTInferenceForYoloX",
+  "url": "https://github.com/tup-robomaster/TRTInferenceForYolo",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "C++ module that builds a TensorRT engine from an ONNX model and runs batched detection. Lists CUDA 11.8, cuDNN 8.9 and OpenCV 4.6. Pairs with TUP's training repo; YOLOv5 v6.0 support is on a separate branch.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "season": 2023,
+  "files": [
+   {
+    "name": "YOLOv5 v6.0 branch",
+    "url": "https://github.com/tup-robomaster/TRTInferenceForYolo/tree/yolov5"
+   },
+   {
+    "name": "Training repo (TUP-NN-Train-2)",
+    "url": "https://github.com/tup-robomaster/TUP-NN-Train-2"
+   }
+  ]
+ },
+ {
+  "title": "Livox camera-LiDAR extrinsic calibration tool",
+  "url": "https://github.com/Livox-SDK/livox_camera_lidar_calibration",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "tool",
+  "desc": "ROS tool and manual for finding the camera-to-LiDAR transform from board corners picked by hand. Tested on Mid-40, Horizon and Tele-15; written for Ubuntu 16.04. TUP recommends it for radar stations.",
+  "lang": "both",
+  "files": [
+   {
+    "name": "Chinese manual",
+    "url": "https://github.com/Livox-SDK/livox_camera_lidar_calibration/blob/master/doc_resources/README_cn.md"
+   },
+   {
+    "name": "Example data",
+    "url": "https://terra-1-g.djicdn.com/65c028cd298f4669a7f0e40e50ba1131/Download/update/data.zip"
+   }
+  ]
+ },
+ {
+  "title": "Livox SDK 1 port for Ubuntu 24.04",
+  "url": "https://github.com/mozihe/Livox-SDK-24.04",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Copy of the first-generation Livox SDK set up for Ubuntu 24.04, needed to run a Livox Avia with ROS 2 Jazzy. The T-DT radar README links to it. Its own README is still the original Livox text and lists older Ubuntu versions.",
+  "lang": "en"
+ },
+ {
+  "title": "RobotPilots armor detection model (ONNX weights and OpenVINO code)",
+  "orig": "RP24-DetectionModel",
+  "url": "https://github.com/broalantaps/RobotDetectionModel",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Two ONNX models with C++ OpenVINO inference code. Modified YOLOv5 with a MobileNetV3 backbone, trained on about 15,000 images. Outputs 4 corners, color and robot ID; the team reports a steady 100 FPS on a NUC12 GPU.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "star": true,
+  "season": 2025,
+  "files": [
+   {
+    "name": "Model 0526 (newer)",
+    "url": "https://github.com/broalantaps/RobotDetectionModel/blob/main/Model/0526.onnx"
+   },
+   {
+    "name": "Model 0708",
+    "url": "https://github.com/broalantaps/RobotDetectionModel/blob/main/Model/0708.onnx"
+   },
+   {
+    "name": "2024 regional match demo video (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1hkM0rZQneXRZiHC24oldig?pwd=RP24",
+    "code": "RP24"
+   }
+  ]
+ },
+ {
+  "title": "rm_vision ROS 2 auto-aim framework (GitLab archive)",
+  "orig": "rm_vision",
+  "url": "https://gitlab.com/rm_vision",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "GitLab group that preserves Chen Jun's rm_vision project, first released on GitHub, and invites teams to contribute. Many later team auto-aim repos, including FYT's, build on this framework.",
+  "lang": "zh"
+ },
+ {
+  "title": "rm_vision setup guide for infantry and hero robots",
+  "url": "https://flowus.cn/lihanchen/share/b63e0d4e-10b5-4d3c-8af1-6387158f54c3",
+  "cat": "vision/tutorials",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "Guide to using the rm_vision auto-aim framework on infantry and hero robots, compiled by a PolarBear team member and linked from the Double-headed-Sentinel README.",
+  "team": "PolarBear (Shenzhen MSU-BIT University)",
+  "lang": "zh",
+  "access": "Needs a browser with JavaScript"
+ }
+]
