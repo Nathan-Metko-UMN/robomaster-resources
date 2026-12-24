@@ -1,0 +1,102 @@
+[
+ {
+  "title": "TITA wheel-legged robot: RL policy deployment from Webots to real hardware",
+  "orig": "tita_rl_sim2sim2real",
+  "url": "https://github.com/DDTRobot/tita_rl_sim2sim2real",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Direct Drive Technology's steps for running a trained policy on its two-wheeled legged robot: ONNX to TensorRT, Webots test, then onboard ROS 2 Humble. The linked ros2_control package holds the state machine, including jump.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "tita_rl_locomotion (ros2_control controllers)",
+    "url": "https://github.com/DDTRobot/tita_rl_locomotion"
+   },
+   {
+    "name": "tita_rl_webots_ros2 (simulation bridge)",
+    "url": "https://github.com/DDTRobot/tita_rl_webots_ros2"
+   },
+   {
+    "name": "Webots 2023b and ROS 2 Docker setup",
+    "url": "https://github.com/DDTRobot/webots2023b_ros2_docker"
+   }
+  ]
+ },
+ {
+  "title": "Isaac Gym RL training for the DIABLO wheel-legged robot",
+  "orig": "Col_DIABLO_Issac_RL",
+  "url": "https://github.com/DDTRobot/Col_DIABLO_Issac_RL",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Python training and playback scripts for a two-wheeled legged robot, based on Wheel-Legged-Gym with changed rewards and the DIABLO model. Needs Isaac Gym Preview 4 and Python 3.8; converges in about 3,000 iterations.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Wheel-Legged-Gym (base project)",
+    "url": "https://github.com/clearlab-sustech/Wheel-Legged-Gym"
+   }
+  ]
+ },
+ {
+  "title": "TITA wheel-legged robot simulation in Gazebo and Webots with ros2_control",
+  "orig": "TITA_ROS2_Control_Sim",
+  "url": "https://github.com/DDTRobot/TITA_ROS2_Control_Sim",
+  "cat": "autonomy/simulation",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Simulation of Direct Drive Technology's TITA for ROS 2 Humble, with Webots R2023b and Gazebo Classic behind one launch file. Starts a joint effort controller by default and includes a template for writing your own controller.",
+  "lang": "en",
+  "license": "Apache-2.0 (README badge only)",
+  "files": [
+   {
+    "name": "TITA robot description",
+    "url": "https://github.com/DDTRobot/TITA_Description"
+   }
+  ]
+ },
+ {
+  "title": "Webots simulation environments for the DIABLO and TITA wheel-legged robots",
+  "orig": "DIABLO基于Webots的基本仿真环境",
+  "url": "https://github.com/DDTRobot/diablo-sim-env",
+  "cat": "autonomy/simulation",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Basic Webots world for DIABLO with install scripts and a Docker image, for Ubuntu 20.04/22.04 or Windows 10. No controller is included, so you write your own. The TITA version adds a sample executable and a point-foot URDF.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "tita-sim-env (TITA version)",
+    "url": "https://github.com/DDTRobot/tita-sim-env"
+   }
+  ]
+ },
+ {
+  "title": "Navigation stack for the DIABLO wheel-legged robot with Livox Mid-360",
+  "orig": "autonomy_stack_diablo_setup",
+  "url": "https://github.com/DDTRobot/autonomy_stack_diablo_setup",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping",
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble stack with SLAM, terrain analysis, collision avoidance, waypoint following, and route and exploration planners. Has launch scripts for Unity simulation and the real robot, plus a hardware and software setup tutorial.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Original repo (jizhang-cmu)",
+    "url": "https://github.com/jizhang-cmu/autonomy_stack_diablo_setup"
+   }
+  ]
+ }
+]

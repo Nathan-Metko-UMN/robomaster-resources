@@ -1,0 +1,184 @@
+[
+ {
+  "title": "Aurora RM2026 sentry auto-aim code in C++20",
+  "orig": "AURORA_AIM",
+  "url": "https://github.com/Aurora-UJS/sentry_aim_26",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Sentry aiming code split into detector, PnP, tracker and serial modules behind abstract interfaces. Built with clang 19, CMake, Ninja and vcpkg; uses YAML/TOML config, spdlog logs and Catch2 tests. The README is mainly a developer guide.",
+  "team": "Aurora (Jiangsu University)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Forestry Wolves RM2026 sentry firmware for a steering-wheel chassis",
+  "orig": "舵轮哨兵-你应该为舵轮的诞生感到喜悦",
+  "url": "https://github.com/BJFU-Forestry-Wolves/AGVSentinel",
+  "cat": "embedded/robot-code",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "code",
+  "desc": "STM32 HAL firmware in C with CubeMX and Keil project files. Notes describe a 16-byte, CRC8-checked UART6 packet for commands from the vision computer. That link replaces the referee system receiver on UART6.",
+  "team": "Forestry Wolves (Beijing Forestry University)",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "PC link protocol notes",
+    "url": "https://github.com/BJFU-Forestry-Wolves/AGVSentinel/blob/HEAD/PC_COMM_README.md"
+   }
+  ]
+ },
+ {
+  "title": "Transistor MPC torque controller for a dual-yaw gimbal with locked roll",
+  "orig": "车载鸟类摄影跟踪云台",
+  "url": "https://github.com/BUAA-Transistor-alg/TorqueControllerForRollGimbal",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "papers/control"
+  ],
+  "kind": "code",
+  "desc": "C++17 MPC running at 200 Hz for big yaw, small yaw and pitch, with a chassis motion filter, offline simulation, Python bindings and tests.",
+  "team": "Transistor (Beihang University)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "MPC controller example and API notes",
+    "url": "https://github.com/BUAA-Transistor-alg/TorqueControllerForRollGimbal/blob/HEAD/examples/mpc_controller/README.md"
+   },
+   {
+    "name": "Bring-up and protection conditions",
+    "url": "https://github.com/BUAA-Transistor-alg/TorqueControllerForRollGimbal/blob/HEAD/ROLL_LOCKED_BRINGUP.md"
+   }
+  ]
+ },
+ {
+  "title": "Climber sentry SLAM and navigation workspace, RM2025 to RM2026",
+  "orig": "感谢FYT战队的开源",
+  "url": "https://github.com/CCZU-Climber/SLAM",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Workspace with localization, navigation, perception, sensor and communication packages, plus mapping and navigation scripts, a sentry URDF and saved 3v3/7v7 maps (PGM, PCD). Credits team FYT's open-source code. Almost no documentation.",
+  "team": "Climber (Changzhou University)",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Source packages",
+    "url": "https://github.com/CCZU-Climber/SLAM/tree/HEAD/src"
+   }
+  ]
+ },
+ {
+  "title": "Combat Robotics sentry navigation workspace and ROS 2 behavior tree",
+  "url": "https://github.com/Combat-Algorithm-Team/sentry_nav_ws",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Workspace linking the team's navigation, robot interface, message and behavior packages, with launch notes and terminal start scripts. The behavior package holds behavior trees, plugins and parameters for sentry decisions. No README.",
+  "team": "Combat Robotics Team",
+  "lang": "other",
+  "license": "Apache-2.0 (behavior package only)",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Behavior tree package",
+    "url": "https://github.com/Combat-Algorithm-Team/combat_sentry_behavior"
+   },
+   {
+    "name": "Navigation package",
+    "url": "https://github.com/Combat-Algorithm-Team/combat_sentry_nav/tree/c25248a7e4192eb60bd246b5bd4de9548c783b65"
+   },
+   {
+    "name": "Robot interface package",
+    "url": "https://github.com/Combat-Algorithm-Team/standard_robot_pp_ros2/tree/67e1927c63847f3a41d57064f4bd34f552ca0281"
+   },
+   {
+    "name": "Message definitions",
+    "url": "https://github.com/Combat-Algorithm-Team/combat_rm_interfaces/tree/415786f8984ddc4e988382d4e8d5140fb73a2fa6"
+   },
+   {
+    "name": "Launch notes",
+    "url": "https://github.com/Combat-Algorithm-Team/sentry_nav_ws/blob/main/launch.md"
+   }
+  ]
+ },
+ {
+  "title": "CU Robotics robot-agnostic firmware for Teensy 4.1",
+  "url": "https://github.com/CU-Robotics/firmware",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Microcontroller firmware from a US team, running on a PJRC Teensy 4.1 and talking to a computer running the team's hive software. Has a Makefile build and upload flow, unit tests, Doxygen docs and written contribution rules.",
+  "team": "CU Robotics (University of Colorado Boulder)",
+  "lang": "en",
+  "license": "MIT",
+  "star": true,
+  "files": [
+   {
+    "name": "Online documentation",
+    "url": "https://cu-robotics.github.io/firmware/"
+   }
+  ]
+ },
+ {
+  "title": "Waggle: CU Robotics live telemetry dashboard",
+  "url": "https://github.com/CU-Robotics/waggle",
+  "cat": "tools/debugging",
+  "kind": "tool",
+  "desc": "Rust/Axum server and React dashboard showing live graphs, images, SVG overlays and robot pose in a browser. Robots POST JSON to /batch; clients stream over WebSocket at up to 100 Hz. Has a data simulator and replay script. Archived in 2026.",
+  "team": "CU Robotics (University of Colorado Boulder)",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "API schema",
+    "url": "https://github.com/CU-Robotics/waggle/blob/HEAD/docs/api.md"
+   }
+  ]
+ },
+ {
+  "title": "DDT wheel-legged robot simulation and RL deployment in ROS 2",
+  "orig": "DDT 机器人 sim2sim/sim2real",
+  "url": "https://github.com/DDTRobot/ddt_ros2_control",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/learning",
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Vendor code, not RoboMaster-specific. 15 ROS 2 Humble packages run ONNX policies through ros2_control in Webots, Gazebo or MuJoCo, then on hardware. Includes URDFs for D1 and the Tita wheel-legged biped, useful for balancing infantry work.",
+  "team": "Direct Drive Technology (company)",
+  "lang": "zh"
+ },
+ {
+  "title": "DDT Lab: RL locomotion training for wheel-legged robots",
+  "url": "https://github.com/DDTRobot/DDT_Lab",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Vendor code, not RoboMaster-specific. Trains the Tita wheel-legged biped and D1 wheeled quadruped with NP3O, a constrained PPO variant, in Isaac Lab 2.3.0 and Isaac Sim 5.1. A separate repo offers Isaac Gym training environments.",
+  "team": "Direct Drive Technology (company)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Isaac Gym version",
+    "url": "https://github.com/DDTRobot/ddt_rl_isaacgym"
+   },
+   {
+    "name": "Robot models and deployment code",
+    "url": "https://github.com/DDTRobot/ddt_ros2_control"
+   }
+  ]
+ }
+]
