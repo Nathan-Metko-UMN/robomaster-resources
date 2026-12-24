@@ -1,19 +1,5 @@
 [
  {
-  "title": "SI_Processor: MATLAB gimbal tuning from system identification (SMC and LQR-ESO)",
-  "orig": "SI_Processor",
-  "url": "https://github.com/GUET-PLDX/SI_Processor",
-  "cat": "embedded/gimbal-shooter-control",
-  "also": [
-   "tools/calculators"
-  ],
-  "kind": "tool",
-  "desc": "Takes identified inertia, damping and friction for a gimbal axis, grid-searches SMC and LQR-ESO gains in a multirate simulation, and prints YAML for the firmware. Has a script and a GUI (R2019b+); needs no toolboxes.",
-  "team": "PLDX (Guilin University of Electronic Technology)",
-  "lang": "zh",
-  "star": true
- },
- {
   "title": "m2006_lib: plain C library for the M2006 motor and C610 ESC",
   "orig": "m2006_lib",
   "url": "https://github.com/GaGiaa/m2006_lib",
@@ -31,7 +17,7 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "code",
-  "desc": "C firmware for a custom STM32F405 ESC that drives DJI M3508 or M2006 motors as friction wheels. Contains a bootloader, USB device code and a CMake build. No README, and no board files in this repo.",
+  "desc": "C firmware for an STM32F405 ESC that runs DJI M3508 or M2006 motors as friction wheels. Has FOC and communication code, a bootloader, USB device support and a CMake build. No README, and no board files in this repo.",
   "lang": "zh"
  },
  {
@@ -41,8 +27,7 @@
   "cat": "embedded/referee-ui",
   "kind": "code",
   "desc": "C source files to add to robot firmware: referee frame processing, protocol definitions, CRC8/CRC16, FIFO, robot interaction manager and client UI drawing. Published September 2024. The README is only a title.",
-  "lang": "zh",
-  "season": 2024
+  "lang": "zh"
  },
  {
   "title": "RoboRTS-Firmware port with a Makefile and VS Code build",
@@ -67,37 +52,37 @@
   "orig": "Campus-Challenge-of-RoboMaster-2022Aut",
   "url": "https://github.com/Fanch945/Campus-Challenge-of-RoboMaster-2022Aut",
   "cat": "embedded/frameworks",
-  "also": [
-   "embedded/tutorials"
-  ],
   "kind": "code",
-  "desc": "Simple FreeRTOS-based framework for a low-cost STM32F103C8T6 board, used for a fall 2022 campus contest. Wraps thread creation, controller input, PWM and ADC. Keil MDK project with a short English usage guide.",
+  "desc": "Simple FreeRTOS-based framework for the Magician STM32F103C8T6 board, in a repo named for a fall 2022 campus contest. Wraps thread creation, controller input, PWM and ADC. Keil MDK project with a short English usage guide.",
   "lang": "en",
   "season": 2023
  },
  {
-  "title": "Jiaoloong small gimbal training project firmware (STM32F407)",
+  "title": "Jiaoloong small gimbal project firmware (STM32F407)",
   "orig": "JiaoloongFinalTask",
   "url": "https://github.com/HiAirman/JiaoloongFinalTask",
   "cat": "embedded/gimbal-shooter-control",
-  "also": [
-   "team-admin/training"
-  ],
   "kind": "code",
-  "desc": "One member's final task: C firmware for a small gimbal on STM32F407. CubeMX and CMake project built in CLion with ST-Link, with user logic kept in Usercode. The setup guide it cites is an unlinked team Feishu document.",
+  "desc": "C firmware for a small gimbal on STM32F407 with FreeRTOS, in a repo named as a final task. CubeMX and CMake project built in CLion with ST-Link; user logic is in Usercode. The setup guide it cites is an unlinked team Feishu document.",
   "team": "Jiaoloong (Shanghai Jiao Tong University)",
   "lang": "both",
   "season": 2026
  },
  {
-  "title": "Nanjing University RoboMaster code, 2017-2018",
+  "title": "Nanjing University robot control firmware and ROS packages, 2017-2018",
   "orig": "NJURMaster",
   "url": "https://github.com/FanmingL/NJURMaster",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "Older team code in C with a separate ROS package folder, last updated in August 2018 after 101 commits. The README does not say which robots or boards it covers.",
+  "desc": "Keil project for basic robot control, plus ROS packages that publish gimbal, IMU, chassis, remote and odometry data and accept chassis speed and gimbal commands. The ROS folder has English setup steps. Last updated August 2018.",
   "team": "Nanjing University",
-  "lang": "zh",
-  "season": 2018
+  "lang": "both",
+  "season": 2018,
+  "files": [
+   {
+    "name": "ROS packages and setup steps",
+    "url": "https://github.com/FanmingL/NJURMaster/tree/master/ROS_Package"
+   }
+  ]
  }
 ]

@@ -1,29 +1,23 @@
 [
  {
-  "title": "RM2026 handheld armor plate light bar firmware (STM32F103C8T6)",
-  "orig": "RM2026 手持装甲板控制固件",
-  "url": "https://github.com/zzz0620/rm2026-handheld-armor-plate",
-  "cat": "mechanical/field-props",
+  "title": "IMU660RA attitude estimation library",
+  "orig": "基于逐飞开源库的 IMU660RA 姿态解算库",
+  "url": "https://github.com/zzz0620/imu660ra-ahrs",
+  "cat": "embedded/state-estimation",
   "also": [
-   "embedded/tools"
+   "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "CubeMX/Keil project that toggles two light bars from one button with 20 ms non-blocking debounce. Includes a flashable HEX, pin table, build scripts and PC-side logic tests. The author has not yet tested it on a real PCB.",
+  "desc": "Reads IMU660RA gyro and accelerometer data, filters it and computes attitude angles. Built on the SeekFree open-source library. The repo page shows no usage notes and no license.",
   "lang": "zh",
-  "license": "MIT (new code, tests and docs; ST HAL/CMSIS keep their own licenses)",
-  "season": 2026,
   "files": [
    {
-    "name": "Prebuilt HEX folder",
-    "url": "https://github.com/zzz0620/rm2026-handheld-armor-plate/tree/main/artifacts"
+    "name": "Gyro code",
+    "url": "https://github.com/zzz0620/imu660ra-ahrs/tree/main/gyro"
    },
    {
-    "name": "Hardware and implementation notes",
-    "url": "https://github.com/zzz0620/rm2026-handheld-armor-plate/blob/main/docs/HARDWARE_AND_IMPLEMENTATION.md"
-   },
-   {
-    "name": "Firmware project",
-    "url": "https://github.com/zzz0620/rm2026-handheld-armor-plate/tree/main/firmware/handheld_armor_plate"
+    "name": "Quaternion code",
+    "url": "https://github.com/zzz0620/imu660ra-ahrs/tree/main/quater"
    }
   ]
  }

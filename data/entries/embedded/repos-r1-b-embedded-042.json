@@ -1,6 +1,6 @@
 [
  {
-  "title": "RoboRTS 2019 STM32 firmware, Team Ausdroid copy",
+  "title": "RoboRTS 2019 STM32 robot firmware, Team Ausdroid version",
   "orig": "RoboRTS-Firmware-2019",
   "url": "https://github.com/Team-Ausdroid-Unimelb/RoboRTS-Firmware-2019",
   "cat": "embedded/robot-code",
@@ -8,7 +8,7 @@
    "autonomy/ai-challenge"
   ],
   "kind": "code",
-  "desc": "Chassis, gimbal and shooter firmware for the RoboMaster type A board (STM32F4, FreeRTOS 9.0.0). Has Keil MDK V5 and CMake builds. English readme covers gimbal calibration, a jumper-cap check and Snail motor noise disturbing the gyro.",
+  "desc": "Chassis, gimbal and shooter firmware for the RoboMaster type A board (STM32F427, FreeRTOS, Keil). A PC can take full control over USB serial. Readme covers ports, calibration and buzzer fault codes. Default branch is gimbal_disable.",
   "team": "Ausdroid (University of Melbourne)",
   "lang": "en"
  },
@@ -27,11 +27,15 @@
    {
     "name": "Docs folder",
     "url": "https://github.com/TedGaoy/ARM-GT/tree/main/Docs"
+   },
+   {
+    "name": "Architecture document (FRAMEWORK.md)",
+    "url": "https://github.com/TedGaoy/ARM-GT/blob/main/Docs/Architecture/FRAMEWORK.md"
    }
   ]
  },
  {
-  "title": "sp_referee: ROS package for referee system data on a mini PC",
+  "title": "sp_referee: ROS 1 package for referee system data on a mini PC",
   "orig": "miniPC裁判系统数据读写",
   "url": "https://github.com/TongjiSuperPower/sp_referee",
   "cat": "embedded/referee-ui",
@@ -39,7 +43,7 @@
    "rules/referee-system"
   ],
   "kind": "code",
-  "desc": "C++ package that reads and writes referee system data from the onboard PC. Defines messages for robot status, power and heat, shooting, position, map, radar marks and commands, and sentry info. Last updated May 2024; no readme.",
+  "desc": "C++ catkin package that reads and writes referee system data over serial on the onboard PC. Messages cover robot status, power and heat, shooting, position, map, radar, remote control and sentry info. Last push May 2024; no readme.",
   "team": "SuperPower (Tongji University)",
   "lang": "zh",
   "season": 2024,

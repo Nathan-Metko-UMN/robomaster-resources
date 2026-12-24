@@ -5,7 +5,7 @@
   "url": "https://github.com/macrobomastercontrolteam/Infantry_3_4Steer",
   "cat": "embedded/chassis-control",
   "kind": "code",
-  "desc": "C firmware for a Type A board that runs PID on four GM6020 steering motors. A Type C board sends target angles on CAN ID 0x112 and switches an ammo-stirring servo on 0x113. Keeps the GM6020s off the main CAN devices.",
+  "desc": "C firmware for a DJI Type A board running PID on four GM6020 steering motors, kept on CAN separate from other devices. A Type C main board sends target angles on CAN ID 0x112 and switches an ammo-stirring servo on 0x113.",
   "team": "MacRM (McMaster University)",
   "lang": "en",
   "season": 2023,
@@ -27,7 +27,7 @@
   "cat": "embedded/robot-code",
   "kind": "code",
   "desc": "C firmware with a Keil MDK project, a CubeMX file named standard_robot.ioc, and separate application, board support and components folders. The README is only a title, so robot type and features are undocumented.",
-  "lang": "other",
+  "lang": "en",
   "files": [
    {
     "name": "Firmware folder (lowerComputer)",
@@ -45,23 +45,32 @@
   "lang": "zh"
  },
  {
-  "title": "Purdue RoboMaster 2023 Autobot Python package",
+  "title": "Purdue 2023 ROS 2 Nav2 bringup package (PRM_Autobot_2023)",
   "orig": "Robomaster",
   "url": "https://github.com/m-ritika/Robomaster",
-  "cat": "teams/north-america",
+  "cat": "autonomy/sentry-navigation",
   "kind": "code",
-  "desc": "Python code in a single folder, PRM_Autobot_2023, described only as a Purdue RoboMaster package. Four commits, all from April 2023, and no usage notes.",
+  "desc": "ROS 2 navigation package based on nav2_bringup, with launch, maps, params, RViz, URDF mesh and Gazebo world folders. Its README is the generic nav2_bringup guide with TurtleBot3 examples, so Purdue's own changes are undocumented.",
   "team": "Purdue RoboMaster (Purdue University)",
   "lang": "en",
-  "season": 2023
+  "also": [
+   "teams/north-america"
+  ],
+  "season": 2023,
+  "files": [
+   {
+    "name": "Package folder (PRM_Autobot_2023)",
+    "url": "https://github.com/m-ritika/Robomaster/tree/main/PRM_Autobot_2023"
+   }
+  ]
  },
  {
-  "title": "Trigger motor CAN code for a hero robot (2019)",
+  "title": "Trigger motor CAN firmware, HERO_CAN project (2019)",
   "orig": "Robomaster-triggermotor",
   "url": "https://github.com/marcozzxx810/Robomaster-triggermotor",
   "cat": "embedded/gimbal-shooter-control",
   "kind": "code",
-  "desc": "C project named for the trigger (feeder) motor, held in one folder called HERO_CAN. Uploaded in January 2019 with no documentation, so expect to read the source to learn the motor and board used.",
+  "desc": "C firmware for a trigger (feeder) motor, with a Keil MDK folder and a CubeMX file, HERO_CAN.ioc. Uploaded January 2019. The README does not name the motor, board or robot; only the folder name suggests a hero.",
   "lang": "en",
   "season": 2019
  }
