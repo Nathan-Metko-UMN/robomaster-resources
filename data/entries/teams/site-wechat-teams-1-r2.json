@@ -138,16 +138,6 @@
   ]
  },
  {
-  "title": "Windmill power rune recognition with flood fill and SVM (OpenCV)",
-  "orig": "内附代码｜今年的大风车能量机关识别就是这么地so easy！",
-  "url": "https://mp.weixin.qq.com/s/3B-iR32GX7jfVyxvNQVRXw",
-  "cat": "vision/energy-rune",
-  "kind": "article",
-  "desc": "Classic C++ and OpenCV 3.3.1 pipeline: subtract blue from red, threshold, flood fill, filter armor boxes by area and aspect ratio, then use an SVM to tell the arrow-lit blade to hit from blades already hit.",
-  "team": "XJTU RoboMaster team (Xi'an Jiaotong University)",
-  "lang": "zh"
- },
- {
   "title": "USTC RoboWalker interview: rebuilding a team from zero",
   "orig": "【追光实践】披荆斩棘的“蜗壳”机器人——中科大 RoboWalker 赛队访谈",
   "url": "https://mp.weixin.qq.com/s/T9Ep0IaJtRa7xZIH7d0Nng",
@@ -157,10 +147,10 @@
    "teams/china-east"
   ],
   "kind": "article",
-  "desc": "The 2024 captain and 2023 project manager explain how 5 to 6 core members restarted the team after it broke up, built three robots in 15 days for a mid-season review, pick recruits, and compare a CAD version tool with Git.",
+  "desc": "The 2024 captain and 2023 project manager describe starting the team in 2020 after its predecessor disbanded in 2019, building three robots in 15 days, a six-axis engineer arm, and their trouble with CAD version control.",
   "team": "RoboWalker (University of Science and Technology of China)",
   "lang": "zh",
-  "access": "Sponsored-style interview by a CAD version control vendor, reposted by the FYT account",
+  "access": "Interview by a CAD version control vendor that partners with RoboMaster; reposted by the FYT account",
   "season": 2024
  },
  {
@@ -193,14 +183,14 @@
  },
  {
   "title": "HKU RoboMaster and Astar joint recruiting guide, 2024-25",
-  "orig": "HKU RoboMaster&Astar 2024-2025赛季联合招新",
+  "orig": "HKU RoboMaster&Astar 25赛季联合招新",
   "url": "https://mp.weixin.qq.com/s/QL8GpEEHWhpQj-vrCMR6xw",
   "cat": "teams/hk-mo-tw",
   "also": [
    "team-admin/recruiting"
   ],
   "kind": "article",
-  "desc": "Shows how HKU splits work between two clubs that compete as HerKules: one for mechanics, hardware and control, one for vision, navigation and radar. Lists duties and entry requirements for each group and the hiring timeline.",
+  "desc": "Shows how HKU splits work between two clubs that compete together as HerKules: one for mechanics, hardware and control, one for vision, navigation and decision making. Lists the duties and entry requirements of each group.",
   "team": "HerKules (University of Hong Kong)",
   "lang": "zh",
   "season": 2025
@@ -217,26 +207,6 @@
   "access": "WeChat may show a verification page"
  },
  {
-  "title": "Mecanum wheel force and speed analysis, with PDF",
-  "orig": "麦克纳姆轮运动特性分析",
-  "url": "https://mp.weixin.qq.com/s/sjb3O91auADKN7iDsut0jA",
-  "cat": "mechanical/chassis",
-  "also": [
-   "embedded/chassis-control"
-  ],
-  "kind": "article",
-  "desc": "Works through one mecanum wheel: roller geometry, ground friction split along and across the roller axis, and how motor speed maps to useful wheel speed. Explains roller wear, vibration and why a suspension helps.",
-  "lang": "zh",
-  "access": "General robotics article, not from a RoboMaster team",
-  "files": [
-   {
-    "name": "PDF version (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1K_jcHpW4wlgNa-CrPl_TWQ",
-    "code": "6a0g"
-   }
-  ]
- },
- {
   "title": "Open-source six-motor brushless wheel-legged car (Seekfree)",
   "orig": "六无刷轮腿车模开源！-逐飞科技",
   "url": "https://mp.weixin.qq.com/s/mDhUXeJRkfJhxnnaZ_0H-g",
@@ -244,20 +214,24 @@
   "also": [
    "embedded/balance-control"
   ],
-  "kind": "article",
-  "desc": "Small wheel-legged robot built for China's Smart Car contest: four leg motors with 19.2:1 planetary gearboxes, two wheel motors, CYT4BB7 controller and three FOC boards. Tested jumps reach 25 to 30 cm. Editable SolidWorks parts.",
+  "kind": "cad",
+  "desc": "Small wheel-legged robot for China's Smart Car contest: four leg motors with 19.2:1 gearing, two wheel motors, CYT4BB7 controller, three dual FOC boards, 25 to 30 cm jumps. Gitee has SolidWorks files and a parts list, no firmware folder.",
   "lang": "zh",
   "license": "GPL-3.0",
   "access": "Smart Car contest project by a parts vendor, not a RoboMaster robot",
   "season": 2026,
   "files": [
    {
-    "name": "Gitee project",
+    "name": "Gitee project (CAD and parts list)",
     "url": "https://gitee.com/seekfree/six_brushless_Wheel_Legged_Chassis"
    },
    {
     "name": "CYT4BB7 library",
     "url": "https://gitee.com/seekfree/CYT4BB7_Library"
+   },
+   {
+    "name": "CYT2BL3 dual FOC driver",
+    "url": "https://gitee.com/seekfree/CYT2BL3_Brushless_Driver_Project"
    }
   ]
  },
@@ -287,8 +261,8 @@
   "orig": "逐飞基于英飞凌CYT2BL3的FOC无刷双驱方案开源啦！",
   "url": "https://mp.weixin.qq.com/s/TE882m-IAyzu8Ibvn7P8ew",
   "cat": "electrical/motor-drivers",
-  "kind": "article",
-  "desc": "Explains FOC from first principles and describes a small board that drives two brushless motors from one CYT2BL3, with low-battery cutoff. Hardware and software are shared as study references on Gitee.",
+  "kind": "hardware",
+  "desc": "Small 12 V board that drives two brushless motors from one CYT2BL3, in FOC or six-step mode, with braking and stall protection. Gitee has C firmware, examples and the schematic; the article explains FOC from first principles.",
   "lang": "zh",
   "license": "GPL-3.0",
   "access": "Smart Car contest project by a parts vendor, not a RoboMaster board",
@@ -301,23 +275,14 @@
    {
     "name": "CYT2BL3 library",
     "url": "https://gitee.com/seekfree/CYT2BL3_Library"
-   }
-  ]
- },
- {
-  "title": "Sensored brushless motor driver on Infineon TC264 (Seekfree)",
-  "orig": "英飞凌BLDC驱动方案开源啦--逐飞科技",
-  "url": "https://mp.weixin.qq.com/s/Yj9qk-grzYMF6nZA5bIi0Q",
-  "cat": "electrical/motor-drivers",
-  "kind": "article",
-  "desc": "Teaching driver for a 12 V, 2860 KV Hall-sensor motor. Covers motor basics and firmware flow, with forward and reverse, closed-loop speed, braking and stall protection. Code and hardware files on Gitee.",
-  "lang": "zh",
-  "license": "GPL-3.0",
-  "access": "Smart Car contest project by a parts vendor, not a RoboMaster board",
-  "files": [
+   },
    {
-    "name": "Gitee project",
+    "name": "Older Hall-sensor driver on TC264 (Gitee)",
     "url": "https://gitee.com/seekfree/TC264_BLDC_Project"
+   },
+   {
+    "name": "Article on the TC264 driver",
+    "url": "https://mp.weixin.qq.com/s/Yj9qk-grzYMF6nZA5bIi0Q"
    }
   ]
  },
@@ -341,33 +306,6 @@
    {
     "name": "Ozone download page",
     "url": "https://www.segger.com/downloads/jlink/#Ozone"
-   }
-  ]
- },
- {
-  "title": "Index of RoboMaster's official WeChat technical articles",
-  "orig": "RoboMaster 公众号干货汇总",
-  "url": "https://bbs.robomaster.com/article/4929",
-  "cat": "community/lists",
-  "also": [
-   "learning/getting-started"
-  ],
-  "kind": "thread",
-  "desc": "Forum list of beginner articles from the official account, sorted into team management, publicity, vision, control, mechanical and system topics, with authors from several university teams. Also links Zhihu articles.",
-  "lang": "zh",
-  "access": "The WeChat links now lead to a moved-account notice, then a verification page",
-  "files": [
-   {
-    "name": "Robot engineer study plan (Zhihu)",
-    "url": "https://zhuanlan.zhihu.com/p/22266788"
-   },
-   {
-    "name": "Kalman filter for gimbal control (Zhihu)",
-    "url": "https://zhuanlan.zhihu.com/p/38745950"
-   },
-   {
-    "name": "From AI Challenge to mobile robots (Zhihu)",
-    "url": "https://zhuanlan.zhihu.com/p/44117460"
    }
   ]
  }
