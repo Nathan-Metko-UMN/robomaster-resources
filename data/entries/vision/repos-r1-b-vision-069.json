@@ -1,25 +1,18 @@
 [
  {
-  "title": "YOLOv11 gimbal tracking with a Daheng industrial camera",
+  "title": "Serial gimbal control for a YOLOv11 tracker with a Daheng camera (partial code)",
   "orig": "小云台自瞄",
   "url": "https://github.com/pageviewqnq/program-2",
   "cat": "vision/auto-aim",
-  "also": [
-   "vision/deployment"
-  ],
   "kind": "code",
-  "desc": "Python tracker for a small gimbal: Bayer decoding, YOLOv11 detection, pixel-to-angle conversion and serial commands to an STM32 gimbal at 115200 bps. README also lists training, Roboflow and gimbal test scripts.",
-  "lang": "zh"
- },
- {
-  "title": "Early armor and target tracking scripts with TensorFlow and OpenCV",
-  "orig": "tracking a target with tensorflow and OpenCV",
-  "url": "https://github.com/pavelkrolevets/Robomaster2018",
-  "cat": "vision/armor-detection",
-  "kind": "code",
-  "desc": "Two Python scripts from January 2018, Armor.py and TF_track.py, for tracking a target with TensorFlow and OpenCV. There is no README, so expect to read the code; mainly of historical interest.",
-  "season": 2018,
-  "lang": "en"
+  "desc": "Python serial driver for an STM32 gimbal (115200 bps), Bayer pattern check and label converter. README documents the YOLOv11 tracking pipeline, but the main tracker, training script and weights are not in the repo.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Gimbal serial driver (gimbal_control.py)",
+    "url": "https://github.com/pageviewqnq/program-2/blob/main/gimbal_control.py"
+   }
+  ]
  },
  {
   "title": "Minimal C++ armor plate detector with OpenCV",
@@ -39,7 +32,7 @@
   "url": "https://github.com/piecesnsn/SRM_RoboMaster_Entropia",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "Supercapacitor power controller from the 2023-24 season. README lists the JLCPCB EDA project (.epro), PCB and schematic PDFs, and Keil 5 control code; a separate PDF covers the four-switch buck-boost power regulation system.",
+  "desc": "Supercapacitor power controller from the 2023-24 season. Includes the JLCPCB EDA project (.epro), schematic and PCB PDFs, and a report on the four-switch buck-boost design. README mentions Keil 5 control code, but it is not in the repo.",
   "team": "SRM (Shanghai University)",
   "season": 2024,
   "lang": "both",
@@ -51,6 +44,18 @@
    {
     "name": "Hardware folder",
     "url": "https://github.com/piecesnsn/SRM_RoboMaster_Entropia/tree/main/23-24season_SRM_SuperCapcitor/Hardware"
+   },
+   {
+    "name": "Schematic (PDF)",
+    "url": "https://github.com/piecesnsn/SRM_RoboMaster_Entropia/blob/main/23-24season_SRM_SuperCapcitor/Hardware/SCAP_SCH.pdf"
+   },
+   {
+    "name": "PCB layout (PDF)",
+    "url": "https://github.com/piecesnsn/SRM_RoboMaster_Entropia/blob/main/23-24season_SRM_SuperCapcitor/Hardware/PCB_Layout.pdf"
+   },
+   {
+    "name": "EDA project (.epro)",
+    "url": "https://github.com/piecesnsn/SRM_RoboMaster_Entropia/blob/main/23-24season_SRM_SuperCapcitor/Hardware/SRM_SuperCapacitor_S23_S24_.epro"
    }
   ]
  },
@@ -68,15 +73,12 @@
   "lang": "zh"
  },
  {
-  "title": "BeiYangPower: firmware for a large power rune, main and secondary boards",
+  "title": "ESP-IDF firmware for a large power rune prop (main and secondary boards)",
   "orig": "大能量机关 / 大能量机关从板",
   "url": "https://github.com/plumery-juicer/BeiYangPower",
   "cat": "mechanical/field-props",
-  "also": [
-   "vision/energy-rune"
-  ],
   "kind": "code",
-  "desc": "C++ firmware for a large power rune, split into one repo for the main board and one for the secondary board. The file layout looks like ESP-IDF. No README, wiring notes or hardware files, so treat it as reference code.",
+  "desc": "C++ ESP-IDF firmware for a large power rune, with one repo per board. The main board code has modules for CAN, motor, WS2812 LEDs, Wi-Fi, HTTP and a state machine. No README, wiring notes or hardware files.",
   "lang": "zh",
   "files": [
    {
@@ -109,7 +111,7 @@
   "url": "https://github.com/prototype956/EX_MiracleVision",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "C++ vision codebase for the 2026 season with separate device, module, config, test and docs folders, plus a reprojection quick-test guide. The README is one line, so start from the docs folder.",
+  "desc": "C++ vision code with modules for armor, power rune (buff), angle solving, prediction, filtering, cameras and Foxglove output. README is one line; the docs folder has four notes on a deadlock fix, Foxglove parameters and gimbal yaw.",
   "team": "Beijing Forestry University (BJFU)",
   "season": 2026,
   "lang": "zh",
@@ -123,6 +125,9 @@
     "name": "Reprojection quick test guide",
     "url": "https://github.com/prototype956/EX_MiracleVision/blob/main/QUICK_TEST_REPROJECTION.md"
    }
+  ],
+  "also": [
+   "vision/energy-rune"
   ]
  }
 ]
