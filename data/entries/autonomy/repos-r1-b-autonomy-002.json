@@ -1,6 +1,6 @@
 [
  {
-  "title": "RMUC 2026 and 2027 field builder for MuJoCo",
+  "title": "RMUC 2026 and 2027 field builder for the MuJoCo simulator",
   "orig": "ling37luo/rmuc-mujoco",
   "url": "https://github.com/ling37luo/rmuc-mujoco",
   "cat": "autonomy/simulation",
@@ -38,7 +38,7 @@
   "src": "gh:ling37luo/rmuc-mujoco"
  },
  {
-  "title": "MC-02 (STM32H723) firmware framework with sentry branches",
+  "title": "Firmware framework for the Damiao MC-02 board (STM32H723), with sentry branches",
   "orig": "la-defense/mc-02_framework",
   "url": "https://github.com/la-defense/mc-02_framework",
   "cat": "embedded/frameworks",
@@ -46,7 +46,7 @@
    "embedded/robot-code"
   ],
   "kind": "code",
-  "desc": "Port of Hunan University's basic_framework to the Damiao MC-02 board, with host tests and study notes. Main has no flashable build; the sentry branches add a three-axis gimbal setup with USB auto-aim. Live firing is not yet accepted.",
+  "desc": "Port of Hunan University's basic_framework to the Damiao MC-02, with PC-side tests and study notes. Main builds no firmware. Sentry branches add a three-axis gimbal with USB auto-aim, and ROS 2 navigation. Live fire and navigation untested.",
   "team": "Restar (Suzhou University of Technology)",
   "season": 2027,
   "lang": "zh",
@@ -88,7 +88,7 @@
    "autonomy/ai-challenge"
   ],
   "kind": "code",
-  "desc": "ROS Noetic workspace for the drone race in DJI's official AirSim simulator. Uses ROG-Map, the SUPER planner and an acados MPC that outputs rotor PWM, plus FAST-LIO and YOLOv8 gauge and button detection. Has a step-by-step startup guide.",
+  "desc": "ROS Noetic stack for DJI's AirSim drone race, from the RMUA 2025 runner-up. ROG-Map and SUPER planning, acados MPC down to rotor PWM, FAST-LIO, and YOLOv8 gauge and button detection. Has a step-by-step startup guide.",
   "team": "Fly me2the Moon (Beijing Institute of Technology)",
   "season": 2026,
   "lang": "zh",
@@ -104,6 +104,14 @@
    {
     "name": "Official starter workspace",
     "url": "https://github.com/RoboMaster/IntelligentUAVChampionshipBase"
+   },
+   {
+    "name": "2025 semi-final branch",
+    "url": "https://github.com/BIT-Fly-me2the-Moon/IntelligentUAVChampionship2025_FLM/tree/semi_final"
+   },
+   {
+    "name": "Official RMUA 2025 results (Chinese)",
+    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1800"
    }
   ],
   "src": "gh:BIT-Fly-me2the-Moon/IntelligentUAVChampionship2025_FLM"
@@ -187,8 +195,8 @@
   "url": "https://github.com/yikangGu/ICRA2019",
   "cat": "autonomy/ai-challenge",
   "kind": "code",
-  "desc": "DJI RoboRTS on ROS Kinetic with short Python demos for navigation, base control, armor detection and shooting, plus beginner ROS notes in Chinese. The English proposal covers parts, control and software. The technical report is a draft.",
-  "team": "Kinetic Robotics (Dongguan University of Technology)",
+  "desc": "DJI RoboRTS on ROS Kinetic with short Python demos for navigation, base control, armor detection and shooting, plus beginner ROS notes in Chinese. A 19-page English proposal covers parts, chassis control, AMCL, A*, TEB and a behavior tree.",
+  "team": "Kinetic Robotics (Dongguan University of Technology and National Chung Cheng University)",
   "season": 2019,
   "lang": "both",
   "files": [
@@ -213,13 +221,17 @@
   "url": "https://github.com/AlrayQiu/RmUniSim",
   "cat": "autonomy/simulation",
   "kind": "code",
-  "desc": "Early (v0.1.0) Unity packages that ray-cast a Mid-360 point cloud, send it to ROS with pose and TF through ROS-TCP-Connector, and draw grid maps. Chassis control is not connected yet. No usage docs, robot model or field.",
+  "desc": "Early (v0.1.0) Unity packages that send a simulated Mid-360 point cloud, pose and TF to ROS through ROS-TCP-Connector. Rays are random, not Livox's scan pattern. Chassis control is not connected. No robot model, field or usage guide.",
   "lang": "zh",
   "license": "GPL-3.0",
   "files": [
    {
     "name": "Mid-360 LiDAR model",
     "url": "https://github.com/AlrayQiu/RmUniSim/blob/main/RmUniSim/Strategies/Lidar/MID_360.cs"
+   },
+   {
+    "name": "Design overview and roadmap (Chinese)",
+    "url": "https://github.com/AlrayQiu/RmUniSim/blob/dev/docs/README.md"
    }
   ],
   "src": "gh:AlrayQiu/RmUniSim"
@@ -241,17 +253,24 @@
    {
     "name": "RMOSS core packages",
     "url": "https://github.com/robomaster-oss/rmoss_core"
+   },
+   {
+    "name": "RMOSS auto-aim and rune packages",
+    "url": "https://github.com/robomaster-oss/rmoss_contrib"
    }
   ],
-  "src": "gh:robomaster-oss/rmoss_interfaces"
+  "src": "gh:robomaster-oss/rmoss_interfaces",
+  "also": [
+   "vision/auto-aim"
+  ]
  },
  {
-  "title": "Rail sentry firmware for STM32F407",
+  "title": "2022 rail-mounted sentry firmware for STM32F407",
   "orig": "DoveOutland/RoboMasterSentry",
   "url": "https://github.com/DoveOutland/RoboMasterSentry",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "Keil project for a rail-mounted sentry. Two M3508 motors patrol the rail, a GM6020 gimbal scans and then follows vision offsets sent over UART, and chassis output drops with the referee power buffer. Timer-driven, no RTOS, no setup docs.",
+  "desc": "Keil project, no RTOS or docs. Two M3508 motors patrol the rail while a GM6020 gimbal scans, then follows vision offsets sent over UART. Chassis output drops with the referee power buffer. Firing in auto mode is commented out.",
   "season": 2022,
   "lang": "zh",
   "files": [
