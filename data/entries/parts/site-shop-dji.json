@@ -111,7 +111,7 @@
    "embedded/drivers"
   ],
   "kind": "manual",
-  "desc": "Late-2025 revision of the 10 A controller for the M2006. Adds motor error codes in byte 7 of the CAN feedback frame and new stall and sensor-loss alerts. Size changes to 48.8 x 22.0 x 8.3 mm and weight to 21 g.",
+  "desc": "Second version of the 10 A controller for the M2006. Adds motor error codes in byte 7 of the CAN feedback frame. Size changes to 48.8 x 22.0 x 8.3 mm and weight to 21 g. Manual covers wiring, CAN and the SET button in English.",
   "lang": "both",
   "files": [
    {
@@ -280,33 +280,6 @@
   ]
  },
  {
-  "title": "Archive of manual, schematic and code for the 2017 RoboMaster main control board",
-  "orig": "RoboMaster 主控开发板（RM 开发板/信仰板/旧版）资料收集",
-  "url": "https://github.com/Cranyozen/RoboMaster-main-control-development-board-documentation-collection",
-  "cat": "electrical/main-boards",
-  "kind": "code",
-  "desc": "Rescued documents for the STM32F427 board that came before the Type A, B and C boards: user manual, schematic PDF and software project zip, plus surviving official links. For teams that still have old stock.",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "User manual (official PDF)",
-    "url": "https://cdn-hz.robomaster.com/tem/RM%E5%BC%80%E5%8F%91%E6%9D%BF-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf"
-   },
-   {
-    "name": "Schematic (official PDF)",
-    "url": "https://cdn-hz.robomaster.com/tem/RM%E5%BC%80%E5%8F%91%E6%9D%BF-%E7%A1%AC%E4%BB%B6%E5%8E%9F%E7%90%86%E5%9B%BE.pdf"
-   },
-   {
-    "name": "Software project (official zip)",
-    "url": "https://cdn-hz.robomaster.com/tem/RM%E5%BC%80%E5%8F%91%E6%9D%BF-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B.zip"
-   },
-   {
-    "name": "Official example code repo",
-    "url": "https://github.com/RoboMaster/DevelopmentBoard-Examples"
-   }
-  ]
- },
- {
   "title": "DT7 and DR16 remote control kit: official page, manual and drivers (discontinued)",
   "orig": "遥控器套装 Remote Controller",
   "url": "https://bbs.robomaster.com/wiki/20204847/814505",
@@ -375,7 +348,7 @@
    "electrical/power"
   ],
   "kind": "manual",
-  "desc": "Module that feeds and meters 24 V for the chassis, gimbal and shooter, cuts power on server command and sends referee data out of its user serial port. 70 x 48 x 22.5 mm, about 120 g. Manual, STEP model and older PM01 model.",
+  "desc": "Module that feeds and meters 24 V for chassis, gimbal and shooter, cuts power on server command and sends referee data over its user serial port. 70 x 48 x 22.5 mm, about 120 g. STEP model, plus a manual whose English part is headed PM01.",
   "lang": "both",
   "files": [
    {
@@ -385,44 +358,6 @@
    {
     "name": "PM02 STEP model (48 MB)",
     "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9ce73a9e5c3c4bcb815cc9ad6f6855f31761018980633/RoboMaster%20电源模块%20PM02%202020%20STEP.STEP"
-   }
-  ]
- },
- {
-  "title": "Referee armor modules AM02 (small) and AM12 (large): official specs, manual and CAD",
-  "orig": "小装甲模块 Small Armor Module",
-  "url": "https://bbs.robomaster.com/wiki/20204847/811816",
-  "cat": "parts/referee-parts",
-  "also": [
-   "rules/referee-system"
-  ],
-  "kind": "manual",
-  "desc": "Small plate is 140 x 125 mm and about 359 g. Large plate is 235 x 127 mm and about 546 g. Both detect hits at up to 20 Hz from 19 N and withstand 490 N. One bilingual manual covers both. Plate and mounting frame STEP files.",
-  "lang": "both",
-  "files": [
-   {
-    "name": "AM02 and AM12 manual (Chinese and English PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/70ff834a1366481086af577476921cf41761019131997/RoboMaster%20装甲模块%20AM02&AM12%202020%20使用说明书.pdf"
-   },
-   {
-    "name": "AM02 small armor STEP model",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/be2a04862db54079b0bdfa100f5a963d1761019143407/RoboMaster%20装甲模块%20AM02%202019.STEP"
-   },
-   {
-    "name": "Large armor module page",
-    "url": "https://bbs.robomaster.com/wiki/20204847/811817"
-   },
-   {
-    "name": "AM12 large armor STEP model",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/66d700a688cf4e769b1d35678d63c0481761019186033/RoboMaster%20装甲模块%20AM12%202019.STEP"
-   },
-   {
-    "name": "Armor frame page",
-    "url": "https://bbs.robomaster.com/wiki/20204847/811821"
-   },
-   {
-    "name": "Armor frame Type A STEP model",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3cba0787759f43799e65f1aad6f2612f1758941699123/RoboMaster%20装甲支撑架A型%202019.STEP"
    }
   ]
  },
@@ -658,7 +593,7 @@
    "rules/referee-system"
   ],
   "kind": "tool",
-  "desc": "Official referee server and player client for running league matches at home. Separate builds for 3v3, infantry 1v1 and the engineer challenge. Referee, player and network setup manuals plus tutorials, all in Chinese.",
+  "desc": "Official referee server and player client for running practice league matches. Separate builds for 3v3, infantry 1v1 and the engineer challenge. Referee, player and network setup manuals plus tutorials, all in Chinese.",
   "lang": "zh",
   "season": 2026,
   "files": [
@@ -686,49 +621,13 @@
   "url": "https://bbs.robomaster.com/wiki/20204847/814757",
   "cat": "tools/referee-sim",
   "kind": "tool",
-  "desc": "Last season's official match software, kept for teams with 2025 firmware. The RMUC page has server 11.0.0.210, client 11.0.1.128, player and referee manuals from July 2025 and a network guide. RMUL 2025 has its own page.",
+  "desc": "Official 2025 match software, kept for teams with 2025 firmware. The RMUC page has server 11.0.0.210, client 11.0.1.128, player and referee manuals from July 2025 and a network guide. RMUL 2025 has its own page.",
   "lang": "zh",
   "season": 2025,
   "files": [
    {
     "name": "RMUL 2025 match software page",
     "url": "https://bbs.robomaster.com/wiki/20204847/814759"
-   }
-  ]
- },
- {
-  "title": "RoboMaster 2027 buying guide: education discounts, channels and price limits",
-  "orig": "RoboMaster 2027 机甲大师高校系列赛物资购买说明",
-  "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1930",
-  "cat": "parts/suppliers",
-  "also": [
-   "team-admin/finance"
-  ],
-  "kind": "article",
-  "desc": "Who gets the parts discount and how to order through Taobao or email. Discounts run 2 Nov 2026 to 23 Sep 2027. Taobao ships to mainland China only. Livox Mid-360S is 2200 RMB instead of 3599. Also sells the rune sensor kit.",
-  "lang": "zh",
-  "star": true,
-  "season": 2027,
-  "files": [
-   {
-    "name": "Purchase and support page (bilingual)",
-    "url": "https://bbs.robomaster.com/wiki/20204847/811056"
-   },
-   {
-    "name": "Accessory list and discount quotas",
-    "url": "https://doc.weixin.qq.com/sheet/e3_ATQAjQZEAP8CNmKzC0QP8TviiImP3?scode=AC0A8gfyABEfjtNXogATQAjQZEAP8&tab=000002"
-   },
-   {
-    "name": "After-sales policy",
-    "url": "https://doc.weixin.qq.com/sheet/e3_ATQAjQZEAP8CNmKzC0QP8TviiImP3?scode=AC0A8gfyABE0rtiEOuATQAjQZEAP8&tab=000006"
-   },
-   {
-    "name": "Email order form",
-    "url": "https://doc.weixin.qq.com/sheet/e3_ATQAjQZEAP8CNmKzC0QP8TviiImP3?scode=AC0A8gfyABEgCFVLMWATQAjQZEAP8&tab=000004"
-   },
-   {
-    "name": "DJI sponsorship benefits notice, 2027",
-    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1931"
    }
   ]
  },
@@ -741,7 +640,7 @@
    "team-admin/finance"
   ],
   "kind": "article",
-  "desc": "English version of last season's parts rules, useful for understanding the 2027 Chinese notice. Explains discount eligibility, Taobao and email orders, and why retail referee modules are banned from official matches.",
+  "desc": "English version of the 2026 parts rules, useful for understanding the 2027 Chinese notice. Explains discount eligibility and Taobao and email orders, and states that retail referee modules cannot be used in official matches.",
   "lang": "en",
   "access": "2026 prices and dates; check the 2027 notice before ordering",
   "season": 2026,
@@ -749,47 +648,6 @@
    {
     "name": "Official contact channels (English)",
     "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1209"
-   }
-  ]
- },
- {
-  "title": "17 mm fluorescent and 42 mm standard projectiles: official product pages",
-  "orig": "17mm 荧光弹丸 Fluorescent Projectile",
-  "url": "https://bbs.robomaster.com/wiki/20204847/811052",
-  "cat": "parts/projectiles",
-  "kind": "product",
-  "desc": "Specs of the 17 mm match ball: 16.8 mm ± 0.2, 3.2 g ± 0.1, TPU, 90 HA, 500 per bag, glows yellow-green after UV charging. The 42 mm ball is linked: solid, dimpled like a golf ball, 30 per bag.",
-  "lang": "both",
-  "files": [
-   {
-    "name": "42 mm standard projectile page",
-    "url": "https://bbs.robomaster.com/wiki/20204847/814485"
-   },
-   {
-    "name": "Older 17 mm standard projectile page (discontinued)",
-    "url": "https://bbs.robomaster.com/wiki/20204847/811055"
-   }
-  ]
- },
- {
-  "title": "17 mm projectile UV charger: official English manual and CAD",
-  "orig": "17mm 荧光弹丸充能装置 Fluorescent Projectile Engergy Charger",
-  "url": "https://bbs.robomaster.com/wiki/20204847/810121",
-  "cat": "parts/projectiles",
-  "also": [
-   "mechanical/shooter"
-  ],
-  "kind": "manual",
-  "desc": "Barrel add-on that makes fluorescent balls glow in flight. LED driver takes 9 to 28 V and gives a constant 300 mA to two 1 W lamps at 390-410 nm. 18 g. English and Chinese manuals plus STEP models of lamp board and driver.",
-  "lang": "both",
-  "files": [
-   {
-    "name": "Charger user manual (English PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7e35c66dc9a3466e8e2fff2d09352ecd1760846877135/RoboMaster%2017mm%20Fluorescent%20Projectile%20Charger%20User%20Manual.pdf"
-   },
-   {
-    "name": "UV light panel STEP model",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/efe0f4bd46da41508e0cc062878f96171760846912822/UV_Light_Panel.STEP"
    }
   ]
  },
@@ -821,36 +679,6 @@
   ]
  },
  {
-  "title": "RoboMaster 152.5 mm mecanum wheel and rollers: official manual and CAD",
-  "orig": "麦克纳姆轮 Mecanum Wheel",
-  "url": "https://bbs.robomaster.com/wiki/20204847/811037",
-  "cat": "parts/wheels-mechanical",
-  "also": [
-   "mechanical/chassis"
-  ],
-  "kind": "manual",
-  "desc": "Left and right STP models and Chinese manual for the nickel-plated steel wheel: 152.5 mm diameter, 45 mm wide, 590 g, 16 rollers, six 5.2 mm hub holes. The wheel is discontinued, but replacement rollers are still listed for sale.",
-  "lang": "both",
-  "files": [
-   {
-    "name": "Mecanum wheel manual (PDF)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/402d9a55810549f0917e76fd147f0dcf1760863230479/RoboMaster%20麦克纳姆轮%20使用说明.pdf"
-   },
-   {
-    "name": "Right-threaded wheel STP model",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7207c553ebc64b47bfe187eb393707e41760863315422/right-threaded_mecanum_wheel.stp"
-   },
-   {
-    "name": "Left-threaded wheel STP model",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/80a32b6e514546d48cd2784f45c245c01760863329289/left-threaded_mecanum_wheel.stp"
-   },
-   {
-    "name": "Replacement rollers page (16 pieces)",
-    "url": "https://bbs.robomaster.com/wiki/20204847/811036"
-   }
-  ]
- },
- {
   "title": "Red Laser Sight RL35: official English manual and CAD (discontinued)",
   "orig": "红点激光器 Red Laser Sight",
   "url": "https://bbs.robomaster.com/wiki/20204847/811035",
@@ -859,7 +687,7 @@
    "parts/referee-parts"
   ],
   "kind": "manual",
-  "desc": "Aiming laser that bolts to 16 x 30 mm holes such as those on the speed monitor. 650 nm, up to 35 mW, 5 V, pitch adjusts by 4.5 degrees each way. Class IIIB, so eye protection rules apply. English guide and STEP model.",
+  "desc": "Aiming laser that bolts to 16 x 30 mm holes such as those on the speed monitor. 650 nm, up to 35 mW, 5 V, pitch adjusts by 4.5 degrees each way. Laser class IIIB, so treat it as an eye hazard. English guide and STEP model.",
   "lang": "both",
   "files": [
    {
@@ -1080,6 +908,10 @@
     "url": "https://dl.djicdn.com/downloads/ROBOMASTER_EP/20220429UM/RoboMaster_EP_User_Manual_v1.2_EN_1.pdf"
    },
    {
+    "name": "EP programming guide v1.0 (PDF)",
+    "url": "https://dl.djicdn.com/downloads/ROBOMASTER_EP/20200515/RoboMaster%20EP%20Programming%20Guide%20V1.0.pdf"
+   },
+   {
     "name": "EP Core user manual (English PDF)",
     "url": "https://dl.djicdn.com/downloads/ROBOMASTER_EP_CORE/20220505UM/RoboMaster_EP_Core_User_Manual_EN_1.pdf"
    },
@@ -1101,90 +933,13 @@
   "title": "Matrice 100 downloads: English battery safety guide and user manual",
   "url": "https://www.dji.com/downloads/products/matrice100",
   "cat": "parts/batteries",
-  "also": [
-   "mechanical/drone"
-  ],
   "kind": "manual",
-  "desc": "DJI page with the flight battery safety guide, user manual 1.6 and firmware for the Matrice 100 drone. The RoboMaster 2019 AI Robot page ships the same battery safety guide for its TB47D pack.",
+  "desc": "DJI page with the battery safety guide, user manual 1.6 and firmware for the Matrice 100 drone. The RoboMaster AI Robot 2019 page attaches the Chinese Matrice 100 battery guide and lists the TB47D battery.",
   "lang": "en",
   "files": [
    {
     "name": "Flight battery safety guidelines (English PDF)",
     "url": "https://download.dji-innovations.com/downloads/dev/Matrice/en/M100_Intelligent_Flight_Battery_Safety_Guidelines_en_v1.0_201509.pdf"
-   }
-  ]
- },
- {
-  "title": "SolidWorks library of official motors, referee modules and accessories with manuals",
-  "orig": "【RM2025 裁判系统、电机电调、其他官方元器件、Solidworks插件及说明书汇总集合】仲恺农业工程学院-奇点战队",
-  "url": "https://bbs.robomaster.com/article/772526",
-  "cat": "mechanical/cad-parts",
-  "also": [
-   "parts/referee-parts",
-   "parts/motors"
-  ],
-  "kind": "cad",
-  "desc": "Official STEP files rebuilt as SolidWorks 2024/2025 parts with color and measured weight. Covers the 2025 referee system with keep-out zones for collision checks, old and new motors, flight controllers, battery racks and manuals.",
-  "team": "QiDian (Zhongkai University of Agriculture and Engineering)",
-  "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
-  "star": true,
-  "season": 2025,
-  "files": [
-   {
-    "name": "Main parts collection (zip)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d293d5603a334844a26008b1f54d38d01755306543311/2025%20Robomaster%20官方元器件奇点集合版（奇点小菜鸡整合）.zip"
-   },
-   {
-    "name": "Other accessories and manuals (zip)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7e601953c4ea4723913707d0c5b73fd81755408693538/其他官方配件及说明书（充能、主控板、分电板、飞控、电池、电池架等）.zip"
-   },
-   {
-    "name": "Referee system with interference zones (zip)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/86085d32c9574ce6a48a56b20c19b3451758591050146/2025%20RoboMaster%20裁判系统含干涉检测模型.zip"
-   },
-   {
-    "name": "Baidu Pan copy",
-    "url": "https://pan.baidu.com/s/1j9FE2XFQG-etVMUAxwO5QQ?pwd=QDlx",
-    "code": "QDlx"
-   }
-  ]
- },
- {
-  "title": "Which USB adapter to use for RoboMaster and DJI speed controllers",
-  "orig": "关于RM系列电调与Takyon电调升级器的情况说明",
-  "url": "https://bbs.robomaster.com/article/380085",
-  "cat": "embedded/tools",
-  "also": [
-   "parts/escs-boards"
-  ],
-  "kind": "article",
-  "desc": "The Takyon updater named in the manuals is only a USB-to-serial adapter. FT232 and CP2102 boards usually connect, while CH340 often fails. Also explains the RS485 updater for E-series drone motors and the Snail programmer.",
-  "lang": "zh",
-  "season": 2025,
-  "files": [
-   {
-    "name": "Official workaround for E2000 motors (forum)",
-    "url": "https://bbs.robomaster.com/article/43567"
-   }
-  ]
- },
- {
-  "title": "Checklist for testing a new referee system kit on arrival",
-  "orig": "裁判系统开箱验收Tips",
-  "url": "https://bbs.robomaster.com/article/1634108",
-  "cat": "rules/referee-system",
-  "also": [
-   "parts/referee-parts"
-  ],
-  "kind": "article",
-  "desc": "What to prepare for the filmed unboxing check: software, server and router, multimeter, electronic load, serial reader and labels. Can take over 3 hours. Notes that the video transmitter has two versions updated by two different tools.",
-  "lang": "zh",
-  "season": 2026,
-  "files": [
-   {
-    "name": "No-picture checks for VT03/VT13 (forum)",
-    "url": "https://bbs.robomaster.com/article/1634107"
    }
   ]
  }
