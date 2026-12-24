@@ -1,0 +1,208 @@
+[
+ {
+  "title": "NUS power rune auto-aim in Python with full English design write-up",
+  "orig": "PowerRune25",
+  "url": "https://github.com/nusrobomaster/PowerRune25",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "YOLO11-nano plus classic CV finds the plates, then Kalman tracking, IPPE PnP, IMU world frame, online sine speed fit, drop correction and fire timing. Includes training code and a datasets folder.",
+  "team": "NUS RoboMaster (National University of Singapore)",
+  "lang": "en",
+  "star": true,
+  "files": [
+   {
+    "name": "Datasets folder",
+    "url": "https://github.com/nusrobomaster/PowerRune25/tree/main/Datasets"
+   },
+   {
+    "name": "Trainer folder",
+    "url": "https://github.com/nusrobomaster/PowerRune25/tree/main/trainer"
+   },
+   {
+    "name": "Main pipeline code",
+    "url": "https://github.com/nusrobomaster/PowerRune25/tree/main/main"
+   }
+  ]
+ },
+ {
+  "title": "RM_BUFF_V2: ROS 2 power rune tracker sharing one serial link with armor auto-aim",
+  "orig": "RoboMaster 能量机关视觉 (RM_BUFF_V2)",
+  "url": "https://github.com/thekfjie/RM_BUFF_V2",
+  "cat": "vision/energy-rune",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "C++17, ROS 2 Humble, ONNX Runtime. Detects and predicts small and big runes; a serial bridge switches between armor and rune targets live. Includes model, tests and firmware patch.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Ubuntu 22.04 / Humble deployment guide",
+    "url": "https://github.com/thekfjie/RM_BUFF_V2/blob/main/docs/DEPLOYMENT_UBUNTU22_HUMBLE.md"
+   },
+   {
+    "name": "Vision messages and coordinates",
+    "url": "https://github.com/thekfjie/RM_BUFF_V2/blob/main/docs/VISUAL_INTERFACE.md"
+   },
+   {
+    "name": "Infantry serial protocol",
+    "url": "https://github.com/thekfjie/RM_BUFF_V2/blob/main/docs/BUFF_INFANTRY_SERIAL.md"
+   },
+   {
+    "name": "Infantry firmware patch",
+    "url": "https://github.com/thekfjie/RM_BUFF_V2/blob/main/integration/infantry/0001-Add-guarded-BUFF-aim-command-to-infantry-controller.patch"
+   },
+   {
+    "name": "Matching infantry firmware",
+    "url": "https://github.com/An-OrangeMan/2026-RoboMaster-Infantry"
+   }
+  ]
+ },
+ {
+  "title": "RM2025 power rune keypoint training with YOLOv8-pose and transfer learning",
+  "orig": "rm2025_buff",
+  "url": "https://github.com/shengxiamo/rm2025-buff",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Pretrains YOLOv8n-pose on the 2023 GMaster rune dataset, then fine-tunes on images relabeled with 5 keypoints for the 2025 rune. Scripts cover dataset conversion, image and video checks, ONNX and OpenVINO export, and quantization.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2025,
+  "files": [
+   {
+    "name": "GMaster 2023 keypoint dataset repo",
+    "url": "https://github.com/zRzRzRzRzRzRzR/YOLO-of-RoboMaster-Keypoints-Detection-2023"
+   }
+  ]
+ },
+ {
+  "title": "rm_vision armor number classifier training scripts",
+  "orig": "rm_classifier_training",
+  "url": "https://github.com/rm-vision-archive/rm_classifier_training",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Python scripts to train the MLP that reads armor plate patterns in rm_vision. Shows how to record number images in a ROS 2 bag, extract them, sort them into 9 classes and use CIFAR-100 as negatives. No dataset is listed.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Training script",
+    "url": "https://github.com/rm-vision-archive/rm_classifier_training/blob/main/mlp_training.py"
+   },
+   {
+    "name": "CIFAR-100 download page",
+    "url": "https://www.cs.toronto.edu/~kriz/cifar.html"
+   }
+  ]
+ },
+ {
+  "title": "rm_vision auto-aim bundle with trajectory solver and Docker files",
+  "orig": "rm_auto_aim_new",
+  "url": "https://github.com/pym96/rm_auto_aim_new",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "One-repo copy of the C++ ROS 2 rm_vision stack: auto-aim, gimbal description, serial driver and bringup, plus a SolveTrajectory folder, Dockerfile and compose file. README is the upstream one, with Docker and build steps still marked TBD.",
+  "lang": "zh",
+  "license": "MIT (README badge; no license file listed)",
+  "season": 2024
+ },
+ {
+  "title": "Phoenix Robots armor detector for ROS 1: OpenCV and YOLOv5 versions",
+  "orig": "ArmorDetectorROS",
+  "url": "https://github.com/rikupo/ArmorDetectorROS",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "Python nodes for armor detection, industrial camera input, video playback and serial output to a Type A board. The OpenCV version ran at 30 FPS on an Intel NUC; YOLOv5 trained on DJI ROCO handled overexposed video but only at about 10 FPS.",
+  "team": "Phoenix Robots (Japan)",
+  "lang": "other",
+  "season": 2021,
+  "files": [
+   {
+    "name": "DJI ROCO dataset (zip)",
+    "url": "https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/resources/DJI%20ROCO.zip"
+   }
+  ]
+ },
+ {
+  "title": "Python armor detection and tracking for HuaTeng Vision industrial cameras",
+  "orig": "RoboMaster 视觉识别系统 (dragon_vsion)",
+  "url": "https://github.com/sweetorange5/dragon_vsion",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "Threaded OpenCV pipeline: mvsdk camera capture, light bar matching for red and blue plates, template matching for numbers, and tracking with Mahalanobis distance and IOU. One folder holds a commented version.",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "HuaTeng camera driver downloads",
+    "url": "https://www.huatengvision.com/download/1/"
+   }
+  ]
+ },
+ {
+  "title": "Beginner OpenCV exercises for a vision group, up to armor plate detection",
+  "orig": "OpenCV图像识别测试项目",
+  "url": "https://github.com/numiyo/OpenCV_Test",
+  "cat": "vision/tutorials",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Worked solutions to a vision group entry test in Python: preprocessing, HSV red/blue segmentation, shape and printed digit recognition without OCR, armor plate location, and a trackbar tuning tool.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026
+ },
+ {
+  "title": "NPU RoboCourse ROS packages for the RoboMaster TT drone",
+  "orig": "npurobocourse_sources",
+  "url": "https://github.com/npu-ius-lab/npurobocourse_sources",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Course workspace for ROS Noetic and Melodic with a TT (Tello Talent) driver, teleop, AprilTag detection, tracker and robot description. The driver publishes camera, IMU and mission pad pose topics.",
+  "team": "Northwestern Polytechnical University",
+  "lang": "en",
+  "access": "Driver supports authorized TT drones only",
+  "files": [
+   {
+    "name": "Original RMTT ROS driver",
+    "url": "https://github.com/tianbot/rmtt_ros"
+   },
+   {
+    "name": "NPU-RoboCourse repo",
+    "url": "https://github.com/cavayangtao/npurobocourse"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster TT drone scripts: Tello SDK flight, camera and live YOLO",
+  "orig": "iaf",
+  "url": "https://github.com/srinjoychakravarty/iaf",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Small Python scripts using djitellopy and YOLOv8n for connection checks, controlled hover, autonomous moves, photos and live object detection. The log records which Python versions worked and the drone's Wi-Fi and charging behavior.",
+  "lang": "en",
+  "season": 2026
+ }
+]
