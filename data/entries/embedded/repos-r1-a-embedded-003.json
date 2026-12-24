@@ -1,0 +1,148 @@
+[
+ {
+  "title": "Four-wheel swerve chassis control layer for STM32F407",
+  "orig": "【RM 2026 舵轮底盘控制开源】山东理工大学齐奇战队",
+  "url": "https://github.com/LYHrmer/Rudder-Swerve-Control",
+  "cat": "embedded/chassis-control",
+  "kind": "code",
+  "desc": "Control layer from the team's real swerve robots: kinematics, shortest-path steering, cos^3 wheel-speed scaling, porting notes. Not a full build: add HAL, RTOS and referee code. Power limiters count only 2 of the 4 modules; fix that first.",
+  "team": "Qiqi (Shandong University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Forum post with robot photos",
+    "url": "https://bbs.robomaster.com/article/1942063"
+   },
+   {
+    "name": "Control algorithm notes",
+    "url": "https://github.com/LYHrmer/Rudder-Swerve-Control/blob/main/docs/control-algorithm.md"
+   },
+   {
+    "name": "Porting and calibration guide",
+    "url": "https://github.com/LYHrmer/Rudder-Swerve-Control/blob/main/docs/porting.md"
+   },
+   {
+    "name": "Test checklist",
+    "url": "https://github.com/LYHrmer/Rudder-Swerve-Control/blob/main/docs/testing.md"
+   },
+   {
+    "name": "Swerve kinematics video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV13p4y177HZ/"
+   },
+   {
+    "name": "Cosine scaling video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV11utSzqE4z/"
+   }
+  ],
+  "src": "github:LYHrmer/Rudder-Swerve-Control"
+ },
+ {
+  "title": "2024 mecanum infantry firmware with a documented chassis power limiter",
+  "orig": "山海Mas 2024赛季RMUC步兵电控代码开源",
+  "url": "https://github.com/zpclyn/Mas2024_Infantry_Control",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Keil projects for the gimbal and chassis C boards, bare-metal on ST's standard library, used at RMUL and RMUC 2024. README explains the power limiter (buffer energy, speed scaling, current caps) and known bugs. Auto-aim is only a stub.",
+  "team": "Shanhai Mas (Hebei University of Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "No commercial use (stated in README)",
+  "files": [
+   {
+    "name": "Gimbal firmware (zip)",
+    "url": "https://github.com/zpclyn/Mas2024_Infantry_Control/blob/main/%E5%BC%80%E6%BA%90%E4%BB%A3%E7%A0%81/V1.0/%E4%BA%91%E5%8F%B0.zip"
+   },
+   {
+    "name": "Chassis firmware (zip)",
+    "url": "https://github.com/zpclyn/Mas2024_Infantry_Control/blob/main/%E5%BC%80%E6%BA%90%E4%BB%A3%E7%A0%81/V1.0/%E5%BA%95%E7%9B%98.zip"
+   },
+   {
+    "name": "Wiring diagram",
+    "url": "https://github.com/zpclyn/Mas2024_Infantry_Control/blob/main/IMAGE/%E6%8E%A5%E7%BA%BF%E5%9B%BE.png"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/83867"
+   },
+   {
+    "name": "Same author's later power-control write-up (2026)",
+    "url": "https://bbs.robomaster.com/article/1969319"
+   }
+  ],
+  "src": "github:zpclyn/Mas2024_Infantry_Control"
+ },
+ {
+  "title": "Illini RoboMaster 2018 robot firmware for DJI's Type A board",
+  "orig": "iRM_Embedded_2018",
+  "url": "https://github.com/illini-robomaster/iRM_Embedded_2018",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "C and FreeRTOS firmware for the STM32F427 Type A board, M3508 wheels and 6623 gimbal motors. Make targets build three infantry, an engineer and a hero (hero shooter task is off). Guides cover building, flashing and gdb. Last updated 2019.",
+  "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
+  "season": 2018,
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Driver and control library (git submodule)",
+    "url": "https://github.com/illini-robomaster/iRM_Embedded_Libraries"
+   },
+   {
+    "name": "Build guide",
+    "url": "https://github.com/illini-robomaster/iRM_Embedded_2018/blob/master/tutorials/COMPILE.md"
+   },
+   {
+    "name": "CubeMX pinout report (PDF)",
+    "url": "https://github.com/illini-robomaster/iRM_Embedded_2018/blob/master/iRM_Embedded_2018.pdf"
+   },
+   {
+    "name": "The team's current firmware",
+    "url": "https://github.com/illini-robomaster/iRM_Embedded_2026"
+   }
+  ],
+  "src": "github:illini-robomaster/iRM_Embedded_2018"
+ },
+ {
+  "title": "Teensy 4.0 library for the C610 ESC and M2006 motor",
+  "orig": "DJIC610Controller",
+  "url": "https://github.com/stanfordroboticsclub/DJIC610Controller",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Arduino C++ library from Stanford Student Robotics. Sends current commands to up to eight C610s on one CAN bus, reads position, speed and current, and estimates torque and power with M2006 constants. The README example is marked untested.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "C610 dynamometer firmware built on it",
+    "url": "https://github.com/stanfordroboticsclub/dji-c610-dyno"
+   }
+  ],
+  "src": "github:stanfordroboticsclub/DJIC610Controller"
+ },
+ {
+  "title": "CubeMX demo: CAN speed control of M2006 and M3508 motors on the Type C board",
+  "orig": "STM32-CAN-M3508-M2006-GM6020",
+  "url": "https://github.com/PieceZhang/STM32-CAN-M3508-M2006-GM6020",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Small Keil project for the STM32F407 Type C board, ported from DJI's example to F4 HAL 1.25. Runs PID speed loops on four motors over CAN1. README lists the GM6020 too, but that motor needs code changes: only CAN IDs 0x200-0x204 are used.",
+  "lang": "zh",
+  "license": "MIT",
+  "src": "github:PieceZhang/STM32-CAN-M3508-M2006-GM6020"
+ },
+ {
+  "title": "Logos of 109 Chinese universities with RoboMaster teams",
+  "orig": "大学校徽",
+  "url": "https://github.com/RoboMaster/university_logos",
+  "cat": "team-admin/media",
+  "kind": "dataset",
+  "desc": "School crests from RoboMaster's own GitHub account, collected to introduce teams at matches. Mostly 800 x 800 PNGs in folders named in English, plus SVGs for 65 schools. Each logo belongs to its university. Last updated in 2022.",
+  "lang": "both",
+  "src": "github:RoboMaster/university_logos"
+ }
+]
