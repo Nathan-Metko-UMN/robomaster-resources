@@ -1,0 +1,408 @@
+[
+ {
+  "title": "How to hit the 2019 power rune: camera choice, motion prediction and ballistics",
+  "orig": "「2019」「RM圆桌」第八期 如何击打大风车",
+  "url": "https://bbs.robomaster.com/wiki/697214/5640",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Engineering walk-through for the 2019 rune at 8 m: chassis-mounted camera, lens focal length math, rotation prediction and a pitch offset lookup table. Skips detection code. Includes reader Q&A.",
+  "lang": "zh",
+  "star": true,
+  "season": 2019,
+  "files": [
+   {
+    "name": "Zhihu copy of the article",
+    "url": "https://zhuanlan.zhihu.com/p/59684549"
+   }
+  ]
+ },
+ {
+  "title": "Ballistic models for RoboMaster aiming, from parabola to full air drag",
+  "orig": "RoboMaster弹道解算模型详解：从抛物线到空气阻力",
+  "url": "https://zhuanlan.zhihu.com/p/1970271417149920247",
+  "cat": "vision/prediction-ballistics",
+  "kind": "article",
+  "desc": "Compares four projectile models: plain parabola, horizontal-only drag for angles under about 10 degrees, two-axis drag, and RK4 integration. Derives the formulas and gives C code plus an iterative pitch solver.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "star": true
+ },
+ {
+  "title": "Control lead's notes on auto-aim filtering and rune parameter estimation",
+  "orig": "RoboMaster电控组工作总结与基本思路",
+  "url": "https://zhuanlan.zhihu.com/p/569160065",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "article",
+  "desc": "Covers moving PnP results into an inertial frame, Kalman filtering with asynchronous measurements, and lead time. Explains replacing an EKF with gradient descent to fit the rune's sine speed, and fixing divergence on the real robot.",
+  "team": "Chuangmeng Zhiyi (Harbin Engineering University)",
+  "lang": "zh",
+  "access": "login may be needed",
+  "star": true,
+  "season": 2022
+ },
+ {
+  "title": "Fitting the large power rune's sine speed with least squares in Python",
+  "orig": "Python利用最小二乘法拟合正弦函数",
+  "url": "https://zhuanlan.zhihu.com/p/684952860",
+  "cat": "vision/energy-rune",
+  "kind": "article",
+  "desc": "Estimates angular frequency first, then solves amplitude, phase and offset as a linear least squares problem. Includes NumPy code with a test case and extends the fit to the integrated rotation angle with five coefficients.",
+  "team": "EDR (Huaqiao University)",
+  "lang": "zh",
+  "access": "login may be needed"
+ },
+ {
+  "title": "Vision computer buying guide for infantry, hero and sentry robots (2021)",
+  "orig": "RoboMaster 视觉组技术文档——步兵/英雄/哨兵硬件方案选购指南",
+  "url": "https://zhuanlan.zhihu.com/p/416185758",
+  "cat": "parts/compute",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Argues that classical vision needs high CPU clock speed and memory bandwidth, not more cores. Compares 11th-gen NUC, Jetson Xavier, RK3399 Pro, A311D and Atlas 200, with per-frame latency figures. Models are dated.",
+  "lang": "zh",
+  "access": "login may be needed"
+ },
+ {
+  "title": "Armor plate position solving with PnP, from a season review",
+  "orig": "RM视觉赛季总结-第二部分-装甲板坐标解算",
+  "url": "https://zhuanlan.zhihu.com/p/419868049",
+  "cat": "vision/armor-detection",
+  "kind": "article",
+  "desc": "Uses the plate's fixed size to set up an armor coordinate frame, then recovers the translation vector with OpenCV solvePnP in iterative mode. Lists the needed inputs: camera intrinsics, 2D image points and 3D plate points.",
+  "lang": "zh",
+  "access": "login may be needed"
+ },
+ {
+  "title": "Light bar detection and matching for armor plates, with OpenCV C++ code",
+  "orig": "rm装甲板识别匹配算法（详细+有源码）",
+  "url": "https://zhuanlan.zhihu.com/p/560814011",
+  "cat": "vision/armor-detection",
+  "kind": "article",
+  "desc": "Fits light bars with fitEllipse, filters them by area and aspect ratio, then pairs them by angle difference, length ratio and centre distance. Code snippets include starting thresholds, with angle limits of 10 to 15 degrees.",
+  "lang": "zh",
+  "access": "login may be needed"
+ },
+ {
+  "title": "Training yolov5-face to detect armor plates with keypoints",
+  "orig": "教程向：robomaster中用yolov5-face识别装甲板",
+  "url": "https://zhuanlan.zhihu.com/p/574431773",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Adapts the five-point face detector yolov5-face to armor plates. Covers the label format, a Python script to convert another team's labels, and training and detection commands. Links a small labelled image set.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "season": 2022,
+  "files": [
+   {
+    "name": "Labelled armor images",
+    "url": "https://github.com/StudyingLover/robomaster-dataset-face"
+   },
+   {
+    "name": "yolov5-face code",
+    "url": "https://github.com/deepcam-cn/yolov5-face"
+   }
+  ]
+ },
+ {
+  "title": "Classical armor plate detection and simple aim prediction, two parts",
+  "orig": "技术干货｜机器人装甲块的视觉识别是如何实现的？「上」「下」",
+  "url": "https://zhuanlan.zhihu.com/p/55444151",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Part one lowers exposure, thresholds in HSV, pairs light bars and reads distance from PnP. Part two adds gimbal feedforward from frame-to-frame pixel shift, and explains why it fails on spinning or twisting targets.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "files": [
+   {
+    "name": "Part two",
+    "url": "https://zhuanlan.zhihu.com/p/55445217"
+   }
+  ]
+ },
+ {
+  "title": "Beginner vision tutorial: finding armor plates with OpenCV contours",
+  "orig": "RoboMaster 新赛季展望之视觉识别基础教程",
+  "url": "https://zhuanlan.zhihu.com/p/30205695",
+  "cat": "vision/tutorials",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "article",
+  "desc": "Introductory 2017 article for the 2018 season. Finds light bars with findContours, fits them with minAreaRect, and uses the known plate size to get relative position. Suggests classical vision as the first thing to learn.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "season": 2018
+ },
+ {
+  "title": "RoboMaster vision tutorial column: OpenCV, Qt, deep learning and aiming basics",
+  "orig": "C++开发即Robomaster视觉学习大纲 / RoboMaster视觉教程",
+  "url": "https://zhuanlan.zhihu.com/p/113544981",
+  "cat": "vision/tutorials",
+  "also": [
+   "learning/vision-courses"
+  ],
+  "kind": "course",
+  "desc": "Outline page for a C++ tutorial series. Topics are OpenCV setup and morphology filters, Qt5 on Manifold 2-G, a Qt and OpenCV filter app, CNN and SVM, Kalman filter prediction, and PnP ranging.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "files": [
+   {
+    "name": "Column page",
+    "url": "https://zhuanlan.zhihu.com/c_1221056154656542720"
+   },
+   {
+    "name": "OpenCV 1: setup and test",
+    "url": "https://zhuanlan.zhihu.com/p/113552412"
+   },
+   {
+    "name": "OpenCV 4: opening and closing",
+    "url": "https://zhuanlan.zhihu.com/p/126245925"
+   },
+   {
+    "name": "Qt 1: Qt5 setup",
+    "url": "https://zhuanlan.zhihu.com/p/126252614"
+   },
+   {
+    "name": "Qt 2: Qt and OpenCV app",
+    "url": "https://zhuanlan.zhihu.com/p/139724318"
+   }
+  ]
+ },
+ {
+  "title": "Reading the 2018 number-grid power rune with contours and LeNet-5",
+  "orig": "技术干货｜小小步兵凭什么能识别如此复杂的数字能量机关？",
+  "url": "https://zhuanlan.zhihu.com/p/49521951",
+  "cat": "vision/energy-rune",
+  "kind": "article",
+  "desc": "Explains the 2017-2018 rune, where infantry read nine handwritten digits and a five-digit display. Filters contours to find the grid, then classifies digits with a LeNet-5 network. Of historical use only.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "season": 2018
+ },
+ {
+  "title": "Jetson TX2 setup for RoboRTS armor detection",
+  "orig": "堪比大脑！小小电路板竟让机器人处理视觉信息效率翻数倍？",
+  "url": "https://zhuanlan.zhihu.com/p/34246339",
+  "cat": "vision/deployment",
+  "also": [
+   "parts/compute"
+  ],
+  "kind": "article",
+  "desc": "Explains why a Jetson TX2 suits robot vision, then gives the steps to build DJI's RoboRTS code on it, including the armor_detection node. Written around 2018, so package versions are old.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "season": 2018,
+  "files": [
+   {
+    "name": "RoboRTS code",
+    "url": "https://github.com/RoboMaster/RoboRTS"
+   }
+  ]
+ },
+ {
+  "title": "Jetson Nano review by the South China Tiger team, with source code",
+  "orig": "华南理工大学机器人实验室华南虎团队测评Jetson Nano（含实用源码）",
+  "url": "https://zhuanlan.zhihu.com/p/70930133",
+  "cat": "vision/deployment",
+  "also": [
+   "parts/compute"
+  ],
+  "kind": "article",
+  "desc": "RoboMaster team's hands-on test of the Jetson Nano for neural network inference. Links a MobileNet-SSD TensorRT code repository and recommends TensorRT for speeding up common networks on Jetson boards.",
+  "team": "South China Tiger (South China University of Technology)",
+  "lang": "zh",
+  "access": "login may be needed"
+ },
+ {
+  "title": "Gimbal yaw system identification and PID tuning in CoppeliaSim and MATLAB",
+  "orig": "【RM2020-仿真系统开源】华南理工大学 华南虎",
+  "url": "https://zhuanlan.zhihu.com/p/254889446",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "article",
+  "desc": "Identifies an infantry yaw axis in three steps: single joint in simulation, full simulated robot, then real hardware data. Part of a simulation project that runs the same control and vision code in CoppeliaSim and on the robot.",
+  "team": "South China Tiger (South China University of Technology)",
+  "lang": "zh",
+  "access": "login may be needed for the Zhihu article",
+  "season": 2020,
+  "files": [
+   {
+    "name": "Project overview on the forum",
+    "url": "https://bbs.robomaster.com/article/7475"
+   },
+   {
+    "name": "CoppeliaSim infantry demo code",
+    "url": "https://github.com/scutrobotlab/coppeliasim_infantry"
+   }
+  ]
+ },
+ {
+  "title": "First plan for an autonomous infantry robot: localization and fight-or-flee decisions",
+  "orig": "RoboMaster 自动步兵初步方案",
+  "url": "https://zhuanlan.zhihu.com/p/450588473",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "article",
+  "desc": "Three-stage design plan. Prefers UWB or the radar station for self-localization, with point cloud matching or visual odometry as backup. Splits decisions into overall state, routing and local combat, with QMIX for fight-or-flee.",
+  "lang": "zh",
+  "access": "login may be needed"
+ },
+ {
+  "title": "From the AI Challenge to mobile robots: a guide around RoboRTS",
+  "orig": "从RoboMaster AI挑战赛到移动机器人系统的入坑指南",
+  "url": "https://zhuanlan.zhihu.com/p/44117460",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "article",
+  "desc": "Describes the RoboRTS split between an STM32 running an RTOS and an onboard computer for perception, planning and decisions, joined by a serial protocol. Also recommends vision and robotics textbooks for newcomers.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "season": 2018,
+  "files": [
+   {
+    "name": "RoboRTS code",
+    "url": "https://github.com/RoboMaster/RoboRTS"
+   }
+  ]
+ },
+ {
+  "title": "Research ideas for the RoboMaster AI Challenge",
+  "orig": "RoboMaster AI 挑战赛科研思路浅谈",
+  "url": "https://zhuanlan.zhihu.com/p/33110675",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "article",
+  "desc": "Proposes positioning, planning and prediction as research topics. Suggests blending PID and Kalman control with a neural controller trained by policy gradient, and a neural network that switches between classical low-level behaviours.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "season": 2018
+ },
+ {
+  "title": "How an autonomous robot navigates, explained with RoboRTS",
+  "orig": "走到哪都不会迷路，全自动机器人是怎么导航的？",
+  "url": "https://zhuanlan.zhihu.com/p/36116220",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "article",
+  "desc": "Introductory read of the RoboRTS source code. Splits it into perception, decision and planning, and shows how the robot localizes in a known map while global and local planner nodes produce its path.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "season": 2018
+ },
+ {
+  "title": "Roundtable on training-camp robots: how the rail sentry made decisions",
+  "orig": "RM圆桌特辑：如何评价竞培营做的机器人？",
+  "url": "https://zhuanlan.zhihu.com/p/57607895",
+  "cat": "autonomy/decision",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "article",
+  "desc": "Q&A with builders of the demo robots. The rail sentry locates itself with an encoder and infrared sensors, splits the rail into three zones, and picks moves by health and target speed. Also covers its 20 W power limit.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "season": 2019
+ },
+ {
+  "title": "Getting started with RoboMaster: member answers on vision and sentry navigation",
+  "orig": "关于ROBOMASTER的入门?",
+  "url": "https://www.zhihu.com/question/468951909",
+  "cat": "learning/getting-started",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "thread",
+  "desc": "Q&A thread. Vision members describe their learning order: Linux, OpenCV, Kalman filters, PnP, then other teams' code. One tells how sentry localization moved from an OAK camera with VINS to FAST-LIO and LIO-SAM.",
+  "lang": "zh",
+  "access": "login may be needed"
+ },
+ {
+  "title": "First year in RoboMaster: how to approach control and vision",
+  "orig": "第一年参加RoboMaster，控制和视觉怎么做？",
+  "url": "https://www.zhihu.com/question/53073321",
+  "cat": "learning/getting-started",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "thread",
+  "desc": "Q&A thread for new teams. Answers advise a reliable robot and a fast, stable gimbal before auto-aim, compare onboard computers such as Manifold, TK1 and mini PCs, and point to beginner vision and machine learning tutorials.",
+  "lang": "zh",
+  "access": "login may be needed"
+ },
+ {
+  "title": "ROS 2 beginner tutorial from Xi'an Jiaotong University's Duxing robot team",
+  "orig": "ROS2教程（西安交通大学笃行机器人队）",
+  "url": "https://zhuanlan.zhihu.com/p/1959705428637246803",
+  "cat": "learning/robotics-courses",
+  "kind": "article",
+  "desc": "Covers install, workspaces, packages, publishers and subscribers in Python and C++, parameters and launch files. Ends with a task: a Hikvision camera node with reconnect and live exposure, gain and frame rate settings.",
+  "team": "Duxing (Xi'an Jiaotong University)",
+  "lang": "zh",
+  "access": "login may be needed"
+ },
+ {
+  "title": "Sim2Real Challenge recaps, ICRA 2022 and 2023: format and winners",
+  "orig": "AIR×大疆：ICRA机器人Sim2Real挑战赛完美收官！",
+  "url": "https://zhuanlan.zhihu.com/p/522505770",
+  "cat": "events/rmua",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "article",
+  "desc": "Organizer recaps of RMUS, where teams develop in a simulator and staff run the code on modified RoboMaster EP robots that exchange ore. In 2022, 117 teams entered and HIT Shenzhen won in 58.9 s. 2023 added head-to-head matches.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "files": [
+   {
+    "name": "2023 recap",
+    "url": "https://zhuanlan.zhihu.com/p/636070175"
+   },
+   {
+    "name": "2023 sign-up notice with rules summary",
+    "url": "https://zhuanlan.zhihu.com/p/583722170"
+   },
+   {
+    "name": "2022 launch article",
+    "url": "https://zhuanlan.zhihu.com/p/468663326"
+   }
+  ]
+ },
+ {
+  "title": "A team's account of the RMUA AI Challenge being paused for 2023",
+  "orig": "RoboMaster RMUA,想说爱你不容易",
+  "url": "https://zhuanlan.zhihu.com/p/584632463",
+  "cat": "events/rmua",
+  "also": [
+   "events/history"
+  ],
+  "kind": "article",
+  "desc": "Participant's view of the 2023 pause of the ground-robot AI Challenge. Says organizers pointed teams to the league and a drone perception contest, and criticizes the late notice.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "season": 2023
+ }
+]
