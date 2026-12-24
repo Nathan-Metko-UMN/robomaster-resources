@@ -3,7 +3,7 @@
 
 [Home](../README.md) › [Rules and official documents](README.md) · 114 links, 14 marked ⭐ as the best
 
-RMUC (RoboMaster University Championship) is DJI's full championship, held in China with 7-minute rounds. Its manuals set robot limits such as chassis power, so read them before designing. Official English 2027 manuals exist: rules and robot specification V1.0.0 (28 October 2026), participant manual V1.1.0 (21 December 2026). For 2027 the hero (42 mm shooter) and engineer merge into one heavy robot, and drones stop shooting. Older manuals fit only their own season. Teams entering ARC, the first event for new North American teams, use the [ARC rules](rules/arc.md) instead.
+RMUC (RoboMaster University Championship) is DJI's full championship, held in China with 7-minute rounds. Its manuals set robot limits such as chassis power, so read them before designing. Official English 2027 manuals exist: rules and robot specification V1.0.0 (28 October 2026), participant manual V1.1.0 (21 December 2026). For 2027 the hero (42 mm shooter) and engineer merge into one heavy robot, and drones stop shooting. Older manuals fit only their own season. Teams entering ARC, the first event for new North American teams, use the [ARC rules](../rules/arc.md) instead.
 
 ## Open first
 
