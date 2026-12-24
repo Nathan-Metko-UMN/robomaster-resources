@@ -8,7 +8,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Sentry decision code on BehaviorTree.CPP 4.9 and BehaviorTree.ROS2 (Humble). Has 31 custom nodes, RMUC 2026 and RMUL 2025 trees, a referee system simulator and a Gazebo field. Marked as still in development.",
+  "desc": "Sentry decision code on BehaviorTree.CPP 4.9 and BehaviorTree.ROS2 (Humble). Has 31 custom nodes, RMUC 2026 and RMUL 2025 trees and a referee simulator. Full Gazebo field runs need packages not in the repo. Still in development.",
   "team": "VRobot (Qingdao University)",
   "lang": "zh",
   "license": "Apache-2.0",
@@ -20,7 +20,7 @@
   "url": "https://github.com/QDU-VRobot/qdu_sentry",
   "cat": "autonomy/sentry-navigation",
   "kind": "code",
-  "desc": "Top-level workspace that pulls in separate vision, behavior and navigation repos as git submodules, plus shell scripts for LIO, mapping, navigation and referee startup. No README; the real code is in the submodules.",
+  "desc": "Workspace that pulls in vision, behavior and navigation repos as git submodules over SSH from the qdu-rmcv organization. Adds shell scripts for LIO, mapping, navigation and referee startup. No README; the code is in the submodules.",
   "team": "VRobot (Qingdao University)",
   "lang": "other",
   "license": "Apache-2.0",
@@ -37,11 +37,8 @@
   "orig": "ROS2导航小车项目",
   "url": "https://github.com/QDU-VRobot/ROS2_navigation_littlecar",
   "cat": "learning/robotics-courses",
-  "also": [
-   "autonomy/sentry-navigation"
-  ],
   "kind": "code",
-  "desc": "Learning project based on the FishROS course. An ESP32-S3 runs micro-ROS, PID and Kalman filtering for four motors; a NUC runs slam_toolbox and Nav2 with an RPLIDAR. README covers build, mapping and navigation steps.",
+  "desc": "Learning project that reuses open-source FishROS code. An ESP32-S3 runs micro-ROS, PID and Kalman filtering for four motors; a NUC runs slam_toolbox and Nav2 with an RPLIDAR. README covers build, mapping and navigation steps.",
   "team": "VRobot (Qingdao University)",
   "lang": "zh",
   "season": 2025
@@ -124,9 +121,6 @@
   "orig": "大连民族大学工程机器人ROS2仓库",
   "url": "https://github.com/RoboMaster-DLMU-CONE/xeno-ros2",
   "cat": "embedded/engineer-control",
-  "also": [
-   "mechanical/engineer"
-  ],
   "kind": "code",
   "desc": "Plans and drives an engineer arm from a DJI Manifold 2-G through MoveIt and ros2_control. Includes a simulation build option, keyboard joint control and a guard node that stops CAN motors on signal loss. Real-robot tuning is still a to-do.",
   "team": "C.ONE (Dalian Minzu University)",

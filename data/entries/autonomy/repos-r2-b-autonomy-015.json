@@ -38,17 +38,13 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Entrant's copy of the CASIA DRL team's challenge repo. Has the Python environment API, conda files for Windows and Linux, agent and navigation model scripts, and the v1.3 rules PDF in Chinese and English.",
+  "desc": "Personal copy of the CASIA DRL team's challenge repo: Python API demo, conda files for Windows and Linux, agent and navigation model scripts, v1.3 rules PDFs in Chinese and English. The simulator binary is not in the file tree.",
   "lang": "en",
   "season": 2022,
   "files": [
    {
     "name": "Official rulebook v1.2 (PDF)",
     "url": "https://github.com/DRL-CASIA/COG-sim2real-challenge/blob/main/CoG%20Challenge%20Rules-v1.2.pdf"
-   },
-   {
-    "name": "Simulator this one was modified from",
-    "url": "https://github.com/Webb-Bing/ARMS_RMUA2021_SImulation"
    }
   ]
  },
@@ -60,7 +56,7 @@
    "embedded/tutorials"
   ],
   "kind": "course",
-  "desc": "Course notes and code that need only C. Covers STM32CubeMX, CAN motor control, multi-loop PID, a layered robot framework, supercap and power board PCBs, and referee wiring.",
+  "desc": "Notes, slides and code that assume only C. Covers STM32CubeMX, CAN motor control, multi-loop PID, a layered robot framework, and supercap and power board PCBs. Copy from September 2023, electrical chapter only; see the original repo.",
   "team": "RoboWalker (University of Science and Technology of China)",
   "lang": "zh",
   "season": 2023,
@@ -88,16 +84,26 @@
   ]
  },
  {
-  "title": "ARBATOS RMUA 2026 drone racing controller for the AirSim simulator",
+  "title": "ARBATOS RMUA 2026 drone flight controller for the AirSim-based simulator",
   "url": "https://github.com/Changxichengxian/ARBATOS--ROSDRONE",
   "cat": "autonomy/drone-autonomy",
   "also": [
    "autonomy/ai-challenge"
   ],
   "kind": "code",
-  "desc": "ROS controller that flies a preset centerline with speed-adaptive L1 lookahead and direct motor PWM; LiDAR gate tracking is optional. Includes offline evaluation scripts and submission notes.",
+  "desc": "ROS controller that follows a preset centerline with speed-adaptive L1 lookahead and outputs motor PWM; LiDAR gate tracking is off by default. Has local evaluation and replay tools. Official run, May 2026: about 34 points, then a crash.",
   "lang": "zh",
-  "season": 2026
+  "season": 2026,
+  "files": [
+   {
+    "name": "Official RMUA 2026 simulator",
+    "url": "https://github.com/RoboMaster/IntelligentUAVChampionshipSimulator/tree/RMUA2026-01"
+   },
+   {
+    "name": "Official base development example",
+    "url": "https://github.com/RoboMaster/IntelligentUAVChampionshipBase/tree/RMUA2026"
+   }
+  ]
  },
  {
   "title": "PolarBear 2025 sentry navigation, modified copy with extra LiDAR odometry packages",
@@ -159,7 +165,7 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble workspace for a Gazebo RM3V3 field with simulated Mid-360. Chains FAST-LIO2, relocalization, a height-gated traversability map, JPS search, MINCO trajectories and a tracker that outputs chassis velocity. Simulation first.",
+  "desc": "ROS 2 Humble workspace for a Gazebo RM3V3 field with simulated Mid-360. Chains FAST-LIO2, relocalization, a height-gated traversability map, JPS search, MINCO trajectories and a chassis velocity tracker. No real-robot results.",
   "lang": "zh",
   "season": 2026
  },
@@ -176,7 +182,7 @@
   "url": "https://github.com/DT-JAY/1021",
   "cat": "embedded/chassis-control",
   "kind": "code",
-  "desc": "Learning workspace with a custom ROS 1 sentry chassis controller plugin, keyboard teleop, dynamic_reconfigure tuning and a launch file, built with catkin build.",
+  "desc": "Learning workspace with a custom ROS 1 sentry chassis controller, keyboard teleop, dynamic_reconfigure tuning and a launch file, built with catkin build. A second workspace has a Gazebo diff-drive robot and TurtleBot3 following demos.",
   "lang": "zh",
   "season": 2026
  }

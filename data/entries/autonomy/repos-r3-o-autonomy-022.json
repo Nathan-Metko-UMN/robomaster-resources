@@ -8,10 +8,10 @@
    "autonomy/localization-mapping"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble code for a Livox MID360. Point-LIO feeds a rolling 3D map, then height and density checks make a 2D obstacle grid. Readme covers design reasons, tuning and PCD maps.",
+  "desc": "ROS 2 Humble code for a Livox MID360. Point-LIO feeds a rolling 3D map, then height and density checks make a 2D obstacle grid. Readme covers perception only. Planner and SE2 MPC folders are included, plus a JPS planner derivation.",
   "team": "NEXT-E (Xi'an University of Technology)",
   "lang": "zh",
-  "access": "ne_rog_map (the mapping package) shows as a link, not a folder, so its source may be missing",
+  "access": "The ne_rog_map link in the repo returned a 404, so the mapping and terrain code the readme describes may be missing",
   "season": 2026,
   "files": [
    {
@@ -31,13 +31,17 @@
     "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/tree/main/ne_esdf_builder"
    },
    {
-    "name": "Docs folder",
-    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/tree/main/docs"
+    "name": "JPS planner optimization derivation",
+    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/blob/main/docs/jps_planner_optimization_derivation.md"
+   },
+   {
+    "name": "Perception front end notes",
+    "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_sentry_nav/blob/main/docs/perception_frontend.md"
    }
   ]
  },
  {
-  "title": "Xidian IRobot 2026 season firmware monorepo for STM32F407 C boards",
+  "title": "Xidian IRobot 2026 season firmware for the STM32F407 RoboMaster C board",
   "orig": "2026赛季嵌入式组软件仓库",
   "url": "https://github.com/XDU-IRobot/embedded-2026",
   "cat": "embedded/robot-code",
@@ -48,12 +52,15 @@
   "desc": "One CMake/CubeMX repo with CI builds for swerve infantry chassis and gimbal, omni target car, drone gimbal, 2025 sentry and dart rack. Shared modules sit apart from per-robot targets. Includes branch rules and guides for adding modules.",
   "team": "IRobot (Xidian University)",
   "lang": "zh",
-  "star": true,
   "season": 2026,
   "files": [
    {
     "name": "Application code",
     "url": "https://github.com/XDU-IRobot/embedded-2026/tree/main/app"
+   },
+   {
+    "name": "librm library (submodule)",
+    "url": "https://github.com/XDU-IRobot/librm"
    },
    {
     "name": "Guide: add a shared module",
@@ -70,7 +77,7 @@
   ]
  },
  {
-  "title": "STM32F407 C board CMake project template with OpenOCD and CI",
+  "title": "STM32F407 RoboMaster C board CMake template with OpenOCD and CI",
   "orig": "C板模板工程",
   "url": "https://github.com/XDU-IRobot/stm32f4_template",
   "cat": "embedded/frameworks",
@@ -107,11 +114,8 @@
   "orig": "rosbot",
   "url": "https://github.com/ut-ras/rosbot",
   "cat": "autonomy/localization-mapping",
-  "also": [
-   "parts/cameras"
-  ],
   "kind": "code",
-  "desc": "Not a RoboMaster robot. ROS 2 Humble rover for Jetson Orin Nano and RPLIDAR, with RGB-D and infrared stereo SLAM launch files. The most reusable part is a guide to running a D435IF on Windows through WSL 2.",
+  "desc": "Not a RoboMaster robot. ROS 2 Humble RTAB-Map launch files for RGB-D or infrared stereo, with IMU filtering. Includes a long guide to running the camera on Windows through WSL 2. LiDAR and wheel odometry are still on the roadmap.",
   "team": "UT IEEE RAS (University of Texas at Austin)",
   "lang": "en",
   "license": "GPL-3.0",

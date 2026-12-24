@@ -8,7 +8,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Python scripts that choose between attack, defense and move postures. The model tracks HP, heat, posture time and switch cooldown, and predicts damage, fire and mobility demand. The README explains the math step by step.",
+  "desc": "Python scripts that pick attack, defense or move posture from HP, heat, posture time and switch cooldown. The README derives the model and cost terms. A simulator runs timed or repeated duels and exports CSV results and plots.",
   "team": "Origin (East China University of Science and Technology)",
   "lang": "zh",
   "season": 2026
@@ -22,7 +22,7 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "code",
-  "desc": "Gazebo simulator using rmoss_gz packages plus an RFID bridge. Has notes and a patch script for moving from Humble/Fortress to Jazzy/Harmonic.",
+  "desc": "Gazebo simulator built on rmoss_gz packages plus an RFID bridge. Includes a script and AI chat log for moving from Humble/Fortress to Jazzy/Harmonic. The paired Nav2 repo targets Jazzy and can add test obstacles from a GUI.",
   "team": "Origin (East China University of Science and Technology)",
   "lang": "zh",
   "files": [
@@ -31,12 +31,16 @@
     "url": "https://github.com/ECUST-Origin-Sentry-Team/sim_origion_nav"
    },
    {
-    "name": "Humble to Jazzy migration notes",
+    "name": "Humble to Jazzy migration notes (AI chat log)",
     "url": "https://github.com/ECUST-Origin-Sentry-Team/gazebo_simulator_origin/blob/ljb/gazebo_humble_to_jazzy_migration_conversation.md"
    },
    {
     "name": "Jazzy/Harmonic patch script",
     "url": "https://github.com/ECUST-Origin-Sentry-Team/gazebo_simulator_origin/blob/ljb/apply_jazzy_harmonic_patch.py"
+   },
+   {
+    "name": "Simulated obstacle plugin guide",
+    "url": "https://github.com/ECUST-Origin-Sentry-Team/sim_origion_nav/blob/ljb/%E6%A8%A1%E6%8B%9F%E9%9A%9C%E7%A2%8D%E7%89%A9%E6%8F%92%E4%BB%B6%E9%83%A8%E7%BD%B2%E4%B8%8EAgent%E6%A3%80%E6%9F%A5%E8%AF%B4%E6%98%8E.md"
    }
   ]
  },
@@ -46,7 +50,7 @@
   "url": "https://github.com/ECUST-Origin-Sentry-Team/origin_sentry_nav2026",
   "cat": "autonomy/sentry-navigation",
   "kind": "code",
-  "desc": "C++ navigation workspace for an omni-wheel sentry in the 2026 season. Includes a saved occupancy grid map (PGM and YAML) and a sample GeoJSON route graph. The README is one line, so expect to read the source.",
+  "desc": "C++ workspace for an omni-wheel sentry, with folders for lidar, localization, navigation, perception, decision and serial code. Includes a saved grid map (PGM and YAML) and a sample GeoJSON route graph. The README is one line.",
   "team": "Origin (East China University of Science and Technology)",
   "lang": "zh",
   "season": 2026
