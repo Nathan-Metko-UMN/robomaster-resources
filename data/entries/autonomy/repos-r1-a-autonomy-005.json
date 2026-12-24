@@ -1,0 +1,166 @@
+[
+ {
+  "title": "RM26 Custom Client: RMUC 2026 operator client and match simulator",
+  "orig": "RM26 Custom Client — RoboMaster 自定义客户端与模拟器",
+  "url": "https://github.com/ClearWei/RM26_Client",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Qt 6/QML desktop client with tactical map, alerts, MQTT/UDP/Protobuf links and H.264/H.265 video. A separate FastAPI web simulator fakes match state, commands and video, so no field is needed. Used in 2026 matches.",
+  "team": "Xingyun EGA (Fudan University)",
+  "lang": "both",
+  "license": "MIT",
+  "star": true,
+  "season": 2026,
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/ClearWei/RM26_Client/blob/HEAD/README.en.md"
+   },
+   {
+    "name": "Architecture overview",
+    "url": "https://github.com/ClearWei/RM26_Client/blob/HEAD/docs/architecture/overview.md"
+   },
+   {
+    "name": "Protocol boundary notes",
+    "url": "https://github.com/ClearWei/RM26_Client/blob/HEAD/docs/architecture/protocol-boundary.md"
+   },
+   {
+    "name": "Configuration guide",
+    "url": "https://github.com/ClearWei/RM26_Client/blob/HEAD/docs/getting-started/configuration.md"
+   }
+  ]
+ },
+ {
+  "title": "Arena-1: RMUC 2026/2027 strategy battle simulator",
+  "url": "https://github.com/RM-Arena/Arena-1",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/decision",
+   "strategy/gameplay"
+  ],
+  "kind": "code",
+  "desc": "Physics-based match simulator for RMUC 2027 (5v5) and 2026 (6v6) rules. Robots run Python act(obs, state) strategies or are driven in first person. Has a desktop app, replays, batch matches and an RL environment. Beta.",
+  "team": "RM-Arena (independent project)",
+  "lang": "zh",
+  "license": "Arena-1 Non-Commercial Learning License 1.0",
+  "access": "Non-commercial learning use only",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Desktop app downloads",
+    "url": "https://github.com/RM-Arena/Arena-1/releases"
+   },
+   {
+    "name": "Documentation",
+    "url": "https://rm-arena.github.io/Arena-1/"
+   },
+   {
+    "name": "Illustrated 2027 rules guide",
+    "url": "https://rm-arena.github.io/Arena-1/guide/rules-2027"
+   },
+   {
+    "name": "2026 vs 2027 season comparison",
+    "url": "https://rm-arena.github.io/Arena-1/guide/seasons"
+   },
+   {
+    "name": "CLI and RL guide",
+    "url": "https://rm-arena.github.io/Arena-1/guide/cli"
+   },
+   {
+    "name": "Strategy repository",
+    "url": "https://github.com/RM-Arena/Arena-Strategies"
+   },
+   {
+    "name": "Bilibili demo video",
+    "url": "https://www.bilibili.com/video/BV1rJJD6cEfG/"
+   }
+  ]
+ },
+ {
+  "title": "ICRA 2020 AI Challenge strategy code (roborts_decision)",
+  "url": "https://github.com/nwpu-v5-team/ICRA-RoboMaster-2020-Strategy",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "C++ decision package for the 2020 ICRA AI Challenge. The Chinese wiki has sections on potential fields, behavior trees and deep Q-learning, plus the RL simulator, training and deployment. Generated code docs are online.",
+  "team": "Firefly / Aoxiang (Northwestern Polytechnical University)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "season": 2020,
+  "files": [
+   {
+    "name": "Wiki (Chinese)",
+    "url": "https://github.com/nwpu-v5-team/ICRA-RoboMaster-2020-Strategy/wiki"
+   },
+   {
+    "name": "Generated code documentation",
+    "url": "https://nwpu-v5-team.github.io/ICRA-RoboMaster-2020-Strategy/"
+   }
+  ]
+ },
+ {
+  "title": "SentryWeave: sentry decision making and offline RL for ROS 2",
+  "orig": "未来战队 · RoboMaster 哨兵自主协同决策与离线学习框架",
+  "url": "https://github.com/yelle233/SentryWeave",
+  "cat": "autonomy/decision",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Jazzy and Python sentry decision layer for RMUC 2027. Fuses referee and radar data, tolerates radar dropout, and mixes rule-based scoring with BC, IQL or Decision Transformer policies in NumPy. Sends goals to Nav2 or other planners.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Input/output interface spec",
+    "url": "https://github.com/yelle233/SentryWeave/blob/HEAD/docs/interfaces.md"
+   },
+   {
+    "name": "RMUC 2027 tactics config",
+    "url": "https://github.com/yelle233/SentryWeave/blob/HEAD/src/sentry_bringup/config/tactics_rmuc2027.yaml"
+   },
+   {
+    "name": "RMUC 2027 field config",
+    "url": "https://github.com/yelle233/SentryWeave/blob/HEAD/src/sentry_bringup/config/field_rmuc2027.yaml"
+   }
+  ]
+ },
+ {
+  "title": "rm_suspension: chassis suspension dynamics simulator",
+  "url": "https://github.com/qiayuanl/rm_suspension",
+  "cat": "mechanical/chassis",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "C++/Eigen rigid-body simulator for tuning suspension. Covers a 0.5 m drop, stairs, ramp jump, full-speed braking and diagonal ramp crossing. Parameters are set in YAML; ROS shows spring length and body motion in RViz and rqt_plot.",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "season": 2020,
+  "files": [
+   {
+    "name": "Demo rm_description URDF package",
+    "url": "https://github.com/QiayuanLiao/rm_suspension/releases/download/1.0/rm_description.tar.xz"
+   }
+  ]
+ },
+ {
+  "title": "RoboMasterGym: Isaac Gym scenes for auto-aim and ore exchange",
+  "url": "https://github.com/Yueyuanh/RoboMasterGym",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "Isaac Gym demo with robot assets and rules for aiming at spinning robots and engineer ore exchange, plus power rune and RMUC field models. No RL algorithms yet. Has an Open3D script to shrink STL meshes in SolidWorks URDF exports.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2025
+ }
+]

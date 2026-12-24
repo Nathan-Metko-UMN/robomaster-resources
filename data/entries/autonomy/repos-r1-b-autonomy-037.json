@@ -1,0 +1,146 @@
+[
+ {
+  "title": "RMU 2026 custom client and operator terminal with mock referee system",
+  "orig": "RMU2026 自定义客户端 · 操作终端",
+  "url": "https://github.com/xq395/bevy_robomaster_simulator",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Python browser terminal for protocol V2.0.0: MQTT data, HEVC video on UDP 3334, 0x0310 video and offline 0x0301 UI preview. Runs on a mock referee or Godot sim. Not tested on a real referee system; some radar fields are guesses.",
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Protocol and video link code",
+    "url": "https://github.com/xq395/bevy_robomaster_simulator/tree/main/tools"
+   },
+   {
+    "name": "Developer docs folder",
+    "url": "https://github.com/xq395/bevy_robomaster_simulator/tree/main/docs"
+   }
+  ]
+ },
+ {
+  "title": "Fujian_AutoAim: auto-aim based on Tongji sp_vision_25",
+  "orig": "基于同济开源的自瞄系统",
+  "url": "https://github.com/Reimuaa/Fujian_AutoAim",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "C++ auto-aim with YOLO26 detection and separate tracking for still, slow and fast targets. Includes calibration tools, offline tests, simulator support, and infantry and sentry firmware. Models and camera SDK not included.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Copy with Windows simulator validation (Oct 2026)",
+    "url": "https://github.com/yc-wzx/Fujian_AutoAim"
+   },
+   {
+    "name": "Configuration notes",
+    "url": "https://github.com/Reimuaa/Fujian_AutoAim/blob/main/docs/configuration.md"
+   },
+   {
+    "name": "Architecture, build and debug guide",
+    "url": "https://github.com/Reimuaa/Fujian_AutoAim/blob/main/docs/development.md"
+   },
+   {
+    "name": "Dependencies",
+    "url": "https://github.com/Reimuaa/Fujian_AutoAim/blob/main/docs/dependencies.md"
+   },
+   {
+    "name": "Upstream sp_vision_25",
+    "url": "https://github.com/TongjiSuperPower/sp_vision_25"
+   }
+  ]
+ },
+ {
+  "title": "WHU wheel-legged and omni infantry control code",
+  "orig": "WHU_balance_infantry",
+  "url": "https://github.com/xzicr/whu_infantry_resources",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Keil chassis firmware plus MATLAB scripts that fit LQR gains over leg length and compute the VMC Jacobian. Builds on SJTU theory and HKU code. README lists tuning tips and open faults. Also has a 2026 omni infantry folder.",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Wheel-legged infantry folder",
+    "url": "https://github.com/xzicr/whu_infantry_resources/tree/master/whu_legged_wheeled_infantry"
+   },
+   {
+    "name": "Omni infantry folder",
+    "url": "https://github.com/xzicr/whu_infantry_resources/tree/master/whu_omni_infantry"
+   },
+   {
+    "name": "VMC derivation article (Zhihu)",
+    "url": "https://zhuanlan.zhihu.com/p/613007726"
+   }
+  ]
+ },
+ {
+  "title": "FAST-LIO for ROS 2 adapted for RoboMaster robots",
+  "url": "https://github.com/zhangkaiyuan007/fast_lio_ros2",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Modified FAST-LIO LiDAR-inertial odometry package. Publishes the odom to base_link transform with a fixed 0.175 m x offset, plus yaw on its own topic. Change the offset in laserMapping.cpp to match your robot.",
+  "lang": "zh",
+  "license": "GPL-2.0"
+ },
+ {
+  "title": "RoboRTS planning module with added code comments",
+  "orig": "roborts_planning模块的代码注释",
+  "url": "https://github.com/xinwf/RTS_Planning",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Annotated RoboRTS planning code with the WildWolf_ICRA README. Includes the timed elastic band local planner, costmap, localization and decision packages, with setup steps for ROS Melodic or Noetic and simulation.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "RoboRTS tutorial",
+    "url": "https://robomaster.github.io/RoboRTS-Tutorial/#/"
+   }
+  ]
+ },
+ {
+  "title": "M3508 and C620 mecanum chassis firmware for STM32G474",
+  "url": "https://github.com/yongkangc871/M3508_Lib",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS firmware for a NUCLEO-G474RE. Takes vx, vy and wz from a Jetson over UART and runs four wheel speed PIDs at 1 kHz over CAN. Tested only in PC simulation, so gains and wheel directions need checking.",
+  "lang": "en"
+ },
+ {
+  "title": "GM6020 dual-loop controller and motor simulator for ROS 2",
+  "orig": "rm_gm6020",
+  "url": "https://github.com/yanjinxiao/rm_gm6020",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C++ angle and speed PID loops with velocity feedforward and a low-pass filter for the GM6020 gimbal motor. A mock motor node with delay and noise allows tuning without hardware. README uses ROS 2 Jazzy and lists the gains.",
+  "lang": "zh"
+ },
+ {
+  "title": "TaiHe Vehicle Gallery: RoboMaster robot scenes for Isaac Sim",
+  "orig": "TaiHe Vehicle Gallery（建设中）",
+  "url": "https://github.com/xkddyl/TaiHe-Vehicle-Gallery",
+  "cat": "autonomy/simulation",
+  "kind": "tool",
+  "desc": "Python scripts and an Isaac Sim 6.0.1 extension that convert GLB robot models to USD through Blender 4.5 and lay out 10 or 20 vehicle scenes. Work in progress: the interface and rendering have not been verified.",
+  "lang": "both",
+  "access": "Robot models are not included; you must supply your own"
+ }
+]
