@@ -1,0 +1,212 @@
+[
+ {
+  "title": "Taproot template project for starting new robot firmware",
+  "orig": "taproot-template-project",
+  "url": "https://github.com/uw-advanced-robotics/taproot-template-project",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "template",
+  "desc": "Blank C++ project preconfigured for Taproot and modm. Has VS Code build and debug tasks, simulator, test and hardware targets, per-robot build profiles, linting, Doxygen and GitLab CI. The GitHub copy is a read-only mirror.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "GitLab source repo",
+    "url": "https://gitlab.com/aruw/controls/taproot-template-project"
+   },
+   {
+    "name": "Taproot library",
+    "url": "https://gitlab.com/aruw/controls/taproot"
+   },
+   {
+    "name": "Code generation guide",
+    "url": "https://gitlab.com/aruw/controls/taproot/-/wikis/Code-Generation-in-User-Projects"
+   }
+  ]
+ },
+ {
+  "title": "Wheel-legged robot navigation on the RM2026 field in MuJoCo with PPO",
+  "orig": "五连杆轮腿机器人多地形自主导航",
+  "url": "https://github.com/w1731331226-code/wheel_leg_robot_work",
+  "cat": "autonomy/learning",
+  "also": [
+   "embedded/balance-control",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Simulated five-bar wheel-legged robot drives and jumps between set points. PPO picks skills, approach speed and some jump settings; classical control balances. One run per route: trained PPO 5/5, rules 4/5. Field needs about 16 GB RAM.",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "WSL2 install and usage manual",
+    "url": "https://github.com/w1731331226-code/wheel_leg_robot_work/blob/main/docs/USAGE.md"
+   },
+   {
+    "name": "Field assets release (batch8-v1)",
+    "url": "https://github.com/w1731331226-code/wheel_leg_robot_work/releases/tag/batch8-v1"
+   },
+   {
+    "name": "Official field files post",
+    "url": "https://bbs.robomaster.com/article/814728"
+   }
+  ]
+ },
+ {
+  "title": "RM2025 omni-wheel infantry firmware built on the TianGong 304 framework",
+  "orig": "基于天工-304战队开源的代码框架进行开发的全向轮步兵",
+  "url": "https://github.com/whisper-wjh/RM2025_Robot_Infantry-master",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "C/C++ code for the DJI C board using FreeRTOS, STM32CubeMX and CLion, split into APP, BSP and Components layers. Includes a serial terminal for gyro calibration. The README is the upstream framework's and warns of untested features.",
+  "lang": "zh",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Upstream RM_Framework_F407",
+    "url": "https://github.com/TGURM304/RM_Framework_F407/tree/master"
+   }
+  ]
+ },
+ {
+  "title": "C/C++ clang-format config and bulk formatting script",
+  "orig": "style-team: RFCs for code formatting",
+  "url": "https://github.com/whvcse-robot-lab/style-team",
+  "cat": "embedded/tools",
+  "kind": "tool",
+  "desc": "A .clang-format file plus a bash script that formats every C/C++ file in a folder recursively on Linux. Modeled on the SJTU RoboMaster team's style repo. Windows and clang-tidy support are still on the to-do list.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "C++ style guide (wiki)",
+    "url": "https://whvcse-robot-lab.github.io/wiki/Standard/CodeStyles/Cpp/"
+   },
+   {
+    "name": "SJTU style-team repo",
+    "url": "https://github.com/SJTU-RoboMaster-Team/style-team/tree/main"
+   }
+  ]
+ },
+ {
+  "title": "Wheel-legged robot firmware on RT-Thread for the RoboMaster A board",
+  "orig": "2023-wheel-leg-robot",
+  "url": "https://github.com/xym-ee/2023-wheel-leg-robot",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "STM32F427 project with motion, PID and low-pass filter code plus IMU code, buildable with Keil MDK5, IAR or GCC. The README covers only the RT-Thread board support (GPIO, UART, CAN, SD card), not the balance controller.",
+  "lang": "zh",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Control task folder",
+    "url": "https://github.com/xym-ee/2023-wheel-leg-robot/tree/main/applications/controltask"
+   }
+  ]
+ },
+ {
+  "title": "NYU Shanghai infantry and sentry firmware for the RoboMaster C board",
+  "orig": "RoboMaster Control (NYUSH Robotics Club)",
+  "url": "https://github.com/ys7688-code/John_Shao-repository-2",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "STM32F407 firmware with infantry_standard and sentry_swerve builds, using CMake, Ninja and OpenOCD. Has a publish/subscribe message center, Seasky USB vision protocol and host tests. Startup is still bare-metal, not FreeRTOS.",
+  "team": "NYUSH Robotics Club (NYU Shanghai)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Documentation index",
+    "url": "https://github.com/ys7688-code/John_Shao-repository-2/blob/main/docs/README.md"
+   },
+   {
+    "name": "Quick start",
+    "url": "https://github.com/ys7688-code/John_Shao-repository-2/blob/main/docs/quickstart.md"
+   }
+  ]
+ },
+ {
+  "title": "DJI standard_robot firmware ported from Keil to CMake and GCC",
+  "orig": "RM标准模板_vscode",
+  "url": "https://github.com/zeal-hope-love/20.standard_robot_vscode",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "template",
+  "desc": "STM32F407 template based on DJI's standard_robot code with Keil removed. Covers gimbal, chassis, shooter, referee and IMU tasks on FreeRTOS. README explains toolchain setup, Debug/Release presets and flashing with ST or OpenOCD tools.",
+  "lang": "zh"
+ },
+ {
+  "title": "RM2022 engineer robot with swerve chassis and pneumatic ore gripper",
+  "orig": "RM2022 工程机器人",
+  "url": "https://github.com/zh-LuoXuan/RM2022-EngineerRobot",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/engineer"
+  ],
+  "kind": "code",
+  "desc": "STM32F405 code for main and secondary boards, plus a design write-up. Covers the swerve chassis, 240 to 1000 mm two-stage lift, mid-air ore catching, version history and a table of ten bugs with fixes. No CAD files.",
+  "team": "Storm (North China Institute of Science and Technology)",
+  "lang": "zh",
+  "season": 2022,
+  "files": [
+   {
+    "name": "Firmware folder",
+    "url": "https://github.com/zh-LuoXuan/RM2022-EngineerRobot/tree/main/Code"
+   }
+  ]
+ },
+ {
+  "title": "RM2023 engineer robot code: test, regional and national versions",
+  "orig": "RM2023 工程机器人",
+  "url": "https://github.com/zh-LuoXuan/RM2023-EngnieerRobot",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/engineer"
+  ],
+  "kind": "code",
+  "desc": "Firmware for three builds plus a design write-up. The regional robot used suction cups and an ore flipper with four M2006 motors; the national one was redesigned without the flipper. Has test logs and swerve fixes. No CAD files.",
+  "team": "Storm (North China Institute of Science and Technology)",
+  "lang": "zh",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Test-stage code (modified 2022 robot)",
+    "url": "https://github.com/zh-LuoXuan/RM2023-EngnieerRobot/tree/main/2022%E5%B7%A5%E7%A8%8B%E6%94%B9%E9%80%A0%E7%89%88%E6%9C%AC%EF%BC%88%E6%B5%8B%E8%AF%95%E9%98%B6%E6%AE%B5%EF%BC%89"
+   },
+   {
+    "name": "Regional competition code",
+    "url": "https://github.com/zh-LuoXuan/RM2023-EngnieerRobot/tree/main/2023%E5%88%86%E5%8C%BA%E8%B5%9B%E5%B7%A5%E7%A8%8B"
+   },
+   {
+    "name": "National competition code",
+    "url": "https://github.com/zh-LuoXuan/RM2023-EngnieerRobot/tree/main/2023%E5%9B%BD%E8%B5%9B%E5%B7%A5%E7%A8%8B"
+   }
+  ]
+ },
+ {
+  "title": "CBD 2020 AI robot code based on RoboRTS",
+  "orig": "CBD 2020 AI Robot Code",
+  "url": "https://github.com/zhouws-chn/cbd_2020_robot",
+  "cat": "autonomy/ai-challenge",
+  "kind": "code",
+  "desc": "ROS Kinetic stack for Ubuntu 16.04 derived from DJI's RoboRTS, with localization, costmap, planning, decision and tracking packages. README lists dependencies and a Stage simulation launch, but is unfinished.",
+  "lang": "zh",
+  "season": 2020,
+  "files": [
+   {
+    "name": "Project wiki",
+    "url": "https://www.kancloud.cn/zhouws/robot-2020/1887623"
+   },
+   {
+    "name": "Upstream RoboRTS",
+    "url": "https://github.com/RoboMaster/RoboRTS"
+   }
+  ]
+ }
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "title": "Engineer custom controller firmware with six absolute encoders (2025 season)",
+  "orig": "自定义控制器通信程序（6 路布瑞克编码器 · USART6 · 上位机）",
+  "url": "https://github.com/joyful-jogo/joyful-jogo-Season-25_Engineering-Robot_Custom-Controller",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "Reads six Brett absolute encoders on a DJI Type A board and sends the joint angles over wired USART6 to the arm's STM32. Three zipped projects, one for the older referee system protocol. CRC checking is still on the to-do list.",
+  "lang": "zh",
+  "season": 2025
+ },
+ {
+  "title": "Node-based visual scripting GUI for RoboMaster EP, Unitree Go1 and MT4 arm",
+  "orig": "PyGui Visual Scripting",
+  "url": "https://github.com/khw18033/PyGui-Visual-Scripting",
+  "cat": "s1-ep/projects",
+  "kind": "tool",
+  "desc": "Python and Dear PyGui node editor with a Korean README. EP nodes drive the chassis, arm and gripper, fire the blaster, stream the camera, and save and upload frames. Graphs save as JSON. Setup is for Ubuntu 22.04 and Python 3.8.",
+  "lang": "other"
+ },
+ {
+  "title": "RoboMaster course project: line following, marker and number recognition",
+  "orig": "final-robot-exam",
+  "url": "https://github.com/monessss/Robotics-Group-Project-1",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Python scripts from a university RoboMaster course: line following, marker detection, number recognition with snapshots, and speed runs. Two demo videos in the README. The final demo has no obstacle avoidance or line-break recovery.",
+  "team": "Group 20 (Ocean University of China)",
+  "lang": "both"
+ },
+ {
+  "title": "LF: online multi-robot path planning with trajectory control",
+  "url": "https://github.com/proroklab/lf",
+  "cat": "papers/multi-robot",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "paper",
+  "desc": "Pairs the LaCAM multi-agent planner with Freyja on-robot controllers and replans at up to 20 Hz on a laptop CPU. Shown on 5 Cambridge RoboMaster ground robots and up to 15 drones with moving obstacles.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "lang": "en",
+  "access": "Project page only; code is marked as in review",
+  "files": [
+   {
+    "name": "Paper on arXiv",
+    "url": "https://arxiv.org/abs/2507.11464"
+   },
+   {
+    "name": "Project page",
+    "url": "https://proroklab.github.io/lf/"
+   },
+   {
+    "name": "LaCAM planner",
+    "url": "https://github.com/kei18/lacam3"
+   },
+   {
+    "name": "Freyja controller",
+    "url": "https://github.com/ajshank/Freyja"
+   }
+  ]
+ },
+ {
+  "title": "Robot lacrosse: ball catching and throwing with a RoboMaster-based mobile arm",
+  "orig": "Mobile Manipulator For Robotic Lacrosse: Learning to Pass the Ball",
+  "url": "https://github.com/xinchihuang/robot_lacrosse",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "ROS Melodic/Noetic code using the RoboMaster SDK and OptiTrack motion capture. An LSTM predicts where the ball lands; separate models set throw angle and speed. Includes training scripts and a Gazebo launch file.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Demo video",
+    "url": "https://youtu.be/6cvI5YItgjk"
+   }
+  ]
+ },
+ {
+  "title": "LangyaVision: Android phone app for on-robot target detection and fire control",
+  "orig": "狼牙视觉（LangyaVision）— 机器人车载视觉决策 APP（Kotlin）",
+  "url": "https://github.com/zuoyexingchen-uw4r/robotcontrol",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Kotlin app for a phone on the robot, built for the Langya contest. Finds green and red targets by HSV color (not armor plates), with Kalman tracking, ballistics and ESP32-S3 serial. Target sizes and camera values still need calibration.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Phone and controller debug guide",
+    "url": "https://github.com/zuoyexingchen-uw4r/robotcontrol/blob/main/JOINT_DEBUG.md"
+   },
+   {
+    "name": "Network stack notes",
+    "url": "https://github.com/zuoyexingchen-uw4r/robotcontrol/blob/main/NETSTACK.md"
+   },
+   {
+    "name": "Video and serial protocol",
+    "url": "https://github.com/zuoyexingchen-uw4r/robotcontrol/blob/main/PROTOCOL.md"
+   }
+  ]
+ },
+ {
+  "title": "Team website with built-in page editor (Flask)",
+  "orig": "青岛科技大学 YKTKEMIAO 战队网站",
+  "url": "https://github.com/11115544/QUST_RM_Website",
+  "cat": "tools/team-software",
+  "also": [
+   "team-admin/media"
+  ],
+  "kind": "code",
+  "desc": "Python Flask site with sections for team history, awards, media, recruiting and sponsorship. Pages are Markdown files edited in the browser, with image and video upload. Comes with a requirements list, setup guide and deployment notes.",
+  "team": "YKTKEMIAO (Qingdao University of Science and Technology)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "DR16 remote receiver module for XRobot / LibXR (3SE fork)",
+  "orig": "3SE XRobot DR16 module",
+  "url": "https://github.com/3SE-xrobot-dev/DR16",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "C++ module that parses 18-byte DBUS frames and maps sticks, keyboard and mouse to chassis, gimbal and shooter commands. Drops invalid frames and sends zero commands after 100 ms without a signal. Fork of the QDU module.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Upstream QDU DR16 module",
+    "url": "https://github.com/QDU-Robomaster/DR16"
+   }
+  ]
+ },
+ {
+  "title": "Referee system serial module for XRobot / LibXR, 2025 protocol (3SE fork)",
+  "orig": "3SE XRobot Referee module",
+  "url": "https://github.com/3SE-xrobot-dev/Referee",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "code",
+  "desc": "C++ module that checks CRCs, parses referee, radar-link and video-link data and publishes it as topics. Also draws client UI shapes and sends sentry and radar decisions. Includes tests. Fork of the QDU module.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Upstream QDU Referee module",
+    "url": "https://github.com/QDU-Robomaster/Referee"
+   }
+  ]
+ }
+]
