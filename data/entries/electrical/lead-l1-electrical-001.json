@@ -1,0 +1,185 @@
+[
+ {
+  "title": "Low-voltage non-isolated DC-DC converter design, part 1: schematic",
+  "orig": "低压非隔离DCDC开关稳压器设计 - Part 1 原理图设计",
+  "url": "https://www.emoe.xyz/non-isolated-dc-dc-power-regulator-schematic-design/",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "article",
+  "desc": "Long Emoe-Studio tutorial (about 68 min). Steps through choosing a topology (buck, boost, SEPIC and others), picking a controller or module, control modes including COT, and sizing inductors and ceramic capacitors.",
+  "lang": "zh"
+ },
+ {
+  "title": "HKUST ENTERPRIZE RM2027 new-member tutorial site",
+  "orig": "HKUST ENTERPRIZE RM2027 Tutorial",
+  "url": "https://tutorial.hkustenterprize.com/",
+  "cat": "learning/embedded-courses",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "Recruit training pages split into mechanical, hardware and embedded. The embedded part covers toolchain setup on Windows, macOS and Linux, UART, interrupt and DMA receive, and two assignments. Mechanical has a Bambu Studio setup guide.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Site source on GitHub",
+    "url": "https://github.com/hkustenterprize/RM2027-Tutorial-Pages"
+   }
+  ]
+ },
+ {
+  "title": "ESP32-S3 controller board that replaces the RoboMaster Type A board",
+  "orig": "ESP32开发板套件",
+  "url": "https://oshwhub.com/qingmeijiupiao/esp32robo",
+  "cat": "electrical/main-boards",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "hardware",
+  "desc": "Open board under 50 RMB with the Type A board's size and hole pattern. One CAN channel (expandable), up to 26 V input, 6 motor ports, SBUS/DBUS. Arduino-based C++ drivers cover M3508 and M2006 motors. Page lists known fuse and boot issues.",
+  "team": "HXC (Chongqing University of Posts and Telecommunications)",
+  "lang": "zh",
+  "license": "GPL 3.0",
+  "files": [
+   {
+    "name": "Example code and driver library",
+    "url": "https://github.com/CQUPTIMTA/BoardA"
+   }
+  ]
+ },
+ {
+  "title": "RM2024 multiphase supercapacitor controller board, Pacific Spirit",
+  "orig": "【RM24】超级电容控制器 - Pacific Spirit战队",
+  "url": "https://oshwhub.com/ltyxh/psp-zhan-dui-duo-xiang-chao-dian",
+  "cat": "electrical/supercapacitors",
+  "kind": "hardware",
+  "desc": "PCB project for a 1200 W multiphase supercap controller tested on a robot, with a technical report attached. Check whether your board has a REF3033 or REF3030 and match it in dcdc.h; several teams got this wrong. SMT assembly advised.",
+  "team": "Pacific Spirit (University of British Columbia)",
+  "lang": "zh",
+  "license": "GPL 3.0",
+  "star": true,
+  "season": 2024,
+  "files": [
+   {
+    "name": "Firmware on GitHub",
+    "url": "https://github.com/wele0612/PSP_supercapacitor"
+   }
+  ]
+ },
+ {
+  "title": "MOSFET and gate driver selection notes for supercapacitor converters",
+  "orig": "浅谈RoboMaster超级电容模块物料选型",
+  "url": "https://github.com/DonotFreeze/DCDC-switching-converter-material-selection-guide",
+  "cat": "electrical/supercapacitors",
+  "also": [
+   "electrical/design-skills"
+  ],
+  "kind": "article",
+  "desc": "Short notes on estimating MOSFET switching time from gate charge, drive voltage and driver current. Compares the calculation with scope measurements on a synchronous buck using CSD18540 and MP1907. The parts tested were salvaged.",
+  "team": "Stellaris (Guilin University of Technology)",
+  "lang": "zh",
+  "license": "CC0-1.0"
+ },
+ {
+  "title": "STM32G431 constant on-time (COT) converter demo firmware",
+  "orig": "以超级电容控制板Plus为原型的COT电源程序",
+  "url": "https://github.com/DonotFreeze/G431_COT_DEMO",
+  "cat": "electrical/supercapacitors",
+  "kind": "code",
+  "desc": "C firmware that runs COT control with the STM32 comparator and one-pulse timer on the Supercap Control Board Plus. Constant-voltage output only. README shows 1-6 A load-step traces and explains timer polarity and dead-time pitfalls.",
+  "team": "Stellaris (Guilin University of Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Supercap Control Board Plus (hardware)",
+    "url": "https://github.com/DonotFreeze/RM-PCB-SuperCapControlBoard_Plus"
+   }
+  ]
+ },
+ {
+  "title": "RM2023 bidirectional buck-boost supercapacitor control board",
+  "orig": "超级电容控制板",
+  "url": "https://gitee.com/SenLinks/super-capacitor-control-board",
+  "cat": "electrical/supercapacitors",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "hardware",
+  "desc": "PCB files for Altium and LCEDA Pro, C firmware, and a packaged buck-boost switching algorithm. Uses a 50 kHz HRTIM loop with voltage outer and current inner PI, chassis power limiting, CAN control and an on-board display.",
+  "team": "Zhongkai University of Agriculture and Engineering",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Demo video",
+    "url": "https://www.bilibili.com/video/av352676273"
+   }
+  ]
+ },
+ {
+  "title": "RM2023 supercapacitor module write-up with known faults, Stellaris",
+  "orig": "RM2023超级电容模组",
+  "url": "https://donotfreeze.github.io/robomaster/rm2023-supercap-module/",
+  "cat": "electrical/supercapacitors",
+  "kind": "article",
+  "desc": "Half-bridge STM32F334 design with KiCad board, code and a bring-up test sequence. Gave only about 70 W in matches. The author lists its mistakes and advises against copying it; use the later Lite and Plus versions for a new build.",
+  "team": "Stellaris (Guilin University of Technology)",
+  "lang": "zh",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Controller PCB and code (zip)",
+    "url": "https://github.com/DonotFreeze/DonotFreeze.github.io/releases/download/rm2023-supercap-module-file-v1.0/rm2023-supercap-controller-pcb-code.zip"
+   },
+   {
+    "name": "Capacitor bank (zip)",
+    "url": "https://github.com/DonotFreeze/DonotFreeze.github.io/releases/download/rm2023-supercap-module-file-v1.0/rm2023-supercap-bank.zip"
+   }
+  ]
+ },
+ {
+  "title": "Official self-test for 17 mm fluorescent projectile charging devices",
+  "orig": "关于17mm荧光充能装置自测流程说明公告",
+  "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1687",
+  "cat": "rules/announcements",
+  "also": [
+   "mechanical/shooter"
+  ],
+  "kind": "tool",
+  "desc": "Windows tool and procedure that measure glowing projectile brightness through the DJI video link. Needs 30 or more balls in 30 s; brightness 50 or higher passes, below 40 fails. Includes dark-box dimensions. Inspection result is final.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Brightness test software (zip)",
+    "url": "https://rm-static.djicdn.com/documents/33592/e8110aa7affb41775214139760767933.zip"
+   }
+  ]
+ },
+ {
+  "title": "Shared supplier list for RoboMaster and Robocon teams",
+  "orig": "RM、RC-供应商名录",
+  "url": "https://docs.qq.com/sheet/DTVhGZ3FNd1loTlpD",
+  "cat": "parts/suppliers",
+  "kind": "tool",
+  "desc": "Editable Tencent Docs spreadsheet of suppliers, started by Harbin Institute of Technology. Has one tab for machining and one for electronics and control hardware.",
+  "lang": "zh"
+ },
+ {
+  "title": "Digital power supply design video series",
+  "url": "https://space.bilibili.com/588597733/lists/245930?type=season",
+  "cat": "learning/electrical-courses",
+  "also": [
+   "electrical/supercapacitors"
+  ],
+  "kind": "video",
+  "desc": "Bilibili course series on designing digitally controlled power supplies, from a channel devoted to power electronics. Cited as a reference by a RoboMaster supercapacitor author.",
+  "lang": "zh"
+ }
+]
