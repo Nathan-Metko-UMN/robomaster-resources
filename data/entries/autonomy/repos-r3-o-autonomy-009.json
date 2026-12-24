@@ -9,7 +9,7 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "Runs the RMUC 2026 field in Gazebo Fortress (ROS 2 Humble) to compare Mesh Navigation with JIE's OctoMap A*. Includes scripts that turn the STEP field into STL, PLY and PCD maps; low tunnels were tested in simulation.",
+  "desc": "Runs the RMUC 2026 field in Gazebo Fortress (ROS 2 Humble) to compare Mesh Navigation with jie_3d_nav (A* on OctoMap). Scripts convert the STEP field to STL, PLY and PCD maps. Both planners found paths through the low tunnels.",
   "team": "YueLu (Hunan University)",
   "lang": "zh",
   "star": true,
@@ -31,7 +31,7 @@
    "autonomy/drone-autonomy"
   ],
   "kind": "code",
-  "desc": "Compose file and step-by-step guide for running the UE4 and ROS Noetic simulator on Ubuntu 22.04, windowed or offscreen. Covers sensor topics, submission checks and GPU faults. The README does not explain the team's algorithm folder.",
+  "desc": "Compose file and step-by-step guide for running the UE4 and ROS Noetic simulator on Ubuntu 22.04, windowed or offscreen. Expects the official 2 GB simulator build on disk. Covers sensor topics, submission checks and GPU faults.",
   "team": "YueLu (Hunan University)",
   "lang": "zh",
   "season": 2026,
@@ -39,11 +39,15 @@
    {
     "name": "Official RMUA base repo (use branch RMUA2026)",
     "url": "https://github.com/RoboMaster/IntelligentUAVChampionshipBase"
+   },
+   {
+    "name": "Official RMUA 2026 simulator repo",
+    "url": "https://github.com/RoboMaster/IntelligentUAVChampionshipSimulator/tree/RMUA2026-01"
    }
   ]
  },
  {
-  "title": "Closed-loop auto-aim simulator in Godot (JNU-SHARK version)",
+  "title": "Godot simulator for testing auto-aim code (JNU-SHARK version)",
   "orig": "rm_aim_sim（Ubuntu 启动与编译接口）",
   "url": "https://github.com/JNU-SHARK/simulate_aim",
   "cat": "autonomy/simulation",
@@ -51,10 +55,10 @@
    "vision/auto-aim"
   ],
   "kind": "tool",
-  "desc": "Tests an external auto-aim program against simulated armor, outpost and power rune targets through shared memory on Ubuntu. Adds build and launch scripts and a connection panel to the upstream rm_aim_sim. Auto-aim code is not included.",
+  "desc": "Runs an external auto-aim program against simulated armor, outpost and power rune targets over shared memory on Ubuntu. Includes build and launch scripts, a connection panel and shot plots. Based on rm_aim_sim; bring your own auto-aim.",
   "team": "JNU-SHARK (Jiangnan University)",
   "lang": "zh",
-  "license": "MIT",
+  "license": "MIT (DJI armor CAD and logo tracings excluded)",
   "files": [
    {
     "name": "Upstream rm_aim_sim",
@@ -68,10 +72,20 @@
   "url": "https://github.com/JinGangRobo/StandardRobotPro",
   "cat": "embedded/frameworks",
   "kind": "code",
-  "desc": "C framework adapted from PolarBear's StandardRobot++. Supports DJI, Damiao, LK and Xiaomi motors, mecanum and omni chassis, direct-drive gimbal, shooter and supercap board.",
+  "desc": "C framework adapted from PolarBear's StandardRobot++. Supports DJI, Damiao, LK and Xiaomi motors, mecanum and omni chassis, direct-drive gimbal, shooter and supercap board. Swerve, balancing and arm modules are listed as not finished.",
   "team": "JingGang (Hebei Normal University)",
   "lang": "zh",
-  "license": "MIT"
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Framework guide",
+    "url": "https://github.com/JinGangRobo/StandardRobotPro/blob/AC6/doc/framework.md"
+   },
+   {
+    "name": "Module API reference",
+    "url": "https://github.com/JinGangRobo/StandardRobotPro/blob/AC6/doc/API.md"
+   }
+  ]
  },
  {
   "title": "Engineer robot arm control with MoveIt 2 and Isaac Sim",
@@ -97,20 +111,9 @@
   ],
   "kind": "code",
   "desc": "Bare-metal STM32 HAL firmware for a prototype power meter with a low-side shunt. Samples voltage and current at 50 kHz with the SDADC and downsamples to 1 kHz. No schematic is included, only the CubeMX pin setup.",
-  "team": "ENTERPRIZE (HKUST)",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "lang": "en",
   "season": 2019
- },
- {
-  "title": "Illini RoboMaster 2024 navigation code (early draft)",
-  "orig": "iRM_Navigation_2024",
-  "url": "https://github.com/illini-robomaster/iRM_Navigation_2024",
-  "cat": "autonomy/sentry-navigation",
-  "kind": "code",
-  "desc": "Unfinished Python code with camera, communication, utility and example folders. Marked as in development, with two commits and a one-line README, so expect to read the source to learn what works.",
-  "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
-  "lang": "en",
-  "season": 2024
  },
  {
   "title": "NHK Robocon ROS packages: Bezier path following and swerve simulation",

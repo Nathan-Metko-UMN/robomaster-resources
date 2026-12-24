@@ -12,7 +12,6 @@
   "team": "PolarBear (Shenzhen MSU-BIT University)",
   "lang": "both",
   "license": "Apache-2.0",
-  "star": true,
   "season": 2027,
   "files": [
    {
@@ -63,7 +62,7 @@
   ]
  },
  {
-  "title": "PolarBear Nav2 plugins: back up to free space and extra costmap layers",
+  "title": "PolarBear Nav2 plugins: back up to free space, point cloud intensity layer",
   "orig": "pb_nav2_plugins",
   "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb_nav2_plugins",
   "cat": "autonomy/sentry-navigation",
@@ -71,7 +70,7 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "C++ plugin library for ROS 2 Nav2. The BackUpFreeSpace behavior searches the costmap within a set radius and backs the robot into the nearest open area. Also adds costmap layers. README has parameter tables and a YAML example.",
+  "desc": "C++ plugins for ROS 2 Nav2. BackUpFreeSpace backs the robot into the nearest open area on the costmap. IntensityVoxelLayer marks obstacles by point cloud intensity, to pair with terrain_analysis. README has YAML examples.",
   "team": "PolarBear (Shenzhen MSU-BIT University)",
   "lang": "zh",
   "license": "Apache-2.0"
@@ -92,11 +91,8 @@
   "orig": "TurtleHead",
   "url": "https://github.com/SCNU-Vanguard/TurtleHead",
   "cat": "embedded/gimbal-shooter-control",
-  "also": [
-   "embedded/robot-code"
-  ],
   "kind": "code",
-  "desc": "C++ module for a dual-board sentry with a neck that extends and folds. 1 kHz loop for GM6020 small yaw, DM4310 pitch and J4310 neck with safety interlocks, plus a 200 Hz loop for three friction wheels and an M2006 feeder.",
+  "desc": "Header-only C++ module for a dual-board sentry: 1 kHz loop for GM6020 small yaw, DM4310 pitch and J4310 neck with retraction interlocks, 200 Hz loop for three friction wheels and an M2006 feeder. Needs separate QDU and SCNU modules.",
   "team": "Vanguard (South China Normal University)",
   "lang": "both",
   "license": "Apache-2.0",
@@ -116,7 +112,7 @@
   "lang": "en"
  },
  {
-  "title": "HKUST Gazebo gimbal simulator with velocity control plugin",
+  "title": "HKUST Gazebo gimbal simulator with C++ control plugin",
   "orig": "gimbal_sim_gazebo",
   "url": "https://github.com/robomasterhkust/gimbal_sim_gazebo",
   "cat": "autonomy/simulation",
@@ -124,7 +120,7 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "code",
-  "desc": "Small ROS and Gazebo project from 2018: an SDF gimbal model and a C++ plugin that sets joint velocity, driven from the keyboard with teleop_twist_keyboard. Edit model.sdf and the plugin to match your own gimbal.",
+  "desc": "Small ROS and Gazebo project from 2018: an SDF gimbal model and a C++ control plugin (folder set_vel_plugin), run with teleop_twist_keyboard for keyboard input. Edit model.sdf and the plugin to match your own gimbal.",
   "team": "HKUST RoboMaster Team (Hong Kong University of Science and Technology)",
   "lang": "en",
   "season": 2018

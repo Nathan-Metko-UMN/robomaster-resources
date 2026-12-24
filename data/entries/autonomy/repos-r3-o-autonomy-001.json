@@ -8,10 +8,10 @@
    "embedded/balance-control"
   ],
   "kind": "code",
-  "desc": "PPO training in MJLab (GPU MuJoCo-Warp) for a 6-DOF serial-leg wheeled robot. Has the robot model, flat and rough terrain tasks, ONNX policy format docs and an RMUC 2027 field scene doc. Training needs Linux, an NVIDIA GPU and CUDA 12.4+.",
+  "desc": "PPO training in MJLab (GPU MuJoCo-Warp) for a 6-DOF serial-leg wheeled robot. Includes the robot model, flat and rough terrain tasks, and a script that builds a MuJoCo scene of the RMUC 2027 field. Needs Linux and CUDA 12.4+.",
   "team": "3SE Competitive Robotics Team",
   "lang": "zh",
-  "access": "The sim2sim submodule (se3-sim2x) returned 404 when checked, so the sim2sim viewer may not run",
+  "access": "The se3-sim2x submodule returns 404, so the sim2sim viewer, which the RMUC 2027 field scene also uses, will probably not run",
   "season": 2027,
   "files": [
    {
@@ -37,22 +37,30 @@
   ]
  },
  {
-  "title": "Tsinghua course labs on a simulated RoboMaster EP: arm IK, localization, navigation",
-  "orig": "智能系统设计与实践 - Robomaster EP",
-  "url": "https://air-discover.github.io/Intelligent-Systems-2022Fall/EP/",
+  "title": "Tsinghua course labs on a simulated RoboMaster EP: arm IK, vision, localization, navigation",
+  "orig": "智能系统设计与实践",
+  "url": "https://air-discover.github.io/Intelligent-Systems-2022Fall/",
   "cat": "s1-ep/teaching",
   "also": [
    "s1-ep/ros"
   ],
   "kind": "course",
-  "desc": "Fall 2022 labs from Discover Lab, Tsinghua AIR. The EP page lists sensors, ROS topics and command limits.",
+  "desc": "Fall 2022 course site, Tsinghua AIR. Labs on a simulated EP cover two-joint arm IK, marker pose detection, Cartographer tuning, and path planning. Also lists EP sensors, ROS topics and command limits. Uses ROS Noetic and Docker.",
   "lang": "both",
   "access": "Labs pull Docker images from the lab's own registry; not checked whether it is still online",
   "season": 2022,
   "files": [
    {
+    "name": "EP sensors, ROS topics and limits",
+    "url": "https://air-discover.github.io/Intelligent-Systems-2022Fall/EP/"
+   },
+   {
     "name": "Lab 1: arm inverse kinematics",
     "url": "https://github.com/AIR-DISCOVER/IS2022Fall-hw1"
+   },
+   {
+    "name": "Lab 2: marker detection and pose",
+    "url": "https://air-discover.github.io/Intelligent-Systems-2022Fall/hw2_zh/"
    },
    {
     "name": "Lab 3: Cartographer localization",
@@ -65,6 +73,10 @@
    {
     "name": "How to start the simulated EP",
     "url": "https://air-discover.github.io/Intelligent-Systems-2022Fall/how-to/start-sim-ep/"
+   },
+   {
+    "name": "RMUS 2022 Sim2Real Challenge overview",
+    "url": "https://air-discover.github.io/Intelligent-Systems-2022Fall/CONTEST/"
    }
   ]
  }
