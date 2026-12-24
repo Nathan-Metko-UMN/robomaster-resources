@@ -1,0 +1,194 @@
+[
+ {
+  "title": "VT13 remote control link parser module for LibXR",
+  "orig": "3SE XRobot VT13 module",
+  "url": "https://github.com/3SE-xrobot-dev/VT13",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "C++ module that reads 21-byte VT13 frames over UART, checks CRC16 and feeds stick, mouse and keyboard input to a CMD module. Goes offline after 100 ms without a valid frame. Fork of the QDU-Robomaster module with configurable UART settings.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Upstream QDU-Robomaster VT13 module",
+    "url": "https://github.com/QDU-Robomaster/VT13"
+   }
+  ]
+ },
+ {
+  "title": "NYU UltraViolet gimbal packaging: printed flywheel and supercap shell",
+  "orig": "RoboMaster gimbal packaging",
+  "url": "https://github.com/500ft/robomaster-gimbal",
+  "cat": "mechanical/gimbal",
+  "also": [
+   "mechanical/shooter"
+  ],
+  "kind": "report",
+  "desc": "One member's build record: 78 mm PLA launcher wheel held by an M3 fastener instead of press fit only, supercapacitor shell and front armor packaging. Tested only at 500 RPM. Photos and CAD renders; no native CAD files.",
+  "team": "UltraViolet (New York University)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Full case study",
+    "url": "https://www.mergenulziibayar.com/projects/robomaster-launcher"
+   }
+  ]
+ },
+ {
+  "title": "DM4310 leg joint mirroring demo on the RoboMaster C board (Zephyr)",
+  "orig": "Unit4: DM4310 左右腿关节同步",
+  "url": "https://github.com/729DHS/wheelbot-unit4",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Zephyr firmware for the STM32F407 C board driving four DM-J4310-2EC joint motors in MIT mode over two CAN buses. The left leg mirrors a hand-moved right leg every 10 ms. Includes board definition, motor driver and gain table.",
+  "lang": "zh"
+ },
+ {
+  "title": "RM2026 custom client for H.264 video over CustomByteBlock",
+  "orig": "RM2026 Custom Client (H.264)",
+  "url": "https://github.com/9170282/RM2026-Custom-Client-H.264-",
+  "cat": "embedded/referee-ui",
+  "kind": "code",
+  "desc": "Python client that takes 300-byte H.264 slices from the MQTT CustomByteBlock topic (robot command 0x0310), rebuilds frames, decodes with PyAV and shows them in OpenCV.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "RoboMaster line following in CoppeliaSim with ROS 2",
+  "orig": "RoboticsProject2022",
+  "url": "https://github.com/AlexGranda/RoboticsProject2022",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Student project where a simulated RoboMaster follows a line using its camera. Has a ROS 2 package with launch files, a CoppeliaSim track scene, a controller node and a notebook of image processing tests, including Hough lines.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Video: closed path run",
+    "url": "https://www.youtube.com/watch?v=79j3lSkaLQE&ab_channel=AlexandraGranda"
+   },
+   {
+    "name": "Video: Hough line attempt",
+    "url": "https://www.youtube.com/watch?v=s-vljXK2NkY&ab_channel=AlexandraGranda"
+   },
+   {
+    "name": "Video: real-time images",
+    "url": "https://www.youtube.com/watch?v=qm8XMwvHkl0&ab_channel=AlexandraGranda"
+   },
+   {
+    "name": "Video: first successful run",
+    "url": "https://www.youtube.com/watch?v=_C33DVb1cUs&ab_channel=AlexandraGranda"
+   }
+  ]
+ },
+ {
+  "title": "Alliance 2024 drone firmware based on basic_framework",
+  "orig": "2024无人机的下位机代码",
+  "url": "https://github.com/Alliance-EC/Aerial-Robot",
+  "cat": "embedded/dart-drone-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 C firmware for the team's 2024 aerial robot. Built on Hunan University's basic_framework with its bsp, module and app layers and pub-sub messaging. The README describes the shared framework, not the drone itself.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Alliance 2024 base framework",
+    "url": "https://github.com/Alliance-EC/2024_Control_New_Framework_Base/tree/dev-all"
+   }
+  ]
+ },
+ {
+  "title": "Carolus: LED-beacon pose estimation and navigation on a RoboMaster S1",
+  "orig": "Carolus / RoboMaster S1",
+  "url": "https://github.com/Arracheur2Bonnet/robotmaster",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Finds the 6-DOF pose of a rooted S1 from one camera view of a four-LED beacon, using P4P and Ceres, with wheel odometry fed to an EKF. Holds a ROS 1 version that runs on the robot, a ROS 2 port, launcher tools and reports.",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "AzureSky RMUL 2026 code: firmware, hero/infantry vision, sentry navigation",
+  "orig": "AzureSky 九霄战队项目集合",
+  "url": "https://github.com/AzureSkyRoboticsTeam/AzureSkyRepositories",
+  "cat": "embedded/robot-code",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Link page to the team's RMUL 2026 repos: STM32F407 firmware derived from basic_framework, hero and infantry vision, and a ROS 2 Humble sentry workspace using slam_toolbox, Nav2 and an RPLIDAR C1. Also links Robocon arm code.",
+  "team": "AzureSky",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Robot firmware (MIT)",
+    "url": "https://github.com/jiayudw/basic_framework_azure"
+   },
+   {
+    "name": "Hero and infantry vision",
+    "url": "https://github.com/jiayudw/FYT2024_vision.git"
+   },
+   {
+    "name": "Sentry navigation workspace",
+    "url": "https://github.com/WuSkySky/sentry_ws.git"
+   },
+   {
+    "name": "Robocon arm firmware",
+    "url": "https://github.com/WuSkySky/teleoperation.git"
+   },
+   {
+    "name": "Robocon arm host code",
+    "url": "https://github.com/WuSkySky/robocon_robotic_arm.git"
+   }
+  ]
+ },
+ {
+  "title": "Two-robot line tracking and object pickup with the RoboMaster SDK",
+  "orig": "Robot Line Tracking and Task Execution",
+  "url": "https://github.com/Ben0126/IoT_Robot",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Python scripts in which one robot follows a line and spots task markers, then a second robot with an arm drives to the object, checks distance, grabs it and returns. Uses OpenCV and the RoboMaster SDK.",
+  "lang": "both"
+ },
+ {
+  "title": "Bubble bringup: launch files and parameters for the Bubble vision stack",
+  "orig": "Bubble Bringup",
+  "url": "https://github.com/Birdiebot/bubble_bringup",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Startup package for Bubble, Birdiebot's ROS 2 vision software for RoboMaster. Holds the launch files, config and RViz setup, with a link to the parameter tuning guide. Only useful together with the main Bubble repo.",
+  "team": "Birdiebot (Shanghai University of Engineering Science)",
+  "lang": "en",
+  "license": "AGPL-3.0",
+  "season": 2022,
+  "files": [
+   {
+    "name": "Main Bubble repo",
+    "url": "https://github.com/Birdiebot/bubble"
+   },
+   {
+    "name": "Bubble documentation",
+    "url": "https://birdiebot.github.io/bubble_documentation/"
+   },
+   {
+    "name": "Parameter setup guide",
+    "url": "https://birdiebot.github.io/bubble_documentation/getting_started/%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE.html"
+   },
+   {
+    "name": "Communication protocol manual",
+    "url": "https://birdiebot.github.io/bubble_documentation/guide/%E6%9C%A8%E9%B8%A2%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE.html"
+   }
+  ]
+ }
+]
