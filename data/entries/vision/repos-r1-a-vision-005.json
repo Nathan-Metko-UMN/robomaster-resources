@@ -1,0 +1,96 @@
+[
+ {
+  "title": "RoboMatrix: skill-based task planning for RoboMaster EP and S1 robots",
+  "url": "https://github.com/Robo-Matrix/RoboMatrix",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "ROS2 (Foxy, also tested on Humble) framework that plans and runs open-world tasks with a vision-language model on EP and S1 robots. Includes teleoperation, data collection, a 3D-printed camera mount and a 1,500-video fine-tuning dataset.",
+  "lang": "both",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Paper (arXiv 2412.00171)",
+    "url": "https://arxiv.org/abs/2412.00171"
+   },
+   {
+    "name": "Project page",
+    "url": "https://robo-matrix.github.io/"
+   },
+   {
+    "name": "Dataset (Hugging Face)",
+    "url": "https://huggingface.co/datasets/WayneMao/RoboMatrix"
+   }
+  ]
+ },
+ {
+  "title": "rm_auto_aim: ROS2 armor plate detector and tracker",
+  "orig": "RoboMaster 装甲板自动瞄准算法模块",
+  "url": "https://github.com/chenjunnn/rm_auto_aim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "C++ and OpenCV auto-aim module of the rm_vision project. One node detects armor plates and solves their 3D position; a second tracks the target robot's state in an inertial frame. Tested only on Ubuntu 22.04 with ROS2 Humble.",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "files": [
+   {
+    "name": "rm_vision parent project",
+    "url": "https://github.com/chenjunnn/rm_vision"
+   }
+  ]
+ },
+ {
+  "title": "OpenCV armor plate detection with pixel-offset and angle output",
+  "orig": "Robomaster装甲板识别",
+  "url": "https://github.com/EinstainBohr/RM-computer-vision",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "Older C++ detector (last update 2019, OpenCV 3+) in two versions: one sends pixel offsets, the other sends gimbal angles. Adds camera calibration code and a neural network script the author says has little match value.",
+  "lang": "zh"
+ },
+ {
+  "title": "Gimbal yaw controller (LQR + ESO) to pair with Tongji auto-aim",
+  "orig": "搭配同济自瞄的云台yaw轴控制器算法",
+  "url": "https://github.com/LamdaDay/YAW_Auto_Controller",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "code",
+  "desc": "C controller for the yaw axis, with a MATLAB tuning script, usage guide and design PDF. Used in 2026 matches on an infantry robot with a very high-inertia gimbal. Notes cover pitch gravity compensation and parameter tables.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Fast CenterNet robot detection models for OpenVINO",
+  "orig": "Ultra fast detection models for robomaster",
+  "url": "https://github.com/buoyancy99/robotmaster-fast-detect",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Python code and ONNX CenterNet models converted to FP16 for an Intel GPU or Neural Compute Stick. Includes the data generation code, which started from about 360 robot photos. Requires the old OpenVINO 2020.2 release.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Demo video on the official dataset",
+    "url": "https://www.bilibili.com/video/BV17a4y1e71p/?share_source=copy_web&vd_source=8e3571ebd266813b63df3ed61de3e822"
+   },
+   {
+    "name": "Demo video in the wild",
+    "url": "https://www.bilibili.com/video/BV1ae411p7So/#reply243057960"
+   },
+   {
+    "name": "CenterNet paper",
+    "url": "https://arxiv.org/pdf/1904.07850.pdf"
+   }
+  ]
+ }
+]

@@ -1,0 +1,215 @@
+[
+ {
+  "title": "LiDAR-camera calibration validator for ROS and ROS2",
+  "orig": "【雷达实用工具】激光雷达-相机联合标定结果快速可视化校验工具",
+  "url": "https://bbs.robomaster.com/article/1883364",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "tool",
+  "desc": "Projects the point cloud onto the camera image to check extrinsics by eye, with undistortion and an edge-overlap score. Works with Livox MID-70 and MID-360, Hesai and LeiShen units, without strict time sync. Ubuntu 20.04 and 22.04.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "GitHub: ROS version",
+    "url": "https://github.com/BreCaspian/LiDAR-Camera_Calibration_Validator"
+   },
+   {
+    "name": "GitHub: ROS2 version",
+    "url": "https://github.com/BreCaspian/LiDAR-Camera_Calibration_Validator-ROS2"
+   }
+  ]
+ },
+ {
+  "title": "PIP-Link: low-latency Wi-Fi video and keyboard/mouse control for robots",
+  "orig": "基于mDNS+UDP的实时视频流传输与键鼠控制系统开源",
+  "url": "https://bbs.robomaster.com/article/1883856",
+  "cat": "tools/debugging",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Windows ground station plus ROS2 onboard node for driving a robot over a LAN. Uses custom UDP with FEC and CRC32, and mDNS discovery. Authors claim 20-40 ms one-way delay. Subscribes to sensor_msgs/Image; packaged EXE available.",
+  "team": "PIP (Beijing University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "GitHub: PIP-Link",
+    "url": "https://github.com/PIP-AlgorithmGroup/PIP-Link"
+   }
+  ]
+ },
+ {
+  "title": "ros2-web-desktop: use remote RViz2 and rqt in a browser",
+  "orig": "【开源发布】ros2-web-desktop：浏览器远程开发查看 RViz2 / rqt，无需 X11 转发",
+  "url": "https://bbs.robomaster.com/article/1884006",
+  "cat": "tools/debugging",
+  "kind": "tool",
+  "desc": "Shows native RViz2, rqt and rqt_graph from a remote Ubuntu ROS 2 machine through noVNC over an SSH tunnel. The laptop (Mac, Windows or Linux) needs only a browser and SSH: no X11 forwarding, local ROS install or VNC client.",
+  "team": "NOTOS (Nanfang College Guangzhou)",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "GitHub: ros2-web-desktop",
+    "url": "https://github.com/lizuju/ros2-web-desktop"
+   }
+  ]
+ },
+ {
+  "title": "Fix for Ubuntu 24.04 boot hangs caused by the Hikvision MVS camera driver",
+  "orig": "[RM2026-算法]关于Ubuntu24.04内核版本与海康相机驱动兼容性问题的提醒 哈尔滨工业大学（深圳）南工骁鹰",
+  "url": "https://bbs.robomaster.com/article/1936150",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/compute"
+  ],
+  "kind": "article",
+  "desc": "Traces boot freezes on an ASUS NUC 15 to the MVS gevfilter module crashing on HWE kernel 6.17.0-35, which arrived by automatic update. Gives commands to return to 6.17.0-20, pin it in GRUB and turn off unattended upgrades. Log attached.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Kernel log excerpt (record.txt)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4903c8fca479471da8a7a2dc599e35581783692438544/record.txt"
+   }
+  ]
+ },
+ {
+  "title": "RMUC-OfflineRL: tactical decision training on official RMUC 2026 match logs",
+  "orig": "【RMUC2026-全兵种自主决策离线强化学习框架】北师香港浸会大学算法组",
+  "url": "https://bbs.robomaster.com/article/1936370",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "Trains IQL, behavior cloning and Decision Transformer on logs of 613 matches to pick where to go, whom to target and when to fire at 1 Hz. Matches human infantry target choice 74.6% of the time; IQL and DT showed no gain over cloning.",
+  "team": "Navigator (Beijing Normal-Hong Kong Baptist University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "star": true,
+  "files": [
+   {
+    "name": "GitHub: RMUC-OfflineRL",
+    "url": "https://github.com/Harkerbest/RMUC-OfflineRL"
+   },
+   {
+    "name": "Official RMUC 2026 regional match data post",
+    "url": "https://bbs.robomaster.com/article/1936220"
+   }
+  ]
+ },
+ {
+  "title": "Self-leveling dart launcher base with four independent Z axes",
+  "orig": "【RM2026-飞镖发射架独立4Z轴底座自动调平算法开源】南京理工大学 Alliance战队",
+  "url": "https://bbs.robomaster.com/article/1938302",
+  "cat": "embedded/dart-drone-control",
+  "also": [
+   "mechanical/dart"
+  ],
+  "kind": "code",
+  "desc": "Four motorized lead screws level the launcher in pitch and roll, like a 3D printer bed, replacing the old pitch axis. Includes the standalone leveling controller, full RMCS (ROS2) launcher code and an algorithm PDF. Launcher weighs 24.8 kg.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "Algorithm document (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/20f96369ecd54f16a835fb299f4221df1786515044805/【RM2026-镖架独立4Z轴底座自动调平算法开源】南京理工大学 Alliance战队.pdf"
+   },
+   {
+    "name": "GitHub: 4Z base leveling controller",
+    "url": "https://github.com/floatpigeon/4z-axis-chassis-leveling"
+   },
+   {
+    "name": "GitHub: full launcher code (RMCS dart branch)",
+    "url": "https://github.com/Alliance-Algorithm/RMCS/tree/26uc/dart"
+   },
+   {
+    "name": "GitHub: dart guidance submodule",
+    "url": "https://github.com/Alliance-Algorithm/rmcs_dart_guidance/tree/dev/26uc"
+   },
+   {
+    "name": "Video: leveling demo",
+    "url": "https://www.bilibili.com/video/BV1ajub64Esq/?share_source=copy_web&vd_source=6c653c2d2cee55b1743471f5e02c9b6e"
+   },
+   {
+    "name": "Video: four-axis motion demo",
+    "url": "https://www.bilibili.com/video/BV1Ja3A6MEQw/?share_source=copy_web&vd_source=6c653c2d2cee55b1743471f5e02c9b6e"
+   }
+  ]
+ },
+ {
+  "title": "Odin1 sensor guard and MID-360 point cloud fusion for sentry",
+  "orig": "【RM2026-Odin1空间记忆模组机械保护与数据融合方案】深圳大学-RobotPilots战队",
+  "url": "https://bbs.robomaster.com/article/1939247",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "code",
+  "desc": "STEP file for a printed Odin1 cover with a quick-swap 2 mm acrylic window, plus how to test acrylic at 940 nm. Code covers targetless Odin1 to Livox MID-360 calibration and per-point deskew from Odin1 odometry. Needs PTP time sync.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-SA 4.0",
+  "files": [
+   {
+    "name": "Odin1 protective cover (STEP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/fd5e8cd3ab4442ef94cd0990e8a519ba1786849944879/odin保护.STEP"
+   },
+   {
+    "name": "GitHub: targetless calibration",
+    "url": "https://github.com/Cyan-chy/odin1_mid360_calibration"
+   },
+   {
+    "name": "GitHub: calibration data collector",
+    "url": "https://github.com/Cyan-chy/odin1_mid360_calibration_data_collector"
+   },
+   {
+    "name": "GitHub: deskew and cloud fusion",
+    "url": "https://github.com/Cyan-chy/odin1_mid360_cloud_deskew"
+   }
+  ]
+ },
+ {
+  "title": "Forward error correction for sending images over the lossy match network",
+  "orig": "【RM2026-FEC前向纠错防丢包通信技术及其应用开源】南京理工大学 Alliance战队",
+  "url": "https://bbs.robomaster.com/article/1939677",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "Specifies a packet format that splits JPEG frames into 296-byte payloads with Cauchy Reed-Solomon parity, so lost packets are rebuilt without resending. Used for hero lob-shot video at nationals. Links simulation, robot and client code.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "files": [
+   {
+    "name": "GitHub: FEC simulation",
+    "url": "https://github.com/floatpigeon/FEC-Communication-Simulation"
+   },
+   {
+    "name": "GitHub: robot-side packet encoder",
+    "url": "https://github.com/Alliance-Algorithm/rmcs-hero-lob/blob/main/src/image_packetizer.cpp"
+   },
+   {
+    "name": "GitHub: client-side receiver",
+    "url": "https://github.com/Alliance-Algorithm/Alliance-Client/tree/main/src/Alliance.Client/Features/RmcsImage"
+   }
+  ]
+ }
+]

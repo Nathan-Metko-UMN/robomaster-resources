@@ -1,0 +1,203 @@
+[
+ {
+  "title": "HITCRT 2023 power rune detection and aim prediction (C++)",
+  "orig": "哈尔滨工业大学 I Hiter 战队 2023 年能量机关识别算法开源",
+  "url": "https://github.com/zmsbruce/rm_power_rune",
+  "cat": "vision/energy-rune",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "Classical-vision C++ code using OpenCV and Ceres, with a sample video. Outputs pitch and yaw; about 4 ms per 1280x1024 frame on a NUC 10. No camera or serial code. Armor module detection needs changes for the RM2025 rune.",
+  "team": "I Hiter (Harbin Institute of Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/18689"
+   },
+   {
+    "name": "Related write-up: RM2024 rune detection and angle fitting",
+    "url": "https://bbs.robomaster.com/article/371982"
+   }
+  ]
+ },
+ {
+  "title": "TUP 2024 keypoint detector training code and auto-label tools",
+  "orig": "沈阳航空航天大学TUP战队2024通用神经网络训练仓库开源",
+  "url": "https://bbs.robomaster.com/article/18608",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Training code for YOLO-head detectors with an adjustable keypoint count, for armor, runes or exchange stations. Backbones: ShuffleNetV2, MobileNetV3, CSPDarkNet, RepVGG16. AutoLabel scripts label, de-duplicate and review images.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2024,
+  "lang": "zh",
+  "access": "The post links the authors' GitHub profiles, not the training repo itself",
+  "files": [
+   {
+    "name": "AutoLabel dataset toolchain",
+    "url": "https://github.com/tup-robomaster/AutoLabel"
+   },
+   {
+    "name": "Author GitHub: RangerOnMars",
+    "url": "https://github.com/RangerOnMars"
+   },
+   {
+    "name": "Author GitHub: INIF-FISH",
+    "url": "https://github.com/INIF-FISH"
+   }
+  ]
+ },
+ {
+  "title": "PIP multi-robot navigation and mapping simulation (ROS 2, Gazebo)",
+  "orig": "北京工业大学 PIP战队 全阵容兵种导航建图避障仿真方案",
+  "url": "https://github.com/gaohaojia/PIP_RM_Simulation",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Beta simulator for a full robot lineup, preset with 6 robots, each isolated by its own ROS_DOMAIN_ID. Runs on Ubuntu 22.04, ROS 2 Humble and Gazebo 11. Publishes Livox lidar and IMU data and accepts cmd_vel. Heavy on CPU and RAM.",
+  "team": "PIP (Beijing University of Technology)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/21791"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1TkHueQEkJ/?vd_source=78a315d0bc3b71e55b803990a41a321a"
+   },
+   {
+    "name": "Upstream project: pb_rm_simulation",
+    "url": "https://gitee.com/SMBU-POLARBEAR/pb_rm_simulation"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster OSS (RMOSS): shared ROS 2 software stack",
+  "orig": "多校共建开源 RoboMasterOSS面向RoboMaster应用的机器人开源软件框架(ROS2)",
+  "url": "https://github.com/robomaster-oss",
+  "cat": "vision/auto-aim",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 packages from members of several schools: camera, SBC-to-MCU link and ballistics modules, basic auto-aim and 2019 power rune code, MindVision and Daheng camera drivers, Ignition Gazebo simulation. RMUA simulators are deprecated.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "rmoss_core: base modules",
+    "url": "https://github.com/robomaster-oss/rmoss_core"
+   },
+   {
+    "name": "rmoss_contrib: auto-aim and power rune",
+    "url": "https://github.com/robomaster-oss/rmoss_contrib"
+   },
+   {
+    "name": "rmoss_ign: Ignition Gazebo simulation",
+    "url": "https://github.com/robomaster-oss/rmoss_ign"
+   },
+   {
+    "name": "MindVision camera driver",
+    "url": "https://github.com/robomaster-oss/rmoss_mindvision_driver"
+   },
+   {
+    "name": "Daheng camera driver",
+    "url": "https://github.com/robomaster-oss/rmoss_daheng_driver"
+   },
+   {
+    "name": "RMUA 2022 simulator (deprecated)",
+    "url": "https://github.com/robomaster-oss/rmua22_ignition_simulator"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/23156"
+   }
+  ]
+ },
+ {
+  "title": "WMJ RM2024 algorithm simulator built on Isaac Sim",
+  "orig": "【RM2024-算法仿真测试平台开源】 西北工业大学-WMJ战队",
+  "url": "https://bbs.robomaster.com/article/54135",
+  "cat": "autonomy/simulation",
+  "kind": "code",
+  "desc": "Model files and code for testing RoboMaster algorithms in NVIDIA Isaac Sim, shared as one zip with a Feishu design document and a demo video. The author says it does not yet use everything Isaac Sim can do.",
+  "team": "WMJ (Northwestern Polytechnical University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "Technical exchange only; no commercial use without permission",
+  "files": [
+   {
+    "name": "Isaac-RM.zip (models and code)",
+    "url": "https://github.com/Awaker1/ISAAC-RM/releases/download/v1.0.0/Isaac-RM.zip"
+   },
+   {
+    "name": "Documentation (Feishu)",
+    "url": "https://gzalyugavf.feishu.cn/docx/YbCidP5opowaTRx3d8fc0zd2n7f"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1zSH5eHEK2/"
+   }
+  ]
+ },
+ {
+  "title": "Portable vision debugging case with screen, keyboard and mouse",
+  "orig": "【分享贴】 首都师范大学 视觉手提调试箱开源",
+  "url": "https://bbs.robomaster.com/article/54168",
+  "cat": "tools/debugging",
+  "also": [
+   "electrical/debug-tools"
+  ],
+  "kind": "hardware",
+  "desc": "Carry case holding a display, keyboard and mouse for plug-in debugging at the field. A power bank runs the display, and HDMI and USB-A adapters sit in the side wall. A zip is attached; the post has no photos.",
+  "team": "Capital Normal University",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Vision debugging case.zip",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/62108bb5a0994339b8bd952ddcb65ced/%E8%A7%86%E8%A7%89%E8%B0%83%E8%AF%95%E7%AE%B1.zip"
+   },
+   {
+    "name": "Earlier duplicate post",
+    "url": "https://bbs.robomaster.com/article/54157"
+   }
+  ]
+ },
+ {
+  "title": "HKUST RM2024 high-speed serial link between STM32 and ROS",
+  "orig": "【香港科技大学】-RM2024赛季上下位机高速（收发各2M）通讯方案开源",
+  "url": "https://bbs.robomaster.com/article/54198",
+  "cat": "electrical/communication",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Lock-free UART driver pair for the MCU and onboard computer: 2M each way, CRC error rate under 0.01%, no CTS/RTS pins. Custom frames sit in a separate protocol layer. MCU side needs FreeRTOS. Used on all the team's 2024 robots.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "STM32 driver",
+    "url": "https://github.com/hkustenterprize/RM2024-SerialDriver-STM32"
+   },
+   {
+    "name": "ROS driver",
+    "url": "https://github.com/hkustenterprize/RM2024-SerialDriver-ROS"
+   },
+   {
+    "name": "STM32 driver design document",
+    "url": "https://github.com/hkustenterprize/RM2024-SerialDriver-STM32/blob/main/Doc/serial_driver_MCU_doc.md"
+   }
+  ]
+ }
+]
