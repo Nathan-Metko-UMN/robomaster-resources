@@ -1,60 +1,5 @@
 [
  {
-  "title": "App-free RoboMaster S1 control: protocol analysis, voice via MCP, and ROS 2 mapping (4 parts)",
-  "orig": "公式SDKが死んだRoboMaster S1を、プロトコル解析で完全復活させた話（プロトコル解析編）",
-  "url": "https://qiita.com/tamaki_omoto/items/a1288f39a73954406a64",
-  "cat": "s1-ep/hacks",
-  "also": [
-   "s1-ep/ros"
-  ],
-  "kind": "article",
-  "desc": "Drives an S1 on firmware 00.06.0521 over UDP by replaying captured app handshakes. Later parts add an MCP server with speech, a ROS 2 Humble bridge with RTAB-Map and monocular depth, and fixes for a second robot.",
-  "lang": "other",
-  "star": true,
-  "files": [
-   {
-    "name": "Part 2: MCP server and voice",
-    "url": "https://qiita.com/tamaki_omoto/items/9f3442cb0cff6bb3f981"
-   },
-   {
-    "name": "Part 3: ROS 2 and VSLAM",
-    "url": "https://qiita.com/tamaki_omoto/items/87f5e6a234fa9f8beb07"
-   },
-   {
-    "name": "Part 4: Getting a second S1 working",
-    "url": "https://qiita.com/tamaki_omoto/items/9795b82bd0e20ef1662c"
-   },
-   {
-    "name": "Demo video",
-    "url": "https://youtu.be/rCmKJSrgCE8"
-   }
-  ]
- },
- {
-  "title": "RoboMaster S1 root access over ADB and its onboard Python environment (2 parts)",
-  "orig": "RobomasterS1をハックしたい ①ルート化とファイル構成確認",
-  "url": "https://qiita.com/ossyaritoori/items/db88a5237aaaec4aad6b",
-  "cat": "s1-ep/hacks",
-  "kind": "article",
-  "desc": "Part 1 roots the S1 from a Windows 10 PC over USB and looks through its files. Part 2 (marked draft) covers the onboard Python 3.6.6, where app scripts are stored, how they are wrapped, and UDP communication. Written in 2020.",
-  "lang": "other",
-  "files": [
-   {
-    "name": "Part 2: Python environment",
-    "url": "https://qiita.com/ossyaritoori/items/22b05b11f120bb72e5a9"
-   }
-  ]
- },
- {
-  "title": "Solder-free ROS 2 conversion of the RoboMaster S1 with an M5Stack",
-  "orig": "M5Stackを使ってDJI RoboMaster S1を半田付けなしでROS2対応ロボットにする",
-  "url": "https://qiita.com/tatsuyai713/items/e644d95d6bcb8b054c38",
-  "cat": "s1-ep/ros",
-  "kind": "article",
-  "desc": "Connects an M5Stack Core2 (ESP32) with a CA-IS3050G CAN unit to the S1 and runs micro-ROS on it. Includes a parts list and Arduino IDE board and library setup. Needs a crimping tool but no soldering.",
-  "lang": "other"
- },
- {
   "title": "Getting RoboMaster S1 3D model data for Gazebo and RViz",
   "orig": "RoboMaster S1のROS対応に向けて3Dデータを取得する",
   "url": "https://qiita.com/tatsuyai713/items/92a5f2e7d3fb8d404b11",
@@ -78,7 +23,7 @@
   "url": "https://qiita.com/AkinosukeTsutsumi/items/89a8c935dd94650c566e",
   "cat": "s1-ep/projects",
   "kind": "article",
-  "desc": "Turns a 3,000-yen RC car resembling the S1 into a ROS 2 mecanum base with suspension. An M5Stack Core2 runs micro-ROS from a PlatformIO project. Only the chassis is driven; the upper part was removed.",
+  "desc": "Turns a 3,000-yen RC car resembling the S1 into a ROS 2 base. An M5Stack Core2 runs micro-ROS and feeds PWM to Cytron Maker Drive boards from /cmd_vel. The code shown handles forward and turning only, not strafing.",
   "lang": "other"
  },
  {
@@ -104,58 +49,6 @@
    {
     "name": "DJI M3508 page",
     "url": "https://www.robomaster.com/en-US/products/components/detail/1277"
-   }
-  ]
- },
- {
-  "title": "Controlling a GM6020 from an ESP32 over CAN",
-  "orig": "ESP32からCANでGM6020を動かす",
-  "url": "https://qiita.com/hirekatsu0523/items/cb2e4e76682d97148814",
-  "cat": "embedded/drivers",
-  "kind": "article",
-  "desc": "Walks through GM6020 firmware update and ID change in RoboMaster Assistant with a USB-serial converter, then CAN control from an ESP32 in the Arduino IDE. The author notes the M3508 with C620 works in a similar way.",
-  "lang": "other"
- },
- {
-  "title": "Running RoboMaster M2006 and M3508 motors from an Arduino Uno",
-  "orig": "Arduino_Unoでロボマスモーター回してみた！",
-  "url": "https://qiita.com/ryosukeroro/items/965bc3858ca2730360ea",
-  "cat": "embedded/drivers",
-  "kind": "article",
-  "desc": "Beginner guide to driving M2006/C610 and M3508/C620 over CAN with an Arduino Uno and an MCP2515 module. Gives pin-by-pin wiring, the termination jumper that must be closed, and library installation.",
-  "lang": "other"
- },
- {
-  "title": "DAMIAO DM2325 motor tested as an M2006 alternative",
-  "orig": "DAMIAO DM2325（M2006互換?）を回してみた！",
-  "url": "https://qiita.com/jani/items/0ade04170421b8612d71",
-  "cat": "parts/motors",
-  "kind": "article",
-  "desc": "Hands-on test finding the DM2325 is not a drop-in M2006 replacement, since body diameter and mounting holes differ, though it is easy to control. Includes circuit, code and GUI calibration notes, plus datasheet and 3D file links.",
-  "lang": "other",
-  "files": [
-   {
-    "name": "DM2325 datasheet and files (Gitee)",
-    "url": "https://gitee.com/kit-miao/dm-s2325-1-ec"
-   },
-   {
-    "name": "DAMIAO main repo (Gitee)",
-    "url": "https://gitee.com/kit-miao/damiao"
-   }
-  ]
- },
- {
-  "title": "GM6020 control from a Simulink-generated ROS node on a Raspberry Pi 4",
-  "orig": "MATLAB/Simulink Homeの自動コード生成を使ってモーター制御ROSノードを作成したかった",
-  "url": "https://qiita.com/tatsuyai713/items/bb4f13e0c8d3ad49e607",
-  "cat": "embedded/drivers",
-  "kind": "article",
-  "desc": "Attempts to build a ROS 1 motor-control node with MATLAB Home code generation, using a Raspberry Pi 4 with a CAN HAT and a GM6020. The title hints it did not fully work. An earlier article covers CAN from Simulink.",
-  "lang": "other",
-  "files": [
-   {
-    "name": "Earlier article: CAN from Simulink",
-    "url": "https://qiita.com/tatsuyai713/items/4f639a360bdeadcc32c3"
    }
   ]
  }
