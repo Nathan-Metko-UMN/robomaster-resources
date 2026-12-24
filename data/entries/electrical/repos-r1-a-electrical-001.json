@@ -5,11 +5,11 @@
   "url": "https://github.com/hkustenterprize/RM2024-SuperCapacitorController",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "KiCad boards, STM32F334 C++ firmware, calibration sheet and a 48-page report for a four-switch buck-boost module. The authors rate it at 24 V, 15 A continuous in 50 x 66 x 24 mm, for under 100 RMB. Used in RM2024 matches.",
+  "desc": "KiCad boards, C++ firmware and a 48-page report for an STM32F334 four-switch buck-boost module: 24 V, 15 A continuous, 50 x 66 x 24 mm, under 100 RMB. The team's 2025 post still recommends it over its newer, harder-to-tune design.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "season": 2024,
   "lang": "zh",
-  "license": "GPL-3.0",
+  "license": "GPL-3.0 in the repo; the forum post says RoboMaster teams only, non-commercial",
   "files": [
    {
     "name": "Design report V1.1 (PDF, 48 pages)",
@@ -26,9 +26,14 @@
    {
     "name": "Power board schematic (browser preview)",
     "url": "https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2Fhkustenterprize%2FRM2024-SuperCapacitorController%2Fblob%2Fmaster%2Fhardware%2FSuperCap2024_Power_V1.2R%2FSuperCap2024V1.2R_Power.kicad_sch"
+   },
+   {
+    "name": "Newer RM2025 design with wireless charging (forum post)",
+    "url": "https://bbs.robomaster.com/article/761385"
    }
   ],
-  "star": true
+  "star": true,
+  "src": "gh:hkustenterprize/RM2024-SuperCapacitorController"
  },
  {
   "title": "RM2023 bidirectional supercapacitor controller and capacitor bank",
@@ -39,11 +44,11 @@
    "electrical/design-skills"
   ],
   "kind": "hardware",
-  "desc": "KiCad 7 boards and BOMs for an STM32F334 four-switch buck-boost controller and an 11-cell capacitor bank. The README covers part sizing, HRTIM setup, PID loops and fault handling. No firmware; the RM2024 version adds it.",
+  "desc": "KiCad 7 boards for an STM32F334 four-switch buck-boost controller (with BOM and Gerbers) and an 11-cell capacitor bank. The README covers part sizing, HRTIM setup, PID loops and fault handling. No firmware; the RM2024 version adds it.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "season": 2023,
   "lang": "zh",
-  "license": "GPL-3.0",
+  "license": "GPL-3.0 in the repo; the forum post says RoboMaster teams only, non-commercial",
   "files": [
    {
     "name": "Forum post",
@@ -54,7 +59,8 @@
     "url": "https://pan.baidu.com/s/1ixONRa8OF0LFozSjw3_CFw?pwd=ust1",
     "code": "ust1"
    }
-  ]
+  ],
+  "src": "gh:hkustenterprize/RM2023-SuperCapacitor"
  },
  {
   "title": "Adernal STM32G474 supercapacitor controller and capacitor bank",
@@ -62,7 +68,7 @@
   "url": "https://github.com/ZhuaX0/RoboMasterSuperCapCtrller_Adernal",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "Altium boards, BOM, Keil firmware, Simulink loop model and CAN user manual for a 200 W four-switch buck-boost controller, plus an 11-cell 2 kJ bank. A personal project; the author calls it a lab demo and lists its control-loop flaws.",
+  "desc": "Altium boards, BOM, Keil firmware, Simulink loop model and a manual with the CAN protocol for a 200 W four-switch buck-boost controller, plus an 11-cell 2 kJ bank. Personal project; the author calls it a lab demo and lists its loop flaws.",
   "season": 2024,
   "lang": "zh",
   "license": "GPL-3.0 with a non-commercial restriction",
@@ -83,14 +89,15 @@
     "name": "Forum post",
     "url": "https://bbs.robomaster.com/article/9647"
    }
-  ]
+  ],
+  "src": "gh:ZhuaX0/RoboMasterSuperCapCtrller_Adernal"
  },
  {
   "title": "USB-to-CAN, UART and DBUS adapter boards for Intel NUC and x86 computers",
   "url": "https://github.com/rm-controls/rm_usb2can",
   "cat": "electrical/communication",
   "kind": "hardware",
-  "desc": "Gerbers for three 20 x 30 mm two-layer boards (2x CAN + UART + DBUS, 4x CAN, UART + DBUS), two BOMs and an example Altium design. STM32F072 chips run modified candleLight firmware and show up as CAN interfaces on Ubuntu.",
+  "desc": "Gerbers for three two-layer boards of about 20 x 30 mm (2x CAN + UART + DBUS, 4x CAN, UART + DBUS), two BOMs and an example Altium design. STM32F072 chips run modified candleLight firmware and show up as CAN interfaces on Ubuntu.",
   "team": "DynamicX (Guangdong University of Technology)",
   "lang": "both",
   "license": "MIT",
@@ -107,7 +114,8 @@
     "name": "Example schematic (PDF)",
     "url": "https://github.com/rm-controls/rm_usb2can/blob/main/circuit/USB2CAN.pdf"
    }
-  ]
+  ],
+  "src": "gh:rm-controls/rm_usb2can"
  },
  {
   "title": "Quaternion EKF attitude estimation example for the RoboMaster Type C board",
@@ -131,7 +139,8 @@
     "name": "QuaternionEKF.c",
     "url": "https://github.com/WangHongxi2001/RoboMaster-C-Board-INS-Example/blob/master/Components/Algorithm/QuaternionEKF.c"
    }
-  ]
+  ],
+  "src": "gh:WangHongxi2001/RoboMaster-C-Board-INS-Example"
  },
  {
   "title": "Arduino library for the RoboMaster TT (Tello Talent) drone's ESP32 module",
@@ -140,6 +149,7 @@
   "kind": "code",
   "desc": "DJI's library for the TT education drone: flight commands, RGB LED, LED matrix, time-of-flight sensor and GameSir T1d gamepad. Eleven example sketches, including a multi-drone swarm. The README only explains how to update the library.",
   "lang": "zh",
-  "license": "BSD-3-Clause-Clear"
+  "license": "BSD-3-Clause-Clear",
+  "src": "gh:RoboMaster/RMTT_Libs"
  }
 ]
