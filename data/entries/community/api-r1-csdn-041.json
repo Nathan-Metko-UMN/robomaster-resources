@@ -1,0 +1,128 @@
+[
+ {
+  "title": "Driving an M3508 motor over CAN with STM32CubeMX and HAL",
+  "orig": "STM32CubeMX + HAL库实战：手把手教你用CAN总线驱动RoboMaster M3508电机（附避坑点）",
+  "url": "https://blog.csdn.net/weixin_30892037/article/details/96244445",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Covers wiring, CubeMX CAN setup at 1 Mbps, filters, HAL send and receive code, fault finding and a 1 kHz loop. Caution: its summary cites 192 ohm termination, but standard CAN uses 120 ohm at each end.",
+  "lang": "zh",
+  "also": [
+   "embedded/tutorials"
+  ]
+ },
+ {
+  "title": "Dual-loop PID tuning and position control for a GM6020 gimbal motor",
+  "orig": "从云台控制实战出发：双环PID调参指南与大疆GM6020位置控制代码详解",
+  "url": "https://blog.csdn.net/weixin_30825581/article/details/97283589",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Explains position and speed loops on the GM6020 over CAN, tuning the inner loop first. Lists causes and fixes for oscillation, jitter and slow response, then covers feedforward and anti-windup.",
+  "lang": "zh"
+ },
+ {
+  "title": "Reading the BMI088 IMU over SPI on the RoboMaster C board",
+  "orig": "【手把手教学】RoboMaster开发板C型与BMI088的SPI通信实战",
+  "url": "https://blog.csdn.net/weixin_29166013/article/details/158400657",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Covers SPI1 with two chip selects, CubeMX settings (mode 0, 5.25 MHz), the BMI088 init sequence, and the dummy first byte on accelerometer reads. Includes driver code, logic analyzer checks and DMA notes for the STM32F407.",
+  "lang": "zh",
+  "also": [
+   "electrical/sensors"
+  ]
+ },
+ {
+  "title": "Referee system serial parsing rebuilt with C structs",
+  "orig": "告别混乱！用C语言结构体重构ROBOMASTER裁判系统串口通信（附完整代码）",
+  "url": "https://blog.csdn.net/weixin_30394981/article/details/96710101",
+  "cat": "embedded/referee-ui",
+  "kind": "article",
+  "desc": "Replaces magic numbers and manual byte handling in referee serial code with layered C structs, controlled memory alignment, endian conversion and static assertions, so protocol changes are easier to absorb.",
+  "lang": "zh",
+  "also": [
+   "rules/referee-system"
+  ]
+ },
+ {
+  "title": "KALBER-C infantry main board: hardware design analysis",
+  "orig": "RoboMaster步兵机器人C板硬件设计深度解析",
+  "url": "https://blog.csdn.net/weixin_42598278/article/details/158014026",
+  "cat": "electrical/main-boards",
+  "kind": "article",
+  "desc": "Reviews an STM32F407IGH6 infantry controller: TPS54540, LM2596S and AMS1117 power stages, reverse-polarity protection, 168 MHz clock setup, CAN, DBus, and laser, PWM and LED drive circuits.",
+  "lang": "zh",
+  "also": [
+   "electrical/power"
+  ],
+  "files": [
+   {
+    "name": "Companion article: power, clock and peripherals",
+    "url": "https://blog.csdn.net/weixin_42598278/article/details/158013958"
+   }
+  ]
+ },
+ {
+  "title": "Electronics design for a serial-leg wheeled balancing infantry in EasyEDA",
+  "orig": "立创EDA实战：RoboMaster平衡步兵机器人（串联轮腿底盘）电控系统设计解析",
+  "url": "https://blog.csdn.net/weixin_35639680/article/details/159035839",
+  "cat": "electrical/main-boards",
+  "kind": "article",
+  "desc": "Describes a modular STM32H7 control system for a serial-leg balancing robot: CAN motor control, IMU sensing, power integrity and isolation, and PCB layout and routing in LCEDA (EasyEDA).",
+  "lang": "zh",
+  "also": [
+   "mechanical/balance-infantry"
+  ]
+ },
+ {
+  "title": "Fixing RoboMaster client and DJI driver install problems on Windows",
+  "orig": "避坑指南：RoboMaster客户端与DJI驱动安装的那些‘神坑’及一键解决方案",
+  "url": "https://blog.csdn.net/weixin_30412167/article/details/98167525",
+  "cat": "tools/other",
+  "kind": "article",
+  "desc": "Fixes for seven faults: DJI_WIN_Driver time check timeout, Remote NDIS errors, video link stutter, IP conflicts, admin rights, Secure Boot signature failures and USB IRQ conflicts. The Secure Boot fix is a bypass.",
+  "lang": "zh"
+ },
+ {
+  "title": "Choosing between M2006, M3508 and GM6020 motors, with C610 ESC notes",
+  "orig": "RoboMaster新手必看：M2006、M3508、GM6020三款电机怎么选？附C610电调搭配指南",
+  "url": "https://blog.csdn.net/weixin_30687051/article/details/96003041",
+  "cat": "parts/motors",
+  "kind": "article",
+  "desc": "Beginner guide that compares the three DJI motors on torque, response, heat and CAN/PWM interfaces for gimbal, chassis and shooter use. Adds C610 ESC settings, wiring and fault diagnosis.",
+  "lang": "zh",
+  "also": [
+   "parts/escs-boards"
+  ]
+ },
+ {
+  "title": "Armor plate detection in C++ with OpenCV 3.4.5",
+  "orig": "RoboMaster视觉入门：用OpenCV3.4.5从摄像头图像里找出装甲板（附完整C++代码）",
+  "url": "https://blog.csdn.net/weixin_30634661/article/details/99913436",
+  "cat": "vision/armor-detection",
+  "kind": "article",
+  "desc": "Beginner tutorial with C++ code: thresholding, light bar filtering and pairing, and target priority. Also covers ROI cropping, multithreading, Kalman prediction and CUDA or NEON speedups.",
+  "lang": "zh",
+  "also": [
+   "vision/tutorials"
+  ]
+ },
+ {
+  "title": "Armor detection from light bars to target choice, with tuning for harsh light",
+  "orig": "从灯柱到打击决策：RoboMaster装甲板识别的算法实战与优化",
+  "url": "https://blog.csdn.net/weixin_33725126/article/details/91778539",
+  "cat": "vision/armor-detection",
+  "kind": "article",
+  "desc": "Classical pipeline using channel subtraction, gamma correction, local thresholds, six light bar pairing checks and weighted target scoring. Discusses glare, Kalman plus optical flow tracking, and GPU, NEON and TBB speedups.",
+  "lang": "zh"
+ },
+ {
+  "title": "Building a first robot control system on the RoboMaster C board",
+  "orig": "从零到一：如何用RoboMaster开发板C型构建你的第一个机器人控制系统",
+  "url": "https://blog.csdn.net/gitblog_00540/article/details/160134306",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Beginner guide for the STM32F407 C board: toolchain setup, an LED blink example, HAL, middleware and application layers, I2C/SPI sensors, CAN/PWM motor drive, FreeRTOS tasks and debugging tips.",
+  "lang": "zh"
+ }
+]

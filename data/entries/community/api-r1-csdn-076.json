@@ -1,0 +1,148 @@
+[
+ {
+  "title": "Vision pipeline walkthrough: light bar detection to serial output",
+  "orig": "RoboMaster视觉组招新：灯条检测到串口通信全链路拆解",
+  "url": "https://blog.csdn.net/weixin_29184371/article/details/168321117",
+  "cat": "vision/tutorials",
+  "kind": "article",
+  "desc": "Walks new vision members through HSV light bar segmentation with geometric filtering, camera calibration, AprilTag pose from PnP, and UART frame design, with common pitfalls and debugging steps for each stage.",
+  "lang": "zh"
+ },
+ {
+  "title": "ROS2 armor auto-aim with YOLO detection and Kalman tracking",
+  "orig": "ROS2装甲板识别与自瞄系统：YOLO检测与卡尔曼滤波跟踪实战",
+  "url": "https://blog.csdn.net/weixin_29191081/article/details/168390083",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Describes a ROS2 node layout covering image input, YOLO detection, state estimation, angle solving and serial control. Addresses detection delay, gimbal jitter and target ID switching, with offline replay checks and tuning notes.",
+  "lang": "zh"
+ },
+ {
+  "title": "Sim2Real error management for the RoboMaster CoG challenge",
+  "orig": "Sim2Real迁移实战：机器人仿真到实机的误差管理与系统鲁棒性",
+  "url": "https://blog.csdn.net/weixin_29035147/article/details/167541074",
+  "cat": "autonomy/simulation",
+  "kind": "article",
+  "desc": "Covers gaps between simulation and the real robot: compound latency, sensor and actuator error, backlash and timestamps. Discusses online calibration, hardware-in-the-loop tests, ROS2 QoS, Ignition modeling, PTP sync and fallback modes.",
+  "lang": "zh"
+ },
+ {
+  "title": "OpenCV for RoboMaster, part 2: reading and converting video and images",
+  "orig": "opencv 指定分辨率_RoboMaster视觉教程OpenCV（二）读取视频图像与转换",
+  "url": "https://blog.csdn.net/weixin_35041185/article/details/112316045",
+  "cat": "vision/tutorials",
+  "kind": "article",
+  "desc": "Beginner tutorial with code examples for opening a camera and saving video and still images in OpenCV. Also explains frame rate and the waitKey function.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster dataset workflow: cleaning, labeling and YOLOv8 training",
+  "orig": "RoboMaster数据集实战：从解包清理到目标检测训练全流程",
+  "url": "https://blog.csdn.net/weixin_29050513/article/details/167378909",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Steps for cleaning match images, labeling armor plates, converting VOC to YOLO, augmenting for lighting and blur, and splitting data so consecutive frames do not leak. Then covers YOLOv8 tuning, loss and mAP diagnosis, and export.",
+  "lang": "zh"
+ },
+ {
+  "title": "Robot hardware design guide: power path, main controller and motor drive",
+  "orig": "RoboMaster硬件入门地图：从电源链路到主控与驱动设计",
+  "url": "https://blog.csdn.net/weixin_29164091/article/details/165547186",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "article",
+  "desc": "Overview for board designers: reverse-polarity protection, soft start and ripple, GD32/STM32 minimum systems with crystal and BOOT setup, buck-boost power stage layout and cooling, CAN/SPI hardware, and a standard bring-up process.",
+  "lang": "zh"
+ },
+ {
+  "title": "Ego-Planner for RoboMaster drones: obstacle avoidance and replanning",
+  "orig": "Ego-planner 与 Robomaster 无人机赛框架：自主避障与实时重规划实战",
+  "url": "https://blog.csdn.net/weixin_29189377/article/details/169355325",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "article",
+  "desc": "Covers point cloud downsampling, B-spline trajectory optimization without an ESDF map, PX4 flight controller hookup and running on a Jetson. Includes parameter settings and fixes for typical faults.",
+  "lang": "zh"
+ },
+ {
+  "title": "Structuring referee system serial parsing in C with layered structs",
+  "orig": "告别混乱代码：手把手教你用C语言结构体重构RoboMaster裁判系统串口通信",
+  "url": "https://blog.csdn.net/weixin_30691871/article/details/97128302",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Refactors referee serial code into frame, command and application struct layers. Uses a receive state machine, static ring buffer, byte-order handling and table-based CRC, and covers protocol version compatibility and Doxygen docs.",
+  "lang": "zh"
+ },
+ {
+  "title": "Building a PC debug console: communication, live video and tuning",
+  "orig": "RoboMaster上位机从零搭建：通信、可视化与调参实战",
+  "url": "https://blog.csdn.net/weixin_29163797/article/details/170655447",
+  "cat": "tools/debugging",
+  "kind": "article",
+  "desc": "Explains how to design a team debug app: serial, UDP or shared-memory transport, low-latency video view, live parameter changes saved to YAML, synced data recording and replay, and alarms. Lists fixes for packet loss and color errors.",
+  "lang": "zh"
+ },
+ {
+  "title": "STM32F407 tutorial: from blinking an LED to FreeRTOS multitasking",
+  "orig": "STM32F407嵌入式实战：从点灯到FreeRTOS多任务调度",
+  "url": "https://blog.csdn.net/weixin_29165725/article/details/171055350",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Beginner lessons on the STM32F407IG with CubeMX, Keil5 and HAL: GPIO, timer interrupts, PWM, ADC, button debounce and UART idle interrupts. Ends with FreeRTOS queues, semaphores, memory use and stack overflow checks.",
+  "lang": "zh"
+ },
+ {
+  "title": "Robot power tree and CAN bus engineering notes",
+  "orig": "Robomaster硬件基础讲义：从电源树到CAN通信的工程实践",
+  "url": "https://blog.csdn.net/weixin_34211761/article/details/93355332",
+  "cat": "electrical/power",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Notes based on a V0.2.1 lecture handout. Covers a layered 24 V power tree, power-up sequence, surge protection and power management, then CAN termination, shield grounding, harness work and a fault lookup.",
+  "lang": "zh"
+ },
+ {
+  "title": "Infantry robot electrical architecture, CAN wiring and power debugging",
+  "orig": "RoboMaster硬件基础讲义：整车架构、CAN总线与供电调试实战",
+  "url": "https://blog.csdn.net/weixin_31774841/article/details/165230660",
+  "cat": "electrical/wiring",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "article",
+  "desc": "Maps a full infantry robot: STM32F407 controller, M3508 and GM6020 motors, referee system, vision and power rails. Covers twisted shielded CAN wiring, 120 ohm termination, supply margins, and faults such as CAN dropouts and motor buzz.",
+  "lang": "zh"
+ },
+ {
+  "title": "STM32F427 gimbal firmware with DR16 remote and 6020/6623 CAN motors",
+  "orig": "基于STM32F427的RoboMaster云台控制固件，支持DR16遥控与大疆6020/6623电机CAN驱动",
+  "url": "https://blog.csdn.net/efc12345678/article/details/161708289",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Describes gimbal firmware that drives DJI 6020 and 6623 motors over two CAN buses, parses DR16 remote data, estimates attitude from an MPU6500 and runs incremental PID. Built on a layered BSP with SysTick scheduling.",
+  "lang": "zh"
+ },
+ {
+  "title": "Robot hardware basics: part selection, wiring layout and first power-up",
+  "url": "https://blog.csdn.net/weixin_29189373/article/details/172678688",
+  "cat": "electrical/design-skills",
+  "kind": "article",
+  "desc": "Splits robot electronics into controller, power distribution and driver layers. Covers battery choice, motor and ESC matching, CAN/UART/I2C selection, star grounding, separating power and signal wiring, power-on checks and fault finding.",
+  "lang": "zh"
+ }
+]

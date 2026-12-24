@@ -1,0 +1,128 @@
+[
+ {
+  "title": "Switching the 24 V outputs on the RoboMaster Type A board through GPIO",
+  "orig": "深入解析RoboMaster开发板A型24V输出电压的GPIO控制机制",
+  "url": "https://blog.csdn.net/weixin_29189003/article/details/158903194",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "article",
+  "desc": "The board's 24 V ports stay off until firmware enables them. Covers the MOSFET switch, PHx control pins, standard-library and HAL setup, a signal, no-load, then loaded test order, and back-EMF protection.",
+  "lang": "zh"
+ },
+ {
+  "title": "100 Hz motor PID loop with FreeRTOS and CAN on a RoboMaster board",
+  "orig": "从CAN报文到稳定转动：用FreeRTOS在RoboMaster开发板上实现100Hz电机PID控制循环",
+  "url": "https://blog.csdn.net/weixin_26876073/article/details/160105177",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Walks from CAN messages to a fixed-rate motor loop: real-time task scheduling, CAN interrupt handling, data synchronization and integral anti-windup. Also covers period jitter, FPU acceleration and DMA transfers.",
+  "lang": "zh"
+ },
+ {
+  "title": "STM32 CAN bus tutorial: from loopback LED test to RoboMaster control",
+  "orig": "STM32高速CAN通信工程实践：从自环点灯到RoboMaster电控",
+  "url": "https://blog.csdn.net/weixin_35757531/article/details/158077998",
+  "cat": "embedded/tutorials",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Uses an STM32F427 to explain differential signaling, bit timing, arbitration, filters, mailboxes and FIFOs, then CubeMX settings and HAL code for a loopback test that drives LEDs.",
+  "lang": "zh"
+ },
+ {
+  "title": "STM32 UART setup for RoboMaster, including referee system parsing",
+  "orig": "STM32 UART在RoboMaster电控系统中的工程实践",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157882307",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "article",
+  "desc": "Assigns roles to USART1, 2 and 3, sets clocks and GPIO in CubeMX, and receives referee data with DMA double buffering, IDLE interrupts and a state machine. Also covers bandwidth and noise immunity.",
+  "lang": "zh"
+ },
+ {
+  "title": "Chassis power limiting with current loops and torque distribution",
+  "orig": "机器人底盘功率控制：电流环设计与实时功率分配策略",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157883034",
+  "cat": "embedded/chassis-control",
+  "kind": "article",
+  "desc": "Describes an FOC current loop with synchronized ADC sampling, two-level torque allocation based on battery power limits and wheel slip, and staged derating by temperature. States a closed-loop target under 100 microseconds.",
+  "lang": "zh"
+ },
+ {
+  "title": "Kalman filter matrices explained for auto-aim tuning",
+  "orig": "卡尔曼滤波入门：矩阵分析如何让自瞄调参不再翻车",
+  "url": "https://blog.csdn.net/weixin_28718793/article/details/165726161",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Explains what the state, covariance, A and H matrices mean, how to tune Q and R, and the Joseph-form update. Addresses dimension mismatch, diverging P and filter lag, with notes on Eigen and CMSIS-DSP for STM32.",
+  "lang": "zh"
+ },
+ {
+  "title": "Speeding up armor plate detection from 150 to 210 fps on Jetson",
+  "orig": "从150帧到200帧：RoboMaster装甲板识别算法的几个关键性能优化点",
+  "url": "https://blog.csdn.net/weixin_28707535/article/details/160303202",
+  "cat": "vision/armor-detection",
+  "kind": "article",
+  "desc": "Optimizations for a classical detector: YUV instead of HSV, dynamic downsampling, three-stage contour filtering, a multithreaded pipeline with lock-free queues, CPU pinning and NEON. The frame rates are the author's claim.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster hardware primer: power tree, CAN wiring and pre-power checklist",
+  "orig": "RoboMaster硬件实战：从电源树到CAN总线的工程入门讲义",
+  "url": "https://blog.csdn.net/weixin_29165465/article/details/168539544",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "article",
+  "desc": "Covers regulator selection, reverse-polarity protection, CAN and UART wiring, termination, motor power loops and referee system hookup. Includes fault cases such as inrush and CAN frame loss, plus a check before power-on.",
+  "lang": "zh"
+ },
+ {
+  "title": "Four-stage method for debugging RoboMaster electronics",
+  "orig": "RoboMaster硬件调试实战指南：从PCB设计到故障归因",
+  "url": "https://blog.csdn.net/weixin_30872577/article/details/165226329",
+  "cat": "electrical/wiring",
+  "also": [
+   "electrical/design-skills"
+  ],
+  "kind": "article",
+  "desc": "Orders fault finding into four stages: Windows driver errors, board-level checks of solder and copper, signal integrity with eye diagrams and termination, then faults caused by mechanical, control and vision interactions.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster electronics by fault type: board review, PCB pitfalls and pit repairs",
+  "orig": "RoboMaster电控硬件实战讲义：故障域驱动的嵌入式硬件开发指南",
+  "url": "https://blog.csdn.net/weixin_32349093/article/details/165226577",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/wiring"
+  ],
+  "kind": "article",
+  "desc": "Groups faults into power, communication, drive, sensing, timing and debugging. Covers schematic review rules, PCB mistakes, a ten-minute emergency routine at matches, PlatformIO with VS Code, and CAN termination with eye diagrams.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster power domains and motor current sensing with shunt resistors",
+  "orig": "Robomaster硬件基础讲义V0.2.1：电源架构与CAN电流采样",
+  "url": "https://blog.csdn.net/weixin_30872577/article/details/165787086",
+  "cat": "electrical/power",
+  "also": [
+   "electrical/motor-drivers"
+  ],
+  "kind": "article",
+  "desc": "Splits the robot into high-voltage, 12 V, 5 V and 3.3 V domains, then explains high-side current sensing: shunt sizing, Kelvin connections and synchronized ADC triggering. Also covers staged power-up, ground loops and decoupling.",
+  "lang": "zh"
+ }
+]
