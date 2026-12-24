@@ -1,0 +1,350 @@
+[
+ {
+  "title": "RoboMaster S1 motor bus and CAN bus reverse engineering notes",
+  "orig": "robomaster s1 底盘主控板评测2_增加协议格式说明 / M bus破解",
+  "url": "https://bbs.dji.com/thread-227461-1-1.html",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "thread",
+  "desc": "Pinouts for the S1 CAN and M-bus connectors, plus captured TX and RX frames for all four M3508i motors. Finds the motor bus is RS-485 serial, not CAN. The 16-bit checksum was not solved here.",
+  "lang": "zh",
+  "star": true,
+  "season": 2019,
+  "files": [
+   {
+    "name": "M-bus decoding follow-up with video",
+    "url": "https://bbs.dji.com/thread-228459-1-1.html"
+   },
+   {
+    "name": "Gimbal control over CAN (short post)",
+    "url": "https://bbs.dji.com/thread-233266-1-1.html"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster S1 circuit board teardown: chassis and central boards",
+  "orig": "robomaster s1 底盘主控板评测1 / Robomaster s1 中控板评测",
+  "url": "https://bbs.dji.com/thread-227408-1-1.html",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "thread",
+  "desc": "Photo teardown. The chassis board uses an NXP i.MX RT1021; its PWM ports work, but S-Bus and UART gave no response in 2019 tests. The central board uses a Leadcore LC1160 with shielding over the main chips.",
+  "lang": "zh",
+  "season": 2019,
+  "files": [
+   {
+    "name": "Central board review",
+    "url": "https://bbs.dji.com/thread-227524-1-1.html"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster S1 mod tutorials: servo claw and Lego truck",
+  "orig": "【改装教程】vol.2--大疆小车S1机械爪 / vol.1--大疆小车S1改装乐高货车",
+  "url": "https://bbs.dji.com/thread-240240-1-1.html",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "thread",
+  "desc": "Two photo guides from DJI's S1 community series. One wires a hobby servo claw to the PWM ports and gives test values of 7.5 and 12.5. The other removes the gimbal and mounts Lego on the chassis. Needs firmware 00.05.0100 or later.",
+  "lang": "zh",
+  "season": 2020,
+  "files": [
+   {
+    "name": "Vol. 1: Lego truck",
+    "url": "https://bbs.dji.com/thread-240232-1-1.html"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster EP official product tutorial videos",
+  "orig": "机甲大师RoboMaster EP产品教学视频【新增】",
+  "url": "https://bbs.dji.com/thread-241290-1-1.html",
+  "cat": "s1-ep/teaching",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "video",
+  "desc": "Six embedded videos: building the EP engineer robot, connecting the arm and gripper, the sensor adapter, the infrared distance sensor, basic gripper control, and first steps with the SDK.",
+  "lang": "zh",
+  "season": 2020
+ },
+ {
+  "title": "RoboMaster S1 video course index for school students",
+  "orig": "【视频课程】你是魔鬼吗？RoboMaster S1视频科普课程发布",
+  "url": "https://bbs.dji.com/thread-239370-1-1.html",
+  "cat": "s1-ep/teaching",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "course",
+  "desc": "Episode lists and links for S1 lessons on friction and mecanum wheels, neural networks, programming and communication, Scratch, and control theory. The high school robotics part by DJI engineers is in English.",
+  "lang": "both",
+  "season": 2020,
+  "files": [
+   {
+    "name": "Bilibili course playlist",
+    "url": "https://www.bilibili.com/medialist/detail/ml763278633"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster S1 app and firmware feature history to version 1.1.2",
+  "orig": "【新固件更新】支持播放自定义语音，解锁全新玩法",
+  "url": "https://bbs.dji.com/thread-245022-1-1.html",
+  "cat": "s1-ep/sdk",
+  "kind": "article",
+  "desc": "Lists what each app version added: note playback in 1.0.6, conquest mode in 1.0.8, multi-robot messaging and gimbal-free running in 1.1.0, custom audio and battery readout in 1.1.2 (firmware 00.06.0100). Has a person-detection example.",
+  "lang": "zh",
+  "season": 2020
+ },
+ {
+  "title": "Can a RoboMaster S1 be upgraded to an EP? Community thread",
+  "orig": "s1这个有啥办法能升ep吗？",
+  "url": "https://bbs.dji.com/thread-258775-1-1.html",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "community/forums"
+  ],
+  "kind": "thread",
+  "desc": "Short answer: no official upgrade. One reply says EP firmware is S1 firmware with some network APIs opened, so neither robot runs offline without an added Jetson Nano or Raspberry Pi, and points to S-Bus for driving an S1.",
+  "lang": "zh",
+  "season": 2020
+ },
+ {
+  "title": "How to avoid stripped screws when building a RoboMaster S1",
+  "orig": "如何避免螺丝溢扣-大疆机甲大师Robomaster S1",
+  "url": "https://bbs.dji.com/thread-225100-1-1.html",
+  "cat": "mechanical/manufacturing",
+  "also": [
+   "s1-ep/teaching"
+  ],
+  "kind": "article",
+  "desc": "Assembly tips that also suit new team members: tighten mecanum wheel screws in a symmetric cross pattern over at least two passes, back out and inspect threads if a screw goes in crooked, and check joints for gaps by hand.",
+  "lang": "zh",
+  "season": 2019
+ },
+ {
+  "title": "2020 RoboMaster S1 open challenge: format and Zhenjiang results",
+  "orig": "【全民赛】大疆全民机甲对战空降魔都 / 机甲大师Robomaster S1嘉年华·镇江站圆满落幕",
+  "url": "https://bbs.dji.com/thread-240977-1-1.html",
+  "cat": "events/history",
+  "also": [
+   "events/rmyc"
+  ],
+  "kind": "thread",
+  "desc": "DJI's public 3v3 S1 contest, first held in Shanghai. A team wins by holding all four capture points, with youth, adult and family groups. A second thread covers the 16-team Zhenjiang stop in June 2020.",
+  "lang": "zh",
+  "season": 2020,
+  "files": [
+   {
+    "name": "Zhenjiang stop recap",
+    "url": "https://bbs.dji.com/thread-247628-1-1.html"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster S1 launch post on the DJI community forum",
+  "orig": "DJI大疆创新推出教育机器人：机甲大师RoboMaster S1",
+  "url": "https://bbs.dji.com/thread-220730-1-1.html",
+  "cat": "events/history",
+  "also": [
+   "community/forums"
+  ],
+  "kind": "thread",
+  "desc": "DJI's June 12, 2019 announcement of its first educational robot, covering its custom brushless motors, omnidirectional chassis and gimbal. More than 300 replies show the first questions from Chinese users.",
+  "lang": "zh",
+  "season": 2019
+ },
+ {
+  "title": "Robot goalkeeper with OpenCV and PID on a RoboMaster EP",
+  "orig": "把机器人小车训练成一名守门员，总共分几步？",
+  "url": "https://nanmu.me/zh-cn/posts/2020/build-a-goalkeeper-robomaster/",
+  "cat": "s1-ep/projects",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Worked example with a three-state machine, HSV ball detection, polygon circle test and PID on sideways speed. Gives the actual color range, kick distance and odometry tolerances. An English version, code and two V2EX threads are linked.",
+  "lang": "both",
+  "season": 2020,
+  "files": [
+   {
+    "name": "English version",
+    "url": "https://nanmu.me/en/posts/2020/build-a-goalkeeper-robomaster/"
+   },
+   {
+    "name": "Example code (robo-playground)",
+    "url": "https://github.com/nanmu42/robo-playground"
+   },
+   {
+    "name": "RoboMasterPy documentation",
+    "url": "https://robomasterpy.nanmu.me/zh_CN/latest/"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://www.bilibili.com/video/BV1fa4y1e7xJ/"
+   },
+   {
+    "name": "V2EX thread on the article",
+    "url": "https://www.v2ex.com/t/701245"
+   },
+   {
+    "name": "V2EX thread with EP vs S1 questions",
+    "url": "https://www.v2ex.com/t/675038"
+   }
+  ]
+ },
+ {
+  "title": "DJI structural engineer interview through the RoboMaster hiring channel",
+  "orig": "大疆结构岗笔试＋面筋",
+  "url": "https://www.nowcoder.com/discuss/674610557420318720",
+  "cat": "community/forums",
+  "also": [
+   "learning/mechanical-courses"
+  ],
+  "kind": "thread",
+  "desc": "A former competitor's timeline and questions from a 90-minute written test and two interviews. About 20 minutes went on sizing and design choices in the RoboMaster robot. Two similar mechanical interview posts are linked.",
+  "lang": "zh",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Mechanical questions asked about RoboMaster projects",
+    "url": "https://www.nowcoder.com/discuss/607567271224963072"
+   },
+   {
+    "name": "SKG interview: mecanum wheels, belt and screw sizing",
+    "url": "https://www.nowcoder.com/feed/main/detail/f7c606598ba8457ba0779936b72935b6"
+   }
+  ]
+ },
+ {
+  "title": "DJI embedded software interview questions collected from candidates",
+  "orig": "【投稿】大疆DJI嵌入式软件开发面经汇总",
+  "url": "https://www.nowcoder.com/discuss/512032397542633472",
+  "cat": "community/forums",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "thread",
+  "desc": "Several candidates' question lists on STM32 startup and interrupts, RTOS scheduling and priority inversion, DMA cache consistency and SPI. One was asked why they joined RoboMaster. Usable as a study checklist for control members.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Embedded job diary by a RoboMaster member (2025)",
+    "url": "https://www.nowcoder.com/discuss/799593340701265920"
+   }
+  ]
+ },
+ {
+  "title": "Hupu thread on Northeastern University's 2019 drone attack on the base",
+  "orig": "如何评价今年robomaster东北大学的无人机轰炸基地",
+  "url": "https://bbs.hupu.com/28912086.html",
+  "cat": "strategy/match-analysis",
+  "also": [
+   "strategy/gameplay"
+  ],
+  "kind": "thread",
+  "desc": "Fans discuss a 2019 semifinal in which the drone shot the enemy base after the team activated the second power rune for a 1.5x bonus. Replies ask why nobody built anti-air weapons and predict a drone nerf.",
+  "team": "TDT (Northeastern University, Shenyang)",
+  "lang": "zh",
+  "season": 2019
+ },
+ {
+  "title": "RoboMaster S1 CAN bus investigation thread",
+  "url": "https://forum.dji.com/thread-197642-1-1.html",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "thread",
+  "desc": "DJI forum users work out the S1's internal CAN traffic. Replies point to the robomaster_s1_can_hack project, which decodes the packets and drives the robot from an STM32 board and Raspberry Pi through ROS.",
+  "lang": "en",
+  "access": "login may be needed",
+  "season": 2019,
+  "files": [
+   {
+    "name": "robomaster_s1_can_hack code (MIT)",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_can_hack"
+   }
+  ]
+ },
+ {
+  "title": "Open-source MicroPython CAN controller for the RoboMaster S1",
+  "orig": "CAN BUS Controller",
+  "url": "https://forum.dji.com/thread-229812-1-1.html",
+  "cat": "s1-ep/hacks",
+  "kind": "thread",
+  "desc": "A user shares a controller that replaces the S1's stock one (CAN ID 201) and runs on STM32 boards that support MicroPython. Only CAN high and low are wired to the gimbal. The author reports quieter running and longer battery life.",
+  "lang": "en",
+  "access": "login may be needed"
+ },
+ {
+  "title": "DJI forum thread on RoboMaster development boards and motors",
+  "orig": "DJI RoboMaster Development Boards now available",
+  "url": "https://forum.dji.com/thread-195399-1-1.html",
+  "cat": "electrical/main-boards",
+  "also": [
+   "parts/escs-boards"
+  ],
+  "kind": "thread",
+  "desc": "Users wire a Type A board to M3508 motors and explain why the S1's M3508I does not work over standard CAN. One reply says the board ships with only a bootloader, so firmware must be built and loaded with RoboMaster Assistant.",
+  "lang": "en",
+  "access": "login may be needed",
+  "season": 2019,
+  "files": [
+   {
+    "name": "Related: replacing the S1 controller with a Type A board",
+    "url": "https://forum.dji.com/thread-201506-1-1.html"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster S1 SDK root hack and which firmware blocks it",
+  "orig": "SDK hack and latest S1 firmware.",
+  "url": "https://forum.dji.com/thread-254027-1-1.html",
+  "cat": "s1-ep/hacks",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "thread",
+  "desc": "Users compare notes on rooting an S1 to run the EP SDK. A firmware update was reported to close the hole, though one poster says it still worked on the newest version they tried. A later thread also reports it broken.",
+  "lang": "en",
+  "access": "login may be needed",
+  "files": [
+   {
+    "name": "Later thread: latest firmware breaks root hack",
+    "url": "https://forum.dji.com/thread-286545-1-1.html"
+   }
+  ]
+ },
+ {
+  "title": "Douban pages for the RoboMaster anime and documentary seasons",
+  "orig": "机甲大师 RoboMasters the Animated Series / 机甲大师纪录片",
+  "url": "https://movie.douban.com/subject/27005308/",
+  "cat": "media/documentaries",
+  "kind": "website",
+  "desc": "Chinese viewer ratings, comments and episode facts for the six-episode 2017 anime, the 23-episode season 2 documentary (2019) and the six-episode season 3 (2022). Handy for finding exact Chinese titles.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "files": [
+   {
+    "name": "Documentary season 2 (2019)",
+    "url": "https://movie.douban.com/subject/33406054/"
+   },
+   {
+    "name": "Documentary season 3 (2022)",
+    "url": "https://movie.douban.com/subject/35798799/"
+   },
+   {
+    "name": "Season 3 reviews",
+    "url": "https://movie.douban.com/subject/35798799/reviews"
+   }
+  ]
+ }
+]
