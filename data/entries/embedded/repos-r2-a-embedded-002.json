@@ -1,0 +1,169 @@
+[
+ {
+  "title": "2024 swerve-drive (four steered wheels) infantry firmware, chassis and gimbal",
+  "orig": "四舵轮小车云台+底盘控制代码",
+  "url": "https://github.com/REALGSY/24_Wolf_4Wheel_Infantry",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Two STM32 Keil projects in C with FreeRTOS, one for the swerve chassis and one for the gimbal. Covers power limiting, shooting, IMU, vision link, offline detection and referee UI. Motor IDs, CAN and gimbal zero must be set for your robot.",
+  "lang": "zh",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Chassis project",
+    "url": "https://github.com/REALGSY/24_Wolf_4Wheel_Infantry/tree/main/Chassis/GOODFOLLOW"
+   },
+   {
+    "name": "Gimbal project",
+    "url": "https://github.com/REALGSY/24_Wolf_4Wheel_Infantry/tree/main/Head/DJI_CIMU"
+   }
+  ]
+ },
+ {
+  "title": "RTduino: Arduino API layer for RT-Thread, with RoboMaster A and C board support",
+  "orig": "RTduino: RT-Thread的Arduino生态兼容层",
+  "url": "https://github.com/RTduino/RTduino",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Runs Arduino sketches and libraries on the RT-Thread RTOS (4.1.1 or later). RoboMaster A (STM32F427) and C (STM32F407) boards have GPIO, PWM, ADC, serial and I2C support but not SPI. General-purpose; GCC toolchain recommended.",
+  "lang": "both",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/RTduino/RTduino/blob/master/README_en.md"
+   },
+   {
+    "name": "Documentation site",
+    "url": "https://docs.rtduino.com"
+   },
+   {
+    "name": "RoboMaster C board pinout",
+    "url": "https://github.com/RT-Thread/rt-thread/tree/master/bsp/stm32/stm32f407-robomaster-c/applications/arduino_pinout"
+   },
+   {
+    "name": "RoboMaster A board pinout",
+    "url": "https://github.com/RT-Thread/rt-thread/tree/master/bsp/stm32/stm32f427-robomaster-a/applications/arduino_pinout"
+   },
+   {
+    "name": "Gitee mirror",
+    "url": "https://gitee.com/rtduino/RTduino"
+   }
+  ]
+ },
+ {
+  "title": "Yumud: C++20 embedded framework for low-cost CH32 microcontrollers",
+  "orig": "Yumud: 使用现代C++实现的通用嵌入式库及框架",
+  "url": "https://github.com/Left-Hand/Yumud",
+  "cat": "embedded/frameworks",
+  "also": [
+   "electrical/motor-drivers"
+  ],
+  "kind": "code",
+  "desc": "General C++20 library, not RoboMaster-specific: fixed-point math, Result-style errors, SPI/I2C device drivers and motor control. Author reports 40 kHz+ stepper FOC on a CH32V203. Only CH32V2/V3 are fully supported and the API is unstable.",
+  "lang": "zh",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "Mambo: Zephyr RTOS module for robot controllers (RoboMaster A/C, DM MC02)",
+  "orig": "Mambo: 面向机器人下位机开发的 Zephyr RTOS 模块",
+  "url": "https://github.com/ttwards/mambo",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Describes motors, chassis, sensors and comms in devicetree, with drivers, IMU algorithms, an app template and samples such as a DJI M3508 demo. The HAJIMI web IDE builds, flashes and debugs in Chrome or Edge with no toolchain install.",
+  "lang": "both",
+  "license": "MIT per README badge; no license file seen",
+  "star": true,
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/ttwards/mambo/blob/master/README.md.eng"
+   },
+   {
+    "name": "HAJIMI web IDE",
+    "url": "https://captainkaz.github.io/hajimi/"
+   },
+   {
+    "name": "HAJIMI source code",
+    "url": "https://github.com/CaptainKAZ/hajimi"
+   },
+   {
+    "name": "HAJIMI beginner tutorial",
+    "url": "https://github.com/CaptainKAZ/hajimi/blob/main/docs/web-ide-tutorial.md"
+   },
+   {
+    "name": "HAJIMI full documentation",
+    "url": "https://github.com/CaptainKAZ/hajimi/blob/main/docs/web-ide.md"
+   }
+  ]
+ },
+ {
+  "title": "TUP-NN-Train-2: YOLOX-based armor plate keypoint training code",
+  "orig": "TUP战队2023神经网络训练程序",
+  "url": "https://github.com/tup-robomaster/TUP-NN-Train-2",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Trains a modified YOLOX with separate armor class and color labels plus four keypoints. Takes COCO-format data and exports ONNX only. The wiki covers setup, training, demo and export; a linked script converts SJTU-format labels.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Wiki: setup, training and export tutorial",
+    "url": "https://github.com/tup-robomaster/TUP-NN-Train-2/wiki/Tutorial"
+   },
+   {
+    "name": "Wiki: network inference latency guide",
+    "url": "https://github.com/tup-robomaster/TUP-NN-Train-2/wiki/PerfomanceBoost"
+   },
+   {
+    "name": "Dataset helper scripts",
+    "url": "https://github.com/tup-robomaster/tools"
+   },
+   {
+    "name": "SJTU to COCO armor label converter",
+    "url": "https://github.com/tup-robomaster/tools/blob/master/sjtu2coco-armor.py"
+   }
+  ]
+ },
+ {
+  "title": "tello-asyncio: async Python library for Tello EDU and RoboMaster TT drones",
+  "orig": "tello-asyncio",
+  "url": "https://github.com/robagar/tello-asyncio",
+  "cat": "s1-ep/sdk",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Awaitable Python 3.6+ control of flight, state, mission pads and video, with an OpenCV example and no required dependencies. Supports Tello SDK 2.0 and 3.0 (RoboMaster TT), but you must format the TT's EXT commands (LEDs etc.) yourself.",
+  "lang": "en",
+  "license": "LGPL-2.1",
+  "files": [
+   {
+    "name": "Documentation",
+    "url": "https://tello-asyncio.readthedocs.io/en/latest/"
+   },
+   {
+    "name": "PyPI package",
+    "url": "https://pypi.org/project/tello-asyncio/"
+   },
+   {
+    "name": "Tello SDK 3.0 guide (RoboMaster TT).pdf",
+    "url": "https://dl.djicdn.com/downloads/RoboMaster+TT/Tello_SDK_3.0_User_Guide_en.pdf"
+   },
+   {
+    "name": "Tello SDK 2.0 guide.pdf",
+    "url": "https://dl-cdn.ryzerobotics.com/downloads/Tello/Tello%20SDK%202.0%20User%20Guide.pdf"
+   }
+  ]
+ }
+]
