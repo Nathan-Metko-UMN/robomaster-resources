@@ -1,0 +1,162 @@
+[
+ {
+  "title": "Troubleshooting a RoboMaster referee system server that will not connect",
+  "orig": "RoboMaster备赛避坑指南：为什么你的裁判系统服务器总连不上？从网络到MySQL的常见故障排查",
+  "url": "https://blog.csdn.net/weixin_42520661/article/details/160880081",
+  "cat": "rules/referee-system",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "article",
+  "desc": "Layered fault-finding for a practice referee server: cabling, RF interference and channels, then DHCP, firewall and IP Helper, then MySQL logins, sockets and memory. Also covers RMServer Aid compatibility.",
+  "lang": "zh"
+ },
+ {
+  "title": "Setting up a referee system LAN with RM Referee Aid and MySQL 8.0.28",
+  "orig": "告别繁琐配置！用RM Referee Aid一键搞定RoboMaster裁判系统局域网搭建（附MySQL 8.0.28集成版）",
+  "url": "https://blog.csdn.net/weixin_30645617/article/details/98219328",
+  "cat": "rules/referee-system",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "article",
+  "desc": "Three-step setup of a local referee system network using RM Referee Aid, which bundles MySQL 8.0.28: router, local IP, then services. Covers multi-device networks, firewall and port conflicts, and database errors.",
+  "lang": "zh"
+ },
+ {
+  "title": "Mecanum chassis control in Python and ROS 2 Humble with Gazebo",
+  "orig": "别再死记硬背公式了！用Python+ROS2手把手教你实现麦克纳姆轮底盘控制（附完整代码）",
+  "url": "https://blog.csdn.net/weixin_30823001/article/details/96459583",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "article",
+  "desc": "Derives inverse kinematics for an X-layout mecanum base and wraps it in a ROS 2 node, with code. Adds Gazebo simulation, wheel speed calibration, acceleration smoothing and CAN links to real motors such as RoboMaster ones.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster hardware design lessons drawn from real STM32F407 faults",
+  "orig": "RoboMaster硬件实战讲义：从故障切入的嵌入式系统设计指南",
+  "url": "https://blog.csdn.net/weixin_29189381/article/details/172108974",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/debug-tools"
+  ],
+  "kind": "article",
+  "desc": "Starts from failures and works back to design: STM32F407 minimum system, motor drive stability, IMU and encoder time sync, supply ripple and CAN noise immunity. Includes oscilloscope methods and low-cost test jigs.",
+  "lang": "zh"
+ },
+ {
+  "title": "Power tree and communication bus design for RoboMaster robots",
+  "orig": "RoboMaster硬件入门：电源树与通信总线设计实战指南",
+  "url": "https://blog.csdn.net/weixin_27076351/article/details/165597985",
+  "cat": "electrical/power",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Walks from the 24 V bus through DC-DC and LDO stages, with motor current budgets and buck and bidirectional buck-boost calculations. Also covers MOSFET gate drive, CAN/UART/SPI, ground planes, decoupling and bench debugging.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster hardware primer: brushless motor drive circuits and CAN wiring",
+  "orig": "Robomaster硬件入门讲义：从系统架构到电机驱动与CAN通信实战",
+  "url": "https://blog.csdn.net/weixin_33910191/article/details/168539684",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/motor-drivers"
+  ],
+  "kind": "article",
+  "desc": "Covers layered power supplies, brushless drive dead time and bootstrap capacitor sizing, CAN bit timing and termination, and PCB grounding. Addresses controller resets on motor start, CAN packet loss and encoder faults.",
+  "lang": "zh"
+ },
+ {
+  "title": "Driving an M3508 motor over CAN with STM32CubeMX and HAL",
+  "orig": "STM32CubeMX + HAL库实战：手把手教你用CAN总线控制RoboMaster M3508电机（附避坑指南）",
+  "url": "https://blog.csdn.net/weixin_30521161/article/details/99377832",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Step-by-step M3508 bring-up: wiring and termination resistors, CAN at 1 Mbps, mask-mode filters, sending current commands and parsing ESC feedback. Ends with checks for failed CAN links and odd motor response.",
+  "lang": "zh"
+ },
+ {
+  "title": "Moving RoboMaster firmware from bare metal to FreeRTOS on STM32",
+  "orig": "RoboMaster电控开发：从裸机到FreeRTOS的实时多任务系统实战",
+  "url": "https://blog.csdn.net/weixin_29168153/article/details/163845098",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Shows how to port and configure FreeRTOS on STM32, split robot code into tasks, set priorities, and use queues, semaphores and mutexes. Explains ISR misuse, stack overflow, priority inversion and deadlock.",
+  "lang": "zh"
+ },
+ {
+  "title": "Building a RoboMaster operator PC app with Qt or PyQt",
+  "orig": "RM上位机开发实战：从实时状态显示到自定义UI的稳定方案",
+  "url": "https://blog.csdn.net/weixin_33910191/article/details/170655450",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "article",
+  "desc": "Design notes for a PC app with live robot status, low-latency commands and UI overlaid on video. Compares C++ Qt with PyQt and covers serial, CAN and network protocols, thread-safe buffers, and fixes for lag and packet loss.",
+  "lang": "zh"
+ },
+ {
+  "title": "Radar station pipeline: calibration, field coordinates, tracking and reporting",
+  "orig": "RM雷达站数据集与开源工程：标定、坐标解算、跟踪上报全链路",
+  "url": "https://blog.csdn.net/weixin_32678995/article/details/171323423",
+  "cat": "vision/radar",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "article",
+  "desc": "Explains camera calibration, ray-to-ground intersection for field position, moving gimbal camera extrinsics, lightweight YOLOv5 and Kalman tracking. Suggests replay tests, a latency budget and P95 error as acceptance checks.",
+  "lang": "zh"
+ },
+ {
+  "title": "EGO-Planner local trajectory planning for the RoboMaster intelligent drone contest",
+  "orig": "Robomaster智能无人机Ego-planner局部轨迹规划实战指南",
+  "url": "https://blog.csdn.net/weixin_30985047/article/details/167625539",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "article",
+  "desc": "Explains EGO-Planner's B-spline optimization, its data flow from sensors to control, and setup on Jetson. Lists causes and fixes for build errors, calibration offset, trajectory jitter, empty trajectories and tracking lag.",
+  "lang": "zh"
+ },
+ {
+  "title": "Vision look-ahead and error compensation from edge lines to target point",
+  "orig": "RoboMaster视觉前瞻与误差补偿：从边线到目标点的完整链路",
+  "url": "https://blog.csdn.net/weixin_28285943/article/details/169052099",
+  "cat": "vision/tutorials",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Computes a target point from detected edge lines, using fixed or adaptive look-ahead and a breakdown of total delay. Shows how to convert pixel error to physical offset and in what order to tune hardware, feature and timing errors.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster vision learning outline: C++, OpenCV, Qt, Linux, deep learning",
+  "orig": "qt学习资料_C++开发即Robomaster视觉学习大纲",
+  "url": "https://blog.csdn.net/weixin_39881958/article/details/110982327",
+  "cat": "learning/vision-courses",
+  "kind": "article",
+  "desc": "A 2020 study outline for new vision members, listing what to learn in C++, OpenCV, Qt, Linux and deep learning.",
+  "lang": "zh"
+ },
+ {
+  "title": "Carbon-fiber reinforced 3D printing at the 22nd national university robot contest",
+  "orig": "将碳纤维增强3D打印用于第22届全国大学生机器人大赛",
+  "url": "https://blog.csdn.net/amreference/article/details/134068033",
+  "cat": "mechanical/manufacturing",
+  "kind": "article",
+  "desc": "Describes how teams from Shanghai Jiao Tong University and Harbin Institute of Technology, Shenzhen used the Raise3D E2CF printer to make stronger parts, iterate designs quickly and handle urgent problems.",
+  "lang": "zh",
+  "season": 2023
+ }
+]
