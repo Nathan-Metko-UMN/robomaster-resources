@@ -7,7 +7,6 @@
   "kind": "code",
   "desc": "Finds robot positions by matching camera detections to the official 3D field model, so no LiDAR. YOLOv8 ONNX, multi-camera, referee serial link. README reports an RMUC 2024 radar first prize; far targets are weak. Archived.",
   "lang": "zh",
-  "star": true,
   "files": [
    {
     "name": "Successor repo (C++, early stage)",
@@ -24,7 +23,7 @@
    "embedded/balance-control"
   ],
   "kind": "code",
-  "desc": "End-to-end policy (25 observations, 6 actions) for a closed-chain wheel-legged robot with RM3508 wheels, DM-J8009P legs and gas springs. Isaac Lab and RSL-RL training, MuJoCo sim2sim checks, and a C low-level core for the robot.",
+  "desc": "End-to-end policy (25 inputs, 6 actions) for a closed-chain robot with RM3508 wheels, DM-J8009P legs and gas springs. Isaac Lab, RSL-RL, MuJoCo sim2sim. C deploy core leaves out ONNX and CAN; README shows no real-robot results.",
   "lang": "zh"
  },
  {
@@ -37,7 +36,7 @@
   "team": "VGD (Chang'an University)",
   "lang": "zh",
   "access": "README and docs folder only; the source folders it describes are not in the repo",
-  "license": "Custom terms: no commercial use of core source without team permission",
+  "license": "Custom terms: team permission needed for commercial use or for entering contests under a non-VGD name",
   "season": 2026
  },
  {
@@ -49,7 +48,7 @@
    "autonomy/sentry-navigation"
   ],
   "kind": "code",
-  "desc": "C++17 cut-down of Tongji SuperPower's auto-aim for one Hikrobot USB camera and a C board over USART. YOLO on OpenVINO, PnP, EKF tracking, ballistics, offline replay. README says live fire and navigation are not yet validated.",
+  "desc": "C++17 cut-down of Tongji SuperPower's auto-aim for one Hikrobot USB camera: YOLO on OpenVINO, PnP, EKF, ballistics. Also holds C board firmware and a ROS 2 velocity bridge. Autonomous driving and live fire are not yet tested.",
   "lang": "zh",
   "license": "MIT",
   "files": [
@@ -58,8 +57,12 @@
     "url": "https://github.com/TongjiSuperPower/sp_vision_25"
    },
    {
-    "name": "Navigation port notes",
+    "name": "Navigation and vision link notes",
     "url": "https://github.com/BoLixxi/cool-sentry/blob/main/navigation/README.md"
+   },
+   {
+    "name": "C board firmware folder",
+    "url": "https://github.com/BoLixxi/cool-sentry/tree/main/ele-con"
    }
   ]
  },
@@ -69,7 +72,7 @@
   "url": "https://github.com/HDU-PHOENIX/RM2024_Double-headed_Sentry",
   "cat": "embedded/robot-code",
   "kind": "code",
-  "desc": "C code for the team's double-headed sentry from the 2024 season, in one New_Sentry project folder. Shared for reference only; the README has no build steps, hardware list or explanation.",
+  "desc": "C code for the double-headed sentry, split into three projects: New_Sentry, New_Sentry_Left and New_Sentry_Right. Shared for reference only; the README has no build steps, hardware list or explanation.",
   "team": "PHOENIX (Hangzhou Dianzi University)",
   "lang": "zh",
   "season": 2024
@@ -101,8 +104,15 @@
    "autonomy/planning-control"
   ],
   "kind": "code",
-  "desc": "Frontier exploration that labels a room from the doorway by the objects it sees and skips rooms unlikely to hold the target. EP Core with Raspberry Pi 5, YOLO-World on a laptop over Wi-Fi, and a four-room Gazebo simulation.",
+  "desc": "Labels a room from the doorway by the objects seen and skips rooms unlikely to hold the target. ROS 2 Jazzy and Nav2 on a Pi 5 with RPLiDAR, YOLO-World on a laptop over Wi-Fi. The Gazebo sim uses a TurtleBot3, not the EP.",
   "lang": "en",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "team": "Lahore University of Management Sciences (LUMS)",
+  "files": [
+   {
+    "name": "Demo videos (YouTube playlist)",
+    "url": "https://www.youtube.com/playlist?list=PLpWSDGkGGVYnG5sk_4Eymh97jD4NGtnED"
+   }
+  ]
  }
 ]

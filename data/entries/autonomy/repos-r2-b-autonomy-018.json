@@ -50,13 +50,7 @@
   "desc": "ROS 2 navigation for a Livox Mid-360 sentry: Point-LIO or FAST-LIO odometry, ICP relocalization, terrain analysis and PCD-to-grid maps. One script starts the full stack. Reliable navigation in scan mode is still a to-do.",
   "team": "Future (Qingdao University)",
   "lang": "zh",
-  "season": 2025,
-  "files": [
-   {
-    "name": "Note on Hikvision MVS camera software disrupting LIO",
-    "url": "https://github.com/orgs/qdu-rmcv/discussions/2"
-   }
-  ]
+  "season": 2025
  },
  {
   "title": "Tihu (Pelican) 2027 sentry swerve chassis firmware",
@@ -85,7 +79,7 @@
    "s1-ep/projects"
   ],
   "kind": "code",
-  "desc": "Dockerized ROS client baseline for the Sim2Real challenge, using a RoboMaster EP with an arm, lidar, RGB-D camera and NUC. The simulated server is built on habitat-sim. Includes a ROS topic reference.",
+  "desc": "Dockerized ROS Noetic client baseline for the Sim2Real challenge, in which a RoboMaster EP with arm, lidar and RGB-D camera places minerals. Runs against a habitat-sim server. Includes keyboard control and a ROS topic reference.",
   "lang": "en",
   "license": "GPL-2.0",
   "season": 2023,
@@ -93,6 +87,14 @@
    {
     "name": "ROS topic reference",
     "url": "https://github.com/KejianCui9/ICRA-Editing/blob/main/reference.md"
+   },
+   {
+    "name": "Organizer's client repo (base image)",
+    "url": "https://github.com/AIR-DISCOVER/ICRA-RM-Sim2Real-Client"
+   },
+   {
+    "name": "Organizer's 2022 Sim2Real repo",
+    "url": "https://github.com/AIR-DISCOVER/ICRA-RM-Sim2Real"
    }
   ]
  },
@@ -104,7 +106,7 @@
    "autonomy/simulation"
   ],
   "kind": "tool",
-  "desc": "Playable Windows build with infantry, hero, engineer, drone and sentry, including ammo resupply, hero artillery mode and mineral pickup. No source code. Known bugs include unrealistic drone physics and overly accurate shots.",
+  "desc": "Playable match build with no source code. Controls listed for v1.1 cover ammo resupply, hero artillery mode, mineral pickup and drone flight. The older build in this repo has unrealistic drone physics and overly accurate shots.",
   "lang": "en",
   "access": "Repo files are an older build; the README links v1.1 on SharePoint and calls it outdated",
   "season": 2021
@@ -139,7 +141,21 @@
   "kind": "code",
   "desc": "STM32CubeMX and CMake project used to get sentry navigation running for the 2026 season. Includes notes on the cmd_vel UART link and on the FYT and RMvision auto-aim protocols. The README is a single line.",
   "lang": "zh",
-  "season": 2026
+  "season": 2026,
+  "files": [
+   {
+    "name": "cmd_vel UART protocol",
+    "url": "https://github.com/LTGBLSN/RM2025_sentinel_robot/blob/main/cmd_vel_uart.md"
+   },
+   {
+    "name": "FYT auto-aim protocol",
+    "url": "https://github.com/LTGBLSN/RM2025_sentinel_robot/blob/main/FYT%E8%87%AA%E7%9E%84%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE.md"
+   },
+   {
+    "name": "RMvision auto-aim protocol",
+    "url": "https://github.com/LTGBLSN/RM2025_sentinel_robot/blob/main/RMvision%E8%87%AA%E7%9E%84%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE.md"
+   }
+  ]
  },
  {
   "title": "NEXTE sentry navigation with Livox Mid-360 on ROS Noetic",
@@ -152,7 +168,6 @@
   "desc": "Step-by-step guide and code for 2D navigation on an omnidirectional robot: FAST-LIO mapping, ICP relocalization, PCD-to-grid conversion, move_base planning and serial cmd_vel output. READMEs in English and Chinese.",
   "lang": "both",
   "license": "MIT",
-  "star": true,
   "season": 2024,
   "files": [
    {
