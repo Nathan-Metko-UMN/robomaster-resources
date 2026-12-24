@@ -1,0 +1,216 @@
+[
+ {
+  "title": "Custom operator client and match simulator for RMUL 3V3 (Qt 6, MQTT, Protobuf)",
+  "orig": "RoboMaster 2027 RMUL 3V3 自定义终端与模拟器",
+  "url": "https://github.com/Yang9008-max/27RM_Terminal",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Qt/C++17 client with tactical map, H.264/H.265 video over UDP, MQTT/Protobuf match data and voice alerts. A separate Python web simulator fakes match state, commands and video, so no field is needed. Source only, no installers.",
+  "team": "Nebula EGA (Fudan University)",
+  "lang": "both",
+  "license": "MIT",
+  "star": true,
+  "season": 2027,
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/Yang9008-max/27RM_Terminal/blob/main/README.en.md"
+   },
+   {
+    "name": "Simulator guide",
+    "url": "https://github.com/Yang9008-max/27RM_Terminal/blob/main/sim/README.md"
+   },
+   {
+    "name": "Linux build guide",
+    "url": "https://github.com/Yang9008-max/27RM_Terminal/blob/main/docs/getting-started/linux.md"
+   },
+   {
+    "name": "Architecture overview",
+    "url": "https://github.com/Yang9008-max/27RM_Terminal/blob/main/docs/architecture/overview.md"
+   },
+   {
+    "name": "Protocol versions and sources",
+    "url": "https://github.com/Yang9008-max/27RM_Terminal/blob/main/docs/architecture/protocol-boundary.md"
+   },
+   {
+    "name": "Source reading path",
+    "url": "https://github.com/Yang9008-max/27RM_Terminal/blob/main/docs/learning-path.md"
+   }
+  ]
+ },
+ {
+  "title": "Gary: ROS 2 robot control that runs on a PC without a microcontroller",
+  "orig": "G.a.r.y.: A ROS2 Control Solution for RoboMaster Competitions",
+  "url": "https://github.com/W-YXN/Gary",
+  "cat": "embedded/frameworks",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ros2_control hardware interfaces and controllers for chassis, gimbal, shooter and lift. Talks to motors over Linux SocketCAN or a USB-to-CAN adapter. Config files adapt it to each robot, and the same code runs in Gazebo.",
+  "team": "GMaster",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "access": "Archived, read-only; the code is in submodules under GMasterEmbeddedGroup",
+  "files": [
+   {
+    "name": "gary_ros2",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_ros2/tree/bd97138d29f524166ca31fad4df2ed1e7969ecd1"
+   },
+   {
+    "name": "gary_hardware",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_hardware/tree/4c2c9f7972015d2487c816f544f4f978527c072e"
+   },
+   {
+    "name": "gary_controller",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_controller/tree/a3e143399c1fa863df35d8661c8fdd22c15211cc"
+   },
+   {
+    "name": "gary_can",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_can/tree/ae346e2315ce03cbf248074a952901c6548a25f5"
+   },
+   {
+    "name": "gary_chassis",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_chassis/tree/80a421e38da7c49a72905ae3963c1a63813c1fe3"
+   },
+   {
+    "name": "gary_gimbal",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_gimbal/tree/b892d4737711e0cd9cee7c6660e721c0652330cc"
+   },
+   {
+    "name": "gary_shoot",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_shoot/tree/f4f3b61c28085088b1376c701a405955aee69011"
+   },
+   {
+    "name": "gary_simulation",
+    "url": "https://github.com/GMasterEmbeddedGroup/gary_simulation/tree/2a4ba1557198daf71e79abe61998f9880a659775"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 omni-wheel sentry firmware: chassis board, STM32F407 and FreeRTOS",
+  "orig": "RM 哨兵机器人 · 底盘板固件",
+  "url": "https://github.com/TC635807/2026OmniSentryChassis",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Chassis half of a sentry with two C boards linked by CAN. Drives four M3508 omni wheels, reads referee data for power and heat limits, and lists motor IDs and wiring. DBUS control works; the USB protocol is only a draft. CMake build.",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Gimbal board firmware",
+    "url": "https://github.com/TC635807/2026OmniSentryGimbal"
+   }
+  ]
+ },
+ {
+  "title": "Xinxiang University sentry chassis and gimbal-yaw firmware (STM32F427 A board)",
+  "orig": "新乡学院 RoboMaster 哨兵底盘框架",
+  "url": "https://github.com/XiaoHao-Engineering/XXU-RoboMaster-Sentry",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "Mecanum and omni kinematics with manual, follow and spin modes. Holds gimbal yaw in the world frame using a GM6020, IMU feedback and chassis-rate feedforward. Tested on a robot. Includes a Python serial plotting and tuning tool.",
+  "team": "Xinxiang University",
+  "lang": "zh"
+ },
+ {
+  "title": "Northeast Forestry University 2023 sentry firmware: chassis and gimbal boards",
+  "orig": "23年东北林业大学RoboMaster哨兵底盘控制 / 云台控制（国一）",
+  "url": "https://github.com/TDC-TangChaoBanLi/RM_SentryGimbal",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "Two Keil projects in C with CubeMX files, one for the gimbal and one for the chassis. The author says the robot won a national first prize. The gimbal code adds a three-position patrol routine. No usable documentation.",
+  "team": "Northeast Forestry University",
+  "lang": "zh",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Chassis firmware",
+    "url": "https://github.com/TDC-TangChaoBanLi/RM_SentryChssis"
+   }
+  ]
+ },
+ {
+  "title": "SUCCESS team RM2025 sentry firmware (STM32H7, CLion)",
+  "orig": "Robomaster机甲大师2025赛季SUCCESS战队哨兵机器人",
+  "url": "https://github.com/ZJChaha/Sentry_robot/tree/master",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Sentry control project for an STM32H7 main controller, built with CLion and a separately configured GCC toolchain. The README is three lines long, so expect to learn the structure from the source.",
+  "team": "SUCCESS",
+  "lang": "zh",
+  "access": "Code is on the master branch; main holds only the README",
+  "season": 2025
+ },
+ {
+  "title": "RM-Drone-RL: reinforcement-learning control for a RoboMaster micro-drone",
+  "url": "https://github.com/Udian-Semir/RM-Drone-RL",
+  "cat": "autonomy/learning",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Early-stage setup for PPO training in Isaac Lab and OmniDrones, with planned validation in Pegasus, PX4 and VIO. Only the stock hover baseline is described as runnable; the custom PerchRL task is still planned. Has architecture docs.",
+  "lang": "en"
+ },
+ {
+  "title": "RoboMaster EP maze navigation with object pickup and drop-off",
+  "url": "https://github.com/SIRP00M/RoboMaster-NavMap",
+  "cat": "s1-ep/projects",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Python program that drives an EP through a fixed-grid maze, picks up an object, drops it at a set cell and exits. Uses A*, odometry, yaw feedback, ToF and Sharp IR sensors, with stored wall evidence. Has a setup GUI and tests.",
+  "lang": "other",
+  "access": "README is in English and Thai",
+  "files": [
+   {
+    "name": "Demo video",
+    "url": "https://youtu.be/o_m5TY0pPXU"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster app Python API: extracted and decompiled source, plus DSP file codec",
+  "orig": "RoboMaster Python API",
+  "url": "https://github.com/RMYC-Lab/RoboMaster-Python",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Python files taken from DJI Robotic Simulator v1.4.0, showing the API behind scripts in the RoboMaster app (not the official SDK). Some .pyc files failed to decompile. Also holds a Windows codec for .dsp program files.",
+  "lang": "zh",
+  "access": "Archived. Code is DJI copyright; the repo says study use only",
+  "files": [
+   {
+    "name": "Original DSP codec (brunoga)",
+    "url": "https://github.com/brunoga/robomaster/tree/main/legacy/dsp"
+   },
+   {
+    "name": "DJI forum post on the DSP codec",
+    "url": "https://forum.dji.com/forum.php?mod=viewthread&tid=201957"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster TT drone swarm lessons with Mind+ block coding",
+  "url": "https://github.com/PaloAltoLibrary/RobomasterDrones",
+  "cat": "s1-ep/teaching",
+  "kind": "manual",
+  "desc": "Library outreach guide to flying several RoboMaster TT education drones from one computer. Covers joining each drone to shared WiFi and controlling the group with Mind+ blocks, with example programs. Not about competition drones.",
+  "team": "Palo Alto Library",
+  "lang": "en",
+  "license": "MIT"
+ }
+]

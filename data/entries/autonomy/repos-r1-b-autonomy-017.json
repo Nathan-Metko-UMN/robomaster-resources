@@ -1,0 +1,119 @@
+[
+ {
+  "title": "RMLAB Studio: MuJoCo simulator with C controller hot reload and RMUC 2027 map",
+  "orig": "基于 MuJoCo 的 RoboMaster 多兵种仿真平台（内置 RMUC 2027 地图）",
+  "url": "https://github.com/AuroraThorne/RMLAB",
+  "cat": "autonomy/simulation",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "tool",
+  "desc": "Runs C11 robot controllers in the loop on Windows. Ships a wheel-legged robot (LQR) and a folding-arm tunnel sentry, plus keyboard and mouse driving, a scope and VOFA+ streaming. Needs Python 3.11+.",
+  "lang": "zh",
+  "license": "MIT",
+  "access": "The README's clone link (njupt-robomasters/RMLAB) returned 404; clone from this repo instead",
+  "season": 2027
+ },
+ {
+  "title": "RMUL 2027 3V3 custom client with local match simulator",
+  "orig": "RMUL 2027 3V3 Custom Terminal",
+  "url": "https://github.com/Chilli-qwe/RMUL-2027-3V3-Terminal",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/referee-sim"
+  ],
+  "kind": "code",
+  "desc": "Unofficial C++17/Qt 6 operator client: MQTT and Protobuf match data, HEVC video over UDP, 3V3 minimap, 0x0310/0x0311 serial frames. Adds a Python match simulator, serial probe, tests and Chinese wiring and setup notes.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Upstream client (27RM_Terminal)",
+    "url": "https://github.com/Yang9008-max/27RM_Terminal"
+   }
+  ]
+ },
+ {
+  "title": "PRIME 2026 sentry decision code using behavior trees",
+  "orig": "武汉理工大学RoboMaster PRIME战队算法组2026赛季决策代码",
+  "url": "https://github.com/Bourne-z04/RM-Decision",
+  "cat": "autonomy/decision",
+  "kind": "code",
+  "desc": "Sentry decision making built on BehaviorTree.CPP for ROS 2 Humble and Ubuntu 22.04. Includes the behavior tree package, custom system interfaces and a publish folder. Depends on Nav2; the README covers installation only.",
+  "team": "PRIME (Wuhan University of Technology)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "HKU sentry autonomous navigation and planning code",
+  "orig": "HKU-RoboMaster-Sentinel-Autonomous-Navigation",
+  "url": "https://github.com/Black-Jack-3844/HKU-RoboMaster-Sentinel-Autonomous-Navigation",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "C++ sentry navigation in two parts, RMUC_Nav and sentry_planning, aimed at smoother paths and motion. No top-level README. The planning folder also holds a Chinese sentry technical document from Harbin Institute of Technology.",
+  "team": "HKU RoboMaster (The University of Hong Kong)",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Harbin Institute of Technology sentry technical document (PDF)",
+    "url": "https://github.com/Black-Jack-3844/HKU-RoboMaster-Sentinel-Autonomous-Navigation/blob/main/sentry_planning/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%E5%93%A8%E5%85%B5%E5%BC%80%E6%BA%90%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3.pdf"
+   }
+  ]
+ },
+ {
+  "title": "Sentry chassis controller for ros_control with simulation launch",
+  "orig": "sentry_chassis_controller",
+  "url": "https://github.com/CQin-Cat/sentry_chassis_controller",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic controller plugin written for the DynamicX 2026 final assessment. Uses position and velocity PID loops on the pivots, velocity PID on the wheels, plus TF and odometry. One launch file starts simulation and controller.",
+  "team": "DynamicX (Guangdong University of Technology)",
+  "lang": "en",
+  "license": "BSD-3-Clause",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Robot model dependency (rm_description)",
+    "url": "https://github.com/gdut-dynamic-x/rm_description"
+   }
+  ]
+ },
+ {
+  "title": "Starter ROS 2 workspace for sentry navigation (FAST-LIO, TEB, MID360)",
+  "orig": "RoboMaster Sentry Robot Navigation System",
+  "url": "https://github.com/Chigz114/rm",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace that collects the Livox driver, FAST-LIO, the TEB local planner and costmap_converter, with build and launch commands. Early stage: robot model, Gazebo world and Nav2 tuning are still on the to-do list.",
+  "lang": "zh"
+ },
+ {
+  "title": "STM32H723 joystick control of M3508 and GM6020 motors with a simulated remote",
+  "orig": "YAYA — 遥控电机工程（M3508 + GM6020）",
+  "url": "https://github.com/BA-Cmcj/yaokong-simulator-motor",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "code",
+  "desc": "Speed and angle control over FDCAN at 1 kHz, with link-loss and feedback-timeout stops. The bundled rc-tune VS Code extension writes stick values to RAM over OpenOCD, so no receiver is needed. Has PC-side tests.",
+  "lang": "zh"
+ },
+ {
+  "title": "Line-following project for the DJI RoboMaster Python SDK",
+  "orig": "RoboMaster final project low-speed line-following collaboration baseline",
+  "url": "https://github.com/ArcheSiegfried/robomaster-final-project",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Course project using robomaster SDK 0.1.1.68 and OpenCV on Python 3.8. HSV line detection, lost-line recovery, number marker and obstacle modules, plus offline tests. The README says recovery and other tasks are untested on the robot.",
+  "lang": "zh"
+ }
+]
