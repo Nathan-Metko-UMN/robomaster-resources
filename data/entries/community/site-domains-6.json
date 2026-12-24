@@ -1,0 +1,113 @@
+[
+ {
+  "title": "RM.tv match statistics platform inspired by HLTV",
+  "url": "https://github.com/Savage-Tea/RM.tv",
+  "cat": "strategy/data",
+  "also": [
+   "tools/team-software"
+  ],
+  "kind": "code",
+  "desc": "Self-hosted web app for match data: Swiss and knockout brackets, match pages with kills, damage and healing, team pages and robot rating tables. React front end, Rust (axum) back end, PostgreSQL and Python import scripts.",
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "season": 2026
+ },
+ {
+  "title": "Hero pitch gravity and friction compensation from measured torque",
+  "orig": "发射机构云台的pitch电机的软件重力补偿",
+  "url": "https://qianmo.icu/index.php/2025/12/18/%e5%8f%91%e5%b0%84%e6%9c%ba%e6%9e%84%e4%ba%91%e5%8f%b0%e7%9a%84pitch%e7%94%b5%e6%9c%ba%e7%9a%84%e8%bd%af%e4%bb%b6%e9%87%8d%e5%8a%9b%e8%a1%a5%e5%81%bf/",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Records holding torque against pitch angle on a hero gimbal, then fits sine curves in MATLAB (script and data included). Friction gives separate curves for moving up and down; the author suggests feeding forward the matching one.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "LQR control notes for a two-stage yaw gimbal",
+  "orig": "针对大小yaw云台的LQR控制算法的理论学习与应用",
+  "url": "https://qianmo.icu/index.php/2025/12/23/lqr%e6%8e%a7%e5%88%b6%e7%ae%97%e6%b3%95%e7%9a%84%e7%90%86%e8%ae%ba%e5%ad%a6%e4%b9%a0%e5%92%8c%e5%a4%a7%e5%b0%8fyaw%e4%ba%91%e5%8f%b0%e7%90%86%e8%ae%ba%e5%ba%94%e7%94%a8/",
+  "cat": "embedded/gimbal-shooter-control",
+  "kind": "article",
+  "desc": "Sets up a four-state model of a large and small yaw axis with coupling, shows how to choose Q and R weights with starting values, and solves the gain with MATLAB dlqr. Theory only: the author did not test it on a robot.",
+  "lang": "zh"
+ },
+ {
+  "title": "PID Helper: automatic PID tuning over a serial port",
+  "orig": "PID_Helper 串口自动调参助手",
+  "url": "https://gitee.com/qianmonai/PID_Helper",
+  "cat": "tools/debugging",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "tool",
+  "desc": "Desktop app that plots target and actual values, estimates starting PID gains from a step response, then improves them by staged tuning or particle swarm search. Your firmware must add its serial protocol; STM32 and ESP32 examples exist.",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Author's guide",
+    "url": "https://qianmo.icu/index.php/2026/05/17/pid_helper%e4%b8%b2%e5%8f%a3%e8%87%aa%e5%8a%a8%e8%b0%83%e5%8f%82%e5%8a%a9%e6%89%8b/"
+   },
+   {
+    "name": "STM32H7 example",
+    "url": "https://github.com/QianmoNai/PID_Helper_Stm32H7_Example"
+   },
+   {
+    "name": "STM32F1 example",
+    "url": "https://gitee.com/qianmonai/pid_-helper_-stm32-f1_-example"
+   },
+   {
+    "name": "ESP32-C3 example",
+    "url": "https://gitee.com/qianmonai/pid_-helper_-esp32-c3_-example"
+   }
+  ]
+ },
+ {
+  "title": "Guided dart development log, aerodynamics notes and firmware",
+  "orig": "RoboMaster福建师范大学2025赛季 飞镖组开发日志",
+  "url": "https://coperlm.github.io/2024/11/24/RoboMaster%E7%A6%8F%E5%BB%BA%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A62025%E8%B5%9B%E5%AD%A3-%E9%A3%9E%E9%95%96%E7%BB%84%E5%BC%80%E5%8F%91%E6%97%A5%E5%BF%97/",
+  "cat": "embedded/dart-drone-control",
+  "also": [
+   "mechanical/dart"
+  ],
+  "kind": "article",
+  "desc": "Dated log of a steered dart: STM32F103C6T6, MPU6500, two 3.7 g servos, a 30 mm ducted fan and OpenMV. Side posts cover low-speed airfoils and dart design tips. The author stopped the code, citing a weak chip and fan motor bugs.",
+  "team": "Fujian Normal University",
+  "lang": "zh",
+  "license": "MIT (code); CC BY-NC-SA 4.0 (blog)",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Firmware (archived)",
+    "url": "https://github.com/coperlm/FJNU_RM2025Tracking_Dart"
+   },
+   {
+    "name": "Notes on the NUAA dart design",
+    "url": "https://coperlm.github.io/2024/08/23/2024%E9%9D%92%E5%B7%A5%E4%BC%9A-%E5%8D%97%E8%88%AA%E9%A3%9E%E9%95%96%E5%86%85%E5%AE%B9%E6%80%BB%E7%BB%93/"
+   },
+   {
+    "name": "Low-speed airfoil notes",
+    "url": "https://coperlm.github.io/2024/08/10/%E9%A3%9E%E8%A1%8C%E5%99%A8%E7%A9%BA%E6%B0%94%E5%8A%A8%E5%8A%9B%E5%AD%A6%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0%EF%BC%88%E4%BD%8E%E9%80%9F%E7%BF%BC%E5%9E%8B%EF%BC%89/"
+   },
+   {
+    "name": "Guided dart concept and cost estimate",
+    "url": "https://coperlm.github.io/2024/06/02/%E5%88%B6%E5%AF%BC%E9%95%96/"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster EP SDK developer guide",
+  "orig": "RoboMaster Developer Guide",
+  "url": "https://robomaster-dev.readthedocs.io/en/latest/",
+  "cat": "s1-ep/sdk",
+  "kind": "manual",
+  "desc": "DJI's guide to programming the EP robot and Tello-type education drones in Python: install steps, Wi-Fi, USB and UART connections, API reference, plaintext command protocol and multi-robot formation control. Full English version.",
+  "lang": "both",
+  "files": [
+   {
+    "name": "Chinese version",
+    "url": "https://robomaster-dev.readthedocs.io/zh-cn/latest/"
+   }
+  ]
+ }
+]
