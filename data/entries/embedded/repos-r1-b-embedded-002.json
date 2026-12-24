@@ -15,7 +15,7 @@
     "url": "https://github.com/mjforan/rm_motors_ros"
    },
    {
-    "name": "Demo video (YouTube)",
+    "name": "ROS 2 wrapper demo video (YouTube)",
     "url": "https://www.youtube.com/watch?v=UEskAxSjQE4"
    }
   ]
@@ -29,7 +29,7 @@
    "embedded/balance-control"
   ],
   "kind": "code",
-  "desc": "Splits firmware into control, middle and driver layers so the same control layer can run in Webots or on the robot. C++ wrappers for MF9025, HT04 and DJI motors and an LPMS-BE2 IMU, plus a 15-page write-up. Motor drivers are not included.",
+  "desc": "Splits firmware into control, middle and driver layers so the same control code can run in Webots or on the robot. Only the middle layer and C++ wrappers for MF9025, HT04, DJI motors and an LPMS-BE2 IMU are here, with a 15-page write-up.",
   "team": "South China Tiger (South China University of Technology)",
   "season": 2023,
   "lang": "zh",
@@ -114,16 +114,46 @@
   "season": 2026,
   "lang": "zh",
   "src": "gh:OskarPzy/SP_recruitment_proj",
-  "access": "Needs the team's sp_middleware library, which is not public, so it will not build as is",
+  "access": "The sp_middleware submodule's own repo is not public; use the linked public copy of the same commit",
   "files": [
    {
     "name": "Chassis and power limit source",
     "url": "https://github.com/OskarPzy/SP_recruitment_proj/blob/main/applications/mecanum_chassis.cpp"
    },
    {
+    "name": "sp_middleware library at the commit this project pins",
+    "url": "https://github.com/HDMing6/sp_middleware/tree/28d96698534b090bd52c1123b5624d2a8f5bdeb7"
+   },
+   {
     "name": "Single motor PID demo video (Baidu Pan)",
     "url": "https://pan.baidu.com/s/1p7sx1vbBNkz-gaFKL7qxMg?pwd=6666",
     "code": "6666"
+   }
+  ]
+ },
+ {
+  "title": "sp_middleware: C++ STM32 library for motors, sensors, referee system and control math",
+  "orig": "同济大学SuperPower战队25赛季电控中间件",
+  "url": "https://github.com/HDMing6/sp_middleware",
+  "cat": "embedded/frameworks",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Add-on library for CubeMX and CMake projects on DJI Type C and Damiao boards. Covers DJI, Damiao, LK and DDT motors, BMI088 IMU, DBUS remote, supercap, referee data and UI, PID, and mecanum and swerve math. Many modules have a short demo.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2025,
+  "lang": "zh",
+  "access": "Copy on a personal account; the team's own repo is not public",
+  "src": "gh:HDMing6/sp_middleware",
+  "files": [
+   {
+    "name": "More recent fork, updated for the 2027 season",
+    "url": "https://github.com/HEFZZJM/sp_middleware"
+   },
+   {
+    "name": "Example project that uses it",
+    "url": "https://github.com/OskarPzy/SP_recruitment_proj"
    }
   ]
  },
@@ -150,7 +180,7 @@
   ],
   "kind": "website",
   "desc": "Two practical posts from 2024. One traces dead motors, lost power and CAN faults by symptom, with a spares list and gimbal PID steps. The other covers pre-match vision checks and tuning auto-aim offsets, bullet speed and the Kalman filter.",
-  "team": "NOTOS (Nanfang College, Guangzhou)",
+  "team": "NOTOS (Nanfang College Guangzhou)",
   "season": 2024,
   "lang": "zh",
   "license": "MIT",
@@ -182,7 +212,7 @@
   "desc": "Extends the organizers' baseline client for a simulated EP robot and keeps its Cartographer and move_base setup. Adds a state machine that patrols, finds, grabs and places blocks, with reachability checks, PID alignment and grab retries.",
   "season": 2023,
   "lang": "both",
-  "license": "MIT",
+  "license": "MIT; the organizers' baseline code it includes is GPL-2.0",
   "src": "gh:CYTMWIA/RMUS-2023",
   "files": [
    {
@@ -221,31 +251,38 @@
   ]
  },
  {
-  "title": "RMServer Aid: one-click setup for the referee system server",
-  "orig": "RMServer-Aid 裁判系统服务器搭建助手",
-  "url": "https://github.com/Inetgeek/RMServer-Aid",
+  "title": "RM Referee Aid: Windows setup helper for the local referee system server",
+  "orig": "RoboMaster机甲大师裁判系统赛事引擎助手 RM Referee Aid",
+  "url": "https://github.com/Inetgeek/RM-Referee-Aid",
   "cat": "rules/referee-system",
   "also": [
    "tools/referee-sim"
   ],
   "kind": "tool",
-  "desc": "Free tool (v1.0, March 2022) that bundles MySQL 8.0.28, sets up the environment, and starts or stops the service for the RMUC, RMUL and RMUA referee servers. A linked CSDN guide covers the manual setup, including the router.",
+  "desc": "Free Windows 10/11 tool (v1.0.18, March 2022). Installs MySQL 8.0.28, prepares a PC to run the RMUC, RMUL or RMUA referee server, sets video-link IPs and controls the PC firewall. Replaces RMServer Aid; a wiki explains each button.",
   "lang": "zh",
-  "license": "Closed-source freeware",
-  "access": "Download is on CSDN, which needs a login",
+  "license": "Freeware, no source code; README cites Creative Commons without naming a variant",
   "src": "gh:Inetgeek/RMServer-Aid",
   "files": [
+   {
+    "name": "Download, v1.0.18 (GitHub releases)",
+    "url": "https://github.com/Inetgeek/RM-Referee-Aid/releases"
+   },
+   {
+    "name": "Wiki: network basics and each function (Chinese)",
+    "url": "https://github.com/Inetgeek/RM-Referee-Aid/wiki"
+   },
+   {
+    "name": "User guide (CSDN, Chinese)",
+    "url": "https://blog.csdn.net/qq_34532102/article/details/123801111"
+   },
    {
     "name": "Manual referee server setup guide (CSDN, Chinese)",
     "url": "https://blog.csdn.net/qq_34532102/article/details/114552566"
    },
    {
-    "name": "RMServer Aid user guide (CSDN, Chinese)",
-    "url": "https://blog.csdn.net/qq_34532102/article/details/123690768"
-   },
-   {
-    "name": "RMServer Aid v1.0 download (CSDN)",
-    "url": "https://download.csdn.net/download/qq_34532102/85024761"
+    "name": "RMServer Aid, the older version",
+    "url": "https://github.com/Inetgeek/RMServer-Aid"
    }
   ]
  },
@@ -297,7 +334,7 @@
   "cat": "team-admin/project-management",
   "kind": "thread",
   "desc": "59 GitHub issues from January to March 2026 on launcher, chassis, gimbal, referee and supercap code. One code review is split into small tasks with owners, source lines and acceptance checks. The code itself is in the team's other repos.",
-  "team": "QDU Future (Qingdao University)",
+  "team": "WEILAI (Qingdao University)",
   "season": 2026,
   "lang": "zh",
   "src": "gh:QDU-Robomaster/QDU-Robomaster-Roadmap",
