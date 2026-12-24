@@ -8,9 +8,8 @@
    "mechanical/design-skills"
   ],
   "kind": "tool",
-  "desc": "Browser calculators built for FRC. The flywheel page takes motor, ratio, wheel inertia and ball mass, and gives spin-up time, recovery time, exit speed and speed drop per shot. Also covers belts, chains, gears, arms and ratio search.",
+  "desc": "Browser calculators built for FRC and FTC. The flywheel page takes motor, ratio, wheel and ball data and gives spin-up and recovery time, exit speed and speed drop per shot. Defaults to inches and pounds; the site calls results estimates.",
   "lang": "en",
-  "star": true,
   "files": [
    {
     "name": "Flywheel calculator",
@@ -46,8 +45,8 @@
    "mechanical/cad-parts",
    "mechanical/feeder"
   ],
-  "kind": "tool",
-  "desc": "Table of public robot releases from strong FRC teams, 2022 to 2026, with links to CAD, code and binders.",
+  "kind": "website",
+  "desc": "Table of public robot releases from ranked FRC teams, seasons 2022 to 2026, with links to CAD, code, technical binders and videos. Filters by mechanism, including turret, hood, spindexer, dye rotor, and belt or roller floor hopper.",
   "lang": "en",
   "files": [
    {
@@ -95,37 +94,6 @@
    {
     "name": "Beam bending",
     "url": "https://ambcalc.com/beam_bend"
-   }
-  ]
- },
- {
-  "title": "FRCDesign.org learning course: robot design in Onshape from zero",
-  "url": "https://www.frcdesign.org/learning-course/",
-  "cat": "learning/mechanical-courses",
-  "also": [
-   "mechanical/design-skills",
-   "mechanical/shooter"
-  ],
-  "kind": "course",
-  "desc": "Step-by-step CAD course with exercises: frames, plates, gearboxes, swerve drivebase, top-down design.",
-  "lang": "en",
-  "star": true,
-  "files": [
-   {
-    "name": "Shooter: compression and wrap",
-    "url": "https://www.frcdesign.org/learning-course/stage2/2a/compression-wrap/"
-   },
-   {
-    "name": "Shooter: exit velocity",
-    "url": "https://www.frcdesign.org/learning-course/stage2/2a/exit-velocity/"
-   },
-   {
-    "name": "Pivot: backlash",
-    "url": "https://www.frcdesign.org/learning-course/stage2/2b/backlash/"
-   },
-   {
-    "name": "Top-down design",
-    "url": "https://www.frcdesign.org/learning-course/stage1/1d/top-down-design/"
    }
   ]
  },
@@ -210,8 +178,8 @@
     "url": "https://www.frcdesign.org/resources/featurescripts/"
    },
    {
-    "name": "Community-made parts",
-    "url": "https://www.frcdesign.org/resources/community-parts/"
+    "name": "3D printing page showing library spacers, crush blocks and pulleys",
+    "url": "https://www.frcdesign.org/design-handbook/structure/design-for-3d-printing/"
    }
   ]
  },
@@ -220,7 +188,7 @@
   "url": "https://wiki.purduesigbots.com/hardware/shooting-mechanisms/flywheel",
   "cat": "mechanical/shooter",
   "kind": "wiki",
-  "desc": "Compares single and double flywheels, then lists what to measure and tune: inertia, compression, grip, spin-up and rebound time. Gives a balancing procedure using a phone or IMU; one test cut vibration from 0.6 to 0.2 m/s².",
+  "desc": "Written for VEX robots. Compares single and double flywheels, lists what to measure and tune (inertia, compression, grip, spin-up, rebound time), and gives a phone or IMU balancing procedure. One test cut vibration from 0.6 to 0.2 m/s².",
   "team": "Purdue SIGBots (Purdue University)",
   "lang": "en",
   "license": "CC BY-SA 2.0",
@@ -232,66 +200,6 @@
    {
     "name": "Drivetrains",
     "url": "https://wiki.purduesigbots.com/hardware/vex-drivetrains"
-   }
-  ]
- },
- {
-  "title": "Game Manual 0: open FTC robot building handbook",
-  "url": "https://gm0.org/en/latest/",
-  "cat": "mechanical/design-skills",
-  "also": [
-   "mechanical/manufacturing",
-   "learning/mechanical-courses"
-  ],
-  "kind": "wiki",
-  "desc": "English handbook for FTC teams. Covers drivetrains, gears, belts, chain, linear motion, transfers and turrets, plus a materials guide, 3D printing, machining, laser cutting and wiring. Parts advice is for small FTC robots, so check loads.",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Materials guide",
-    "url": "https://gm0.org/en/latest/docs/custom-manufacturing/materials-guide.html"
-   },
-   {
-    "name": "Timing belts",
-    "url": "https://gm0.org/en/latest/docs/common-mechanisms/power-transmission/belt.html"
-   },
-   {
-    "name": "Types of transfers",
-    "url": "https://gm0.org/en/latest/docs/common-mechanisms/transfers/transfer-types.html"
-   },
-   {
-    "name": "Machining",
-    "url": "https://gm0.org/en/latest/docs/custom-manufacturing/machining.html"
-   },
-   {
-    "name": "Fastener guide",
-    "url": "https://gm0.org/en/latest/docs/hardware-components/fastener-guide.html"
-   }
-  ]
- },
- {
-  "title": "Turret bearing options: lazy Susan, bearing stack or center bearing",
-  "url": "https://gm0.org/en/latest/docs/common-mechanisms/turrets/full-turret.html",
-  "cat": "mechanical/gimbal",
-  "kind": "wiki",
-  "desc": "Short comparison of three ways to support a rotating turret, with photos of FTC robots. Useful for yaw axis layout: covers side loads from shooter recoil, thrust loads, X-contact bearings and the trouble of feeding balls through the center.",
-  "lang": "en"
- },
- {
-  "title": "Mecanum, X-drive and H-drive compared, with Onshape models",
-  "url": "https://gm0.org/en/latest/docs/common-mechanisms/drivetrains/holonomic.html",
-  "cat": "mechanical/chassis",
-  "kind": "wiki",
-  "desc": "Explains strafing losses, roller direction and packaging for mecanum, 45-degree omni (X-drive) and H-drive chassis. Finds ball-bearing mecanum rollers strafe better than bushings. Links four Onshape mecanum chassis models.",
-  "lang": "en",
-  "files": [
-   {
-    "name": "Onshape mecanum example (goBILDA)",
-    "url": "https://cad.onshape.com/documents/45549489f570f3694569a2df/w/85ff26b9fca4988ebc4df3b4/e/df9bcea72fcdd7e4aee4134b"
-   },
-   {
-    "name": "Mecanum and omni force analysis (Chief Delphi)",
-    "url": "https://www.chiefdelphi.com/t/paper-mecanum-and-omni-kinematic-and-force-analysis/106153"
    }
   ]
  },
@@ -333,9 +241,31 @@
    "mechanical/design-skills",
    "learning/mechanical-courses"
   ],
-  "kind": "course",
+  "kind": "pdf",
   "desc": "Alexander Slocum's 10-topic design book as free PDFs, with Excel sheets for linkages, power transmission, screws and gears, motors, structures, joints and bearings. Lecture videos are from 2006-07 and need RealPlayer, so they may not play.",
-  "lang": "en"
+  "lang": "en",
+  "files": [
+   {
+    "name": "Whole book and spreadsheets (ZIP)",
+    "url": "https://pergatory.mit.edu/resources/FUNdaMENTALs%20Book%20pdf.zip"
+   },
+   {
+    "name": "Topic 4: Linkages (PDF)",
+    "url": "https://pergatory.mit.edu/resources/FUNdaMENTALs%20Book%20pdf/FUNdaMENTALs%20Topic%204.PDF"
+   },
+   {
+    "name": "Topic 5: Power transmission I (PDF)",
+    "url": "https://pergatory.mit.edu/resources/FUNdaMENTALs%20Book%20pdf/FUNdaMENTALs%20Topic%205.PDF"
+   },
+   {
+    "name": "Topic 6: Power transmission II (PDF)",
+    "url": "https://pergatory.mit.edu/resources/FUNdaMENTALs%20Book%20pdf/FUNdaMENTALs%20Topic%206.PDF"
+   },
+   {
+    "name": "Topic 10: Bearings (PDF)",
+    "url": "https://pergatory.mit.edu/resources/FUNdaMENTALs%20Book%20pdf/FUNdaMENTALs%20Topic%2010.PDF"
+   }
+  ]
  },
  {
   "title": "CNC part design rules: walls, pockets, holes, threads, fits",
@@ -345,7 +275,7 @@
    "mechanical/design-skills"
   ],
   "kind": "article",
-  "desc": "Numbers for machinable parts: pocket depth up to 4x width, corner radius at least 1/3 of depth, 0.8 mm minimum metal walls, ±0.1 mm typical tolerance. A linked page explains H7/g6, H7/k6 and H7/p6 fits. From a machining service.",
+  "desc": "Recommended limits for machined parts: pocket depth up to 4x width, corner radius at least 1/3 of depth, 0.8 mm metal walls, ±0.1 mm typical tolerance. A linked page explains H7/g6, H7/k6 and H7/p6 fits. From a machining service.",
   "lang": "en",
   "files": [
    {
