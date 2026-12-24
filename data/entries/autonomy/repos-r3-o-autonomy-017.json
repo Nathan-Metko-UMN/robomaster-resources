@@ -1,0 +1,129 @@
+[
+ {
+  "title": "SPR 2027 drone visual-inertial localization in ROS 2 (D435i, OpenVINS, PX4)",
+  "orig": "SPR_Drone_27: 2027赛季SPR战队无人机项目",
+  "url": "https://github.com/SPR-Algorithm/SPR_Drone_27",
+  "cat": "autonomy/drone-autonomy",
+  "kind": "code",
+  "desc": "ROS 2 Jazzy workspace running OpenVINS on D435i infrared stereo with the camera or PX4 IMU. Bench tests only: the PX4 setup showed clear position divergence. Localization, perception and planning packages are interface skeletons.",
+  "team": "SPR (China University of Petroleum, Beijing)",
+  "lang": "zh",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Requirements and architecture",
+    "url": "https://github.com/SPR-Algorithm/SPR_Drone_27/blob/HEAD/Project.md"
+   },
+   {
+    "name": "Module interfaces",
+    "url": "https://github.com/SPR-Algorithm/SPR_Drone_27/blob/HEAD/docs/interfaces.md"
+   },
+   {
+    "name": "PX4 bridge and Kalibr capture notes",
+    "url": "https://github.com/SPR-Algorithm/SPR_Drone_27/blob/HEAD/src/px4_bridge/README.md"
+   }
+  ]
+ },
+ {
+  "title": "SPR RM2026 sentry navigation and decision code",
+  "orig": "中国石油大学（北京）SPR战队RM26赛季哨兵导航代码（截至分区赛）",
+  "url": "https://github.com/SPR-Algorithm/SPR_Sentry_26",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "C++ sentry code as of the 2026 regional competition. Separate packages for navigation, decision making, serial link, robot description and a mock referee system. The README is empty, so expect to read the source.",
+  "team": "SPR (China University of Petroleum, Beijing)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "SPR RM2025 sentry navigation workspace with behavior-tree decisions",
+  "orig": "中国石油大学（北京）SPR战队 RoboMaster2025赛季 哨兵导航系统",
+  "url": "https://github.com/SPR-Algorithm/SPR-Navigation-2025",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "June 2025 workspace with a C++ decision package, BehaviorTree.CPP and launch scripts. The pb2025 navigation and Gazebo simulator folders are bare submodule links with no .gitmodules file, so get that code separately. No README.",
+  "team": "SPR (China University of Petroleum, Beijing)",
+  "lang": "zh",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Earlier version (March 2025, FAST-LIO scripts)",
+    "url": "https://github.com/SPR-Algorithm/SPR-Sentry-nav"
+   }
+  ]
+ },
+ {
+  "title": "SZTU 2022 sentry vision code with armor detection (C++)",
+  "orig": "2022-Team-watcher: 哨兵代码管理",
+  "url": "https://github.com/SZTU-hj-Visual-algorithm/2022-Team-watcher",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Two CMake C++ projects, for a high and a low sentry unit. The high one has armor detection, camera, serial and threading modules, plus a KAL file that is probably a Kalman filter. No README or stated license.",
+  "lang": "zh",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "season": 2022
+ },
+ {
+  "title": "rosup: ROS 2 Humble and Gazebo workspace in Docker",
+  "orig": "rosup: 轮椅级别的ROS2+Gazebo环境配置",
+  "url": "https://github.com/SZURPVision/rosup",
+  "cat": "tools/other",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "tool",
+  "desc": "Docker image with ros-humble-desktop-full and a script that creates a VS Code Dev Container workspace. Includes current rqt, gcc, clang, an X11 bridge, C++/Python/ROS extensions, an auto-run init script and optional SSH.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh"
+ },
+ {
+  "title": "SimCore: launcher that manages ROS 2 simulation nodes and dependencies",
+  "orig": "sim-core: 仿真框架核心加载器",
+  "url": "https://github.com/SZURPVision/sim-core",
+  "cat": "autonomy/simulation",
+  "kind": "tool",
+  "desc": "Python ROS 2 package with a command-line shell, simc, that scans a workspace for simulation node classes, checks dependencies and starts them in order. Supports shared and per-use instances. It is a loader, not a simulator.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "LabelLoad: Linux image labeling tool with YOLOv8 auto-annotation",
+  "url": "https://github.com/T-DT-Algorithm-2026/label-load",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Flutter desktop app for boxes, boxes with keypoints, and polygons in YOLO format. Pre-labels images with YOLOv8 detection or pose models through ONNX Runtime on CPU or CUDA. Has batch rename, label repair and class remapping tools.",
+  "team": "T-DT (Northeastern University, China)",
+  "lang": "both",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Chinese README",
+    "url": "https://github.com/T-DT-Algorithm-2026/label-load/blob/HEAD/README_zh.md"
+   }
+  ]
+ },
+ {
+  "title": "TARS_Alignment: find a robot's starting pose by point cloud matching",
+  "orig": "tars_alignment: 点云配准功能包，用于获取机器人在已知环境中的初始位姿",
+  "url": "https://github.com/TARS-Go-Nav/tars_alignment",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble package that matches a live Livox cloud to a saved PCD map. Searches heading in 20-degree steps, refines with NDT, ICP (optional) and GICP, then publishes the map-to-odom transform. README shows RMUL and RMUC maps.",
+  "team": "TARS_Go (Jilin University)",
+  "lang": "zh",
+  "license": "MIT"
+ }
+]

@@ -1,0 +1,181 @@
+[
+ {
+  "title": "RoboMaster OSS Gazebo plugins, referee parts and robot models",
+  "orig": "rmoss_gazebo",
+  "url": "https://github.com/robomaster-oss/rmoss_gazebo",
+  "cat": "autonomy/simulation",
+  "kind": "code",
+  "desc": "Gazebo plugins, robot base bridge and camera interface for ROS 2 Jazzy and Gazebo Harmonic. The companion resource repo holds SDF armor plates, speed monitors, light bars, 17 and 42 mm balls and a standard infantry robot.",
+  "team": "RoboMaster OSS",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "star": true,
+  "files": [
+   {
+    "name": "SDF model resources",
+    "url": "https://github.com/robomaster-oss/rmoss_gz_resources"
+   },
+   {
+    "name": "AI Challenge 2019 simulator built on it",
+    "url": "https://github.com/robomaster-oss/rmua19_gazebo_simulator"
+   }
+  ]
+ },
+ {
+  "title": "RMLAB Studio: MuJoCo sim that runs the robot's own C controller",
+  "orig": "RMLAB Studio — RoboMaster 多机器人 MuJoCo 仿真与 C 语言 SIL 联合调试平台",
+  "url": "https://github.com/AuroraThorne/RMLAB",
+  "cat": "autonomy/simulation",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "tool",
+  "desc": "Windows software-in-the-loop bench with a five-bar wheel-legged robot and a tunnel-crossing sentry, plus the RMUC 2027 map. Hot-reloads C controllers (LQR, omni, dual yaw), with a 60 fps scope, CSV logs and VOFA+ output.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2027
+ },
+ {
+  "title": "RMUC 2027 tech core and energy unit assembly in MuJoCo",
+  "orig": "RoboMaster 2027 科技核心 & 能量单元 MuJoCo 仿真",
+  "url": "https://github.com/Petrichor930/rm2027-tech-core-sim",
+  "cat": "autonomy/simulation",
+  "also": [
+   "mechanical/engineer"
+  ],
+  "kind": "code",
+  "desc": "Engineer practice sim made from the official STEP parts. Six-axis arm, live pose readout, distance tool and the six-step assembly flow of rule 5.4.3 at levels L1 to L3. L4 runs as L3 because dual-core sync is missing.",
+  "lang": "zh",
+  "access": "Windows 10+ setup scripts; no license stated",
+  "season": 2027
+ },
+ {
+  "title": "Closed-loop auto-aim test bench in Godot 4.7 with ground truth",
+  "orig": "RM_Aim_Test · RoboMaster 自瞄闭环测试平台",
+  "url": "https://github.com/striken-delta/RM_Aim_Test",
+  "cat": "autonomy/simulation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "tool",
+  "desc": "Simulates the robot, C board and referee system so vision code runs unchanged over the same serial protocol. Adds gimbal limits, 17 mm drop, a truth channel, labeled image recording and hit-rate reports.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2027
+ },
+ {
+  "title": "PlugYourRM: swap-in auto-aim simulator for new members",
+  "orig": "PlugYourRM",
+  "url": "https://github.com/encore-dl/PlugYourRM",
+  "cat": "autonomy/simulation",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "tool",
+  "desc": "Small Python simulator that splits auto-aim into pose solving, tracking and ballistics so a newcomer can write each part. Runs on numpy, scipy and pygame with no camera or robot. No referee system or real-robot link.",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true
+ },
+ {
+  "title": "Auto-aim teaching project with bundled simulator, no ROS",
+  "orig": "自瞄教学工程与仿真",
+  "url": "https://github.com/mendy1cell/auto-aim-teaching",
+  "cat": "vision/tutorials",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "course",
+  "desc": "Classical-vision auto-aim code for beginners (sp_vision_25 folder) linked by shared memory to a simulator. Frames and states are viewed in Foxglove. Aims only by default; a --fire flag lets it shoot in the sim.",
+  "lang": "zh",
+  "access": "No overall license stated; third-party notices included"
+ },
+ {
+  "title": "Four-drone swarm simulation for RMUC 2027 on PX4 and Gazebo",
+  "orig": "RoboMaster 2027 四机集群仿真工作空间（uav_ws）",
+  "url": "https://github.com/PingTIKES/rm27-uav-swarm",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace flying four PX4 SITL x500 drones on the RMUC 2025 field: strip search, regroup, return, A* and VFH+ avoidance. Target detection is simulated; the YOLO node is a stub. Has an RK3576 board checklist.",
+  "lang": "zh",
+  "access": "No license stated",
+  "season": 2027
+ },
+ {
+  "title": "ArduPilot drone simulation in the RMUC 2021 arena",
+  "orig": "RM Aerial Simulation",
+  "url": "https://github.com/cweekiat/aerial",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS package for Ubuntu 20.04 that flies an ArduPilot SITL drone in Gazebo, including an rmuc.world with the 2021 arena. Setup relies on linked Intelligent Quads tutorials. README is in English.",
+  "lang": "en",
+  "license": "MIT",
+  "season": 2021
+ },
+ {
+  "title": "Sentry simulation in ROS 2 Jazzy with measured robot parameters",
+  "orig": "RM_SIM",
+  "url": "https://github.com/Neomelt/rm_sim_26",
+  "cat": "autonomy/simulation",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Gazebo Harmonic sim of an omni-wheel sentry on the RMUC 2025 field. Mass (35.44 kg), inertia and sensor poses come from SolidWorks. Livox Mid-360 runs through RGL on NVIDIA GPUs or the built-in gpu_lidar elsewhere.",
+  "lang": "zh",
+  "access": "No license stated",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Related workspace adding FAST-LIO2 and Nav2",
+    "url": "https://github.com/zzx4king/gazebo_sentry"
+   }
+  ]
+ },
+ {
+  "title": "Match replay viewer and synthetic lidar for RM2026 in Unity (alpha)",
+  "orig": "2026 TCR Replay · 赛场回放器",
+  "url": "https://github.com/coach114514/2026-TCR-Replay",
+  "cat": "autonomy/simulation",
+  "also": [
+   "strategy/match-analysis"
+  ],
+  "kind": "tool",
+  "desc": "Unfinished Unity 6 tool that replays a match in 3D and makes simulated point clouds, with Python offline tools. The public demo for Windows and Linux uses made-up match data and a simplified field; real data must be supplied.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Demo builds",
+    "url": "https://github.com/coach114514/2026-TCR-Replay/releases"
+   }
+  ]
+ },
+ {
+  "title": "DT7 remote control emulator for teaching serial decoding",
+  "orig": "【RM2024赛季-遥控器模拟器开源】华侨大学-EDR战队",
+  "url": "https://bbs.robomaster.com/article/9542",
+  "cat": "embedded/tools",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "tool",
+  "desc": "PyQt5 program that sends an 18-byte DT7 remote frame through a USB-TTL adapter and a transistor inverter built on a breadboard. Lets trainees practise remote decoding without a real DT7. Software is attached.",
+  "team": "EDR (Huaqiao University)",
+  "lang": "zh",
+  "season": 2024,
+  "files": [
+   {
+    "name": "RM remote emulator v1 ZIP",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202312/01/105427z6mbmb1z3kizo9i9.zip/RM遥控器模拟器ver1.zip"
+   }
+  ]
+ }
+]
