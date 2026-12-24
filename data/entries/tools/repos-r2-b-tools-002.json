@@ -1,0 +1,184 @@
+[
+ {
+  "title": "rm-map-tools: split RoboMaster arena CAD and export it for simulators",
+  "url": "https://github.com/hxyulin/rm-map-tools",
+  "cat": "autonomy/simulation",
+  "also": [
+   "rules/field"
+  ],
+  "kind": "tool",
+  "desc": "Rust tool that splits the official arena STEP file into separate parts (1.25 GB RMUC 2026 file into 429 parts in 8.4 s), then exports GLB, SDF, MJCF, URDF or USD. Also covers RMUC and RMUL 2027 maps. Prepared assets in releases.",
+  "season": 2027,
+  "lang": "both",
+  "license": "MIT / Apache-2.0",
+  "star": true,
+  "files": [
+   {
+    "name": "Latest release (prepared assets)",
+    "url": "https://github.com/hxyulin/rm-map-tools/releases/latest"
+   },
+   {
+    "name": "Documentation site",
+    "url": "https://hxyulin.github.io/rm-map-tools/"
+   }
+  ]
+ },
+ {
+  "title": "MuJoCo driving simulator for a wheel-legged robot on the RMUC 2027 field",
+  "orig": "HNU serial balance lab",
+  "url": "https://github.com/Kai5erzz/serial-balance-lab",
+  "cat": "autonomy/simulation",
+  "also": [
+   "embedded/balance-control"
+  ],
+  "kind": "code",
+  "desc": "Drive a wheel-legged robot by keyboard and mouse to test balance, jumps and step climbing with its C controller. RMUC 2027 map included. Static field, no referee system or shooting, yaw-only gimbal. Needs Linux and an NVIDIA GPU.",
+  "season": 2027,
+  "lang": "zh"
+ },
+ {
+  "title": "Serial-leg wheeled biped LQR balance and jump code (unfinished)",
+  "orig": "RoboMaster C型开发板串联腿机器人",
+  "url": "https://github.com/AMwhisper/Biped_Serial_leg_Robot",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C code for a C board with four Damiao 6215 joint and two 4310 wheel motors. Has a 6-state LQR at 200 Hz, leg kinematics, a jump sequence and a modeling PDF. STM32 HAL setup, IMU driver and encoder feedback are still to do.",
+  "lang": "both",
+  "files": [
+   {
+    "name": "Modeling and control PDF",
+    "url": "https://github.com/AMwhisper/Biped_Serial_leg_Robot/blob/main/Modeling%20and%20Control%20of%20a%20Biped%20Serial-Leg%20Robot%20with%20Wheel%20Actuation.pdf"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 drone SLAM and PX4 deployment stack",
+  "orig": "ega-uav-slam — 机载无人机 SLAM + PX4 + mavros 部署项目",
+  "url": "https://github.com/Fudan-RobotEGA/RM2026_UAV_AIDFLY_UC",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Feeds LiDAR SLAM poses into PX4 EKF2 through mavros. Uses an ODIN1 sensor, with Mid-360 or Velodyne plus FAST-LIO as options. Includes Docker images, a mavros vision_pose patch, and deploy and autostart scripts.",
+  "team": "RobotEGA (Fudan University)",
+  "season": 2026,
+  "lang": "zh"
+ },
+ {
+  "title": "NYU Shanghai C board firmware for infantry and swerve sentry",
+  "orig": "RoboMaster Control",
+  "url": "https://github.com/NYUSH-Robotics-Club/rm-cboard-control",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "STM32F407 firmware on FreeRTOS with build targets for a standard infantry and a swerve sentry. Builds with CMake and Ninja on Windows, macOS or Linux. Has host-side tests and docs on architecture, message center and vision protocol.",
+  "team": "NYUSH Robotics Club (NYU Shanghai)",
+  "lang": "en"
+ },
+ {
+  "title": "NEXT-E dual C board robot firmware (work in progress)",
+  "orig": "ne_robot_control",
+  "url": "https://github.com/XAUT-NEXT-E-Robotics-Team/ne_robot_control",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Keil firmware with separate chassis and gimbal projects, based on Hunan University's basic_framework. DJI motors, BMI088, FS-i6 remote and referee parsing are marked done; shooter logic, power limiting and Damiao motors are not.",
+  "team": "NEXT-E (Xi'an University of Technology)",
+  "lang": "zh",
+  "access": "README says unfinished and meant for team use only"
+ },
+ {
+  "title": "jRMCS: JGROBO's fork of the RMCS ROS 2 robot control system",
+  "orig": "JGROBO modified version of RMCS",
+  "url": "https://github.com/JinGangRobo/jRMCS",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Team fork of Alliance-Algorithm's RMCS, a ROS 2 control system in C++. Roughly tracks upstream but is not fully compatible. Has its own Docker images and docs for cross-compiling and remote deployment. Default branch is main-jrmcs.",
+  "team": "JGROBO",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Upstream RMCS quick start",
+    "url": "https://github.com/Alliance-Algorithm/RMCS/wiki/Quick-Start"
+   }
+  ],
+  "access": "README's clone command points to upstream RMCS, not this fork"
+ },
+ {
+  "title": "rm_serial_driver backup: ROS 2 serial link between vision and firmware",
+  "orig": "rm_serial_driver的备份",
+  "url": "https://github.com/LihanChen2004/rm_serial_driver",
+  "cat": "vision/auto-aim",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "2023 backup copy of the serial module from chenjunnn's rm_vision, for ROS 2 Humble. Receives robot color, gimbal pitch/yaw and aim point; sends armor tracker output. Prediction and ballistics are left to the firmware side.",
+  "season": 2023,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "rm_vision parent project",
+    "url": "https://github.com/chenjunnn/rm_vision"
+   },
+   {
+    "name": "rm_auto_aim",
+    "url": "https://github.com/chenjunnn/rm_auto_aim"
+   }
+  ]
+ },
+ {
+  "title": "Vega: RoboMaster S1 with a Raspberry Pi in place of its controller",
+  "orig": "VEGA",
+  "url": "https://github.com/DotBots/Vega",
+  "cat": "s1-ep/hacks",
+  "kind": "code",
+  "desc": "Swaps the S1's internal controller for a Raspberry Pi 4 and RS485 CAN HAT to drive it over the CAN bus. Has a parts list, wiring diagram, MQTT messaging and RTSP scripts. CAN code comes from proroklab's robomaster_sdk_can.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "proroklab robomaster_sdk_can",
+    "url": "https://github.com/proroklab/robomaster_sdk_can/tree/main"
+   }
+  ]
+ },
+ {
+  "title": "Aurora team website and source (Jiangsu University)",
+  "orig": "Aurora 战队官网",
+  "url": "https://aurora-ujs.github.io/Aurora_UJS_website/",
+  "cat": "teams/china-east",
+  "also": [
+   "team-admin/media"
+  ],
+  "kind": "website",
+  "desc": "Official team site with pages for members, awards, projects, patents, events, news and a blog. Source is open: Astro 5 and Tailwind CSS 4, with content in Markdown files and automatic GitHub Pages deployment.",
+  "team": "Aurora (Jiangsu University)",
+  "lang": "zh",
+  "license": "BSD-3-Clause",
+  "files": [
+   {
+    "name": "Website source code",
+    "url": "https://github.com/Aurora-UJS/Aurora_UJS_website"
+   }
+  ]
+ },
+ {
+  "title": "NYU Shanghai Robotics Club website and source",
+  "orig": "NYU Shanghai Robotics Club Website",
+  "url": "https://www.nyushrobotics.club/",
+  "cat": "teams/china-east",
+  "also": [
+   "team-admin/media"
+  ],
+  "kind": "website",
+  "desc": "Club site with competition results, awards and activities for its RoboMaster and VEX U teams, in English and Chinese. Source is React and TypeScript on Vite, and the README documents the design rules.",
+  "team": "NYUSH Robotics Club (NYU Shanghai)",
+  "lang": "both",
+  "files": [
+   {
+    "name": "Website source code",
+    "url": "https://github.com/NYUSH-Robotics-Club/NYUSH-Robotics-Club.github.io"
+   }
+  ]
+ }
+]
