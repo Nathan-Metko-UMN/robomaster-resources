@@ -1,0 +1,128 @@
+[
+ {
+  "title": "Embedded control articles: CAN bus, shooter, referee system link and overall workflow",
+  "orig": "RoboMaster电控系统工程实践：机电协同与嵌入式落地",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157884045",
+  "cat": "embedded/tutorials",
+  "also": [
+   "electrical/communication",
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "article",
+  "desc": "Four articles by one author. Topics: USART, TIM, CAN and ADC setup, PID with feedforward, CAN filters and heartbeat packets for M3508 and GM6020 motors, a shooter enable state machine, and UDP referee data parsing.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "CAN communication for M3508 and GM6020",
+    "url": "https://blog.csdn.net/weixin_33072399/article/details/157882566"
+   },
+   {
+    "name": "Shooter control system",
+    "url": "https://blog.csdn.net/weixin_33072399/article/details/157883885"
+   },
+   {
+    "name": "Referee system communication and timing",
+    "url": "https://blog.csdn.net/weixin_33072399/article/details/157883993"
+   }
+  ]
+ },
+ {
+  "title": "CLion setup guide for STM32 with CMake, CMSIS and OpenOCD",
+  "orig": "CLion嵌入式开发实战：STM32+CMSIS+CMake全栈配置指南",
+  "url": "https://blog.csdn.net/weixin_33072399/article/details/157883147",
+  "cat": "embedded/tools",
+  "kind": "article",
+  "desc": "Covers the GNU Arm toolchain, a CMakeLists.txt template, and OpenOCD debugging with ST-Link V2. Also treats stale CMake cache, missing SVD registers, FreeRTOS stack overflow, CppUTest unit tests and Clang-Format.",
+  "lang": "zh"
+ },
+ {
+  "title": "Sentry auto-aim data link: serial DMA reception, CRC16 framing and gimbal PID",
+  "orig": "RoboMaster哨兵实战进阶——从串口通信到视觉数据解析的自瞄系统搭建",
+  "url": "https://blog.csdn.net/weixin_29184371/article/details/159143796",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "STM32F4 side of a sentry auto-aim link: serial DMA with idle interrupt for variable-length frames, header, tail and CRC16 checks, and compact int16 data. Then covers gimbal PID and low-pass filtering against jitter.",
+  "lang": "zh"
+ },
+ {
+  "title": "Auto-aim lead and error compensation using field lines, PnP and a Kalman filter",
+  "orig": "从边线到目标点：RoboMaster视觉自瞄的前瞻与误差补偿",
+  "url": "https://blog.csdn.net/weixin_31858171/article/details/169051856",
+  "cat": "vision/prediction-ballistics",
+  "kind": "article",
+  "desc": "Estimates robot pose from field boundary lines, then predicts the target point with PnP, Kalman extrapolation and a delay model. Breaks error down by image capture, coordinate transforms and timestamp alignment.",
+  "lang": "zh"
+ },
+ {
+  "title": "Hardware troubleshooting guide: 17 actions from failed flashing to pit repairs",
+  "orig": "RoboMaster硬件实战指南：从下载失败到赛场抢修的17个关键动作",
+  "url": "https://blog.csdn.net/weixin_31774841/article/details/165591238",
+  "cat": "electrical/wiring",
+  "also": [
+   "electrical/debug-tools"
+  ],
+  "kind": "article",
+  "desc": "Fault finding for STM32 boot modes, JTAG/SWD download failures, CAN termination, power ripple measured on a scope, motor driver overheating and PCB soldering heat stress, plus 30-second fault location at matches.",
+  "lang": "zh"
+ },
+ {
+  "title": "Motor PID control on STM32F4, from formulas to C code",
+  "orig": "STM32F4上实现RoboMaster电机PID控制：从理论公式到C代码的保姆级拆解",
+  "url": "https://blog.csdn.net/weixin_28733777/article/details/160299202",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Walks through positional and incremental PID in C, anti-windup and output limits, encoder angle wraparound, FreeRTOS task scheduling, dead-zone compensation and tuning. Suggests a 10 ms sampling period.",
+  "lang": "zh"
+ },
+ {
+  "title": "C620 ESC driver on STM32F427 with CAN and PWM modes",
+  "orig": "C620电调闭环控制与STM32 CAN/PWM双模驱动实战",
+  "url": "https://blog.csdn.net/weixin_30342363/article/details/166350302",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Runs the C620 by CAN current loop or PWM speed lookup table, chosen at compile time. Uses HAL and FreeRTOS, and covers CubeMX setup, wiring, the 24 V supply, PID tuning at 10 ms and reading CAN diagnostic frames.",
+  "lang": "zh"
+ },
+ {
+  "title": "Kinematics of a three-wheel omni chassis with Python simulation",
+  "orig": "三轮全向轮底盘运动学详解 | 全网独家复现正逆运动学矩阵解算、全向运动特性分析、多场景仿真落地助力竞技机器人与精密AGV高精度控制",
+  "url": "https://blog.csdn.net/qq_36130719/article/details/161998054",
+  "cat": "embedded/chassis-control",
+  "kind": "article",
+  "desc": "Derives forward and inverse kinematics for a chassis with three omni wheels at 120 degrees. Adds pose integration and proportional wheel speed limiting, with Python simulation code that can be ported.",
+  "lang": "zh"
+ },
+ {
+  "title": "Walkthrough of the RoboMaster Hardware Basics Lecture Notes V0.2.1",
+  "orig": "RoboMaster硬件基础讲义V0.2.1：主控、电源、驱动与CAN总线实战解析",
+  "url": "https://blog.csdn.net/weixin_28292761/article/details/165252674",
+  "cat": "electrical/design-skills",
+  "kind": "article",
+  "desc": "Explains the four parts of the notes: STM32 minimum system, DC-DC plus LDO power chain and ripple, H-bridge motor drive with flyback protection, and CAN termination and timing. Uses a power rune fault as an example.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster Type C board guide: CubeMX, HAL drivers, FreeRTOS and debugging",
+  "orig": "RoboMaster C型开发板嵌入式实战：从CubeMX到FreeRTOS的完整调试指南",
+  "url": "https://blog.csdn.net/weixin_29171087/article/details/167859316",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "STM32F407 board workflow: CubeMX project setup, CAN, PWM and UART through HAL, and FreeRTOS semaphores, queues and priorities. Also covers clock, power, CAN and debugger faults, logic analyzer use and IAP updates.",
+  "lang": "zh"
+ },
+ {
+  "title": "Alarm clock with the DJI RoboMaster Python API, plus battery life test",
+  "orig": "python开发闹钟_大疆机甲大师Python API之七：做个闹钟",
+  "url": "https://blog.csdn.net/weixin_39707941/article/details/111690310",
+  "cat": "s1-ep/projects",
+  "kind": "article",
+  "desc": "Part 7 of a Python API series. Plays a tune at a set time and compares power use in different robot states; the author estimates about 200 minutes of battery life while the alarm program runs.",
+  "lang": "zh"
+ }
+]
