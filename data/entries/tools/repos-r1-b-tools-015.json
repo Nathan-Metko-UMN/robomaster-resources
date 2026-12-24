@@ -1,15 +1,5 @@
 [
  {
-  "title": "RMLiveCache: router-based LAN cache for the official RoboMaster live stream",
-  "orig": "RoboMaster 局域网直播缓存",
-  "url": "https://github.com/ZhichuCen/RMLiveCache",
-  "cat": "tools/other",
-  "kind": "tool",
-  "desc": "Python and NGINX service for a GL.iNet Slate 7 (OpenWrt) router. Caches the official 720p main-view HLS stream so many devices share one download. Has a plain web player, a Chrome/Edge extension, and install and uninstall scripts.",
-  "lang": "zh",
-  "season": 2026
- },
- {
   "title": "NUAA CKYF 2022 engineer robot firmware",
   "url": "https://github.com/Zhuang233/ENG_Code2022_2",
   "cat": "embedded/robot-code",
@@ -17,13 +7,13 @@
    "embedded/engineer-control"
   ],
   "kind": "code",
-  "desc": "C firmware for the 2022 engineer robot, as a Keil MDK-ARM project with Core, Drivers, Middlewares and custom Modules folders. The repo has no README, so expect to read the source.",
+  "desc": "C firmware for the engineer robot, as a Keil MDK-ARM project using FreeRTOS, with a separate Modules folder. There is no README, only a text file of notes, so expect to read the source.",
   "team": "CKYF (Nanjing University of Aeronautics and Astronautics)",
   "lang": "zh",
   "season": 2022
  },
  {
-  "title": "XJTU ROS serial driver (2018)",
+  "title": "Xi'an Jiaotong University ROS serial driver (2018)",
   "url": "https://github.com/adayimaxiga/robomaster_serial",
   "cat": "embedded/drivers",
   "also": [
@@ -58,38 +48,14 @@
    "tools/referee-sim"
   ],
   "kind": "tool",
-  "desc": "Vue 3 and Tauri 2 desktop client that shows robot status over MQTT and UDP video, and sends keyboard and mouse input. Has a portable Windows build, a setup wizard, and a local test service for use without a robot.",
+  "desc": "Vue 3 and Tauri 2 client, based on JNU-SHARK's SharkClient. Shows robot status over MQTT and UDP video, sends keyboard and mouse input. Has a portable Windows build and a mock server. Not yet tested with the official RMUC 2027 client.",
   "lang": "zh",
-  "license": "GPL-3.0 (repo also contains a LICENSE-MITNC file)",
+  "license": "GPL-3.0 (separately usable original tools and docs: MITNC-1.0)",
   "season": 2027,
   "files": [
    {
     "name": "Latest release (Windows portable ZIP)",
     "url": "https://github.com/afterrain2006/BNGUClient/releases/latest"
-   }
-  ]
- },
- {
-  "title": "Rose-Hulman RoboMaster documentation site (Raspberry Pi Pico firmware)",
-  "url": "https://agmui.github.io/rhit_docs.github.io/docs/",
-  "cat": "community/wikis",
-  "also": [
-   "learning/embedded-courses",
-   "teams/north-america"
-  ],
-  "kind": "wiki",
-  "desc": "English guides for programming robots on the Raspberry Pi Pico: C++ basics, motors, servos, IMU, remote, UART, referee system, debugger, Jetson, CMake and Wokwi simulator tests. Last updated in April 2024.",
-  "team": "RHIT RoboMaster (Rose-Hulman Institute of Technology)",
-  "lang": "en",
-  "season": 2024,
-  "files": [
-   {
-    "name": "Site source",
-    "url": "https://github.com/agmui/rhit_docs.github.io"
-   },
-   {
-    "name": "Sample Pico app",
-    "url": "https://github.com/agmui/sample_rm_pico_app"
    }
   ]
  },
@@ -162,21 +128,9 @@
   "url": "https://github.com/baolq01/robot-judging-system",
   "cat": "tools/other",
   "kind": "tool",
-  "desc": "Python and PyQt5 app for a campus RoboMaster contest. The head referee's PC calculates scores and match progress, then sends them over the LAN to red and blue display PCs. Prebuilt Windows programs for both displays are included.",
+  "desc": "Python and PyQt5 app for a campus RoboMaster contest. The head referee's PC sends time, bonus and scoring commands over LAN UDP; the red and blue PCs compute and show the scores. Prebuilt Windows programs for both displays are included.",
   "lang": "zh",
   "license": "Apache-2.0",
   "season": 2026
- },
- {
-  "title": "Inverse kinematics solver for a 5-DOF engineer robot arm (NUS)",
-  "url": "https://github.com/briancheng195/Inverse-Kinematics-Solver-for-5DOF-Robotic-Arm",
-  "cat": "embedded/engineer-control",
-  "also": [
-   "mechanical/engineer"
-  ],
-  "kind": "code",
-  "desc": "Single Python script that solves inverse kinematics for a 5-DOF arm. The author tested it with the arm design for the NUS RoboMaster engineer robot. The README has no usage notes.",
-  "team": "NUS RoboMaster (National University of Singapore)",
-  "lang": "en"
  }
 ]
