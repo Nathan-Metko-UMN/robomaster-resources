@@ -4,11 +4,8 @@
   "orig": "GTUnderdog/CTGU-LionHeart-Buzzer_Prgm: 为RoboMaster机器人写的简易蜂鸣器程序",
   "url": "https://github.com/GTUnderdog/CTGU-LionHeart-Buzzer_Prgm",
   "cat": "embedded/drivers",
-  "also": [
-   "embedded/tools"
-  ],
   "kind": "code",
-  "desc": "C source for a FreeRTOS task that plays 12 preset sounds on the C board's onboard buzzer, so robot faults can be heard from a distance. Uses STM32F4 HAL; the README shows how to add it to DJI's RM2020 infantry code.",
+  "desc": "C source for a FreeRTOS task that plays 12 preset sounds on the C board's onboard buzzer, so the team can hear robot status from a distance. Uses STM32F4 HAL; the README shows how to add it to DJI's RM2020 infantry code.",
   "team": "LionHeart (China Three Gorges University)",
   "lang": "zh",
   "season": 2020,
@@ -29,7 +26,21 @@
   ],
   "kind": "code",
   "desc": "Runs M3508 motors with C620 ESCs from a PC, no microcontroller needed. Has current control, PID speed control in a 10 ms loop, and speed, angle, current and temperature feedback. Includes the C620 manual and adapter frame format.",
-  "lang": "zh"
+  "lang": "zh",
+  "files": [
+   {
+    "name": "C620 ESC manual (Chinese, English, Japanese)",
+    "url": "https://github.com/lxhai0621/USBCAN_M3508/blob/main/RoboMaster%20C620%E6%97%A0%E5%88%B7%E7%94%B5%E6%9C%BA%E8%B0%83%E9%80%9F%E5%99%A8%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%EF%BC%88%E4%B8%AD%E8%8B%B1%E6%97%A5%EF%BC%89V1.01.pdf"
+   },
+   {
+    "name": "USB-to-CAN frame format (xlsx)",
+    "url": "https://github.com/lxhai0621/USBCAN_M3508/blob/main/USB%20%E8%BD%ACCAN%20%E5%B8%A7%E6%A0%BC%E5%BC%8F.xlsx"
+   },
+   {
+    "name": "USB-to-CAN software guide (PDF)",
+    "url": "https://github.com/lxhai0621/USBCAN_M3508/blob/main/USB%E8%BD%ACCAN%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B.pdf"
+   }
+  ]
  },
  {
   "title": "Altium library of common RoboMaster connectors and chips",
@@ -38,19 +49,6 @@
   "cat": "electrical/design-skills",
   "kind": "hardware",
   "desc": "Altium Designer integrated libraries for parts often used on RoboMaster boards, including GH1.25 and XT30 to XT60 connectors. Has separate connector and chip folders, plus compiled libraries. Last updated January 2023.",
-  "team": "Meta (Zhejiang University-UIUC Institute)",
-  "lang": "en"
- },
- {
-  "title": "Hero and infantry chassis and gimbal PCBs, v1 and v2",
-  "orig": "QuokeCola/RobomasterPCBs",
-  "url": "https://github.com/QuokeCola/RobomasterPCBs",
-  "cat": "electrical/wiring",
-  "also": [
-   "electrical/power"
-  ],
-  "kind": "hardware",
-  "desc": "Altium projects for chassis and gimbal boards linked through the slip ring. Infantry v2 drops from 4 layers to 2 and puts a CP2102 serial adapter and ST-Link on one board for remote flashing through a Jetson Nano. README has renders.",
   "team": "Meta (Zhejiang University-UIUC Institute)",
   "lang": "en"
  },
@@ -111,16 +109,6 @@
   ]
  },
  {
-  "title": "Hainan University hardware group design rules",
-  "orig": "WwWangGuan/HainanU-RM-HardwareDesign-Rules: 海南大学Robomaster硬件组设计规则",
-  "url": "https://github.com/WwWangGuan/HainanU-RM-HardwareDesign-Rules",
-  "cat": "electrical/design-skills",
-  "kind": "article",
-  "desc": "Written design standard for a RoboMaster team's hardware group, kept as one Markdown file (DesignRules.md) with an image folder. Could serve as a starting point for a team's own electrical design rules. Dated June 2024.",
-  "team": "Hainan University RoboMaster team",
-  "lang": "zh"
- },
- {
   "title": "M3508 motor power prediction model fitted from INA226 measurements",
   "orig": "yagami-light7/PMSM_Power_Predicted_Model: 对于永磁同步电机PMSM的参数分析并建立功率预测模型",
   "url": "https://github.com/yagami-light7/PMSM_Power_Predicted_Model",
@@ -157,6 +145,20 @@
   "desc": "Copy of the 2017 DJI controller board files: schematic PDF, datasheet PDF, Chinese firmware guide, and a CubeMX and Keil test project. Mainly useful for repairing or reusing old boards.",
   "lang": "both",
   "license": "Apache-2.0",
-  "season": 2017
+  "season": 2017,
+  "files": [
+   {
+    "name": "Schematics (PDF)",
+    "url": "https://github.com/Beck-Sisyphus/RM2017_MAIN_CONTROLLER_DJI/blob/master/RM2017_Schematics.pdf"
+   },
+   {
+    "name": "Datasheet (PDF)",
+    "url": "https://github.com/Beck-Sisyphus/RM2017_MAIN_CONTROLLER_DJI/blob/master/RM2017_datasheet.pdf"
+   },
+   {
+    "name": "Firmware guide (PDF, Chinese)",
+    "url": "https://github.com/Beck-Sisyphus/RM2017_MAIN_CONTROLLER_DJI/blob/master/RM%E5%BC%80%E5%8F%91%E6%9D%BF%20-%20%E5%9B%BA%E4%BB%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf"
+   }
+  ]
  }
 ]

@@ -10,7 +10,6 @@
   "kind": "hardware",
   "desc": "KiCad project for a four-switch buck-boost from 24 V battery to 30 V cap bank, with STM32G4 HRTIM peak-current control and INA240 sensing. The author reports 119.92 W received wirelessly at 82.12% efficiency.",
   "lang": "zh",
-  "star": true,
   "files": [
    {
     "name": "KiCad project folder",
@@ -19,31 +18,6 @@
    {
     "name": "Portfolio repo",
     "url": "https://github.com/htsong-lab/hardware"
-   }
-  ]
- },
- {
-  "title": "STM32F407 infantry controller board v7.0.1 (EasyEDA project)",
-  "orig": "stm32F4开发板7.0.1",
-  "url": "https://github.com/mnblzs/stm32f4-dev-board",
-  "cat": "electrical/main-boards",
-  "kind": "hardware",
-  "desc": "Schematic, PCB and parts CSV for an early 2025 infantry board: ME3121 and AMS1117 power, two SN65HVD232D CAN ports, GH125 and XT30 connectors. README warns the MCU part is listed as F405, not F407, so check before ordering.",
-  "lang": "both",
-  "license": "CERN-OHL-S-2.0",
-  "season": 2025,
-  "files": [
-   {
-    "name": "OSHWHub project page",
-    "url": "https://oshwhub.com/donnan/bu-bing-kai-fa-ban-7-0-1"
-   },
-   {
-    "name": "English README",
-    "url": "https://github.com/mnblzs/stm32f4-dev-board/blob/HEAD/README_EN.md"
-   },
-   {
-    "name": "Parts list CSV",
-    "url": "https://github.com/mnblzs/stm32f4-dev-board/blob/HEAD/hardware/component-list.csv"
    }
   ]
  },
@@ -111,16 +85,15 @@
   "lang": "zh"
  },
  {
-  "title": "Hero robot firmware with four-wheel swerve chassis (STM32H723)",
+  "title": "Swerve chassis firmware and framework for a hero robot (STM32H723)",
   "orig": "Embedded Framework",
   "url": "https://github.com/louis-8k-lgtmd/Robomaster_hero",
-  "cat": "embedded/robot-code",
+  "cat": "embedded/chassis-control",
   "also": [
-   "embedded/chassis-control",
    "embedded/frameworks"
   ],
   "kind": "code",
-  "desc": "ThreadX and CMake framework for H723 MC02 and F407 C Board, with IMU (ESKF), referee and UI modules. The app drives a GM6020 and M3508 swerve chassis from a DR16. Its log says motor feedback, PID and driving are still untested.",
+  "desc": "ThreadX and CMake framework for H723 MC02 and F407 C Board, with IMU (ESKF), referee and UI modules. The H723 app drives only a GM6020 and M3508 swerve chassis from a DR16. Its log says motor feedback, PID and driving are untested.",
   "lang": "zh",
   "license": "MIT",
   "files": [
@@ -136,7 +109,7 @@
   "url": "https://github.com/tofuture-1/Robomaster-2027-ZX-series-wheel-legged-infantry",
   "cat": "embedded/balance-control",
   "kind": "code",
-  "desc": "Firmware for a balancing infantry with serial legs driven by a similar-linkage mechanism. Includes the CubeMX file plus CMake and Keil projects. The README only covers comment tags, so expect to read the source.",
+  "desc": "Firmware for a balancing infantry whose serial legs use a similar-linkage layout. Includes the CubeMX file plus CMake and Keil projects. The README only covers comment tags, so expect to read the source.",
   "lang": "zh",
   "license": "MIT",
   "season": 2027
@@ -147,7 +120,7 @@
   "url": "https://github.com/sea90d/First-Tutorial-of-SYSU-Venom-Harware-Team",
   "cat": "team-admin/training",
   "kind": "code",
-  "desc": "Worked first exercise for new hardware members: an STM32G030 reads an AHT20 and an NTC divider, then shows results on an SSD1306 OLED. Has HAL code, a Keil project, a pin table and the NTC math. Useful as a sample onboarding task.",
+  "desc": "First exercise for new hardware members: an STM32G030 reads an AHT20 and an NTC divider, then shows results on an SSD1306 OLED and logs over serial. Has HAL code, a Keil project, a pin table and the NTC math.",
   "team": "Venom (Sun Yat-sen University)",
   "lang": "zh"
  }

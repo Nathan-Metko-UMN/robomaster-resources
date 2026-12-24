@@ -1,54 +1,5 @@
 [
  {
-  "title": "OmniCtrl 2 Pro: STM32H723 controller with 4 CAN FD ports and Ethernet",
-  "orig": "通用高密度机器人/飞行器主控板 OmniCtrl 2 Pro",
-  "url": "https://oshwhub.com/misakasirin/project_gdvefyxb",
-  "cat": "electrical/main-boards",
-  "kind": "hardware",
-  "desc": "STM32H723 plus an STM32F072 that can act as an onboard J-Link. Same mounting holes as DJI board C. 4 CAN FD, RS485, 100M Ethernet, heated BMI088, 30 V input with eFuse. OmniX used it on all its 2026 robots.",
-  "team": "OmniX (Xi'an Jiaotong-Liverpool University, Taicang)",
-  "lang": "zh",
-  "license": "CC BY-NC-SA 4.0",
-  "star": true,
-  "season": 2026,
-  "files": [
-   {
-    "name": "Forum post with documents",
-    "url": "https://bbs.robomaster.com/article/1914397"
-   },
-   {
-    "name": "Rev.C update post",
-    "url": "https://bbs.robomaster.com/article/2206066"
-   }
-  ]
- },
- {
-  "title": "Quick-swap STM32H723 controller and wiring board from UBC / Great Lakes",
-  "orig": "【RM26】易维护H7主控解决方案 - 五大湖/UBC",
-  "url": "https://oshwhub.com/ltyxh/project_tvhsotln",
-  "cat": "electrical/main-boards",
-  "also": [
-   "electrical/wiring"
-  ],
-  "kind": "hardware",
-  "desc": "STM32H723 core board on a passive distribution board you redraw per robot. Input rated to 80 V; every IO has ESD protection. ICM42688P IMU, 3 CAN FD, RS485, DR16 port. Swap and reflash takes about 60 s.",
-  "team": "The Great Lakes (University of British Columbia)",
-  "lang": "zh",
-  "license": "CC BY-SA 4.0",
-  "star": true,
-  "season": 2026,
-  "files": [
-   {
-    "name": "RM25 firmware on GitHub",
-    "url": "https://github.com/wele0612/RM25_firmware"
-   },
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1942192"
-   }
-  ]
- },
- {
   "title": "STM32G473 mini controller with 3 CAN ports for about 35 RMB",
   "orig": "【基于STM32G473C8T6的高性能机器人主控】",
   "url": "https://oshwhub.com/tan7s/stm32g473_dev",
@@ -66,31 +17,6 @@
    {
     "name": "HKUST G4 board that inspired it",
     "url": "https://bbs.robomaster.com/article/53682"
-   }
-  ]
- },
- {
-  "title": "ESP32-S3 substitute for the DJI Type A board, with 3-channel CAN add-on",
-  "orig": "ESP32开发板套件（HXC开发板A型）",
-  "url": "https://oshwhub.com/qingmeijiupiao/esp32robo",
-  "cat": "electrical/main-boards",
-  "kind": "hardware",
-  "desc": "Same size and holes as DJI board A for under 50 RMB. 26 V input, 6 XT30/CAN motor ports, 1 CAN bus, SBUS/DBUS, 5 V 3 A output. A MCP2515 add-on gives 3 more CAN buses. Libraries drive M3508, M2006 and GM6020.",
-  "team": "HXC (Chongqing University of Posts and Telecommunications)",
-  "lang": "zh",
-  "license": "GPL 3.0",
-  "files": [
-   {
-    "name": "Code and examples (GitHub)",
-    "url": "https://github.com/CQUPTHXC/BoardA"
-   },
-   {
-    "name": "3-channel CAN add-on board",
-    "url": "https://oshwhub.com/qingmeijiupiao/can-kuo-zhan-ban"
-   },
-   {
-    "name": "DJI motor library for ESP32",
-    "url": "https://github.com/CQUPTHXC/DJIMotorCtrlESP"
    }
   ]
  },
@@ -167,6 +93,8 @@
   "kind": "hardware",
   "desc": "QMI8658B plus SC7U22 sensors on a PY32F403 MCU, heated, with 1 kHz attitude output over UART. The author claims yaw drift within 1.5 deg/h after calibration. It replaces the Helios IMU (BMI088 + ICM45686), now unmaintained.",
   "lang": "zh",
+  "license": "GPL 3.0",
+  "season": 2026,
   "files": [
    {
     "name": "Epsilon IMU repo (Gitee)",
@@ -183,121 +111,15 @@
   ]
  },
  {
-  "title": "16-bit magnetic encoder module with CAN output (KTH7823)",
-  "orig": "基于KTH7823的16位高速磁编码器",
-  "url": "https://oshwhub.com/vincent27/project_rvvcdmsm",
-  "cat": "electrical/sensors",
-  "kind": "hardware",
-  "desc": "20 x 20 mm absolute angle sensor with an STM32F042 and a SIT3051 CAN transceiver. DIP switches set one of 7 IDs and the terminating resistor. About 20 RMB. The page says the firmware is still to be updated.",
-  "lang": "zh",
-  "license": "CC BY 3.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1883378"
-   }
-  ]
- },
- {
-  "title": "RoboWalker power meter board: 1 kHz current, voltage and power over CAN",
-  "orig": "RM2026 中科大RoboMaster功率采样板",
-  "url": "https://oshwhub.com/trojan/DC24powermeter",
-  "cat": "electrical/sensors",
-  "also": [
-   "electrical/debug-tools"
-  ],
-  "kind": "hardware",
-  "desc": "Inline power meter with STM32F302C8T6 and INA240. Reads 0 to 66 V and up to 6.6 A or 16.5 A in both directions at 1 kHz over UART, CAN or USB. The team used it to fit M3508 motor power against current and speed.",
-  "team": "RoboWalker (University of Science and Technology of China)",
-  "lang": "zh",
-  "license": "CC BY-NC 4.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Firmware (GitHub)",
-    "url": "https://github.com/yssickjgd/robowalker_2025_power_sampler"
-   },
-   {
-    "name": "Motor power model video",
-    "url": "https://www.bilibili.com/video/BV1tyfdY4ERb"
-   }
-  ]
- },
- {
-  "title": "CAN Scope: wireless CAN and UART analyzer on ESP32-S3",
-  "orig": "无线CAN分析仪v1",
-  "url": "https://oshwhub.com/qianmawa/project_nlqbsqhh",
-  "cat": "electrical/debug-tools",
-  "also": [
-   "tools/debugging"
-  ],
-  "kind": "hardware",
-  "desc": "Pocket analyzer with a color screen and apps for Android, Windows and Linux over BLE, Wi-Fi or USB. Decodes DJI and Damiao motor feedback and the DM-IMU-L1, and plots live curves. Classic CAN only. About 50 RMB. English README.",
-  "lang": "both",
-  "license": "GPL 3.0",
-  "files": [
-   {
-    "name": "Firmware and apps (GitHub)",
-    "url": "https://github.com/QianmoNai/Wireless-CAN-Analyzer"
-   },
-   {
-    "name": "Gitee mirror",
-    "url": "https://gitee.com/qianmonai/Wireless-CAN-Analyzer"
-   },
-   {
-    "name": "Demo video",
-    "url": "https://www.bilibili.com/video/BV1pMx96oE9r/"
-   },
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1988833"
-   }
-  ]
- },
- {
-  "title": "Gimbal center board for a 12-wire slip ring",
-  "orig": "云台中心板（12路滑环方案）",
-  "url": "https://oshwhub.com/mrobot-hardware-group/12-lu-hua-huan-_-yun-tai-zhong-xin-ban",
-  "cat": "electrical/wiring",
-  "also": [
-   "electrical/power"
-  ],
-  "kind": "hardware",
-  "desc": "Splits a 12-wire slip ring into fused supplies for the PC, C board, gimbal motors and shooter, plus CAN, UART and referee lines. Relays driven by the referee system cut gimbal and shooter power. Lists part changes for the TVS and relays.",
-  "team": "MOVE (Qingdao University of Technology)",
-  "lang": "zh",
-  "license": "GPL 3.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1315877"
-   }
-  ]
- },
- {
   "title": "Compact slip ring adapter board with DB25 plug and a fire lesson",
   "orig": "小轴距滑环转接板",
   "url": "https://oshwhub.com/infinite_future/xiao-zhou-ju-hua-huan-zhuan-jie-ban",
   "cat": "electrical/wiring",
   "kind": "hardware",
   "desc": "Links a 24-wire slip ring on an infantry robot and doubles as the center board. Gives the wire count per load at 2 A per wire. The author reports that DB25 pins cut through tape, shorted on a carbon plate and caught fire in a match.",
-  "lang": "zh"
- },
- {
-  "title": "XT30 and CAN splitter board with the DJI C board hole pattern (KiCad)",
-  "orig": "XT30 CAN 分线板",
-  "url": "https://oshwhub.com/alipoi/xt30can-distribution-board",
-  "cat": "electrical/wiring",
-  "also": [
-   "electrical/power"
-  ],
-  "kind": "hardware",
-  "desc": "Power and CAN splitter sized like DJI's ESC center board and matching the C board holes. Comes with the KiCad project and a base plate in SolidWorks and STEP. The bottom copper is live, so the author says to always use the plate.",
   "lang": "zh",
   "license": "GPL 3.0",
-  "season": 2024
+  "season": 2023
  },
  {
   "title": "41 mm XT60 to 7x XT30 power board with 8 CAN ports",
@@ -327,164 +149,6 @@
   "season": 2025
  },
  {
-  "title": "VESC_TINY: small sensorless FOC driver for friction wheel motors",
-  "orig": "RM2026-VESC_TINY",
-  "url": "https://oshwhub.com/supervisor-jerry-bite/vesc",
-  "cat": "electrical/motor-drivers",
-  "also": [
-   "mechanical/shooter"
-  ],
-  "kind": "hardware",
-  "desc": "VESC 6 based ESC cut down to 38.5 x 28.5 mm on 4 layers, with INA240 sensing, FD6288Q gate driver and 2.8 mOhm MOSFETs. BOM under 30 RMB. Ran the shooters on the team's 2026 infantry and drone.",
-  "team": "VANGUARD (South China Normal University, Foshan)",
-  "lang": "zh",
-  "license": "CC BY-SA 4.0",
-  "star": true,
-  "season": 2026,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1884467"
-   }
-  ]
- },
- {
-  "title": "Low-cost driver for the tracer projectile charging light (MP2480)",
-  "orig": "RM2026-MP2480荧光充能驱动",
-  "url": "https://oshwhub.com/supervisor-jerry-bite/project_onemxqhr",
-  "cat": "electrical/power",
-  "also": [
-   "mechanical/shooter"
-  ],
-  "kind": "hardware",
-  "desc": "26 x 14 mm constant-current LED driver that replaces DJI's charging driver for glowing projectiles. Up to 3 A from a 6S battery, 2 layers, 0603 parts, BOM within 5 RMB. The GH1.25 pin order differs from the official light board.",
-  "team": "VANGUARD (South China Normal University, Foshan)",
-  "lang": "zh",
-  "license": "CC BY-NC 4.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1884465"
-   },
-   {
-    "name": "Another charging module design (2023)",
-    "url": "https://oshwhub.com/ylj2000/bullet_charge"
-   }
-  ]
- },
- {
-  "title": "2026 unguided dart board with charger and USB to half-duplex serial",
-  "orig": "RoboMaster26无控镖带串口主控",
-  "url": "https://oshwhub.com/steve76427/26-wu-kong-biao-zhu-kong",
-  "cat": "electrical/power",
-  "also": [
-   "mechanical/dart"
-  ],
-  "kind": "hardware",
-  "desc": "Power board for a dart without guidance: TP5400 charge and discharge management, low-battery light, and a USB to half-duplex serial link. Costs about 30 RMB to build. The page has little text beyond the feature list.",
-  "team": "Zhuyan (Beijing University of Posts and Telecommunications)",
-  "lang": "zh",
-  "license": "CC BY-SA 4.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1428439"
-   },
-   {
-    "name": "Low-battery indicator it reuses",
-    "url": "https://oshwhub.com/micespring/li-dian-chi-di-dian-liang-zhi-sh"
-   }
-  ]
- },
- {
-  "title": "2026 dart trigger power board and portable serial setter",
-  "orig": "RM26无控镖电源管理模块",
-  "url": "https://oshwhub.com/sun.xie/project_tbfmtvsb",
-  "cat": "electrical/power",
-  "also": [
-   "mechanical/dart"
-  ],
-  "kind": "hardware",
-  "desc": "Supplies 5 V to the 2026 dart trigger, shows battery level and runs from USB-C. Brings out the serial line so an STM32F103 or CW32F030 board can set the dart's team color instead of the shaking method. About 10 RMB.",
-  "team": "Passion (Nanchang University)",
-  "lang": "zh",
-  "license": "GPL 3.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1883513"
-   }
-  ]
- },
- {
-  "title": "2025 dart power board with magnetic on/off switch",
-  "orig": "四川大学火锅战队飞镖电源板开源",
-  "url": "https://oshwhub.com/flxi/scurm2025-hotpot-dart-power",
-  "cat": "electrical/power",
-  "also": [
-   "mechanical/dart"
-  ],
-  "kind": "hardware",
-  "desc": "24 x 30 mm board that powers an unguided dart head from a lithium-ion capacitor. A magnet toggles power through a Hall sensor; boosts to 5 V, charges by USB-C and has undervoltage cutoff. Runs the head for only about 20 minutes.",
-  "team": "Hotpot (Sichuan University)",
-  "lang": "zh",
-  "license": "GPL 3.0",
-  "season": 2025,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/714435"
-   }
-  ]
- },
- {
-  "title": "LimeRC: DIY remote with digital video link and DBUS output",
-  "orig": "LimeRC青柠 数字图传遥控器系统",
-  "url": "https://oshwhub.com/phantom001/limerc3-1_release",
-  "cat": "electrical/communication",
-  "kind": "hardware",
-  "desc": "STM32-based handheld remote and camera receiver that outputs DBUS or SBUS, the protocols DJI-style robot code expects. LVGL screen, stable video to 40 m in the open. About 190 RMB. Replaces the author's 2022 DR16-style receiver.",
-  "lang": "zh",
-  "license": "CC BY-SA 4.0",
-  "files": [
-   {
-    "name": "Demo video",
-    "url": "https://www.bilibili.com/video/BV1mykQBaEz4/"
-   },
-   {
-    "name": "Older NRF24 receiver V1",
-    "url": "https://oshwhub.com/phantom001/shou-v1"
-   }
-  ]
- },
- {
-  "title": "ArmorM: stand-in for the AM02 and AM12 armor hit sensors",
-  "orig": "ArmorM 击打检测装置",
-  "url": "https://oshwhub.com/qwisme/yi-dong-zhuang-jia-ban",
-  "cat": "mechanical/field-props",
-  "also": [
-   "electrical/sensors"
-  ],
-  "kind": "hardware",
-  "desc": "PCB for a homemade hit detector that stands in for the referee system's AM02 and AM12 armor modules. GitHub holds the PCB project, schematic and documents. Not updated since May 2022.",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2022,
-  "files": [
-   {
-    "name": "PCB, schematic and docs (GitHub)",
-    "url": "https://github.com/Q1anWan/Armors"
-   },
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/8940"
-   }
-  ]
- },
- {
   "title": "Handheld armor plate rebuilt from an old official plate",
   "orig": "手持装甲板 RM一代装甲板魔改",
   "url": "https://oshwhub.com/x200308/zhuang-jia-ban",
@@ -498,47 +162,6 @@
    {
     "name": "Forum post",
     "url": "https://bbs.robomaster.com/wiki/4580/9375"
-   }
-  ]
- },
- {
-  "title": "1:3 scale armor plate giveaway with hit detection",
-  "orig": "Robomaster 1比3小装甲板",
-  "url": "https://oshwhub.com/hgf_fgh/rm1-bi-3-xiao-zhuang-jia-ban",
-  "cat": "team-admin/media",
-  "also": [
-   "mechanical/field-props"
-  ],
-  "kind": "hardware",
-  "desc": "Rechargeable keychain-size armor plate that flashes when tapped. An electret microphone and comparator sense hits, all in analog circuitry; ETA6093 charges a small cell; 3D-printed light cover. About 10 RMB, handy as team merchandise.",
-  "lang": "zh",
-  "license": "GPL 3.0; author forbids commercial use",
-  "season": 2025,
-  "files": [
-   {
-    "name": "Demo video",
-    "url": "https://www.bilibili.com/video/BV1wM5LzPEga/"
-   }
-  ]
- },
- {
-  "title": "Red and blue drone light board for the 2027 rules (test version)",
-  "orig": "RM27吾仁基灯板-1.0",
-  "url": "https://oshwhub.com/helloworld-hardware-group-of-zhe/project_rlsslyfj",
-  "cat": "electrical/power",
-  "also": [
-   "mechanical/drone"
-  ],
-  "kind": "hardware",
-  "desc": "Tiny LED board built for the 2027 V1.0.0 drone light rule. TS30011 buck takes 2S to 6S; red and blue are switched separately from a GPIO. Reached 57 C with both on. Early validation board that is hard to solder.",
-  "team": "HelloWorld (Zhejiang University)",
-  "lang": "zh",
-  "license": "GPL 3.0",
-  "season": 2027,
-  "files": [
-   {
-    "name": "Forum post",
-    "url": "https://bbs.robomaster.com/article/1971757"
    }
   ]
  },

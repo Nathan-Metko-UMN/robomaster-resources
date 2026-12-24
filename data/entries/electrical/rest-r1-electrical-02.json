@@ -5,7 +5,7 @@
   "url": "https://bbs.robomaster.com/article/715817",
   "cat": "electrical/power",
   "kind": "hardware",
-  "desc": "Project files, BOMs, spec sheet and top/bottom cover files for two linear supplies, about 100 RMB in parts. Outputs adjust by 20%; the 5 V rail has undervoltage and overcurrent protection. For analog bench work, not robots.",
+  "desc": "Project files, BOMs, spec sheet and cover files for two linear supplies, about 100 RMB in parts. Outputs adjust by +/-20%; the 5 V rail has undervoltage and overcurrent protection. Meant for analog circuits, not match robots.",
   "lang": "zh",
   "season": 2025,
   "files": [
@@ -20,9 +20,6 @@
   "orig": "【RM2025-手持装甲板场地道具开源】西南交通大学Helios战队",
   "url": "https://bbs.robomaster.com/article/715946",
   "cat": "mechanical/field-props",
-  "also": [
-   "vision/armor-detection"
-  ],
   "kind": "hardware",
   "desc": "PCB projects for a handheld armor plate, an outpost/moving target plate (24 V to 5 V) and a small armor-shaped desk gadget. PWM dims the LEDs to approximate official brightness. No hit detection; mechanical files are not shared.",
   "team": "Helios (Southwest Jiaotong University)",
@@ -122,7 +119,7 @@
   "url": "https://bbs.robomaster.com/article/9634",
   "cat": "electrical/supercapacitors",
   "kind": "report",
-  "desc": "Measured energy, 50-200 W discharge and internal resistance for 7-series banks from YMIN, HCCCAP, Vishay, Jierong, CDA and ETN. Picks YMIN as best overall and ETN as best value. Raw data and MATLAB scripts included.",
+  "desc": "Energy, 50-200 W discharge and resistance tests of 7-series banks from YMIN, HCCCAP, Vishay, Jierong, CDA and ETN. Picks YMIN overall and ETN for value; ETN and CDA cells were unverified Taobao buys. Data and MATLAB included.",
   "team": "Stellaris (Guilin University of Technology)",
   "lang": "zh",
   "license": "CC BY 4.0",
@@ -166,51 +163,12 @@
   "license": "CC BY 4.0"
  },
  {
-  "title": "Document archive for the 2017 RoboMaster STM32F427 development board",
-  "orig": "RoboMaster 主控开发板（RM 开发板/信仰板/旧版）资料收集",
-  "url": "https://github.com/Cranyozen/RoboMaster-main-control-development-board-documentation-collection",
-  "cat": "electrical/main-boards",
-  "also": [
-   "parts/escs-boards"
-  ],
-  "kind": "manual",
-  "desc": "Backup of the user manual, schematic PDF and sample software project for the old main board (not the A, B or C board), for teams that still have stock. Also links DJI's original downloads and other repos on the same board.",
-  "lang": "zh",
-  "season": 2017,
-  "files": [
-   {
-    "name": "User manual (DJI PDF)",
-    "url": "https://cdn-hz.robomaster.com/tem/RM%E5%BC%80%E5%8F%91%E6%9D%BF-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf"
-   },
-   {
-    "name": "Schematic (DJI PDF)",
-    "url": "https://cdn-hz.robomaster.com/tem/RM%E5%BC%80%E5%8F%91%E6%9D%BF-%E7%A1%AC%E4%BB%B6%E5%8E%9F%E7%90%86%E5%9B%BE.pdf"
-   },
-   {
-    "name": "Software project (DJI zip)",
-    "url": "https://cdn-hz.robomaster.com/tem/RM%E5%BC%80%E5%8F%91%E6%9D%BF-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B.zip"
-   },
-   {
-    "name": "Open-source materials index (DJI PDF)",
-    "url": "https://cdn-hz.robomaster.com/tem/RoboMasters%E4%B8%BB%E6%8E%A7%E5%BC%80%E5%8F%91%E6%9D%BF-%E5%BC%80%E6%BA%90%E8%B5%84%E6%96%99.pdf"
-   },
-   {
-    "name": "Official example code (GitHub)",
-    "url": "https://github.com/RoboMaster/DevelopmentBoard-Examples"
-   },
-   {
-    "name": "DJI product page",
-    "url": "https://www.robomaster.com/zh-CN/products/components/general/development-board"
-   }
-  ]
- },
- {
   "title": "RM2024 supercapacitor control board Lite (STM32G431, KiCad)",
   "orig": "RM2024赛季超级电容控制板Lite硬件",
   "url": "https://github.com/DonotFreeze/RM-PCB-SuperCapControlBoard_Lite",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "KiCad 8 schematics and PCB, Gerbers and interactive BOM for a half-bridge bidirectional buck-boost board, about 60x40 mm, 100 kHz, with CAN. Built to cut cost and size. Firmware is in separate repos.",
+  "desc": "KiCad 8 schematics and PCB, Gerbers and interactive BOM for a half-bridge bidirectional buck-boost board, about 60x40 mm, 100 kHz, with CAN. Costs about 84 RMB per set (October 2024). Firmware is in separate repos.",
   "team": "Stellaris (Guilin University of Technology)",
   "lang": "zh",
   "license": "CC BY 4.0",
@@ -235,42 +193,12 @@
   ]
  },
  {
-  "title": "RM2025 supercapacitor control board Plus with remote voltage sensing",
-  "orig": "RM2025赛季超级电容控制板Plus硬件",
-  "url": "https://github.com/DonotFreeze/RM-PCB-SuperCapControlBoard_Plus",
-  "cat": "electrical/supercapacitors",
-  "kind": "hardware",
-  "desc": "KiCad 8 files, Gerbers, BOM and STEP models for an STM32G431 half-bridge board. Sensing voltage at the chassis port keeps power within 1 W of the referee reading (about 5 W off without it). Adds low-side current sensing and a fuse.",
-  "team": "Stellaris (Guilin University of Technology)",
-  "lang": "zh",
-  "license": "CC BY 4.0",
-  "season": 2025,
-  "files": [
-   {
-    "name": "Hardware design write-up",
-    "url": "https://donotfreeze.github.io/robomaster/supercap-controller-plus-hardware/"
-   },
-   {
-    "name": "CubeMX init project (GitHub)",
-    "url": "https://github.com/DonotFreeze/RM-CODE-SuperCapControlBoard_Plus"
-   },
-   {
-    "name": "Control library (GitHub)",
-    "url": "https://github.com/DonotFreeze/RM-SuperCapCtrlLib"
-   },
-   {
-    "name": "User manual",
-    "url": "https://donotfreeze.github.io/robomaster/supercap-module-plus-user-manual/"
-   }
-  ]
- },
- {
   "title": "C control library for the Stellaris Lite and Plus supercapacitor boards",
   "orig": "参加RoboMaster机甲大师赛期间开发的用于超级电容控制板Lite和Plus的C语言库",
   "url": "https://github.com/DonotFreeze/RM-SuperCapCtrlLib",
   "cat": "electrical/supercapacitors",
   "kind": "code",
-  "desc": "Firmware source (V1.2) shared by the RM2024 Lite and RM2025 Plus boards, used with a separate CubeMX project for each board. The README is only a few lines, so read the linked software and CubeMX articles first.",
+  "desc": "C code for the charge and discharge control loop and external interface on the RM2024 Lite and RM2025 Plus boards (V1.2). Pair it with each board's CubeMX project. The README is only a few lines, so start with the software write-up.",
   "team": "Stellaris (Guilin University of Technology)",
   "lang": "zh",
   "license": "MIT",
