@@ -2,11 +2,11 @@
 
 [Home](../README.md) › [Guides](README.md)
 
-**In short:** A new American team should start with the 3v3 event at ARC, the only US competition in our sources. The next step is RMUL, DJI's smaller university league, but in 2027 it is played only in mainland China<sup>[1](https://bbs.robomaster.com/article/1969150)</sup>. RMUC, the full championship, comes last: entry for 2027 requires a result from an earlier RMUC or RMUL season<sup>[2](https://bbs.robomaster.com/article/1969149)</sup>. Experienced teams also advise RMUL before RMUC<sup>[3](https://bbs.robomaster.com/article/812995) [4](https://bbs.robomaster.com/article/759789)</sup>.
+**In short:** A new North American team should start at ARC, the North American league. Its 1v1 event needs one infantry; 3v3 needs a hero, an engineer and a sentry ([ARC 2027 season at a glance](arc-2027-season.md)). The next step is RMUL, DJI's smaller university league, but in 2027 it is played only in mainland China<sup>[1](https://bbs.robomaster.com/article/1969150)</sup>. RMUC, the full championship, comes last: entry for 2027 requires a result from an earlier RMUC or RMUL season<sup>[2](https://bbs.robomaster.com/article/1969149)</sup>. Experienced teams also advise RMUL before RMUC<sup>[3](https://bbs.robomaster.com/article/812995) [4](https://bbs.robomaster.com/article/759789)</sup>.
 
 ## Pick by team size and experience
 
-- **New team in the US:** enter ARC 3v3. You need three robots, such as an infantry, a hero and a sentry<sup>[5](https://eng.vt.edu/magazine/stories/fall-2026/robogrinder-virginia-tech-robotics-team.html)</sup>.
+- **New team in the US or Canada:** enter ARC. In 2027, 1v1 needs one infantry and costs $150. 3v3 needs a hero, an engineer and a sentry, at least two of them in the first game, and costs $450 ([details](arc-2027-season.md)).
 - **Fewer than 12 stable members and under 20,000 yuan:** a 2025 small-team guide says to skip RMUC and enter only RMUL<sup>[4](https://bbs.robomaster.com/article/759789)</sup>. For a US team, ARC can fill that role.
 - **18 to 25 members, at least 20,000 yuan and robots to improve:** the same guide calls RMUC realistic<sup>[4](https://bbs.robomaster.com/article/759789)</sup>.
 - **Unsure if you are ready for RMUC:** DreamTeam (North China University of Technology) says to wait until you reliably get out of the RMUL group stage. RMUC takes far more preparation and money<sup>[3](https://bbs.robomaster.com/article/812995)</sup>.
@@ -18,7 +18,7 @@ EGA (Fudan) shows the usual order. It entered only RMUL in 2025, its first seaso
 
 | Competition | Format and robots | Who can enter | Watch out for |
 |---|---|---|---|
-| ARC (US) | 3v3; infantry, hero, sentry or similar<sup>[5](https://eng.vt.edu/magazine/stories/fall-2026/robogrinder-virginia-tech-robotics-team.html)</sup> | University teams; 30+ came in 2026, about 21 in 3v3<sup>[5](https://eng.vt.edu/magazine/stories/fall-2026/robogrinder-virginia-tech-robotics-team.html)</sup> | Get rules and dates from ARC; our sources lack them |
+| ARC (North America) | 3v3 with hero, engineer and sentry; 1v1 infantry; sentry, drone and dart events; a technical conference ([details](arc-2027-season.md)) | College and university students; 30+ teams came in 2026, about 21 in 3v3<sup>[5](https://eng.vt.edu/magazine/stories/fall-2026/robogrinder-virginia-tech-robotics-team.html)</sup> | Team registration for 2027 ends December 31, 2026 |
 | RMUL 1v1 (2027) | One standard each; 2 min rounds; 5 m x 5 m field<sup>[7](https://bbs.robomaster.com/article/1969150)</sup> | Closed to teams that played on site at RMUC 2025 or 2026<sup>[1](https://bbs.robomaster.com/article/1969150)</sup> | Travel to China<sup>[1](https://bbs.robomaster.com/article/1969150)</sup> |
 | RMUL 3v3 (2027) | Heavy, standard, sentry; 5 min rounds; 12 m x 8 m field<sup>[7](https://bbs.robomaster.com/article/1969150)</sup> | No entry restriction, but most teams must pass reviews<sup>[1](https://bbs.robomaster.com/article/1969150)</sup> | Sentry must be fully automatic<sup>[8](https://bbs.robomaster.com/wiki/79756928/2000060)</sup> |
 | RMUC (2027) | Heavy, 2 standards, sentry, drones, dart launcher, radar; 7 min rounds<sup>[9](https://bbs.robomaster.com/article/1969149) [8](https://bbs.robomaster.com/wiki/79756928/2000060)</sup> | Teams with a qualifying result<sup>[2](https://bbs.robomaster.com/article/1969149)</sup> | Large field: 28 m x 15 m in 2026<sup>[10](https://bbs.robomaster.com/article/809871)</sup> |
