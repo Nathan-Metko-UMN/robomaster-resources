@@ -1,0 +1,165 @@
+[
+ {
+  "title": "Foray Diesel platform: C++ hardware layer for Livox LiDAR and Hikvision cameras",
+  "orig": "Diesel 上位机平台层（Foray 战队）",
+  "url": "https://github.com/ZQU-Foray/diesel_platform",
+  "cat": "autonomy/sentry-navigation",
+  "also": [
+   "vision/camera-calibration",
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C++17 base for an onboard computer: clocks, hot-reload YAML parameters, frame pools. Livox Mid-360s and Hikvision MV-CS004-10GC drivers tested on hardware. ROS 2 Humble output covers images only; the USB link to the MCU is untested.",
+  "team": "Foray (Zhaoqing University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Livox driver notes",
+    "url": "https://github.com/ZQU-Foray/diesel_platform/blob/main/docs/driver_livox.md"
+   },
+   {
+    "name": "Hikvision driver notes",
+    "url": "https://github.com/ZQU-Foray/diesel_platform/blob/main/docs/driver_hikvision.md"
+   },
+   {
+    "name": "Driver deployment (SDK, network, PPS/PTP)",
+    "url": "https://github.com/ZQU-Foray/diesel_platform/blob/main/docs/driver_deployment.md"
+   },
+   {
+    "name": "Survey: how RM teams package camera SDKs",
+    "url": "https://github.com/ZQU-Foray/diesel_platform/blob/main/docs/sdk_packaging_survey.md"
+   },
+   {
+    "name": "Three-layer architecture",
+    "url": "https://github.com/ZQU-Foray/diesel_platform/blob/main/docs/architecture_layers.md"
+   },
+   {
+    "name": "Hardware layer design",
+    "url": "https://github.com/ZQU-Foray/diesel_platform/blob/main/docs/hal_architecture.md"
+   },
+   {
+    "name": "LiDAR network setup",
+    "url": "https://github.com/ZQU-Foray/diesel_platform/blob/main/docs/net_bootstrap.md"
+   },
+   {
+    "name": "RoboLink protocol review",
+    "url": "https://github.com/ZQU-Foray/diesel_platform/blob/main/docs/robolink_protocol_review.md"
+   }
+  ]
+ },
+ {
+  "title": "XRobot BMI270 IMU driver module with heater control",
+  "url": "https://github.com/xrobot-org/BMI270",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "code",
+  "desc": "LibXR C++ driver for the Bosch BMI270 6-axis IMU over SPI. Interrupt-driven burst reads, PID heater control to a target temperature, and a gyro zero-offset calibration command that saves the result to flash storage.",
+  "team": "XRobot",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "XRobot ICM-20948 / ICM-20648 IMU driver module",
+  "url": "https://github.com/xrobot-org/ICM20948",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "code",
+  "desc": "LibXR C++ driver for the accelerometer, gyro and temperature of TDK ICM-20948 and ICM-20648 over SPI. Publishes on data-ready interrupts and has a 60 s gyro zero-offset calibration command. The magnetometer is not covered.",
+  "team": "XRobot",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "XRobot IST8310 magnetometer driver module",
+  "url": "https://github.com/xrobot-org/IST8310",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "code",
+  "desc": "LibXR C++ driver for the iSentek IST8310 3-axis magnetometer over I2C. Triggers single measurements, waits on the DRDY interrupt, applies a mounting rotation and publishes the field. Includes a terminal command to print live data.",
+  "team": "XRobot",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "XRobot INA228 power monitor driver module",
+  "url": "https://github.com/xrobot-org/INA228",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "code",
+  "desc": "LibXR C++ driver for the TI INA228 over I2C. Reports shunt and bus voltage, current, power, energy, charge and die temperature, with scaling set from the shunt resistor value and a validity flag for failed or overflowed readings.",
+  "team": "XRobot",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "XRobot small modules: ST7735 LCD, buzzer alarm and status LED",
+  "url": "https://github.com/xrobot-org/ST7735",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Three LibXR C++ modules: an SPI driver for 0.96 and 1.8 inch ST7735 color LCDs with text and rectangle drawing, a buzzer start-up tune and fatal-error alarm, and an LED blinker with a separate fault pattern.",
+  "team": "XRobot",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "BuzzerAlarm module",
+    "url": "https://github.com/xrobot-org/BuzzerAlarm"
+   },
+   {
+    "name": "BlinkLED module",
+    "url": "https://github.com/xrobot-org/BlinkLED"
+   }
+  ]
+ },
+ {
+  "title": "XRobot board package for OpenCR 1.0 (STM32F746)",
+  "url": "https://github.com/xrobot-org/BSP-OpenCR-1.0",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "LibXR/XRobot starter project for the OpenCR 1.0 board: CubeMX file, FreeRTOS, USB CDC terminal and CMake presets. Builds as one full firmware image or as a USB DFU bootloader plus matching application.",
+  "team": "XRobot",
+  "lang": "both",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "XRobot board packages for TI MSPM0G3507 and HPMicro HPM5301",
+  "url": "https://github.com/xrobot-org/bsp-mspm0g3507-mini",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Two bare-metal LibXR/XRobot starter projects for non-STM32 chips: the MSPM0 MINI-D.B.48 board (Cortex-M0+, SysConfig) and the HPM5301EVKLite (RISC-V, HPM SDK v1.13.0). Both build with CMake and pin module versions in a lock file.",
+  "team": "XRobot",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "HPM5301EVKLite board package",
+    "url": "https://github.com/xrobot-org/bsp-hpm5301evklite"
+   }
+  ]
+ },
+ {
+  "title": "LibXR terminal demo that runs in the browser",
+  "url": "https://github.com/xrobot-org/libxr_web_demo",
+  "cat": "embedded/frameworks",
+  "kind": "tool",
+  "desc": "LibXR compiled to WebAssembly so its command terminal and log output can be tried without hardware. Has a simulated LED and button, with Chinese and English pages. Builds with Emscripten in Docker.",
+  "team": "XRobot",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Live demo",
+    "url": "https://xrobot-org.github.io/libxr_web_demo/"
+   }
+  ]
+ }
+]

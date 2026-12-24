@@ -1,0 +1,120 @@
+[
+ {
+  "title": "Alliance supercapacitor controller firmware (STM32G474)",
+  "orig": "SuperCap_Control: 超电控制板代码仓库",
+  "url": "https://github.com/Alliance-Hardware/SuperCap_Control",
+  "cat": "electrical/supercapacitors",
+  "kind": "code",
+  "desc": "STM32G474 firmware for a supercap control board: ADC sampling and calibration, soft start, PID current and power loops, CAN target power and status, and over/undervoltage and link-loss protection. CMake build. No schematic or PCB files.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Alliance HHL_fsbb: STM32G474 power converter firmware, V4.7",
+  "orig": "HHL_fsbb",
+  "url": "https://github.com/Alliance-Hardware/HHL_fsbb",
+  "cat": "electrical/power",
+  "also": [
+   "electrical/supercapacitors"
+  ],
+  "kind": "code",
+  "desc": "STM32G474 firmware; the name suggests a four-switch buck-boost converter. Has CubeMX project files plus an automation folder with calibration data and fit results in Excel. README gives only the version number; no schematic or PCB.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "other",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Calibration and generator folder",
+    "url": "https://github.com/Alliance-Hardware/HHL_fsbb/tree/main/automation"
+   }
+  ]
+ },
+ {
+  "title": "Alliance guided dart main controller firmware (STM32G431)",
+  "orig": "dart_guidance: 制导镖主控",
+  "url": "https://github.com/Alliance-Hardware/dart_guidance",
+  "cat": "embedded/dart-drone-control",
+  "also": [
+   "vision/dart-drone-vision"
+  ],
+  "kind": "code",
+  "desc": "Firmware for the board inside a guided dart: BMI088 IMU over SPI, Mahony attitude filter, multi-axis PID and PWM servo output, with UART debug. Also holds an OpenMV script. CMake and CubeMX project; no board or CAD files.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT (stated in README; no LICENSE file in repo)",
+  "season": 2026
+ },
+ {
+  "title": "Alliance custom controller for one-press ammo purchase (STM32F103)",
+  "orig": "Custom_Controll: 一键买弹自定义控制器",
+  "url": "https://github.com/Alliance-Hardware/Custom_Controll",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "STM32F103 firmware for a custom controller that buys ammo with one press. Includes a referee system module, CubeMX file and CMake build. README is empty and there are no hardware files, so expect to read the code.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Referee system module",
+    "url": "https://github.com/Alliance-Hardware/Custom_Controll/tree/main/rm_referee_system"
+   }
+  ]
+ },
+ {
+  "title": "Alliance rmcs_flight: drone self-stabilization with Livox MID-360",
+  "orig": "rmcs_flight: make uav great again",
+  "url": "https://github.com/Alliance-Algorithm/rmcs_flight",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "embedded/dart-drone-control"
+  ],
+  "kind": "code",
+  "desc": "C++ flight controller project on the DJI Onboard SDK that aims to stabilize the drone using a MID360 LiDAR. Comes with a Dockerfile and dev container. README is a few lines; it notes that N3/A3 flight controllers need Onboard SDK 3.9.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "en"
+ },
+ {
+  "title": "Forestry Wolves first-generation supercapacitor board V1.1",
+  "orig": "SuperCap: 森林狼超电V1.1",
+  "url": "https://github.com/BJFU-Forestry-Wolves/SuperCap",
+  "cat": "electrical/supercapacitors",
+  "kind": "hardware",
+  "desc": "EasyEDA Pro project (.epro) and a Word document for the team's first supercap board. Untested design: the README says the board was not yet soldered and the control code and documentation were unfinished as of March 2026.",
+  "team": "Forestry Wolves (Beijing Forestry University)",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "CUBOT STM32H750 board test firmware for the 2027 season",
+  "orig": "H750_Test_Demo: 专供硬件组使用的测试代码",
+  "url": "https://github.com/CUBOT-robomaster/H750_Test_Demo",
+  "cat": "electrical/debug-tools",
+  "also": [
+   "electrical/main-boards",
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS project for checking a new STM32H750VB board: tests CAN, UART, USB and the BMI088 IMU. README has the full pin table, OpenOCD flashing steps and ways to fit the 128 KB flash. External QSPI flash not fitted yet; no PCB files.",
+  "lang": "zh",
+  "season": 2027
+ },
+ {
+  "title": "Aurora nav_serial: ROS 2 serial link between NUC and C-Board",
+  "orig": "nav_serial",
+  "url": "https://github.com/Aurora-UJS/nav_serial",
+  "cat": "embedded/drivers",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 2 node that links a NUC to the C-Board over serial. Subscribes to cmd_vel and publishes gimbal state. Has a launch file and config. Needs the separate rm_interfaces package, which is not included.",
+  "team": "Aurora (Jiangsu University)",
+  "lang": "zh",
+  "season": 2026
+ }
+]
