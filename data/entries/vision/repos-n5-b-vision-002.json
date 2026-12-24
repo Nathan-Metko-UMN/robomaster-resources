@@ -1,0 +1,182 @@
+[
+ {
+  "title": "C++ infantry auto-aim with four-point detector, tracker and serial output (2027)",
+  "orig": "ThuNder272/Autoaim_v3bubing2027",
+  "url": "https://github.com/ThuNder272/Autoaim_v3bubing2027",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "C++20 chain: Daheng camera or video, RM4Point corner model on ONNX or TensorRT, PnP, tracker, aimer, serial. README claims 18/18 hits on a spinning target at 3 m. The V3 absolute-angle protocol still lacks full on-robot testing.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Code learning roadmap",
+    "url": "https://github.com/ThuNder272/Autoaim_v3bubing2027/blob/main/docs/learning_roadmap.md"
+   },
+   {
+    "name": "V3 operation and tuning guide",
+    "url": "https://github.com/ThuNder272/Autoaim_v3bubing2027/blob/main/docs/v3-operation-and-tuning.md"
+   }
+  ]
+ },
+ {
+  "title": "Single-camera robot detection and field map positioning for ROS 2",
+  "orig": "单目相机识别模块",
+  "url": "https://github.com/Yasin4088/MonocularCameraRecognition",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "Three ONNX models find robots, then armor plates, then plate class. The bottom center of each robot box is projected onto the ground plane to get field X, Y on a map. ROS 2 Humble, Hikvision camera, rosbag record and replay.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2027,
+  "files": [
+   {
+    "name": "Camera calibration repo",
+    "url": "https://github.com/Yasin4088/Hikcamera_calibration.git"
+   }
+  ]
+ },
+ {
+  "title": "Interactive hero robot wiring diagram with editable layout",
+  "orig": "Hero Robot Wiring Architecture & Diagram",
+  "url": "https://github.com/gavinhiggins/wiring",
+  "cat": "electrical/wiring",
+  "also": [
+   "mechanical/hero"
+  ],
+  "kind": "tool",
+  "desc": "Browser diagram of a hero's wiring, split above and below the slip ring. Shows C620/3508 and C610/M2006 drives, GM6020 pitch, Type C board, Jetson, RealSense and CAN breakouts. Drag parts and wires, then export the layout as JSON.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Live diagram",
+    "url": "https://gavinhiggins.github.io/wiring/"
+   }
+  ]
+ },
+ {
+  "title": "ROS 2 armor plate detection and pose node with model and test video",
+  "orig": "装甲板识别与位姿解算（ROS2）",
+  "url": "https://github.com/ikun582/111",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Small C++ practice project from a team assessment. YOLO ONNX model outputs four corners, then IPPE PnP, reprojection error check, TF transform and EMA smoothing. Includes the model, a test video and Foxglove viewing steps.",
+  "lang": "zh"
+ },
+ {
+  "title": "Low-bandwidth base-armor video stream for hero lob shots (RM2027)",
+  "orig": "RM2027 基地图传算法稳定基线",
+  "url": "https://github.com/littleVangohn/fumiao_diaoshe",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 C++ package that finds the base neck armor by HSV and geometry, tracks it with a Kalman filter, crops to 320x240 and encodes in 300-byte packets. Offline demo ran at about 76 kbps. Includes report, tests, STL and sample video.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2027
+ },
+ {
+  "title": "RMMock: fake match server for testing RM2026 custom clients (protocol V1.3.0)",
+  "orig": "logwhy/mock",
+  "url": "https://github.com/logwhy/mock",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "Go MQTT server that publishes mock game status, robot status, position and events, plus H264 video in 300-byte CustomByteBlock messages. Decodes and prints keyboard, mouse and custom controller input.",
+  "lang": "en",
+  "license": "AGPL-3.0",
+  "season": 2026
+ },
+ {
+  "title": "Whole-robot EKF exercise: predict armor plate position 0.1 s ahead",
+  "orig": "RoboMaster 整车 EKF 建模与装甲板 0.1s 预测",
+  "url": "https://github.com/meguminohusband/hanjiang_second_homework",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Vision trainee task with C++ code and a beginner tutorial. README derives an 8-state EKF over four armor plates, with Jacobians, data association, tuning tips and a backtest method. Input videos are not in the repo and no results are given.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Beginner C++ tutorial",
+    "url": "https://github.com/meguminohusband/hanjiang_second_homework/blob/main/TUTORIAL.md"
+   }
+  ]
+ },
+ {
+  "title": "YOLOv8n armor plate detector with tracking and PnP, C++ core and Python binding",
+  "orig": "RoboMaster 装甲板识别 (rm-armor-detect)",
+  "url": "https://github.com/patient-Zero-0/rm-armor-detect",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Detects red and blue plates 1 to 3 with distance and angles. Ships an ONNX model and a TensorRT engine for Tesla T4 only. Reported mAP50 is 0.932, with about 18 fps on an i5 CPU and 193 fps on the T4. Trained on 3,251 RM2025 images.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Original images (Kaggle)",
+    "url": "https://www.kaggle.com/datasets/ethan6666a/robomaster"
+   }
+  ]
+ },
+ {
+  "title": "RoboMonitor: self-hosted team dashboard for tasks, budget and parts",
+  "orig": "RoboMonitor，帮助你看见队伍进度",
+  "url": "https://github.com/sharpry2006/RoboMonitor",
+  "cat": "tools/team-software",
+  "also": [
+   "team-admin/project-management"
+  ],
+  "kind": "tool",
+  "desc": "Local web app (Node.js 24, SQLite, no npm packages). Tracks tasks, budget, reimbursements, sponsors, machining vendors, 3D printers and pre-match checks. Adds a Markdown editor, STEP preview and user roles. Docker sync image is untested.",
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "title": "RoboMinecraft: Minecraft Fabric mod with drivable RoboMaster robots",
+  "orig": "shtttt6/RoboMinecraft",
+  "url": "https://github.com/shtttt6/RoboMinecraft",
+  "cat": "tools/other",
+  "kind": "code",
+  "desc": "Kotlin mod for Minecraft 1.21.10. Adds drivable infantry, hero and drone robots with ammo purchase, upgrades, aim assist, HUD and a referee view. The repo also holds Markdown copies of the RM2026 match rules V1.5.0 and build specs V1.4.1.",
+  "lang": "zh",
+  "license": "CC0-1.0",
+  "season": 2026
+ },
+ {
+  "title": "Taihe ROS 2 vision workspace with classical and YOLO26 detection",
+  "orig": "RM Vision · 太和机甲战队视觉系统",
+  "url": "https://github.com/subia-su/rm_vison_Taihe",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "15 ROS 2 Humble packages: armor detection, pose, tracking, TinyMPC gimbal planning and serial link. YOLO26 runs on CPU through OpenVINO. Host-side protocol tests need no hardware. Closed loop on a real robot is not yet verified.",
+  "team": "Taihe (Hubei University of Automotive Technology)",
+  "lang": "zh"
+ },
+ {
+  "title": "Python and OpenCV armor plate pose exercise with detailed tuning notes",
+  "orig": "RoboMaster 装甲板视觉考核 · 答卷工程",
+  "url": "https://github.com/zby31over/rm-armor",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "CPU-only assessment answer: light bars, corners, solvePnP, reprojection check. Solves 89 of 104 sampled frames, 34 under 1 px error. Notes cover orange light bars, floor glare and cross-robot mismatches. Adds YOLO auto-label scripts.",
+  "lang": "zh"
+ }
+]
