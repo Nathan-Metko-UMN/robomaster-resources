@@ -10,8 +10,7 @@
   "kind": "tool",
   "desc": "Rust daemon for Windows, Linux and macOS that encodes local input as the official client's serial frames (961200 baud, 30 Hz default). Auto-detects the receiver, can reconnect, and sends an all-zero frame on exit. Lists frame formats.",
   "lang": "both",
-  "license": "MIT",
-  "star": true
+  "license": "MIT"
  },
  {
   "title": "bnguclient: custom infantry client with FPS-style HUD, bench-test build",
@@ -22,13 +21,21 @@
    "tools/referee-sim"
   ],
   "kind": "code",
-  "desc": "Tauri 2 and Vue desktop client showing UDP H.265 video and MQTT/Protobuf referee data. Has Windows and Linux packages, a test guide and a record template. Not yet verified on a real referee server or match hardware.",
+  "desc": "Tauri 2 and Vue desktop client based on JNU-SHARK's SharkClient. Shows UDP H.265 video and MQTT/Protobuf referee data, with an RM2026 mock server and test guide. Tested only against the mock, not real match hardware.",
   "lang": "zh",
-  "license": "GPL-3.0",
+  "license": "GPL-3.0 (author's standalone parts: MITNC-1.0)",
   "files": [
    {
     "name": "Windows and Linux test packages (v1.0.0-field-test.1)",
     "url": "https://github.com/afterrain2006/bnguclient-field-test/releases/tag/v1.0.0-field-test.1"
+   },
+   {
+    "name": "RM2026 mock server",
+    "url": "https://github.com/afterrain2006/bnguclient-field-test/tree/main/tools/rm2026-mock-server"
+   },
+   {
+    "name": "Upstream SharkClient",
+    "url": "https://github.com/JNU-SHARK/SharkClient"
    }
   ]
  },
@@ -38,7 +45,7 @@
   "url": "https://github.com/WUST-RM/wust_27_algorithm_assessment",
   "cat": "team-admin/training",
   "also": [
-   "learning/vision-courses"
+   "learning/getting-started"
   ],
   "kind": "course",
   "desc": "Seven Ubuntu/C++ tasks plus short-answer questions: shell scripts, DFS and A* on a sentry map, templates vs virtual calls, elevator scheduling, a CRC16 serial protocol, and a multithreaded auto-aim pipeline. Some starter code.",
@@ -115,7 +122,7 @@
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "ROS 1 workspace that adds a Python decision package to DJI's RoboRTS, alongside pi_trees, gmapping, RPLIDAR, RealSense and lidar-follower packages. A short README in src gives the Stage simulation and real-robot launch commands.",
+  "desc": "ROS 1 workspace pairing DJI's RoboRTS with a Python decision node the README calls still in development. Also holds pi_trees, gmapping, RPLIDAR, RealSense and lidar-follower packages. README has simulation and real-robot commands.",
   "lang": "zh",
   "season": 2019
  },
@@ -125,7 +132,7 @@
   "cat": "vision/engineer-vision",
   "kind": "code",
   "desc": "C++ prototype using OpenCV, OpenNI2 and an Orbbec Astra Pro RGB-D camera on Ubuntu 18.04 with Qt Creator. The OreTurn folder keeps versions 0.1.0 to 0.2.0 (final). README covers build settings and a demo, not the algorithm.",
-  "lang": "zh",
+  "lang": "both",
   "license": "GPL-3.0",
   "season": 2020,
   "files": [

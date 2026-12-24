@@ -28,12 +28,12 @@
   "title": "Crit Robotics ROS 2 workspace: Hikrobot camera, YOLO tracking and UDP bridge",
   "orig": "crit_robotics",
   "url": "https://github.com/Ayi914/crit_robotics",
-  "cat": "vision/armor-detection",
+  "cat": "vision/deployment",
   "also": [
-   "vision/deployment"
+   "vision/camera-calibration"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble packages: a C++ Hikrobot USB camera driver, OpenVINO YOLO inference with ByteTrack and pose estimation, a UDP/protobuf bridge and gimbal command messages. Includes a VS Code dev container and setup docs.",
+  "desc": "ROS 2 Humble packages: C++ Hikrobot USB camera driver, OpenVINO YOLO inference with ByteTrack and pose estimation, UDP/protobuf bridge and gimbal command messages. Has a dev container and docs. The combined launch file is still empty.",
   "lang": "en",
   "license": "Apache-2.0",
   "season": 2026
@@ -63,7 +63,7 @@
   "season": 2022
  },
  {
-  "title": "CZU XRobot module source with BoardLink dual-board CAN heartbeat",
+  "title": "XRobot firmware module index with a two-board CAN heartbeat module (BoardLink)",
   "orig": "CZU-Robomaster 的 XRobot 模块源与索引",
   "url": "https://github.com/CDC666-666/czu-robomaster-modules",
   "cat": "embedded/frameworks",
@@ -86,14 +86,28 @@
   ]
  },
  {
-  "title": "Wheel-legged robot firmware with separate chassis and gimbal projects",
+  "title": "Wheel-legged robot firmware skeleton for STM32H723 (chassis and gimbal boards)",
   "orig": "Wheeled_Legged_Robot",
   "url": "https://github.com/CNYL666/Wheeled_Legged_Robot",
-  "cat": "embedded/balance-control",
+  "cat": "embedded/frameworks",
   "kind": "code",
-  "desc": "C code for a RoboMaster wheel-legged robot, split into Chassis and Gimbal folders. Published December 2026 with five commits and no README, so hardware and control method have to be read from the code.",
-  "lang": "other",
-  "access": "No README or license"
+  "desc": "Layered STM32H723 firmware skeleton on FreeRTOS, built with CMake and GCC. Only a 1 kHz BMI088 attitude task runs. DM8009P and Unitree motor drivers compile but are not wired in, and there is no balance or gimbal control yet.",
+  "lang": "zh",
+  "access": "No license stated",
+  "also": [
+   "embedded/balance-control",
+   "embedded/state-estimation"
+  ],
+  "files": [
+   {
+    "name": "Chassis project and README",
+    "url": "https://github.com/CNYL666/Wheeled_Legged_Robot/tree/main/Chassis"
+   },
+   {
+    "name": "Gimbal project and README",
+    "url": "https://github.com/CNYL666/Wheeled_Legged_Robot/tree/main/Gimbal"
+   }
+  ]
  },
  {
   "title": "ROBOCON 2021 TR robot firmware on the RoboMaster A board",
