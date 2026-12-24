@@ -1,0 +1,113 @@
+[
+ {
+  "title": "MindVision USB3 camera driver for ROS 2 (RoboMaster-OSS)",
+  "orig": "rmoss_mindvision_driver",
+  "url": "https://github.com/robomaster-oss/rmoss_mindvision_driver",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 2 Humble node for MindVision USB 3.0 industrial cameras, built on the rmoss_cam package. Includes a launch file and camera configs. Needs rmoss_interfaces, rmoss_core, OpenCV 4 and git-lfs.",
+  "team": "RoboMaster-OSS",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "rmoss_core (dependency, contains rmoss_cam)",
+    "url": "https://github.com/robomaster-oss/rmoss_core"
+   },
+   {
+    "name": "rmoss_interfaces (dependency)",
+    "url": "https://github.com/robomaster-oss/rmoss_interfaces"
+   }
+  ]
+ },
+ {
+  "title": "rm_serial_driver: ROS 2 serial link between vision computer and control board",
+  "orig": "RoboMaster 视觉系统与电控系统的串口通讯模块",
+  "url": "https://github.com/Arinffy/rm_serial_driver",
+  "cat": "embedded/drivers",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Serial module of the rm_vision auto-aim stack, for ROS 2 Humble. Receives robot color, gimbal pitch/yaw and aim point; sends armor tracker output. Prediction, plate choice and ballistics must run on the control board.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "season": 2023,
+  "files": [
+   {
+    "name": "rm_vision (parent project)",
+    "url": "https://github.com/chenjunnn/rm_vision"
+   },
+   {
+    "name": "rm_auto_aim (auto-aim package it connects to)",
+    "url": "https://github.com/chenjunnn/rm_auto_aim"
+   }
+  ]
+ },
+ {
+  "title": "RCIA 2025 auto-aim and power rune code, based on Tongji's open-source stack",
+  "orig": "RCIA SP25 Vision",
+  "url": "https://github.com/BenmaoNeko/RCIA_SP25_Vision",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune",
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "Tongji's auto-aim code with fixes from on-robot tuning. Covers armor and rune detection, PnP, EKF tracking, ballistics and hand-eye calibration. Ships ONNX/OpenVINO models, robot configs, tests and Docker files.",
+  "team": "RCIA",
+  "lang": "zh",
+  "license": "MIT",
+  "star": true,
+  "season": 2025
+ },
+ {
+  "title": "Basic armor plate detection with PnP ranging and lead prediction",
+  "orig": "Armor-identification-and-predict",
+  "url": "https://github.com/BrocksX/Armor-identification-and-predict",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "Small C++ example in one main.cpp: filters targets, pairs light bars, gets distance with PnP and adds a distance-based lead. Includes a camera data file, demo video and Raspberry Pi result GIF. The readme is empty.",
+  "lang": "zh"
+ },
+ {
+  "title": "Power rune label converter to YOLO keypoint format (2023)",
+  "orig": "RoboMaster Season 2023 Rune's labels Transforming Tool",
+  "url": "https://github.com/HDUExia/RoboMaster-Season-2023-Rune-s-labels-Transforming-Tool",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "tool",
+  "desc": "Python/OpenCV script that adds bounding boxes to five-point rune labels from SJTU's RM-labeling-tool, shrinks images and splits train/val sets. Shelved after SJTU's tool built in the conversion; only needed for old labels.",
+  "team": "PHOENIX (Hangzhou Dianzi University)",
+  "lang": "zh",
+  "season": 2023,
+  "files": [
+   {
+    "name": "RM-labeling-tool (SJTU labeling tool)",
+    "url": "https://github.com/Spphire/RM-labeling-tool"
+   }
+  ]
+ },
+ {
+  "title": "GKD five-point armor plate dataset for YOLOv5-face (2023)",
+  "orig": "GKD-RoboMaster-Five-Point-Dataset",
+  "url": "https://github.com/HaoqinHong/GKD-RoboMaster-Five-Point-Dataset",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "5,497 + 607 images with separate label files, from Sichuan University camera recordings and match video. Includes scripts to convert labels to YOLOv5-face format, plus training results and label statistics.",
+  "team": "GKD (Southwest University)",
+  "lang": "en",
+  "season": 2023
+ }
+]
