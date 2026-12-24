@@ -28,10 +28,6 @@
    {
     "name": "Project folder with README and source",
     "url": "https://github.com/mu2334/RoboMaster-TT-AprilTag-Landing/tree/HEAD/RoboMaster-TT-AprilTag-Landing"
-   },
-   {
-    "name": "Upstream repo named in the README",
-    "url": "https://github.com/wlxfSD/RoboMaster-TT-AprilTag-Landing"
    }
   ]
  },
@@ -56,19 +52,24 @@
    "vision/prediction-ballistics"
   ],
   "kind": "code",
-  "desc": "C++ auto-aim for a two-gimbal sentry on two Jetson NX boards. Uses TensorRT detection, Ceres, target prediction, anti-spin and projectile interception. The README explains the design for beginners and lists build problems.",
+  "desc": "C++ auto-aim for a two-gimbal sentry on two Jetson NX boards. YOLOv5-based four-corner model run with TensorRT (ONNX weights included), EKF prediction and basic anti-spin. README covers design, delays and tuning for beginners.",
   "team": "Yunhan Jiaolong (Shanghai Jiao Tong University)",
   "season": 2021,
   "lang": "zh",
   "license": "GPL-3.0",
   "files": [
    {
-    "name": "Original RoboMaster forum post",
-    "url": "https://bbs.robomaster.com/forum.php?mod=viewthread&tid=12309&fromuid=43437"
-   },
-   {
     "name": "Team Q&A document",
     "url": "https://docs.qq.com/doc/DUVZRVmJwaGVBT056"
+   },
+   {
+    "name": "Detection demo video (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1k2W8T9uvBhpPumMV8EP5UA",
+    "code": "mwnn"
+   },
+   {
+    "name": "Model weights and parameter files",
+    "url": "https://github.com/ryan-uzumaki/ShanghaiJD_RM_code_vision/tree/main/asset"
    }
   ]
  },
@@ -97,7 +98,7 @@
   ]
  },
  {
-  "title": "RoboMaster algorithm group training notes: imaging to light bar detection",
+  "title": "RoboMaster vision training notes: light bars to ROS 2 armor plate detection",
   "orig": "RM 算法组培训 · 第一讲 计算机视觉",
   "url": "https://github.com/sunxiaochuan1145-design/rm-algorithm-cv",
   "cat": "vision/tutorials",
@@ -105,8 +106,18 @@
    "vision/armor-detection"
   ],
   "kind": "course",
-  "desc": "A trainee's notes on exposure, color, morphology and contours, with light bar detection in C++17/OpenCV and in plain NumPy. Has a test image generator, result images, a ROS 2 Humble setup guide and later lesson folders.",
-  "lang": "zh"
+  "desc": "A trainee's notes and code: C++17 and NumPy light bar detection, a ROS 2 armor detector for Hikrobot cameras (1.6 ms per frame at 640x480), and a YOLOv8n-pose write-up (30 ms on CPU). Covers exposure, thresholds and failure cases.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Lesson 3 part 2: armor plate detection",
+    "url": "https://github.com/sunxiaochuan1145-design/rm-algorithm-cv/tree/main/%E7%AC%AC%E4%B8%89%E8%AE%B2%EF%BC%88%E4%B8%8B%EF%BC%89-%E8%A3%85%E7%94%B2%E6%9D%BF%E6%A3%80%E6%B5%8B"
+   },
+   {
+    "name": "Lesson 1 notes",
+    "url": "https://github.com/sunxiaochuan1145-design/rm-algorithm-cv/blob/main/notes/01-computer-vision.md"
+   }
+  ]
  },
  {
   "title": "HITSZ 2021 engineer robot vision: camera layout and task list",
@@ -126,7 +137,7 @@
   "url": "https://github.com/typical-motion/buff",
   "cat": "vision/energy-rune",
   "kind": "code",
-  "desc": "ROS packages that detect the power rune with classical image processing, no neural network stated. The repo also has packages for Daheng and Dahua cameras, camera recording, a serial IMU and UART. README is one line.",
+  "desc": "ROS packages that find the power rune with classical image processing. Also has packages for Daheng and Dahua cameras, camera recording, a serial IMU and UART. README is one line, with no build or usage steps.",
   "lang": "zh"
  }
 ]
