@@ -1,0 +1,149 @@
+[
+ {
+  "title": "Offline armor detection and tracking in ROS 2, OpenCV versus YOLO (training project)",
+  "orig": "RoboTac 纯离线双轨视觉感知与预测系统 (rm_vision)",
+  "url": "https://github.com/causiniris/rm_vision",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/prediction-ballistics",
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Jazzy C++ nodes run OpenCV light-bar matching and a YOLO ONNX model side by side on recorded video, each with a Kalman/SORT tracker. Notes why a 2D CTRV EKF diverged. Adds a pinhole/fisheye calibration tool.",
+  "lang": "zh"
+ },
+ {
+  "title": "Astra AutoAim: early Rust workspace for an auto-aim rewrite",
+  "url": "https://github.com/changfenggu-code/astra-autoaim-rs",
+  "cat": "vision/auto-aim",
+  "kind": "code",
+  "desc": "Rust crates for config, serial, detection, tracking and ballistics, runnable without hardware via mocks. Has an ONNX Runtime detector and a Daheng camera build flag; the README lists tracking and aim solving as placeholders.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Architecture, build flags and version history (CLAUDE.md)",
+    "url": "https://github.com/changfenggu-code/astra-autoaim-rs/blob/main/CLAUDE.md"
+   }
+  ]
+ },
+ {
+  "title": "Gimbal and camera URDF for the rm_vision auto-aim stack",
+  "orig": "RoboMaster 视觉自瞄系统所需的 URDF",
+  "url": "https://github.com/chenjunnn/rm_gimbal_description",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "ROS xacro package, a submodule of rm_vision, that defines the odom, yaw, pitch, camera and optical frames. Set the measured camera-to-gimbal-center offset and rotation in one file to fit your robot.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Parent project rm_vision",
+    "url": "https://github.com/chenjunnn/rm_vision"
+   }
+  ]
+ },
+ {
+  "title": "RM2026 ROS 2 auto-aim stack from the Qidian team, built on CSU FYT's 2024 code",
+  "orig": "奇点战队2026赛季视觉项目仓库",
+  "url": "https://github.com/coc8621/RM_Vision_2026",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble stack with Hikvision camera driver and OpenVINO. Adds ternary-search yaw, a Tongji-based EKF for the new outpost, dual-head mode, bag recording and Docker to FYT's 2024 code. Power rune aiming is still to do.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Base project FYT2024_vision",
+    "url": "https://github.com/CSU-FYT-Vision/FYT2024_vision"
+   },
+   {
+    "name": "Launch parameters",
+    "url": "https://github.com/coc8621/RM_Vision_2026/blob/main/src/rm_bringup/config/launch_params.yaml"
+   },
+   {
+    "name": "Test video",
+    "url": "https://github.com/coc8621/RM_Vision_2026/blob/main/test.mp4"
+   }
+  ]
+ },
+ {
+  "title": "RL_aim: learned auto-aim with simulation training and C++ deployment",
+  "orig": "RL_aim — RoboMaster 端到端神经物理自瞄系统（Real2Sim ↔ Real）",
+  "url": "https://github.com/cocla009/cod_vision_rl",
+  "cat": "vision/auto-aim",
+  "also": [
+   "autonomy/learning",
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "GRU network plus Kalman filter and drag ballistics, trained in simulation with two-stage DAgger. The C++17 robot side runs YOLO on OpenVINO and the policy in ONNX Runtime at 100 Hz. Includes weights, gimbal system ID and log analysis tools.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Robot-side build and tools manual",
+    "url": "https://github.com/cocla009/cod_vision_rl/blob/main/REAL/README.md"
+   },
+   {
+    "name": "Overall project plan",
+    "url": "https://github.com/cocla009/cod_vision_rl/blob/main/REAL/docs/01_OVERALL_PLAN.md"
+   },
+   {
+    "name": "Module overview",
+    "url": "https://github.com/cocla009/cod_vision_rl/blob/main/REAL/docs/02_MODULES_OVERVIEW.md"
+   },
+   {
+    "name": "Best model weights and robot metrics",
+    "url": "https://github.com/cocla009/cod_vision_rl/blob/main/REAL/model/best"
+   }
+  ]
+ },
+ {
+  "title": "Auto-aim prediction course: from Kalman filter and PnP to three RoboMaster codebases",
+  "orig": "自瞄预测课：从 KF/PnP 到三套 RoboMaster 代码",
+  "url": "https://github.com/cotton365/autoaim_course",
+  "cat": "vision/tutorials",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "course",
+  "desc": "Eight HTML lessons of 25-35 minutes on Kalman filters, covariance, PnP, noise tuning, EKF/ESKF/IEKF, ballistics, fire timing and plate choice. Ties formulas to code in three RoboMaster projects, with cheat sheets, quizzes and Python checks.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Comparison report of the three codebases",
+    "url": "https://github.com/cotton365/autoaim_course/blob/main/%E4%B8%89%E9%A1%B9%E7%9B%AE%E8%87%AA%E7%9E%84%E9%A2%84%E6%B5%8B%E5%AF%B9%E7%85%A7.md"
+   },
+   {
+    "name": "Lessons folder",
+    "url": "https://github.com/cotton365/autoaim_course/tree/main/lessons"
+   },
+   {
+    "name": "Cheat sheets and glossary",
+    "url": "https://github.com/cotton365/autoaim_course/tree/main/reference"
+   },
+   {
+    "name": "Numerical check scripts",
+    "url": "https://github.com/cotton365/autoaim_course/tree/main/verify"
+   }
+  ]
+ },
+ {
+  "title": "Early armor plate detector with Kalman prediction and PnP (C++/OpenCV)",
+  "orig": "装甲板检测早期版本：灯条配对 + 装甲匹配 + 卡尔曼预测 + PnP 位姿解算",
+  "url": "https://github.com/cpolarc/Armor_detect",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "Small CMake project that pairs light bars, matches armor plates, predicts motion with a Kalman filter and solves pose with PnP. Each step has its own source file; cnn.cpp is undocumented. The author calls it an early version. No README.",
+  "lang": "zh"
+ }
+]
