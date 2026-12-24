@@ -79,30 +79,6 @@
   "license": "MIT"
  },
  {
-  "title": "HerKules gimbal control exercise in Rust (DM-MC02 template)",
-  "orig": "lyf 的第二次求助",
-  "url": "https://github.com/HKUAstar/control-training-template",
-  "cat": "embedded/tutorials",
-  "also": [
-   "team-admin/training",
-   "embedded/gimbal-shooter-control"
-  ],
-  "kind": "code",
-  "desc": "Embassy firmware skeleton and lab brief for a two-axis GM6020 rig on an STM32H723. Trainees write CAN decoding, cascaded PID, homing and stall/oscillation faults. Two trainee solutions are linked, one with host-side tests.",
-  "team": "HerKules (The University of Hong Kong)",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Trainee solution with host tests",
-    "url": "https://github.com/TSXG-25/gimbal-training"
-   },
-   {
-    "name": "Trainee solution with RTT PID tuning",
-    "url": "https://github.com/gracezhou7/rm-embedded-assessment"
-   }
-  ]
- },
- {
   "title": "Cortex Kit: VS Code live plotting, flashing and debugging for Cortex-M",
   "orig": "Cortex Kit",
   "url": "https://github.com/CosmosMount/cortex-kit",
@@ -116,7 +92,7 @@
   "license": "MIT"
  },
  {
-  "title": "RM2027 electrical tryout: layered BSP for STM32F103 and the DJI C board",
+  "title": "RM2027 electrical tryout: layered BSP for the DJI C board (STM32F407)",
   "orig": "RM 2027 电控考核 · 任务 01 Frameworks（重写版）",
   "url": "https://github.com/Noble3339/new-electrical-exam",
   "cat": "embedded/tutorials",
@@ -124,9 +100,23 @@
    "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "A recruit's answer to a framework-building task: UART, CAN, I2C and SPI layers, GM6020 and OLED modules, and 120 PC-side test assertions. Docs cover architecture, interfaces and porting from F1 to F4. No RTOS.",
+  "desc": "A recruit's answer to a framework task: UART, CAN, I2C and SPI drivers plus GM6020 and OLED modules on the C board; the STM32F103 port has UART and timer only. Bare metal, 120 PC-side assertions. Latest changes not rerun on hardware.",
   "lang": "zh",
-  "season": 2027
+  "season": 2027,
+  "files": [
+   {
+    "name": "Architecture notes",
+    "url": "https://github.com/Noble3339/new-electrical-exam/blob/main/docs/architecture.md"
+   },
+   {
+    "name": "Porting guide (F1 to F4)",
+    "url": "https://github.com/Noble3339/new-electrical-exam/blob/main/docs/porting.md"
+   },
+   {
+    "name": "Test results and board checks",
+    "url": "https://github.com/Noble3339/new-electrical-exam/blob/main/docs/testing.md"
+   }
+  ]
  },
  {
   "title": "Drone PID simulator that runs in the browser",
@@ -134,7 +124,7 @@
   "url": "https://github.com/iamhade2/Drone-PID-Dashboard",
   "cat": "embedded/dart-drone-control",
   "also": [
-   "tools/calculators"
+   "embedded/tutorials"
   ],
   "kind": "tool",
   "desc": "Offline web page for learning PID on roll, pitch and yaw. Change gains, replay the response on a 3D drone, inspect P, I and D contributions and save setups. Parameters are illustrative; the gains are not for real aircraft.",
