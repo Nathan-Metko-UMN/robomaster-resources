@@ -9,7 +9,7 @@
    "tools/referee-sim"
   ],
   "kind": "tool",
-  "desc": "Godot 4.7.2 match sim built on the RMUC 2025 V2.1.0 rules: outpost, base, power rune, economy, engineer ore exchange. Streams 1440x1080 camera images over TCP; author reports rm_auto_aim detected 17/17 armor plates. Ideal pinhole camera.",
+  "desc": "Godot 4.7.2 sim built on RMUC 2025 V2.1.0 rules, with outpost, base, power rune and ore exchange. Streams 1440x1080 frames over TCP; author reports rm_auto_aim found 17/17 armor plates. Only infantry and engineer; no lens distortion.",
   "lang": "zh",
   "star": true,
   "season": 2025,
@@ -42,7 +42,7 @@
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble workspace for a 2025 sentry. Combines YOLO armor detection, EKF tracking, Point-LIO mapping, Nav2 patrol, behavior tree decisions, serial link and a Gazebo field simulator. Includes an auto-aim debugging guide in Chinese.",
+  "desc": "ROS 2 Humble workspace for a 2025 sentry, adapted from Polar Bear and FYT team code: YOLO armor detection, EKF tracking, Point-LIO, Nav2 patrol, behavior tree, serial link and a Gazebo field sim. Includes an auto-aim debugging guide.",
   "lang": "zh",
   "license": "Apache-2.0 (README badge says MIT)",
   "season": 2025
@@ -51,9 +51,9 @@
   "title": "STM32H7 sentry communication board firmware with UART DMA bug log",
   "orig": "Communication_H7: RoboMaster哨兵通信板工程",
   "url": "https://github.com/unrealmanchen/Communication_H7",
-  "cat": "electrical/communication",
+  "cat": "embedded/drivers",
   "also": [
-   "embedded/drivers"
+   "electrical/communication"
   ],
   "kind": "code",
   "desc": "Firmware for a sentry board linking 8 serial ports. The log traces up to 70% packet loss to DMA double-buffer and idle-interrupt handling, then moves to ring buffers and a state machine parser. Includes a serial stress-test tool.",
@@ -90,7 +90,7 @@
   "season": 2023
  },
  {
-  "title": "RoboMaster EP pose estimation and torque control simulator (2020 summer camp task)",
+  "title": "RoboMaster EP position estimation and torque control simulator (2020 summer camp task)",
   "orig": "RoboMaster 夏令营嵌入式任务",
   "url": "https://github.com/shockley6668/robomaster_summer_camp_2020",
   "cat": "embedded/state-estimation",
@@ -99,7 +99,7 @@
    "s1-ep/projects"
   ],
   "kind": "code",
-  "desc": "Python 3.8 simulator of a mecanum-wheel EP with noisy encoder, gyro and accelerometer data at 100 Hz. Tasks: fit sensor models from CSV logs, estimate position, then drive a set path by wheel torque. Contains one camper's scripts.",
+  "desc": "Python 3.8 simulator of a mecanum-wheel EP with noisy encoder, gyro and accelerometer data at 100 Hz. Tasks: fit sensor models from CSV logs, estimate position, then drive a set path by wheel torque. The extra scripts are undocumented.",
   "lang": "zh",
   "season": 2020
  },
@@ -109,29 +109,25 @@
   "url": "https://github.com/xi-cn/RM_simulator",
   "cat": "autonomy/simulation",
   "also": [
-   "tools/referee-sim"
+   "tools/referee-sim",
+   "autonomy/ai-challenge"
   ],
   "kind": "code",
-  "desc": "C++ catkin workspace for simulating matches with referee system logic. The README gives only install and build commands, and its clone link points to emoPointer/RM_simulator, so check that repo as well.",
-  "lang": "zh",
-  "files": [
-   {
-    "name": "Repo named in the clone command",
-    "url": "https://github.com/emoPointer/RM_simulator.git"
-   }
-  ]
+  "desc": "C++ catkin workspace with folders named ua_simulator, referee_system, robot_pose_ekf, tele_control and operate_robot. README has only install and build commands; its clone link points to emoPointer/RM_simulator, so check that repo too.",
+  "lang": "zh"
  },
  {
-  "title": "Auto-aim target prediction and fire decision classes (C++)",
+  "title": "Auto-aim target prediction and decision classes (C++)",
   "orig": "rm自瞄预测决策类",
   "url": "https://github.com/wren-z/rm-26",
   "cat": "vision/prediction-ballistics",
   "kind": "code",
   "desc": "Small set of C++ source files for the stage after armor detection: an extended Kalman filter, a target model, an aiming class and a DecisionMaker class. No README, build file or detector, so it is reference code only.",
-  "lang": "zh"
+  "lang": "zh",
+  "season": 2026
  },
  {
-  "title": "RoboMaster robot maze mission panel with macOS SDK setup script",
+  "title": "Maze rescue mission panel for the DJI RoboMaster SDK, with macOS setup script",
   "orig": "RoboFinal",
   "url": "https://github.com/remin-dot/Final_Robomaster",
   "cat": "s1-ep/projects",

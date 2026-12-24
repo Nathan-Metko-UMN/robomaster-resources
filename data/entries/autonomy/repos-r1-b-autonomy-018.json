@@ -20,7 +20,7 @@
   ]
  },
  {
-  "title": "RoboMaster TT three-drone swarm with ESP-NOW",
+  "title": "RoboMaster TT drone flight control, groundwork for a three-drone swarm",
   "orig": "RoboMaster TT Autonomous Swarm",
   "url": "https://github.com/CosmicGarou18/RoboMaster-TT-Swarm",
   "cat": "s1-ep/projects",
@@ -28,22 +28,8 @@
    "autonomy/drone-autonomy"
   ],
   "kind": "code",
-  "desc": "ESP32 Arduino firmware and Python tuning scripts for DJI TT (Tello Talent) drones. Covers PID flight control, velocity calibration and dead reckoning on dual-core FreeRTOS. Formation flight is a goal, not finished. Includes a PDF report.",
+  "desc": "ESP32 Arduino firmware and Python tuning scripts for DJI TT (Tello Talent) drones. Altitude hold, wall following and ESP-NOW broadcast are tested. Velocity calibration, dead reckoning and formation flight are unfinished. Has a PDF report.",
   "lang": "en"
- },
- {
-  "title": "RMMob: RMUC 2026 match statistics viewer in FotMob style",
-  "orig": "RMMob",
-  "url": "https://github.com/CosmosMount/RMMob",
-  "cat": "strategy/data",
-  "also": [
-   "strategy/match-analysis"
-  ],
-  "kind": "code",
-  "desc": "Next.js and SQLite web app with match replay on a map, heatmaps, momentum, HP bars, robot rankings and 2-4 school comparison. Needs Node.js 22+. The full site needs a separate 2026 regional SQLite dataset; one demo match is bundled.",
-  "lang": "zh",
-  "star": true,
-  "season": 2026
  },
  {
   "title": "Browser userscript that cleans up the RoboMaster forum",
@@ -54,7 +40,7 @@
    "community/forums"
   ],
   "kind": "tool",
-  "desc": "Tampermonkey or Violentmonkey script for the RoboMaster forum. Signs in for the daily check-in, hides invalid comments and removes page clutter. Each feature can be switched off from the script menu. Last updated May 2025.",
+  "desc": "Tampermonkey or Violentmonkey script for the RoboMaster forum. Does the daily check-in automatically, removes invalid comments and strips page clutter. Each feature can be switched on or off from the script menu. Last updated May 2025.",
   "lang": "zh",
   "license": "GPL-3.0",
   "files": [
@@ -74,8 +60,9 @@
    "team-admin/training"
   ],
   "kind": "course",
-  "desc": "Trainees write point cloud projection and grid inflation so a robot avoids 120 pillars, only 60 of them on the prior map. D* Lite planner, PID controller, Gazebo scene, Dockerfile and self-check scripts are supplied.",
-  "lang": "zh"
+  "desc": "Trainees write point cloud projection and grid inflation so a robot avoids 120 pillars, 60 of them missing from the prior map. Uses ROS 2 Humble and Gazebo Fortress in Docker. D* Lite planner, PID controller and self-check scripts supplied.",
+  "lang": "zh",
+  "access": "README says the repo is for in-team teaching only"
  },
  {
   "title": "SimulatorX: docs for an RMUC 2023 multiplayer match simulator",
@@ -116,20 +103,6 @@
   "kind": "code",
   "desc": "Python 3.9+ interface over Tello SDK 3.0 with live video, keyboard flight and swappable inference. MediaPipe gestures trigger takeoff and landing, and users can record their own. Includes macOS Wi-Fi setup, offline simulation and tests.",
   "lang": "zh"
- },
- {
-  "title": "Robot that finds and sweeps up 17 mm projectiles from the field",
-  "orig": "RM-ball-sweeper",
-  "url": "https://github.com/Devid-hui/RM-ball-sweeper",
-  "cat": "tools/other",
-  "also": [
-   "mechanical/field-props",
-   "autonomy/planning-control"
-  ],
-  "kind": "code",
-  "desc": "Mecanum cart code using a Hikrobot camera, YOLO on ONNX Runtime and AprilTag wall markers to track balls, push them to a drop zone and resume its patrol. Has C++ and Python code, firmware, calibration tools and image replay tests.",
-  "lang": "zh",
-  "license": "MIT"
  },
  {
   "title": "Leaderboard web app for a timed RoboMaster maze challenge",

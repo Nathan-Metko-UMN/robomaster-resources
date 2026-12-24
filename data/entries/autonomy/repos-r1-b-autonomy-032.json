@@ -1,14 +1,11 @@
 [
  {
-  "title": "SimulatorX RMUC 2026 port (unfinished)",
+  "title": "SimulatorX match simulator: unfinished RMUC 2026 update",
   "orig": "SimulatorX-RMUC2026",
   "url": "https://github.com/liu31415926535/SimulatorX-RMUC2026",
   "cat": "autonomy/simulation",
-  "also": [
-   "rules/field"
-  ],
   "kind": "code",
-  "desc": "Fork of SCUT's Unity match simulator. Adds tested C# classes for some 2026 rules and Python tools that turn the official STEP field into OBJ meshes. As of 2026-09-07 neither the rules nor the map were wired into the game.",
+  "desc": "Modified copy of SCUT's Unity match simulator. Adds C# classes for some 2026 rules, with tests, and Python tools that turn the official STEP field into OBJ meshes. As of 2026-09-07 neither rules nor map were wired into the game.",
   "lang": "zh",
   "license": "GPL-3.0",
   "season": 2026,
@@ -32,26 +29,6 @@
   ]
  },
  {
-  "title": "Auto-aim teaching project with Godot simulator",
-  "orig": "自瞄教学工程与仿真",
-  "url": "https://github.com/mendy1cell/auto-aim-teaching",
-  "cat": "vision/tutorials",
-  "also": [
-   "autonomy/simulation",
-   "vision/auto-aim"
-  ],
-  "kind": "course",
-  "desc": "C++/OpenCV auto-aim for new members: light-bar detection, ONNX digit classifier, PnP, gravity-only ballistics and fire control. Runs against a bundled simulator, no ROS. Includes six exercises. No tracking or real-robot drivers.",
-  "lang": "zh",
-  "star": true,
-  "files": [
-   {
-    "name": "Auto-aim guide and exercises",
-    "url": "https://github.com/mendy1cell/auto-aim-teaching/blob/main/sp_vision_25/README.md"
-   }
-  ]
- },
- {
   "title": "Daedalus vision simulator, modified for wider compatibility",
   "orig": "bevy_robomaster_simulator_with_codex",
   "url": "https://github.com/masakaza/bevy_robomaster_simulator_with_codex",
@@ -67,15 +44,11 @@
    {
     "name": "Original simulator",
     "url": "https://github.com/Blackjack200/bevy_robomaster_simulator"
-   },
-   {
-    "name": "Talos shared-memory link",
-    "url": "https://github.com/Blackjack200/talos"
    }
   ]
  },
  {
-  "title": "MOD4 wheel-legged policy launcher: ONNX to MuJoCo",
+  "title": "MuJoCo launcher for testing MOD4 wheel-legged control policies (ONNX)",
   "orig": "mod4-onnx-mujoco-launcher",
   "url": "https://github.com/lulunomaro/mod4-onnx-mujoco-launcher",
   "cat": "autonomy/learning",
@@ -84,22 +57,21 @@
    "embedded/balance-control"
   ],
   "kind": "tool",
-  "desc": "Windows launcher that checks an Isaac Lab ONNX policy's inputs and outputs, then drives the wheel-legged chassis in MuJoCo by keyboard. Has smoke and robustness tests. Robot models and trained policies are not included.",
+  "desc": "Windows launcher that checks an Isaac Lab ONNX policy against MOD4's expected inputs and outputs, then drives the wheel-legged chassis in MuJoCo by keyboard. Has smoke and robustness tests, but no robot models or trained policies.",
   "lang": "en",
-  "access": "You must supply the MJCF model, meshes and ONNX policy",
-  "season": 2026
+  "access": "You must supply the MJCF model, meshes and ONNX policy"
  },
  {
-  "title": "Omnidirectional sentry perception with camera and LiDAR fusion",
+  "title": "Omnidirectional sentry perception and tracking with multi-sensor fusion",
   "orig": "基于多传感器融合的机器人全向感知与追踪",
   "url": "https://github.com/liujiahao2077/omni_perception",
-  "cat": "autonomy/sentry-navigation",
+  "cat": "vision/auto-aim",
   "also": [
-   "vision/auto-aim",
+   "autonomy/sentry-navigation",
    "vision/camera-calibration"
   ],
   "kind": "code",
-  "desc": "C++ code for all-round target perception and tracking on a sentry. Holds a 2024 perception package, 2023 sentry message definitions and a copy of livox_camera_calib for LiDAR-camera calibration. The README is only a title.",
+  "desc": "ROS Noetic C++ code for all-round target perception and tracking on a sentry. Setup notes list OpenCV, PCL, a UVC camera driver, CUDA and TensorRT 8.6. Bundles livox_camera_calib for LiDAR-camera calibration. READMEs give no run steps.",
   "lang": "zh",
   "season": 2024
  },
@@ -115,7 +87,6 @@
   "desc": "ros_control plugin for a four-wheel mecanum hero in Gazebo, with per-wheel PID and odometry. Also has a single-joint dual-loop PID controller, CAN motor notes and logged data. Gains need tuning; closed loop on hardware is unproven.",
   "lang": "both",
   "license": "BSD-3-Clause",
-  "season": 2026,
   "files": [
    {
     "name": "Robot model used in simulation",
@@ -148,7 +119,6 @@
   "kind": "code",
   "desc": "ROS2 C++ nodes for finding spheres, rectangles and single or multiple armor plates from a Gazebo camera, using digit template matching, plus a shooting node. Needs contest packages that are not in the repo.",
   "lang": "zh",
-  "season": 2025,
   "files": [
    {
     "name": "Technical report (Yuque)",
