@@ -1,0 +1,152 @@
+[
+ {
+  "title": "Walkthrough of a RoboMaster drone perception package, from AirSim to real flight",
+  "orig": "RoboMaster无人机感知工程包拆解：从仿真到真机的全链路实践",
+  "url": "https://blog.csdn.net/weixin_42451850/article/details/169944623",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "article",
+  "desc": "Breaks down a ROS package for DJI's 2022 intelligent drone perception contest: PyTorch and YOLO detection wired to ROS topics, AirSim-to-real gaps in noise, dynamics and frames, and fixes for build, launch and flight faults.",
+  "lang": "zh"
+ },
+ {
+  "title": "ROS2 armor detection and auto-aim with PnP and Kalman filtering",
+  "orig": "ROS2装甲板识别与自瞄：PnP解算与卡尔曼滤波工程实战",
+  "url": "https://blog.csdn.net/weixin_29047919/article/details/171258357",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Covers ROS2 node layout, ONNX and TensorRT inference, solvePnP pose, Cartesian Kalman tracking, and ballistic and delay compensation. Also addresses jitter, keeping target IDs and measuring error.",
+  "lang": "zh"
+ },
+ {
+  "title": "Driving an M2006 motor and C610 ESC over CAN from an STM32F407",
+  "orig": "基于STM32F407与CAN总线的C610电调M2006电机控制实现与调试",
+  "url": "https://blog.csdn.net/weixin_32770423/article/details/172523990",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Explains the split between the STM32 outer loop and ESC current loop, 1 Mbps CAN with 120 ohm termination, frame packing, byte order and unit scaling. If the motor will not turn, it checks sending, bus and feedback in turn.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster hardware basics: power budget, wiring, CAN and fault finding",
+  "orig": "RoboMaster硬件基础讲义V0.2.1：从电源系统到信号链路的机器人硬件实战指南",
+  "url": "https://blog.csdn.net/weixin_29195615/article/details/172679875",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/power",
+   "electrical/wiring"
+  ],
+  "kind": "article",
+  "desc": "Lecture notes on power budgets, motor and driver choice, sensor signals, soldering and staged power-up. Traces board burnouts, lost CAN frames, motor jitter and gyro drift to causes. Two similar articles are linked.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Similar article: zoned power supply and fault-finding flow",
+    "url": "https://blog.csdn.net/weixin_29192365/article/details/172679835"
+   },
+   {
+    "name": "Similar article: energy flow, signal flow, DBUS inversion",
+    "url": "https://blog.csdn.net/weixin_29192141/article/details/165787085"
+   }
+  ]
+ },
+ {
+  "title": "15-class armor plate dataset and YOLOv5/v8 training walkthrough",
+  "orig": "RoboMaster装甲板检测数据集与YOLO训练全流程解析",
+  "url": "https://blog.csdn.net/weixin_29083475/article/details/164799302",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Describes 1,125 real-scene images in 15 armor classes with YOLO labels, then training settings, small-target augmentation, class imbalance, export and TensorRT. Image download not confirmed.",
+  "lang": "zh"
+ },
+ {
+  "title": "Deploying and tuning Ego-planner on a RoboMaster drone",
+  "orig": "Ego-planner在RoboMaster无人机实时路径规划中的实战部署与调优",
+  "url": "https://blog.csdn.net/weixin_29191081/article/details/168580373",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "article",
+  "desc": "Covers building Ego-planner on Ubuntu 20.04 and ROS Noetic, Jetson Orin setup, launch settings, dynamics limits and moving obstacles. Lists five real-flight failures with fixes and calls for a rate of 15 Hz or more.",
+  "lang": "zh"
+ },
+ {
+  "title": "Switching the 24 V outputs on the RoboMaster Type A board",
+  "orig": "RoboMaster开发板A型24V输出配置全攻略：从硬件原理到代码实现",
+  "url": "https://blog.csdn.net/weixin_29191669/article/details/158897465",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/main-boards",
+   "electrical/power"
+  ],
+  "kind": "article",
+  "desc": "Explains the board's high-side switches and how to enable them with the STM32 standard library or HAL. Covers safe GPIO setup with pull-downs, power-up order, current monitoring and fault tracing.",
+  "lang": "zh"
+ },
+ {
+  "title": "72-hour starter guide: from bare STM32 board to a spinning motor",
+  "orig": "RoboMaster电控硬件实战手册：从零到电机转动的72小时指南",
+  "url": "https://blog.csdn.net/weixin_32496547/article/details/165224063",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "For new control engineers: STM32 bring-up, CAN setup and SWD/JTAG checks. Uses a five-layer fault check from physical wiring through firmware, protocol and registers to signal integrity, and touches on an open-source BMS.",
+  "lang": "zh"
+ },
+ {
+  "title": "How Shenzhen University's vision code detects armor in under 1 ms",
+  "orig": "深大RM视觉代码实战解析：如何将装甲板识别速度优化到1ms内（ROI与多线程技巧）",
+  "url": "https://blog.csdn.net/weixin_30684743/article/details/99545335",
+  "cat": "vision/armor-detection",
+  "kind": "article",
+  "desc": "Third-party code analysis: three-level dynamic ROI, a two-thread image pipeline, light-bar geometry matching, channel subtraction and armor scoring. Reports 96% accuracy and gimbal delay of 8 ms or less on a NUC.",
+  "lang": "zh"
+ },
+ {
+  "title": "Guide to the RoboMaster Type C board embedded examples",
+  "orig": "从零到机器人：RoboMaster开发板C型嵌入式实战完全指南",
+  "url": "https://blog.csdn.net/gitblog_00117/article/details/159190861",
+  "cat": "embedded/tutorials",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "article",
+  "desc": "Overview of 20+ runnable STM32F4 examples for the Type C board: GPIO, timers, PWM, I2C, SPI, CAN, flash and FreeRTOS, then IMU attitude, chassis control and gimbal tracking.",
+  "lang": "zh"
+ },
+ {
+  "title": "Radar station detection: data collection, YOLOv8 tuning and Jetson deployment",
+  "orig": "RoboMaster雷达站目标检测：数据采集、YOLOv8优化与边缘部署实战",
+  "url": "https://blog.csdn.net/weixin_29039773/article/details/164244902",
+  "cat": "vision/radar",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Covers spotting small, fast targets from a fixed camera: frame sampling, three-class labeling, a YOLOv8 P2 layer, distillation and TensorRT quantization on Jetson. Notes trouble with light flicker, overfitting and label offset.",
+  "lang": "zh"
+ },
+ {
+  "title": "YOLOv8 and Kalman filter auto-aim on Jetson Orin NX with ROS2 Humble",
+  "orig": "RoboMaster装甲板识别与自瞄系统实战指南",
+  "url": "https://blog.csdn.net/weixin_26968079/article/details/167095876",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Walks through YOLOv8 changes (anchor re-clustering, Focal and DIoU loss), a 6-state linear Kalman filter with measured noise, hardware timestamps, DDS QoS, rule-based firing and tuning from delay measurements.",
+  "lang": "zh"
+ }
+]

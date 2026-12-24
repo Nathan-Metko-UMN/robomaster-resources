@@ -1,0 +1,147 @@
+[
+ {
+  "title": "Setup guide for the RM2019 open-source infantry robot code",
+  "orig": "【吐血整理】3 步跑起来：RM2019 机甲大师赛步兵机器人开源代码完整上手指南",
+  "url": "https://blog.csdn.net/gitblog_00237/article/details/171703252",
+  "cat": "embedded/robot-code",
+  "kind": "article",
+  "desc": "Walks through getting, configuring and building the RM2019 infantry control code (embedded C/C++), with the folder layout and source-reading tips. Says the code is for study, not commercial use.",
+  "lang": "zh",
+  "season": 2019,
+  "files": [
+   {
+    "name": "Companion article: unpack, configure, build and flash",
+    "url": "https://blog.csdn.net/gitblog_00122/article/details/171663808"
+   }
+  ]
+ },
+ {
+  "title": "Code walkthrough: 2021 infantry firmware with CAN, cascaded PID and mecanum kinematics",
+  "orig": "RoboMaster步兵电控代码深度解析：CAN总线、串级PID与麦轮运动学实战",
+  "url": "https://blog.csdn.net/weixin_29174013/article/details/165604161",
+  "cat": "embedded/robot-code",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Explains a team's STM32 Keil project: M3508 and GM6020 CAN frames, angle and speed PID loops, mecanum wheel-speed math, a 1 kHz control task and the shooter state machine. Includes debugging steps.",
+  "team": "Fengxinzi (Chengdu University of Information Technology)",
+  "lang": "zh",
+  "season": 2021
+ },
+ {
+  "title": "Matrix math needed for Kalman filters in RoboMaster control",
+  "orig": "卡尔曼滤波学不懂？先补矩阵分析：从状态空间到RM电控实战",
+  "url": "https://blog.csdn.net/weixin_29058331/article/details/165447395",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Explains the A, B, H, P and K matrices using gimbal yaw estimation and chassis speed filtering. Covers a 2D filter on STM32 and common bugs such as wrong dimensions, missed transposes and unstable inverses.",
+  "lang": "zh"
+ },
+ {
+  "title": "Guides to the RoboMaster Hardware Basics Handout V0.2.1",
+  "orig": "RoboMaster硬件基础讲义V0.2.1导读：从STM32到CAN总线的入门路线",
+  "url": "https://blog.csdn.net/weixin_29163857/article/details/168228840",
+  "cat": "learning/electrical-courses",
+  "also": [
+   "electrical/design-skills"
+  ],
+  "kind": "article",
+  "desc": "Reading guide for a new-member hardware handout: STM32F407 minimum system, CAN motor control, power protection, IMU reading and grounding. Linked articles cover chassis, gimbal and power wiring, and PCB layout and bring-up.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Chassis, gimbal and power system notes",
+    "url": "https://blog.csdn.net/weixin_31774841/article/details/168430564"
+   },
+   {
+    "name": "Infantry hardware design flow (page title is unrelated)",
+    "url": "https://blog.csdn.net/weixin_33997389/article/details/94700457"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster hardware troubleshooting: power ripple, motor drivers and EMI",
+  "orig": "RoboMaster硬件实战讲义：从故障诊断到鲁棒设计",
+  "url": "https://blog.csdn.net/weixin_29170327/article/details/172680409",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/wiring"
+  ],
+  "kind": "article",
+  "desc": "Fault-first notes on hardware reliability: a four-part power check, a three-step waveform diagnosis, bootstrap capacitor choice, ground plane splits, EMI isolation, and power for vision modules.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster board design basics: power tree, MCU minimum system and debugging",
+  "orig": "Robomaster硬件开发实战：从电源设计到调试排障的完整指南",
+  "url": "https://blog.csdn.net/weixin_29190573/article/details/165566554",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "article",
+  "desc": "Beginner guide to battery choice, LDO, buck and buck-boost selection, power sequencing, clock, reset and boot circuits, and the referee serial port. Shows oscilloscope checks and fixes for shorts and lost packets.",
+  "lang": "zh"
+ },
+ {
+  "title": "C620 ESC demo guide: driving the M3508 motor over CAN or PWM",
+  "orig": "RoboMaster C620电调Demo：CAN/PWM双模式驱动M3508电机开发指南",
+  "url": "https://blog.csdn.net/weixin_29190651/article/details/172529186",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Compares CAN mode, where an STM32F427 with FreeRTOS closes the speed loop, with PWM mode, where the ESC does. Covers wiring limits, the Keil 5 project layout, CubeMX setup and on-board testing.",
+  "lang": "zh"
+ },
+ {
+  "title": "Infantry robot build overview: motor sizing, structure, shooter and PID tuning",
+  "orig": "RoboMaster步兵机器人从零搭建：硬件选型、机械设计与电控调试全解析",
+  "url": "https://blog.csdn.net/weixin_33314040/article/details/168330604",
+  "cat": "mechanical/infantry",
+  "also": [
+   "learning/getting-started"
+  ],
+  "kind": "article",
+  "desc": "Overview for new teams: matching motor torque, speed and power, battery voltage sag, chassis and gimbal stiffness, friction wheels and feeder, STM32 and IMU integration, and static and dynamic tuning of three-loop PID.",
+  "lang": "zh"
+ },
+ {
+  "title": "Training an object detector on a RoboMaster dataset: checks, tuning and pitfalls",
+  "orig": "Robomaster数据集实战：目标检测训练与调优全指南",
+  "url": "https://blog.csdn.net/weixin_29056781/article/details/167378928",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Covers label checks, leak-free splits, 960 input resolution, anchor re-clustering for small targets, and lighting and blur augmentation. Lists five common failures, such as inflated validation scores and missing negatives.",
+  "lang": "zh"
+ },
+ {
+  "title": "Armor plate detection from video with OpenCV C++",
+  "orig": "保姆级教程：用OpenCV C++从视频里识别RoboMaster装甲板（附完整源码和参数调优心得）",
+  "url": "https://blog.csdn.net/weixin_29094301/article/details/159494403",
+  "cat": "vision/armor-detection",
+  "kind": "article",
+  "desc": "Tutorial with source code: light bar detection, geometric plate matching, HOG+SVM classification, a digit recognition check, Kalman tracking and parameter tuning. The author claims 92% accuracy at 8.3 ms per frame.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster OpenCV tutorial part 1: building OpenCV on Linux",
+  "orig": "RoboMaster视觉教程OpenCV（一）环境安装及代码测试",
+  "url": "https://blog.csdn.net/weixin_39732609/article/details/112266821",
+  "cat": "vision/tutorials",
+  "kind": "article",
+  "desc": "First part of a vision series. Covers Linux dual boot, switching package mirrors, installing dependencies, compiling OpenCV and ffmpeg from source, and a test program. Dated 2020; the page title starts with unrelated text.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster EP tennis ball detection and gripper pickup with OpenCV",
+  "orig": "网球识别与机械爪抓取的实时空间映射实现",
+  "url": "https://blog.csdn.net/weixin_42538752/article/details/164795072",
+  "cat": "s1-ep/projects",
+  "kind": "article",
+  "desc": "Python pipeline without ROS: HSV thresholding, single-camera calibration, eye-to-hand calibration, plane coordinate mapping, servo motion fitting, a light serial protocol and servo PID tuning.",
+  "lang": "zh"
+ }
+]
