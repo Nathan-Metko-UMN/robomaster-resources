@@ -1,0 +1,125 @@
+[
+ {
+  "title": "RoboMaster Development Board Type C guide: 21 STM32F407 example projects",
+  "orig": "从零开始：RoboMaster开发板C型嵌入式开发完整指南",
+  "url": "https://blog.csdn.net/gitblog_00229/article/details/160357418",
+  "cat": "embedded/tutorials",
+  "also": [
+   "learning/getting-started"
+  ],
+  "kind": "article",
+  "desc": "Beginner path through 21 example projects for the STM32F407 C board: GPIO, PWM, ADC, UART, SPI, CAN, BMI088 IMU and FreeRTOS tasks. Two similar CSDN guides linked here also cover chassis and gimbal control and Keil/CubeMX setup.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Similar guide: 20 step-by-step examples",
+    "url": "https://blog.csdn.net/gitblog_00461/article/details/160134082"
+   },
+   {
+    "name": "Similar guide: four-stage learning path",
+    "url": "https://blog.csdn.net/gitblog_00380/article/details/162167900"
+   }
+  ]
+ },
+ {
+  "title": "DT7 remote to C board over DBUS: frame parsing and DMA reception",
+  "orig": "从DBUS协议到实战：DT7遥控器与C型开发板深度通信指南",
+  "url": "https://blog.csdn.net/weixin_28717683/article/details/159942559",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Explains the DT7 receiver link: inverted TTL levels, 100 kbps baud rate, 18-byte frames, DMA with idle-line interrupt, bit-field decoding and stick zero offset. Also covers data checks and signal-loss protection.",
+  "lang": "zh"
+ },
+ {
+  "title": "Mecanum chassis from assembly to wheel-speed PID tuning, with ten common pitfalls",
+  "orig": "麦轮底盘从零搭建到PID调参实战：RM机器人底盘避坑指南",
+  "url": "https://blog.csdn.net/weixin_33991418/article/details/89734874",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "mechanical/chassis"
+  ],
+  "kind": "article",
+  "desc": "Derives mecanum inverse kinematics and runs three-axis velocity control on STM32. Covers staged P/I/D tuning, integral limits, ramp filtering, CAN reliability, and faults such as wheel slip, off-center mass and voltage sag.",
+  "lang": "zh"
+ },
+ {
+  "title": "Mecanum kinematics and motor control with spin mode and power limiting",
+  "orig": "麦克纳姆轮底盘运动解算与电机控制实战",
+  "url": "https://blog.csdn.net/weixin_33676492/article/details/86084012",
+  "cat": "embedded/chassis-control",
+  "kind": "article",
+  "desc": "Converts Vx, Vy and yaw rate into four motor speeds with PID loops, then adds the coordinate transform for spinning while driving and dynamic power limiting. Debug notes cover ROTATE_RATIO, roller direction and IMU sync.",
+  "lang": "zh"
+ },
+ {
+  "title": "Infantry robot hardware basics: power tree, STM32 board, motor drive and wiring",
+  "orig": "RoboMaster机器人硬件设计入门：从电源链路到电机驱动的整机要点",
+  "url": "https://blog.csdn.net/weixin_34416649/article/details/91791170",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "article",
+  "desc": "Walks new electrical members through battery choice, DCDC/LDO selection, power-up order, a minimal STM32 circuit, motor current protection, and camera and IMU supply noise. Includes wiring and fault-finding rules.",
+  "lang": "zh"
+ },
+ {
+  "title": "Kalman filtering for RoboMaster firmware: IMU, chassis speed and supercap power",
+  "orig": "程序员零点睡觉被领导怒批：零点睡觉的你也配在我企业工作？",
+  "url": "https://blog.csdn.net/weixin_34199335/article/details/89616488",
+  "cat": "embedded/state-estimation",
+  "kind": "article",
+  "desc": "Applies Kalman filters to IMU attitude, chassis speed and supercapacitor power prediction. Covers Q and R tuning, an embedded C version with an angle plus gyro-bias model, numerical stability, and use alongside PID and feedforward.",
+  "lang": "zh",
+  "access": "CSDN search lists this under an unrelated Chinese title, so the live page may not match"
+ },
+ {
+  "title": "Armor plate detection in OpenCV C++ with PnP ranging and serial output",
+  "orig": "Android爬坑之旅：软键盘挡住输入框问题的终极解决方案",
+  "url": "https://blog.csdn.net/weixin_33672109/article/details/89749419",
+  "cat": "vision/armor-detection",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "Classical pipeline: image preprocessing, light-bar detection and matching, PnP position and angle solving, then serial messages to the controller. Also covers camera calibration, coordinate frames, multithreading and ROI speedups.",
+  "lang": "zh",
+  "access": "CSDN search lists this under an unrelated Chinese title, so the live page may not match"
+ },
+ {
+  "title": "YOLOv3-tiny armor detection: DJI ROCO dataset to Jetson deployment",
+  "orig": "RoboMaster 目标检测实战：从数据集准备到YOLOv3模型部署（附完整代码）",
+  "url": "https://blog.csdn.net/weixin_29083475/article/details/159495310",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "article",
+  "desc": "Converts the DJI ROCO dataset from COCO to YOLO format, trains YOLOv3-tiny in PyTorch, checks mAP, and deploys with TensorRT quantization on Jetson. Discusses missed small targets, glare and GPU memory errors.",
+  "lang": "zh"
+ },
+ {
+  "title": "YOLOv3 fine-tuning on DJI ROCO with a low-end GPU and GUI demo",
+  "orig": "RoboMaster 目标检测实战：从官方数据集到Demo部署全流程解析",
+  "url": "https://blog.csdn.net/weixin_29051149/article/details/158164489",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Small-sample fine-tuning of YOLOv3-spp in PyTorch on the DJI ROCO dataset, sized for weak GPUs such as the MX150. Covers XML label handling, resuming training, visual checks and a GUI demo for live inference.",
+  "lang": "zh"
+ },
+ {
+  "title": "Drone ring crossing with OpenCV and ROS: circle detection and replanning",
+  "orig": "RoboMaster无人机穿圈实战：我是如何用OpenCV和ROS搞定动态圆心识别与轨迹重规划的",
+  "url": "https://blog.csdn.net/weixin_30905133/article/details/95777424",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "vision/dart-drone-vision"
+  ],
+  "kind": "article",
+  "desc": "Finds moving ring centers with adaptive HSV thresholds and depth images, transforms them from pixel to world frame, and replans with a receding horizon in ROS. The author reports replanning within 50 ms.",
+  "lang": "zh"
+ }
+]
