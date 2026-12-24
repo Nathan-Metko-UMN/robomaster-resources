@@ -8,7 +8,7 @@
    "electrical/power"
   ],
   "kind": "hardware",
-  "desc": "Inline meter reporting current, voltage and power at 1 kHz over UART, CAN or USB. Default range 0-66 V and +/-6.6 A, or +/-16.5 A with an INA240A1. Keil firmware on GitHub, board on OSHWHub. Used to fit an M3508 power model.",
+  "desc": "Inline 1 kHz meter using an STM32F302C8T6. UART and USB send current, voltage and power; CAN omits power. Range 0-66 V, +/-6.6 A, or +/-16.5 A with INA240A1. Used to fit an M3508 power model. Firmware on GitHub, board on OSHWHub.",
   "team": "RoboWalker (University of Science and Technology of China)",
   "season": 2025,
   "lang": "zh",
@@ -30,16 +30,20 @@
   "url": "https://github.com/www666www6661/WEILAI_SuperCap",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "Supercap controller from the 2026 season, with hardware split into separate control and power board folders plus C firmware. The README is one line, so expect to work from the design files and code.",
+  "desc": "Bidirectional three-phase four-switch buck-boost module. KiCad boards with BOMs and production files, plus STM32G474 CMake firmware based on HKUST ENTERPRIZE's 2024 release. The software README documents the CAN frames.",
   "season": 2026,
   "lang": "zh",
   "files": [
    {
-    "name": "Hardware folder (control and power boards)",
-    "url": "https://github.com/www666www6661/WEILAI_SuperCap/tree/master/hardware"
+    "name": "Control board (KiCad)",
+    "url": "https://github.com/www666www6661/WEILAI_SuperCap/tree/master/hardware/SuperCap_Ctrl"
    },
    {
-    "name": "Firmware folder",
+    "name": "Power board (KiCad)",
+    "url": "https://github.com/www666www6661/WEILAI_SuperCap/tree/master/hardware/SuperCap_Power"
+   },
+   {
+    "name": "Firmware and CAN protocol README",
     "url": "https://github.com/www666www6661/WEILAI_SuperCap/tree/master/software"
    }
   ]
