@@ -8,7 +8,7 @@
    "embedded/tools"
   ],
   "kind": "tool",
-  "desc": "Windows 11 app in Rust and Tauri that drives M3508, M2006 and GM6020 motors, servos and valves over Ethernet-CAN or USB-CAN. Has current, speed and position PID, gamepad input, and Blockly or Python programs. README is in Japanese.",
+  "desc": "Windows 11 app (Rust, Tauri) driving M3508, M2006 and GM6020 motors, servos and valves over Ethernet-CAN or USB-CAN. Has current/voltage commands, speed and position PID, gamepad input, and Blockly or Python programs. README in Japanese.",
   "lang": "other"
  },
  {
@@ -48,12 +48,12 @@
   "lang": "zh"
  },
  {
-  "title": "CMD: command hub module for remote and host PC inputs",
+  "title": "CMD: module that merges remote and host PC input into robot commands",
   "orig": "CMD",
   "url": "https://github.com/QDU-Robomaster/CMD",
-  "cat": "embedded/robot-code",
+  "cat": "embedded/frameworks",
   "also": [
-   "embedded/frameworks"
+   "embedded/robot-code"
   ],
   "kind": "code",
   "desc": "Single-header C++ module that merges DR16, VT13 and host PC input into chassis, gimbal and launcher command topics. Picks the active source, switches when one goes offline, and raises remote online and offline events. Bilingual README.",
@@ -67,24 +67,10 @@
   "url": "https://github.com/QDU-Robomaster/Gimbal",
   "cat": "embedded/gimbal-shooter-control",
   "kind": "code",
-  "desc": "Single-header C++ module with cascaded angle and rate loops on pitch and yaw, using IMU feedback and torque output. Adds inertia feedforward, pitch gravity compensation, yaw damping and pitch limits. README gives the control terms.",
+  "desc": "Single-header C++ module with cascaded angle and rate loops on pitch and yaw, using IMU feedback and torque output. Adds inertia feedforward, pitch gravity compensation, yaw damping and pitch limits. Bilingual README.",
   "team": "QDU RoboMaster (Qingdao University)",
   "lang": "both",
   "license": "Apache-2.0"
- },
- {
-  "title": "CAN Scope: wireless CAN and UART analyzer on ESP32-S3",
-  "orig": "Wireless-CAN-Analyzer",
-  "url": "https://github.com/QianmoNai/Wireless-CAN-Analyzer",
-  "cat": "electrical/debug-tools",
-  "also": [
-   "tools/debugging"
-  ],
-  "kind": "tool",
-  "desc": "ESP32-S3 firmware plus Android, Windows and Linux clients over BLE, Wi-Fi or USB. Decodes DJI and Damiao motor feedback and Damiao IMU data, plots live curves, and can bridge two units by ESP-NOW. Classic CAN only, no CAN FD.",
-  "lang": "both",
-  "license": "GPL-3.0",
-  "star": true
  },
  {
   "title": "TEFCtrl: STM32H723 firmware template for the Damiao DM-MC-Board02",

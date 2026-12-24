@@ -1,55 +1,5 @@
 [
  {
-  "title": "RoboMaster life starting from STM32: HAL tutorial series with example projects",
-  "orig": "从STM32开始的RoboMaster生活 系列教程（入门篇、进阶篇 I-VII）",
-  "url": "https://github.com/AlchemicRonin/-STM32-RoboMaster-",
-  "cat": "embedded/tutorials",
-  "also": [
-   "embedded/drivers",
-   "learning/embedded-courses"
-  ],
-  "kind": "course",
-  "desc": "STM32F4 HAL lessons on GPIO, interrupts, UART, DMA, clock tree, timers/PWM and CAN, with example projects. Later parts drive an M3508 through a C620 by PWM, then CAN. Repo also holds DJI motor, ESC and board manuals.",
-  "lang": "zh",
-  "license": "MIT",
-  "star": true,
-  "season": 2020,
-  "files": [
-   {
-    "name": "Intro (blog)",
-    "url": "https://alchemicronin.github.io/posts/e8b315d3.html"
-   },
-   {
-    "name": "Part I: GPIO (blog)",
-    "url": "https://alchemicronin.github.io/posts/4b155d4.html"
-   },
-   {
-    "name": "Part II: Interrupts (blog)",
-    "url": "https://alchemicronin.github.io/posts/ff6aca34.html"
-   },
-   {
-    "name": "Part III: UART and USART (forum)",
-    "url": "https://bbs.robomaster.com/article/7186"
-   },
-   {
-    "name": "Part IV: DMA (forum)",
-    "url": "https://bbs.robomaster.com/article/7187"
-   },
-   {
-    "name": "Part V: Clock tree (forum)",
-    "url": "https://bbs.robomaster.com/article/7188"
-   },
-   {
-    "name": "Part VI: Timer and PWM (forum)",
-    "url": "https://bbs.robomaster.com/article/7189"
-   },
-   {
-    "name": "Part VII: CAN motor control and feedback (forum)",
-    "url": "https://bbs.robomaster.com/article/7200"
-   }
-  ]
- },
- {
   "title": "STM32F1 HAL and low-layer driver manual (English PDF)",
   "orig": "【分享帖】STM32HAL库低层驱动描述[英文版]",
   "url": "https://bbs.robomaster.com/article/7220",
@@ -65,17 +15,25 @@
   ]
  },
  {
-  "title": "RoboMaster EP SDK reference PDF",
+  "title": "PID library in C with switchable integral, derivative and output options",
   "orig": "【分享帖】RoboMaster EP SDK汇总文档",
   "url": "https://bbs.robomaster.com/article/7271",
   "cat": "s1-ep/sdk",
   "kind": "pdf",
-  "desc": "Single PDF that collects RoboMaster EP SDK material so you can look up the code for a given robot function. Shared on the forum in April 2020, so check it against current SDK docs.",
+  "desc": "PID.c, PID.h and main.c. Options you can switch on: integral limit, variable integral rate, trapezoidal integration, derivative on measurement, output filter, motor stall protection. Cites Arduino-PID-Library.",
   "lang": "zh",
   "files": [
    {
-    "name": "Robomaster SDK.pdf",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202004/28/170523ro6edtpd3rp3vopq.attach/Robomaster SDK.pdf"
+    "name": "Blog part 1: code structure and use",
+    "url": "https://www.cnblogs.com/HongxiWong/p/12404424.html"
+   },
+   {
+    "name": "Author's blog category",
+    "url": "https://www.cnblogs.com/HongxiWong/category/1660415.html"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/wiki/4574/7418"
    }
   ]
  },
@@ -85,7 +43,7 @@
   "url": "https://bbs.robomaster.com/article/7417",
   "cat": "embedded/state-estimation",
   "kind": "code",
-  "desc": "C source and header for a general Kalman filter. Resizes H, R and K when sensors update at different rates, and sets a floor on P so the filter does not over-converge. Example fuses barometer, GPS and accelerometer height.",
+  "desc": "Explains quaternion attitude estimation with cross-product error and PI correction, with commented C code. Part 1 fuses gyro and accelerometer; part 2 adds a magnetometer for yaw and warns about magnetic noise on gimbals.",
   "lang": "zh",
   "season": 2020,
   "files": [
@@ -100,37 +58,6 @@
   ]
  },
  {
-  "title": "PID library in C with several optimization stages",
-  "orig": "【分享帖】包含多种优化环节的PID C语言实现",
-  "url": "https://bbs.robomaster.com/wiki/4574/7418",
-  "cat": "embedded/frameworks",
-  "also": [
-   "embedded/gimbal-shooter-control"
-  ],
-  "kind": "code",
-  "desc": "Small PID controller library (PID.c, PID.h and a main.c) with multiple optional improvements over basic PID. Cites Brett Beauregard's Arduino PID library as its reference; the author's blog explains the details.",
-  "lang": "zh",
-  "season": 2020,
-  "files": [
-   {
-    "name": "GitHub repo (link in post, redirects)",
-    "url": "https://github.com/CharlesW1970/PID_Library"
-   },
-   {
-    "name": "GitHub repo (current name)",
-    "url": "https://github.com/WangHongxi2001/PID_Library"
-   },
-   {
-    "name": "Blog article on the library",
-    "url": "https://www.cnblogs.com/HongxiWong/p/12404424.html"
-   },
-   {
-    "name": "Blog category",
-    "url": "https://www.cnblogs.com/HongxiWong/category/1660415.html"
-   }
-  ]
- },
- {
   "title": "Mahony attitude estimation notes: 6-axis and 9-axis IMU fusion",
   "orig": "【分享帖】四元数&向量外积补偿IMU姿态解算（六轴、九轴）",
   "url": "https://bbs.robomaster.com/wiki/4574/7420",
@@ -139,7 +66,7 @@
    "electrical/sensors"
   ],
   "kind": "article",
-  "desc": "Two-part derivation of quaternion attitude estimation with cross-product error and PI correction. Part 2 adds the magnetometer, walks through commented C code, and notes that gimbal magnetic noise can make 9-axis worse than 6-axis.",
+  "desc": "40-page PDF that collects the RoboMaster EP SDK so you can look up the code for a given robot function. Posted by a user in April 2020, so check it against newer SDK documentation.",
   "lang": "zh",
   "season": 2020,
   "files": [
@@ -200,35 +127,35 @@
   "season": 2020,
   "files": [
    {
-    "name": "Author's summary with vision and comms code",
+    "name": "Author's vision code and host-to-MCU communication files",
     "url": "https://blog.csdn.net/whl970831/article/details/108851630"
    },
    {
-    "name": "Onboard computer selection",
+    "name": "Choosing an onboard computer",
     "url": "https://blog.csdn.net/whl970831/article/details/103152735"
    },
    {
-    "name": "Camera selection",
+    "name": "Choosing a camera",
     "url": "https://blog.csdn.net/whl970831/article/details/100713217"
    },
    {
-    "name": "RoboMaster vision tutorial 0: introduction",
-    "url": "https://blog.csdn.net/u010750137/article/details/90698203"
+    "name": "Notes on the 2019 power rune",
+    "url": "https://blog.csdn.net/whl970831/article/details/98074965"
    },
    {
-    "name": "Yanshan University 2020 vision notes",
+    "name": "Yanshan University vision notes, 2020",
     "url": "https://blog.csdn.net/qq_45165703/article/details/102647118"
    },
    {
-    "name": "Monocular camera calibration in Matlab",
-    "url": "https://blog.csdn.net/qq_45165703/article/details/104304583"
+    "name": "SWPU vision notes, part 1",
+    "url": "https://blog.csdn.net/yc5300891/article/details/101530323"
    },
    {
-    "name": "SWPU vision notes 3: position solving",
+    "name": "SWPU vision notes, part 3: position solving",
     "url": "https://blog.csdn.net/yc5300891/article/details/101799862"
    },
    {
-    "name": "Shenzhen University vision group guide",
+    "name": "Shenzhen University vision group overview",
     "url": "https://blog.csdn.net/weixin_42754478/article/details/108159529#comments_13272591"
    }
   ]

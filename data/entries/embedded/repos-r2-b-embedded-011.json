@@ -1,6 +1,6 @@
 [
  {
-  "title": "PnX STM32 firmware framework for H723 MC02 and DJI C-board",
+  "title": "PnX STM32 firmware template for STM32H723 (MC02) and DJI C-board",
   "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/pnx_stm32_template",
   "cat": "embedded/frameworks",
   "also": [
@@ -8,7 +8,7 @@
    "embedded/referee-ui"
   ],
   "kind": "code",
-  "desc": "CMake template for STM32H723 and F407 boards. Layers for BSP, devices and modules: BMI088, BMI270 and DMIMU with ESKF attitude, referee parsing and UI, motors, remotes, RFID. Wiring is set in one JSON file.",
+  "desc": "CMake and ThreadX template for STM32H723 and F407 boards. Covers BMI088, BMI270 and DMIMU with ESKF attitude, referee parsing and UI, motors and remotes. One JSON file sets wiring. Code layers are git submodules.",
   "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
   "lang": "zh",
   "license": "MIT"
@@ -24,7 +24,6 @@
   "desc": "Build, flash, debug and plot variables over CMSIS-DAP, ST-Link or J-Link on Windows, macOS, Linux or WSL 2. Includes IMU view, CSV recording and gimbal system ID. README says flashing and stepping are not yet tested on hardware.",
   "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
   "lang": "zh",
-  "star": true,
   "files": [
    {
     "name": "Workflow guide",
@@ -49,7 +48,7 @@
   "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/rm27_recruitment",
   "cat": "team-admin/recruiting",
   "kind": "slides",
-  "desc": "HTML slide deck plus a Markdown script. Explains each robot role, operator positions, team structure, and what the mechanical, hardware, embedded, algorithm and media groups do, and ends with a veteran member's advice to recruits.",
+  "desc": "HTML slide deck plus Markdown script covering robot roles, operator positions, team structure and what each group does. Includes the new heavy robot (engineer plus hero) and four-drone swarm, and a veteran member's advice.",
   "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
   "lang": "zh",
   "season": 2027,
@@ -68,7 +67,7 @@
    "embedded/tutorials"
   ],
   "kind": "template",
-  "desc": "Starter projects for the STM32F407IGH6 C-board and an STM32F407VGT6 minimum board. Assignments build on LED effects step by step. The README teaches Git basics and commit message format, with a log file for progress.",
+  "desc": "Starter projects for the DJI C-board (STM32F407IGH6) and a basic STM32F407VGT6 board. Assignments build on LED effects step by step. The README teaches Git basics and commit message format, with a log file for progress.",
   "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
   "lang": "zh"
  },
@@ -89,9 +88,10 @@
    "tools/debugging"
   ],
   "kind": "code",
-  "desc": "C files that stream chosen variables over a Bluetooth serial module and accept remote control and tuning values. Pairs with an Android app. Includes a generic version and the original infantry version, with Keil setup steps.",
+  "desc": "C files that stream chosen variables over a Bluetooth serial module to an Android app. Receiving tuning values works only as a first version. Includes a generic version and the original infantry version, with Keil setup steps.",
   "team": "Dream Chaser (Beijing Institute of Technology)",
   "lang": "zh",
+  "license": "Non-standard joke license in the README",
   "season": 2022,
   "files": [
    {
