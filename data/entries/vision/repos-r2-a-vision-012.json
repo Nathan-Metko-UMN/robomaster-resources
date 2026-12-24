@@ -1,30 +1,5 @@
 [
  {
-  "title": "RM2026 radar station counter-drone laser tracker (sp_antidrone_26)",
-  "orig": "sp_antidrone_26",
-  "url": "https://github.com/TongjiSuperPower/sp_antidrone_26",
-  "cat": "vision/radar",
-  "also": [
-   "vision/prediction-ballistics"
-  ],
-  "kind": "code",
-  "desc": "ROS 2 C++ code that aims the radar station's laser at drones. YOLO on TensorRT trained on Blender-rendered images, EKF with delay compensation, level 1-2 to level 3 switching. Team reports 7th at nationals for countering.",
-  "team": "SuperPower (Tongji University)",
-  "lang": "zh",
-  "star": true,
-  "season": 2026,
-  "files": [
-   {
-    "name": "sp_radar_26 (needed for its message package)",
-    "url": "https://github.com/TongjiSuperPower/sp_radar_26"
-   },
-   {
-    "name": "TensorRT-YOLO (inference library)",
-    "url": "https://github.com/laugh12321/TensorRT-YOLO"
-   }
-  ]
- },
- {
   "title": "irmv_detection: GPU-accelerated armor detection node for ROS 2",
   "orig": "irmv_detection",
   "url": "https://github.com/illini-robomaster/irmv_detection",
@@ -33,7 +8,7 @@
    "vision/deployment"
   ],
   "kind": "code",
-  "desc": "YOLOv8n armor detection and PnP with TensorRT FP16, GPU pre- and postprocessing, and zero-copy triple buffering. About 5 ms per 640x640 frame on a Jetson Orin Nano 8GB. Needs ROS 2 Humble and JetPack 6.",
+  "desc": "YOLOv8n armor detection and PnP with TensorRT FP16, GPU pre- and postprocessing, and zero-copy triple buffering. About 5 ms per 640x640 frame on a Jetson Orin Nano 8GB in a standalone benchmark. Needs ROS 2 Humble and JetPack 6.",
   "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
   "lang": "en",
   "license": "MIT",
@@ -60,7 +35,7 @@
   "season": 2026
  },
  {
-  "title": "MA vision group training materials (2022-23)",
+  "title": "RoboMaster vision group training folder from team MA (2022-23)",
   "orig": "MA_training",
   "url": "https://github.com/pym96/MA_training",
   "cat": "vision/tutorials",
@@ -68,25 +43,40 @@
    "team-admin/training"
   ],
   "kind": "course",
-  "desc": "Loose collection of training notes, papers and test code: Kalman filters and EKF, camera calibration, path planning slides, Cartographer setup, ROS 2 packages, a ballistic model PDF and an rm_vision OpenVINO folder.",
+  "desc": "Unsorted training folder: summer training PDF, Kalman and EKF papers with test code, camera calibration, YOLOv5 training and OpenVINO install notes, Cartographer setup, a ROS 2 package guide and a ballistic model PDF.",
   "lang": "both",
-  "season": 2023
+  "season": 2023,
+  "files": [
+   {
+    "name": "First summer training document.pdf",
+    "url": "https://github.com/pym96/MA_training/blob/main/MA%E6%9A%91%E5%81%87%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9F%B9%E8%AE%AD%E6%96%87%E6%A1%A3--%E5%AE%9E%E6%97%B6%E6%9B%B4%E6%96%B0.pdf"
+   },
+   {
+    "name": "Ballistic model reference.pdf",
+    "url": "https://github.com/pym96/MA_training/blob/main/dMA_%E7%94%B5%E6%8E%A7%E7%AB%AF%EF%BC%9A%E5%BC%B9%E9%81%93%E6%A8%A1%E5%9E%8B%E8%A7%A3%E7%AE%97%E5%8F%82%E8%80%83.pdf"
+   },
+   {
+    "name": "YOLOv5 training notes",
+    "url": "https://github.com/pym96/MA_training/blob/main/yolov5%E7%9A%84%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83.md"
+   },
+   {
+    "name": "Kalman filter test code",
+    "url": "https://github.com/pym96/MA_training/tree/main/MA_kalman_filter_test"
+   }
+  ]
  },
  {
-  "title": "Laser-tracking gimbal on GM6020 and RoboMaster C board (NUEDC 2023 Problem E)",
+  "title": "Laser dot tracking vision for a GM6020 gimbal (NUEDC 2023 Problem E)",
   "orig": "2023 电赛 E 题省一方案",
   "url": "https://github.com/janzenxu/NUEDC_2023_E",
-  "cat": "embedded/gimbal-shooter-control",
-  "also": [
-   "vision/tutorials"
-  ],
+  "cat": "vision/tutorials",
   "kind": "code",
-  "desc": "Electronics contest project, not a RoboMaster robot. A Raspberry Pi 3B finds laser dots with OpenCV at close to 30 fps and a C board runs PID on a GM6020 and servo gimbal. Python vision code and task PDF; won a Chongqing first prize.",
+  "desc": "Electronics contest project, not a RoboMaster robot. Raspberry Pi 3B finds laser dots with OpenCV near 30 fps; a C board runs the GM6020 and servo gimbal. Has Python vision code and the task PDF, but no C board firmware listed.",
   "lang": "zh",
   "season": 2023
  },
  {
-  "title": "Vision-guided pick-and-place gantry on M3508 and C board (2026 Problem E)",
+  "title": "Vision-guided pick-and-place gantry on M3508 and C board (2026 electronics contest)",
   "orig": "2026 E 题拼图装置",
   "url": "https://github.com/lvy-Xie/26EC",
   "cat": "vision/engineer-vision",
