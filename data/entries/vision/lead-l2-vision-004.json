@@ -20,35 +20,35 @@
   "url": "https://bbs.herkules.dev/articles/01M0Z7CK2QE1GT8XY1GNQK53YA",
   "cat": "vision/prediction-ballistics",
   "kind": "article",
-  "desc": "Fire-control article on finding the intercept time t when a target moves and spins at once, using a mix of analytic and numerical optimization. Summary is based on the title; the body was not readable by script.",
+  "desc": "Fire-control article on finding the intercept time t for a target that moves and spins at once, combining an analytic solution with numerical optimization. Only the title could be checked.",
   "lang": "zh",
   "access": "Page needs JavaScript"
  },
  {
-  "title": "Ballistic solution and gimbal angle solving algorithm",
+  "title": "Solving projectile ballistics and gimbal aiming angles",
   "orig": "弹道解算及云台角度求解算法",
   "url": "https://bbs.herkules.dev/articles/01M2N3NVQSC21BAGE585ZF8DY1",
   "cat": "vision/prediction-ballistics",
   "kind": "article",
-  "desc": "Article on computing the projectile trajectory, reportedly with quadratic air drag, and solving for the gimbal angles needed to hit a target. The body was not readable by script, so check the details.",
+  "desc": "Covers computing the projectile trajectory and solving the gimbal angles needed to hit a target. The README that links to it describes a quadratic air drag model. Only the title could be checked.",
   "lang": "zh",
   "access": "Page needs JavaScript"
  },
  {
-  "title": "2024 ROS auto-aim packages with Docker deployment (yxSakana)",
+  "title": "2024 ROS 2 auto-aim with Docker deployment and season review (yxSakana)",
   "url": "https://github.com/yxSakana/rm_auto_aim",
   "cat": "vision/auto-aim",
   "also": [
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Armor detector and tracker, power rune detector, Hikrobot camera and serial driver packages, plus a watchdog and a technical report. README gives the Docker run command and a systemd unit for starting at boot.",
+  "desc": "ROS 2 armor detector, EKF whole-robot tracker, rune detector, Hikrobot camera and serial packages, run in Docker. The report covers the OpenVINO armor model, delay sources and what went wrong on each robot in 2024.",
   "lang": "zh",
   "season": 2024,
   "files": [
    {
     "name": "Technical report",
-    "url": "https://github.com/yxSakana/rm_auto_aim/blob/main/TechnicalReport.md"
+    "url": "https://github.com/yxSakana/rm_auto_aim/blob/master/TechnicalReport.md"
    },
    {
     "name": "Downstream repo by AovoT",
@@ -61,12 +61,15 @@
   "url": "https://github.com/XDU-IRobot/vec_gimbal_control_demo",
   "cat": "embedded/gimbal-shooter-control",
   "kind": "code",
-  "desc": "Tests running real-time gimbal control in ROS 2 on the computer, with an STM32 as the actuator layer over libusb. Includes firmware, interface, hardware, sensor and controller packages. ROS 2 Galactic; Foxy fails to build. Archived.",
+  "desc": "Demo that checks whether ROS 2 can run real-time gimbal control, with an STM32 as the actuator layer over USB. Includes firmware plus interface, hardware, sensor and controller packages. Needs ROS 2 Galactic; Foxy fails to build. Archived.",
   "team": "IRobot (Xidian University)",
   "lang": "zh",
   "license": "MIT",
-  "season": 2024,
   "files": [
+   {
+    "name": "Upstream repo (Skider-Robot)",
+    "url": "https://github.com/Skider-Robot/skider_control_demo"
+   },
    {
     "name": "Gimbal firmware it is based on",
     "url": "https://github.com/Qylann/gimbal-standard"
@@ -74,7 +77,7 @@
   ]
  },
  {
-  "title": "QIQI vision pitfalls handbook: PC setup, calibration and auto-aim tuning",
+  "title": "Auto-aim pitfalls handbook: PC setup, camera calibration and tuning (QIQI)",
   "orig": "QIQI视觉避坑手册",
   "url": "https://github.com/QHaoooLG/Robomaster_QIQI/blob/resource/QIQI%E8%A7%86%E8%A7%89%E9%81%BF%E5%9D%91%E6%89%8B%E5%86%8C.md",
   "cat": "vision/tutorials",
@@ -84,7 +87,6 @@
   "kind": "article",
   "desc": "Setup notes for Ubuntu 22.04, ROS 2 Humble, VNC and Hikrobot cameras, then a tuning procedure for Chen Jun's rm_vision auto-aim in Foxglove: camera pose, exposure, filter noise, muzzle speed, and static and spinning target tests.",
   "lang": "zh",
-  "star": true,
   "season": 2024,
   "files": [
    {
@@ -118,8 +120,14 @@
    "parts/batteries"
   ],
   "kind": "website",
-  "desc": "Airline industry page on flying with lithium batteries. Check it, and your airline's own rules, against the watt-hour rating of each robot battery before booking travel to an event.",
-  "lang": "en"
+  "desc": "Batteries go in hand baggage, with spare terminals covered. Up to 100 Wh is generally allowed, 100-160 Wh may be allowed with airline approval, and over 160 Wh is usually not permitted. Airline rules can differ.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Seven safety rules leaflet (PDF)",
+    "url": "https://www.iata.org/contentassets/292e9db321d2461b941214b124132edd/lithium_checklist_iata.pdf"
+   }
+  ]
  },
  {
   "title": "Web tool for scoring shot groups from target paper photos",
@@ -157,7 +165,19 @@
   "url": "https://www.dji.com/robomaster-s1/downloads",
   "cat": "s1-ep/sdk",
   "kind": "website",
-  "desc": "DJI's download page for the S1 robot. DJI's S1 FAQ says the printable vision marker files are here. The file list was not readable by script.",
+  "desc": "DJI's official download page for the S1 robot. DJI's S1 video-page FAQ says the vision marker files are here. The rest of the file list could not be checked.",
   "lang": "en"
+ },
+ {
+  "title": "Linux basics and ROS 2 nodes and topics, two-part video lesson",
+  "orig": "【04.26】Linux基础+ROS2入门",
+  "url": "https://www.bilibili.com/video/BV1P6ofBJEq9/",
+  "cat": "learning/robotics-courses",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "Part 1 covers Linux basics (18 minutes) and part 2 covers ROS 2 nodes and topics (2 h 11 min). Posted April 2026 by the uploader of the RCS RM2026 vision training series.",
+  "lang": "zh"
  }
 ]

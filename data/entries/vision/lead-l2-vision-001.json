@@ -51,7 +51,7 @@
   "url": "https://gitee.com/cheakf/RoboMaster2022_visual_program",
   "cat": "vision/auto-aim",
   "kind": "code",
-  "desc": "C++ vision project from the TOE lab for the 2022 season, last updated February 2023. It has no README, so expect to read the source to learn what it covers.",
+  "desc": "C and C++ vision project from the TOE lab for the 2022 season, last updated February 2023. Built with CMake. The README does not display on Gitee, so expect to read the source to learn what it covers.",
   "lang": "zh",
   "season": 2022
  },
@@ -64,26 +64,6 @@
   "lang": "en"
  },
  {
-  "title": "PnX auto-aim based on sp_vision_25, with trajectory planner and rune debugging",
-  "orig": "Auto Aim New 项目文档",
-  "url": "https://github.com/PnX-HKUSTGZ/auto-aim-27",
-  "cat": "vision/auto-aim",
-  "also": [
-   "vision/energy-rune"
-  ],
-  "kind": "code",
-  "desc": "C++ auto-aim and rune code that runs without ROS: neural armor detector, EKF whole-robot tracker, TinyMPC aim planner, calibration tools, Foxglove rune view. Derived from sp_vision_25; README match results appear to come from that project.",
-  "team": "PnX (HKUST Guangzhou)",
-  "lang": "zh",
-  "license": "MIT",
-  "files": [
-   {
-    "name": "Foxglove rune debugging guide",
-    "url": "https://github.com/PnX-HKUSTGZ/auto-aim-27/blob/main/docs/foxglove_buff.md"
-   }
-  ]
- },
- {
   "title": "CoTracker point tracking model, usable for labeling armor plate video",
   "url": "https://github.com/facebookresearch/co-tracker",
   "cat": "vision/datasets",
@@ -92,12 +72,12 @@
   "lang": "en"
  },
  {
-  "title": "IRobot 2022 standard gimbal firmware for STM32",
+  "title": "IRobot 2022 shared gimbal firmware for infantry, hero and sentry (STM32)",
   "orig": "Gimbal standared controller of IRobot 2022 ECHG",
   "url": "https://github.com/QinnyuLan/gimbal-standard",
   "cat": "embedded/gimbal-shooter-control",
   "kind": "code",
-  "desc": "C firmware (Keil, CubeMX) for gimbal and shooter control, with motor ID and CAN wiring notes. Matches vision data to a 64-sample IMU buffer by timestamp to cancel delay. Handles remote and vision signal loss; heat control is test code.",
+  "desc": "C firmware (Keil, CubeMX, FreeRTOS) with per-robot config files and CAN wiring notes. Matches vision data to a 64-sample IMU buffer by timestamp to offset delay. Handles remote and vision signal loss; heat control is test code.",
   "team": "IRobot (Xidian University)",
   "lang": "zh",
   "season": 2022
@@ -111,8 +91,9 @@
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "Qidian team's ROS 2 Humble workspace, built on Central South University FYT's 2024 release. Has armor and rune modules with ONNX models (LeNet, MLP, YOLOX), Hikrobot camera and serial drivers, bag replay, and x86 and arm64 Docker images.",
+  "desc": "Qidian team's ROS 2 Humble workspace, based on Central South University FYT's 2024 code. Adds Tongji's EKF for the new outpost, bag recording, and x86 and arm64 Docker images. Has a rune package, but README lists rune aiming under plans.",
   "lang": "zh",
+  "license": "Apache-2.0",
   "season": 2026
  },
  {
@@ -137,7 +118,7 @@
    "electrical/communication"
   ],
   "kind": "code",
-  "desc": "Python scripts named for decoding radar info and jamming signals, some with ROS 2 versions, plus mock referee and jamming scripts and GNU Radio transmit flowgraphs. Used by SCAU's 2026 radar station (V2 branch). No README.",
+  "desc": "Python scripts for decoding radar info and jamming signals, some for ROS 2, plus mock referee and jamming scripts and GNU Radio transmit flowgraphs. South China Agricultural University's 2026 radar station uses the V2 branch. No README.",
   "lang": "other",
   "season": 2026
  }
