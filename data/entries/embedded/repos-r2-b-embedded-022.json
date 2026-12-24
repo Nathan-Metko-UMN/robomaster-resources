@@ -1,41 +1,5 @@
 [
  {
-  "title": "RoboWalker electrical control tutorial (STM32, motors, PID, chassis)",
-  "orig": "教程文档 (robowalker_train)",
-  "url": "https://github.com/yssickjgd/robowalker_train",
-  "cat": "embedded/tutorials",
-  "also": [
-   "learning/embedded-courses"
-  ],
-  "kind": "course",
-  "desc": "Step-by-step course with code, slides and videos: CubeMX basics, CAN, DJI and Damiao motors, PID and feedforward, then DR16 remote, chassis kinematics, power control, and omni, mecanum and swerve wheels.",
-  "team": "RoboWalker (University of Science and Technology of China)",
-  "lang": "zh",
-  "star": true,
-  "files": [
-   {
-    "name": "Video series (Bilibili)",
-    "url": "https://space.bilibili.com/337732684/channel/collectiondetail?sid=1043942"
-   },
-   {
-    "name": "USTC GitLab mirror",
-    "url": "https://git.lug.ustc.edu.cn/yssickjgd/robowalker_train"
-   },
-   {
-    "name": "Slides (USTC cloud drive)",
-    "url": "https://pan.ustc.edu.cn/share/index/e7cdb46b48f44cdd8bff"
-   },
-   {
-    "name": "Environment installers",
-    "url": "http://home.ustc.edu.cn/~yssickjgd"
-   },
-   {
-    "name": "Third-party copy, March 2026",
-    "url": "https://github.com/mobiusyu3/RM"
-   }
-  ]
- },
- {
   "title": "RM2027 custom sensorless ESC firmware on STM32G071 (AM32-based)",
   "orig": "RM2027 自研电调（STM32G071 · AM32 衍生）：固件 + 测量/判分工具链 + 逐轮实验数据 + 全部结论与留档",
   "url": "https://github.com/lsjdiad/RM2027",
@@ -44,7 +8,7 @@
    "embedded/drivers"
   ],
   "kind": "code",
-  "desc": "Work-in-progress ESC firmware derived from AM32, with measurement tools and logged test runs (CSV, plots). Also holds a Chinese translation of TI's SPRABZ3 note on sensorless BLDC control. The README covers only a PX4 simulation setup.",
+  "desc": "Sensorless six-step ESC firmware derived from AM32, with measurement tools and logged test runs (CSV, plots). Includes a Chinese translation of TI's SPRABZ3 note on sensorless BLDC control. The README covers only a PX4 simulation setup.",
   "lang": "zh",
   "season": 2027
  },
@@ -77,7 +41,7 @@
    "embedded/tutorials"
   ],
   "kind": "course",
-  "desc": "Five-week recruit course in English covering Git, C++, GPIO, CAN, USART, PID and running a motor. Has assignment folders, a week-by-week timeline, a grading scheme (40% homework, 60% internal contest) and links to videos and slides.",
+  "desc": "Five-week recruit course covering Git, C++, GPIO, CAN, USART, PID and running a motor. Has assignment folders, a week-by-week timeline, a grading scheme (40% homework, 60% internal contest) and links to videos and slides.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "lang": "en",
   "season": 2022,
@@ -85,10 +49,6 @@
    {
     "name": "Videos and slides (Google Drive)",
     "url": "https://drive.google.com/drive/folders/1lGf8AZShQ3wCznJ_vuuH737vT_mro6HN?usp=sharing"
-   },
-   {
-    "name": "Team's assignment repo",
-    "url": "https://github.com/hkustenterprize/RM2022-Embedded-Tutorial-Assignments"
    },
    {
     "name": "Common questions (Google Doc)",
@@ -105,7 +65,7 @@
    "mechanical/custom-controller"
   ],
   "kind": "code",
-  "desc": "C firmware for the operator-side controller of an engineer robot, split into two projects named CAN_MAIN and CAN_SUB. No README, wiring notes or CAD, so expect to read the code.",
+  "desc": "C firmware for the custom controller that operates an engineer robot's arm or mechanism, in two folders named CAN_MAIN and CAN_SUB. The repo has no README, wiring notes or CAD.",
   "lang": "zh",
   "season": 2026
  },
@@ -129,33 +89,28 @@
   ]
  },
  {
-  "title": "RM2023 finals short review (PDF)",
-  "orig": "RM2023决赛简评",
-  "url": "https://github.com/miracle-201/Project1-RM2023-_RM",
-  "cat": "strategy/match-analysis",
-  "kind": "pdf",
-  "desc": "One PDF with a fan or team member's brief commentary on the RM2023 finals. The repo also holds a small CMake project and has no README text.",
-  "lang": "zh",
-  "season": 2023
- },
- {
-  "title": "Ye Lang (Wild Wolf) team online review slides, RM2020",
+  "title": "Wild Wolf team 2020 online review slides: strategy, infantry and hero",
   "orig": "野狼队-线上评审-2020",
   "url": "https://github.com/linyuxuanlin/Slides-online-review-RM2020",
   "cat": "rules/tech-review",
   "kind": "slides",
-  "desc": "Browser-based slide deck a team made for the 2020 online review. Open index.html to view it. Archived repo with no README.",
+  "desc": "reveal.js deck covering match strategy plus design and specs for two infantry (single and twin barrel) and a hero, including suspension FEA. Images and videos point to a src folder that is not in the repo, so only the text may load.",
   "lang": "zh",
   "license": "MIT",
+  "also": [
+   "mechanical/infantry",
+   "mechanical/hero"
+  ],
+  "team": "Wild Wolf (Guangzhou College of South China University of Technology)",
   "season": 2020
  },
  {
-  "title": "RM2017 power rune code in C++ (dashenfu)",
+  "title": "RM2017 power rune detector in C++ (dashenfu)",
   "orig": "dashenfu",
   "url": "https://github.com/luxinglong/dashenfu",
   "cat": "vision/energy-rune",
   "kind": "code",
-  "desc": "Small CMake project from the 2017 season with source, headers and tests. The name is pinyin for the big power rune; the README gives only the season, so the purpose is inferred from the name.",
+  "desc": "CMake project from the 2017 season with source files for rune detection, target recognition, angle solving, video capture and serial output. The README gives only the season, so there are no build or usage notes.",
   "lang": "zh",
   "season": 2017
  },

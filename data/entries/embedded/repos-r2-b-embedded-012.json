@@ -4,11 +4,8 @@
   "orig": "PURE Gen3 Stability and Test",
   "url": "https://github.com/Human-Dynamics-and-Controls-Lab/PURE-Gen3-Stability-and-Test",
   "cat": "embedded/balance-control",
-  "also": [
-   "embedded/drivers"
-  ],
   "kind": "code",
-  "desc": "University lab code, not a competition robot. ChibiOS C/C++ for Board C: four linkage legs on 8 M2006 motors with stall homing, inverse kinematics and SPI host link, plus a single-axis GM6020 balancing rig. Built on Meta-Embedded.",
+  "desc": "Research lab code, not a competition robot. ChibiOS C/C++ for Board C: four linkage legs on 8 M2006 motors with stall homing, inverse kinematics and SPI host link, plus a single-axis GM6020 balancing rig. Built on Meta-Embedded.",
   "lang": "en",
   "files": [
    {
@@ -18,12 +15,12 @@
   ]
  },
  {
-  "title": "SuperPower RM2027 campus contest, embedded stage 1: IMU and GM6020 linkage",
+  "title": "SuperPower RM2027 campus contest stage 1: two GM6020 motors following IMU yaw",
   "orig": "同济大学 SuperPower 战队 27 赛季校内赛 · 嵌入式方向第一阶段",
   "url": "https://github.com/IMhuantian/sp-27-embedded-stage1",
   "cat": "embedded/tutorials",
   "also": [
-   "embedded/gimbal-shooter-control"
+   "embedded/state-estimation"
   ],
   "kind": "code",
   "desc": "One entrant's Board C (STM32F407) FreeRTOS project. Reads the IMU at 1 kHz with a Mahony filter, takes DT7 remote input, and makes two GM6020 motors follow board yaw at set ratios. README covers the task table, math and safety steps.",
@@ -40,7 +37,7 @@
    "team-admin/training"
   ],
   "kind": "template",
-  "desc": "Starter firmware project in C for the STM32F103 Blue Pill board, with a short tutorial slide deck and reference folders for FreeRTOS, the HAL library, motors and the remote control. No README.",
+  "desc": "Intentionally incomplete STM32F103 Blue Pill starter project in C with FreeRTOS and a Makefile; trainees add driver, control and communication code. Includes tutorial slides and references for HAL, motors and the remote.",
   "lang": "en",
   "season": 2021,
   "files": [
@@ -142,7 +139,7 @@
    "embedded/chassis-control"
   ],
   "kind": "code",
-  "desc": "Robocon robot, not RoboMaster, but shows C620-style ESCs run from an ESP32 with Arduino and PlatformIO through an MCP2515 CAN chip. Has per-wheel speed PID, PS4 input, odometry, and an Arduino Nano PWM bridge for a REV Spark MAX.",
+  "desc": "Robocon robot, not RoboMaster. Runs C620-style ESCs from an ESP32 (Arduino, PlatformIO) through an MCP2515 CAN chip. Has per-wheel speed PID, PS4 input, optional odometry (off by default) and a Nano PWM bridge for a REV Spark MAX.",
   "team": "KUAS Robotics Team",
   "lang": "en",
   "license": "MIT",
