@@ -1,0 +1,141 @@
+[
+ {
+  "title": "Wheel-legged balancing infantry firmware with LQR and VMC on STM32H723",
+  "orig": "rm-biased-parallel-controller 偏置并联轮腿机器人 — 实时平衡控制系统",
+  "url": "https://github.com/Tensor-0/rm-biased-parallel-controller",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "1 kHz FreeRTOS control for a biased-parallel leg robot with DM8009 joints and M3508 wheels. Gain-scheduled LQR, VMC leg kinematics, quaternion EKF on BMI088. Includes MATLAB and Python gain scripts; a separate branch holds a C++ simulation.",
+  "lang": "both",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "System model and algorithm notes",
+    "url": "https://github.com/Tensor-0/rm-biased-parallel-controller/blob/main/PROJECT_UNDERSTANDING.md"
+   },
+   {
+    "name": "Project guide",
+    "url": "https://github.com/Tensor-0/rm-biased-parallel-controller/blob/main/GUIDE.md"
+   },
+   {
+    "name": "MATLAB and LQR gain guide",
+    "url": "https://github.com/Tensor-0/rm-biased-parallel-controller/blob/main/MATLAB_GUIDE.md"
+   },
+   {
+    "name": "LQR gain script (get_K.m)",
+    "url": "https://github.com/Tensor-0/rm-biased-parallel-controller/blob/main/get_K.m"
+   },
+   {
+    "name": "Simulation branch",
+    "url": "https://github.com/Tensor-0/rm-biased-parallel-controller/tree/feature/sim-core-cpp"
+   },
+   {
+    "name": "Experimental v3.1 branch",
+    "url": "https://github.com/Tensor-0/rm-biased-parallel-controller/tree/v3.1-improvements"
+   }
+  ]
+ },
+ {
+  "title": "RMUC 2021 labeled image sets with four-corner annotations",
+  "orig": "2021-RMUC-0417-0916 / 2021-RMUC-SYHK-1021",
+  "url": "https://github.com/StudyingLover/2021-RMUC-0417-0916",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "Two image and label sets. The first has about 4,200 text label files; the one checked holds a class ID, a normalized box and four corner points. No README, so class names and image source are not explained.",
+  "lang": "other",
+  "season": 2021,
+  "files": [
+   {
+    "name": "Second set (SYHK-1021)",
+    "url": "https://github.com/StudyingLover/2021-RMUC-SYHK-1021"
+   }
+  ]
+ },
+ {
+  "title": "UICRM embedded tutorial: Git, STM32 basics, CAN motors and team framework",
+  "orig": "UICRM-Embedded-Tutorial",
+  "url": "https://github.com/UIC-RoboMaster/UICRM-Embedded-Tutorial",
+  "cat": "embedded/tutorials",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "course",
+  "desc": "Lessons on Git, STM32 setup, LEDs, breakpoints, key interrupts, timers, CAN motors and starting a project in the team framework. Assumes basic C. PID, AHRS, FreeRTOS and gimbal chapters are listed in the README but not linked.",
+  "team": "UICRM (BNU-HKBU United International College)",
+  "lang": "both"
+ },
+ {
+  "title": "ESP32 Wi-Fi control of four M3508 motors with a Python keyboard client",
+  "orig": "CANBot-UDP-RoboMaster-M3508",
+  "url": "https://github.com/Thuha77/CANBot-UDP-RoboMaster-M3508",
+  "cat": "embedded/chassis-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "PlatformIO firmware for a 4-wheel differential drive base using an ESP32, MCP2515 CAN module and C620 ESCs. Takes UDP commands at 10 Hz, runs PID at 100 Hz, and cuts torque after 500 ms without commands. README gives the pinout.",
+  "lang": "en"
+ },
+ {
+  "title": "M3508 PID speed control example for STM32F407 and C620",
+  "orig": "M3508 PID 速度控制项目",
+  "url": "https://github.com/Taffy-forever-child/M3508-2006-PID",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Keil and CubeMX HAL project that runs separate speed loops for four M3508 motors over CAN1. README lists starting gains (Kp 10, Ki 0.02), a 2 ms period and CAN IDs. Bundles the C620 manual PDF. The author notes AI helped write the README.",
+  "lang": "zh"
+ },
+ {
+  "title": "GM6020 speed control by PWM from a USB serial terminal",
+  "orig": "FreeRTOS_USB_Motor_Control",
+  "url": "https://github.com/TAMU-Robomasters/FreeRTOS_USB_Motor_Control",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "Small STM32 FreeRTOS bench test with CubeMX and Keil files. Typing 1 or 2 in PuTTY turns a GM6020 clockwise or counterclockwise at a fixed speed; any other key stops it. The motor must be set to PWM speed mode.",
+  "team": "TAMU Robomasters (Texas A&M University)",
+  "lang": "en"
+ },
+ {
+  "title": "C610 ESC project for STM32F767",
+  "orig": "robomaster_c610",
+  "url": "https://github.com/WELLMAX357/robomaster_c610",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "STM32CubeIDE project for the STM32F767ZI with a separate c610 folder for DJI's C610 ESC. Also has CMake files and a CubeMX .ioc. There is no README, so expect to read the source.",
+  "lang": "other"
+ },
+ {
+  "title": "Team Nirvana beginner exercises for Git and the shell",
+  "orig": "RM-tutorial",
+  "url": "https://github.com/TUT-TeamNirvana/RM-tutorial",
+  "cat": "learning/getting-started",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "course",
+  "desc": "Task-based onboarding for new members: read a guide in doc, do the matching task in src, then submit by pull request. Only Git basics and shell basics are covered.",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Tutorial documents",
+    "url": "https://github.com/TUT-TeamNirvana/RM-tutorial/tree/HEAD/doc"
+   }
+  ]
+ },
+ {
+  "title": "RoboMaster line following and block pick-and-place script",
+  "orig": "Automated-Guided-Vehicle",
+  "url": "https://github.com/UTLODOL/Automated-Guided-Vehicle",
+  "cat": "s1-ep/projects",
+  "kind": "code",
+  "desc": "Single Python script (final.py) that has a RoboMaster robot follow a line, grab a block, carry it along the line and set it down. The README shows images of each stage but has no setup steps.",
+  "lang": "en"
+ }
+]

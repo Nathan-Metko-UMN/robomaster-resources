@@ -1,0 +1,174 @@
+[
+ {
+  "title": "Fast-Drone-250: build an autonomous 250 mm drone from scratch",
+  "orig": "从零制作自主空中机器人",
+  "url": "https://github.com/ZJU-FAST-Lab/Fast-Drone-250",
+  "cat": "autonomy/drone-autonomy",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "course",
+  "desc": "Free course from ZJU FAST Lab, not RoboMaster-specific. Covers soldering, flight controller setup, Ubuntu 20.04, VINS calibration and Ego-Planner tests. Includes carbon plate STEP/STL files, a parts list, source code and an English readme.",
+  "lang": "both",
+  "star": true,
+  "files": [
+   {
+    "name": "Course videos (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1WZ4y167me?p=1"
+   }
+  ]
+ },
+ {
+  "title": "basic_framework port for the RoboMaster Type A board",
+  "orig": "basic_framework_ATYPE",
+  "url": "https://gitee.com/hnuyuelurm/basic_framework_atype",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Version of the YueLu team's general embedded framework for the RoboMaster Development Board Type A. The README is shared with the main basic_framework repo and points to a .Doc folder for environment setup and development notes.",
+  "team": "YueLu (Hunan University)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2023,
+  "files": [
+   {
+    "name": "Main basic_framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "Main basic_framework (GitHub)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   },
+   {
+    "name": "powerful_framework, C++ successor",
+    "url": "https://gitee.com/hnuyuelurm/powerful_framework"
+   }
+  ]
+ },
+ {
+  "title": "MT6835 magnetic encoder board with CAN output for an RM2025 custom controller",
+  "orig": "MT6835磁编码器",
+  "url": "https://github.com/mnblzs/mt6835-magnetic-encoder",
+  "cat": "electrical/sensors",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "hardware",
+  "desc": "EasyEDA Pro project with schematic and PCB, plus a parts CSV. Uses an MT6835, STM32F103C8T6 and MAX3051 CAN transceiver, takes 5 V input and fits M3508 mounting holes. Encoder firmware is not in the repo; see the original OSHWHub page.",
+  "lang": "both",
+  "license": "CERN-OHL-S-2.0",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Original OSHWHub project",
+    "url": "https://oshwhub.com/donnan/mt6835-ci-bian-ma-qi-2-1"
+   }
+  ]
+ },
+ {
+  "title": "Driving the DJI M2006 motor with a homemade FOC driver",
+  "orig": "ロボマスモーター（M2006）を自作ドライバで回す",
+  "url": "https://sabanekko2.hatenablog.com/entry/2023/07/17/005431",
+  "cat": "electrical/motor-drivers",
+  "also": [
+   "parts/motors"
+  ],
+  "kind": "article",
+  "desc": "Japanese student-robotics blog post. Finds that the M2006 encoder plug is a JST GH connector and that its two signals are analog sine and cosine of rotor angle, then runs dq current control. The author still advises buying the C610.",
+  "lang": "other",
+  "files": [
+   {
+    "name": "sMDU driver PCB (author says use the ver2_dev branch)",
+    "url": "https://github.com/sabanekko3/sMDU_PCB"
+   }
+  ]
+ },
+ {
+  "title": "STM32H723 three-bus FDCAN test firmware for DM and M2006 motors",
+  "orig": "FDCAN_DM_TEST",
+  "url": "https://github.com/Wleaf666/FDCAN_DM_TEST",
+  "cat": "embedded/drivers",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "code",
+  "desc": "C++20 firmware for the STM32H723VET6. One bus runs six DM (Damiao) motors, one a four-wheel omni chassis, one two M2006/C610 motors. Docs cover wiring, timing, tuning steps and the serial protocol used by the companion PC tool.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "dmdebug-station PC tool",
+    "url": "https://github.com/HITSZ-WTRobot/dmdebug-station"
+   }
+  ]
+ },
+ {
+  "title": "STM32F446 controller firmware for C610 and C620 ESCs",
+  "orig": "ロボマス制御基板",
+  "url": "https://github.com/gakurobo-taro/C610_C620_controller",
+  "cat": "embedded/drivers",
+  "kind": "code",
+  "desc": "C firmware for a Japanese control board that drives DJI RoboMaster motors through C610/C620 ESCs. Includes the CubeMX .ioc file and USB device code. No README and no board files; the repo is archived, so expect to read the source.",
+  "lang": "other"
+ },
+ {
+  "title": "CANBridge: one Arduino CAN API for ESP32, MCP2515 and MCP2518FD",
+  "orig": "CANBridge",
+  "url": "https://github.com/KARURA-project/CANBridge",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "code",
+  "desc": "Classic CAN library used by the KARURA RoboMaster motor library. Targets XIAO ESP32S3/C5, XIAO RP2350 and Raspberry Pi Pico boards. No CAN FD data frames. The README says it has been build-tested only on some boards, not run on hardware.",
+  "lang": "other",
+  "license": "MIT"
+ },
+ {
+  "title": "stm32cube_cli: STM32 setup, build and flashing without CubeMX",
+  "orig": "stm32cube_cli",
+  "url": "https://github.com/Zerius486/stm32cube_cli",
+  "cat": "embedded/tools",
+  "kind": "tool",
+  "desc": "Python CLI for Linux and Windows. Generates HAL setup from a TOML file, checks pin and DMA conflicts, imports .ioc files, and builds, flashes and monitors CMake projects. New project with no stars yet; test it before relying on it.",
+  "lang": "zh",
+  "license": "MITNC-1.0 (per README badge)"
+ },
+ {
+  "title": "68-lesson STM32F103 course comparing register and HAL code",
+  "orig": "STM32F103 的 68 讲实验课 · 寄存器与 HAL 对照",
+  "url": "https://github.com/czself/stm_regis_hal",
+  "cat": "learning/embedded-courses",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "course",
+  "desc": "Each lesson pairs Chinese notes with two PlatformIO projects, one register-level and one HAL, for the STM32F103C8T6. Runs from GPIO and ADC with DMA to FreeRTOS, a bootloader, and firmware updates over UART, CAN and LoRa.",
+  "lang": "zh"
+ },
+ {
+  "title": "STM32F407 CubeMX beginner examples with matching blog posts",
+  "orig": "cubemx学习",
+  "url": "https://github.com/yangziyu-620/cubemx_learn",
+  "cat": "embedded/tutorials",
+  "kind": "code",
+  "desc": "Small Keil MDK5 projects made with CubeMX 5.6. Linked CSDN posts cover LEDs, timers, PWM, button interrupts and ADC; serial and remote-control receiver lessons are listed without a post. Unfinished, last updated in 2022.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Lesson 0: setup (CSDN)",
+    "url": "https://blog.csdn.net/programmaker3/article/details/112058912"
+   },
+   {
+    "name": "Lesson 4: PWM (CSDN)",
+    "url": "https://blog.csdn.net/programmaker3/article/details/112360712"
+   },
+   {
+    "name": "Lesson 6: button interrupts (CSDN)",
+    "url": "https://blog.csdn.net/programmaker3/article/details/112669877"
+   },
+   {
+    "name": "Lesson 7: ADC (CSDN)",
+    "url": "https://blog.csdn.net/programmaker3/article/details/112859897"
+   }
+  ]
+ }
+]

@@ -1,0 +1,175 @@
+[
+ {
+  "title": "librmcs: control a robot from a PC through a Type C board over USB",
+  "orig": "LibRMCS",
+  "url": "https://github.com/Alliance-Algorithm/librmcs",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Communication core of RMCS. Your C++ control code runs on Windows or Linux while the board only forwards CAN, remote and IMU data. v2 is the stable, header-only C++20 branch (needs libusb); v3 is in testing with little documentation.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Stable v2 branch",
+    "url": "https://github.com/Alliance-Algorithm/librmcs/tree/v2"
+   },
+   {
+    "name": "Type C board firmware for v2",
+    "url": "https://github.com/Alliance-Algorithm/rmcs_slave"
+   },
+   {
+    "name": "RMCS main framework",
+    "url": "https://github.com/Alliance-Algorithm/RMCS"
+   }
+  ]
+ },
+ {
+  "title": "2025 hero robot firmware built on HNU YueLu basic_framework",
+  "orig": "2025 HERO code",
+  "url": "https://github.com/Zengys118/hero-master",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "STM32F407 hero firmware in C, adapted from Hunan University's open framework with retuned PIDs and a few extra motor types. Builds with CMake or Make. Kept as a personal backup, so notes on the changes are thin.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Upstream basic_framework (GitHub)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   },
+   {
+    "name": "Upstream basic_framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   }
+  ]
+ },
+ {
+  "title": "FluxScope: desktop oscilloscope for motor control telemetry",
+  "orig": "FluxScope 电控高速实时示波与静态分析平台",
+  "url": "https://github.com/ChengJiaAI/FluxScope",
+  "cat": "tools/debugging",
+  "kind": "tool",
+  "desc": "Plots live data from motor control firmware and analyzes recordings, including FFT. Reads VOFA+ JustFloat, FireWater and raw data, so existing VOFA+ output works. Rust and Tauri app for Windows, macOS and Linux. Not RoboMaster-specific.",
+  "lang": "both",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Releases",
+    "url": "https://github.com/ChengJiaAI/FluxScope/releases"
+   }
+  ]
+ },
+ {
+  "title": "Tuning Studio: live variable watch and plots in VS Code",
+  "url": "https://marketplace.visualstudio.com/items?itemName=hxyulin.tuning-studio",
+  "cat": "tools/debugging",
+  "kind": "tool",
+  "desc": "Free VS Code extension that loads your firmware ELF, then watches, tunes, plots and records variables through a debug probe or USB serial. Live Watch needs SWD; task timelines need instrumented Embassy firmware. Not RoboMaster-specific.",
+  "lang": "en"
+ },
+ {
+  "title": "STM32H7 tutorial: using FDCAN as classic CAN",
+  "url": "https://zhuanlan.zhihu.com/p/714301640",
+  "cat": "embedded/tutorials",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Shows how to configure the FDCAN peripheral on STM32H7 chips to run as classic CAN. Useful when moving motor code from an F4 board, which has the older CAN peripheral, to an H7 board.",
+  "lang": "zh",
+  "access": "Zhihu blocked our automated check (403); may need a browser or login"
+ },
+ {
+  "title": "STM32H7 tutorial 2: DT7 remote receiver with DMA double buffering",
+  "url": "https://zhuanlan.zhihu.com/p/720966722",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Covers receiving DJI DT7 remote control data (DBUS) on an STM32H7 using DMA with two buffers.",
+  "lang": "zh",
+  "access": "Zhihu blocked our automated check (403); may need a browser or login"
+ },
+ {
+  "title": "RoboMaster Development Board Type C: official product page",
+  "orig": "RoboMaster 开发板 C 型",
+  "url": "https://www.robomaster.com/zh-CN/products/components/general/development-board-type-c",
+  "cat": "parts/escs-boards",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "product",
+  "desc": "Specs and FAQ for DJI's STM32 controller board: 8-28 V input, 60 x 41 x 16 mm, 38 g, onboard IMU and compass, two CAN buses with two ports each, 2 UART, 7 PWM, DBUS and USB. FAQ covers flashing by SWD or USB DFU.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Feature overview",
+    "url": "https://www.robomaster.com/zh-CN/products/components/general/development-board-type-c/info"
+   }
+  ]
+ },
+ {
+  "title": "Damiao motor quick start, part 2: control from an STM32 board",
+  "orig": "2. 达妙电机上手流程(二)-使用开发板控制电机",
+  "url": "https://gl1po2nscb.feishu.cn/wiki/VYrlwHI7liHzXIkx0s0cUOVdnzb",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "manual",
+  "desc": "Introduces CAN and FDCAN, then explains each STM32CubeMX FDCAN setting (frame format, mode, prescalers, bit timing) for driving Damiao motors. The worked example is the DM-MC02 board with an STM32H723.",
+  "lang": "zh"
+ },
+ {
+  "title": "USTC RoboMaster embedded control video course (88 videos)",
+  "orig": "【中科大RM电控合集】RoboMaster电控教程",
+  "url": "https://space.bilibili.com/337732684/channel/collectiondetail?sid=1043942",
+  "cat": "learning/embedded-courses",
+  "also": [
+   "embedded/chassis-control",
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "course",
+  "desc": "Goes from STM32CubeMX basics to CAN, PID and DJI and Damiao motors, then chassis power control, gimbal compensation, shooter heat limits and referee system parsing. Also teaches Git, CMake and a CLion setup.",
+  "team": "USTC (University of Science and Technology of China)",
+  "lang": "zh",
+  "star": true,
+  "files": [
+   {
+    "name": "CLion and armgcc setup for STM32",
+    "url": "https://www.bilibili.com/video/BV1Rx4y1C7d4"
+   },
+   {
+    "name": "Motor power model (M3508)",
+    "url": "https://www.bilibili.com/video/BV1tyfdY4ERb"
+   },
+   {
+    "name": "Introduction to embedded control",
+    "url": "https://www.bilibili.com/video/BV1z14y1G77V"
+   },
+   {
+    "name": "CAN communication with CubeMX",
+    "url": "https://www.bilibili.com/video/BV1HY411D7Ar"
+   },
+   {
+    "name": "CAN interface and DJI motor control",
+    "url": "https://www.bilibili.com/video/BV1RG4y1U7rK"
+   },
+   {
+    "name": "Keil, CubeMX and VS Code setup",
+    "url": "https://www.bilibili.com/video/BV1bU4y1D7nJ"
+   },
+   {
+    "name": "gcc, make and CMake explained",
+    "url": "https://www.bilibili.com/video/BV1EWWxedERN"
+   },
+   {
+    "name": "USB virtual serial port with CubeMX",
+    "url": "https://www.bilibili.com/video/BV1yQfRBGEyn"
+   }
+  ]
+ }
+]
