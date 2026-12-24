@@ -1,0 +1,122 @@
+[
+ {
+  "title": "Moving RoboMaster firmware from a bare-metal loop to FreeRTOS",
+  "orig": "RoboMaster机器人FreeRTOS任务调度与迁移实践",
+  "url": "https://blog.csdn.net/weixin_32520095/article/details/171079699",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Covers splitting firmware into tasks, priorities, stack sizing, queues, mutexes and interrupt-safe calls, with gimbal loop and remote decoding examples. Also covers HardFault tracing, CPU load measurement and priority inversion.",
+  "lang": "zh"
+ },
+ {
+  "title": "C620 and M3508 motor demo on STM32F427 with PWM or CAN control",
+  "orig": "C620驱动M3508：STM32F427的PWM/CAN二选一Demo",
+  "url": "https://blog.csdn.net/weixin_27014595/article/details/169321405",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "article",
+  "desc": "Walks through driving a C620 ESC by PWM (TIM5) or CAN1 using HAL, CubeMX and FreeRTOS. Covers clock setup for 1 Mbps CAN, wiring, BSP and PID modules, how the two control loops differ, and common faults such as disabled CAN filters.",
+  "lang": "zh"
+ },
+ {
+  "title": "Decoding the CAN protocol of RoboMaster ESCs and motors",
+  "orig": "【RoboMaster】CAN总线实战：解码电调协议与电机控制数据帧",
+  "url": "https://blog.csdn.net/weixin_29189003/article/details/159092087",
+  "cat": "embedded/drivers",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Explains ESC IDs and arbitration, frame layout, the ±16384 to ±20 A current mapping for the M3508, and decoding rotor angle and speed feedback. Adds notes on termination, bus load, error interrupts and CAN receive callbacks under an RTOS.",
+  "lang": "zh"
+ },
+ {
+  "title": "Layered firmware and a 1 kHz control loop on the RoboMaster C board",
+  "orig": "RoboMaster开发板C型嵌入式软件分层与实时控制环实战",
+  "url": "https://blog.csdn.net/weixin_28256233/article/details/166353667",
+  "cat": "embedded/tutorials",
+  "kind": "article",
+  "desc": "Splits STM32F407 firmware into BSP, driver and control layers, then runs CAN motors and the IMU in a 1 kHz FreeRTOS loop. Also covers interrupt priorities, ring buffers, tuning parameters stored in flash, and Git configuration management.",
+  "lang": "zh"
+ },
+ {
+  "title": "Kalman filter matrices explained for RoboMaster control engineers",
+  "orig": "卡尔曼滤波与矩阵分析：RM电控状态估计的数学基础",
+  "url": "https://blog.csdn.net/weixin_28273593/article/details/165725309",
+  "cat": "embedded/state-estimation",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Explains what the state vector and the F, H, P, Q, R and K matrices mean, using IMU attitude, gimbal angle and ballistic prediction as examples. Covers dimension mismatches, a P matrix that is not positive definite, and Q/R tuning.",
+  "lang": "zh"
+ },
+ {
+  "title": "PCB noise immunity and MCU pin protection for RoboMaster boards",
+  "orig": "RoboMaster硬件实战指南：PCB抗干扰设计与单片机IO防护",
+  "url": "https://blog.csdn.net/weixin_27869497/article/details/165598318",
+  "cat": "electrical/design-skills",
+  "kind": "article",
+  "desc": "Works back from match failures to board design rules: ground plane integrity, copper cutouts and via fences.",
+  "lang": "zh"
+ },
+ {
+  "title": "Fault-first guide to debugging RoboMaster robot hardware",
+  "orig": "RoboMaster硬件实战讲义：故障导向的机器人硬件调试指南",
+  "url": "https://blog.csdn.net/weixin_33314040/article/details/172109175",
+  "cat": "electrical/wiring",
+  "kind": "article",
+  "desc": "Organized by symptom: motor driver heat, USB 3.0 power stability, IMU calibration and CAN termination. Includes procedures for checking new parts, three-stage motor bring-up, joint testing with vision, and a 72-hour stress test.",
+  "lang": "zh"
+ },
+ {
+  "title": "RoboMaster hardware basics: from schematics to CAN bus debugging",
+  "orig": "RoboMaster硬件基础讲义V0.2.1：从原理图到CAN总线调试的完整避坑指南",
+  "url": "https://blog.csdn.net/weixin_33843947/article/details/92343552",
+  "cat": "learning/electrical-courses",
+  "also": [
+   "electrical/wiring"
+  ],
+  "kind": "article",
+  "desc": "Beginner notes on STM32 selection, power design, reading schematics, current-limited power-up, CAN termination and checking waveforms. Lists checks for power-up shorts, failed CAN links, IMU drift and motor overcurrent.",
+  "lang": "zh"
+ },
+ {
+  "title": "Training YOLOv8 on a RoboMaster match dataset",
+  "orig": "Robomaster数据集实战：YOLOv8训练、推理与增量迁移全流程",
+  "url": "https://blog.csdn.net/weixin_27427619/article/details/166602858",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Covers dataset layout, converting and cleaning labels into YOLO format, the yaml config, training with limited GPU memory, viewing inference results and common errors. Also explains incremental training and transfer to new scenes.",
+  "lang": "zh"
+ },
+ {
+  "title": "Aim lead, latency calibration and error compensation for RoboMaster vision",
+  "orig": "RoboMaster视觉进阶：从边线到目标点的前瞻与误差补偿",
+  "url": "https://blog.csdn.net/weixin_29061509/article/details/167368064",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "vision/camera-calibration"
+  ],
+  "kind": "article",
+  "desc": "Covers path and target lead, and measuring total latency.",
+  "lang": "zh"
+ },
+ {
+  "title": "Ten open-source motor control projects, from PID to FOC",
+  "orig": "从PID到FOC：10个电机控制开源项目盘点",
+  "url": "https://blog.csdn.net/weixin_42570484/article/details/171220277",
+  "cat": "electrical/motor-drivers",
+  "also": [
+   "community/lists"
+  ],
+  "kind": "article",
+  "desc": "Annotated list for brushed, stepper and brushless motors: Arduino PID, Grbl, Marlin, SimpleFOC, ST Motor Control SDK, RoboMaster examples, VESC, ODrive, mjbots moteus and MIT Mini Cheetah. Useful for choosing FOC code to study.",
+  "lang": "zh"
+ }
+]

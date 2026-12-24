@@ -1,0 +1,157 @@
+[
+ {
+  "title": "Reading guide to the open-source RM2019 infantry robot firmware",
+  "orig": "【附下载链接】机甲大师赛 RM2019 步兵机器人开源代码：解压之后该从哪里读起",
+  "url": "https://blog.csdn.net/gitblog_00676/article/details/165233987",
+  "cat": "embedded/robot-code",
+  "kind": "article",
+  "desc": "Walks through the official 2019 infantry control code: archive contents, four-step toolchain setup, where the main loop and task scheduling start, hardware adaptation, and common build problems. The code is described as MIT licensed.",
+  "lang": "zh",
+  "season": 2019
+ },
+ {
+  "title": "Infantry robot hardware basics: power distribution and CAN bus",
+  "orig": "RoboMaster硬件基础讲义：从电源分配到CAN总线的备赛指南",
+  "url": "https://blog.csdn.net/weixin_30162121/article/details/168232159",
+  "cat": "electrical/power",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "article",
+  "desc": "Covers high-current path planning, distribution boards, DC-DC selection and why to avoid LDOs, then CAN termination, twisted-pair wiring, ID setup and error tracing. Also touches on motor and ESC sizing and IMU calibration.",
+  "lang": "zh"
+ },
+ {
+  "title": "Robot hardware primer for new members: energy flow and signal flow",
+  "orig": "RoboMaster硬件基础讲义：从能量流到信号流",
+  "url": "https://blog.csdn.net/weixin_29190169/article/details/172107500",
+  "cat": "learning/electrical-courses",
+  "also": [
+   "electrical/wiring"
+  ],
+  "kind": "article",
+  "desc": "Explains a robot as two chains: battery to distribution board, ESC, motor and wheel, and controller to bus, driver and actuator. Includes buffer capacitor selection, power-up sequencing, noise-resistant wiring and field fault finding.",
+  "lang": "zh"
+ },
+ {
+  "title": "Hardware troubleshooting guide: voltage sag, H-bridge faults and bus signal integrity",
+  "orig": "RoboMaster硬件实战指南：从烧板到稳定运行的工程断层突破",
+  "url": "https://blog.csdn.net/weixin_29165725/article/details/171070291",
+  "cat": "electrical/design-skills",
+  "also": [
+   "electrical/wiring"
+  ],
+  "kind": "article",
+  "desc": "Traces burnt motors, gimbal loss of control and dropped packets to electrical causes. Covers a voltage sag target under 3%, H-bridge parasitics and Miller effect, PCB layout rules, a three-step first power-up and a 15-minute pit fault tree.",
+  "lang": "zh"
+ },
+ {
+  "title": "ONNX and TensorRT inference with EKF aiming: RM2021 vision system walkthrough",
+  "orig": "RoboMaster嵌入式视觉系统：ONNX+TensorRT实时推理与EKF闭环控制",
+  "url": "https://blog.csdn.net/weixin_28703489/article/details/165611236",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "Describes a 2021-season pipeline: quantized YOLOv5s run through TensorRT, a 6-state EKF with ballistic compensation, zero-copy MindVision camera capture, thread synchronization, and camera calibration parameters and frame transforms.",
+  "lang": "zh",
+  "season": 2021
+ },
+ {
+  "title": "Wiener and LMS filters for post-processing armor plate yaw-rate prediction",
+  "orig": "维纳滤波与LMS：RoboMaster装甲板预测后处理链路实战",
+  "url": "https://blog.csdn.net/weixin_33910191/article/details/171921867",
+  "cat": "vision/prediction-ballistics",
+  "kind": "article",
+  "desc": "Compares an offline Wiener FIR filter with online LMS/NLMS for smoothing armor angular velocity.",
+  "lang": "zh"
+ },
+ {
+  "title": "Adaptive Kalman filtering for tracking maneuvering targets",
+  "orig": "自适应卡尔曼滤波与目标预测：RoboMaster视觉跟踪实战",
+  "url": "https://blog.csdn.net/weixin_29052717/article/details/171738768",
+  "cat": "vision/prediction-ballistics",
+  "kind": "article",
+  "desc": "Explains why fixed-parameter filters lag and overshoot, then compares innovation-based, sliding-window and interacting multiple model (IMM) adaptation.",
+  "lang": "zh"
+ },
+ {
+  "title": "YOLOv3 training for RoboMaster vision with the zisan package",
+  "orig": "RoboMaster视觉识别避坑指南：用zisan包3分钟搞定YOLOv3模型训练（含数据集处理技巧）",
+  "url": "https://blog.csdn.net/rum55/article/details/152977528",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Covers environment setup, converting the official RoboMaster dataset to YOLO format, choosing nano, standard or SPP models, resuming training, incremental fine-tuning and quantized TensorRT deployment. YOLOv3 is an older model.",
+  "lang": "zh"
+ },
+ {
+  "title": "C board beginner tutorial: GPIO, PWM, ADC and serial on STM32F407",
+  "orig": "RoboMaster开发板嵌入式入门：从GPIO点灯到PWM/ADC/串口",
+  "url": "https://blog.csdn.net/weixin_29168153/article/details/169387734",
+  "cat": "embedded/tutorials",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "article",
+  "desc": "Bare-metal introduction on the RoboMaster Development Board Type C (STM32F407IG) using CubeMX and Keil. Goes from blinking an LED to PWM motor control, ADC voltage sampling and serial, with five typical beginner failures.",
+  "lang": "zh"
+ },
+ {
+  "title": "C board referee system serial: CubeMX setup and UART6 idle interrupt",
+  "orig": "RoboMaster C型板HAL开发：CubeMX配置与串口空闲中断实战",
+  "url": "https://blog.csdn.net/weixin_28685287/article/details/170974079",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "article",
+  "desc": "Shows how to receive referee system data on UART6 with HAL idle-line interrupts: 168 MHz clock and pin remap settings, buffer length and interrupt priority traps, a callback template, and a four-layer check procedure.",
+  "lang": "zh"
+ },
+ {
+  "title": "STM32 to M3508 over CAN: toolchain setup, feedback decoding and speed PID",
+  "orig": "STM32 RoboMaster实战：从环境搭建到CAN电机控制的完整链路",
+  "url": "https://blog.csdn.net/weixin_29185167/article/details/165609759",
+  "cat": "embedded/drivers",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Beginner path from Keil5 and CubeMX setup on STM32F103/F407 to driving an M3508. Covers CAN bit timing, command frame layout, speed feedback decoding, incremental PID with output limits and serial debugging.",
+  "lang": "zh"
+ },
+ {
+  "title": "STM32F103C8T6 HAL driver template for CAN, GPIO and timers",
+  "orig": "STM32F103C8T6 HAL精简模板：CAN通信+GPIO控制+TIM定时器三合一驱动框架（兼容RoboMaster装甲板底层协议）",
+  "url": "https://blog.csdn.net/kk1234/article/details/162256855",
+  "cat": "embedded/drivers",
+  "kind": "article",
+  "desc": "Describes a small Keil project with separate driver files: CAN with a ring buffer and polling, GPIO with mode checks, and timers for PWM, timing and input capture. Aimed at small boards such as armor plate modules.",
+  "lang": "zh"
+ },
+ {
+  "title": "Operator PC software design with ROS 2, shared memory and three processes",
+  "orig": "RoboMaster上位机实战架构：ROS2+共享内存+分治设计",
+  "url": "https://blog.csdn.net/weixin_28733777/article/details/169023653",
+  "cat": "tools/debugging",
+  "kind": "article",
+  "desc": "Splits the PC tool into a C++ data collector, a Qt Quick visualizer and a TCP command relay, linked by fixed-layout shared memory. Runs on Ubuntu 22.04 with ROS 2 Humble under systemd; the author reports 72 hours of stable running.",
+  "lang": "zh"
+ },
+ {
+  "title": "ROS 2 and Qt6 visualization tool for point clouds, Nav2 and FAST-LIO2",
+  "orig": "RM机器人上位机工程实践：ROS 2 + Qt6实时可视化方案",
+  "url": "https://blog.csdn.net/weixin_29188043/article/details/169023634",
+  "cat": "tools/debugging",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "article",
+  "desc": "Design for a C++/QML PC tool on ROS 2 Humble and Qt 6.5: 10 Hz point cloud rendering, graphical Nav2 tuning, FAST-LIO2 pose display and a direct STM32 chassis link. Includes bottleneck checks and a UDP fallback for matches.",
+  "lang": "zh"
+ }
+]
