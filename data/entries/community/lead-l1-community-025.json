@@ -1,17 +1,21 @@
 [
  {
-  "title": "RoboMaster Developer Guide: official EP and Python SDK documentation",
+  "title": "RoboMaster Developer Guide: official docs for the EP robot and Python SDK",
   "orig": "欢迎来到 RoboMaster 开发者页面 — RoboMaster Developer Guide 文档",
-  "url": "https://robomaster-dev.readthedocs.io/zh_CN/latest/index.html",
+  "url": "https://robomaster-dev.readthedocs.io/en/latest/index.html",
   "cat": "s1-ep/sdk",
   "kind": "manual",
-  "desc": "Covers Python setup, SDK install on Windows, Linux and macOS, and WiFi, USB and UART links to the EP. Examples show chassis and blaster control, video and audio streams, DJI education drones and multi-robot control.",
+  "desc": "Python SDK setup on Windows, Linux and macOS, plus Wi-Fi, USB and UART links to the EP. Covers the Python API, the plaintext command protocol, arm, gripper and sensor modules, multi-robot control and DJI education drones.",
   "lang": "both",
   "star": true,
   "files": [
    {
     "name": "SDK install page (English)",
     "url": "https://robomaster-dev.readthedocs.io/en/latest/python_sdk/installs.html"
+   },
+   {
+    "name": "Chinese version",
+    "url": "https://robomaster-dev.readthedocs.io/zh_CN/latest/index.html"
    }
   ]
  },
@@ -20,7 +24,7 @@
   "url": "https://github.com/tiry/RoboMaster-SDK",
   "cat": "s1-ep/sdk",
   "kind": "code",
-  "desc": "Fork of DJI's EP Python SDK, whose last official update was 2021. Ports libmedia_codec to current FFmpeg calls, moves to pybind11 2.11.1 and CMake 3.15+. Has install steps for Ubuntu/Debian, Arch and macOS. The README shows no test results.",
+  "desc": "Fork of DJI's EP Python SDK, last updated by DJI in 2021. Moves the video decoder to current FFmpeg calls, pybind11 2.11.1 and CMake 3.15+. Install steps for Ubuntu/Debian, Arch and macOS. README shows no test results.",
   "lang": "en",
   "license": "Apache-2.0",
   "files": [
@@ -29,7 +33,7 @@
     "url": "https://github.com/dji-sdk/RoboMaster-SDK"
    },
    {
-    "name": "Gitee download of the SDK",
+    "name": "Official SDK download on Gitee (not this fork)",
     "url": "https://gitee.com/xitinglin/RoboMaster-SDK"
    }
   ]
@@ -39,7 +43,7 @@
   "url": "https://www.bug-br.org.br/s1_sdk_hack.zip",
   "cat": "s1-ep/hacks",
   "kind": "manual",
-  "desc": "The original S1 SDK hack guide, which the Dora-RoboMaster project later updated. Direct ZIP download of about 0.7 MB. The archive was not opened for this index, so scan it and check its contents before running anything.",
+  "desc": "Original S1 SDK hack guide that the Dora-RoboMaster project updates. The link downloads a ZIP of about 0.7 MB. Its contents are unverified, so check the files before running anything.",
   "lang": "en",
   "access": "Direct ZIP download; contents not checked"
  },
@@ -83,7 +87,7 @@
    "electrical/wiring"
   ],
   "kind": "hardware",
-  "desc": "Restored 5 Gbps on a 3 m cable from a Jetson Orin to a RealSense D450 that had dropped to USB 2.0. DIP switches set EQ and de-emphasis. 2-layer board with schematic, BOM, Gerbers and STEP. The chip is not recommended for new designs.",
+  "desc": "Brought a RealSense D450 on a 3 m cable from USB 2.0 back to 5 Gbps with a Jetson Orin. Single-channel tuning board: DIP switches set EQ and de-emphasis. Schematic, BOM, Gerbers, STEP. Chip is not recommended for new designs.",
   "lang": "both",
   "license": "CERN-OHL-S-2.0",
   "files": [
@@ -121,7 +125,7 @@
    "embedded/drivers"
   ],
   "kind": "website",
-  "desc": "Hardware library underneath the Taproot RoboMaster framework. Generates startup code, HALs, protocols, device drivers and board support for a chosen microcontroller. Site has install steps, examples and API reference.",
+  "desc": "Hardware library used by the Taproot RoboMaster framework. Generates startup code, HALs, protocols, device drivers and board support for a chosen microcontroller. Has install steps, examples and an API reference. Optimized for Eurobot.",
   "lang": "en"
  }
 ]
