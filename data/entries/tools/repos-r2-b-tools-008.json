@@ -48,7 +48,7 @@
   ],
   "kind": "code",
   "desc": "Five header-only C++20 sliding-mode controllers: exponential, integral, terminal, super-twisting and variable-gain. Ported from QDU-Robomaster/SMC to XRobot 1.0.1 and LibXR 2. README lists the parameters; no tuned values are given.",
-  "season": 2026,
+  "season": 2027,
   "lang": "zh"
  },
  {
@@ -79,22 +79,23 @@
    "s1-ep/ros"
   ],
   "kind": "code",
-  "desc": "A Raspberry Pi (ROS Noetic) exposes the RoboMaster chassis over USB as cmd_vel, odom and IMU topics. A Jetson (ROS Melodic) runs light seeking, BLE soil and light sensing, and guiding-vector-field return to a charging dock.",
+  "desc": "Raspberry Pi (ROS Noetic) exposes the RoboMaster chassis over USB as cmd_vel, odom and IMU topics. Jetson (ROS Melodic) runs light seeking, BLE soil and light sensing, and return to a charging dock using OptiTrack motion capture.",
   "lang": "en",
   "files": [
    {
-    "name": "Earlier version of the project",
+    "name": "Related BOTanica repo (Fruitkeeper)",
     "url": "https://github.com/Fruitkeeper/BOTanica"
    }
-  ]
+  ],
+  "license": "Apache 2.0 (stated in README)"
  },
  {
-  "title": "Voice-commanded person following and gripping for RoboMaster (ROS 2)",
+  "title": "Voice-commanded person following and pickup for RoboMaster EP (ROS 2)",
   "orig": "603_Robotics_final_project",
   "url": "https://github.com/HR77275/603_Robotics_final_project",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Course project on ROS 2 Humble and robomaster_ros. Whisper speech input feeds an intent state machine; DeepSORT, InsightFace and Depth Anything V2 track one person for the follow controller. Also sequences the arm and gripper.",
+  "desc": "Course project on ROS 2 Humble and robomaster_ros. Whisper speech or text commands drive a state machine for follow, approach, stop, pick and drop. Uses DeepSORT, InsightFace and Depth Anything V2. Arm moves use fixed poses.",
   "lang": "en"
  },
  {
@@ -125,7 +126,7 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Gazebo simulation of the EP arm and gripper (21 joints, ros2_control, analytic IK) plus a separate Python SDK script for the real robot. The simulated block is moved by script, so it does not test grip force or accuracy.",
+  "desc": "ROS 2 Humble and Gazebo Fortress simulation of the EP arm and gripper (21 joints, analytic IK), plus a separate Python SDK script for the real robot. The simulated block is moved by script, so it does not test grip force or accuracy.",
   "lang": "zh"
  },
  {
@@ -137,7 +138,17 @@
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "Turns plain-language requests into checked calls to three skills: go to a point, follow waypoints, stop. Runs on Webots R2025a and ROS 2 Humble with A* clearance limits, retries and replanning. Includes tests, logs and a PDF report.",
-  "lang": "zh"
+  "desc": "Turns plain-language requests into validated calls to three skills: go to a point, follow waypoints, stop. Webots R2025a and ROS 2 Humble, optional A* navigation on a saved map, limited retries and replanning. PDF report in Chinese.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Technical report (PDF, Chinese)",
+    "url": "https://github.com/Jianqu0817/LLM-Assisted-Mobile-Robot-Task-Planning/blob/main/report.pdf"
+   },
+   {
+    "name": "Demo video (YouTube)",
+    "url": "https://youtu.be/YdCoMT8qiYI"
+   }
+  ]
  }
 ]
