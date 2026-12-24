@@ -1,0 +1,547 @@
+[
+ {
+  "title": "moteus: open brushless servo controller with CAN-FD (firmware and PCBs)",
+  "url": "https://github.com/mjbots/moteus",
+  "cat": "electrical/motor-drivers",
+  "kind": "hardware",
+  "desc": "PCB designs, firmware and client library for STM32G4 FOC servo boards. Five versions (r4.11, r5, c1, n1, x1) take 10 V up to 34-54 V, with 20-120 A peak phase current and 5 Mbps CAN-FD.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "star": true,
+  "files": [
+   {
+    "name": "Documentation",
+    "url": "https://mjbots.github.io/moteus/"
+   },
+   {
+    "name": "Quick start",
+    "url": "https://mjbots.github.io/moteus/quick-start"
+   }
+  ]
+ },
+ {
+  "title": "Ben Katz 3-phase motor controller with built-in position sensor, plus firmware",
+  "url": "https://github.com/bgkatz/3phase_integrated",
+  "cat": "electrical/motor-drivers",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "hardware",
+  "desc": "Eagle project and gerbers for a compact motor drive, in old and new versions; newer ones use the DRV8323 gate driver. The separate motorcontrol repo has STM32F446 firmware with a CAN bootloader for updates over the bus.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Current firmware (motorcontrol)",
+    "url": "https://github.com/bgkatz/motorcontrol"
+   },
+   {
+    "name": "Usage document",
+    "url": "https://docs.google.com/document/d/1dzNVzblz6mqB3eZVEMyi2MtSngALHdgpTaDJIW_BpS4/edit?usp=sharing"
+   },
+   {
+    "name": "Older mbed firmware for DRV8323 boards",
+    "url": "https://os.mbed.com/users/benkatz/code/HKC_MiniCheetah/"
+   }
+  ]
+ },
+ {
+  "title": "VESC motor control firmware",
+  "url": "https://github.com/vedderb/bldc",
+  "cat": "electrical/motor-drivers",
+  "kind": "code",
+  "desc": "Source code for the VESC controller, covering DC, BLDC and FOC modes. Builds for many boards with one make target each; flash by ST-Link or over USB with VESC Tool. Includes encoder, IMU and CAN (libcanard) code.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "VESC project site",
+    "url": "https://vesc-project.com/"
+   },
+   {
+    "name": "Bootloader",
+    "url": "https://github.com/vedderb/bldc-bootloader"
+   }
+  ]
+ },
+ {
+  "title": "SimpleFOC documentation: FOC library, driver boards and theory",
+  "url": "https://docs.simplefoc.com/",
+  "cat": "electrical/motor-drivers",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "wiki",
+  "desc": "Step-by-step guides for driving BLDC motors with FOC: sensor and driver tests, current sensing, loop tuning and theory pages. Covers STM32, ESP32, Teensy and more, plus open driver boards with fabrication guides.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Getting started",
+    "url": "https://docs.simplefoc.com/example_from_scratch"
+   },
+   {
+    "name": "Theory corner",
+    "url": "https://docs.simplefoc.com/theory_corner"
+   },
+   {
+    "name": "Open driver boards",
+    "url": "https://docs.simplefoc.com/boards"
+   },
+   {
+    "name": "Tuning the current loop",
+    "url": "https://docs.simplefoc.com/tuning_current_loop"
+   }
+  ]
+ },
+ {
+  "title": "miniFOC: low-cost brushless motor driver with GD32F130",
+  "url": "https://github.com/ZhuYanzhen1/miniFOC",
+  "cat": "electrical/motor-drivers",
+  "kind": "hardware",
+  "desc": "Circuit, production files, firmware and Qt tools for a FOC driver costing about 20 RMB. Uses GD32F130G6U6 and EG2133, 5-18 V input, 5 A maximum, UART control. Has speed and angle loops but no current loop.",
+  "lang": "both",
+  "license": "AGPL-3.0",
+  "files": [
+   {
+    "name": "Wiki",
+    "url": "https://github.com/ZhuYanzhen1/miniFOC/wiki"
+   },
+   {
+    "name": "Gitee mirror",
+    "url": "https://gitee.com/zhuyanzhen1/mini-foc"
+   },
+   {
+    "name": "Code reference",
+    "url": "https://zhuyanzhen1.github.io/miniFOC/"
+   }
+  ]
+ },
+ {
+  "title": "AM32: open ESC firmware for drone-type brushless speed controllers",
+  "url": "https://github.com/am32-firmware/AM32",
+  "cat": "electrical/motor-drivers",
+  "kind": "code",
+  "desc": "Firmware for ARM-based ESCs with servo PWM, DShot 300/600, bidirectional DShot and KISS telemetry. Runs on STM32F051, STM32G071, GD32E230, AT32F415/F421 and others. Set up from a web browser.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Web configurator",
+    "url": "https://am32.ca"
+   },
+   {
+    "name": "Bootloader",
+    "url": "https://github.com/am32-firmware/AM32-bootloader"
+   },
+   {
+    "name": "Supported targets",
+    "url": "https://github.com/am32-firmware/AM32/blob/main/Inc/targets.h"
+   }
+  ]
+ },
+ {
+  "title": "TI DRV8323 three-phase gate driver: datasheet, layout guides and reference designs",
+  "url": "https://www.ti.com/product/DRV8323",
+  "cat": "electrical/motor-drivers",
+  "also": [
+   "electrical/design-skills"
+  ],
+  "kind": "manual",
+  "desc": "Product page for a 6-60 V gate driver with three current-sense amplifiers and up to 1 A source / 2 A sink drive. Links notes on motor driver board layout, high-power design and smart gate drive, plus a 1 kW reference design.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Datasheet",
+    "url": "https://www.ti.com/lit/gpn/DRV8323"
+   },
+   {
+    "name": "Best practices for motor driver board layout",
+    "url": "https://www.ti.com/lit/pdf/SLVA959"
+   },
+   {
+    "name": "High-power motor driver design considerations",
+    "url": "https://www.ti.com/lit/pdf/SLVAF66"
+   },
+   {
+    "name": "DRV832x layout guide",
+    "url": "https://www.ti.com/lit/pdf/SLVA951"
+   },
+   {
+    "name": "Understanding smart gate drive",
+    "url": "https://www.ti.com/lit/pdf/SLVA714"
+   }
+  ]
+ },
+ {
+  "title": "TI LM5176 four-switch buck-boost controller: datasheet, layout tips and calculator",
+  "url": "https://www.ti.com/product/LM5176",
+  "cat": "electrical/power",
+  "also": [
+   "electrical/design-skills"
+  ],
+  "kind": "manual",
+  "desc": "Product page for a 4.2-55 V analog four-switch buck-boost controller. Links four short articles on four-switch layout, a design calculator, a PSpice model and a 300 W, 12 V reference design (PMP21278).",
+  "lang": "en",
+  "star": true,
+  "files": [
+   {
+    "name": "Datasheet",
+    "url": "https://www.ti.com/lit/gpn/LM5176"
+   },
+   {
+    "name": "Layout tip 1: critical parts",
+    "url": "https://www.ti.com/lit/pdf/SSZTAE5"
+   },
+   {
+    "name": "Layout tip 2: hot loops",
+    "url": "https://www.ti.com/lit/pdf/SSZTAE3"
+   },
+   {
+    "name": "Layout tip 3: sense lines",
+    "url": "https://www.ti.com/lit/pdf/SSZTAD8"
+   },
+   {
+    "name": "Layout tip 4: gate drive and return paths",
+    "url": "https://www.ti.com/lit/pdf/SSZT533"
+   },
+   {
+    "name": "300 W reference design PMP21278",
+    "url": "https://www.ti.com/tool/PMP21278"
+   },
+   {
+    "name": "PSpice model",
+    "url": "https://www.ti.com/lit/zip/SNVMBA4"
+   }
+  ]
+ },
+ {
+  "title": "TI LM74700-Q1 ideal diode controller: datasheet, basics note and models",
+  "url": "https://www.ti.com/product/LM74700-Q1",
+  "cat": "electrical/power",
+  "kind": "manual",
+  "desc": "Product page for a 3.2-65 V controller that turns an N-channel MOSFET into a 20 mV ideal diode for reverse-polarity and reverse-current protection. Links TI's Basics of Ideal Diodes and Basics of Power Switches notes.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Datasheet",
+    "url": "https://www.ti.com/lit/gpn/LM74700-Q1"
+   },
+   {
+    "name": "Basics of Ideal Diodes",
+    "url": "https://www.ti.com/lit/pdf/SLVAE57"
+   },
+   {
+    "name": "Basics of Power Switches",
+    "url": "https://www.ti.com/lit/pdf/SLVA927"
+   },
+   {
+    "name": "11 Ways to Protect Your Power Path",
+    "url": "https://www.ti.com/lit/pdf/SLYY168"
+   },
+   {
+    "name": "PSpice model",
+    "url": "https://www.ti.com/lit/zip/SNOM667"
+   }
+  ]
+ },
+ {
+  "title": "TI INA240 current-sense amplifier: datasheet, current sensing guides and models",
+  "url": "https://www.ti.com/product/INA240",
+  "cat": "electrical/sensors",
+  "also": [
+   "electrical/design-skills"
+  ],
+  "kind": "manual",
+  "desc": "Product page for a -4 to 80 V bidirectional current-sense amplifier with PWM rejection and gains of 20 to 200. Links 47 documents, including TI's current sensing e-book and notes on H-bridges and mobile robots.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Datasheet",
+    "url": "https://www.ti.com/lit/gpn/INA240"
+   },
+   {
+    "name": "An Engineer's Guide to Current Sensing (e-book)",
+    "url": "https://www.ti.com/lit/pdf/SLYY154"
+   },
+   {
+    "name": "Current sensing in an H-bridge",
+    "url": "https://www.ti.com/lit/pdf/SBOA174"
+   },
+   {
+    "name": "Current sensing in mobile robots",
+    "url": "https://www.ti.com/lit/pdf/SBOA554"
+   },
+   {
+    "name": "Switching power supply current measurements",
+    "url": "https://www.ti.com/lit/pdf/SBOA176"
+   },
+   {
+    "name": "Grounding considerations",
+    "url": "https://www.ti.com/lit/pdf/SBOA536"
+   },
+   {
+    "name": "PSpice model",
+    "url": "https://www.ti.com/lit/zip/SBOMB42"
+   }
+  ]
+ },
+ {
+  "title": "Bosch BMI088 IMU: datasheet, mounting guide and data sync note",
+  "url": "https://www.bosch-sensortec.com/products/motion-sensors/imus/bmi088/",
+  "cat": "electrical/sensors",
+  "also": [
+   "parts/lidar-imu"
+  ],
+  "kind": "manual",
+  "desc": "Official page for the 6-axis BMI088: 24 g and 2000 deg/s ranges, SPI and I2C, up to 2 kHz output rate. Downloads include the datasheet, soldering and mounting instructions, a data synchronization note and a driver link.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Datasheet",
+    "url": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmi088-ds001.pdf"
+   },
+   {
+    "name": "Handling, soldering and mounting instructions",
+    "url": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/handling_soldering_mounting_instructions/bst-mis-hs000.pdf"
+   },
+   {
+    "name": "Data synchronization application note",
+    "url": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/application_notes_1/bst-mis-an006.pdf"
+   },
+   {
+    "name": "Bosch driver (BMI08x)",
+    "url": "https://github.com/BoschSensortec/BMI08x-Sensor-API"
+   }
+  ]
+ },
+ {
+  "title": "CAN bus explained: illustrated beginner guide from CSS Electronics",
+  "url": "https://www.csselectronics.com/pages/can-bus-simple-intro-tutorial",
+  "cat": "electrical/communication",
+  "kind": "article",
+  "desc": "Covers twisted-pair wiring, 120 ohm termination, cable length against bit rate, frame fields, arbitration, error handling and CAN FD, then logging and decoding with DBC files. Examples are mostly from vehicles.",
+  "lang": "en",
+  "star": true,
+  "files": [
+   {
+    "name": "CAN errors intro",
+    "url": "https://www.csselectronics.com/pages/can-bus-errors-intro-tutorial"
+   },
+   {
+    "name": "CAN FD intro",
+    "url": "https://www.csselectronics.com/pages/can-fd-flexible-data-rate-intro"
+   },
+   {
+    "name": "DBC file intro",
+    "url": "https://www.csselectronics.com/pages/can-dbc-file-database-intro"
+   }
+  ]
+ },
+ {
+  "title": "candleLight firmware for USB-to-CAN adapters (CANable, CANtact)",
+  "url": "https://github.com/candle-usb/candleLight_fw",
+  "cat": "electrical/communication",
+  "also": [
+   "electrical/debug-tools"
+  ],
+  "kind": "code",
+  "desc": "Turns STM32F042 and STM32F072 USB-CAN boards into native Linux CAN interfaces through the gs_usb driver. Lists over a dozen compatible boards. STM32G0B1 is not in mainline yet, and STM32G431 and STM32F103 do not work.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Open candleLight hardware",
+    "url": "https://github.com/HubertD/candleLight"
+   },
+   {
+    "name": "USB2CAN hardware (Roboterclub Aachen)",
+    "url": "https://github.com/roboterclubaachen/usb2can"
+   }
+  ]
+ },
+ {
+  "title": "SavvyCAN: desktop tool to capture, plot and decode CAN frames",
+  "url": "https://github.com/collin80/SavvyCAN",
+  "cat": "electrical/debug-tools",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "tool",
+  "desc": "Qt program for capturing, loading, saving and visualizing CAN traffic. Works with socketcan, PeakCAN, Vector and other Qt SerialBus drivers, and opens logs from many CAN tools without any adapter attached.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "title": "Wireless CMSIS-DAP debugger on a single ESP chip",
+  "url": "https://github.com/windowsair/wireless-esp8266-dap",
+  "cat": "electrical/debug-tools",
+  "kind": "hardware",
+  "desc": "Firmware that makes an ESP8266, ESP32, C3, C5 or S3 a Wi-Fi SWD/JTAG probe with an optional UART bridge. Works with Keil, OpenOCD and pyOCD. Includes pin tables, sample firmware and an ESP8266 reference circuit.",
+  "lang": "both",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Sample firmware releases",
+    "url": "https://github.com/windowsair/wireless-esp8266-dap/releases"
+   },
+   {
+    "name": "elaphureLink (Keil driver)",
+    "url": "https://github.com/windowsair/elaphureLink"
+   },
+   {
+    "name": "OpenOCD version",
+    "url": "https://github.com/windowsair/openocd-elaphurelink"
+   }
+  ]
+ },
+ {
+  "title": "CherryDAP: template for building your own DAPLink debug probe",
+  "url": "https://github.com/cherry-embedded/CherryDAP",
+  "cat": "electrical/debug-tools",
+  "kind": "code",
+  "desc": "CMSIS-DAP 2.1 probe firmware built on CherryUSB, with SWD, JTAG, cJTAG and a USB serial port. Has ready projects for BL616, ESP32-S3, HSLink-Lite and HSLink-Pro.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Documentation site",
+    "url": "https://cherrydap.cherry-embedded.org/"
+   },
+   {
+    "name": "HSLink-Pro project",
+    "url": "https://github.com/cherry-embedded/CherryDAP/blob/master/projects/HSLink-Pro/README.md"
+   }
+  ]
+ },
+ {
+  "title": "Arm DAPLink: debug probe firmware for SWD and JTAG",
+  "url": "https://github.com/ARMmbed/DAPLink",
+  "cat": "electrical/debug-tools",
+  "kind": "code",
+  "desc": "Arm's open interface firmware for boards that debug Cortex-M chips over USB. Gives drag-and-drop flashing, a virtual serial port and CMSIS-DAP v1 and v2. Runs on NXP, Nuvoton, Maxim and ST-LINK/V2 (STM32F103CB) circuits.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "Release builds and update steps",
+    "url": "https://daplink.io/"
+   },
+   {
+    "name": "User guide",
+    "url": "https://github.com/ARMmbed/DAPLink/blob/main/docs/USERS-GUIDE.md"
+   }
+  ]
+ },
+ {
+  "title": "PulseView: open logic analyzer software with protocol decoders",
+  "url": "https://sigrok.org/wiki/PulseView",
+  "cat": "electrical/debug-tools",
+  "kind": "tool",
+  "desc": "Qt desktop program from the sigrok project for logic analyzers and oscilloscopes. Decodes bus protocols on captured signals. The page links downloads, a full manual and an introductory video on logic analyzers.",
+  "lang": "en",
+  "license": "GPL-3.0-or-later",
+  "files": [
+   {
+    "name": "Downloads",
+    "url": "https://sigrok.org/wiki/Downloads"
+   },
+   {
+    "name": "Manual",
+    "url": "https://sigrok.org/doc/pulseview/unstable/manual.html"
+   },
+   {
+    "name": "Supported hardware",
+    "url": "https://sigrok.org/wiki/Supported_hardware"
+   },
+   {
+    "name": "Protocol decoders",
+    "url": "https://sigrok.org/wiki/Protocol_decoders"
+   }
+  ]
+ },
+ {
+  "title": "Pixhawk hardware standards: connectors, buses and autopilot boards",
+  "url": "https://github.com/pixhawk/Pixhawk-Standards",
+  "cat": "electrical/wiring",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "pdf",
+  "desc": "Specification PDFs from the Dronecode-coordinated Pixhawk group, including a connector standard, autopilot and payload buses, and the v5X to v6X-RT boards. A model for writing a team connector and pinout standard.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "DS-009 Connector Standard",
+    "url": "https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-009%20Pixhawk%20Connector%20Standard.pdf"
+   },
+   {
+    "name": "DS-010 Autopilot Bus Standard",
+    "url": "https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-010%20Pixhawk%20Autopilot%20Bus%20Standard.pdf"
+   },
+   {
+    "name": "DS-018 Autopilot v6C Standard",
+    "url": "https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-018%20Pixhawk%20Autopilot%20v6C%20Standard.pdf"
+   }
+  ]
+ },
+ {
+  "title": "Damiao MC02 controller board: manual, pinout, 3D model and example code",
+  "orig": "DM-MC02 达妙科技 DM_MC02 开发板资料",
+  "url": "https://gitee.com/kit-miao/dm-mc02",
+  "cat": "electrical/main-boards",
+  "also": [
+   "parts/escs-boards"
+  ],
+  "kind": "hardware",
+  "desc": "Official file repository for the DM-MC02 board. Folders hold the user manual and datasheets, 2D drawings and pin diagrams, 3D models, board photos and example projects in C.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Manual folder",
+    "url": "https://gitee.com/kit-miao/dm-mc02/tree/master/%E8%AF%B4%E6%98%8E%E4%B9%A6"
+   },
+   {
+    "name": "Example code folder",
+    "url": "https://gitee.com/kit-miao/dm-mc02/tree/master/%E4%BE%8B%E7%A8%8B"
+   },
+   {
+    "name": "2D drawings folder",
+    "url": "https://gitee.com/kit-miao/dm-mc02/tree/master/2D%E5%9B%BE%E7%BA%B8"
+   },
+   {
+    "name": "3D model folder",
+    "url": "https://gitee.com/kit-miao/dm-mc02/tree/master/3D%E6%A8%A1%E5%9E%8B"
+   }
+  ]
+ },
+ {
+  "title": "Damiao official documents: motors, USB-CAN adapters, boards and tools",
+  "orig": "达妙科技官方资料仓库",
+  "url": "https://gitee.com/kit-miao/damiao",
+  "cat": "parts/motors",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "manual",
+  "desc": "Main download point for Damiao products: motor documents, motor control SDK and examples, USB2CAN and USB2CANFD adapters, firmware and the motor tuning program. Has 2026 selection guides in English and Chinese.",
+  "lang": "both",
+  "files": [
+   {
+    "name": "2026 Selection Guide (English)",
+    "url": "https://gitee.com/kit-miao/damiao/blob/master/2026-Damiao%20Technology-%20Selection%20Guide-2026-10-28.pdf"
+   },
+   {
+    "name": "2026 Product Selection Manual (English)",
+    "url": "https://gitee.com/kit-miao/damiao/blob/master/2026-Damiao%20Technology-Product%20Selection%20Manual-2026-10-28.pdf"
+   },
+   {
+    "name": "English readme",
+    "url": "https://gitee.com/kit-miao/damiao/blob/master/README_en.md"
+   },
+   {
+    "name": "SDK folder",
+    "url": "https://gitee.com/kit-miao/damiao/tree/master/SDK"
+   }
+  ]
+ }
+]
