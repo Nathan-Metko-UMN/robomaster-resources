@@ -51,16 +51,17 @@
   ]
  },
  {
-  "title": "MARC: RoboMaster EP rover and Crazyflie drone that find and pick up objects",
+  "title": "MARC: RoboMaster EP rover and Crazyflie drone for find-and-retrieve missions",
   "url": "https://github.com/IamHetPatel/marc",
   "cat": "s1-ep/projects",
   "also": [
    "autonomy/decision"
   ],
   "kind": "code",
-  "desc": "Hackathon project with a mission planner, web dashboard, EP HTTP server and simulator. Both robots share one Lighthouse map; Gemini planning is optional. Runs end to end in simulation; on the real floor the rover drove to marked spots.",
+  "desc": "Two-day hackathon project: mission planner, web dashboard, EP HTTP server and simulator, with optional Gemini planning. Runs end to end in simulation. On the real floor the rover drove to marked spots, but drone detection is simulated.",
   "lang": "en",
   "license": "MIT",
+  "access": "Real runs need two Crazyflies with Lighthouse decks, base stations and a Crazyradio",
   "files": [
    {
     "name": "Hardware setup and calibration",
@@ -92,10 +93,14 @@
    "autonomy/simulation"
   ],
   "kind": "code",
-  "desc": "Gazebo 11, ROS 2 Foxy and MoveIt 2 on a Jetson Orin. The EP's two-axis arm moves an upright bottle from A to B with the chassis fixed. Adds SDK scripts to teach positions and check the link; the full real-robot run is not validated.",
+  "desc": "Gazebo 11, ROS 2 Foxy and MoveIt 2 on a Jetson Orin. The EP's two-axis arm moves an upright bottle from A to B with the chassis fixed. SDK scripts teach arm positions and test the connection; the full real-robot run is not validated.",
   "lang": "both",
   "license": "MIT",
   "files": [
+   {
+    "name": "Simulation demo video",
+    "url": "https://github.com/Htm13filwm/2-LEARN/blob/main/docs/videos/ground-bottle-demo.mp4"
+   },
    {
     "name": "Model limitations (Chinese)",
     "url": "https://github.com/Htm13filwm/2-LEARN/blob/main/docs/model.md"
@@ -113,12 +118,13 @@
  {
   "title": "Pose_UWB: ROS 2 localization of RoboMaster S1/EP and a user's wrist with UWB",
   "url": "https://github.com/GaianiAndrea/pose_uwb",
-  "cat": "s1-ep/ros",
+  "cat": "s1-ep/projects",
   "also": [
-   "autonomy/localization-mapping"
+   "autonomy/localization-mapping",
+   "s1-ep/ros"
   ],
   "kind": "code",
-  "desc": "Master's thesis package for ROS 2 Foxy or Galactic. Launch files localize the robot, the user's wrist, or both for pointing-based control, with an optional filter node. Needs robomaster_ros and several other repos.",
+  "desc": "Master's thesis package for ROS 2 Foxy or Galactic using ultra-wideband (UWB) ranging. Launch files localize the robot, the user's wrist, or both for pointing-based control. Filter node is optional. Needs robomaster_ros and other repos.",
   "lang": "en",
   "files": [
    {
@@ -142,6 +148,10 @@
    {
     "name": "Demo video",
     "url": "https://github.com/Hussain004/Line-Following/blob/main/demo.mp4"
+   },
+   {
+    "name": "Scripts by line color",
+    "url": "https://github.com/Hussain004/Line-Following/tree/main/Line%20Colours"
    }
   ]
  },
@@ -169,9 +179,10 @@
   "url": "https://github.com/FallingShrimp/NDDrone-SDK",
   "cat": "s1-ep/projects",
   "kind": "code",
-  "desc": "Early school project that flies a RoboMaster TT from EEG signals. PsychoPy shows flickering targets, a NeuroDance ND8 headset records, and FB-CCA picks one of 9 commands sent through the RoboMaster SDK. Windows 10 or later.",
+  "desc": "Early school project that flies a RoboMaster TT from EEG signals. PsychoPy shows flickering targets, a NeuroDance ND8 device records EEG, and FB-CCA picks one of 9 commands sent through the RoboMaster SDK. Windows 10 or later.",
   "lang": "zh",
   "license": "MIT (stated in README)",
-  "access": "Needs a NeuroDance ND8 EEG headset"
+  "access": "Needs a NeuroDance ND8 EEG device (Pro or higher)",
+  "team": "Chongqing No. 11 Middle School"
  }
 ]
