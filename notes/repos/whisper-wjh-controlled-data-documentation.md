@@ -37,4 +37,4 @@ A reading list for new RoboMaster embedded control members, with links to STM32 
 - No build, flash or wiring instructions are given, and the README does not say what the code does or which robot it is for.
 - No license is stated. The repository was created 2026-03-20 and last changed 2026-04-15.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

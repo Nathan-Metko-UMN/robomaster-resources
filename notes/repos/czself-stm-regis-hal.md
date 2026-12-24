@@ -57,4 +57,4 @@ A self-study embedded C course for the STM32F103C8T6 (Blue Pill), not robot code
 - No license is stated, so reuse terms are unknown. Ask the author before copying code into a team repository.
 - The README gives no test results or list of lessons verified on hardware. It tells readers to check pins, timing and expected output per lesson.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

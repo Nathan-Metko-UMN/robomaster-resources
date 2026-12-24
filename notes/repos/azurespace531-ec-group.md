@@ -6,7 +6,7 @@
 
 A README and one PDF that tell new embedded control members what to study (C, number systems, 8051, then STM32) and set four practice tasks. It holds no robot code. The team is not named, and the repository was created and last changed on 2022-09-16.
 
-[Repository](https://github.com/AzureSpace531/EC_Group) · 2023 · license: not stated · last change 2022-09-16
+[Repository](https://github.com/AzureSpace531/EC_Group) · AzureSpace · 2023 · license: not stated · last change 2022-09-16
 
 ## What you need
 
@@ -43,4 +43,4 @@ A README and one PDF that tell new embedded control members what to study (C, nu
 - The README has no example solutions, wiring diagrams, toolchain setup or deadlines. Task 2 is the only one with a stated check: motor speed or LED brightness must be adjustable.
 - No license is stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

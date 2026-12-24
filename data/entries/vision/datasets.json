@@ -1,0 +1,2126 @@
+[
+ {
+  "id": "dc8039ec",
+  "title": "Armor27: Blender add-on that renders labeled 2027 armor images",
+  "url": "https://github.com/Hikos666/armor27-dataset-exporter",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "tool",
+  "desc": "Blender 5.2+ add-on that batch-renders armor plates with varied pose, distance, occlusion, glare and blur, then writes corner labels, data splits and quality stats. Release includes an RMUC 2027 field model. Tested on Linux only.",
+  "season": 2027,
+  "lang": "zh",
+  "best": true,
+  "orig": "Armor27 Dataset Exporter",
+  "files": [
+   {
+    "name": "Add-on v1.0.0, full package",
+    "url": "https://github.com/Hikos666/armor27-dataset-exporter/releases/download/v1.0.0/armor27-dataset-exporter-v1.0.0-full.zip"
+   },
+   {
+    "name": "RMUC2027.glb field model (147 MB)",
+    "url": "https://github.com/Hikos666/armor27-dataset-exporter/releases/download/v1.0.0/RMUC2027.glb"
+   }
+  ]
+ },
+ {
+  "id": "7a4eeb63",
+  "title": "ArmorDatasetConverter: turn old armor plate photos into a YOLO-Pose set with new plate art",
+  "url": "https://github.com/BUAA-Transistor-alg/ArmorDatasetConverter",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "tool",
+  "desc": "Python tool that finds armor plates in photos with an ONNX model, erases them and pastes new target images using a homography, then writes YOLO-Pose labels. Optional LED dot-matrix rendering adds moire. Includes a dataset viewer.",
+  "team": "Transistor (Beihang University)",
+  "season": 2027,
+  "lang": "zh",
+  "best": true,
+  "orig": "ArmorDatasetConverter",
+  "files": [
+   {
+    "name": "Source of the bundled 0726.onnx detector (Shenzhen University RobotPilots)",
+    "url": "https://bbs.robomaster.com/article/1942761?source=4"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1985797"
+   }
+  ]
+ },
+ {
+  "id": "e071cbf7",
+  "title": "ArmorLabel: SAM 3 auto-labeling tool for armor plates and energy runes",
+  "url": "https://bbs.robomaster.com/article/1942232",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune",
+   "vision/armor-detection"
+  ],
+  "kind": "tool",
+  "desc": "Desktop app that labels boxes and keypoints from text prompts, with semi and full auto modes for armor and rune blades. In a test on 800 rune images, SAM 3 refinement cut those needing fixes from about 300 to 80. Exports YOLO, JSON and XML.",
+  "team": "DreamChaser (Beijing Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (post)",
+  "access": "if the link fails, open it from the wiki menu",
+  "best": true,
+  "orig": "【RM2026 开源】北京理工大学的ZeroShot自动标注系统",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/HargereavesQin/bit-auto-label"
+   },
+   {
+    "name": "SAM 3 weights (Hugging Face)",
+    "url": "https://huggingface.co/facebook/sam3/tree/main"
+   },
+   {
+    "name": "SAM 3 weights, the team's copy (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/10RHfhyqiKNe1PyzpoJI-ww?pwd=dpk1",
+    "code": "dpk1"
+   },
+   {
+    "name": "Demo: full-auto rune labeling (MP4)",
+    "url": "https://github.com/HargereavesQin/bit-auto-label/blob/main/docs/assets/buff_fullauto_demo.mp4"
+   },
+   {
+    "name": "Demo: semi-auto rune labeling (MP4)",
+    "url": "https://github.com/HargereavesQin/bit-auto-label/blob/main/docs/assets/buff_semiauto_demo.mp4"
+   },
+   {
+    "name": "LabelPaw, the tool it is built on (English README)",
+    "url": "https://github.com/luohuabuxiema/LabelPaw"
+   },
+   {
+    "name": "LuoHuaLabel (the tool it is based on)",
+    "url": "https://github.com/luohuabuxiema/LuoHuaLabel"
+   }
+  ]
+ },
+ {
+  "id": "edfca764",
+  "title": "I Hiter 2025 armor plate keypoint dataset (21,156 images)",
+  "url": "https://www.modelscope.cn/datasets/wangyicheng2/RM2025_ArmorDetect",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "21,156 images with matching YOLO Pose labels from the 2025 season, about 13 GB in 78 folders. Each plate has four corner keypoints, ordered top-left, bottom-left, bottom-right, top-right.",
+  "team": "I Hiter (Harbin Institute of Technology)",
+  "season": 2025,
+  "lang": "en",
+  "license": "Research and education only; no commercial use or redistribution",
+  "access": "login may be needed",
+  "best": true,
+  "orig": "I Hiter Armor Plate Detection Dataset (2025)"
+ },
+ {
+  "id": "67b4bfe0",
+  "title": "LabelLoad: Linux image labeling tool with YOLOv8 auto-annotation",
+  "url": "https://github.com/T-DT-Algorithm-2026/label-load",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Flutter desktop app for boxes, boxes with keypoints, and polygons in YOLO format. Pre-labels images with YOLOv8 detection or pose models through ONNX Runtime on CPU or CUDA. Has batch rename, label repair and class remapping tools.",
+  "team": "TDT (Northeastern University)",
+  "season": 2026,
+  "lang": "both",
+  "license": "MIT",
+  "best": true,
+  "files": [
+   {
+    "name": "Chinese README",
+    "url": "https://github.com/T-DT-Algorithm-2026/label-load/blob/HEAD/README_zh.md"
+   }
+  ]
+ },
+ {
+  "id": "16b2cf99",
+  "title": "LabelMaster 1.3.6 armor, power rune and ore keypoint labeling tool",
+  "url": "https://github.com/Astropiper/LabelRoboMaster",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Qt/OpenCV labeling app based on LabelRoboMaster from Shanghai Jiao Tong University (SJTU). Modes for armor, power rune, ore and exchange station, plus auto-label and interpolation. README has labeling rules.",
+  "season": 2023,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "LabelMaster指南 v1.0（南工骁鹰）",
+  "files": [
+   {
+    "name": "Later copy of the same tool (labelsb, MIT)",
+    "url": "https://github.com/LingMisaki/labelsb"
+   },
+   {
+    "name": "Original SJTU labeling tool",
+    "url": "https://github.com/xinyang-go/LabelRoboMaster"
+   }
+  ]
+ },
+ {
+  "id": "01feb37f",
+  "title": "Project Mahjong: synthetic armor plate images for training",
+  "url": "https://gitlab.com/aruw/vision/project-mahjong/-/tree/largeframe",
+  "cat": "vision/datasets",
+  "kind": "code",
+  "desc": "Python and Blender tool that renders 0 to 12 armor plates onto Open Images photos and saves four keypoints per plate with occlusion values. Adds glow, motion blur, noise and plates without numbers. Red and blue plate models are included.",
+  "team": "ARUW (University of Washington)",
+  "season": 2027,
+  "lang": "en",
+  "best": true,
+  "files": [
+   {
+    "name": "Settings for a 10,000-image set",
+    "url": "https://gitlab.com/aruw/vision/project-mahjong/-/blob/largeframe/configs/platesv1_prod.toml"
+   },
+   {
+    "name": "Plate models (GLB)",
+    "url": "https://gitlab.com/aruw/vision/project-mahjong/-/tree/largeframe/assets/plates/models"
+   },
+   {
+    "name": "Guide to adding a pipeline",
+    "url": "https://gitlab.com/aruw/vision/project-mahjong/-/blob/largeframe/docs/adding-a-pipeline.md"
+   },
+   {
+    "name": "Project page",
+    "url": "https://gitlab.com/aruw/vision/project-mahjong"
+   }
+  ]
+ },
+ {
+  "id": "ec6e425b",
+  "title": "RoboMaster 2019 match dataset: robots, armor plates, colors and numbers",
+  "url": "https://bbs.robomaster.com/article/6751",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Match video frames from the 2019 South, Central and North regionals and the finals. Bounding boxes cover robots, sentries, bases and every armor plate, with plate number and color labels. Includes a readme and sample images.",
+  "season": 2019,
+  "lang": "zh",
+  "best": true,
+  "orig": "【RM2019 目标检测数据集】",
+  "files": [
+   {
+    "name": "RoboMaster download page",
+    "url": "https://www.robomaster.com/zh-CN/resource/download"
+   }
+  ]
+ },
+ {
+  "id": "f82bcade",
+  "title": "Robomasters 285km: Roboflow 100 detection set (2,779 images)",
+  "url": "https://huggingface.co/datasets/LibreYOLO/robomasters-285km",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Hugging Face mirror of the RoboMaster set in the Roboflow 100 benchmark, in YOLO format: 1,945 train, 556 validation and 278 test images, 179 MB. Nine classes: armor, base, car, watcher and five rune labels.",
+  "lang": "en",
+  "license": "CC BY 4.0",
+  "best": true,
+  "files": [
+   {
+    "name": "COCO and Parquet version",
+    "url": "https://huggingface.co/datasets/Francesco/robomasters-285km"
+   },
+   {
+    "name": "Roboflow Universe original",
+    "url": "https://universe.roboflow.com/roboflow-100/robomasters-285km"
+   },
+   {
+    "name": "Project page",
+    "url": "https://modelscope.cn/datasets/LibreYOLO/robomasters-285km"
+   },
+   {
+    "name": "Project page",
+    "url": "https://universe.roboflow.com/roboflow-100/robomasters-285km/dataset/2"
+   }
+  ]
+ },
+ {
+  "id": "393a0755",
+  "title": "Shared armor plate dataset with corner labels (rmcv)",
+  "url": "https://huggingface.co/datasets/rmcv/armor",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "WebDataset with armor corners, color, size and sticker. The mixed_armor part has 5,635 images from 2021-2025 and 7,634 labeled objects; corners were corrected by 4-model consensus, 288 frames checked by hand. Exports YOLO pose, COCO or SJTU text.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Per source (sources.csv); mixed_armor CC BY 4.0 for annotations only, image copyright unkn",
+  "best": true,
+  "orig": "RoboMaster 装甲板数据集 (rmcv/armor)",
+  "files": [
+   {
+    "name": "Source list with teams, cameras and counts",
+    "url": "https://huggingface.co/datasets/rmcv/armor/blob/main/sources.csv"
+   },
+   {
+    "name": "rmcv organization page and contribution rules",
+    "url": "https://huggingface.co/spaces/rmcv/README"
+   }
+  ]
+ },
+ {
+  "id": "66ae9c94",
+  "title": "YOLO11n-pose armor keypoint trainer with a 16,753-image raw dataset",
+  "url": "https://github.com/alectimison-maker/Yolo_RM",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "dataset",
+  "desc": "Raw set of 16,753 images in 14 armor classes, mixing box-only and four-corner labels; the prep script keeps only images with corners. Has augmentation and training scripts. Reported box mAP50 0.970, pose mAP50 0.925.",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "RM YOLO11n-pose 装甲板关键点检测",
+  "files": [
+   {
+    "name": "Dataset release v1.0",
+    "url": "https://github.com/alectimison-maker/Yolo_RM/releases"
+   }
+  ]
+ },
+ {
+  "id": "06a4bdcb",
+  "title": "Armor plate keypoint labeling tool with AI pre-labeling",
+  "url": "https://github.com/BNDSer/Auto_label_tool",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "PyQt5 app for marking four corners per armor plate, by hand or with an Ultralytics model (weights not listed). RM Mode loads 16 red and blue classes. Saves YOLO keypoint labels. README has illustrated labeling rules.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "自动标注工具"
+ },
+ {
+  "id": "688b2404",
+  "title": "Armor plate video auto-labeling with CoTracker",
+  "url": "https://github.com/XDU-IRobot/co_tracker---",
+  "cat": "vision/datasets",
+  "kind": "code",
+  "desc": "Python scripts that turn armor plate video into a multi-frame image dataset. Mark eight points on one frame and Meta's pretrained CoTracker follows them, with no training. Runs on CPU by default because the model needs a lot of GPU memory.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "orig": "利用了co_tracker开源的模型进行装甲板的视频数据集转变为多帧图像数据集",
+  "files": [
+   {
+    "name": "CoTracker upstream (setup and weights)",
+    "url": "https://github.com/facebookresearch/co-tracker"
+   }
+  ]
+ },
+ {
+  "id": "11e51172",
+  "title": "ArmorCropper: YOLO script that crops armor plates and digits for datasets",
+  "url": "https://github.com/kkk666ttt/ArmorCropper",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "tool",
+  "desc": "Runs an included YOLO model (armorC.pt) over a folder of images and saves cropped armor plates, color digit crops and Otsu-binarized digit crops. Python 3.10 with Ultralytics; works on CPU or GPU. README covers setup and crop tuning.",
+  "lang": "zh",
+  "orig": "一个基于YOLO处理RoboMaster机器人装甲板的脚本，可用于制作数据集"
+ },
+ {
+  "id": "cd48d9b3",
+  "title": "ARUW labeled image database for armor and rune detection",
+  "url": "https://gitlab.com/aruw/vision/detector/cv-labels-master",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "ARUW's master copy of its image labels, covering armor plates and the power rune. The project dates from January 2020. No license was found, so ask the team before reusing the data.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "orig": "cv-labels-master"
+ },
+ {
+  "id": "2992b513",
+  "title": "ATLabelMaster: armor plate dataset labeling tool",
+  "url": "https://github.com/PraySky1337/ATLabelMaster",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "tool",
+  "desc": "Qt/C++20 tool for labeling armor plate corners, with separate color and class. Has assisted labeling, masking and a guide to common mistakes. Fork of SJTU's LabelRoboMaster; reads its format. Drops number 5 and large 3/4 plates.",
+  "team": "Actor Thinker (Hebei University of Science and Technology)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "AT LabelMaster - Actor Thinker 数据集标注工具",
+  "files": [
+   {
+    "name": "Original SJTU LabelRoboMaster",
+    "url": "https://github.com/xinyang-go/LabelRoboMaster"
+   },
+   {
+    "name": "HITSZ LabelRoboMaster (more labeling standards)",
+    "url": "https://github.com/MonthMoonBird/LabelRoboMaster"
+   }
+  ]
+ },
+ {
+  "id": "9541adeb",
+  "title": "Auto-labeling rune images with your own model in X-AnyLabeling",
+  "url": "https://blog.csdn.net/2401_89692529/article/details/156113750",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "article",
+  "desc": "Windows tutorial for loading a self-trained ONNX model into X-AnyLabeling to label rune images. Covers model configuration, automatic labeling, manual correction and label export.",
+  "season": 2026,
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "orig": "X-AnyLabeling用自己训练的模型进行AI标注RM能量机关教程"
+ },
+ {
+  "id": "a4c439be",
+  "title": "Blender-rendered RM2026 armor pose dataset, 5,000 images",
+  "url": "https://www.modelscope.cn/datasets/P1ne4pp1e/armor-pose-blender-allcls-5k-1109",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "Synthetic PNGs with 18,355 labeled plates in six classes (2, 3, 4, sentry, outpost, base) and four light bar endpoints each, in YOLO pose format. Includes masks, overlays, per-image metadata and a 4,000/1,000 split. About 24 GB.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "access": "login may be needed",
+  "orig": "RM26 装甲板 Blender 渲染数据集（warehouse_training_1108i）",
+  "files": [
+   {
+    "name": "Earlier 4,000-image set (access on request)",
+    "url": "https://www.modelscope.cn/datasets/P1ne4pp1e/armor-pose-blender-onlyred-4k"
+   }
+  ]
+ },
+ {
+  "id": "99283fc0",
+  "title": "BlenderProc scripts for synthetic armor and energy unit images",
+  "url": "https://github.com/XDU-IRobot/blenderproc_armors",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "code",
+  "desc": "Renders up to about 1,000 armor images per run with random HDR lighting and distractors, and writes four-corner, BOP and COCO labels. The authors warn that the energy unit script is unverified and its 6D pose training failed.",
+  "team": "IRobot (Xidian University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RoboMaster 装甲板合成数据生成器"
+ },
+ {
+  "id": "5e7f3eb9",
+  "title": "CoTracker point tracking model, usable for labeling armor plate video",
+  "url": "https://github.com/facebookresearch/co-tracker",
+  "cat": "vision/datasets",
+  "kind": "code",
+  "desc": "Meta AI and Oxford model that tracks any chosen pixel through a video. Xidian University's IRobot team used it to label armor plate footage. Includes a demo notebook, an online demo script and training code.",
+  "lang": "en"
+ },
+ {
+  "id": "a30c77eb",
+  "title": "DataGradients: dataset analysis reports for detection and segmentation",
+  "url": "https://github.com/Deci-AI/data-gradients",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "General Python library, not RoboMaster-specific. Checks image datasets for corrupted data, labeling errors and class imbalance, and reports object sizes and position heatmaps. README lists Python 3.7-3.9. Last push August 2024.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "PyPI package",
+    "url": "https://pypi.org/project/data-gradients/"
+   },
+   {
+    "name": "Feature list",
+    "url": "https://github.com/Deci-AI/data-gradients/blob/master/documentation/feature_description.md"
+   }
+  ]
+ },
+ {
+  "id": "e10c88fe",
+  "title": "DatasetMaker: semi-automatic labeling tool for armor plate datasets",
+  "url": "https://github.com/lovodllt/DatasetMaker",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "C++ desktop GUI that writes YOLO-format labels for armor classification and detection. Has model-based auto labeling, four-corner pose mode, perspective warp, binarize and crop. Author notes auto labels are weak on low-resolution images.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "RoboMaster数据集自动标注工具"
+ },
+ {
+  "id": "483ea755",
+  "title": "DatasetViewer: view, prune and count YOLO-style labeled images",
+  "url": "https://github.com/XMURCSVision/DatasetViewer",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Two Python scripts for datasets with an images folder and YOLO-style txt labels. view.py draws boxes and keypoints and can delete bad images with their labels; cnt.py counts labels per class and plots a bar chart.",
+  "team": "RCS (Xiamen University)",
+  "lang": "en",
+  "license": "AGPL-3.0"
+ },
+ {
+  "id": "d1339c0c",
+  "title": "DJI ROCO Central: labeled match images on Roboflow",
+  "url": "https://universe.roboflow.com/enterprise-9gout/dji-roco-central",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "dataset",
+  "desc": "2,655 RoboMaster match images labeled in 5 classes for object detection, with export to YOLO and COCO formats.",
+  "lang": "en",
+  "license": "CC BY 4.0"
+ },
+ {
+  "id": "a5979f9c",
+  "title": "DJI ROCO dataset: direct zip download (10.4 GB)",
+  "url": "https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/resources/DJI%20ROCO.zip",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Single zip of the DJI ROCO dataset on DJI's download server, about 10.4 GB. The link was live when checked. The archive was not opened, so its contents and label format are not described here.",
+  "lang": "other",
+  "access": "Large download, 10.4 GB"
+ },
+ {
+  "id": "0bcd7929",
+  "title": "GKD 2023 armor dataset for YOLOv5-face (6,104 images)",
+  "url": "https://github.com/HaoqinHong/GKD-RoboMaster-Five-Point-Dataset",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "5,497 training and 607 test images with label files, taken from Sichuan University camera recordings and match video and labeled with the SJTU tool. Scripts convert labels to YOLOv5-face keypoints so light-bar positions can be recovered.",
+  "team": "GKD (Southwest University)",
+  "season": 2023,
+  "lang": "en",
+  "orig": "GKD-RoboMaster-Five-Point-Dataset",
+  "files": [
+   {
+    "name": "YOLOv5-face training code",
+    "url": "https://github.com/HaoqinHong/RoboMasterUnionGKD2023"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/9381"
+   },
+   {
+    "name": "GKD dataset on Baidu Pan (from the forum post)",
+    "url": "https://pan.baidu.com/s/1oMtdgmBN5xQZTbv2bSLtog?pwd=z3gc",
+    "code": "z3gc"
+   },
+   {
+    "name": "Same-size copy with label converter",
+    "url": "https://github.com/StudyingLover/robomaster-dataset-face"
+   }
+  ]
+ },
+ {
+  "id": "19357b63",
+  "title": "Kaggle 8-class grayscale armor sticker dataset",
+  "url": "https://www.kaggle.com/datasets/henrychur/rmdata2",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "14 MB of PNG images sorted into class folders, apparently for armor number classification; folders seen include 1 to 5, base and outpost. Uploaded July 2022 without a description or stated license.",
+  "season": 2022,
+  "lang": "other",
+  "access": "login may be needed",
+  "orig": "8classGrayRMdataset"
+ },
+ {
+  "id": "4a97d655",
+  "title": "Kaggle RoboMaster YOLOv8 dataset: red and blue robots 1 to 3",
+  "url": "https://www.kaggle.com/datasets/ethan6666a/robomaster",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "1.6 GB of video frames in YOLOv8 layout with a data.yaml. Six classes: red1, red2, red3, blue1, blue2, blue3. Uploaded August 2026 with no description, so check label quality before training.",
+  "season": 2026,
+  "lang": "other",
+  "license": "CC0",
+  "access": "login may be needed",
+  "orig": "Robomaster数据集"
+ },
+ {
+  "id": "39e6fc9b",
+  "title": "Labeling armor plate images on the EasyDate platform for YOLOv5",
+  "url": "https://blog.csdn.net/weixin_30500105/article/details/98305525",
+  "cat": "vision/datasets",
+  "kind": "article",
+  "desc": "Workflow for labeling armor plates as a team: image collection rules, label scheme, assisted pre-labeling, augmentation, quality checks and handoff to YOLOv5 training.",
+  "lang": "zh",
+  "orig": "基于EasyDate平台的RoboMaster装甲板数据标注实战指南"
+ },
+ {
+  "id": "4f637bc6",
+  "title": "LabelMaster for Yuelu: semi-automatic armor and rune labeling tool",
+  "url": "https://github.com/alectimison-maker/LabelMaster-for-Yuelu",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Linux labeling app that finds armor boxes and classes with bundled models, then lets you drag corners. Saves 9- or 13-point labels. A rune mode pre-labels blades still to be hit with four corners plus the R mark as LabelMe JSON.",
+  "team": "YueLu (Hunan University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "LabelMaster for Yuelu",
+  "files": [
+   {
+    "name": "Linux amd64 installer",
+    "url": "https://github.com/alectimison-maker/LabelMaster-for-Yuelu/releases/latest"
+   }
+  ]
+ },
+ {
+  "id": "5210153b",
+  "title": "LabelMaster fork by Helios for armor plate keypoint labeling",
+  "url": "https://github.com/zyitom/label",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Qt and OpenCV tool for four-point armor labels, plus power rune and engineer ore modes. Auto-labels with a model, then corrects class and color with classical vision. Includes a Chinese labeling standard with good and bad examples.",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "LabelMaster指南 v1.0",
+  "files": [
+   {
+    "name": "LabelMaster source named in the build guide",
+    "url": "https://github.com/MonthMoonBird/LabelRoboMaster"
+   },
+   {
+    "name": "Original SJTU labeling tool",
+    "url": "https://github.com/xinyang-go/LabelRoboMaster"
+   }
+  ]
+ },
+ {
+  "id": "ad300db1",
+  "title": "LabelMaster labeling tool for armor plates, power runes and ore (GitHub fork)",
+  "url": "https://github.com/tff345/label-robomaster",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Qt and OpenCV desktop tool with auto-labeling and modes for armor plates, power runes and engineer ore. Guide gives keypoint rules for motion blur, small and side-on targets. Built on SJTU's LabelRoboMaster; Linux build steps.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "LabelMaster数据集标注工具 / LabelMaster指南 v1.0 南工骁鹰",
+  "files": [
+   {
+    "name": "Upstream repo this was forked from",
+    "url": "https://github.com/Astropiper/LabelRoboMaster"
+   },
+   {
+    "name": "Original SJTU labeling tool",
+    "url": "https://github.com/xinyang-go/LabelRoboMaster"
+   }
+  ]
+ },
+ {
+  "id": "03b0eb80",
+  "title": "LabelMaster: labeling tool for armor, power rune and engineer keypoints",
+  "url": "https://bbs.robomaster.com/wiki/4577/9526",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Keypoint labeling app extended from the SJTU tool. Handles 4-point armor plates, 4- and 5-point power runes, ore and the exchange station, with corner snapping and auto-brighten. Includes a manual and an armor labeling standard.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "【RM2023-数据集标注工具开源】哈尔滨工业大学（深圳）",
+  "files": [
+   {
+    "name": "GitHub: LabelMaster",
+    "url": "https://github.com/MonthMoonBird/LabelRoboMaster"
+   },
+   {
+    "name": "GitHub: original SJTU tool",
+    "url": "https://github.com/xinyang-go/LabelRoboMaster"
+   }
+  ]
+ },
+ {
+  "id": "e3a64204",
+  "title": "LabelPaw: image labeling and YOLO training GUI with SAM 2 and SAM 3",
+  "url": "https://github.com/luohuabuxiema/LabelPaw",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "tool",
+  "desc": "Python GUI that speeds up labeling with SAM 2, SAM 3 and YOLO pose models. Version 3.0.0 adds one-click YOLO training with live metrics and resume. General tool; base of bit-auto-label from Beijing Institute of Technology.",
+  "lang": "both",
+  "license": "GPL-3.0"
+ },
+ {
+  "id": "99d020a1",
+  "title": "labelRightnow: armor plate labeling tool with model-assisted pre-labeling",
+  "url": "https://github.com/AlanZuo06/labelRightnow",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Qt5 and OpenCV app for marking 4 armor corners, light color and sticker class. A bundled ONNX model pre-labels images on CPU through OpenVINO. Has box interpolation and a low-light view. Modified from SJTU's LabelRoboMaster.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster智能数据集标注工具",
+  "files": [
+   {
+    "name": "Original LabelRoboMaster",
+    "url": "https://github.com/xinyang-go/LabelRoboMaster"
+   }
+  ]
+ },
+ {
+  "id": "a72a7a21",
+  "title": "LabelRoboMaster armor plate labeling tool: usage guide",
+  "url": "https://blog.csdn.net/gitblog_00869/article/details/141246915",
+  "cat": "vision/datasets",
+  "kind": "article",
+  "desc": "Guide to the folder layout, startup files and config files of LabelRoboMaster, a Qt5 and OpenCV labeling tool for armor plate corner points, light bar color and sticker type.",
+  "lang": "zh",
+  "orig": "LabelRoboMaster智能数据集标注工具使用指南"
+ },
+ {
+  "id": "aa5efb80",
+  "title": "LabelRoboMaster: four-corner armor plate labeling tool",
+  "url": "https://github.com/xinyang-go/LabelRoboMaster",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "tool",
+  "desc": "Qt5 and OpenCV desktop app for marking armor plate corners, light color and sticker. A bundled model pre-labels images. Saves normalized 4-point TXT labels in 36 classes. Mostly English buttons; Windows and Linux builds. Last updated 2021.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2021,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster智能数据集标注工具",
+  "files": [
+   {
+    "name": "v0.8 beta builds (Windows zip, Linux AppImage)",
+    "url": "https://github.com/xinyang-go/LabelRoboMaster/releases/tag/v0.8b"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/wiki/4577/8234"
+   }
+  ]
+ },
+ {
+  "id": "88d262a6",
+  "title": "Match video dataset with YOLO box and tilted four-point labels",
+  "url": "https://blog.csdn.net/ggg99/article/details/162777994",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Two indoor sets and one outdoor set of real match video, labeled with YOLO rectangles and four-point boxes for tilted robots. Has Python scripts for frame extraction, cleanup and JSON-to-YOLO conversion. Suits YOLO, PP-YOLOE and RT-DETR.",
+  "lang": "zh",
+  "access": "Download location and terms not confirmed",
+  "orig": "RoboMaster比赛实拍视频帧+YOLO双格式标注（含倾斜四点框），附抽帧与标注转换脚本"
+ },
+ {
+  "id": "54854f8e",
+  "title": "MVM3D: multi-camera 3D robot detection dataset, network and paper",
+  "url": "https://github.com/DRL-CASIA/MVM3D",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/radar",
+   "papers/vision"
+  ],
+  "kind": "dataset",
+  "desc": "Images from two synced 640x480 cameras over the ICRA 2021 AI Challenge field (4.49 x 8 m), 1 to 4 robots per frame, with position, heading, class and box labels. Part of the data is public. Inference code included; no training guide yet.",
+  "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
+  "season": 2021,
+  "lang": "en",
+  "license": "MIT",
+  "orig": "MVM3Det: A Novel Framework for Multi-view Monocular 3D Object Detection",
+  "files": [
+   {
+    "name": "Dataset (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1cL16r0gNa3lVBBdD-BaCTA",
+    "code": "0wp5"
+   },
+   {
+    "name": "Trained models (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1Ct57rp9bBUQOQDc15VQzMQ",
+    "code": "09t1"
+   },
+   {
+    "name": "Paper (arXiv)",
+    "url": "https://arxiv.org/abs/2109.10473"
+   },
+   {
+    "name": "Data loader and viewer",
+    "url": "https://github.com/DRL-CASIA/NeuronsDataset"
+   },
+   {
+    "name": "Metric calculator",
+    "url": "https://github.com/ZichengDuan/Metric-Calculator"
+   }
+  ]
+ },
+ {
+  "id": "af10783d",
+  "title": "Neurons perception dataset: loader, viewer and paper for CASIA robot detection data",
+  "url": "https://github.com/DRL-CASIA/NeuronsDataset",
+  "cat": "vision/datasets",
+  "also": [
+   "papers/vision",
+   "autonomy/ai-challenge"
+  ],
+  "kind": "tool",
+  "desc": "Python/PyTorch loader for sentry-view (MVM3D) and onboard (ABCP) detection data, with small samples. The 2022 paper adds baselines and monocular depth; the README lists depth data as in progress.",
+  "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
+  "season": 2022,
+  "lang": "en",
+  "license": "MIT",
+  "orig": "DRL-CASIA/NeuronsDataset",
+  "files": [
+   {
+    "name": "MVM3D sentry detection data",
+    "url": "https://github.com/DRL-CASIA/MVM3D"
+   },
+   {
+    "name": "ABCP vehicle-mounted detection",
+    "url": "https://github.com/DRL-CASIA/ABCP"
+   },
+   {
+    "name": "Detection datasets for ABCP",
+    "url": "https://github.com/DRL-CASIA/Detection-Datasets-for-ABCP"
+   },
+   {
+    "name": "Project page",
+    "url": "https://doi.org/10.1109/ijcnn55064.2022.9892040"
+   },
+   {
+    "name": "Dataset record (ScienceDB)",
+    "url": "https://doi.org/10.57760/sciencedb.ai.0000i"
+   },
+   {
+    "name": "Project page",
+    "url": "https://www.scidb.cn/detail?dataSetId=6d57bad982cc4d96bdbc04f05ab8a847"
+   }
+  ]
+ },
+ {
+  "id": "d497d421",
+  "title": "Power rune simulator that exports YOLO pose datasets",
+  "url": "https://github.com/huhu23333/RM_Power_Rune_Sim",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ and SDL3 rune renderer with a Python client. Scripts sample backgrounds and write 640 px images with keypoint labels for the R mark, target, flowing arrow and small-rune state in red and blue. Includes a pose training script.",
+  "season": 2026,
+  "lang": "zh",
+  "access": "No README; read the Python scripts to get started",
+  "orig": "基于SDL3的RoboMaster能量机关模拟及数据集生成器"
+ },
+ {
+  "id": "e7c0c5b8",
+  "title": "Power rune target segmentation dataset and YOLOv8n training runs",
+  "url": "https://github.com/3368245943/Newbai_RM",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "dataset",
+  "desc": "Readme describes 1,664 labeled frames of the red rune in dim light (1,223 train, 441 val), each target outlined by 8 points, plus 20 tuning runs.",
+  "lang": "zh",
+  "orig": "RoboMaster 能量机关分割识别"
+ },
+ {
+  "id": "c5c3f5b4",
+  "title": "Preparing RoboMaster armor plate data and tuning YOLOv8 training",
+  "url": "https://blog.csdn.net/weixin_28721917/article/details/169354486",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "article",
+  "desc": "How-to for cleaning labels, converting to YOLOv8 format, splitting by recording session and YAML setup. Suggests halving the learning rate, scale range of 0.3 to 1.2 and an IoU threshold of 0.3, with tips on motion blur and small targets.",
+  "lang": "zh",
+  "orig": "Robomaster比赛数据集实战指南：从硬件约束到YOLOv8鲁棒训练"
+ },
+ {
+  "id": "611b6b3e",
+  "title": "Preparing RoboMaster vision datasets for YOLO training and 3D pose",
+  "url": "https://blog.csdn.net/weixin_29056865/article/details/167087885",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Steps for cleaning images, checking EXIF data, converting COCO labels to YOLO and laying out Ultralytics folders. Lists pre-training checks and causes of failed training such as NaN loss, then estimates 3D pose from one calibrated camera.",
+  "lang": "zh",
+  "orig": "RoboMaster视觉数据集实战指南：从解压到3D姿态估计"
+ },
+ {
+  "id": "04cf9abe",
+  "title": "PyLabelRoboMaster armor plate labeling tool",
+  "url": "https://github.com/EclidFundgue/PyLabelRoboMaster",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Python desktop app (pygame, OpenCV) for marking the 4 light-bar corner points of armor plates to train auto-aim networks. Handles pre-2024 and 2025 plate styles, except the 2025 No. 5 plate. Includes a user guide.",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "PyLabelRoboMaster",
+  "files": [
+   {
+    "name": "User guide",
+    "url": "https://github.com/EclidFundgue/PyLabelRoboMaster/blob/master/docs/UserGuide.md"
+   }
+  ]
+ },
+ {
+  "id": "27fb5a3c",
+  "title": "Python scripts for batch-processing YOLO datasets",
+  "url": "https://github.com/Kingman8848/RM_VisionScriptsForDataSet",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "23 scripts, mainly for YOLOv8 txt labels: json/xml/txt conversion, train/val split, class renumbering, box counts, augmentation, video frame extraction and armor crops. Few usage notes: the author had not run them for over a year.",
+  "lang": "zh",
+  "orig": "RM_VisionScriptsForDataSet"
+ },
+ {
+  "id": "e610e756",
+  "title": "RM2023 browser simulator for generating labeled armor and rune images",
+  "url": "https://github.com/SJTU-RoboMaster-Team/RM2023-Simulator-LabelTool.github.io",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune",
+   "autonomy/simulation"
+  ],
+  "kind": "tool",
+  "desc": "Runs in the browser and saves screenshots with txt and JSON labels for armor plates and the power rune. You can spawn small or large plates and change stickers and light colors. A Python controller swaps backgrounds for batch generation.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "RM2023-Simulator-LabelTool",
+  "files": [
+   {
+    "name": "Open the web tool",
+    "url": "https://SJTU-RoboMaster-Team.github.io/RM2023-Simulator-LabelTool.github.io"
+   },
+   {
+    "name": "PyController batch generation wiki",
+    "url": "https://github.com/Spphire/RM-labeling-tool/wiki/PyController"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/Spphire/RM-labeling-tool"
+   },
+   {
+    "name": "Open the simulator",
+    "url": "https://spphire.github.io/RM-labeling-tool/"
+   }
+  ]
+ },
+ {
+  "id": "fc447b68",
+  "title": "RM2023 radar station dataset: 53,796 car and 31,001 armor images",
+  "url": "https://github.com/SCAU-RM-NAV/RM2023_Radar_Dataset",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "dataset",
+  "desc": "YOLO training set for a two-stage radar: 53,796 full-view car images pooled from DJI and several universities, and 31,001 armor crops cut out by the car network. Includes raw radar video and YOLOv5 6.0/7.0 for training and ONNX export.",
+  "team": "Taurus (South China Agricultural University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "RM2023_Radar_Dataset",
+  "files": [
+   {
+    "name": "Car set (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1K8HiVKt4fvO4VwdtXJ58BA",
+    "code": "4xe7"
+   },
+   {
+    "name": "Armor set (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1iCPs39cXOXAP-eYByadIag",
+    "code": "zvet"
+   },
+   {
+    "name": "Raw radar video (Quark)",
+    "url": "https://pan.quark.cn/s/be322b92ff16",
+    "code": "RvqG"
+   }
+  ]
+ },
+ {
+  "id": "f82b5374",
+  "title": "RM2025 power rune video set, 5472x3648, filmed from the pre-match setup area",
+  "url": "https://github.com/BreCaspian/ROBOMASTER-2025-Energy-Mechanism-Video",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "dataset",
+  "desc": "Four unlabeled AVI clips (15 to 66 s, about 6.4 fps, 140 MB total) shot with a Hikvision MV-CS200-10UC at the 2025 southern regional. Filmed in the pre-match setup area, so angle and lighting differ from real matches.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "ROBOMASTER-2025-华北理工大学HORIZON战队-雷达组-能量机关视频",
+  "files": [
+   {
+    "name": "Videos (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1Vcy1zLFrLkFdGNz09hikzA?pwd=RMer",
+    "code": "RMer"
+   },
+   {
+    "name": "Videos (Hugging Face)",
+    "url": "https://huggingface.co/datasets/BreCaspian/ROBOMASTER-2025-Energy-Mechanism-Video"
+   },
+   {
+    "name": "Preview (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1Z7t3zmEKV/?spm_id_from=333.337.search-card.all.click&vd_source=3c76eab145811dc6a99e9691ce7f2384"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1Z7t3zmEKV/"
+   }
+  ]
+ },
+ {
+  "id": "393f2ffc",
+  "title": "RM2025 radar station match recordings from team Ambition",
+  "url": "https://bbs.robomaster.com/article/716337",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "dataset",
+  "desc": "Radar station camera footage from the team's 2025 season matches, for testing radar vision. Shot on a Hikrobot CS060-10UC at 16 ms exposure, gain 18. Mostly red-side views, few from blue. The Python recording script is attached.",
+  "team": "Ambition (Shenyang Ligong University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "【RM2025-Ambition雷达录制视频分享】",
+  "files": [
+   {
+    "name": "Match recordings (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1HQA84pu3g77qh9PZ1hB-iQ?pwd=1234",
+    "code": "1234"
+   },
+   {
+    "name": "Recording script (asd.py)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/88e891fbb8234882a69916d20b3c4c771749186243334/asd.py"
+   }
+  ]
+ },
+ {
+  "id": "f86b0851",
+  "title": "RM2026 engineer pillar and exchange station keypoint dataset (45,400 images)",
+  "url": "https://huggingface.co/datasets/hkustenterprize/RM26_engineer_exchange",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "dataset",
+  "desc": "Synthetic images of the 2026 assembly pillar and exchange station in YOLO Pose format, 12 keypoint slots, split 40,860 train and 4,540 val. Matching OpenVINO FP16 weights for YOLO11s-pose, YOLO26s and LiteHRNet are in a second repo.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY 4.0 (dataset); AGPL-3.0 (models)",
+  "orig": "RM26 Engineer Pillar & Exchange Keypoints",
+  "files": [
+   {
+    "name": "OpenVINO model weights",
+    "url": "https://huggingface.co/hkustenterprize/RM26_engineer_exchange_model"
+   }
+  ]
+ },
+ {
+  "id": "7aff3ce0",
+  "title": "RM_Labeling_Tool: Unity scene that makes labeled energy rune images",
+  "url": "https://bbs.robomaster.com/article/1890631",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune",
+   "autonomy/simulation"
+  ],
+  "kind": "tool",
+  "desc": "Unity 2021.3 rune and field scene. F1 saves an image with class and keypoint labels, but no boxes. Post reports 92.3% mAP@0.5 with YOLOv5 on synthetic images. Training code and the random camera and light setup are not in the repo.",
+  "team": "TARS Go (Jilin University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (post)",
+  "orig": "【RM2026 吉林大学】基于Unity的能量机关合成数据生成与仿真平台设计",
+  "files": [
+   {
+    "name": "RM_Labeling_Tool Unity project (GitHub)",
+    "url": "https://github.com/Myshrimp/RM_Labeling_Tool"
+   }
+  ]
+ },
+ {
+  "id": "d79a82ba",
+  "title": "RMUC 2021 labeled image sets with four-corner annotations",
+  "url": "https://github.com/StudyingLover/2021-RMUC-0417-0916",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "dataset",
+  "desc": "Two image and label sets, the first with about 4,200 label files. Sampled labels in both give a class ID, a normalized box, four corner points and a trailing -1 -1. No README, so class names and image source are not explained.",
+  "season": 2021,
+  "lang": "other",
+  "orig": "2021-RMUC-0417-0916 / 2021-RMUC-SYHK-1021",
+  "files": [
+   {
+    "name": "Second set (SYHK-1021)",
+    "url": "https://github.com/StudyingLover/2021-RMUC-SYHK-1021"
+   }
+  ]
+ },
+ {
+  "id": "b21d3066",
+  "title": "RMUC 2025 East regional radar station footage in ten or more parts",
+  "url": "https://www.bilibili.com/video/BV1PtTjz9ER6",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "video",
+  "desc": "Part 1 of an unlabeled radar-view recording from the 2025 East regional, listed as 255 minutes in total at 1920x1080 and 60 fps. Parts 2 to 10 are on the same channel. The uploader does not allow reposting.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "[RoboMaster·2025]东部区域赛-南京理工大学-雷达站录像-1",
+  "files": [
+   {
+    "name": "Part 2",
+    "url": "https://www.bilibili.com/video/BV1cHTJzxEhC/"
+   },
+   {
+    "name": "Part 3",
+    "url": "https://www.bilibili.com/video/BV1ihTJzEEBy/"
+   },
+   {
+    "name": "Part 4",
+    "url": "https://www.bilibili.com/video/BV1EsTJzWEdf/"
+   },
+   {
+    "name": "Part 5",
+    "url": "https://www.bilibili.com/video/BV1XoTEzrEiu/"
+   },
+   {
+    "name": "Part 6",
+    "url": "https://www.bilibili.com/video/BV19KTxzfEB2/"
+   },
+   {
+    "name": "Part 7",
+    "url": "https://www.bilibili.com/video/BV1uLTxz9E4f/"
+   },
+   {
+    "name": "Part 8",
+    "url": "https://www.bilibili.com/video/BV1TzTszEEJv/"
+   },
+   {
+    "name": "Part 9",
+    "url": "https://www.bilibili.com/video/BV1gYTszpETc/"
+   }
+  ]
+ },
+ {
+  "id": "7d6b915c",
+  "title": "RMUC 2025 power rune keypoint dataset made with Blender",
+  "url": "https://huggingface.co/datasets/hkustenterprize/images-labels_rune_keypoint_2025-rmuc_blender-model",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "dataset",
+  "desc": "163 images, 1.29 GB; the dataset name points to Blender renders. Labels give a box and three keypoints for rune targets that are inactive, being aimed at or already hit, plus a box for the center R.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "images-labels_rune_keypoint_2025-rmuc_blender-model"
+ },
+ {
+  "id": "84fb9976",
+  "title": "RMUC 2025 radar station LiDAR recordings (ROS bags, 24 GB)",
+  "url": "https://github.com/BreCaspian/ROBOMASTER-2025-LiDAR-ROSBAG",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "dataset",
+  "desc": "Two ROS 1 bags of about 13 and 14 minutes from the 2025 southern regional, taken with a 128-line LeiShen CH128X1 LiDAR at 10 Hz. For point cloud recognition, detection and mapping. No RGB video: it was corrupted during recording.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "access": "Baidu account needed",
+  "orig": "ROBOMASTER-2025-华北理工大学HORIZON战队-雷达组-点云数据集",
+  "files": [
+   {
+    "name": "ROS bags (Hugging Face)",
+    "url": "https://huggingface.co/datasets/BreCaspian/ROBOMASTER-2025-LiDAR-ROSBAG"
+   },
+   {
+    "name": "ROS bags (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1ICSTLdOVVyqMbhYS6CnErQ?pwd=RMer",
+    "code": "RMer"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://www.bilibili.com/video/BV1s6tnz9Enr/"
+   }
+  ]
+ },
+ {
+  "id": "88645f49",
+  "title": "RMUC 2025 radar station video from team Ultra (Chengdu University)",
+  "url": "https://github.com/NGC2237plus/Ultra-Radar-Dataset-2025",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "dataset",
+  "desc": "Raw radar-camera video from RMUC 2025 practice runs and matches, May 20-24, at 1300x900 and 10 FPS, with a still from each video for calibration. No labels are mentioned, and video time does not match real time.",
+  "team": "Ultra (Chengdu University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "成都大学 Ultra 战队 2025 赛季单目雷达站数据集",
+  "files": [
+   {
+    "name": "Download (GitHub Releases)",
+    "url": "https://github.com/NGC2237plus/Ultra-Radar-Dataset-2025/releases"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/759225"
+   }
+  ]
+ },
+ {
+  "id": "04dadbb1",
+  "title": "RoboMark: web labeling tool with vision-model pre-labeling",
+  "url": "https://bbs.robomaster.com/article/1972431",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Self-hosted web tool for box and quad labels. Vision models pre-label images through vLLM, OpenAI-compatible or HTTP APIs, then people review. Exports YOLO, Darknet and COCO, but not full YOLO-Pose labels. Manual use needs no GPU.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (post)",
+  "orig": "【诺丁汉大学联队】 RoboMark：一种充分利用 VLM 能力的数据集标注工具",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/unnc-aim/RoboMark"
+   },
+   {
+    "name": "Online demo (logins are in the post)",
+    "url": "https://robomark.lijie.space"
+   },
+   {
+    "name": "DJI-Armor-QDU dataset used in the demo",
+    "url": "https://huggingface.co/datasets/rmcv/armor"
+   }
+  ]
+ },
+ {
+  "id": "76f43526",
+  "title": "RoboMaster armor dataset in four-corner YOLO format (1,266 images)",
+  "url": "https://github.com/TAber-W/RobomasterDataset",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "About 1,266 images in three groups, stored in the repo. Labels give class plus four normalized corners using the SJTU class table (sticker by color, including unlit and purple). A separate folder holds a bounding-box format.",
+  "season": 2022,
+  "lang": "zh",
+  "orig": "Robomaster比赛数据集"
+ },
+ {
+  "id": "00f1fd19",
+  "title": "RoboMaster dataset workflow: cleaning, labeling and YOLOv8 training",
+  "url": "https://blog.csdn.net/weixin_29050513/article/details/167378909",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Steps for cleaning match images, labeling armor plates, converting VOC to YOLO, augmenting for lighting and blur, and splitting data so consecutive frames do not leak. Then covers YOLOv8 tuning, loss and mAP diagnosis, and export.",
+  "lang": "zh",
+  "orig": "RoboMaster数据集实战：从解包清理到目标检测训练全流程"
+ },
+ {
+  "id": "26478c11",
+  "title": "Robot and armor detection dataset (19,883 images) with YOLOv3 pruning code",
+  "url": "https://github.com/DRL-CASIA/Detection-Datasets-for-ABCP",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "dataset",
+  "desc": "19,883 images from robot-mounted cameras, labeled red or blue robot, red or blue armor, and dead robot. Also a Gazebo sim-to-real robot set. The linked ABCP repo has YOLOv3 pruning code and compressed weights.",
+  "team": "Neurons (Institute of Automation, Chinese Academy of Sciences)",
+  "lang": "en",
+  "orig": "Detection Datasets for ABCP",
+  "files": [
+   {
+    "name": "Datasets (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1RmhjxdZqri_V5GCBnrtI5w",
+    "code": "redc"
+   },
+   {
+    "name": "Datasets (OneDrive)",
+    "url": "https://1drv.ms/u/s!Asc-xz451d9bnSpIYWq_qetgJh5y?e=YcaGWM"
+   },
+   {
+    "name": "ABCP pruning code and weights",
+    "url": "https://github.com/DRL-CASIA/ABCP"
+   },
+   {
+    "name": "Paper (IEEE)",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9994042/"
+   }
+  ]
+ },
+ {
+  "id": "af0671ab",
+  "title": "SegLabel: web tool for labeling glowing targets for YOLO segmentation",
+  "url": "https://github.com/YuhangNie/seg-label",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "FastAPI web app, built for RoboMaster, that pre-segments images with BiRefNet_HR at 2048x2048, then trims light bloom with a half-peak edge method. Supports batch labeling, several users, video checks and YOLO-seg export.",
+  "lang": "zh",
+  "orig": "SegLabel · BiRefNet 高精度实例分割与视频推理服务",
+  "files": [
+   {
+    "name": "User guide",
+    "url": "https://github.com/YuhangNie/seg-label/blob/HEAD/docs/USER_GUIDE.md"
+   },
+   {
+    "name": "BiRefNet_HR model",
+    "url": "https://huggingface.co/ZhengPeng7/BiRefNet_HR"
+   }
+  ]
+ },
+ {
+  "id": "3d3a4532",
+  "title": "SFU RoboMaster dataset on Roboflow Universe",
+  "url": "https://universe.roboflow.com/sam-fplas/sfu-robomaster-dataset",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Computer vision dataset hosted on Roboflow Universe under the name SFU RoboMaster dataset. Image count, classes and license were not checked because the site blocks scripts, so look at those before training on it.",
+  "lang": "en",
+  "access": "site blocks some visitors"
+ },
+ {
+  "id": "15becf98",
+  "title": "Single-class robot detection dataset labeled hkust-rm, YOLO format",
+  "url": "https://huggingface.co/datasets/louisgood/hkust-rm-dataset-yolo26-detect-20261102-v2",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "YOLO detection set with one class, robot. Images are split into hkust and rm folders, with about 105,000 label rows in the viewer. The v2 upload also has a 3.1 GB archive in seven tar parts. No README, so the image source is unknown.",
+  "season": 2027,
+  "lang": "en",
+  "orig": "hkust-rm-dataset-yolo26-detect-20261102-v2",
+  "files": [
+   {
+    "name": "First version",
+    "url": "https://huggingface.co/datasets/louisgood/hkust-rm-dataset-yolo26-detect-20261102"
+   }
+  ]
+ },
+ {
+  "id": "7b62f675",
+  "title": "Synthetic dataset generator for the changed RM2027 armor plates",
+  "url": "https://bbs.robomaster.com/article/2260914",
+  "cat": "vision/datasets",
+  "also": [
+   "autonomy/simulation",
+   "vision/armor-detection"
+  ],
+  "kind": "tool",
+  "desc": "Godot tool that renders robots and fields with swappable armor art and exports YOLO boxes or segmentation masks. Has 190 robot models. Adding synthetic data raised base IoU but lowered other classes. Not yet tested on real 2027 plates.",
+  "team": "NEXT E (Xi'an University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (post)",
+  "orig": "【RM2027 西安理工大学 NEXT E战队】小目标数据量下通过仿真增强训练，增加模型的泛化能力解决装甲板视觉特征发生变化",
+  "files": [
+   {
+    "name": "GitHub repo (generator)",
+    "url": "https://github.com/DecayInPathos/27-NEXT-SIMULATED--DATASET"
+   },
+   {
+    "name": "190 colored robot GLB models (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1G5RdoUNipsgG-QR4V4_pKg?pwd=NEXT",
+    "code": "NEXT"
+   },
+   {
+    "name": "Field assets (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1ZdX8mt-5QTzOUcvUYkL_Pg?pwd=NEXT",
+    "code": "NEXT"
+   }
+  ]
+ },
+ {
+  "id": "24ce0b61",
+  "title": "Synthetic power rune dataset made with Blender",
+  "url": "https://bbs.robomaster.com/article/714430",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "dataset",
+  "desc": "Blender scene and Python-scripted renders that output rune images with labels for detection and keypoint training, plus a PDF report on adapting older datasets to the 2025 rune. Only part of the image set is released.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "RoboMaster teams only, non-commercial",
+  "orig": "【RM2025-能量机关数据集】香港科技大学ENTERPRIZE战队能量机关仿真数据集研究",
+  "files": [
+   {
+    "name": "Report (RUNE.pdf)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7aa4e92270414d95a99aa1131f915b0e1746605301942/RUNE.pdf"
+   },
+   {
+    "name": "Hugging Face: rune_blender_hkust",
+    "url": "https://huggingface.co/datasets/hkustenterprize/rune_blender_hkust/tree/main"
+   },
+   {
+    "name": "Baidu Pan",
+    "url": "https://pan.baidu.com/s/1cn3xx_MNYmg-tzPTpLodNg?pwd=ydrx",
+    "code": "ydrx"
+   },
+   {
+    "name": "Dataset and detection preview video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/503fcc2d6d87453e81ab3903fa4fd2b31745070728317/d34073734c8231f02134c38ee43f6fb3.mp4"
+   }
+  ]
+ },
+ {
+  "id": "6fd094bc",
+  "title": "TUP tools wiki: convert SJTU-format armor labels to COCO",
+  "url": "https://github.com/tup-robomaster/tools/wiki",
+  "cat": "vision/datasets",
+  "kind": "wiki",
+  "desc": "Four-step guide to sjtu2coco-armor.py: folder layout, classes.txt and the run command with a random split option. Lists the 32 armor class names TUP uses and notes that the original SJTU format has 36.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Conversion tutorial",
+    "url": "https://github.com/tup-robomaster/tools/wiki/Tutorial"
+   }
+  ]
+ },
+ {
+  "id": "4ff1f8d4",
+  "title": "Video to YOLO dataset auto-labeling pipeline",
+  "url": "https://github.com/PnX-HKUSTGZ/video_data_pipeline",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "tool",
+  "desc": "Python CLI that runs a pretrained model over video files and writes pseudo-labels in YOLO detection or keypoint format. Has a two-stage YOLO plus LiteHRNet mode. Example configs target the RM2026 engineer exchange station.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "lang": "zh",
+  "orig": "视频 → YOLO 检测 / 关键点数据集",
+  "files": [
+   {
+    "name": "RM26 engineer exchange model (Hugging Face)",
+    "url": "https://huggingface.co/hkustenterprize/RM26_engineer_exchange_model"
+   }
+  ]
+ },
+ {
+  "id": "662932f3",
+  "title": "YNU-RMOD: 57,111 robot and armor images, plus a rotated-box labeling tool",
+  "url": "https://github.com/Damon2019/RM-DATASET",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "57,111 images at 416x416: 25,795 from DJI ROCO, 31,316 from match video, venues, the web and a lab field. Labels cover cars, sentries and armor by color. Includes a Windows rotated-box labeling tool with a guide.",
+  "season": 2020,
+  "lang": "zh",
+  "orig": "YNU-RMOD(RoboMaster Object Detection) Dataset",
+  "files": [
+   {
+    "name": "Dataset on Baidu Pan",
+    "url": "https://pan.baidu.com/s/1PIwo_XcOmsrCQqq3X-dTHA",
+    "code": "nqr0"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/Damon2019/RM-DATASET/blob/master/Label_V2/Label_V2_introduce.docx"
+   },
+   {
+    "name": "Guide (DOCX)",
+    "url": "https://raw.githubusercontent.com/Damon2019/RM-DATASET/master/Label_V2/Label_V2_introduce.docx"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/houhongyi/RM-DATASET"
+   }
+  ]
+ },
+ {
+  "id": "94c07bbd",
+  "title": "YoloAnnotator: desktop labeling tool for YOLO boxes and keypoints",
+  "url": "https://bbs.robomaster.com/article/1449988",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Qt app that reads and writes YOLO .txt labels directly, with no import or export step. Pre-labels images with your own ONNX model on CPU, OpenCL or OpenVINO. Also splits datasets and extracts video frames. Runs on Windows, macOS and Linux.",
+  "lang": "zh",
+  "license": "MIT",
+  "access": "Menus are in Chinese.",
+  "orig": "YOLO数据集自动标注工具",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/Misaka21/YoloAnnotator"
+   },
+   {
+    "name": "Downloads for Windows, macOS and Linux",
+    "url": "https://github.com/Misaka21/YoloAnnotator/releases"
+   }
+  ]
+ },
+ {
+  "id": "d0b32809",
+  "title": "Zero2YoloYard: local video labeling and YOLO dataset tool",
+  "url": "https://github.com/BlueDarkUP/Zero2YoloYard",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Python app that runs on your own PC. SAM 2.1 and SAM 3 assist labeling and video tracking; exports YOLO, COCO and Pascal VOC. Includes augmentation. Made by a member of FIRST Tech Challenge team 27570; not RoboMaster-specific.",
+  "lang": "both",
+  "orig": "Zero2YoloYard",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/BlueDarkUP/Zero2YoloYard/blob/main/README_EN.md"
+   }
+  ]
+ },
+ {
+  "id": "f282bcfd",
+  "title": "2016 vision training files from the organizers (contents not described)",
+  "url": "https://bbs.robomaster.com/article/2453",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Baidu Pan folder of vision material that the organizers' forum account shared in April 2016 to help teams train. The post does not say what the files contain, their format or how large they are.",
+  "season": 2016,
+  "lang": "zh",
+  "access": "Baidu account needed",
+  "minor": true,
+  "orig": "【通知帖】给予各位参赛队的视觉素材",
+  "files": [
+   {
+    "name": "Vision training material (Baidu Pan)",
+    "url": "http://pan.baidu.com/s/1gftuGJD",
+    "code": "fb96"
+   }
+  ]
+ },
+ {
+  "id": "9212a446",
+  "title": "ARC object detection dataset (train, valid and test zips)",
+  "url": "https://github.com/ZeroGerms/robomasterObjectDetection",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Three zip files split into train, validation and test sets for a RoboMaster ARC object detection project. No README, so the classes, label format and image count are not stated; file names mention OCR.",
+  "season": 2026,
+  "lang": "en",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "robomasterObjectDetection",
+  "files": [
+   {
+    "name": "Training set zip",
+    "url": "https://github.com/ZeroGerms/robomasterObjectDetection/blob/main/train_successful_ocr.zip"
+   },
+   {
+    "name": "Validation set zip",
+    "url": "https://github.com/ZeroGerms/robomasterObjectDetection/blob/main/valid_successful_ocr.zip"
+   },
+   {
+    "name": "Test set zip",
+    "url": "https://github.com/ZeroGerms/robomasterObjectDetection/blob/main/test_successful_ocr.zip"
+   }
+  ]
+ },
+ {
+  "id": "89467ed0",
+  "title": "Auto-aim test videos: spinning and static blue armor plates",
+  "url": "https://github.com/QDU-VRobot/test_assets",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Three AVI clips: a blue armor plate spinning in place, a static blue armor plate, and a test video credited to Tongji. The README mentions no labels, and the repo has no gyro data file.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true
+ },
+ {
+  "id": "eb699ce8",
+  "title": "CVonline list of computer vision image datasets",
+  "url": "https://bbs.robomaster.com/article/1969",
+  "cat": "vision/datasets",
+  "kind": "website",
+  "desc": "Forum pointer to the University of Edinburgh's CVonline index, an English list of public image and video datasets by topic. The list has entries added in 2025 and now covers robotics, SLAM, tracking and camera calibration.",
+  "lang": "both",
+  "minor": true,
+  "orig": "【分享帖】(CVonline)视觉/图像数据集大列表",
+  "files": [
+   {
+    "name": "CVonline Image Databases (English)",
+    "url": "http://homepages.inf.ed.ac.uk/rbf/CVonline/Imagedbase.htm"
+   }
+  ]
+ },
+ {
+  "id": "ffa06faa",
+  "title": "Dataset cleanup and YOLO label scripts for armor and radar data",
+  "url": "https://github.com/SZURPVision/2024-DYH-DataProcessScripts",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "tool",
+  "desc": "Python scripts named for JSON to YOLO conversion, label checks, removing empty label files, extracting video frames, random augmentation, masking, and turning armor data into radar number data. No README.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2024,
+  "lang": "other",
+  "minor": true,
+  "orig": "2024-DYH-DataProcessScripts"
+ },
+ {
+  "id": "4262b1bf",
+  "title": "Engineer first-person frames for ore detection, RMUC 2024 South regional",
+  "url": "https://huggingface.co/datasets/hkustenterprize/images_mine_detection_2024-rmuc-south-engineer_fpv-live",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "dataset",
+  "desc": "Around 15,000 JPG frames (3.6 GB) in six video folders, named as engineer first-person live footage from the 2024 South regional. No README, and we saw no label files, so expect to annotate them yourself.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2024,
+  "lang": "other",
+  "minor": true,
+  "orig": "images_mine_detection_2024-rmuc-south-engineer_fpv-live"
+ },
+ {
+  "id": "4480a26e",
+  "title": "Four-point labeling tool for RoboMaster datasets (overview)",
+  "url": "https://blog.csdn.net/gitblog_00009/article/details/139617566",
+  "cat": "vision/datasets",
+  "kind": "article",
+  "desc": "Introduces a desktop labeling tool built with Qt5 and OpenCV that speeds up marking four corner points per target, for building detection training sets.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "探索未来战场：RoboMaster智能数据集标注工具"
+ },
+ {
+  "id": "e09caac7",
+  "title": "Handwritten digit image set (10,000 images)",
+  "url": "https://bbs.robomaster.com/article/5470",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "RAR archive of 10,000 handwritten digit images for training a digit classifier. The poster says only that it works acceptably; label format and image source are not described.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】一些手写字体训练照片",
+  "files": [
+   {
+    "name": "Handwritten digits.rar",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201902/15/082605ekf6y76pv87fgyqd.rar/手写数字.rar"
+   }
+  ]
+ },
+ {
+  "id": "7421803c",
+  "title": "Hazards&Robots: 324,000 S1 camera frames for spotting unusual scenes",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10294035/",
+  "cat": "vision/datasets",
+  "also": [
+   "papers/vision",
+   "s1-ep/projects"
+  ],
+  "kind": "dataset",
+  "desc": "324,408 labeled RGB frames and feature vectors from an S1 driven through university corridors, with 20 types of anomaly such as people and objects on the floor. Related papers give autoencoder and Real-NVP detection baselines.",
+  "team": "IDSIA (USI-SUPSI, Lugano)",
+  "season": 2023,
+  "lang": "en",
+  "license": "CC BY 4.0 (article)",
+  "minor": true,
+  "files": [
+   {
+    "name": "Dataset download (Zenodo)",
+    "url": "https://zenodo.org/record/7859211"
+   },
+   {
+    "name": "Code and links to all dataset versions",
+    "url": "https://github.com/idsia-robotics/hazard-detection"
+   },
+   {
+    "name": "Publisher page (DOI)",
+    "url": "https://doi.org/10.1016/j.dib.2023.109264"
+   },
+   {
+    "name": "First dataset and benchmark paper",
+    "url": "https://arxiv.org/abs/2110.14706"
+   },
+   {
+    "name": "Outlier exposure paper",
+    "url": "https://arxiv.org/abs/2209.09786"
+   }
+  ]
+ },
+ {
+  "id": "6745af7b",
+  "title": "Hazards&Robots: 324,408 corridor images from a RoboMaster S1",
+  "url": "https://europepmc.org/articles/PMC10294035",
+  "cat": "vision/datasets",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "dataset",
+  "desc": "Front camera frames from an S1 driven through university corridors: 145,470 normal and 178,938 abnormal across 20 classes such as people, objects on the floor and robot faults. Also supplies feature vectors. Not match footage.",
+  "lang": "en",
+  "license": "CC BY",
+  "access": "The site may show a browser check first",
+  "minor": true,
+  "orig": "Hazards&Robots: A dataset for visual anomaly detection in robotics",
+  "files": [
+   {
+    "name": "Publisher page",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352340923003839"
+   },
+   {
+    "name": "Paper PDF",
+    "url": "https://europepmc.org/articles/PMC10294035?pdf=render"
+   }
+  ]
+ },
+ {
+  "id": "2021c1a8",
+  "title": "HBUT RoboMaster armor plate dataset on Roboflow",
+  "url": "https://universe.roboflow.com/hbutrobomaster/robomaster_armor",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Armor plate image dataset published by the hbutrobomaster workspace on Roboflow Universe. Image count, classes and license were not checked.",
+  "lang": "other",
+  "access": "site blocks some visitors",
+  "minor": true,
+  "orig": "hbutrobomaster/robomaster_armor"
+ },
+ {
+  "id": "72d6bd4f",
+  "title": "How to label training sets (Robomaster NTU 2018)",
+  "url": "https://github.com/ddddwee1/Robomaster_NTU_2018/blob/master/label/How%20to%20Label%20Training%20Sets.pdf",
+  "cat": "vision/datasets",
+  "kind": "manual",
+  "desc": "6-page English guide to drawing bounding boxes with the repo's small Python 3 and OpenCV labeling script. Lists the lines to edit for the image folder and for Apple computers, and common problems.",
+  "season": 2018,
+  "lang": "en",
+  "minor": true,
+  "orig": "How to Label Training Sets.pdf",
+  "files": [
+   {
+    "name": "Guide PDF",
+    "url": "https://raw.githubusercontent.com/ddddwee1/Robomaster_NTU_2018/master/label/How%20to%20Label%20Training%20Sets.pdf"
+   },
+   {
+    "name": "Code repository",
+    "url": "https://github.com/ddddwee1/Robomaster_NTU_2018"
+   }
+  ]
+ },
+ {
+  "id": "cabe9d06",
+  "title": "Intro article on a C++ armor plate labeling tool (Qt5, OpenCV)",
+  "url": "https://blog.csdn.net/gitblog_00802/article/details/143524701",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "article",
+  "desc": "Introduces a C++ labeling tool for armor plate images, used to train deep-learning auto-aim models. Has image enhancement and interpolation. A second article covers environment setup, getting the source, building and running.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster智能数据集标注工具：高效装甲板标注解决方案",
+  "files": [
+   {
+    "name": "Setup and build guide (second article)",
+    "url": "https://blog.csdn.net/gitblog_00449/article/details/141244869"
+   }
+  ]
+ },
+ {
+  "id": "dc109507",
+  "title": "Jilin University 2022 radar view recordings for algorithm testing",
+  "url": "https://www.bilibili.com/video/BV1wB4y1W7U6",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "video",
+  "desc": "Raw match video shot from the radar position with an Intel RealSense D435i at 1280x720 and 10 fps, offered by the uploader for testing radar algorithms. A second part is on the same channel. No reposting without permission.",
+  "team": "TARS Go (Jilin University)",
+  "season": 2022,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2022 RoboMaster 吉大雷达视角0",
+  "files": [
+   {
+    "name": "Radar view, part 1",
+    "url": "https://www.bilibili.com/video/BV1YY4y1n7kF/"
+   }
+  ]
+ },
+ {
+  "id": "4a40a433",
+  "title": "Local armor plate labeling tool with automatic first-pass labels",
+  "url": "https://blog.csdn.net/devops8pract/article/details/162856042",
+  "cat": "vision/datasets",
+  "kind": "article",
+  "desc": "Describes an offline labeling tool that pre-labels armor plates with YOLOv5s INT8 or ONNX models, then supports manual correction. Shows confidence, separates red/blue and number labels, and exports training-ready datasets.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster装甲识别专用标注工具：本地运行、自动初标+手动精调、支持INT8模型"
+ },
+ {
+  "id": "6a2d4697",
+  "title": "NYU RoboMaster image dataset on Roboflow",
+  "url": "https://universe.roboflow.com/nyu-robomasters/robomasters-nc6sw",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Image dataset published by NYU's RoboMaster team on Roboflow Universe. A separate OCR sample set was built from it. Class list and image count were not checked.",
+  "team": "Ultraviolet (New York University)",
+  "lang": "en",
+  "license": "CC BY 4.0",
+  "access": "site blocks some visitors",
+  "minor": true
+ },
+ {
+  "id": "901bcb13",
+  "title": "OCR-filtered image set derived from NYU's RoboMaster Roboflow data",
+  "url": "https://github.com/ZeroGerms/Robomaster_OCR_Set",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Train, valid and test zip files named successful_ocr, a preprocessed sample of NYU's RoboMaster set on Roboflow. The README is four lines long and gives no image count or label format, so inspect the zips before relying on it.",
+  "lang": "en",
+  "license": "CC BY 4.0",
+  "minor": true,
+  "orig": "Robomaster_OCR_Set",
+  "files": [
+   {
+    "name": "Parent set: NYU Robomasters (Roboflow)",
+    "url": "https://universe.roboflow.com/nyu-robomasters/robomasters-nc6sw"
+   },
+   {
+    "name": "Related ARC detection project repo",
+    "url": "https://github.com/ZeroGerms/robomasterObjectDetection"
+   }
+  ]
+ },
+ {
+  "id": "31617651",
+  "title": "Organizing an armor plate labeling team, with Python data augmentation",
+  "url": "https://blog.csdn.net/weixin_30485379/article/details/97855809",
+  "cat": "vision/datasets",
+  "kind": "article",
+  "desc": "Uses the EasyDate platform to set up a labeling team, tiered labeling rules and quality checks. Includes Python code for physical-simulation and adversarial augmentation, plus shortcut and AI-assisted labeling tips.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "EasyDate数据标注实战：从零搭建RoboMaster装甲板标注团队（附Python扩增代码）"
+ },
+ {
+  "id": "3d9cd03a",
+  "title": "Out-of-bounds labels in the DJI ROCO dataset: partial list of affected files",
+  "url": "https://bbs.robomaster.com/article/7078",
+  "cat": "vision/datasets",
+  "kind": "thread",
+  "desc": "Partial list of annotation XML files in DJI ROCO, including the South China regional set, whose bounding boxes run outside the image. The example shown is an 'ignore' box with a y value of -3.7.",
+  "season": 2020,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【交流帖】大疆数据集标注似有误"
+ },
+ {
+  "id": "e72dfa1d",
+  "title": "Power rune label converter to YOLO keypoint format (2023)",
+  "url": "https://github.com/HDUExia/RoboMaster-Season-2023-Rune-s-labels-Transforming-Tool",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "tool",
+  "desc": "Python/OpenCV script that adds bounding boxes to five-point rune labels from SJTU's RM-labeling-tool, shrinks images and splits train/val sets. Shelved since SJTU's tool now converts; still usable for old labels or dataset splits.",
+  "team": "PHOENIX (Hangzhou Dianzi University)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster Season 2023 Rune's labels Transforming Tool",
+  "files": [
+   {
+    "name": "RM-labeling-tool (SJTU labeling tool)",
+    "url": "https://github.com/Spphire/RM-labeling-tool"
+   }
+  ]
+ },
+ {
+  "id": "195e8364",
+  "title": "Pre-label images with a first model, then correct them in labelImg",
+  "url": "https://github.com/DHU-Domino/model-based_labelimg2xml",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "C++ tool from a Robocon team. Runs a YOLOv4-tiny Darknet model through OpenCV DNN on a folder of images and writes Pascal VOC style XML labels to correct in labelImg. Model and image paths are hard-coded in Windows style.",
+  "team": "Domino (Donghua University)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "基于初模型快速打标"
+ },
+ {
+  "id": "b903b3e9",
+  "title": "Purdue classifier evaluator: score detection logs against labeled frames",
+  "url": "https://github.com/PurdueRM/Classifier_Evalutor",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Python script that compares predicted target centers in a log file with labels in an SQL database. A prediction counts as correct within a set pixel distance (default 10). Needs your own database; archived, last updated in 2019.",
+  "team": "BoilerBots (Purdue University)",
+  "season": 2019,
+  "lang": "en",
+  "minor": true,
+  "orig": "Classifier_Evalutor"
+ },
+ {
+  "id": "42145e1c",
+  "title": "Python script to convert DJI RoboMaster XML labels to YOLO format",
+  "url": "https://blog.csdn.net/chenhanxuan1999/article/details/103970884",
+  "cat": "vision/datasets",
+  "kind": "code",
+  "desc": "Parses the XML annotation files used with DJI RoboMaster images, extracts boxes and classes, and writes TXT labels with normalized YOLO coordinates. Written for YOLOv3 in 2020.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "[YoloV3] DJIＸＭＬ数据集转Ｙｏｌｏ脚本"
+ },
+ {
+  "id": "1a77cc59",
+  "title": "Radar auto-labeling script using a TensorRT detector",
+  "url": "https://github.com/SZURPVision/Radar2024_AnnotationTools",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "tool",
+  "desc": "One 103-line Python script that runs a TensorRT detection engine on a set of images and writes YOLO-format label files. It imports models and config modules that are not in the repo, so it needs those added before it runs.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2024,
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "orig": "Radar2024_AnnotationTools"
+ },
+ {
+  "id": "e3ac84ec",
+  "title": "RMUC 2026 East regional radar station footage",
+  "url": "https://www.bilibili.com/video/BV1aqMc6LEGe",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "video",
+  "desc": "Two matches from the 2026 East regional, about 34 minutes: against Nanjing University of Science and Technology and Taiyuan University of Science and Technology. The uploader warns of playback-speed problems and low dynamic range.",
+  "team": "PIE (Capital Normal University)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM雷达站第一视角】26东部赛区首都师范大学雷达站内录"
+ },
+ {
+  "id": "5d89f88e",
+  "title": "Roboflow armor plate dataset (dataset_robomaster)",
+  "url": "https://universe.roboflow.com/dataset-ftisp/dataset_robomaster",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Armor plate images hosted on Roboflow Universe, used by the RoboStrike project. Image count, classes and label format were not checked.",
+  "lang": "en",
+  "license": "CC BY 4.0",
+  "minor": true
+ },
+ {
+  "id": "2262240e",
+  "title": "Roboflow test-rm image dataset used to train RMVision",
+  "url": "https://universe.roboflow.com/purobocon/test-rm",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Public dataset on Roboflow Universe, cited as training data for the RMVision project. Image count, classes and license were not checked because the page blocks automated access.",
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "55bdc53c",
+  "title": "RoboMaster object detection training demo using the official dataset",
+  "url": "https://blog.csdn.net/gitblog_06563/article/details/143391196",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Introduces a project that pairs the official RoboMaster detection dataset with demo code. Covers dataset download, environment setup, training, testing, and further training after unfreezing weights.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【亲测免费】 快速上手RoboMaster目标检测：官方数据集与完整Demo代码"
+ },
+ {
+  "id": "06ab759e",
+  "title": "Scripts for cleaning and converting RoboMaster detection datasets",
+  "url": "https://github.com/ezthor/Data-Augmentation",
+  "cat": "vision/datasets",
+  "kind": "code",
+  "desc": "Small Python scripts to view, count, filter, split and clean labels, crop ROIs, pre-label with a trained model, and convert 4-point or SJTU labels to YOLO and YOLO to COCO. Author warns that some scripts are unfinished.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "RM数据集清洗与整理脚本"
+ },
+ {
+  "id": "98b5fdd3",
+  "title": "Scripts to convert YOLO-style armor labels to COCO keypoints",
+  "url": "https://github.com/tup-robomaster/tools",
+  "cat": "vision/datasets",
+  "kind": "code",
+  "desc": "Seven small Python scripts. One turns YOLO-style four-corner armor labels into COCO boxes and keypoints with an optional train/val split. autoanchor.py recomputes anchors but needs an outside utils module. No README usage notes.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "lang": "other",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "tup-robomaster/tools",
+  "files": [
+   {
+    "name": "SJTU armor to COCO script",
+    "url": "https://github.com/tup-robomaster/tools/blob/master/sjtu2coco-armor.py"
+   },
+   {
+    "name": "Auto-anchor script",
+    "url": "https://github.com/tup-robomaster/tools/blob/master/autoanchor.py"
+   }
+  ]
+ },
+ {
+  "id": "5a456f39",
+  "title": "Shared RoboMaster image dataset site run by two universities",
+  "url": "https://bbs.robomaster.com/article/8587",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Announces a site where teams upload and label RoboMaster images and share them with every team that contributes. The post gives no image counts or label format.",
+  "team": "Sichuan University and Shenyang Aerospace University",
+  "season": 2021,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 3.0",
+  "minor": true,
+  "orig": "【RM2021-CV视觉数据站开源】川大&沈航大-数据集开源网站",
+  "files": [
+   {
+    "name": "Dataset site",
+    "url": "https://rmcv.52pika.cn/"
+   }
+  ]
+ },
+ {
+  "id": "d5d8cb75",
+  "title": "Southwest University GKD vision dataset",
+  "url": "https://bbs.robomaster.com/article/9381",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Baidu Pan copy of a vision dataset the team first uploaded to the RMCV data site in summer 2022, reposted while that site was under maintenance. The post does not state image count, classes or label format.",
+  "team": "GKD (Southwest University)",
+  "season": 2022,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2023-视觉数据集开源】西南大学",
+  "files": [
+   {
+    "name": "Dataset (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1oMtdgmBN5xQZTbv2bSLtog?pwd=z3gc",
+    "code": "z3gc"
+   }
+  ]
+ },
+ {
+  "id": "acb08d0e",
+  "title": "Texas A&M copy of a RoboMaster image dataset with English file names",
+  "url": "https://github.com/YileAllenChen1/RMModeling",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "JPG images and XML files in raw, renamed, train and test folders. Scripts change Chinese team names in file names to English, split train and test sets, and generate TFRecords. Script paths are hard-coded to one Windows PC.",
+  "team": "Texas Aimbots (Texas A&M University)",
+  "season": 2020,
+  "lang": "en",
+  "minor": true,
+  "orig": "RMModeling"
+ },
+ {
+  "id": "02f40fa1",
+  "title": "UESTC 2020 auto-labeling tool for radar maps and engineer docking",
+  "url": "https://github.com/elevenjiang1/RoboMaster2020-OnePointFive",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "code",
+  "desc": "AutoLabel proposes boxes from a neural network, object tracking or background subtraction, adds augmentation and exports formats such as COCO. Also has RealSense D435 depth code to align an engineer robot with the resource island.",
+  "team": "University of Electronic Science and Technology of China",
+  "season": 2020,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2020-电科算法--工程对位与自动标注软件开源】",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/7592"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1Sf4y117MZ"
+   }
+  ]
+ },
+ {
+  "id": "c03ebae0",
+  "title": "Unity Perception to YOLO dataset converter and model test scripts",
+  "url": "https://github.com/Alliance-Algorithm/Unity-DataSheet-Helper",
+  "cat": "vision/datasets",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Six Python scripts that visualize synthetic data generated with Unity Perception, convert it to YOLO format and test YOLO models, including an ONNX test script. No README, so expect to read the code.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "Unity-DataSheet-Helper"
+ },
+ {
+  "id": "8c4a2430",
+  "title": "YOLO dataset cleaning tool from SCAU Taurus",
+  "url": "https://github.com/SCAU-RM-NAV/taurus_yolotool",
+  "cat": "vision/datasets",
+  "kind": "tool",
+  "desc": "Small Qt/C++ desktop program for cleaning YOLO training datasets. Source code only: the README is one line, with no usage instructions.",
+  "team": "Taurus (South China Agricultural University)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "yolo数据集的清洗工具"
+ },
+ {
+  "id": "d5f1fe57",
+  "title": "YOLOv3 weights and YOLO-format copy of the official RoboMaster data",
+  "url": "https://bbs.robomaster.com/article/8729",
+  "cat": "vision/datasets",
+  "kind": "dataset",
+  "desc": "Baidu Pan package with Darknet-53 YOLOv3 config, checkpoints up to 25,000 batches and training data: the official set as revised by Dalian University of Technology, converted to YOLO labels. The author found 5,000 batches already usable.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】基于darknet53的yolov3权重文件及数据集分享"
+ }
+]

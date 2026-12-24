@@ -47,4 +47,4 @@ A small C++ module for the XRobot framework (built on LibXR) by CZU-Robomaster. 
 - IDs `0x101` to `0x105` are reserved for later data and are not sent yet. The sequence number wraps after 65536 queued frames, about 131 s at 500 Hz.
 - No license is stated, and the README gives no test results, supported board list or LibXR version. The repository was created and last changed on 2026-12-17.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

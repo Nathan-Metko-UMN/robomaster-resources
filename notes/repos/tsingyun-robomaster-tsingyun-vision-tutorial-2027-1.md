@@ -55,4 +55,4 @@ A fill-in-the-code training assignment from team TsingYun. Trainees implement mo
 - The assignment bans AI-generated code, with loss of the full grade as the penalty. Asking an AI how to call a function is allowed.
 - No license is stated, so reuse terms are unclear. Ask the team before republishing or adapting it.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

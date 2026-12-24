@@ -48,4 +48,4 @@ Take-home project for applicants to a RoboMaster software group in fall 2026, pu
 - The license is MIT, which allows reuse and changes if the copyright and license notice are kept.
 - The full team name is not stated. The repository was created on 2026-09-17 and last changed on 2026-09-23.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

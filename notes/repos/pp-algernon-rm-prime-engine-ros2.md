@@ -57,4 +57,4 @@ Onboard computer code for the 7-joint arm of PRIME's 2026 engineer robot. The ar
 - No license is stated, so reuse terms are unknown. Ask the authors before copying code.
 - The README uses `~/RoboMaster/engine_robot/RM_Engine_ROS2` as the workspace path, which differs from the repository name. It also links `ROS2_MIGRATION.md`, which is not in the file list.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

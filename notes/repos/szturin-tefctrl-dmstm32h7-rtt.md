@@ -6,7 +6,7 @@
 
 Firmware template for a RoboMaster control board with an STM32H723VGTx, running RT-Thread 5.0.2. It supplies motor, IMU, remote, referee and PID modules plus motor and UART threads. The README describes no finished robot type, and the author's team is not stated.
 
-[Repository](https://github.com/Szturin/TEFCtrl_DMstm32H7_rtt) · C · 2026 · license: not stated · last change 2026-03-25
+[Repository](https://github.com/Szturin/TEFCtrl_DMstm32H7_rtt) · C · 2026 · license: not stated · last change 2026-03-25 · **[Code tour](../code-tours/szturin-tefctrl-dmstm32h7-rtt.md)**
 
 ## What you need
 
@@ -59,4 +59,4 @@ Firmware template for a RoboMaster control board with an STM32H723VGTx, running 
 - The README describes no chassis, gimbal or shooter control logic, so expect to write the robot behavior yourself.
 - No license is stated, so ask the author about reuse terms. The repository has 0 stars and was created and last changed on 2026-03-25.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

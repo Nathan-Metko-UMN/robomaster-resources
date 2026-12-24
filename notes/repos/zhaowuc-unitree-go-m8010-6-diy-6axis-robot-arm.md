@@ -50,4 +50,4 @@ Design and simulation files for a self-built six-axis arm with a gripper and cam
 - For a RoboMaster engineer robot, treat it as a reference for joint layout and simulation setup. The README does not mention RoboMaster rules, size limits or ore handling.
 - The project uses the MIT license. Third-party models, dependencies and media keep their own licenses.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

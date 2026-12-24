@@ -53,4 +53,4 @@ Python simulator of DJI's RoboMaster EP mecanum-wheel robot, used as an embedded
 - To model another mecanum robot, start with `models/parameters.py`; the README does not describe how to do this.
 - No license is stated. The repository was created and last changed on 2022-07-30, although its name refers to 2020.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

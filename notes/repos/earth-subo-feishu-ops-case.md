@@ -36,4 +36,4 @@ Write-up of how the 16-person Singularity Blueprint team (Liaoning Technical Uni
 - The README gives no setup steps, table templates or library versions. A team would have to rebuild the tables, automations and bots from the description. No license is stated for this repository.
 - Turning tasks, shortages, reviews and contracts into tickets handled by an AI agent is a future plan only. The manufacturing use is also a thought exercise, not a customer project.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

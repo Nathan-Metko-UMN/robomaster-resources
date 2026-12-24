@@ -54,4 +54,4 @@ One builder's copy of Damiao's open wheel-legged robot, with notes on wiring, mo
 - The design comes from Damiao's Gitee repository `kit-miao/wheel-legged`. Compare with it first, since this README does not list what was changed in the firmware.
 - The README gives no full bill of materials, robot mass, speed or balance test results, and mentions no gimbal, shooter or referee system. The license is MIT.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -53,4 +53,4 @@ STM32F407 firmware by GitHub user linxiaosu (team not stated) that drives a four
 - The top folder has a demo video (MP4, about 2 MB). The README does not mention referee system power limits, a supercapacitor or a gimbal, and gives no measured performance results.
 - No license is stated for the author's own code; the included license files cover third-party parts. The repository was created and last changed on 2026-11-30.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

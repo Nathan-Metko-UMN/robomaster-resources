@@ -6,7 +6,7 @@
 
 C++ firmware on Mbed OS for a NUCLEO_F446RE main controller. It runs the chassis, gimbal, shooter, referee UI and Jetson link of a robot. Infantry, hero and sentry have full control loops; the engineer `main()` is empty. This tour is based on part of the source: the gimbal, remote, Jetson and IMU code was not shown.
 
-[Repository](https://github.com/Triton-Robotics/TR-mbed) · Triton Robotics (University of California San Diego) · 2026 · license: not stated · commit `5059649` of 2026-07-09
+[Repository](https://github.com/Triton-Robotics/TR-mbed) · Triton Robotics (University of California San Diego) · 2026 · license: not stated · commit `5059649` of 2026-07-09 · [README notes](../repos/triton-robotics-tr-mbed.md)
 
 ## How it runs
 

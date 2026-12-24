@@ -54,4 +54,4 @@ Pico 2 W bridge firmware, a DM-MC02 adapter and an Android app that drive a robo
 - The README is headed v3.1.1, while the library index lists v3.1.4 as not robot-tested. The README gives no latency, range or robot test results.
 - No license is stated, so ask the author about reuse terms. The Wi-Fi password is published in the README; change it before use at an event.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -55,4 +55,4 @@ A local search service that finds existing RoboMaster CAD by function, part numb
 - The README does not say how to add your own CAD or rebuild the index, and gives no search accuracy figures. The linked documents were not read for this note.
 - The repository is MIT licensed. The CAD comes from other authors' attachments, and the README does not state their license terms, so check each source before reuse.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

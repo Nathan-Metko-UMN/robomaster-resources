@@ -56,4 +56,4 @@ Python vision code by team Tars-Go for its 2020 ICRA RoboMaster AI Challenge rob
 - The software stack is old: Ubuntu 16.04, Python 3.5 and TensorFlow 1.14. The last repository change was in November 2021, so expect porting work on a current system.
 - MIT license: reuse and modification are allowed if the copyright and license notice are kept.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

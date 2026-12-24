@@ -51,4 +51,8 @@ A nine-chapter report in Japanese on the RoboMaster 2026 season, by the Japanese
 - This note is based on the README and top-level file list only. The chapters were not read, so the report's findings and accuracy are not assessed here.
 - The repository was created 2026-08-09 and last changed 2026-08-31.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **How do LQR, LESO and MPC split the work in Shandong University of Technology's wheel-legged robot?** A reviewer's reading: LQR+LESO controls pitch, leg angle and forward position/speed through wheel torque and virtual leg torque, while MPC computes left and right leg support forces for body height and roll. The author revised section 2.3 after this comment. ([issue 1](https://github.com/Nico-Tech-Shenzhen/robomaster-report/issues/1))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

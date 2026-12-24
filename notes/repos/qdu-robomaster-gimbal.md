@@ -49,4 +49,4 @@ Single-header C++ module that closes angle and angular-velocity loops on the pit
 - Pitch limiting is off when both limits are 0, the default. Limits are motor `abs_angle` values; the sample has `pit_max_angle` 0.16 and `pit_min_angle` 5.75, so the maximum can be the smaller number.
 - It publishes `yawmotor_angle` (used for chassis follow) and `pitchmotor_angle`, both in rad relative to the zero points. No measured tracking results are given. License is Apache-2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

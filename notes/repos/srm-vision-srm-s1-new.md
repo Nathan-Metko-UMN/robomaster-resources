@@ -57,4 +57,4 @@ Python template by SRM-Vision for the vision part of a 2021 campus contest playe
 - No license is stated. The code is a rewrite of `superwyq/robomaster_S1framework`. The last change was on 2021-11-06.
 - This note is based on the README and top-level file list. The source code was not read or run.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -56,4 +56,4 @@ Desktop heads-up display for RoboMaster 2026 operators, by team Alliance (Nanjin
 - No license is stated, so reuse terms are unknown. Ask the authors before reusing the code.
 - Created 2026-06-11 and last changed 2026-08-07. It targets the 2026 season, so compare the message definitions with the current RoboMaster protocol before using it in a later season.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

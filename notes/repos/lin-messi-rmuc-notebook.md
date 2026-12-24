@@ -59,4 +59,4 @@ Web app that turns screenshots or phone photos of rules-test questions into a sh
 - Standalone and Feishu versions keep separate data, users and logins. Stop the server, then back up `.wrangler/team` together with `private/`. Never publish codes, keys, PDFs or the index.
 - Own code is MIT and allows commercial use if the notices are kept. Third-party code, models and rules documents have their own terms, see `THIRD_PARTY_NOTICES.md`. The project is not affiliated with the organizer.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

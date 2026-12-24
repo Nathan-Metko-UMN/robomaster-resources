@@ -53,4 +53,4 @@ Software that makes a RoboMaster EP patrol a mapped, enclosed field, find yellow
 - The lidar transform (0.10 m forward, 0.15 m up, 180 degrees of roll, as for an upside-down lidar) fits the author's mount. Measure and change it for yours.
 - No license is stated. The repository was created and last changed on 2026-06-03.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

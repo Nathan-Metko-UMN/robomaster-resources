@@ -57,4 +57,4 @@ C firmware for a small RoboMaster-style mecanum robot with two DJI Type C boards
 - GitHub could not match the license to a standard one. Read the `LICENSE` file before you reuse the code.
 - The GitHub description says "HLJ-ros_web_Inspection Robot", which does not match the README. The README covers only the mecanum robot firmware.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

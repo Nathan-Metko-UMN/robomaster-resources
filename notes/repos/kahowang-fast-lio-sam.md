@@ -57,4 +57,4 @@ ROS 1 mapping package by Jiahao Wang (kahowang). It moves the GTSAM optimization
 - GitHub states no license, but `FAST_LIO_SAM/LICENSE` exists. Its terms were not reviewed.
 - The stated target is ROS Melodic on Ubuntu 18.04; the README gives no ROS 2 instructions. Last change was 2024-01-04. The library index says a RoboMaster 2025 adaptation is based on this project.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

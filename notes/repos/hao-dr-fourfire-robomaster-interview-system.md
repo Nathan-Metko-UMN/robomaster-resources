@@ -53,4 +53,4 @@ Self-hosted web app that team FourFire built to interview new members: applicant
 - The README is in Chinese and mentions no English interface, so expect to translate the pages and questions.
 - No license is stated, so reuse terms are unclear; ask the authors before you adapt it. The repository was created and last changed on 2026-08-14.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

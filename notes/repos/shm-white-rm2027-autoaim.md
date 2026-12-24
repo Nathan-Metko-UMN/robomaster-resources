@@ -58,4 +58,4 @@ C++ vision software that detects and tracks targets and plans gimbal motion with
 - The README only covers build, structure and communication. Algorithm explanations are in `docs/upstream-guide.md`, which comes from the upstream project.
 - MIT license: reuse and changes are allowed if the copyright and license notice are kept.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

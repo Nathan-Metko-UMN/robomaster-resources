@@ -6,7 +6,7 @@
 
 A skill for Codex or Claude Code from the Duke Kunshan University team. It points the assistant to bundled original rule documents (19 PDFs, one Q&A spreadsheet) for rules, mechanical, embedded control, vision, purchasing and training questions. It contains no robot code or CAD.
 
-[Repository](https://github.com/dku-robomaster/darkuro-robomaster-skill) · Python · DKU RoboMaster (Duke Kunshan University) · 2027 · license: not stated · last change 2026-11-19
+[Repository](https://github.com/dku-robomaster/darkuro-robomaster-skill) · Python · DKU RoboMaster (Duke Kunshan University) · 2027 · license: not stated · last change 2026-11-19 · **[Code tour](../code-tours/dku-robomaster-darkuro-robomaster-skill.md)**
 
 ## What you need
 
@@ -53,4 +53,4 @@ A skill for Codex or Claude Code from the Duke Kunshan University team. It point
 - No license is stated on GitHub. Read `NOTICE.md` for rights in the third-party files before redistributing them.
 - The README gives no example answers or accuracy tests for the skill.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

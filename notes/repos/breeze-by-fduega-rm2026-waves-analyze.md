@@ -58,4 +58,4 @@ Receives and decodes the RoboMaster 2026 radar station radio signals (enemy-data
 - Each board uses one receive channel. The E310 has 2 transmit and 2 receive channels, but MIMO reception is not implemented. The README gives no computer specification, antenna details, reception range or MATLAB version.
 - MIT license. The README is in Chinese. Protocol and source settings target the 2026 season, so check them against the current rules before reuse. Last changed on 2026-08-23.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -45,4 +45,4 @@ Single-header C++ module for the sentry's embedded controller. It takes decision
 - Not stated: supported boards, full build and flash steps, tests, and the referee protocol version. Check the 0x0120 layout against the current RoboMaster protocol document before use.
 - Apache-2.0 license. Repository created 2026-05-08, last changed 2026-10-11.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -52,4 +52,4 @@ A PyQt5 desktop client and a C++ TCP server for changing module parameters while
 - No license is stated, so reuse terms are unclear. Ask the team before copying code.
 - Created 2025-11-19, last changed 2026-05-02, now archived, so do not expect fixes. The README names no successor.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

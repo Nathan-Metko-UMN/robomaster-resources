@@ -60,4 +60,4 @@ URDF models, MuJoCo simulation, PPO training code and trained policies for a whe
 - The full 815 MB checkpoint with world model and optimizer is in GitHub Release `v4-6dof-champ`, with an earlier v3.4 version without guide wheels (listed at 97.5%) and SHA-256 checksums.
 - No license is stated, so reuse terms are unclear; ask the author before reusing code or models.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

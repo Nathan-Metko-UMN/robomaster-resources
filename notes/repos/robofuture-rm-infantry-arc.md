@@ -58,4 +58,4 @@ Embedded control firmware by Robofuture for a 2021 infantry with mecanum wheels.
 - MIT license: reuse and modification are allowed if the copyright and license notice are kept.
 - Created 2021-03-18 and last changed 2021-04-22. Referee protocol handling dates from the 2021 season, so compare it with the current protocol before use.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

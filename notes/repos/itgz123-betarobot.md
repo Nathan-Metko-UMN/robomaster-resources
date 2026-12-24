@@ -59,4 +59,4 @@ A C firmware framework by GitHub user itgz123 that an application repository add
 - The README gives no flashing command, robot type, test results or team name. It shows no ready-made chassis, gimbal or shooter application.
 - MIT license. The repository was created 2026-07-09, last changed 2026-12-23, and had 0 stars when indexed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

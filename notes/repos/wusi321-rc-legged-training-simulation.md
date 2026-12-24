@@ -57,4 +57,4 @@ Reinforcement learning and MuJoCo simulation code for a four-legged robot with w
 - ROS 2/C++ control and deployment are in a separate project, RC_Legged_Control, but the README link leads only to a GitHub profile (Dichen33). The full project is listed as github.com/zeitvex/RC_WheelLeg.
 - MIT license for this package. Third-party dependencies, meshes and sample policy weights remain under their own terms, which the README does not spell out.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

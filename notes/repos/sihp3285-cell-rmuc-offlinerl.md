@@ -56,4 +56,4 @@ Python project in which a radar-side policy outputs continuous map coordinates a
 - The GitHub description (161-dimension tactical policy trained on public match logs) differs from the README, which now centers on 2027 radar coordinate decisions.
 - Derived from Harkerbest/RMUC-OfflineRL (MIT). GitHub reports this fork's license as NOASSERTION, and match data copyright belongs to DJI / the RoboMaster organizing committee. Read `LICENSE` and `THIRD_PARTY_NOTICES.md`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

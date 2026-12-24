@@ -51,4 +51,4 @@ C code and a setup guide for driving a GM6020 motor over CAN from a RoboMaster C
 - The README gives no measured step response, tracking error or load test, and does not say how to use the Python script.
 - No license is stated, so ask the author before reusing the code. The repository had 0 stars and its last change was on 2026-06-10, four days after creation.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

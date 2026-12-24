@@ -58,4 +58,4 @@ C++17 tools from QYG-Vision that calibrate a camera's intrinsics, the gimbal-to-
 - The workbench backs up old results to `backups/<task>/<timestamp>/` before recalibrating. `previewCamera` does not support saved-image mode.
 - The repository license is Apache-2.0. The automatic sample collector is ported from ROS `image_pipeline/camera_calibration`, which the README lists as BSD-3.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

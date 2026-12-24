@@ -58,4 +58,4 @@ A demo repository layout for keeping one C library shared by several RoboMaster 
 - The repository is archived and last changed on 2026-05-02, two days after creation. README branch links point to `RM-DragoPass-EC-Group/EC-Shared-Lib`, which was not checked for this note.
 - The license is BSD-3-Clause. The README is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ Runs gimbal and chassis control as ROS 2 nodes on a Linux onboard computer inste
 - The README gives no control rates, latency or test results, and does not describe the control algorithms or tuning.
 - No license is stated, so reuse terms are unclear. The repository was last changed on 2024-03-16.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

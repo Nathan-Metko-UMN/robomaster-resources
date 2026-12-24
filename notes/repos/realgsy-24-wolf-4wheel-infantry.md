@@ -6,7 +6,7 @@
 
 C firmware for a RoboMaster infantry with four swerve modules, published by GitHub user REALGSY. It has two separate STM32 projects, one for the chassis and one for the gimbal. The author describes it as 2024 competition code kept for archive, review and reference.
 
-[Repository](https://github.com/REALGSY/24_Wolf_4Wheel_Infantry) · C · 2024 · license: not stated · last change 2026-06-01
+[Repository](https://github.com/REALGSY/24_Wolf_4Wheel_Infantry) · C · 2024 · license: not stated · last change 2026-06-01 · **[Code tour](../code-tours/realgsy-24-wolf-4wheel-infantry.md)**
 
 ## What you need
 
@@ -58,4 +58,4 @@ C firmware for a RoboMaster infantry with four swerve modules, published by GitH
 - No open-source license is declared. The README says the code is only for study, exchange and RoboMaster technical reference, so ask the author before reusing it.
 - The README does not name a university or team. No mechanical or circuit design files are mentioned.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 ROS Noetic workspace for sentry localization and navigation with a low-cost 2D LiDAR, by team Taurus of South China Agricultural University. It contains ICP localization, a PID path tracker and a Gazebo simulation of the RMUC field. The README says some documentation was left to be added later.
 
-[Repository](https://github.com/SCAU-RM-NAV/rm2023_auto_sentry_ws) · C++ · Taurus (South China Agricultural University) · 2023 · license: not stated · last change 2026-07-23
+[Repository](https://github.com/SCAU-RM-NAV/rm2023_auto_sentry_ws) · C++ · Taurus (South China Agricultural University) · 2023 · license: not stated · last change 2026-07-23 · **[Code tour](../code-tours/scau-rm-nav-rm2023-auto-sentry-ws.md)**
 
 ## What you need
 
@@ -56,4 +56,4 @@ ROS Noetic workspace for sentry localization and navigation with a low-cost 2D L
 - For another robot or field, expect to change the map, the costmap, ICP and EKF parameters, and the robot model.
 - No license is stated, so reuse terms are unclear. The README also links the team's 2022 automatic infantry workspace, `rm2022_auto_infantry_ws`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

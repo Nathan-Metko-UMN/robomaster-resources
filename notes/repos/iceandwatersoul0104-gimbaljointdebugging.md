@@ -60,4 +60,4 @@ Embedded control firmware for a RoboMaster robot with four mecanum wheels, a 360
 - USB frames use header 0xA5 and CRC-16/CCITT-FALSE. Axes follow ROS REP 103: +X forward, +Y left, +Z counterclockwise.
 - Auto-aim detection and navigation planning are not described as included; an onboard computer must send the targets and velocities.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 Exercise template from the DragoPass embedded control (EC) group, 2026 season. Trainees fill in gimbal motor control, USB communication with an onboard computer, and trajectory solving on top of the SEML library. It is a starting point, not finished robot firmware.
 
-[Repository](https://github.com/LareinaWeii/26-orin-Gimbal-AutoAim) · C · 2026 · license: not stated · last change 2025-09-29
+[Repository](https://github.com/LareinaWeii/26-orin-Gimbal-AutoAim) · C · DragoPass (The Chinese University of Hong Kong, Shenzhen) · 2026 · license: not stated · last change 2025-09-29
 
 ## What you need
 
@@ -52,4 +52,4 @@ Exercise template from the DragoPass embedded control (EC) group, 2026 season. T
 - No license is stated. The assignment allows collaboration, online sources and generative AI, but requires the origin to be cited in code comments.
 - The repository was created and last changed on 2025-09-29, so it shows no later development.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

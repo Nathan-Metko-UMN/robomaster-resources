@@ -53,4 +53,4 @@ C control layer for a RoboMaster chassis with four swerve modules, taken from th
 - The README gives no measured control results. It says its robot and match photos show background and do not replace reproducible test data. Demos are linked as Bilibili videos.
 - MIT license covers the publisher's original code only. Third-party SDKs, libraries or older code keep their own licenses, which you must check.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

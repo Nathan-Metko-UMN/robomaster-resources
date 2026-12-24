@@ -48,4 +48,4 @@ A 16-lesson training course for embedded control recruits by team ARTINX of Sout
 - No license is stated, so reuse terms are unknown. Ask the authors before redistributing translated lessons.
 - This note is based on the README and top-level file list. The lesson contents were not read, so their depth and accuracy are unchecked.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

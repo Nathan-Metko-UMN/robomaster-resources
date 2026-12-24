@@ -43,4 +43,4 @@ A supercapacitor charge and discharge controller for a RoboMaster chassis: one 7
 - The sense resistor values in the schematic were updated on 2023-05-31, so do not build from older copies. The software block diagram was drawn before the code and may not match it.
 - MIT license. Last change was 2023-06-19. The authors claim the lowest cost among similar designs; part prices in the README are single-unit quotes from January and April 2023.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

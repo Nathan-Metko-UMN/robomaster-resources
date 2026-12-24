@@ -58,4 +58,4 @@ Main controller firmware for an infantry robot with mecanum chassis, two-axis gi
 - The README describes cascaded position and speed PID. The LQR yaw tuning script is not mentioned there, so whether LQR runs on the robot is unclear.
 - For another robot, expect to change CAN IDs, motor parameters, PID gains, power model constants and the lift logic, which relies on two GPIO limit switches.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

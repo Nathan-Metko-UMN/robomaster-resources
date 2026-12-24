@@ -6,7 +6,7 @@
 
 Embedded C firmware for a 2021 season infantry robot by team Yelang (Wild Wolf), Guangzhou College of South China University of Technology. It covers the mecanum chassis, gimbal, shooter and device fault detection. The team lists power control, gimbal response and operator controls as areas still to improve.
 
-[Repository](https://github.com/wuzjun/2021RM_Infantry) · C · wild wolf (Guangzhou City University of Technology) · 2021 · license: Exchange between RoboMaster teams only, no commercial use · last change 2021-08-26
+[Repository](https://github.com/wuzjun/2021RM_Infantry) · C · wild wolf (Guangzhou City University of Technology) · 2021 · license: not stated · last change 2021-08-26
 
 ## What you need
 
@@ -48,4 +48,4 @@ Embedded C firmware for a 2021 season infantry robot by team Yelang (Wild Wolf),
 - Motor models, wiring, tuning values and the onboard computer protocol are not given in the README. Results appear only as pictures, with no figures in the text.
 - No license is stated. The repository was created and last changed on 2021-08-26, so no later updates are shown.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

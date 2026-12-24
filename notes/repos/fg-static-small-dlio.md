@@ -59,4 +59,4 @@ ROS 2 Jazzy package that estimates robot pose and builds a point cloud map from 
 - The README describes mapping and odometry only. It does not mention navigation, path planning or relocalizing in a previously saved map. The test bag it refers to is a local file on the author's machine.
 - No license is stated, so ask the author about reuse terms. The README's directory tree puts `livox_scan_accumulator.py` in `tools/`, but the top-level listing has no such folder; check this before using `accumulator:=true`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

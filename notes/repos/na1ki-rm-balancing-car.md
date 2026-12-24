@@ -6,7 +6,7 @@
 
 Keil firmware by GitHub user Na1ki for a small two-wheel self-balancing car built from RoboMaster parts. It balances, drives and turns by DT7 remote (DR16 receiver), and supports live PID tuning over serial. The README describes no gimbal, shooter or referee system, so it is a learning project, not a full balancing infantry.
 
-[Repository](https://github.com/Na1ki/RM_Balancing_Car) · license: MIT (README badge only, no license file) · last change 2026-02-24
+[Repository](https://github.com/Na1ki/RM_Balancing_Car) · license: MIT (application layer only, stated in README; no license file) · last change 2026-02-24
 
 ## What you need
 
@@ -56,4 +56,4 @@ Keil firmware by GitHub user Na1ki for a small two-wheel self-balancing car buil
 - The README says the application code is MIT, but no license is detected on GitHub. The PID controller, BMI088 driver and BSP code come from DJI's Development Board C Examples; check the third-party notices in the file headers.
 - The repository was created and last changed on 2026-02-24, so it shows no later maintenance. No team or season is named.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

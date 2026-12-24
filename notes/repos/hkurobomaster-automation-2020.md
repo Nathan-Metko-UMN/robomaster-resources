@@ -59,4 +59,4 @@ STM32F427 firmware from HKU RoboMaster (The University of Hong Kong) for a mecan
 - The board sends sensor feedback, device status and all referee system data to the PC. The PC sends control commands for the chassis, gimbal and shooter in physical units.
 - License is GPL-3.0, with a separate `license.txt` also in the root. The last change was in June 2021, so check the referee system code against the current protocol.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

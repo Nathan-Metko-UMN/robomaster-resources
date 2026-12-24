@@ -44,4 +44,4 @@ A single-header C++ module by QDU-Robomaster (Qingdao University) for robots bui
 - The README does not cover building or flashing, installing `xrobot`, supported boards, tests, units of the control values, or whether calls from several threads are safe.
 - Apache-2.0 license. Created 2025-09-19, last changed 2026-12-20. No target season or robot type is stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

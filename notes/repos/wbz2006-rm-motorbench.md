@@ -6,7 +6,7 @@
 
 Bench firmware plus a Windows app or browser UI that spins and tunes common RoboMaster motors without reflashing when the motor changes. From NSE (Nantong University). A and C board firmware is provided; the MC02 port compiles but has not been verified on hardware.
 
-[Repository](https://github.com/wbz2006/RM-MotorBench) · C · NSE (Nantong University) · 2026 · license: MIT · last change 2026-11-08
+[Repository](https://github.com/wbz2006/RM-MotorBench) · C · NSE (Nantong University) · 2026 · license: MIT · last change 2026-11-08 · **[Code tour](../code-tours/wbz2006-rm-motorbench.md)**
 
 ## What you need
 
@@ -57,4 +57,4 @@ Bench firmware plus a Windows app or browser UI that spins and tunes common Robo
 - The C board firmware is an independent snapshot, so changes to the A board project do not reach it automatically.
 - The firmware is modified from the YueLu `basic_framework`, whose MIT license is in `LICENSE`. Third-party libraries keep their own license files. The README gives no measured motor test results.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

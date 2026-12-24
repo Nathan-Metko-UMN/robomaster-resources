@@ -59,4 +59,4 @@ Python and OpenCV program that finds solid red and yellow cubes with a laptop we
 - It has no armor plate detection, serial link or gimbal control in the README or file list. For a robot team it is mainly a small example of color detection, calibration and single-camera ranging.
 - No license is stated. The README is in Chinese; `--latin` switches the on-screen text to English.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

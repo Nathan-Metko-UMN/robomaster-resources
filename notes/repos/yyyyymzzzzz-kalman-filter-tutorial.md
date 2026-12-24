@@ -50,4 +50,4 @@ Self-study tutorial for vision group members learning the Kalman filter through 
 - The README is in Chinese. The language of the PDF and notebooks was not checked, so expect to need translation.
 - No license is stated, so ask the author before reusing or redistributing the code. The last change was on 2025-12-01.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

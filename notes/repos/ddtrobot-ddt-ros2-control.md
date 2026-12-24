@@ -6,7 +6,7 @@
 
 Vendor code from Direct Drive Technology (DDT) that runs trained reinforcement learning policies on its D1, D1H and Tita robots, first in Webots, Gazebo or MuJoCo, then on D1 and Tita hardware. It has 15 ROS 2 packages, with keyboard and radio control. It is not RoboMaster code.
 
-[Repository](https://github.com/DDTRobot/ddt_ros2_control) · C++ · Direct Drive Technology (company) · license: not stated · last change 2026-10-30
+[Repository](https://github.com/DDTRobot/ddt_ros2_control) · C++ · Direct Drive Technology (company) · license: Varies by package, see each package.xml · last change 2026-10-30
 
 ## What you need
 
@@ -58,4 +58,11 @@ Vendor code from Direct Drive Technology (DDT) that runs trained reinforcement l
 - No repository-wide license is stated. The README says licenses may differ by package, so check the `license` field in each `package.xml` before reusing code.
 - The README gives no measured results, such as walking speed, control rate or sim-to-real error.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **TITA cannot crouch in transform_up and jumps and falls on entering RL mode after the PR #13 gains.** In controllers.yaml set ff_torque to all 0.0, joint_kp: [350.0, 200.0, 120.0, 5.0] and joint_kd: [4.0, 2.0, 2.0, 0.5], each repeated for the second leg. Too much feedforward torque pulled the ankles together. Reporter says it seems better. ([issue 14](https://github.com/DDTRobot/ddt_ros2_control/issues/14))
+- **TITA URDF from the robot (/opt/tita/ros/tita_description) differs from the repo. Which one is right?** Use the repo's URDF or xacro (same data) for simulation, control and training; the rl_0 policy was trained with it. PR #17 aligns the MuJoCo xml. The robot's old URDF has the same geometry, and no firmware change is planned. ([issue 12](https://github.com/DDTRobot/ddt_ros2_control/issues/12))
+- **TITA stands very low in rl_0 and its height cannot be changed with keyboard_controller.** Expected. The public policy is only trained to follow velocity in the XY plane and ignores height commands. Training code is public in DDTRobot/ddt_rl_isaacgym. ([issue 12](https://github.com/DDTRobot/ddt_ros2_control/issues/12))
+- **SSH and SDK over Wi-Fi to TITA are slow, with ping up to 130 ms.** Reporter's fix: sudo iw dev wlan0 set power_save off (making it permanent not answered). Maintainer suggests a shared Wi-Fi: USB to DBG port, ssh robot@192.168.42.1, sudo wifi-app -ap_off, then sudo wifi-app -on (not confirmed). ([issue 18](https://github.com/DDTRobot/ddt_ros2_control/issues/18))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

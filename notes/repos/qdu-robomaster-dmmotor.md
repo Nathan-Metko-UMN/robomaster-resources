@@ -47,4 +47,4 @@ C++ driver module from QDU RoboMaster (Qingdao University) that runs Damiao DM43
 - The README gives no build or flash steps, supported boards, LibXR version, CAN bit rate or test results. The README is already bilingual, so the English half can be read directly.
 - License is Apache-2.0. Created 2025-11-18, last changed 2026-12-20.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

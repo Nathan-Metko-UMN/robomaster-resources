@@ -57,4 +57,4 @@ LaTeX source of a Chinese course for new vision group members, by the Chang Kong
 - Examples use teaching data, software loopback and offline replay. Test on your own devices before relying on them for a robot.
 - Some Ubuntu installation pictures are photos of a screen. Replacing them with real screenshots is the first item on the team's to-do list.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

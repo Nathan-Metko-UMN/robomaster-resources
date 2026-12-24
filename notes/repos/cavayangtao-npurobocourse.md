@@ -49,4 +49,4 @@ Teaching material for the basic stage of an intelligent unmanned systems course 
 - The course was a DJI and Ministry of Education cooperative education project from 2021 to 2023. The log is still updated: its latest entry, 2026-09-12, announces the open-source drone Open32Drone (`npu-ius-lab/open32drone`).
 - The README gives no hardware list, drone or vehicle model, or build steps for the example code. Check the lab PDFs for these.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

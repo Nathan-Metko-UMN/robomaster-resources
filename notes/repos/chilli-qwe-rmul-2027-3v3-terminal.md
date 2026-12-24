@@ -58,4 +58,4 @@ Unofficial Windows operator client for the 2027 University League (RMUL) 3V3 mat
 - Code and original documents are MIT; the upstream MIT license is in `terminal/LICENSE`. Check `terminal/THIRD_PARTY_NOTICES.md` for third-party parts. Official rule PDFs are not included and Qt assets are placeholders to replace.
 - The README does not explain how to install the dependencies or how to set the client up for the event network. The knowledge base is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

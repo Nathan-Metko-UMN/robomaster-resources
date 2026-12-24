@@ -6,7 +6,7 @@
 
 Auto-aim training test from the Zhejiang University RoboMaster algorithm group. A ROS 2 program estimates a target from polar measurements with an EKF and sends yaw commands over serial to an STM32F407 that turns a GM6020 motor. The tracker and serial protocol are left for the trainee to write; the firmware is complete.
 
-[Repository](https://github.com/scabbard-cicada/Test3_Kalman_Serial) · C · license: not stated · last change 2026-10-12
+[Repository](https://github.com/scabbard-cicada/Test3_Kalman_Serial) · C · RoboMaster algorithm group (Zhejiang University) · license: not stated · last change 2026-10-12
 
 ## What you need
 
@@ -57,4 +57,4 @@ Auto-aim training test from the Zhejiang University RoboMaster algorithm group. 
 - No license is stated, so reuse terms are unknown; ask the authors before copying code.
 - The README is in Chinese, so the assignment and seven lessons will probably need translation.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

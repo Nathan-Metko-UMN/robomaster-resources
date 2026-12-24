@@ -58,4 +58,4 @@ C firmware for the RoboMaster C-board (STM32F407IGH6): a serial bootloader, a st
 - No license is stated for the project's own code. ST HAL, CMSIS and FreeRTOS keep their own licenses; see `THIRD_PARTY_NOTICES.md`. Ask the author before reusing code.
 - No prebuilt firmware or EXE is provided. A wireless interface is reserved, but its ESP32 firmware is not included. The README does not name the wheel motor model.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

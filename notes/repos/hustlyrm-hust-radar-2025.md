@@ -60,4 +60,4 @@ Python radar station software by the LangYa vision group (Huazhong University of
 - The video demo steps are inconsistent: they edit `25main_without_lidar.py` but run `main.py` under a 2024 folder path. The no-hardware demo supports single camera only.
 - No license is stated, so ask the authors about reuse terms. Python package versions are not given, and multi-camera support is listed as future work.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

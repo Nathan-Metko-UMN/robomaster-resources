@@ -58,4 +58,4 @@ C firmware that ports basic_framework, by Hunan University's YueLu team, to the 
 - Hunan University also offers powerful_framework, a C++ rewrite with CMake and Ninja: https://gitee.com/hnuyuelurm/powerful_framework.
 - MIT license. The repository was created and last changed on 2025-06-26 and has 0 stars, so expect little support. The README does not name the porting team.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

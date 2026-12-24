@@ -55,4 +55,4 @@ Python desktop app that drives a DJI RoboMaster EP or S1 over TCP on a local net
 - The repository was created on 2025-10-14 and last changed on 2025-10-15.
 - This note is based on the README and top-level file list only; the code was not read or run.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

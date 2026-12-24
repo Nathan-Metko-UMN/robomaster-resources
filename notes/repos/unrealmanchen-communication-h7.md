@@ -42,4 +42,4 @@ Firmware for a sentry communication board that handles 8 UARTs, including refere
 - `BREAKPOINT` in `main.h` is a `BKPT #0` instruction. Without a debugger attached it causes a hard fault, so define it as 0 for normal runs.
 - No build, flash, wiring or protocol instructions, and no license. The author expects only the receive code to be reused, and urges early integration: early sentry drifting was blamed on navigation but may have come from this board.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

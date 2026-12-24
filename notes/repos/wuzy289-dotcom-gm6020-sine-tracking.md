@@ -57,4 +57,4 @@ STM32F407 firmware that makes one GM6020 motor follow a sine speed or sine posit
 - The board's silkscreen labels do not match the STM32 port numbers: the 4-pin port marked UART2 is USART1, used here for plots. The 3-pin port marked UART1 is USART6.
 - No license is stated. CMake collects sources from `Core/` and `Tasks/` at configure time, so rerun `cmake --preset Debug` after adding or removing files.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

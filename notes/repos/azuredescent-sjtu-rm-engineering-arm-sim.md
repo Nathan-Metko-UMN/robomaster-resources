@@ -41,4 +41,4 @@ MATLAB simulator for the small 6-DOF arm of a RoboMaster engineer robot, indexed
 - The README does not mention dynamics, motor torque, collision checking or path planning. It also gives no arm dimensions, joint limits or season.
 - MIT license. The repository was created and last changed on 2025-12-15.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

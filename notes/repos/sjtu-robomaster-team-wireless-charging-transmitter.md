@@ -47,4 +47,4 @@ Firmware for the transmitter side of a wireless charger that feeds a robot's sup
 - No schematics, PCB files, coil data or receiver firmware are in the file list, so you must design that hardware and write the receiver side yourself.
 - The README gives no build, flash or tuning steps. CMake and Keil project files are both present. No license is stated for the team's code, so ask the team about reuse terms.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

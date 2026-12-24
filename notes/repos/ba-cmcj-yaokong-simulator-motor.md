@@ -59,4 +59,4 @@ Bench firmware by GitHub user BA-Cmcj that drives one M3508 and one GM6020 from 
 - The M3508 gains favor smoothness: the README reports 1 to 3 s to reach 10 to 30 rpm.
 - When porting code, call `Motors_Init()` before `HAL_FDCAN_Start()` and keep a single `HAL_FDCAN_RxFifo0Callback`, which is in `motors.c`. The README's build paths are the author's own Windows folders.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

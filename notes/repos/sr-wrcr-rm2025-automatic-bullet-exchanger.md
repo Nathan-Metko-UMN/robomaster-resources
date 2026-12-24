@@ -54,4 +54,4 @@ STM32F103C8T6 button box that sends mouse and keyboard sequences to the RoboMast
 - No schematic or PCB files appear in the top-level list, and the README text gives no button pin map. Expect to read the `.ioc` file and build your own board.
 - GPL-3.0: derivative works you distribute must use the same license. The repository was created and last changed on 2025-08-27.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

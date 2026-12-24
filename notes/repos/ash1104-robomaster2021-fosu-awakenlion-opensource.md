@@ -46,4 +46,4 @@ C++ and OpenCV vision program for infantry robots by the Awakenlion team of Fosh
 - For another robot, expect to replace the camera calibration, the configuration values and probably the serial protocol. A non-MindVision camera needs new capture code.
 - The README allows technical exchange between teams only and forbids commercial use. No standard license is stated. The rune math PDF is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,14 @@ C firmware framework with six layers, shared drivers and algorithms, and bench e
 - GitHub does not recognize a standard license (NOASSERTION). Read `LICENSE` before reusing code.
 - The repository is new: created 2026-11-22, last changed 2026-12-24, 0 stars. Most linked documents are probably in Chinese, like most of the README.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Which parts of the firmware have been proven on real boards?** As of 2026-12-02 UART, CAN and RS485 were checked only by host tests, ARM builds and offline checks. Real links on Board C and DM-MC02 were marked NOT TESTED, including DBUS and referee input, CAN Bus-Off recovery and RS485 direction timing. ([issue 13](https://github.com/StKooofw/RM-EC/issues/13))
+- **Which probe should flash the DM-MC02, and is a separate wired probe required?** Horco is the main flash and debug tool for Board C and DM-MC02, with ST-LINK as backup. An extra wired probe is no longer required. Per write: check target identity, power, protection state and address range, then verify and check it runs. On any mismatch, stop that operation. ([issue 18](https://github.com/StKooofw/RM-EC/issues/18))
+- **What safeguards does the project use before writing DM-MC02 flash?** Read every affected sector twice in separate processes and compare bytes, keep a recovery image ready, never mass erase or change option bytes, and read the sectors back after writing. Their readings used 250 kHz SWD; S0 is at 0x08000000 and S1 at 0x08020000. ([issue 18](https://github.com/StKooofw/RM-EC/issues/18))
+- **Clean build on Windows fails while fetching the pinned FreeRTOS source** Git hit the Windows long path limit. The build passed after setting core.longpaths=true for that process and using a separate temporary directory. An earlier try had failed because ARM GCC could not create a temporary assembly file. ([issue 13](https://github.com/StKooofw/RM-EC/issues/13))
+- **ADC observation on the DM-MC02 (STM32H723) can return TIMEOUT at startup** PR #67 makes the ADC observation entry retry once after a startup TIMEOUT, when the backend has released ADC12. The STM32F407 board still makes a single attempt. Covered by host tests. ([issue 13](https://github.com/StKooofw/RM-EC/issues/13))
+- **Old DJI C API is no longer part of the generic rmec_middleware library** PR #64 (merged 2026-12-02) removed the DJI link from rmec_middleware. The old DJI C API is kept in rmec_middleware_dji, so look there if older code still uses it. ([issue 13](https://github.com/StKooofw/RM-EC/issues/13))
+- **Do robot outputs come back by themselves after a fault is recovered?** No. In the application framework, recovery only returns to READY, and the application must start again explicitly before outputs are allowed. Merged in PR #136 with host tests and builds for both boards passing; hardware behavior is NOT TESTED. ([issue 135](https://github.com/StKooofw/RM-EC/issues/135))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

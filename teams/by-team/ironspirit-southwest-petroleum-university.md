@@ -1,0 +1,58 @@
+<!-- Built by tools/build.py from data/. Edit the data, not this page. -->
+# ironSpirit (Southwest Petroleum University)
+
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 19 links · China
+
+## Mechanical
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [RM2025 hero with a catapult-style launcher instead of friction wheels](https://bbs.robomaster.com/article/716781) | CAD | Launcher developed over two seasons to avoid friction-wheel sensitivity to temperature, ball surface and assembly precision. Zip has a PDF report, videos, SolidWorks 2024 and STEP. Some key values come from tests, not analysis. | ironSpirit (Southwest Petroleum University) · 2025 | [ZIP](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/09370cc11633468fa75c7c4e911ada7f1750055248770/swpu_IST_hero.zip) |
+| [TPU case for the Damiao DM-MC02 H7 controller board](https://bbs.robomaster.com/article/54715) | CAD | Soft printed case (V1.6) with openings the stock hard shell lacks: heat sink, IO expansion board, UART7, UART10 and CAN3. Printed in TPU 95A at 15% infill on a Bambu X1C. Ports are a tight fit. Has an install video. | ironSpirit (Southwest Petroleum University) · 2025 | [ZIP](https://bbs-web-static.robomaster.com/bbs-prod/89838c74eb5a433382169c88a073f7de/CtrBoard-H7%20TPU%E4%BF%9D%E6%8A%A4%E5%A3%B3V1.6.zip) · [Install video (Bilibili)](https://www.bilibili.com/video/BV1EN1MYrE7z) |
+| [RM2021 engineer robot that takes three ores at once (SWPU)](https://bbs.robomaster.com/article/8479) | CAD | SolidWorks 2018 and STEP models, design document and ore pickup videos. Handles island, ground and mid-air ore, flipping, exchange, rescue and obstacle blocks. The team says it sits near the size and weight limits and is not very reliable. | ironSpirit (Southwest Petroleum University) · 2021 | [Baidu Pan (code swpu)](https://pan.baidu.com/s/1uKBIuVv75zDxZOZZ4R_BSQ) |
+| [SWPU Iron Man 2021 sentry with spring direction change, and full-function engineer](https://bbs.robomaster.com/article/8468) | CAD | The sentry stores energy in a spring to reverse quickly without hitting the end posts; files include the report, mechanism close-ups and SolidWorks 2018 models. The engineer share has SolidWorks and STEP models with ore pickup videos. | ironSpirit (Southwest Petroleum University) · 2021 | [Baidu Pan (code 0y67)](https://pan.baidu.com/s/15Zta-v4LyIuiS2xzqUYVoA) · [Baidu Pan (code swpu)](https://pan.baidu.com/s/1s8445nIXIqTj4xaMHbVi9w) · [Baidu Pan (code it32)](https://pan.baidu.com/s/1wL3utQNYV68U-9t25C0Nzg) · [Baidu Pan (code swpu) 2](https://pan.baidu.com/s/1uKBIuVv75zDxZOZZ4R_BSQ) · [Engineer post](https://bbs.robomaster.com/article/8479) · Baidu account needed |
+| [Southwest Petroleum University RM2019 hero robot CAD](https://bbs.robomaster.com/article/6377) | CAD | Full Creo 3.0 project and a STEP export of a hero that five students built in 20 days for the 2019 northern regional solo events. It was their first suspended chassis and 42 mm shooter. Some assembly mates may be broken. | ironSpirit (Southwest Petroleum University) · 2019 | [Baidu Pan (code 6gik)](https://pan.baidu.com/s/1YNXRp-M196_MfjCT1o2UjA) |
+
+## Electrical
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| ⭐ [CAN and CAN FD bus load calculator with wiring notes](https://bbs.robomaster.com/article/557395) | tool | Excel and web tools that compute bus load from frame size and rate, including bit stuffing. Shows why 1 Mbps fits only 6 or 7 DJI motors at 1 kHz. Wiring notes: 60 ohm termination, load under 80%. In Chinese. | ironSpirit (Southwest Petroleum University) · 2025 | [English notes](../../notes/pdfs/electrical/can-bus-waveform-test-termination-and-cable-type-ironspirit-swpu-rm202.md) · [Web calculator](https://lc6464.github.io/CANbus-Load-Calculator/) · [Web calculator source (GitHub)](https://github.com/lc6464/CANbus-Load-Calculator) · [XLSX](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/405e256403ed4a9fa781daaa271967b21783347334852/CAN%E8%B4%9F%E8%BD%BD%E8%AE%A1%E7%AE%97%E5%99%A8.xlsx) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/60a058eb092243aeb62bcc550892b57f1768399534829/5.%20%E7%94%B5%E6%9C%BA%E4%B8%8A%E6%89%8B%E6%B5%81%E7%A8%8B%28%E4%BA%94%29-CAN%E6%80%BB%E7%BA%BF%E6%B3%A2%E5%BD%A2%E7%9A%84%E7%AE%80%E5%8D%95%E6%B5%8B%E8%AF%95.pdf) · [File](https://xrobot.work/en/docs/perf/perf-can) · [PDF 2](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/60a058eb092243aeb62bcc550892b57f1768399534829/5.%20电机上手流程%28五%29-CAN总线波形的简单测试.pdf) |
+
+## Embedded and control
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [STM32H7 notes: driving a WS2812 LED over SPI6 with BDMA](https://bbs.robomaster.com/article/54142) | article | Why SPI6 DMA fails on an STM32H7: BDMA only reaches D3 memory. Puts the send buffer at 0x38000000 and uses the MPU to keep that region out of the D-Cache, or cleans the cache by hand. Driver code is included; a mem2mem DMA variant is unfinished. | ironSpirit (Southwest Petroleum University) | [Forum post](https://bbs.robomaster.com/article/54137) · [CSDN](https://blog.csdn.net/wallace89/article/details/117233443) |
+
+## Vision and auto-aim
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Southwest Petroleum University 2024 power rune code: YOLOv8 and Kalman prediction](https://github.com/pony12319/swpu_rm_energy) | code | Python rune detection with YOLOv8, particle swarm (PSO) solving and Kalman filtering, plus MATLAB simulation. Dataset and rune videos on Baidu Pan. Mostly simulation-tested; only the small rune was tried on a real one. | ironSpirit (Southwest Petroleum University) · 2024 | [Baidu Pan (code xahe)](https://pan.baidu.com/s/17Qx23DuUk36ZoyZSvzWwEQ?pwd=xahe) · [CSDN](https://blog.csdn.net/weixin_40679412/article/details/80571854) |
+| [Position solving notes: single-point angles and P4P with solvePnP](https://blog.csdn.net/yc5300891/article/details/101799862) | article | Compares two ways to aim from pixels: single-point solving, which gives only relative angles, and P4P, which also gives depth. Both need camera calibration data; example code is shown. Part 1 covers Qt and OpenCV setup. | ironSpirit (Southwest Petroleum University) · 2020 | [Part 1: Qt and OpenCV setup](https://blog.csdn.net/yc5300891/article/details/101530323) · [Second copy of part 3](https://blog.csdn.net/qq_40501580/article/details/101794629) · site blocks some visitors |
+| [OpenCV 3 SVM pitfalls when moving from OpenCV 2.4.9](https://blog.csdn.net/qq_40501580/article/details/101690881) | article | Vision group work note on SVM shape classification problems after upgrading OpenCV 2.4.9 to 3.0.0. Covers parameter setup, data format, kernel choice and loading a saved model, with code. | ironSpirit (Southwest Petroleum University) |  |
+| [OpenCV 3.0.0 SVM pitfalls when classifying armor plate numbers](https://blog.csdn.net/yc5300891/article/details/101695535) | article | Notes from moving SVM code from OpenCV 2.4.9 to 3.0.0: changes to parameter setup, data format and training calls, with a worked example that recognizes armor plate numbers. | ironSpirit (Southwest Petroleum University) |  |
+
+## Team administration
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Southwest Petroleum University Ironman team: role descriptions and headcounts, 2025](https://www.swpu.edu.cn/eelab/info/1057/3041.htm) | article | Recruiting notice, now closed, usable as a role template. Gives duties, skills and headcount for project, finance and publicity managers and for mechanical, control and vision members, plus how results may count toward credits. | ironSpirit (Southwest Petroleum University) · 2025 |  |
+| [RMUC 2024 season plan and team culture documents from Southwest Petroleum University](https://bbs.robomaster.com/article/9552) | PDF | Two PDFs from the Tieren (Iron Man) team: the 2024 season plan and a separate team culture document. | ironSpirit (Southwest Petroleum University) · 2024 | [English notes](../../notes/pdfs/team-admin/southwest-petroleum-university-tieren-iron-man-team-rmuc-2024-season-p.md) · [English notes 2](../../notes/pdfs/team-admin/team-culture-building-plan-tieren-iron-man-team-southwest-petroleum-un.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202312/06/200208std6kkzaddrbiakw.attach/西南石油大学%2B铁人战队%2B赛季规划.pdf) · [PDF 2](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202312/06/202238bzxszlzyk9xsclxg.attach/西南石油大学%2B铁人战队%2B文化建设.pdf) |
+| [RM2022 cost control report: a full robot lineup for about 95,000 RMB](https://bbs.robomaster.com/article/9108) | report | PDF on saving money through management rules and mechanical R&D choices. The team planned 100,000 RMB and spent 95,392 RMB on hero, infantry, sentry, engineer, drone and dart builds, including iterations. | ironSpirit (Southwest Petroleum University) · 2022 |  |
+| [RMUC 2022 season plan by Southwest Petroleum University](https://bbs.robomaster.com/article/8684) | PDF | The plan the team says it actually followed for the 2022 season, released as a PDF. Covers technical and management work, and some of its items were still on trial when it was posted. | ironSpirit (Southwest Petroleum University) · 2022 |  |
+| [RMUC 2023 season plan from Tieren](https://bbs.robomaster.com/article/9211) | report | PDF of the team's planning document for the RMUC 2023 season, shared in December 2022. The post gives no outline of its contents. | ironSpirit (Southwest Petroleum University) · 2023 | [English notes](../../notes/pdfs/team-admin/southwest-petroleum-university-tieren-iron-man-rmuc-2023-season-plan.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202212/15/113014htx7yu0uvoz27e79.attach/西南石油大学%2B铁人战队%2B规划文档.pdf) |
+| [Southwest Petroleum University RM2022 project management work summary](https://bbs.robomaster.com/article/9187) | report | PDF summary of a season of project management work, written by a project manager with no formal management training. The attached file is an updated version. | ironSpirit (Southwest Petroleum University) · 2022 |  |
+
+## Parts and suppliers
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [RM2016 new projectile performance test report (Southwest Petroleum University)](https://bbs.robomaster.com/article/1933) | PDF | 9-page PDF with the team's performance tests of the new 17 mm projectile issued in late 2015. The post itself gives no figures, so open the PDF for the test list and results. | ironSpirit (Southwest Petroleum University) · 2016 | [English notes](../../notes/pdfs/parts/new-vs-old-projectile-test-report-southwest-petroleum-university-tiere.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201601/03/152352glj9i6wavz72o17v.attach/新子弹性能测试报告--西南石油大学铁人战队.pdf) |
+
+## Software tools
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [CAN and FDCAN bus load calculator spreadsheet](https://github.com/CaFeZn/CAN-FDCAN-Load-Calculator) | tool | Excel sheet that gives min, average and max bus load from frame rate, length, count and type. Shows why eight DJI motors at 1 kHz overload a 1 Mbps bus, compares results with XRobot tests, and covers termination and twisted-pair wiring. | ironSpirit (Southwest Petroleum University) · 2025 · MIT | [Repo notes](../../notes/repos/cafezn-can-fdcan-load-calculator.md) · [RoboMaster forum article](https://bbs.robomaster.com/article/557395?source=8) |

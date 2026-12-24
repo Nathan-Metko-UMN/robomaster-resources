@@ -59,4 +59,4 @@ C++17 model predictive torque controller for a vehicle gimbal with big yaw, roll
 - The README links `FIELD_VALIDATION.md` for measured step response, prediction error and calibration range, but that file is not in the top-level listing.
 - No license is stated, so ask the team about reuse terms. The repository was created 2026-11-23 and last changed 2026-12-20.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

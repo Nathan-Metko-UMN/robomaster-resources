@@ -55,4 +55,4 @@ Firmware that makes one GM6020 motor follow a sine speed curve or a sine positio
 - The gains come from this one test setup. Retune them for a loaded gimbal axis, and change the CAN IDs if the motor is not ID 1.
 - No license is stated, so reuse terms are unclear. Team and season are not named.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

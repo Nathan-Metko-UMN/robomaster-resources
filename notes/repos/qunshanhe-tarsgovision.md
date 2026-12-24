@@ -56,4 +56,4 @@ C++ vision code for infantry robots that finds armor plates, reads their numbers
 - For another robot, supply your own camera parameters and check the camera-to-muzzle offset, exposure and color threshold. The README gives no calibration steps and no SVM training steps.
 - Apache-2.0 license. The README links separate demos for armor detection and angle solving in the JLUVision_Demos repository on Gitee; the armor demo runs on Linux and Windows.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

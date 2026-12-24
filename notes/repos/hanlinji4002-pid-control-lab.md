@@ -56,4 +56,4 @@ Static web page for tuning PID on step responses and simulated line-following ca
 - The README lists no presets for gimbal control, friction wheels or competition robots. For those, use the generic first- or second-order plants or write new code.
 - MIT license. Interface is in Chinese and English; the README is in Chinese. Created and last changed on 2026-08-28, with 0 stars.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

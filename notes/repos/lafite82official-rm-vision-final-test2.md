@@ -58,4 +58,4 @@ A C++14 ROS Noetic pipeline that finds red or blue armor plates in camera images
 - Detection uses no neural network, and `confidence` is always 1.0. The FP16 ONNX model failed in OpenCV 4.2; it ran in ONNX Runtime for Python but is not connected to the pipeline.
 - A rule suppresses light-bar reflections on the floor, but extreme scenes can still give false detections. The README and the listed docs are in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -43,4 +43,4 @@ Official document repository from the motor maker RobStride Dynamics (Beijing) f
 - Several Chinese manuals are newer than the English ones, for example the RS02 CAN 2.0 manual: October 2026 in Chinese, July 2026 in English. The power board manual is V1.6 in Chinese and V1.3 in English.
 - The README gives no wiring, control code or steps for the OTA scripts, and the file list shows no motor control library. No license is stated. This note is based on the README and file list; the PDFs were not read.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

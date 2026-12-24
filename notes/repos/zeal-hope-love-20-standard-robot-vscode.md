@@ -55,4 +55,4 @@ Embedded control template for a RoboMaster robot, based on DJI's official standa
 - No license is stated in the repository listing. Ask the author about terms before reusing or redistributing the code.
 - The repository was created and last changed on 2026-10-04 and has 0 stars, so there is no visible sign of use by others. The README does not list functional changes from DJI's original code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

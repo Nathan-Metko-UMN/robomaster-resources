@@ -46,4 +46,4 @@ A 10-day summer training plan by team Horizon (North China University of Science
 - The GitHub description calls the repository a tentative place for assorted plans and tutorials. It was created and last changed on 2025-06-27.
 - No license is stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -56,4 +56,9 @@ A tutorial with MATLAB scripts, one sweep data set and Simulink models for ident
 - The README text gives no final PID gains and no MATLAB version. The values may be in screenshots or model files, which were not checked.
 - No license is stated. The last change was on 2019-03-12.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Does an off-center gimbal mass bias the identification data and make the symmetric model inaccurate?** The data here is from the yaw axis in open loop, with target current as input and angular velocity (not angle) as output. The follow-up doubt about the angle ending near center after the sweep was not answered. ([issue 2](https://github.com/Skylark0924/System_Identification/issues/2))
+- **Excitation signal script: changing the sweep from 6 Hz to 10 Hz still gives an FFT that cuts off at 6 Hz** The script is set to 6 Hz, not the 0-10 Hz range the reporter expected, and editing the value to 10 did not move the cutoff in the FFT plot. No cause or fix is shown in the thread, so check the spectrum of your signal before using it. ([issue 1](https://github.com/Skylark0924/System_Identification/issues/1))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

@@ -49,4 +49,4 @@ Undergraduate thesis project that turns the balancing infantry control theory pu
 - No license is stated, so reuse terms are unclear. Ask the author before copying code or models.
 - Last change was 2024-07-25. The README links a CSDN guide for Eigen setup that needs a CSDN membership, but it summarizes the steps itself. It also links a Zhihu guide for Visual Studio debugging.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

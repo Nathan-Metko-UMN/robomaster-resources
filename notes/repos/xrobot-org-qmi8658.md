@@ -52,4 +52,4 @@ A single-header C++ module from xrobot-org that reads the QST QMI8658 accelerome
 - Not stated: supported main controllers, LibXR version, standalone build or flash steps, and measured noise, drift or temperature stability.
 - Licensed under Apache-2.0. The repository was created 2025-10-31 and last changed 2026-10-11.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

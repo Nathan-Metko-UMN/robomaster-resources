@@ -46,4 +46,4 @@ A single README that lays out a first-year study order for new hardware (electro
 - The linked tutorials are mostly Bilibili videos in Chinese. The PCB chapter is short: reasons to use JLCEDA and four definitions, with no layout walkthrough.
 - Last changed 2024-06-29. CC0-1.0 license. A QQ chat group for RoboMaster hardware members is listed: 826872833.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

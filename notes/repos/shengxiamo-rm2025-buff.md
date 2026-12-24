@@ -6,7 +6,7 @@
 
 Scripts and commands to train a YOLOv8n-pose model that finds 5 keypoints on the 2025 RoboMaster power rune. It pretrains on older rune data, then fine-tunes on relabeled images. The team is not named. The README covers training and export only, not aiming or robot integration.
 
-[Repository](https://github.com/shengxiamo/rm2025-buff) · Python · 2025 · license: MIT · last change 2025-01-12
+[Repository](https://github.com/shengxiamo/rm2025-buff) · Python · 2025 · license: MIT · last change 2025-01-12 · **[Code tour](../code-tours/shengxiamo-rm2025-buff.md)**
 
 ## What you need
 
@@ -52,4 +52,4 @@ Scripts and commands to train a YOLOv8n-pose model that finds 5 keypoints on the
 - No package versions or requirements file are listed. The `mo` command exists only in some OpenVINO releases, so check yours before exporting.
 - MIT license on this repository. The GMaster dataset is a separate project, so check its terms. Created and last changed on 2025-01-12, with 1 star.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

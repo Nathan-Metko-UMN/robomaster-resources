@@ -57,4 +57,4 @@ Embedded control firmware from the Future team at Qingdao University. One CMake/
 - The README gives no motor models, wiring list, tuning values or measured performance. Its system, data flow and gimbal control diagrams are images that were not read for this note.
 - License is GPL-3.0: if you distribute firmware based on this code, its source must be made available under the same license.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

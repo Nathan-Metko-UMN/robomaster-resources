@@ -1,0 +1,464 @@
+[
+ {
+  "id": "535b0a56",
+  "title": "Build and flash scripts for a custom real-time Jetson Orin Linux image",
+  "url": "https://github.com/Meta-Team/Meta-Jetson-BSP-Build",
+  "cat": "parts/compute",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "code",
+  "desc": "Shell scripts that download NVIDIA Jetson Linux r36.4.4 and the team's customized RT kernel, build them and flash an Orin module over USB-C. Includes P3767/P3768 device tree files. Tested on Ubuntu 24.04; needs at least 20 GiB of disk.",
+  "team": "Meta (ZJU-UIUC Institute, Zhejiang University)",
+  "season": 2025,
+  "lang": "en",
+  "best": true,
+  "files": [
+   {
+    "name": "Team's modified Jetson Linux kernel source",
+    "url": "https://github.com/Meta-Team/Meta-Jetson-Linux"
+   }
+  ]
+ },
+ {
+  "id": "9a3e5f14",
+  "title": "Jetson Orin Nano developer kit user guide",
+  "url": "https://docs.nvidia.com/jetson/orin-nano-devkit/user-guide/latest/quick_start.html",
+  "cat": "parts/compute",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "manual",
+  "desc": "NVIDIA's setup guide for JetPack 7.2.1: install from a USB stick without an Ubuntu host PC, plus firmware, Docker, CUDA and troubleshooting pages. JetPack 7.2 drops SD card images, and older kits need a firmware update first.",
+  "lang": "en",
+  "best": true,
+  "files": [
+   {
+    "name": "Firmware update path for older kits",
+    "url": "https://docs.nvidia.com/jetson/orin-nano-devkit/user-guide/latest/update_firmware.html"
+   },
+   {
+    "name": "CUDA setup",
+    "url": "https://docs.nvidia.com/jetson/orin-nano-devkit/user-guide/latest/setup_cuda.html"
+   },
+   {
+    "name": "Hardware layout",
+    "url": "https://docs.nvidia.com/jetson/orin-nano-devkit/user-guide/latest/hardware_layout.html"
+   },
+   {
+    "name": "Troubleshooting",
+    "url": "https://docs.nvidia.com/jetson/orin-nano-devkit/user-guide/latest/troubleshoot.html"
+   }
+  ]
+ },
+ {
+  "id": "cf28bac3",
+  "title": "Vision group hardware guide: cameras, onboard computers and LiDAR",
+  "url": "https://blog.csdn.net/neozng/article/details/120625406",
+  "cat": "parts/compute",
+  "also": [
+   "parts/cameras",
+   "learning/vision-courses"
+  ],
+  "kind": "article",
+  "desc": "Part 4 of an introduction to RoboMaster vision. Covers CMOS and CCD sensors and exposure types, compares mini PCs, Intel NUC and Jetson boards, and discusses LiDAR, stereo cameras and low-speed IO links.",
+  "team": "YueLu (Hunan University)",
+  "lang": "zh",
+  "best": true,
+  "orig": "了解CV和RoboMaster视觉组（四）视觉组使用的硬件"
+ },
+ {
+  "id": "d13a146f",
+  "title": "Compact AX650 computer for auto-aim (carrier board design)",
+  "url": "https://bbs.robomaster.com/article/1883967",
+  "cat": "parts/compute",
+  "also": [
+   "vision/deployment",
+   "electrical/main-boards"
+  ],
+  "kind": "hardware",
+  "desc": "Carrier board meant to replace a Jetson NX: 18 TOPS INT8 NPU, 300+ FPS detection claimed, about 60 g, 9-48 V input, USB 3.2, MIPI CSI and M.2. About 1600 RMB before memory prices rose. The fixed revision had not been built or tested.",
+  "team": "Magician (ShanghaiTech University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM2026-AX650自瞄部署平台硬件开源】上海科技大学-magician",
+  "files": [
+   {
+    "name": "Carrier board project (epro2)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f8bb7b82ec9949409a1a27ea44af472d1778200391601/量产版.epro2"
+   },
+   {
+    "name": "Design and usage docs (Feishu)",
+    "url": "https://fcn47qghdcqf.feishu.cn/wiki/K6OWwgKPxiy1CBklLCzcy9S2n3b?table=tblaEQLli7CWFIXi&view=vewNhBX7cO"
+   },
+   {
+    "name": "Companion AX650 auto-aim software post",
+    "url": "https://bbs.robomaster.com/article/1883871?source=8"
+   }
+  ]
+ },
+ {
+  "id": "0e4e432c",
+  "title": "D-Robotics RDK board documentation (X3, X5, S100, S600)",
+  "url": "https://developer.d-robotics.cc/rdk_doc_center/",
+  "cat": "parts/compute",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "website",
+  "desc": "Vendor docs for the RDK boards sponsored for RoboMaster teams: hardware manuals, software, model zoo, stereo camera and IMU add-ons. The linked English manual is older and stopped being updated in June 2026.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Archived English manual",
+    "url": "https://d-robotics.github.io/rdk_doc/en/RDK/"
+   },
+   {
+    "name": "RDK X5 product page (English)",
+    "url": "https://developer.d-robotics.cc/en/rdkx5"
+   }
+  ]
+ },
+ {
+  "id": "db79de2f",
+  "title": "Damiao Jetson Orin carrier board: flashing guides, device trees and models",
+  "url": "https://gitee.com/kit-miao/orin-board",
+  "cat": "parts/compute",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "manual",
+  "desc": "Documents for the V1 and V2 Orin carrier boards: manuals, 2D and 3D files, SDK Manager and script flashing guides, image backup, CSI camera setup, prebuilt device trees, Realtek 8125 driver and CAN examples for Damiao motors.",
+  "lang": "zh",
+  "orig": "DM_Orin_board 开发板资料目录"
+ },
+ {
+  "id": "071c7ec9",
+  "title": "Manifold 2 onboard computer: official English downloads and system images",
+  "url": "https://www.dji.com/manifold-2/downloads",
+  "cat": "parts/compute",
+  "kind": "website",
+  "desc": "User guide, product information and official images for the Manifold 2-G and 2-C. The linked RoboMaster page lists the 2-G as a Jetson TX2 with 8 GB memory and 128 GB SSD, about 230 g, and marks it discontinued.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "RoboMaster page for Manifold 2-G (specs, bilingual)",
+    "url": "https://bbs.robomaster.com/wiki/20204847/814506"
+   },
+   {
+    "name": "Product information (multi-language PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d5625c4c214f45cd93ef30ace91ba4e81760865942095/Manifold_2_产品信息_v1.0_Multi.pdf"
+   }
+  ]
+ },
+ {
+  "id": "f47486f2",
+  "title": "NVIDIA JetPack: system software for Jetson boards",
+  "url": "https://developer.nvidia.com/embedded/jetpack",
+  "cat": "parts/compute",
+  "kind": "website",
+  "desc": "Start page for the Jetson system image and libraries. JetPack 7 uses Ubuntu 24.04 and Linux 6.8 on Orin and Thor. The FAQ shows which version fits older boards: JetPack 5 for Xavier, and the end-of-life JetPack 4 for TX2 and Nano.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "JetPack downloads and notes",
+    "url": "https://developer.nvidia.com/embedded/jetpack/downloads"
+   },
+   {
+    "name": "Jetson FAQ: which version to use",
+    "url": "https://developer.nvidia.com/embedded/faq"
+   },
+   {
+    "name": "Jetson Linux docs by release",
+    "url": "https://docs.nvidia.com/jetson/index.html"
+   }
+  ]
+ },
+ {
+  "id": "551c34af",
+  "title": "Onboard computer buying guide (late 2021): Intel NUC, Jetson and other ARM boards",
+  "url": "https://zhuanlan.zhihu.com/p/416185758",
+  "cat": "parts/compute",
+  "kind": "article",
+  "desc": "Late 2021 comparison of onboard computers: Intel NUC on the x64 side, Jetson Nano, Xavier NX and AGX, RK3399 Pro and Amlogic A311D on ARM. Advises against CPUs below the J4125 and against the Jetson Nano.",
+  "season": 2022,
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "RoboMaster 视觉组技术文档——步兵/英雄/哨兵硬件方案选购指南"
+ },
+ {
+  "id": "f17852bd",
+  "title": "Porting the RoboMaster SDK to an Orange Pi 5 (ARM64)",
+  "url": "https://blog.csdn.net/weixin_33925615/article/details/170800343",
+  "cat": "parts/compute",
+  "kind": "article",
+  "desc": "Steps for running the SDK on an Orange Pi 5: kernel downgrade to 6.1.37, ROS Melodic built from source, OpenCV built without IPP/CUDA, USB bandwidth isolation, PTP time sync, CPU frequency locking and Mali-G610 Vulkan video decoding.",
+  "lang": "zh",
+  "orig": "香橙派ARM64平台移植RoboMaster SDK全指南"
+ },
+ {
+  "id": "84fbf2eb",
+  "title": "Vision hardware selection guide: industrial cameras, Jetson and NUC",
+  "url": "https://blog.csdn.net/cuda7parallel/article/details/154048423",
+  "cat": "parts/compute",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "article",
+  "desc": "Compares global and rolling shutter sensors, and Jetson Xavier NX/AGX with x86 NUC on YOLOv5s speed, power and latency. Also covers F1.4 lenses, multi-camera sync, CAN FD links and three budget tiers.",
+  "lang": "zh",
+  "orig": "RoboMaster视觉组硬件选型指南：从工业相机到Jetson的实战避坑经验"
+ },
+ {
+  "id": "ee5d1ec4",
+  "title": "Comparing onboard computers: NUC, mini PC, industrial PC and Jetson TX2",
+  "url": "https://blog.csdn.net/whl970831/article/details/103152735",
+  "cat": "parts/compute",
+  "kind": "article",
+  "desc": "A vision member's notes from November 2019 on the onboard computers common in RoboMaster: Intel NUC, mini PCs, industrial PCs and Jetson TX2. The hardware is dated.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "minor": true,
+  "orig": "RoboMaster机甲大师——视觉组——计算平台的选型与感想（主流几款）"
+ },
+ {
+  "id": "bd1d7674",
+  "title": "DJI Manifold (Tegra K1) downloads: OpenCV4Tegra, SDKs, CUDA docs",
+  "url": "https://bbs.robomaster.com/article/2049",
+  "cat": "parts/compute",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "tool",
+  "desc": "Mirror of files for DJI's first Manifold computer: OpenCV4Tegra packages, DJI's Manifold downloads, Onboard and Guidance SDKs, plus NVIDIA L4T R21.2 and CUDA documents. Useful only for keeping old Tegra K1 hardware running.",
+  "lang": "both",
+  "minor": true,
+  "orig": "【分享帖】Manifold 妙算 上的各种资源下载整理",
+  "files": [
+   {
+    "name": "DJI Manifold files (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201601/20/175241fard69udri9bdj3u.zip/manifold_baiduyun.zip"
+   },
+   {
+    "name": "DJI SDKs (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201601/20/180053b3zlktvz63sevlyu.zip/dji_sdk.zip"
+   },
+   {
+    "name": "Tegra and CUDA documents (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201601/30/140415saedemm7rbsk1d7a.zip/Tegra_DOC.zip"
+   }
+  ]
+ },
+ {
+  "id": "bd10220d",
+  "title": "DJI Manifold 2 setup guide for vision work",
+  "url": "https://blog.csdn.net/goretzka/article/details/114125691",
+  "cat": "parts/compute",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Setup steps for the Manifold 2, whose JetPack cannot be upgraded: flashing, removing the existing ROS and OpenCV, switching gcc/g++ versions, installing qv4l2 and camera drivers, and installing OpenCV 3.4.13.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "Robomaster-CV教程（0）-DJI妙算2的配置教程"
+ },
+ {
+  "id": "0a9f0eec",
+  "title": "DJI Manifold 2-G reflash guide, including the move to Ubuntu 18.04",
+  "url": "https://blog.csdn.net/qq_44847636/article/details/115383473",
+  "cat": "parts/compute",
+  "kind": "article",
+  "desc": "Steps for reflashing a Manifold 2-G and moving it from the stock Ubuntu 16.04 to 18.04, with common problems and where to get the beta image. Useful only if you still have this board.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "minor": true,
+  "orig": "妙算2G刷Ubuntu18.04系统",
+  "files": [
+   {
+    "name": "Standard reflash steps",
+    "url": "https://blog.csdn.net/qq_44847636/article/details/114707787"
+   },
+   {
+    "name": "RoboMaster vision setup on Manifold 2 (other author)",
+    "url": "https://blog.csdn.net/goretzka/article/details/114125691"
+   },
+   {
+    "name": "Full setup with Hikvision camera (other author)",
+    "url": "https://blog.csdn.net/qq_41834692/article/details/129015910"
+   }
+  ]
+ },
+ {
+  "id": "d2c1a113",
+  "title": "DJI Manifold 2-G setup notes: factory reset, OpenCV, SSD and serial driver",
+  "url": "https://bbs.robomaster.com/article/7996",
+  "cat": "parts/compute",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "article",
+  "desc": "Steps to put the Jetson TX2 based Manifold 2-G into recovery mode, plus links for package mirrors, Qt, OpenCV, mounting the 128 GB SSD and adding a serial driver. The post cites L4T 28.1 but links a 32.2.1 kernel script, so check yours.",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】妙算manifold2G 配置资料整理",
+  "files": [
+   {
+    "name": "Mirrors, Qt, OpenCV and reset (Zhihu)",
+    "url": "https://zhuanlan.zhihu.com/p/342140015"
+   },
+   {
+    "name": "Mirrors, Qt, OpenCV and reset (CSDN)",
+    "url": "https://blog.csdn.net/seniorc/article/details/112782193"
+   },
+   {
+    "name": "Mounting an SSD on the TX2 (CSDN)",
+    "url": "https://blog.csdn.net/jiangchao3392/article/details/73549680"
+   },
+   {
+    "name": "Adding a serial driver to the TX2 kernel (CSDN)",
+    "url": "https://blog.csdn.net/pressuress/article/details/79253483"
+   },
+   {
+    "name": "TX2 kernel build scripts (GitHub)",
+    "url": "https://github.com/jetsonhacks/buildJetsonTX2Kernel/tree/L4T32.2.1"
+   }
+  ]
+ },
+ {
+  "id": "636213db",
+  "title": "DJI Manifold factory system image V1.0 (English version)",
+  "url": "https://bbs.robomaster.com/article/3349",
+  "cat": "parts/compute",
+  "kind": "thread",
+  "desc": "Download link for the English factory image of the DJI Manifold computer. It must be flashed from another computer in recovery mode, not from a USB installer. The poster saw a shaking desktop and other bugs on a unit bought in China.",
+  "season": 2017,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【求助帖】到哪里可以找到妙算中文版的出厂系统镜像？",
+  "files": [
+   {
+    "name": "Manifold image V1.0 (tar.gz)",
+    "url": "https://dl.djicdn.com/downloads/manifold/manifold_image_v1.0.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "af64fe79",
+  "title": "DJI Manifold flashing fixes: unit will not boot, NvError 0x120002",
+  "url": "https://bbs.robomaster.com/article/3668",
+  "cat": "parts/compute",
+  "kind": "pdf",
+  "desc": "Short PDF of fixes from a user whose DJI Manifold would not boot and could not be flashed from an Ubuntu 16.04 virtual machine. Question posted in 2017; PDF link dated May 2019.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【求助帖】妙算制作镜像download command failed NvError 0x120002问题",
+  "files": [
+   {
+    "name": "Manifold_solution.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201905/06/212031hchnv45b51mirmer.attach/Manifold_solution.pdf"
+   }
+  ]
+ },
+ {
+  "id": "bdd0fe72",
+  "title": "DJI Manifold onboard computer user manual V1.2 (2017, Chinese)",
+  "url": "https://github.com/RoboVigor/RV-AutoAim/blob/v3/docs/Manifold_User_Manual_v1.2_CH.pdf",
+  "cat": "parts/compute",
+  "kind": "manual",
+  "desc": "DJI's 14-page manual for the Manifold computer. Covers the hardware ports, basic connection, setting the root password and network setup. Kept in RoboVigor's auto-aim repository.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "Manifold_User_Manual_v1.2_CH.pdf",
+  "files": [
+   {
+    "name": "Manifold manual PDF",
+    "url": "https://raw.githubusercontent.com/RoboVigor/RV-AutoAim/v3/docs/Manifold_User_Manual_v1.2_CH.pdf"
+   }
+  ]
+ },
+ {
+  "id": "5f06d3a0",
+  "title": "DJI Manifold setup bundle: documents, OpenCV installer, system images",
+  "url": "https://bbs.robomaster.com/article/4261",
+  "cat": "parts/compute",
+  "kind": "manual",
+  "desc": "Zip for new users of the DJI Manifold onboard computer, posted in March 2018. The author lists documents, an OpenCV installer and system images.",
+  "season": 2018,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】关于妙算你能用到的所有资料",
+  "files": [
+   {
+    "name": "Manifold files (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201803/14/175755anjfck4jndyen86l.zip/妙算资料.zip"
+   }
+  ]
+ },
+ {
+  "id": "68b240f2",
+  "title": "DJI Manifold setup videos and system image",
+  "url": "https://bbs.robomaster.com/article/2392",
+  "cat": "parts/compute",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "Two videos for the first DJI Manifold onboard computer: mounting it on a Matrice 100 drone and reading the camera feed, then making and restoring system images. Links the v1.0 image download.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】妙算Manifold系列教学视频及技术支持",
+  "files": [
+   {
+    "name": "Video: install on Matrice 100",
+    "url": "https://www.skypixel.com/videos/manifold"
+   },
+   {
+    "name": "Video: make and restore images",
+    "url": "https://www.skypixel.com/videos/mp4-c2d0b736-7f89-4460-974d-bf99bcdf45ae"
+   },
+   {
+    "name": "Manifold image v1.0 (tar.gz)",
+    "url": "https://dl.djicdn.com/downloads/manifold/manifold_image_v1.0.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "165fc7bc",
+  "title": "Intel NUC10 build notes from a vision team member",
+  "url": "https://blog.csdn.net/qq_43459731/article/details/107526845",
+  "cat": "parts/compute",
+  "kind": "article",
+  "desc": "Account of choosing, buying and assembling a NUC10 as a RoboMaster vision computer in 2020. Notes the problems met, such as missing tools and an SSD of the wrong type, and ends with first tests.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "NUC10快乐装机"
+ },
+ {
+  "id": "46102f5c",
+  "title": "NCB00 carrier board manual v1.8 for the Jetson Xavier NX (Chinese)",
+  "url": "https://github.com/RoboMaster/AutoUAV/blob/master/docs/NCB00%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6v1.8.pdf",
+  "cat": "parts/compute",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "manual",
+  "desc": "19-page manual for the carrier board that holds the Jetson Xavier NX in RoboMaster's open-source AutoUAV drone. Covers mounting and connecting accessories. The drone build guide also refers to it for booting from an SD card.",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "NCB00使用说明书v1.8.pdf",
+  "files": [
+   {
+    "name": "PDF download",
+    "url": "https://raw.githubusercontent.com/RoboMaster/AutoUAV/master/docs/NCB00%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6v1.8.pdf"
+   },
+   {
+    "name": "2023 drone build guide (Markdown)",
+    "url": "https://github.com/RoboMaster/AutoUAV/blob/master/docs/RoboMaster%E9%A3%9E%E8%A1%8C%E5%99%A8%E5%A5%97%E4%BB%B62023%E7%89%88%E5%BC%80%E6%BA%90%E6%96%B9%E6%A1%88.md"
+   }
+  ]
+ }
+]

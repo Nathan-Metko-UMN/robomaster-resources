@@ -47,4 +47,4 @@ Embedded control firmware for a 2026 season mecanum wheel infantry with extendin
 - Some project folders include build output and third-party library files. The authors advise reading the application folders and task entry points first.
 - No license is stated, so ask the authors about reuse terms. The authors present the repository as a season development record and a reference for control structure and two-board communication.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

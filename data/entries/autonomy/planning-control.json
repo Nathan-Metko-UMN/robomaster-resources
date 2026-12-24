@@ -1,0 +1,885 @@
+[
+ {
+  "id": "c4320c50",
+  "title": "CMU ground robot navigation and exploration development environment",
+  "url": "https://github.com/HongbiaoZ/autonomous_exploration_development_environment",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Simulation worlds plus collision avoidance, terrain traversability analysis, waypoint following and visualization tools for ground robots. General robotics code, not made for RoboMaster. Setup steps are on cmu-exploration.com, not in the README.",
+  "lang": "en",
+  "best": true,
+  "orig": "autonomous_exploration_development_environment",
+  "files": [
+   {
+    "name": "Project page with instructions",
+    "url": "https://www.cmu-exploration.com"
+   }
+  ]
+ },
+ {
+  "id": "60a14958",
+  "title": "FAR Planner: visibility-graph global route planner",
+  "url": "https://github.com/MichaelFYang/far_planner",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "C++ global planner that updates a polygon visibility graph as the robot moves. Handles known and unknown maps and dynamic obstacles; path search within 3 ms on an i7. Tested on ROS 2 Humble and Jazzy. IROS 2022 Best Student Paper.",
+  "lang": "en",
+  "best": true
+ },
+ {
+  "id": "1135d1fd",
+  "title": "I Hiter 2024 sentry navigation planner with Gazebo simulation (ROS 1 Noetic)",
+  "url": "https://bbs.robomaster.com/article/810080",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Planning code from the 2024 sentry with a Gazebo 9 simulation, for ROS 1 Noetic. Does not need the ROS navigation stack; OCS2 is only needed for the MPC part. The authors say global planning and map handling still have much room to improve.",
+  "team": "I Hiter (Harbin Institute of Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "best": true,
+  "orig": "【RM2025-哨兵导航算法开源】哈尔滨工业大学I Hiter战队 哨兵导航代码及其仿真 2024ver 开源",
+  "files": [
+   {
+    "name": "Code (sentry_planning)",
+    "url": "https://github.com/zzt-180/sentry_planning"
+   },
+   {
+    "name": "Design document (PDF)",
+    "url": "https://github.com/zzt-180/sentry_planning/blob/master/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%E5%93%A8%E5%85%B5%E5%BC%80%E6%BA%90%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3.pdf"
+   },
+   {
+    "name": "Navigation release video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1dkaqzcEaQ"
+   },
+   {
+    "name": "Sentry robot video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1LJHjeDEtM"
+   }
+  ]
+ },
+ {
+  "id": "e832fd8b",
+  "title": "Sentry trajectory tracking control: PID, Pure Pursuit and MPC compared",
+  "url": "https://bbs.robomaster.com/wiki/8562105/566830",
+  "cat": "autonomy/planning-control",
+  "kind": "article",
+  "desc": "Compares PID, Pure Pursuit and MPC on delay, look-ahead and constraints for an omnidirectional chassis, then builds the chosen MPC as a QP. qpOASES solves 40 steps in under 1 ms on average. Fuses 20 Hz Point-LIO, 200 Hz IMU and 1000 Hz wheel speed.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "season": 2025,
+  "lang": "zh",
+  "best": true,
+  "orig": "2.6 控制方案设计"
+ },
+ {
+  "id": "4d90cf04",
+  "title": "T-DT 2026 sentry path planner in plain C++ (A* and minimum snap)",
+  "url": "https://github.com/T-DT-Algorithm-2026/tdt-nav-kit",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Planning modules for 2D grid maps, no ROS needed: A*, kinodynamic A*, minimum-snap smoothing (closed form or OSQP). On the RMUC 2026 map with an AMD 7735H, A* averages 5.4 ms; smoothing averages 3.9 ms but peaks at 127 ms.",
+  "team": "TDT (Northeastern University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "TDT哨兵导航前后端 (tdt-nav-kit)",
+  "files": [
+   {
+    "name": "A* and kinodynamic A* notes",
+    "url": "https://github.com/T-DT-Algorithm-2026/tdt-nav-kit/blob/main/doc/Astar.md"
+   },
+   {
+    "name": "Minimum snap notes",
+    "url": "https://github.com/T-DT-Algorithm-2026/tdt-nav-kit/blob/main/doc/MinimumSnap.md"
+   },
+   {
+    "name": "Usage guide",
+    "url": "https://github.com/T-DT-Algorithm-2026/tdt-nav-kit/blob/main/doc/Usage.md"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1969284"
+   },
+   {
+    "name": "Talk on Bilibili",
+    "url": "https://www.bilibili.com/video/BV1i88A65E7r"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8a95ab01eaa74742a7f2d6f7cfad500c1788925438518/output.mp4"
+   }
+  ]
+ },
+ {
+  "id": "4258aab3",
+  "title": "ACE 2025 sentry planner: kinodynamic A*, ESDF map and MPC tracking",
+  "url": "https://bbs.robomaster.com/article/714451",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Fast-Planner, a 3D drone planner, reworked for 2D use: kinodynamic A*, ESDF map and MPC path tracking. Code is on GitHub. The post shows simulation tests only, and the author calls it a messy, unfinished test version.",
+  "team": "ACE (Dongguan University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "【RM2025赛季-哨兵导航算法开源】东莞理工学院 ACE战队",
+  "files": [
+   {
+    "name": "Planner code (Kinodynamic_esdf_mpc)",
+    "url": "https://github.com/865749/Kinodynamic_esdf_mpc"
+   },
+   {
+    "name": "Simulation test video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1D66bYzEjL"
+   },
+   {
+    "name": "Gazebo simulator used for the tests",
+    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/rmu_gazebo_simulator"
+   }
+  ]
+ },
+ {
+  "id": "7bbea4cb",
+  "title": "agile-mapf: LaCAM multi-robot path planner with a RoboMaster example model",
+  "url": "https://github.com/proroklab/agile-mapf",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "papers/multi-robot"
+  ],
+  "kind": "code",
+  "desc": "C++17 solver that plans paths for many robots under execution constraints, from an npj Robotics 2026 paper. Bundles a learned RoboMaster uncertainty model that needs no Python or libtorch. The 2D viewer is documented for macOS only.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Paper (npj Robotics, DOI)",
+    "url": "https://doi.org/10.1038/s44182-026-00083-2"
+   },
+   {
+    "name": "Project page",
+    "url": "https://proroklab.github.io/agile-mapf"
+   }
+  ]
+ },
+ {
+  "id": "ca6e455a",
+  "title": "Alliance 2025 sentry planner: safe corridors and 4th-order B-spline optimization",
+  "url": "https://bbs.robomaster.com/article/716494",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "pdf",
+  "desc": "Post and PDF on sentry planning: A* finds a collision-free path, safe corridors are built around it and a B-spline is optimized within dynamic limits. Author estimates 20 Hz planning, 5 to 10 Hz for the farthest goals. Includes a spreadsheet and video.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "【RM2025 哨兵开源】 基于安全走廊和4阶BSpline优化的规划方法",
+  "files": [
+   {
+    "name": "2025 safe corridor and B-spline planner (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7c307dfbdc314898be50da04d1c033081749804475584/Navigation-Alray.pdf"
+   },
+   {
+    "name": "2024 ALPlanner document (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7f528cd557e0486784a1cc88e8a61b111749337921032/ALPlanner.pdf"
+   },
+   {
+    "name": "Planner code (TLARC)",
+    "url": "https://github.com/Alliance-Algorithm/TLARC"
+   },
+   {
+    "name": "Planning time measurements (XLSX)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/41c62905ae5c4e70b52ed70b75af717f1749804525371/%E8%A7%84%E5%88%92%E6%95%88%E7%8E%87%E5%88%86%E6%9E%90.xlsx"
+   },
+   {
+    "name": "2025 planner demo video (MP4)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1007814263d34ce1807b4f39436632e31749804458536/2025-06-13%2016-45-34.mp4"
+   },
+   {
+    "name": "Forum post for the 2024 document",
+    "url": "https://bbs.robomaster.com/article/716360"
+   },
+   {
+    "name": "规划效率分析.xlsx",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/41c62905ae5c4e70b52ed70b75af717f1749804525371/规划效率分析.xlsx"
+   }
+  ]
+ },
+ {
+  "id": "98c76b84",
+  "title": "ARUW grid path planner for sentries, in Rust with Python bindings",
+  "url": "https://gitlab.com/aruw/vision/pathfinding",
+  "cat": "autonomy/planning-control",
+  "kind": "code",
+  "desc": "A* planner called from Python with a start, a goal and blocked grid squares. The recommended AStarV2 handles fixed and moving obstacles and can run in a background thread. The README calls its D* version buggy. Last updated October 2024.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "id": "aa239137",
+  "title": "dora-moveit: arm motion planning library in Python without ROS",
+  "url": "https://github.com/dora-rs/dora-moveit",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "General arm planner on the dora-rs dataflow framework, not RoboMaster-specific; could suit an engineer arm. Damped-least-squares IK, OMPL RRT-Connect with collision checks, quintic splines, MuJoCo simulation. Describe your own arm or use the UR5e package.",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "id": "71c87eb6",
+  "title": "DWA local planner: differential drive versus omnidirectional chassis",
+  "url": "https://blog.csdn.net/weixin_29093169/article/details/158678961",
+  "cat": "autonomy/planning-control",
+  "kind": "article",
+  "desc": "Compares the Dynamic Window Approach on TurtleBot-style and mecanum robots: 3D velocity sampling cost, collision checks with a rectangular footprint, and scoring for smoothness, energy and free heading. Adds RoboMaster tuning tips.",
+  "lang": "zh",
+  "orig": "差速底盘VS全向轮：DWA算法在不同运动模型下的实现差异详解"
+ },
+ {
+  "id": "daefcf11",
+  "title": "IST 2025 sentry navigation: A*, MINCO trajectories and NMPC tracking",
+  "url": "https://github.com/PeiXinYang-IST/IST_2025_SENTRY_",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "C++ sentry stack with SLAM, decision, serial and simulation folders. The planner runs A*, pushes the path off obstacles with an ESDF, builds a 2D safe corridor, fits a MINCO trajectory and tracks it with NMPC. Short README.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "IST哨兵导航代码",
+  "files": [
+   {
+    "name": "Real robot video 1",
+    "url": "https://www.bilibili.com/video/BV1RULizJEYn/?spm_id_from=333.1387.homepage.video_card.click"
+   },
+   {
+    "name": "Real robot video 2",
+    "url": "https://www.bilibili.com/video/BV1Yj5RzcEJo/?spm_id_from=333.1387.homepage.video_card.click"
+   }
+  ]
+ },
+ {
+  "id": "ff306a1b",
+  "title": "LQR-CBF-RRT* safe motion planner tested on a RoboMaster robot",
+  "url": "https://github.com/mingyucai/LQR_CBF_rrtStar",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "papers/navigation"
+  ],
+  "kind": "code",
+  "desc": "Python code for a 2023 paper joining RRT*, LQR steering and control barrier function safety checks, with an MPC tracker and a macOS app. Tested on a modified omni-wheel RoboMaster with a Raspberry Pi, ROS 2 and OptiTrack motion capture.",
+  "lang": "en",
+  "orig": "LQR-CBF-RRT*",
+  "files": [
+   {
+    "name": "Paper (arXiv 2304.00790)",
+    "url": "https://arxiv.org/abs/2304.00790"
+   },
+   {
+    "name": "Hardware experiment video",
+    "url": "https://github.com/gy2256/LQR_CBF_rrtStar/assets/4914320/4c86de33-fe37-4533-afbd-0b2c71a4ca7e"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/gy2256/LQR_CBF_rrtStar"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/rahulk-99/planning_final_project"
+   }
+  ]
+ },
+ {
+  "id": "591ff4ee",
+  "title": "MoveBase3D: 3D navigation for ground robots on uneven terrain",
+  "url": "https://github.com/WilsonGuo/MoveBase3D",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "C++ planner: plane fitting on point clouds, PF-RRT* global path, DWA local control. You supply SLAM and a prebuilt map. ROS1 Melodic/Noetic; author of the ROS2 Humble port calls it unfit for real use. Used by NEXTE_Sentry_Nav3D.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1n5qKYEE3Y/?vd_source=3d1b3e9650faa4e5ad34e91177c87105"
+   }
+  ]
+ },
+ {
+  "id": "fcda5651",
+  "title": "Multi-level path planning on a point cloud map: PCT planner, Robocon 2026 field",
+  "url": "https://www.bilibili.com/video/BV1siUtBGEwC",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "video",
+  "desc": "Video of a lightly modified PCT planner finding paths over several levels of a point cloud map, with start and goal set in RViz2. Robocon project, not RoboMaster. Links the original source and the modified branch. The author did not port it to Nav2.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "『RC2026｜PCT planner』 使用PCT planner 对 RC2026 点云地图进行路径规划",
+  "files": [
+   {
+    "name": "Modified planner branch",
+    "url": "https://github.com/Kuriharamio/PCT_planner/tree/RC2026_Map_Planner"
+   },
+   {
+    "name": "RC2026 point cloud map (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/192W4uDKmPrswztege8Sm-A?pwd=5iff",
+    "code": "5iff"
+   },
+   {
+    "name": "Original PCT planner",
+    "url": "https://github.com/byangw/PCT_planner"
+   },
+   {
+    "name": "ROS 2 Humble port demo for RM sentry (no code)",
+    "url": "https://www.bilibili.com/video/BV1CTRqByEkt"
+   }
+  ]
+ },
+ {
+  "id": "2b750103",
+  "title": "Nav2 costmap layer using mmWave radar and a graph neural network (RoboMaster robots)",
+  "url": "https://github.com/FLW-TUDO/ROS2_GNN_Robomaster",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 packages for TI mmWave radar, custom messages, and a Nav2 costmap plugin that marks tracked polygons with per-label decay and inflation. Guide covers build order, multi-robot launch and udev rules. Research use, not a match robot.",
+  "team": "FLW (TU Dortmund University)",
+  "lang": "en",
+  "orig": "ROS2_GNN_Robomaster"
+ },
+ {
+  "id": "9792137f",
+  "title": "NHK Robocon ROS packages: Bezier path following and swerve simulation",
+  "url": "https://github.com/KeioRoboticsAssociation/nhk2021_ilias",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Not RoboMaster: ROS 1 code from a Japanese Robocon team. Reusable parts include Bezier path planning and pursuit, a Gazebo swerve-drive simulation, a web GUI and RealSense D455 target position estimation.",
+  "team": "ilias (Keio University)",
+  "season": 2021,
+  "lang": "other",
+  "license": "GPL-3.0",
+  "orig": "nhk2021_ilias",
+  "files": [
+   {
+    "name": "Path planning package notes",
+    "url": "https://github.com/KeioRoboticsAssociation/nhk2021_ilias/blob/main/bezier_path_planning_pursuit/README.md"
+   },
+   {
+    "name": "Gazebo simulator package notes",
+    "url": "https://github.com/KeioRoboticsAssociation/nhk2021_ilias/blob/main/nhk2021_simulator/README.md"
+   },
+   {
+    "name": "2022 version (adds auto_aim and ball-throwing folders)",
+    "url": "https://github.com/KeioRoboticsAssociation/nhk2022_ilias"
+   },
+   {
+    "name": "2023 version (ROS 2 Humble badge)",
+    "url": "https://github.com/KeioRoboticsAssociation/nhk2023_ilias"
+   }
+  ]
+ },
+ {
+  "id": "d48da922",
+  "title": "Planning, decision and control notes for ground, aerial and legged robots",
+  "url": "https://github.com/Michael-Jetson/Planning_Decision_and_Control_Note",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/learning",
+   "learning/robotics-courses"
+  ],
+  "kind": "article",
+  "desc": "Index of Feishu notes on Apollo, path search, ROS 1/2 navigation, classic quadruped control and legged reinforcement learning (PPO, SAC, RMA). Not RoboMaster-specific. The author is a learner and warns of errors.",
+  "lang": "zh",
+  "orig": "规划决策与控制方面的笔记",
+  "files": [
+   {
+    "name": "Apollo notes",
+    "url": "https://h0lcdmf8t0v.feishu.cn/docx/FyD4de4PnoNQYaxkcuzcK7YMndg?from=from_copylink"
+   },
+   {
+    "name": "Path search notes",
+    "url": "https://h0lcdmf8t0v.feishu.cn/docx/B0RGdzKdFoD3DwxJrXRc9dXqngb?from=from_copylink"
+   },
+   {
+    "name": "ROS and Nav notes",
+    "url": "https://h0lcdmf8t0v.feishu.cn/docx/LRLZdwm39o3p5Mxa1dvc0Icenkb"
+   },
+   {
+    "name": "Legged robot control notes",
+    "url": "https://h0lcdmf8t0v.feishu.cn/docx/K4LHdjqgkoY4VlxqfL1cWAEwnPb"
+   },
+   {
+    "name": "Legged reinforcement learning notes",
+    "url": "https://my.feishu.cn/wiki/Sn4iwqtREio1llkzJ6Vc9wIwnmf"
+   },
+   {
+    "name": "Successor repo: Robotics_Tutorial",
+    "url": "https://github.com/Michael-Jetson/Robotics_Tutorial"
+   }
+  ]
+ },
+ {
+  "id": "0d11e668",
+  "title": "PolarBear omnidirectional PID path-following controller for Nav2",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb_omni_pid_pursuit_controller",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Nav2 controller plugin in C++ that follows the local plan on omnidirectional robots, with separate PID gains for translation and rotation. Rotation control can be switched off. The README lists the tuning parameters.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "id": "f9458c8f",
+  "title": "ROBOCON 2026 autonomous robot: ROS 2 code without Nav2 or a map",
+  "url": "https://bbs.robomaster.com/article/1948632",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/decision"
+  ],
+  "kind": "code",
+  "desc": "All onboard-computer code for a ROBOCON 2026 robot, not RoboMaster: serial driver, vision and behavior tree match logic. Runs single-leg moves from live odometry, with no Nav2 or prior map. The post lists weak spots, such as minimal serial error handling.",
+  "team": "Chuangjie RC (Xihua University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "[RC2026 西华大学创界RC战队-武林探秘SOC端代码开源]",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/potato484/RC_2026"
+   },
+   {
+    "name": "Match video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1TuNz6MEBm/"
+   },
+   {
+    "name": "Practice run video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1oSuM6VEdo/"
+   }
+  ]
+ },
+ {
+  "id": "d15e8e11",
+  "title": "RoboWalker sentry planner: jump point search and MINCO trajectory replanning",
+  "url": "https://bbs.robomaster.com/wiki/8562105/642685",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "article",
+  "desc": "Planner modified from GCOPTER: jump point search, trapezoidal time allocation, distance-map obstacle gradients and L-BFGS trajectory optimization. Explains why MINCO was chosen over B-splines and three replanning modes.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "2.5 基于MINCO轨迹表示的规划方案设计"
+ },
+ {
+  "id": "68397050",
+  "title": "Shenlan Academy: motion planning for mobile robots",
+  "url": "https://www.shenlanxueyuan.com/course/757",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "course",
+  "desc": "Paid 19.5-hour course taught by Gao Fei of Zhejiang University and co-lecturers. Covers A*, JPS, RRT*, hybrid A*, kinodynamic RRT*, minimum snap, MINCO and MPC, with graded projects. Relevant to sentry and drone planning.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "移动机器人运动规划 - 深蓝学院"
+ },
+ {
+  "id": "e3a2e99d",
+  "title": "Single-file A* navigation agent for the McMaster autonomy challenge",
+  "url": "https://github.com/abdulghanchi/robomaster-autonomy-project",
+  "cat": "autonomy/planning-control",
+  "kind": "code",
+  "desc": "Standard-library Python agent for a 2D simulator with noisy pose and 2.5 m vision. Uses a 0.1 m grid map, A* replanning, smoothed paths and a braking-aware speed profile. Author reports 74.52/100, all 12 goals reached, no collisions.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Challenge simulator and scorer (McMaster)",
+    "url": "https://github.com/macrobomaster/autonomy_challenge_2026"
+   }
+  ]
+ },
+ {
+  "id": "6ec48beb",
+  "title": "SLAM-PNC: Super-LIO relocalization with MINCO and MPC navigation",
+  "url": "https://www.bilibili.com/video/BV13YuU67EBy",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "video",
+  "desc": "Demo of a ground-robot stack with public code: Super-LIO for SLAM, A* search with RDP point selection, MINCO trajectory optimization and MPC tracking. By a master's student at East China University of Science and Technology. Not RoboMaster-specific.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "基于Super-LIO重定位与MINCO-MPC优化的自主导航系统",
+  "files": [
+   {
+    "name": "SLAM-PNC code",
+    "url": "https://github.com/lfh0/SLAM-PNC"
+   },
+   {
+    "name": "Super-LIO code",
+    "url": "https://github.com/Liansheng-Wang/Super-LIO"
+   }
+  ]
+ },
+ {
+  "id": "536d5fd9",
+  "title": "Tianracer: ROS autonomous race car stack with Gazebo simulation",
+  "url": "https://github.com/tianbot/tianracer",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 1 packages for Tianbot's Jetson race cars: Gmapping, Hector and Cartographer SLAM, AMCL, TEB and L1 planners, Gazebo worlds. The race-timing referee is a closed binary. Steering is car-like, not omnidirectional.",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "orig": "tianbot/tianracer",
+  "files": [
+   {
+    "name": "Chinese README",
+    "url": "https://github.com/tianbot/tianracer/blob/master/README_CN.md"
+   },
+   {
+    "name": "Chinese user manual",
+    "url": "http://docs.tianbot.com/tianracer"
+   },
+   {
+    "name": "ROS Wiki page",
+    "url": "https://wiki.ros.org/tianracer"
+   }
+  ]
+ },
+ {
+  "id": "6ddbaf47",
+  "title": "TLARC v2: sentry decision and planning framework in C# / .NET",
+  "url": "https://github.com/alliance-algorithm/tlarc/tree/v2",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/decision",
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Alliance's top-layer sentry controller. The main branch README says ROS 2 Humble with C#, for loops under about 300 Hz, and gives no tutorial. The v2 branch has Kernel, Map, Planner and TrajectoryTracker folders but no README.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "other",
+  "files": [
+   {
+    "name": "Main branch with README",
+    "url": "https://github.com/Alliance-Algorithm/TLARC"
+   }
+  ]
+ },
+ {
+  "id": "850224d5",
+  "title": "TLARC: C# and ROS 2 sentry decision and planning layer",
+  "url": "https://github.com/Alliance-Algorithm/TLARC",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/decision",
+   "embedded/engineer-control"
+  ],
+  "kind": "code",
+  "desc": "Sentry decision and planning code for ROS 2 Humble and .NET 8: Hybrid A*, safe corridors, B-splines, plus engineer arm planning. Includes maps and ONNX models. Authors advise rates under about 300 Hz. No tutorial.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2024,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Planner PDF",
+    "url": "https://github.com/Alliance-Algorithm/TLARC/blob/main/docs/ALPlanner.pdf"
+   }
+  ]
+ },
+ {
+  "id": "18332d53",
+  "title": "TrailBlazer Community: modular ROS 2 navigation stack with Gazebo simulation",
+  "url": "https://www.bilibili.com/video/BV1BE4U6BENG",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/simulation",
+   "autonomy/localization-mapping"
+  ],
+  "kind": "video",
+  "desc": "General robot stack, not RoboMaster-specific. FAST-LIO2 SLAM, occupancy and signed ESDF maps, A* global planning, B-spline smoothing with L-BFGS, and MPPI local control, built as swappable plugins in a Nav2-like layout.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "【开源】从零搭建 ROS2 全链路导航框架｜ESDF A* / B-spline + L-BFGS / MPPI",
+  "files": [
+   {
+    "name": "Source code",
+    "url": "https://github.com/Gerrylgr/TrailBlazer_Community"
+   }
+  ]
+ },
+ {
+  "id": "e7930bb3",
+  "title": "2025 campus contest robot code with A* planning, auto-aim and chase logic",
+  "url": "https://github.com/Kez-Jo1909/RM_CampusGame2025",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Small C++ project from a campus contest: A* path planning, auto-aim that lifts 2D detections to 3D and reprojects them to get aim angles, and target chasing.",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "25赛季校园赛代码"
+ },
+ {
+  "id": "0847fa70",
+  "title": "Alliance PathFinder: C# global and local path planning component",
+  "url": "https://github.com/Alliance-Algorithm/PathFinder",
+  "cat": "autonomy/planning-control",
+  "kind": "code",
+  "desc": "C# path-finding component for a ground robot, built to run with the Tlarc framework. Code is split into Global, Local, MapMsg and Models folders. The readme is only a heading.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "en",
+  "minor": true,
+  "orig": "Path Finder Component for Car"
+ },
+ {
+  "id": "03598f51",
+  "title": "Autonomous material-handling robot with ROS 2 Nav2 and STM32F405 firmware",
+  "url": "https://github.com/CanNyCat17/intelligent-vision-logistics-crane-2026",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/localization-mapping",
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "From a 2026 logistics contest, not RoboMaster, but uses an M2006/C610 mecanum chassis. Jetson Orin Nano, RPLIDAR S2L, AMCL, Nav2, YOLO11n-cls and a serial link with watchdog stops. Full autonomous runs are not yet verified.",
+  "season": 2026,
+  "lang": "both",
+  "license": "AGPL-3.0",
+  "minor": true,
+  "orig": "自主散料搬运机器人",
+  "files": [
+   {
+    "name": "English readme",
+    "url": "https://github.com/CanNyCat17/intelligent-vision-logistics-crane-2026/blob/main/README_EN.md"
+   }
+  ]
+ },
+ {
+  "id": "ed1aa9cf",
+  "title": "FAST-LIO and EGO-Planner for indoor navigation on a wheeled robot",
+  "url": "https://www.bilibili.com/video/BV1cj411d7kA",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "video",
+  "desc": "Shows EGO-Planner, a drone planner, modified to drive a wheeled chassis indoors, with FAST-LIO odometry from a VLP-16 lidar on a Jetson NX. Links a write-up on Zhihu. General robotics, not RoboMaster-specific.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "minor": true,
+  "orig": "无人车FastLio激光雷达+EgoPlanner室内导航",
+  "files": [
+   {
+    "name": "Write-up on Zhihu",
+    "url": "https://zhuanlan.zhihu.com/p/639487679"
+   }
+  ]
+ },
+ {
+  "id": "6e8b5592",
+  "title": "First-draft ROS planning node with A* and publisher/subscriber test nodes",
+  "url": "https://github.com/Philip-ZENG/RoboMaster_Planning_Node_v0.0",
+  "cat": "autonomy/planning-control",
+  "kind": "code",
+  "desc": "Small 2021 Python example of wiring a planner into ROS topics: an A* file, a planning node, pose and target publishers, and a velocity subscriber. Includes a PDF on the node communication layout. Early draft that shows basic messaging only.",
+  "lang": "both",
+  "minor": true,
+  "orig": "RoboMaster_Planning_Node_v0.0"
+ },
+ {
+  "id": "60bda959",
+  "title": "Grid route planning answers for the RoboMaster 2018 Summer Camp questions",
+  "url": "https://github.com/Enddle/fastest-route-finding-points",
+  "cat": "autonomy/planning-control",
+  "kind": "code",
+  "desc": "Swift code, including an A-star file, for two 2018 camp questions: visit every numbered cell on an 8x8 grid in the least time, at constant speed or at a speed set by the last numbered cell. Original question text is in Chinese.",
+  "season": 2018,
+  "lang": "both",
+  "minor": true,
+  "orig": "fastest-route-finding-points"
+ },
+ {
+  "id": "987abd06",
+  "title": "Obstacle avoidance research code: YOLO, sensor fusion, risk-aware DWA planner",
+  "url": "https://github.com/realyummy1/-yolo-DJI-Romomaster-",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "Python experiments for a RoboMaster platform: pruned and distilled small YOLO models, vision/infrared/IMU fusion, Kalman tracking, and a DWA planner that penalizes overlap with obstacle uncertainty. Planning runs in 2D simulation.",
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "RoboMaster 平台多模态感知与动态避障"
+ },
+ {
+  "id": "4958cd13",
+  "title": "Overhead-camera RoboMaster navigation with A* in ROS 2 and CoppeliaSim",
+  "url": "https://github.com/pietroforni/Vision-Based-Autonomous-Robot-Navigation",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "University course project in simulation. OpenCV color segmentation builds an occupancy grid, A* plans, and camera feedback steers and replans. Needs a fixed overhead camera and colored markers. Image-to-route demo runs without ROS.",
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "orig": "Vision-based robot navigation",
+  "files": [
+   {
+    "name": "Presentation (PDF)",
+    "url": "https://github.com/pietroforni/Vision-Based-Autonomous-Robot-Navigation/blob/main/docs/presentation.pdf"
+   },
+   {
+    "name": "Simulation setup guide",
+    "url": "https://github.com/pietroforni/Vision-Based-Autonomous-Robot-Navigation/blob/main/docs/simulation.md"
+   }
+  ]
+ },
+ {
+  "id": "50f2b14c",
+  "title": "Path planning algorithm comparison on an RM2020 map (A*, Dijkstra, BFS)",
+  "url": "https://github.com/boraini/pypathfinder",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "code",
+  "desc": "Times A*, bidirectional A*, breadth-first, best-first and Dijkstra search on an RM2020 map image with the Python pathfinding library, printing runtime, operations and path length. Meant for RoboRTS. README only points to yolbul.py.",
+  "season": 2020,
+  "lang": "en",
+  "minor": true,
+  "orig": "pypathfinder"
+ },
+ {
+  "id": "427c2811",
+  "title": "Planner Arena: benchmark plots for sampling-based motion planners",
+  "url": "https://plannerarena.org/",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "embedded/engineer-control"
+  ],
+  "kind": "tool",
+  "desc": "Interactive plots of solve time and path cost for OMPL's sampling-based motion planners. Upload your own benchmark database (30 MB limit) and export plots as PDF. General robotics tool, linked from Xidian University's arm algorithm notes.",
+  "lang": "en",
+  "minor": true,
+  "orig": "Planner Arena"
+ },
+ {
+  "id": "50bf1b3c",
+  "title": "ROBOCON 2026 block pickup and route planner for a two-arm legged robot",
+  "url": "https://bbs.robomaster.com/article/1943034",
+  "cat": "autonomy/planning-control",
+  "kind": "code",
+  "desc": "C code that takes the layout of eight blocks (four types, two each) and returns waypoints and arm actions for a robot carrying two blocks per arm. Brute-force search; first valid route wins. Grid and drop points are fixed to the 2026 field.",
+  "team": "Huoxian (Taiyuan Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0 (post); repo states none",
+  "minor": true,
+  "orig": "【RC2026 太原工业学院机器人队 算法】马术任务赛的任务与路径规划开源",
+  "files": [
+   {
+    "name": "Code (GitHub)",
+    "url": "https://github.com/shutongjinyve/TITR-ROBOCON-RoboLegged-2026-Task_Path_Planning"
+   },
+   {
+    "name": "Field test video (MP4)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/aa75612f1cbf4888997eb2a4dc8112c61787662376185/5c21f6b867f2e868c6043dc4a88eed00.mp4"
+   }
+  ]
+ },
+ {
+  "id": "8a02e82e",
+  "title": "RoboMaster 2019 Summer Camp robot code (Group 7, all-ROS control)",
+  "url": "https://github.com/qiayuanl/RM2019SummerCamp",
+  "cat": "autonomy/planning-control",
+  "kind": "code",
+  "desc": "ROS catkin workspaces for a camp robot run from a Manifold 2 on real-time Linux instead of an MCU. Has motion control, mid-level control, a planner, AprilTag vision and backup embedded code for remote control.",
+  "team": "RoboMaster 2019 Summer Camp, Group 7",
+  "season": 2019,
+  "lang": "en",
+  "license": "MIT",
+  "minor": true
+ },
+ {
+  "id": "ad025305",
+  "title": "ROS 2 two-point shortest path planner with JPS and A*",
+  "url": "https://github.com/zcx-lucy/two_point_connecting",
+  "cat": "autonomy/planning-control",
+  "kind": "code",
+  "desc": "C++ (rclcpp) package that finds the shortest path between two points on an RViz map. Implements jump point search and A*, plus an inflation cost layer scaled to a RoboMaster robot. No README; the docs folder holds two demo images.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "ROS2 RViz 地图两点最短路径规划：C++(rclcpp) 实现 JPS 跳点搜索与 A*，含 RoboMaster 比例机体膨胀代价层"
+ },
+ {
+  "id": "937c9244",
+  "title": "Winter 2020 student algorithm task: ROS waypoint-matching simulation",
+  "url": "https://github.com/JakkuSakura/Robomaster2020_Winter_Algorithm_Team_2",
+  "cat": "autonomy/planning-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Team 2's C++ ROS workspace for a timed student task: a simulated robot visits 36 pairs of numbered points on a 13 m x 13 m map under speed and acceleration limits. Includes the rules, a judge node with RViz markers, and run scripts.",
+  "season": 2020,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Robomaster2020_Winter_Algorithm_Team_2",
+  "files": [
+   {
+    "name": "Task rules and judge node topics",
+    "url": "https://github.com/JakkuSakura/Robomaster2020_Winter_Algorithm_Team_2/blob/master/rules.md"
+   }
+  ]
+ }
+]

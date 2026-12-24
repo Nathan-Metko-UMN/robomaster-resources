@@ -60,4 +60,4 @@ Example RoboMaster embedded control project for an STM32F407, written in mixed C
 - The repository is archived: created 2026-05-02, last changed 2026-06-06. The README does not name a successor.
 - License is BSD-3-Clause. The submodules are separate projects, so check their licenses too.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

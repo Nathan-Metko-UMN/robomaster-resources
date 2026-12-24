@@ -52,4 +52,4 @@ Colcon workspace from VRobot (Qingdao University) that links a ROS 2 onboard com
 - No embedded controller firmware is in the file list. The README names no ROS 2 distribution, board model, tests or measured latency.
 - License is Apache-2.0 for the repository; `referee_interfaces` has its own LICENSE file. Creation and last change are both dated 2026-06-02.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

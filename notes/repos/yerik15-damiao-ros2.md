@@ -53,4 +53,4 @@ A C++ SystemInterface plugin by GitHub user Yerik15 that lets ros2_control read 
 - The README has an Apache 2.0 badge, but GitHub reports no license and no license file is in the top-level listing. Ask the author to confirm before reuse.
 - The repository was created and last changed on the same day, 2025-08-18, so there is no sign of later maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 ROS 2 vision stack for the dart system of team PnX, HKUST (Guangzhou). Two cameras find the green guide light on the base or outpost, a Livox lidar adds range, and angle and distance go to the embedded controller over serial. It covers launch, match recording and replay; no accuracy results are given.
 
-[Repository](https://github.com/PnX-HKUSTGZ/rmvision_dart) · C++ · PnX (Hong Kong University of Science and Technology, Guangzhou) · license: MIT · last change 2026-10-12
+[Repository](https://github.com/PnX-HKUSTGZ/rmvision_dart) · C++ · PnX (Hong Kong University of Science and Technology, Guangzhou) · license: MIT · last change 2026-10-12 · **[Code tour](../code-tours/pnx-hkustgz-rmvision-dart.md)**
 
 ## What you need
 
@@ -59,4 +59,4 @@ ROS 2 vision stack for the dart system of team PnX, HKUST (Guangzhou). Two camer
 - Recordings default to a folder under `/home/pnx`, and the oldest are deleted above 80 GB. Check the paths in `dart.sh`, `dart.service` and `RECORD/` before use. Power loss can corrupt the file being written.
 - MIT license. The README gives no hit rate, range accuracy, latency figures, camera or lidar models, or calibration procedure. The contents of `docs/` and `docx/` were not reviewed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

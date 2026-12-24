@@ -53,4 +53,8 @@ Autonomous navigation and match decision system for a RoboMaster sentry, by the 
 - Another robot or field will probably need changes in `config/`, `maps/` and `src/lua/map/`. The README does not cover tuning; `doc/adjustment-navigation.md` may, judging by its name (contents not checked).
 - License: BSD-2-Clause. Repository created 2025-12-09, last changed 2026-12-18.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **How does the sentry recover when localization drifts or is lost?** Relocalization is in a separate repository, Alliance-Algorithm/rmcs-relocation; motion tests on the real robot were still to do. Planned drift checks: odometry covariance, position moving while still, impossible jumps, position outside the field. ([issue 9](https://github.com/Alliance-Algorithm/rmcs-navigation/issues/9))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

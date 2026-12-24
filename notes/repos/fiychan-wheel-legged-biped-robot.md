@@ -57,4 +57,4 @@ Learning material for a two-wheeled, wheel-legged self-balancing robot by GitHub
 - The README does not explain how to move the LQR gains from MATLAB into the firmware, and does not list the robot's mass or the wheel motor model.
 - The author's work is MIT licensed. Bundled third-party material (RoboMaster examples and manuals, HT-03 files and firmware, papers, rule documents) keeps its original terms.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

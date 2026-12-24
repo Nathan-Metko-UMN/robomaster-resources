@@ -55,4 +55,4 @@ PlatformIO firmware for three ESP32-S3 boards that drive four M2006 and two M350
 - The README text gives no tuned gains or error figures; look in `experiments/`. It also does not mention CAN or the referee system.
 - GitHub states no license for the repository. License notes for firmware and third-party parts are in `deng/README.md`. Mechanical models, duplicate manuals, teaching videos and original device records are not published.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

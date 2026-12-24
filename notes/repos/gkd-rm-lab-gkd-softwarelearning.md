@@ -51,4 +51,4 @@ A reading and setup guide for new members of the GKD software group at Southwest
 - Some steps are specific to recruits in China, such as setting up access to Google and GitHub and meeting the team in person after finishing.
 - No license is stated, so ask the team before reusing the material. The last change was on 2026-03-15.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

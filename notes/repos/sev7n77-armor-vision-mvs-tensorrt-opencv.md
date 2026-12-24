@@ -56,4 +56,4 @@ C++ program by GitHub user sev7n77 (team not stated) that finds armor plates in 
 - Training data, training code and accuracy figures over a dataset are not given. The README mentions `scripts/run_experiments.sh`, but its own directory tree does not list it.
 - No license is stated, so ask the author about reuse terms. The last change was on 2026-11-14.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

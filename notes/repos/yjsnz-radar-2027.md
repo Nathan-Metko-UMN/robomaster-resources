@@ -60,4 +60,4 @@ Radar station software for the 2027 University Championship: camera detection an
 - The camera ran at 91.21 FPS over 10.01 s at 11 ms exposure. With the optional fused CUDA preprocessing, one single-robot test rose from 38.54 to 44.95 FPS, without drawing, ROS or recording.
 - MIT license. The top folder includes the V1.0.0 rule manual and protocol PDFs. The README text read was cut near the end and gave no full dependency install steps, so check the `vision/` and `radio/` READMEs.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -57,4 +57,4 @@ RT-Thread 4.1.1 board support package (BSP) for the DJI RoboMaster Development B
 - The README's link to the STM32 peripheral driver guide points to `../docs`, outside this repository, so it will not work here.
 - No license is stated. The repository was created and last changed on 2025-07-10.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

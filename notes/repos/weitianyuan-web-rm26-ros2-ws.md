@@ -59,4 +59,4 @@ C++ ROS 2 workspace that runs a RoboMaster University League 2026 robot from a J
 - If a serial port fails to open, rerun `./setup.sh` or add the user to the `dialout` group and log in again. If the camera node fails, check the `/opt/MVS` path and the camera network port.
 - The repository was created 2026-02-15 and last changed 2026-03-20. This note is based on the README and top-level file list only; the source code was not read.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

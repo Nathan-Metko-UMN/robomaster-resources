@@ -6,7 +6,7 @@
 
 Bench-level firmware that drives two DJI GM6020 gimbal motors from a Damiao DM-MC-Board02 over FDCAN, reads their feedback and logs it over USB and UART. By GitHub user donhauser001; no team or robot is named. The README describes voltage commands only, no angle or speed loop.
 
-[Repository](https://github.com/donhauser001/GM6020-DM-MC-Board02) · C · license: not stated · last change 2026-02-19
+[Repository](https://github.com/donhauser001/GM6020-DM-MC-Board02) · C · license: MIT · last change 2026-02-19
 
 ## What you need
 
@@ -52,4 +52,4 @@ Bench-level firmware that drives two DJI GM6020 gimbal motors from a Damiao DM-M
 - The README says MIT, but the file list has no license file and GitHub shows none. Ask the author before reusing the code.
 - Created and last changed on 2026-02-19, with 0 stars. The README gives sample log output but no performance measurements.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

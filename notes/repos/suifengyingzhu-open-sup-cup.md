@@ -50,4 +50,4 @@ Supercapacitor control board that moves chassis energy in both directions throug
 - Two high-current jumper points allow other uses: two independent channels, single-channel AC output, or a regulated-output UPS. The authors say these were verified, but their code is not released.
 - The license file is GPL-2.0, but the README also forbids commercial use without permission. Ask the authors if that matters to you. The repository last changed in October 2024.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

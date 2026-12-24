@@ -58,4 +58,4 @@ Firmware that makes one GM6020 motor follow a sine position curve or a sine spee
 - The F407 output folder `build_manual_F407` is mentioned, but the README does not explain how to select the F407 in either build method.
 - It drives one motor only (ID 1). Others need code changes; IDs 1 to 4 share one control frame. Bus error recovery is basic. No license is stated, so ask the author before reusing code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

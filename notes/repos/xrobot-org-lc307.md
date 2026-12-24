@@ -48,4 +48,4 @@ A single-header C++ module from xrobot-org that reads a UPIXELS LC307 optical fl
 - The index entry also mentions an ANOTC driver called ANOFlow. Neither the README nor the file list of this repository shows it; only the LC307 driver is here.
 - The README is already bilingual, so its English sections can be used directly.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

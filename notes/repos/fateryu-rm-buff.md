@@ -6,7 +6,7 @@
 
 ROS 2 module by GitHub user FaterYU that detects power rune blades, tracks the rune in 3D and outputs its state, including fitted speed parameters for the big rune. It plugs into the author's rm_vision framework or launches alone. The robot type is not stated, and the demo section is still marked TBD.
 
-[Repository](https://github.com/FaterYU/rm_buff) · C++ · 2024 · license: MIT · last change 2024-06-16
+[Repository](https://github.com/FaterYU/rm_buff) · C++ · 2024 · license: MIT · last change 2024-06-16 · **[Code tour](../code-tours/fateryu-rm-buff.md)**
 
 ## What you need
 
@@ -54,4 +54,4 @@ ROS 2 module by GitHub user FaterYU that detects power rune blades, tracks the r
 - It was written for the 2024 rules and last changed on 2024-06-16. Check rune geometry, appearance and speed rules against the current season before use.
 - MIT license: reuse and modification are allowed if the copyright and license notice are kept.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

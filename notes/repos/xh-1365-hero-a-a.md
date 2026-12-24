@@ -53,4 +53,4 @@ Embedded control firmware for the upper board of a 2026 season hero robot. It co
 - No license is stated, so ask the author about reuse terms before copying code.
 - The repository was created 2026-03-06 and last changed 2026-03-18. The top level also contains two Java crash files (`hs_err_pid22772.log`, `replay_pid22772.log`), which are not part of the firmware.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ C++ auto-aim code from team Climber (Changzhou University) for 17 mm robots: inf
 - For another robot, redo the camera and hand-eye calibration and set the serial port. The embedded controller must use the same serial protocol; the README does not describe it, so read `io/`.
 - MIT license: reuse and changes are allowed if the copyright and license notice are kept. The README credits sp_vision_25 as its code base, so check that project's license too.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

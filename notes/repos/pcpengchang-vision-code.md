@@ -59,4 +59,4 @@ Auto-aim and power rune program for the onboard computer, by Peng Chang of ACE f
 - The README text available for this note was cut in the inertial frame section, and source files were not opened. The serial packet format, model file location and later sections are unchecked.
 - MIT license. Last change was 2022-10-09, so it targets old versions of Ubuntu and OpenVINO. For training, the README recommends the separate repository `RangerOnMars/TUP-NN-Train`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

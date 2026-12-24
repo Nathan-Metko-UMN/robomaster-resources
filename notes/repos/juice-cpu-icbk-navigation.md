@@ -57,4 +57,4 @@ ROS 2 Humble workspace that takes a RoboMaster 2026 sentry from Livox Mid-360 da
 - The README gives no measured localization error, speed, CPU load or onboard computer model. It links one match video on Bilibili.
 - The repository is MIT licensed, but bundled third-party packages keep their upstream licenses. Check each one before reuse.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

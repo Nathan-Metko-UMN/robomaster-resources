@@ -59,4 +59,4 @@ ROS 2 Humble workspace that lets a RoboMaster sentry map a field, patrol set poi
 - The README says MIT License and points to a `LICENSE` file, but no such file is in the top-level list and GitHub shows no license. Ask the author before reuse.
 - The README's folder tree lists `begin2.sh`, which is absent from the top-level file list. `Camera/`, `vis_begin.sh` and the three point cloud files are present but not explained.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -55,4 +55,4 @@ A picture-based setup guide with reusable VS Code config files from the RoboMast
 - No robot control code is described. The season and exact tool versions, apart from Ozone V3.24, are not stated.
 - MIT license. Last change listed is 2025-11-05.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ C++17 library for a Linux onboard computer that controls gimbal yaw torque on a 
 - The authors say the README is AI-generated and that they looked it over and found it basically correct. They advise using `RobotController`; the C API and Python parts are for testing.
 - No license is stated, and the README gives no tracking error or solve time measurements.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

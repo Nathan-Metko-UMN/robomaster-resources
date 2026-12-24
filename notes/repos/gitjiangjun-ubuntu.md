@@ -53,4 +53,4 @@ ROS Noetic wrapper and setup guide for a drone racing simulator that covers thre
 - v1.1.1 adds visual calibration boards to tracks 1 and 2, and the moving rings on track 2 now stop on collision so they do not trap the drone. v1.1.0 was an unofficial build without stability tests; it fixed an IMU rate drop and image timestamp delay.
 - The README gives no topic names, message types or example flight controller. Its paths use the folder name `IntelligentUAVChampionshipSimulator`, so adjust them to your clone. Created and last changed on 2022-10-21.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

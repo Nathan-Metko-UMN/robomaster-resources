@@ -58,4 +58,8 @@ Vision program for the 2019 infantry robot of Shanghai Jiao Tong University. It 
 - For a sentry, the authors say to remove the power rune module and edit the main function. On Windows, extras such as autostart script generation are not supported.
 - MIT license. The last change was in March 2021 and the code targets the 2019 season, so check the armor plate and power rune logic against current rules.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Is there a sample video to test the code without a robot?** Yes, the author added a download link to README.md. main.cpp can load a video file through VideoWrapper, for example PROJECT_DIR"/video/blue_big.avi". ([issue 3](https://github.com/xinyang-go/SJTU-RM-CV-2019/issues/3))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

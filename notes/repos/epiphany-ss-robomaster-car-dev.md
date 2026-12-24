@@ -52,4 +52,4 @@ Python desktop tools for DJI's RoboMaster EP education robot: Wi-Fi pairing, a c
 - The README is in Chinese, and some folder and launcher names contain Chinese characters. The README commands run Python with `-X utf8`.
 - The repository was created on 2026-11-27 and last changed on 2026-12-08. It had 0 stars when indexed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

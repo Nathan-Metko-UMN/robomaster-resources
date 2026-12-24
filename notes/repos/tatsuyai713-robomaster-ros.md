@@ -57,4 +57,4 @@ ROS 2 driver, messages, URDF models and teleop for DJI's off-the-shelf RoboMaste
 - The Wi-Fi QR image contains the network name and password, so do not share or commit it.
 - MIT license; fork of jeguzzi's robomaster_ros. The project states it is not official DJI software. The README gives no latency or range measurements.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

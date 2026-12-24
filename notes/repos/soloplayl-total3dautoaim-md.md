@@ -56,4 +56,4 @@ PyTorch Transformer that takes a short history of target x, y, z points and pred
 - README names do not always match: commands use `input_dim` and `outputsize`, the table uses `feature_dim` and `output_size`; the table lists `data_mode` as `txt`, `vane` or `armor`; learning rates also differ. Check `aim_cmd.py` first.
 - No license file is listed. The README says the code is for learning only and bars commercial or other unauthorized use, so ask the author before reusing it.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

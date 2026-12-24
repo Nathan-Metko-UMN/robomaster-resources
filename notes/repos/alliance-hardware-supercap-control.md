@@ -56,4 +56,4 @@ C firmware for a supercapacitor management board that regulates current and powe
 - Shared data sits in `User/data`, access goes through `User/interface`, and scheduling is in `User/v1/src`. The README advises adding new sensors or algorithms as separate modules.
 - No license is stated, so reuse terms are unclear; ask the team before reusing the code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

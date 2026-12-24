@@ -54,4 +54,4 @@ MATLAB/Simulink files to model, simulate and control a five-bar, two-wheeled whe
 - The README lists a `data/` folder that is not in the top-level file list, and does not explain `gimbal_identify/`, `note/` or `test/`. The leg posture derivation follows a public Zhihu article linked in the README.
 - License is GPL-3.0: distributed derivative works must stay under GPL-3.0 with source available. The link length optimizer, the core of a paper the README lists as not yet submitted, is in a separate repository, `Alliance-EC/LinkageLengthSolver`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

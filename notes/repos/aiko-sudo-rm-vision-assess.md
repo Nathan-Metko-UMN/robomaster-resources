@@ -44,4 +44,4 @@ A text-only, unofficial Chinese guide to simulating RoboMaster navigation and vi
 - Upstream references: `qza36/COD_loopback_sim` (navigation), `TongjiSuperPower/sp_vision_25` (vision) and `HNUYueLuRM/bevy_robomaster_simulator` (rendered simulation).
 - MIT covers only the original text. The README lists the Bevy simulator as AGPL-3.0 and says to check the licenses of the other two projects, including models and videos.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

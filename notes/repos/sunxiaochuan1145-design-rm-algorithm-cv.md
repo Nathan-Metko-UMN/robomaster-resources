@@ -49,4 +49,4 @@ One trainee's notes, exercise code and results from a RoboMaster team's algorith
 - Three more folders with Chinese names hold a lecture 2 Hello World, lecture 3 on camera capture and image processing, and lecture 3 part 2 on armor plate detection. The README does not describe them or how to build them.
 - The library index lists a ROS 2 detector at 1.6 ms per frame at 640x480 and a YOLOv8n-pose write-up at 30 ms on CPU. The README does not mention either. No license is stated, and notes are in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

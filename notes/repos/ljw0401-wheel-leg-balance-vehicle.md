@@ -49,4 +49,4 @@ Embedded C code and MATLAB algorithm and simulation files for a small wheel-legg
 - The README cites three sources: a Zhihu article on balancing infantry control design, `Skythinker616/foc-wheel-legged-robot` on GitHub, and `hnuyuelurm/balance_chassis` on Gitee.
 - MIT license: reuse and changes are allowed if the copyright and license notice are kept.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

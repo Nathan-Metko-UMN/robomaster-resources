@@ -55,4 +55,4 @@ VS Code extension by xrobot-org that puts a graphical front end on the `xrobot` 
 - The README's sample test output shows 48 passing and 1 pending unit tests. CI compiles, lints, tests and packages on Linux and Windows; macOS is not mentioned.
 - The README does not explain how to install the command-line tools or migrate a 0.x BSP, and gives no minimum VS Code or Node.js version. It sends you to the tools' own READMEs for installation.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

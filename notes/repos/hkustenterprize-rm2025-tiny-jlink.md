@@ -53,4 +53,4 @@ KiCad design for a USB-C SWD debug probe small enough to stay fixed on a robot, 
 - All 50 units in the batch had stable USB communication with the chosen crystal, despite its slightly lower rated accuracy. A D+ pull-up of 1 to 2 kOhm was recognized in their tests.
 - The debug port is 4-wire SWD, stated to fit the team's open-source G board and the official C board. The README gives no SWD speed or electrical protection data.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

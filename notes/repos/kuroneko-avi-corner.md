@@ -53,4 +53,4 @@ A Python experiment that predicts the pixel error of the four light-bar endpoint
 - Correct only once and keep the raw points. Skip correction for missing points, invalid PnP, negative depth or out-of-range poses. The range check allows 15% beyond the fitted span. If the second PnP fails, keep the first pose.
 - MIT license. The README gives no processing time and no real-robot test. The included STEP model is a small armor plate; no large plate model is mentioned.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

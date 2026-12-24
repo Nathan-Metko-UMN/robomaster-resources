@@ -57,4 +57,4 @@ ROS 2 Humble workspace for a fully autonomous RoboMaster 2025 sentry. It combine
 - Credited sources include Polar Bear, FYT, rmoss_core, TUP, rm_vision-OpenVINO, rm.cv.fans, Point-LIO and Nav2. Compare with the Polar Bear and FYT originals, since the README does not list what was changed.
 - The repository was created and last changed on the same day, 2026-05-02, and has 1 star, so there is no sign of ongoing maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

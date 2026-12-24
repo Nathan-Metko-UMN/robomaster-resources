@@ -45,4 +45,4 @@ A single Python program for the DJI RoboMaster EP education robot. It follows a 
 - The README lists a project report and a driving video, but neither is in the top-level file list.
 - No license is stated. The README gives no accuracy, speed or reliability results, and names no team or season.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

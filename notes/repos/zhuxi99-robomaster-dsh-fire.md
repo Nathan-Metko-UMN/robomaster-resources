@@ -57,4 +57,4 @@ One-click Windows installer that sets up DeepSeek Harness (DSH) Desktop with 17 
 - The original repository of `dsh-web-default-session` was deleted. The README calls the bundled 1.0.0 archive the only available source.
 - The documentation is in Chinese and the installer targets Windows only. The README does not say whether the plugins or prompts have an English version.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

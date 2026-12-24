@@ -57,4 +57,4 @@ ROS 2 Humble navigation stack for RoboMaster sentries and other small, fast grou
 - Localization draws heavily on small_point_lio, mapping on ROG-Map, and planning on DDR-opt. The team used rmu_gazebo_simulator for simulation during development.
 - GitHub lists the license as MIT. The team's vision code is in a separate repository named awakening.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

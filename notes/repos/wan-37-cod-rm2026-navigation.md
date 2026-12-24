@@ -6,7 +6,7 @@
 
 ROS 2 Humble navigation package from team COD for the 2026 University League. It uses a Livox MID-360 lidar, small_point_lio odometry, slam_toolbox mapping while driving and the Nav2 MPPI controller, with single-goal and multi-waypoint modes. The README does not name the robot type or report test results.
 
-[Repository](https://github.com/WAN-37/cod_-rm2026_-navigation) · C++ · 2026 · license: not stated · last change 2026-05-14
+[Repository](https://github.com/WAN-37/cod_-rm2026_-navigation) · C++ · COD (University of Science and Technology Liaoning) · 2026 · license: not stated · last change 2026-05-14
 
 ## What you need
 
@@ -59,4 +59,4 @@ ROS 2 Humble navigation package from team COD for the 2026 University League. It
 - No license is stated on GitHub. The GitHub description calls this regional navigation, while the README title says RMUL 2026.
 - The authors link two Bilibili videos that explain the stack: BV1XSXZBUEYL (part 1) and BV1r79cBME6Y (part 2, loopback sim and the waypoint editor).
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

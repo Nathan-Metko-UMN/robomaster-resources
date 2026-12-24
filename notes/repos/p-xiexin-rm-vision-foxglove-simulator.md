@@ -56,4 +56,4 @@ A software-only C++ test bench for RoboMaster auto-aim. It models camera, armor 
 - No license is stated, so ask the author about terms before reusing the code.
 - Created 2024-03-16, last changed 2026-01-13, 0 stars. Team and season are not stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

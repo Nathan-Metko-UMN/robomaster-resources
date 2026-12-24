@@ -56,4 +56,4 @@ Embedded control firmware by GitHub user Luo25177 for a two-wheeled robot with f
 - Update state variables and compute each PID only once per cycle; a double update caused violent shaking. Use `atan2f` instead of `atan` to avoid division by zero.
 - The author later ported the code to another board without Keil and calls this version incomplete, so it may lag behind that port. The README does not link to the port.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

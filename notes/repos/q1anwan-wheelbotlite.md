@@ -42,4 +42,4 @@ STM32H7 C firmware on ThreadX for a small wheel-legged balancing robot with five
 - The README gives no build or flash steps, motor models, masses, link lengths, LQR gains or test results. The section on switching modes breaks off mid-sentence, and the Jump section describes turning an armor plate sideways to dodge.
 - No license is stated. The last change was 2023-09-06. The repository lists 2437 files, and most of those visible in the partial listing are vendor CMSIS files; the robot control source files were not visible in it.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

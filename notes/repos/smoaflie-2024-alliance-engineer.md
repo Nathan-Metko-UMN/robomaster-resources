@@ -46,4 +46,4 @@ Embedded firmware for the RM2024 engineer robot of team Alliance, Nanjing Univer
 - The robot had 14 automatic modes, and the team counted 10 even after cutting the list to a minimum. Each has an ID chosen with the remote's switches and shown by the board LED color.
 - No license file for the team's code. The README limits use to exchange between RoboMaster teams and bans commercial use. Other branches: hardware-encoder, hardware-relay (22 channels), custom (custom controller), u3d (Unity arm kinematics).
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

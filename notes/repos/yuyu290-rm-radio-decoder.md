@@ -53,4 +53,4 @@ GNU Radio flowgraphs and Python decoders that let a radar station receive the RM
 - Parameters follow the RMUC 2026 rule manual V2.0.1 (2026-06-29), which specifies 2-GFSK; the team's early 4RRC-FSK work is obsolete. Command 0x0A05 is 41 bytes, not the older 36. Check all values against the current season's rules.
 - The listed files only receive and decode, so expect to write the PC and referee system link yourself. No license is stated; the README mentions only technical exchange and learning, so ask the authors before reusing the code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

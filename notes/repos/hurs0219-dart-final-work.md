@@ -57,4 +57,4 @@ STM32F407 firmware by SHU SRM for a vision-guided RoboMaster dart with four X-la
 - The README does not state the compiler or toolchain versions, tuned gains, dart mass or dimensions, mechanical files, or test results. It does not mention OpenMV camera code either.
 - No license is stated, so reuse terms are unknown. Ask the team before reusing the code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

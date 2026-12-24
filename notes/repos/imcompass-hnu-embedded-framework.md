@@ -57,4 +57,4 @@ RT-Thread 4.1.1 board support package for the RoboMaster Type C board, with Robo
 - The README's link to the STM32 peripheral driver guide points to `../docs/`, outside this repository, so it will not work here.
 - The repository was created and last changed on 2026-12-06, so it shows no longer update history. The sample boot log in the README is dated July 2022.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

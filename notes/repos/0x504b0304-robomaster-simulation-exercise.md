@@ -47,4 +47,4 @@ Learning exercise by a single GitHub user, team not stated. It finds the unhit b
 - The README describes no camera input, distance estimate, trajectory compensation or gimbal control, and gives no accuracy or frame-rate figures.
 - The README does not name the program to start after the build. No license is stated. Created and last changed on 2021-08-07.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

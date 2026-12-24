@@ -57,4 +57,4 @@ Embedded control framework for chassis and gimbal boards by team ZLLC. It moves 
 - D-Cache is off because the DMA buffers are not ready for it. DMA1 and DMA2 cannot access DTCM, so do not move UART buffers there.
 - The README gives no measured timing results, wiring diagram, motor list or named robot type. No license is stated, so ask the team before reusing the code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

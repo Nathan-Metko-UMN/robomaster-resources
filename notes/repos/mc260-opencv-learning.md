@@ -54,4 +54,4 @@ Personal study repository by GitHub user mc260: seven basic OpenCV lessons, then
 - The week 13 network has 784 inputs, 20 hidden units and 10 outputs. It is trained on MNIST digits and is not connected to the armor plate detector.
 - MIT license: reuse and modification are allowed if the copyright and license notice is kept.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

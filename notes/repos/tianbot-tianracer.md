@@ -59,4 +59,4 @@ ROS packages for Tianbot's commercial car-like race cars (1:10 to 1:5 scale, NVI
 - The car is based on HyphaROS RaceCar, and the Gazebo simulation was imported from Lord-Z/ackermann_gazebo.
 - License is GPL-3.0. The repository was last changed on 2026-10-09.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

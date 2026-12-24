@@ -44,4 +44,4 @@ A study set for the official online referee system basic test that RoboMaster te
 - The JSON export step is unfinished: the README shows a placeholder command and points to `docs/update.md`, which it says is not written yet.
 - No license is stated. The official manuals used as references are not all included because the PDFs are large; no PDF appears in the file list.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

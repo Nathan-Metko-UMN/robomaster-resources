@@ -58,4 +58,4 @@ Desktop program by ChengJia, a motor control software engineer, that plots live 
 - The README claims smooth zooming with millions of samples but gives no benchmarks. It lists no known problems, and the file list shows no test folder or separate manual.
 - MIT license. The repository was created on 2026-11-16 and last changed on 2026-12-18, so it is new. The README does not say whether the interface has an English option.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 Python library that runs on a PC (Python 3.6.5 or later) and controls a RoboMaster EP robot or Tello EDU drone over the network. It covers motion, sensor data, armor hits, video, audio and groups of robots. The API is broad with many examples, but the multi-robot layer has visible bugs.
 
-[Repository](https://github.com/dji-sdk/RoboMaster-SDK) · license: Apache-2.0 · commit `ff6646e` of 2022-11-10
+[Repository](https://github.com/dji-sdk/RoboMaster-SDK) · license: Apache-2.0 · commit `ff6646e` of 2022-11-10 · [README notes](../repos/dji-sdk-robomaster-sdk.md)
 
 ## How it runs
 

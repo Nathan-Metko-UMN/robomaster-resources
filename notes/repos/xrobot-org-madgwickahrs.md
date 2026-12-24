@@ -47,4 +47,4 @@ C++ module from the xrobot-org project that fuses gyroscope and accelerometer da
 - The README does not cover building, flashing, supported boards, LibXR version, CPU load or gyroscope bias calibration. Set up an XRobot project first.
 - License is Apache-2.0. The repository was created 2025-03-30 and last changed 2026-10-11.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

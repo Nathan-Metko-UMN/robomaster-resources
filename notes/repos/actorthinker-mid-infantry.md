@@ -6,7 +6,7 @@
 
 Gimbal-side firmware for a two-board RM2026 infantry, team not stated. It runs IMU attitude estimation, yaw/pitch control, the shooter, a USB link to the onboard computer and CAN to the chassis board. The chassis board firmware is not included, and the README lists nine open code problems.
 
-[Repository](https://github.com/ActorThinker/Mid_Infantry) · C · 2026 · license: not stated · last change 2026-04-06
+[Repository](https://github.com/ActorThinker/Mid_Infantry) · C · 2026 · license: not stated · last change 2026-04-06 · **[Code tour](../code-tours/actorthinker-mid-infantry.md)**
 
 ## What you need
 
@@ -58,4 +58,4 @@ Gimbal-side firmware for a two-board RM2026 infantry, team not stated. It runs I
 - The README says it lacks wiring, a full CAN ID table, USB frame format, remote mapping, gimbal zero, hard stop and PID notes, and feeder details. Expect to recover these from code when porting.
 - No license is stated. No measured performance results are given.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

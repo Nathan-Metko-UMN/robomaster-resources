@@ -58,4 +58,4 @@ Windows build of Fudan University's RM26_Client, adapted at Nanjing University f
 - The README says the upstream MIT license and media authorization list are kept in the client folder. GitHub shows no license for this repository, and the README states none for the added bridge and scripts.
 - The repository was created and last changed on 2026-11-23. The README does not mention use in a match.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

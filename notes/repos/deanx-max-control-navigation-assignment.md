@@ -6,7 +6,7 @@
 
 A training assignment from the Trident control group. Trainees write two Python functions that turn simulated LiDAR points into a local obstacle map, so an omnidirectional robot can cross a field of 120 pillars. Planner, controller, simulation and checks are supplied. The README describes the two functions as TODOs to fill in.
 
-[Repository](https://github.com/DEANX-max/control-navigation-assignment) · Python · license: not stated · last change 2026-11-12
+[Repository](https://github.com/DEANX-max/control-navigation-assignment) · Python · Trident · license: not stated · last change 2026-11-12
 
 ## What you need
 
@@ -59,4 +59,4 @@ A training assignment from the Trident control group. Trainees write two Python 
 - No license is stated, and the README says the repository is only for teaching within the team. Ask the authors before reusing it; `NOTICE.md` and `docs/provenance.md` are the files to check first.
 - A `report.md` sits in the repository root, where trainees are told to save their completed report, so this copy may include someone's work. Its content and the state of `student_map.py` were not checked for this note.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -52,4 +52,4 @@ A C++ embedded control framework on Zephyr RTOS by team C-One of Dalian Minzu Un
 - License is BSD-3-Clause. The README credits HNUYueLuRM/basic_framework as a source of RoboMaster code.
 - Created 2025-04-24, last change 2026-07-26, 6 stars.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

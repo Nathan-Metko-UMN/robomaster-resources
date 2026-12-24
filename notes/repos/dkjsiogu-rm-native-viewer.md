@@ -49,4 +49,4 @@ Native Rust desktop viewer for the RoboMaster 2026 custom client. It takes 300-b
 - Display size follows the monitor up to 2560x1600, or falls back to 800x800 with no desktop. Override it with `--width` and `--height`.
 - No license is stated, so reuse terms are unclear; ask the author before copying code. The last listed change was 2026-05-08, six days after the repository was created.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

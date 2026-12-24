@@ -59,4 +59,4 @@ Python software that finds a power rune in 720p camera video or a Gazebo simulat
 - The simulation script checks SHA-256 hashes of the model and 10 upstream files and stops on a mismatch. The README says the public ONNX file has a changed description field and that old logs record the earlier hash.
 - No license is stated for the repo. A license file in `tests/data` covers the scene files taken from robomini_sim. Ask the author before reusing the code or model.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

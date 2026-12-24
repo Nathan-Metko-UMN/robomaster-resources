@@ -53,4 +53,4 @@ Chinese document set by CosmosMount (team not stated) on modeling and controllin
 - No license is stated, so reuse terms are unclear; ask the author before copying code.
 - The documents are in Chinese. This note is based on the README and file list, not on the chapters or code themselves.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

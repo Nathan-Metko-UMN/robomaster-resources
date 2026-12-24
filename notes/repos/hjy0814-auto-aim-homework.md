@@ -55,4 +55,4 @@ A vision training exercise for infantry auto-aim. The armor detector, number cla
 - The main program is specified as single-threaded, and video plays at its original frame rate unless `video_playback_fps` is changed.
 - No license is stated. The README gives no operating system, library versions or camera SDK installation steps.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

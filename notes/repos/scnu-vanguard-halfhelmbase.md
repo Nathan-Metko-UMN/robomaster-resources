@@ -51,4 +51,4 @@ A single-header C++ LibXR module by Vanguard (South China Normal University) tha
 - The README gives no compiler, build or flashing steps, wiring diagram, dependency versions or test results. The upper-board control is not in this repository.
 - The README is already fully bilingual, so no translation is needed. The license is Apache-2.0. The repository was created 2026-12-05 and last changed 2026-12-22.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

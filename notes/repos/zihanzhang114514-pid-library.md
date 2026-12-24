@@ -50,4 +50,4 @@ A small C library that closes the speed loop on one DJI M3508 motor through a C6
 - The import script saves `*.uvprojx.bak` before editing and skips entries already present. It also copies `readme.md` into the project folder; a different existing readme is first saved as `readme.md.bak`.
 - No license is stated. The README credits the PID algorithm to the USTC RoboWalker training project (`alg_pid.cpp`, yssickjgd, 2022). The repository was created and last changed on 2026-10-15.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

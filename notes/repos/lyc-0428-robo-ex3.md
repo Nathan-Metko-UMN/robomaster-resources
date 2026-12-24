@@ -59,4 +59,4 @@ Course project by group 21 that makes a RoboMaster EP find, grasp and sort tenni
 - The two halves start differently: the simulation uses one ROS 2 launch file, while the real robot runs a Python SDK script. The documented install path is specific to this team's Jetson account.
 - Deploy the YOLO weights, grasp calibration files and main program together as one version, or they may not match. The README reports 68 passing simulation tests, which do not replace a full Gazebo or robot run. It describes no training steps or dataset. The license is MIT.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -38,4 +38,4 @@ One STM32F407 C module plus architecture notes for a hero robot. The gimbal boar
 - The operator client never connects to the gimbal board. The referee system server publishes the packets on an MQTT topic, and the client rebuilds the stream and waits for a keyframe before decoding.
 - No license is stated. The README gives no measured latency, frame rate, resolution or packet loss.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

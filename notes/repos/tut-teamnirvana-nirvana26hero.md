@@ -56,4 +56,4 @@ C firmware for the 2026 season hero robot of team Nirvana (TUT), built on the 20
 - For a new project, start from upstream `HNUYueLuRM/basic_framework`. Its authors also released powerful_framework, a C++ rewrite that uses CMake and Ninja.
 - The license is MIT: reuse is allowed if the copyright and license notice are kept.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

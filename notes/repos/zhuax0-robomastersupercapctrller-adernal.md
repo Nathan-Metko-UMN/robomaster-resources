@@ -51,4 +51,10 @@ Bidirectional four-switch buck-boost supercapacitor controller, wired in paralle
 - GitHub detects no standard license. The README grants one named company commercial use from 2025-04-05 to 2026-04-05, so read `LICENSE` before any reuse.
 - The README gives no flashing, calibration or bring-up steps and no measured efficiency. Its performance section is only a video link of a mecanum robot spinning. The manual is a Chinese PDF, V1.6, not read for this note.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **After flashing, the STM32G474 never reaches main() in the Keil debugger** The user got it running after the author pointed to wrong boot option bytes. Check nBOOT1, nBOOT0 and nSWBOOT0 with ST-Link Utility or CubeProgrammer so it boots from flash. Exact values were not given; see ST RM0440. ([issue 1](https://github.com/ZhuaX0/RoboMasterSuperCapCtrller_Adernal/issues/1))
+- **Controller stays at Vcap_Level = Risk and never enters work state with the capacitor bank at 1.5 V** This is undervoltage protection. Keep the bank at 3.5 V or higher. The author suggests precharging it with a constant current, constant voltage module. ([issue 1](https://github.com/ZhuaX0/RoboMasterSuperCapCtrller_Adernal/issues/1))
+- **Why is the battery-side resistor called Ichassis_R in Simulink but battery current in the code?** Both mean the same current. The Simulink name follows the referee system, and the code name follows the actual wiring. ([issue 2](https://github.com/ZhuaX0/RoboMasterSuperCapCtrller_Adernal/issues/2))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

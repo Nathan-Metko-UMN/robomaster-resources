@@ -59,4 +59,4 @@ STM32H723 firmware with two separate test benches: speed control of a shooter wi
 - Meta-Embedded-NG is a port of Hunan University YueLu's `basic_framework` from STM32F407 (DJI C-board) to STM32H723. It adds an XM motor driver and drops the HT and LK drivers.
 - MIT license, Copyright (c) 2025 Meta-Team; `basic_framework` is also MIT, Copyright (c) 2022 NeoZng / Even. The project overview and bench sections of the README are in Chinese; the base framework section also has an English version.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -55,4 +55,4 @@ C++ embedded control framework from the RoboMaster team at Shenzhen Technology U
 - No license is stated, so reuse terms are unclear. Ask the team before you copy code.
 - The layering and publish-subscribe design mainly follow `HNUYueLuRM/basic_framework` from Hunan University. This version adds C++ classes, the SDK layer and automatic message timestamps.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

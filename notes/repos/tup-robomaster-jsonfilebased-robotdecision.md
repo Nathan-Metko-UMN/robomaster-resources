@@ -54,4 +54,4 @@ ROS 2 node by T-UP (Shenyang Aerospace University) that picks a robot's next way
 - The README gives no build commands, dependency list or match results, and its file tree is marked out of date. The example config sets the robot's own index to 5, the sentry.
 - Apache-2.0 license. Last change was 2023-09-24.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

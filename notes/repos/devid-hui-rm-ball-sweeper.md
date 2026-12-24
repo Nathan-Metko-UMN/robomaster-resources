@@ -60,4 +60,4 @@ Software and firmware for a small mecanum car that finds leftover 17 mm projecti
 - The `releases` log value counts completed drop sequences, not balls. The number left in the zone must be counted by hand.
 - MIT license. The README names no CAD files, parts list or detector training steps. `HANDOFF.md`, `proposal.docx` and a progress spreadsheet are in the top level but were not read for this note.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 Operator client that runs in a web browser and is meant to replace the official Unity client in the 2026 season. A Node.js backend reads match data over MQTT and the UDP video stream, then passes both to a React page. The README gives no team name and no test status.
 
-[Repository](https://github.com/dkjsiogu-lab/rm-client) · JavaScript · 2026 · license: not stated · last change 2026-03-17
+[Repository](https://github.com/dkjsiogu-lab/rm-client) · JavaScript · 2026 · license: not stated · last change 2026-03-17 · **[Code tour](../code-tours/dkjsiogu-lab-rm-client.md)**
 
 ## What you need
 
@@ -50,4 +50,4 @@ Operator client that runs in a web browser and is meant to replace the official 
 - No license is stated, so reuse terms are unclear. Ask the author before you copy code.
 - Created 2026-02-23, last changed 2026-03-17, 0 stars.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

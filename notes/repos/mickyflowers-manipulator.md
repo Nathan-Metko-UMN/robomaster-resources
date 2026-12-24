@@ -60,4 +60,4 @@ ROS Noetic and MoveIt control code for the robot arm on HelloWorld's (Zhejiang U
 - Calibration of motors without encoders is unresolved. The README refers to `calibration_controller` in the `rm-control` project of Guangdong University of Technology.
 - No license is stated. The README's clone command points to ZJU-HelloWorld/Manipulator, not this copy. The block diagram is still a TODO, and wiring and STM32 firmware are not described.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

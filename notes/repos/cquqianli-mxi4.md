@@ -28,4 +28,4 @@ CAD and control code for MechaX's fourth infantry of the 2023 season, built to t
 - No license is stated, so ask the author before reusing the files.
 - The repository was created and last changed on 2022-08-28, before the 2023 season, so it has no later fixes or match experience.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

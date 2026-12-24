@@ -60,4 +60,4 @@ C firmware for a RoboMaster 2027 "heavy" chassis with four mecanum wheels, two f
 - For another robot, expect to redo the calibration table and the rear-leg linkage geometry. The README shows no CAD, parts list or mechanical drawings.
 - Repository license is Apache-2.0; FreeRTOS is MIT, and CMSIS and the STM32F4 HAL keep their own licenses. The base project and reused modules come from `CZY-06/RM2027`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -59,4 +59,4 @@ Graduation project that turns a DJI RoboMaster EP into a home patrol robot. It f
 - An Android client that connects directly to the EP is on the separate branch `feat/android-app`. It is described as a skeleton with 15 passing unit tests, not yet tested with the robot.
 - No license is stated, so reuse terms are unclear. The README, and probably most of the documentation, is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

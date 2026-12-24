@@ -6,7 +6,7 @@
 
 Browser tool to draw the RoboMaster operator client UI, check it against referee system 0x0301 limits, and export C code. It also replays UI from C projects, ELF firmware, .bin captures or serial. Community project crediting the CR team of Jinling Institute of Technology; code generator is labelled v0.0.1.
 
-[Repository](https://github.com/youyucat/RoboMaster-UI-Studio) · JavaScript · 2027 · license: GPL-3.0 · last change 2026-12-03
+[Repository](https://github.com/youyucat/RoboMaster-UI-Studio) · JavaScript · 2027 · license: GPL-3.0 · last change 2026-12-03 · **[Code tour](../code-tours/youyucat-robomaster-ui-studio.md)**
 
 ## What you need
 
@@ -59,4 +59,4 @@ Browser tool to draw the RoboMaster operator client UI, check it against referee
 - It reads and writes the `.rmui` format of the Nanjing University of Aeronautics and Astronautics (NUAA) designer, but 3-byte naming differs. Do not mix object keys from the two tools on one robot.
 - GPL-3.0 license. Projects are stored in browser localStorage (60 at most), so export important ones as JSON. The shared component library is still empty.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

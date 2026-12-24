@@ -51,4 +51,4 @@ ROS 2 workspace that plans motion for an engineer robot's arm with MoveIt and dr
 - The clone command in the README points to a Gitee copy (gitee.com/dlmu-cone/xeno-ros2). The GitHub repository was created 2025-08-25 and last changed 2025-08-28.
 - MIT license: reuse and modification are allowed if the copyright and license notice are kept.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

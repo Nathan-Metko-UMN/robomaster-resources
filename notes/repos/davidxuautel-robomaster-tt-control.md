@@ -59,4 +59,4 @@ Python desktop app for the small RoboMaster TT / Tello drone, not a competition 
 - The file list also shows obstacle avoidance, mission, calibration and simulation scripts (`sim_avoidance.py`, `fly_real_mission.py`, `mission_brain/`, `server/`). The README does not explain them.
 - The README gives no gesture recognition accuracy, video latency or Windows instructions. The automatic Wi-Fi setup is described for macOS only.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ Vision code from team TUP (Shenyang Aerospace University) that detects and predi
 - Known problem: ROS 2 can fail with a multicast warning on the `lo` interface and no free participant index. The README fixes it with a script that runs `ip link set lo multicast on`.
 - No license is stated, so ask the team before reusing the code. The README gives no camera calibration steps, network training data or operating system version. Last change: 2024-05-23.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

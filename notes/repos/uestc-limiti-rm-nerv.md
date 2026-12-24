@@ -57,4 +57,4 @@ Embedded C library from the LIMITI team at UESTC that drives Damiao and DJI moto
 - Porting is meant to need only the four `bsp/Inc` interfaces, with no module changes. The README shows no swerve or wheel-legged support, power limit, referee system or shooter code.
 - Very new: created 2026-10-26, last changed 2026-11-04, 2 stars. The README gives no test results, robot it has run on, or complete example project. MIT license.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

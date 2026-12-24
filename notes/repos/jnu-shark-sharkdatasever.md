@@ -54,4 +54,4 @@ Node.js mock server for developing a RoboMaster 2026 custom client without match
 - The README states the ISC License, but no LICENSE file is in the file list and GitHub shows no license. Ask the authors before reusing the code.
 - The README's clone link points to another account, `tearncolour/SharkDataSever`. The repository last changed on 2026-04-08, so check the protocol against DJI's current documents.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -57,4 +57,4 @@ STM32F405 firmware for a RoboMaster engineer with a 7-joint arm, gripper, telesc
 - A valid vision frame does not give the vision computer control: in pickup mode the operator must first press Z. Completion, failure and auto-retry branches in the exchange code are commented out.
 - The README gives no measured tracking or holding results, and no mechanical drawings, wiring diagram or vision-side code are mentioned.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

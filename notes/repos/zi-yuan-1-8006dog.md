@@ -46,4 +46,4 @@ Embedded control code for four-legged robots, which the README says was used in 
 - For a RoboMaster team, the likely reusable parts are the Type A board drivers and the Damiao 8006 motor code. The README mentions no referee system, shooter or auto-aim support.
 - No license is stated, so reuse terms are unclear. Ask the author before copying code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

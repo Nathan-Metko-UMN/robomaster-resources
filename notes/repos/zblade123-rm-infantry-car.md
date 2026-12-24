@@ -60,4 +60,4 @@ Firmware, PCB source and remote-control apps for a small mecanum infantry car th
 - GitHub does not recognize a standard license. Read LICENSE.md before reuse; the gimbal examples in archive/gimbal-kit/ remain the copyright of their vendor.
 - The README is in Chinese, and some linked documents, including the wiring table, parts list and contest rules, have Chinese file names. Their contents were not read for this note.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

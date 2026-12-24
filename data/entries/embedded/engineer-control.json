@@ -1,0 +1,2585 @@
+[
+ {
+  "id": "38c4ce2b",
+  "title": "2024 engineer robot code: ROS 2 arm control, firmware and custom controller",
+  "url": "https://bbs.robomaster.com/article/18706",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller",
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 arm control (IKFast kinematics, state machine, ore moves replayed from rosbags, MuJoCo view), STM32F427 robot and STM32F446 controller firmware. Also a 38-page report, a mechanical design guide and controller CAD; no robot CAD.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT (code); CAD and guide for RoboMaster teams, non-commercial",
+  "best": true,
+  "orig": "中国科学技术大学RoboWalker战队 2024赛季工程机器人代码、技术报告开源",
+  "files": [
+   {
+    "name": "ROS 2 arm controller (GitHub)",
+    "url": "https://github.com/RoboWalker/Engineer2024_ROS2_Controller"
+   },
+   {
+    "name": "Robot firmware (GitHub)",
+    "url": "https://github.com/RoboWalker/Engineer_2024_Embedding"
+   },
+   {
+    "name": "Custom controller firmware (GitHub)",
+    "url": "https://github.com/RoboWalker/Engineer2024_Custom_Contoller"
+   },
+   {
+    "name": "Technical report, 38 pages (PDF)",
+    "url": "https://github.com/RoboWalker/Engineer2024_Custom_Contoller/blob/main/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E5%A4%A7%E5%AD%A6RoboWalker_2024%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3.pdf"
+   },
+   {
+    "name": "Engineer robot design guide, 21 pages (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bbs-prod/415f6e0f3afd4491a4fa570d8667d3cd/RM%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E8%AE%A1%E6%80%9D%E8%B7%AF%E4%B8%8E%E8%AE%BE%E8%AE%A1%E7%BB%8F%E9%AA%8C.pdf"
+   },
+   {
+    "name": "Custom controller CAD (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1i8kiBtVvxTool5SlhtEpjw?pwd=ardn",
+    "code": "ardn"
+   },
+   {
+    "name": "Custom controller demo (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1DT421D7zu/"
+   },
+   {
+    "name": "Later summary post (its robot CAD link is dead)",
+    "url": "https://bbs.robomaster.com/article/43210"
+   }
+  ]
+ },
+ {
+  "id": "02311d30",
+  "title": "6-axis engineer arm: D-H pose solver with position and wrist decoupled (ARTINX 2025)",
+  "url": "https://bbs.robomaster.com/wiki/20260548/809765",
+  "cat": "embedded/engineer-control",
+  "kind": "article",
+  "desc": "Explained C++ code for a yaw-pitch-pitch arm with a roll-pitch-roll wrist. Solves joints 1-3 from position, then 4-6 from orientation; keeping joint 5 non-negative leaves one solution. Also corrects the 120 mm offset to the held ore.",
+  "team": "ARTINX (Southern University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "best": true,
+  "orig": "2.3.1 位姿解算重构",
+  "files": [
+   {
+    "name": "Arm dynamics modeling",
+    "url": "https://bbs.robomaster.com/wiki/20260548/809747"
+   },
+   {
+    "name": "Admittance control and feedforward choice",
+    "url": "https://bbs.robomaster.com/wiki/20260548/809744"
+   },
+   {
+    "name": "Stepped joint motion code",
+    "url": "https://bbs.robomaster.com/wiki/20260548/809719"
+   },
+   {
+    "name": "Using vision pose data over serial",
+    "url": "https://bbs.robomaster.com/wiki/20260548/809751"
+   }
+  ]
+ },
+ {
+  "id": "44a7dada",
+  "title": "Engineer arm control library: kinematics, gravity compensation and planners",
+  "url": "https://bbs.robomaster.com/article/1938212",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "C++ for STM32: modified-DH links, Newton-Euler gravity compensation, quintic joint and Cartesian planners, closed-form IK for five layouts. Ran at the 2026 nationals; 6- and 7-axis demos. Motor, PID and filter classes are not included.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (forum post); code headers say All Rights Reserved",
+  "best": true,
+  "orig": "[RM26工程电控开源]",
+  "files": [
+   {
+    "name": "Engineer-Components repo",
+    "url": "https://github.com/GgbNnD/Engineer-Components"
+   },
+   {
+    "name": "Development branch (numeric IK, general planner)",
+    "url": "https://github.com/GgbNnD/Engineer-Components/tree/cpp-dev"
+   },
+   {
+    "name": "6-axis arm demo code",
+    "url": "https://github.com/GgbNnD/Engineer-Components/tree/master/demo"
+   }
+  ]
+ },
+ {
+  "id": "905fe40c",
+  "title": "Engineer arm: 6-DOF Cartesian control and gravity compensation on STM32H723",
+  "url": "https://bbs.robomaster.com/article/1883646",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "MCU code with hand-written forward kinematics and Jacobian, weighted damped least squares, null-space terms and quintic Cartesian paths. A second repo fits gravity torque from logged joint data, using Pinocchio, and generates a header file for the MCU.",
+  "team": "ROBOTZ (Guangxi University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0 (forum post); repo has no license file",
+  "best": true,
+  "orig": "【广西大学-ROBOTZ战队-工程机器人】机械臂笛卡尔空间控制与重力补偿",
+  "files": [
+   {
+    "name": "MecArm_Kinematics repo (firmware and Python)",
+    "url": "https://github.com/yagami-light7/MecArm_Kinematics"
+   },
+   {
+    "name": "Cartesian control demo video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/acd14a09a39049d2a3232dc7de13da3f1777262074889/VID_20260426_004041_1.mp4"
+   }
+  ]
+ },
+ {
+  "id": "57ef70ca",
+  "title": "Engineer robot with two 7-axis arms: inverse kinematics and gravity compensation",
+  "url": "https://bbs.robomaster.com/article/1941628",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "36-page report, core C++ and a MATLAB model for two 7-axis arms on Damiao motors. Pairs analytic shoulder-elbow-wrist IK with damped least squares. The IK headers (C++20, no Eigen) build alone; the rest depends on unreleased firmware.",
+  "team": "DreamChaser (Beijing Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (report), MIT (code)",
+  "best": true,
+  "orig": "【RM2026 北京理工大学 追梦战队 嵌入式/控制方向】仿人形七轴双臂机械臂控制技术开源",
+  "files": [
+   {
+    "name": "Control report (36-page PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/42648d02a50046d3b3d80be41614692a1787496681053/%E4%BB%BF%E4%BA%BA%E5%BD%A2%E4%B8%83%E8%BD%B4%E5%8F%8C%E8%87%82%E6%9C%BA%E6%A2%B0%E8%87%82%E6%8E%A7%E5%88%B6%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "C++ core code: IK, arm control, input router (GitHub)",
+    "url": "https://github.com/NomadJoeviolet/Double7RArm"
+   },
+   {
+    "name": "MATLAB arm model and IK check (GitHub)",
+    "url": "https://github.com/NomadJoeviolet/Double7RArmSim"
+   },
+   {
+    "name": "Inverse kinematics write-up (Feishu)",
+    "url": "https://my.feishu.cn/wiki/Cnjrwa7vWibzEykxFVuc63O8nbf"
+   },
+   {
+    "name": "Gravity compensation write-up (Feishu)",
+    "url": "https://my.feishu.cn/wiki/NBR0wrzq5im2Pukb0FvchLKxnYe"
+   },
+   {
+    "name": "Follow-up post: gravity compensation derived for any center of mass",
+    "url": "https://bbs.robomaster.com/article/1970715"
+   },
+   {
+    "name": "CAD of the robots (separate post)",
+    "url": "https://bbs.robomaster.com/article/1942225"
+   },
+   {
+    "name": "Video: dual-arm assembly run",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4058eafb6a4c487aa63ea3c1846393781787333421698/%E8%A3%85%E9%85%8D2%EF%BC%88fast%EF%BC%89.mp4"
+   },
+   {
+    "name": "仿人形七轴双臂机械臂控制技术报告.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/42648d02a50046d3b3d80be41614692a1787496681053/仿人形七轴双臂机械臂控制技术报告.pdf"
+   }
+  ]
+ },
+ {
+  "id": "7499e1d6",
+  "title": "Gravity compensation for a 6-axis custom controller (operator input arm)",
+  "url": "https://bbs.robomaster.com/article/1938243",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "STM32 firmware, raw logs, offline fitting script and PDF report. The MCU samples 880 points from both directions to reduce friction effects; the script fits trig terms with Ridge and Huber and exports C. Yaw axis sits on a 17.5 degree slope.",
+  "team": "SmartRobot (Shandong University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-SA 4.0 (post)",
+  "best": true,
+  "orig": "【RM2026-自定义控制器重力补偿开源】山东科技大学-SmartRobot战队",
+  "files": [
+   {
+    "name": "Technical report (27-page PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f63fd81428b94b10b2e80d3bea7cb72f1786445225814/2026%E5%B9%B4%E5%B1%B1%E4%B8%9C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6SmartRobot%E6%88%98%E9%98%9F%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8E%A7%E5%88%B6%E5%99%A8%E9%87%8D%E5%8A%9B%E8%A1%A5%E5%81%BF%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A.pdf"
+   },
+   {
+    "name": "Firmware, logs and fitting script (GitHub)",
+    "url": "https://github.com/Runzelee/open_master_controller"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cbe4e30a5a1e4921b7aaa36c0e4d8c461786376938304/real_video_h264.mp4"
+   },
+   {
+    "name": "Guangxi University method it builds on (forum post)",
+    "url": "https://bbs.robomaster.com/article/1883646"
+   },
+   {
+    "name": "2026年山东科技大学SmartRobot战队工程机器人自定义控制器重力补偿开源报告.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f63fd81428b94b10b2e80d3bea7cb72f1786445225814/2026年山东科技大学SmartRobot战队工程机器人自定义控制器重力补偿开源报告.pdf"
+   }
+  ]
+ },
+ {
+  "id": "ef74dbaf",
+  "title": "IK-Geo: analytic inverse kinematics solver for 6-axis robot arms",
+  "url": "https://github.com/rpiRobotics/ik-geo",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "papers/control"
+  ],
+  "kind": "code",
+  "desc": "Finds all IK solutions, including singular ones, for any 6-DOF all-revolute arm by solving geometric subproblems. Three intersecting or parallel axes solve in closed form; others need a 1D or 2D search. MATLAB and Rust code; C++ and Python are in progress.",
+  "lang": "en",
+  "license": "BSD-3-Clause",
+  "best": true,
+  "orig": "ik-geo",
+  "files": [
+   {
+    "name": "IK-Geo paper (ScienceDirect)",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0094114X25000606"
+   }
+  ]
+ },
+ {
+  "id": "628c57b4",
+  "title": "Illini 2026 engineer arm: MoveIt 2 with AprilTag cube teleoperation",
+  "url": "https://github.com/illini-robomaster/Engineer2026_Control",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble packages for a 6-axis engineer arm: URDF, ros2_control, MoveIt 2 and a UART bridge to the control board. The operator moves an AprilTag cube in front of a webcam and a Python client streams the pose at 30 Hz.",
+  "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
+  "season": 2026,
+  "lang": "en",
+  "best": true
+ },
+ {
+  "id": "3854f7db",
+  "title": "OmniX 2026 engineer robot and custom controller firmware (STM32H723)",
+  "url": "https://github.com/Chenxi-Li24/OmniX_Engineer",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code",
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS firmware for robot and operator controller, linked over the VT03 video link. Drives a 9-axis arm (LK and Damiao motors; J8-J9 add torque assist) and a 4-wheel swerve chassis with GM6020 steering. README claims the 2026 RMUL Shanghai engineer title.",
+  "team": "OmniX Team (XJTLU Entrepreneur College, Taicang)",
+  "season": 2026,
+  "lang": "en",
+  "license": "MIT",
+  "best": true,
+  "orig": "OmniX_Engineer",
+  "files": [
+   {
+    "name": "Robot-side firmware",
+    "url": "https://github.com/Chenxi-Li24/OmniX_Engineer/tree/main/robot"
+   },
+   {
+    "name": "Operator controller firmware",
+    "url": "https://github.com/Chenxi-Li24/OmniX_Engineer/tree/main/operator"
+   }
+  ]
+ },
+ {
+  "id": "62a83f69",
+  "title": "RM2026 engineer arm planning code for automatic energy unit pickup",
+  "url": "https://bbs.robomaster.com/article/1969698",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Onboard-computer code for auto pickup and storage. Reads joint angles over serial, plans in MoveIt 2 and sends resampled trajectories back. Team reports four units in 25 s at matches. Vision-based exchange was not finished.",
+  "team": "HERO (Harbin Institute of Technology, Weihai)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (post)",
+  "best": true,
+  "orig": "【工程机器人上位机代码开源】哈尔滨工业大学（威海）HERO战队",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/oWYTo/rm-engineer-26"
+   }
+  ]
+ },
+ {
+  "id": "08beab1b",
+  "title": "rm_engineer: ROS packages for engineer robot arm control",
+  "url": "https://github.com/rm-controls/rm_engineer",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 1 packages for engineer arms: two arm configs, an IKFast plugin, planning adapters, auto-exchange planner, trajectory teaching, custom controller, XR controller and a URDF. The README is an unfilled template, so expect no usage docs.",
+  "team": "DynamicX (Guangdong University of Technology)",
+  "lang": "en",
+  "license": "BSD 3-Clause",
+  "best": true,
+  "orig": "rm_engineer"
+ },
+ {
+  "id": "9eee3909",
+  "title": "ROS 2 framework that runs a whole engineer robot from the onboard PC",
+  "url": "https://bbs.robomaster.com/article/1889188",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "C++ source and an 11-chapter report. ROS 2 Jazzy and ros2_control at 1 kHz, DJI and Damiao motor plugins over SocketCAN, Pinocchio gravity compensation for the arm, chassis power limiting, referee link. Fast arm moves still track poorly.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (forum post); no license for the repo as a whole, src/ecat_interface is GPL-3.0",
+  "best": true,
+  "orig": "【RM2026-工程机器人ROS2上位机控制框架开源】香港科技大学（广州）PnX",
+  "files": [
+   {
+    "name": "GitHub repo (source and report)",
+    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/UpperComputerControlOpenSourceDoc"
+   },
+   {
+    "name": "Report start page",
+    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/UpperComputerControlOpenSourceDoc/blob/main/report/README.md"
+   },
+   {
+    "name": "Report chapter 9: arm control and chassis power",
+    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/UpperComputerControlOpenSourceDoc/blob/main/report/09_arm_and_chassis_power_features.md"
+   },
+   {
+    "name": "Matching EtherCAT-to-CAN board (forum post)",
+    "url": "https://bbs.robomaster.com/article/1345989"
+   },
+   {
+    "name": "EtherCAT-to-CAN board repo (PCB, firmware)",
+    "url": "https://github.com/HKUSTGZ-ROBOMASTER-PNX/ECAT2CAN_OpenSource"
+   }
+  ]
+ },
+ {
+  "id": "84e28699",
+  "title": "Seven-axis engineer arm teleoperation project page",
+  "url": "https://qingxin-wang.github.io/projects/Teleoperation/",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "article",
+  "desc": "7-DOF arm with custom controller, built for RoboMaster 2024, reused in 2025. Closed-form IK and Cartesian impedance control at 150 Hz on an STM32; claims 90% assembly success within 10 s. Kinematics derivation and demo videos; no code linked.",
+  "team": "Peiyang Robot (Tianjin University)",
+  "season": 2024,
+  "lang": "en",
+  "best": true,
+  "orig": "Seven-Axis Arm Teleoperation"
+ },
+ {
+  "id": "70524470",
+  "title": "XDU IRobot 2025 engineer robot full software stack (fluorite)",
+  "url": "https://github.com/XDU-IRobot/engineer-fluorite",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "vision/engineer-vision",
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 C++ code for the whole robot: MoveIt arm planning, behavior-tree action groups, navigation, auto-exchange vision, custom controller. README lists controls, motors and computers. Four own PCB designs via Git LFS. Repo archived, last push June 2025.",
+  "team": "IRobot (Xidian University)",
+  "season": 2025,
+  "lang": "zh",
+  "best": true,
+  "orig": "2025 赛季工程 ｜ CODENAME fluorite",
+  "files": [
+   {
+    "name": "Orange Pi 5 expansion board (PCB project)",
+    "url": "https://github.com/XDU-IRobot/engineer-fluorite/blob/main/pcb/opi5.eprj"
+   },
+   {
+    "name": "Power relay, distribution and valve driver boards (PCB project)",
+    "url": "https://github.com/XDU-IRobot/engineer-fluorite/blob/main/pcb/engineer_2025.eprj"
+   }
+  ]
+ },
+ {
+  "id": "215093af",
+  "title": "Xidian IRobot 2026 engineer robot code (amorph): arm control, vision, custom controller",
+  "url": "https://github.com/XDU-IRobot/engineer-amorph",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "vision/engineer-vision",
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "STM32, Jetson and custom controller code for an engineer robot. Has left and right 6-joint arm URDFs with STL meshes, YOLO weights, ROS 2 with MoveIt, an MQTT/Protobuf client link, and notebooks for kinematics and dynamics identification.",
+  "team": "IRobot (Xidian University)",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "2026赛季工程 ｜ CODENAME amorph",
+  "files": [
+   {
+    "name": "Operating guide (Feishu)",
+    "url": "https://w0ybodqyg7f.feishu.cn/wiki/Q9LIw2H5Viq3B2klIKdcK1jnnRc?from=from_copylink"
+   },
+   {
+    "name": "Source folder",
+    "url": "https://github.com/XDU-IRobot/engineer-amorph/tree/vision_onboard/src"
+   }
+  ]
+ },
+ {
+  "id": "09393222",
+  "title": "2024 engineer robot firmware on an HPM6750, with no onboard computer",
+  "url": "https://bbs.robomaster.com/article/54180",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Full main-controller code; all logic runs on one HPM6750 chip. Includes a library for referee data, robot-to-robot messages and UI drawing. Code for the STM32F405 board that forwards sensor and video-link data is not included.",
+  "team": "PIE (Capital Normal University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "No commercial use without permission",
+  "orig": "【2024赛季】首都师范大学-PIE战队-工程机器人软件部分开源",
+  "files": [
+   {
+    "name": "Main repository (GitHub)",
+    "url": "https://github.com/EuwHusky/RM2024-PIE-Engineer"
+   },
+   {
+    "name": "Referee system and UI module (GitHub)",
+    "url": "https://github.com/EuwHusky/RoboMaster-Referee-On-MCU"
+   },
+   {
+    "name": "Remote control module (GitHub)",
+    "url": "https://github.com/EuwHusky/RM2024-PIE-Remote-Control"
+   },
+   {
+    "name": "RoboFusionLib, unfinished shared library (GitHub)",
+    "url": "https://github.com/EuwHusky/RoboFusionLib"
+   },
+   {
+    "name": "GeoGebra plot of the arm joint 4 XY workspace",
+    "url": "https://www.geogebra.org/calculator/h5jxhkkc"
+   }
+  ]
+ },
+ {
+  "id": "79918e50",
+  "title": "3-DOF robot arm with M2006 motors, Raspberry Pi and ROS1",
+  "url": "https://github.com/alexheijnen1980/robotic_arm",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "code",
+  "desc": "Python ROS1 Noetic project driving three M2006 motors with C610 ESCs from a Raspberry Pi 3b through a Waveshare CAN HAT. Has URDF, launch files, a Gazebo trajectory demo and a worked Denavit-Hartenberg kinematics write-up.",
+  "lang": "en"
+ },
+ {
+  "id": "7dc1b72f",
+  "title": "6-DOF engineer arm kinematics simulator in MATLAB",
+  "url": "https://github.com/AzureDescent/SJTU-RM-Engineering-Arm-Sim",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Analytical inverse kinematics with wrist-center decoupling, written to match the arm's C++ firmware. Slider GUI shows the pose live; a 1000-pose test checks accuracy (sample output: 2.34e-06 m max error). One file sets the DH table.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "SJTU-RM-Engineering-Arm-Sim"
+ },
+ {
+  "id": "28cae7e3",
+  "title": "6-DOF robot arm kinematics, IK and MuJoCo simulation",
+  "url": "https://github.com/PurdueRM/Robot-Arm-Modeling",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Python IK scripts for several arms (one 7-DOF), neural-network IK weights, MuJoCo model, URDF and meshes, C source, and IMU and joystick control scripts. README is only a task list; its stated goal is real-time IK on an STM32.",
+  "team": "BoilerBots (Purdue University)",
+  "lang": "en",
+  "orig": "Robot-Arm-Modeling: 6DOF Robot Arm Development",
+  "files": [
+   {
+    "name": "Paper: IK for 6-DOF arms with offset wrists",
+    "url": "https://www.researchgate.net/publication/360442615_Forward_Inverse_Kinematics_Solution_of_6-DOF_Robots_Those_Have_Offset_Spherical_Wrists"
+   },
+   {
+    "name": "Damped pseudo-inverse IK handout (Caltech PDF)",
+    "url": "https://robotics.caltech.edu/~jwb/courses/ME115/handouts/damped.pdf"
+   }
+  ]
+ },
+ {
+  "id": "b3e0e31c",
+  "title": "7-DOF engineer arm control talk, South China Agricultural University",
+  "url": "https://www.bilibili.com/video/BV1W58A6xE8F/",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/engineer",
+   "media/talks"
+  ],
+  "kind": "video",
+  "desc": "Recorded talk by an RM Award candidate at the RMUC 2026 young engineers' conference on the control scheme for a seven-degree-of-freedom engineer arm. The page has no written summary; it only links RoboMaster's training pages and past talk slides.",
+  "team": "Taurus (South China Agricultural University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RMUC 2026 青工会 RM AWARD候选人分享 华南农业大学 七自由度机械臂控制方案",
+  "files": [
+   {
+    "name": "Dual 7-axis arm showcase (71 s)",
+    "url": "https://www.bilibili.com/video/BV1Yi5M6DE8t/"
+   },
+   {
+    "name": "VR control link showcase (70 s)",
+    "url": "https://www.bilibili.com/video/BV1Hz3R6sELh/"
+   }
+  ]
+ },
+ {
+  "id": "b1e1a49c",
+  "title": "Alliance 2025 engineer robot control code (C++, ROS 2, mini PC)",
+  "url": "https://github.com/YuuuuuQingChi/Alliance25-Engineer",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "C++ engineer code that runs on a mini PC with a USB-linked lower board. Has hardware wrappers, a state machine, and separate arm and chassis controllers. README covers the Docker dev container, build, and remote deployment.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "RMCS lower-board firmware",
+    "url": "https://github.com/Alliance-Algorithm/rmcs_slave"
+   }
+  ]
+ },
+ {
+  "id": "bfc2dcd8",
+  "title": "Archit: Linux control framework for a 7-axis engineer arm, with no main MCU",
+  "url": "https://bbs.robomaster.com/article/1892262",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/frameworks",
+   "vision/engineer-vision"
+  ],
+  "kind": "code",
+  "desc": "C++23 on a PREEMPT_RT kernel, with CAN and UART over a USB bridge. Covers numeric IK, admittance control (the task-space version oscillated and was dropped) and CAN latency (P95 585 us). Bridge firmware, PCB and driver not included.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (forum post); repo has no license file",
+  "orig": "[RM2026] 青岛大学 工程机器人通用串联型机械臂控制框架与上位机框架开源",
+  "files": [
+   {
+    "name": "Archit repo",
+    "url": "https://github.com/Gcgc4514/Archit"
+   },
+   {
+    "name": "Video: gravity compensation",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/538566a37bd143edad7eda299b1e59bc1781797085400/%E9%87%8D%E5%8A%9B%E8%A1%A5%E5%81%BF.mp4"
+   },
+   {
+    "name": "Video: weighing a load at the end effector",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/241177899f034cfe85cd7d82cff133b41781797120521/%E7%A7%B0%E9%87%8D.mp4"
+   },
+   {
+    "name": "Video: pitch-axis admittance control",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7919142d3be742259bdc6f466d7f0cb21781797143544/%E4%BB%BB%E5%8A%A1%E7%A9%BA%E9%97%B4pitch%E5%AF%BC%E7%BA%B3.mp4"
+   },
+   {
+    "name": "Video: 6-DOF admittance control",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/0f11585024ad44a1bea71be6b2fedd471781797171892/%E4%BB%BB%E5%8A%A1%E7%A9%BA%E9%97%B4-6dof%E5%AF%BC%E7%BA%B3.mp4"
+   },
+   {
+    "name": "IK methods survey the author cites (PDF, English)",
+    "url": "https://www.cs.cmu.edu/~15464-s13/lectures/lecture6/iksurvey.pdf"
+   }
+  ]
+ },
+ {
+  "id": "dca6dad2",
+  "title": "Arm inverse kinematics and collision checks on an MCU, without a mini PC",
+  "url": "https://bbs.robomaster.com/article/716243",
+  "cat": "embedded/engineer-control",
+  "kind": "article",
+  "desc": "Explains 6-axis arm inverse kinematics: yaw to face the target, solve the two main links by circle intersection, then set the wrist angles. Also covers box collision checks in three 2D projections. Only the C matrix library is released.",
+  "team": "Kael Vanguard (Fujian University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "【RM2025-机械臂逆运算与碰撞空间下位机方案】福建理工大学苍侠战队 卢志明",
+  "files": [
+   {
+    "name": "Matrix library source (martix.c)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6ffcf7e2bb114ddf9f7549ddcae82a721748954375974/martix.c"
+   },
+   {
+    "name": "Matrix library header (martix.h)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b495cd3d1e77407989c63413914939851748954377129/martix.h"
+   }
+  ]
+ },
+ {
+  "id": "9c4625a5",
+  "title": "ATS S27 engineer arm firmware (STM32H723, ROS 2 and MoveIt2 link)",
+  "url": "https://github.com/aojoe-Q/RoboMaster_S27",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "FreeRTOS firmware that sends arm motor data over USB serial to a PC running ROS 2 and MoveIt2 for path planning. Drives DJI, LK and HT motors over CAN and homes a leadscrew gripper by constant-torque stall. Builds with CMake/GCC or Keil.",
+  "team": "ATS (Anhui Institute of Information Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "RoboMaster S27 电控",
+  "files": [
+   {
+    "name": "Linux debugging guide",
+    "url": "https://github.com/aojoe-Q/RoboMaster_S27/blob/main/docs/LINUX_DEBUG.md"
+   }
+  ]
+ },
+ {
+  "id": "ecb93f6e",
+  "title": "Aurora RM2026 engineer robot firmware (STM32H723)",
+  "url": "https://github.com/Aurora-UJS/Engineer_26",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C firmware for a 2026 engineer robot on an STM32H723 (CMake, CubeMX, FreeRTOS). Built on Henan University of Science and Technology's dx_framework for the Damiao MC02 board, with docs for CAN, IMU, motor, referee and supercap modules.",
+  "team": "AURORA (Jiangsu University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "26赛季工程机器人电控代码",
+  "files": [
+   {
+    "name": "dx_framework readme and module docs",
+    "url": "https://github.com/Aurora-UJS/Engineer_26/blob/Master/dx_framework_readme.md"
+   }
+  ]
+ },
+ {
+  "id": "2310f6dd",
+  "title": "BlackPink: 2023 engineer robot firmware with two arms",
+  "url": "https://github.com/AURORALLLL/BlackPink",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Engineer firmware split over an A board (STM32F427) and a C board (STM32F407) linked by UART. One arm catches ore and one exchanges it, with manual and automatic modes. README lists every motor (DJI, Damiao, LK, Haitai) and its bus.",
+  "team": "3SE (Southeast University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "BlackPink 粉墨 - 2023 RoboMaster 工程 东南大学3SE战队",
+  "files": [
+   {
+    "name": "Robot video (Bilibili)",
+    "url": "https://player.bilibili.com/player.html?aid=957486601&bvid=BV1Fp4y1n7fM&cid=1238839479&p=1"
+   }
+  ]
+ },
+ {
+  "id": "d1f4c614",
+  "title": "BNGU RM2025 engineer robot arm controller firmware",
+  "url": "https://github.com/Lavania7/25_beijing_mech_arm_0911",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "Bare-metal (no RTOS) arm firmware for the DJI C board (STM32F407), split into App, Bsp, Drv and Lib layers. Keil and CubeMX project. First run on the robot in September 2025; the authors rate it above their later rewrites.",
+  "team": "BNGU (Beijing Jiaotong University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "25_beijing_mech_arm_0911"
+ },
+ {
+  "id": "a12b48bd",
+  "title": "C board robot arm firmware with Orange Pi vision-following protocol",
+  "url": "https://github.com/ll12136/m3508_can1_test",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 arm firmware with separate red and blue zone settings and closed-loop vision following. Documents the 115200 baud Orange Pi serial link (wiring, frames, commands) and has a Python example that runs without a camera.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "m3508_can1_test",
+  "files": [
+   {
+    "name": "Orange Pi tracking example (Python)",
+    "url": "https://github.com/ll12136/m3508_can1_test/blob/HEAD/App/Docs/orangepi_track_example.py"
+   }
+  ]
+ },
+ {
+  "id": "6eeb08f1",
+  "title": "C.ONE 2024 engineer robot arm control with ROS 2 and MoveIt",
+  "url": "https://github.com/RoboMaster-DLMU-CONE/xeno-ros2",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "Plans and drives an engineer arm from a DJI Manifold 2-G through MoveIt and ros2_control. Includes a simulation build option, keyboard joint control and a guard node that stops CAN motors on signal loss. Real-robot tuning is still a to-do.",
+  "team": "C ONE (Dalian Minzu University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "大连民族大学工程机器人ROS2仓库",
+  "files": [
+   {
+    "name": "Linux motor driver (Gitee)",
+    "url": "https://gitee.com/dlmu-cone/rm-linux-motor-driver"
+   },
+   {
+    "name": "Gitee copy of this repo",
+    "url": "https://gitee.com/dlmu-cone/xeno-ros2.git"
+   },
+   {
+    "name": "Gitee",
+    "url": "https://gitee.com/dlmu-cone/xeno-ros2"
+   },
+   {
+    "name": "Earlier Humble version with MoveIt demo",
+    "url": "https://gitee.com/dlmu-cone/xeno-car-ros2-package"
+   }
+  ]
+ },
+ {
+  "id": "8a2b380a",
+  "title": "CUBOT engineer arm and wheel-legged jump control report",
+  "url": "https://bbs.robomaster.com/wiki/91166/814277",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/balance-control",
+   "mechanical/custom-controller"
+  ],
+  "kind": "report",
+  "desc": "Jacobian gravity compensation for an arm-shaped custom controller, automatic ore exchange, and ToF-triggered jumps for a 23 kg LQR wheel-legged robot. Reports over 90% success on two-level steps with one jump, about 80% with two.",
+  "team": "CUBOT (China University of Mining and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "【RM AWARD 2025】中国矿业大学 CUBOT 李腾宇 工程与轮腿机器人部分技术报告",
+  "files": [
+   {
+    "name": "Engineer control document (docx)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/13cddcce06d744be8fee969af3b5a4391762344502417/工程控制开源.docx"
+   },
+   {
+    "name": "Video: controller gravity compensation",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f3761a1b8d8148dfbb928413ade009971760758076766/自定义控制器重力补偿.mp4"
+   },
+   {
+    "name": "Video: wheel-legged robot climbing steps",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/0ca3641cda7b4a28883bfad662ba20e11761028723292/轮腿上台阶.mp4"
+   },
+   {
+    "name": "Video: automatic ore exchange test",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ff6138cd49ab4a80a257be291cede7aa1761103369747/自动兑矿测试、.mp4"
+   }
+  ]
+ },
+ {
+  "id": "8c552c56",
+  "title": "Debugging checklist for custom controller serial links on engineer robots",
+  "url": "https://bbs.robomaster.com/article/1672001",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "article",
+  "desc": "Short fault-finding order: cable continuity, swapped TX/RX, baud rate, then frame header and CRC. Notes that the controller sends to the operator client at 115200, while the video link serial port outputs at 921600.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【一些小提示】关于工程机器人与自定义控制器的"
+ },
+ {
+  "id": "3482e5e8",
+  "title": "Engineer arm firmware and bug notes from the 2026 Engineer Challenge",
+  "url": "https://bbs.robomaster.com/article/1882732",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "Code from the robot that took a level-2 ore in 1:20 at the South China stop. Explains six problems, such as Damiao motors that fail to enable or lose turn count at power-off, and CAN overload with six or more motors (cut 1 kHz to 500 Hz).",
+  "team": "NOTOS (Nanfang College Guangzhou)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT per the post text; page is tagged CC BY-NC-SA 4.0",
+  "orig": "2026RM工程挑战赛（华南站）软件代码开源（1分20秒取到二级矿）",
+  "files": [
+   {
+    "name": "Robot code (rar, 74 MB)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1e53102ea93c472fb1a3dc93b6042c371774024336544/2026%E5%B7%A5%E7%A8%8B%E6%8C%91%E6%88%98%E8%B5%9B.rar"
+   },
+   {
+    "name": "2026工程挑战赛.rar",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/1e53102ea93c472fb1a3dc93b6042c371774024336544/2026工程挑战赛.rar"
+   }
+  ]
+ },
+ {
+  "id": "af6c81b4",
+  "title": "Engineer arm joint trajectory controller for microcontrollers (RM2023)",
+  "url": "https://github.com/Alen-Zeng/ArmMotionPlan_array",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "Small C++ class that moves an engineer arm through timed waypoints. Uses cubic spline or linear interpolation, slows the whole motion to respect joint speed limits, and can abort mid-run.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "23赛季RoboMaster华南虎工程电控开源"
+ },
+ {
+  "id": "b4c9dd3b",
+  "title": "Engineer arm kinematics, gravity compensation and in-arm power boards",
+  "url": "https://bbs.robomaster.com/wiki/29877349/1467853",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/engineer"
+  ],
+  "kind": "report",
+  "desc": "Short progress page, mostly figures: simulated versus real forward and inverse kinematics (modified DH, about 1000 Hz) for a six-axis arm, gravity torque from a toolbox versus Lagrange, and power boards for wiring inside the arm. No files attached.",
+  "team": "SKY Team (Hefei University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "电控和硬件部分",
+  "files": [
+   {
+    "name": "Mechanical build: tracks, rear legs, arm",
+    "url": "https://bbs.robomaster.com/wiki/29877349/1467845"
+   },
+   {
+    "name": "MoveIt 2 assembly planning",
+    "url": "https://bbs.robomaster.com/wiki/29877349/1467942"
+   },
+   {
+    "name": "Motor changes and reasons",
+    "url": "https://bbs.robomaster.com/wiki/29877349/1467436"
+   },
+   {
+    "name": "Reliability tests",
+    "url": "https://bbs.robomaster.com/wiki/29877349/1468030"
+   }
+  ]
+ },
+ {
+  "id": "f703125e",
+  "title": "Engineer arm link-length study, 7-axis IK and gravity compensation",
+  "url": "https://bbs.robomaster.com/article/1969876",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/engineer"
+  ],
+  "kind": "code",
+  "desc": "MATLAB sweep that scores 6-axis link lengths against whole assembly moves, plus C for 7-axis analytic IK with joint 3 fixed (about 92 us on an STM32H723) and gravity compensation. 22-page report. Algorithm files only, not full firmware.",
+  "team": "Taurus (South China Agricultural University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM2026-工程机器人嵌入式控制开源】华南农业大学 Taurus 战队",
+  "files": [
+   {
+    "name": "Technical report (22-page PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f5fd2ec19da9417686823bedaa5f81ce1789624913504/%E5%8D%8E%E5%8D%97%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6Taurus%E6%88%98%E9%98%9F2026%E8%B5%9B%E5%AD%A3%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%8E%A7%E5%88%B6%E5%BC%80%E6%BA%90.pdf"
+   },
+   {
+    "name": "MATLAB and C code (GitHub)",
+    "url": "https://github.com/hurry-debugger/TaurusArm"
+   },
+   {
+    "name": "华南农业大学Taurus战队2026赛季工程机器人嵌入式控制开源.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f5fd2ec19da9417686823bedaa5f81ce1789624913504/华南农业大学Taurus战队2026赛季工程机器人嵌入式控制开源.pdf"
+   }
+  ]
+ },
+ {
+  "id": "67e843b8",
+  "title": "Engineer custom controller firmware with six absolute encoders (2025 season)",
+  "url": "https://github.com/joyful-jogo/joyful-jogo-Season-25_Engineering-Robot_Custom-Controller",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "Reads six Brett absolute encoders on a DJI Type A board and sends the joint angles over wired USART6 to the arm's STM32. Three zipped projects, one for the older referee system protocol. CRC checking is still on the to-do list.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "自定义控制器通信程序（6 路布瑞克编码器 · USART6 · 上位机）"
+ },
+ {
+  "id": "7b367324",
+  "title": "Engineer robot arm control and firmware design",
+  "url": "https://bbs.robomaster.com/wiki/36756457/1645626",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "article",
+  "desc": "Long write-up of the layered C/C++ firmware (CubeMX, CMake, Ninja on Linux) and arm control: standard DH model, position-speed cascade PID, and gravity feedforward from recursive Newton-Euler dynamics.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2.3 软件设计"
+ },
+ {
+  "id": "79e9a76e",
+  "title": "Engineer robot arm control with MoveIt 2 and Isaac Sim",
+  "url": "https://github.com/LC-RoboMaster/HBUT2027_engineering_robot_control",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble workspace for an engineer robot arm on Ubuntu 22.04. Has separate launch files for Isaac Sim and the real robot, plus a service to start MoveIt Servo. The README covers only build and launch commands.",
+  "team": "Lichuang (Hubei University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "HBUT_engineering_robot_control"
+ },
+ {
+  "id": "ad9a3be9",
+  "title": "Engineer robot arm simulators: kinematics, web 3D view and software-in-the-loop",
+  "url": "https://github.com/taozibb23/rm-engineer-arm-sim",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "AI-assisted learning project for a 3-DOF arm: Python FK/IK checks, a no-install web simulator, a camera-to-IK-to-MCU loop and C++ IK reference code. Simulation only; link lengths, limits and the arm protocol are placeholders.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster 工程机器人机械臂仿真学习工具集"
+ },
+ {
+  "id": "051e5843",
+  "title": "Engineer robot firmware architecture on two STM32 controllers",
+  "url": "https://bbs.robomaster.com/wiki/8628672/573086",
+  "cat": "embedded/engineer-control",
+  "kind": "article",
+  "desc": "FreeRTOS firmware (STM32CubeMX, Keil) split over two STM32F405 boards linked by SPI: one runs motion, the other arm kinematics, dynamics and some communication. Explains the four-state task machine and quintic joint planner.",
+  "team": "I Hiter (Harbin Institute of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "2.3 软件设计"
+ },
+ {
+  "id": "5d622cf8",
+  "title": "Engineer robot firmware: 6-axis arm, legged chassis and custom controller",
+  "url": "https://github.com/flachwelshans-glitch/Open-Source-Control-Algorithms-for-a-RoboMaster-6-DOF-Robotic-Arm",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "Three Keil/FreeRTOS projects for STM32H723 boards. Arm: forward and inverse kinematics, gravity compensation, cascaded PID, auto ore handling. Chassis: leg kinematics, power limit, supercap. Controller: joint encoders sent over UART.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "Robomaster六轴机械臂控制算法开源"
+ },
+ {
+  "id": "67c15ee6",
+  "title": "Engineer robot ore-alignment code for the 2021 Technical Challenge",
+  "url": "https://github.com/lukehugh/wust_engineer_robot_ws",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "code",
+  "desc": "ROS code on a Manifold 2 finds ore by color and depth with a RealSense D435i, then lines up the gripper with a PD controller. STM32 C board firmware runs the chassis, solenoid valves and grouped motors with cascaded PID position control.",
+  "team": "ChongShi (Wuhan University of Science and Technology)",
+  "season": 2021,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "武汉科技大学崇实战队工程采矿单项赛开源代码"
+ },
+ {
+  "id": "8b75f351",
+  "title": "Full gravity compensation derivation for a humanoid-style 7-axis arm",
+  "url": "https://my.feishu.cn/wiki/GhwrwC7Szi21pkk1IrtcVzrsn4c",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/engineer",
+   "papers/control"
+  ],
+  "kind": "wiki",
+  "desc": "Derives joint torques that cancel gravity on a 7-joint arm, keeping all seven masses and 3D centers of mass. Covers modified DH frames and the fully expanded formulas, for arms that break the simpler 3-mass model.",
+  "team": "DreamChaser (Beijing Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (forum post)",
+  "orig": "7轴机械臂重力补偿详细推导",
+  "files": [
+   {
+    "name": "Part 1: frames, mass centers, torque derivation",
+    "url": "https://my.feishu.cn/wiki/FpTRw799Hijt1jkZ9DdcUMGBnQh"
+   },
+   {
+    "name": "Part 2: step-by-step numbers and expanded result",
+    "url": "https://my.feishu.cn/wiki/ZHP6wjct5iIE14kspvpccIm5n7d"
+   },
+   {
+    "name": "Simplified method with MuJoCo check",
+    "url": "https://my.feishu.cn/wiki/NBR0wrzq5im2Pukb0FvchLKxnYe"
+   },
+   {
+    "name": "Partial dual-arm code: IK, arm control (GitHub, MIT)",
+    "url": "https://github.com/NomadJoeviolet/Double7RArm"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1970715"
+   },
+   {
+    "name": "MDH frames and torque derivation",
+    "url": "https://my.feishu.cn/wiki/FpTRw799Hijt1jkZ9DdcUMGBnQh?fromScene=spaceOverview"
+   },
+   {
+    "name": "Fully expanded results",
+    "url": "https://my.feishu.cn/wiki/ZHP6wjct5iIE14kspvpccIm5n7d?fromScene=spaceOverview"
+   },
+   {
+    "name": "Overview page",
+    "url": "https://my.feishu.cn/wiki/GhwrwC7Szi21pkk1IrtcVzrsn4c?fromScene=spaceOverview"
+   },
+   {
+    "name": "Parent dual-arm control release",
+    "url": "https://bbs.robomaster.com/article/1941628"
+   }
+  ]
+ },
+ {
+  "id": "08e5574d",
+  "title": "FYT 2026 engineer control write-up: swerve chassis, 120 W limit, two-arm control",
+  "url": "https://bbs.robomaster.com/wiki/36259839/1694648",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "article",
+  "desc": "How a near 35 kg robot on a swerve chassis (M3508 drive, GM6020 steering) crosses bumpy terrain within 120 W: PID plus feedforward, solenoid steering locks, RLS power model. Also arm control, two-arm logic and custom controller.",
+  "team": "FYT (Central South University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2.3.4 重点功能",
+  "files": [
+   {
+    "name": "Development environment (Keil MDK 6, CubeMX)",
+    "url": "https://bbs.robomaster.com/wiki/36259839/1694586"
+   }
+  ]
+ },
+ {
+  "id": "cf571cd5",
+  "title": "GKD engineer robot and custom controller firmware",
+  "url": "https://github.com/GKD-RM-Lab/GKD_Engineer",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "Main control code adapted from the team's GKD_Control, plus STM32G431 FreeRTOS firmware for a potentiometer-based custom controller and a mini PC to arm bridge. README warns the video link path failed in matches.",
+  "team": "GKD (Southwest University)",
+  "lang": "zh",
+  "orig": "GKD_Engineer"
+ },
+ {
+  "id": "f76faae3",
+  "title": "Gravity compensation fitting tool for 6-DOF arms, exports a C header",
+  "url": "https://github.com/yagami-light7/gravity_identification",
+  "cat": "embedded/engineer-control",
+  "kind": "tool",
+  "desc": "Python scripts log joint angles and torques over serial, keep near-static samples, identify gravity parameters with a URDF model and Pinocchio, then fit a ridge-regularized sine/cosine model per joint. Has sample data and math notes.",
+  "team": "ROBOTZ (Guangxi University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0 (forum post); repo has no license file",
+  "orig": "基于 Pinocchio + urdf 离线分析与最小二乘法拟合的六自由度串联型（PUMA）机械臂重力补偿",
+  "files": [
+   {
+    "name": "Math notes: base parameter identification by SVD",
+    "url": "https://github.com/yagami-light7/gravity_identification/blob/main/docs/svd_base_parameter_identification.md"
+   },
+   {
+    "name": "Math notes: sine/cosine gravity model",
+    "url": "https://github.com/yagami-light7/gravity_identification/blob/main/docs/trig_gravity_model_math.md"
+   },
+   {
+    "name": "Gravity compensation demo video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/419f51cde3ef46bd945951685e96932a1777261919276/VID_20260426_004041.mp4"
+   }
+  ]
+ },
+ {
+  "id": "b412567a",
+  "title": "Guangxi University 2026 engineer arm and custom controller firmware",
+  "url": "https://gitee.com/gxu-roboz/26th-season-engineering",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "Engineer code on STM32H723 with modules for arm kinematics, trajectories, gravity compensation, UI and two-board links. The matching controller runs on STM32F407, also with an arm control task. No usable README.",
+  "team": "ROBOTZ (Guangxi University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "26th-season-engineering / 26赛季工程自定义控制器",
+  "files": [
+   {
+    "name": "Custom controller firmware",
+    "url": "https://gitee.com/gxu-roboz/Custom_Controller"
+   },
+   {
+    "name": "Arm and controller URDF",
+    "url": "https://gitee.com/gxu-roboz/26th-engineer_drawing_urdf"
+   },
+   {
+    "name": "Chassis board code",
+    "url": "https://gitee.com/gxu-roboz/26th_engineer_chassis_comm"
+   }
+  ]
+ },
+ {
+  "id": "041703c3",
+  "title": "How to write an engineer arm state machine with Boost.MSM and PlantUML",
+  "url": "https://github.com/starwey604/MFNest/blob/master/content/post/cpp_boost_msm_practice/index.md",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Shows how to replace if-else logic for grab, store and fault recovery with a Boost.MSM machine drawn in PlantUML. Includes the full state diagram, action and guard code, common traps and testing tips.",
+  "team": "C ONE (Dalian Minzu University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "C++ Boost.MSM 状态机库实践",
+  "files": [
+   {
+    "name": "How the HyCAN Linux CAN library was made",
+    "url": "https://github.com/starwey604/MFNest/blob/master/content/post/HyCAN-Develop/index.md"
+   },
+   {
+    "name": "OneMotor driver library",
+    "url": "https://github.com/RoboMaster-DLMU-CONE/OneMotor"
+   }
+  ]
+ },
+ {
+  "id": "3c4b9c82",
+  "title": "Illini RoboMaster tele-operated arm code (Arduino, Python, ROS)",
+  "url": "https://github.com/illini-robomaster/irm_tele_arm",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "Arduino sketches with the Dynamixel2Arduino library, a Python mini-PC serial program and a ROS workspace. Includes a Makefile for arduino-cli builds and a systemd/tmux service helper. README covers setup and usage, not the arm hardware.",
+  "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "orig": "irm_tele_arm"
+ },
+ {
+  "id": "b2ba064a",
+  "title": "Karura Arm: ROS 2 and MoveIt arm driving RoboMaster motors from Raspberry Pi Pico",
+  "url": "https://github.com/sidrk-dev/armUS2026",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "Six-joint arm stack. Two Picos with MCP2515 CAN modules drive RoboMaster motors; the PC side runs ROS 2 in Docker with URDF, MoveIt 2 config and a serial bridge. README covers wiring, flashing and moving a joint; no competition is named.",
+  "lang": "en"
+ },
+ {
+  "id": "91d1a93e",
+  "title": "Michael: C++ controller for a dual-arm RM2027 robot with web console",
+  "url": "https://github.com/CoffeeCat0667/RoboMaster2027_Michael",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C++17 program for Ubuntu 24.04 driving two 8-joint arms (RS00 motors, MIT mode), mecanum chassis, gimbals and shooter. Upsamples 50 Hz trajectories to 200 Hz. Uses a LinkX EtherCAT-to-CAN adapter; includes a browser console and self-test.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "Michael_Robot · RoboMaster 2027 机械臂下位机"
+ },
+ {
+  "id": "18bce890",
+  "title": "Model-based control of a 6-axis engineer arm (Xidian 2025)",
+  "url": "https://bbs.robomaster.com/wiki/9044052/581788",
+  "cat": "embedded/engineer-control",
+  "kind": "article",
+  "desc": "Algorithm chapter. Fixed-gain cascaded PID failed because first pitch joint holding torque runs from under 1 to over 13 Nm, so a three-link dynamics model adds torque. Also picks RRTConnect for MoveIt planning and YOLOv11 plus MRC-Net for ore pose.",
+  "team": "IRobot (Xidian University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "2.4 算法设计"
+ },
+ {
+  "id": "9c8739d5",
+  "title": "Model-based gravity feedforward for an engineer robot arm",
+  "url": "https://bbs.robomaster.com/wiki/8628672/573085",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "article",
+  "desc": "Weighs oversized actuators, piecewise linearization and real-time gravity feedforward, then picks feedforward (Pinocchio on a NUC) with dual-loop PID. Steady-state error was under 0.1 degrees on all joints. Also covers exchange-slot pose vision.",
+  "team": "I Hiter (Harbin Institute of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "2.4 算法设计"
+ },
+ {
+  "id": "81e01fd1",
+  "title": "MyGo: ROS 2 tracked robot with 5-DOF arm and MoveIt2",
+  "url": "https://github.com/AndyYang12345/mygo_ros",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "ROS 2 Jazzy code for a tracked robot, aimed at RoboMaster or similar contests. A Raspberry Pi 4B runs MoveIt2 and a state machine, STM32 boards drive the tracks and bus-servo arm, and a MaixCam2 tracks colored blocks.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "MyGo —— 基于 ROS 2 Jazzy 的全自主移动操作机器人",
+  "files": [
+   {
+    "name": "MaixCam2 vision module",
+    "url": "https://github.com/AndyYang12345/mygo_via_maixcdk.git"
+   },
+   {
+    "name": "PC vision simulation",
+    "url": "https://github.com/AndyYang12345/MygoVison.git"
+   }
+  ]
+ },
+ {
+  "id": "ed2e0f17",
+  "title": "PinyEngineer: PIONEER RM2026 engineer robot firmware",
+  "url": "https://github.com/woquchonglang/PinyEngineer",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C++ firmware for a two-board engineer robot, built with CMake, Ninja and Kconfig. Covers chassis power control, teach-pendant arm tracking, one-key ore pickup and storage, client UI and self-righting. Key bindings are listed in the README.",
+  "team": "PIONEER (South China Normal University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RoboMaster 2026 PIONEER Engineer software code",
+  "files": [
+   {
+    "name": "Framework diagram",
+    "url": "https://github.com/woquchonglang/PinyEngineer/blob/2026/.docs/frame.png"
+   },
+   {
+    "name": "Framework design notes (profile.md)",
+    "url": "https://github.com/woquchonglang/PinyEngineer/blob/2026/.docs/profile.md"
+   }
+  ]
+ },
+ {
+  "id": "426ade1d",
+  "title": "PRIME engineer robot code: arm, chassis and custom controller",
+  "url": "https://gitee.com/omg22212/rtos-engineering-code-edition",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "Arm, chassis and controller code. The arm code builds on a University of Science and Technology Liaoning framework and drives Unitree motors over RS485. Lessons: add a slip ring, drop mecanum wheels, double joint load margin, get a referee system early.",
+  "team": "PRIME (Wuhan University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "武汉理工大学PRIME战队ROBOMASTER工程机器人代码"
+ },
+ {
+  "id": "df9c93a4",
+  "title": "Real-time kinematics for a wearable 7-DOF arm controller with a glove IMU",
+  "url": "https://bbs.robomaster.com/wiki/40640484/1695252",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "article",
+  "desc": "Shows how to get the last three joint angles from an IMU on the hand. The IMU reads in the world frame, so forward kinematics from the first four joint encoders is used to separate wrist motion from elbow motion.",
+  "team": "CUBOT (China University of Mining and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "2.4.2 实时运动学解算"
+ },
+ {
+  "id": "fa10dc10",
+  "title": "Real-time Linux robot control on RK3588: Xidian engineer software",
+  "url": "https://bbs.robomaster.com/wiki/9044052/581789",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "article",
+  "desc": "Builds a PREEMPT-RT kernel for an Orange Pi 5 and pins control to one CPU core; cyclictest latency stays within 20 us under full load. Also shows SolidWorks URDF export into MoveIt and links librm (C++17) and robomaster2 (ROS 2 referee link).",
+  "team": "IRobot (Xidian University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY-NC 4.0",
+  "orig": "2.3 软件设计",
+  "files": [
+   {
+    "name": "librm (GitHub)",
+    "url": "https://github.com/XDU-IRobot/librm"
+   },
+   {
+    "name": "robomaster2 (GitHub)",
+    "url": "https://github.com/XDU-IRobot/robomaster2"
+   }
+  ]
+ },
+ {
+  "id": "afa387e6",
+  "title": "RM2022 engineer robot with swerve chassis and pneumatic ore gripper",
+  "url": "https://github.com/zh-LuoXuan/RM2022-EngineerRobot",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/engineer"
+  ],
+  "kind": "code",
+  "desc": "STM32F405 code for main and secondary boards, plus a design write-up. Covers the swerve chassis, 240 to 1000 mm two-stage lift, mid-air ore catching, version history and a table of ten bugs with fixes. No CAD files.",
+  "team": "Storm (University of Emergency Management)",
+  "season": 2022,
+  "lang": "zh",
+  "orig": "RM2022 工程机器人",
+  "files": [
+   {
+    "name": "Firmware folder",
+    "url": "https://github.com/zh-LuoXuan/RM2022-EngineerRobot/tree/main/Code"
+   }
+  ]
+ },
+ {
+  "id": "75624bdc",
+  "title": "RM2023 engineer robot arm control with ROS and MoveIt",
+  "url": "https://github.com/MickyFlowers/Manipulator",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "ROS Noetic control code for a 2023 engineer arm: MoveIt planning, gimbal, suction and ore-bin controllers, Damiao and Unitree motor drivers, YAML motion groups, Gazebo URDF. README lists faults such as servo stalls near singularities.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "Manipulator Engineer"
+ },
+ {
+  "id": "36097ac9",
+  "title": "RM2023 engineer robot code: test, regional and national versions",
+  "url": "https://github.com/zh-LuoXuan/RM2023-EngnieerRobot",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/engineer"
+  ],
+  "kind": "code",
+  "desc": "Firmware for three builds plus a design write-up. The regional robot used suction cups and an ore flipper with four M2006 motors; the national one was redesigned without the flipper. Has test logs and swerve fixes. No CAD files.",
+  "team": "Storm (University of Emergency Management)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "RM2023 工程机器人",
+  "files": [
+   {
+    "name": "Test-stage code (modified 2022 robot)",
+    "url": "https://github.com/zh-LuoXuan/RM2023-EngnieerRobot/tree/main/2022%E5%B7%A5%E7%A8%8B%E6%94%B9%E9%80%A0%E7%89%88%E6%9C%AC%EF%BC%88%E6%B5%8B%E8%AF%95%E9%98%B6%E6%AE%B5%EF%BC%89"
+   },
+   {
+    "name": "Regional competition code",
+    "url": "https://github.com/zh-LuoXuan/RM2023-EngnieerRobot/tree/main/2023%E5%88%86%E5%8C%BA%E8%B5%9B%E5%B7%A5%E7%A8%8B"
+   },
+   {
+    "name": "National competition code",
+    "url": "https://github.com/zh-LuoXuan/RM2023-EngnieerRobot/tree/main/2023%E5%9B%BD%E8%B5%9B%E5%B7%A5%E7%A8%8B"
+   }
+  ]
+ },
+ {
+  "id": "87109673",
+  "title": "RM2023 robotic arm control with ROS and MoveIt",
+  "url": "https://github.com/Ikemura-kei/RM2023_Robotic_Arm",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "ROS 1 catkin packages for a 3-axis arm: a fast iterative IK node (under 0.1 s) for Cartesian jogging, a MoveIt node for point-to-point paths (0.1 to 0.3 s), and fake command and joint publishers for testing without hardware.",
+  "season": 2023,
+  "lang": "en",
+  "orig": "RM2023_Robotic_Arm"
+ },
+ {
+  "id": "9a97d762",
+  "title": "RM2023 second-generation engineer robot firmware and wiring docs",
+  "url": "https://github.com/wushirenhk/RM-Engineer-Robot-Second-Generation",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C/C++ firmware for the RoboMaster Type C board, with CubeMX and Keil project files. Adds an operating guide, wiring diagram, key map, state-transition diagram and custom controller notes, all in Chinese.",
+  "team": "LingBUG (Dalian University of Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "Robomaster season 2023 engineer robot second generation code",
+  "files": [
+   {
+    "name": "Firmware folder",
+    "url": "https://github.com/wushirenhk/RM-Engineer-Robot-Second-Generation/tree/main/robo-control-template-main"
+   }
+  ]
+ },
+ {
+  "id": "a963775e",
+  "title": "RM2024 engineer custom controller: three arm mapping methods compared",
+  "url": "https://bbs.robomaster.com/wiki/431158/43262",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "report",
+  "desc": "Compares three ways to drive the robot arm from a custom controller: end pose with inverse kinematics, joint position plus speed, or joint position only. Position only worked best, at 28 to 30 Hz; end pose felt slow and sending speed caused overshoot.",
+  "team": "FYT (Central South University)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "2.5.3.6自定义控制器",
+  "files": [
+   {
+    "name": "Controller mechanical design",
+    "url": "https://bbs.robomaster.com/wiki/431158/43274"
+   },
+   {
+    "name": "Joint control",
+    "url": "https://bbs.robomaster.com/wiki/431158/43263"
+   },
+   {
+    "name": "Trajectory planning",
+    "url": "https://bbs.robomaster.com/wiki/431158/43261"
+   },
+   {
+    "name": "Performance targets",
+    "url": "https://bbs.robomaster.com/wiki/431158/43265"
+   },
+   {
+    "name": "Software test log",
+    "url": "https://bbs.robomaster.com/wiki/431158/43258"
+   }
+  ]
+ },
+ {
+  "id": "17ef2cb2",
+  "title": "RM2024 engineer robot firmware with arm teach mode and auto-refresh UI",
+  "url": "https://github.com/Smoaflie/2024_Alliance_Engineer",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/referee-ui",
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "STM32H723 firmware based on HNU YueLu basic_framework. Drag-to-teach arm paths save to flash, and changed UI items resend themselves. Other branches: magnetic encoder, 22-way relay board, custom controller, Unity arm kinematics.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "RoboMaster teams only, non-commercial",
+  "orig": "南京理工大学Alliance战队RM2024复活赛版本工程机器人代码开源资料汇总"
+ },
+ {
+  "id": "8e8ab3cf",
+  "title": "RM2025 engineer custom controller firmware and data visualization",
+  "url": "https://github.com/lc6464/RM_Engineer_SelfDefined_Controller_2025",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "STM32F103 firmware (CubeMX, CMake) for an engineer robot's custom controller, plus data visualization code with a GitHub Pages site. Archived, last push March 2025. The README is one line and no hardware files are listed.",
+  "team": "QiDian (Zhongkai University of Agriculture and Engineering)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "lc6464/RM_Engineer_SelfDefined_Controller_2025 | RoboMaster 2025 赛季工程机器人自定义控制器嵌入式及数据可视化代码",
+  "files": [
+   {
+    "name": "Web data viewer",
+    "url": "https://lc6464.github.io/RM_Engineer_SelfDefined_Controller_2025/"
+   }
+  ]
+ },
+ {
+  "id": "041a4fea",
+  "title": "RM2025 engineer firmware design: hierarchical state machine and arm control",
+  "url": "https://bbs.robomaster.com/wiki/13136008/637003",
+  "cat": "embedded/engineer-control",
+  "kind": "article",
+  "desc": "Very long write-up of STM32F405 and FreeRTOS firmware. A top board for the arm and a lower board for the chassis talk over UART. Covers the hfsm.h state machine library, the SRML middleware, and PID with feedforward.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "2.3 软件设计"
+ },
+ {
+  "id": "51830713",
+  "title": "RM2026 engineer arm control: PID, gravity compensation and vision-assisted assembly",
+  "url": "https://bbs.robomaster.com/wiki/36312070/1638379",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "article",
+  "desc": "Discrete dual-loop PID for arm joints (integral separation, trapezoidal integration), gravity feedforward with mass, inertia and center of mass from SolidWorks, per-axis strategy, and vision-assisted assembly on OpenCV and ROS 2. Video attached.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2.4 算法设计",
+  "files": [
+   {
+    "name": "Vision-assisted assembly video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cc8c0fff78dc42eaba2dd47b1579690b1773676970490/MCRibM8vuoa9KhxfFsAcs84Fngg/视觉辅助装配完整.mp4"
+   }
+  ]
+ },
+ {
+  "id": "9a2697e9",
+  "title": "RM2026 engineer arm: kinematics and gravity compensation checks",
+  "url": "https://bbs.robomaster.com/wiki/39659128/1711359",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/engineer"
+  ],
+  "kind": "report",
+  "desc": "Compares simulated and real forward and inverse kinematics (modified DH, about 1000 Hz) and shows gravity torque from a toolbox and a Lagrange derivation. The real arm hovers on torque control. Climbs one step in 3 s and two in 5 s, still being tuned.",
+  "team": "SKY Team (Hefei University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2.3.4 方案选型落地验证（工程机器人）",
+  "files": [
+   {
+    "name": "Requirements against measured results",
+    "url": "https://bbs.robomaster.com/wiki/39659128/1711311"
+   },
+   {
+    "name": "Motor and board changes",
+    "url": "https://bbs.robomaster.com/wiki/39659128/1711337"
+   },
+   {
+    "name": "Reliability tests",
+    "url": "https://bbs.robomaster.com/wiki/39659128/1713196"
+   },
+   {
+    "name": "Issue and risk log",
+    "url": "https://bbs.robomaster.com/wiki/39659128/1713225"
+   }
+  ]
+ },
+ {
+  "id": "efe11d32",
+  "title": "RM2026 engineer custom controller firmware (DM-MC02)",
+  "url": "https://bbs.robomaster.com/article/1882875",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "Firmware for a teaching-arm controller with four DJI motors and two potentiometers. Damped PD hold; sends a 39-byte 0x0302 frame every 35 ms. Covers video link faults. Code only; mechanism based on team FYT's.",
+  "team": "Jinnan Tiger (Tianjin University of Technology and Education)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM2026-工程机器人自定义控制器程序开源】天津职业技术师范大学 RIEA津南虎战队",
+  "files": [
+   {
+    "name": "Controller firmware (rar)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ae661bff9a6d435888748e0df454c72a1774686612733/自定义控制器.rar"
+   }
+  ]
+ },
+ {
+  "id": "7bc597be",
+  "title": "RM2026 engineer firmware architecture on STM32 and FreeRTOS (Tongji SuperPower)",
+  "url": "https://bbs.robomaster.com/wiki/36312070/1638380",
+  "cat": "embedded/engineer-control",
+  "kind": "article",
+  "desc": "Explains the sp_engineer code layout: scheduling, application, control and hardware abstraction layers, C++ FreeRTOS tasks, an automation module and sp_middleware. Also explains why an RTOS was chosen over a bare-metal loop.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2.3 软件设计",
+  "files": [
+   {
+    "name": "Attached video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bbfb4087106e4b289eea580ebebdc04d1773677011876/V2Tub3TxhoJFogxQVvhcUQLmnmf/ab21a60bf56bacf7505956a9d3ea94c3.mp4"
+   }
+  ]
+ },
+ {
+  "id": "1ee061f8",
+  "title": "RM2026 engineer robot code: STM32H723 firmware and ROS 2 arm control",
+  "url": "https://github.com/PP-Algernon/RM_PRIME_Engine_ROS2",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "Two repos. ROS 2: MoveIt planning or direct drive with inverse kinematics, plus PD and impedance scripts; simulation is a placeholder. STM32H723: 8-motor arm on HighTorque motors, DJI chassis and gimbal, custom controller input.",
+  "team": "PRIME (Wuhan University of Technology)",
+  "season": 2026,
+  "lang": "both",
+  "orig": "RM_PRIME_Engine",
+  "files": [
+   {
+    "name": "STM32 firmware",
+    "url": "https://github.com/PP-Algernon/RM_PRIME_Engine_STM32"
+   }
+  ]
+ },
+ {
+  "id": "e5a8f50c",
+  "title": "RM2026 engineer robot firmware on RM_Framework_H723 (Tiangong University)",
+  "url": "https://github.com/gyj0415/RM2026_Engineering_New",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "STM32H723 firmware for a 2026 engineer robot on the DaMiao MC02 board, built on RM_Framework_H723 with FreeRTOS, a serial terminal and gyro calibration. Has a Matlab folder. The README covers only the base framework, not the robot's own code.",
+  "team": "304 (Tiangong University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RM2026_Engineering_New：天津工业大学 2026 赛季工程",
+  "files": [
+   {
+    "name": "trobot (successor to the base framework)",
+    "url": "https://github.com/lym12321/trobot"
+   }
+  ]
+ },
+ {
+  "id": "268c8e33",
+  "title": "RoboMaster arm URDF with Genesis FK, IK and keyboard teleoperation",
+  "url": "https://github.com/lijiemingjimmy/RM-Arm",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "autonomy/simulation",
+   "mechanical/engineer"
+  ],
+  "kind": "code",
+  "desc": "Python 3.11 package around a SolidWorks-exported URDF and meshes. Runs IK and Cartesian teleop in Genesis 1.3.3, and checks Genesis FK against a separate URDF parser. Includes tests and API notes.",
+  "lang": "en"
+ },
+ {
+  "id": "64268073",
+  "title": "RoboMaster Engineer 26: 7-joint arm control firmware with gravity compensation",
+  "url": "https://github.com/Apocalypse-Faiz/Robomaster-Engineer_26",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "STM32F405 firmware for a 7-joint engineer arm. README derives gravity compensation, feedforward and cubic-quintic-cubic trajectories, and documents the state machine and 67-byte vision packet. Full build needs a private SRML library, not included.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RoboMaster Engineer 26｜七关节机械臂控制工程",
+  "files": [
+   {
+    "name": "Gravity, inertia and friction model",
+    "url": "https://github.com/Apocalypse-Faiz/Robomaster-Engineer_26/blob/main/USP/Application/Compension/Compension.cpp"
+   },
+   {
+    "name": "Trajectory planner (cqc.h)",
+    "url": "https://github.com/Apocalypse-Faiz/Robomaster-Engineer_26/blob/main/USP/Application/Joint_Space/Traj/cqc.h"
+   },
+   {
+    "name": "Motor control and feedforward",
+    "url": "https://github.com/Apocalypse-Faiz/Robomaster-Engineer_26/blob/main/USP/Application/Actuators_Space/Motor/Motor.cpp"
+   },
+   {
+    "name": "Vision link protocol",
+    "url": "https://github.com/Apocalypse-Faiz/Robomaster-Engineer_26/blob/main/USP/Application/Communication/VisualCom.h"
+   }
+  ]
+ },
+ {
+  "id": "07eb52cc",
+  "title": "Robotics Toolbox for Python: arm kinematics, dynamics and planning",
+  "url": "https://github.com/petercorke/robotics-toolbox-python",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "code",
+  "desc": "Peter Corke's Python library for robot arm kinematics, Jacobians, dynamics and trajectories. Includes Jupyter notebooks on inverse kinematics, dynamics and planning. General robotics library, useful for engineer arm work.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "id": "dfdffc0e",
+  "title": "RPS 2024 engineer: 7-axis arm and custom controller software",
+  "url": "https://bbs.robomaster.com/wiki/460455/43552",
+  "cat": "embedded/engineer-control",
+  "kind": "report",
+  "desc": "Keil-built STM32 program driven by interrupt priorities. Details 7-axis arm inverse kinematics, gravity feedforward on joints 4 and 5, and two custom controllers: three CH100 IMUs (poor in matches), then a twin arm with 7 absolute encoders.",
+  "team": "RoboPioneers (China University of Petroleum, East China)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "1.5.3 软件设计"
+ },
+ {
+  "id": "1563f3f4",
+  "title": "SCARA engineer arm simulation in MATLAB and Webots",
+  "url": "https://bbs.robomaster.com/article/9605",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Zip with the arm's DH parameters, a MATLAB Robotics Toolbox script and a Webots 2022b project with C control code, from PIE's 2024 engineer robot. The Webots model covers motion only, not dynamics. Aimed at beginners.",
+  "team": "PIE (Capital Normal University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "non-commercial, exchange only",
+  "orig": "【RM2024赛季-Scara机械臂仿真开源】首都师范大学PIE战队",
+  "files": [
+   {
+    "name": "Simulation package (zip, 2.4 MB)",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/466d1c6c3f984a47bc80e8994eac74fc/PIE%20Scara%E6%9C%BA%E6%A2%B0%E8%87%82%E4%BB%BF%E7%9C%9F.zip"
+   }
+  ]
+ },
+ {
+  "id": "0dbd916d",
+  "title": "SJTU RM2023 engineer arm: STM32 matrix and robotics library, custom controller design",
+  "url": "https://bbs.robomaster.com/article/9431",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "C++ library on arm_math: DH modeling, forward and inverse kinematics, Jacobian, inverse dynamics. Type C board (STM32F407) demo with PUMA560, UR and SCARA arms. README advises writing your own analytic inverse.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "MIT (GitHub library); the post limits use to non-commercial use by RoboMaster teams",
+  "orig": "【RM2023-工程电控相关开源】上海交通大学-云汉交龙战队",
+  "files": [
+   {
+    "name": "Matrix and robotics library",
+    "url": "https://github.com/SJTU-RoboMaster-Team/Matrix_and_Robotics_on_STM32"
+   }
+  ]
+ },
+ {
+  "id": "bdbe1399",
+  "title": "sp_control: ROS Noetic control stack with engineer arm planning",
+  "url": "https://github.com/TongjiSuperPower/sp_control",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "vision/engineer-vision",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS packages for chassis control with odometry, a 3-DOF engineer mast, MoveIt arm planning with TRAC-IK, hardware interface, remote and keyboard input, Gazebo simulation and ore recognition. Navigation is still on the to-do list.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "sp_control"
+ },
+ {
+  "id": "4546ab76",
+  "title": "StationLinearPath: vision-guided ore exchange path solver for engineer arms",
+  "url": "https://github.com/Alen-Zeng/StationLinearPath",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "code",
+  "desc": "C++ class that turns the exchange station pose from vision into arm mid and end points and a 3D motion vector. Includes inverse kinematics with joint limit checks and written derivations. Parameters match the team's 2023 engineer arm.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "Custom: technical exchange only, no commercial use without the author's permission",
+  "orig": "23赛季RoboMaster华南虎工程电控开源",
+  "files": [
+   {
+    "name": "Arm kinematics derivation (Markdown, Chinese)",
+    "url": "https://github.com/Alen-Zeng/StationLinearPath/blob/master/%E5%85%91%E6%8D%A2%E7%AB%99%E8%B7%AF%E5%BE%84%E8%A7%A3%E7%AE%97%E6%96%87%E6%A1%A3/%E7%BA%AF%E5%B0%8F%E4%B8%89%E8%BD%B4%E6%9C%BA%E6%A2%B0%E8%87%82%E8%A7%A3%E7%AE%97.md"
+   },
+   {
+    "name": "Path planning derivation (Markdown, Chinese)",
+    "url": "https://github.com/Alen-Zeng/StationLinearPath/blob/master/%E5%85%91%E6%8D%A2%E7%AB%99%E8%B7%AF%E5%BE%84%E8%A7%A3%E7%AE%97%E6%96%87%E6%A1%A3/%E8%B7%AF%E5%BE%84%E8%A7%84%E5%88%92%E8%A7%A3%E7%AE%97.md"
+   }
+  ]
+ },
+ {
+  "id": "b81043bf",
+  "title": "STM32 matrix and robotics library used on a 2023 engineer arm",
+  "url": "https://github.com/SJTU-RoboMaster-Team/Matrix_and_Robotics_on_STM32",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "C++ matrix templates on arm_math, plus DH links, kinematics, Jacobian and Newton-Euler dynamics. Demo for the RoboMaster C board (STM32F407) covers PUMA560, UR and SCARA arms. Iterative IK takes 3-20 ms; authors advise a closed-form one.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "【RM2023-工程电控相关开源】上海交通大学-云汉交龙战队",
+  "files": [
+   {
+    "name": "Forum post by the team",
+    "url": "https://bbs.robomaster.com/article/9431"
+   },
+   {
+    "name": "Matching MATLAB scripts",
+    "url": "https://github.com/SJTU-RoboMaster-Team/Matrix_and_Robotics_on_STM32/tree/main/demo/matlab"
+   }
+  ]
+ },
+ {
+  "id": "d94bdcb9",
+  "title": "Team Meta engineer robot arm: URDF, MoveIt config and ROS 2 control",
+  "url": "https://github.com/LunateElf/Meta_Engineer_Arm",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/engineer"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 packages for an engineer arm: FreeCAD model, URDF, MoveIt configuration, an RViz demo launch file and a pose subscriber node. README covers only build and run commands.",
+  "team": "Meta",
+  "season": 2026,
+  "lang": "en"
+ },
+ {
+  "id": "4c8c0fd0",
+  "title": "Trident engineer arm planning with MoveIt and PyRoki (ROS 2)",
+  "url": "https://github.com/trident-rm/engineer-algorithm",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Jazzy workspace for an engineer arm: URDF and MoveIt config, PyRoki inverse kinematics, keyboard jogging, serial link to the real arm, and a light-marker vision node for picking up energy units. README keeps a dated debug log.",
+  "team": "Trident RoboMaster",
+  "lang": "both",
+  "orig": "engineer-algorithm"
+ },
+ {
+  "id": "660d5222",
+  "title": "Two gravity compensation methods in C for gimbal and arm motors",
+  "url": "https://blog.csdn.net/weixin_29303701/article/details/159671514",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "article",
+  "desc": "Compares static force analysis for one or a few joints with a Jacobian virtual-work method for arms with more joints. Covers derivations, STM32 implementation points, compute limits and tuning.",
+  "lang": "zh",
+  "orig": "别再让云台电机‘负重前行’：RoboMaster实战中，用C语言实现机械臂重力补偿的两种代码级方案"
+ },
+ {
+  "id": "7b8a0944",
+  "title": "Two-joint arm control training project with student template (SJTU)",
+  "url": "https://github.com/jingyi-code/two_link_arm",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "team-admin/training",
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "Midterm training project: full arm code (kinematics, trajectory planning) plus a student copy with those parts left blank and a task sheet. STM32F407, SJTU 2023 framework. Student copy compiles but was not run on an arm.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "lang": "zh",
+  "orig": "SJTU Robomaster电控框架（2023版）",
+  "files": [
+   {
+    "name": "Training overview",
+    "url": "https://github.com/jingyi-code/two_link_arm/tree/main/training"
+   },
+   {
+    "name": "Student project task sheet",
+    "url": "https://github.com/jingyi-code/two_link_arm/blob/main/training/student/doc/%E4%BB%BB%E5%8A%A1%E4%B9%A6.md"
+   },
+   {
+    "name": "Student project source (zip)",
+    "url": "https://github.com/jingyi-code/two_link_arm/blob/main/training/Double_jointed_robotic_arm_template.zip"
+   }
+  ]
+ },
+ {
+  "id": "0194db9e",
+  "title": "Yandy-Arm: automatic ore handling for a 2026 engineer robot arm",
+  "url": "https://github.com/RoboMaster-DLMU-CONE/yandy-arm",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "code",
+  "desc": "C++23 PC-side controller for a 6-DOF arm that picks and stores ore. 250 Hz loop with Ruckig trajectories, Pinocchio feedforward, OMPL RRTConnect collision avoidance, Boost.MSM state machine, and OpenVINO detection from a Hikrobot camera.",
+  "team": "C ONE (Dalian Minzu University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "ISC",
+  "orig": "CONE 战队 2026 年 Yandy 工程机器人上位机控制系统"
+ },
+ {
+  "id": "860e472b",
+  "title": "2021 engineer robot firmware (board A) from XJTLU",
+  "url": "https://github.com/MaxwellDemonLin/2021_Engineer_Board_A",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "STM32F4 engineer robot code built on the Standard Peripheral Library and FreeRTOS. Team code sits in the user folder: attitude estimation, tasks, hardware layer and math helpers. The README only explains the folders.",
+  "team": "GMaster (Xi'an Jiaotong-Liverpool University)",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "XJTLU工程代码"
+ },
+ {
+  "id": "9c57d29d",
+  "title": "2021 engineer robot upper-body firmware (STM32, FreeRTOS)",
+  "url": "https://github.com/BenjaminChen1024/21_Engineer_Top",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "State-machine code for the ore-handling upper body of an RMUC engineer. README tables list IDs for 7 extend, rotate, lift and turn motors, photo-gate pins, relay outputs for gripping and rescue, and vision flags. Keil project.",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "21_Engineer_Top"
+ },
+ {
+  "id": "48037f83",
+  "title": "2025 engineer robot custom controller firmware (team BNGU)",
+  "url": "https://github.com/Lavania7/25_mech_arm_ctrler_0708",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "C firmware snapshot dated 2025-07-08 for the operator-side custom controller of BNGU's engineer. Keil MDK and STM32CubeMX project with separate app, board and driver folders. The README is one line, so expect to read the code.",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Lavania7/25_mech_arm_ctrler_0708"
+ },
+ {
+  "id": "9b9743ef",
+  "title": "Alliance 2024 engineer robot control and vision code (ROS 2)",
+  "url": "https://github.com/Alliance-Algorithm/EngineerControl",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "vision/engineer-vision"
+  ],
+  "kind": "code",
+  "desc": "C++ code for the 2024 engineer robot. Packages are manager, rmcs_bringup and visual_exchange, plus a ros2-hikcamera submodule. Includes a Dockerfile, dev container and deploy folder. No readme.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2024,
+  "lang": "en",
+  "minor": true,
+  "orig": "Alliance 2024 Engineer Controls"
+ },
+ {
+  "id": "0048f7ad",
+  "title": "Ambition RM2026 engineer robot and custom controller firmware",
+  "url": "https://github.com/Ambition-control-code/2026-RMUC-Engineer1",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C code for two engineer robots. Engineer 1 has separate regional-stage projects for the chassis, actuators and custom controller; Engineer 2 has chassis, actuator and control projects. READMEs are unfilled templates.",
+  "team": "Ambition (Shenyang Ligong University)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2026_RMUC_Engineer1 / 2026_RMUC_Engineer2",
+  "files": [
+   {
+    "name": "Engineer 2 repo",
+    "url": "https://github.com/Ambition-control-code/2026-RMUC-Engineer2"
+   }
+  ]
+ },
+ {
+  "id": "e372aba9",
+  "title": "ARM-GT dual-arm leader-follower teleoperation firmware (STM32F103)",
+  "url": "https://github.com/TedGaoy/ARM-GT",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "STM32F103 and FreeRTOS C project for remote control of a two-arm robot by a leader-follower setup. Has CMake build files, tests, tools, a PCB pin image and folders for architecture and development docs. The readme is only a title.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster 重装机器人双臂主从遥操作系统",
+  "files": [
+   {
+    "name": "Docs folder",
+    "url": "https://github.com/TedGaoy/ARM-GT/tree/main/Docs"
+   },
+   {
+    "name": "Architecture document (FRAMEWORK.md)",
+    "url": "https://github.com/TedGaoy/ARM-GT/blob/main/Docs/Architecture/FRAMEWORK.md"
+   }
+  ]
+ },
+ {
+  "id": "eaf5ccc9",
+  "title": "Changshu Institute of Technology engineer robot firmware (2020 upload)",
+  "url": "https://github.com/JohnsonGu/Engineer",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "C source for an engineer robot, uploaded in June 2020. Includes the Keil MDK project, STM32CubeMX .ioc file, and application and bsp folders. The README does not describe the mechanisms or motors.",
+  "team": "R&A (Changshu Institute of Technology)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster工程车源代码"
+ },
+ {
+  "id": "ee980411",
+  "title": "Damiao DM4310 gripper motor test and PID tuning over CAN",
+  "url": "https://github.com/lingquan11/rm-dm4310-gripper-pid",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS test task that enables the motor, streams target angles at 100 Hz, cycles open and close, and reads or writes driver gains over CAN. Uses position Kp 94 and a 4 rad/s limit. The team's support files are not included.",
+  "lang": "both",
+  "minor": true
+ },
+ {
+  "id": "452592e7",
+  "title": "Engineer robot firmware collection with Type A board schematics",
+  "url": "https://github.com/hpengy/robomaster_code",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code",
+   "electrical/main-boards"
+  ],
+  "kind": "code",
+  "desc": "C project folders for several engineer robot versions, two dated March and April 2023, plus chassis, gimbal, robot arm, steering and mecanum infantry code. Also has the Type A board schematic and part-placement PDFs. No real README.",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Release_Mosasaurus_Engineer"
+ },
+ {
+  "id": "6a19a9e3",
+  "title": "Engineer robot firmware for STM32F427: gantry, mecanum chassis, unfinished 6-DOF arm",
+  "url": "https://github.com/etobe821/Engineer_Robot",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS firmware with gantry, joint and mecanum chassis control. Arm kinematics are unfinished and the arm task is disabled. Drivers for DJI 3508, Unitree A1/GO1, Damiao, P1010B and LX-224. Builds with CMake or Keil.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "机甲大师 工程机器人"
+ },
+ {
+  "id": "52508c6f",
+  "title": "Engineer robot firmware for the RoboMaster Type C board (chassis and upper body)",
+  "url": "https://github.com/EricEricEricJin/RoboRTS-Firmware-Engineering",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "STM32F407IGH firmware with separate chassis and upper-body application folders, an engineering command header, offline checks and a shell. Builds with a Makefile or STM32-for-VSCode; OpenOCD config included. No README.",
+  "lang": "en",
+  "minor": true,
+  "orig": "RoboRTS-Firmware-Engineering"
+ },
+ {
+  "id": "ea87e172",
+  "title": "Five-axis Damiao arm firmware for a badminton swing (STM32F407, FreeRTOS)",
+  "url": "https://github.com/zhanpengchen30-ux/badminton-robot-arm",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Keil project driving five Damiao joint motors and a GM6020 swing axis on CAN1 from a DR16 remote, using preset hit poses. Has BMI088 attitude code and a README with CAN IDs, pin tables, wiring notes and failsafe details.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster 五轴机械臂挥拍电控"
+ },
+ {
+  "id": "eb77cfd0",
+  "title": "FJUT engineer robot firmware, 2025 and 2026 seasons",
+  "url": "https://github.com/Ganjie77/construction-robot",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "C firmware repo for an engineer robot, with one folder for the 2025 season and one for 2026, plus document and picture folders. The README is blank, so expect to read the code directly.",
+  "team": "Kael Vanguard (Fujian University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "construction robot of FJUT for RoboMaster"
+ },
+ {
+  "id": "f879ec3c",
+  "title": "HDU PHOENIX RM2025 engineer robot firmware",
+  "url": "https://github.com/HDU-PHOENIX/RM25_Engineer",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "C code for the 2025 engineer robot, split into seven folders. Folder names point to a mecanum chassis, an air pump on an A board, and 4310 and 6020 motor code. No README, but a Word file of notes is included.",
+  "team": "PHOENIX (Hangzhou Dianzi University)",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM2025HDU战队の工程电控代码",
+  "files": [
+   {
+    "name": "Notes (Word document)",
+    "url": "https://github.com/HDU-PHOENIX/RM25_Engineer/blob/main/25%E5%B1%8A%E5%B7%A5%E7%A8%8B/%E8%AF%B4%E6%98%8E.doc"
+   }
+  ]
+ },
+ {
+  "id": "5c1e2053",
+  "title": "Horizon RM2021 engineer code for the single-robot engineer event",
+  "url": "https://bbs.robomaster.com/article/8514",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Keil project with FreeRTOS, used in the 2021 engineer single event. Code not needed for that event was removed, so the structure is simpler to follow. The authors say the logic and data structures still need work.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2021,
+  "lang": "zh",
+  "license": "No commercial use without permission",
+  "minor": true,
+  "orig": "RM2021-华北理工大学Horizon战队-工程电控开源 engineer-code",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/JUNJIESSS/rm-engineering-code"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/8520"
+   }
+  ]
+ },
+ {
+  "id": "08475e94",
+  "title": "IFR 2018 engineer robot main controller code",
+  "url": "https://github.com/Code-Cats/IFR_Engineering_Main_YuXin",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "Keil STM32 project adapted from the team's hero code. The Chinese readme.txt lists folders, motor CAN IDs and test notes on climbing the island steps; its control guide is labelled for the infantry robot.",
+  "team": "IFR (North China University of Technology)",
+  "season": 2018,
+  "lang": "zh",
+  "minor": true,
+  "orig": "IFR_RoboMaster_Engineering_Main_YuXin_2018",
+  "files": [
+   {
+    "name": "readme.txt (structure, controls, test log)",
+    "url": "https://github.com/Code-Cats/IFR_Engineering_Main_YuXin/blob/master/readme.txt"
+   }
+  ]
+ },
+ {
+  "id": "33979f44",
+  "title": "IMCA 2019 engineer robot firmware (RMUC South regional)",
+  "url": "https://github.com/kahowang/2019-RM-WYU-",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C firmware for the engineer robot that team IMCA ran at the 2019 southern regional. The repo is one code folder with no README, and no CAD or board files are listed.",
+  "team": "IMCA (Wuyi University)",
+  "season": 2019,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2019年robomaster 南部分区赛 IMCA战队 工程车代码"
+ },
+ {
+  "id": "b0d52800",
+  "title": "Inverse kinematics solver for a 5-DOF engineer robot arm",
+  "url": "https://github.com/briancheng195/Inverse-Kinematics-Solver-for-5DOF-Robotic-Arm",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "Single Python script that solves inverse kinematics for a 5-DOF arm. The author tested it with the arm design of the NUS engineer robot. Short README and no licence, so treat it as a reference.",
+  "team": "Calibur Robotics (National University of Singapore)",
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "8a878ba9",
+  "title": "Lampbot: 6-axis arm firmware with DM4310 and M2006 motors",
+  "url": "https://github.com/Fluorine-fish/Lampbot_hardware",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "STM32F407 firmware for a desk-lamp robot arm, not a match robot. Reusable parts: DH-based kinematics, interpolated moves, DM4310 and M2006 CAN drivers, and MATLAB and GeoGebra simulations.",
+  "lang": "zh",
+  "license": "MIT (stated in README; no license file in repo)",
+  "minor": true,
+  "orig": "Lampbot - 6轴智能机械臂台灯"
+ },
+ {
+  "id": "085f3cb6",
+  "title": "MATLAB kinematics demos for robot arms, including KUKA LBR iiwa",
+  "url": "https://github.com/Go2SchooI/cable_driven_manipulator",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "MATLAB scripts for forward kinematics, Jacobians and inverse kinematics using damped least squares and gradient projection for joint limits, with tuning notes. A general arm demo for feasibility checks, not RoboMaster robot code.",
+  "lang": "both",
+  "minor": true,
+  "orig": "cable_driven_manipulator"
+ },
+ {
+  "id": "a998cbd4",
+  "title": "NewMaker RM2021 engineer firmware (STM32F427, FreeRTOS)",
+  "url": "https://bbs.robomaster.com/article/8509",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "Keil and CubeMX project for an engineer robot on RoboMaster Board A. Split into BSP, referee, peripheral and task layers. README has diagrams of the software structure, wiring topology and task logic.",
+  "team": "NewMaker (Taiyuan University of Science and Technology)",
+  "season": 2021,
+  "lang": "zh",
+  "license": "No commercial use without permission",
+  "minor": true,
+  "orig": "【RM2021-工程电控开源】太原科技大学NewMaker战队",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/Yoyo-yi/2021_open_source_code.git"
+   }
+  ]
+ },
+ {
+  "id": "03c573ab",
+  "title": "Newmaker RM2021 engineer robot firmware",
+  "url": "https://github.com/Yoyo-yi/2021_open_source_code",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C firmware for the STM32F427 (RoboMaster A board), built with Keil, CubeMX and FreeRTOS. Covers DBUS, CAN, referee data and keyboard/mouse input. The Doc folder has diagrams of the software layers, wiring and logic threads.",
+  "team": "NewMaker (Taiyuan University of Science and Technology)",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Newmaker战队 Robomaster 2021赛季工程代码"
+ },
+ {
+  "id": "150bc139",
+  "title": "Restar older engineer robot firmware with remote-controlled arm and lift",
+  "url": "https://github.com/la-defense/Old_Engineer_control",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "STM32 C firmware (CubeMX and Keil MDK) that drives an older engineer robot's chassis, two-stage lift, arm joints, conveyor and air pump from the remote. README maps each switch mode to its channels. Stable version v1.0.0, September 2026.",
+  "team": "Restar (Suzhou University of Technology)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "Old_Engineer_control"
+ },
+ {
+  "id": "5d583b62",
+  "title": "RM DEV CODE: STM32F407 robot and arm firmware with a browser controller",
+  "url": "https://github.com/STUDIO-decisif/RM-DEV-CODE",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Source and HEX for an omnidirectional robot with climbing motors and a five-servo arm with gripper and bucket. Motors use PWM through TB6612 and AT8236 driver chips. Controlled from a Web Serial page over JDY-31 Bluetooth.",
+  "team": "STUDIO Decisif",
+  "lang": "both",
+  "minor": true
+ },
+ {
+  "id": "33ef70dd",
+  "title": "RM2020 engineer robot firmware",
+  "url": "https://github.com/2685273904/RM2020-Engineering-master",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "C firmware for an engineer robot with an M3508 lift, pneumatic gripper, rescue and ammo-box pickup sequences. README covers pin and CAN maps, valve channels and Hall limit switches. PID values are marked as not updated.",
+  "season": 2020,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM2020_Engineer"
+ },
+ {
+  "id": "b599a4ae",
+  "title": "RM2021 engineer firmware with ore pickup, exchange and chassis spin",
+  "url": "https://bbs.robomaster.com/article/8433",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "Commented engineer code, photos, and demo videos from operator and spectator views. Covers ore pickup and exchange, how the spin mode works, and tuning problems with fixes. Team reports about 1 min 20 s to collect and exchange 5 gold ores.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2021-工程车程序开源】沈阳航空航天大学（带陀螺）",
+  "files": [
+   {
+    "name": "Baidu Pan: code, videos, photos",
+    "url": "https://pan.baidu.com/s/1fYfCm3zjwAQy2VTXIBnUrQ",
+    "code": "09yh"
+   },
+   {
+    "name": "Duplicate post",
+    "url": "https://bbs.robomaster.com/article/8432"
+   }
+  ]
+ },
+ {
+  "id": "1772a8e3",
+  "title": "RM2021 engineer robot packages for ROS and MoveIt",
+  "url": "https://github.com/RoboVigor/gold-miner-robot",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "Three packages for a 2021 engineer robot: robot description, driver and MoveIt configuration. Mostly Python. The README is one line, so there are no setup steps.",
+  "team": "RoboVigor",
+  "season": 2021,
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "orig": "gold-miner-robot"
+ },
+ {
+  "id": "a6913f94",
+  "title": "RM2022 engineer robot firmware (early season)",
+  "url": "https://github.com/echho01/RoboMaster_Engineer",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C firmware for a 2022 engineer robot, split into chassis and gimbal projects. Uploaded in November 2021 with no later updates and a one-line README, so it is an early-season snapshot.",
+  "season": 2022,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM2022_Engineer 工程"
+ },
+ {
+  "id": "2b9a994b",
+  "title": "RM2022 engineer robot firmware from Reborn (repository offline, demo video only)",
+  "url": "https://bbs.robomaster.com/article/9041",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Main controller code for a 2022 engineer robot: chassis, lift, gripper and conveyor belt control. The GitHub link returned 404 when checked in December 2026, so only the Youku demo video may still be available.",
+  "team": "Reborn (University of Science and Technology Beijing)",
+  "season": 2022,
+  "lang": "zh",
+  "license": "Custom: RoboMaster team exchange only, no commercial use, ask the author before reposting",
+  "access": "if the link fails, open it from the wiki menu",
+  "minor": true,
+  "orig": "RM2022 北京科技大学 Reborn 工程代码开源",
+  "files": [
+   {
+    "name": "Robot function video (Youku)",
+    "url": "https://v.youku.com/v_show/id_XNTg2NTEwNDQxMg==.html"
+   }
+  ]
+ },
+ {
+  "id": "914ff1dd",
+  "title": "RM2026 custom controller firmware using serial bus servos",
+  "url": "https://github.com/LTGBLSN/RM2026_eng_follow_arm",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "STM32F407IG firmware in C (CubeMX, CMake, FreeRTOS) for an engineer robot custom controller built on ZP-series bus servos. Includes the servo manual PDF and a quick-start image. The README is one line, so expect to read the code.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM2026_eng_follow_arm 总线舵机自定义控制器",
+  "files": [
+   {
+    "name": "Bus servo user manual (PDF)",
+    "url": "https://github.com/LTGBLSN/RM2026_eng_follow_arm/blob/main/%E4%BC%97%E7%81%B5%E8%88%B5%E6%9C%BA%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C-250508.pdf"
+   },
+   {
+    "name": "Bus servo quick-start image (JPG)",
+    "url": "https://github.com/LTGBLSN/RM2026_eng_follow_arm/blob/main/%E6%80%BB%E7%BA%BF%E8%88%B5%E6%9C%BA-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8.jpg"
+   }
+  ]
+ },
+ {
+  "id": "7c12be6b",
+  "title": "RM2026 Delta custom controller firmware (Tiangong University)",
+  "url": "https://github.com/gyj0415/RM2026_Delta_Controller",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "Firmware for a 2026 custom controller, built on the RM_Framework_H723 base (STM32H723, DaMiao MC02 board, FreeRTOS). Code and board manuals only, no CAD. The README describes the base framework, not the controller itself.",
+  "team": "304 (Tiangong University)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM2026_Delta_Controller：天津工业大学 2026 赛季自定义控制器"
+ },
+ {
+  "id": "b1a4f6b2",
+  "title": "RM2026 engineer custom controller firmware",
+  "url": "https://github.com/lcy-998/custom-controller",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "C firmware for the custom controller that operates an engineer robot's arm or mechanism, in two folders named CAN_MAIN and CAN_SUB. The repo has no README, wiring notes or CAD.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM2026 custom controller for engineer"
+ },
+ {
+  "id": "d10bdb9f",
+  "title": "RM2026 engineer robot arm PC control panel (SkyWalkerPC 2.0)",
+  "url": "https://github.com/TUT-TeamNirvana/SkyWalkerPC-2.0",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "code",
+  "desc": "Single-file Python/Tkinter GUI that sets six joint angles and a gripper over serial. Sliders span -90 to 90 degrees; text frames carry angle x100, sent at 50 Hz while a control changes. Logs TX/RX. No README or inverse kinematics.",
+  "team": "Nirvana (Tianjin University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "26赛季工程机器人机械臂上位机",
+  "files": [
+   {
+    "name": "main.py",
+    "url": "https://github.com/TUT-TeamNirvana/SkyWalkerPC-2.0/blob/master/main.py"
+   }
+  ]
+ },
+ {
+  "id": "a3f49dcc",
+  "title": "RM2026 engineer robot custom controller firmware (STM32F427)",
+  "url": "https://github.com/TUT-TeamNirvana/SkyWalkerControler",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "C firmware for the custom controller used with a 2026-season engineer robot, by TUT Team Nirvana. STM32F427 CubeMX/CMake project with a USB device stack and a bundled RTT tool. No README, CAD or board files.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "SkyWalkerControler | 26赛季工程机器人自定义控制器"
+ },
+ {
+  "id": "b8325666",
+  "title": "RM2026 engineer robot test firmware for the DJI C board",
+  "url": "https://github.com/llheric/rm2026cb_eng_main_further_development--testing",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "Test code for bringing an engineer robot back up on the DJI C board. Keil and CubeMX project with FreeRTOS. The English README covers the framework (DJI motors on CAN1, PID, PWM, IMU over DMA, USB serial), not the engineer code.",
+  "season": 2026,
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "9ea67533",
+  "title": "SZTU 2026 engineer robot slave-arm firmware (STM32H723)",
+  "url": "https://github.com/SZTU-RoboMaster/Engineer_2026",
+  "cat": "embedded/engineer-control",
+  "kind": "code",
+  "desc": "C firmware for the engineer robot on an STM32H723. The default branch is named slave_arm and includes the CubeMX file, CMake presets, and board, driver and task folders. No README. Last push January 2026.",
+  "team": "HanJiang (Shenzhen Technology University)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Engineer_2026"
+ },
+ {
+  "id": "09f4f7e8",
+  "title": "TCR 2025 engineer robot and custom controller firmware",
+  "url": "https://github.com/csq-ing/TCR-2025-Engineer",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "code",
+  "desc": "C code in four folders: EngineerRobot, EngineerRobotVice (a FreeRTOS Keil project with referee system and VOFA modules), CustomizeController and an earlier controller version. No README or license; uploaded in one commit.",
+  "team": "TCR (Xiamen University Tan Kah Kee College)",
+  "season": 2025,
+  "lang": "other",
+  "minor": true,
+  "orig": "2025 Robomaster TCR Team Engineering Robot Embedded Code"
+ },
+ {
+  "id": "79d35097",
+  "title": "TRoMaC 2026 manipulator code with MoveIt Servo",
+  "url": "https://github.com/VanNaNY/TRoMaC_2026_Manipulator",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 2 workspace for a six-link arm using MoveIt Servo. Includes STL meshes for the base and each link, plus bundled copies of MoveIt 2, MoveIt Task Constructor and TRAC-IK. No README.",
+  "team": "TRoMaC (Taiyuan University of Technology)",
+  "season": 2026,
+  "lang": "other",
+  "minor": true,
+  "orig": "TRoMaC_2026_Manipulator"
+ },
+ {
+  "id": "82bff1b8",
+  "title": "Two-joint arm firmware that draws arbitrary planar shapes (SJTU training project)",
+  "url": "https://github.com/Cone-2540/RMJiaoLoong-EC2027-IceComet",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "code",
+  "desc": "STM32 HAL and FreeRTOS code for a two-link arm: trajectory planner in a 1 ms control task, motor, remote, PID and filter modules, and a CAN task. README also describes a local web page for drawing paths. Final project of controls training.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2027,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster2027 SJTU交龙战队电控部培训结项大作业，利用二连杆绘制平面任意图形"
+ },
+ {
+  "id": "0ff4b9a6",
+  "title": "UCAS SAS 2026 engineer robot firmware",
+  "url": "https://github.com/alpha-beta-wang/UCAS-SAS-miner-code",
+  "cat": "embedded/engineer-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "STM32CubeMX and Keil MDK project for the team's 2026 engineer robot. The README covers only code style, naming and branch rules and does not explain the arm control. Depends on a separate SASML submodule.",
+  "team": "SAS (University of Chinese Academy of Sciences)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "SAS电控组工程机器人代码"
+ }
+]

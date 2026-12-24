@@ -6,7 +6,7 @@
 
 Blender add-on that batch-renders synthetic images of RoboMaster armor plates and writes matching corner labels, train/val/test splits and quality statistics for training auto-aim detectors. Published by GitHub user Hikos666, team not stated. Packaged as v1.0.0.
 
-[Repository](https://github.com/Hikos666/armor27-dataset-exporter) · Python · 2027 · license: not stated · last change 2026-11-04
+[Repository](https://github.com/Hikos666/armor27-dataset-exporter) · Python · 2027 · license: not stated · last change 2026-11-04 · **[Code tour](../code-tours/hikos666-armor27-dataset-exporter.md)**
 
 ## What you need
 
@@ -50,4 +50,4 @@ Blender add-on that batch-renders synthetic images of RoboMaster armor plates an
 - The README text gives no render speed, no detector training results and no test on real camera images, so the benefit for real auto-aim is unknown.
 - No license is stated, so reuse terms are unclear; ask the author. The repository was created and last changed on 2026-11-04.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -56,4 +56,4 @@ ROS 2 C++ training homework that finds red and blue armor plates in camera image
 - Pose uses `SOLVEPNP_IPPE` and keeps the candidate with the lowest reprojection error. All four tests had two candidates, and the tilted plate reached 15.8 px RMS. The error filter is off by default (`max_reproj_rms_px` 0).
 - No license is stated. For another setup, recalibrate, set the real plate size and keep `rotate` the same in capture and detection; the author's camera is mounted sideways. The README does not say where to get `camera_publisher`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

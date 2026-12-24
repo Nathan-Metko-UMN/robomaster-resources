@@ -55,4 +55,4 @@ A ROS 2 Humble package from the robomaster-oss community that simulates the RMUA
 - Apache License 2.0. The last recorded change is 2023-03-02, and the README targets only Humble with Fortress. It warns that Gazebo itself was still in rapid development and may have bugs.
 - The README gives no simulation speed, computer requirements or accuracy comparison with a real robot.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

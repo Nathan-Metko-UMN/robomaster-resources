@@ -58,4 +58,4 @@ Unofficial Python SDK and GUI apps to control a DJI RoboMaster S1 from a PC over
 - No repository-wide license file. The README tells users to ask the rights holders about redistribution and derivative work.
 - The README is in Japanese, not Chinese. The ROS 2 driver is a separate repository, `tatsuyai713/robomaster_ros`, which includes this SDK as a submodule.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

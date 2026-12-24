@@ -45,4 +45,4 @@ Chassis control firmware and MATLAB modeling for the wheel-legged balancing infa
 - No license is stated, so ask the authors about reuse terms. The top level shows no CAD or schematic folder, and the README mentions only MATLAB modeling and embedded code.
 - Listed references include the Ascento jumping robot paper (ICRA 2019) and Shanghai Jiao Tong University's RM2023 balancing infantry control release.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

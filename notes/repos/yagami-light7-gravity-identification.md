@@ -59,4 +59,4 @@ Python scripts that log joint angles and torques from a real 6-DOF serial (PUMA-
 - The README lists `data/mc02_capture_cleaned.csv`, but the file list does not show it. Raw captures are in timestamped folders under `csv/rawdata/`.
 - No license is stated. The README does not name the arm's motors or main controller, and no firmware source for the serial sender is listed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

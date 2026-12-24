@@ -49,4 +49,4 @@ Embedded control code V1.0 for infantry robot no. 4 of team Shanhai Mas (Hebei U
 - For another robot, change the wheel radius, chassis dimensions, yaw center encoder value and PID gains. The author warns against changing timer and interrupt priorities, because the robot can run out of control.
 - No standard license file is listed. The README reserves ownership to the university's team and forbids commercial use.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

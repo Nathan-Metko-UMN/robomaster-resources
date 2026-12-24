@@ -49,4 +49,4 @@ Attitude library in plain C, rebuilt from the ARM disassembly and debug informat
 - No microcontroller project, sensor driver or flashing steps are included. The README only shows a Linux build, so C board integration is up to you.
 - No license is stated, and the code is derived from disassembly of a closed library. Ask the authors about reuse terms.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -57,4 +57,4 @@ A Windows-first operator client by GitHub user rgzrj that draws a HUD over video
 - The README describes a portable ZIP that needs no Qt or Python, but says it must still be checked on a PC without Qt. The text does not confirm that a release has been uploaded.
 - No license is stated, so ask the author about reuse terms before copying code. Official rule PDFs are not included.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

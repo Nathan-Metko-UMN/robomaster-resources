@@ -45,4 +45,4 @@ Embedded control firmware in C for the PHOENIX team's 2026 sentry, split over tw
 - The lower-board code was rewritten in the separate repository `Sentry_Clean_Down`, with much better stability and less packet loss in tests. Further work stopped this season; the team moved to onboard computer middleware, to ease the move to infantry and upkeep.
 - The README gives no build or flash steps, motor list, pin map, tool versions or measured results. No license is stated, so ask the team before reusing code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

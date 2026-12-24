@@ -43,4 +43,4 @@ Firmware for a small module that measures chassis power in real time and cuts ch
 - The README does not say how to build or flash the firmware, which IDE to use, or give any measured accuracy or test results.
 - No license is stated. The top level also holds an INA226 datasheet PDF. Repository created 2025-12-17, last changed 2026-07-11.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

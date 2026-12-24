@@ -60,4 +60,4 @@ Third-party C++ merge of Tongji SuperPower's 2025 season auto-aim with Jilin Uni
 - ROS is not required. ROS interfaces exist only for talking to navigation, for the sentry's chase function.
 - MIT license. The repository has 0 stars, and its creation and last change are both dated 2026-05-06. The Tongji original is TongjiSuperPower/sp_vision_25; compare with it to see the changes.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

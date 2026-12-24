@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search RoboMaster resources</title>
+<style>
+:root { color-scheme: light dark; --bg: #fbfbf9; --fg: #1d2125; --dim: #5d666f; --line: #d9dcd8; --field: #fff; --link: #0b5cad; --mark: #8a5a00; }
+@media (prefers-color-scheme: dark) { :root { --bg: #15181b; --fg: #e6e8ea; --dim: #9aa4ad; --line: #31373c; --field: #1d2226; --link: #7db8f5; --mark: #e0b04c; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, "Segoe UI", sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.4rem; margin: 0 0 4px; }
+p.help { margin: 0 0 16px; color: var(--dim); }
+form { position: sticky; top: 0; background: var(--bg); padding: 12px 0; border-bottom: 1px solid var(--line); display: grid; gap: 8px; grid-template-columns: repeat(12, 1fr); z-index: 1; }
+input[type=search], select { font: inherit; color: inherit; background: var(--field); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; width: 100%; min-width: 0; }
+input[type=search] { grid-column: 1 / -1; }
+select { grid-column: span 3; }
+.checks { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 20px; }
+label { display: inline-flex; gap: 6px; align-items: center; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 1px; }
+#count { color: var(--dim); margin: 14px 0 4px; }
+ol { list-style: none; margin: 0; padding: 0; }
+li { padding: 12px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+li a { color: var(--link); }
+li a.t { font-weight: 600; }
+.d { margin: 2px 0; }
+.m { color: var(--dim); font-size: .9rem; }
+.b { color: var(--mark); }
+@media (max-width: 640px) { select { grid-column: span 6; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Search RoboMaster resources</h1>
+<p class="help">Works offline. Type English words, a team, a part number or the Chinese title. All words must match.</p>
+<form onsubmit="return false">
+<input type="search" id="q" placeholder="For example: supercapacitor STM32G474" aria-label="Search words" autofocus>
+<select id="s" aria-label="Section"><option value="">All sections</option></select>
+<select id="t" aria-label="Topic"><option value="">All topics</option></select>
+<select id="k" aria-label="Type"><option value="">All types</option></select>
+<select id="y" aria-label="Season"><option value="">All seasons</option></select>
+<div class="checks">
+<label><input type="checkbox" id="b"> Best only</label>
+<label><input type="checkbox" id="e"> Source in English</label>
+<label><input type="checkbox" id="o"> English PDF or notes in this repository</label>
+</div>
+</form>
+<p id="count" role="status"></p>
+<ol id="list"></ol>
+</main>
+<script>
+const ROWS = __ROWS__, TAX = __TAX__
+const $ = id => document.getElementById(id), LIMIT = 200
+const text = ROWS.map(r => [r[0], r[7], r[4], r[5], r[3], r[9], r[1], (TAX[r[2].split('/')[0]].s[r[2].split('/')[1]] || '')].join(' ').toLowerCase())
+const add = (sel, v, t) => { const o = document.createElement('option'); o.value = v; o.textContent = t; sel.append(o) }
+for (const c in TAX) add($('s'), c, TAX[c].t)
+for (const k of [...new Set(ROWS.map(r => r[3]))].sort()) add($('k'), k, k)
+for (const y of [...new Set(ROWS.map(r => r[5]).filter(y => /^20\d\d$/.test(y)))].sort().reverse()) add($('y'), y, y)
+function topics() { const s = $('s').value; $('t').length = 1; $('t').disabled = !s; if (s) for (const t in TAX[s].s) add($('t'), s + '/' + t, TAX[s].s[t]) }
+function el(tag, cls, t) { const e = document.createElement(tag); if (cls) e.className = cls; if (t) e.textContent = t; return e }
+function show() {
+  const w = $('q').value.toLowerCase().split(/\s+/).filter(Boolean), s = $('s').value, t = $('t').value, k = $('k').value, y = $('y').value, out = []; let n = 0
+  for (let i = 0; i < ROWS.length; i++) {
+    const r = ROWS[i]
+    if (s && r[2].split('/')[0] !== s || t && r[2] !== t || k && r[3] !== k || y && r[5] !== y || $('b').checked && r[8] !== 1 || $('e').checked && !r[6] || $('o').checked && !r[10]) continue
+    if (w.length && !w.every(x => text[i].includes(x))) continue
+    n++; if (out.length < LIMIT) out.push(r)
+  }
+  $('count').textContent = n.toLocaleString('en') + (n === 1 ? ' link' : ' links') + (n > LIMIT ? `, first ${LIMIT} shown` : '')
+  $('list').replaceChildren(...out.map(r => {
+    const li = el('li'), a = el('a', 't', r[0]), [c, p] = r[2].split('/'); a.href = r[1]; a.rel = 'noreferrer'; if (r[8] === 1) li.append(el('span', 'b', '★ ')); li.append(a)
+    if (r[10]) { const x = el('a', '', /\.pdf$/i.test(r[10]) ? 'English PDF' : 'English notes'); x.href = r[10]; li.append(' · ', x) }
+    li.append(el('div', 'd', r[7])); const m = el('div', 'm'); const q = el('a', '', TAX[c].t + ' › ' + (TAX[c].s[p] || p)); q.href = r[2] + '.md'
+    m.append([r[3], r[4], r[5], r[6] ? 'English' : ''].filter(Boolean).join(' · ') + ' · ', q); li.append(m); return li
+  }))
+}
+let h; $('q').addEventListener('input', () => { clearTimeout(h); h = setTimeout(show, 120) })
+$('s').addEventListener('change', () => { topics(); show() }); for (const i of ['t', 'k', 'y', 'b', 'e', 'o']) $(i).addEventListener('change', show)
+topics(); show()
+</script>
+</body>
+</html>

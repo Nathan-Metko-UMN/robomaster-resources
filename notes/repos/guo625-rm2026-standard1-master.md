@@ -56,4 +56,4 @@ Embedded control firmware for an infantry robot by team GKD, built by modifying 
 - The peripheral list also mentions PWM control of the friction wheels, but the March 7 log adds `CAN_cmd_fric()`. Check the code for which path is active before wiring.
 - No license is stated. The GitHub repository was created on 2026-08-17 although the code is from season 2022. No measured performance results are given.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

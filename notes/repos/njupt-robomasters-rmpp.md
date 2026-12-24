@@ -57,4 +57,4 @@ C and C++ firmware for RoboMaster robots by Potential, Nanjing University of Pos
 - EmberProbe picks the newest ELF in the workspace, so confirm the right app is selected before flashing. Only one OpenOCD instance can use a probe at a time.
 - The repository was created 2026-01-30 and last changed 2026-12-22, so it is recent and may still change.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

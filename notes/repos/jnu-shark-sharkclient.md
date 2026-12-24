@@ -59,4 +59,4 @@ Desktop operator client for RoboMaster robots by SHARK (Jiangnan University). It
 - The README claims stable 1080p reception but gives no measured latency, frame rate or detection accuracy, and does not mention use in a match.
 - Lite, mini and single packages need extra local files such as ONNX Runtime, TensorRT or FFmpeg builds. Only the development build is stated to be self-contained.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

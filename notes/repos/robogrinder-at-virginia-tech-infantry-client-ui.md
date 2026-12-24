@@ -51,4 +51,4 @@ A FreeRTOS task in C for STM32F4 that draws a custom UI on the operator client f
 - The code dates from July 2022 and includes protocol V1.3. Check message formats and ID rules against the current referee protocol before use.
 - No license is stated, there is no English documentation, and no project file is listed. The README gives no test results.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

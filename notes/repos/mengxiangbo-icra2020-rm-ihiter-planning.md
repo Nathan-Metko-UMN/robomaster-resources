@@ -58,4 +58,4 @@ C++ code from Harbin Institute of Technology's I Hiter team for the ICRA 2020 AI
 - Another arena would need a new prior map and new waypoints. The README does not explain how to make either, or how to deploy on a real robot.
 - GPL-3.0 license. Created and last changed on 2020-08-23. Generated `planning/devel` files are committed, so a clean rebuild may be needed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

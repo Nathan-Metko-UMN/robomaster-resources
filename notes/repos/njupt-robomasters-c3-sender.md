@@ -50,4 +50,4 @@ Firmware for a pair of ESP32-C3 boards that carries whole RoboMaster 2026 V2.0.0
 - The README gives no range, latency, throughput or packet loss figures, and does not discuss whether the radio link is allowed in matches.
 - No license is stated. The repository was created and last changed on 2026-09-10.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

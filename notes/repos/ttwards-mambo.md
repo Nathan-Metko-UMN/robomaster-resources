@@ -6,7 +6,7 @@
 
 A Zephyr RTOS module for programming robot main controllers. Motors, chassis, sensors and communication links are described in devicetree, and the repository supplies matching drivers, protocol libraries, samples and an app template. It is a framework, not finished code for a specific robot.
 
-[Repository](https://github.com/ttwards/mambo) · C · license: MIT per README badge; no license file seen · last change 2026-12-21
+[Repository](https://github.com/ttwards/mambo) · C · license: MIT per README badge; no license file seen · last change 2026-12-21 · **[Code tour](../code-tours/ttwards-mambo.md)**
 
 ## What you need
 
@@ -59,4 +59,4 @@ A Zephyr RTOS module for programming robot main controllers. Motors, chassis, se
 - The included AI agent skill explains in simple Chinese by default. Its stated rule is not to flash, write target memory, connect a probe or power actuators without authorization.
 - The repository was last changed on 2026-12-21 and has GitHub Actions CI and a `tests/` folder.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

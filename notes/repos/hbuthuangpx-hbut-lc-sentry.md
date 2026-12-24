@@ -50,4 +50,8 @@ SolidWorks, URDF/STL, Gazebo and Webots versions of the 2023 University Champion
 - A simplified sentry chassis, simulator improvements and a DAE map with surface features were planned. None is in the file list, and the last change was on 2023-02-19.
 - License: Apache-2.0. The field is the 2023 version, so compare it with the current rules before using it for a later season.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **gazebo.launch and display.launch point to urdf/rmus_map_2.urdf but the file is RMUS_map_2.urdf** Owner renamed the file to rmus_map_2.urdf. In an older copy, rename the file the same way or correct the path in both launch files. ([issue 1](https://github.com/HBUTHUANGPX/Hbut_LC_sentry/issues/1))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

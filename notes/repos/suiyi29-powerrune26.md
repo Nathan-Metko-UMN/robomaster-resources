@@ -57,4 +57,4 @@ Firmware and a Bluetooth control program for a large power rune, the rotating ta
 - Targets sense hits with key switches that wear out. Damaged ones are detected, ignored and shown as green rings at power-up; replace them when the green area gets large.
 - MIT license. The README has no parts list, wiring guide, mechanical assembly steps, cost or measured accuracy. Check the hardware folders before planning a build.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

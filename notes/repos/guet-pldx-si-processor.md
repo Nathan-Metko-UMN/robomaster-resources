@@ -50,4 +50,4 @@ Offline MATLAB tool by GUET-PLDX that turns identified gimbal inertia, damping a
 - The tool designs no gravity feedforward. The team's firmware runs pitch on PID, so the pitch output is a fallback for a later switch to SMC or LQR-ESO. Static friction is assumed to be 1.3 times the identified value.
 - No license is stated. The repository was split from the team's `PLDX_Template` firmware on 2026-10-25, and later changes are meant to be made here.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

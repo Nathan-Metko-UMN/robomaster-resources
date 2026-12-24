@@ -57,4 +57,4 @@ Embedded C++ firmware that drives a four-wheel mecanum or omni wheel chassis wit
 - Wheel size, chassis dimensions, CAN IDs and test results are not given in the README. Check the geometry, IDs and PID values in the code before using another robot.
 - No license is stated, so ask the author about reuse terms. The repository was created on 2025-11-19 and last changed on 2025-11-21.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

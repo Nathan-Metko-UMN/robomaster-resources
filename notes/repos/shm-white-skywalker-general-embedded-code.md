@@ -60,4 +60,4 @@ C++20 and C firmware on Zephyr RTOS from team XTYF (Nanjing University of Aerona
 - File names in `docs/dev` point to troubleshooting of big-yaw dropouts, sudden unwanted big-yaw rotation, spinning drift and an external IMU protocol mismatch. Their current status is not shown in the text read.
 - The README gives no measured performance results and no Zephyr version. The repository was created 2026-08-22 and last changed 2026-12-22, so it may still be changing.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

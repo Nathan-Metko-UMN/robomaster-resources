@@ -6,7 +6,7 @@
 
 STM32H723 firmware for the upper board of Fuzhou University's 2026 hero. It runs the gimbal (pitch plus two yaw axes), the shooter and operator input, and sends chassis commands over CAN to a separate lower board. It is built on Hunan University's basic_framework. The lower-board image is not configured here.
 
-[Repository](https://github.com/QianmoNai/RM2026_hero_up_board_code) · C · FZSD (Fuzhou University) · 2026 · license: MIT · last change 2026-12-05
+[Repository](https://github.com/QianmoNai/RM2026_hero_up_board_code) · C · FZSD (Fuzhou University) · 2026 · license: MIT · last change 2026-12-05 · **[Code tour](../code-tours/qianmonai-rm2026-hero-up-board-code.md)**
 
 ## What you need
 
@@ -57,4 +57,4 @@ STM32H723 firmware for the upper board of Fuzhou University's 2026 hero. It runs
 - Leftovers can mislead: `robot_def.h` keeps infantry yaw and loader constants, and `chassis.c` is compiled but unused, with CAN IDs 0x311/0x312 that do not match this board's 0x06/0x05 link.
 - MIT License, Copyright (c) 2024 LitzJ. A VS Code task calls `cmake --preset Debug`, but the root has no CMake files, so use `make`. The README reports no test results.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

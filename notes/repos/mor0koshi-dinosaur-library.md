@@ -54,4 +54,4 @@ C library for STM32CubeMX projects that wraps SBUS remote input, quadrature enco
 - `robomas_set_accel_limit` (output rpm/s, off by default) affects speed control only. `robomas_set_current_limit` applies to all modes: 0 to 16384 for M3508 (about 20 A), 0 to 10000 for M2006 (about 10 A).
 - The README text available for this note was cut in the motor section, so gain tuning, error handling and the function list were not reviewed. GM6020 does not appear in the text seen.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

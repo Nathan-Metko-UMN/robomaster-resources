@@ -57,4 +57,4 @@ Autonomous navigation for the RoboMaster 2026 sentry of team Yiheng (Beijing Ins
 - License: the README says Apache-2.0 for the project and MIT for `small_point_lio`; `livox_ros_driver2` has its own license file. GitHub shows no license and the top level has no LICENSE file, so ask the authors before reuse.
 - `small_point_lio` comes from a self-hosted Gitea server (yanceymc.cn), not GitHub. The top-level list shows no `.gitmodules` file, so a recursive clone may not fetch the two submodules.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

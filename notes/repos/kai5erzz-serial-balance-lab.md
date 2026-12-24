@@ -58,4 +58,4 @@ Simulates a RoboMaster wheel-legged chassis with gimbal in MuJoCo, driven by key
 - The README does not explain how to load another robot or flash the controller to a board. Start with `model/`, `firmware/` and `docs/SYSID.md` if you want to adapt it.
 - No license is stated for the code. The official RMUC 2027 map resources are marked CC BY-NC-SA 4.0, and the README asks users to keep the source and upstream notices.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

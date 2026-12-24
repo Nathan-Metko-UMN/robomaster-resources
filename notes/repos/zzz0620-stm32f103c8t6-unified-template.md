@@ -59,4 +59,4 @@ Bare-metal STM32F103C8T6 firmware that reads a two-channel force transmitter ove
 - For another board, change mainly the `.ioc` file, the config header and `stm32_template_port.c`. The README does not name the force transmitter, so check its register map against the driver.
 - Released under AGPL-3.0. NUN_DX, STM32 HAL/CMSIS and ZDT parts remain under their own owners' rights; see `COPYRIGHT.md` and `docs/OPEN_SOURCE_COMPLIANCE.md`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -57,4 +57,4 @@ RT-Thread port for DJI's RoboMaster Type C board (STM32F407), with robot code ad
 - The advanced driver guide is linked as `../docs/`, which is outside this repository, so that link will not work here.
 - No license is stated for the team's code, so ask the authors about reuse. The last change was on 2024-04-22, and no season is given.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,11 @@ C++17 base library for a robot's onboard computer by team Foray: clocks, paramet
 - The emergency stop design (zero chassis speed on timeout, cut shooter power) is described, but the actuator layer it belongs in is listed as not started.
 - Apache-2.0 license. The README and the documentation titles it lists are in Chinese. The build directory must be on a local disk if the source is on an SMB share, because symbolic links fail there.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Hikvision USB3 camera (2bdf:0001) without MVS SDK: LIBUSB_ERROR_ACCESS / EACCES for non-root users** The udev rule normally comes with the MVS installer, so without MVS normal users can list the camera but not open it (no write access). Add your own udev rule for idVendor 2bdf giving the plugdev group read and write. In tests, a rule made the camera's nodes readable. ([issue 19](https://github.com/ZQU-Foray/diesel_platform/issues/19))
+- **Can a Hikvision MV-CS016-10UC USB3 camera be used without the MVS SDK?** Partly. Over plain libusb, enumeration, the control channel and GenICam reads and writes worked (exposure, gain, frame rate, pixel format). Image streaming was not tested. Avoid 2048 byte READ commands: they hang the camera until it is unplugged. ([issue 22](https://github.com/ZQU-Foray/diesel_platform/issues/22))
+- **Livox control command times out, then a late reply corrupts memory or makes a failed command look successful** The SDK was given a pointer to a stack object that was gone after the timeout. Fixed in dev commit 27d2e55 (PR #15) with a heap state slot plus a generation check that rejects late replies. When posted, main did not have the fix, so check your branch. ([issue 11](https://github.com/ZQU-Foray/diesel_platform/issues/11))
+- **Ubuntu 22.04: one-step LiDAR/camera network setup is refused through pkexec and also as root** The helper checks POLKIT_ACTION_ID, POLKIT_ACTION_UID and SUDO_UID, but pkexec 0.105 only sets PKEXEC_UID. Check with: pkexec env | grep -E 'POLKIT|PKEXEC|SUDO'. The fix was assigned to PR #18; the thread shows no retest. ([issue 12](https://github.com/ZQU-Foray/diesel_platform/issues/12))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

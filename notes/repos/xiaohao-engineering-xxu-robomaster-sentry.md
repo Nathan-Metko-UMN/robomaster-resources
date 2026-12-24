@@ -60,4 +60,4 @@ STM32F427 firmware for a sentry with a four-wheel mecanum or omni wheel chassis 
 - CubeMX overwrites `CMakeLists.txt`. After regenerating, run the VS Code repair task and wait for its all-checks-passed message. Rerun CMake configure after adding any `.c` file.
 - No license is stated. The README names no compiler version or command-line build steps. It credits Kunming University of Science and Technology's open-source A board project for the architecture and driver layout.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

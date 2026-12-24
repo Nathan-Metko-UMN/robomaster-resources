@@ -55,4 +55,4 @@ A supercapacitor controller module from ENTERPRIZE (Hong Kong University of Scie
 - According to the library index, the team's 2025 post still recommends this design over its newer one, which is harder to tune.
 - License is GPL-3.0: if you distribute modified versions, you must release their source under the same license.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

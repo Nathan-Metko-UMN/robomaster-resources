@@ -53,4 +53,4 @@ Modified copy of SimulatorX, the multiplayer RoboMaster match simulator from Sou
 - Changing game logic means keeping Action, InputActions and Receive in step by hand. Events are indexed by strings and have no monitoring, which makes debugging difficult.
 - License is GPL-3.0. The repository has 0 stars, and its creation and last change are both dated 2026-09-07.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

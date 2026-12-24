@@ -6,7 +6,7 @@
 
 A Unity project and prefab of the RMUC 2027 field, converted from the official V1.0.0 STEP file, plus a separate 2D map pack for the radar station. It is meant for simulation, perception testing and visualization. It contains no robot code, and its accuracy has not been checked on a real field.
 
-[Repository](https://github.com/diaofenyuan/RMUC_2027map_unity) · C# · Ambition (Shenyang Ligong University) · 2027 · license: CC BY-NC 4.0 · last change 2026-10-23
+[Repository](https://github.com/diaofenyuan/RMUC_2027map_unity) · C# · Ambition (Shenyang Ligong University) · 2027 · license: not stated · last change 2026-10-23
 
 ## What you need
 
@@ -52,4 +52,4 @@ A Unity project and prefab of the RMUC 2027 field, converted from the official V
 - No camera intrinsics, radar extrinsics, time sync data, ROS nodes or LiDAR plugin are included. Sensor values in `reference/field.json` are for simulation only.
 - No open-source license. The README says field geometry belongs to the organizer, limits use to competition-related simulation research and teaching, and asks users to check terms before redistribution or commercial use.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

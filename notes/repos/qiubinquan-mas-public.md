@@ -59,4 +59,4 @@ Python framework that reads robot poses from OptiTrack motion capture, runs a co
 - The README gives no measured results such as latency, tracking error, or the largest number of robots tested.
 - No license is stated, so ask the author about reuse terms. The README credits `jeguzzi/RoboMaster-SDK` for technical support and reference work.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -48,4 +48,4 @@ A single C++ ROS2 node that finds armor plates in a video or Hikrobot camera str
 - The README does not say how to set the video file path or the model path, or whether the MVS SDK is needed for video-only use.
 - No license is stated. The repository was created and last changed on 2025-10-12.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

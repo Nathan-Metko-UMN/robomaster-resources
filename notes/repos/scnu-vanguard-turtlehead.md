@@ -53,4 +53,4 @@ C++ control module by SCNU Vanguard for the upper board of a dual-board sentry w
 - `allow_ref_offline_bench_test` allows bench testing without a referee system. Check its setting before a match.
 - The GitHub description says 2026 while the README says 2027. The repository was created and last changed on 2026-12-06. License is Apache-2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

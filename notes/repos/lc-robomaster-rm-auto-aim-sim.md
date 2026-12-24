@@ -58,4 +58,4 @@ C++17 desktop simulator for testing auto-aim code without a robot. It models a t
 - Physics runs at 0.5 ms steps, or 11 mm of projectile travel per step at 22 m/s. Thin, fast targets may need a smaller step or swept collision detection.
 - Licensed under Apache-2.0; see `THIRD_PARTY.md` for the bundled viewer and lodepng code. The viewer integration follows the project Spaaaace-yyj/RM_Dron_mujoco_sim.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

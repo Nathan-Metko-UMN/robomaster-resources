@@ -52,4 +52,4 @@ C firmware for a bidirectional three-phase four-switch buck-boost supercapacitor
 - Firmware only: no schematic, PCB or parts list, and no link to the matching hardware. To use it on another board, expect to check pins, sensing scale factors and protection limits first.
 - No license is stated, so reuse terms are unclear; ask the team before reusing the code. Created 2025-09-30, last changed 2026-08-28.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

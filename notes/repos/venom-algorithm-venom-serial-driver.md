@@ -6,7 +6,7 @@
 
 A ROS 2 Python node that links a RoboMaster robot's vision computer to a DJI C board over serial. It sends chassis speed and auto-aim gimbal angles to the board and publishes robot and match status back. The README names no robot type, and the C board firmware is not among the listed files.
 
-[Repository](https://github.com/Venom-Algorithm/venom_serial_driver) · Python · 2026 · license: MIT · last change 2026-04-03
+[Repository](https://github.com/Venom-Algorithm/venom_serial_driver) · Python · 2026 · license: MIT · last change 2026-04-03 · **[Code tour](../code-tours/venom-algorithm-venom-serial-driver.md)**
 
 ## What you need
 
@@ -54,4 +54,4 @@ A ROS 2 Python node that links a RoboMaster robot's vision computer to a DJI C b
 - The README says MIT, but the top level has no license file and GitHub states none. Confirm the terms with the authors before reuse.
 - The repository was created 2026-03-23 and last changed 2026-04-03.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -54,4 +54,4 @@ PyTorch demo by Team Neurons (Institute of Automation, Chinese Academy of Scienc
 - The training and test dataset is a separate Baidu Netdisk download linked in the README, extraction code `fd4x`. It is not in the repository.
 - MIT license. The last change was in August 2020, so the pinned library versions are old.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

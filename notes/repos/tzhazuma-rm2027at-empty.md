@@ -56,4 +56,4 @@ Layered C firmware framework for a robot main controller based on the AT32F423. 
 - The original board has two CAN buses, an ADC and three numbered LEDs, all red. On another board, revise the pin mapping in `Bsp/` and the generated peripheral setup.
 - No license is stated, so ask the author about reuse terms. The README is in Chinese, and the linked documents have Chinese titles.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

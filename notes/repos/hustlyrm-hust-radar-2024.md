@@ -59,4 +59,8 @@ Python radar station software by team Langya of Huazhong University of Science a
 - Calibration is manual: LiDAR-to-camera extrinsics must be measured, and four field points clicked at each startup. The team suggests automatic calibration and registration to a prebuilt field map as improvements.
 - No license is stated, so reuse terms are unclear; ask the team. The field zones, robot numbers and messages were made for 2024, so check them against current rules. Demo data and the setup guide are hosted on Chinese services.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Do the camera and Livox LiDAR need joint calibration before running the radar code?** Yes, extrinsic calibration is required. Get an initial extrinsic matrix with an automatic tool such as koide3/direct_visual_lidar_calibration, then fine-tune it by hand. ([issue 2](https://github.com/HUSTLYRM/Hust-Radar-2024/issues/2))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

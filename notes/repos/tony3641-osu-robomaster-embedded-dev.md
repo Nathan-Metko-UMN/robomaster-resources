@@ -45,4 +45,4 @@ C firmware from Ohio State University's 2019 season, with separate project folde
 - A full chip erase allows the gyroscope to be recalibrated. A small bug found during an erase in May 2019 is never logged as fixed. In April, a loose DBUS connection made the chassis drop out at random.
 - No license is stated, so ask the authors before reusing code. The last change was on September 19, 2019.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

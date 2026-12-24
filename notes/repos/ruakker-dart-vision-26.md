@@ -60,4 +60,4 @@ C program that runs inside a guided dart, finds the green guide light, and sends
 - No training code or dataset. The README outlines the method: over ten thousand images, salt-and-pepper noise and motion blur added, trained in Ultralytics, then converted with the vendor toolchain.
 - MIT license, with third-party parts listed separately. The authors say code and docs were mostly AI-assisted and may have defects. A loose TF card drops recorded frames.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

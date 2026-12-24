@@ -59,4 +59,4 @@ Local LiDAR-IMU odometry for a RoboMaster sentry, reworked by the ECUST Origin S
 - `delay_time` defaults to 0.05 s of extra waiting for IMU coverage. The README says 0.0 needs a comparison on the same bag first.
 - No license is stated for this repository. The README refers to the upstream chengwei0427/Adaptive-LIO repository and `src/Adaptive-LIO/README.md` for original license terms, so check both before reuse.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

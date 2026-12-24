@@ -56,4 +56,4 @@ Setup files and launch scripts for the simulator of the RMUA 2023 planning and c
 - If `rqt_topic` reports missing data types, source the `airsim_ros` package from `basic_dev` in https://github.com/RoboMaster/IntelligentUAVChampionshipBase.
 - The latest release note is 2023-11-03. The README paths use the folder name `IntelligentUAVChampionshipSimulator`, so this may be a copy of another repository. No flight control or planning code is described.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

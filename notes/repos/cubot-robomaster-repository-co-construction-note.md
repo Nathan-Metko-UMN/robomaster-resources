@@ -36,4 +36,4 @@ A one-page README from team CUBOT that sets rules for Git branches, commit messa
 - Nothing enforces the rules: commit messages are typed by hand, and no formatter config, linter or commit hook is included. The README examples also do not always follow its own naming rules.
 - No license is stated. The log mentions a separate CUBOT repository, `Framework_Based_on_FreeRTOS`, and says the Gitee mirror key had probably expired by December 2024.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ Python program for the radar station's onboard computer, by a NEXT-E team member
 - Serial output carries enemy IDs and map coordinates; input carries referee system progress, double-vulnerability state and dart target. The byte layout is not in the README; see `build_data_radar_all()`.
 - The code is Apache-2.0; Ultralytics and the Hikrobot SDK keep their own licenses. The map files are named 2025, so check them against the current field.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

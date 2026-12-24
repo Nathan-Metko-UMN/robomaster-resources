@@ -52,4 +52,4 @@ Go tool that downloads Feishu/Lark documents through the official API and writes
 - The README gives the Docker address as https://127.0.0.1:8080, but the shown command sets up no TLS. If that fails, try http.
 - MIT license: use and modification are allowed if the copyright and license notice are kept. This covers the tool, not the documents you download.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ Embedded control firmware for the arm of the ATS (Anhui Institute of Information
 - No license is stated. The README says the `LICENSE` file was deleted in a cleanup and can be restored from commit `62fce24`; its terms are not given.
 - The README gives no wiring diagram, CAN ID list, arm drawings or exact motor models. The documentation shown is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

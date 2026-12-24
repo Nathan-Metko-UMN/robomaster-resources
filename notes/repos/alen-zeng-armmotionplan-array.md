@@ -48,4 +48,4 @@ A small C++ class that moves the joints of an engineer robot's arm through timed
 - No standard license is given. The README says the work is for technical exchange only, bars commercial use without the author's permission, and reserves modification rights to the team.
 - The last change was 2023-09-09, shortly after the repository was created on 2023-08-31.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

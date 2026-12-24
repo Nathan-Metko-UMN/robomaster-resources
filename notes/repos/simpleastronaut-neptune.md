@@ -52,4 +52,4 @@ C firmware project for a chassis with four mecanum wheels, driven from a DT7 rem
 - The README does not mention power limit control, a supercapacitor, the referee system or a gimbal.
 - License is GPL-3.0. The repository was created 2024-12-13 and last changed 2024-12-15.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

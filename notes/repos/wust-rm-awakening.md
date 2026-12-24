@@ -60,4 +60,4 @@ Vision code from the Chongshi team covering auto-aim, power rune, sentry decisio
 - The README credits other teams for models: the armor detector opt-1208-001.onnx from TUP (Shenyang Aerospace University) and number_classifier.onnx from Reborn (University of Science and Technology Beijing).
 - The repository is under the MIT license. Its predecessor is WUST-RM/wust_vision. Last listed change: 2026-07-21.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

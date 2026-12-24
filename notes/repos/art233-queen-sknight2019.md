@@ -57,4 +57,4 @@ STM32F427 firmware for a mecanum infantry with a two-axis gimbal and shooter, ru
 - The referee system is on UART3, and its data is forwarded to the PC. The README does not give flashing steps, PID tuning values or measured performance.
 - GitHub shows no recognized standard license, so read `license.txt`. The repository was created and last changed on 2020-09-10. The root also holds an archive named RM Standard Robot Open Source Code, whose relation to this code is not explained.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

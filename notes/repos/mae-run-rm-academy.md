@@ -49,4 +49,4 @@ A static website that teaches new RoboMaster members programming, embedded contr
 - MIT license. The repository was created and last changed on 2026-10-02, so there is no record of ongoing maintenance yet.
 - This note is based on the README and file list only. The course pages themselves were not reviewed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

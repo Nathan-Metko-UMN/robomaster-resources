@@ -53,4 +53,4 @@ C++ chassis control module for the XRobot/LibXR embedded framework, by team PLDX
 - Subscribes to `chassis_cmd`, `chassis_ref` (referee chassis power data), `chassis_euler` and `yawmotor_angle`. It includes power limiting, loss-of-control protection and energy-based scaling of spin speed.
 - The README reports no measured results, and the file list shows no tests.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

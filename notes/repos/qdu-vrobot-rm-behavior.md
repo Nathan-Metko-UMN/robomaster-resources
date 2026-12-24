@@ -48,4 +48,4 @@ A ROS 2 package that makes match decisions for the 2025 sentry of the Weilai tea
 - The repository was created and last changed on 2025-06-05. The README reports no test or match results.
 - The README credits two other sentry decision projects as inspiration: `SMBU-PolarBear-Robotics-Team/pb2025_sentry_behavior` on GitHub and `nepenthe886/JunLin_navigation2025` on Gitee.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

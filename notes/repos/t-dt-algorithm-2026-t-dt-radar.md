@@ -58,4 +58,4 @@ ROS 2 software for the RMUC 2026 radar station by T-DT, Northeastern University 
 - Open items in the README: no ROS 2 interfaces for multiple cameras or LiDARs, clustering needs improvement, no live tuning through ROS parameters.
 - The team reports a 2026 all-star radar, ranked first in average vulnerability time, decode count and counter-drone time. MIT license. The README links the 2024 and 2025 radar technical reports, but no 2026 report.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

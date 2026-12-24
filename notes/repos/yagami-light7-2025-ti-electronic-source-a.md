@@ -45,4 +45,4 @@ Three-phase inverter, rectifier and energy-feedback test rig built by Guangxi Un
 - The firmware layering comes from the author's earlier RoboMaster embedded control framework, which is the main link to RoboMaster.
 - GitHub lists no license. The README has a badge linking to CC BY-NC-SA 4.0 (non-commercial, share-alike), so ask the authors which terms apply before reuse.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 A static web app for reading and searching three official RoboMaster 2027 documents in the browser. It combines a document viewer, Chinese keyword search, and an optional LLM chat that looks up the source text. It is not robot code. The author's team and the project's completeness are not stated.
 
-[Repository](https://github.com/Cxy-UwU/rm-2027-rules) · TypeScript · 2027 · license: not stated · last change 2026-12-16
+[Repository](https://github.com/Cxy-UwU/rm-2027-rules) · TypeScript · 2027 · license: not stated · last change 2026-12-16 · **[Code tour](../code-tours/cxy-uwu-rm-2027-rules.md)**
 
 ## What you need
 
@@ -50,4 +50,4 @@ A static web app for reading and searching three official RoboMaster 2027 docume
 - The repository was created and last changed on 2026-12-16. The README does not give the versions of the rule documents, so compare them with the current official releases.
 - The README does not explain how to parse a new PDF with MinerU before rebuilding the index.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

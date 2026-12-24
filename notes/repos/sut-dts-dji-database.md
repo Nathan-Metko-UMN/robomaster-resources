@@ -51,4 +51,4 @@ A document archive, not robot code. Team SUT-DTS collected official RoboMaster r
 - No license is stated. The documents come from the official RoboMaster websites.
 - The repository was created on 2026-12-09 and last changed on 2026-12-17, so it has a short maintenance history.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

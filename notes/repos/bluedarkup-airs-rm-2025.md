@@ -58,4 +58,4 @@ Python auto-aim for a DJI RoboMaster EP or EP Core with a USB camera. It detects
 - The README says to rename `start.sh.txt` to `start.sh`, but the file list already has `start.sh`, so skip that step. It also does not say how the EP connects to the Atlas board or name a robot SDK.
 - MIT license. The repository is archived, was last changed on 2025-08-05 and has 4 stars, so do not expect fixes.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

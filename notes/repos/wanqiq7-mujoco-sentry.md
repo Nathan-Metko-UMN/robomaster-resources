@@ -56,4 +56,4 @@ Linux simulator for a sentry robot. It runs a complete XRobot-generated firmware
 - The README does not explain how to swap in another robot. It only says `--model-dir` accepts another CAD set with the same assembly. The wheel type is not named, though rollers are modeled.
 - MIT license; the LiDAR scan data is also MIT, and a `licenses/` folder is included. The repository was created 2026-12-09 and last changed 2026-12-23, with 0 stars.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

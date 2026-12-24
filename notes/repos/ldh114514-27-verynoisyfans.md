@@ -53,4 +53,4 @@ ESP-IDF firmware, hardware files and a PC control program for a large power rune
 - Green rings at power-on mark damaged key switches whose input the system has masked. A few do not affect use; a large green area means the switches need replacing.
 - No license is stated. The README says the wireless link is only for controlling the rune and warns users to follow competition rules and avoid interfering with other devices.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ Desktop operator client by GitHub user afterrain2006, based on JNU-SHARK's Shark
 - Share the original ZIP or a build in a new empty folder, because `Cache` can hold personal connection settings. Back up `Cache` and edited `resources` before an update.
 - The client is GPL-3.0, following SharkClient. The author's separable original tools and documents, such as the mock server, use a different license named "MIT + NO CLAUDE" (MITNC-1.0). Read `LICENSE-MITNC` before reusing them.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

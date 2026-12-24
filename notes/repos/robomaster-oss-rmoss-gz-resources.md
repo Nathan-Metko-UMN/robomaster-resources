@@ -50,4 +50,4 @@ Shared SDF models for the rmoss_gazebo RoboMaster simulator: referee system modu
 - SDF files are under Apache License 2.0. The README says copyright of the 3D meshes stays with their original authors.
 - The README does not say how this fork differs from the original robomaster-oss project.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

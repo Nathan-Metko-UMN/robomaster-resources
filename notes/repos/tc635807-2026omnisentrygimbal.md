@@ -59,4 +59,4 @@ STM32F407 firmware for the upper (gimbal) board of a 2026 RoboMaster sentry. It 
 - There is no CI, and the README says building and flashing must be verified locally. The repository was created and last changed on 2026-10-06.
 - The README is in Chinese with a short English summary at the end.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

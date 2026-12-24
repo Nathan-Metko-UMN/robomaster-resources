@@ -47,4 +47,4 @@ Screenshot guide with a small STM32 test project for setting up VS Code, the Emb
 - The README does not name the STM32 chip or board used by the demo project, or say what the firmware does.
 - No license is stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -48,4 +48,4 @@ C++ firmware module that reads the RoboMaster referee system serial link, checks
 - Forked from QDU-Robomaster/Referee at commit `786d041`. The README does not list what 3SE changed, so compare with upstream, which may be newer.
 - The README gives no full firmware build or flash steps, supported boards, or measured results. Apache-2.0 license.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

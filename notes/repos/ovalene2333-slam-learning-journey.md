@@ -51,4 +51,4 @@ Chinese Markdown notes by one author on LiDAR SLAM and ROS 2 Humble, drawn from 
 - The repository was created on 2025-10-17 and last changed on 2025-10-25. The README says internal training documents are no longer provided.
 - The notes are in Chinese, and several file names contain Chinese characters, so expect to use a translator.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

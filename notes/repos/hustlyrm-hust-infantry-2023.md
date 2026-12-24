@@ -57,4 +57,4 @@ Firmware for the 2023 infantry robot of team Langya, Huazhong University of Scie
 - The README gives no wiring instructions, default tuning values or measured performance. The PDFs were not read for this note.
 - License is GPL-3.0. The repository was created and last changed on 2023-09-14, so it is a one-time season release.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

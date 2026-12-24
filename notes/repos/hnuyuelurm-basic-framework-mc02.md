@@ -56,4 +56,4 @@ Port of Hunan University YueLu's general robot firmware framework from the STM32
 - No test results are given for the MC02 port. The robots shown in the README belong to the original framework. The repository was created and last changed on 2026-05-21.
 - MIT license. The README links the original basic_framework and a newer C++ rewrite, powerful_framework, which uses CMake and Ninja.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

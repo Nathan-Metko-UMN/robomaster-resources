@@ -35,4 +35,4 @@ Design documents for Diesel, team Foray's onboard computer software. They plan a
 - The two-stream light detection document is a research candidate and does not fix any interface.
 - No license is stated, so ask the team before reusing text. The documents appear to be in Chinese, as the README is.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

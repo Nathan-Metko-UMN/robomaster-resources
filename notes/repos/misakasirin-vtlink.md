@@ -6,7 +6,7 @@
 
 Python SDK by an OmniX developer (Sirin) that reads video from a VT12 or VT13 video link receiver over USB and exchanges data with the robot, without the official RoboMaster client. Version 1.0.0, with offline samples, tests and tools. Meant for debugging, not matches.
 
-[Repository](https://github.com/MiSAKASiRiN/vtlink) · Python · OmniX Team (XJTLU Entrepreneur College, Taicang) · 2027 · license: CC BY-NC-ND 4.0 · last change 2026-11-16
+[Repository](https://github.com/MiSAKASiRiN/vtlink) · Python · OmniX Team (XJTLU Entrepreneur College, Taicang) · 2027 · license: not stated · last change 2026-11-16
 
 ## What you need
 
@@ -55,4 +55,4 @@ Python SDK by an OmniX developer (Sirin) that reads video from a VT12 or VT13 vi
 - No license is stated, so ask the author before reusing or redistributing the code.
 - This note is based on the README and top-level file list. The code and guides were not read, and nothing was run.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

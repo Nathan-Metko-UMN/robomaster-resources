@@ -60,4 +60,4 @@ Radar station software that locates robots on the field and reports their positi
 - Gaps: no accuracy or frame rate figures, no pinned Python versions, and no calibration guide in the README. `weights/` is in the README tree but not in the repository. The README's `cd` path also differs from the cloned folder name.
 - License is GPL-3.0. The repository was created and last changed on 2026-07-16, so it shows no later maintenance. The HUST 2025 radar project it derives from is `HUSTLYRM/Hust_Radar_2025`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

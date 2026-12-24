@@ -52,4 +52,4 @@ STM32F407 firmware for a remote-controlled mecanum chassis with power prediction
 - No license is stated. Ask the author before reusing code. The last change was 2025-10-12.
 - The demo video shows only the single-motor RM3508_playground task, not the chassis. It is on Baidu Netdisk, linked from the README with its access code (6666).
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -50,4 +50,4 @@ Python vision framework for SRM's campus contest, built around the DJI RoboMaste
 - It is written for the S1 through the robomaster library. The README mentions no support for custom competition robots.
 - No license is stated, so ask the author about reuse terms. The last listed change is from October 2021.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

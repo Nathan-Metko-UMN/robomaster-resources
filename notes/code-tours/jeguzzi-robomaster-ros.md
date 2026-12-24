@@ -6,7 +6,7 @@
 
 A Python ROS 2 node on a PC or onboard computer that connects to a DJI RoboMaster EP or S1 through a forked DJI Python SDK and exposes its parts as topics, services and actions. It covers 17 modules and reconnects after a lost link. Several launch arguments do not reach the node, and the only tests are lint checks.
 
-[Repository](https://github.com/jeguzzi/robomaster_ros) · license: MIT · commit `a8cdf42` of 2026-10-02
+[Repository](https://github.com/jeguzzi/robomaster_ros) · license: MIT · commit `a8cdf42` of 2026-10-02 · [README notes](../repos/jeguzzi-robomaster-ros.md)
 
 ## How it runs
 

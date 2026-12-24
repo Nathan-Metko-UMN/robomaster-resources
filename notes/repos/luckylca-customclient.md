@@ -58,4 +58,4 @@ Desktop operator client for the RoboMaster 2026 season. It reads match data over
 - The README does not give the MQTT broker address, UDP port, network setup or supported operating systems.
 - No license is stated, so reuse terms are unclear; ask the author. The repository includes the V1.3.0 protocol PDF, dated 2026-03-27, with a Chinese title.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

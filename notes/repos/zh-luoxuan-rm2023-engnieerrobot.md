@@ -41,4 +41,4 @@ C firmware and a design write-up for the 2023 engineer robot of team Storm, Nort
 - Other fixes: gripper homing was preempted by other tasks until its task creation was moved; chassis yaw drift was treated with filtering or integration in software; a faulty microswitch was rewired and replaced.
 - No license is stated, so ask the authors before reusing code. The test log ends on 2023-04-03 and the version history on 2023-04-04, so the README has no dated results for the later national robot.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

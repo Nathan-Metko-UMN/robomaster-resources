@@ -6,7 +6,7 @@
 
 Vision code by team PHOENIX of Hangzhou Dianzi University for the 2026 season. It covers auto-aim, power rune shooting, calibration and tests. The main branch is mostly used on infantry; other robots have their own branches. It runs on real robots, but the setup guide is unfinished and refactoring is planned.
 
-[Repository](https://github.com/HDU-PHOENIX/Sc_vision) · C++ · PHOENIX (Hangzhou Dianzi University) · 2026 · license: MIT · last change 2026-09-17
+[Repository](https://github.com/HDU-PHOENIX/Sc_vision) · C++ · PHOENIX (Hangzhou Dianzi University) · 2026 · license: MIT · last change 2026-09-17 · **[Code tour](../code-tours/hdu-phoenix-sc-vision.md)**
 
 ## What you need
 
@@ -56,4 +56,4 @@ Vision code by team PHOENIX of Hangzhou Dianzi University for the 2026 season. I
 - The README gives no build commands, dependency list, operating system or onboard computer model.
 - MIT license. The README credits WUST `awakening`, Tongji `sp_vision_25`, Shenzhen University `RobotDetectionModel`, `rm_vision` and Jilin `jlu_vision_26` as references.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

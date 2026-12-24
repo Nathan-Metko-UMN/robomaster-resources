@@ -44,4 +44,4 @@ Excel workbook that calculates minimum, average and maximum bus load for classic
 - A web version by lc6464 runs on any platform at https://lc6464.github.io/CANbus-Load-Calculator/ but the README says it lacks the features added in 20250416, which include FDCAN and extended frames.
 - The README is in Chinese and mentions no English version. This note is based on the README and file list; the workbook itself was not opened. The latest listed tool update is 20250824.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

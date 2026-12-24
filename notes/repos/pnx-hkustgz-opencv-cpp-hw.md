@@ -46,4 +46,4 @@ A beginner tutorial from PnX (HKUST Guangzhou) that ports a Python OpenCV course
 - The README links a Notion page, described as last year's detailed tutorial on the subject. It was not opened for this note.
 - No license is stated, so ask the team before reusing the text or code. The repository was created 2025-10-15 and last changed 2025-10-18.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

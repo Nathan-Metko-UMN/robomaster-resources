@@ -57,4 +57,4 @@ C++20 library from RobotPilots (Shenzhen University) that runs armor plate, rada
 - `auto` picks the decoder from the output tensor shape and throws an error on unknown shapes. A custom model must match a supported layout or needs a new decoder.
 - Code and docs are MIT. The README says the included models, videos and images may also be redistributed. TensorRT replaces OpenVINO at build time, and no `.trt` engine is listed. The README does not provide training code or the dataset.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

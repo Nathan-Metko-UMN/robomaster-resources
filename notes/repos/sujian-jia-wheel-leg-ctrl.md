@@ -51,4 +51,4 @@ STM32H723 chassis firmware for a wheel-legged hero, published by the RobotPilots
 - Base code came from the team's wheel-legged infantry. The author changed parameters and state machines for jumps and steps, and did the LQR adaptation, MPC and spring feedforward.
 - `Chassis.c` and the MPC module are MIT; ST startup files are Apache 2.0. The straight-leg model and linkage code are older team code with credits in the source, and the README names no license for them.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

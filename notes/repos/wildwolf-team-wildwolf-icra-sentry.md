@@ -37,4 +37,4 @@ C++ code by the WildWolf team for a fixed camera post at the ICRA contest. It de
 - A second top-level folder with a Chinese name is for the secondary sentry post. The README does not explain how it differs from the main one.
 - No license is stated. The last change was on 2022-09-26.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

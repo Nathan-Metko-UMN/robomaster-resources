@@ -59,4 +59,4 @@ C++20 firmware for a wheel-legged balancing infantry with one DM-MC02 board (STM
 - Bugs in the older F4 code, listed as not carried over: leg force used the inverse Jacobian, not its inverse transpose; VMC ignored its F0/Tp arguments; the board-link check was never called; eight `osDelay(1)` calls stretched the control period to about 10 ms.
 - No license is stated for this repository, so reuse terms are unknown. The README says code is copied only from MIT, BSD, Apache or ISC projects; the unlicensed QDU modules were used for ideas only.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

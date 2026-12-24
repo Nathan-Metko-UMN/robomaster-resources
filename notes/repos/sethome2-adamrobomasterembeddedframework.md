@@ -52,4 +52,4 @@ C firmware framework for the RoboMaster Development Board C from the Adam team. 
 - IO pin roles, per the changelog: IO6 is a floating input, IO7 is an external interrupt, and IO8 uses the SPI2_CS pin as an on/off output without PWM.
 - A button press can switch the team setting. Version 2.1.0 also added laser control, updated IMU calculation and error detection. The README gives no motor IDs, tuning values, toolchain versions or measured performance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

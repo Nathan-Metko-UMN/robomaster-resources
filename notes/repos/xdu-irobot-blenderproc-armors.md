@@ -56,4 +56,4 @@ Python scripts by IRobot (Xidian University) that use BlenderProc to render labe
 - Running again with the same output folder appends to the old data. Use a new folder per experiment and avoid interrupting a run. On Windows, keep the BOP writer at `num_worker=0`.
 - The index entry says the authors call the energy unit script unverified and that its 6D pose training failed. The README gives no training results for armor plates either. No license is stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

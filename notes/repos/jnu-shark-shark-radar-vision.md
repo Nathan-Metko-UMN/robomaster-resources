@@ -59,4 +59,4 @@ Python software for the radar station by team SHARK (Jiangnan University, Xiake 
 - The README gives no measured accuracy, frame rate or match results, and no training dataset or training steps. Detailed documents on projection, identity and blind-zone prediction are listed as unfinished.
 - The README states MIT. The code builds on Ultralytics YOLOv5 and keeps upstream files in `utils/`, `models/` and `export.py`, so check the upstream license terms before reuse.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

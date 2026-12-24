@@ -51,4 +51,4 @@ A LibXR/XRobot C++ module by QDU-Robomaster (Qingdao University) that runs a her
 - If the feeder motor reports an error, such as long loss of feedback, the firing state resets and all motors relax. The README describes no jam handling and no equivalent check for the friction wheel motors.
 - Not stated: main controller, motor models, build and flash steps, muzzle speed or spread results, and season. License is Apache-2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

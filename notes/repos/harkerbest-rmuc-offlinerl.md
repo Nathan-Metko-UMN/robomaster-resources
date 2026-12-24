@@ -56,4 +56,4 @@ PyTorch framework that trains a once-per-second tactical policy (move goal, targ
 - Use `best.pt`, not `final.pt`. The README mentions no downloadable weights, training time or GPU memory needs, and does not explain how to build the 161 inputs live on a robot.
 - The README states MIT for source code only; GitHub does not recognize the license, so read `LICENSE` and `THIRD_PARTY_NOTICES.md`. Match data belongs to DJI RoboMaster and is not included.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

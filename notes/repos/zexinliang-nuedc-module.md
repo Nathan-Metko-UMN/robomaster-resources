@@ -55,4 +55,4 @@ Nine separate STM32 modules written for NUEDC, a Chinese national electronics de
 - Build output, including `.hex` files, is excluded from git, so you must compile before flashing.
 - MIT License. The repository was created 2025-05-09, last changed 2026-07-08, and has 2 stars.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

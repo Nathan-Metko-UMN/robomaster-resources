@@ -57,4 +57,4 @@ C firmware for the main controller of Alliance's 2024 hero robot (Nanjing Univer
 - The robots shown in the README, including a 400 HP dual-gimbal sentry firing at 30 m/s, belong to Hunan University and are not results for this hero.
 - GitHub reports the license as NOASSERTION, so read `LICENSE` before reuse. Last change was 2024-07-15. The README links Alliance's base framework, `2024_Control_New_Framework_Base`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

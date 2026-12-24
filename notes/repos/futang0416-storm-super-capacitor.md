@@ -6,7 +6,7 @@
 
 Firmware for a supercapacitor controller that stores spare chassis power and releases it during acceleration while respecting the referee power limit. It reworks the HKUST 2025 open-source design; the author's own team is not named. Firmware only: no board files are listed.
 
-[Repository](https://github.com/futang0416/Storm_Super_Capacitor) · C · 2025 · license: MIT (README badge only, no license file) · last change 2026-04-27
+[Repository](https://github.com/futang0416/Storm_Super_Capacitor) · C · 2025 · license: MIT (stated in README, no license file) · last change 2026-04-27
 
 ## What you need
 
@@ -58,4 +58,4 @@ Firmware for a supercapacitor controller that stores spare chassis power and rel
 - The README says MIT License and asks users to keep the original copyright notice, but no LICENSE file is listed and GitHub shows none. Check the terms of the HKUST original too.
 - The repository was created and last changed on 2026-04-27. Two `hs_err_pid` log files at the top level look like leftover tool crash logs, not part of the firmware.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

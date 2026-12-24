@@ -55,4 +55,4 @@ Python and OpenCV scripts one student wrote for the BNGU (Beijing campus) RoboMa
 - Stray light can pass as a light bar, brightness changes upset the HSV thresholds, and pose axes jitter. There is no tracking or filtering. The GitHub description mentions tag recognition, but the README lists ArUco and AprilTag only as future work.
 - MIT license. The author states that generative AI helped with learning, debugging and the README, and that all code was run locally.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

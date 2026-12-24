@@ -57,4 +57,4 @@ Top-level ROS 2 Humble workspace for the PolarBear team's 2025 sentry. It pulls 
 - For another robot, expect to replace the camera calibration, lidar configuration, node parameters and maps. The README has no porting guide and does not describe the embedded controller firmware.
 - No license is stated. The README gives no onboard computer model and no performance results. Last change: 2025-11-24.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

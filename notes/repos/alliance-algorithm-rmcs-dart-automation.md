@@ -56,4 +56,4 @@ C++ plugin for the RMCS robot framework that sequences a dart launcher: launch p
 - Missing from the README: build steps, RMCS version, motor and board models, camera, wiring, mechanical design and any accuracy results.
 - No license is stated, so reuse terms are unclear; ask the team before copying code. Repository created 2026-01-31, last changed 2026-09-15.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

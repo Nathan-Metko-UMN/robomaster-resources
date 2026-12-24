@@ -55,4 +55,13 @@ A C++20 framework that lets the same application code run on bare metal, FreeRTO
 - Projects built from reusable modules are managed by a separate repository, xrobot-org/XRobot.
 - License is Apache-2.0. The bundled Eigen copy has its own license files in `lib/Eigen/`. The last change listed is 2026-12-23.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **HPM5301 build fails with RISC-V GCC 13.2.0: 'nearbyint' is not a member of 'std'** The toolchain's libstdc++ lacks std::nearbyint. Use GCC 15.2.0, as in the official XRobot HPM Docker image. Workaround that built: cmake --preset debug-flash-xip -DLIBXR_PRINT_ENABLE_FLOAT=OFF ([issue 443](https://github.com/xrobot-org/libxr/issues/443))
+- **FreeRTOS: new T[0] calls pvPortMalloc(0) and halts in the malloc failed hook, seen with CDC-only USB on STM32F407** Not a real out of memory: about 54 KB of heap was free. Fixed by #265, which turns zero-size allocations into a valid request. Update if you are on commit 52cab7ba or similar. ([issue 245](https://github.com/xrobot-org/libxr/issues/245))
+- **cdc_uart.hpp:183 error: no member named 'Peek' in 'LibXR::SPMCQueue<LibXR::WriteInfoBlock>'** Fixed in #200 (merge commit ad92c6fd): WritePort::queue_info_ now uses SPSCQueue, which has Peek. Update to a master that includes it. ([issue 199](https://github.com/xrobot-org/libxr/issues/199))
+- **MSPM0 build error: 'sys_tick_ms' was not declared in this scope (mspm0_timebase.cpp:15)** Fixed by #221, which uses MSPM0Timebase::sys_tick_ms in GetMicroseconds(). Update to a version that includes it. ([issue 214](https://github.com/xrobot-org/libxr/issues/214))
+- **Does STM32ADC support timer-triggered injected sampling for FOC current sensing?** No, and there is no current plan to add FOC peripherals. The maintainers advise writing a derived class under /User or using the vendor functions directly. ([issue 148](https://github.com/xrobot-org/libxr/issues/148))
+- **Does LibXR turn on transmitter delay compensation for STM32 CAN FD at high bit rates?** Not automatically. The maintainer says the need does not depend mainly on bit rate and may add it to SetConfig later. The issue names the HAL call HAL_FDCAN_EnableTxDelayCompensation for enabling it. ([issue 251](https://github.com/xrobot-org/libxr/issues/251))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

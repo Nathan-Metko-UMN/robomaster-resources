@@ -43,4 +43,4 @@ A static web page that simulates PID control of a DJI GM6020 motor, for beginner
 - The License heading in the README is empty and no license file is listed, so reuse terms are not stated.
 - The README's example path to `index.html` points to the author's own PC and a `simulator` folder that is not in the repository. Use the `index.html` at the top level.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

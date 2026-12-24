@@ -54,4 +54,4 @@ Docker Compose setup and long beginner guide for running the official RMUA 2026 
 - Do not hard-code `ROS_IP`, `ROS_HOSTNAME` or `ROS_MASTER_URI` in the submitted image; the competition server assigns its own network. The official base code is `RoboMaster/IntelligentUAVChampionshipBase`, branch `RMUA2026`.
 - No license is stated. The end of the README was cut off, so later troubleshooting entries are not covered here. Offscreen mode still needs the GPU for camera rendering.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

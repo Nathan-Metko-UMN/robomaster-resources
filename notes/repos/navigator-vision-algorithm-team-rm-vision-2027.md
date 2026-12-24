@@ -60,4 +60,4 @@ C++ auto-aim program for sentry, infantry and hero in 3v3 matches, by team Navig
 - The README gives no hit rate, latency or frame rate measured on a robot, and does not describe the detection model or how to train it.
 - MIT license. The code derives from Tongji University's auto-aim, so check that project's license and notices too.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

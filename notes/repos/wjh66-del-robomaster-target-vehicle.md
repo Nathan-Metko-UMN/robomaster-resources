@@ -57,4 +57,4 @@ Firmware for a practice target rig: two M3508 motors slide it sideways and one M
 - No CAD, parts list, track dimensions or wiring diagram appears in the README or top-level file list, so the mechanical rig must be designed separately.
 - MIT license. The repository was created and last changed on the same day, 2026-08-08.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

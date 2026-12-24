@@ -59,4 +59,4 @@ Reference auto-aim program: image capture, armor plate detection, light-bar corn
 - The README gives no unconditional performance or hit rate figures. The index entry's 300 fps and 12 ms latency do not appear in it, so measure on your own hardware.
 - Original code is MIT. The models and `test.avi` are not covered by it, and the README says no extra redistribution right is granted; see `NOTICE`. The service script uses high privileges and is meant for internal tests.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

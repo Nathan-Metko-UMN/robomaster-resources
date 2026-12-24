@@ -56,4 +56,4 @@ Midterm training project for a two-joint arm, built on the 2023 embedded control
 - The repository was created and last changed on 2026-11-11 and has 0 stars, so there is no sign of outside use.
 - This note is based on the README, the top-level file list and the index entry. The source code and task sheet were not read.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

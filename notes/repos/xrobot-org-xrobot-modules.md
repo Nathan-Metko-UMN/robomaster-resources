@@ -42,4 +42,4 @@ A package index, not firmware. Its `index.yaml` lists the module and board suppo
 - Module creation guide: https://xrobot.work/docs/proj_man/proj-man-create-mod. Index format: https://xrobot.work/docs/proj_man/proj-man-source-man.
 - No license is stated for this repository.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

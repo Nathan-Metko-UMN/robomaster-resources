@@ -1,0 +1,1342 @@
+[
+ {
+  "id": "e8369b76",
+  "title": "Camera calibration and PnP distance check tools for MindVision and Hikvision cameras",
+  "url": "https://github.com/Adolf-ZH/vision_calibration_tools",
+  "cat": "vision/camera-calibration",
+  "kind": "tool",
+  "desc": "Python scripts record camera and DJI C-board IMU data to rosbag, pick frames for basalt (installed separately) and check PnP distance on armor plates. Three Chinese guides. The C++ PnP checker only builds inside the author's main Vision2027 project.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "Project-internal use (README)",
+  "best": true,
+  "orig": "Vision 2027 相机标定工具集"
+ },
+ {
+  "id": "156de0ba",
+  "title": "Camera, hand-eye and time-offset calibration toolkit with browser workbench",
+  "url": "https://github.com/QYG-Vision/QYG-open-cv-calibration",
+  "cat": "vision/camera-calibration",
+  "kind": "tool",
+  "desc": "C++ tools for camera intrinsics, gimbal-to-camera calibration, reprojection error and camera-IMU time offset. Takes Hikrobot, UVC or saved images, via browser or command line. Live gimbal pose expects the team's 24-byte serial frame.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "OpenCV Calibration — 相机与手眼标定工具集",
+  "files": [
+   {
+    "name": "Serial protocol for gimbal pose",
+    "url": "https://github.com/QYG-Vision/QYG-open-cv-calibration/blob/main/docs/QD_PROTOCOL.md"
+   }
+  ]
+ },
+ {
+  "id": "96dde672",
+  "title": "CU Robotics camera calibration and synthetic armor plate images",
+  "url": "https://github.com/CU-Robotics/perception-tools",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "tool",
+  "desc": "Docker tools for multi-camera calibration with mrcal, plus a Blender script that renders armor plate images with known poses for training or testing a detector, using the real camera model.",
+  "team": "CU Robotics (University of Colorado Boulder)",
+  "season": 2027,
+  "lang": "en",
+  "license": "MIT",
+  "best": true
+ },
+ {
+  "id": "9434118a",
+  "title": "Daheng Galaxy camera driver for ROS 2 Humble (BreCaspian)",
+  "url": "https://github.com/BreCaspian/Galaxy-Camera-ROS2",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "code",
+  "desc": "Sets up a Daheng camera through the official Galaxy SDK, converts the Bayer stream to color, and publishes synchronized image_raw and camera_info. Settings and the calibration file live in YAML. Shown with a MER-139-210U3C.",
+  "lang": "en",
+  "license": "GPL-3.0-or-later",
+  "best": true
+ },
+ {
+  "id": "0c62c206",
+  "title": "direct_visual_lidar_calibration: targetless LiDAR-camera calibration",
+  "url": "https://github.com/koide3/direct_visual_lidar_calibration",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "tool",
+  "desc": "ROS 1 and ROS 2 toolbox that finds LiDAR-camera extrinsics without a target or initial guess, from as little as one point cloud and image pair. Handles spinning and non-repetitive LiDARs, plus pinhole, fisheye and omnidirectional cameras. ICRA 2023.",
+  "lang": "en",
+  "license": "MIT",
+  "best": true,
+  "files": [
+   {
+    "name": "Documentation",
+    "url": "https://koide3.github.io/direct_visual_lidar_calibration/"
+   }
+  ]
+ },
+ {
+  "id": "c336869a",
+  "title": "Hikvision industrial camera driver for ROS 2 (SMBU PolarBear)",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/hik_camera_ros2_driver",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 node that publishes image and camera_info from Hikvision cameras. The SDK ships in the repo. Exposure, gain, frame rate (165 Hz default), pixel format, ADC bit depth and QoS are all parameters.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "best": true,
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/UrsaworksWashU/hik_camera_ros2_driver"
+   }
+  ]
+ },
+ {
+  "id": "ab556cfc",
+  "title": "LiDAR-camera calibration validator for ROS and ROS2",
+  "url": "https://bbs.robomaster.com/article/1883364",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "tool",
+  "desc": "Projects the point cloud onto the camera image to check extrinsics by eye, with undistortion and an edge-overlap score. Works with Livox MID-70 and MID-360, Hesai and LeiShen units, without strict time sync. Ubuntu 20.04 and 22.04.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "【雷达实用工具】激光雷达-相机联合标定结果快速可视化校验工具",
+  "files": [
+   {
+    "name": "GitHub: ROS version",
+    "url": "https://github.com/BreCaspian/LiDAR-Camera_Calibration_Validator"
+   },
+   {
+    "name": "GitHub: ROS2 version",
+    "url": "https://github.com/BreCaspian/LiDAR-Camera_Calibration_Validator-ROS2"
+   },
+   {
+    "name": "English README",
+    "url": "https://github.com/BreCaspian/LiDAR-Camera_Calibration_Validator/blob/main/README_EN.md"
+   },
+   {
+    "name": "RoboMaster forum post",
+    "url": "https://bbs.robomaster.com/article/1883364?source=8"
+   },
+   {
+    "name": "Math notes (wiki)",
+    "url": "https://github.com/BreCaspian/LiDAR-Camera_Calibration_Validator/wiki"
+   },
+   {
+    "name": "ROS camera calibration tutorial (CSDN)",
+    "url": "https://blog.csdn.net/2401_88008105/article/details/152665216?spm=1001.2014.3001.5506"
+   }
+  ]
+ },
+ {
+  "id": "a8158df2",
+  "title": "RoboMaster vision tutorial part 1: cameras, lenses and filters",
+  "url": "https://blog.csdn.net/musclemonk/article/details/120079976",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "article",
+  "desc": "Explains rolling versus global shutter, how exposure affects recognition, gamma correction, and frame rate when choosing a camera. Also discusses lens choice and the use of optical filters.",
+  "lang": "zh",
+  "best": true,
+  "orig": "RoboMaster视觉教程（1）摄像头"
+ },
+ {
+  "id": "7bd007b5",
+  "title": "ROS 2 driver for MindVision industrial cameras (rm_vision)",
+  "url": "https://github.com/chenjunnn/ros2_mindvision_camera",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Camera node used by the rm_vision auto-aim project, with the MindVision SDK included. Settings can be changed live in rqt, and the README links calibration guides. Tested only on Ubuntu 22.04 with ROS 2 Humble.",
+  "lang": "both",
+  "license": "MIT",
+  "best": true,
+  "orig": "ros2_mindvision_camera"
+ },
+ {
+  "id": "38034dae",
+  "title": "2D LiDAR to camera calibration tool for ROS",
+  "url": "https://github.com/TurtleZhong/camera_lidar_calibration_v2",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "tool",
+  "desc": "ROS 1 catkin package that calibrates a 2D laser scanner against a camera, using points picked in rviz from a recorded bag. Uses Ceres. Includes an example bag, step-by-step guide and demo video. General tool, not updated since 2018.",
+  "lang": "zh",
+  "orig": "camera_lidar_calibration_v2",
+  "files": [
+   {
+    "name": "Version 1",
+    "url": "https://github.com/TurtleZhong/camera_lidar_calibration"
+   }
+  ]
+ },
+ {
+  "id": "0f9b6f2b",
+  "title": "ArucoCalib: ArUco marker tool for pixel-to-world calibration",
+  "url": "https://github.com/sxw-123456/ArucoCalib",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "tool",
+  "desc": "Python and PyQt app that maps camera pixels to field coordinates from 4 or more ArUco markers (RANSAC homography) and computes a vehicle's yaw. Takes images, live camera or mp4. Printable markers included.",
+  "lang": "en",
+  "license": "MIT",
+  "orig": "ArucoCalib",
+  "files": [
+   {
+    "name": "Printable markers, IDs 0-19",
+    "url": "https://github.com/sxw-123456/ArucoCalib/blob/master/doc/ArUco.docx"
+   },
+   {
+    "name": "Desktop test sheet",
+    "url": "https://github.com/sxw-123456/ArucoCalib/blob/master/doc/fast_test.docx"
+   }
+  ]
+ },
+ {
+  "id": "eb44e6c1",
+  "title": "Basalt: open-source camera and IMU calibration toolkit",
+  "url": "https://gitlab.com/VladyslavUsenko/basalt.git",
+  "cat": "vision/camera-calibration",
+  "kind": "tool",
+  "desc": "General-purpose toolkit for calibrating cameras and camera-IMU pairs. The vision_calibration_tools project uses it. Not specific to RoboMaster.",
+  "lang": "en",
+  "license": "BSD-3-Clause",
+  "orig": "basalt"
+ },
+ {
+  "id": "6ce35454",
+  "title": "C++ camera wrapper for Hikrobot and Daheng industrial cameras",
+  "url": "https://github.com/kokonoka9days/rb26SDK",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Shared base class and template wrapper that initialize a camera, set exposure and gain, and return OpenCV cv::Mat frames. Has single- and multi-camera demos for Ubuntu 20.04 and 22.04. Gamma does not work on the MV-CS-016-10UC.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "rb26SDK"
+ },
+ {
+  "id": "63ed4715",
+  "title": "C++23 wrapper for the Hikrobot MV-CS016-10UC camera",
+  "url": "https://github.com/Alliance-Algorithm/ros2-hikcamera",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "code",
+  "desc": "Ament CMake package that configures the USB camera and returns OpenCV frames, with errors reported through std::expected. README covers building, a usage example and the udev rule needed when the camera is not found.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Video streaming example",
+    "url": "https://github.com/Alliance-Algorithm/rmcs_auto_aim_v2/blob/main/test/streaming.cpp"
+   }
+  ]
+ },
+ {
+  "id": "ec12cd8b",
+  "title": "Camera calibration and LiDAR fusion for RoboMaster vision in five steps",
+  "url": "https://blog.csdn.net/weixin_33735077/article/details/93109390",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "article",
+  "desc": "Covers industrial camera choice and settings, stereo calibration in OpenCV, point cloud registration with NDT and GICP, sensor time sync using PPS, GPIO and EKF, and speedups with GPU, NEON and zero-copy.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "拆解RoboMaster冠军视觉系统：OpenCV相机标定+激光雷达融合的5个关键步骤"
+ },
+ {
+  "id": "396f3d00",
+  "title": "Camera calibration package for Hikrobot and MindVision cameras in ROS 2",
+  "url": "https://github.com/zyicome/ros2-hik-or-mindvision-camera-calibration",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "code",
+  "desc": "Combines the ROS 2 checkerboard calibrator with Hikrobot and MindVision drivers, so intrinsics can be found with two commands. The driver folders also hold the vendors' SDK install documents as PDFs.",
+  "lang": "zh"
+ },
+ {
+  "id": "33672b91",
+  "title": "Camera calibration principles and practical experience (105-minute lecture)",
+  "url": "https://www.bilibili.com/video/BV1eE411c7kr",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "Recorded livestream for beginners on how camera calibration works, plus the speaker's hands-on experience. General machine vision material, not specific to RoboMaster.",
+  "lang": "zh",
+  "orig": "相机标定的基本原理与经验分享"
+ },
+ {
+  "id": "46fac043",
+  "title": "Camera calibration with OpenCV, from chessboard to undistorted image (trainee notes)",
+  "url": "https://blog.csdn.net/qq_67004876/article/details/126155396",
+  "cat": "vision/camera-calibration",
+  "kind": "article",
+  "desc": "Trainee notes on the full OpenCV workflow: generate a chessboard, capture images, detect corners, compute the camera matrix and undistort. Shows the image after distortion is removed.",
+  "season": 2022,
+  "lang": "zh",
+  "orig": "RM战队视觉组培训Day9——相机标定"
+ },
+ {
+  "id": "b5edf6e6",
+  "title": "Camera intrinsic and hand-eye calibration walkthrough for sp_vision_25",
+  "url": "https://blog.csdn.net/gitblog_00197/article/details/169745073",
+  "cat": "vision/camera-calibration",
+  "kind": "article",
+  "desc": "Walks through camera intrinsic calibration and then hand-eye calibration for the sp_vision_25 code.",
+  "lang": "zh",
+  "orig": "RoboMaster手眼标定一篇就够：sp_vision_25相机内参与手眼标定全流程"
+ },
+ {
+  "id": "a00cd6e4",
+  "title": "Camera model derived step by step with Manim and Webots animation",
+  "url": "https://www.bilibili.com/video/BV12u411G71A",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "Animated derivation of the pinhole camera model, covering homogeneous coordinates and the intrinsic and extrinsic matrices. General robotics material that helps before studying calibration and PnP.",
+  "lang": "zh",
+  "orig": "相机模型都没弄懂，怎么搞机器人视觉算法？"
+ },
+ {
+  "id": "24919434",
+  "title": "Camera selection and setup for RoboMaster vision, with OpenCV examples",
+  "url": "https://blog.csdn.net/qq_51116518/article/details/119682334",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "article",
+  "desc": "Compares CCD with CMOS sensors and rolling with global shutter, then shows how gamma correction cuts ambient light interference and how frame rate and resolution affect recognition speed. Includes OpenCV sample code.",
+  "lang": "zh",
+  "orig": "RoboMaster 视觉 摄像头教程"
+ },
+ {
+  "id": "cc46823b",
+  "title": "Camera, lens and calibration lesson from the Zhuxi team's vision course",
+  "url": "https://www.bilibili.com/video/BV1WFfBYeEmm",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "video",
+  "desc": "Recorded 29-minute lesson for new vision members: industrial cameras, a short look at lenses, how calibration works, doing it in Python and MATLAB, and a first look at pose estimation.",
+  "team": "zhuxi (Xiangtan University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "相机介绍及相机标定 robomaster机甲大师逐曦战队算法组视觉网课存档"
+ },
+ {
+  "id": "d991a0a7",
+  "title": "Camera-IMU calibration in plain Python for a Hikrobot camera and H7 IMU",
+  "url": "https://github.com/AAAtrucklrx/robowalker-",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "RoboWalker recruit task in numpy, scipy and OpenCV: intrinsics, time offset, hand-eye extrinsics and validation. Has printable boards, a simulator and Hikrobot USB3 fixes. The author has no valid real camera-IMU dataset yet.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "Camera-IMU 联合标定",
+  "files": [
+   {
+    "name": "Detailed implementation notes",
+    "url": "https://github.com/AAAtrucklrx/robowalker-/blob/main/doc/%E8%AF%A6%E7%BB%86%E5%AE%9E%E7%8E%B0%E8%AF%B4%E6%98%8E.md"
+   },
+   {
+    "name": "H7 IMU serial protocol",
+    "url": "https://github.com/AAAtrucklrx/robowalker-/blob/main/doc/H7_IMU%E5%8D%8F%E8%AE%AE.md"
+   },
+   {
+    "name": "Printable calibration boards",
+    "url": "https://github.com/AAAtrucklrx/robowalker-/tree/main/boards"
+   }
+  ]
+ },
+ {
+  "id": "5baaf1e0",
+  "title": "Camera-IMU joint calibration beginner guide from a RoboWalker trainee",
+  "url": "https://github.com/AAAtrucklrx/robomaster_study",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Markdown notes on a RoboWalker recruit assignment: core concepts, a staged C0 to C4 roadmap, 12 pitfalls met in testing, 8 review questions, and a comparison with common RoboMaster methods. Capture code is in a separate repo.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "robomaster_study: Camera-IMU联合标定 新手教程",
+  "files": [
+   {
+    "name": "Companion code: H7 IMU protocol parser and capture tools",
+    "url": "https://github.com/AAAtrucklrx/robowalker-"
+   },
+   {
+    "name": "Original assignment (USTC GitLab)",
+    "url": "https://git.lug.ustc.edu.cn/water5/rw-algorithm-train-2027/-/blob/main/task/calibration/"
+   }
+  ]
+ },
+ {
+  "id": "c7597440",
+  "title": "Daheng camera hardware trigger example (Windows, C++)",
+  "url": "https://github.com/Code-Cats/DH_HardwareTrigger_Test",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Windows C++ test program using Daheng's GxIAPI SDK and OpenCV. Sets the camera to capture one frame per external trigger on Line 2, then shows the live image and a frame count. One commented main.cpp; no setup guide.",
+  "team": "IFR (North China University of Technology)",
+  "season": 2019,
+  "lang": "zh",
+  "orig": "RM2019 DaHengMAVISION HardwareTrigger_Test",
+  "files": [
+   {
+    "name": "main.cpp",
+    "url": "https://github.com/Code-Cats/DH_HardwareTrigger_Test/blob/master/DH_HardwareTrigger_Test/main.cpp"
+   }
+  ]
+ },
+ {
+  "id": "02b140ca",
+  "title": "Depth cameras for RoboMaster, part 0: structured light, stereo and time of flight",
+  "url": "https://blog.csdn.net/yunhua__/article/details/122058862",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Introduces depth cameras and how they differ from ordinary cameras, then compares how structured light, stereo vision and time-of-flight sensors measure distance.",
+  "lang": "zh",
+  "orig": "RoboMaster视觉 深度相机（0）：介绍"
+ },
+ {
+  "id": "c65920f0",
+  "title": "FAST-Calib: target-based LiDAR-camera extrinsic calibration",
+  "url": "https://github.com/hku-mars/FAST-Calib",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "tool",
+  "desc": "C++ tool from HKU MARS Lab that uses a target with circular holes. Handles solid-state and mechanical LiDARs, with a Mid360 example, and needs no initial guess. The authors report a result in about one second. Needs PCL 1.8+ and OpenCV 4+.",
+  "lang": "en",
+  "license": "GPL-2.0",
+  "orig": "FAST-Calib",
+  "files": [
+   {
+    "name": "Paper (arXiv PDF)",
+    "url": "https://www.arxiv.org/pdf/2507.17210"
+   }
+  ]
+ },
+ {
+  "id": "1308c04d",
+  "title": "Fix for Ubuntu 24.04 boot hangs caused by the Hikvision MVS camera driver",
+  "url": "https://bbs.robomaster.com/article/1936150",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/compute"
+  ],
+  "kind": "article",
+  "desc": "Traces boot freezes on an ASUS NUC 15 to the MVS gevfilter module crashing on HWE kernel 6.17.0-35, which arrived by automatic update. Gives commands to return to 6.17.0-20, pin it in GRUB and turn off unattended upgrades. Log attached.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "[RM2026-算法]关于Ubuntu24.04内核版本与海康相机驱动兼容性问题的提醒 哈尔滨工业大学（深圳）南工骁鹰",
+  "files": [
+   {
+    "name": "Kernel log excerpt (record.txt)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4903c8fca479471da8a7a2dc599e35581783692438544/record.txt"
+   }
+  ]
+ },
+ {
+  "id": "e1f54ffe",
+  "title": "galaxy_camera: ROS driver for Daheng industrial cameras",
+  "url": "https://bbs.robomaster.com/article/7341",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "code",
+  "desc": "ROS 1 (Melodic) wrapper for Daheng Galaxy cameras that follows the ROS image pipeline. Has a launch file, live parameter tuning in rqt_reconfigure and calibration steps. README says it is tested only on the MER-139.",
+  "season": 2020,
+  "lang": "both",
+  "license": "MIT",
+  "orig": "【分享帖】大恒图像摄像头ROS封装开源",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/QiayuanLiao/galaxy_camera"
+   }
+  ]
+ },
+ {
+  "id": "36636852",
+  "title": "Gimbal hand-eye calibration tool for camera and IMU",
+  "url": "https://gitlab.magician.team/computer-vision/tools/handeye_calibration",
+  "cat": "vision/camera-calibration",
+  "kind": "tool",
+  "desc": "C++ and OpenCV tool that solves the camera-to-IMU transform on a gimbal. Show a chessboard, press P to save about 20 image and IMU pairs, then Q to solve. Supports Hikvision cameras and depends on the team's RMCVSerial library.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "zh",
+  "orig": "Handeye Calibration For Gimbal",
+  "files": [
+   {
+    "name": "RMCVSerial dependency",
+    "url": "https://gitlab.magician.team/computer-vision/tools/rmcv_serial"
+   }
+  ]
+ },
+ {
+  "id": "5e27c13a",
+  "title": "GKD intrinsic calibration tool for Hikvision cameras",
+  "url": "https://github.com/GKD-RM-Lab/GKD_Calibration",
+  "cat": "vision/camera-calibration",
+  "kind": "tool",
+  "desc": "C++17 and OpenCV program that grabs live frames, finds checkerboard corners and writes the camera matrix and distortion to YAML. Board size, gain, exposure and image count are set in a config file. Needs the MVS SDK and OpenVINO.",
+  "team": "GKD (University of Chinese Academy of Sciences)",
+  "lang": "zh",
+  "orig": "GKD 相机标定工具"
+ },
+ {
+  "id": "5bbb8234",
+  "title": "Hand-eye calibration tools for ROS 2 Humble (camera to end effector)",
+  "url": "https://github.com/XDU-IRobot/handeye_calibration",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "ROS 2 workspace that finds the camera pose relative to the end effector. Includes industrial and USB camera capture, chessboard detection, a serial IMU pose reader, a sampling script and a solver that runs several OpenCV hand-eye methods.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "orig": "用于手眼标定"
+ },
+ {
+  "id": "b913ebb5",
+  "title": "Hikrobot industrial camera driver for GPU inference",
+  "url": "https://github.com/BreCaspian/Hikrobot-Industrial-Camera-Driver",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/deployment"
+  ],
+  "kind": "code",
+  "desc": "C++ library and demo on the Hikrobot MVS SDK, with optional CUDA and NPP demosaicing to feed inference engines. Supports MV-CS200-10UMUC and MV-CS016-10UMUC USB3 cameras; both datasheets are in the repo.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "orig": "海康工业相机驱动-专为高性能推理引擎设计"
+ },
+ {
+  "id": "8911d4ad",
+  "title": "Hikrobot MVS camera client as a Linux AppImage, with SDK mirror",
+  "url": "https://github.com/Alliance-Algorithm/hik-mvs",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "tool",
+  "desc": "Unofficial mirror of the MVS SDK for x86_64 and aarch64, handy for CI downloads. The portable client avoids the system changes made by the official installer. AppImage supports USB3 Vision cameras only, not GigE.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh"
+ },
+ {
+  "id": "c7214fcf",
+  "title": "Hikvision camera node for ROS 2 Humble with automatic reconnection (Duxing)",
+  "url": "https://github.com/What410802/hik_camera",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Publishes Hikvision frames to /image_raw and exposes exposure, gain, frame rate and pixel format as ROS 2 parameters. Handles reconnection after a dropout; the author reports over 160 FPS. For Ubuntu 22.04, with an MVS folder in the repo.",
+  "team": "Du Xing (Xi'an Jiaotong University)",
+  "lang": "both",
+  "orig": "hik_camera"
+ },
+ {
+  "id": "5cf5b9dd",
+  "title": "Hikvision industrial camera and VisionMaster course (26 parts)",
+  "url": "https://www.bilibili.com/video/BV1yS3M6cEmo",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "course",
+  "desc": "General factory-vision course, not RoboMaster specific. Parts 3 to 9 cover camera choice, driver connection, camera I/O, lenses and lighting. Most later parts teach vision software tools such as blob analysis, matching and measurement.",
+  "lang": "zh",
+  "orig": "海康工业视觉快速入门"
+ },
+ {
+  "id": "7a001a41",
+  "title": "Hikvision industrial camera drivers in C++ and ROS 2",
+  "url": "https://gitee.com/hnuyuelurm/mvs",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "C++ wrapper around the Hikvision MVS SDK, linked into any CMake project as mvs::mvs. A companion ROS 2 node adds open and close services, live parameter changes, camera choice by ID, and callback or polled capture.",
+  "team": "YueLu (Hunan University)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "海康工业相机C++驱动程序 / hnurm_camera",
+  "files": [
+   {
+    "name": "ROS 2 camera node (hnurm_camera)",
+    "url": "https://gitee.com/hnuyuelurm/hnurm_camera"
+   }
+  ]
+ },
+ {
+  "id": "f19aecf9",
+  "title": "Industrial camera calibration with OpenCV (C++ walkthrough)",
+  "url": "https://github.com/ailuree/RoboMaster-learn/blob/main/%E7%9B%B8%E6%9C%BA%E6%A0%87%E5%AE%9A/%E4%BD%BF%E7%94%A8opencv%E6%A0%87%E5%AE%9A%E5%B7%A5%E4%B8%9A%E7%9B%B8%E6%9C%BA.pdf",
+  "cat": "vision/camera-calibration",
+  "kind": "article",
+  "desc": "9-page personal note in Chinese with folder layout, C++ calibration code, cautions and results for three robot cameras: one on a standard robot and two on the sentry's upper and lower gimbals.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "使用opencv标定工业相机.pdf",
+  "files": [
+   {
+    "name": "Walkthrough PDF",
+    "url": "https://raw.githubusercontent.com/ailuree/RoboMaster-learn/main/%E7%9B%B8%E6%9C%BA%E6%A0%87%E5%AE%9A/%E4%BD%BF%E7%94%A8opencv%E6%A0%87%E5%AE%9A%E5%B7%A5%E4%B8%9A%E7%9B%B8%E6%9C%BA.pdf"
+   }
+  ]
+ },
+ {
+  "id": "b59e59ab",
+  "title": "Linux driver for running one or many USB cameras",
+  "url": "https://github.com/szumia/UsbCamerasDriver",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "C++17 driver configured by an XML file, using OpenCV and tinyxml2. Multithreaded capture, video recording and auto or manual photo saving. README shows udev rules that pin identical cameras to fixed USB ports.",
+  "lang": "zh",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Fork by SZURPVision",
+    "url": "https://github.com/SZURPVision/UsbCamerasDriver"
+   }
+  ]
+ },
+ {
+  "id": "8281bace",
+  "title": "Livox camera-LiDAR extrinsic calibration tool",
+  "url": "https://github.com/Livox-SDK/livox_camera_lidar_calibration",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "tool",
+  "desc": "ROS tool and manual for finding the camera-to-LiDAR transform from board corners picked by hand. Tested on Mid-40, Horizon and Tele-15; written for Ubuntu 16.04. The team TUP recommends it for radar stations.",
+  "lang": "both",
+  "files": [
+   {
+    "name": "Chinese manual",
+    "url": "https://github.com/Livox-SDK/livox_camera_lidar_calibration/blob/master/doc_resources/README_cn.md"
+   },
+   {
+    "name": "Example data",
+    "url": "https://terra-1-g.djicdn.com/65c028cd298f4669a7f0e40e50ba1131/Download/update/data.zip"
+   }
+  ]
+ },
+ {
+  "id": "f8579733",
+  "title": "livox_camera_calib: targetless LiDAR-camera extrinsic calibration",
+  "url": "https://github.com/hku-mars/livox_camera_calib",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "tool",
+  "desc": "C++/ROS tool from HKU MARS Lab that aligns a high-resolution LiDAR such as Livox with a camera using scene edges, with no target. Supports multi-scene calibration. Written for ROS Kinetic/Melodic. Used by the HKU radar station.",
+  "lang": "en",
+  "license": "GPL-2.0",
+  "orig": "livox_camera_calib",
+  "files": [
+   {
+    "name": "Paper (arXiv)",
+    "url": "http://arxiv.org/abs/2103.01627"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://youtu.be/e6Vkkasc4JI"
+   }
+  ]
+ },
+ {
+  "id": "301120e0",
+  "title": "Low-cost camera calibration board, plus when to trigger the radar damage bonus",
+  "url": "https://bbs.robomaster.com/wiki/260375/27194",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "strategy/gameplay"
+  ],
+  "kind": "article",
+  "desc": "Calibrates a 12 MP radar camera with a 1.2 x 0.9 m printed PVC board (97 RMB) at 3 m; intrinsics spread was about 0.1%. Also works out when to trigger the 2024 radar effect that doubles the extra damage marked enemies take.",
+  "team": "TDT (Northeastern University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "1.5.4 其他设计"
+ },
+ {
+  "id": "e746ecf3",
+  "title": "MindVision camera SDK for Linux V2.1.0.37 (team mirror)",
+  "url": "https://github.com/unnc-aim/Mindvision-SDK-For-Linux",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "tool",
+  "desc": "Headers, libraries, udev rules and an install script for MindVision industrial cameras on Linux. The README covers only running sudo ./install.sh.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "id": "602b62e7",
+  "title": "MindVision USB3 camera driver for ROS 2 (RoboMaster-OSS)",
+  "url": "https://github.com/robomaster-oss/rmoss_mindvision_driver",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 2 Humble node for MindVision USB 3.0 industrial cameras, built on the rmoss_cam package. Includes a launch file and camera configs. Needs rmoss_interfaces, rmoss_core, OpenCV 4 and git-lfs.",
+  "team": "RoboMaster OSS (RMOSS)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "rmoss_mindvision_driver",
+  "files": [
+   {
+    "name": "rmoss_core (dependency, contains rmoss_cam)",
+    "url": "https://github.com/robomaster-oss/rmoss_core"
+   },
+   {
+    "name": "rmoss_interfaces (dependency)",
+    "url": "https://github.com/robomaster-oss/rmoss_interfaces"
+   }
+  ]
+ },
+ {
+  "id": "8e756da1",
+  "title": "mrcal camera calibration and modeling toolkit",
+  "url": "https://mrcal.secretsauce.net/index.html",
+  "cat": "vision/camera-calibration",
+  "kind": "tool",
+  "desc": "Calibration toolkit first built at NASA/JPL for long-range stereo. Reports projection and triangulation uncertainty and compares camera models. Has C and Python APIs and command-line tools. CU Robotics wraps it in its mrhive project.",
+  "lang": "en"
+ },
+ {
+  "id": "0f7d82af",
+  "title": "Multi-camera USB driver for Linux with recording and auto-capture",
+  "url": "https://github.com/SZURPVision/UsbCamerasDriver",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "C++17/OpenCV driver, forked from szumia/UsbCamerasDriver, that runs one or many USB cameras from an XML config. Supports threaded capture and saving video or photos. README covers udev rules for fixed camera names and v4l2 commands.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "USB相机驱动代码"
+ },
+ {
+  "id": "819ad161",
+  "title": "Python and C++ wrapper for Hikrobot industrial cameras",
+  "url": "https://github.com/not-Coo/hikrobot_mvs_ws",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Wraps the Hikrobot MVS SDK on Ubuntu for USB3 and GigE cameras. Handles buffer release, reconnects, Bayer and other pixel formats, and image saving. Ships a Python package, a C++ static library and command line tools.",
+  "team": "Nova-Tech (Linyi University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "access": "site blocks some visitors",
+  "orig": "Hikrobot MVS 相机 Python / C++ 封装"
+ },
+ {
+  "id": "082c1c7d",
+  "title": "rm_vision ROS 2 driver package for MindVision cameras",
+  "url": "https://gitlab.com/rm_vision/ros2-mindvision-camera",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "ROS 2 package that exposes MindVision industrial cameras through a ROS API. Belongs to the rm_vision project; created in June 2023.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "ros2_mindvision_camera"
+ },
+ {
+  "id": "4abb97aa",
+  "title": "rmoss_daheng_driver: ROS2 driver for Daheng USB3 cameras",
+  "url": "https://github.com/robomaster-oss/rmoss_daheng_driver",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "C++ driver and ROS2 node for Daheng USB 3.0 industrial cameras, built on the rmoss_cam interface from RoboMaster-OSS. Has a launch file, YAML camera parameters and CI on Humble. Needs rmoss_interfaces, rmoss_cam and OpenCV 4.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "robomaster-oss/rmoss_daheng_driver"
+ },
+ {
+  "id": "278ad56f",
+  "title": "RoboMaster OSS core packages: ROS 2 cameras, serial link and ballistics",
+  "url": "https://github.com/robomaster-oss/rmoss_core",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble building blocks for a vision computer: USB and virtual camera nodes, a serial or UDP packet link to an STM32, and a gimbal angle solver. Has gravity and air-drag models; the README calls the drag one unstable.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "rmoss_core：RoboMaster OSS中的基础项目",
+  "files": [
+   {
+    "name": "rmoss_interfaces: required ROS messages",
+    "url": "https://github.com/robomaster-oss/rmoss_interfaces"
+   },
+   {
+    "name": "rmoss_contrib: sample auto-aim and 2019 rune code",
+    "url": "https://github.com/robomaster-oss/rmoss_contrib"
+   },
+   {
+    "name": "Daheng camera driver",
+    "url": "https://github.com/robomaster-oss/rmoss_daheng_driver"
+   },
+   {
+    "name": "MindVision camera driver",
+    "url": "https://github.com/robomaster-oss/rmoss_mindvision_driver"
+   },
+   {
+    "name": "Docs site: design patterns and conventions",
+    "url": "https://robomaster-oss.github.io/rmoss_tutorials/"
+   },
+   {
+    "name": "Forum overview of the whole project (2024)",
+    "url": "https://bbs.robomaster.com/article/23156"
+   }
+  ]
+ },
+ {
+  "id": "0b40ad2c",
+  "title": "ROS 1 wrapper for Daheng Galaxy cameras (MER-139)",
+  "url": "https://github.com/qiayuanl/galaxy_camera",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "ROS Melodic package for Daheng cameras, tested only on the MER-139. Shows how to launch it, tune settings live with rqt_reconfigure and run the standard ROS checkerboard calibration.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "id": "b765f290",
+  "title": "ROS 2 driver for Daheng Galaxy USB 3.0 cameras, for rm_vision",
+  "url": "https://github.com/TARSGO/rm_vision_ros2_galaxy_camera",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Camera node adapted from the HikVision package in rm_vision, with the Galaxy SDK in the repo. To use it, change camera to galaxy in launch_params.yaml. The authors call it experimental and not thoroughly tested on real robots.",
+  "team": "TARS Go (Jilin University)",
+  "season": 2023,
+  "lang": "en",
+  "license": "MIT",
+  "orig": "rm_vision_ros2_galaxy_camera",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/pidanm/ros_galaxy_camera"
+   }
+  ]
+ },
+ {
+  "id": "fb470ef0",
+  "title": "ROS 2 driver for Hikvision industrial cameras, tested on GigE (sjtu-cyberc3)",
+  "url": "https://github.com/sjtu-cyberc3/hikvision_ros2_driver",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "code",
+  "desc": "C++ driver that finds cameras by name and publishes raw images plus exposure, gain and white-balance data. Runs standalone or as a component. Tested on the GigE MV-CS016-10GC; USB is untested. Needs Hikvision's MVS package.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "海康威视工业相机ROS2驱动"
+ },
+ {
+  "id": "9c888cf7",
+  "title": "ROS 2 driver for Hikvision USB3 industrial cameras (rm_vision)",
+  "url": "https://github.com/chenjunnn/ros2_hik_camera",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Camera node used by the rm_vision auto-aim project. Bundles the Hikvision SDK, a config folder and a launch file, and exposes exposure time and gain as parameters. Last updated May 2023.",
+  "lang": "en",
+  "orig": "ros2_hik_camera",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/nolem-77/ros2_hik_camera"
+   }
+  ]
+ },
+ {
+  "id": "e1302e2a",
+  "title": "ROS 2 package that publishes all connected USB and RealSense cameras",
+  "url": "https://github.com/unnc-aim/Camera2Topic",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "code",
+  "desc": "Finds USB webcams and Intel RealSense cameras at launch and publishes their images, plus RealSense depth, point cloud and intrinsics. For ROS 2 Humble or Jazzy. USB cameras get no camera_info. Not tied to RoboMaster in the README.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "season": 2026,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Launch files",
+    "url": "https://github.com/unnc-aim/Camera2Topic/tree/main/launch"
+   },
+   {
+    "name": "Source code",
+    "url": "https://github.com/unnc-aim/Camera2Topic/tree/main/src"
+   }
+  ]
+ },
+ {
+  "id": "fd2860b8",
+  "title": "Self-contained ROS 2 driver for Hikrobot GigE and USB cameras",
+  "url": "https://github.com/YKSilvery/HikRobot-camera-MVS-sdk-ROS2",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Composable ROS 2 Humble node that bundles MVS SDK 4.6.0. Reconnects by itself after a dropout, changes exposure, gain and pixel format at runtime, shows measured FPS, and works with virtual cameras for testing without hardware.",
+  "lang": "zh"
+ },
+ {
+  "id": "650b7afb",
+  "title": "Shared Hikrobot camera capture with browser first-person view",
+  "url": "https://github.com/Mmmmarcuss/OperatorViewIndependent",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Linux C++17 and Python tool. One process owns the Hikrobot USB camera and shares full BGR frames with auto-aim and a web viewer (up to 800x600, 20 FPS target), so video survives an auto-aim exit. Needs the MVS SDK. No login or TLS.",
+  "lang": "zh",
+  "orig": "OperatorViewIndependent"
+ },
+ {
+  "id": "685e81fa",
+  "title": "Stereo vision for sentry interception: camera choice and matching settings",
+  "url": "https://blog.csdn.net/weixin_30781775/article/details/95360078",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/prediction-ballistics"
+  ],
+  "kind": "article",
+  "desc": "Compares monocular and stereo ranging stability on fast targets. Lists camera criteria (fast-motion capture, matched optics, sync accuracy), BM plus SGBM matching on ROIs, and key points instead of dense clouds to cut delay.",
+  "lang": "zh",
+  "orig": "别再只用单目了！RoboMaster哨兵拦截，双目视觉选型与调参避坑全记录"
+ },
+ {
+  "id": "c77a5a28",
+  "title": "torosamy_robomaster_sdk: C++ camera, serial and module framework for Linux",
+  "url": "https://github.com/torosamy-storm/torosamy-robomaster-sdk-stable",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "C++ base layer for vision programs: opens MindVision, Dahua or video-file cameras, handles serial packets and runs your modules. Linux only. Its installer deletes existing Dahua and MindVision SDKs. No usage guide beyond an example.",
+  "lang": "both",
+  "license": "GPL-3.0"
+ },
+ {
+  "id": "98ab16d3",
+  "title": "Tuning camera exposure, frame rate and white balance with qv4l2 on Linux",
+  "url": "https://blog.csdn.net/raspberrypi5/article/details/151780871",
+  "cat": "vision/camera-calibration",
+  "kind": "article",
+  "desc": "Uses the Linux GUI tool qv4l2 to set industrial cameras by hand for power rune detection and fast armor tracking. Covers histograms, mixed lighting, how the settings affect each other, and saving configurations.",
+  "lang": "zh",
+  "orig": "工业相机参数调优全攻略：用qv4l2搞定RoboMaster视觉识别中的曝光/帧率/白平衡"
+ },
+ {
+  "id": "19c05037",
+  "title": "Using MATLAB camera calibration results in OpenCV C++ through an XML file",
+  "url": "https://blog.csdn.net/qq_40864236/article/details/117781539",
+  "cat": "vision/camera-calibration",
+  "kind": "article",
+  "desc": "Steps for calibrating in the MATLAB camera calibration app, removing poor views, and exporting the parameters as cameraParams.xml for a C++ OpenCV project.",
+  "lang": "zh",
+  "orig": "Robomaster： 将Matlab生成的相机标定.XML应用于C++ opencv(记录一下)"
+ },
+ {
+  "id": "4aa5d2ec",
+  "title": "ArUco pixel-to-world calibration tool with Daheng camera and UDP pose output",
+  "url": "https://github.com/striken-delta/tug_test",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "tool",
+  "desc": "Python/PyQt tool that maps pixels to field coordinates from 4 or more ArUco markers with RANSAC. This fork adds Daheng camera input and UDP pose output. Includes a printable marker sheet (IDs 0-19).",
+  "lang": "both",
+  "license": "MIT",
+  "minor": true,
+  "orig": "ArUco 标定与位姿上报工具（基于 sxw-123456/ArucoCalib 改造）",
+  "files": [
+   {
+    "name": "Original ArucoCalib project",
+    "url": "https://github.com/sxw-123456/ArucoCalib"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/striken-delta/tug_test/blob/master/doc/ArUco.docx"
+   },
+   {
+    "name": "Marker sheet (DOCX)",
+    "url": "https://raw.githubusercontent.com/striken-delta/tug_test/master/doc/ArUco.docx"
+   }
+  ]
+ },
+ {
+  "id": "3ada37ba",
+  "title": "Hikrobot camera viewer in OpenCV, with MVS SDK setup notes for Ubuntu",
+  "url": "https://github.com/RMHXF/first_HK_camera_project",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "C++ camera class that opens a Hikrobot camera and shows live video in OpenCV, with a note on installing the MVS SDK on Ubuntu and fixing its Qt xcb crash. Armor detection is the stated goal, but main.cpp does not do it yet.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "first_HK_camera_project",
+  "files": [
+   {
+    "name": "Ubuntu, OpenCV and MVS setup note",
+    "url": "https://github.com/RMHXF/first_HK_camera_project/blob/master/learning_guide/26_5_17.md"
+   },
+   {
+    "name": "main.cpp",
+    "url": "https://github.com/RMHXF/first_HK_camera_project/blob/master/src/main.cpp"
+   }
+  ]
+ },
+ {
+  "id": "7ccb46ac",
+  "title": "Hikrobot MvCamCtrl camera SDK runtime for x86_64 Linux and Docker",
+  "url": "https://github.com/unnc-aim/MvCamCtrlSDK-Runtime-Linux-x86_64",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "parts/cameras"
+  ],
+  "kind": "tool",
+  "desc": "Runtime archive of the MvCamCtrl industrial camera SDK with its setup scripts, including USB priority, usbfs memory and socket buffer settings. Uploaded in January 2025 for Docker image builds. No README.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "77a49026",
+  "title": "Hikvision and Dahua camera packages with SDKs and drivers",
+  "url": "https://github.com/FJNUpikachu/RM_PKA_Camera",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "C++ camera packages for Hikvision and Dahua industrial cameras, with the vendor SDKs and drivers bundled. Split into dahua_camera, dahua_driver, hik_camera and hik_visual folders. No README.",
+  "team": "PKA Team (Fujian Normal University)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "包含海康、大华相机包SDK及其驱动"
+ },
+ {
+  "id": "1104033a",
+  "title": "Hikvision ROS 2 driver with reconnect and frame-rate monitor (training task)",
+  "url": "https://github.com/Finlenco/XJTU-RMV-Task04",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "C++ wrapper around the Hikvision MVS SDK, written as a training task. Connects by IP or serial number, reconnects after dropouts, changes exposure, gain and frame rate while running, and includes a frame-rate monitor and RViz setup.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "海康威视相机 ROS2 驱动"
+ },
+ {
+  "id": "1943c268",
+  "title": "Installing the Intel D435 depth camera SDK and ROS Noetic on Ubuntu 20.04",
+  "url": "https://blog.csdn.net/yunhua__/article/details/122134729",
+  "cat": "vision/camera-calibration",
+  "kind": "article",
+  "desc": "Setup steps for the RealSense SDK: dependencies, build and test. Then installs ROS Noetic, works around rosdep init problems, and tests the RealSense ROS package.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster视觉 深度相机（1）：Ubuntu20.04上安装Intel D435深度相机SDK与ROS"
+ },
+ {
+  "id": "ad583d54",
+  "title": "Intel RealSense video recorder in C++",
+  "url": "https://github.com/RoboGrinder-at-Virginia-Tech/cv_video_recording",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Records the color stream of an Intel RealSense camera (640x480, 30 FPS) to MP4 with OpenCV, starting a new file every minute until Esc is pressed. Small CMake project from November 2022 with no README.",
+  "team": "RoboGrinder (Virginia Tech)",
+  "lang": "en",
+  "minor": true,
+  "orig": "cv_video_recording"
+ },
+ {
+  "id": "4fe783ca",
+  "title": "Manual LiDAR-camera calibration tool with live point cloud overlay",
+  "url": "https://github.com/SZURPVision/Camera_Lidar_Calibration",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "tool",
+  "desc": "ROS catkin C++ tool that projects LiDAR points onto the camera image so you can hand-tune the transform after a rough calibration. Needs a PCD file, matching image and intrinsics. Unmaintained; the author no longer recalls how to run it.",
+  "team": "RobotPilots (Shenzhen University)",
+  "lang": "both",
+  "minor": true,
+  "orig": "相机和激光雷达联合标定实时调参工具",
+  "files": [
+   {
+    "name": "direct_visual_lidar_calibration (rough calibration step)",
+    "url": "https://github.com/koide3/direct_visual_lidar_calibration"
+   }
+  ]
+ },
+ {
+  "id": "d64c732f",
+  "title": "MindVision industrial camera capture class (C++)",
+  "url": "https://github.com/scientificRat/MindVisionCapture",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "One C++ class with a header, a main.cpp and a CMake file for grabbing images from MindVision cameras, written for the SCU RoboMaster team in 2018. No README.",
+  "season": 2018,
+  "lang": "en",
+  "minor": true,
+  "orig": "MindVisionCapture"
+ },
+ {
+  "id": "1b3a97ec",
+  "title": "mrhive: Rust wrappers for the mrcal camera calibration toolkit",
+  "url": "https://github.com/CU-Robotics/mrhive",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Safe Rust wrappers for selected C APIs of mrcal, a camera-modeling toolkit. Covers only part of mrcal. The README is one sentence, with no build or usage steps. Last updated December 2026.",
+  "team": "CU Robotics (University of Colorado Boulder)",
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "83bbc82a",
+  "title": "OpenCV camera calibration and PnP script",
+  "url": "https://github.com/Eric2007-sudo/Robot",
+  "cat": "vision/camera-calibration",
+  "kind": "tool",
+  "desc": "Python script that calibrates a camera from chessboard photos, reports per-image reprojection error, writes OpenCV YAML and solves board pose with PnP. Includes 41 sample images at 1280x720 and optional check plots.",
+  "season": 2027,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Camera Calibration & PnP"
+ },
+ {
+  "id": "2118e177",
+  "title": "PnX industrial camera calibration program",
+  "url": "https://github.com/PnX-HKUSTGZ/calib",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Small CMake calibration program set up through default.xml and CameraParam.yaml. It needs a graphical desktop, so the authors run it over NoMachine instead of plain SSH. Documentation is limited to build and run steps.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "calib"
+ },
+ {
+  "id": "1ecab949",
+  "title": "ROS 2 camera calibration setup for Daheng and USB cameras",
+  "url": "https://github.com/IRobot-Algorithm/camera_calibration",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "ROS 2 Foxy workspace with nodes that publish images from Daheng or USB cameras, plus the checkerboard calibration command. Exposure and image size are set in a YAML file. Written for Ubuntu 20.04.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "camera_calibration"
+ },
+ {
+  "id": "6f91e4c1",
+  "title": "ROS 2 driver for Hikvision USB3 cameras (PnX, HKUST Guangzhou)",
+  "url": "https://github.com/PnX-HKUSTGZ/hik-driver",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "ROS 2 package with a launch file and bundled Hikvision SDK. Exposure time and gain are the documented parameters. The README is very short.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "lang": "en",
+  "minor": true,
+  "orig": "ros2_hik_camera"
+ },
+ {
+  "id": "0db62dd1",
+  "title": "ROS 2 driver for MindVision cameras",
+  "url": "https://github.com/illini-robomaster/irmv_camera",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Fork of the rm_vision MindVision package with the camera SDK bundled. Has a launch file, calibration links and live parameter tuning in RQt. Tested only on Ubuntu 22.04 with ROS 2 Humble.",
+  "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "orig": "irmv_camera",
+  "files": [
+   {
+    "name": "Original rm_vision package",
+    "url": "https://gitlab.com/rm_vision/ros2-mindvision-camera"
+   }
+  ]
+ },
+ {
+  "id": "b8834551",
+  "title": "ROS camera calibration tutorial from the HORIZON radar group",
+  "url": "https://blog.csdn.net/2401_88008105/article/details/152665216",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "article",
+  "desc": "Blog tutorial on calibrating a camera with ROS, by a RoboMaster radar station group. The page did not load when checked, so the steps covered are unconfirmed.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "lang": "zh",
+  "minor": true
+ },
+ {
+  "id": "32995de8",
+  "title": "ROS2 driver for Hikvision USB3 industrial cameras (DJTU TOE fork)",
+  "url": "https://github.com/DJTU-RM-TOE/ros2_hik_camera",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "ROS2 camera package with the Hikvision SDK included. Builds with colcon and starts from one launch file; camera name, exposure time and gain are set in YAML. Fork of chenjunnn/ros2_hik_camera.",
+  "team": "TOE (Dalian Jiaotong University)",
+  "lang": "both",
+  "minor": true,
+  "files": [
+   {
+    "name": "Original repo by chenjunnn",
+    "url": "https://github.com/chenjunnn/ros2_hik_camera"
+   }
+  ]
+ },
+ {
+  "id": "8bcd48a4",
+  "title": "Single-camera distance measurement with OpenCV and PnP",
+  "url": "https://t.1yb.co/31sH",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Beginner WeChat article on ranging a known target with one camera. Explains the pinhole model, intrinsics, radial and tangential distortion, MATLAB calibration and PnP, using a fisheye webcam. General OpenCV, not RoboMaster-specific.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【opencv实践】我是这样搞定第一次单目相机测距的",
+  "files": [
+   {
+    "name": "Full WeChat article URL",
+    "url": "http://mp.weixin.qq.com/s?__biz=MzA4ODgyMDg0MQ==&mid=100000323&idx=1&sn=7ce0ba5f0f99f8c634fa1b7559921d18&chksm=10251f45275296532b40379e36e6d8b0c3211bcfcbcd4a4b59db5dd5b7ae342ed811b918ba20#rd"
+   }
+  ]
+ },
+ {
+  "id": "866f80c1",
+  "title": "Single-camera distance measurement with PnP and QR codes",
+  "url": "https://blog.csdn.net/qq_43667130/article/details/104162639",
+  "cat": "vision/camera-calibration",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Covers the theory and practice of monocular ranging: correcting lens distortion, solving the PnP problem, and recognizing QR codes, using OpenCV and the ZBar library to compute distance.",
+  "season": 2020,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RoboMaster】我是这样搞定第一次单目相机测距的"
+ },
+ {
+  "id": "0686b230",
+  "title": "SRM camera demos: Daheng, Hikrobot and a multi-camera interface",
+  "url": "https://github.com/SRM-Vision/multi_camera_demo",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Three small C++ CMake projects from December 2021 to January 2022: one for Daheng industrial cameras, one for Hikrobot, and a multi-camera interface test with a PDF manual in the repo. None has a README.",
+  "season": 2022,
+  "lang": "other",
+  "minor": true,
+  "orig": "大恒相机 Demo 代码 / 海康相机 Demo / 多相机接口测试",
+  "files": [
+   {
+    "name": "Daheng camera demo",
+    "url": "https://github.com/SRM-Vision/dh-camera-demo"
+   },
+   {
+    "name": "Hikrobot camera demo",
+    "url": "https://github.com/SRM-Vision/hik_camera_demo"
+   },
+   {
+    "name": "Multi-camera manual (PDF)",
+    "url": "https://github.com/SRM-Vision/multi_camera_demo/blob/master/manual.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0211becf",
+  "title": "Stereo camera calibration and distance measurement with OpenCV 3.0",
+  "url": "https://bbs.robomaster.com/article/5037",
+  "cat": "vision/camera-calibration",
+  "kind": "code",
+  "desc": "Two attachments with no written explanation: a PDF on measuring distance with stereo vision, and a zip labeled as calibration and ranging code. The zip may hold only a link to a Chinese file-sharing site.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】opencv3.0双目摄像头测距",
+  "files": [
+   {
+    "name": "Stereo vision distance measurement.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201811/16/185823j0zue42uuhub62qg.attach/基于双目立体视觉的距离测量.pdf"
+   },
+   {
+    "name": "Stereo calibration and ranging code.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201811/16/191229ct3fgw1788olw35c.zip/双目标定以及测距代码baidu网盘.zip"
+   }
+  ]
+ }
+]

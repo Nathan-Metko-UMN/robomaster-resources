@@ -48,4 +48,4 @@ Personal technical blog by a member of team Aurora at Jiangsu University. It cov
 - `npm test` is only a placeholder. The README says to check changes with a production build and preview.
 - The repository was created on 2026-08-25 and last changed on 2026-12-07. The README invites corrections and questions through GitHub Issues.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

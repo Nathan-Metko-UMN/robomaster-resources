@@ -58,4 +58,4 @@ Auto-aim software for an infantry robot, by a team called Transistor (university
 - The README links to `DEPLOY.md` for camera network setup, but that file is not in the top-level listing.
 - The README gives no hit rate, serial protocol, camera model, calibration steps or model training steps. A team with another robot must work these out from the code and configs.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

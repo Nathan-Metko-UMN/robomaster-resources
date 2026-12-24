@@ -58,4 +58,4 @@ Radar station software that finds robots in a camera image, identifies them, and
 - The README does not mention ready-made model weights, so plan on training. It also gives no instructions for the WSL scripts `run_wslg.sh` and `run_vcxsrv.sh`.
 - MIT license. HKUST asks users to credit the HKUST ENTERPRIZE RoboMaster 2025 radar project as the source.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

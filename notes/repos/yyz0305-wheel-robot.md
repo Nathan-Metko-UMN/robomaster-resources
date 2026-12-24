@@ -57,4 +57,4 @@ STM32F427 firmware that balances a small two-wheeled robot on two Damiao DM-H351
 - Red LED (PE11) fault blinks: 4 CAN filter, 5 CAN start, 6 CAN RX notification, 7 no CAN acknowledge, 8 CAN RX line low, 9 sending works but no motor feedback.
 - The README says MIT License, but no license file is listed and GitHub shows none. No CAD files are listed or mentioned.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

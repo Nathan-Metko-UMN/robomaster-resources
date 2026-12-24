@@ -53,4 +53,4 @@ ROS 2 Humble workspace that drives a DJI RoboMaster EP or EP Core, maps a room w
 - Only one driver process may connect to each robot at a time. Stop any existing EP driver before launching this one.
 - The README says MIT, but no license file is listed at the top level and GitHub detects none. It includes a `robomaster_ros` package and credits jeguzzi/robomaster_ros, so check that project's terms too.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

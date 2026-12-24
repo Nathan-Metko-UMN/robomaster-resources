@@ -58,4 +58,4 @@ KiCad hardware files for a two-board main controller (core board plus extension 
 - The README's flash table lists PD3 for both NCS and IO2, which looks like a typo. Confirm these pins in the schematic or the `.ioc` file.
 - GPL-3.0 license. The repository is archived, with its last change on 2024-09-20. The team reports no hardware instability in its matches.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

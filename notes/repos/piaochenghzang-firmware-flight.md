@@ -57,4 +57,4 @@ Experimental C firmware that turns the STM32F427-based RoboMaster A board into a
 - The GitHub description says an onboard computer and a robotic arm for autonomous grasping will come later. The README does not list either as present.
 - No license is stated. The repository has 0 stars, was created 2026-05-18 and last changed 2026-06-30.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

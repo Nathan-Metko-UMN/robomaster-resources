@@ -55,4 +55,4 @@ ROS 2 Humble C++ package by Alliance (Nanjing University of Science and Technolo
 - `.gitmodules` exists, but the README's clone command does not fetch submodules. If the build reports missing files, try `git submodule update --init --recursive`.
 - No license is stated. The README gives no accuracy figures, CPU load, computer model or map-making procedure, and does not cover path planning. Last change: 2025-12-18.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

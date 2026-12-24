@@ -60,4 +60,4 @@ STM32F405 firmware that runs a two-axis gimbal, two friction wheels and a feeder
 - Outputs stop on remote loss or failsafe. Motors count as offline after 10 ms without CAN feedback, and 3 failed CAN sends or bus-off latch zero output until 10 zero frames succeed.
 - No license is stated. The README describes no auto-aim, referee system link, barrel heat limiting or chassis control, and gives no flashing steps beyond the SWD pins.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

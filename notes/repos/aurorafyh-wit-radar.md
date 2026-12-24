@@ -59,4 +59,4 @@ C++ code for the radar station that finds the laser detection module on a drone 
 - There is no `model/` folder in the listing. The README says weights will be released once organized, yet also links to another repository for the model, so check there first.
 - MIT license. The prediction logic draws on open-source auto-aim code; listed references include `TongjiSuperPower/sp_vision_25`, `WUST-RM/awakening` and `BreCaspian/LaserTracking-2026`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -58,4 +58,4 @@ Starter firmware for writing RoboMaster robot code on the Damiao MC02 board, ext
 - No license is stated, so reuse terms are unknown. Ask the author before redistributing. The README credits the 2025 COD-H7-Template by GrassFanWang and a 2025 engineer robot project on Gitee as its starting points.
 - README task rules: in interrupts call only FreeRTOS functions ending in `FromISR`, use `vTaskDelay` instead of `HAL_Delay`, and share data through mutexes or queues. It has no wiring diagrams, CAN ID tables or written-out build commands.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

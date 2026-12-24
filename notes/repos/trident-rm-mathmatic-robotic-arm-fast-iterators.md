@@ -53,4 +53,4 @@ Offline single-file web tool from Trident RoboMaster for designing an engineer r
 - The MATLAB solver check once reported 0/200 because of a 90 degree frame mismatch and mm read as m. After the fix it solved 199/200 with 0.00 mm median position error.
 - No license is stated. The README and `HISTORY.md` are in Chinese. `xigongda.js` is still a copy of the Tongji example, not real data for that arm, and wizard-made arms have no rules or chassis sizes until you add them.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

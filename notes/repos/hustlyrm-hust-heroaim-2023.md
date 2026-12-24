@@ -48,4 +48,4 @@ C++ auto-aim program for the hero robot, written by the Langya team of Huazhong 
 - Debug data can be plotted live by sending it over UDP to the VOFA+ tool. Usage is explained in a separate repository, liulog/Debug_udp_VOFA.
 - No license is stated, so ask the team before reusing code. The last change was 2024-03-04. A related repository, HUSTLYRM/Nanodet_FP, documents training a four-point NanoDet-Plus model; its authors found inference slower than YOLOX-nano.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

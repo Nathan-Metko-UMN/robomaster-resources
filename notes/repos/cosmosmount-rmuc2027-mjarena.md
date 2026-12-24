@@ -50,4 +50,4 @@ Python library that loads the RMUC 2027 field in MuJoCo, attaches your own robot
 - The index entry says side openings in the field are sealed as a simulation choice. The authors say their field checks are sampled results and do not validate any given robot, controller or hardware.
 - MIT license. The repository was created and last changed on 2026-10-27, so it has no visible maintenance history. The main README gives no simulation speed figures.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

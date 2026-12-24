@@ -52,4 +52,4 @@ C++ demo for Linux that uses two USB2CAN modules to add four CAN buses to a PC a
 - For quadruped work the README points to two other projects: `fan-ziqi/robot_lab` for Isaac Lab training and `fan-ziqi/rl_sar` for simulation and deployment on hardware.
 - License is Apache-2.0. The README also asks users to cite the project. The module and motor purchase links go to Taobao.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

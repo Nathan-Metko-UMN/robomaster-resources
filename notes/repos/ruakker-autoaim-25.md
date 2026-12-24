@@ -6,7 +6,7 @@
 
 C++ auto-aim system on ROS 2 for RoboMaster robots in general. It detects armor plates, estimates the motion of the whole enemy robot, solves the trajectory and sends gimbal yaw/pitch and fire advice over serial. Team and season are not stated. The README covers the full chain from camera driver to serial link.
 
-[Repository](https://github.com/Ruakker/autoaim_25) · C · license: MIT · last change 2026-12-06
+[Repository](https://github.com/Ruakker/autoaim_25) · C · license: MIT; rm_auto_aim part Apache-2.0 · last change 2026-12-06
 
 ## What you need
 
@@ -57,4 +57,4 @@ C++ auto-aim system on ROS 2 for RoboMaster robots in general. It detects armor 
 - The team's own code is MIT. `rm_auto_aim` derives from FYT Vision Group's rm_vision (https://gitlab.com/rm_vision) and is under Apache License 2.0. The bundled camera SDK remains Hikrobot's copyright.
 - The repository was created and last changed on the same day, 2026-12-06, and has 0 stars, so there is no public sign of maintenance or outside use yet.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

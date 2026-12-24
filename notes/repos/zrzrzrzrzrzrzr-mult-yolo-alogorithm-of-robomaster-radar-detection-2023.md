@@ -54,4 +54,4 @@ Training and C++ inference code that finds small armor plates in radar station c
 - The main README describes no camera, robot position calculation, map display or referee system link. C++ build steps are left to the README in each inference folder, which were not read for this note.
 - The repository is archived, last changed in August 2023, and its author has retired from the team. The license file is Apache-2.0; check the terms of the upstream YOLOv7 and YOLOv8 code separately.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

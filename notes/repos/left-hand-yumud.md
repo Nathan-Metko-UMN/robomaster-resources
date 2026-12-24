@@ -47,4 +47,4 @@ General-purpose C++20 library covering peripherals, device drivers, fixed-point 
 - The README does not mention use on a RoboMaster competition robot. It lists awards from other Chinese contests, including a national first prize in the 2025 undergraduate electronic design contest.
 - License is Apache-2.0. The repository has a `.gitmodules` file, so check whether submodules must be fetched when cloning. Last change listed: 2026-11-24.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

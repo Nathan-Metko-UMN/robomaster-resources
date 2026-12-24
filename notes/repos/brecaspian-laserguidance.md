@@ -56,4 +56,4 @@ ROS 2 node that gives the 3D position and distance of the enemy base's green gui
 - The README does not explain how to calibrate the LiDAR to the camera, or how to send the distance to a dart launcher or hero controller. The author suggests a 520 nm narrow-band filter for difficult lighting.
 - License is AGPL-3.0. The last change was on 2026-01-09. The author remains cautious about this method and says it needs more testing.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

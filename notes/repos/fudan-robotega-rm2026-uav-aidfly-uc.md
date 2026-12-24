@@ -60,4 +60,4 @@ Onboard software for the RoboMaster drone by Fudan's RobotEGA. It takes LiDAR SL
 - The README gives no flight results, localization accuracy, airframe details or PX4 version. It calls `src/mavros` a git submodule, but the file list shows no `.gitmodules`, so check that the folder is filled after cloning.
 - No license is stated. The repository was created 2026-07-14 and last changed 2026-07-15, so it shows little public history.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

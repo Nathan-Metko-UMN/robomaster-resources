@@ -59,4 +59,4 @@ A desktop simulator for a generic 1 kg quadrotor, by GitHub user Spaaaace-yyj (t
 - Map is ENU, body is FLU, PX4 topics use NED/FRD. Set `use_sim_time=true` in other nodes and Best Effort QoS for RViz images. Keep real flight controllers from publishing the same /fmu topics on the same ROS_DOMAIN_ID.
 - GitHub shows no repository license. `src/drone_sim` has its own `LICENSE`, `MUJOCO_LICENSE` and `THIRD_PARTY.md`; read these before reuse. README commands contain the author's own Conda path, which you must replace.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

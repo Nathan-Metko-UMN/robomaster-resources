@@ -57,4 +57,4 @@ A ROS Noetic package that records gimbal or chassis response data from rm_contro
 - For another robot, match the controller and joint names. The README examples cover gimbal yaw and pitch, chassis follow and a shooter type; other names use a custom configuration.
 - The README says BSD 3-Clause and links a LICENSE file, but none is in the top-level file list and GitHub shows no license. It credits KINGSTON-115 for the original llm-pid-tuner.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

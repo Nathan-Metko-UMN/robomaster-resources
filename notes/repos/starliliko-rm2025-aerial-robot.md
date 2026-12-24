@@ -6,7 +6,7 @@
 
 Embedded control firmware for a RoboMaster 2025 competition drone: two-axis gimbal, shooter, auto-aim link, operator input, referee system and operator UI. The application layer is mostly by one author, on top of team libraries. It is a post-season snapshot of the code used at competition.
 
-[Repository](https://github.com/starliliko/RM2025-Aerial-Robot) · C · 2025 · license: not stated · last change 2026-07-26
+[Repository](https://github.com/starliliko/RM2025-Aerial-Robot) · C · 2025 · license: No reuse license granted (README) · last change 2026-07-26
 
 ## What you need
 
@@ -53,4 +53,4 @@ Embedded control firmware for a RoboMaster 2025 competition drone: two-axis gimb
 - No reuse license is granted except where a file or upstream component states its own. Ask the author before copying code. The team libraries came from the team's Gitee submodules and keep their original authorship.
 - The code covers the gimbal, shooter and operator interfaces. The README does not describe flight control of the drone itself.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

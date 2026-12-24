@@ -60,4 +60,4 @@ ROS 2 package that makes a RoboMaster EP with an arm drive through a mapped room
 - Install steps are incomplete: only the pip packages have a command. The lidar model, its mounting and the onboard computer model are not stated.
 - Apache-2.0 license. The README links a Notion page with the development log.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

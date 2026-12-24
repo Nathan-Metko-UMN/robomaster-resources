@@ -51,4 +51,4 @@ Example port of the RT-Thread Nano 3.1.3 real-time operating system to DJI's Rob
 - No team or season is named, and the README gives no timing, memory or reliability measurements.
 - The repository is licensed under Apache-2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -54,4 +54,4 @@ A ROS 2 behavior tree framework with custom plugins that makes match decisions f
 - For another robot, supply the same inputs: a global costmap, auto-aim target messages, and referee system status in the `pb_rm_interfaces` types. Set `robot_base_frame` to match your TF tree.
 - The README does not explain the overall match strategy, the supplied trees, how to edit them, or any test results. It names no computer or sensors. License: Apache-2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

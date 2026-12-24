@@ -55,4 +55,4 @@ STM32F407 firmware that drives a four-wheel omni chassis and an ammo feed motor 
 - The README points to a separate motor control guide and an RTT debugging guide, but neither is in the top-level file list. The kinematics and PID tuning notes may be missing.
 - No license is stated. The README only says it keeps the license of the ESP32 version, without naming it. Ask the author before reusing code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

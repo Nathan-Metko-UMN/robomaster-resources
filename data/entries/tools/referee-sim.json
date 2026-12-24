@@ -1,0 +1,1316 @@
+[
+ {
+  "id": "bc13d145",
+  "title": "Official RMUC 2026 match engine, student edition (server, referee and player clients)",
+  "url": "https://bbs.robomaster.com/wiki/20204847/804784",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "tool",
+  "desc": "Server, referee client and player client with automatic RMUC 2026 rulings. Runs a match with a single robot and no dart launcher station. Latest engine 12.0.0.176 (Nov 2026), client 12.0.0.213. Lists minimum module firmware; manuals are Chinese only.",
+  "team": "DJI RoboMaster (official)",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "RMUC 2026 赛事引擎学生版 RoboMaster Champion",
+  "files": [
+   {
+    "name": "RMUC engine 12.0.0.176",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4857aeadd8dc44ee9683492ab8cb54971793694781893/RoboMasterEngine 12.0.0.176_Student.7z"
+   },
+   {
+    "name": "RMUL 2026 edition page",
+    "url": "https://bbs.robomaster.com/wiki/20204847/804785"
+   },
+   {
+    "name": "RMUL 3v3 engine 12.0.0.177",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/840a46ddef3e406c87c19171f71673c91793696027205/RoboMasterEngine 12.0.0.177_3v3_Student.7z"
+   },
+   {
+    "name": "RMUL 1v1 engine 12.0.0.180",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f35bcf86fa8f40bbb97e991e171221bc1793695996770/RoboMasterEngine 12.0.0.180_1v1_Student.7z"
+   },
+   {
+    "name": "RMUL 3v3 client 12.0.0.30",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9bb86d5dbe1b4805954c9b407dd0e82a1770377441867/RoboMasterClient 12.0.0.30_3v3_Student.7z"
+   },
+   {
+    "name": "RoboMaster Tool 2 12.0.0.46",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c119dce51c904c7db28249aa3ddb14161793695115840/RoboMaster Tool 2 12.0.0.46_Student.zip"
+   },
+   {
+    "name": "RoboMaster Tool 2 interface manual (Chinese)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6f0e467f9cd74247a4d2798fc0e34b3b1775201409182/RoboMaster Tool 2 界面说明手册学生版（202604）.pdf"
+   }
+  ]
+ },
+ {
+  "id": "4f8ce1fb",
+  "title": "Referee system serial simulator (Python, 2026 protocol V2.0.0)",
+  "url": "https://github.com/la-defense/Referee_sim",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "Feeds referee frames to a robot controller over USB-TTL. GUI edits and schedules commands, runs a mock match, injects bad frames, decodes robot UI drawings, replays logs and simulates the custom client over MQTT. Builds a Windows exe.",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "RoboMaster裁判系统的模拟小工具"
+ },
+ {
+  "id": "cd743bed",
+  "title": "RM2027 match server simulator for custom client development",
+  "url": "https://bbs.robomaster.com/article/2257369",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui",
+   "strategy/operator-training"
+  ],
+  "kind": "tool",
+  "desc": "Python server for the 2027 custom client protocol V1.0.0: 23 downlink and 9 uplink MQTT topics plus HEVC video over UDP. Simulates a 7-minute match, triggers events from a web panel and diagnoses connection faults. No robot hardware needed.",
+  "team": "VGD (Chang'an University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "【RM2027-模拟赛事服务器开源】长安大学 VGD战队",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/niuhaojing-ops/rm2027-sim-server"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/Z1396/rm2027-sim-server-main"
+   },
+   {
+    "name": "API and protocol manual",
+    "url": "https://github.com/Z1396/rm2027-sim-server-main/blob/main/docs/API_AND_PROTOCOL.md"
+   },
+   {
+    "name": "Deployment guide",
+    "url": "https://github.com/Z1396/rm2027-sim-server-main/blob/main/docs/DEPLOYMENT.md"
+   },
+   {
+    "name": "Troubleshooting guide",
+    "url": "https://github.com/Z1396/rm2027-sim-server-main/blob/main/docs/TROUBLESHOOTING.md"
+   },
+   {
+    "name": "Example config",
+    "url": "https://github.com/Z1396/rm2027-sim-server-main/blob/main/config.example.json"
+   }
+  ]
+ },
+ {
+  "id": "649b2ca0",
+  "title": "Run the 2026 referee engine and clients on Linux (Wine and native guides)",
+  "url": "https://github.com/Thornbots/ARCC-2026-server-client",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "Two English guides with launch scripts for Arch Linux: DJI's 2026 RMUL 3v3 and RMUC engine and client under Wine (login needs a DJI account), and RM26_Client plus the RMMock server built from source. In the native setup, video does not display yet.",
+  "team": "Thornbots (Rose-Hulman Institute of Technology)",
+  "season": 2026,
+  "lang": "en",
+  "access": "login may be needed",
+  "best": true,
+  "files": [
+   {
+    "name": "Wine setup guide",
+    "url": "https://github.com/Thornbots/ARCC-2026-server-client/blob/main/SETUP-LINUX-WINE.md"
+   },
+   {
+    "name": "Native Linux client guide",
+    "url": "https://github.com/Thornbots/ARCC-2026-server-client/blob/main/SETUP-LINUX-NATIVE.md"
+   },
+   {
+    "name": "RMMock, English fork",
+    "url": "https://github.com/Thornbots/RMMock"
+   },
+   {
+    "name": "RM26_Client, English fork",
+    "url": "https://github.com/Thornbots/RM26_Client"
+   }
+  ]
+ },
+ {
+  "id": "e92ba47a",
+  "title": "Running DJI's 2025 3v3 referee server with 2026 health and heat values",
+  "url": "https://forums.arc-robotics.org/t/setting-up-25-server-and-changing-it-to-26-rules/269",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Step-by-step setup of DJI's 3v3 client and referee server: drivers, network addresses, Wi-Fi router, video receiver and config files that set 2026 health and heat values. Adds server, client and video link manuals in English.",
+  "season": 2026,
+  "lang": "en",
+  "access": "login may be needed",
+  "best": true,
+  "files": [
+   {
+    "name": "2026 rule config files (ZIP)",
+    "url": "https://forums.arc-robotics.org/uploads/short-url/9xml2r0OYWVD17RrYdfRHX2NJjC.zip"
+   },
+   {
+    "name": "Referee server manual (machine-translated PDF)",
+    "url": "https://forums.arc-robotics.org/uploads/short-url/srj7pyjzhdCYsu52frctZxST0QU.pdf"
+   },
+   {
+    "name": "Client manual (machine-translated PDF)",
+    "url": "https://forums.arc-robotics.org/uploads/short-url/e8LfLktjs600U1vMTq2kK0KR9Pu.pdf"
+   },
+   {
+    "name": "Network setup manual (Chinese PDF)",
+    "url": "https://forums.arc-robotics.org/uploads/short-url/flZVKZzEURi32L4BUu8uhbCCzx1.pdf"
+   },
+   {
+    "name": "Referee system FAQ V2.3 (English PDF)",
+    "url": "https://forums.arc-robotics.org/uploads/short-url/nOg0O97w19HIBf9ZDl4YQ69TXHT.pdf"
+   },
+   {
+    "name": "VT02 and VT12 video link manual (English and Chinese PDF)",
+    "url": "https://forums.arc-robotics.org/uploads/short-url/tpQbzNqFzSMq2DJqHNS7p6DsB17.pdf"
+   }
+  ]
+ },
+ {
+  "id": "c0cc4d3d",
+  "title": "XTYF referee system serial simulator for the RoboMaster 2027 protocol V1.0.0",
+  "url": "https://github.com/NUAA-XTYF/RM-XTYF-JudgeSystem",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "tool",
+  "desc": "Windows app (Python, PySide6) that sends 16 referee UART message types to a robot's main board for testing parsers and navigation. Plays JSON scenarios and exports JSONL or BIN. Build it from source; no dist folder is in the repo.",
+  "team": "XTYF (Nanjing University of Aeronautics and Astronautics)",
+  "season": 2027,
+  "lang": "zh",
+  "best": true,
+  "orig": "RM巡天御风裁判系统",
+  "files": [
+   {
+    "name": "Connection guide",
+    "url": "https://github.com/NUAA-XTYF/RM-XTYF-JudgeSystem/blob/main/docs/connection.md"
+   },
+   {
+    "name": "2027 protocol check notes",
+    "url": "https://github.com/NUAA-XTYF/RM-XTYF-JudgeSystem/blob/main/docs/protocol-2027-audit.md"
+   },
+   {
+    "name": "Scenarios",
+    "url": "https://github.com/NUAA-XTYF/RM-XTYF-JudgeSystem/tree/main/scenarios"
+   }
+  ]
+ },
+ {
+  "id": "758ed0fd",
+  "title": "2025 RMUC and RMUL match server and client archive, student edition",
+  "url": "https://bbs.robomaster.com/wiki/20204847/814757",
+  "cat": "tools/referee-sim",
+  "kind": "tool",
+  "desc": "Official 2025 match software, kept for teams with 2025 firmware. The RMUC page has server 11.0.0.210, client 11.0.1.128, player and referee manuals from July 2025 and a network guide. RMUL 2025 has its own page.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "RMUC 2025 赛事引擎学生版 RoboMaster Champion",
+  "files": [
+   {
+    "name": "RMUL 2025 match software page",
+    "url": "https://bbs.robomaster.com/wiki/20204847/814759"
+   }
+  ]
+ },
+ {
+  "id": "c1ec4a60",
+  "title": "Campus contest scoring and score display system (HUST)",
+  "url": "https://github.com/baolq01/robot-judging-system",
+  "cat": "tools/referee-sim",
+  "kind": "tool",
+  "desc": "Python and PyQt5 app for a campus RoboMaster contest. The head referee's PC sends time, bonus and scoring commands over LAN UDP; the red and blue PCs compute and show the scores. Prebuilt Windows programs for both displays are included.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "第三届机甲大师校内赛裁判计分显示系统"
+ },
+ {
+  "id": "3d022f3a",
+  "title": "DIY practice referee system: armor board and main controller firmware",
+  "url": "https://github.com/angle136/referee-system",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "STM32G030 armor board counts hits; STM32F105 ThreadX main board reads 4 plates over UART, deducts HP and sends RoboMaster referee frames. Protocol documented, with tests. 42 mm detection is off until its ADC threshold is tuned.",
+  "lang": "zh",
+  "orig": "RoboMaster 裁判系统装甲受击小闭环",
+  "files": [
+   {
+    "name": "Hit algorithm and board protocol doc",
+    "url": "https://github.com/angle136/referee-system/blob/main/docs/%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E5%B0%8F%E9%97%AD%E7%8E%AF%E5%B7%A5%E7%A8%8BREADME.md"
+   }
+  ]
+ },
+ {
+  "id": "521bb088",
+  "title": "dr16d: send PC keyboard and mouse input to robot receivers without the official client",
+  "url": "https://github.com/Waterkey3rd/Dr16d",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "tool",
+  "desc": "Rust daemon for Windows, Linux and macOS that encodes keyboard and mouse input as the official client's serial frames for DT7, VT03 and VTM receivers. Finds the receiver and can reconnect; sends zeros on exit.",
+  "lang": "both",
+  "license": "MIT",
+  "orig": "绕开大疆官方RoboMasterClient,采集键盘数据发送给vt03,dt7遥控器"
+ },
+ {
+  "id": "9f1f5c10",
+  "title": "ECUST Origin low-cost referee system for campus contests (ESP32)",
+  "url": "https://bbs.robomaster.com/article/9617",
+  "cat": "tools/referee-sim",
+  "also": [
+   "mechanical/field-props"
+  ],
+  "kind": "hardware",
+  "desc": "Homemade referee system for 7 mm gel-ball matches. ESP32 units on each robot talk to a Python server that draws health bars, buffs and respawn timers. Tested with 6 to 15 terminals. Files include software docs, armor model and field models.",
+  "team": "Origin (East China University of Science and Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "access": "Baidu account needed",
+  "orig": "【RM2024-校内赛裁判系统开源】华东理工大学 起源战队",
+  "files": [
+   {
+    "name": "Baidu Pan folder",
+    "url": "https://pan.baidu.com/s/12ht5k1eLE2gnu5eD5A_5Cg",
+    "code": "2024"
+   },
+   {
+    "name": "Referee system report (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202402/24/000153hlkyiizotazz0iyi.attach/2024华东理工大学-校内赛裁判系统开源报告.pdf"
+   },
+   {
+    "name": "Contest video",
+    "url": "https://www.bilibili.com/video/BV1tN411M7y3/"
+   }
+  ]
+ },
+ {
+  "id": "be760e4b",
+  "title": "Fix for the operator client not detecting the remote controller",
+  "url": "https://bbs.robomaster.com/article/87766",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "If the remote stays red in the late 2024 operator client, install the runtimes bundled in its folder, then run the start script. Try dotnet-runtime-7.0.4-win-x64 first; the VC2015-2019 package can conflict with Visual Studio 2022.",
+  "lang": "zh",
+  "orig": "如果遇到遥控器连不上操作手的问题的话可以试试下面这种方案"
+ },
+ {
+  "id": "79646aa8",
+  "title": "How to run the RoboMaster match server on a local network (RM Referee Aid)",
+  "url": "https://blog.csdn.net/weixin_42524824/article/details/160271884",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "article",
+  "desc": "Steps to run the referee system on a local network: router setup (2.4 GHz, fixed LAN IP), MySQL install, connecting clients and robots, IP settings for video link units such as VT12, and fixes for error 500 and timeouts.",
+  "lang": "zh",
+  "orig": "从零到一：基于RM Referee Aid的RoboMaster赛事局域网快速部署指南"
+ },
+ {
+  "id": "c9df91cd",
+  "title": "Referee system serial simulator for testing dart launcher firmware",
+  "url": "https://bbs.robomaster.com/article/716299",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/dart-drone-control"
+  ],
+  "kind": "code",
+  "desc": "C++ program for Linux or WSL that plays a shortened match over USB serial: countdown, dart gate opening, launch command, target choice and results, with random data and 1% packet loss. Follows protocol V1.8.0 for dart messages only.",
+  "team": "3SE (Southeast University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "【RM2025-飞镖系统裁判串口测试用例开源】东南大学3SE战队 飞镖系统裁判串口测试用例",
+  "files": [
+   {
+    "name": "judge_test_case.cpp",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ca530c72a30d44c2b33d575f1401fbff1749035609666/judge_test_case.cpp"
+   },
+   {
+    "name": "judge_send.hpp",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/0cf85892f7b74a35a8fe24f56157574c1749035609001/judge_send.hpp"
+   }
+  ]
+ },
+ {
+  "id": "4174056f",
+  "title": "RMMock: mock match server for building RoboMaster custom clients",
+  "url": "https://github.com/stydxm/RMMock",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "Go stand-in for the match server, so no Windows PC or video link is needed. Sends webcam or file video as HEVC over UDP, plus MQTT. Of 33 messages defined, only GameStatus is sent. Follows RM2026 protocol V1.0.0, not the later V2.0.0.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "orig": "RMMock-自定义客户端协议的第三方后端实现",
+  "files": [
+   {
+    "name": "Forum post by the author",
+    "url": "https://bbs.robomaster.com/article/1296451"
+   },
+   {
+    "name": "Protobuf message definitions",
+    "url": "https://github.com/stydxm/RMMock/blob/main/pkg/rmcp/rmcp.proto"
+   },
+   {
+    "name": "Official RM2026 protocol manual, all versions (Chinese and English PDFs)",
+    "url": "https://bbs.robomaster.com/wiki/20204847/811363"
+   },
+   {
+    "name": "Official RM2027 protocol, English and Chinese",
+    "url": "https://bbs.robomaster.com/wiki/20204847/1969151"
+   }
+  ]
+ },
+ {
+  "id": "37feffa4",
+  "title": "RMServer Aid: Windows setup tool for the RoboMaster referee system server",
+  "url": "https://blog.csdn.net/lg888/article/details/152795356",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "tool",
+  "desc": "Windows GUI wizard that installs a bundled MySQL 8.0.28, sets up the network and starts or stops the referee server for a LAN match. Avoids MySQL version conflicts, static IP mistakes and firewall blocks.",
+  "lang": "zh",
+  "orig": "不用手动搭建了！RoboMaster裁判系统RMServer Aid助手一键搞定所有配置",
+  "files": [
+   {
+    "name": "CSDN",
+    "url": "https://blog.csdn.net/gitblog_06750/article/details/147303251"
+   },
+   {
+    "name": "CSDN",
+    "url": "https://blog.csdn.net/gitblog_06761/article/details/147942437"
+   }
+  ]
+ },
+ {
+  "id": "78bbb5cb",
+  "title": "RMUC 2024 RoboMaster Champion match software, student edition",
+  "url": "https://www.robomaster.com/en-US/products/components/detail/5455",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "tool",
+  "desc": "Official download page for the 2024 RMUC server, referee client and player client, updated 22 July 2024. English notes list the changes for rules manual V2.0 and student-only features such as solo mode and unofficial RFID cards.",
+  "season": 2024,
+  "lang": "both",
+  "orig": "2024 RMUC Champion"
+ },
+ {
+  "id": "761e2a22",
+  "title": "RMUC 2025 RoboMaster Champion match software, student edition (mirror)",
+  "url": "https://rm.mimihuka.space/pages/rules/814757.html",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "tool",
+  "desc": "Archived server, referee client and player client for the 2025 RMUC rules. Release notes V1.0 to V2.1 list rule changes and module firmware. Suggested PC: i5-11400H, 16 GB RAM, RTX 3050. Manuals in Chinese.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "RMUC 2025 赛事引擎学生版 RoboMaster Champion",
+  "files": [
+   {
+    "name": "Official wiki page",
+    "url": "https://bbs.robomaster.com/wiki/20204847/814757"
+   },
+   {
+    "name": "Server and referee client 11.0.0.210",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/921a189b14964100831cbe50ed7065991761220153708/RoboMasterEngine 11.0.0.210(Student).7z"
+   },
+   {
+    "name": "Player client 11.0.1.128",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/fabc67ff3f074f3f94398bbb5246d4dc1761220179303/RoboMasterClient 11.0.1.128.7z"
+   },
+   {
+    "name": "Player client manual (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c5a335fb8a33442da27d23e3c11f52951761220347762/RoboMaster 2025 机甲大师超级对抗赛选手端界面说明手册-学生版（202507）.pdf"
+   },
+   {
+    "name": "Referee client manual (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c358c3216ee94ad28096d78d18c290031761220353360/RoboMaster 2025 机甲大师超级对抗赛裁判端界面说明手册-学生版（202507）.pdf"
+   },
+   {
+    "name": "Network setup manual (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/712fdd5ea3b64d309f4acdcac41198651761220361780/RoboMaster赛事引擎联网操作手册.pdf"
+   },
+   {
+    "name": "Software tutorial (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b203ca93f84143668097b7a3bb5b78701761220364921/软件使用教程.zip"
+   }
+  ]
+ },
+ {
+  "id": "bd064470",
+  "title": "RMUC 2026 RoboMaster Champion match software, student edition (mirror)",
+  "url": "https://rm.mimihuka.space/pages/rules/804784.html",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system",
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "Official server, referee client and player client for running matches under RMUC 2026 rules, even with one robot. Release notes to V2.2 (30 July 2026), minimum module firmware versions, and Chinese manuals for networking and custom clients.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RMUC 2026 赛事引擎学生版 RoboMaster Champion",
+  "files": [
+   {
+    "name": "Official wiki page",
+    "url": "https://bbs.robomaster.com/wiki/20204847/804784"
+   },
+   {
+    "name": "Server and referee client 12.0.0.137 (30 July 2026)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/ca2ace25e37c4568b399569db0de8db61785413857676/RoboMasterEngine 12.0.0.137_Student.zip"
+   },
+   {
+    "name": "Player client 12.0.0.213 (7 July 2026)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/55bea4d5b5f94a8d8adc2a5f40c225d81783394887530/RoboMasterClient 12.0.0.213_Student.zip"
+   },
+   {
+    "name": "Referee client manual (PDF, July 2026)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f451b6fdba094266871e10522af0845d1783394586866/RoboMaster 2026 机甲大师超级对抗赛裁判端界面说明手册-学生版（202607）.pdf"
+   },
+   {
+    "name": "Player client manual (PDF, July 2026)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cf180b8481fb42c1b00caa9ce642707d1783394580519/RoboMaster 2026 机甲大师超级对抗赛选手端界面说明手册-学生版（202607）.pdf"
+   },
+   {
+    "name": "Network setup manual (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7e0383f768f947b0a79e5e4d404199401776680893885/RoboMaster赛事引擎联网操作手册（202604）.pdf"
+   },
+   {
+    "name": "Custom client setup manual (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/89561459842d4ee5b979ac55af1ca7781776680883135/RoboMaster赛事引擎自定义客户端配置说明手册（202604）.pdf"
+   },
+   {
+    "name": "How-to videos (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/56989e3e76b7450789274fdb5ffb09951775201318299/RMUC 2026 软件使用说明视频.zip"
+   }
+  ]
+ },
+ {
+  "id": "3d9476ca",
+  "title": "RMUL 2024 match software (RMUL Champion): server, referee client, player client",
+  "url": "https://www.robomaster.com/en-US/products/components/detail/4650",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "tool",
+  "desc": "Official software for running 3V3 and 1V1 RMUL practice matches with automatic refereeing. Lists matching module firmware versions, 3V3 client manuals, and a CSV edit that makes critical referee modules non-critical.",
+  "season": 2024,
+  "lang": "en",
+  "orig": "2024 RMUL Champion",
+  "files": [
+   {
+    "name": "3V3 server 3.575 (7z)",
+    "url": "https://rm-static.djicdn.com/tem/70482/RMServer_RMUL_3V3_3.575_StudentVersion.7z"
+   },
+   {
+    "name": "3V3 player client 10.0.0.61, English (7z)",
+    "url": "https://rm-static.djicdn.com/tem/70482/RoboMasterClient 10.0.0.61_student_en.7z"
+   },
+   {
+    "name": "3V3 referee client 10.0.0.10 (7z)",
+    "url": "https://rm-static.djicdn.com/tem/70482/RoboMasterEngineUL 10.0.0.10_student.7z"
+   },
+   {
+    "name": "1V1 server and referee client (7z)",
+    "url": "https://rm-static.djicdn.com/tem/70482/RMServer_RMUL_1V1_3.291_Stu.7z"
+   },
+   {
+    "name": "1V1 player client 8.5.0.23, English (7z)",
+    "url": "https://rm-static.djicdn.com/tem/70482/RoboMaster Client_V8.5.0.23_1v1_student_en.7z"
+   },
+   {
+    "name": "3V3 referee client interface manual (PDF)",
+    "url": "https://rm-static.djicdn.com/tem/70482/RoboMaster 机甲大师高校联盟赛裁判端界面说明手册（20240304）.pdf"
+   },
+   {
+    "name": "3V3 player client interface manual (PDF)",
+    "url": "https://rm-static.djicdn.com/tem/70482/RoboMaster 2024 University League Client Interface Instructions（20240304）.pdf"
+   }
+  ]
+ },
+ {
+  "id": "678801df",
+  "title": "RMUL 2025 match server, referee client and player client, student edition",
+  "url": "https://bbs.robomaster.com/wiki/20204847/814759",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system",
+   "rules/rmul"
+  ],
+  "kind": "tool",
+  "desc": "Official 2025 RMUL match software for practice, with separate 3v3 and 1v1 downloads, manuals and matching module firmware versions. Suggested PC: i5-11400H, 16 GB RAM, RTX 3050. A single robot can enter match mode.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "RMUL 2025 赛事引擎学生版 RoboMaster Champion",
+  "files": [
+   {
+    "name": "3v3 server and referee client 11.0.0.123",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9350895a0b9b403f8119f1517a788e1c1761220936408/RoboMasterEngine 11.0.0.123_3v3_student.7z"
+   },
+   {
+    "name": "3v3 player client 11.0.0.231",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/43a8a5a6d48d41e7bfdc4b8023ec17c01761220956347/RoboMasterClient 11.0.0.231安装包.7z"
+   },
+   {
+    "name": "1v1 server and referee client 11.0.0.124",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/2283216707a2489ba063d3c403fd566c1761220689977/RoboMasterEngine 11.0.0.124_1v1_student.7z"
+   },
+   {
+    "name": "1v1 player client 11.0.0.232",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5d1b6f2650bd4b0cb6e692c429022d8d1761220869376/RoboMasterClient 11.0.0.232_1v1_安装包.7z"
+   },
+   {
+    "name": "Player client manual (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/16c721b47533482f8d31d46dcd8b0fd11761220983957/RoboMaster 2025 机甲大师高校联盟赛选手端界面说明手册-学生版（20250219）.pdf"
+   },
+   {
+    "name": "Referee client manual (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d0a9640be3924aceb701eb2e6e6888ae1761220986013/RoboMaster 2025 机甲大师高校联盟赛裁判端界面说明手册-学生版（20250219）.pdf"
+   },
+   {
+    "name": "Network setup manual (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/886b02357dbe4add9f3211d36e254c641761220987798/RoboMaster赛事引擎联网操作手册.pdf"
+   }
+  ]
+ },
+ {
+  "id": "232409e7",
+  "title": "RMUL 2025 RoboMaster Champion match software, student edition (mirror)",
+  "url": "https://rm.mimihuka.space/pages/rules/814759.html",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "tool",
+  "desc": "Archived match software for the 2025 league, with separate server and player client builds for 3v3 and 1v1. Student edition accepts unofficial RFID cards and single-robot matches. Release notes and manuals in Chinese.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "RMUL 2025 赛事引擎学生版 RoboMaster Champion",
+  "files": [
+   {
+    "name": "Official wiki page",
+    "url": "https://bbs.robomaster.com/wiki/20204847/814759"
+   },
+   {
+    "name": "3v3 server and referee client 11.0.0.123",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/9350895a0b9b403f8119f1517a788e1c1761220936408/RoboMasterEngine 11.0.0.123_3v3_student.7z"
+   },
+   {
+    "name": "3v3 player client 11.0.0.231",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/43a8a5a6d48d41e7bfdc4b8023ec17c01761220956347/RoboMasterClient 11.0.0.231安装包.7z"
+   },
+   {
+    "name": "1v1 server and referee client 11.0.0.124",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/2283216707a2489ba063d3c403fd566c1761220689977/RoboMasterEngine 11.0.0.124_1v1_student.7z"
+   },
+   {
+    "name": "1v1 player client 11.0.0.232",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5d1b6f2650bd4b0cb6e692c429022d8d1761220869376/RoboMasterClient 11.0.0.232_1v1_安装包.7z"
+   },
+   {
+    "name": "Player client manual (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/16c721b47533482f8d31d46dcd8b0fd11761220983957/RoboMaster 2025 机甲大师高校联盟赛选手端界面说明手册-学生版（20250219）.pdf"
+   },
+   {
+    "name": "Referee client manual (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/d0a9640be3924aceb701eb2e6e6888ae1761220986013/RoboMaster 2025 机甲大师高校联盟赛裁判端界面说明手册-学生版（20250219）.pdf"
+   },
+   {
+    "name": "Network setup manual (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/886b02357dbe4add9f3211d36e254c641761220987798/RoboMaster赛事引擎联网操作手册.pdf"
+   }
+  ]
+ },
+ {
+  "id": "30fdc16b",
+  "title": "RMUL 2026 match server and client, student edition, with manuals",
+  "url": "https://bbs.robomaster.com/wiki/20204847/804785",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "tool",
+  "desc": "Official referee server and player client for running practice league matches. Separate builds for 3v3, infantry 1v1 and the engineer challenge. Referee, player and network setup manuals plus tutorials, all in Chinese.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RMUL 2026 赛事引擎学生版 RoboMaster Champion",
+  "files": [
+   {
+    "name": "Referee client manual (Chinese PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a163c89c5f884fd8b4d94d5062cba5a41773123441484/RoboMaster%202026%20机甲大师高校联盟赛裁判端界面说明手册-学生版（20260227）.pdf"
+   },
+   {
+    "name": "Player client manual (Chinese PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/8860284898fa409283de33132d00a9921770377707271/RoboMaster%202026%20机甲大师高校联盟赛选手端界面说明手册（20260206）.pdf"
+   },
+   {
+    "name": "Network setup guide (Chinese PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/227344157e864bd8a0998235a840ee661765359746798/RoboMaster赛事引擎联网操作手册.pdf"
+   },
+   {
+    "name": "Tutorials (zip, 474 MB)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f8ff0b3c12ca4fdfa6cf7efc6b8b56671765359750149/软件使用教程.zip"
+   }
+  ]
+ },
+ {
+  "id": "c46f901a",
+  "title": "RoboSouls match simulator: RM2026 custom client data over MQTT, plus replay tools",
+  "url": "https://bbs.robomaster.com/article/1887144",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "A RoboMaster match game that sends custom client protocol V1.3.1 data over MQTT and streams robot video, so a team can test its own client without referee hardware. Adds a Rust replay server and three recordings from real matches.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "Apache-2.0 (replay server and video player)",
+  "orig": "立刻使用 RoboSouls 打通自定义客户端和真实赛场！",
+  "files": [
+   {
+    "name": "rmproto-replay-server: replays recordings to MQTT and Foxglove (Rust)",
+    "url": "https://github.com/OpenRoboSouls/rmproto-replay-server"
+   },
+   {
+    "name": "vtstream-ffplay: plays the robot video stream (Rust)",
+    "url": "https://github.com/OpenRoboSouls/vtstream-ffplay"
+   },
+   {
+    "name": "rmproto: .proto file for the client protocol, plus Go code",
+    "url": "https://github.com/OpenRoboSouls/rmproto"
+   },
+   {
+    "name": "Match recording 1: 21 min, 23 topics (MCAP, 25 MB)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bcb341618cca4424852921acd77627461780987020404/protocap%281%29.mcap"
+   },
+   {
+    "name": "Match recording 3: 34 min, 23 topics (MCAP, 11 MB, unfinished file, no footer)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7180877648864317892c605b511076751780987017328/protocap%283%29.mcap"
+   },
+   {
+    "name": "Match recording 8: 5 min, 22 topics (MCAP, 2 MB, unfinished file, no footer)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/dd08f759e65a4d818224ebebb68824f31780987024247/protocap%288%29.mcap"
+   },
+   {
+    "name": "Video: downloading and using RoboSouls (Adam team, October 2026)",
+    "url": "https://www.bilibili.com/video/BV1tGHY6fETm"
+   },
+   {
+    "name": "protocap(8).mcap",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/dd08f759e65a4d818224ebebb68824f31780987024247/protocap(8).mcap"
+   },
+   {
+    "name": "protocap(1).mcap",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bcb341618cca4424852921acd77627461780987020404/protocap(1).mcap"
+   },
+   {
+    "name": "protocap(3).mcap",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7180877648864317892c605b511076751780987017328/protocap(3).mcap"
+   }
+  ]
+ },
+ {
+  "id": "d7589318",
+  "title": "SharkDataServer: RM2026 match server simulator for custom client testing",
+  "url": "https://github.com/JNU-SHARK/SharkDataSever",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "Node.js mock match server for testing a custom client. A web page sends and shows 20+ Protobuf message types over MQTT; a second service loops H.265 video over UDP. The repo lacks the sample video, so add your own.",
+  "team": "MeroT (Jiangnan University, Xiake Bay Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "ISC (stated in README, no LICENSE file)",
+  "orig": "SharkDataServer - RoboMaster 2026 模拟服务器",
+  "files": [
+   {
+    "name": "Protocol notes (Protocol.md)",
+    "url": "https://github.com/JNU-SHARK/SharkDataSever/blob/HEAD/docs/Protocol.md"
+   },
+   {
+    "name": "Protobuf definitions (messages.proto)",
+    "url": "https://github.com/JNU-SHARK/SharkDataSever/blob/HEAD/proto/messages.proto"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1296480"
+   },
+   {
+    "name": "Branch that generates STM32 C code for custom data blocks",
+    "url": "https://github.com/JNU-SHARK/SharkDataSever/tree/CBD_SDK"
+   },
+   {
+    "name": "MQTT message reference (Chinese)",
+    "url": "https://github.com/JNU-SHARK/SharkDataSever/blob/main/docs/Protocol.md"
+   }
+  ]
+ },
+ {
+  "id": "b1e6900c",
+  "title": "SimulatorX: playable RMUC match simulator with code, design report and videos",
+  "url": "https://bbs.robomaster.com/wiki/4571/9145",
+  "cat": "tools/referee-sim",
+  "also": [
+   "strategy/operator-training",
+   "autonomy/simulation",
+   "community/chat"
+  ],
+  "kind": "report",
+  "desc": "Unity match simulator for driver practice and tactics. Links the 2022 design report, code, wikis, and launch videos for the 2022 and 2023 versions and the 2024 field preview. Public source covers 2023.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "season": 2022,
+  "lang": "zh",
+  "license": "non-commercial, exchange only",
+  "orig": "【RM2022-SimulatorX模拟器开源】华南理工大学 华南虎技术报告",
+  "files": [
+   {
+    "name": "SimulatorX GitHub wiki",
+    "url": "https://github.com/scutrobotlab/RM2022_SimulatorX/wiki"
+   },
+   {
+    "name": "2021 simulator GitHub wiki",
+    "url": "https://github.com/scutrobotlab/RM2021_simulation/wiki"
+   },
+   {
+    "name": "2021 simulator forum post",
+    "url": "https://bbs.robomaster.com/article/8436"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/scutrobotlab/RM2022_SimulatorX"
+   },
+   {
+    "name": "Launch video",
+    "url": "https://www.bilibili.com/video/BV1ua411T7Gh"
+   },
+   {
+    "name": "2022 RMUL simulator demo",
+    "url": "https://www.bilibili.com/video/BV1P94y1X7fx"
+   },
+   {
+    "name": "2023 release video",
+    "url": "https://www.bilibili.com/video/BV1FP41147NX"
+   },
+   {
+    "name": "2024 field preview",
+    "url": "https://www.bilibili.com/video/BV1mG411y7oe"
+   },
+   {
+    "name": "2023 release notes on the forum",
+    "url": "https://bbs.robomaster.com/article/9463"
+   },
+   {
+    "name": "Source code (2023 version)",
+    "url": "https://github.com/scutrobotlab/SimulatorX"
+   },
+   {
+    "name": "Project documentation",
+    "url": "https://github.com/scutrobotlab/SimulatorX/blob/docs/docs/README.md"
+   }
+  ]
+ },
+ {
+  "id": "045a7ccd",
+  "title": "Webots modules that simulate firing limits and referee data, for LibXR",
+  "url": "https://github.com/QDU-Robomaster/WebotsReferee",
+  "cat": "tools/referee-sim",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Two C++ modules for testing firing logic in Webots. WebotsFireNotify applies fire rate, delay and heat limits to fire requests; WebotsReferee publishes a referee packet laid out as on the MCU, with 17 mm heat, HP and power limit.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "WebotsFireNotify",
+    "url": "https://github.com/QDU-Robomaster/WebotsFireNotify"
+   }
+  ]
+ },
+ {
+  "id": "65c80c65",
+  "title": "Campus contest referee program from North University of China (2022)",
+  "url": "https://github.com/invinciblenuonuo/NUC_RoboMaster_control_system",
+  "cat": "tools/referee-sim",
+  "kind": "tool",
+  "desc": "Single Python script (V1.0) that ran the match flow of a 2022-season campus contest, with a match log file. The author warns of known bugs. The README has no setup instructions.",
+  "season": 2022,
+  "lang": "zh",
+  "minor": true,
+  "orig": "中北大学RoboMaster2022赛季校内赛裁判系统"
+ },
+ {
+  "id": "d81f9b44",
+  "title": "Campus contest referee server, Nanjing University of Aeronautics and Astronautics",
+  "url": "https://github.com/bismarckkk/ERC_JudgeSystemServer",
+  "cat": "tools/referee-sim",
+  "kind": "code",
+  "desc": "Python server for a campus contest, not the DJI referee system. Tracks each team's cars as they register, drop out or reconnect, times runs, and logs lost packets and car-to-car messages. Has serial, UDP and web modules; no README.",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "南航工程机器人大赛裁判系统服务端"
+ },
+ {
+  "id": "9c4f1669",
+  "title": "ENTERPRIZE internal contest referee system library (2027 season)",
+  "url": "https://github.com/hkustenterprize-algo/internal27-referee",
+  "cat": "tools/referee-sim",
+  "also": [
+   "team-admin/training"
+  ],
+  "kind": "code",
+  "desc": "C++ library for talking to the referee system of the team's own internal contest, with client and server example programs. Contestants may also write their own client in any language. Made for that contest, not for official matches.",
+  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "ENTERPRIZE 战队27赛季内部赛裁判系统"
+ },
+ {
+  "id": "59066ea6",
+  "title": "Gen-Tau-Mock: RM2026 custom client data simulator",
+  "url": "https://github.com/VelVenn/Gen-Tau-Mock",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "Node.js server for testing a custom client without match hardware. Streams HEVC video over UDP and 20+ Protobuf message types over MQTT, with a web page to view and send them. The test video is not in the repo; add your own clip.",
+  "team": "Taurus (South China Agricultural University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "ISC per README badge",
+  "minor": true,
+  "orig": "SharkDataServer - RoboMaster 2026 模拟服务器",
+  "files": [
+   {
+    "name": "MQTT protocol reference",
+    "url": "https://github.com/VelVenn/Gen-Tau-Mock/blob/gt-mock/docs/Protocol.md"
+   },
+   {
+    "name": "Protobuf message definitions",
+    "url": "https://github.com/VelVenn/Gen-Tau-Mock/blob/gt-mock/proto/messages.proto"
+   },
+   {
+    "name": "Original SharkDataServer repo",
+    "url": "https://github.com/tearncolour/SharkDataSever"
+   }
+  ]
+ },
+ {
+  "id": "b037f5e3",
+  "title": "Official firing delay test software (RM2019)",
+  "url": "https://bbs.robomaster.com/article/5953",
+  "cat": "tools/referee-sim",
+  "also": [
+   "mechanical/shooter"
+  ],
+  "kind": "tool",
+  "desc": "Client and server package that logs when a fire command arrives and when the speed module reports the shot, as two CSV files. Subtract them to get firing delay. Steps call for 30-100 single shots and manual alignment of misfires.",
+  "season": 2019,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】官方发弹延迟测试软件开源",
+  "files": [
+   {
+    "name": "Firing delay test software (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/12auGzk824tFL6shNjrvkHg",
+    "code": "uk59"
+   }
+  ]
+ },
+ {
+  "id": "c0a339f3",
+  "title": "Official RoboMaster match simulator (2019)",
+  "url": "https://bbs.robomaster.com/article/6224",
+  "cat": "tools/referee-sim",
+  "also": [
+   "strategy/operator-training"
+  ],
+  "kind": "tool",
+  "desc": "Organizer-shared simulator for ammo resupply, drone energy, sentry fights, 3v3 matches and field RFID spots. Needs a decent GPU, firewall and antivirus off, and a non-Chinese path. Covers only part of the finals rules.",
+  "season": 2019,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】RoboMaster 模拟器软件",
+  "files": [
+   {
+    "name": "Simulator download (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/18v0qvwrrNMxKyJmpdhw7Uw",
+    "code": "fb7q"
+   },
+   {
+    "name": "Simulator user guide (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201906/26/150939joj6flg6z66h6uho.attach/RM模拟器使用指南.pdf"
+   }
+  ]
+ },
+ {
+  "id": "66116386",
+  "title": "Open RoboMaster Server: Go match-protocol messages and UI backend",
+  "url": "https://github.com/wintbiit/ors-proto",
+  "cat": "tools/referee-sim",
+  "kind": "code",
+  "desc": "Go message types for a match server and its clients: login, rooms, robot status, economy, ammo purchase, power rune and ore exchange. Includes a client, tests and code generator. A second repo holds the UI backend with a Dockerfile.",
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "UI backend repo (ors-ui)",
+    "url": "https://github.com/wintbiit/ors-ui"
+   }
+  ]
+ },
+ {
+  "id": "41c8e66d",
+  "title": "Python simulator for the video link's keyboard and mouse serial data",
+  "url": "https://bbs.robomaster.com/article/8437",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "Pygame program that sends PC keyboard and mouse input over a USB-TTL adapter in the video link remote-control format, so no spare video link is needed. Scroll wheel is not supported, mouse scaling may differ, and it is untested on a robot.",
+  "team": "PHOENIX (Hangzhou Dianzi University)",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】杭电-图传遥控串口模拟程序",
+  "files": [
+   {
+    "name": "Simulator source (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202108/17/164943raa6gpmmzrazaphw.zip/图传遥控串口模拟程序.zip"
+   }
+  ]
+ },
+ {
+  "id": "70695cad",
+  "title": "Referee system backend server in Go (trainee project)",
+  "url": "https://github.com/Ricardo-SE/RM_judge_server",
+  "cat": "tools/referee-sim",
+  "kind": "code",
+  "desc": "Student internship task that builds a RoboMaster-style referee backend with Go, Gin, GORM and SQLite. No README; the docs folder holds only work journals, so expect to read the source.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RM_judge_server"
+ },
+ {
+  "id": "7cf76f78",
+  "title": "Referee system serial simulator GUI for sentry testing",
+  "url": "https://github.com/nuaa-rm/referee_sim_ui",
+  "cat": "tools/referee-sim",
+  "kind": "tool",
+  "desc": "Small Python GUI that imitates referee system messages to a robot over a virtual serial port pair. A second script reads the serial data and publishes it as ROS topics. Last updated January 2023, so check it against the current protocol.",
+  "team": "Changkong Yufeng (Nanjing University of Aeronautics and Astronautics)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "referee_sim_ui"
+ },
+ {
+  "id": "67b1b6db",
+  "title": "RM2018 firing latency test server and client",
+  "url": "https://bbs.robomaster.com/article/4503",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "tool",
+  "desc": "Special server and client build that measures projectile firing delay, with instructions in the zip. The organizers tested 7 schools at the 2018 warm-up event and saw delays from 70 ms to 500 ms.",
+  "season": 2018,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2018 发弹延迟测试】",
+  "files": [
+   {
+    "name": "Firing latency test.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201804/19/124852wyp09m9zrfb44byj.zip/发弹延迟(3).zip"
+   }
+  ]
+ },
+ {
+  "id": "ddb20ef8",
+  "title": "RM2018 referee system software: updater, practice server, client and small tools",
+  "url": "https://bbs.robomaster.com/article/4185",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "tool",
+  "desc": "Links the firmware updater, student server and client, plus a barrel heat calculator and a serial data viewer. Covers recovery from failed module updates and stopping HP loss when no positioning module is fitted. Last update July 16, 2018.",
+  "season": 2018,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RM2018 赛季软件更新帖】7月16日更新！！！",
+  "files": [
+   {
+    "name": "RoboMaster Assistant download page",
+    "url": "https://www.robomaster.com/zh-CN/products/components/assitant"
+   },
+   {
+    "name": "RoboMaster Server and Client page",
+    "url": "https://www.robomaster.com/zh-CN/products/components/referee"
+   },
+   {
+    "name": "Barrel heat calculator (exe)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201804/17/191718s1ffm0r1vhmlngtu.attach/枪口热量计算器.exe"
+   },
+   {
+    "name": "StudentSerialPort data viewer and sender (exe)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201803/20/203826qwxiwfp5wx9p6gpg.attach/StudentSerialPort.exe"
+   }
+  ]
+ },
+ {
+  "id": "6e14f300",
+  "title": "RM2019 referee client guide in English, with older client and server downloads",
+  "url": "https://rm-static.djicdn.com/tem/17348/RM2019%20Client%20UI%20(Student%20Version)%20Guide%20V1.0.pdf",
+  "cat": "tools/referee-sim",
+  "also": [
+   "strategy/operator-training"
+  ],
+  "kind": "manual",
+  "desc": "English guide to the RM2019 student client: HP bars, robot status and revival countdowns. Direct links to client 6.2 and server 6.2 and 8.5 packages from later seasons, for practice on old hardware.",
+  "season": 2019,
+  "lang": "en",
+  "access": "Large 7z installers (79 to 258 MB), not tested",
+  "minor": true,
+  "files": [
+   {
+    "name": "2019 server interface guide",
+    "url": "https://rm-static.djicdn.com/tem/17348/RoboMaster%202019%20Referee%20System%20UI%20(Student%20Version)%20InstructionV1.0.pdf"
+   },
+   {
+    "name": "Client v6.2.0.12, Chinese and English",
+    "url": "https://rm-static.djicdn.com/tem/17348/RoboMaster%20Client_v6.2.0.12_CN&EN.7z"
+   },
+   {
+    "name": "Server v6.2.0.13",
+    "url": "https://rm-static.djicdn.com/tem/17348/RoboMaster%20Server_v6.2.0.13.7z"
+   },
+   {
+    "name": "Server v8.5.0.24",
+    "url": "https://rm-static.djicdn.com/tem/70482/RoboMaster%20Server_v8.5.0.24.7z"
+   }
+  ]
+ },
+ {
+  "id": "1558efc6",
+  "title": "RMUC and RMUL 2021 match software, interface guides and matching firmware",
+  "url": "https://www.robomaster.com/zh-CN/products/components/detail/2852",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "tool",
+  "desc": "Archived 2021 server and client with Chinese guides. The RMUC build needs main controller firmware 7.0.0.9 and power module 7.0.0.1; the RMUL build needs 7.0.0.7. For older referee modules.",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RMUC赛事引擎 / 赛事引擎 RoboMaster Champion",
+  "files": [
+   {
+    "name": "RMUC server 7.0.2.7 (7z)",
+    "url": "https://rm-static.djicdn.com/tem/17348/RoboMaster Server_v7.0.2.7.7z"
+   },
+   {
+    "name": "RMUC client 7.0.2.8 (7z)",
+    "url": "https://rm-static.djicdn.com/tem/17348/RoboMaster Client_v7.0.2.8.7z"
+   },
+   {
+    "name": "Referee client guide (Chinese PDF)",
+    "url": "https://rm-static.djicdn.com/tem/17348/RoboMaster裁判端使用说明.pdf"
+   },
+   {
+    "name": "Player client guide (Chinese PDF)",
+    "url": "https://rm-static.djicdn.com/tem/17348/RoboMaster大学生对抗赛客户端界面说明（中文）.pdf"
+   },
+   {
+    "name": "RMUL 2021 software page",
+    "url": "https://www.robomaster.com/zh-CN/products/components/detail/2782"
+   },
+   {
+    "name": "RMUL server 7.5.1.26 (zip)",
+    "url": "https://rm-static.djicdn.com/tem/17348/RoboMaster Server_v7.5.1.26.zip"
+   },
+   {
+    "name": "Time sync server setup (Chinese PDF)",
+    "url": "https://rm-static.djicdn.com/tem/17348/时间同步服务器配置说明.pdf"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/8004"
+   }
+  ]
+ },
+ {
+  "id": "1cd0a9f0",
+  "title": "RoboMaster 2019 referee system server (student test version) interface guide V1.0 (Chinese)",
+  "url": "https://github.com/queens-knights/main-control-deprecated/blob/master/RM%20Tools/Referee/RoboMaster%202019%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1%E5%99%A8%EF%BC%88%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%89%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8EV1.0.pdf",
+  "cat": "tools/referee-sim",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "manual",
+  "desc": "8-page guide to the server screens, dated 2018-12-24: match start, pause and reset, robot revive and kill, chassis power on/off, power curve and damage statistics. Includes a Chinese-English table of status codes.",
+  "season": 2019,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster 2019裁判系统服务器（学生版）界面说明V1.0.pdf",
+  "files": [
+   {
+    "name": "Interface guide PDF",
+    "url": "https://raw.githubusercontent.com/queens-knights/main-control-deprecated/master/RM%20Tools/Referee/RoboMaster%202019%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1%E5%99%A8%EF%BC%88%E5%AD%A6%E7%94%9F%E7%89%88%EF%BC%89%E7%95%8C%E9%9D%A2%E8%AF%B4%E6%98%8EV1.0.pdf"
+   }
+  ]
+ },
+ {
+  "id": "05a8f624",
+  "title": "RoboMaster event engine manual: running matches over a local network (2020)",
+  "url": "https://rm-static.djicdn.com/tem/17348/%E8%B5%9B%E4%BA%8B%E5%BC%95%E6%93%8E%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E6%89%8B%E5%86%8CV1.0.pdf",
+  "cat": "tools/referee-sim",
+  "also": [
+   "events/rmyc"
+  ],
+  "kind": "manual",
+  "desc": "37-page guide to DJI's match software installed through RoboMaster Hub. Covers PC, router and switch setup, firewall settings, solo training, custom programs, first-person view control, and referee and player roles.",
+  "season": 2020,
+  "lang": "zh",
+  "minor": true,
+  "orig": "赛事引擎使用说明手册V1.0"
+ },
+ {
+  "id": "c07da711",
+  "title": "RoboMaster simulator user guide V1.1: LAN multiplayer setup and controls (Chinese)",
+  "url": "https://github.com/queens-knights/main-control-deprecated/blob/master/RM%20Tools/Referee/RoboMaster%E6%A8%A1%E6%8B%9F%E5%99%A8%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97V1.1.pdf",
+  "cat": "tools/referee-sim",
+  "kind": "manual",
+  "desc": "5-page guide to running multiplayer matches on a local network with RMServer and the simulator client. Covers the gameStyle and ServerIP.txt settings, robot ID selection, keyboard and mouse controls, and ammo resupply.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster模拟器使用指南V1.1.pdf",
+  "files": [
+   {
+    "name": "User guide PDF",
+    "url": "https://raw.githubusercontent.com/queens-knights/main-control-deprecated/master/RM%20Tools/Referee/RoboMaster%E6%A8%A1%E6%8B%9F%E5%99%A8%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97V1.1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "8dd51d00",
+  "title": "ROS 2 referee system simulator with a PyQt5 interface",
+  "url": "https://github.com/kanade724/referee_simulator",
+  "cat": "tools/referee-sim",
+  "kind": "code",
+  "desc": "ROS 2 Humble package with a C++ referee node and game logic plus a Python PyQt5 UI node, config and launch files. Depends on a separate gary_msgs package. Published as a single commit in April 2026.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "referee_simulator | RM裁判系统仿真"
+ },
+ {
+  "id": "73b8aaaa",
+  "title": "Unofficial RMUL 2021 match simulator built in Godot",
+  "url": "https://bbs.robomaster.com/article/8198",
+  "cat": "tools/referee-sim",
+  "also": [
+   "strategy/operator-training",
+   "autonomy/simulation",
+   "media/video-tutorials"
+  ],
+  "kind": "tool",
+  "desc": "Fan-made 2021 University League simulator by Xingshi team members, with server and operator screens. About 36 MB unpacked, features incomplete, source not published at release. Demo and developer talk videos linked.",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【RMUL2021 模拟器开源】醒狮战队（非官方）",
+  "files": [
+   {
+    "name": "RMUL2021 simulator.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202104/12/155326wjibuh9dgrxrv9xi.zip/RMUL2021模拟器.zip"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1hU4y1h7fe"
+   },
+   {
+    "name": "Developer talk video",
+    "url": "https://www.bilibili.com/video/BV1Lq4y1g7yk"
+   },
+   {
+    "name": "Talk files (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1jDnZFWZVz4Len_s7H2W7Yw",
+    "code": "fbvs"
+   }
+  ]
+ },
+ {
+  "id": "0dc8284b",
+  "title": "WolfDataSever: RM2026 custom client test server (UDP video and MQTT)",
+  "url": "https://github.com/pcheng0610/WolfDataSever",
+  "cat": "tools/referee-sim",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "tool",
+  "desc": "Node.js server for testing a custom client without match hardware. Loops your own video as HEVC over UDP, and a web page shows and sends 20+ Protobuf message types over MQTT. Has a random-data mode, launch scripts and a protocol doc.",
+  "team": "MeroT (Jiangnan University, Xiake Bay Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "ISC",
+  "minor": true,
+  "orig": "WolfDataSever - RoboMaster 2026 模拟服务器",
+  "files": [
+   {
+    "name": "MQTT protocol document",
+    "url": "https://github.com/pcheng0610/WolfDataSever/blob/main/docs/Protocol.md"
+   },
+   {
+    "name": "Protobuf message definitions",
+    "url": "https://github.com/pcheng0610/WolfDataSever/blob/main/proto/messages.proto"
+   }
+  ]
+ }
+]

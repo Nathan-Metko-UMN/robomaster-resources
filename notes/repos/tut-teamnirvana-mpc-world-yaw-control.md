@@ -57,4 +57,4 @@ C firmware for a dual-yaw omni wheel sentry, published by TUT Team Nirvana and b
 - The README gives no command line build steps, tool versions, wiring or motor models. `CMakePresets.json` exists but is not explained.
 - MIT license. Created 2026-12-01, last changed 2026-12-22, 0 stars. The original StandardRobot++ is on Gitee under SMBU-POLARBEAR, with a companion PC debugging tool and a ROS2 driver.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

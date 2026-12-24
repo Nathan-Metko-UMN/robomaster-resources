@@ -6,7 +6,7 @@
 
 Seven separate bare-metal demo projects for a RoboMaster board with an STM32F427IIHx: IMU, PWM, remote receiver, OLED, SD card, USB virtual serial port and UWB module. Each is its own STM32CubeMX and Keil project with one `main.c` loop. They are bench demos with no robot control, no RTOS and little error handling.
 
-[Repository](https://github.com/RoboMaster/DevelopmentBoard-Examples) · DJI RoboMaster (official) · license: not stated · commit `ce2cc57` of 2021-04-22
+[Repository](https://github.com/RoboMaster/DevelopmentBoard-Examples) · DJI RoboMaster (official) · license: not stated · commit `ce2cc57` of 2021-04-22 · [README notes](../repos/robomaster-developmentboard-examples.md)
 
 ## How it runs
 

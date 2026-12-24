@@ -55,4 +55,4 @@ Development and test workspace for two embedded control libraries from Chongqing
 - The workspace license is MIT. Check each library folder for its own license terms, which the README does not mention.
 - Created 2025-07-28, last changed 2026-09-07, 0 stars. No competition season or robot use is stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

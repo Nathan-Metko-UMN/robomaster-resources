@@ -57,4 +57,4 @@ A desktop program for the operator that replaces the standard client view: it re
 - For a black video screen, the README advises checking that the firewall allows UDP port 3334, then switching GPU decoding off or on in the settings.
 - License is AGPL-3.0. Compare `proto/messages.proto` with the protocol version your event uses. The README claims low latency but gives no measured figures and no record of use in a match.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

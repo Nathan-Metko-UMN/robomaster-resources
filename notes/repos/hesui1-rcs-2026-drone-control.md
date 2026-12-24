@@ -55,4 +55,4 @@ STM32H7 embedded control firmware for the gimbal and shooter of a RoboMaster dro
 - The README does not list the motors, IMU model, remote control, vision protocol or shooter hardware, and gives no measured performance figures.
 - MIT license; `NOTICE.md` covers retained third-party rights. Based on the COD team's H7 template (Liaoning), with architecture ideas from Hunan University's `basic_framework`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

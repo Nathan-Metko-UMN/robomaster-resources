@@ -59,4 +59,4 @@ Embedded C++ firmware that drives a four-wheel mecanum or omni wheel chassis wit
 - No license is stated, so reuse terms are unclear. Ask the author before copying code.
 - Small project: 2 stars, created 2025-11-25, last changed 2025-12-06. The README is written for the team's own members and sends questions to a group chat.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

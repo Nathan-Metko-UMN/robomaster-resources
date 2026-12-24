@@ -51,4 +51,4 @@ Reference design published by RoboMaster (DJI) for the RMUA 2023 autonomous dron
 - The repository was created on 2023-10-26 and last changed on 2023-10-27, so check part availability and software compatibility first.
 - Licensed under GNU GPLv3; see `LICENSE` for the terms.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

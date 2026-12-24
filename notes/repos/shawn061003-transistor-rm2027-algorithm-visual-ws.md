@@ -58,4 +58,4 @@ Auto-aim program for team Transistor's 2027 infantry robot. It detects armor pla
 - The README points to `DEPLOY.md` for camera network setup, but that file is not in the top-level list. The README also does not describe the serial protocol, camera calibration or model training.
 - No license is stated. The repository was created on 2026-08-25 and last changed on 2026-08-26, so there is little public history.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

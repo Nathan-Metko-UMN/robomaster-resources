@@ -60,4 +60,4 @@ C++ vision program for the onboard computer, written by the Duxing team's vision
 - Tuning keys: R/F change line, Z/C change page, U/J small up/down, I/K large up/down. Keys can be changed in `params/src/UIManager.cpp`.
 - No license is stated. The README gives no exact build commands, camera calibration steps, computer model, frame rate or hit rate. The only recorded change date is 2023-10-12.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

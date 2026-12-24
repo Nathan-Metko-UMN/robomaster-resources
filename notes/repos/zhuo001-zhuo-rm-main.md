@@ -55,4 +55,4 @@ Parent repository by GitHub user zhuo001 that ties together separate vision and 
 - The README says MIT and points to a `LICENSE` file, but no such file is in the file list and GitHub shows no license. Ask the author before reusing code.
 - Created 2025-10-08 and last changed 2026-01-29. The team and season are not stated, and the repository has 0 stars.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

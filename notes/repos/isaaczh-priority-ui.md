@@ -57,4 +57,4 @@ C library that decides which custom UI elements go into each referee system pack
 - The README gives no compile or flash steps, no measured refresh rate, and no referee system protocol version. The last change was 2025-03-07, so check the packet format against the current protocol.
 - MIT license. The README is in Chinese. Its `ui.c` sample is missing a comma after `.ui_config.start_x = 0`, so it will not compile if copied as is.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -47,4 +47,4 @@ Source of a personal blog by a robotics engineering student. 5 of its 36 posts c
 - The repository is MIT licensed. The README does not say whether the article text has separate terms.
 - GitHub lists Shell as the main language. The build commands shown are for the website, not for a robot.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

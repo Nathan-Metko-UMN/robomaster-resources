@@ -60,4 +60,4 @@ C++17 auto-aim program shared by infantry and sentry, written by the Y-Crane tea
 - Direct USB forwarding of the Hikvision camera into WSL failed (`0x80000301`); the `winbridge` route received 120 fps. The README lists the UVC camera, serial gimbal and Damiao IMU as only compile- or interface-checked. NUC capture and calibration are still to be done.
 - `auto_fire` is on by default. Fire is sent only when the target was seen in the current frame, the trajectory is solvable and the angle is within tolerance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

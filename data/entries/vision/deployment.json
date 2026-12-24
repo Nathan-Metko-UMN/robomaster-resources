@@ -1,0 +1,2217 @@
+[
+ {
+  "id": "eab85db4",
+  "title": "Classical vs deep learning targeting models benchmarked on CPU",
+  "url": "https://github.com/LaithAlneemy44/RoboMaster-Capstone-Project",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Scripts to compare YOLO11, MobileNet-SSD, Faster R-CNN and an HSV/template detector, plus trackers such as SORT, under CPU core caps. One whole match (397 of 2,655 images) is held out. Has a results folder; README lists the benchmark CPU as undecided.",
+  "lang": "en",
+  "best": true,
+  "orig": "RoboMaster Capstone Project",
+  "files": [
+   {
+    "name": "Detection accuracy and CPU cost table",
+    "url": "https://github.com/LaithAlneemy44/RoboMaster-Capstone-Project/blob/main/results/combined.md"
+   },
+   {
+    "name": "Tracking results report",
+    "url": "https://github.com/LaithAlneemy44/RoboMaster-Capstone-Project/blob/main/results/tracking_report.md"
+   },
+   {
+    "name": "DJI ROCO Central dataset (Roboflow, CC BY 4.0)",
+    "url": "https://universe.roboflow.com/enterprise-9gout/dji-roco-central"
+   }
+  ]
+ },
+ {
+  "id": "b1bc51e6",
+  "title": "jetson-inference: train and deploy vision networks on NVIDIA Jetson",
+  "url": "https://github.com/dusty-nv/jetson-inference",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Tutorials and a C++/Python library for running classification, detection, segmentation and pose networks with TensorRT on Jetson, plus PyTorch transfer learning on your own datasets. Live camera examples, ROS/ROS 2 support. JetPack 6 works on Orin.",
+  "lang": "en",
+  "license": "MIT",
+  "best": true
+ },
+ {
+  "id": "a3138aed",
+  "title": "Neural network armor detection from scratch: theory, YOLO-Pose training, inference",
+  "url": "https://github.com/alectimison-maker/alectimison-maker.github.io/blob/main/src/content/posts/robomaster-neural-network-armor-pose.mdx",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "article",
+  "desc": "Theory post: neurons, CNNs, YOLO-Pose data, metrics, pruning, deployment, plus a table of detectors used by RoboMaster teams. A second post trains YOLO26n-Pose on four armor corners and converts 9-field labels to 13; a third covers OpenCV light bars.",
+  "season": 2027,
+  "lang": "zh",
+  "best": true,
+  "orig": "从零开始的 RoboMaster 神经网络教程",
+  "files": [
+   {
+    "name": "YOLO-Pose training practice",
+    "url": "https://github.com/alectimison-maker/alectimison-maker.github.io/blob/main/src/content/posts/robomaster-yolo-pose-practice.mdx"
+   },
+   {
+    "name": "OpenCV armor detection",
+    "url": "https://github.com/alectimison-maker/alectimison-maker.github.io/blob/main/src/content/posts/opencv-auto-aim-basics.mdx"
+   }
+  ]
+ },
+ {
+  "id": "398d97dd",
+  "title": "rm_vision armor number classifier training scripts",
+  "url": "https://github.com/rm-vision-archive/rm_classifier_training",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets",
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Python scripts to train the armor plate pattern classifier in rm_vision. Shows how to record number images as a ROS 2 bag, extract them, lay out class folders and use CIFAR-100 as negative samples.",
+  "season": 2023,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "best": true,
+  "files": [
+   {
+    "name": "GitLab copy",
+    "url": "https://gitlab.com/rm_vision/rm_classifier_training"
+   },
+   {
+    "name": "rm_vision GitLab group",
+    "url": "https://gitlab.com/rm_vision"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/Arinffy/rm_classifier_training"
+   },
+   {
+    "name": "rm_vision parent project",
+    "url": "https://github.com/chenjunnn/rm_vision"
+   },
+   {
+    "name": "CIFAR-100 dataset",
+    "url": "https://www.cs.toronto.edu/~kriz/cifar.html"
+   }
+  ]
+ },
+ {
+  "id": "68f50eba",
+  "title": "RobotPilots RM2026 vision model deployment library and detection models",
+  "url": "https://github.com/SZURPVision/26_NNDeployment_Lib_and_Detection_Models",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection",
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++20 library with one interface over OpenVINO or TensorRT for YOLO v5/v8 armor, radar and power rune keypoint models. Ships models, test videos, JSON configs and a speed test, so it runs without a camera or robot.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "NNdeployment｜RoboMaster 视觉模型统一部署库",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1942761?source=4"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1942761"
+   }
+  ]
+ },
+ {
+  "id": "93cdd907",
+  "title": "RT-DETRv2 fine-tuning and OpenVINO deployment for auto-aim",
+  "url": "https://github.com/HUSTLYRM/ly-rtdetr-ov",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "PyTorch training code for RT-DETRv2 plus a CMake-built test program for deployment. The README links the team's auto-aim detection dataset and pretrained model and names an October 2024 training log, but gives no accuracy or speed figures.",
+  "team": "LANGYA (Huazhong University of Science and Technology)",
+  "lang": "en",
+  "license": "MIT",
+  "best": true,
+  "orig": "ly-rtdetr-ov",
+  "files": [
+   {
+    "name": "Auto-aim detection dataset (team server)",
+    "url": "http://db.hustlangya.fun/%E6%95%B0%E6%8D%AE%E9%9B%86/AutoAim-ObjDet"
+   },
+   {
+    "name": "Pretrained RT-DETR model (team server)",
+    "url": "http://db.hustlangya.fun/%E6%A8%A1%E5%9E%8B%E5%BA%93/AutoAim-rtdetr"
+   }
+  ]
+ },
+ {
+  "id": "e6650cda",
+  "title": "TensorRT-YOLO: YOLO deployment toolkit for NVIDIA GPUs",
+  "url": "https://github.com/laugh12321/TensorRT-YOLO",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "C++17 and Python library for running YOLOv3 to YOLO26 on TensorRT 8.6.1 to 10.x, x86 or ARM. Detection, rotated boxes, pose, segmentation, classification. YOLO11n FP16 takes 0.86 ms on an RTX 4090. The free API is frozen; a Pro edition is paid.",
+  "lang": "both",
+  "license": "GPL-3.0",
+  "best": true,
+  "orig": "TensorRT-YOLO",
+  "files": [
+   {
+    "name": "Project site",
+    "url": "https://trtyolo.laugh12321.cn/"
+   },
+   {
+    "name": "Chinese README",
+    "url": "https://github.com/laugh12321/TensorRT-YOLO/blob/main/README.cn.md"
+   }
+  ]
+ },
+ {
+  "id": "c03e872c",
+  "title": "TRTInferX: TensorRT inference engine for YOLOv11",
+  "url": "https://github.com/BreCaspian/TRTInferX",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "code",
+  "desc": "C++/CUDA engine built for a radar station and anti-drone laser tracking. FP16 and INT8, static or dynamic batch, GPU pre/post-processing. Reports 301.9 FPS on KITTI video (RTX 3060 Laptop, INT8, batch 16).",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2026,
+  "lang": "both",
+  "license": "AGPL-3.0",
+  "best": true,
+  "files": [
+   {
+    "name": "Hikrobot industrial camera driver",
+    "url": "https://github.com/BreCaspian/Hikrobot-Industrial-Camera-Driver"
+   },
+   {
+    "name": "Bilibili video",
+    "url": "https://www.bilibili.com/video/BV1PQrwBDEbp/?spm_id_from=333.337.search-card.all.click&vd_source=3c76eab145811dc6a99e9691ce7f2384"
+   }
+  ]
+ },
+ {
+  "id": "e6a6bbca",
+  "title": "TUP-NN-Train-2: YOLOX-based armor plate keypoint training code",
+  "url": "https://github.com/tup-robomaster/TUP-NN-Train-2",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Trains a modified YOLOX with separate armor class and color labels plus four keypoints. Takes COCO-format data and exports ONNX only. The wiki covers setup, training, demo and export; a linked script converts SJTU-format labels.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "TUP战队2023神经网络训练程序",
+  "files": [
+   {
+    "name": "Wiki: setup, training and export tutorial",
+    "url": "https://github.com/tup-robomaster/TUP-NN-Train-2/wiki/Tutorial"
+   },
+   {
+    "name": "Wiki: network inference latency guide",
+    "url": "https://github.com/tup-robomaster/TUP-NN-Train-2/wiki/PerfomanceBoost"
+   },
+   {
+    "name": "Dataset helper scripts",
+    "url": "https://github.com/tup-robomaster/tools"
+   },
+   {
+    "name": "SJTU to COCO armor label converter",
+    "url": "https://github.com/tup-robomaster/tools/blob/master/sjtu2coco-armor.py"
+   }
+  ]
+ },
+ {
+  "id": "f48abb5a",
+  "title": "Ultralytics Climber: lightweight YOLO training for armor and power rune keypoints",
+  "url": "https://github.com/Misaka21/ultralytics-climber",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection",
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Modified Ultralytics with MobileNetV3, RepVGG, ShuffleNetV2 and EfficientFormer backbones. YAML configs cover 4-point armor pose, 12-class armor, car detection and 9-point rune pose, with WingLoss for corner accuracy.",
+  "lang": "zh",
+  "best": true,
+  "orig": "Ultralytics Climber"
+ },
+ {
+  "id": "14944c55",
+  "title": "USTB Reborn RM2024 four-point armor model training code (YOLOv8-Pose)",
+  "url": "https://github.com/gaoxinstudent/RM-Armor-Detect",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Modified ultralytics package plus train, detect, export and dataset-split scripts for an armor model that outputs four light-bar corners. Includes trained weights and the label format. Exports to OpenVINO; no dataset is listed.",
+  "team": "Reborn (University of Science and Technology Beijing)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "AGPL-3.0",
+  "best": true,
+  "orig": "北京科技大学Reborn战队RM2024装甲板识别训练网络"
+ },
+ {
+  "id": "c5181e7d",
+  "title": "YOLO26n-pose training code for armor plate corner detection",
+  "url": "https://github.com/dku-robomaster/infantry-vision-training",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Python scripts to train a four-corner armor plate detector on YOLO26n-pose. Converts XJTLU corner labels to YOLO pose format, splits the data, trains, then tests with visual output. Includes dataset and model YAML files.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "infantry-vision-training"
+ },
+ {
+  "id": "7c439f2d",
+  "title": "YOLOv8-TensorRT-CPP: YOLOv8 inference in C++ on NVIDIA GPUs",
+  "url": "https://github.com/cyrusbehr/YOLOv8-TensorRT-CPP",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "C++ YOLOv8 on TensorRT: detection, segmentation and body pose, with FP16 or INT8. Needs TensorRT 10+ and OpenCV with CUDA on Ubuntu 20.04/22.04; no Windows. YOLOv8n-pose takes 2.1 ms on a laptop RTX 3080. General project, seeking maintainers.",
+  "lang": "en",
+  "license": "MIT",
+  "best": true
+ },
+ {
+  "id": "48f789d8",
+  "title": "15-class armor plate dataset and YOLOv5/v8 training walkthrough",
+  "url": "https://blog.csdn.net/weixin_29083475/article/details/164799302",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Describes 1,125 real-scene images in 15 armor classes with YOLO labels, then training settings, small-target augmentation, class imbalance, export and TensorRT. Image download not confirmed.",
+  "lang": "zh",
+  "orig": "RoboMaster装甲板检测数据集与YOLO训练全流程解析"
+ },
+ {
+  "id": "75c7e8f9",
+  "title": "ABCP: YOLOv3 pruning paper, code and small robot detection models",
+  "url": "https://github.com/DRL-CASIA/ABCP",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets",
+   "papers/vision"
+  ],
+  "kind": "code",
+  "desc": "Uses reinforcement learning to prune YOLOv3. On about 19,900 images of AI Challenge-style robots and armor, the pruned model has 0.3M parameters and 92.1% mAP, against 94.9% unpruned. Includes weights; code runs on Python 2.",
+  "team": "DRL (Institute of Automation, Chinese Academy of Sciences)",
+  "lang": "en",
+  "orig": "ABCP: Automatic Block-wise and Channel-wise Network Pruning",
+  "files": [
+   {
+    "name": "Paper (IEEE Xplore)",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9994042/"
+   },
+   {
+    "name": "Pruned model weights",
+    "url": "https://github.com/DRL-CASIA/ABCP/tree/main/compressed_models"
+   },
+   {
+    "name": "Datasets (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1RmhjxdZqri_V5GCBnrtI5w",
+    "code": "redc"
+   },
+   {
+    "name": "Datasets (OneDrive)",
+    "url": "https://1drv.ms/u/s!Asc-xz451d9bnSpIYWq_qetgJh5y?e=YcaGWM"
+   },
+   {
+    "name": "Dataset repo and instructions",
+    "url": "https://github.com/DRL-CASIA/Detection-Datasets-for-ABCP"
+   },
+   {
+    "name": "Project page",
+    "url": "https://arxiv.org/abs/2110.03858"
+   },
+   {
+    "name": "Paper PDF",
+    "url": "https://arxiv.org/pdf/2110.03858"
+   }
+  ]
+ },
+ {
+  "id": "1175e855",
+  "title": "Armor plate detection on an STM32N6 microcontroller NPU",
+  "url": "https://github.com/Wafleem/UltravioletN6-CV-Firmware",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Runs a quantized 320x320 rotated-box detector on a NUCLEO-N657X0-Q with an IMX219 camera. About 22 FPS for the compute path, 25-32 FPS for the network alone. Has conversion and flash scripts. No aiming output yet.",
+  "team": "ARC Robotics (New York University)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Embedded porting notes",
+    "url": "https://github.com/Wafleem/UltravioletN6-CV-Firmware/blob/main/Doc/embedded-porting-notes.md"
+   },
+   {
+    "name": "Bring-up log",
+    "url": "https://github.com/Wafleem/UltravioletN6-CV-Firmware/blob/main/Doc/bringup-log.md"
+   },
+   {
+    "name": "Benchmarking plan",
+    "url": "https://github.com/Wafleem/UltravioletN6-CV-Firmware/blob/main/Doc/benchmarking-plan.md"
+   },
+   {
+    "name": "Build and model conversion scripts",
+    "url": "https://github.com/Wafleem/UltravioletN6-CV-Firmware/blob/main/scripts/README.md"
+   }
+  ]
+ },
+ {
+  "id": "ebb9c782",
+  "title": "Armor plate number classifier training scripts (from rm_vision)",
+  "url": "https://github.com/PnX-HKUSTGZ/num_classifier_train",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Python scripts to train an MLP on armor plate icons: record a ROS 2 bag of number images, extract them into 9 class folders, add CIFAR-100 images as negatives, then train. No dataset is included.",
+  "team": "PnX (Hong Kong University of Science and Technology, Guangzhou)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "rm_classifier_training"
+ },
+ {
+  "id": "c6f119c1",
+  "title": "ARUW armor detector training code and image labels",
+  "url": "https://gitlab.com/aruw/vision/detector/aruw-lightning-models",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "PyTorch Lightning training code for the team's target detector, with TensorBoard logging and a small local test set. Labels sit in a linked repo with plate and rune image folders, and a Python module reads their custom label format.",
+  "team": "ARUW (University of Washington)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Image label database",
+    "url": "https://gitlab.com/aruw/vision/detector/cv-labels-master"
+   },
+   {
+    "name": "Label file reader (label-api)",
+    "url": "https://gitlab.com/aruw/vision/detector/label-api"
+   },
+   {
+    "name": "Local test data",
+    "url": "https://gitlab.com/aruw/vision/detector-local-test-data/-/archive/main/detector-local-test-data-main.zip"
+   }
+  ]
+ },
+ {
+  "id": "1f264b8a",
+  "title": "Auto-start and auto-restart for a vision program on Ubuntu 20.04",
+  "url": "https://kekkj123.github.io/posts/terminal-auto-start/",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Shell scripts and gnome-session settings that launch the aiming program at boot in a terminal and restart it if it stops. The FAQ covers missing OpenCV libraries and serial port permission errors on an Intel NUC.",
+  "team": "Sixuan (Institute of Disaster Prevention)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "Ubuntu 20.04 基于终端的自启动程序",
+  "files": [
+   {
+    "name": "Building OpenVINO 2021.4 and older versions",
+    "url": "https://kekkj123.github.io/posts/OpenVINO-installation-guide/"
+   }
+  ]
+ },
+ {
+  "id": "97dfbb16",
+  "title": "CPU-only deep learning auto-aim with OpenVINO",
+  "url": "https://blog.csdn.net/weixin_42089190/article/details/106835108",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "A Ling BUG team member describes using OpenVINO to run a neural-network target detector for auto-aim in real time on a CPU, without a GPU. Published in June 2020.",
+  "team": "LingBUG (Dalian University of Technology)",
+  "lang": "zh",
+  "orig": "[CPU+目标检测] openvino实现Robomaster自瞄"
+ },
+ {
+  "id": "d7823771",
+  "title": "Deploying RoboMaster vision models on Jetson with ONNX and TensorRT",
+  "url": "https://blog.csdn.net/weixin_42570484/article/details/165611241",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Deploys a 2021-season vision system on Jetson boards such as the Nano. Covers ONNX model loading, TensorRT INT8 calibration with trtexec, CMake setup, config.yml pitfalls and subpixel post-processing, with a target under 30 ms.",
+  "season": 2021,
+  "lang": "zh",
+  "orig": "RoboMaster嵌入式视觉部署：ONNX+TensorRT在Jetson上的实战指南"
+ },
+ {
+  "id": "c9618838",
+  "title": "Exporting YOLOv8 to OpenVINO for faster inference on Intel hardware",
+  "url": "https://www.youtube.com/watch?v=kONm9nE5_Fk",
+  "cat": "vision/deployment",
+  "kind": "video",
+  "desc": "A 7-minute Ultralytics video that exports a PyTorch model to ONNX and OpenVINO, runs it on an Intel CPU and compares speed. It claims up to 3x over PyTorch. Relevant to auto-aim on an Intel mini PC.",
+  "lang": "en"
+ },
+ {
+  "id": "6a69d500",
+  "title": "Jetson NX Ubuntu 18.04 setup for RoboMaster vision",
+  "url": "https://blog.csdn.net/qq_68271367/article/details/126475605",
+  "cat": "vision/deployment",
+  "also": [
+   "parts/compute"
+  ],
+  "kind": "article",
+  "desc": "Setup steps for an NX running Ubuntu 18.04: CMake, OpenCV, Ceres Solver, GCC 11, jtop and Qt, plus a fix for the missing cuda-runtime-api.h. Also sets auto-login, disables sleep and starts code stored on the SD card at boot.",
+  "lang": "zh",
+  "orig": "用于RM视觉开发的NX Ubuntu环境配置"
+ },
+ {
+  "id": "bd789a5a",
+  "title": "Keypoint model training logs for armor plates and the power rune",
+  "url": "https://github.com/Triflic-acid/pose",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/energy-rune",
+   "vision/armor-detection"
+  ],
+  "kind": "report",
+  "desc": "Records of six training runs. Fixing keypoint order raised the armor pose score by 7.8. For the rune, using 4 keypoints and finding the center by template matching raised pose mAP50-95 from 0.597 to 0.995.",
+  "lang": "zh",
+  "orig": "pose for HNU RoboMaster Vision - 训练记录"
+ },
+ {
+  "id": "5cff00b3",
+  "title": "McMaster vision wiki: Jetson TX2 setup for YOLO",
+  "url": "https://github.com/macrobomaster/cv-yolov7/wiki",
+  "cat": "vision/deployment",
+  "also": [
+   "parts/compute"
+  ],
+  "kind": "wiki",
+  "desc": "Shows how to set up a Jetson TX2 from Windows using WSL2, SDK Manager and usbipd, then install ONNX Runtime 1.10, PyTorch 1.10 and TorchVision 0.11 on Ubuntu 18.04. Also has a short YOLO primer and an ONNX export command.",
+  "team": "MAC RoboMaster (McMaster University)",
+  "lang": "en",
+  "files": [
+   {
+    "name": "TX2 setup from Windows with WSL2",
+    "url": "https://github.com/macrobomaster/cv-yolov7/wiki/TX2-Setup-on-WSL2"
+   },
+   {
+    "name": "ONNX Runtime and PyTorch on TX2",
+    "url": "https://github.com/macrobomaster/cv-yolov7/wiki/Environment-Setup-For-TX2"
+   },
+   {
+    "name": "YOLO primer",
+    "url": "https://github.com/macrobomaster/cv-yolov7/wiki/What-is-yolo"
+   },
+   {
+    "name": "Export and DeepStream commands",
+    "url": "https://github.com/macrobomaster/cv-yolov7/wiki/Useful-yolo-commands"
+   }
+  ]
+ },
+ {
+  "id": "2d23a704",
+  "title": "McMaster YOLOv7 training setup with trained model weights",
+  "url": "https://github.com/macrobomaster/cv-yolov7",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "YOLOv7 fork with a CUDA fix, custom training configs, and camera scripts with a Kalman filter. README covers Windows and Conda setup, dataset split and training commands. Uploaded weights have YOLOv5-style file names (v5n, v5_s).",
+  "team": "MAC RoboMaster (McMaster University)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "orig": "cv-yolov7",
+  "files": [
+   {
+    "name": "Trained model weights",
+    "url": "https://github.com/macrobomaster/cv-yolov7/tree/main/Trained_model"
+   }
+  ]
+ },
+ {
+  "id": "7a78acdf",
+  "title": "MLP training scripts for armor plate number classification",
+  "url": "https://github.com/DT46-Vision/RM_KielasVison_MLP_Training",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Python scripts to extract armor images from ROS 2 bags and train an MLP on four classes: 1, 3, sentry and negative. CIFAR-100 supplies negative samples. README covers recording at near, middle and far range. No dataset is listed.",
+  "team": "District 46 (Huizhou University)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "梓喵的装甲板信息模型训练代码"
+ },
+ {
+  "id": "1263aefa",
+  "title": "Model quantization and deployment guide for the D-Robotics RDK X5 board",
+  "url": "https://www.cnblogs.com/SkyXZ/p/18681804",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Shows how to convert float models to INT8 and run them on the RDK X5's AI accelerator (BPU). Starts from Docker setup on WSL2 Ubuntu 22.04; uses D-Robotics' OE 1.2.8 GPU image and board image 3.1.0.",
+  "lang": "zh",
+  "orig": "万字长文，学弟一看就会的RDKX5模型转换及部署，你确定不学？",
+  "files": [
+   {
+    "name": "RDK Model Zoo",
+    "url": "https://github.com/D-Robotics/rdk_model_zoo"
+   }
+  ]
+ },
+ {
+  "id": "d386ceee",
+  "title": "Multithreaded YOLO pipeline for auto-aim",
+  "url": "https://bbs.robomaster.com/wiki/9302731/643710",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Moves YOLO inference (about 20 ms) into a thread pool so it no longer blocks camera reads (about 4 ms apart). A linked page gives C++ code for an ordered queue that puts results back in frame order. Built on the team's sp_vision framework.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "orig": "3.2.3.1 多线程迭代过程",
+  "files": [
+   {
+    "name": "Ordered queue for frame order",
+    "url": "https://bbs.robomaster.com/wiki/9302731/645516"
+   },
+   {
+    "name": "Thread and resource shutdown",
+    "url": "https://bbs.robomaster.com/wiki/9302731/645538"
+   },
+   {
+    "name": "Auto-aim system overview",
+    "url": "https://bbs.robomaster.com/wiki/9302731/645375"
+   },
+   {
+    "name": "sp_vision architecture",
+    "url": "https://bbs.robomaster.com/wiki/9302731/583946"
+   }
+  ]
+ },
+ {
+  "id": "99b5f974",
+  "title": "ncnn port of the TUP 2022 armor detection model",
+  "url": "https://github.com/Liang-mt/ncnn_infer",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "C++ inference with the ncnn library for the armor model released by TUP (Shenyang Aerospace University). 416x416 input, optional Vulkan GPU use, weights included. Visual Studio 2019 on Windows; no CMake file.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "装甲板识别-----ncnn推理",
+  "files": [
+   {
+    "name": "Test videos (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1QykXf3QvKQdGDIeRvCxdzw?pwd=0000",
+    "code": "0000"
+   },
+   {
+    "name": "Original T-UP infantry vision code",
+    "url": "https://github.com/tup-robomaster/TUP-InfantryVision-2022"
+   }
+  ]
+ },
+ {
+  "id": "e95a73fe",
+  "title": "Nexus X5: RDK X5 remote development toolkit with CAN motor control",
+  "url": "https://github.com/Szturin/Nexus-X5",
+  "cat": "vision/deployment",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "tool",
+  "desc": "Python tools for the D-Robotics RDK X5 board (10 TOPS). Includes a CAN/CAN FD library with the RoboMaster ESC protocol, PC camera to on-board inference with browser view, a YOLO ROS 2 example, and a WSL SSH bridge.",
+  "lang": "both",
+  "license": "MIT",
+  "orig": "Nexus X5 - RDK X5 远程开发平台"
+ },
+ {
+  "id": "87cdee9f",
+  "title": "NYU RoboMaster demos: PyTorch models in C++ and ROS 2 vision nodes",
+  "url": "https://github.com/Gaurang-1402/NYU-RoboMaster-Capstone-demos",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "Capstone demo code with wiki guides on installing LibTorch and TorchVision for C++, running PyTorch models from C++, and a ROS 2 traditional computer vision package. Last updated November 2023.",
+  "team": "Ultraviolet (New York University)",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Install LibTorch for C++",
+    "url": "https://github.com/Gaurang-1402/NYU-RoboMaster-Capstone-demos/wiki/Install-Libtorch-for-Cpp"
+   },
+   {
+    "name": "Install TorchVision for C++",
+    "url": "https://github.com/Gaurang-1402/NYU-RoboMaster-Capstone-demos/wiki/Install-TorchVision-for-Cpp"
+   },
+   {
+    "name": "Running PyTorch models in C++",
+    "url": "https://github.com/Gaurang-1402/NYU-RoboMaster-Capstone-demos/wiki/Running-Pytorch-models-in-Cpp"
+   },
+   {
+    "name": "ROS 2 traditional CV project",
+    "url": "https://github.com/Gaurang-1402/NYU-RoboMaster-Capstone-demos/wiki/ROS2-Traditional-CV-Project"
+   }
+  ]
+ },
+ {
+  "id": "a5a184f1",
+  "title": "ONNX and TensorRT inference with EKF aiming: RM2021 vision system walkthrough",
+  "url": "https://blog.csdn.net/weixin_28703489/article/details/165611236",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "Describes a 2021-season pipeline: quantized YOLOv5s run through TensorRT, a 6-state EKF with ballistic compensation, zero-copy MindVision camera capture, thread synchronization, and camera calibration parameters and frame transforms.",
+  "season": 2021,
+  "lang": "zh",
+  "orig": "RoboMaster嵌入式视觉系统：ONNX+TensorRT实时推理与EKF闭环控制"
+ },
+ {
+  "id": "9bd44961",
+  "title": "Porting an energy rune detector from Jetson Orin NX to RDK X5",
+  "url": "https://blog.csdn.net/weixin_29047545/article/details/158754573",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "article",
+  "desc": "Moves a power rune model from TensorRT to the Horizon toolchain on RDK X5. Covers quantization, operator support, memory copies, multithreaded inference and BPU overclocking, then compares latency, stability, efficiency and accuracy.",
+  "lang": "zh",
+  "orig": "从Jetson到RDK X5：能量机关识别方案迁移全记录（含性能对比）"
+ },
+ {
+  "id": "db0071f4",
+  "title": "RM-CNN: armor plate number classifier training pipeline",
+  "url": "https://github.com/Kielas520/RM-CNN",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "PyTorch training for an armor number and class CNN. Extracts binarized 20x28 crops from ROS 2 bags, uses CIFAR-100 as negatives, balances and augments data, and exports ONNX for C++. You record your own armor data.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "rm装甲板识别模型（CNN分类器）"
+ },
+ {
+  "id": "1d10bf81",
+  "title": "rm_vision Docker images, including an Arm64 build for Jetson Xavier",
+  "url": "https://hub.docker.com/r/lihanchen2004/rm_vision",
+  "cat": "vision/deployment",
+  "kind": "tool",
+  "desc": "Arm64 image of SMBU PolarBear's modified rm_vision on ROS 2 Humble, tested on an Nvidia Xavier, with its Dockerfile. A second image documents development and auto-restart run containers. Last updated about 2023-24.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "lang": "both",
+  "files": [
+   {
+    "name": "Second rm_vision image (fateryu)",
+    "url": "https://hub.docker.com/r/fateryu/rm_vision"
+   },
+   {
+    "name": "Upstream rm_vision archive",
+    "url": "https://github.com/rm-vision-archive/rm_vision"
+   }
+  ]
+ },
+ {
+  "id": "a8a1b200",
+  "title": "RMYC image recognition scripts: Raspberry Pi capture, YOLO training, detection",
+  "url": "https://github.com/Aunnno/RMYC-recognition",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Python scripts from a youth-league team for collecting images with a Raspberry Pi USB camera, training an Ultralytics YOLO model and running detection. README covers PyTorch install, dataset folders and data.yaml.",
+  "team": "EOR (DGZX)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "GPL-2.0",
+  "orig": "An open source robomaster recognzation from DGZX by Team EOR"
+ },
+ {
+  "id": "2fe7d626",
+  "title": "RMYC-yolo: YOLOv8 auto-aim for RoboMaster EP on an Orange Pi 5 Plus",
+  "url": "https://github.com/InitRobot/RMYC-yolo",
+  "cat": "vision/deployment",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Work-in-progress guide and code: label data, train YOLOv8, export ONNX, convert to RKNN for the RK3588 NPU, and read the EP video stream. The author got only about 2 fps before NPU acceleration.",
+  "season": 2024,
+  "lang": "zh",
+  "license": "AGPL-3.0"
+ },
+ {
+  "id": "d1ff940f",
+  "title": "RoboMaster object detection from DJI ROCO dataset to deployed YOLO model",
+  "url": "https://blog.csdn.net/embedding5hiker/article/details/150461553",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Walks through converting DJI ROCO labels to YOLO format, choosing between YOLOv3, v5 and v8, training on limited hardware such as an MX150 or Jetson, and exporting to ONNX and TensorRT. Discusses small armor plates and motion blur.",
+  "lang": "zh",
+  "orig": "RoboMaster目标检测实战：从数据集下载到模型部署全流程指南"
+ },
+ {
+  "id": "ef2f648e",
+  "title": "RoboMaster object detection with YOLOv8-SRFD and TensorRT on Jetson",
+  "url": "https://blog.csdn.net/ololoadsd123/article/details/156746732",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "article",
+  "desc": "Covers the network design, training strategy and deployment of a modified YOLOv8 aimed at small and rotated targets, using FPN and attention modules. The author reports 30 FPS on a Jetson with TensorRT.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "【RoboMaster】基于YOLOv8-SRFD的机器人视觉目标检测实战指南"
+ },
+ {
+  "id": "c96758df",
+  "title": "ROS 2 Humble Docker image with OpenVINO, CUDA and TensorRT for vision CI",
+  "url": "https://github.com/QDU-VRobot/docker_images",
+  "cat": "vision/deployment",
+  "kind": "tool",
+  "desc": "Dockerfile on the ROS Humble (Ubuntu 22.04) base image that adds OpenVINO 2026.1.0, CUDA 12.5 and TensorRT 10.3. The build clones the team's vision_dev repo over SSH, so change that step to use it for your own code.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "zh",
+  "orig": "用于 CI/CD 工作流程的 Docker 镜像仓库",
+  "files": [
+   {
+    "name": "Dockerfile",
+    "url": "https://github.com/QDU-VRobot/docker_images/blob/main/ros2-humble-vision/Dockerfile"
+   },
+   {
+    "name": "Image config (image.yml)",
+    "url": "https://github.com/QDU-VRobot/docker_images/blob/main/ros2-humble-vision/image.yml"
+   }
+  ]
+ },
+ {
+  "id": "e624d845",
+  "title": "Running a YOLOv5 armor plate detector on a TI TDA4VM board",
+  "url": "https://forums.arc-robotics.org/t/tda4vm-chip-family-for-embedded-vision-processing/138",
+  "cat": "vision/deployment",
+  "also": [
+   "parts/compute",
+   "vision/armor-detection"
+  ],
+  "kind": "thread",
+  "desc": "ARC forum log comparing TI's TDA4VM with the Jetson Nano, then testing a BeagleBone AI-64. A YOLOv5 armor plate detector, trained on a sample of ARUW's dataset, took about 15 ms per 640x640 image. Links a code walkthrough.",
+  "lang": "en",
+  "orig": "\"TDA4VM\" chip family for embedded vision processing",
+  "files": [
+   {
+    "name": "YOLOv5 on TIDL walkthrough (Python and C++)",
+    "url": "https://github.com/WasabiFan/tidl-yolov5-custom-model-demo"
+   },
+   {
+    "name": "TI edge AI model zoo",
+    "url": "https://github.com/TexasInstruments/edgeai-modelzoo"
+   }
+  ]
+ },
+ {
+  "id": "92cf408a",
+  "title": "Running auto-aim YOLO on an AMD 780M integrated GPU with MIGraphX",
+  "url": "https://blog.kodatemitsuru.com/posts/2025/01/28/amd%E4%B8%8D%E8%AF%AD%E5%8F%AA%E6%98%AF%E4%B8%80%E5%91%B3faker%E6%88%91%E7%9A%84yolo/",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "C++ snippets and build steps from an SJTU student on a Ryzen 7 8845. ONNX Runtime with ROCm needed a GFX version override and ran slower than the CPU. MIGraphX needed a cherry-picked YOLOv8 commit; the author says it is still not fast.",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "AMD不语，只是一味faker我的yolo"
+ },
+ {
+  "id": "2899a158",
+  "title": "Starting vision nodes at boot on Ubuntu and Jetson with systemd and udev",
+  "url": "https://blog.csdn.net/weixin_32349093/article/details/167889087",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Uses a custom systemd unit plus udev rules to start vision nodes at power-on. Covers GPU context setup, USB camera permissions, ROS 2 domain ID and start order. Claims inference is ready within 8 seconds of power-on.",
+  "lang": "zh",
+  "orig": "Ubuntu机器人开机自启动：systemd+udev精准控制视觉节点启动"
+ },
+ {
+  "id": "59e8c9c8",
+  "title": "Storm Energy: YOLOv8s-Pose rune model with INT8 quantization",
+  "url": "https://github.com/Wenyu2405/Storm_Energy_RM",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Scripts to convert labels, train an 8-corner rune pose model, quantize it with NNCF and run it in OpenVINO. Reports about 13 ms per video frame on an i5-13500H. INT8 keeps keypoint mAP50 at 0.995 but lowers box mAP50-95.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT"
+ },
+ {
+  "id": "5cdde7fe",
+  "title": "Talk: shrinking neural networks and predicting target motion (2022)",
+  "url": "https://bbs.robomaster.com/wiki/4577/8823",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/prediction-ballistics",
+   "media/talks"
+  ],
+  "kind": "video",
+  "desc": "Recorded online session by two vision members on YOLOX, four-point armor models and the Singer motion model. The page adds written Q&A, including what to do when model quantization costs too much accuracy.",
+  "team": "HERO (Harbin Institute of Technology, Weihai)",
+  "season": 2022,
+  "lang": "zh",
+  "orig": "RMUL2022山东区域交流会02-神经网络优化与运动预测算法分享",
+  "files": [
+   {
+    "name": "Session replay (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1sF411P7cH/"
+   }
+  ]
+ },
+ {
+  "id": "de161d34",
+  "title": "TensorRT C++ API walkthrough",
+  "url": "https://www.youtube.com/watch?v=Z0n5aLmcRHQ",
+  "cat": "vision/deployment",
+  "kind": "video",
+  "desc": "A 39-minute code walkthrough from May 2023: GPU inference for models with one or many inputs and outputs, plus dynamic batching. The linked repo now targets TensorRT 10+, CUDA 12 and C++20, so its code may differ from the video.",
+  "lang": "en",
+  "license": "MIT (code)",
+  "files": [
+   {
+    "name": "Code: tensorrt-cpp-api",
+    "url": "https://github.com/cyrusbehr/tensorrt-cpp-api"
+   }
+  ]
+ },
+ {
+  "id": "76348e78",
+  "title": "Thornbots YOLO11s training script with error visualization",
+  "url": "https://github.com/Thornbots/model-training",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Trains YOLO11s, prompts for a version to name the run, then plots validation errors. Can redo plots on a finished run with new confidence and IoU thresholds. Trained runs sit in a submodule (Git LFS). README omits the target classes.",
+  "team": "Thornbots (Rose-Hulman Institute of Technology)",
+  "season": 2027,
+  "lang": "en"
+ },
+ {
+  "id": "45655dae",
+  "title": "Tongji SP25 auto-aim ported to Raspberry Pi 5 with a Hailo-8L accelerator",
+  "url": "https://github.com/SCNU-Vanguard/sp25_qdu_pi",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Infantry auto-aim based on Tongji University's SP25 code, with a Hikrobot MV-CS016 camera and USB serial to Qingdao University firmware. Works on the bench; on-robot tests remain. Default branch may lag the docs.",
+  "team": "VANGUARD (South China Normal University, Foshan Campus)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "SP25 树莓派与 Hailo 适配",
+  "files": [
+   {
+    "name": "Original SP25 vision code (Tongji)",
+    "url": "https://github.com/TongjiSuperPower/sp_vision_25"
+   }
+  ]
+ },
+ {
+  "id": "6f0c5742",
+  "title": "Training an object detector on a RoboMaster dataset: checks, tuning and pitfalls",
+  "url": "https://blog.csdn.net/weixin_29056781/article/details/167378928",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Covers label checks, leak-free splits, 960 input resolution, anchor re-clustering for small targets, and lighting and blur augmentation. Lists five common failures, such as inflated validation scores and missing negatives.",
+  "lang": "zh",
+  "orig": "Robomaster数据集实战：目标检测训练与调优全指南"
+ },
+ {
+  "id": "03f8714e",
+  "title": "Training and exporting a YOLO keypoint detector for RoboMaster (2023 project guide)",
+  "url": "https://blog.csdn.net/gitblog_00128/article/details/142247742",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Guide to the YOLO-of-RoboMaster-Keypoints-Detection-2023 project: folder layout (C++ inference code, configs, dataset), commands to train, detect and export models, and settings for model structure and dataset paths.",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "YOLO-of-RoboMaster-Keypoints-Detection-2023 项目使用教程"
+ },
+ {
+  "id": "400cd664",
+  "title": "Training YOLOv3-tiny on a low-end laptop for RoboMaster detection",
+  "url": "https://blog.csdn.net/xgboost6farmer/article/details/155045783",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Trains an 8.85M-parameter YOLOv3-tiny on a 2 GB MX150 using a trimmed dataset, lower resolution, gradient checkpointing and mixed precision. Reports 30 epochs in 3 minutes and 45 FPS at 640x360 with mAP@0.5 of 0.72.",
+  "lang": "zh",
+  "orig": "用Yolov3-tiny在低配笔记本上训练RoboMaster目标检测模型（附完整代码）"
+ },
+ {
+  "id": "10e3409c",
+  "title": "Training YOLOv8 on a RoboMaster armor plate dataset, with export notes",
+  "url": "https://blog.csdn.net/weixin_29175469/article/details/169982096",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Covers dataset layout, labels, yaml config, data splits and training, then input size, ONNX export checks and post-processing for DJI Development Board C. The post's summary lists no measured speed.",
+  "lang": "zh",
+  "orig": "Robomaster数据集实战：YOLOv8装甲板检测训练与开发板C型部署"
+ },
+ {
+  "id": "61132108",
+  "title": "Training YOLOv8 on a RoboMaster match dataset",
+  "url": "https://blog.csdn.net/weixin_27427619/article/details/166602858",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Covers dataset layout, converting and cleaning labels into YOLO format, the yaml config, training with limited GPU memory, viewing inference results and common errors. Also explains incremental training and transfer to new scenes.",
+  "lang": "zh",
+  "orig": "Robomaster数据集实战：YOLOv8训练、推理与增量迁移全流程"
+ },
+ {
+  "id": "e947f6b0",
+  "title": "Training YOLOv8 on RoboMaster match data: format conversion and tuning",
+  "url": "https://blog.csdn.net/weixin_26808439/article/details/166602856",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Shows VOC to YOLO label conversion, class mapping, and splitting data by video segment so validation scores are not inflated. Tunes for small armor plates with higher resolution, rectangular training, gamma and loss weights.",
+  "lang": "zh",
+  "orig": "Robomaster比赛数据集训练YOLOv8：格式转换、避坑与调参实战"
+ },
+ {
+  "id": "9b21fca7",
+  "title": "Triton Robotics YOLOX detector node for ROS 2",
+  "url": "https://github.com/Triton-Robotics/TR-YOLOX-ROS",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Fork of YOLOX-ROS adapted to the team's topics and vision_msgs output. C++ node runs YOLOX through TensorRT, OpenVINO, ONNX Runtime or TFLite. Used as a submodule of the team's TR-Autonomy code.",
+  "team": "Triton Robotics (University of California San Diego)",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "orig": "TR-YOLOX-ROS"
+ },
+ {
+  "id": "45710dc1",
+  "title": "TUP 2024 keypoint detector training code and auto-label tools",
+  "url": "https://bbs.robomaster.com/article/18608",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Training code for YOLO-head detectors with an adjustable keypoint count, for armor, runes or exchange stations. Backbones: ShuffleNetV2, MobileNetV3, CSPDarkNet, RepVGG16. AutoLabel scripts label, de-duplicate and review images.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "沈阳航空航天大学TUP战队2024通用神经网络训练仓库开源",
+  "files": [
+   {
+    "name": "TUP-NN-Train-2 (likely the training repo)",
+    "url": "https://github.com/tup-robomaster/TUP-NN-Train-2"
+   },
+   {
+    "name": "AutoLabel dataset toolchain",
+    "url": "https://github.com/tup-robomaster/AutoLabel"
+   },
+   {
+    "name": "Author GitHub: RangerOnMars",
+    "url": "https://github.com/RangerOnMars"
+   },
+   {
+    "name": "Author GitHub: INIF-FISH",
+    "url": "https://github.com/INIF-FISH"
+   }
+  ]
+ },
+ {
+  "id": "282b2477",
+  "title": "TUP TensorRT inference module for YOLOX and YOLOv5",
+  "url": "https://github.com/tup-robomaster/TRTInferenceForYolo",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "C++ module that builds a TensorRT engine from an ONNX model and runs batched detection. Lists CUDA 11.8, cuDNN 8.9 and OpenCV 4.6. Pairs with TUP's training repo; YOLOv5 v6.0 support is on a separate branch.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "TRTInferenceForYoloX",
+  "files": [
+   {
+    "name": "YOLOv5 v6.0 branch",
+    "url": "https://github.com/tup-robomaster/TRTInferenceForYolo/tree/yolov5"
+   },
+   {
+    "name": "Training repo (TUP-NN-Train-2)",
+    "url": "https://github.com/tup-robomaster/TUP-NN-Train-2"
+   }
+  ]
+ },
+ {
+  "id": "c2469bb3",
+  "title": "Ubuntu setup for vision programmers: OpenCV with contrib, OpenVINO, autostart",
+  "url": "https://www.yuque.com/ajiong-hwcyf/geap87",
+  "cat": "vision/deployment",
+  "kind": "wiki",
+  "desc": "Five short guides. The Wildwolf WolfVision_2023 README links the OpenVINO and OpenCV ones. Covers building OpenCV 4.5.0 with contrib (the README recommends 4.5.3), OpenVINO with GPU drivers, and a GNOME autostart script.",
+  "team": "wild wolf (Guangzhou City University of Technology)",
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "Ubuntu - 配置一个视觉程序员使用的Ubuntu",
+  "files": [
+   {
+    "name": "OpenCV and contrib build",
+    "url": "https://www.yuque.com/ajiong-hwcyf/geap87/gxogq1"
+   },
+   {
+    "name": "OpenVINO setup",
+    "url": "https://www.yuque.com/ajiong-hwcyf/geap87/uw0vkg"
+   },
+   {
+    "name": "Autostart script",
+    "url": "https://www.yuque.com/ajiong-hwcyf/geap87/qgxghi"
+   },
+   {
+    "name": "WolfVision_2023 code",
+    "url": "https://github.com/wildwolf-team/WolfVision_2023"
+   }
+  ]
+ },
+ {
+  "id": "69a35c35",
+  "title": "Ubuntu watchdog script that restarts a crashed vision program",
+  "url": "https://blog.csdn.net/whl970831/article/details/108168596",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Walks through a watchdog.sh script for Ubuntu 16.04 that monitors a named process, such as the vision main program, and restarts it if it is killed. Also deals with starting it at boot.",
+  "lang": "zh",
+  "orig": "RoboMaster机甲大师——视觉组——ubuntu开机自启动脚本分析"
+ },
+ {
+  "id": "812eee48",
+  "title": "Vision training day 1: YOLO environment, labeling and training",
+  "url": "https://blog.csdn.net/qq_67004876/article/details/125875206",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Notes from a team's vision training in July 2022: NVIDIA driver and CUDA setup, labeling a dataset with LabelImg, choosing weights, training a detector and reading TensorBoard. Also comments on YOLOv7 and training on a server.",
+  "team": "SKY Team (Hefei University of Technology)",
+  "lang": "zh",
+  "orig": "RM战队视觉组培训Day1——机器学习，学会使用YOLO模型"
+ },
+ {
+  "id": "534066fc",
+  "title": "Walkthrough of a 2021 open-source RoboMaster vision pipeline on Jetson",
+  "url": "https://blog.csdn.net/weixin_42696271/article/details/165611240",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "Covers CMake cross-platform build pitfalls, YAML runtime config, INT8 ONNX inference in C++ with onnxruntime, and a ROS loop from armor detection to gimbal control through rm_msgs. States a latency target under 30 ms.",
+  "season": 2021,
+  "lang": "zh",
+  "orig": "RoboMaster视觉源码解析：ARM嵌入式CV流水线实战"
+ },
+ {
+  "id": "68a81525",
+  "title": "Yanshan University YOLOv5 inference module with OpenVINO 2022.3 setup guide",
+  "url": "https://github.com/FOPluto/deep-robomaster",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "C++ YOLOv5 inference demo with ONNX and OpenVINO model files and a test video. README covers building OpenVINO 2022.3 from source with OpenCV 3.4.9, pybind11 and Conda on Ubuntu 18.04. It does not say what the model detects.",
+  "team": "Yanying (Yanshan University)",
+  "lang": "zh",
+  "orig": "deep-robomaster",
+  "files": [
+   {
+    "name": "Model files (ONNX, XML, BIN)",
+    "url": "https://github.com/FOPluto/deep-robomaster/tree/main/best"
+   }
+  ]
+ },
+ {
+  "id": "30bc7bb3",
+  "title": "YOLO for RoboMaster vision: lecture notes from dataset to Jetson deployment",
+  "url": "https://blog.csdn.net/wangyuanhe0328/article/details/162214461",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "article",
+  "desc": "Covers YOLO basics, choosing between YOLOv5n and v8n, building and labeling an armor plate dataset, TensorRT deployment on Jetson and ROS2 integration. Also addresses small targets, spinning armor and lighting.",
+  "lang": "zh",
+  "orig": "YOLO目标检测入门讲义——RoboMaster视觉篇"
+ },
+ {
+  "id": "24c96c1d",
+  "title": "YOLO robot and armor detection on a Jetson Nano with ONNX Runtime (Ontario Tech 2024)",
+  "url": "https://github.com/OTRobotics-ARC/robomaster2024-cv-v2",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Python code, Dockerfile, model.pt and a nine-class config (armor, car, base, rune, watcher). Converts YOLO to ONNX because Ultralytics needs Python 3.7+ and the Nano has 3.6. README gives no speed or accuracy results.",
+  "team": "OTRobotics (Ontario Tech University)",
+  "season": 2024,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Training dataset named in data.yaml (Roboflow, CC BY 4.0)",
+    "url": "https://universe.roboflow.com/roboflow-100/robomasters-285km/dataset/2"
+   },
+   {
+    "name": "NVIDIA: ONNX Runtime for Jetson",
+    "url": "https://developer.nvidia.com/blog/announcing-onnx-runtime-for-jetson/"
+   }
+  ]
+ },
+ {
+  "id": "0ef031ad",
+  "title": "YOLO training configs for armor, power rune, robots and the RMUC 2027 hangar H marker",
+  "url": "https://github.com/3SE-Competitive-Robotics-Team/se3_yolo",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Ultralytics YOLO26 training and ONNX export configs. A Blender script renders and auto-labels 768 images by default for the H marker on the RMUC 2027 hangar platform, using field CAD. Datasets and trained weights are not in the repo.",
+  "team": "3SE (Southeast University)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "基于 Ultralytics YOLO 的 RoboMaster 目标检测模型训练仓库（装甲板 / 能量机关 / 机器人）",
+  "files": [
+   {
+    "name": "Firefly (source of the field CAD meshes)",
+    "url": "https://github.com/3SE-Competitive-Robotics-Team/firefly"
+   }
+  ]
+ },
+ {
+  "id": "cda8f8d4",
+  "title": "YOLO26 armor plate training files and ROS 2 Hikvision camera package",
+  "url": "https://github.com/JingxuGu/rm_vision",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection",
+   "vision/camera-calibration"
+  ],
+  "kind": "code",
+  "desc": "YOLO26n weights, two armor dataset configs (one with red and blue classes), an SWU dataset cleaning script and one training run. The deploy folder is a ROS 2 Hikvision camera package with exposure, gain and calibration notes.",
+  "season": 2026,
+  "lang": "en",
+  "access": "No README at the repo root; the deploy folder has one"
+ },
+ {
+  "id": "dd59a766",
+  "title": "YOLOv12 code with added armor plate and power rune training scripts",
+  "url": "https://github.com/ACWhaleN/rm_yolov12",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection",
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "YOLOv12 Python code plus training scripts for armor plates and power runes, two visualization apps, and a script that turns COCO armor labels into YOLO keypoint format. The README is the upstream YOLOv12 one.",
+  "lang": "en",
+  "license": "AGPL-3.0",
+  "orig": "rm_yolov12"
+ },
+ {
+  "id": "646086d9",
+  "title": "YOLOv3 fine-tuning on DJI ROCO with a low-end GPU and GUI demo",
+  "url": "https://blog.csdn.net/weixin_29051149/article/details/158164489",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Small-sample fine-tuning of YOLOv3-spp in PyTorch on the DJI ROCO dataset, sized for weak GPUs such as the MX150. Covers XML label handling, resuming training, visual checks and a GUI demo for live inference.",
+  "lang": "zh",
+  "orig": "RoboMaster 目标检测实战：从官方数据集到Demo部署全流程解析"
+ },
+ {
+  "id": "b2288100",
+  "title": "YOLOv3-tiny armor detection: DJI ROCO dataset to Jetson deployment",
+  "url": "https://blog.csdn.net/weixin_29083475/article/details/159495310",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "article",
+  "desc": "Converts the DJI ROCO dataset from COCO to YOLO format, trains YOLOv3-tiny in PyTorch, checks mAP, and deploys with TensorRT quantization on Jetson. Discusses missed small targets, glare and GPU memory errors.",
+  "lang": "zh",
+  "orig": "RoboMaster 目标检测实战：从数据集准备到YOLOv3模型部署（附完整代码）"
+ },
+ {
+  "id": "a8d0d38f",
+  "title": "YOLOv5 armor detection speed-up for the RDK X5 board",
+  "url": "https://github.com/abing-coder/rdk-x5-yolov5-opt",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Standalone Python project based on the D-Robotics YOLOv5 sample, set up for red and blue armor targets. Trims preprocessing, BPU inference and postprocessing. The author measured 12.24 ms per image, about 82 FPS, on one test image.",
+  "lang": "zh",
+  "orig": "RDK X5 YOLOv5 加速推理（预处理 / BPU / 后处理)",
+  "files": [
+   {
+    "name": "Official D-Robotics YOLOv5 sample",
+    "url": "https://github.com/D-Robotics/rdk_model_zoo/tree/rdk_x5/samples/vision/yolov5"
+   }
+  ]
+ },
+ {
+  "id": "f11f7633",
+  "title": "YOLOv5 channel pruning for CPU inference",
+  "url": "https://github.com/SJTU-RoboMaster-Team/yolov5_pruning",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "YOLOv5 fork that learns a scale factor per feature channel, then removes low-value channels over repeated train-prune rounds to speed up CPU inference. Includes pruning.py and pruned YOLOv5s weights. README gives no speedup figure.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2021,
+  "lang": "both",
+  "license": "GPL-3.0",
+  "orig": "YOLOv5模型剪枝"
+ },
+ {
+  "id": "ef4d5c47",
+  "title": "YOLOv5 training setup for RoboMaster targets",
+  "url": "https://github.com/Chr0mium24/robomaster-cv",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Modified YOLOv5 with RoboMaster configs for the n, s and m sizes. Adds scripts to split, convert and augment data, an HTML label viewer and editor, class activation maps and ONNX export steps. Bring your own dataset.",
+  "season": 2025,
+  "lang": "both",
+  "license": "AGPL-3.0",
+  "orig": "robomaster-cv"
+ },
+ {
+  "id": "0a7a10cb",
+  "title": "YOLOv5-face changed from 5 to 4 keypoints for armor plates",
+  "url": "https://github.com/Liang-mt/yolov5-face2",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Training code for a 4-corner armor plate detector, updated for PyTorch 2.7.0, with the changed lines marked for learning. Includes checkpoint slimming and ONNX export with optional onnx-sim and 3 or 4 detect layers.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "对yolov5-face的代码进行修改，5点改为4点。",
+  "files": [
+   {
+    "name": "Reference 4-point model (RM_4-points_yolov5)",
+    "url": "https://github.com/TAber-W/RM_4-points_yolov5"
+   }
+  ]
+ },
+ {
+  "id": "2ae4d935",
+  "title": "YOLOv8 ONNX Runtime node for ROS 2, built for a RoboMaster EP project",
+  "url": "https://github.com/Nawfal-AI/yolov8-onnx-infer",
+  "cat": "vision/deployment",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "C++17 ROS 2 Humble node that runs YOLOv8 through ONNX Runtime on CUDA or CPU, with a benchmark CLI. README reports about 33 ms per frame on an Apple M2 Pro CPU. Replaces the HSV detector in forward_clear_ep, a simulated EP project.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "forward_clear_ep (EP project)",
+    "url": "https://github.com/Nawfal-AI/forward_clear_ep"
+   }
+  ]
+ },
+ {
+  "id": "7148cfee",
+  "title": "Auto-aim with TensorFlow Object Detection API and OpenVINO: setup notes",
+  "url": "https://blog.csdn.net/yymicro/article/details/122714473",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "article",
+  "desc": "Setup log for a RoboMaster auto-aim detector on Ubuntu 18.04. Covers environment and dependency installation, model training with the TensorFlow Object Detection API, and deployment with OpenVINO. Written in January 2022.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "ROBOMASTER Openvino踩坑补充"
+ },
+ {
+  "id": "025eab6f",
+  "title": "Beginner example of YOLO on TensorRT inside ROS 2",
+  "url": "https://github.com/zyitom/ros2tensorrt",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "C++ ROS 2 package for running a RoboMaster YOLO model with TensorRT, with models and src folders. The author calls it a first deployment attempt. The README is one line, with no setup steps.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "robomaster_yolo"
+ },
+ {
+  "id": "d44b9ad0",
+  "title": "Bubble: Docker image of a ROS 2 RoboMaster vision stack for Jetson (ARM64)",
+  "url": "https://hub.docker.com/r/birdiebot/bubble-aarch64v8",
+  "cat": "vision/deployment",
+  "kind": "tool",
+  "desc": "ARM64 Docker image of a ROS 2 vision software stack, about 1 GB. The page recommends tag v1.1-l4t-r32.7.1, which points to NVIDIA L4T 32.7.1. No usage notes, and no updates for over 4 years as of December 2026.",
+  "lang": "both",
+  "minor": true
+ },
+ {
+  "id": "8d2f2a2d",
+  "title": "BuffBot 2022 vision scripts for YOLOv5 on the Luxonis OAK-D",
+  "url": "https://github.com/CU-Robotics/vision-scripts",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Python scripts to run YOLOv5 on a Luxonis OAK-D, make synthetic training images by pasting green-screen photos onto new backgrounds, and move models to and from AWS S3 (unfinished). Includes one model blob. Last updated May 2022.",
+  "team": "CU Robotics (University of Colorado Boulder)",
+  "season": 2022,
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "Colab: YOLOv5 training and OAK-D blob conversion",
+    "url": "https://colab.research.google.com/github/luxonis/depthai-ml-training/blob/master/colab-notebooks/YoloV5_training.ipynb"
+   }
+  ]
+ },
+ {
+  "id": "920f52bc",
+  "title": "Calling a Python digit classifier from C++ through Redis (2018 power rune)",
+  "url": "https://github.com/Maicius/HiredisTest",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "C++ hiredis example for passing nine 28x28 digit images to a Python model through Redis. The author reports about 0.6 s per cycle on a mini PC, mostly inference. The Python model is not in the repo. Built for the old digit-grid rune.",
+  "season": 2018,
+  "lang": "zh",
+  "minor": true,
+  "orig": "基于Redis的进程间通信——在C++里使用python的深度学习模型",
+  "files": [
+   {
+    "name": "Blog post",
+    "url": "http://www.xiaomaidong.com/?p=707"
+   },
+   {
+    "name": "Example code",
+    "url": "https://github.com/Maicius/HiredisTest/blob/master/main.cpp"
+   }
+  ]
+ },
+ {
+  "id": "f22a47db",
+  "title": "CNN quantization explained from TensorFlow Lite source code",
+  "url": "https://zhuanlan.zhihu.com/p/42811261",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Zhihu article by Mu Ling that explains how convolutional network quantization works by reading the TensorFlow Lite source. General background for running detection models on small computers.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "minor": true
+ },
+ {
+  "id": "461cbb6f",
+  "title": "CSK-Robomaster YOLO detector on Rockchip NPU with serial output",
+  "url": "https://github.com/CSK-Robomaster/AISerial",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Python thread that runs a YOLO model in RKNN format on 640x640 camera frames, keeps boxes of the chosen color class above 0.4 confidence, and sends their normalized centers over serial. Includes librknnrt.so. No readme or license.",
+  "lang": "en",
+  "minor": true,
+  "orig": "CSK-Robomaster/AISerial",
+  "files": [
+   {
+    "name": "Detector and serial code (ai.py)",
+    "url": "https://github.com/CSK-Robomaster/AISerial/blob/main/ai_serial/ai.py"
+   },
+   {
+    "name": "RKNN model folder",
+    "url": "https://github.com/CSK-Robomaster/AISerial/tree/main/models/best_rknn_model"
+   }
+  ]
+ },
+ {
+  "id": "4b34fea3",
+  "title": "Darknet training test on the DJI RM2019 dataset",
+  "url": "https://bbs.robomaster.com/article/6793",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Short result post with a demo video on 2019 finals footage. Darknet trained on DJI's open dataset for 2,600 iterations to a loss of 1.88, using a Ryzen 3700X and RTX 2070 Super. An early test; no code or weights are shared.",
+  "team": "AJI (Southwest Minzu University)",
+  "season": 2019,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】西南民族大学 神经网络训练大疆开源数据集效果",
+  "files": [
+   {
+    "name": "Bilibili demo video",
+    "url": "https://www.bilibili.com/video/av79774867"
+   }
+  ]
+ },
+ {
+  "id": "528fa884",
+  "title": "DJI Manifold reflashing and deep learning setup guide",
+  "url": "https://bbs.robomaster.com/article/8430",
+  "cat": "vision/deployment",
+  "also": [
+   "parts/compute"
+  ],
+  "kind": "pdf",
+  "desc": "PDF guide to reflashing a DJI Manifold onboard computer and installing a deep learning framework. The author ran PyTorch on MNIST successfully, but YOLO models still failed with an unsolved error.",
+  "season": 2021,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】妙算刷机及环境配置总结",
+  "files": [
+   {
+    "name": "Manifold setup guide (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202108/12/225819hej7i7rxx77d57fi.attach/妙算配环境指南.pdf"
+   }
+  ]
+ },
+ {
+  "id": "349d3906",
+  "title": "DT46 early YOLOv8 model for armor plates and the power rune",
+  "url": "https://github.com/DT46-Vision/YOLOv8_Vision_GL",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection",
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "YOLOv8 training, inference and dataset-check scripts, weights (best.pt) and a long setup and tuning readme. Uses GMaster's 2023 dataset (link included). Half-finished: the first model false-detects armor in empty areas.",
+  "team": "District 46 (Huizhou University)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "初版的YOLOv8识别装甲板和能量机关的仓库（半成品）",
+  "files": [
+   {
+    "name": "YOLO GPU setup document (Kingsoft Docs)",
+    "url": "https://365.kdocs.cn/l/cqrcO9cj2qqr"
+   }
+  ]
+ },
+ {
+  "id": "13ef8b68",
+  "title": "DT46 training code for a CNN armor plate classifier",
+  "url": "https://github.com/DT46-Vision/KIELAS_Armor_CNN_Train",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Training and export scripts plus a YAML config for a CNN that classifies armor plates, with TensorBoard curves. Forked from Kielas520/RM-CNN. The README is only a few lines, and no dataset or trained weights are listed.",
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "rm装甲板识别模型（CNN分类器）",
+  "files": [
+   {
+    "name": "Original repo (RM-CNN)",
+    "url": "https://github.com/Kielas520/RM-CNN"
+   }
+  ]
+ },
+ {
+  "id": "074e3b8d",
+  "title": "Fast CenterNet robot detection models for OpenVINO",
+  "url": "https://github.com/buoyancy99/robotmaster-fast-detect",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets",
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Python code and ONNX CenterNet models, with commands to convert them to FP16 for an Intel GPU or Neural Compute Stick. Data generation code mixes about 360 robot photos with MS COCO images. Requires the old OpenVINO 2020.2.",
+  "lang": "en",
+  "minor": true,
+  "orig": "Ultra fast detection models for robomaster",
+  "files": [
+   {
+    "name": "Demo video on the official dataset",
+    "url": "https://www.bilibili.com/video/BV17a4y1e71p/?share_source=copy_web&vd_source=8e3571ebd266813b63df3ed61de3e822"
+   },
+   {
+    "name": "Demo video in the wild",
+    "url": "https://www.bilibili.com/video/BV1ae411p7So/#reply243057960"
+   },
+   {
+    "name": "CenterNet paper",
+    "url": "https://arxiv.org/pdf/1904.07850.pdf"
+   },
+   {
+    "name": "Second cited paper (arXiv 2012.07177)",
+    "url": "https://arxiv.org/abs/2012.07177"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/Y0UNG39/robomaster-fast-detect"
+   }
+  ]
+ },
+ {
+  "id": "c9853e80",
+  "title": "Fixes for OpenCV install failures on the DJI Manifold",
+  "url": "https://bbs.robomaster.com/article/2095",
+  "cat": "vision/deployment",
+  "kind": "pdf",
+  "desc": "PDF notes on three problems met while installing OpenCV on the Manifold: package sources that will not update, failed CUDA installs and failed OpenCV 2.4.9 installs. The author used these fixes to get a working install.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】总结一下妙算安装opencv的过程",
+  "files": [
+   {
+    "name": "OpenCV on Manifold install notes (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201601/27/110413mnnnzginmnc7lmgg.attach/秒算下安装opencv总结.pdf"
+   }
+  ]
+ },
+ {
+  "id": "daf14600",
+  "title": "Flashing a Jetson TK1 with JetPack 3.0 (video tutorial)",
+  "url": "https://bbs.robomaster.com/article/3179",
+  "cat": "vision/deployment",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "Video tutorial on flashing the Jetson TK1 with JetPack 3.0, made by a RoboMaster team at the request of an NVIDIA board reseller. The post only links to the tutorial on an outside site. Only useful for this old board.",
+  "team": "Robot Pioneer (Dongguan University of Technology)",
+  "season": 2017,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】使用JetPack 3.0刷Jetson TK1详细教程",
+  "files": [
+   {
+    "name": "Tutorial page (gpuworld.cn)",
+    "url": "http://www.gpuworld.cn/article/show/606.html"
+   }
+  ]
+ },
+ {
+  "id": "dd08d801",
+  "title": "Illini RoboMaster 2020 vision code: neural network training and detection demo",
+  "url": "https://github.com/illini-robomaster/iRM_Autonomy_2020",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Python and Jupyter code with a CMake build. The dnn folder has a training script, detection demo, mAP calculation and a synthetic segmentation test. README covers build and tests only and does not say what is detected.",
+  "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
+  "season": 2020,
+  "lang": "en",
+  "minor": true,
+  "orig": "iRM_Autonomy_2020"
+ },
+ {
+  "id": "3c0e1040",
+  "title": "Installing Caffe on the DJI Manifold (Jetson TK1)",
+  "url": "https://bbs.robomaster.com/article/3167",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Command-by-command setup of CUDA 6.5, OpenCV4Tegra 2.4.10, OpenBLAS and Caffe on DJI's TK1-based Manifold, including the Makefile.config edits. Offline installers are on Baidu Pan. Only useful for this old hardware.",
+  "team": "DJI Club (Xi'an Jiaotong University)",
+  "season": 2017,
+  "lang": "zh",
+  "license": "Reposting without the author's permission is prohibited",
+  "minor": true,
+  "orig": "【分享帖】教程 || 在秒算上配置caffe",
+  "files": [
+   {
+    "name": "Installer packages (Baidu Pan)",
+    "url": "http://pan.baidu.com/share/init?shareid=3221400738&uk=1647165732",
+    "code": "v037"
+   },
+   {
+    "name": "Caffe official install guide",
+    "url": "http://caffe.berkeleyvision.org/installation.html"
+   }
+  ]
+ },
+ {
+  "id": "c9a25300",
+  "title": "Jetson Nano review by the South China Tiger team, with source code",
+  "url": "https://zhuanlan.zhihu.com/p/70930133",
+  "cat": "vision/deployment",
+  "also": [
+   "parts/compute"
+  ],
+  "kind": "article",
+  "desc": "RoboMaster team's hands-on test of the Jetson Nano for neural network inference. Links a MobileNet-SSD TensorRT code repository and recommends TensorRT for speeding up common networks on Jetson boards.",
+  "team": "SouthChinaTiger (South China University of Technology)",
+  "lang": "zh",
+  "access": "login may be needed",
+  "minor": true,
+  "orig": "华南理工大学机器人实验室华南虎团队测评Jetson Nano（含实用源码）"
+ },
+ {
+  "id": "e474490c",
+  "title": "Jetson TX2 setup for RoboRTS armor detection",
+  "url": "https://zhuanlan.zhihu.com/p/34246339",
+  "cat": "vision/deployment",
+  "also": [
+   "parts/compute"
+  ],
+  "kind": "article",
+  "desc": "Explains why a Jetson TX2 suits robot vision, then gives the steps to build DJI's RoboRTS code on it, including the armor_detection node. Written around 2018, so package versions are old.",
+  "season": 2018,
+  "lang": "zh",
+  "access": "login may be needed",
+  "minor": true,
+  "orig": "堪比大脑！小小电路板竟让机器人处理视觉信息效率翻数倍？",
+  "files": [
+   {
+    "name": "RoboRTS code",
+    "url": "https://github.com/RoboMaster/RoboRTS"
+   }
+  ]
+ },
+ {
+  "id": "b0c9b727",
+  "title": "MATLAB robot recognition trained on the DJI ROCO dataset",
+  "url": "https://github.com/luyanaa/laughing-train",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Tongji University image processing course project from 2021. MATLAB scripts parse the ROCO XML labels, preprocess images, train and run inference. The author says it is far from production level. Archived.",
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "d16f9d65",
+  "title": "NYU Ultraviolet scripts to set up Jetson vision computers and pull new code releases",
+  "url": "https://github.com/NYU-Robomaster-Ultraviolet/jetson-scripts",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Setup script for new vision boards; its task list covers packages, conda and RealSense. A cron script downloads the team's latest GitHub release every 24 h. The code integration part is unfinished. Last updated in December 2022.",
+  "team": "Ultraviolet (New York University)",
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "Board setup script and README",
+    "url": "https://github.com/NYU-Robomaster-Ultraviolet/jetson-scripts/tree/main/auto_run"
+   },
+   {
+    "name": "Release auto-downloader",
+    "url": "https://github.com/NYU-Robomaster-Ultraviolet/jetson-scripts/tree/main/code_deployment"
+   },
+   {
+    "name": "Google Doc linked in the README",
+    "url": "https://docs.google.com/document/d/1AWXs5UwTlgPBKBUTwzIPU5BJA5jCB5y6RElMTnKTInU/edit?usp=sharing"
+   }
+  ]
+ },
+ {
+  "id": "532a151c",
+  "title": "Object detection practice: Faster R-CNN, YOLO and RoboMaster targets",
+  "url": "https://blog.csdn.net/fuyanping123/article/details/120641878",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Beginner notes on COCO and VOC dataset formats, a PyTorch Faster R-CNN, YOLO training and label format conversion. Ends with real-time detection of RoboMaster objects.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "小萌新的炼丹之路—目标检测实战篇"
+ },
+ {
+  "id": "7164eae0",
+  "title": "Object detection training demo using the official RoboMaster dataset",
+  "url": "https://blog.csdn.net/gitblog_06561/article/details/143383977",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Introduces a demo project for training a detector on the official RoboMaster dataset: dataset download, environment setup, a training example and usage notes.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster 目标检测训练（官方数据集）附完整Demo代码"
+ },
+ {
+  "id": "74fea505",
+  "title": "OpenNNA: neural network accelerator for Zynq-7020 FPGAs",
+  "url": "https://github.com/xddcore/OpenNNA",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Undergraduate thesis project: HLS C++ operators, Vivado SDK code, a paper and a handwritten-digit demo. Armor plate detection is only named as a possible use. README links two fixes for an IP core bug that gives wrong results.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "OpenNNA:一个可根据FPGA资源自由裁剪的通用神经网络FPGA加速器",
+  "files": [
+   {
+    "name": "OpenNNA 2.0 (successor)",
+    "url": "https://github.com/xddcore/OpenNNA2.0"
+   },
+   {
+    "name": "IP core bug, fix 1: replacement core",
+    "url": "https://github.com/xddcore/OpenNNA/issues/1"
+   },
+   {
+    "name": "IP core bug, fix 2: rebuild from HLS source",
+    "url": "https://github.com/xddcore/OpenNNA/issues/2"
+   },
+   {
+    "name": "Vivado demo project",
+    "url": "https://github.com/xddcore/OpenNNA/releases/tag/Vivado_Network"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1hU4y1F7qV?spm_id_from=333.999.0.0"
+   }
+  ]
+ },
+ {
+  "id": "e996e548",
+  "title": "Prebuilt OpenCV 3.3 with contrib modules for Visual Studio 2015 and 2017",
+  "url": "https://bbs.robomaster.com/article/3896",
+  "cat": "vision/deployment",
+  "kind": "tool",
+  "desc": "Compiled x64 libraries that save building OpenCV 3.3 and contrib from source. The vc14 (VS2015) build is debug only; vc15 (VS2017) has debug and release. Source code is removed. The post lists the include, bin and lib paths to set.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】opencv3.3+opencv_contrib【vc14、vc15】",
+  "files": [
+   {
+    "name": "Download.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201712/23/051004oho8or8qqpjj7gtp.zip/下载.zip"
+   }
+  ]
+ },
+ {
+  "id": "ad3e8dd4",
+  "title": "Precompiled OpenCV 4.13.0 binaries for aarch64 and x86",
+  "url": "https://github.com/CU-Robotics/opencv-debs",
+  "cat": "vision/deployment",
+  "kind": "tool",
+  "desc": "Prebuilt OpenCV 4.13.0 in separate aarch64 and x86 folders, which can save a source build. There is no README, so check the build options and target OS before installing.",
+  "team": "CU Robotics (University of Colorado Boulder)",
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "e40c9f12",
+  "title": "PyTorch and torchvision setup on Jetson Nano for YOLOv5 (JetPack 4.6)",
+  "url": "https://github.com/Robo-pioneer/RMYC/issues/2",
+  "cat": "vision/deployment",
+  "kind": "thread",
+  "desc": "GitHub issue listing PyTorch steps for running YOLOv5 on a Jetson Nano: the Python 3.6 torch 1.10.0 wheel for JetPack 4.4 to 4.6, then commands to build torchvision 0.11 from source. Installing YOLOv5 itself is not covered.",
+  "season": 2023,
+  "lang": "en",
+  "minor": true,
+  "orig": "nano 的yolov5环境配置"
+ },
+ {
+  "id": "9979b817",
+  "title": "Queen's Knights computer vision model training repo",
+  "url": "https://github.com/qkrt-rm/qkrt-cv",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "code",
+  "desc": "Python project for generating and training vision models for RoboMaster North America, using PyTorch and OpenCV. Includes a dataset creator folder and a Windows script that sets up the conda environment.",
+  "team": "Queen's Knights Robotics Team (Queen's University)",
+  "lang": "en",
+  "minor": true,
+  "orig": "qkrt-cv",
+  "files": [
+   {
+    "name": "C++ ROS aim repo (almost no README)",
+    "url": "https://github.com/qkrt-rm/qkrt-aimcpp"
+   },
+   {
+    "name": "Older 2023-24 vision repo with a .pt model",
+    "url": "https://github.com/Queens-Knights-Robotics-Team/computer_vision"
+   }
+  ]
+ },
+ {
+  "id": "223ac26b",
+  "title": "RoboMaster object detection training notebooks (student course project)",
+  "url": "https://github.com/Mveradc/RoboMaster-vision-pipeline",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Jupyter notebooks for a small RoboMaster detection workflow: extract frames from video, explore and augment the data, then train and evaluate a model. Student course work at UPM; the README does not name the model or dataset.",
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "f5ab18b3",
+  "title": "RoboMaster robot detection with the TensorFlow Object Detection API",
+  "url": "https://blog.csdn.net/weixin_43869493/article/details/107688533",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "article",
+  "desc": "Walks through cropping robot images from the official dataset, then training and testing a detector with the TensorFlow Object Detection API. The title reports 0.018 s on CPU.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster 小车目标识别方案-视觉组 [CPU 0.018s]"
+ },
+ {
+  "id": "26254d5e",
+  "title": "Set up CUDA 6.5, OpenCV 2.4.10 and Qt on the DJI Manifold",
+  "url": "https://bbs.robomaster.com/article/2076",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "Commands to set up the Tegra K1 Manifold: CUDA 6.5 for L4T R21.3, OpenCV4Tegra, an OpenCV 2.4.10 source build with CUDA, and Qt4 with Qt Creator linked to OpenCV. Includes test programs. Notes that the 2.4.9 build fails at about 75%.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【交流帖】妙算上cuda、opencv以及qt的配置",
+  "files": [
+   {
+    "name": "Original blog post with Qt screenshots (CSDN)",
+    "url": "http://blog.csdn.net/u012348655/article/details/50564223"
+   },
+   {
+    "name": "eLinux: Installing OpenCV on Jetson",
+    "url": "http://elinux.org/Jetson/Installing_OpenCV"
+   },
+   {
+    "name": "Illustrated OpenCV install guide (CSDN)",
+    "url": "http://blog.csdn.net/FRD2009041510/article/details/42930113"
+   },
+   {
+    "name": "Running CUDA samples (CSDN)",
+    "url": "http://blog.csdn.net/FRD2009041510/article/details/42042807"
+   }
+  ]
+ },
+ {
+  "id": "d726ef94",
+  "title": "Thread-pool TensorRT inference in C++ for RoboMaster",
+  "url": "https://github.com/zyitom/thread-pool-robomaster-infer",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Small C++ CMake project that runs neural network inference through a thread pool, with a CMake finder for TensorRT. The author says it runs but still has minor problems allocating buffer memory. No model or usage guide is mentioned.",
+  "season": 2024,
+  "lang": "zh",
+  "minor": true
+ },
+ {
+  "id": "6a9e0ec2",
+  "title": "Train an OpenCV cascade classifier on your own images",
+  "url": "https://bbs.robomaster.com/article/2241",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "article",
+  "desc": "Guide to training a custom OpenCV cascade classifier for objects the bundled models do not cover. Attached as two zips: the English version and the poster's Chinese translation.",
+  "lang": "both",
+  "minor": true,
+  "orig": "【分享帖】opencv用自己的图像集训练级联分类器，干货！"
+ },
+ {
+  "id": "06860c11",
+  "title": "Training YOLOv3 on the DJI RoboMaster dataset with the zisan package",
+  "url": "https://blog.csdn.net/e4f5g6h/article/details/154809683",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Walks through COCO-format conversion, subset filtering, choosing Tiny, Full or SPP variants, resuming training and fine-tuning. Also outlines export routes to Jetson, TensorRT and ONNX.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "从DJI RoboMaster数据集到实战：用zisan包5步搞定YOLOv3模型训练（2023最新版）"
+ },
+ {
+  "id": "cb935dc1",
+  "title": "Training YOLOv3 on the DJI ROCO dataset, with a PC detection demo",
+  "url": "https://blog.csdn.net/terraform7cloud/article/details/155159700",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Shows how to get and filter DJI ROCO, set up YOLOv3 training with the zisan toolkit and write a light training script. Covers loss and mAP checks, saving GPU memory and resuming runs. Aimed at low-spec PCs.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster 目标检测实战：从官方数据集到Demo部署全流程解析"
+ },
+ {
+  "id": "93f564b0",
+  "title": "Training YOLOv3 on the official RoboMaster dataset with PyTorch",
+  "url": "https://blog.csdn.net/rizero/article/details/104192332",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Takes the official dataset from data preparation to a trained YOLOv3 detector using PyTorch and the zisan package, aimed at low-spec PCs. Includes demo code and parameter tuning advice. Written in 2020.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster 目标检测训练（官方数据集）附完整Demo代码"
+ },
+ {
+  "id": "f4c8af69",
+  "title": "Training YOLOv4 on Windows 10 with the official RoboMaster dataset",
+  "url": "https://blog.csdn.net/weixin_39954922/article/details/105816571",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Steps for training a custom YOLOv4 detector on Windows 10: environment setup, preparing the official RoboMaster dataset, adjusting training parameters and fixing common errors. Written in April 2020.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "YOLOV4 windows10系统训练自己的图片数据集（robomaster官方数据集）"
+ },
+ {
+  "id": "64d8d4c5",
+  "title": "trt-rs: Rust inference runtime for NVIDIA TensorRT",
+  "url": "https://github.com/CU-Robotics/trt-rs",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Small Rust runtime for running models through the NVIDIA TensorRT SDK, with bindings generated by CXX. Started May 2026. The readme is two sentences, with no usage guide or license.",
+  "team": "CU Robotics (University of Colorado Boulder)",
+  "season": 2026,
+  "lang": "en",
+  "minor": true,
+  "orig": "CU-Robotics/trt-rs"
+ },
+ {
+  "id": "bff15a1e",
+  "title": "TUP neural network auto-aim demo in Python",
+  "url": "https://github.com/tup-robomaster/TUP-AutoAim-NN-Demo",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Small 2021 Python demo of running a neural network for auto-aim. Includes an ONNX model, parameter files, a requirements list and a sample video. The README is one line, so expect to read the code.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "orig": "TUP-AutoAim-NN-Demo",
+  "files": [
+   {
+    "name": "ONNX model",
+    "url": "https://github.com/tup-robomaster/TUP-AutoAim-NN-Demo/blob/main/model-opt-4.onnx"
+   }
+  ]
+ },
+ {
+  "id": "f1bbcaa3",
+  "title": "vpi-rs: Rust bindings for NVIDIA VPI 3.0",
+  "url": "https://github.com/CU-Robotics/vpi-rs",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Raw bindgen bindings plus safe Rust wrappers for the C API of NVIDIA's Vision Programming Interface (VPI) 3.0. Includes an examples folder. Last updated October 2026.",
+  "team": "CU Robotics (University of Colorado Boulder)",
+  "lang": "en",
+  "minor": true
+ },
+ {
+  "id": "90a0cb22",
+  "title": "YOLO person detection on RK3588 with RKNN, built on Tongji's sp_vision_25",
+  "url": "https://github.com/FanHuaLady/human_detection",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Runs YOLO on an RK3588 with a Hikrobot camera, according to the repo description. The CMake file sets an RKNN library path but still requires OpenVINO. The README is copied from sp_vision_25 and has no RKNN steps.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "RK3588上部署YOLO模型，启用RKNN加速，实现海康摄像头识别人类"
+ },
+ {
+  "id": "961f1829",
+  "title": "YOLOv3 armor plate training notebook in PaddleX (saved run fails)",
+  "url": "https://github.com/gaoyu-cao/homework",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "article",
+  "desc": "README copy of a notebook: converts a COCO armor dataset to VOC, then sets up YOLOv3 training in PaddleX. Needs PaddleX below 2.0; the saved run used 2.1.0 and failed before training, so no metrics are shown.",
+  "lang": "zh",
+  "access": "Baidu account needed",
+  "minor": true,
+  "orig": "基于PaddleX-YoloV3检测装甲板实现自瞄"
+ },
+ {
+  "id": "0a7a2ef2",
+  "title": "YOLOv3 PyTorch training code for the official RoboMaster dataset",
+  "url": "https://bbs.robomaster.com/article/7034",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Object detection training project using YOLOv3, PyTorch, CUDA and cuDNN on the official RoboMaster dataset. The forum post is only a pointer; the tutorial and GitHub source link are in the author's CSDN article.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "minor": true,
+  "orig": "【分享帖】RoboMaster 基于官方数据集目标检测训练代码开源",
+  "files": [
+   {
+    "name": "CSDN tutorial with source link",
+    "url": "https://jintuzheng.blog.csdn.net/article/details/104192332"
+   }
+  ]
+ },
+ {
+  "id": "786ded78",
+  "title": "YOLOv3 training for RoboMaster vision with the zisan package",
+  "url": "https://blog.csdn.net/rum55/article/details/152977528",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/datasets"
+  ],
+  "kind": "article",
+  "desc": "Covers environment setup, converting the official RoboMaster dataset to YOLO format, choosing nano, standard or SPP models, resuming interrupted training, incremental fine-tuning and quantized TensorRT deployment.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster视觉识别避坑指南：用zisan包3分钟搞定YOLOv3模型训练（含数据集处理技巧）"
+ },
+ {
+  "id": "8592c279",
+  "title": "YOLOv3-tiny on the ROCO dataset with a low-end laptop GPU",
+  "url": "https://blog.csdn.net/book8/article/details/154813143",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "article",
+  "desc": "Trains and runs YOLOv3-tiny on an MX150-class laptop with CUDA 10.2 and PyTorch 1.7.1. Covers small-sample handling, channel pruning, mixed precision, image tiling, NMS tuning and OpenCV DNN. The author reports 28 ms per frame.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster目标检测实战：用YOLOv3-tiny在低配笔记本上跑通官方数据集（附完整代码）"
+ },
+ {
+  "id": "2529fd79",
+  "title": "YOLOv5 custom training notes with a two-class red/blue example",
+  "url": "https://github.com/Phoenizard/YoloV5-RoboMaster",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/tutorials"
+  ],
+  "kind": "code",
+  "desc": "English notes in a copied YOLOv5 repo: dataset folders, labeling with labelImg, data YAML, then train.py and detect.py settings. The example uses two classes, Bound_Red and Bound_Blue. Otherwise generic. Last updated February 2023.",
+  "lang": "en",
+  "minor": true,
+  "orig": "YoloV5-RoboMaster"
+ },
+ {
+  "id": "d8f68191",
+  "title": "YOLOv5 deployment on an RK3588S for RMYC 2023",
+  "url": "https://blog.csdn.net/gavin_id/article/details/130330165",
+  "cat": "vision/deployment",
+  "kind": "article",
+  "desc": "CSDN post on running a YOLOv5 model on the Rockchip RK3588S for the 2023 youth competition (RMYC). Only the topic is known; its steps and code have not been reviewed for this library.",
+  "season": 2023,
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "minor": true
+ },
+ {
+  "id": "71c44ac1",
+  "title": "YOLOv5n steel ball detector on a Raspberry Pi 4B",
+  "url": "https://github.com/Fristonp/AUTO-AIM",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Training exercise that detects steel balls, not armor plates. Includes a circle labeling tool, trained PT and ONNX models, Pi scripts and a report. Author reports 89.3% mAP50 and 14.7 FPS on a Pi 4B.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "AUTO-AIM - Steel Ball Detection"
+ },
+ {
+  "id": "a0fa8e7e",
+  "title": "YOLOv7 training setup for Windows with a CUDA fix",
+  "url": "https://github.com/JustinLinKK/YOLOv7-RoboMaster",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Copy of the official YOLOv7 repo changed so training finds the GPU, with step-by-step Anaconda setup on Windows. Tested by the author with Python 3.9 and PyTorch 1.11. The scores shown are for COCO, not armor plates.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "YOLOv7-RoboMaster",
+  "files": [
+   {
+    "name": "Official YOLOv7 repo",
+    "url": "https://github.com/WongKinYiu/yolov7"
+   }
+  ]
+ },
+ {
+  "id": "cfecf33d",
+  "title": "YOLOv8 armor plate training walkthrough, from LabelImg to prediction",
+  "url": "https://github.com/Mumuxi8446/RoboMaster_yolo_armor_detection",
+  "cat": "vision/deployment",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "code",
+  "desc": "Notes on labeling, dataset split, Ultralytics setup on an RTX 5070 and confidence thresholds. Has label-conversion and split scripts, zipped labels and training results, but no images folder. Classes: red and blue infantry plates 3 and 4.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "基于Yolo模型-RoboMaster红蓝步兵装甲板识别"
+ }
+]

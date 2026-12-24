@@ -6,7 +6,7 @@
 
 Season 2026 firmware repository of the IRobot team at Xidian University. One CubeMX and CMake base serves many robots: swerve infantry, drone gimbal, dart launcher, an omni wheel target car and the 2025 sentry. The engineer arm and special hardware projects are kept elsewhere.
 
-[Repository](https://github.com/XDU-IRobot/embedded-2026) · C · IRobot (Xidian University) · 2026 · license: not stated · last change 2026-12-10
+[Repository](https://github.com/XDU-IRobot/embedded-2026) · C · IRobot (Xidian University) · 2026 · license: not stated · last change 2026-12-10 · **[Code tour](../code-tours/xdu-irobot-embedded-2026.md)**
 
 ## What you need
 
@@ -43,4 +43,4 @@ Season 2026 firmware repository of the IRobot team at Xidian University. One Cub
 - The README is in Chinese. It does not list motors, sensors, wiring, tuning values or test results, so expect to read the code to match it to another robot.
 - No license is stated. Ask the team before reusing its code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

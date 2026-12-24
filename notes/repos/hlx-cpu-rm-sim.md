@@ -57,4 +57,4 @@ A Python desktop program for checking the strength of brackets, plates and small
 - The author says results were cross-checked against theory and recalculation, but the README gives no error figures. Check scripts default to `E:/rm_sim` paths; override with `RM_SIM_VERIFICATION_ROOT` and `RM_SIM_PYTHON`.
 - MIT license. CalculiX is GPL, is not bundled and runs as a separate process. The `tools/` content also has its own repository, HLX-CPU/solidworks-tools. Team and season are not stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

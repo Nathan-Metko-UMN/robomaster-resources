@@ -55,4 +55,4 @@ A small four-motor car that maps a room and drives to goals with ROS 2 Nav2. An 
 - No license is stated. The README says related code comes from FishROS open-source work and links its teaching code at https://gitee.com/ohhuo/ros2bookcode.
 - The repository was created and last changed on the same day, 2025-06-18, so it shows no later maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

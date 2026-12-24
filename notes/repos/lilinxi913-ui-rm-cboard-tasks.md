@@ -58,4 +58,4 @@ FreeRTOS practice project for the RoboMaster C Board (STM32F407IGH6). It runs th
 - Referee system and other motor modules exist in the middleware, but the README says their presence does not mean this application uses them. Keep the pinned submodule version; the README warns against updating to the latest.
 - No license is stated. The repository was extracted from a larger development repository and keeps 8 development commits. The README gives no measured control performance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

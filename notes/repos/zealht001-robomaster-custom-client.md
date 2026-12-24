@@ -53,4 +53,4 @@ A Windows desktop client that connects to the RoboMaster server over MQTT with P
 - No license is stated, so ask the authors before reusing the code.
 - This note is based on the README and the top-level file list only. The source code was not read, so check the message definitions against the current official protocol.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

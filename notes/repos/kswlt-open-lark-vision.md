@@ -58,4 +58,4 @@ Web dashboard for a big screen in a RoboMaster lab. A Flask backend reads tasks 
 - The Huaray camera SDK cannot be installed with pip. The README says other USB cameras can work through OpenCV and points to `integrations/camera/base.py`.
 - Windows 7 with Python 3.8 is still supported for old lab screens, but the README limits it to the lab network. There is no Linux remote deploy script.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

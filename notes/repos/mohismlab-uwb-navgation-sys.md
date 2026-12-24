@@ -59,4 +59,4 @@ Locates several robots indoors with Nooploop LinkTrack UWB anchors and tags, fil
 - `nlink_parser2` is modified from Nooploop's official V3.4 package. `linktrack_node` needs Ctrl+C twice to exit.
 - No license is stated. The README gives no overall accuracy figure, anchor count or placement guide, and does not mention use in RoboMaster matches.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

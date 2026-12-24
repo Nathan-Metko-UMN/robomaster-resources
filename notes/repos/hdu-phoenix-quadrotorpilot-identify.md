@@ -58,4 +58,4 @@ C++ program from team PHOENIX that lands a PX4 quadrotor on an ArUco marker. It 
 - After a change of board image, SDK, sensor settings or serial port mapping, repeat the separate camera and MAVLink tests before running the main program.
 - No license is stated. The README does not name a RoboMaster season or task, the marker size, the PX4 version or the detection frame rate.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

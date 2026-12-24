@@ -58,4 +58,4 @@ ROS 2 Humble and Nav2 workspace for sentry and infantry robots by the Lichuang t
 - The README does not state the lidar model, onboard computer, dependency install steps or any measured performance.
 - The repository is Apache-2.0. Third-party packages in `src/` keep their upstream licenses, and the README lists no license for `lc_rm_serial`. The packages' own `.git` metadata was removed, so they are not linked to upstream.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

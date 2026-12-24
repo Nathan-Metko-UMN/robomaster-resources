@@ -56,4 +56,4 @@ ROS 2 Humble workspace that maps an area and drives a sentry at low speed to goa
 - GitHub does not recognize a standard license (NOASSERTION). The README asks that upstream package licenses and author metadata be kept. Read `LICENSE.md` before reuse.
 - The upstream project is SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav. This repository adds host-side mapping, fixed transforms, steadier relocalization, the chassis bridge and written procedures.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

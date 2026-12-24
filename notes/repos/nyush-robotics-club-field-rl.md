@@ -58,4 +58,4 @@ A MuJoCo server runs RMUL and RMUC matches and browsers drive the robots over th
 - One server holds 4 rooms by default, 16 at most (`--max-rooms`). Any admitted member can tune robots or reset the match. LAN mode is plain HTTP: the key controls entry but does not encrypt traffic.
 - The `infantry`, `vision` and `cross_tunnel` branches each run the full V1.3 and focus on one topic. Despite its name, `infantry` covers the sentry, Odin1 lidar navigation, behavior tree and RMUL resupply.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

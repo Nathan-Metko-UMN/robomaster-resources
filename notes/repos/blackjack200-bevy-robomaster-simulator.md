@@ -52,4 +52,4 @@ Desktop simulator that renders RoboMaster targets and moving infantry and hero r
 - The library index also mentions the tech core, lidar point output and anti-drone radar code. The README does not describe these, so look for them in the source.
 - License is AGPL-3.0. Read its source-sharing terms before you distribute a modified version or offer one over a network.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

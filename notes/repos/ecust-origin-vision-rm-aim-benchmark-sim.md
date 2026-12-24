@@ -57,4 +57,4 @@ Desktop simulator in Rust that tests an external auto-aim program against a spin
 - The README gives no measured results, no comparison with a real robot and no GPU or frame rate requirements. The repository was created 2026-08-13 and last changed 2026-08-14.
 - MIT license. The README says it shares no source or assets with Blackjack200/bevy_robomaster_simulator. Older configs must rename `rpm` and `rpms` to `angular_speed_rad_s` and `angular_speeds_rad_s`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

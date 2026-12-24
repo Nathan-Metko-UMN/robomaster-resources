@@ -51,4 +51,4 @@ Embedded control code and working notes for a remote-controlled mecanum robot wi
 - The README says 24 teams entered; this team reached the knockout stage in 16th place, then finished second in an alliance with the 12th-place team. The GitHub tagline claims first prize.
 - No license is stated. The last change was on 2022-01-13. The README shows no shooter, gimbal or auto-aim code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

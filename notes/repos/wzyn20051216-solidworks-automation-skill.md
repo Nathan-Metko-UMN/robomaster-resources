@@ -58,4 +58,4 @@ Python toolkit that lets AI agents such as Codex, Claude and Cursor drive a real
 - The skill installer also installs Python packages and registers MCP by default, and may install Python 3.12 through winget. Turn these off with `--no-install-deps` and `--no-register-mcp`.
 - MIT license. Face identity preview, change impact analysis and structure/PDF diff are on the main branch but not in a release yet. The README does not mention RoboMaster.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

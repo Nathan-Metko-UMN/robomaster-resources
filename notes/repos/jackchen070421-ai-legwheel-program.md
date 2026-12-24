@@ -59,4 +59,4 @@ STM32H723 chassis firmware and MATLAB LQR files for a two-leg, two-wheel balanci
 - The `researchs/` reference folder is cited often but is not in the top-level listing, and large files are git-ignored. Expect to find the DM-MC02 and other vendor files elsewhere.
 - No license is stated. The README cites 2023 balancing infantry material from Shanghai Jiao Tong University as study-only, with no commercial use without permission, and also lists Shanhai Mecha chassis and gimbal code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

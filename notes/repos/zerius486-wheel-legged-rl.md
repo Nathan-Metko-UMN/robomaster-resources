@@ -42,4 +42,4 @@ Reinforcement learning project in Isaac Sim and Isaac Lab that trains a driving,
 - For another robot, start from the constants in `docs/robot_params.md`, but check where the code sets them: the README does not say it reads that file. PD gains and action scales come from real-robot calibration; the README gives no values.
 - License is BSD-3-Clause: reuse and modification are allowed if the copyright notice and license text are kept. The team's university is not stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

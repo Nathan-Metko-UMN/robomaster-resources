@@ -55,4 +55,4 @@ A playable infantry simulator built on the RMUC 2025 rules (V2.1.0) as a softwar
 - No license is stated for the repository. `NOTICE.md` lists the licenses of third-party assets; ask the author before reusing the code.
 - The repository was created and last changed on 2026-10-24. The README and the detailed document are in Chinese, and the protocol details are only in the latter.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

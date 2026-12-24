@@ -57,4 +57,4 @@ Three embedded firmware projects in C for a RoboMaster engineer robot: the chass
 - The README warns that motor directions and coordinate frames may change with the mechanical design. It does not say where to set link dimensions, joint limits or PID values for another robot.
 - MIT license. The repository was created and last changed on 2026-08-30, so it has no visible maintenance history. The README gives contact details for the author.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

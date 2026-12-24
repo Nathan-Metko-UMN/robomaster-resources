@@ -6,7 +6,7 @@
 
 A C++ class, `OpenvinoInfer`, that runs a modified YOLOv5 (MobileNetV3 backbone) through OpenVINO and returns armor plate corners, color and number. The README targets an Intel NUC12WSKi7 onboard computer with GPU inference. It is an inference wrapper only: no main program, build file, camera code or pose solving is shown.
 
-[Repository](https://github.com/broalantaps/RobotDetectionModel) · RobotPilots (Shenzhen University) · 2024 · license: No commercial use without permission (stated in post) · commit `babaebd` of 2026-06-02 · [README notes](../repos/broalantaps-robotdetectionmodel.md)
+[Repository](https://github.com/broalantaps/RobotDetectionModel) · RobotPilots (Shenzhen University) · 2024 · license: not stated · commit `babaebd` of 2026-06-02 · [README notes](../repos/broalantaps-robotdetectionmodel.md)
 
 ## How it runs
 

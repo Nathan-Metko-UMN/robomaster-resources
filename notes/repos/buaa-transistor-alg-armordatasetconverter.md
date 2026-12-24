@@ -6,7 +6,7 @@
 
 Python tool from Transistor (Beihang University) for training auto-aim detectors. It finds armor plates in existing photos, covers them with synthetic background, pastes new target images in the same plane and writes YOLO-Pose labels. The full pipeline, a dataset viewer and two experiments are included.
 
-[Repository](https://github.com/BUAA-Transistor-alg/ArmorDatasetConverter) · Python · Transistor (Beihang University) · 2027 · license: CC BY-NC-SA 4.0 (post) · last change 2026-11-08 · **[Code tour](../code-tours/buaa-transistor-alg-armordatasetconverter.md)**
+[Repository](https://github.com/BUAA-Transistor-alg/ArmorDatasetConverter) · Python · Transistor (Beihang University) · 2027 · license: not stated · last change 2026-11-08 · **[Code tour](../code-tours/buaa-transistor-alg-armordatasetconverter.md)**
 
 ## What you need
 
@@ -54,4 +54,4 @@ Python tool from Transistor (Beihang University) for training auto-aim detectors
 - The README gives no training results, so it is unknown how well a detector trained on this data works on real targets. It also gives no processing speed.
 - No license is stated. The ONNX model comes from another team's release, so check the terms of both before reuse.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

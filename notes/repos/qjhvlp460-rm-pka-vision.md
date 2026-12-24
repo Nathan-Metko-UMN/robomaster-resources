@@ -53,4 +53,4 @@ Auto-aim software for RoboMaster robots: armor plate detection, PnP, extended Ka
 - The table of contents lists performance figures, but that section is missing: no accuracy, latency or hit rate is given. The topic table lists 50 Hz detection and 100 Hz gimbal commands. The onboard computer is not named.
 - No license is stated, so ask the author before reusing code. The repository was created 2026-02-22 and last changed 2026-03-07.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

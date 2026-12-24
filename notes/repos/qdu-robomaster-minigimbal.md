@@ -50,4 +50,4 @@ A single-header C++ module for the LibXR/XRobot framework, by Qingdao University
 - Not covered in the README: main controller board, motor models, mechanical design or CAD, wiring, full build and flash steps, and measured performance.
 - Licensed Apache-2.0. Created 2026-05-10, last changed 2026-10-11. No season is stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

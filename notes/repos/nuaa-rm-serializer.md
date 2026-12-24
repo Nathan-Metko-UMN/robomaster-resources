@@ -51,4 +51,4 @@ A small header-only library from the Nanjing University of Aeronautics and Astro
 - License is GPL-3.0. Read its terms before including the headers in code you plan to distribute.
 - The last change was on 2022-07-28, under three weeks after the repository was created on 2022-07-09.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

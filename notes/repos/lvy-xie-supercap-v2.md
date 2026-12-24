@@ -54,4 +54,4 @@ Supercapacitor controller for RoboMaster robots, built around a bidirectional fo
 - The README does not name the exact C2000 part or give flashing steps. No prebuilt firmware is included. Check the schematic and `targetConfigs/`.
 - No license is stated. Ask the author about reuse terms before building on the design.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

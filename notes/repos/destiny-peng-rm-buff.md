@@ -6,7 +6,7 @@
 
 ROS 2 back end for shooting the power rune, by the vision group of team HERO, Harbin Institute of Technology, Weihai. It fits the rune's 3D circle from noisy observations, predicts its motion, and computes gimbal pitch and yaw with air drag. The camera and detection code was removed.
 
-[Repository](https://github.com/Destiny-Peng/rm_buff) · C++ · HERO (Harbin Institute of Technology, Weihai) · 2026 · license: not stated · last change 2026-04-09
+[Repository](https://github.com/Destiny-Peng/rm_buff) · C++ · HERO (Harbin Institute of Technology, Weihai) · 2026 · license: not stated · last change 2026-04-09 · **[Code tour](../code-tours/destiny-peng-rm-buff.md)**
 
 ## What you need
 
@@ -54,4 +54,4 @@ ROS 2 back end for shooting the power rune, by the vision group of team HERO, Ha
 - The solving approach is credited to a RoboMaster forum article on 2024 power rune recognition and angle fitting: https://bbs.robomaster.com/article/371982
 - No license is stated. The README only says the project is meant for exchange and learning within the RoboMaster community, so ask the authors about reuse terms.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -59,4 +59,4 @@ ROS 2 Humble platform that turns a DJI RoboMaster S1 into a robot that follows t
 - For another robot, change the lidar and host IP addresses (192.168.1.156 and 192.168.1.101), sensor extrinsics, USB device IDs and S1 serial number. Another chassis also needs its own `/cmd_vel` and `/odom` driver.
 - No license is stated. Manufacturer files such as the G60 manual are kept in `vendor/`, which is not in the repository.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

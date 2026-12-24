@@ -55,4 +55,4 @@ Protocol and C, C++ and C# code by RobotPilots (Shenzhen University) that splits
 - The C++ example sends an encoded camera frame in the hero message. The embedded controller only has to forward the finished block; it does not need to parse it.
 - The authors forbid copying the files: pull the project with git, Nix or CMake so it can be updated. They also say to keep generated Protobuf types out of other program logic. No license is stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

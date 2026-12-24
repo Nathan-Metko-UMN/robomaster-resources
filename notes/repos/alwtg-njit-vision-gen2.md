@@ -59,4 +59,4 @@ C++ auto-aim program for infantry, hero and sentry, run on an onboard computer. 
 - For another robot, change the YAML config, calibration, serial IDs and hard-coded paths. The sample systemd unit uses user `lele` and calls `start_all.sh`, which is not in the top-level file list.
 - MIT license. ROS is not needed except for an optional interface to sentry navigation. For the unmodified base, see TongjiSuperPower/sp_vision_25.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

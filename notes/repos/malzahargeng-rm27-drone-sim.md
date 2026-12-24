@@ -59,4 +59,4 @@ Simulates the Harrier quadrotor drone in an RMUC field: H-pad takeoff, stereo vi
 - For f04, `--check` actually starts the simulation to test Offboard, but does not send ARM. For the one-way run, `--check` validates configuration and inputs.
 - No license is stated, so ask the author about reuse terms. Optional v2.3.0 cuts the auxiliary stereo rate to 5 Hz after PX4 takes over position, lowering mean simulation CPU load from 14.16 to 10.91 logical cores.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

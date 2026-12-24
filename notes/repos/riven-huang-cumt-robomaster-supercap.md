@@ -56,4 +56,4 @@ A buck-boost supercapacitor board with firmware from team Cubot, China Universit
 - The README gives no CAN IDs or message format, bill of materials, assembly guide or wiring guide. Read `drv_can.c` for the CAN protocol. Its folder tree also does not match the current top-level names.
 - License is CERN-OHL-S v2: commercial use is allowed, but distributed derivatives must publish source under the same license. STM32 HAL is BSD-3-Clause and CMSIS is Apache 2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

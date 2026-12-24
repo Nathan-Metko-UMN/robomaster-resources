@@ -55,4 +55,4 @@ ROS control code, debug tools and local evaluation scripts for a simulated drone
 - The README covers simulation only, with no real flight controller, motors or airframe. Its full WSL example contains the author's own Windows desktop path, so change it to your checkout location.
 - No license is stated. Docker images, ROS bags and offline run records are not in Git, and the README does not say how to build the image.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

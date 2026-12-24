@@ -56,4 +56,4 @@ C++20 framework from RobotPilots, Shenzhen University, that runs an auto-aim pip
 - The README does not fully match the files: it shows MinimalDetector.cpp, while the repository has NNDetector.cpp, and it mentions `plugins.json` where the file is `runtime_config.json`.
 - The team's own code is under the MIT License. Included third-party code keeps its own licenses. The core is bundled here for release; the team advises keeping it as a separate subproject in real development.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

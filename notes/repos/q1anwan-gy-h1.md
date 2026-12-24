@@ -58,4 +58,10 @@ A small IMU board that sends orientation quaternions or raw gyro and acceleromet
 - Avoid firmware before V1.2, which fixed a CAN bug that crashed the system. V1.2.2 also removed an extra 100 us delay caused by a sensor configuration error.
 - No license is stated, so ask the author about reuse terms. The README gives no steps for building or flashing the firmware, and the last repository change was in August 2023.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **OverflowError in the PC tool when writing accelerometer calibration data to the module.** The ICM-42688 Z axis offset is out of the normal range, from bad calibration or a poor chip. Owner's advice: after soldering, leave it powered for at least 24 h so the drift settles, then calibrate again. For AHRS use this offset is not important. ([issue 2](https://github.com/Q1anWan/GY-H1/issues/2))
+- **Can CAN and the USB serial port be used at the same time?** No. To save cost the design supports only CAN+UART or USB+UART. If you need CAN and a PC link together, connect a USB to TTL adapter to the module's UART. ([issue 1](https://github.com/Q1anWan/GY-H1/issues/1))
+- **Why is the heater NMOS on the high side of the heating resistor, which limits heating power?** The owner says the heater layout was limited by the board shape, and that high heating power is not needed to hold the working temperature. ([issue 3](https://github.com/Q1anWan/GY-H1/issues/3))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

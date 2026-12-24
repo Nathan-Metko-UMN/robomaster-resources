@@ -59,4 +59,4 @@ Toolchain that builds promotional opening animations for robot competitions enti
 - Code and documentation are under the MIT license. Official event logos, slide artwork, rulebooks, music and reference videos are not included and not covered by it.
 - The README names no team and does not state render times or hardware requirements.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

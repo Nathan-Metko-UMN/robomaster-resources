@@ -42,4 +42,4 @@ Firmware for an STM32F405RGT6 board that drives DJI GM6020, M3508 and M2006 moto
 - No PID gains, test results or pass/fail criteria are given in the README. Check the gains and output limits in the code before powering a motor.
 - MIT license. The repository was created on 2026-05-24 and last changed on 2026-11-07.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

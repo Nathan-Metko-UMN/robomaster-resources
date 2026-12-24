@@ -58,4 +58,4 @@ CMake and ThreadX embedded framework for the h723_mc02 and f407_cboard boards. T
 - Do not edit `configs/include/user_config.hpp`: it is regenerated from the JSON. Do not copy `build/` between computers, because the CMake cache holds local paths.
 - MIT license. The README is in Chinese and names no team or season. The repository was created and last changed on 2026-11-17.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

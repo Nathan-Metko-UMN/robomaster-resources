@@ -60,4 +60,4 @@ ROS 2 package that lets a DJI RoboMaster S1 take spoken commands, query the onli
 - The README does not explain how to wire the Jetson to the S1 CAN bus or name a CAN adapter. It also covers no competition functions such as auto-aim or the referee system.
 - No license is stated. The repository was created and last changed on 2026-03-29 and has 0 stars.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

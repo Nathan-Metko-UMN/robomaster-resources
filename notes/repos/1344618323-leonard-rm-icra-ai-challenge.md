@@ -44,4 +44,4 @@ C++ ROS packages for the ICRA 2019 RoboMaster AI Challenge, where four fully aut
 - For simulation and reinforcement learning, the authors link a separate 2D simulator: https://github.com/LoveThinkinghard/RoboMaster-AI-Challenge-Simulator-2D
 - No license is stated, so reuse terms are unclear. The last repository change was 2020-04-08, and the code targets the 2019 AI Challenge.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

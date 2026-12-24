@@ -51,4 +51,4 @@ C++20 header library with five sliding-mode controllers for angle control of a m
 - Projects using the original `Gimbal_SMC` must change its old hardware-container constructor call to `EISMC(const Param&)`. Installing this library alone does not switch the running gimbal controller.
 - Migrated from QDU-Robomaster/SMC commit `d59fc49ad405c2db6324e092c0d8ffda6748edde`. No license is stated. Parameter units and supported motors or boards are not given in the README.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

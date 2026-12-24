@@ -55,4 +55,4 @@ STM32F427 firmware for a mecanum infantry-type robot, kept by Ausdroid (Universi
 - No license is stated. The repository was created and last changed on 2020-09-15, and its description says it is for an old robot. The README does not list what Ausdroid changed.
 - The PC-side software is not among the listed folders, and the README does not say which program to run on the PC.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -48,4 +48,4 @@ SolidWorks assemblies, manufacturing drawings, BOMs and historical test videos f
 - No license is stated. The README says supplier components and team materials keep their original context, so ask the owner about reuse terms.
 - The repository was created on 2026-10-15 and last changed on 2026-10-16. That is the upload date; the age of the designs is not stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

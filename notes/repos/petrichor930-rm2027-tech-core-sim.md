@@ -56,4 +56,4 @@ Interactive MuJoCo simulation of the 2027 tech core task for the engineer robot:
 - On old AMD drivers, use the project's own viewer. The README warns that `python -m mujoco.viewer` shows a black screen.
 - No license is stated. The README says the meshes come from DJI's official RMUC 2027 assembly and are only for RoboMaster study and exchange. The README and on-screen display are in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

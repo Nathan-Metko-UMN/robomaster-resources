@@ -49,4 +49,4 @@ Small set of Python scripts for collecting armor plate pattern images and traini
 - This copy is in the rm-vision-archive organization and was created and last changed on 2023-06-16. The README calls it a submodule of https://github.com/chenjunnn/rm_vision.
 - Licensed under Apache-2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

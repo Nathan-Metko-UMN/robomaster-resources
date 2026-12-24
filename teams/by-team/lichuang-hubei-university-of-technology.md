@@ -1,0 +1,50 @@
+<!-- Built by tools/build.py from data/. Edit the data, not this page. -->
+# Lichuang (Hubei University of Technology)
+
+[Home](../../README.md) › [Teams](../README.md) › [Directory](../directory.md) · 16 links · China
+
+## Mechanical
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [ESP32-S3 firmware for a phone-controlled practice target robot](https://github.com/Spaaaace-yyj/ESP32-Robot-Bridge-Firmware) | code | PlatformIO project that takes JSON commands from a Flutter phone app over BLE, reports status back and lights four WS2812B strips in armor plate colors. The UART link to the STM32 motion controller is listed as a later step. | Lichuang (Hubei University of Technology) · 2026 |  |
+| [HBUT Lichuang 2019 full robot CAD: two infantry, sentry, hero and engineer](https://bbs.robomaster.com/article/6152) | CAD | 3D models and technical reports for five robots, in SolidWorks assemblies and STEP. Most open in SolidWorks 2016 and up; the second infantry needs 2018. The team says power and heat limits hurt it at the event, so check those. | Lichuang (Hubei University of Technology) · 2019 | [Baidu Pan (code 1v7o)](https://pan.baidu.com/s/1z1NZfbBWAj1_oUFKWxXpbQ) · Baidu account needed |
+| [RM2022 official seminar replays: dart design and supercapacitors](https://bbs.robomaster.com/wiki/697214/8875) | video | 44-minute official replay from Hubei covering dart design and supercapacitors. A second seminar replay, 53 minutes from Shandong, covers infantry, hero and dart mechanical design. | Lichuang (Hubei University of Technology) · 2022 | [Talk replay (Bilibili)](https://www.bilibili.com/video/BV1xG411h7vW/) · [Bilibili](https://www.bilibili.com/video/BV1sg411Z7mv/) |
+| [Mecanum infantry robot with trailing-arm independent suspension](https://blog.csdn.net/cairao/article/details/105531247) | article | Short design introduction to a four-wheel mecanum infantry built to cross obstacles, with trailing-arm independent suspension, a two-axis gimbal and a shooter. Developed over more than half a year. | Lichuang (Hubei University of Technology) |  |
+
+## Embedded and control
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Engineer robot arm control with MoveIt 2 and Isaac Sim](https://github.com/LC-RoboMaster/HBUT2027_engineering_robot_control) | code | ROS 2 Humble workspace for an engineer robot arm on Ubuntu 22.04. Has separate launch files for Isaac Sim and the real robot, plus a service to start MoveIt Servo. The README covers only build and launch commands. | Lichuang (Hubei University of Technology) · 2027 |  |
+| [ROS 2 serial link between vision computer and control board](https://github.com/Spaaaace-yyj/lc_rm_serial) | code | C++ package for ROS 2 Humble on Ubuntu 22.04, made to talk to firmware based on Hunan University's basic_framework. The readme documents the frame format: 921600 baud, 0xA5 header, command ID, variable-length data and CRC16. | Lichuang (Hubei University of Technology) · 2026 |  |
+| [2025 sentry firmware on basic_framework with Damiao motor driver (HBUT)](https://github.com/Spaaaace-yyj/lc_basic_framework_sentray) | code | Sentry control code for STM32F407, extended from Hunan University's basic_framework. The stated change is an added Damiao motor library. Most of the README is the original framework guide; setup notes are in the .Doc folder. | Lichuang (Hubei University of Technology) · 2025 · MIT |  |
+| [RMLiChuang shooter test firmware for the RoboMaster A board (2018)](https://github.com/RMLiChuang/Engineering-truck) | code | Small C program to bench-test a shooter: friction wheel ESCs on two of the A board's ports A to D, and an M2006 feeder with ESC ID 1. Remote switches select stop, slow feed or fast feed. The repo is named for an engineer robot. | Lichuang (Hubei University of Technology) |  |
+
+## Vision and auto-aim
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Hubei University of Technology ROS 2 auto-aim with reprojection-based yaw refinement](https://github.com/Spaaaace-yyj/RM_vision_HBUT) | code | ROS 2 Humble C++ stack with detector, solver, gimbal control and MindVision camera nodes. Rebuilds yaw by reprojection, after Tongji's 2024 code, because PnP is noisy at 4-5 m with an 8 mm lens; yaw improved in 5 m tests. Updated in 2026. | Lichuang (Hubei University of Technology) · 2026 | [Repo notes](../../notes/repos/spaaaace-yyj-rm-vision-hbut.md) |
+| [Lichuang auto-aim setup and tuning guide (ROS 2, NUC and Jetson NX)](https://github.com/Muzi1205/HBUT-lichuang-robomaster-team.github.io/blob/main/调车文档.md) | article | Notes for a classical-vision auto-aim: checks before handover from the embedded group, ROS 2, OpenVINO and Ceres setup, MindVision camera calibration, and annotated detector, tracker and ballistic parameters. Many images are broken. | Lichuang (Hubei University of Technology) · 2024 | [Team website repo](https://github.com/Muzi1205/HBUT-lichuang-robomaster-team.github.io) |
+
+## Autonomy and simulation
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Hubei University of Technology technical proposal for the ICRA 2020 AI Challenge](https://github.com/RMLiChuang/icra2020-firmware/blob/master/utilities/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%8C%91%E6%88%98%E8%B5%9B%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88/%E6%B9%96%E5%8C%97%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%E5%8A%9B%E5%88%9BRM%E6%88%98%E9%98%9F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%8C%91%E6%88%98%E8%B5%9B%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88.pdf) | report | 11-page plan dated December 2019. The hardware part covers the choice of lidar, cameras, high-precision gyro and computing device. Stored in the repository that holds the team's low-level robot firmware. | Lichuang (Hubei University of Technology) · 2020 · MIT | [**English PDF**](../../translations/autonomy/ai-challenge/hbut-lichuang-ai-challenge-2020/hbut-lichuang-ai-challenge-2020.pdf) · [PDF](https://raw.githubusercontent.com/RMLiChuang/icra2020-firmware/master/utilities/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%8C%91%E6%88%98%E8%B5%9B%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88/%E6%B9%96%E5%8C%97%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%E5%8A%9B%E5%88%9BRM%E6%88%98%E9%98%9F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%8C%91%E6%88%98%E8%B5%9B%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88.pdf) |
+| [ICRA 2020 AI Challenge robot firmware from HBUT LiChuang](https://github.com/RMLiChuang/icra2020-firmware) `EN` | code | STM32F4 firmware for the RoboMaster Type A board, built on FreeRTOS with Keil MDK. Covers chassis, gimbal and shooter, manual and PC-controlled modes, automatic gimbal calibration and buzzer fault codes. Includes serial protocol docs. | Lichuang (Hubei University of Technology) · 2020 · MIT | [**English PDF**](../../translations/autonomy/ai-challenge/hbut-lichuang-ai-challenge-2020/hbut-lichuang-ai-challenge-2020.pdf) · [English readme](https://github.com/RMLiChuang/icra2020-firmware/blob/master/doc/en/readme.md) |
+| [RM2027 sentry and infantry navigation workspace (ROS 2 Humble, Nav2)](https://github.com/LC-RoboMaster/LCRM_Navigation) | code | Built on PolarBear's pb2025_sentry_nav with Point-LIO and small_gicp relocalization. Adds passage routing for a shape-changing chassis (TDT global planner), a Qt passage editor and an FSM decision node. Sim and real-robot scripts. | Lichuang (Hubei University of Technology) · 2027 · Apache-2.0 | [Repo notes](../../notes/repos/lc-robomaster-lcrm-navigation.md) · [GitHub](https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/src/lc_passage_nav2/README.md) · [Qt passage map editor](https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/tools/passage_map_editor/README.md) · [GitHub 2](https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/src/lc_passage_nav2/docs/INTERFACES.md) · [Sentry 2027 robot model](https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/src/lc_robot_description/README.md) · [Passage package origins](https://github.com/LC-RoboMaster/LCRM_Navigation/blob/main/docs/passage_packages.md) |
+| [RMUC 2023 field model for SolidWorks, Gazebo and Webots](https://github.com/HBUTHUANGPX/Hbut_LC_sentry) | CAD | 2023 field as SolidWorks 2022 parts, URDF/STL, a Gazebo world and a Webots version with a simple mecanum chassis. Made for LiDAR SLAM tests. Outpost, decals and visual tags are not modeled, and paths in the .world file need manual edits. | Lichuang (Hubei University of Technology) · 2023 · Apache-2.0 | [Repo notes](../../notes/repos/hbuthuangpx-hbut-lc-sentry.md) |
+
+## Team administration
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [RM2021 season plan from Lichuang RM, Hubei University of Technology](https://bbs.robomaster.com/article/7664) | PDF | The team's planning document for the 2021 season as one PDF. The post gives no outline of the contents. | Lichuang (Hubei University of Technology) · 2021 | [English notes](../../notes/pdfs/team-admin/hubei-university-of-technology-lichuang-rm-team-rmuc-2021-season-plan.md) · [PDF](https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202011/24/231014qdw3qaegxg2lndsq.attach/湖北工业大学力创rm战队%20规划文档.pdf) |
+
+## Teams
+
+| Resource | Type | What you get | Team · season · license | More |
+|---|---|---|---|---|
+| [Lichuang team GitHub (Hubei University of Technology)](https://github.com/LC-RoboMaster) | code | Six public repos: 2027 engineer control with MoveIt 2, an auto-aim simulator, a navigation repo and three dart repos, two of them labeled as complete dart code. | Lichuang (Hubei University of Technology) | [Repo notes](../../notes/repos/lc-robomaster-rm-auto-aim-sim.md) · [RM_auto_aim_sim](https://github.com/LC-RoboMaster/RM_auto_aim_sim) · [LCRM_Navigation (Apache-2.0)](https://github.com/LC-RoboMaster/LCRM_Navigation) · [lcdart (MIT)](https://github.com/LC-RoboMaster/lcdart) · [feibiao_dart_1](https://github.com/LC-RoboMaster/feibiao_dart_1) · [dart_ymouseD1](https://github.com/LC-RoboMaster/dart_ymouseD1) |

@@ -55,4 +55,4 @@ Website that team FEVER (Hebei Vocational University of Industry and Technology)
 - The `.next/` build output folder is in the repository, so the download holds generated files as well as source.
 - GitHub lists the license as MIT; the text is in `LICENSE.md`. The README does not say whether the license also covers the photos, logo and robot pictures.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

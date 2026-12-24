@@ -60,4 +60,4 @@ Third-party copy of Tongji University SuperPower's ROS-free C++ auto-aim for 202
 - For another robot, change the YAML configuration, calibration, gimbal maximum acceleration and delay offset (about 15 ms at Tongji). The embedded controller must also match the communication protocol.
 - MIT license. 0 stars; created and last changed on 2026-05-23. ROS is needed only for the optional link to sentry navigation.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

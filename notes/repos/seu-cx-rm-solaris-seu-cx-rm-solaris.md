@@ -26,4 +26,4 @@ A one-page introduction to the Solaris RoboMaster team in Nanjing, with links to
 - No test results, robot specifications or competition results are given.
 - No license is stated. The repository was created and last changed on 2026-11-07.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

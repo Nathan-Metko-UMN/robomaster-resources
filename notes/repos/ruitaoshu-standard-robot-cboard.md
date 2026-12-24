@@ -58,4 +58,4 @@ Type C board firmware that adapts DJI's open 2020 standard robot (infantry) code
 - Wheel type, motor models, control gains, test results and the kicker hardware design are not given in the README.
 - No license is stated on GitHub. The repository was created and last changed on 2026-03-22. For an infantry robot, DJI's original `20.standard_robot` example is the closer starting point.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

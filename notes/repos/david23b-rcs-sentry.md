@@ -54,4 +54,4 @@ A ROS 1 workspace that lets a 2024 sentry map a field, localize in the saved map
 - MIT license at the top level. FAST-LIO and the CMU code are third-party projects, so check their own license files before reuse.
 - The last change was in April 2024. The library index mentions a later ROS 2 version with A* and ICP; this README does not link to it.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

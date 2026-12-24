@@ -58,4 +58,4 @@ ROS 2 workspace that picks tasks for team WDR's 2026 sentry with a BehaviorTree.
 - No license is stated, so reuse terms are unclear. Ask the authors, and check the license of the base project too.
 - The README gives no match results, test data, computer model or dependency install steps. The repository was created and last changed on 2026-08-09.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

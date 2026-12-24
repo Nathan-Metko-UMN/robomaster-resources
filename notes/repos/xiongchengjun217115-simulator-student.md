@@ -51,4 +51,4 @@ Homework 2 for a RoboMaster algorithm group; team not named. A terminal program 
 - The README describes simulation of health, ammo and heat only; it mentions no graphics, physics or robot hardware. The numeric constants are in `docs/rules.md`, which was not read for this note.
 - No license is stated. The repository was created and last changed on 2026-10-12.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

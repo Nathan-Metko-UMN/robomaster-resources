@@ -53,4 +53,4 @@ Python library that drives DJI M3508 motors with C620 ESCs from a PC through a D
 - The README gives no wiring diagram, CAN termination advice, test results or statement of which operating systems were tested.
 - No license is stated, so reuse terms are unclear. The repository was created on 2025-12-26 and last changed on 2025-12-27.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

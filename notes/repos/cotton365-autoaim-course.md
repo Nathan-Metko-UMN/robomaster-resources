@@ -53,4 +53,4 @@ A self-study course of eight HTML lessons (7 main, 1 supplement) on RoboMaster a
 - The workspace follows the layout of an AI-agent teaching skill, and the README refers to an agent session. It names no outside reviewer, so check key claims against the scripts and the original code.
 - No license is stated, so reuse terms are unknown. The repository was created 2026-10-28, last changed 2026-11-01, and had 0 stars when indexed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -51,4 +51,4 @@ A small C++20 PID library by team C.ONE of Dalian Minzu University for embedded 
 - License statements conflict: the README says ISC, while GitHub detects BSD-3-Clause. Read the `LICENSE` file before reusing the code.
 - The repository was created 2026-01-03 and last changed 2026-08-28. It has 1 star, and the README names no release version.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

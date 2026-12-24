@@ -35,4 +35,4 @@ A C++ ROS 2 node from team TUP that chooses what a sentry does during a match. E
 - Licensed under GPL-3.0: distributed versions that include this code must also be offered under GPL-3.0 with source.
 - The repository was created 2024-03-06 and last changed 2024-05-17.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -55,4 +55,4 @@ Unofficial Go command-line client for Baidu Pan, the cloud drive behind many Chi
 - An MD5 check can fail on a good file. Checking is off by default since v3.7. For uploads outside China, v4.0.0 added `proxy_hostnames` to route `pan.baidu.com` through a proxy in China.
 - Apache-2.0 license. The README does not state the Go version needed now (the v3.9.0 entry says 1.18; see `go.mod`) or how to get a Baidu account from abroad.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

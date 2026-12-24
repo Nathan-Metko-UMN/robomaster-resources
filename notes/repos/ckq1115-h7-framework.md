@@ -6,7 +6,7 @@
 
 Embedded control framework in C for STM32H723 boards. It covers chassis, gimbal, shooter, IMU, supercapacitor, remote, referee system and dual-board link. The default application is a hero robot with a catapult shooter. Team is not named, and no test results or completeness status are given.
 
-[Repository](https://github.com/ckq1115/H7-Framework) · C · 2026 · license: not stated · last change 2026-08-16
+[Repository](https://github.com/ckq1115/H7-Framework) · C · 2026 · license: not stated · last change 2026-08-16 · **[Code tour](../code-tours/ckq1115-h7-framework.md)**
 
 ## What you need
 
@@ -55,4 +55,4 @@ Embedded control framework in C for STM32H723 boards. It covers chassis, gimbal,
 - No license is stated for the project, so ask the author about reuse terms. Bundled ST and CMSIS driver folders have their own license files.
 - Created 2026-06-13, last changed 2026-08-16. This note is based on the README and a partial file list; the source code was not reviewed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -56,4 +56,4 @@ Simulation of a two-wheel-legged self-balancing robot with an LQR controller in 
 - To use another robot, replace the 19 geometry, mass and inertia parameters measured from the SolidWorks assembly, update the URDF and `wheel_leg.xml`, then solve for K again.
 - No license is stated. The README does not say how CMake finds MuJoCo and GLFW, so check `CMakeLists.txt` before building.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

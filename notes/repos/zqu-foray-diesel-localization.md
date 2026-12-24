@@ -58,4 +58,9 @@ ROS 2 Humble packages from team Foray that locate a sentry or infantry on a preb
 - Thresholds are starting values for the 2027 12 m x 8 m field and MID360 noise; the README says to calibrate them from recordings before a match. `heavy.yaml` is reserved and not used in 2027 3v3.
 - No license is stated. The README is in Chinese. Windows builds with ROS 2 and PCL have never been verified.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Relocalization settles 0.30 m off but reports state=OK, confidence about 0.90, pose_valid=true** The CAD-made prior map held both faces of the 0.3 m walls, so GICP matched the wrong one. Keep only faces visible from inside the field. Dropping points with no free space 0.12 m along the normal cut the error from 0.426 m to 0.002 m. Closed as fixed. ([issue 15](https://github.com/ZQU-Foray/diesel_localization/issues/15))
+- **localization_node dies with exit code -11: "cloud (19) is less than k_correspondences_ (20)"** GICP segfaults when a frame has under 20 valid points, e.g. robot placed inside an obstacle in simulation. The map frame vanishes while point_lio keeps publishing, so it looks like drift. Suggested, not confirmed: skip such frames before align(), and set respawn in the launch file. ([issue 18](https://github.com/ZQU-Foray/diesel_localization/issues/18))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

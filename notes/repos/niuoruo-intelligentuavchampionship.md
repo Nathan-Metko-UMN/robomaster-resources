@@ -47,4 +47,4 @@ ROS Noetic workspace in C++ for an autonomous drone race flown in an AirSim-base
 - Motor lift coefficient 0.000367717, reaction torque coefficient 4.888486266072161e-06 (units not given). Calibration board: 8 rows x 11 columns of inner corners, 0.06 m squares.
 - GitHub reports the license as NOASSERTION, so read `LICENSE` before reusing code. The last recorded change is 2025-03-10.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -53,4 +53,4 @@ A C++17 programming assessment for members of AIM Robotics (University of Nottin
 - To reuse it for another team, replace the course-specific parts: the CPP-Classroom platform, the Tencent Docs receipt form and the AI logging rules.
 - No license is stated, so ask the authors about reuse terms before copying the material.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

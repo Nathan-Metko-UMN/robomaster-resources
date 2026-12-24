@@ -42,4 +42,4 @@ A written beginner's guide by GitHub user AzulRadio, in full English and Chinese
 - The repository was created on 2024-10-22 and last changed on 2024-11-05.
 - This note is based on the README and file list only; the guide text itself was not reviewed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

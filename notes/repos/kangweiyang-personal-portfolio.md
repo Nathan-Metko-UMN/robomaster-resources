@@ -48,4 +48,4 @@ Personal portfolio page with images of three RoboMaster boards by Kangwei Yang, 
 - The launcher board has 24 V soft start, optocoupler isolation for 24 V signals, RS485, CAN, a MOSFET used as a 24 V relay, and protected 5 V and 3.3 V rails. It was listed as still in progress.
 - No license, firmware, parts list or assembly guide is present. The README does not name the team; the linked project's address contains 'scurm2025'. Demo video: https://www.bilibili.com/video/BV1Qg5qz3Evf/
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

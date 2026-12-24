@@ -6,7 +6,7 @@
 
 A small web app for checking team parts in and out by serial number and printing QR labels, from Vanguard at South China Normal University. A static GitHub Pages site calls a Cloudflare Worker API, which reads and writes a Feishu (Lark) table. It is team administration software, not robot code.
 
-[Repository](https://github.com/SCNU-Vanguard/warehouse-management) · JavaScript · VANGUARD (South China Normal University, Foshan Campus) · 2027 · license: not stated · last change 2026-10-18
+[Repository](https://github.com/SCNU-Vanguard/warehouse-management) · JavaScript · VANGUARD (South China Normal University, Foshan Campus) · 2027 · license: not stated · last change 2026-10-18 · **[Code tour](../code-tours/scnu-vanguard-warehouse-management.md)**
 
 ## What you need
 
@@ -54,4 +54,4 @@ A small web app for checking team parts in and out by serial number and printing
 - Keep `FEISHU_APP_SECRET` out of front-end code and do not commit `api/wrangler.toml`. The README also lists `api/wrangler.toml.backup`, a backup of the team's own deployment settings; do not reuse its values.
 - No license is stated, so reuse terms are unclear; ask the team. The README gives no `wrangler` or library versions and no test instructions.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

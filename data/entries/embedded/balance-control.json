@@ -1,0 +1,3183 @@
+[
+ {
+  "id": "eaf29e9d",
+  "title": "BH4 two-wheel-legged balancing robot: firmware, SolidWorks CAD and BOM",
+  "url": "https://github.com/NZW72/bh4-wheel-legged-robot",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "STM32H723 and FreeRTOS code with LQR gains fitted to leg length, VMC for five-bar legs, Mahony attitude and Kalman speed estimation. Includes SolidWorks 2025 files, BOM, assembly and motor guides, and a 9 s jump video.",
+  "lang": "zh",
+  "best": true,
+  "orig": "BH4 双轮腿自平衡机器人"
+ },
+ {
+  "id": "f424ad6e",
+  "title": "Deploying reinforcement learning control on a wheel-legged infantry robot",
+  "url": "https://bbs.robomaster.com/article/1941627",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "Kinematics and Cube-AI inference code extracted from the team firmware; unrelated parts are mostly empty functions with notes. Adds the four ONNX policies used at nationals and the move from Raspberry Pi to on-board inference (0.6 ms).",
+  "team": "EGA (Fudan University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "【RM2026 复旦大学 星云EGA战队】平衡步兵强化学习控制部署开源",
+  "files": [
+   {
+    "name": "GitHub: RL deployment code",
+    "url": "https://github.com/chushanxiaodaoshi/XYEGA_RM2026_WheelLeg_Infatry_RLdeploy.git"
+   },
+   {
+    "name": "Companion post: RL training",
+    "url": "https://bbs.robomaster.com/article/1940342"
+   },
+   {
+    "name": "Robot at 2026 nationals (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1kwuY6pEAd"
+   },
+   {
+    "name": "Cube AI tutorial (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV14f8C62Eb8"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/chushanxiaodaoshi/XYEGA_RM2026_WheelLeg_Infatry_RLdeploy"
+   },
+   {
+    "name": "Sim2sim repo (Fudan wheel-leg RL)",
+    "url": "https://github.com/yly-true/fudan_rl_wheel_leg.git"
+   },
+   {
+    "name": "HKUST supercapacitor used on the robot",
+    "url": "https://bbs.robomaster.com/wiki/4580/761385"
+   }
+  ]
+ },
+ {
+  "id": "a037f1ac",
+  "title": "HKU 2026 wheel-legged robot dynamics model and LQR design (MATLAB)",
+  "url": "https://github.com/HKUAstar/Balance-Model-2026",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "MATLAB scripts and a written Newton-Euler derivation for a robot with two wheels and two legs (10 states, 4 torques). Solves the balance point instead of assuming zero angles, linearizes, and fits LQR gains and offsets over leg length. Has C examples.",
+  "team": "HKU Astar (The University of Hong Kong)",
+  "season": 2026,
+  "lang": "zh",
+  "best": true,
+  "orig": "轮腿建模2026版",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1448924"
+   }
+  ]
+ },
+ {
+  "id": "8873cad5",
+  "title": "MATLAB state-space model for a wheel-legged balancing robot",
+  "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/control/wheel_legged_state_space.html",
+  "cat": "embedded/balance-control",
+  "kind": "article",
+  "desc": "Symbolic MATLAB walk-through that writes the equations of motion for wheel, leg and body, removes the joint forces, solves for the accelerations, then linearizes with Jacobians into a six-state, two-torque model.",
+  "team": "BoilerBots (Purdue University)",
+  "lang": "en",
+  "best": true
+ },
+ {
+  "id": "80fe5c46",
+  "title": "Modeling and controlling wheel-legged robots in Simulink",
+  "url": "https://www.youtube.com/watch?v=JcpSCtFSsfo",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "video",
+  "desc": "A 10-minute MATLAB talk on modeling a robot with legs and wheels in Simscape, checking whether a design is feasible, and building the closed-loop control that keeps it upright. Model files need Simulink and Simscape Multibody.",
+  "lang": "en",
+  "access": "login may be needed",
+  "best": true,
+  "files": [
+   {
+    "name": "Simscape model (MATLAB File Exchange)",
+    "url": "https://www.mathworks.com/matlabcentral/fileexchange/116735-modeling-and-control-of-a-wheel-legged-robot"
+   }
+  ]
+ },
+ {
+  "id": "a4df3248",
+  "title": "PFA wheel-legged robot course: derivation, Webots and STM32",
+  "url": "https://gitee.com/XMUT-PFA/wheel_leg_-x",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry",
+   "autonomy/simulation"
+  ],
+  "kind": "course",
+  "desc": "Six-step path from a balance car to a two-legged robot, with linked code repos: inverted pendulum, linkage leg, six-state model, single leg, both legs, then STM32. Uses MATLAB, Webots 2025a, Keil and DM8009P joint motors.",
+  "team": "PFA (Xiamen University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "best": true,
+  "orig": "轮腿机器人理论推导&仿真&嵌入式部署",
+  "files": [
+   {
+    "name": "Step 1 balance car (Webots)",
+    "url": "https://gitee.com/zhang-yuexuan/balance_car"
+   },
+   {
+    "name": "Step 2 LQR wheel-leg simulation",
+    "url": "https://gitee.com/zhang-yuexuan/wheel_leg_-lqr"
+   },
+   {
+    "name": "Step 3 six-state balance car",
+    "url": "https://gitee.com/zhang-yuexuan/balance2_car"
+   },
+   {
+    "name": "Steps 4-5 single and double leg",
+    "url": "https://gitee.com/zhang-yuexuan/wheel_leg_v2"
+   },
+   {
+    "name": "Step 6 STM32 code",
+    "url": "https://gitee.com/zhang-yuexuan/wheel_leg_-lqr_mcu"
+   }
+  ]
+ },
+ {
+  "id": "6d06924d",
+  "title": "PinyCore firmware for the first of a team's RMUC 2026 wheel-legged infantry robots",
+  "url": "https://github.com/Minhyuin/2026RMUC_zzWheelLegged_No1_Infantry",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "STM32 and FreeRTOS C++ code for chassis, gimbal, shooter and referee UI. Marked done: jumping, step climbing without a jump, ramp flight, self-righting. Power and heat limits are not done. Builds with CMake and Kconfig.",
+  "season": 2026,
+  "lang": "both",
+  "best": true,
+  "orig": "2026RMUC_zzWheelLegged_No1_Infantry / No2_Infantry",
+  "files": [
+   {
+    "name": "Robot No. 2 firmware",
+    "url": "https://github.com/Minhyuin/2026RMUC_zzWheelLegged_No2_Infantry"
+   }
+  ]
+ },
+ {
+  "id": "41fe095e",
+  "title": "Purdue wheel-legged balancing standard firmware",
+  "url": "https://github.com/PurdueRM/wlb",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C control code for a wheeled bipedal standard robot, with a Makefile and VS Code setup guide. README GIFs show a ramp, going down stairs, leg adaptation, disturbance rejection and two failure cases.",
+  "team": "BoilerBots (Purdue University)",
+  "season": 2025,
+  "lang": "en",
+  "license": "Apache-2.0",
+  "best": true,
+  "files": [
+   {
+    "name": "State-space derivation (MATLAB)",
+    "url": "https://purduerm.github.io/PurdueRM-Wiki/docs/control/wheel_legged_state_space.html"
+   }
+  ]
+ },
+ {
+  "id": "96614cb3",
+  "title": "RM2024 wheel-legged infantry chassis firmware and MATLAB model",
+  "url": "https://github.com/JerryGong0911/RM2024_Reborn_LegWheel_Chassis",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C++ firmware for an STM32F446 (Damiao MC01) with four Unitree A1 hip motors and two LK MF9025 wheel motors. Uses LQR, VMC and Kalman speed fusion, supports jumping, and runs core tasks at 1 kHz. CubeMX, CMake and GCC build.",
+  "team": "Reborn (University of Science and Technology Beijing)",
+  "season": 2024,
+  "lang": "zh",
+  "best": true,
+  "orig": "Robomaster 2024赛季北京科技大学Reborn战队轮腿步兵底盘控制代码开源",
+  "files": [
+   {
+    "name": "Suggested improvements: wheel-legged notes (RM forum)",
+    "url": "https://bbs.robomaster.com/wiki/91166/22843"
+   },
+   {
+    "name": "Reference: SJTU RM2023 balancing infantry control",
+    "url": "https://bbs.robomaster.com/wiki/4574/9430"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/17668"
+   }
+  ]
+ },
+ {
+  "id": "c5f54462",
+  "title": "RM2026 wheel-legged robot (serial legs): modeling and control guide with MATLAB code",
+  "url": "https://bbs.robomaster.com/article/1946523",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/state-estimation",
+   "autonomy/simulation"
+  ],
+  "kind": "report",
+  "desc": "Control write-up plus MATLAB code. Covers dynamics with leg and body mass offsets, K-matrix and feedforward lookup tables, Kalman speed estimation, power control, and state machines for jumps, steps and fall recovery.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "【RM2026-串联腿机器人建模与控制开源】浙江大学-HelloWorld战队",
+  "files": [
+   {
+    "name": "Control guide and demo.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7841d8d52993487d860914953ed0a14b1787919512115/【RM2026-串联腿机器人建模与控制开源】浙江大学-HelloWorld战队.zip"
+   },
+   {
+    "name": "MATLAB simulation (GitHub)",
+    "url": "https://github.com/Particlela/WBR_simulation.git"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/Particlela/WBR_simulation"
+   },
+   {
+    "name": "Forum post with the full write-up",
+    "url": "https://bbs.robomaster.com/article/1946523?source=4"
+   }
+  ]
+ },
+ {
+  "id": "e0f09de8",
+  "title": "RP_Balance: five-bar wheel-legged robot modeling, LQR and Webots simulation",
+  "url": "https://github.com/WilliamGwok/RP_Balance",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "MATLAB dynamics models, five-bar and VMC solving, and LQR gains fitted to leg length, plus Webots controller code. Adds MPC-style wheel torque compensation, real-robot LQR tuning notes, test videos and a log of motor failures.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2024,
+  "lang": "both",
+  "license": "MIT",
+  "best": true,
+  "orig": "RM2024赛季基于五连杆结构的轮足式机器人建模与仿真代码",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/WilliamGwok/RP_Balance/blob/main/README_ENG.md"
+   },
+   {
+    "name": "Whole-body model, K and A/B matrix fitting (MATLAB)",
+    "url": "https://github.com/WilliamGwok/RP_Balance/tree/main/MatlabWorks/SJTU_Model"
+   },
+   {
+    "name": "HEU-based model (MATLAB)",
+    "url": "https://github.com/WilliamGwok/RP_Balance/tree/main/MatlabWorks/HEU_Model"
+   },
+   {
+    "name": "Webots controller code",
+    "url": "https://github.com/WilliamGwok/RP_Balance/tree/main/Webots/LinkLinkGo/controllers/Eva_Test_02"
+   },
+   {
+    "name": "LQR tuning notes (Chinese)",
+    "url": "https://github.com/WilliamGwok/RP_Balance/blob/main/%E5%AE%9E%E8%BD%A6%E8%B0%83%E8%AF%95%E7%BB%86%E8%8A%82/%E5%85%B3%E4%BA%8ELQR%E6%8E%A7%E5%88%B6%E5%99%A8%E7%9A%84%E5%8F%82%E6%95%B0%E6%95%B4%E5%AE%9A%E6%8A%80%E5%B7%A7.md"
+   },
+   {
+    "name": "Test videos",
+    "url": "https://github.com/WilliamGwok/RP_Balance/tree/main/Test_Video"
+   }
+  ]
+ },
+ {
+  "id": "05c6ef5f",
+  "title": "Shanhai Mas balancing infantry control code and simulations (RM2025)",
+  "url": "https://bbs.robomaster.com/article/810688",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "Control code zip, six simulation zips from inverted pendulum to full motion control, and PDFs on roll compensation and LQR in series with MPC. Robot: 23.35 kg without ammo, DM8009P and MF9025 motors. The post marks its GitHub repo as pending.",
+  "team": "Mas robot (Hebei University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "RoboMaster teams only, non-commercial",
+  "best": true,
+  "orig": "【RM2025 个人开源】山海机甲平衡步兵完全开源",
+  "files": [
+   {
+    "name": "Control code (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5424a666f9d64e17be9f9170d5aa0d3d1757389041333/Blance_Code_zpc&zxc.zip"
+   },
+   {
+    "name": "LQR in series with MPC (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/607f7bf6b4e74407aea34a90a6a2758f1757432523820/LQR串联MPC.pdf"
+   },
+   {
+    "name": "Roll compensation (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a2cb262ab3d24db289cd5d3c0192676a1757432517921/翻滚角补偿.pdf"
+   },
+   {
+    "name": "Full motion control simulation (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/20c7ef8bc96646d8a610cf9cf83a88e51757432149689/综合运动控制验证.zip"
+   },
+   {
+    "name": "Two-leg model simulation (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4d33e0c2b248413d966e2369a3d387511757432115286/双腿模型验证.zip"
+   },
+   {
+    "name": "Single-leg model simulation (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6d92d8d32402404d997ea97733408f431757432109313/单腿模型验证.zip"
+   },
+   {
+    "name": "Leg kinematics (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/038a2d7696ed4854b19e0f5c5491f2241757432102811/腿部解算.zip"
+   },
+   {
+    "name": "Technical document (forum post)",
+    "url": "https://bbs.robomaster.com/article/696393?source=8"
+   },
+   {
+    "name": "一阶倒立摆模型验证.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/79e6f45ce30a46599078b6b121ec7a2b1757432085644/一阶倒立摆模型验证.zip"
+   },
+   {
+    "name": "二阶倒立摆模型验证.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4a4cc384ec884607b3d771290c60e2e41757432091287/二阶倒立摆模型验证.zip"
+   }
+  ]
+ },
+ {
+  "id": "3377e3ae",
+  "title": "Wheel-legged balancing infantry control system design (LQR + VMC)",
+  "url": "https://zhuanlan.zhihu.com/p/563048952",
+  "cat": "embedded/balance-control",
+  "also": [
+   "papers/control"
+  ],
+  "kind": "article",
+  "desc": "Models a five-bar wheel-legged robot as an inverted pendulum. LQR gains are fitted over leg length every 10 mm, VMC gives joint torques, and wheel support force detects takeoff. Includes simulation and real robot data.",
+  "team": "WINGS OF DREAM (Harbin Engineering University)",
+  "season": 2022,
+  "lang": "zh",
+  "access": "login may be needed",
+  "best": true,
+  "orig": "RoboMaster平衡步兵机器人控制系统设计"
+ },
+ {
+  "id": "2becf559",
+  "title": "Wheel-legged balancing infantry firmware with LQR and VMC on STM32H723",
+  "url": "https://github.com/Tensor-0/rm-biased-parallel-controller",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "1 kHz FreeRTOS control for a biased-parallel leg robot with DM8009 joints and M3508 wheels. Gain-scheduled LQR, VMC leg kinematics, quaternion EKF on BMI088. Includes MATLAB and Python gain scripts; a separate branch holds a C++ simulation.",
+  "lang": "both",
+  "license": "MIT",
+  "best": true,
+  "orig": "rm-biased-parallel-controller 偏置并联轮腿机器人 — 实时平衡控制系统",
+  "files": [
+   {
+    "name": "System model and algorithm notes",
+    "url": "https://github.com/Tensor-0/rm-biased-parallel-controller/blob/main/PROJECT_UNDERSTANDING.md"
+   },
+   {
+    "name": "Project guide",
+    "url": "https://github.com/Tensor-0/rm-biased-parallel-controller/blob/main/GUIDE.md"
+   },
+   {
+    "name": "MATLAB and LQR gain guide",
+    "url": "https://github.com/Tensor-0/rm-biased-parallel-controller/blob/main/MATLAB_GUIDE.md"
+   },
+   {
+    "name": "LQR gain script (get_K.m)",
+    "url": "https://github.com/Tensor-0/rm-biased-parallel-controller/blob/main/get_K.m"
+   },
+   {
+    "name": "Simulation branch",
+    "url": "https://github.com/Tensor-0/rm-biased-parallel-controller/tree/feature/sim-core-cpp"
+   },
+   {
+    "name": "Experimental v3.1 branch",
+    "url": "https://github.com/Tensor-0/rm-biased-parallel-controller/tree/v3.1-improvements"
+   }
+  ]
+ },
+ {
+  "id": "baf01a85",
+  "title": "Wheel-legged robot modeling notes: Newton-Euler, VMC, LQR gain fitting, jumps, odometry",
+  "url": "https://github.com/CosmosMount/wbr_modeling",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Notes with MATLAB code for single-leg, dual-leg and offset-mass models, plus C++ VMC headers for five-bar and offset-parallel legs. Covers lift-off, jumps and IMU/wheel odometry. Lagrangian, observer and state machine chapters are still to do.",
+  "lang": "zh",
+  "best": true,
+  "orig": "轮腿平衡机器人建模"
+ },
+ {
+  "id": "31473896",
+  "title": "Wiibot: wheel-legged balancing robot with code, mechanical drawings and test data",
+  "url": "https://github.com/WilliamGwok/Wiibot",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "Course project with MATLAB modeling, RoboMaster C board firmware, mechanical drawings, course reports and test videos. MG6012E leg and GM6020 wheel motors. Plots step responses; jumps about 0.1 m. The Webots model only verified balancing.",
+  "lang": "both",
+  "license": "MIT",
+  "best": true,
+  "orig": "Wiibot 机器人控制课程设计",
+  "files": [
+   {
+    "name": "English readme",
+    "url": "https://github.com/WilliamGwok/Wiibot/blob/main/README_ENG.md"
+   },
+   {
+    "name": "MATLAB and robot code",
+    "url": "https://github.com/WilliamGwok/Wiibot/tree/main/Code"
+   },
+   {
+    "name": "Mechanical drawings",
+    "url": "https://github.com/WilliamGwok/Wiibot/tree/main/Mec/balance"
+   },
+   {
+    "name": "Webots simulation",
+    "url": "https://github.com/WilliamGwok/Wiibot/tree/main/Simulation/webots"
+   },
+   {
+    "name": "Reports and slides",
+    "url": "https://github.com/WilliamGwok/Wiibot/tree/main/Disply_Files"
+   },
+   {
+    "name": "Test photos and videos",
+    "url": "https://github.com/WilliamGwok/Wiibot/tree/main/Test_Video"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/WilliamGwok/Wiibot/blob/main/Disply_Files/Thesis.docx"
+   },
+   {
+    "name": "Thesis DOCX (direct)",
+    "url": "https://raw.githubusercontent.com/WilliamGwok/Wiibot/main/Disply_Files/Thesis.docx"
+   },
+   {
+    "name": "Control report (page)",
+    "url": "https://github.com/WilliamGwok/Wiibot/blob/main/Disply_Files/Electronic_control_GJW/Wiibot_EC.docx"
+   },
+   {
+    "name": "Control report DOCX (direct)",
+    "url": "https://raw.githubusercontent.com/WilliamGwok/Wiibot/main/Disply_Files/Electronic_control_GJW/Wiibot_EC.docx"
+   }
+  ]
+ },
+ {
+  "id": "bf4497ca",
+  "title": "3D animated intro to wheel-legged balancing with LQR and virtual model control",
+  "url": "https://www.bilibili.com/video/BV1BD1jzGEJV/",
+  "cat": "embedded/balance-control",
+  "kind": "video",
+  "desc": "Few formulas. Goes from a two-wheel PID balancer to LQR, then virtual model control (the leg as a virtual spring), joint torques, jumping, and how classic control compares with reinforcement learning.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "在强化学习出来前人们是如何让轮腿机器人站起来的？"
+ },
+ {
+  "id": "fb7f005a",
+  "title": "Balancing infantry firmware with a ten-state model and serial-leg tutorial",
+  "url": "https://github.com/A-donkey/2026New_Balance_Infantry",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C code for a serial-leg balancing infantry modeled with a ten-dimensional state vector. Adds a tutorial, a power PDF, and porting, remote and gimbal tuning notes. Warns that exiting debug crashes the program until it is reflashed.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "十维向量建模平衡步兵代码",
+  "files": [
+   {
+    "name": "Serial-leg balancing robot tutorial",
+    "url": "https://github.com/A-donkey/2026New_Balance_Infantry/blob/main/%E4%B8%B2%E8%81%94%E8%85%BF%E5%B9%B3%E8%A1%A1%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%99%E7%A8%8B.md"
+   },
+   {
+    "name": "balancePower.pdf",
+    "url": "https://github.com/A-donkey/2026New_Balance_Infantry/blob/main/balancePower.pdf"
+   },
+   {
+    "name": "Porting notes",
+    "url": "https://github.com/A-donkey/2026New_Balance_Infantry/blob/main/%E7%A7%BB%E6%A4%8D%E8%AF%B4%E6%98%8E.txt"
+   },
+   {
+    "name": "Gimbal tuning parameters",
+    "url": "https://github.com/A-donkey/2026New_Balance_Infantry/blob/main/%E4%BA%91%E5%8F%B0%E8%B0%83%E8%AF%95%E5%8F%82%E6%95%B0.txt"
+   },
+   {
+    "name": "Remote control guide",
+    "url": "https://github.com/A-donkey/2026New_Balance_Infantry/blob/main/%E9%81%A5%E6%8E%A7%E8%AF%B4%E6%98%8E.txt"
+   }
+  ]
+ },
+ {
+  "id": "d353c2bb",
+  "title": "Balancing infantry five-bar leg force analysis and chassis control concept",
+  "url": "https://www.yuque.com/addisionharry/technologycompetition/xhlshqht7p08uc3t",
+  "cat": "embedded/balance-control",
+  "kind": "article",
+  "desc": "Maps wanted body forces to joint and hub motor torques for a five-bar leg, with MATLAB files; about 3% CPU load at 1 kHz on a 72 MHz MCU. A second page covers slip, lift-off, jumps and falls, but that controller was abandoned.",
+  "season": 2023,
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "平衡步兵受力分析结果",
+  "files": [
+   {
+    "name": "Chassis control concept",
+    "url": "https://www.yuque.com/addisionharry/technologycompetition/oof4feecgz2gnhhh"
+   },
+   {
+    "name": "Force analysis (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1684416094687-145d0bcd-6211-464f-8ad4-0360efbdace7.7z"
+   },
+   {
+    "name": "Leg model (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1684416094697-0352c344-43c9-48c6-93fa-c2bae7892616.7z"
+   },
+   {
+    "name": "Leg force analysis (7z)",
+    "url": "https://www.yuque.com/attachments/yuque/0/2023/7z/2676561/1684416094698-d3e39897-7bc5-4c75-9ee1-d4965f4edd73.7z"
+   }
+  ]
+ },
+ {
+  "id": "2b06e521",
+  "title": "Balancing infantry technical notes: dynamics, LQR, Simscape and Webots",
+  "url": "https://github.com/WXyuany/Robomaster/blob/main/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/%E5%B0%8F%E6%9D%BF%E5%87%B3%E5%BC%80%E6%BA%90.pdf",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "pdf",
+  "desc": "42 pages on a two-wheel balancing infantry: dynamics model, stability, controllability and observability checks, LQR design, Simscape Multibody and Webots simulation, and an LK (Lingkong) motor CAN driver with torque analysis.",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "小板凳开源.pdf",
+  "files": [
+   {
+    "name": "PDF",
+    "url": "https://raw.githubusercontent.com/WXyuany/Robomaster/main/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/%E5%B0%8F%E6%9D%BF%E5%87%B3%E5%BC%80%E6%BA%90.pdf"
+   }
+  ]
+ },
+ {
+  "id": "4185472a",
+  "title": "Balancing infantry tutorial, part 3: Keil5 code walkthrough",
+  "url": "https://www.bilibili.com/video/BV16Z421M7F3/",
+  "cat": "embedded/balance-control",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "16-minute walkthrough of the Keil5 code for a balancing robot on a DJI C board, with LK9025 v2 wheel motors and DM8009 joint motors. Parts 1 and 2 cover theory and MATLAB simulation. No code download on the video page.",
+  "team": "ChongShi (Wuhan University of Science and Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "平衡步兵理论，仿真，源码详细讲解。助您快速上手。（三，keil5代码讲解）",
+  "files": [
+   {
+    "name": "Full 3-part series",
+    "url": "https://space.bilibili.com/1532432986/channel/collectiondetail?sid=3214926"
+   }
+  ]
+ },
+ {
+  "id": "403f61e5",
+  "title": "BananaBot: 3.9 kg five-bar wheel-legged robot firmware and MATLAB LQR model",
+  "url": "https://github.com/Q1anWan/BananaBot",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "Graduation project. STM32H723 firmware on Azure RTOS with LQR, VMC, attitude EKF and anti-skid filter, plus a MATLAB model. Carries 2.5 kg, reaches 1.2 m/s, jumps 0.2 m, runs 1 h. USB and MAVLink are not in this version.",
+  "team": "LingBUG (Dalian University of Technology)",
+  "season": 2024,
+  "lang": "en",
+  "orig": "BananaBot - Balancing Robot Type B",
+  "files": [
+   {
+    "name": "Reference paper (Information and Control, 2023)",
+    "url": "https://doi.org/10.13976/j.cnki.xk.2023.2533"
+   },
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/17427"
+   },
+   {
+    "name": "Base framework: 2024 winter camp FishChassis",
+    "url": "https://github.com/RM-camp-for-high-school-students/Shenzhen_innoX_2024wc_FishChassis"
+   },
+   {
+    "name": "Demo video 1 (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1TZ421W7c5"
+   },
+   {
+    "name": "Demo video 2 (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1kM4m1U7by"
+   }
+  ]
+ },
+ {
+  "id": "a9de6dc0",
+  "title": "C++ control module for a five-bar wheel-legged chassis (Qingdao University, LibXR)",
+  "url": "https://github.com/QDU-Robomaster/Wheelleg",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C++ LibXR module for a five-bar wheel-legged chassis: four DM8009 hip motors, two DJI wheel motors. LQR gains interpolated by leg length, leg and roll PID, 2 ms loop. Modes include spin, jump and stair climbing; also draws the client UI.",
+  "team": "WEILAI (Qingdao University)",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "轮腿底盘控制模块"
+ },
+ {
+  "id": "81377dc5",
+  "title": "COD balancing infantry firmware, 2026 season",
+  "url": "https://gitee.com/cod_-control/rmcod2026_-infantry_-balance",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Chassis and gimbal Keil projects, with MATLAB scripts for the wheel-leg model and gain matrix. Open the develop branch: master holds only a blank README. Last change in February 2026 reduced shaking at high leg length.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RMCOD2026_Infantry_Balance",
+  "files": [
+   {
+    "name": "develop branch",
+    "url": "https://gitee.com/cod_-control/rmcod2026_-infantry_-balance/tree/develop"
+   }
+  ]
+ },
+ {
+  "id": "4efa7c32",
+  "title": "Common balancing infantry control problems and fixes",
+  "url": "https://www.bilibili.com/video/BV12J4m1V7mn/",
+  "cat": "embedded/balance-control",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "Brief summary of problems that come up when tuning a balancing infantry, the choice between speed and position control, and tuning ideas. The author says most of the methods appear in Wang's papers and that the views are personal.",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "平衡步兵控制相关问题总结与解决方案",
+  "files": [
+   {
+    "name": "Ramp jump result",
+    "url": "https://www.bilibili.com/video/BV12t42147Bp/"
+   },
+   {
+    "name": "LQR with adaptive center of mass",
+    "url": "https://www.bilibili.com/video/BV1HN411p7ZX/"
+   },
+   {
+    "name": "Five-day wheel-leg bring-up log",
+    "url": "https://www.bilibili.com/video/BV1qt4y1R7FW/"
+   }
+  ]
+ },
+ {
+  "id": "32c71666",
+  "title": "Damiao wheel-legged balancing robot: STM32H723 firmware and build notes",
+  "url": "https://github.com/zihanwang0422/wheel-legged-robot",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "Based on Damiao's open design: four DM4310 joints, two hub motors, DM-MC02 board. Covers wiring, zeroing, flashing and CAN code. The project page adds model and control PDFs. Printed legs cannot do posture control yet.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "Wheel-legged Robot (达妙科技开源轮足仓库)",
+  "files": [
+   {
+    "name": "Firmware (DM-balanceV1)",
+    "url": "https://github.com/zihanwang0422/wheel-legged-robot/tree/main/DM-balanceV1"
+   },
+   {
+    "name": "Simulation folder",
+    "url": "https://github.com/zihanwang0422/wheel-legged-robot/tree/main/simulation"
+   },
+   {
+    "name": "Wiring diagrams",
+    "url": "https://github.com/zihanwang0422/wheel-legged-robot/tree/main/%E7%A1%AC%E4%BB%B6%E6%8E%A5%E7%BA%BF%E5%9B%BE"
+   },
+   {
+    "name": "Original Damiao wheel-legged repo (Gitee)",
+    "url": "https://gitee.com/kit-miao/wheel-legged"
+   },
+   {
+    "name": "Balancing infantry control design article (Zhihu)",
+    "url": "https://zhuanlan.zhihu.com/p/563048952"
+   },
+   {
+    "name": "Damiao documentation (Feishu)",
+    "url": "https://gl1po2nscb.feishu.cn/wiki/MZ32w0qnnizTpOkNvAZcJ9SlnXb"
+   },
+   {
+    "name": "Project page",
+    "url": "https://zihanwang0422.github.io/projects/wheel-legged-robot.html"
+   },
+   {
+    "name": "Model PDF",
+    "url": "https://zihanwang0422.github.io/work/wheel_legged_model.pdf"
+   },
+   {
+    "name": "Control algorithm PDF",
+    "url": "https://zihanwang0422.github.io/work/control_algorithm.pdf"
+   }
+  ]
+ },
+ {
+  "id": "12052f3a",
+  "title": "Dynamic modeling of a wheel-legged balancing robot, Purdue tech talk",
+  "url": "https://www.youtube.com/watch?v=RZDnoQIvXvg",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "video",
+  "desc": "First episode of the BoilerBot: Behind the Build series, a 91-minute English talk on the dynamic model of a wheel-legged balancing robot. The series is meant as a public knowledge base for robotics teams.",
+  "team": "BoilerBots (Purdue University)",
+  "season": 2025,
+  "lang": "en"
+ },
+ {
+  "id": "2d5c8081",
+  "title": "Five-bar leg forward and inverse kinematics with MATLAB class",
+  "url": "https://blog.csdn.net/the__xia/article/details/151604680",
+  "cat": "embedded/balance-control",
+  "kind": "article",
+  "desc": "Derives both directions of five-bar leg kinematics: joint angles to wheel motor position and back. Includes full MATLAB code wrapped in a class, with plots to check the results.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "orig": "【超详解】五连杆轮腿机器人运动学正逆解算数学推导及matlab代码实现"
+ },
+ {
+  "id": "007eeec8",
+  "title": "Five-bar leg forward kinematics and torque Jacobian for wheel-legged robots",
+  "url": "https://www.null-qwerty.top/2025/01/23/%E4%BA%94%E8%BF%9E%E6%9D%86%E6%AD%A3%E8%BF%90%E5%8A%A8%E5%AD%A6%E8%A7%A3%E7%AE%97/",
+  "cat": "embedded/balance-control",
+  "kind": "article",
+  "desc": "Short derivation from motor angles to virtual leg length and angle, then MATLAB symbolic code for the Jacobian that maps motor torque to the virtual pendulum. The Jacobian derivation is left to a cited article. A linked post models the inverted pendulum.",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "五连杆正运动学解算",
+  "files": [
+   {
+    "name": "Inverted pendulum model",
+    "url": "https://www.null-qwerty.top/2025/01/23/%E4%B8%80%E7%BA%A7%E5%80%92%E7%AB%8B%E6%91%86%E6%A8%A1%E5%9E%8B%E5%BB%BA%E6%A8%A1/"
+   }
+  ]
+ },
+ {
+  "id": "14f5a369",
+  "title": "Five-bar wheel-leg kinematics derivation with MATLAB code",
+  "url": "https://zhuanlan.zhihu.com/p/1949868086950854786",
+  "cat": "embedded/balance-control",
+  "kind": "article",
+  "desc": "Step-by-step forward and inverse kinematics for a five-bar wheel-legged robot. MATLAB functions turn two joint angles into wheel position and back. Not specific to RoboMaster, but balancing infantry use the same leg layout.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "【超详解】五连杆轮腿机器人运动学正逆解算数学推导及matlab代码实现"
+ },
+ {
+  "id": "e4e61b46",
+  "title": "Five-bar wheel-legged infantry development log: modeling to full-robot operation",
+  "url": "https://angst8.github.io/notes/wheel-leg-devlog/",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "article",
+  "desc": "Timeline from CAD to full-robot operation in about three months, covering slip, airborne and jump handling. Lists the state machine, DR16 switch mapping and code modules. Uses LQR on a single-rod leg model and VMC for the five-bar legs.",
+  "lang": "zh",
+  "orig": "轮腿平衡步兵开发日志：五连杆建模到赛场",
+  "files": [
+   {
+    "name": "Project overview and firmware layout",
+    "url": "https://angst8.github.io/projects/02-wheel-legged-balance/"
+   },
+   {
+    "name": "MPC on a microcontroller",
+    "url": "https://angst8.github.io/notes/mpc-on-mcu/"
+   },
+   {
+    "name": "Leg, wheel and motor selection",
+    "url": "https://angst8.github.io/notes/rm-wheel-leg-mechanics/"
+   },
+   {
+    "name": "Kalman filter tuning notes",
+    "url": "https://angst8.github.io/notes/kalman-tuning/"
+   },
+   {
+    "name": "Wheel-leg reinforcement learning (PPO, distilled MLP)",
+    "url": "https://angst8.github.io/projects/03-wheel-legged-rl/"
+   }
+  ]
+ },
+ {
+  "id": "f2d75b63",
+  "title": "FPGA accelerator for wheel-leg RL policies on Zynq XC7Z010",
+  "url": "https://gitee.com/BITRM2026/rl_on_fpga",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "Runs an ONNX policy network in INT16 with an 8x8 multiply array; the network layout is loaded at startup. Board test: 2,200 inferences, 45 us average, no failures. Includes RTL, bare-metal driver and model exporter. Network structure from Fudan.",
+  "team": "DreamChaser (Beijing Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "XC7Z010 RL INT16 加速器",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1941956"
+   },
+   {
+    "name": "Quantization comparison video (mp4)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3e5d3165500041258a40bf255c7341a01787430490833/ab51083b-f8ee-44f3-9b6d-3e96b839dda8.mp4"
+   }
+  ]
+ },
+ {
+  "id": "24748150",
+  "title": "Hero fault log: wheel-legged yaw response, gas springs, liftoff, jams (RPS, 2026)",
+  "url": "https://bbs.robomaster.com/wiki/49406239/1942856",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/hero"
+  ],
+  "kind": "report",
+  "desc": "Cause-and-fix table of 11 faults on a wheel-legged close-range hero and a long-range hero. Swapping the 6020 yaw motor for a DM4310 cut 90 degree step time from over 500 ms to under 200 ms. Also: gas spring feedforward, liftoff detection and jams.",
+  "team": "RoboPioneers (China University of Petroleum, East China)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "3.3 重点问题解决记录"
+ },
+ {
+  "id": "e2170c77",
+  "title": "HNU five-bar wheel-legged chassis firmware",
+  "url": "https://gitee.com/hnuyuelurm/balance_chassis",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Balancing infantry chassis on the STM32F407 basic_framework. The chassis folder has LQR, leg linkage, speed estimation and airborne detection code, plus notes. Last commit is from the 2024 season. README covers only the framework.",
+  "team": "YueLu (Hunan University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "五连杆轮足式机器人底盘"
+ },
+ {
+  "id": "da600eaa",
+  "title": "Jiaolong 2023 balancing infantry control system design document",
+  "url": "https://bbs.robomaster.com/wiki/4574/9430",
+  "cat": "embedded/balance-control",
+  "kind": "report",
+  "desc": "Control system design document for Shanghai Jiao Tong University's balancing infantry, with test videos for reference. Shared as a Baidu Pan folder. The post limits use to exchange between RoboMaster teams.",
+  "team": "Jiaoloong (Shanghai Jiao Tong University)",
+  "season": 2023,
+  "lang": "zh",
+  "access": "Baidu account needed",
+  "orig": "【RM2023-平衡步兵控制系统开源】上海交通大学-云汉交龙",
+  "files": [
+   {
+    "name": "Baidu Pan",
+    "url": "https://pan.baidu.com/s/1NB5SsvsCr_wN1dC2P69CEw",
+    "code": "sjtu"
+   }
+  ]
+ },
+ {
+  "id": "84aa4a1c",
+  "title": "Kite-shaped equivalent model for planar five-bar legs",
+  "url": "https://zhuanlan.zhihu.com/p/658392103",
+  "cat": "embedded/balance-control",
+  "kind": "article",
+  "desc": "Shows an equivalent geometry for the five-bar leg used in wheel-legged robots. It gives virtual leg length and angle for VMC with shorter derivatives, avoiding many square roots and trig calls on the microcontroller.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "筝型化：一种平面五连杆等效模型"
+ },
+ {
+  "id": "7816678c",
+  "title": "Learning path for two-wheel-legged robots, from PID to VMC and LQR",
+  "url": "https://www.zhihu.com/question/4361891019/answer/93146537862",
+  "cat": "embedded/balance-control",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "thread",
+  "desc": "An answer that orders the topics: cascaded PID on a balancing car, a six-state inverted pendulum model with LQR, gains stored or fitted over leg length, then VMC. Also covers the legs splitting apart in turns.",
+  "lang": "zh",
+  "access": "login may be needed",
+  "orig": "双轮足机器人的学习路径是啥呀？"
+ },
+ {
+  "id": "41cceaea",
+  "title": "LegVmc: virtual model control solver for five-bar wheel-legged robots",
+  "url": "https://github.com/QDU-Robomaster/LegVmc",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C++ header, standard library only. Turns hip angles into virtual leg length and swing angle, and leg thrust and swing torque into joint torques. Estimates ground force and interpolates LQR gains by leg length. Spring values are built in.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2026,
+  "lang": "both",
+  "license": "Apache-2.0",
+  "orig": "LegVmc",
+  "files": [
+   {
+    "name": "Wheelleg module that uses this library",
+    "url": "https://github.com/QDU-Robomaster/Wheelleg"
+   }
+  ]
+ },
+ {
+  "id": "b16f216e",
+  "title": "LQR control for a coaxial mecanum balancing infantry (Capital Normal University)",
+  "url": "https://bbs.robomaster.com/article/9603",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "MATLAB script that derives the A and B matrices, a Word document on LQR theory and tuning, and three reference papers. Covers balance, forward, turning and sideways motion. Written by a beginner moving on from cascaded PID.",
+  "team": "PIE (Capital Normal University)",
+  "lang": "zh",
+  "license": "Non-commercial, technical exchange only",
+  "orig": "【共轴麦轮平衡步兵LQR控制系统开源】首都师范大学 PIE战队",
+  "files": [
+   {
+    "name": "MATLAB model, notes and papers.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202401/29/222207gzbnzznmcxbm0xmj.zip/共轴麦轮平衡.zip"
+   }
+  ]
+ },
+ {
+  "id": "ea0bd360",
+  "title": "MATLAB wheel-legged robot model: LQR gains and leg VMC (Harbin Engineering model)",
+  "url": "https://gitee.com/gxu-roboz/MATLAB-balance-leg-HEU",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Two script sets for finding LQR gains. The Harbin Engineering (HEU) set has Simulink models and leg VMC code. The Shanghai Jiao Tong (SJTU) set has gain fitting, sample chassis C code and a design PDF. No README.",
+  "team": "ROBOTZ (Guangxi University)",
+  "lang": "zh",
+  "orig": "MATLAB-轮腿机器人仿真建模（哈工程 / 上交模型）",
+  "files": [
+   {
+    "name": "SJTU-method scripts",
+    "url": "https://gitee.com/gxu-roboz/MATLAB-balance-leg-SJTU"
+   },
+   {
+    "name": "MATLAB LQR script",
+    "url": "https://gitee.com/gxu-roboz/MATLAB-balance-leg-SJTU/blob/master/HerKules_VOCAL_SJ_LQR_v4_with_data.m"
+   },
+   {
+    "name": "Chassis task (C)",
+    "url": "https://gitee.com/gxu-roboz/MATLAB-balance-leg-SJTU/blob/master/Chassis_Task.c"
+   },
+   {
+    "name": "HKU design summary.pdf",
+    "url": "https://gitee.com/gxu-roboz/MATLAB-balance-leg-SJTU/blob/master/%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%A6%E8%BD%AE%E8%85%BF%E5%B9%B3%E8%A1%A1%E6%AD%A5%E5%85%B5%E6%9C%BA%E6%A2%B0&%E7%94%B5%E6%8E%A7%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E6%A6%82%E6%8B%AC.pdf"
+   }
+  ]
+ },
+ {
+  "id": "15900e50",
+  "title": "MC02-Infantry: wheel-legged infantry firmware with on-chip RL balance policy",
+  "url": "https://github.com/34fdsf232sa/MC02-Infantry",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "code",
+  "desc": "C++20 firmware for two DM-MC02 boards (STM32H723). Runs a quantized RL balance policy on the chip at 50 Hz in 277 KiB of flash, with five-bar VMC and host unit tests. README still marks the BSP, driver and app layers as to be built.",
+  "lang": "zh",
+  "orig": "轮腿平衡步兵双 DM-MC02 (STM32H723) 固件",
+  "files": [
+   {
+    "name": "RL training repo (rl submodule)",
+    "url": "https://github.com/34fdsf232sa/MC02-Infantry-RL"
+   },
+   {
+    "name": "DS5 remote and Android tuning app",
+    "url": "https://github.com/34fdsf232sa/MC02-DS5-Remote"
+   }
+  ]
+ },
+ {
+  "id": "b5f14b0b",
+  "title": "Micro-Wheeled_leg-Robot: desktop two-wheel-legged robot with CAD, PCBs and code",
+  "url": "https://gitee.com/lavine/Micro-Wheeled_leg-Robot",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "hardware",
+  "desc": "Desktop robot for learning balance control. Includes a STEP model, part files and sources for four PCBs. ESP32 board, L6234 drivers, AS5600 encoders, MPU6050 IMU, Arduino code with SimpleFOC. Personal fork; not a RoboMaster robot.",
+  "lang": "zh",
+  "orig": "Micro-Wheeled_leg-Robot",
+  "files": [
+   {
+    "name": "Gitee mirror this was forked from",
+    "url": "https://gitee.com/mirrors/Micro-Wheeled_leg-Robot"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://www.bilibili.com/video/BV1io4y1q73L/"
+   },
+   {
+    "name": "Startup video tutorial (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1rdImgP9qSg2_TICy8-BW4A",
+    "code": "xd6x"
+   }
+  ]
+ },
+ {
+  "id": "6cc9f9ec",
+  "title": "Mini wheel-legged balancing robot: STM32 firmware and MATLAB model",
+  "url": "https://github.com/LJW0401/Wheel_Leg_Balance_Vehicle",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Small lead-in project for balancing infantry. Has STM32 C code, MATLAB algorithm and simulation files, and five-bar leg notes. Xiaomi joint motors run in position mode with M2006 wheel motors. It balances; known issues remain.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "access": "Archived, read-only repository",
+  "orig": "轮腿平衡车",
+  "files": [
+   {
+    "name": "Reference: balancing infantry control design (Zhihu)",
+    "url": "https://zhuanlan.zhihu.com/p/563048952"
+   },
+   {
+    "name": "Reference: FOC wheel-legged robot (GitHub)",
+    "url": "https://github.com/Skythinker616/foc-wheel-legged-robot/tree/master"
+   },
+   {
+    "name": "Reference: Hunan University balance chassis (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/balance_chassis"
+   }
+  ]
+ },
+ {
+  "id": "dad2a355",
+  "title": "MPC leg-length control and disturbance observer (LESO) for wheel-legged robots",
+  "url": "https://bbs.robomaster.com/article/1938235",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Write-up of a lightweight leg-length model under MPC; the authors suggest LQR instead on a microcontroller. A MATLAB script fits LQR and linear extended state observer (LESO) gains over leg lengths of 0.10 to 0.35 m.",
+  "team": "qiqi (Shandong University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (post); Apache-2.0 (GitHub repo)",
+  "orig": "【RM 2026 轮足机器人控制开源--基于MPC的腿长控制和LESO动态扰动观测】山东理工大学齐奇战队",
+  "files": [
+   {
+    "name": "GitHub: LQR and LESO MATLAB script",
+    "url": "https://github.com/Ultra-Mann/MATLAB-CODE"
+   },
+   {
+    "name": "Qi-Q26-Leg_Robot.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/c1e56c646518487cb1773f5dc8459da51786286616374/Qi-Q26-Leg_Robot.zip"
+   }
+  ]
+ },
+ {
+  "id": "827065d5",
+  "title": "Off-ground detection for wheel-legged infantry using a random forest on the MCU",
+  "url": "https://github.com/BreCaspian/Off-Ground-Detection",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Detects when a leg leaves the ground from 8 signals such as pitch, leg angle, leg force and leg torque. Includes training data, a scikit-learn script that exports C code, a voting filter and a training report.",
+  "team": "Horizon (North China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "Off-Ground-Detection: 串联腿步兵机器人离地检测"
+ },
+ {
+  "id": "ae8c93d2",
+  "title": "PFA 2026 parallel-leg balancing infantry chassis firmware",
+  "url": "https://gitee.com/XMUT-PFA/balance_chassis",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "STM32F407 code for a parallel-leg balancing infantry, built on Hunan University's basic_framework. The repo also holds a MATLAB zip and an Ozone data log. README covers only the framework, not this robot.",
+  "team": "PFA (Xiamen University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "PFA2026并联腿步兵代码仓库"
+ },
+ {
+  "id": "4c1f3be6",
+  "title": "PID tuning log for a balancing infantry chassis",
+  "url": "https://blog.csdn.net/m0_51756449/article/details/136113840",
+  "cat": "embedded/balance-control",
+  "kind": "article",
+  "desc": "Record of tuning the upright, speed and steering loops of a balancing chassis step by step, with an explanation of what each PID term does to the robot.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "orig": "平衡步兵底盘PID参数调试记录"
+ },
+ {
+  "id": "64e2d519",
+  "title": "PinyWheellegged: interactive page of a reinforcement-learning wheel-legged robot",
+  "url": "https://minhyuin.github.io/projects/pinywheellegged.html",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/learning"
+  ],
+  "kind": "website",
+  "desc": "Clickable 3D model and state machines of a wheel-legged RoboMaster robot. An RL policy runs at 50 Hz on the chassis board with LQR and VMC as backup. Shows five-bar leg math, FreeRTOS tasks, jumping, step climbing, self-righting and spin modes.",
+  "team": "PIONEER (South China Normal University)",
+  "lang": "zh",
+  "orig": "PinyWheellegged — Mingyuan Yu"
+ },
+ {
+  "id": "331f0bbc",
+  "title": "PIP 2024 balancing infantry: firmware and MATLAB simulation",
+  "url": "https://gitee.com/frozen-fire/2024-pip-balance-infantry",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry",
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Chassis firmware in three versions, gimbal code, an STM32F446 display board, Simulink leg models with LQR gain scripts, and a CAD zip of a one-piece honeycomb wheel. Uses Unitree A1 motors. README is a blank template.",
+  "team": "PIP (Beijing University of Technology)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "2024-PIP-Balance-Infantry",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/PIP-EmbeddedSystemGroup/2024-BalanceInfantry"
+   },
+   {
+    "name": "Chassis code (MC01)",
+    "url": "https://github.com/PIP-EmbeddedSystemGroup/2024-BalanceInfantry/tree/main/Chassis_Code_MC01"
+   },
+   {
+    "name": "Gimbal code (C board)",
+    "url": "https://github.com/PIP-EmbeddedSystemGroup/2024-BalanceInfantry/tree/main/Gimbal_Code_Cboard"
+   },
+   {
+    "name": "Gimbal code (Uni)",
+    "url": "https://github.com/PIP-EmbeddedSystemGroup/2024-BalanceInfantry/tree/main/Gimbal_Code_Uni"
+   },
+   {
+    "name": "MATLAB simulation",
+    "url": "https://github.com/PIP-EmbeddedSystemGroup/2024-BalanceInfantry/tree/main/Matlab_Simulation"
+   }
+  ]
+ },
+ {
+  "id": "7c73115b",
+  "title": "Purdue two-wheeled self-balancing standard robot firmware",
+  "url": "https://github.com/PurdueRM/Two_Wheeled_Self_Balancing_Standard",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "STM32 HAL firmware for DJI Board A (STM32F427) driving 2 MF9025 wheel motors, a GM6020 gimbal and M3508 friction wheels. Covers balancing, spin mode, supercap, referee-based power and heat limits, and an Orin link.",
+  "team": "BoilerBots (Purdue University)",
+  "season": 2023,
+  "lang": "en",
+  "license": "MIT",
+  "orig": "Purdue Robomaster Two Wheeled Self Balancing Standard 2023",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/CuboiLeo/RoboMaster_Two_Wheeled_Self_Balancing_Standard"
+   }
+  ]
+ },
+ {
+  "id": "aff7b2a9",
+  "title": "RM2022 seminar talk: co-simulation of a balancing infantry robot",
+  "url": "https://www.bilibili.com/video/BV17r4y1j7Fk/",
+  "cat": "embedded/balance-control",
+  "also": [
+   "media/talks"
+  ],
+  "kind": "video",
+  "desc": "Livestream replay of the second talk in the 2022 Hubei university seminar, on co-simulation of a balancing infantry. Posted by the official RoboMaster event account in July 2022; the video description links a forum thread with past seminars and slides.",
+  "season": 2022,
+  "lang": "zh",
+  "orig": "【直播回放】RM2022高校课程沙龙-湖北02：平衡步兵的联合仿真"
+ },
+ {
+  "id": "bc3a4382",
+  "title": "RM2024 wheel-legged infantry control code, LQR model and lessons learned",
+  "url": "https://bbs.robomaster.com/article/54291",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "Zip with chassis task C code, a MATLAB script that generates LQR K matrices (built on Shanghai Jiao Tong's 2023 model) and a PDF on mechanical and control choices. The code is partial and must be ported into your own framework.",
+  "team": "HerKules (The University of Hong Kong)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "non-commercial, exchange only",
+  "orig": "【RM2024-轮腿平衡电控代码、建模开源及机械&电控经验分享】香港大学 HerKules战队",
+  "files": [
+   {
+    "name": "Control code, MATLAB model and PDF (zip)",
+    "url": "https://bbs-web-static.robomaster.com/bbs-prod/76f887e9cd0741a69d787f53961cdfd3/%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%A6%E8%BD%AE%E8%85%BF%E7%94%B5%E6%8E%A7%E5%8F%8A%E5%BB%BA%E6%A8%A1%E5%BC%80%E6%BA%90.zip"
+   }
+  ]
+ },
+ {
+  "id": "e6cc5856",
+  "title": "RM2024 wheel-legged infantry: LQR and virtual model control (VMC) design",
+  "url": "https://bbs.robomaster.com/wiki/431158/43227",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "report",
+  "desc": "Derives the LQR model, five-bar kinematics and VMC torque mapping for a wheel-legged infantry on an STM32F407. Gains are solved every 10 mm of leg length and fitted with cubics. Also covers PID compensation, lift-off detection and a three-step jump.",
+  "team": "FYT (Central South University)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "3.5.3 软件设计",
+  "files": [
+   {
+    "name": "Mechanical design",
+    "url": "https://bbs.robomaster.com/wiki/431158/43293"
+   },
+   {
+    "name": "Core specs",
+    "url": "https://bbs.robomaster.com/wiki/431158/43334"
+   },
+   {
+    "name": "Function breakdown",
+    "url": "https://bbs.robomaster.com/wiki/431158/43335"
+   },
+   {
+    "name": "Version history",
+    "url": "https://bbs.robomaster.com/wiki/431158/43291"
+   },
+   {
+    "name": "Match performance review",
+    "url": "https://bbs.robomaster.com/wiki/431158/43224"
+   }
+  ]
+ },
+ {
+  "id": "c83e4856",
+  "title": "RM2025 balancing infantry software design document (Shanhai Mas)",
+  "url": "https://bbs.robomaster.com/article/696393",
+  "cat": "embedded/balance-control",
+  "also": [
+   "rules/tech-review"
+  ],
+  "kind": "pdf",
+  "desc": "Software design PDF from the team's full-robot technical review. Mostly follows an earlier open-source balancing design, with the author's own changes and tuning experience. Written for less experienced teams that want a balancing robot.",
+  "team": "Mas robot (Hebei University of Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "[RM2025 平衡步兵电控开源]山海机甲战队完整形态技术文档软件设计开源",
+  "files": [
+   {
+    "name": "Software design (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/01fb8a80fdd649669b84168e538bb5791743393418916/软件设计plus.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0b393c19",
+  "title": "RM2026 offset parallel wheel-legged robot firmware (hero and sentry)",
+  "url": "https://bbs.robomaster.com/article/1883510",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Full-robot control code in separate hero and sentry zips, using FreeRTOS. Covers stuck-leg detection, leg-angle compensation for center-of-mass offset, slip detection with an adaptive Kalman filter, and motor-offline protection.",
+  "team": "Born of Fire (Nanjing University of Aeronautics and Astronautics Jincheng College)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "[RM2026 偏置并联腿(整车)电控开源] 南京航空航天大学金城学院-Born Of Fire战队",
+  "files": [
+   {
+    "name": "Hero firmware (HERO_LEG.zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a3a50b18dcc5457b90bcc466ebfa9ea71780454649129/HERO_LEG.zip"
+   },
+   {
+    "name": "Sentry firmware (SENTRY_LEG.zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/740d9485c85846cf943d54bddd6d63e21780454783810/SENTRY_LEG.zip"
+   },
+   {
+    "name": "Test videos (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a6cf0a10e5774ccbba865d213e0dc5211780454400197/测试视频.zip"
+   },
+   {
+    "name": "May 27 video (mov)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/89da473289dc463fb5ede545dc15b1721779860028957/5月27日.mov"
+   },
+   {
+    "name": "Second video (mp4)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/06a51eb3850f4cf092564c66608aac151779860519352/7ddf1a23849f02099630186803c1f180.mp4"
+   }
+  ]
+ },
+ {
+  "id": "35b42883",
+  "title": "RM2026 serial-leg wheel-legged infantry chassis control design (PDF)",
+  "url": "https://bbs.robomaster.com/article/1969880",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "pdf",
+  "desc": "PDF write-up of the control design, implementation and whole-robot tuning lessons for a serial-leg infantry chassis. The authors say parts are incomplete and that documents and code will be added later; the post attaches only the PDF.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "orig": "【RM2026-串联腿步兵底盘控制系统设计与实现开源】同济大学SuperPower战队",
+  "files": [
+   {
+    "name": "Design document.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/98e50e79c0974be69d4dce6b8c6ee79d1789627986297/【RM2026-串联腿步兵底盘控制系统设计与实现开源】同济大学SuperPower战队.pdf"
+   }
+  ]
+ },
+ {
+  "id": "f33cc774",
+  "title": "RM2026 wheel-legged balancing infantry firmware and LQR modeling files",
+  "url": "https://github.com/LTGBLSN/RM2026_balance_infantry_robot",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "Separate chassis and gimbal firmware projects for Damiao H723 boards, MATLAB balance scripts, leg kinematics and Jacobian notes, an LQR tuning log and a SolidWorks leg-linkage sketch. The repo has no readme.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RM2026_balance_infantry_robot",
+  "files": [
+   {
+    "name": "Chassis firmware",
+    "url": "https://github.com/LTGBLSN/RM2026_balance_infantry_robot/tree/main/dm_h723_chassis"
+   },
+   {
+    "name": "Gimbal firmware",
+    "url": "https://github.com/LTGBLSN/RM2026_balance_infantry_robot/tree/main/dm_h723_gimbal"
+   },
+   {
+    "name": "MATLAB balance scripts",
+    "url": "https://github.com/LTGBLSN/RM2026_balance_infantry_robot/tree/main/matlab_balance"
+   },
+   {
+    "name": "LQR tuning log",
+    "url": "https://github.com/LTGBLSN/RM2026_balance_infantry_robot/blob/main/LQR%E8%B0%83%E8%AF%95%E8%AE%B0%E5%BD%95.md"
+   },
+   {
+    "name": "Kinematics notes",
+    "url": "https://github.com/LTGBLSN/RM2026_balance_infantry_robot/blob/main/kinematic_calculation.md"
+   },
+   {
+    "name": "Jacobian notes",
+    "url": "https://github.com/LTGBLSN/RM2026_balance_infantry_robot/blob/main/jacobian_compute.md"
+   },
+   {
+    "name": "Leg linkage sketch (SLDPRT)",
+    "url": "https://github.com/LTGBLSN/RM2026_balance_infantry_robot/blob/main/%E8%BD%AE%E8%85%BF%E8%BF%9E%E6%9D%86%E8%8D%89%E5%9B%BE%E5%B0%BA%E5%AF%B8.SLDPRT"
+   },
+   {
+    "name": "Damiao DM-MC-Board02 manual V1.1 (PDF)",
+    "url": "https://github.com/LTGBLSN/RM2026_balance_infantry_robot/blob/main/%E8%BE%BE%E5%A6%99%E7%A7%91%E6%8A%80DM-MC-Board02%E7%94%B5%E6%9C%BA%E5%BC%80%E5%8F%91%E6%9D%BF%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6V1.1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "ef2a86be",
+  "title": "RM2027 wheel-legged balancing chassis firmware (SUEP)",
+  "url": "https://github.com/BBQ-666-dot/SUEP_RM2027_balance_chassis",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Chassis firmware for a serial-leg balancing infantry on STM32F407 and FreeRTOS, with a 10-state whole-body LQR. Built on Shenzhen MSU-BIT's StandardRobot++ framework with CMake. README is mostly the upstream one.",
+  "team": "Lingye Lightning (Shanghai University of Electric Power)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "SUEP_RM2027_balance_chassis: SUEP RM2027 轮腿平衡底盘固件（STM32F407 + FreeRTOS，10 状态整车 LQR）",
+  "files": [
+   {
+    "name": "CMake build guide",
+    "url": "https://github.com/BBQ-666-dot/SUEP_RM2027_balance_chassis/blob/main/CMAKE_BUILD.md"
+   },
+   {
+    "name": "Framework overview",
+    "url": "https://github.com/BBQ-666-dot/SUEP_RM2027_balance_chassis/blob/main/doc/framework.md"
+   },
+   {
+    "name": "Module API notes",
+    "url": "https://github.com/BBQ-666-dot/SUEP_RM2027_balance_chassis/blob/main/doc/API.md"
+   },
+   {
+    "name": "Development log",
+    "url": "https://github.com/BBQ-666-dot/SUEP_RM2027_balance_chassis/blob/main/doc/LOG.md"
+   },
+   {
+    "name": "Reference list",
+    "url": "https://github.com/BBQ-666-dot/SUEP_RM2027_balance_chassis/blob/main/doc/reference.md"
+   },
+   {
+    "name": "Upstream StandardRobot++ (Gitee)",
+    "url": "https://gitee.com/SMBU-POLARBEAR/StandardRobotpp"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/shakuras0606/SUEP_RM2027_balance_chassis"
+   },
+   {
+    "name": "Framework overview",
+    "url": "https://github.com/shakuras0606/SUEP_RM2027_balance_chassis/blob/main/doc/framework.md"
+   },
+   {
+    "name": "Module API standard",
+    "url": "https://github.com/shakuras0606/SUEP_RM2027_balance_chassis/blob/main/doc/API.md"
+   },
+   {
+    "name": "Development log",
+    "url": "https://github.com/shakuras0606/SUEP_RM2027_balance_chassis/blob/main/doc/LOG.md"
+   },
+   {
+    "name": "CMake build guide",
+    "url": "https://github.com/shakuras0606/SUEP_RM2027_balance_chassis/blob/main/CMAKE_BUILD.md"
+   }
+  ]
+ },
+ {
+  "id": "564e9031",
+  "title": "RoboBraver control notes: wheel-legged balancing infantry and drone endurance",
+  "url": "https://bbs.robomaster.com/wiki/91166/22843",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/dart-drone-control"
+  ],
+  "kind": "article",
+  "desc": "Covers LQR tuned with particle swarm search, MPC to scale back leg output, Kalman slip rejection and KNN lift-off detection on an STM32F405 with FreeRTOS. Also compares N3 and Pixhawk motor heating. Ideas only, partial results.",
+  "team": "RoboBraver (University of Electronic Science and Technology of China, Zhongshan Institute)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "【RM AWARD 2024】电子科技大学中山学院 RoboBraver 柳幸之 部分技术成果说明"
+ },
+ {
+  "id": "fd1ba651",
+  "title": "RoboMaster control notes: five-bar VMC, balance PID, wheel slip, spinning while moving",
+  "url": "https://blog.csdn.net/weixin_74923758/article/details/142966261",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "article",
+  "desc": "Four posts by one author. The main one solves the five-bar end point and maps virtual force to joint torque with a Jacobian. Others cover balancing PID tuning, fixes for slip and lift-off, and driving while spinning.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "orig": "五连杆VMC",
+  "files": [
+   {
+    "name": "Balancing infantry PID tuning",
+    "url": "https://blog.csdn.net/weixin_74923758/article/details/140996919"
+   },
+   {
+    "name": "Views on wheel-leg control schemes",
+    "url": "https://blog.csdn.net/weixin_74923758/article/details/143378694"
+   },
+   {
+    "name": "Moving spin technique",
+    "url": "https://blog.csdn.net/weixin_74923758/article/details/140970869"
+   }
+  ]
+ },
+ {
+  "id": "43c16303",
+  "title": "RPS balancing robot control faults and fixes",
+  "url": "https://bbs.robomaster.com/wiki/20223328/804637",
+  "cat": "embedded/balance-control",
+  "kind": "report",
+  "desc": "Five faults with causes and fixes: joint motor jitter (high LQR gains, loose chain), leg-angle split, leg-length bounce, roll while turning, and wheel slip on projectiles. Slip fix fuses IMU and wheel encoders in a Kalman filter and cuts wheel torque.",
+  "team": "RoboPioneers (China University of Petroleum, East China)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "3.2.3 重点问题解决记录",
+  "files": [
+   {
+    "name": "Parent wiki",
+    "url": "https://bbs.robomaster.com/wiki/20223328"
+   },
+   {
+    "name": "Control test records",
+    "url": "https://bbs.robomaster.com/wiki/20223328/804639"
+   },
+   {
+    "name": "Software design",
+    "url": "https://bbs.robomaster.com/wiki/20223328/804665"
+   }
+  ]
+ },
+ {
+  "id": "f00a8a2e",
+  "title": "Serial-leg balancing infantry control and chassis power limiting (early release)",
+  "url": "https://bbs.robomaster.com/article/1969319",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/chassis-control",
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "Thesis excerpt, MATLAB tools and robot code for a serial-leg infantry: VMC with gas springs, roll LQR, fall recovery, step detection. Adds a chassis power-limiting PDF and jump code for a hero. Author says code may not run as is.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "access": "Partial early release; the author plans a full version later",
+  "orig": "山海机甲串联腿步兵+全构型功率控制技术方案（先制预发布版）",
+  "files": [
+   {
+    "name": "Chassis power control.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5ca5c06066ec4e8ba90b8b03584387bd1789196760822/全构型功率控制算法（先制预发布）.pdf"
+   },
+   {
+    "name": "Thesis on the serial-leg infantry (excerpt).pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3692ad2225404c5e9b419d232c25bec31789199755537/定稿-毕业设计说明书.pdf"
+   },
+   {
+    "name": "MATLAB for tuning.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a4e56f2fb2c641dc85e531504a9f14051789199799005/调试用MATLAB.zip"
+   },
+   {
+    "name": "MATLAB and Simulink for simulation.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/f59434b49db2420cb23c724c53a2b7421789199807693/仿真用MATLAB.zip"
+   },
+   {
+    "name": "Infantry robot code.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3eeac05084354f17921c75da0b20c29d1789199816563/代码.zip"
+   },
+   {
+    "name": "Thesis defense slides with test videos.pptx",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7497f19710ce4b6d90a6b430ae3dcc9e1789230269705/毕设答辩PPT.pptx"
+   },
+   {
+    "name": "Serial-leg hero ramp and high-ground jump code.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/85e5846e62c147b2a59bea53c8fef39a1790511448390/zxc&zpc.zip"
+   },
+   {
+    "name": "RM2025 operator UI layout.rmui",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/57b2897450b54fc0959fbf14459d73431789231018184/Project.rmui"
+   }
+  ]
+ },
+ {
+  "id": "5f7dd59d",
+  "title": "Serial-leg balancing infantry: MATLAB/Simulink six-state model with STEP parts",
+  "url": "https://github.com/jeffrey070318/infantry_balance_test",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "Single-side six-state model with LQR, closed-chain leg kinematics, VMC and actuator limits, plus a simple 3D animation. Ships STEP parts for a serial leg, including DM8009 and M3508 motor models. The ten-state model is not started.",
+  "lang": "zh",
+  "orig": "RoboMaster 串联腿平衡步兵的建模与仿真工程"
+ },
+ {
+  "id": "7af1337a",
+  "title": "Speed estimation for wheel-legged inverted pendulum robots",
+  "url": "https://zhuanlan.zhihu.com/p/689921165",
+  "cat": "embedded/balance-control",
+  "kind": "article",
+  "desc": "2024 Zhihu article from Harbin Engineering University on estimating the velocity of a wheel-legged balancing robot. USTB Reborn's 2024 forum release links to it.",
+  "season": 2024,
+  "lang": "zh",
+  "access": "site blocks some visitors"
+ },
+ {
+  "id": "c2e7502a",
+  "title": "SPR wheel-legged infantry firmware with MATLAB files and working notes",
+  "url": "https://bbs.robomaster.com/article/1884251",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "CubeMX and Keil code for a DM-02 (H723) chassis and C-board (F407) gimbal with 8009P joints and modified 3508 wheels. Covers slip handling, KNN lift-off detection, self-righting and 280 mm jumps. The author warns the code is untidy.",
+  "team": "SPR (China University of Petroleum, Beijing)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "【RM2026 轮腿代码开源】中国石油大学（北京）SPR轮腿步兵代码开源",
+  "files": [
+   {
+    "name": "Chassis code (7z)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/71600f4efed54ca2aa76d37c938ecf0e1780143907757/chassis.7z"
+   },
+   {
+    "name": "All code, drafts and MATLAB (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/40031b28ade14f2a8f3bcf56a764bcb81780143954345/SPR Balanced-infantry.zip"
+   }
+  ]
+ },
+ {
+  "id": "6cf477ce",
+  "title": "Study notes on modeling a five-bar wheel-legged robot in MATLAB",
+  "url": "https://github.com/Serialist/wheel-legged-infantry/blob/main/document/%E8%BD%AE%E8%85%BF%E5%BB%BA%E6%A8%A1%E5%BC%80%E6%BA%90%E5%AD%A6%E4%B9%A0%E6%8A%A5%E5%91%8A-%E5%90%B4%E5%AD%90%E6%81%92.docx",
+  "cat": "embedded/balance-control",
+  "kind": "report",
+  "desc": "Word notes that work through five-bar leg kinematics, reducing the leg to one virtual rod, and the Jacobian mapping used for VMC joint torques. Shows the MATLAB code and how to turn it into C with MATLAB Coder.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "轮腿建模开源学习报告",
+  "files": [
+   {
+    "name": "Study notes DOCX (direct)",
+    "url": "https://raw.githubusercontent.com/Serialist/wheel-legged-infantry/main/document/%E8%BD%AE%E8%85%BF%E5%BB%BA%E6%A8%A1%E5%BC%80%E6%BA%90%E5%AD%A6%E4%B9%A0%E6%8A%A5%E5%91%8A-%E5%90%B4%E5%AD%90%E6%81%92.docx"
+   }
+  ]
+ },
+ {
+  "id": "15dc696e",
+  "title": "SZTU 2026 firmware for a wheel-legged robot with serial legs (STM32F407)",
+  "url": "https://github.com/SZTU-RoboMaster/2026_Serial_Leg",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C firmware for a wheel-legged robot with serial-linkage legs. The wheel_leg/Chassis project targets an STM32F407 and includes the CubeMX file and CMake build. A DM folder holds another Chassis folder. No README. Last push June 2026.",
+  "team": "HanJiang (Shenzhen Technology University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2026_Serial_Leg (串联腿)",
+  "files": [
+   {
+    "name": "Chassis code",
+    "url": "https://github.com/SZTU-RoboMaster/2026_Serial_Leg/tree/master/wheel_leg/Chassis"
+   }
+  ]
+ },
+ {
+  "id": "188d1d23",
+  "title": "TUP 2024 wheel-legged balancing infantry firmware",
+  "url": "https://github.com/Yueyuanh/TUP_Wheelleg_2024",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "CubeMX and Keil projects for the wheel-leg and gimbal boards. Gimbal code runs PID and active disturbance rejection (LADRC) on FreeRTOS, with a README on its framework. The wheel-leg folder has no README.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "TUP战队2024赛季轮腿平衡步兵嵌入式程序",
+  "files": [
+   {
+    "name": "Wheel-leg firmware folder",
+    "url": "https://github.com/Yueyuanh/TUP_Wheelleg_2024/tree/main/Balanced_infantry_2024_%20wheeleg"
+   },
+   {
+    "name": "Gimbal firmware folder",
+    "url": "https://github.com/Yueyuanh/TUP_Wheelleg_2024/tree/main/Balanced_infantry_2024_%20gimbal"
+   }
+  ]
+ },
+ {
+  "id": "c61a4811",
+  "title": "Two-wheel balancing car on STM32F407 with cascaded PID",
+  "url": "https://github.com/Na1ki/RM_Balancing_Car",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Keil project for a small balancer: two M3508 motors with C620 ESCs, BMI088 IMU and DR16 remote. Uses velocity, angle and wheel-speed PID loops, live tuning over UART with VOFA, and a 45 degree fall cutoff. Has wiring and tuning docs.",
+  "lang": "zh",
+  "license": "MIT (application layer only, stated in README; no license file)",
+  "orig": "基于RM套件的两轮内嵌式自平衡小车：STM32F407 + BMI088 姿态解算 + 三环级联 PID，支持VOFA/串口在线调参"
+ },
+ {
+  "id": "ec908513",
+  "title": "Two-wheel balancing infantry: LQR tuning notes and simulation",
+  "url": "https://bbs.robomaster.com/article/9533",
+  "cat": "embedded/balance-control",
+  "also": [
+   "learning/embedded-courses"
+  ],
+  "kind": "pdf",
+  "desc": "PDF by a student who learned control theory in about three months and moved a balancing infantry from PID to LQR. Covers the learning path, the simulation process and MATLAB code. Written for new teams and firmware beginners.",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "【分享帖】二轮平衡步兵的调试心得及仿真开源",
+  "files": [
+   {
+    "name": "Embedded technical document (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202311/15/191229p7lfq0xoz773fj92.attach/平衡步兵嵌入式技术文档.pdf"
+   }
+  ]
+ },
+ {
+  "id": "ccc69c7d",
+  "title": "Two-wheel balancing robot firmware for the A board (PlatformIO)",
+  "url": "https://github.com/yixiaosz/PID-balance-robot",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "PID balancing project for the STM32F427 A board with C610 ESCs and M2006 motors. The guide covers wiring, ST-Link and USB DFU flashing, LED fault codes and VOFA+ plots of pitch, current and wheel speed. Includes the A board manual PDF.",
+  "lang": "zh",
+  "orig": "RoboMaster 两轮自平衡小车"
+ },
+ {
+  "id": "7bb97ffa",
+  "title": "Two-wheel balancing robot with locked leg joints on Zephyr (DJI Type-C board)",
+  "url": "https://github.com/729DHS/wheelbot-unit2",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Zephyr firmware for a five-bar-leg robot that locks four DM-J4310 joints in MIT mode and balances on two M3508 wheels with cascaded PID. Has a DJI Type-C board definition, BMI088 Mahony attitude code, default gains and a tuning order.",
+  "lang": "zh",
+  "orig": "wheelbot-unit2: 关节锁定 + 轮毂PID平衡小车 (STM32F407IG Zephyr)"
+ },
+ {
+  "id": "8de89bf1",
+  "title": "Two-wheeled balancing robot model with LQR and Simscape simulation",
+  "url": "https://blog.csdn.net/cccnz/article/details/136567750",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "article",
+  "desc": "Simpler case to study before wheel-legs. Analyzes the inverted-pendulum model, checks stability, controllability and observability, then simulates an LQR controller, including in Simscape.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "orig": "二轮平衡机器人数学模型分析以及Simuscape下的LQR仿真"
+ },
+ {
+  "id": "65967bdc",
+  "title": "Two-wheeled self-balancing robot firmware on RoboMaster Board A",
+  "url": "https://github.com/Yyz0305/Wheel-Robot",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "STM32F427 firmware (CubeMX, Keil) using PID and a Kalman-filtered onboard IMU to balance a robot on two Damiao DM-H3510 hub motors. CAN in MIT torque mode, fall detection, torque limits. Xbox remote is only a reserved interface.",
+  "lang": "both",
+  "license": "MIT (README badge only, no license file)",
+  "orig": "RoboMaster Self-Balancing Robot"
+ },
+ {
+  "id": "6438b223",
+  "title": "UCAS wheel-legged infantry firmware with LQR scripts",
+  "url": "https://gitee.com/ucas-sas-robot-team/electric-control-wheelleg-code",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "STM32F407 firmware still under active work in December 2026, with MATLAB scripts that compute LQR gains and check leg kinematics and closed-loop behavior. Links to an operating manual and a list of open problems.",
+  "team": "SAS (University of Chinese Academy of Sciences)",
+  "lang": "zh",
+  "orig": "电控组平衡步兵代码: SAS平衡步兵电控代码"
+ },
+ {
+  "id": "205e3498",
+  "title": "VGD wheel-legged infantry firmware for RMUC 2026",
+  "url": "https://github.com/Serialist/wheel-legged-infantry",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C++ code for two DM-MC02 (STM32H723) boards, four AK10-9 joint motors and M3508 wheels, using VMC with LQR gains fitted to leg length, plus the MATLAB scripts. Never fielded: jumping was unfinished and driving was not stable enough.",
+  "team": "VGD (Chang'an University)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "Wheel-Legged Infantry RMUC2026-0",
+  "files": [
+   {
+    "name": "robo-lib: required VMC, LQR and motor protocol library",
+    "url": "https://github.com/Serialist/robo-lib"
+   },
+   {
+    "name": "Chassis controller source",
+    "url": "https://github.com/Serialist/wheel-legged-infantry/blob/main/ch/application/chassis.cpp"
+   },
+   {
+    "name": "MATLAB LQR and leg kinematics scripts",
+    "url": "https://github.com/Serialist/wheel-legged-infantry/tree/main/matlab"
+   }
+  ]
+ },
+ {
+  "id": "15575751",
+  "title": "Webots simulation of a wheel-legged balancing robot with LQR control",
+  "url": "https://github.com/LiuDingchuan/Graduate_Project",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Undergraduate thesis project that codes up Harbin Engineering University's balancing infantry control theory. Includes C++ controllers, MATLAB LQR gain scripts, SolidWorks 2022 models, and flat and sloped worlds. Needs Webots 2020a.",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "双轮腿式机器人控制系统设计",
+  "files": [
+   {
+    "name": "Control theory article it is based on (Zhihu)",
+    "url": "https://zhuanlan.zhihu.com/p/563048952"
+   },
+   {
+    "name": "Debugging Webots with Visual Studio (Zhihu)",
+    "url": "https://zhuanlan.zhihu.com/p/621739488"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/yangcopnuli/wheeled_Graduate_Project"
+   },
+   {
+    "name": "Bilibili video",
+    "url": "https://www.bilibili.com/video/BV15g4y1u7CS/"
+   }
+  ]
+ },
+ {
+  "id": "4c80f5e7",
+  "title": "Wheel-legged and tunnel infantry design plan with MPC and LQR control",
+  "url": "https://bbs.robomaster.com/wiki/78984133/1975156",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "article",
+  "desc": "Plans a serial-leg infantry with combined MPC and LQR (one 14-dimension model) and an omni-wheel tunnel infantry with a folding head and dual yaw. Has part tables and design comparisons; a 12-tooth feeder ran 300,000 rounds at 25 Hz without jams.",
+  "team": "qiqi (Shandong University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.1.3 技术方案设计（步兵机器人）",
+  "files": [
+   {
+    "name": "Requirements and acceptance criteria",
+    "url": "https://bbs.robomaster.com/wiki/78984133/1975157"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/78984133/1975155"
+   },
+   {
+    "name": "Tactical role",
+    "url": "https://bbs.robomaster.com/wiki/78984133/1975158"
+   }
+  ]
+ },
+ {
+  "id": "5b1c8994",
+  "title": "Wheel-legged balancing infantry chassis firmware with VMC and cascaded PID",
+  "url": "https://github.com/keil101er/chassis_code",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "STM32F407 and FreeRTOS chassis code using virtual model control, cascaded PID balance, EKF/Mahony attitude at 1 kHz and DM8009 joint motors in MIT mode. Has supercap power limiting; README claims jumps onto 200 mm steps.",
+  "lang": "zh",
+  "orig": "keil101er/chassis_code | 轮腿平衡步兵机器人 - 底盘控制系统"
+ },
+ {
+  "id": "625081f2",
+  "title": "Wheel-legged balancing infantry firmware on DM-MC02 (LQR + VMC)",
+  "url": "https://github.com/JackChen070421/AI-LegWheel-Program",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "STM32H723 FreeRTOS code with a 1 kHz loop: LQR, VMC, disturbance observer (LESO) and quaternion EKF, plus jump and recovery states. 4 DM-8009P joints, 2 M3508 wheels. Unfinished: the live LQR gain set is unconfirmed.",
+  "lang": "zh",
+  "orig": "轮腿平衡步兵（RoboMaster）",
+  "files": [
+   {
+    "name": "System architecture doc",
+    "url": "https://github.com/JackChen070421/AI-LegWheel-Program/blob/main/docs/02-architecture/system.md"
+   },
+   {
+    "name": "Parameter list",
+    "url": "https://github.com/JackChen070421/AI-LegWheel-Program/blob/main/docs/04-parameters/parameters.md"
+   }
+  ]
+ },
+ {
+  "id": "413e319d",
+  "title": "Wheel-legged balancing infantry model and LQR simulation in MATLAB",
+  "url": "https://github.com/Alliance-EC/serial_legged_robot",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "MATLAB R2023b and Simulink files for a five-bar wheel-legged robot: symbolic dynamics, discrete LQR with gains fitted over both leg lengths, virtual model control, a Kalman observer with slip detection, and C++ code generation.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "serial_legged_robot · 五连杆轮腿机器人建模、控制与仿真",
+  "files": [
+   {
+    "name": "LinkageLengthSolver: optimal link length repo",
+    "url": "https://github.com/Alliance-EC/LinkageLengthSolver"
+   },
+   {
+    "name": "Zhihu article the VMC derivation follows",
+    "url": "https://zhuanlan.zhihu.com/p/563048952"
+   }
+  ]
+ },
+ {
+  "id": "32064bd0",
+  "title": "Wheel-legged balancing infantry tutorial, part 2: MATLAB simulation",
+  "url": "https://www.bilibili.com/video/BV1Kz421z7bM/",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "video",
+  "desc": "Walks through the MATLAB simulation and fitting files for a robot with LK9025 wheel motors, DM8009 joint motors and a DJI C board. Part 1 covers theory, part 3 the Keil code. The first 15 minutes were not recorded.",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "平衡步兵理论，仿真，源码详细讲解。助您快速上手。（二，matlab仿真讲解）",
+  "files": [
+   {
+    "name": "Part 1: theory",
+    "url": "https://www.bilibili.com/video/BV1cw4m1i7fj/"
+   }
+  ]
+ },
+ {
+  "id": "15ded558",
+  "title": "Wheel-legged balancing robot files: firmware, Matlab simulation, BOM, CAD",
+  "url": "https://github.com/WXyuany/Robomaster",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "DM-balanceV1 code, a Matlab simulation labeled Hefei University of Technology (Xuancheng), three reference PDFs, two BOMs, power board Gerbers, and SolidWorks and STL parts. Collected from several sources; no README.",
+  "lang": "zh",
+  "orig": "WXyuany/Robomaster",
+  "files": [
+   {
+    "name": "BOMs, Gerbers and CAD parts (folder)",
+    "url": "https://github.com/WXyuany/Robomaster/tree/main/%E8%BD%AE%E8%85%BF%E5%BC%80%E6%BA%90%EF%BC%88%E7%9B%B8%E5%85%B3%E7%89%A9%E6%96%99%EF%BC%89"
+   },
+   {
+    "name": "Reference papers (folder)",
+    "url": "https://github.com/WXyuany/Robomaster/tree/main/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE"
+   }
+  ]
+ },
+ {
+  "id": "ef1edf2b",
+  "title": "Wheel-legged balancing robot firmware with LQR and leg-length PID",
+  "url": "https://github.com/Luo25177/wheel-legged",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C firmware on uC/OS-II for a five-bar wheel-legged robot with T-Motor joint motors and DJI wheel motors. Includes MATLAB files, analysis drawings (DWG), papers and tuning notes. Balancing works; roll, yaw and jump control are unfinished.",
+  "lang": "zh",
+  "orig": "wheelfoot code",
+  "files": [
+   {
+    "name": "Balancing infantry control system design (Zhihu)",
+    "url": "https://zhuanlan.zhihu.com/p/563048952"
+   },
+   {
+    "name": "Balancing infantry control design video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV15W4y1i7Sf/?spm_id_from=333.337.search-card.all.click&vd_source=51da4e9c6aef240de92028196d31f7e6"
+   },
+   {
+    "name": "Paper: Balance Control of a Novel Wheel-legged Robot",
+    "url": "https://www.researchgate.net/publication/355430284_Balance_Control_of_a_Novel_Wheel-legged_Robot_Design_and_Experiments"
+   },
+   {
+    "name": "Paper: Ascento, a Two-Wheeled Jumping Robot",
+    "url": "https://www.researchgate.net/publication/335144663_Ascento_A_Two-Wheeled_Jumping_Robot"
+   }
+  ]
+ },
+ {
+  "id": "4b783df7",
+  "title": "Wheel-legged balancing robot simulator with LQR in C++ and MuJoCo (RoboWalker recruit task)",
+  "url": "https://github.com/CyrusHuang-coder/RoboWalker-Wheel-Leg-LQR",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "C++17 and Python sim with URDF, MuJoCo model, 10-state LQR solver, notes and the 7-page task brief. Adds a learned residual policy for rough terrain, mostly AI-written per the author. README's .exe is missing.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "RoboWalker 2026 轮腿自平衡机器人控制算法大作业",
+  "files": [
+   {
+    "name": "Task report (algorithms and results)",
+    "url": "https://github.com/CyrusHuang-coder/RoboWalker-Wheel-Leg-LQR/blob/main/docs/%E4%BB%BB%E5%8A%A1%E6%8A%A5%E5%91%8A.md"
+   },
+   {
+    "name": "Study notes (dynamics derivation, 18 pitfalls)",
+    "url": "https://github.com/CyrusHuang-coder/RoboWalker-Wheel-Leg-LQR/blob/main/docs/%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C.md"
+   },
+   {
+    "name": "Step-by-step work log",
+    "url": "https://github.com/CyrusHuang-coder/RoboWalker-Wheel-Leg-LQR/blob/main/docs/%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C.md"
+   },
+   {
+    "name": "MuJoCo model",
+    "url": "https://github.com/CyrusHuang-coder/RoboWalker-Wheel-Leg-LQR/blob/main/wheel_leg.xml"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/CyrusHuang-coder/RoboWalker-Wheel-Leg-LQR/blob/main/docs/%E6%A6%82%E8%A6%81.pdf"
+   },
+   {
+    "name": "Assignment PDF (direct)",
+    "url": "https://raw.githubusercontent.com/CyrusHuang-coder/RoboWalker-Wheel-Leg-LQR/main/docs/%E6%A6%82%E8%A6%81.pdf"
+   }
+  ]
+ },
+ {
+  "id": "a31ae24f",
+  "title": "Wheel-legged balancing robot: LQR/VMC theory, Simulink models and C board firmware",
+  "url": "https://github.com/FIyChan/wheel-legged-biped-robot",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "PDF derivations, MATLAB/Simulink models, leg-length optimization and a Keil project for the C board with HT-03 joint motors. Only wheeled motion was tuned on hardware; the VMC leg control is untested on a real robot. No CAD included.",
+  "lang": "zh",
+  "license": "MIT (third-party manuals and examples excluded)",
+  "orig": "轮腿式双足机器人开源资料：LQR / VMC 控制算法、动力学建模、杆长优化与 STM32 嵌入式工程",
+  "files": [
+   {
+    "name": "Theory and simulation folder",
+    "url": "https://github.com/FIyChan/wheel-legged-biped-robot/tree/main/%E7%90%86%E8%AE%BA%E7%A0%94%E7%A9%B6"
+   },
+   {
+    "name": "Embedded development folder",
+    "url": "https://github.com/FIyChan/wheel-legged-biped-robot/tree/main/%E5%B5%8C%E5%85%A5%E5%BC%8F%E5%BC%80%E5%8F%91"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/FIyChan/wheel-legged-biped-robot/blob/main/%E7%90%86%E8%AE%BA%E7%A0%94%E7%A9%B6/%E5%8A%A8%E5%8A%9B%E5%AD%A6%E5%BB%BA%E6%A8%A1/%E5%8A%A8%E5%8A%9B%E5%AD%A6%E5%BB%BA%E6%A8%A1.pdf"
+   },
+   {
+    "name": "Dynamics modeling (direct)",
+    "url": "https://raw.githubusercontent.com/FIyChan/wheel-legged-biped-robot/main/%E7%90%86%E8%AE%BA%E7%A0%94%E7%A9%B6/%E5%8A%A8%E5%8A%9B%E5%AD%A6%E5%BB%BA%E6%A8%A1/%E5%8A%A8%E5%8A%9B%E5%AD%A6%E5%BB%BA%E6%A8%A1.pdf"
+   },
+   {
+    "name": "LQR control (page)",
+    "url": "https://github.com/FIyChan/wheel-legged-biped-robot/blob/main/%E7%90%86%E8%AE%BA%E7%A0%94%E7%A9%B6/LQR%E6%8E%A7%E5%88%B6%E7%AE%97%E6%B3%95/LQR%E6%8E%A7%E5%88%B6%E7%AE%97%E6%B3%95.pdf"
+   },
+   {
+    "name": "LQR control (direct)",
+    "url": "https://raw.githubusercontent.com/FIyChan/wheel-legged-biped-robot/main/%E7%90%86%E8%AE%BA%E7%A0%94%E7%A9%B6/LQR%E6%8E%A7%E5%88%B6%E7%AE%97%E6%B3%95/LQR%E6%8E%A7%E5%88%B6%E7%AE%97%E6%B3%95.pdf"
+   },
+   {
+    "name": "VMC control (page)",
+    "url": "https://github.com/FIyChan/wheel-legged-biped-robot/blob/main/%E7%90%86%E8%AE%BA%E7%A0%94%E7%A9%B6/VMC%E6%8E%A7%E5%88%B6%E7%AE%97%E6%B3%95/VMC%E6%8E%A7%E5%88%B6%E7%AE%97%E6%B3%95.pdf"
+   },
+   {
+    "name": "VMC control (direct)",
+    "url": "https://raw.githubusercontent.com/FIyChan/wheel-legged-biped-robot/main/%E7%90%86%E8%AE%BA%E7%A0%94%E7%A9%B6/VMC%E6%8E%A7%E5%88%B6%E7%AE%97%E6%B3%95/VMC%E6%8E%A7%E5%88%B6%E7%AE%97%E6%B3%95.pdf"
+   }
+  ]
+ },
+ {
+  "id": "9e35f842",
+  "title": "Wheel-legged demo car control notes for the 21st Smart Car contest (SeekFree)",
+  "url": "https://mp.weixin.qq.com/s/r6Qx5NIXZoqTzQTE9Q5h3Q",
+  "cat": "embedded/balance-control",
+  "kind": "article",
+  "desc": "Beginner-level control notes for a small outdoor wheel-legged car: complementary filter, 1 ms rate loop, 5 ms angle loop, a speed loop that sets leg lean, leg height PID, and a jump split into push, prepare and absorb.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "第21届智能车 轮腿穿越组 之逐飞演示车模浅析",
+  "files": [
+   {
+    "name": "CYT4BB7 library",
+    "url": "https://gitee.com/seekfree/CYT4BB7_Library"
+   },
+   {
+    "name": "CYT2BL3 library",
+    "url": "https://gitee.com/seekfree/CYT2BL3_Library"
+   }
+  ]
+ },
+ {
+  "id": "e428ffed",
+  "title": "Wheel-legged hero chassis control code (RobotPilots, 2026)",
+  "url": "https://github.com/Sujian-Jia/Wheel_Leg_Ctrl",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/hero",
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Chassis code for a 2026 hero on STM32H723: LQR gains scheduled by leg length and ammo load, jump and stair state machines, gas spring feedforward, MPC prototype (off). Videos show a 300 mm jump. Lacks board files needed to build.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT for Chassis.c and the MPC module; Apache-2.0 for ST startup files",
+  "orig": "轮腿英雄底盘电控",
+  "files": [
+   {
+    "name": "Chassis.c (modes, jump and stair logic)",
+    "url": "https://github.com/Sujian-Jia/Wheel_Leg_Ctrl/blob/main/Application/ModuleLayer/Chassis.c"
+   },
+   {
+    "name": "Straight_Leg_Calc.c (LQR and gain fitting)",
+    "url": "https://github.com/Sujian-Jia/Wheel_Leg_Ctrl/blob/main/Application/SolvingLayer/Straight_Leg_Calc.c"
+   },
+   {
+    "name": "Chassis_Roll_Height_MPC.c",
+    "url": "https://github.com/Sujian-Jia/Wheel_Leg_Ctrl/blob/main/Application/SolvingLayer/Chassis_Roll_Height_MPC.c"
+   },
+   {
+    "name": "Jump video",
+    "url": "https://github.com/Sujian-Jia/Wheel_Leg_Ctrl/blob/main/assets/media/jump/demo.mp4"
+   },
+   {
+    "name": "Stair climbing video",
+    "url": "https://github.com/Sujian-Jia/Wheel_Leg_Ctrl/blob/main/assets/media/stair/demo.mp4"
+   }
+  ]
+ },
+ {
+  "id": "0e3ff37b",
+  "title": "Wheel-legged infantry chassis firmware (IRobot, 2025)",
+  "url": "https://github.com/XDU-IRobot/balance_chassis",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "STM32H723 firmware for a parallel-leg chassis with Unitree A1 joint motors and Go-8010 wheel motors on RS485. Includes a MATLAB LQR script. Other branches cover serial legs and a legged hero that the authors say barely stands.",
+  "team": "IRobot (Xidian University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "25赛季轮腿底盘控制代码"
+ },
+ {
+  "id": "75e0f8fe",
+  "title": "Wheel-legged infantry firmware for STM32H723 with gimbal code and MATLAB LQR scripts",
+  "url": "https://github.com/52Violet1314/RoboMaster_WheelLeg_Infantory",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "FreeRTOS chassis and gimbal projects with a 1 ms loop, DM8009 joints, quaternion EKF, wheel-speed Kalman filter, lift-off detection and VMC. Adds a 44-item requirements table and an HPM6750 port. README says robot tests are pending.",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "RoboMaster 轮腿步兵机器人固件仓库"
+ },
+ {
+  "id": "5f05e867",
+  "title": "Wheel-legged infantry retrospective: control algorithms, code structure, debugging tools, motors",
+  "url": "https://xianmengxi.github.io/2023/08/26/lun-tui-ping-heng-bu-bing-zong-jie-kong-zhi-suan-fa-pian/",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/tools"
+  ],
+  "kind": "article",
+  "desc": "Blog series from a robot that played in the 2023 season. Explains leg stiffness and damping per jump phase, torque limits, position-error clamping, wheel/accelerometer fusion and RTT debugging, and lists the faults left unsolved.",
+  "team": "LANGYA (Huazhong University of Science and Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "CC BY 4.0",
+  "orig": "轮腿平衡步兵总结",
+  "files": [
+   {
+    "name": "Code structure",
+    "url": "https://xianmengxi.github.io/2023/08/26/lun-tui-ping-heng-bu-bing-zong-jie-dai-ma-she-ji-pian/"
+   },
+   {
+    "name": "Debugging tools (RTT, J-Scope, FreeRTOS load)",
+    "url": "https://xianmengxi.github.io/2023/08/22/lun-tui-ping-heng-bu-bing-zong-jie-diao-shi-gong-ju-pian/"
+   },
+   {
+    "name": "Motor notes (MF9025 torque limits)",
+    "url": "https://xianmengxi.github.io/2023/08/19/lun-tui-ping-heng-bu-bing-zong-jie-dian-ji-pian/"
+   },
+   {
+    "name": "Closing notes",
+    "url": "https://xianmengxi.github.io/2023/08/26/lun-tui-ping-heng-bu-bing-zong-jie-wan-jie-pian/"
+   },
+   {
+    "name": "Archive with mechanical and circuit parts",
+    "url": "https://xianmengxi.github.io/archives/"
+   }
+  ]
+ },
+ {
+  "id": "cd81dc67",
+  "title": "Wheel-legged robot bring-up notes: motor IDs, LQR signs and test order",
+  "url": "https://blog.csdn.net/Kevin3389179304/article/details/148379498",
+  "cat": "embedded/balance-control",
+  "kind": "article",
+  "desc": "Debugging guide for an STM32 robot with DAMIAO joint and LK wheel motors. Shows how to paste MATLAB get_k_length gains into the code, tune first with legs locked as a simple inverted pendulum, and check the sign of each state.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "orig": "轮腿机器人代码调试补充"
+ },
+ {
+  "id": "36450188",
+  "title": "Wheel-legged robot model, LQR controller and slip detection",
+  "url": "https://bbs.robomaster.com/wiki/9302731/646127",
+  "cat": "embedded/balance-control",
+  "kind": "article",
+  "desc": "Derives a fixed-leg-length inverted pendulum model, linearizes it and applies LQR. Linked pages cover slip detection, which fuses wheel speed and gyro data in a Kalman filter, plus off-ground detection from wheel force and a jump test.",
+  "team": "SuperPower (Tongji University)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "2.3.1 机器人数学模型建立与控制器设计",
+  "files": [
+   {
+    "name": "Slip detection",
+    "url": "https://bbs.robomaster.com/wiki/9302731/647337"
+   },
+   {
+    "name": "Off-ground detection",
+    "url": "https://bbs.robomaster.com/wiki/9302731/647561"
+   },
+   {
+    "name": "Jump test",
+    "url": "https://bbs.robomaster.com/wiki/9302731/643265"
+   }
+  ]
+ },
+ {
+  "id": "b746baf0",
+  "title": "Wheel-legged robot modeling wiki: VMC and Newton-Euler derivations",
+  "url": "https://github.com/CosmosMount/wbr_modeling/wiki",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "wiki",
+  "desc": "Seven pages deriving wheel-legged balance models: Lagrangian and state-space basics, five-bar and offset-parallel VMC with gas-spring force, then Newton-Euler for one leg, two legs, and two legs with an offset center of mass.",
+  "lang": "zh",
+  "orig": "wbr_modeling Wiki",
+  "files": [
+   {
+    "name": "1. Introduction and sign conventions",
+    "url": "https://github.com/CosmosMount/wbr_modeling/wiki/01_introduction"
+   },
+   {
+    "name": "2. Theoretical mechanics basics",
+    "url": "https://github.com/CosmosMount/wbr_modeling/wiki/02_theoretical_mechanics"
+   },
+   {
+    "name": "3. Control theory basics for LQR",
+    "url": "https://github.com/CosmosMount/wbr_modeling/wiki/03_control_theory"
+   },
+   {
+    "name": "4. Virtual model control (VMC)",
+    "url": "https://github.com/CosmosMount/wbr_modeling/wiki/04_vmc"
+   },
+   {
+    "name": "5. Single-leg Newton-Euler model",
+    "url": "https://github.com/CosmosMount/wbr_modeling/wiki/05_newton_euler_single"
+   },
+   {
+    "name": "6. Dual-leg Newton-Euler model",
+    "url": "https://github.com/CosmosMount/wbr_modeling/wiki/06_newton_euler_dual"
+   },
+   {
+    "name": "7. Dual-leg model with offset center of mass",
+    "url": "https://github.com/CosmosMount/wbr_modeling/wiki/07_newton_euler_dual_with_offset"
+   }
+  ]
+ },
+ {
+  "id": "e28fc8e1",
+  "title": "Wheel-legged robot MPC controller simulation in Webots",
+  "url": "https://github.com/JianBoLiao/wheel_legged",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Webots world, C++/Eigen MPC controller and MATLAB state-space script, with notes on the derivation. Uses direct matrix inversion instead of a QP solver, so the author says it runs very slowly and suggests OSQP.",
+  "lang": "zh",
+  "orig": "基于webot平台的轮足仿真项目",
+  "files": [
+   {
+    "name": "State-space and kinematics reference article (Zhihu)",
+    "url": "https://zhuanlan.zhihu.com/p/563048952"
+   },
+   {
+    "name": "MPC theory video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1cL411n7KV/"
+   }
+  ]
+ },
+ {
+  "id": "c16ddf58",
+  "title": "Wheel-legged robot study notes: five-bar dynamics, discrete LQR and gain fitting",
+  "url": "https://blog.csdn.net/m0_73991989/article/details/156995821",
+  "cat": "embedded/balance-control",
+  "kind": "article",
+  "desc": "Goes from five-bar kinematics with virtual work and the Jacobian, to a linearized state-space model and discrete LQR, to fitting the gain matrix as a polynomial of leg length, then simulation in Simulink.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "orig": "轮腿机器人学习笔记"
+ },
+ {
+  "id": "2f4ce932",
+  "title": "Wheel-legged tunnel infantry: control design with LQR and incremental MPC",
+  "url": "https://bbs.robomaster.com/wiki/79756928/2000169",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry",
+   "electrical/supercapacitors"
+  ],
+  "kind": "article",
+  "desc": "Control plan for a serial-leg infantry robot with five separate controller boards. LQR is the baseline and incremental MPC corrects joint torque. A linked page covers a supercap buffer that supports the 24 V bus during jumps.",
+  "team": "Mas robot (Hebei University of Technology)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "3.2.1.3.2电控分案分析",
+  "files": [
+   {
+    "name": "Mechanical design",
+    "url": "https://bbs.robomaster.com/wiki/79756928/2000170"
+   },
+   {
+    "name": "Buffer capacitor module",
+    "url": "https://bbs.robomaster.com/wiki/79756928/2000171"
+   },
+   {
+    "name": "Auto-aim design",
+    "url": "https://bbs.robomaster.com/wiki/79756928/2000166"
+   },
+   {
+    "name": "Requirements and feature list",
+    "url": "https://bbs.robomaster.com/wiki/79756928/2000164"
+   },
+   {
+    "name": "Feasibility and risks",
+    "url": "https://bbs.robomaster.com/wiki/79756928/2000161"
+   }
+  ]
+ },
+ {
+  "id": "540a4fdc",
+  "title": "WheelBotLite: wheel-legged balancing robot firmware with LQR",
+  "url": "https://github.com/Q1anWan/WheelBotLite",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C firmware on ThreadX for a small five-bar wheel-legged robot. The README covers coordinate frames, LQR state variables based on a Harbin Engineering University design, the idle, escape and normal modes, and remote control mapping.",
+  "season": 2023,
+  "lang": "zh",
+  "orig": "2023 轮腿平衡机器人框架"
+ },
+ {
+  "id": "a182ab70",
+  "title": "Why a serial-leg infantry tips over going down two-level steps",
+  "url": "https://bbs.robomaster.com/wiki/49838486/1955557",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "report",
+  "desc": "5-Whys analysis: control tuned for steady ground contact does not detect wheel lift-off and landing, so pitch diverges. Lists suspected gaps such as one LQR/PID set for all terrain and no test matrix. Many causes are worded as possibilities.",
+  "team": "Nautilus (Wuhan Institute of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "2.4.2“步兵-2”问题分析"
+ },
+ {
+  "id": "c87c2df2",
+  "title": "Wuhan University (WHU) wheel-legged and omni infantry control code",
+  "url": "https://github.com/xzicr/whu_infantry_resources",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Keil chassis firmware plus MATLAB scripts that fit LQR gains over leg length and compute the VMC Jacobian. Builds on SJTU theory and HKU code. README lists tuning tips and open faults. Also has a 2026 omni infantry folder.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "WHU_balance_infantry",
+  "files": [
+   {
+    "name": "Wheel-legged infantry folder",
+    "url": "https://github.com/xzicr/whu_infantry_resources/tree/master/whu_legged_wheeled_infantry"
+   },
+   {
+    "name": "Omni infantry folder",
+    "url": "https://github.com/xzicr/whu_infantry_resources/tree/master/whu_omni_infantry"
+   },
+   {
+    "name": "VMC derivation article (Zhihu)",
+    "url": "https://zhuanlan.zhihu.com/p/613007726"
+   }
+  ]
+ },
+ {
+  "id": "038ff61c",
+  "title": "Zhejiang University serial-leg balancing infantry, sentry and buffer capacitor notes",
+  "url": "https://particlela.github.io/project/",
+  "cat": "embedded/balance-control",
+  "also": [
+   "electrical/supercapacitors"
+  ],
+  "kind": "website",
+  "desc": "Team member's write-up of an STM32H7 wheel-legged infantry (10-state variable-gain LQR, power limiter), its sentry version, and an STM32G4 four-switch buck-boost buffer capacitor (190 W charge, 1200 W output). Links two forum releases.",
+  "team": "Hello World (Zhejiang University)",
+  "season": 2026,
+  "lang": "both",
+  "files": [
+   {
+    "name": "Forum: series-leg robot modeling and control release",
+    "url": "https://bbs.robomaster.com/article/1946523?source=4"
+   },
+   {
+    "name": "Forum: supercapacitor and buffer capacitor shared hardware release",
+    "url": "https://bbs.robomaster.com/article/1936347?source=4"
+   },
+   {
+    "name": "Website source on GitHub",
+    "url": "https://github.com/Particlela/Particlela.github.io"
+   }
+  ]
+ },
+ {
+  "id": "83ca90ff",
+  "title": "Zhongzhou Zhulong wheel-legged infantry firmware with LQR (STM32H723)",
+  "url": "https://github.com/no-saying/2027_legged_infantry_mc02",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Chassis firmware adapted from Nanchang Hangkong University's MC02 framework. Adds power limiting and a buffer of up to 20 past cycles to fix vision timing offset. Repo is labeled 2027, but its README says 2026.",
+  "team": "WGSPARK (Zhengzhou University)",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "2027中州烛龙平衡步兵lqr代码",
+  "files": [
+   {
+    "name": "NCHU base framework (Gitee)",
+    "url": "https://gitee.com/LitzJ/basic_framework_mc02"
+   },
+   {
+    "name": "Hunan University basic_framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   }
+  ]
+ },
+ {
+  "id": "7131f8d8",
+  "title": "ZJUI wheel-legged balancing infantry prototype: firmware and CAD",
+  "url": "https://github.com/MATH-286-Pro/ZJUI-Balance-Infantry-Ver-1.0",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "STM32F407 firmware and Fusion CAD for an 8.2 kg prototype with Unitree A1 joint motors and Xiaomi CyberGear wheel motors. Cascaded PID balancing; the log reports standing and self-righting. Many planned tasks remain open.",
+  "team": "Meta (ZJU-UIUC Institute, Zhejiang University)",
+  "season": 2024,
+  "lang": "both",
+  "orig": "ZJUI-Balance-Infantry-Ver-1.0",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/MATH-286-Pro/ZJUI-Balance-Infantry-Ver-1.0/blob/main/README.en.md"
+   },
+   {
+    "name": "Fusion CAD v33, zip part 1",
+    "url": "https://github.com/MATH-286-Pro/ZJUI-Balance-Infantry-Ver-1.0/blob/main/%E5%B9%B3%E8%A1%A1%E6%AD%A5%E5%85%B5-%E5%8E%9F%E5%9E%8B%E6%9C%BA-%E6%80%BB%E8%A3%85%20v33%20f3z.zip.001"
+   },
+   {
+    "name": "Fusion CAD v33, zip part 2",
+    "url": "https://github.com/MATH-286-Pro/ZJUI-Balance-Infantry-Ver-1.0/blob/main/%E5%B9%B3%E8%A1%A1%E6%AD%A5%E5%85%B5-%E5%8E%9F%E5%9E%8B%E6%9C%BA-%E6%80%BB%E8%A3%85%20v33%20f3z.zip.002"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://www.bilibili.com/video/BV1Zm421P7HA/?spm_id_from=333.999.0.0&vd_source=4c878cdda4a827e2590557bcbb57b3e5"
+   }
+  ]
+ },
+ {
+  "id": "8637fb8c",
+  "title": "Akari-ROS: ROS code for a wheel-legged balancing infantry",
+  "url": "https://gitlab.magician.team/zhengzy/akari-ros",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "ROS packages for motion control, control board communication, Unitree motors and Livox LiDAR point cloud correction. Knee motor serial must run at 4.8 Mbaud. README is only a few lines. The team's 2023 balance firmware is linked.",
+  "team": "Magician (ShanghaiTech University)",
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "2023 balance chassis firmware",
+    "url": "https://gitlab.magician.team/yangzm/2023_balance"
+   },
+   {
+    "name": "2023 balance gimbal firmware",
+    "url": "https://gitlab.magician.team/yangzm/2023_balance_gimbal"
+   }
+  ]
+ },
+ {
+  "id": "e3516364",
+  "title": "Alliance 2026 wheel-legged robot simulator in MATLAB and Simulink",
+  "url": "https://github.com/miNu50Ne/wheelleg_simulator",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Simulink model (.slx) of a wheel-legged robot, with virtual model control (VMC) leg calculations, two system models labelled Sjtu and Whx, and generated MATLAB functions. Uses MATLAB R2024b and starts from main.m.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "en",
+  "minor": true,
+  "orig": "wheelleg_simulator | The wheel-leg simulator of RoboMaster Alliance team for season 2026."
+ },
+ {
+  "id": "445984d1",
+  "title": "Balance robot chassis and gimbal firmware on the DM-MC02 (STM32H723) board",
+  "url": "https://github.com/HaoRan666666/Balance_chassis",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/frameworks"
+  ],
+  "kind": "code",
+  "desc": "Separate chassis and gimbal repos built on a port of Hunan University's basic_framework to the Damiao MC02 board. FDCAN runs as CAN 2.0; flash and USB modules are not ported. READMEs cover only the framework.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "Balance_chassis / Balance_gimbal_H7",
+  "files": [
+   {
+    "name": "Gimbal firmware repo",
+    "url": "https://github.com/HaoRan666666/Balance_gimbal_H7"
+   },
+   {
+    "name": "Original basic_framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "DM-MC02 board documents (Gitee)",
+    "url": "https://gitee.com/kit-miao/dm-mc02"
+   }
+  ]
+ },
+ {
+  "id": "00a1ddd4",
+  "title": "Balancing car firmware for STM32F427",
+  "url": "https://github.com/RoboBachelor/RoboMaster-Balance-Car",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C firmware for a balancing car on an STM32F427IIH, using HAL and FreeRTOS. Includes CubeMX, Keil and Eclipse-style project files plus CAN, SPI, UART and USB serial code. No README, so the control method is undocumented.",
+  "lang": "en",
+  "minor": true,
+  "orig": "RoboMaster-Balance-Car"
+ },
+ {
+  "id": "4c389a67",
+  "title": "Balancing car firmware on STM32F427 and FreeRTOS",
+  "url": "https://github.com/BabyXinORZ/BalanceCarFreeRTOS",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Balancing car control code adapted from open-source RM2019 infantry firmware, using the ST standard library. Has IMU driver, attitude solving and FreeRTOS tasks. The short report covers gyro calibration, but its balance section is empty.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "借鉴Robomaster2019步兵开源代码完成的平衡车控制代码",
+  "files": [
+   {
+    "name": "Technical report (unfinished)",
+    "url": "https://github.com/BabyXinORZ/BalanceCarFreeRTOS/blob/master/%E5%B9%B3%E8%A1%A1%E8%BD%A6%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.md"
+   }
+  ]
+ },
+ {
+  "id": "9b7b3908",
+  "title": "Balancing infantry chassis and gimbal firmware from Xidian University",
+  "url": "https://github.com/XDU-IRobot/Balance",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C firmware for a balancing infantry robot, split into one chassis project and one gimbal project. Uploaded in a single commit in November 2023 and since archived. No documentation beyond the folder names.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "Balance-Control",
+  "files": [
+   {
+    "name": "Chassis code",
+    "url": "https://github.com/XDU-IRobot/Balance/tree/Balance/balance_infantry_chassis"
+   },
+   {
+    "name": "Gimbal code",
+    "url": "https://github.com/XDU-IRobot/Balance/tree/Balance/balance_infantry_gimbal"
+   }
+  ]
+ },
+ {
+  "id": "865d95d0",
+  "title": "Balancing infantry firmware from team Mulmount",
+  "url": "https://github.com/peomcherry/Final_ripple",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "STM32F407 firmware on FreeRTOS for the team's first balancing infantry. Has left and right chassis tasks, an observer task, Mahony attitude estimation, PID and VMC (virtual model control). CubeMX and Keil projects; one-line README.",
+  "team": "Mulmount",
+  "season": 2024,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Mulmount重山战队_第一辆平衡步兵"
+ },
+ {
+  "id": "c4350702",
+  "title": "Balancing infantry firmware with 10-state model on two DM boards",
+  "url": "https://github.com/A-donkey/DM_Balance_Infantry_Classical_Control",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Separate chassis and gimbal C projects for a balancing infantry using two DM (Damiao) boards and a ten-state model. Includes MATLAB folders for LQR simulation and a disturbance observer (LESO). No README or license.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "双DM开发板十维状态向量建模平衡步兵"
+ },
+ {
+  "id": "73132d87",
+  "title": "Bike-XUAN: self-balancing bicycle on ROS1 with ODrive",
+  "url": "https://github.com/weihaoysgs/bike-xuan",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Momentum-wheel bicycle, not a match robot, with a RoboMaster 6S battery and DJI remote. A NUC runs three-loop PID in ROS and drives X8018 motors through ODrive over CAN, with no microcontroller. Has a DJI remote parser node.",
+  "lang": "both",
+  "minor": true,
+  "orig": "Bike-XUAN-HLL"
+ },
+ {
+  "id": "dac40c82",
+  "title": "COD 2024 balancing infantry firmware (chassis and gimbal)",
+  "url": "https://github.com/GrassFanWang/COD-2024RoboMaster-Balanced_Infantry",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "C firmware for a 2024 balancing infantry, split into separate Chassis and Gimbal projects. The chassis part has a CubeMX .ioc file, a Keil MDK-ARM project, and SystemView, UI and Docs folders. The README has only a title and a photo.",
+  "team": "COD (University of Science and Technology Liaoning)",
+  "season": 2024,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2024RoboMaster辽宁科技大学COD战队平衡步兵机器人电控代码",
+  "files": [
+   {
+    "name": "Chassis firmware folder",
+    "url": "https://github.com/GrassFanWang/COD-2024RoboMaster-Balanced_Infantry/tree/main/Chassis"
+   }
+  ]
+ },
+ {
+  "id": "a0b795a8",
+  "title": "Five-bar leg kinematics and virtual model control (VMC) for wheel-legged robots",
+  "url": "https://zhuanlan.zhihu.com/p/613007726",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "article",
+  "desc": "Zhihu article on five-bar linkage kinematics and VMC, cited as a reference by many wheel-legged robot repos. Listed from those citations; the article itself could not be opened.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "minor": true
+ },
+ {
+  "id": "293482ff",
+  "title": "Five-bar wheel-legged robot simulation in MATLAB/Simulink",
+  "url": "https://github.com/Alliance-EC/WheelLeg_sim",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "MATLAB R2023b scripts and Simulink models for a five-bar wheel-legged robot: system parameters, leg VMC, LQR gains and a Kalman observer. LQR and leg functions export to C++. Simulation is slow; a second model is unfinished.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "五连杆轮腿Matlab仿真"
+ },
+ {
+  "id": "ea312795",
+  "title": "Five-bar wheel-legged robot simulation in MuJoCo with LQR and VMC",
+  "url": "https://www.bilibili.com/video/BV1jYVV6NE97/",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "video",
+  "desc": "May 2026 video of a wheel-legged robot with five-bar parallel legs, simulated in MuJoCo and controlled with LQR and virtual model control (VMC). The title calls it open source, but no repo link was found.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true
+ },
+ {
+  "id": "2e9d6ae6",
+  "title": "NUAA RM2022 balancing infantry chassis firmware",
+  "url": "https://github.com/hdbj267/banlance_chassic",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/referee-ui"
+  ],
+  "kind": "code",
+  "desc": "STM32 Keil/CubeMX project for the DJI C board: hybrid PID balance control, task splitting, slip detection, IMU attitude and a referee protocol V1.3 driver. README also describes SolidWorks CAD, but the repo holds only firmware.",
+  "team": "Changkong Yufeng (Nanjing University of Aeronautics and Astronautics)",
+  "season": 2022,
+  "lang": "zh",
+  "license": "RoboMaster teams only, non-commercial",
+  "minor": true,
+  "orig": "banlance_chassic"
+ },
+ {
+  "id": "19d18429",
+  "title": "Purdue wheel-legged infantry firmware (archived)",
+  "url": "https://github.com/PurdueRM/wheel-legged-standard",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C firmware on Purdue's shared control base, with leg.c and wheel_legged_locomotion.c next to chassis, gimbal and launch tasks. Last push April 2024, days after creation. README is a generic build guide.",
+  "team": "BoilerBots (Purdue University)",
+  "season": 2024,
+  "lang": "en",
+  "license": "Apache-2.0",
+  "access": "Archived, read-only",
+  "minor": true,
+  "files": [
+   {
+    "name": "Algorithm sources (leg and wheel-legged locomotion)",
+    "url": "https://github.com/PurdueRM/wheel-legged-standard/tree/main/src/algo/src"
+   },
+   {
+    "name": "Shared control-base repo",
+    "url": "https://github.com/RoboMaster-Club/control-base"
+   }
+  ]
+ },
+ {
+  "id": "ee684482",
+  "title": "PURE Gen3 leg stability and balancing firmware on RoboMaster Board C",
+  "url": "https://github.com/Human-Dynamics-and-Controls-Lab/PURE-Gen3-Stability-and-Test",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Research lab code, not a competition robot. ChibiOS C/C++ for Board C: four linkage legs on 8 M2006 motors with stall homing, inverse kinematics and SPI host link, plus a single-axis GM6020 balancing rig. Built on Meta-Embedded.",
+  "lang": "en",
+  "minor": true,
+  "orig": "PURE Gen3 Stability and Test",
+  "files": [
+   {
+    "name": "Upstream Meta-Embedded repo",
+    "url": "https://github.com/tyh4n/Meta-Embedded"
+   }
+  ]
+ },
+ {
+  "id": "eabe8610",
+  "title": "RM2026 wheel-legged robot firmware on STM32H723",
+  "url": "https://github.com/TGURM304/RM26_WBR",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "2026 wheel-legged robot firmware built on the team's RM_Framework_H723 for the DM-MC02 board, plus a Matlab folder. The readme is the unchanged framework readme, so the leg control is not documented there.",
+  "team": "304 (Tiangong University)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "天津工业大学 2026赛季轮腿电控代码"
+ },
+ {
+  "id": "231f5b57",
+  "title": "RM2027 serial-leg wheel-legged infantry control code (STM32H723)",
+  "url": "https://github.com/tofuture-1/Robomaster-2027-ZX-series-wheel-legged-infantry",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Firmware for a balancing infantry whose serial legs use a similar-linkage layout. Includes the CubeMX file plus CMake and Keil projects. The README only covers comment tags, so expect to read the source.",
+  "season": 2027,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "这是一坨逐曦27赛季串联腿步兵的控制代码"
+ },
+ {
+  "id": "16a95876",
+  "title": "RoboBand.Exp: C++23 wheel-legged robot control with Webots support",
+  "url": "https://github.com/dokee39/RoboBand.Exp",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Unfinished, experimental control program for the onboard computer. Uses C++20 modules, xmake and Eigen; covers five-bar wheel-legged control, Unitree motors and a DM IMU. The same code runs in Webots or on the real robot.",
+  "season": 2025,
+  "lang": "zh",
+  "license": "MIT",
+  "minor": true,
+  "orig": "RoboBand.Exp"
+ },
+ {
+  "id": "aa1ceec3",
+  "title": "ROS 2 packages for the DIABLO wheel-legged robot",
+  "url": "https://github.com/DDTRobot/diablo_ros2",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry",
+   "learning/robotics-courses"
+  ],
+  "kind": "code",
+  "desc": "Vendor C++ SDK for Direct Drive's DIABLO over serial, for ROS 2 Foxy on Raspberry Pi or Horizon X3 Pi. Topics command speed, height, pitch and roll and return IMU, motor and battery data. Includes RViz and Gazebo parts.",
+  "lang": "both",
+  "license": "Apache-2.0",
+  "access": "site blocks some visitors",
+  "minor": true,
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://github.com/DDTRobot/diablo_ros2/blob/main/docs/docs_en/README_EN.md"
+   },
+   {
+    "name": "DIABLO development manual",
+    "url": "https://diablo-sdk-docs.readthedocs.io/en/latest/index.html"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/DDTRobot/diablo_ros2/blob/main/docs/docs_en/README_EN.pdf"
+   },
+   {
+    "name": "PDF",
+    "url": "https://raw.githubusercontent.com/DDTRobot/diablo_ros2/main/docs/docs_en/README_EN.pdf"
+   }
+  ]
+ },
+ {
+  "id": "10d05bb6",
+  "title": "Serial-leg wheeled biped LQR balance and jump code (unfinished)",
+  "url": "https://github.com/AMwhisper/Biped_Serial_leg_Robot",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C code for a C board with four Damiao 6215 joint and two 4310 wheel motors. Has a 6-state LQR at 200 Hz, leg kinematics, a jump sequence and a modeling PDF. STM32 HAL setup, IMU driver and encoder feedback are still to do.",
+  "lang": "both",
+  "minor": true,
+  "orig": "RoboMaster C型开发板串联腿机器人",
+  "files": [
+   {
+    "name": "Modeling and control PDF",
+    "url": "https://github.com/AMwhisper/Biped_Serial_leg_Robot/blob/main/Modeling%20and%20Control%20of%20a%20Biped%20Serial-Leg%20Robot%20with%20Wheel%20Actuation.pdf"
+   }
+  ]
+ },
+ {
+  "id": "090d7e2e",
+  "title": "STM32 source code for a small self-balancing car",
+  "url": "https://bbs.robomaster.com/article/3591",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "STM32 program for a small balancing car, shared through Baidu Pan in 2017. The post gives only the link: no chip model, control method, hardware list or mention of a competition robot.",
+  "lang": "zh",
+  "access": "Baidu account needed",
+  "minor": true,
+  "orig": "【分享帖】平衡小车源代码stm32",
+  "files": [
+   {
+    "name": "Baidu Pan",
+    "url": "http://pan.baidu.com/s/1o78nsTW"
+   }
+  ]
+ },
+ {
+  "id": "ea12e314",
+  "title": "STM32H7 firmware for a serial wheel-legged infantry (in progress)",
+  "url": "https://github.com/Yroly/Infantry_H7",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Keil project for a serial-leg balancing infantry. The README marks LQR, VMC and chassis motor control as done, while balancing, jumping, self-righting and torque planning are still open. Last pushed December 2025.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "AT INFANTRY"
+ },
+ {
+  "id": "b76b027d",
+  "title": "STM32H723 (DM-MC02) starter project for VS Code, with a balancing infantry PDF",
+  "url": "https://github.com/RoboMaster-DLMU-CONE/dm-ctrl-h7-devprogram-vscode",
+  "cat": "embedded/balance-control",
+  "also": [
+   "electrical/main-boards"
+  ],
+  "kind": "code",
+  "desc": "STM32H723 project for VS Code, Makefile and Keil, with the board manual and a balancing infantry firmware PDF in the repo root. An archived experiment: the README marks only the buzzer as done, with timers, UART and CAN still open.",
+  "team": "C ONE (Dalian Minzu University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "minor": true,
+  "orig": "达妙MC02开发板FreeRTOS摸索进展"
+ },
+ {
+  "id": "db60f45c",
+  "title": "Study notes and Simulink leg model for HIT Shenzhen's balancing infantry",
+  "url": "https://github.com/Riyeao/HITSZ_balance_study",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "MATLAB script and Simulink model for leg control, plus block diagrams for yaw LQR and leg motion. The notes are a bare outline of the chassis code order: off-ground detection, jumping, leg length, leg-split prevention and VMC.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "lang": "zh",
+  "minor": true,
+  "orig": "HITSZ_balance_study",
+  "files": [
+   {
+    "name": "Study notes (Chinese, 56 lines)",
+    "url": "https://github.com/Riyeao/HITSZ_balance_study/blob/HEAD/%E5%B9%B3%E8%A1%A1%E9%83%A8%E5%88%86%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95.markdown"
+   }
+  ]
+ },
+ {
+  "id": "630709d7",
+  "title": "SZTU 2024 wheel-legged infantry firmware (STM32F407)",
+  "url": "https://github.com/SZTU-RoboMaster/wheel-legged-infantry",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C firmware for a wheel-legged infantry on an STM32F407, with the CubeMX project, CMake build, and separate Matlab and Doc folders. The README is only one line, so expect to read the code.",
+  "team": "HanJiang (Shenzhen Technology University)",
+  "season": 2024,
+  "lang": "zh",
+  "minor": true,
+  "orig": "wheel-legged-infantry"
+ },
+ {
+  "id": "93607315",
+  "title": "SZTU 2026 firmware for a wheel-legged robot with parallel legs",
+  "url": "https://github.com/SZTU-RoboMaster/2026_Parallel_Leg",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C firmware for a wheel-legged robot with parallel-linkage legs, split into separate Chassis and Gimbal folders. Last push February 2026. No README. The team has a separate 2026 repo for its serial-leg version.",
+  "team": "HanJiang (Shenzhen Technology University)",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2026_Parallel_Leg (并联腿)",
+  "files": [
+   {
+    "name": "Chassis code",
+    "url": "https://github.com/SZTU-RoboMaster/2026_Parallel_Leg/tree/master/wheel_leg/Chassis"
+   },
+   {
+    "name": "Gimbal code",
+    "url": "https://github.com/SZTU-RoboMaster/2026_Parallel_Leg/tree/master/wheel_leg/Gimbal"
+   }
+  ]
+ },
+ {
+  "id": "04cc2d29",
+  "title": "TUP 2027 balancing infantry code with open-chain four-bar legs",
+  "url": "https://gitee.com/Shenyang-aerospace-university-tup/tup_-balance",
+  "cat": "embedded/balance-control",
+  "also": [
+   "mechanical/balance-infantry"
+  ],
+  "kind": "code",
+  "desc": "Firmware for a balancing infantry robot with open-chain four-bar legs. The folder name says roll-axis integral control is in and wheel-slip detection is not yet. Early work: 4 commits, no README and no license file.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2027,
+  "lang": "zh",
+  "minor": true,
+  "orig": "TUP_Balance: TUP2027赛季 开链四连杆步兵代码",
+  "files": [
+   {
+    "name": "Source ZIP (master)",
+    "url": "https://gitee.com/Shenyang-aerospace-university-tup/tup_-balance/repository/archive/master.zip"
+   }
+  ]
+ },
+ {
+  "id": "498ac22f",
+  "title": "TUP RM2024 wheel-legged balancing infantry simulation in Webots",
+  "url": "https://github.com/Yueyuanh/WheellegRobot_Simution_2024",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Webots worlds and C controllers for verifying wheel-legged balance control. Separate controller folders cover PID, an LQR pendulum, LQR with virtual model control (VMC), a VMC test and the balancing infantry. Almost no documentation.",
+  "team": "TUP (Shenyang Aerospace University)",
+  "season": 2024,
+  "lang": "zh",
+  "minor": true,
+  "orig": "TUP战队2024赛季轮腿平衡步兵Webots仿真验证程序"
+ },
+ {
+  "id": "cae776f3",
+  "title": "Wenhua College 2026 balancing infantry firmware (unfinished)",
+  "url": "https://github.com/WHMSE/WH_BalanceInfantry",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "STM32CubeMX and Keil project with separate chassis, gimbal, shooter, IMU, referee and video link modules. The README warns that it has serious bugs and does not run yet, so use it for reading only.",
+  "team": "MSE STAR (Wenhua College)",
+  "season": 2026,
+  "lang": "both",
+  "minor": true,
+  "orig": "文华学院2026赛季平衡步兵代码",
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/LYYQ11/WH_BalanceInfantry"
+   }
+  ]
+ },
+ {
+  "id": "de7501b4",
+  "title": "Wheel-legged balancing infantry code with MATLAB and Webots simulation",
+  "url": "https://github.com/Semitia/Balance_Infantry",
+  "cat": "embedded/balance-control",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "C code split into chassis, gimbal and IMU projects, an RDK X3 folder, and MATLAB and Webots simulation folders. The README has no build or usage notes, only references on balancing and passivity-based control. Last push January 2024.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "轮腿式平衡步兵开发",
+  "files": [
+   {
+    "name": "MATLAB and Webots simulation",
+    "url": "https://github.com/Semitia/Balance_Infantry/tree/main/sim"
+   },
+   {
+    "name": "Firmware projects",
+    "url": "https://github.com/Semitia/Balance_Infantry/tree/main/project"
+   }
+  ]
+ },
+ {
+  "id": "d74da60d",
+  "title": "Wheel-legged balancing robot firmware (STM32F407, Keil)",
+  "url": "https://github.com/Beepbloop/Robomaster-Wheel-Legged-Balance",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "Keil and CubeMX project for a wheel-legged balancing robot on an STM32F407, with separate Algo, BSP, Components, Devices and Tasks folders. The README only names the chip and says it is still to be completed.",
+  "lang": "en",
+  "minor": true,
+  "orig": "Robomaster-Wheel-Legged-Balance"
+ },
+ {
+  "id": "b160df8c",
+  "title": "Wheel-legged robot debugging workspace and link list",
+  "url": "https://github.com/cailikelog/Robomaster-wheel",
+  "cat": "embedded/balance-control",
+  "also": [
+   "community/lists"
+  ],
+  "kind": "code",
+  "desc": "Working folder for two wheel-legged robots, one on a Damiao board and one on a DJI Type C board. Holds motor tools, drivers and notes. The README links guides on five-bar kinematics, VMC, LQR, speed estimation and DM-J8009 motors.",
+  "season": 2026,
+  "lang": "zh",
+  "minor": true,
+  "orig": "Robomaster-wheel",
+  "files": [
+   {
+    "name": "SMBU balancing infantry firmware",
+    "url": "https://gitee.com/SMBU-POLARBEAR/StandardRobotpp"
+   },
+   {
+    "name": "Five-bar leg algorithm (HIT open source)",
+    "url": "https://zhuanlan.zhihu.com/p/563048952"
+   },
+   {
+    "name": "Five-bar kinematics and VMC",
+    "url": "https://zhuanlan.zhihu.com/p/613007726"
+   },
+   {
+    "name": "Wheel-legged speed estimation",
+    "url": "https://zhuanlan.zhihu.com/p/689921165"
+   },
+   {
+    "name": "LQR derivation",
+    "url": "https://blog.csdn.net/weixin_51772802/article/details/128767706"
+   },
+   {
+    "name": "MATLAB simulation video",
+    "url": "https://www.bilibili.com/video/BV1AS42197jb/"
+   },
+   {
+    "name": "MuJoCo simulation video",
+    "url": "https://www.bilibili.com/video/BV17GFCzPEk2/"
+   },
+   {
+    "name": "Damiao MC02 board files",
+    "url": "https://gitee.com/kit-miao/dm-mc02"
+   }
+  ]
+ },
+ {
+  "id": "1197e5ac",
+  "title": "Wheel-legged robot firmware for STM32H723 (unfinished)",
+  "url": "https://github.com/da-zhexue/wheelleg_dm",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "C firmware for a wheel-legged robot, marked unfinished by the author. Builds with CMake in CLion and flashes with OpenOCD. Includes a MATLAB script and PDF manuals for DM4310, DM8009P, GM6020 and M3508 motors.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "轮腿控制代码"
+ },
+ {
+  "id": "8c833fa6",
+  "title": "Wheel-legged robot firmware on RT-Thread for the RoboMaster A board",
+  "url": "https://github.com/xym-ee/2023-wheel-leg-robot",
+  "cat": "embedded/balance-control",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "STM32F427 project with motion, PID and low-pass filter code plus IMU code, buildable with Keil MDK5, IAR or GCC. The README covers only the RT-Thread board support (GPIO, UART, CAN, SD card), not the balance controller.",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2023-wheel-leg-robot",
+  "files": [
+   {
+    "name": "Control task folder",
+    "url": "https://github.com/xym-ee/2023-wheel-leg-robot/tree/main/applications/controltask"
+   }
+  ]
+ },
+ {
+  "id": "a786e2c3",
+  "title": "Zhejiang Sci-Tech University 2023 balancing infantry V1 firmware",
+  "url": "https://github.com/wu-shidong/ZSTU_RoboMaster2023_Balancing-infantryV1_Program",
+  "cat": "embedded/balance-control",
+  "kind": "code",
+  "desc": "First-version C firmware for a balancing infantry built for the 2023 University League (RMUL). Includes the Keil MDK project, STM32CubeMX .ioc file, and application, bsp and component folders. The README gives no control details.",
+  "team": "DragonBot (Zhejiang Sci-Tech University)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster2023高校联盟赛浙江理工大学钱塘蛟平衡步兵V1程序"
+ }
+]

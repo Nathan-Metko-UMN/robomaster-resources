@@ -27,4 +27,4 @@ A set of written notes, not a robot project, that reviews other teams' open-sour
 - The file list shows no source code or CAD at the top level, and the README does not link to the surveyed teams' repositories. Use it to find names, then get the original releases.
 - No license is stated. The repository was created and last changed on 2026-06-07, so there is no sign of later upkeep.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

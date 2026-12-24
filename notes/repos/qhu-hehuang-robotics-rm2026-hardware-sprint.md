@@ -54,4 +54,4 @@ A 7-day beginner hardware course from Hehuang Robotics, Qinghai University. Dail
 - No license is stated, so ask the team before copying or adapting the material.
 - The repository was created on 2026-12-02 and last changed on 2026-12-06. It had 0 stars when indexed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

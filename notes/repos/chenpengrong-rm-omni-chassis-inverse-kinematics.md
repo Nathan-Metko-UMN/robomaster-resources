@@ -47,4 +47,4 @@ A two-file C module that converts target vx, vy and rotation speed w into four m
 - MIT license: reuse and modification are allowed if the copyright and license notice are kept.
 - This note is based on the README and file list; the C source was not reviewed.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

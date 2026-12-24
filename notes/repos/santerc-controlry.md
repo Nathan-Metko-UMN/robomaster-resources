@@ -42,4 +42,4 @@ Teaching tool for RoboMaster embedded control training, not robot firmware. Trai
 - The README reports no motor model details, test results or comparison with a real motor, so simulator accuracy is unknown.
 - MIT license. Small project: 7 stars, created 2025-06-10 and last changed 2025-06-21.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

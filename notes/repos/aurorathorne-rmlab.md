@@ -60,4 +60,4 @@ Windows simulator that runs a robot's C control code against a MuJoCo physics mo
 - The README has no guide for adding a new robot. Expect to need a MuJoCo model, a controller and an adapter; the two converters in `tools/` are written for the bundled robots.
 - RMLAB is MIT licensed. The map comes from CosmosMount/rmuc2027_mjarena, also MIT. The sentry model is adapted from the 2026 sentry CAD open-sourced by South China University of Technology's South China Tiger team.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

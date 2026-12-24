@@ -48,4 +48,4 @@ Prompt instructions and CSV glossaries that make an AI coding assistant translat
 - The README does not state the number of glossary entries or which rules manual season was used. The glossary contents were not read for this note.
 - MIT license. Created 2026-09-04, last changed 2026-10-24.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

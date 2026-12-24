@@ -59,4 +59,4 @@ Python toolchain for the RoboMaster 2026 custom client: MQTT data, HEVC video, l
 - MQTT has no account or TLS, as the 2026 protocol specifies, so keep it on a dedicated match network. The mock binds only to `127.0.0.1`.
 - License is AGPL-3.0. The README gives no Python dependency install steps and no build steps for the Bevy simulator, only `run_daedalus.bat`. The repository name is historical; the client is now the main part.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

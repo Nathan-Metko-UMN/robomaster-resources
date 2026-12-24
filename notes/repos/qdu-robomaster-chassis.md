@@ -55,4 +55,4 @@ A C++ template module that runs wheel speed loops, power limiting and mode switc
 - The README does not cover building or flashing a full firmware, the supported main controller, dependency versions or test results.
 - License: Apache-2.0. The README has full English text next to the Chinese. Repository created 2025-10-04, last changed 2026-12-02.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

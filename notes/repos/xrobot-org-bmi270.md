@@ -52,4 +52,4 @@ C++ module from xrobot-org that reads a Bosch BMI270 6-axis IMU over SPI, publis
 - The README gives no build or flash steps, tested boards, LibXR version, wiring diagram or noise and drift measurements.
 - The repository is Apache-2.0. The Bosch configuration data in `BMI270.cpp` is BSD-3-Clause; see `NOTICE`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

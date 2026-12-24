@@ -56,4 +56,9 @@ Embedded development framework by the RobotPilots team, built on Zephyr RTOS. It
 - The README reports no test results, performance figures or use on a competition robot.
 - The repository was created on 2025-08-03 and last changed on 2026-12-20.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **After west update, STM32H723 board (damiao_mc02) fails before main() and hangs in an endless loop** Newer Zephyr (commit 2a304a4) requires the CPUFREQ_BOOST option byte above 520 MHz, and it is unset from the factory. The repo now pins Zephyr v4.5.0, which avoids this; take care with later versions. ([issue 57](https://github.com/RobotPilots-SZU/breeze/issues/57))
+- **How to run the damiao_mc02 board on newer Zephyr without setting CPUFREQ_BOOST** Reporter's workaround in damiao_mc02.dts: drop from 550 to 520 MHz. In &pll set mul-n = <260> (was 275), keep div-m 12, div-p 1, div-q 2, div-r 2; in &rcc set clock-frequency = <DT_FREQ_M(520)>. HCLK becomes 260 MHz, APB 130 MHz. ([issue 57](https://github.com/RobotPilots-SZU/breeze/issues/57))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

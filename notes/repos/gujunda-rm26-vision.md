@@ -56,4 +56,4 @@ One person's record of a RoboMaster 26 autumn vision group tryout: armor plate d
 - Small armor at 10 m covers about 7.8 x 7.2 pixels and is not detected. The author says higher input resolution is needed. For a real robot, expect to need real images and your own camera calibration, since all results are from simulation.
 - The README says MIT, but the listing shows no license file and GitHub states none. The README does not say how to build `ros_ws`, whether bags and weights are included, or which team this is; two reference links are incomplete.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ Single-process C++20 program that finds the green dart guide light in a camera i
 - The README gives no measured accuracy, frame rate, latency or match results. The included test clip is synthetic, and no operating system version or season is stated.
 - Apache-2.0 license. The README calls the code a rewrite that draws on rmvision_dart, wust_dart_vision, wust_dart_rack and the WMJ team's RM2025 dart technical report. The comparison report it cites is not in the repository.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 Embedded control firmware for the gimbal board of a 2026 hero robot, by GitHub user Tummmmmmy (team not named). It runs the yaw and pitch axes, a two-stage six-wheel shooter, the vision link and commands to a separate chassis board. The author says it was used in competition.
 
-[Repository](https://github.com/Tummmmmmy/26_Hero_Gimbal) · C · 2026 · license: All rights reserved · last change 2026-11-17
+[Repository](https://github.com/Tummmmmmy/26_Hero_Gimbal) · C · 2026 · license: All rights reserved · last change 2026-11-17 · **[Code tour](../code-tours/tummmmmmy-26-hero-gimbal.md)**
 
 ## What you need
 
@@ -49,4 +49,4 @@ Embedded control firmware for the gimbal board of a 2026 hero robot, by GitHub u
 - Vision data uses USB CDC with CRC16: target angles come in and IMU attitude goes out. The vision algorithm was the work of teammates and is not listed as part of this repository.
 - For another robot, expect to change motor protocols, CAN mapping, pitch limits, friction wheel speeds and all control gains. The README does not say where these values are set.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

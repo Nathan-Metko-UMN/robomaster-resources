@@ -6,7 +6,7 @@
 
 A C++17 library, not a robot program: one API for CAN, serial, motors, remotes, IMUs, referee data and control math on STM32 (CubeMX, CMake) and Linux. The CAN layer and DJI and Damiao motor drivers are filled in; the direct-drive motor driver is partly unfinished. This tour saw 41 of 199 text files.
 
-[Repository](https://github.com/XDU-IRobot/librm) · IRobot (Xidian University) · 2026 · license: MIT · commit `6fd8919` of 2026-12-03
+[Repository](https://github.com/XDU-IRobot/librm) · IRobot (Xidian University) · 2026 · license: MIT · commit `6fd8919` of 2026-12-03 · [README notes](../repos/xdu-irobot-librm.md)
 
 ## How it runs
 

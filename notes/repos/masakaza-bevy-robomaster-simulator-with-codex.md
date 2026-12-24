@@ -51,4 +51,4 @@ Simulator for testing auto-aim before a match. It renders power runes, outposts,
 - The README claims high frame rate and strict time consistency but gives no measured frame rate or latency.
 - License is AGPL-3.0. Read its source-sharing terms before distributing a modified version or offering one over a network.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

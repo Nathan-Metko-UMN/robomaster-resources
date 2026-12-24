@@ -36,4 +36,4 @@ A project brief that team DragoPass gave its RM2026 summer recruits. Groups of 7
 - Missing from the README: build steps, wiring diagrams, chassis motor model, battery voltage, dimensions, and numeric targets for speed or accuracy. A team reusing the brief must supply these.
 - No license is stated. The attachments folder has a Chinese name and its full contents were not checked; the README links one file in it, a spreadsheet of group assignments.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

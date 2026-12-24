@@ -59,4 +59,4 @@ ROS 2 navigation framework that Zhejiang University's Hello World team used on i
 - The authors say other sentry chassis types can use it with small changes, but the README does not list those changes. This note is based on the README and file list only; the linked guides were not read.
 - MIT license. The README is in Chinese. The build fails without the separate HWSentryCommon26 repository, whose license was not checked here.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

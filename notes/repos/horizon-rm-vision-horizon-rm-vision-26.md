@@ -60,4 +60,4 @@ Vision-side auto-aim and power rune code by team Horizon for infantry, hero, sen
 - TensorRT-only builds are not supported on x86. With Intel GPU asynchronous inference, display resolution is limited to 1920x1080 at 24 Hz.
 - MIT license. README text is Chinese, and some details lag the code: it lists `SPSREMU_V9.py` while the root has `SPSREMU_V10.py`, and its autostart example still uses an sp_vision_25 path.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

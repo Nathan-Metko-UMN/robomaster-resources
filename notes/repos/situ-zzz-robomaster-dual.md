@@ -58,4 +58,4 @@ Unofficial Windows x64 and Ubuntu client that puts keyboard and mouse control, V
 - Supported keys are W S A D Shift Ctrl Q E R F G Z X C V B, plus mouse motion, left and right buttons and wheel. No latency measurements are given, and test files are not included.
 - Project code is MIT. Qt/PySide, FFmpeg/PyAV and the USB libraries keep their own licenses; keep the bundled license files and notices when sharing the portable build.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -56,4 +56,4 @@ STM32F407 firmware for the gimbal of a 2024 hero robot, published by GitHub user
 - Remote switch values from top to bottom are 1, 3, 2, not 1, 2, 3. Several controls (Q, E, right mouse button) are marked unused, and Z and C are blank.
 - No license is stated and no test results are given. The repository was created and last changed on 2024-07-02, so expect no maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

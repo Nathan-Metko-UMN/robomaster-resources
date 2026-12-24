@@ -59,4 +59,4 @@ ROS 2 onboard-computer code by ChangKongYuFeng (NUAA) for the hero. It streams t
 - The README gives no LiDAR model, mounting position, computer specification, baud rate or dependency install commands.
 - No repository-wide license is stated. The README points to the `package.xml` in each package, so check those before reuse.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -55,4 +55,13 @@ C++ multithreaded vision program for the sentry, hero and infantry of team Helio
 - The README has no build steps, camera calibration guide, serial protocol description, frame rates or hit rates. The team also notes that its thread diagram does not fully match the code.
 - No license is stated, so reuse terms are unclear. Last change was 2021-09-01.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Vision program exits abnormally when using a region of interest (ROI)** Width and height were swapped when building the Rect object, so the region went outside the image. Check the argument order. The authors also saw about 60 frames missed with ROI on, so use it only where it fits. ([issue 9](https://github.com/luojunhui1/robomaster/issues/9))
+- **False armor detections make the gun barrel shake strongly up and down** Ideas from the authors, not confirmed: keep several best light bar pairs, run digit recognition on each and pick the one with a number, else the best match; make pitch motion more conservative than yaw. One test showed far fewer false detections, but no specific fix was named. ([issue 8](https://github.com/luojunhui1/robomaster/issues/8))
+- **Crashes from image out-of-bounds access, and jitter from false armor detections** Authors added a newImg.empty() check, which they say possibly solved the out-of-bounds case, and reduced the armor aspect ratio limit maxRatio to 30. ([issue 6](https://github.com/luojunhui1/robomaster/issues/6))
+- **OpenCV CUDA has no equivalent of findContours(); can the GPU still help?** Yes. Run Canny or Sobel edge detection on the GPU and pass the result to the CPU findContours(). The authors report a clear speed gain in their GPU test. ([issue 1](https://github.com/luojunhui1/robomaster/issues/1))
+- **Intel D435 camera code in a child thread gives many errors, including a segfault in librealsense2.so.2.42.0** The authors blame object lifetime: different errors appear depending on the scope the camera objects live in. They concluded the driver code needs a custom version for threaded use. No finished fix is given in the thread. ([issue 13](https://github.com/luojunhui1/robomaster/issues/13))
+- **Does setting the exposure time through the Dahua camera API work in this code?** No. The authors say the exposure time call is not actually used, because it had no effect and had bugs. They also warn that the low exposure on the sentry may be too dark for digit recognition. ([issue 7](https://github.com/luojunhui1/robomaster/issues/7))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

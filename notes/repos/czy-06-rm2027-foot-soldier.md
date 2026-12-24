@@ -60,4 +60,4 @@ Embedded control firmware for a RoboMaster 2027 infantry robot with a four-wheel
 - The README does not mention auto-aim, referee system, power limit or supercapacitor support. It says small on-robot issues remain, with steps to reproduce and logs still to be added.
 - Licensed under Apache-2.0; STM32 HAL, CMSIS and other third-party parts keep their own licenses. Documentation is in Chinese. Tag `v1` (commit `4f3a2d3`) marks the earlier baseline.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

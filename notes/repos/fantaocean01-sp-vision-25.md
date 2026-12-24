@@ -58,4 +58,4 @@ C++ auto-aim program based on Tongji SuperPower's sp_vision_25, adapted by an un
 - Upstream limits: the aim solution ignores the robot's own motion, so shooting while driving is inaccurate. At the national finals only infantry used the planner; hero, sentry and drone were left as future work.
 - MIT license. For the original version without the ROS 2 board adapter, see TongjiSuperPower/sp_vision_25.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

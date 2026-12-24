@@ -59,4 +59,4 @@ Embedded control firmware for a RoboMaster hero, split into a gimbal board proje
 - No license is stated, so reuse terms are unclear. Ask the author before reusing the code.
 - The README is in Chinese. It also mentions a separate VSCode and Ozone guide inside the project, but does not give its location.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -6,7 +6,7 @@
 
 Tools from IRobot (Xidian University) that fit a dynamics model to a two-axis yaw-pitch gimbal from logged motion, then run it as torque feedforward on an STM32. It is not tied to one robot type. The identification and feedforward part is present; the promised performance evaluation tool is not.
 
-[Repository](https://github.com/XDU-IRobot/gimbal-tool-suite) · Jupyter Notebook · IRobot (Xidian University) · 2026 · license: not stated · last change 2026-04-03
+[Repository](https://github.com/XDU-IRobot/gimbal-tool-suite) · Jupyter Notebook · IRobot (Xidian University) · 2026 · license: not stated · last change 2026-04-03 · **[Code tour](../code-tours/xdu-irobot-gimbal-tool-suite.md)**
 
 ## What you need
 
@@ -53,4 +53,4 @@ Tools from IRobot (Xidian University) that fit a dynamics model to a two-axis ya
 - Missing: an STM32 project, the position control code, a listed sample data file, the serial packet format in the README, and the evaluation tool, which is marked as a later update.
 - No license is stated. The repository was created on 2026-04-02 and last changed on 2026-04-03.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

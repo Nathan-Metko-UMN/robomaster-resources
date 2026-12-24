@@ -1,0 +1,744 @@
+[
+ {
+  "id": "13d35e12",
+  "title": "ATOM-IMU: low-drift dual IMU board with camera sync (BMI088 and BMI270)",
+  "url": "https://bbs.robomaster.com/article/1439490",
+  "cat": "electrical/sensors",
+  "also": [
+   "parts/lidar-imu"
+  ],
+  "kind": "hardware",
+  "desc": "Temperature-controlled board, under 50 RMB to build. The authors report drift below 10 deg/h, 3 deg/h when well calibrated. USB, UART or CAN output, external trigger input and sync output. PCB files, compiled firmware, ROS 2 and STM32 examples.",
+  "team": "WEILAI (Qingdao University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "GPL 3.0 (hardware page); CC BY-NC-SA 4.0 (post)",
+  "best": true,
+  "orig": "支持外部触发/同步的超低零偏IMU模块开源",
+  "files": [
+   {
+    "name": "PCB project and parts list (OSHWHub)",
+    "url": "https://oshwhub.com/xrobot/dual-6-52"
+   },
+   {
+    "name": "Manual, firmware, examples and case models (GitHub)",
+    "url": "https://github.com/xrobot-org/atom-sdk"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1q9zVBwECq"
+   },
+   {
+    "name": "Web firmware updater",
+    "url": "https://jiu-xiao.github.io/webdfu/dfu-util/"
+   }
+  ]
+ },
+ {
+  "id": "850974bc",
+  "title": "OmniSense 1: 2 x 2 cm nine-axis IMU module with CAN, UART and RS485",
+  "url": "https://bbs.robomaster.com/article/1971906",
+  "cat": "electrical/sensors",
+  "kind": "hardware",
+  "desc": "STM32G431 board with BMI088, LIS2MDLTR magnetometer and automatic heating. Mahony fusion by default, EKF optional. 5 V input, or 24 V with a stacked power board. Schematics, Gerbers and EasyEDA project. Used on all the team's 2026 robots.",
+  "team": "OmniX Team (XJTLU Entrepreneur College, Taicang)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "【硬件设计】OmniX2026 地表最小九轴IMU模组 OmniSense 1 设计文件开源 支持CAN/UART/RS485和自动加热 西浦太仓",
+  "files": [
+   {
+    "name": "EasyEDA Pro project",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a620394902b74cf48b780b3db766e1281795063085049/ProPrj_OMX_IMUv2_2026-11-19.epro2"
+   },
+   {
+    "name": "Schematic 1 (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/16b5aa94b221435bba7753422676daa41795063084222/SCH_Schematic1_2026-11-19.pdf"
+   },
+   {
+    "name": "PCB 1 Gerbers",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/b4dfa0fd8cf746dfa283e7b53f20f5cc1795063083407/Gerber_PCB1_2026-11-19.zip"
+   },
+   {
+    "name": "Schematic 2 (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cca6157e383a459f8becc9128ae4e2d51795063082559/SCH_Schematic2_2026-11-19.pdf"
+   },
+   {
+    "name": "PCB 2 Gerbers",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/664ad9a6d09b4eb4bbcb41b3bdf758361795063081547/Gerber_PCB2_2026-11-19.zip"
+   }
+  ]
+ },
+ {
+  "id": "c8957977",
+  "title": "SharkEncoder: 20 mm 14-bit CAN magnetic encoder for custom controllers",
+  "url": "https://bbs.robomaster.com/article/1883346",
+  "cat": "electrical/sensors",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "hardware",
+  "desc": "EasyEDA project and Makefile-built firmware for an STM32F042G6 plus MA732 encoder. Reports angle and speed over 1 Mbps CAN, can be daisy-chained, and has an RGB status LED. Firmware faults after 400 ms above about 240 RPM, so it suits slow joints.",
+  "team": "SHARK (Jiangnan University, Xiake Bay Campus)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (post)",
+  "best": true,
+  "orig": "[CAN协议14位磁编码器模块开源]SharkEncoder-江南大学霞客湾校区Shark战队",
+  "files": [
+   {
+    "name": "Firmware on GitHub",
+    "url": "https://github.com/JNU-SHARK/SHARK-Encoder"
+   },
+   {
+    "name": "PCB project (epro2)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a45971ac09a04bdaac824608d27f10921775624992668/SharkEncoder.epro2"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/2213c05066794e67b2aca390d992b3581775625163879/Video_1775562785042_196_20260408_13122212.mp4"
+   }
+  ]
+ },
+ {
+  "id": "f2d3bd50",
+  "title": "16-bit CAN magnetic encoder with KTH7823",
+  "url": "https://oshwhub.com/vincent27/project_rvvcdmsm",
+  "cat": "electrical/sensors",
+  "kind": "hardware",
+  "desc": "2 x 2 cm absolute encoder with an STM32F042 that sends the angle over CAN. A 4-way DIP switch sets one of seven IDs and the bus terminator. About 20 RMB. The page says firmware is still to come.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY 3.0",
+  "orig": "基于KTH7823的16位高速磁编码器",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/1883378"
+   }
+  ]
+ },
+ {
+  "id": "f716b4d8",
+  "title": "BMI088 IMU board with schematics, PCB and firmware",
+  "url": "https://github.com/vseasky/bmi088-board",
+  "cat": "electrical/sensors",
+  "kind": "hardware",
+  "desc": "Breakout board for the Bosch BMI088 IMU, from 2020. PCB source, Gerbers, BOM, STEP model, datasheets, Arduino and STM32 samples. Test code reads raw data only, no attitude estimation. Little documentation.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "开源BMI088姿态传感器",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/7226"
+   },
+   {
+    "name": "GitHub repo (now vseasky/bmi088-board)",
+    "url": "https://github.com/SEASKY-Master/BMI088_Master"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://b23.tv/BV1Dp4y1C7rC"
+   }
+  ]
+ },
+ {
+  "id": "09d01b9e",
+  "title": "Damiao DM-IMU module: drawings, firmware, host software and examples",
+  "url": "https://gitee.com/kit-miao/dm-imu",
+  "cat": "electrical/sensors",
+  "also": [
+   "parts/lidar-imu"
+  ],
+  "kind": "hardware",
+  "desc": "Vendor repository for the DM-IMU inertial sensor, with folders for manuals and datasheets, firmware, host software, 2D drawings, 3D models, example projects and release notes. The README itself gives no specifications.",
+  "lang": "both",
+  "orig": "DM-IMU",
+  "files": [
+   {
+    "name": "English README",
+    "url": "https://gitee.com/kit-miao/dm-imu/blob/master/README.en.md"
+   }
+  ]
+ },
+ {
+  "id": "2602a1cb",
+  "title": "Damiao DM-IMU-L1 setup guide, dimension drawing and V1023 firmware log",
+  "url": "https://github.com/LTGBLSN/RM2026_balance_infantry_robot/blob/main/dm-imu-master/imu_makedown/DM-IMU.pdf",
+  "cat": "electrical/sensors",
+  "also": [
+   "parts/lidar-imu"
+  ],
+  "kind": "manual",
+  "desc": "Five-page guide with the serial hex commands to switch the IMU to CAN output, set its IDs and save, plus code hookup steps. The V1023 log lists a 24 g accelerometer range, 4 Mbps RS485 and a changed CAN request ID.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "DM-IMU.pdf / DM-IMU-L1-V1.0-2d / V1023固件更新日志",
+  "files": [
+   {
+    "name": "Setup guide (direct download)",
+    "url": "https://raw.githubusercontent.com/LTGBLSN/RM2026_balance_infantry_robot/main/dm-imu-master/imu_makedown/DM-IMU.pdf"
+   },
+   {
+    "name": "Dimension drawing",
+    "url": "https://raw.githubusercontent.com/LTGBLSN/RM2026_balance_infantry_robot/main/dm-imu-master/01.%E6%A8%A1%E5%9E%8B%E5%8F%8A%E5%9B%BE%E7%BA%B8/DM-IMU-L1-V1.0-2d-10.14.pdf"
+   },
+   {
+    "name": "V1023 firmware log",
+    "url": "https://raw.githubusercontent.com/LTGBLSN/RM2026_balance_infantry_robot/main/dm-imu-master/04.%E5%9B%BA%E4%BB%B6/V1023%E5%9B%BA%E4%BB%B6%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97.pdf"
+   }
+  ]
+ },
+ {
+  "id": "17183df8",
+  "title": "Encoder types explained in 9 minutes (video)",
+  "url": "https://bbs.robomaster.com/article/8026",
+  "cat": "electrical/sensors",
+  "also": [
+   "media/video-tutorials"
+  ],
+  "kind": "video",
+  "desc": "Bilibili video on how encoders work: rotary and linear types, incremental versus absolute, single-turn versus multi-turn, and how their uses differ.",
+  "lang": "zh",
+  "orig": "【分享帖】好视频推荐--9min搞懂编码器原理",
+  "files": [
+   {
+    "name": "Video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1yi4y1K7w8/"
+   }
+  ]
+ },
+ {
+  "id": "17b1dc5f",
+  "title": "Epsilon IMU: dual-sensor 6-axis module under 30 RMB",
+  "url": "https://oshwhub.com/felix-liao/epsilon-imu-v2_0",
+  "cat": "electrical/sensors",
+  "also": [
+   "parts/lidar-imu"
+  ],
+  "kind": "hardware",
+  "desc": "QMI8658B plus SC7U22 sensors on a PY32F403 MCU, heated, with 1 kHz attitude output over serial. The author claims yaw drift within 1.5 deg/h after calibration. Firmware and host software are on Gitee; source code is promised but not yet released.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "GPL 3.0",
+  "orig": "Epsilon IMU / Helios IMU V1.0",
+  "files": [
+   {
+    "name": "Epsilon IMU repo (Gitee)",
+    "url": "https://gitee.com/ljy-felix/eIMU-V2"
+   },
+   {
+    "name": "Helios IMU V1.0 (older design)",
+    "url": "https://oshwhub.com/felix-liao/helios-imu-v1"
+   },
+   {
+    "name": "Helios IMU repo (Gitee)",
+    "url": "https://gitee.com/ljy-felix/himu020"
+   }
+  ]
+ },
+ {
+  "id": "48e1d941",
+  "title": "ESP32 reader for four VL53L0X distance sensors with a ROS 2 node",
+  "url": "https://github.com/unnc-aim/26RC_R2_tof_receiver",
+  "cat": "electrical/sensors",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "ESP32 Arduino firmware reads four VL53L0X sensors through a TCA9548A I2C mux and sends distance and health over serial to a ROS 2 node. Made for foot-height estimation. Wiring and protocol are documented. The node flags readings outside 0-2000 mm.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "season": 2026,
+  "lang": "zh"
+ },
+ {
+  "id": "6abcd46a",
+  "title": "Guide to using accelerometers and gyroscopes in embedded projects",
+  "url": "http://www.starlino.com/imu_guide.html",
+  "cat": "electrical/sensors",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "article",
+  "desc": "2009 Starlino tutorial on what accelerometers and gyroscopes measure, how to convert ADC readings to g and deg/s, and how to combine both to get tilt. Needs only basic trigonometry. Worked example uses the analog LIS331AL and LPR550AL sensors.",
+  "season": 2015,
+  "lang": "en",
+  "orig": "A Guide To using IMU (Accelerometer and Gyroscope Devices) in Embedded Applications.",
+  "files": [
+   {
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/wiki/4574/133"
+   },
+   {
+    "name": "DCM matrix tutorial (English)",
+    "url": "http://www.starlino.com/dcm_tutorial.html"
+   }
+  ]
+ },
+ {
+  "id": "d87e12fa",
+  "title": "GY-H1 six-axis IMU module with CAN, USB and UART output",
+  "url": "https://github.com/Q1anWan/GY-H1",
+  "cat": "electrical/sensors",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "hardware",
+  "desc": "Schematic, Gerbers, BOM, RT-Thread firmware and a Windows setup app for an ICM42688-P and GD32F303 board. Sends EKF quaternions or raw data at up to 1 kHz. CAN H and L are swapped versus RoboMaster boards; the README gives a fix.",
+  "lang": "zh",
+  "orig": "GY-H1: An ICM42688 IMU With CAN Interface",
+  "files": [
+   {
+    "name": "Schematic V1.1 (PDF)",
+    "url": "https://github.com/Q1anWan/GY-H1/blob/main/Document/SCH_V1.1.pdf"
+   },
+   {
+    "name": "Gerbers V1.1",
+    "url": "https://github.com/Q1anWan/GY-H1/blob/main/Document/GerberV1.1.zip"
+   },
+   {
+    "name": "Bill of materials",
+    "url": "https://github.com/Q1anWan/GY-H1/blob/main/Document/BOM_V1.1.xlsx"
+   },
+   {
+    "name": "Calibration fixture for 3D printing (STL)",
+    "url": "https://github.com/Q1anWan/GY-H1/blob/main/Document/Calibration_Fixture.stl"
+   },
+   {
+    "name": "Firmware source (Keil)",
+    "url": "https://github.com/Q1anWan/GY-H1/tree/main/Code"
+   },
+   {
+    "name": "Windows setup app and Python source",
+    "url": "https://github.com/Q1anWan/GY-H1/tree/main/Upper"
+   }
+  ]
+ },
+ {
+  "id": "eff95348",
+  "title": "How to approach an unfamiliar sensor, using an ultrasonic rangefinder",
+  "url": "https://bbs.robomaster.com/article/4332",
+  "cat": "electrical/sensors",
+  "also": [
+   "learning/electrical-courses"
+  ],
+  "kind": "article",
+  "desc": "Beginner lesson on learning a new sensor: mounting, pins, trigger and echo timing, then limits. The example module runs on 3-5.5 V, reads 2-450 cm at 5 V, and needs a trigger pulse of at least 10 us.",
+  "lang": "zh",
+  "orig": "【分享帖】第五课时 传感器 征服一款陌生的传感器"
+ },
+ {
+  "id": "4b1805c9",
+  "title": "MT6835 magnetic encoder board with CAN output for an RM2025 custom controller",
+  "url": "https://github.com/mnblzs/mt6835-magnetic-encoder",
+  "cat": "electrical/sensors",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "hardware",
+  "desc": "EasyEDA Pro project (schematic, PCB) and parts CSV. MT6835, STM32F103C8T6 and MAX3051 CAN transceiver; 5 V input; fits M3508 mounting holes. No Gerbers or test report. Encoder firmware is attached to the original OSHWHub page.",
+  "season": 2025,
+  "lang": "both",
+  "license": "CERN-OHL-S-2.0",
+  "orig": "MT6835磁编码器",
+  "files": [
+   {
+    "name": "Original OSHWHub project",
+    "url": "https://oshwhub.com/donnan/mt6835-ci-bian-ma-qi-2-1"
+   }
+  ]
+ },
+ {
+  "id": "a5a4965d",
+  "title": "RM2024 swerve module homing with an MA600 magnetic encoder",
+  "url": "https://bbs.robomaster.com/article/9532",
+  "cat": "electrical/sensors",
+  "also": [
+   "embedded/chassis-control",
+   "mechanical/chassis"
+  ],
+  "kind": "hardware",
+  "desc": "Finds the zero angle of swerve modules steered by an M3508 motor through a belt or gears, with an MA600 encoder and magnet ring. A photogate is still needed. Word report, schematic and PCB (EasyEDA Pro).",
+  "team": "PIE (Capital Normal University)",
+  "season": 2024,
+  "lang": "zh",
+  "orig": "【RM2024赛季-舵轮归中方案开源】首都师范大学"
+ },
+ {
+  "id": "9da307b7",
+  "title": "RM2025 serial encoder board for custom controllers (STM32G030, MT6816)",
+  "url": "https://bbs.robomaster.com/article/714070",
+  "cat": "electrical/sensors",
+  "also": [
+   "mechanical/custom-controller"
+  ],
+  "kind": "hardware",
+  "desc": "Encoder module with an STM32G030F6P6 and an MT6816 encoder chip. Two 4-pin serial ports carry power and data; resistors set them as independent ports or one shared open-drain port for a RoboMaster C board. EasyEDA Pro project.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY-NC 4.0",
+  "orig": "【RM2025-自定义控制器串口编码器硬件开源】哈尔滨工业大学（深圳）南工骁鹰战队",
+  "files": [
+   {
+    "name": "Encoder EasyEDA Pro project.epro",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/717d4f16c48d477cb1ddc21a7dfb812d1744391263536/ProDoc_编码器_2025-04-12.epro",
+    "code": "ngxy"
+   }
+  ]
+ },
+ {
+  "id": "5487bfe1",
+  "title": "RoboMaster Board C as a USB/CAN IMU module with ROS 2 driver",
+  "url": "https://github.com/XDU-IRobot/boardc-imu",
+  "cat": "electrical/sensors",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "code",
+  "desc": "Firmware sends the attitude quaternion over USB virtual serial and two CAN buses; packet formats are documented. The ROS 2 driver has CI builds from Foxy to Rolling. CubeMX project and library files must be regenerated before building.",
+  "team": "IRobot (Xidian University)",
+  "lang": "zh",
+  "orig": "把c板变成imu",
+  "files": [
+   {
+    "name": "STM32 firmware and packet format",
+    "url": "https://github.com/XDU-IRobot/boardc-imu/blob/main/stm32_firmware/README.md"
+   }
+  ]
+ },
+ {
+  "id": "0d2c122a",
+  "title": "ROS setup notes for CMP10A IMU, RealSense L515 and RPLIDAR S1",
+  "url": "https://github.com/HKUAstar/SensorTutorial",
+  "cat": "electrical/sensors",
+  "also": [
+   "parts/lidar-imu"
+  ],
+  "kind": "code",
+  "desc": "ROS notes and driver packages for three sensors: Yahboom CMP10A IMU, RealSense L515 (Ubuntu 20.04, ROS Noetic) and SLAMTEC RPLIDAR S1. Includes USB rules and a ROS example PDF for the IMU. Notes mix Chinese and English.",
+  "lang": "both",
+  "orig": "SensorTutorial",
+  "files": [
+   {
+    "name": "CMP10A IMU folder",
+    "url": "https://github.com/HKUAstar/SensorTutorial/tree/main/IMU_CMP10A-main"
+   },
+   {
+    "name": "RealSense L515 folder",
+    "url": "https://github.com/HKUAstar/SensorTutorial/tree/main/Intel_REALSENSE_L515"
+   },
+   {
+    "name": "SLAMTEC LiDAR folder",
+    "url": "https://github.com/HKUAstar/SensorTutorial/tree/main/SLAMTEC_Lidar-main"
+   }
+  ]
+ },
+ {
+  "id": "9ae8a635",
+  "title": "Using the MPU6500 IMU from the RoboMaster A board in your own project",
+  "url": "https://blog.csdn.net/weixin_42629671/article/details/160271485",
+  "cat": "electrical/sensors",
+  "also": [
+   "embedded/state-estimation"
+  ],
+  "kind": "article",
+  "desc": "Covers power filtering, I2C versus SPI, adding a magnetometer, Mahony and Kalman attitude estimation, six-position and ellipse-fit calibration, and tracing power noise. The title says a full wiring diagram is included.",
+  "lang": "zh",
+  "orig": "从RoboMaster A板到你的项目：手把手教你玩转MPU6500六轴传感器（附完整接线图）"
+ },
+ {
+  "id": "990f8f06",
+  "title": "Briter BRT multi-turn absolute encoder: RS485 manual V2.3 (Chinese)",
+  "url": "https://github.com/RoboVigor/RV-CornerStone-Steering-Wheel/blob/roboarm/doc/%E7%BC%96%E7%A0%81%E5%99%A8/002%20RS485%E8%AF%B4%E6%98%8E%E4%B9%A6%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE%20%E5%A4%9A%E5%9C%88V2.3.pdf",
+  "cat": "electrical/sensors",
+  "kind": "manual",
+  "desc": "25-page vendor manual for BRT multi-turn absolute rotary encoders: model codes, electrical specs, mechanical dimensions and the RS485 protocol. Kept in the robot arm branch of RoboVigor's steering-wheel firmware repo.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "002 RS485说明书通信协议 多圈V2.3",
+  "files": [
+   {
+    "name": "Direct download",
+    "url": "https://raw.githubusercontent.com/RoboVigor/RV-CornerStone-Steering-Wheel/roboarm/doc/%E7%BC%96%E7%A0%81%E5%99%A8/002%20RS485%E8%AF%B4%E6%98%8E%E4%B9%A6%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE%20%E5%A4%9A%E5%9C%88V2.3.pdf"
+   }
+  ]
+ },
+ {
+  "id": "431dbe78",
+  "title": "Briter BRT single-turn absolute encoder: CAN protocol manual V2.2 (Chinese)",
+  "url": "https://github.com/RoboVigor/RV-CornerStone-Steering-Wheel/blob/roboarm/doc/%E7%BC%96%E7%A0%81%E5%99%A8/003%20CAN%E8%AF%B4%E6%98%8E%E4%B9%A6%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE%2B%E5%8D%95%E5%9C%88V2.2.pdf",
+  "cat": "electrical/sensors",
+  "also": [
+   "electrical/communication"
+  ],
+  "kind": "manual",
+  "desc": "16-page vendor manual for Briter's BRT single-turn absolute rotary encoder with CAN bus output. Covers model numbers, electrical ratings, dimensions and precautions. Stored in RoboVigor's RV-CornerStone firmware repo.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "003 CAN说明书通信协议+单圈V2.2.pdf",
+  "files": [
+   {
+    "name": "Manual PDF",
+    "url": "https://raw.githubusercontent.com/RoboVigor/RV-CornerStone-Steering-Wheel/roboarm/doc/%E7%BC%96%E7%A0%81%E5%99%A8/003%20CAN%E8%AF%B4%E6%98%8E%E4%B9%A6%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE%2B%E5%8D%95%E5%9C%88V2.2.pdf"
+   }
+  ]
+ },
+ {
+  "id": "15fc9f5b",
+  "title": "External IMU board with MCU and CAN (Altium)",
+  "url": "https://github.com/Aryan6449/Altium-PCB-External-IMU",
+  "cat": "electrical/sensors",
+  "kind": "hardware",
+  "desc": "Altium PCB layout and one schematic sheet (MCU and CAN) for an external IMU board made for a RoboMaster club robot. The README has two images only: no part list, firmware or test results.",
+  "lang": "en",
+  "minor": true,
+  "orig": "Altium-PCB-External-IMU",
+  "files": [
+   {
+    "name": "PCB layout (PcbDoc)",
+    "url": "https://github.com/Aryan6449/Altium-PCB-External-IMU/blob/HEAD/External_IMU.PcbDoc"
+   },
+   {
+    "name": "MCU and CAN schematic (SchDoc)",
+    "url": "https://github.com/Aryan6449/Altium-PCB-External-IMU/blob/HEAD/MCU%20and%20CAN2.SchDoc"
+   }
+  ]
+ },
+ {
+  "id": "8da2036d",
+  "title": "Four circuits for reading 4-20 mA sensors with a 0-5 V ADC",
+  "url": "https://bbs.robomaster.com/article/405",
+  "cat": "electrical/sensors",
+  "also": [
+   "electrical/design-skills"
+  ],
+  "kind": "article",
+  "desc": "Compares four current-to-voltage circuits: a plain sense resistor, an LM324 op-amp, an OP07 with a TL431 supply, and the RCV420 IC. Explains the zero-offset problem at 4 mA and the drift of cheap op-amps.",
+  "season": 2015,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【转载】单片机ADC的一种妙用——I/V转换电路详解"
+ },
+ {
+  "id": "7f9f54f8",
+  "title": "HKT30-301 encoder datasheet for the 2015 chassis motor",
+  "url": "https://bbs.robomaster.com/article/325",
+  "cat": "electrical/sensors",
+  "also": [
+   "parts/motors"
+  ],
+  "kind": "pdf",
+  "desc": "Specification sheet PDF for the HKT30-301 encoder used on the 2015 competition chassis motor. Only useful for that older hardware.",
+  "season": 2015,
+  "lang": "zh",
+  "minor": true,
+  "orig": "底盘电机所用编码器的规格书",
+  "files": [
+   {
+    "name": "HKT30-301 chassis motor encoder.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201503/17/114146y9wtrtscstvvacvf.attach/底盘电机编码器—HKT30-301.pdf"
+   }
+  ]
+ },
+ {
+  "id": "cea4ddc0",
+  "title": "Motor overheat alarm using 70 C thermal switches",
+  "url": "https://bbs.robomaster.com/article/92",
+  "cat": "electrical/sensors",
+  "kind": "article",
+  "desc": "5 V alarm board for three motors: a 70 C normally open switch on each motor drives an 8050 transistor, buzzer and LED. Tested on a hot water glass, it took about 1 min to trip. A PT100 and STM8 thermometer version is outlined but not built.",
+  "team": "RCS (Xiamen University)",
+  "season": 2015,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【原创】【RCS至善dui】一种简单的电机过热保护方法及改....."
+ },
+ {
+  "id": "46afa647",
+  "title": "MPU6050 IMU datasheet in English",
+  "url": "https://bbs.robomaster.com/article/3575",
+  "cat": "electrical/sensors",
+  "kind": "manual",
+  "desc": "English manufacturer datasheet for the MPU6050 motion sensor, attached as a PDF. The post itself adds no notes, wiring or driver code.",
+  "lang": "en",
+  "minor": true,
+  "orig": "【分享帖】陀螺仪",
+  "files": [
+   {
+    "name": "MPU6050 datasheet (PDF)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201710/14/120156v22uyp2r1r1ucryy.attach/MPU6050-英文原版数据手册.pdf"
+   }
+  ]
+ },
+ {
+  "id": "9ba84c6f",
+  "title": "MPU9250 nine-axis IMU: Chinese manual and GY9250 module files",
+  "url": "https://bbs.robomaster.com/article/1329",
+  "cat": "electrical/sensors",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "manual",
+  "desc": "Chinese product manual plus a zip of GY9250/MPU9250 module material. The post lists the basics: I2C or SPI, 16-bit output, gyro up to ±2000 °/s, accelerometer up to ±16 g, magnetometer ±4800 uT.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】mpu9250中文资料",
+  "files": [
+   {
+    "name": "MPU9250 manual (Chinese).pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201511/11/105050rhb6imnmxnb666bm.attach/MPU9250产品中文说明书.pdf"
+   },
+   {
+    "name": "GY9250 MPU9250 files.zip",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201511/11/110012d975gkr5k7m5gk5u.zip/GY9250 MPU9250资料.zip"
+   }
+  ]
+ },
+ {
+  "id": "b6385b7b",
+  "title": "PX4FLOW optical flow sensor: code, schematic, paper and datasheet",
+  "url": "https://bbs.robomaster.com/article/1040",
+  "cat": "electrical/sensors",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "hardware",
+  "desc": "File pack for the PX4FLOW drone sensor: source code, v1.3 schematic, paper and MT9V034 datasheet. Specs listed: 120 Hz flow indoors, 250 Hz outdoors, onboard gyro and ultrasonic sensor. Title says core code would follow.",
+  "lang": "both",
+  "minor": true,
+  "orig": "【分享帖】光流定位（核心代码以后更新）",
+  "files": [
+   {
+    "name": "Flow-master source code.rar",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201510/06/160247vg452424g4242q4q.rar/Flow-master.rar"
+   },
+   {
+    "name": "PX4FLOW schematic v1.3.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201510/06/160310rkpfpp41jfdtfs3b.attach/px4flow-schematic-v1.3.pdf"
+   },
+   {
+    "name": "PX4FLOW paper.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201510/06/160307jgp1t06lfagxz1y3.attach/px4flow_paper.pdf"
+   },
+   {
+    "name": "MT9V034 datasheet.rar",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201510/06/160256ohyzik5dy4d4i44l.rar/mt9v034_datasheet.rar"
+   },
+   {
+    "name": "SURF.pdf",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201510/06/160321zi7j4zmodox5mk4u.attach/SURF.pdf"
+   }
+  ]
+ },
+ {
+  "id": "01ac27f0",
+  "title": "Range test of a 2 mW, 650 nm cross laser for aiming",
+  "url": "https://bbs.robomaster.com/article/606",
+  "cat": "electrical/sensors",
+  "also": [
+   "mechanical/shooter"
+  ],
+  "kind": "report",
+  "desc": "Daytime indoor visibility test of a 3-5 V red cross laser: clear at 5 m, quickly spotted at 8 m, faint at 10 m. The cross is about 70 cm wide at 4 m. A later edit says the 2015 rules changed the limit to 100 mW.",
+  "team": "Haiyun Robot Team (Xiamen University)",
+  "season": 2015,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享-厦大海韵机器人队】2mW激光测试报告新鲜出炉！！！",
+  "files": [
+   {
+    "name": "Laser module on Taobao",
+    "url": "http://item.taobao.com/item.htm?spm=a1z09.2.9.10.0NqfVz&id=24443528011&_u=ibcpn9c6d28"
+   }
+  ]
+ },
+ {
+  "id": "5baa5146",
+  "title": "Repairing a DJI Guidance unit that will not power on",
+  "url": "https://bbs.robomaster.com/article/1968245",
+  "cat": "electrical/sensors",
+  "also": [
+   "mechanical/drone"
+  ],
+  "kind": "article",
+  "desc": "Photo guide to fixing the power input of DJI's old Guidance sensor: opening the case, probing the 54540 regulator, and replacing the common-mode choke (LCSC part C92126). Only useful if you still own one.",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "minor": true,
+  "orig": "(过时的开源)大疆Guidance电源故障维修"
+ },
+ {
+  "id": "5f35d8bd",
+  "title": "Single-axis yaw gyro board with CAN output (STM32F103, MPU6050)",
+  "url": "https://github.com/GCUWildwolfteam/IMU6050",
+  "cat": "electrical/sensors",
+  "kind": "hardware",
+  "desc": "Schematic, PCB and firmware for a small gyro module that sends heading angle and Z-axis rate over CAN. Uses an STM32F103T8U6 and an MPU6050. The README says the firmware is unfinished; last updated in 2019.",
+  "team": "wild wolf (Guangzhou City University of Technology)",
+  "season": 2019,
+  "lang": "zh",
+  "minor": true,
+  "orig": "基于6050的单轴陀螺仪"
+ },
+ {
+  "id": "d93648c0",
+  "title": "Speed-measuring module and RFID open-source files (2016)",
+  "url": "https://bbs.robomaster.com/article/2411",
+  "cat": "electrical/sensors",
+  "also": [
+   "rules/referee-system"
+  ],
+  "kind": "hardware",
+  "desc": "RAR archive for a speed-measuring module and an RFID module, posted by the forum's admin account in March 2016. The post has no description, so open the archive to see which design files it holds.",
+  "season": 2016,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】测速模块和RFID开源",
+  "files": [
+   {
+    "name": "Speed module and RFID open-source files.rar",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201604/11/143851tfq8fk2vj2282ihz.rar/测速模块和RFID_开源.rar"
+   }
+  ]
+ },
+ {
+  "id": "0c8f4dba",
+  "title": "TinyF laser distance sensor: STM32 serial wiring and parsing code",
+  "url": "https://github.com/HNU-RoboMaster/HNU_RailTargetVehicle/blob/main/TinyF%E8%B5%84%E6%96%99/TinyF%E5%92%8CSTM32%E4%B8%B2%E5%8F%A3%E9%80%9A%E4%BF%A1.pdf",
+  "cat": "electrical/sensors",
+  "kind": "manual",
+  "desc": "6-page Chinese tutorial for the TinyF single-point laser time-of-flight distance module on an STM32F103C8T6. Covers UART wiring, the receive-buffer parsing function and key sensor parameters.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "TinyF和STM32串口通信.pdf",
+  "files": [
+   {
+    "name": "PDF download",
+    "url": "https://raw.githubusercontent.com/HNU-RoboMaster/HNU_RailTargetVehicle/main/TinyF%E8%B5%84%E6%96%99/TinyF%E5%92%8CSTM32%E4%B8%B2%E5%8F%A3%E9%80%9A%E4%BF%A1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "33094bb9",
+  "title": "UWB positioning kit manual: four anchors and two tags",
+  "url": "https://rm-static.djicdn.com/tem/Robomaster%20UWB%20%E5%AE%9A%E4%BD%8D%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf",
+  "cat": "electrical/sensors",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "manual",
+  "desc": "12-page manual (August 2017) for DJI's ultra-wideband kit. Covers anchor placement and coordinates, tag modules that output position and angle, and setup, plots and updates through RoboMaster Assistant.",
+  "season": 2018,
+  "lang": "zh",
+  "minor": true,
+  "files": [
+   {
+    "name": "Anchor kit guide, later version",
+    "url": "https://rm-static.djicdn.com/tem/17348/RoboMaster_UWB%E5%9F%BA%E7%AB%99%E5%AE%9A%E4%BD%8D%E5%A5%97%E8%A3%85%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf"
+   }
+  ]
+ }
+]

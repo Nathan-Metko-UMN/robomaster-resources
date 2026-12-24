@@ -49,4 +49,4 @@ A written tutorial with a C example that reads three-axis acceleration from an A
 - Initialization writes 0x0f to register 0x31 and 0x08 to 0x2d. Output data rate (register 0x2C), low-power mode and shock detection are left for the reader to configure.
 - No license is stated. The last change was on 2023-01-04.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

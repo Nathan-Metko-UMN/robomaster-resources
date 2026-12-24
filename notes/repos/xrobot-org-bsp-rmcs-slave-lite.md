@@ -60,4 +60,4 @@ Bare-metal C/C++ starting project from xrobot-org for the RMCS Slave Lite, a RIS
 - Warnings are errors (`-Werror`) in the application and LibXR, and C++ exceptions and RTTI are off. With `debug-ram`, all code must fit in the 128 KB ILM.
 - Apache-2.0 license. The board folder and `CMakeLists.txt` come from the HPM SDK and keep HPMicro's BSD-3-Clause notice. The README lists no hardware test results, schematics or board source.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

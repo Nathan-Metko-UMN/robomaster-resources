@@ -58,4 +58,4 @@ Full software workspace for a RoboMaster 2025 sentry: auto-aim, lidar navigation
 - No license is stated for the repository as a whole. Check each package and ask the authors before reusing code.
 - The README links the PolarBear team's GitHub organization, SMBU-PolarBear-Robotics-Team. Compare with the team's own repositories before building on this personal copy.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

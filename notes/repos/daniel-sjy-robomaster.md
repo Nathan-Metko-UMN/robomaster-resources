@@ -46,4 +46,4 @@ Embedded control firmware for a mecanum wheel infantry robot on an STM32F407. Th
 - The README has no build, flash, wiring or CAN ID instructions, and does not describe gimbal, shooter or auto-aim code. The CMake and OpenOCD files are the only build and flash clues.
 - No license is stated, so reuse terms are unknown; ask the author. The repository was created 2025-10-01 and last changed 2025-10-13.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

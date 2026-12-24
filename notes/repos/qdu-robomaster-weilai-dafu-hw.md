@@ -60,4 +60,4 @@ KiCad 10 design and production files for a 30.0 x 31.6 mm board that amplifies f
 - U2 uses a custom footprint, and U9 must match the UMW manufacturer and pinout in the project. Check both before substituting parts.
 - The file list and README show no mechanical design for the target or load cell mounting, and no license is stated. Manufacturing files were exported from the project saved on 2026-10-12.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

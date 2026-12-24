@@ -58,4 +58,4 @@ Navigation code for the 2023 sentry of Huazhong University of Science and Techno
 - The README gives no measured localization error, speed or CPU load. It only links a video of an uphill navigation test.
 - No license is stated for the repository as a whole. Check the bundled third-party packages separately. The last change was in September 2023.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

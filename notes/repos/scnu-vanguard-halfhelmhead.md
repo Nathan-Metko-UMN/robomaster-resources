@@ -51,4 +51,4 @@ C++ LibXR module by South China Normal University's Vanguard team for the upper 
 - The sample YAML differs from the defaults, e.g. `neck_lay_pos` 1.30 against 1.10 and `yaw_shrink_zero` 1.164 against 0.3915. Recalibrate zeros, limits, gains and inertia for another robot.
 - Created 2026-12-05 and last changed 2026-12-19, with 0 stars. License is Apache-2.0; the required modules are separate repositories, so check their licenses too.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

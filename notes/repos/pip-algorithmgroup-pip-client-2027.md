@@ -60,4 +60,4 @@ Desktop operator client by team PIP for the RoboMaster 2027 protocol V1.0.0. It 
 - The in-app update check exists only on the development branch, not in v0.4.0-rc.1. Portable builds are updated by hand.
 - The repository is Apache-2.0, but the README lists Qt MQTT as GPL-3.0-only or commercial. Check those terms before distributing a build. The README is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

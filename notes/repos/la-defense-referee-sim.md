@@ -6,7 +6,7 @@
 
 Python desktop tool that feeds simulated referee system frames to a robot main controller over a USB-TTL adapter, so referee code can be tested without official hardware. It also decodes what the robot sends back. Working GUI plus an older command-line script; team not stated.
 
-[Repository](https://github.com/la-defense/Referee_sim) · Python · 2026 · license: not stated · last change 2026-08-09
+[Repository](https://github.com/la-defense/Referee_sim) · Python · 2026 · license: not stated · last change 2026-08-09 · **[Code tour](../code-tours/la-defense-referee-sim.md)**
 
 ## What you need
 
@@ -52,4 +52,4 @@ Python desktop tool that feeds simulated referee system frames to a robot main c
 - For another robot, change the port, UART pins and robot ID. The default baud rate is 115200; the README gives 921600 for the video link. The GDB commands use that firmware's own symbol names.
 - No license is stated, so reuse terms are unknown. The repository was created and last changed on 2026-08-09, and the README lists no prebuilt exe download.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ C++ auto-aim by team Honglong (Southwest Petroleum University), built on Tongji 
 - For another robot, redo the calibration and use a separate YAML file. Turn off `stationary_target` for matches; it is meant for tuning delay on a target that spins in place.
 - MIT license; third-party models, SDKs and libraries keep their own terms. The repository also holds the team's 2026 season version in a separate folder. The serial and CAN protocol is not described in the README.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

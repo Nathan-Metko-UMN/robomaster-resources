@@ -52,4 +52,4 @@ A Windows and Ubuntu desktop program by PnX (HKUST Guangzhou) that receives and 
 - Test scripts and video samples are kept in an outer `processing/` folder that is not in the repository's top-level listing, so repeating the team's tests may need your own samples.
 - This note is based on the README and top-level file list only. The README does not give build commands, network setup or minimum hardware; the linked docs were not read.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

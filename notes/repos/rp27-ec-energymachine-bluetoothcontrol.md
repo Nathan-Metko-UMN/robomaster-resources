@@ -60,4 +60,4 @@ Firmware for a practice power rune, not a robot. A DJI C board runs the game log
 - The README has no mechanical drawings, blade board schematics or parts list, and none appear in the top-level file list. You would need a compatible rune, or must adapt the code to your own hardware.
 - No license is stated, so ask the authors about reuse. The README and wiring guide are in Chinese. The repository was created and last changed on 2026-12-10.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

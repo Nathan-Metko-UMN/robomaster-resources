@@ -58,4 +58,4 @@ Decision layer for an autonomous sentry, by the TARS_Go team of Jilin University
 - The README gives no match results, robot hardware or onboard computer model, and does not explain the settings in `dog.yaml`.
 - License is GPL-3.0. The last change was 2025-06-14, three days after the repository was created.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

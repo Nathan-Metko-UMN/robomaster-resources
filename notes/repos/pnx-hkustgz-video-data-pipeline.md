@@ -60,4 +60,4 @@ Python command-line tool by PnX that runs a pretrained YOLO or YOLO plus LiteHRN
 - `--save-video` ignores `sample_fps`, processes every source frame and cannot be combined with smoke frames, so inference work and image count rise.
 - No license is stated. Input videos, models and generated datasets are excluded from Git, so you must provide your own footage. The README gives no labeling accuracy figures.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

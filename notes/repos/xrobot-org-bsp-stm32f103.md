@@ -59,4 +59,4 @@ Board support project from xrobot-org that runs the XRobot module system and Lib
 - Licensed under Apache-2.0. Licenses of bundled third-party code are listed in `NOTICE`.
 - The library index also mentions an MSPM0G3519 project, but this repository's README and file list only cover the STM32F103.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

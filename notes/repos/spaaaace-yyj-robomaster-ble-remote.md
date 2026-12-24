@@ -55,4 +55,4 @@ A Flutter app that controls an ESP32-based practice target robot over BLE: spinn
 - The README says the app was developed with help from an AI model (deepseek-v4-pro), covering the protocol layer, interface, state sync and bug fixes. Review the code before relying on it.
 - No license is stated, so reuse terms are unclear; ask the author. The repository was created 2026-05-23 and last changed 2026-05-27.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -1,0 +1,810 @@
+[
+ {
+  "id": "b2c13119",
+  "title": "RoboMaster EP simulation in CoppeliaSim with ROS 2: install guide",
+  "url": "https://github.com/idsia-robotics/robotics-lab-usi-robomaster",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/simulation",
+   "s1-ep/teaching"
+  ],
+  "kind": "code",
+  "desc": "Pixi project from the IDSIA robotics group that builds the EP simulator and ROS 2 driver for CoppeliaSim 4.10 on macOS and Ubuntu 22.04 or 24.04. Covers setup, an install test, velocity commands and common errors.",
+  "lang": "en",
+  "best": true
+ },
+ {
+  "id": "9b4a50e6",
+  "title": "RoboMaster EP with Python SDK and ROS 2 Jazzy: teleop, logs, link latency test",
+  "url": "https://github.com/faisalzahid9/robomaster-assessment",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "SDK keyboard teleop with telemetry logging, plus ROS 2 bag and odometry analysis. Link test: mean ping 0.442 ms over USB (RNDIS), 14.069 ms over Wi-Fi AP, 0% loss on both. Final position discrepancy 0.058 m, yaw 13.44 degrees. Logs, plots, report.",
+  "lang": "en",
+  "best": true,
+  "files": [
+   {
+    "name": "GitHub",
+    "url": "https://github.com/faisalzahid9/robomaster-assessment/blob/main/report/RoboMaster_Assessment_Report.pdf"
+   },
+   {
+    "name": "Report PDF",
+    "url": "https://raw.githubusercontent.com/faisalzahid9/robomaster-assessment/main/report/RoboMaster_Assessment_Report.pdf"
+   }
+  ]
+ },
+ {
+  "id": "fbcf226d",
+  "title": "ROS 2 driver, messages and URDF models for the RoboMaster EP and S1",
+  "url": "https://github.com/jeguzzi/robomaster_ros",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Wraps a patched DJI Python SDK and exposes camera, odometry, gimbal, arm, gripper, LEDs and armor hits as ROS 2 topics and actions. Supports Foxy through Lyrical, with Docker files. An S1 must first be modified to accept the SDK.",
+  "lang": "en",
+  "license": "MIT",
+  "best": true,
+  "files": [
+   {
+    "name": "Documentation",
+    "url": "https://jeguzzi.github.io/robomaster_ros/"
+   },
+   {
+    "name": "Docker instructions",
+    "url": "https://github.com/jeguzzi/robomaster_ros/blob/main/docker.md"
+   },
+   {
+    "name": "Patched SDK fork it depends on",
+    "url": "https://github.com/jeguzzi/RoboMaster-SDK"
+   },
+   {
+    "name": "Author's note on S1 support (issue 19)",
+    "url": "https://github.com/jeguzzi/robomaster_ros/issues/19"
+   },
+   {
+    "name": "Same author's CoppeliaSim simulator for the EP and S1",
+    "url": "https://github.com/jeguzzi/robomaster_sim"
+   },
+   {
+    "name": "Project page",
+    "url": "https://jeguzzi.github.io/robomaster_ros/introduction.html"
+   },
+   {
+    "name": "Installation",
+    "url": "https://jeguzzi.github.io/robomaster_ros/installation.html"
+   },
+   {
+    "name": "Driver node reference",
+    "url": "https://jeguzzi.github.io/robomaster_ros/robomaster_driver_node.html"
+   },
+   {
+    "name": "Project page",
+    "url": "https://hub.docker.com/r/jeguzzi/robomaster_ros"
+   },
+   {
+    "name": "Project page",
+    "url": "https://jeguzzi.github.io/robomaster_ros/getting_started.html"
+   }
+  ]
+ },
+ {
+  "id": "13bf81d2",
+  "title": "ROS 2 Humble driver for RoboMaster EP, S1 and Tello Talent",
+  "url": "https://github.com/L2S-lab/robomaster_ros2",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Runs several EP, Core and S1 robots plus Tello Talent drones under separate namespaces. Camera images, EP arm and gripper services, chassis telemetry, armor events, fleet diagnostics. Limit: losing the joystick does not stop the robots.",
+  "team": "L2S (CentraleSupelec, Universite Paris-Saclay)",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "best": true,
+  "orig": "robomaster_ros2: A Framework for Multi-Robot Integration of DJI RoboMaster Series with ROS2",
+  "files": [
+   {
+    "name": "Documentation",
+    "url": "https://l2s-lab.github.io/robomaster_ros2/"
+   },
+   {
+    "name": "Conference paper (HAL)",
+    "url": "https://hal.science/hal-05841823v1"
+   },
+   {
+    "name": "Paper PDF",
+    "url": "https://hal.science/hal-05841823/file/ICSTCC_AT_2026_HAL.pdf"
+   },
+   {
+    "name": "Installation",
+    "url": "https://l2s-lab.github.io/robomaster_ros2/installation.html"
+   },
+   {
+    "name": "Troubleshooting and limits",
+    "url": "https://l2s-lab.github.io/robomaster_ros2/faq.html"
+   }
+  ]
+ },
+ {
+  "id": "f7ce045f",
+  "title": "ROS 2 platform for the RoboMaster S1 with Jetson Orin Nano and direct CAN",
+  "url": "https://github.com/maoztamir/robomaster-s1-jetson",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Python CAN driver with command watchdog, gamepad driving, RPLIDAR A1 obstacle avoidance, IMX219 stereo streams, RTAB-Map mapping and an Isaac Sim setup. Chassis control was tested on a real S1; mapping is experimental.",
+  "lang": "en",
+  "license": "MIT",
+  "best": true,
+  "files": [
+   {
+    "name": "Upstream CAN library (proroklab)",
+    "url": "https://github.com/proroklab/robomaster_sdk_can"
+   },
+   {
+    "name": "DJI RoboMaster SDK",
+    "url": "https://github.com/dji-sdk/RoboMaster-SDK"
+   }
+  ]
+ },
+ {
+  "id": "269b3579",
+  "title": "Wits RoboMaster S1 platform for Raspberry Pi with ROS 2",
+  "url": "https://github.com/AllyBarry/s1-robomaster",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Fork of the Cambridge S1 platform reworked for Raspberry Pi 4 and 5. Drives the S1 through an MCP2515 CAN HAT, with a hardware emergency stop, gamepad control and RViz. IR camera streams, but AprilTag detection needs calibration.",
+  "team": "Wits Robots (University of the Witwatersrand)",
+  "lang": "en",
+  "best": true,
+  "files": [
+   {
+    "name": "Upstream Cambridge repository",
+    "url": "https://github.com/proroklab/cambridge-robomaster"
+   }
+  ]
+ },
+ {
+  "id": "2970223c",
+  "title": "Donatello: ROS 2 navigation stack for a RoboMaster EP Core with lidar and depth camera",
+  "url": "https://github.com/glpuga/donatello_ros_stack",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/projects",
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Dockerized ROS 2 Humble stack for an EP Core carrying a Raspberry Pi 5, RealSense D435i and RPLidar A2. Has localization, navigation and mapping packages plus a Gazebo Fortress simulation. Builds on robomaster_ros; still in development.",
+  "lang": "en"
+ },
+ {
+  "id": "ad7704f8",
+  "title": "EP Core Teleop: ROS 2 and PyQt5 control panel for RoboMaster EP",
+  "url": "https://github.com/tejbindu/robomaster_teleop",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "PyQt5 GUI showing the live camera feed and four ToF distance readings, with chassis buttons, a stop button, arm X/Z sliders and gripper control. One launch file starts both the robomaster_ros EP driver and the GUI.",
+  "lang": "en"
+ },
+ {
+  "id": "5353bf43",
+  "title": "EP robot drops off the network when a RealSense camera starts: cause and fix",
+  "url": "https://robotics.stackexchange.com/questions/104393",
+  "cat": "s1-ep/ros",
+  "kind": "thread",
+  "desc": "A user running Nav2 on an EP Core with a Jetson Nano, ROS 2 Foxy and a RealSense camera lost the robot driver when the camera started. The answer: the Jetson and robot Wi-Fi antennas sat too close; moving them fixed it.",
+  "lang": "en",
+  "license": "CC BY-SA 4.0",
+  "orig": "ROS2 Node (Robomaster driver) getting disconnected after launching realsense node"
+ },
+ {
+  "id": "df0f6d95",
+  "title": "RoboMaster EP Core in MuJoCo with ROS 2 Humble",
+  "url": "https://github.com/12B-theDon/robomaster_mujoco",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble packages for a real EP Core and a matching MuJoCo simulation with camera topics and Xbox controller driving. Based on jeguzzi/robomaster_ros, with arm.py rewritten around a queue to cut arm delay.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Upstream robomaster_ros driver",
+    "url": "https://github.com/jeguzzi/robomaster_ros"
+   }
+  ]
+ },
+ {
+  "id": "fe2fed7d",
+  "title": "RoboMaster EP mapping and navigation for ROS Noetic on a Jetson Xavier NX",
+  "url": "https://github.com/yznn007/rm_ep_navigation",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Catkin workspace for an EP with a Jetson Xavier NX and RPLIDAR A2. Covers the mecanum chassis driver, odometry and IMU topics, gmapping SLAM, AMCL localization and TEB planning. Gamepad control is marked untested.",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "基于 Nvidia Jetson Xavier NX (Ubuntu20.04 & ROS Noetic) 的 DJI RoboMaster EP 的建图 & 导航功能包",
+  "files": [
+   {
+    "name": "Detailed docs (packages, topics, config, faults)",
+    "url": "https://github.com/yznn007/rm_ep_navigation/blob/main/docs/details.md"
+   }
+  ]
+ },
+ {
+  "id": "7023e7b2",
+  "title": "RoboMaster EP mapping and navigation for ROS Noetic, with external IMU fusion",
+  "url": "https://github.com/UEM-Embodied-AI-Lab/EP_navigation_Ros1",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "EP driver, URDF and launch files for gmapping SLAM, AMCL and the TEB planner with an RPLIDAR A2. An EKF fuses wheel odometry with an external HiPNUC HI12 IMU to counter odometry drift. RealSense D435i is optional.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "RoboMaster EP 建图与导航工作空间"
+ },
+ {
+  "id": "0c6b8391",
+  "title": "RoboMaster EP mapping and navigation workspace for ROS 2 Humble",
+  "url": "https://github.com/UEM-Embodied-AI-Lab/EP_navigation_Ros2",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "Runs slam_toolbox and Nav2 with an RPLIDAR A2, A1 or LD19 on an EP or EP Core. An EKF fuses chassis speed with an external HI12 IMU. Includes URDF and a Jetson Dockerfile. README says map quality and saving are not yet signed off.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "EP_navigation_v1.1 — RoboMaster EP 自主导航系统",
+  "files": [
+   {
+    "name": "Operating guide (remote control and RViz)",
+    "url": "https://github.com/UEM-Embodied-AI-Lab/EP_navigation_Ros2/blob/hi12-ros2/docs/usage_guide.md"
+   },
+   {
+    "name": "Reference driver: robomaster_ros",
+    "url": "https://github.com/jeguzzi/robomaster_ros"
+   }
+  ]
+ },
+ {
+  "id": "3ccd648c",
+  "title": "RoboMaster EP wheel and IMU odometry with an EKF in ROS 2",
+  "url": "https://github.com/kaamila42/ADVROBPHASE3",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/localization-mapping"
+  ],
+  "kind": "code",
+  "desc": "Python ROS 2 package that fuses wheel speeds and gyro data in a five-state EKF with innovation gating, then drives the EP to an AprilTag. Includes gyro bias calibration, trial logging, error plots and offline evaluation.",
+  "lang": "en",
+  "license": "GPL-3.0"
+ },
+ {
+  "id": "9b5c124f",
+  "title": "robomaster_description: URDF models of the RoboMaster S1 and EP Core",
+  "url": "https://jeguzzi.github.io/robomaster_ros/_sources/robomaster_description.rst.txt",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "manual",
+  "desc": "Docs for the URDF package in robomaster_ros. Separate xacro files cover chassis, wheels, gimbal, arm, gripper, camera and ToF sensor, then assemble into S1 and EP Core.",
+  "lang": "en"
+ },
+ {
+  "id": "98e3d70c",
+  "title": "RoboStack S1: solder-free ROS 2 conversion of a RoboMaster S1 with an M5Stack Core2",
+  "url": "https://qiita.com/tatsuyai713/items/e644d95d6bcb8b054c38",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/hacks",
+   "s1-ep/projects"
+  ],
+  "kind": "article",
+  "desc": "Step-by-step build: an M5Stack Core2 with a CAN unit plugs into the S1 and runs micro-ROS from the Arduino IDE. Covers parts, flashing, ROS 2 agent and wiring. The repo has base, avatar and micro-ROS versions.",
+  "season": 2022,
+  "lang": "other",
+  "orig": "M5Stackを使ってDJI RoboMaster S1を半田付けなしでROS2対応ロボットにする",
+  "files": [
+   {
+    "name": "Code: RoboStack S1",
+    "url": "https://github.com/RoboMasterS1Challenge/robostacks1"
+   },
+   {
+    "name": "micro-ROS for Arduino",
+    "url": "https://github.com/micro-ROS/micro_ros_arduino"
+   },
+   {
+    "name": "Base version",
+    "url": "https://github.com/RoboMasterS1Challenge/robostacks1/tree/main/RoboStackS1"
+   },
+   {
+    "name": "Avatar version",
+    "url": "https://github.com/RoboMasterS1Challenge/robostacks1/tree/main/RoboStackS1_avatar"
+   },
+   {
+    "name": "micro-ROS version",
+    "url": "https://github.com/RoboMasterS1Challenge/robostacks1/tree/main/RoboStackS1_micro-ros"
+   }
+  ]
+ },
+ {
+  "id": "467265cf",
+  "title": "ROS 2 driver documentation for DJI RoboMaster S1, EP and EP Core robots",
+  "url": "https://jeguzzi.github.io/robomaster_ros",
+  "cat": "s1-ep/ros",
+  "kind": "manual",
+  "desc": "Installation, launch files, URDF models, message definitions and per-module topics, actions and parameters for a driver that wraps DJI's Python SDK. Covers chassis, gimbal, arm, gripper, camera, blaster, armor, ToF, UART and vision.",
+  "lang": "en"
+ },
+ {
+  "id": "6e95acf8",
+  "title": "ROS 2 driver for RoboMaster S1 and EP with S1 Wi-Fi backends",
+  "url": "https://github.com/tatsuyai713/robomaster_ros",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Fork of jeguzzi's robomaster_ros for Humble and Jazzy. Controls an S1 over Wi-Fi, without IMU data, and an EP through DJI's SDK. Includes keyboard and PS5 controller teleop and a URDF model. README in Japanese.",
+  "lang": "other",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Upstream project docs",
+    "url": "https://jeguzzi.github.io/robomaster_ros"
+   }
+  ]
+ },
+ {
+  "id": "5faf3d3d",
+  "title": "ROS 2 driver for the DJI RoboMaster base over CAN (robomaster_core)",
+  "url": "https://github.com/iml130/robomaster_core",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "C++ ROS 2 node that talks to the stock motion controller over CAN. Publishes odometry, IMU, battery and joint states; takes cmd_vel, wheel speed, LED and EP servo commands. Needs the separate robomaster_can_controller library.",
+  "lang": "en",
+  "license": "MIT",
+  "orig": "RoboMaster Core ROS2 Package"
+ },
+ {
+  "id": "0703dc71",
+  "title": "ROS 2 driver for the RoboMaster S1 over its internal CAN bus",
+  "url": "https://github.com/proroklab/robomaster_ros2_can",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/hacks"
+  ],
+  "kind": "code",
+  "desc": "Two C++ nodes. One takes cmd_vel or per-wheel speeds and offers LED and emergency-stop services; the other publishes attitude, velocity, wheel speed and battery. The Cambridge RoboMaster platform builds it on ROS 2 Humble. No README.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "lang": "en",
+  "orig": "proroklab/robomaster_ros2_can",
+  "files": [
+   {
+    "name": "S1 CAN library (submodule)",
+    "url": "https://github.com/janblumenkamp/robomaster_sdk_can"
+   },
+   {
+    "name": "ROS 2 message package (submodule)",
+    "url": "https://github.com/proroklab/ros2_robomaster_msgs"
+   },
+   {
+    "name": "Cambridge RoboMaster platform",
+    "url": "https://github.com/proroklab/cambridge-robomaster"
+   },
+   {
+    "name": "Platform build guide",
+    "url": "https://proroklab.github.io/cambridge-robomaster/"
+   },
+   {
+    "name": "Platform paper (arXiv)",
+    "url": "https://arxiv.org/abs/2405.02198"
+   }
+  ]
+ },
+ {
+  "id": "55a69c3e",
+  "title": "ROS 2 Humble workspace for RoboMaster robot swarms",
+  "url": "https://github.com/Pontmousse/ros2_humble_swarm",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "ROS 2 packages for RoboMaster drivers, Marvelmind positioning, ArUco markers, Kalman filters and swarm controllers. Includes Docker images and an Ansible playbook for remote deployment. Ubuntu 22.04 recommended.",
+  "lang": "en",
+  "orig": "ros2_humble_swarm"
+ },
+ {
+  "id": "a455f355",
+  "title": "ROS course packages for the RoboMaster TT drone (NPU RoboCourse)",
+  "url": "https://github.com/npu-ius-lab/npurobocourse_sources",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Course workspace for ROS Noetic and Melodic with a TT (Tello Talent) driver, teleop, AprilTag detection, tracker and robot description. The driver publishes camera, IMU and mission pad pose topics.",
+  "team": "Northwestern Polytechnical University",
+  "lang": "en",
+  "access": "Driver supports authorized TT drones only",
+  "orig": "npurobocourse_sources",
+  "files": [
+   {
+    "name": "Original RMTT ROS driver",
+    "url": "https://github.com/tianbot/rmtt_ros"
+   },
+   {
+    "name": "NPU-RoboCourse repo",
+    "url": "https://github.com/cavayangtao/npurobocourse"
+   }
+  ]
+ },
+ {
+  "id": "c1968e6e",
+  "title": "ROS Melodic wrapper for the RoboMaster EP Core",
+  "url": "https://github.com/synonymous01/robomaster_interface",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "ROS 1 package that wraps the RoboMaster Python SDK and works around the Python version mismatch with Melodic. Runs on a Jetson Nano with Python 3.6 and 2.7, starts from one launch file, and depends on robot_pose_ekf.",
+  "lang": "en",
+  "orig": "robomaster_interface"
+ },
+ {
+  "id": "9d68fa1c",
+  "title": "ROS Noetic driver for the RoboMaster TT (Tello Talent) drone",
+  "url": "https://github.com/tianbot/rmtt_ros",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "Publishes camera, IMU, mission-pad pose, range and battery topics; takes velocity, takeoff, flip and LED commands. Adds AprilTag and face following, keyboard and joystick control and per-drone namespaces. Its driver core is a closed binary.",
+  "lang": "en",
+  "license": "Driver proprietary; other packages BSD-3-Clause",
+  "access": "site blocks some visitors"
+ },
+ {
+  "id": "abb17f4a",
+  "title": "ROS1 driver package for the RoboMaster EP",
+  "url": "https://github.com/LebinLiang/rmep_base",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Python wrapper around the official EP SDK. Publishes camera, IMU, odometry, TF and gimbal pose; takes cmd_vel and gimbal commands; offers services for the arm, gripper and six PWM outputs. Connects over Wi-Fi AP, LAN or USB.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "rmep_base",
+  "files": [
+   {
+    "name": "RoboMaster SDK documentation",
+    "url": "https://robomaster-dev.readthedocs.io/zh_CN/latest/introduction.html"
+   }
+  ]
+ },
+ {
+  "id": "b070510d",
+  "title": "ROS1 Noetic driver for RoboMaster S1 and EP",
+  "url": "https://github.com/jukindle/robomaster_ros",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Python driver built on DJI's official SDK, developed on ROS Noetic. Launch files cover the driver, Xbox controller teleop and an rviz view with the camera image. Works over WiFi; the S1 must be rooted first.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "orig": "jukindle/robomaster_ros",
+  "files": [
+   {
+    "name": "S1 SDK root tutorial (Reddit)",
+    "url": "https://www.reddit.com/r/RobomasterS1/comments/lwx45c/robomaster_s1_sdk_hack/"
+   }
+  ]
+ },
+ {
+  "id": "ce9bad90",
+  "title": "Strategy-game style control screen for robots tracked by UWB (Godot 4.5, ROS 2)",
+  "url": "https://github.com/MohismLab/robomaster_gui",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "3D screen showing robot poses and UWB (ultra-wideband) anchors. Box-select robots and right-click to move them in formation over cmd_vel. Supports the S1, a quadruped and Iris drones. Demo mode runs without ROS.",
+  "team": "MohismLab",
+  "lang": "zh"
+ },
+ {
+  "id": "728162ba",
+  "title": "Using Codex to write ROS 2 nodes for RoboMaster EP with Jetson and RealSense",
+  "url": "https://blog.csdn.net/weixin_32349093/article/details/167076624",
+  "cat": "s1-ep/ros",
+  "kind": "article",
+  "desc": "Generates ROS 2 nodes from plain-language prompts for a RoboMaster EP with a Jetson and RealSense D435i. Covers QoS settings, depth frame alignment and a thread-safe EP bridge, plus fixes for Jetson flashing, USB permissions and rviz2.",
+  "lang": "zh",
+  "orig": "Codex赋能ROS2机器人开发：Jetson+Realsense+Robomaster全栈实践"
+ },
+ {
+  "id": "a8a1ccf5",
+  "title": "XJTU 2021 summer camp: ROS navigation and grasping on the RoboMaster S1",
+  "url": "https://github.com/tianb03/rm2021_summer_camp",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/teaching"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic packages from the advanced class of an XJTU camp. They stream S1 video, detect AprilTags, correct odometry, plan paths and pick up blocks. Notes give the S1's smallest speed step (0.1 m/s) and typical video delay (about 220 ms).",
+  "team": "Du Xing (Xi'an Jiaotong University)",
+  "season": 2021,
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "orig": "RoboMaster2021冬、夏令营文档",
+  "files": [
+   {
+    "name": "Setup notes (RoboMaster2021.md)",
+    "url": "https://github.com/tianb03/rm2021_summer_camp/blob/HEAD/RoboMaster2021.md"
+   }
+  ]
+ },
+ {
+  "id": "fe3da0eb",
+  "title": "C++ SDK and ROS package for RoboMaster EP (RoboMasterEP-ROS)",
+  "url": "https://github.com/JoenHune/RoboMasterEP-ROS",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/sdk"
+  ],
+  "kind": "code",
+  "desc": "Standalone C++ SDK plus ROS package. Finds the EP over WiFi LAN, drives the chassis by text command or joystick (ROS Kinetic) and receives chassis push messages. Unfinished: no USB link, and LED control does not work.",
+  "lang": "en",
+  "license": "MIT",
+  "minor": true
+ },
+ {
+  "id": "3454e278",
+  "title": "EP-ROS: ROS Melodic wrapper and examples for RoboMaster EP",
+  "url": "https://github.com/qiayuanl/EP-ROS",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Python ROS Melodic workspace with base, bringup, localization and decision packages. Depends on apriltag_ros, pybind11, opus and avcodec. README covers install and build only; the test section is empty. Last push 2020.",
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "ROS packages (src)",
+    "url": "https://github.com/qiayuanl/EP-ROS/tree/master/src"
+   }
+  ]
+ },
+ {
+  "id": "c995f06a",
+  "title": "Getting RoboMaster S1 3D model data for Gazebo and RViz",
+  "url": "https://qiita.com/tatsuyai713/items/92a5f2e7d3fb8d404b11",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "article",
+  "desc": "Uses AssetStudio to export S1 meshes as FBX from the Unity-based Windows app, as a first step toward a ROS simulation. The author gives only an outline and says the data is for personal use and cannot be redistributed.",
+  "lang": "other",
+  "minor": true,
+  "orig": "RoboMaster S1のROS対応に向けて3Dデータを取得する",
+  "files": [
+   {
+    "name": "AssetStudio",
+    "url": "https://github.com/Perfare/AssetStudio"
+   }
+  ]
+ },
+ {
+  "id": "2bb8118a",
+  "title": "Linorobot2 adapted for DJI RoboMaster robots (ROS 2)",
+  "url": "https://github.com/esamet/lino2",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Modified copy of the linorobot2 and linorobot2_viz packages plus a Python package named robomaster_pkg. Three commits, last pushed in 2022. No README, and the RoboMaster model is not stated.",
+  "lang": "en",
+  "minor": true,
+  "orig": "Modified Linorobot2 for dji robomaster"
+ },
+ {
+  "id": "6a91f5fc",
+  "title": "RoboMaster EP URDF with Livox Mid-360 LiDAR added",
+  "url": "https://github.com/IkuoShige/robomaster_description",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "ROS description package based on robomaster_description from jeguzzi/robomaster_ros, with a Mid-360 LiDAR added to the robot model. Has URDF, meshes, launch files and an RViz config. The README is a few lines of Japanese.",
+  "lang": "other",
+  "license": "MIT",
+  "minor": true,
+  "files": [
+   {
+    "name": "Original robomaster_description package",
+    "url": "https://github.com/jeguzzi/robomaster_ros/tree/main/robomaster_description"
+   }
+  ]
+ },
+ {
+  "id": "53b4b0ce",
+  "title": "RoboMaster EP with ROS 2 Foxy on a Raspberry Pi 4B",
+  "url": "https://blog.csdn.net/qq_28372745/article/details/128624861",
+  "cat": "s1-ep/ros",
+  "kind": "article",
+  "desc": "Installs Ubuntu 20.04, ROS 2 Foxy and the RoboMaster SDK on a Raspberry Pi 4B, then connects to an EP robot and tests it. Covers the Python version problems met on the way. Part 3 of a series.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RoboMaster EP 实用功能开发（三）： 基于树莓派的ROS2机器人系统搭建"
+ },
+ {
+  "id": "9cfc4c80",
+  "title": "RoboMaster S1 ROS bridge using a Nucleo board and CAN: project overview",
+  "url": "https://blog.csdn.net/gitblog_00389/article/details/142837391",
+  "cat": "s1-ep/ros",
+  "kind": "article",
+  "desc": "Introduces an open-source package that controls a RoboMaster S1 over a ROS network. The stack is ROS, a Nucleo-F767ZI board and CAN bus; the development setup is an Ubuntu PC and a WiFi network.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "DJI RoboMaster S1 ROS Bridge Package：开启智能机器人控制新纪元"
+ },
+ {
+  "id": "00217ff2",
+  "title": "ROS 1 driver for the RoboMaster S1 chassis (cmd_vel)",
+  "url": "https://github.com/sgrsn/robomaster_s1_driver",
+  "cat": "s1-ep/ros",
+  "also": [
+   "s1-ep/hacks"
+  ],
+  "kind": "code",
+  "desc": "ROS 1 (catkin, rospy) node that drives the S1 chassis from cmd_vel Twist messages over CAN, using the robomaster-python-hack submodule. One 41-line node, no sensor or camera topics. No README; last updated April 2022.",
+  "lang": "en",
+  "license": "MIT (package.xml)",
+  "minor": true,
+  "files": [
+   {
+    "name": "robomaster_node.py",
+    "url": "https://github.com/sgrsn/robomaster_s1_driver/blob/main/robomaster_s1_driver/robomaster_node.py"
+   },
+   {
+    "name": "robomaster-python-hack submodule",
+    "url": "https://github.com/sgrsn/robomaster-python-hack/tree/301198b5a69387906bb904402cb447f2c5697455"
+   }
+  ]
+ },
+ {
+  "id": "541e666f",
+  "title": "ROS 1 wrapper for the RoboMaster S1 using DJI's Python SDK",
+  "url": "https://github.com/erdemuysalx/robomaster-s1-ros",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "One rospy node publishes 720p camera frames; another turns chassis and gimbal messages into SDK calls. Needs patching: sideways speed is fixed at zero, and the IMU, ESC and battery node crashes on a misspelled attribute. No launch files.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "DJI Robomaster S1 ROS Driver"
+ },
+ {
+  "id": "ab465615",
+  "title": "ROS 2 message and service definitions for RoboMaster robots (Prorok Lab)",
+  "url": "https://github.com/proroklab/ros2_robomaster_msgs",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Small ROS 2 interface package with msg and srv folders. Needed as a dependency of the lab's Language-Driven Exploration code. It has no README, so read the definition files directly.",
+  "lang": "en",
+  "minor": true,
+  "orig": "ros2_robomaster_msgs"
+ },
+ {
+  "id": "c18b86d5",
+  "title": "ROS 2 workspace for RoboMaster EP with CoppeliaSim",
+  "url": "https://github.com/12B-theDon/robomaster_ros2",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/simulation"
+  ],
+  "kind": "code",
+  "desc": "Workspaces for running a RoboMaster EP over ROS 2 on Ubuntu 22.04, with a CoppeliaSim Pro 4.9.0 folder included. There is no README, and build and install output is committed next to the source.",
+  "lang": "en",
+  "minor": true,
+  "orig": "robomster ep, ros2 network, linux(ubuntu 22.04)"
+ },
+ {
+  "id": "903c6a07",
+  "title": "ROS driver for the RoboMaster TT (Tello Talent) drone",
+  "url": "https://github.com/bertrandsylv/rmtt_ros_driver",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Python ROS package with topics for takeoff, landing, cmd_vel, RGB LED, bottom range sensor, IMU acceleration, attitude, front camera and battery. LED array, mission pads and transforms were unfinished at the last update in November 2022.",
+  "lang": "en",
+  "license": "MIT",
+  "minor": true,
+  "orig": "rmtt_ros_driver"
+ },
+ {
+  "id": "27be3488",
+  "title": "ROS Melodic packages for a RoboMaster EP with a Jetson Nano",
+  "url": "https://github.com/izh20/ros_rmep",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Publishes EP odometry and takes cmd_vel over USB; maps with gmapping and an RPLidar A3. Face following (Baidu API plus KCF tracker) is included but its camera and gimbal lines are commented out. Clone rplidar_ros separately. 2020 code.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "izh20/ros_rmep"
+ },
+ {
+  "id": "892e76fd",
+  "title": "ROS node architecture diagrams for an autonomous RoboMaster S1",
+  "url": "https://github.com/RoboMasterS1Challenge/robomaster_architecture",
+  "cat": "s1-ep/ros",
+  "kind": "report",
+  "desc": "Two PlantUML diagrams, design only. They lay out nodes for an S1 with OpenCR, Jetson Nano, two lidars and RealSense T265 and D435: Hough-matching plus EKF localization, depth-cluster and image fusion, enemy finding, hybrid A* planning.",
+  "lang": "en",
+  "minor": true,
+  "orig": "Architecture Design Documentation for the Robomaster S1 Challenge",
+  "files": [
+   {
+    "name": "ROS node graph (PlantUML)",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_architecture/blob/master/ros_nodes.pu"
+   },
+   {
+    "name": "Hardware and cloud modules (PlantUML)",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_architecture/blob/master/modules.pu"
+   },
+   {
+    "name": "Same group's later S1 reference design (hardware, software)",
+    "url": "https://github.com/RoboMasterS1Challenge/robomaster_s1_ros_reference_design"
+   }
+  ]
+ },
+ {
+  "id": "291ebb59",
+  "title": "ROS workspace for an EP and drone delivery task, with Gazebo and PX4 simulation",
+  "url": "https://github.com/RnalU/Dji_EP_ws",
+  "cat": "s1-ep/ros",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "ROS Noetic: EP driver on DJI's Python SDK, delivery state machine, Gazebo world and PX4/Prometheus drone flight with QR-code landing. Unfinished: item recognition is a random pick, and drone scripts import a driver package since renamed.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "RnalU/Dji_EP_ws",
+  "files": [
+   {
+    "name": "Simulation setup guide",
+    "url": "https://github.com/RnalU/Dji_EP_ws/blob/master/README_SIMULATION.md"
+   },
+   {
+    "name": "Simulated flight without an RC transmitter",
+    "url": "https://github.com/RnalU/Dji_EP_ws/blob/master/AUTONOMOUS_FLIGHT_GUIDE.md"
+   },
+   {
+    "name": "Task status list",
+    "url": "https://github.com/RnalU/Dji_EP_ws/blob/master/TODO.md"
+   }
+  ]
+ },
+ {
+  "id": "59094f2a",
+  "title": "ROS workspace for RoboMaster EP navigation and grasping, sim-to-real (2022)",
+  "url": "https://github.com/JosefGst/rm2022_sim2real",
+  "cat": "s1-ep/ros",
+  "kind": "code",
+  "desc": "Catkin workspace with folders for EP bringup, robot description, teleop, navigation, and detect-and-grasp, plus RealSense and image_pipeline packages. No documentation: the README is empty. Build and devel output is committed.",
+  "season": 2022,
+  "lang": "en",
+  "minor": true,
+  "orig": "rm2022_sim2real",
+  "files": [
+   {
+    "name": "Source packages (sim2real_ep)",
+    "url": "https://github.com/JosefGst/rm2022_sim2real/tree/main/src/sim2real_ep"
+   }
+  ]
+ }
+]

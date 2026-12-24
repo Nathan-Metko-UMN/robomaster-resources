@@ -52,4 +52,4 @@ Embedded control firmware for team WANDER's (GBU) RoboMaster 2026 infantry robot
 - No test results or performance figures are given.
 - MIT license, copyright 2026 MOS.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

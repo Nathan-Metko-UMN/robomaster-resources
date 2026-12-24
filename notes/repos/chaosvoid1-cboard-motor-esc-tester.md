@@ -56,4 +56,4 @@ Keil firmware that turns a RoboMaster C Board into a bench tester for one motor 
 - The README says to calibrate a C610 on first use and after a motor or ESC swap, and recommends calibrating a C620 after a swap. Do it unloaded, since the C610 procedure spins the motor.
 - No license is stated. The README mentions a channel table, `VOFA_Channels.csv`, but it is not in the top-level file list. No measured test results are given.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

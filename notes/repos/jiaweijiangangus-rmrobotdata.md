@@ -54,4 +54,4 @@ Scrapes RoboMaster robot statistics and turns them into a static multi-page webs
 - No license is stated, so terms for reuse of the code and data are not given. Ask the author before republishing.
 - Created 2026-02-05, last changed 2026-09-06. Newer data requires a fetch, which depends on the online source still working.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

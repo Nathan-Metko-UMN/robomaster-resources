@@ -56,4 +56,8 @@ A Python neural network that finds armor plates in an image and returns a box pl
 - Planned but not marked as finished in the README: a points-only output, changes to the boundary limits, network changes and a MobileViT backbone. The last repository change was in March 2023.
 - License is AGPL-3.0, and the README asks users to comply with it. Read its source-sharing terms before combining this code with a private codebase.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **export.py fails with 'list assignment index out of range' when converting a trained .pt model to .onnx** The owner's first check is that the input size in the export command matches the training size. The reporter used 640x640 for both and still got the error. The owner offered to test the .pt file; no fix is shown in the thread. ([issue 2](https://github.com/TAber-W/RM_4-points_yolov5/issues/2))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

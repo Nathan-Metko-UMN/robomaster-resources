@@ -51,4 +51,4 @@ A Godot extension in C++ that receives the video link's UDP stream, rebuilds and
 - No license is stated. Ask the team before reusing or redistributing the code.
 - Created 2026-05-11 and last changed 2026-07-21. The README lists no releases or known problems.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

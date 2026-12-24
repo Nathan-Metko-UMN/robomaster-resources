@@ -49,4 +49,4 @@ ROS packages that fly a simulated drone through a course of rings in DJI's 2022 
 - The README gives no lap times, ring detection accuracy or details of the detection method, and does not mention flight on a real drone.
 - No license is stated, so ask the author about terms before reusing the code. The last change was in September 2023.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -47,4 +47,4 @@ A driver module by xrobot-org for the Texas Instruments INA228 power monitor chi
 - The README gives no standalone build or flash steps, wiring diagram, supported main controller list or measured accuracy. It assumes an existing XRobot/LibXR project.
 - Licensed under Apache-2.0. The repository was created 2026-03-04 and last changed 2026-12-19.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

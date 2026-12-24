@@ -58,4 +58,4 @@ Onboard computer software for a semi-autonomous tracked robot that picks up and 
 - The repository root also has two Chinese Markdown files whose names indicate a script and an outline for an open-source presentation. The README does not describe them.
 - License: Apache-2.0. The repository was created 2026-03-01 and last changed 2026-05-30.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -54,4 +54,4 @@ Final course project in Python that makes a RoboMaster robot follow a floor line
 - No license is stated, so permission to reuse the code is unclear. `CODE_PROVENANCE.md` is present, but its content was not reviewed for this note.
 - The README is in Chinese. It gives no robot model, connection setup or measured results. This note is based on the README and file list only.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

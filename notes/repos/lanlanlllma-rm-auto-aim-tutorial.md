@@ -6,7 +6,7 @@
 
 C++ auto-aim workspace for ROS 2, published by GitHub user lanlanlllma (team not stated), with a guide from installing ROS 2 to detecting armor plates in a recorded video and viewing the results in Foxglove. It covers deployment only; the algorithms and use on a real robot are not explained.
 
-[Repository](https://github.com/lanlanlllma/rm_auto_aim_tutorial) · C++ · license: not stated · last change 2025-12-16
+[Repository](https://github.com/lanlanlllma/rm_auto_aim_tutorial) · C++ · 2024 · license: not stated · last change 2025-12-16
 
 ## What you need
 
@@ -53,4 +53,4 @@ C++ auto-aim workspace for ROS 2, published by GitHub user lanlanlllma (team not
 - The ROS 2 installer is a script downloaded over plain HTTP and run directly. The official ROS 2 Jazzy instructions are an English alternative.
 - The README title says 2024, but the repository was created 2025-03-23 and last changed 2025-12-16. The season and robot type are not stated.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

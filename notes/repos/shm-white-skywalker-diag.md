@@ -60,4 +60,4 @@ Qt 6 / QML app that plots robot variables live, edits runtime parameters, record
 - iOS has no USB serial support, only simulation and replay, and the default IPA is unsigned. Default Android packages get a new temporary signature per build, so one cannot update another.
 - No license is stated, so ask the author about reuse terms. The repository was created on 2026-12-12 and last changed on 2026-12-19.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

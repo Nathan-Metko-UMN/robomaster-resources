@@ -54,4 +54,4 @@ C++ and OpenCV vision program for an infantry robot by the Wild Wolf team (Guang
 - Known problems: slow tracking of targets that change speed, single-thread processing, and target loss when the gimbal follows the rune plate to its top position. The team suggests a camera on the chassis.
 - No license is stated, and the README gives no frame rate, hit rate or range. Contour size limits are fixed pixel values, so expect to retune them and recalibrate for another camera or lens.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

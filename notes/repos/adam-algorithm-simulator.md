@@ -6,7 +6,7 @@
 
 Connects the Daedalus 3D RoboMaster simulator to ROS 2 so two open-source auto-aim stacks, FYT2024 and SuperPower sp_vision_25, can detect, track, aim and fire at simulated target robots. It reports hit rate over the last 100 shots. The team behind it is not stated.
 
-[Repository](https://github.com/Adam-algorithm/simulator) · C++ · 2026 · license: not stated · last change 2026-08-06
+[Repository](https://github.com/Adam-algorithm/simulator) · C++ · 2026 · license: not stated · last change 2026-08-06 · **[Code tour](../code-tours/adam-algorithm-simulator.md)**
 
 ## What you need
 
@@ -60,4 +60,4 @@ Connects the Daedalus 3D RoboMaster simulator to ROS 2 so two open-source auto-a
 - If no target is detected, check that the enemy color is set to blue (`detect_color: 1` or `enemy_color: "blue"`), turn ROI off, lower the thresholds, and make sure only one stack is running.
 - Install steps start from `hk_sim-source.tar.gz`, with no download location given; after cloning, check that the bundled folders are complete. No license is stated. `HANDOFF.md` is in the README's folder list but not at the top level.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

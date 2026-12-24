@@ -1,0 +1,1486 @@
+[
+ {
+  "id": "2b377c92",
+  "title": "FAST-LIO with a Livox Mid-360 and Nav2 on a tracked robot",
+  "url": "https://www.youtube.com/watch?v=0oBHPxRycTk",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "video",
+  "desc": "A 14-minute setup walkthrough on the ATCrawler robot: Mid-360 review and printed mount, installing FAST-LIO, odometry tests, a 2D map from slam_toolbox, then Nav2 driving and outdoor mapping. Sponsored by PCBWay.",
+  "lang": "en",
+  "best": true
+ },
+ {
+  "id": "d06e8ab7",
+  "title": "FAST-LIO2: LiDAR-inertial odometry package",
+  "url": "https://github.com/hku-mars/FAST_LIO",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "C++ package that fuses LiDAR and IMU data with an iterated Kalman filter for odometry and mapping, at over 100 Hz LiDAR rate. ROS 1 (catkin, Melodic or later). Supports Livox, Velodyne and Ouster LiDARs, external IMUs and ARM boards.",
+  "lang": "en",
+  "license": "GPL-2.0",
+  "best": true,
+  "files": [
+   {
+    "name": "FAST-LIO2 paper (PDF in repo)",
+    "url": "https://github.com/hku-mars/FAST_LIO/blob/main/doc/Fast_LIO_2.pdf"
+   },
+   {
+    "name": "FAST-LIO-LOCALIZATION (relocalization)",
+    "url": "https://github.com/HViktorTsoi/FAST_LIO_LOCALIZATION"
+   },
+   {
+    "name": "LI_Init (LiDAR-IMU calibration)",
+    "url": "https://github.com/hku-mars/LiDAR_IMU_Init"
+   },
+   {
+    "name": "ikd-Tree",
+    "url": "https://github.com/hku-mars/ikd-Tree"
+   }
+  ]
+ },
+ {
+  "id": "f0de8e1e",
+  "title": "Localization and navigation handbook for new RoboMaster algorithm members",
+  "url": "https://github.com/TuxMonkey2004/localization-navigation-handbook",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "learning/robotics-courses",
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "pdf",
+  "desc": "237-page PDF with LaTeX source, 30 chapters. Covers odometry, SLAM, Cartographer, FAST-LIO2, Point-LIO, Nav2, 3D navigation, calibration and tuning, plus a RoboMaster chapter and a Chinese-English glossary.",
+  "team": "C ONE (Dalian Minzu University)",
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (template class file: LPPL 1.3c)",
+  "best": true,
+  "orig": "定位与导航技术文档",
+  "files": [
+   {
+    "name": "Handbook PDF",
+    "url": "https://github.com/TuxMonkey2004/localization-navigation-handbook/blob/main/%E5%AE%9A%E4%BD%8D%E4%B8%8E%E5%AF%BC%E8%88%AA%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3.pdf"
+   }
+  ]
+ },
+ {
+  "id": "ce8b18b5",
+  "title": "Point-LIO ROS 2 fork for the RM2025 sentry, with prior map input",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/point_lio/tree/RM2025_SMBU_auto_sentry",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 port of Point-LIO lidar-inertial odometry, from the team's 2025 sentry branch. Adds loading of a prior PCD point cloud map. README covers Livox Mid360 and Velodyne setup and recommends ROS 2 Humble.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "season": 2025,
+  "lang": "en",
+  "best": true,
+  "orig": "Point-LIO ROS2, branch RM2025_SMBU_auto_sentry"
+ },
+ {
+  "id": "09ec9cc3",
+  "title": "SLAM course by Cyrill Stachniss: 22 lecture recordings",
+  "url": "https://www.youtube.com/playlist?list=PLgnQpQtFTOGQrZ4O5QzbIHgl3b1JHimN_",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "course",
+  "desc": "Full university course from winter 2013/14 in Freiburg. Covers Bayes, extended and unscented Kalman filters, grid maps, particle filters, FastSLAM and least-squares graph SLAM.",
+  "lang": "en",
+  "best": true
+ },
+ {
+  "id": "2afe2230",
+  "title": "Small Point-LIO: faster LiDAR-inertial odometry for sentries",
+  "url": "https://bbs.robomaster.com/article/813022",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "community/chat",
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Rewrite of Point-LIO, code on GitHub. The author reports 2 to 3 times the speed at equal parameters and explains the changes: simpler preprocessing, faster iVox map and hash table, fixed-size filter matrices. QQ (chat app) group: 1070252119.",
+  "team": "ACE (Dongguan University of Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "MIT",
+  "best": true,
+  "orig": "【RM26赛季定位算法开源-东莞理工学院-ACE战队】Small Point-LIO，一个比 Point-LIO 快 2 - 3 倍的里程计",
+  "files": [
+   {
+    "name": "small_point_lio on GitHub",
+    "url": "https://github.com/yancey2023/small_point_lio"
+   },
+   {
+    "name": "Mirror in China",
+    "url": "https://www.yanceymc.cn/gitea/Yancey/small_point_lio"
+   },
+   {
+    "name": "GitHub",
+    "url": "https://github.com/Aurora-UJS/small_point_lio"
+   },
+   {
+    "name": "Original Point-LIO",
+    "url": "https://github.com/hku-mars/Point-LIO"
+   }
+  ]
+ },
+ {
+  "id": "7f23e95e",
+  "title": "small_gicp relocalization node for ROS 2 sentry navigation",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/small_gicp_relocalization",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "C++ node for ROS 2 Humble that aligns a live registered point cloud to a prior map with small_gicp and publishes the map-to-odom correction. The prior map can come from Point-LIO or similar tools.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "best": true,
+  "files": [
+   {
+    "name": "small_gicp library",
+    "url": "https://github.com/koide3/small_gicp.git"
+   }
+  ]
+ },
+ {
+  "id": "fc1c0110",
+  "title": "TDT sentry localization: LiDAR-inertial odometry with map and UWB fusion",
+  "url": "https://bbs.robomaster.com/article/1971759",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "LiDAR-inertial odometry front end plus a factor-graph back end that fuses prior-map registration and UWB. Can start while moving and recover a lost position. Uses about 15% of one CPU core in normal tracking, more during recovery.",
+  "team": "TDT (Northeastern University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0",
+  "best": true,
+  "orig": "RM2026 东北大学 TDT 哨兵定位 开源",
+  "files": [
+   {
+    "name": "GitHub repo",
+    "url": "https://github.com/mozihe/z-localization.git"
+   }
+  ]
+ },
+ {
+  "id": "246b7e91",
+  "title": "Thornbots ARC 2026 sentry localization package (SLAM, AMCL, EKF)",
+  "url": "https://github.com/Thornbots/sentry_localization",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "ROS 2 package for the Thornbots ARC 2026 sentry. Takes wheel odometry and a lidar scan; slam_toolbox or AMCL (default) gives the map pose, rf2o laser odometry plus an EKF the local one. No hardware dependency. README covers interfaces and tests.",
+  "team": "Thornbots (Rose-Hulman Institute of Technology)",
+  "season": 2026,
+  "lang": "en",
+  "license": "Apache-2.0",
+  "best": true
+ },
+ {
+  "id": "fae48f21",
+  "title": "Adaptive-LIO LiDAR-IMU odometry for sentry robots (ROS 2 Jazzy)",
+  "url": "https://github.com/ECUST-Origin-Sentry-Team/Adaptive-LIO",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "LiDAR-IMU odometry with an inner ESKF corrected by Ceres scan matching and an outer ESKF for high-rate output. Supports Livox Mid-360 and bag playback. No global localization. The October 2026 rework was not robot-tested.",
+  "team": "Origin (East China University of Science and Technology)",
+  "lang": "zh",
+  "orig": "Adaptive-LIO：面向 RoboMaster 哨兵机器人的 LiDAR–IMU 里程计",
+  "files": [
+   {
+    "name": "Original Adaptive-LIO",
+    "url": "https://github.com/chengwei0427/Adaptive-LIO"
+   },
+   {
+    "name": "Adaptive-LIO paper (IEEE)",
+    "url": "https://ieeexplore.ieee.org/document/10806842"
+   },
+   {
+    "name": "Adaptive-LIO paper (arXiv)",
+    "url": "https://arxiv.org/abs/2503.05077"
+   }
+  ]
+ },
+ {
+  "id": "2278cac0",
+  "title": "Adding wheel odometry to FAST-LIO to stop localization loss",
+  "url": "https://tobrightmoon.github.io/2026/12/12/fast-lio/01.%20%E7%94%A8%E8%BD%AE%E9%80%9F%E9%87%8C%E7%A8%8B%E8%AE%A1%E5%A2%9E%E5%BC%BA%20Fast-LIO%EF%BC%9A%E9%80%80%E5%8C%96%E6%A3%80%E9%AA%8C%E3%80%81%E9%80%9F%E5%BA%A6%E8%9E%8D%E5%90%88%E4%B8%8E%E4%BD%8D%E5%A7%BF%E8%BD%AF%E7%BA%A6%E6%9D%9F/",
+  "cat": "autonomy/localization-mapping",
+  "kind": "article",
+  "desc": "General robotics post, useful for sentries. Limits lidar odometry drift by detecting poor geometry, gating wheel speed updates and adding a relative pose constraint. The blog also covers FAST-LIO2, Nav2 AMCL and EKF.",
+  "lang": "zh",
+  "orig": "用轮速里程计增强 Fast-LIO：退化检验、速度融合与位姿软约束",
+  "files": [
+   {
+    "name": "Post archive",
+    "url": "https://tobrightmoon.github.io/archives/"
+   },
+   {
+    "name": "FAST-LIO source reading",
+    "url": "https://tobrightmoon.github.io/2026/06/26/fast-lio/00.fast-lio%E6%BA%90%E7%A0%81%E5%AF%BC%E8%AF%BB/"
+   }
+  ]
+ },
+ {
+  "id": "bab48b31",
+  "title": "Alliance fork of the Livox ROS 2 driver for HAP and Mid-360 LiDARs",
+  "url": "https://github.com/Alliance-Algorithm/livox_ros_driver2",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Livox driver that builds with plain colcon or inside the team's RMCS workspace; ROS 2 Jazzy is recommended. The Chinese README gives a patched Livox-SDK2 build command that works around compiler problems.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "RMCS quick start wiki",
+    "url": "https://github.com/Alliance-Algorithm/RMCS/wiki/Quick-Start"
+   },
+   {
+    "name": "Livox-SDK2",
+    "url": "https://github.com/Livox-SDK/Livox-SDK2"
+   }
+  ]
+ },
+ {
+  "id": "c388826b",
+  "title": "Alliance relocalization node: match a live cloud to the field map from red or blue start",
+  "url": "https://github.com/Alliance-Algorithm/rmcs-localization",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 C++ node that matches 2 s of SLAM point cloud to a cropped PCD field map, coarse then fine, and publishes a static world-to-odom transform. Separate start poses for red and blue sides; triggered by writing to a file.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "orig": "rmcs_localization"
+ },
+ {
+  "id": "a7edf225",
+  "title": "Alliance relocalization service: three modes with small_gicp and ScanContext",
+  "url": "https://github.com/Alliance-Algorithm/rmcs_relocation",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Jazzy service with initial, local and wide-area modes, called from the team's Lua decision code. Uses multi-stage GICP, with ScanContext to seed poses. Wide mode falls back to 5 positions x 8 yaw angles without a descriptor file.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "orig": "rmcs_relocation"
+ },
+ {
+  "id": "e3e092f5",
+  "title": "Alliance sentry SLAM: Fast-LIO based localization for Livox Mid-360",
+  "url": "https://github.com/Alliance-Algorithm/rmcs_slam",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "C++ ROS 2 Humble package modified from Fast-LIO for sentry robots. Three modules cover relocalization, LiDAR odometry and obstacle sensing. README walks through Livox SDK2, driver, PCL and Mid-360 IP setup.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh",
+  "orig": "RMCS SLAM For Sentry",
+  "files": [
+   {
+    "name": "Team fork of livox_ros_driver2",
+    "url": "https://github.com/Alliance-Algorithm/livox_ros_driver2.git"
+   }
+  ]
+ },
+ {
+  "id": "cdf4c7c9",
+  "title": "alphaLiDAR: panoramic LiDAR spun by a GM6020 motor (MobiCom 2024)",
+  "url": "https://github.com/Alpha-LiDAR/alpha_lidar",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "papers/navigation",
+   "parts/lidar-imu"
+  ],
+  "kind": "hardware",
+  "desc": "Spins a Hesai XT-16 LiDAR with a GM6020 motor for a panoramic view and corrects motion distortion. Has STEP parts, EasyEDA boards, STM32F103 firmware hex, ROS 1 code and test bags. Livox MID360 is an option, but has no mount file.",
+  "lang": "en",
+  "license": "MIT",
+  "orig": "αLiDAR: An Adaptive High-Resolution Panoramic LiDAR System",
+  "files": [
+   {
+    "name": "CAD assembly (FreeCAD)",
+    "url": "https://github.com/Alpha-LiDAR/alpha_lidar/blob/master/hardware/Mechanical/assembly.FCStd"
+   },
+   {
+    "name": "Control board PCB (EasyEDA)",
+    "url": "https://github.com/Alpha-LiDAR/alpha_lidar/blob/master/hardware/PCB/EasyEDA_PCB_control_board.json"
+   },
+   {
+    "name": "Host interface PCB (EasyEDA)",
+    "url": "https://github.com/Alpha-LiDAR/alpha_lidar/blob/master/hardware/PCB/EasyEDA_PCB_host_machine_interface.json"
+   },
+   {
+    "name": "STM32F103 firmware (hex)",
+    "url": "https://github.com/Alpha-LiDAR/alpha_lidar/blob/master/hardware/Firmware/stm32f103c8t6.hex"
+   },
+   {
+    "name": "Datasets (Mega)",
+    "url": "https://mega.nz/folder/fEpwARjD#AVRIQ-gzrFtTJn6fuwmXng"
+   },
+   {
+    "name": "Datasets (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1nzBAgfkNCF8X1rAMBUw8Rg",
+    "code": "u0tr"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://www.youtube.com/watch?v=x4zc_I_xTaw"
+   },
+   {
+    "name": "Software setup video",
+    "url": "https://www.youtube.com/watch?v=jFgedPY6zIM"
+   }
+  ]
+ },
+ {
+  "id": "86cf1dfd",
+  "title": "Batch-LIO: Point-LIO lidar odometry with 1 ms batch updates",
+  "url": "https://bbs.robomaster.com/article/1936372",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble and ROS 1 Noetic code that groups about 1 ms of lidar points per filter update. On two sentry Livox recordings, compute per frame fell from 12.42 to 3.51 ms and 2.56 to 0.54 ms. No ground-truth accuracy check and no long robot test.",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-NC-SA 4.0 (post)",
+  "orig": "【RM2026-LIO算法开源：Batch-LIO：批量更新加速 Point-LIO 最高 4.7 倍】",
+  "files": [
+   {
+    "name": "Source code (GitHub)",
+    "url": "https://github.com/Functionhx/Batch-LIO"
+   },
+   {
+    "name": "English README",
+    "url": "https://github.com/Functionhx/Batch-LIO/blob/main/README.en.md"
+   },
+   {
+    "name": "CPU benchmark against ground truth (English)",
+    "url": "https://github.com/Functionhx/Batch-LIO/blob/main/docs/CPU_BENCHMARK.md"
+   },
+   {
+    "name": "Jetson AGX Orin results (English)",
+    "url": "https://github.com/Functionhx/Batch-LIO/blob/main/docs/JETSON.md"
+   },
+   {
+    "name": "ROS 1 Noetic version",
+    "url": "https://github.com/Functionhx/Batch-LIO/tree/ros1-noetic"
+   },
+   {
+    "name": "Project page",
+    "url": "https://functionhx.github.io/blog/2026/batch-lio/"
+   }
+  ]
+ },
+ {
+  "id": "5ddb4bab",
+  "title": "Collaborative Monte Carlo localization for teams of robots (IROS 2024)",
+  "url": "https://github.com/idsia-robotics/Collaborative-Monte-Carlo-Localization",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "papers/multi-robot"
+  ],
+  "kind": "code",
+  "desc": "C++ and ROS 2 code where robots that see each other share compressed particle sets to fix their position on a map with less bandwidth. Tested in simulation and on RoboMaster robots with a 2D LiDAR; baseline methods are included.",
+  "team": "IDSIA (USI-SUPSI, Lugano)",
+  "season": 2024,
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Paper",
+    "url": "https://arxiv.org/abs/2404.02010"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://www.youtube.com/watch?v=dgssNAHPvvM"
+   },
+   {
+    "name": "RoboMaster ROS driver used",
+    "url": "https://github.com/jeguzzi/robomaster_ros"
+   },
+   {
+    "name": "RoboMaster simulator used",
+    "url": "https://github.com/jeguzzi/robomaster_sim"
+   }
+  ]
+ },
+ {
+  "id": "313ba903",
+  "title": "Community ROS 2 driver for the Odin1 LiDAR and camera module",
+  "url": "https://github.com/xiayip/odin1_ros2_driver",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "parts/lidar-imu"
+  ],
+  "kind": "code",
+  "desc": "C++ composable-node driver, v1.1.0, for ROS 2 Humble and Jazzy. Publishes odometry and SLAM clouds, colors points from the camera, builds an incremental map, and outputs an OctoMap with a projected 2D map.",
+  "lang": "en",
+  "orig": "odin1_ros2_driver"
+ },
+ {
+  "id": "866fb09b",
+  "title": "Dual Livox Mid-360 test and calibration workspace",
+  "url": "https://gitee.com/colacondition/dual_lidar_test",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "parts/lidar-imu"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble tools to test and calibrate two Mid-360s before they go on a robot: guided recording, extrinsic calibration, PTP time sync, merged cloud, metrics and a fake-sensor mode. Warns that LiDARs in direct view of each other can be damaged.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "dual_lidar_test —— 双 Livox Mid-360 测试与标定工作空间",
+  "files": [
+   {
+    "name": "Lucifer_nav (navigation stack it supports)",
+    "url": "https://github.com/colacondition/Lucifer_nav"
+   }
+  ]
+ },
+ {
+  "id": "352436e3",
+  "title": "Dual Mid360 LiDAR fusion and high-rate odometry for a 2026 sentry",
+  "url": "https://github.com/Dongyang1525/Front-end-Perception",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "C++ code that PTP-syncs two Mid360 LiDARs, merges their clouds in a modified FAST-LIO, and uses IMU propagation to raise the odometry rate. Uses modified livox_ros_driver2. Ran on a NUC13 with 4-5 GB RAM in use.",
+  "team": "606 (North University of China)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "基于双雷达的同步点云融合的高效前端感知系统"
+ },
+ {
+  "id": "e887f1eb",
+  "title": "DVM-SLAM: decentralized monocular SLAM for multiple robots",
+  "url": "https://github.com/proroklab/DVM-SLAM",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "papers/navigation",
+   "papers/multi-robot"
+  ],
+  "kind": "code",
+  "desc": "Robots with one camera each build a shared map and locate each other with no central server. Tested on two Cambridge RoboMaster robots: 7.4 cm RMS error over 50 m and no collisions in four trials. Includes a Jetson Dockerfile.",
+  "team": "Prorok Lab (University of Cambridge)",
+  "season": 2025,
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Project page with demo videos",
+    "url": "https://proroklab.github.io/DVM-SLAM"
+   },
+   {
+    "name": "Paper (PDF)",
+    "url": "https://arxiv.org/pdf/2503.04126.pdf"
+   },
+   {
+    "name": "Author's repository",
+    "url": "https://github.com/jyjblrd/DVM-SLAM"
+   },
+   {
+    "name": "Project page",
+    "url": "https://arxiv.org/abs/2503.04126"
+   },
+   {
+    "name": "Paper PDF",
+    "url": "https://arxiv.org/pdf/2503.04126"
+   }
+  ]
+ },
+ {
+  "id": "d92d009a",
+  "title": "FAST-LIO ROS 2 fork for sentry localization",
+  "url": "https://github.com/LihanChen2004/FAST_LIO/tree/ROS2",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 branch of a FAST-LIO fork labeled for RM sentry localization. Needs ROS 2 Foxy or newer (Humble recommended) and livox_ros_driver2. Used by PB_RMSimulation for LiDAR odometry. The README shows a MID360 launch example.",
+  "lang": "en"
+ },
+ {
+  "id": "1bc2559e",
+  "title": "FAST-LIO-SAM adapted for RoboMaster 2025 with GPS and IMU pose priors",
+  "url": "https://github.com/fractal1z/FAST_LIO_SAM_ROBOMASTER",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "code",
+  "desc": "FAST-LIO2 front end with a LIO-SAM style GTSAM back end. Adds pose priors from GPS position and 9-axis IMU orientation, and aligns the LiDAR start frame to the world. Uses IntelligentUAVChampionshipSimulator data; ROS Melodic.",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "FAST_LIO_SAM_ROBOMASTER",
+  "files": [
+   {
+    "name": "Upstream FAST_LIO_SAM",
+    "url": "https://github.com/kahowang/FAST_LIO_SAM"
+   },
+   {
+    "name": "FAST-LIO2",
+    "url": "https://github.com/hku-mars/FAST_LIO"
+   }
+  ]
+ },
+ {
+  "id": "b03a9d72",
+  "title": "FAST-LIO2 for ROS 2 with loop closure and relocalization",
+  "url": "https://github.com/liangheming/FASTLIO2_ROS2",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "FAST-LIO2 refactored for ROS 2 Humble on Ubuntu 22.04. Adds ICP loop detection with GTSAM pose graph optimization, two-stage ICP relocalization, and BALM/HBA map refinement. Uses livox_ros_driver2; sample data linked.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Sample dataset (Baidu Pan)",
+    "url": "https://pan.baidu.com/s/1rTTUlVwxi1ZNo7ZmcpEZ7A?pwd=t6yb",
+    "code": "t6yb"
+   }
+  ]
+ },
+ {
+  "id": "9b9dd835",
+  "title": "FAST-LIVO2 LiDAR-inertial-visual odometry",
+  "url": "https://github.com/hku-mars/FAST-LIVO2",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "C++ odometry and mapping that fuses LiDAR, IMU and camera data, from the hku-mars group. Code was released in January 2025; the paper was accepted by T-RO in 2024. The radar_fast_livo2 project is ported from it.",
+  "lang": "en",
+  "license": "GPL-2.0",
+  "files": [
+   {
+    "name": "FAST-LIVO2 paper",
+    "url": "https://arxiv.org/pdf/2408.14035"
+   },
+   {
+    "name": "Paper on resource-constrained platforms",
+    "url": "https://arxiv.org/pdf/2501.13876"
+   },
+   {
+    "name": "Demo video (YouTube)",
+    "url": "https://youtu.be/6dF2DzgbtlY"
+   },
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1Ezxge7EEi"
+   }
+  ]
+ },
+ {
+  "id": "020e1380",
+  "title": "FAST-LIVO2 port to ROS 2 Jazzy for solid-state LiDAR",
+  "url": "https://github.com/Alliance-Algorithm/radar_fast_livo2",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "vision/radar"
+  ],
+  "kind": "code",
+  "desc": "C++ port of FAST-LIVO2 LiDAR-inertial-visual odometry. LiDAR-IMU mode closed a 40 m loop with 19.4 mm error on real hardware; the visual part is untested with a real camera. README explains the timing, filter and map fixes made.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Original FAST-LIVO2",
+    "url": "https://github.com/hku-mars/FAST-LIVO2"
+   }
+  ]
+ },
+ {
+  "id": "0e8132c0",
+  "title": "Foray prior-map LiDAR localization for sentry and infantry",
+  "url": "https://github.com/ZQU-Foray/diesel_localization",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble packages that match MID360 scans to a prebuilt point cloud map with 5 Hz GICP, using Point-LIO only for odometry. Points that do not fit the map are clustered as moving objects. Map-building tools are not included.",
+  "team": "Foray (Zhaoqing University)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "Diesel 定位与地图（Foray 战队）"
+ },
+ {
+  "id": "03d438e8",
+  "title": "Hardware sync of a lidar and two cameras for FAST-LIVO2",
+  "url": "https://www.bilibili.com/video/BV1QPfPBGEfs",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "parts/lidar-imu"
+  ],
+  "kind": "video",
+  "desc": "Twelve-minute walkthrough of triggering a lidar and two cameras from one hardware sync unit, from wiring and software setup to checking the recorded data. A written tutorial is linked. General robotics, not made for RoboMaster.",
+  "lang": "zh",
+  "orig": "SLAM系列之雷达与多相机硬同步",
+  "files": [
+   {
+    "name": "Written tutorial (Gitee wiki)",
+    "url": "https://gitee.com/gwmunan/ros2/wikis/pages?sort_id=16834495&doc_id=4855084"
+   }
+  ]
+ },
+ {
+  "id": "7af46dac",
+  "title": "Hero lob-shot assistant: LiDAR distance to enemy base and return-to-spot navigation",
+  "url": "https://github.com/nuaa-rm/hero_assistant",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 code using Point-LIO and Nav2 to send the hero its x/y/z offset to the enemy base armor, save a spot and drive back to it. Reports about 1 cm ranging error near walls, 10-20 cm on return. Run on a sentry, not yet on the hero.",
+  "team": "Changkong Yufeng (Nanjing University of Aeronautics and Astronautics)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "英雄吊射小助手"
+ },
+ {
+  "id": "7a892f31",
+  "title": "iG-LIO with loop closure and relocalization for the Livox Mid-360",
+  "url": "https://github.com/liangheming/iG-LIO_SAM_LC",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "Restructured iG-LIO LiDAR-inertial odometry for ROS 1 Noetic. Adds GTSAM pose-graph loop closure, relocalization on a known map, and gravity alignment for tilted sensors. Supports only the Mid-360 for now.",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "iG-LIO_SAM_LC"
+ },
+ {
+  "id": "1316cc19",
+  "title": "Introduction to SLAM for sentry navigation: UNNC AIM rookie training slides",
+  "url": "https://github.com/unnc-aim/aim-2627-rookie-courses/blob/main/Computing/Navigation/06-SLAM/SLAM%E5%85%A5%E9%97%A8%E5%9F%B9%E8%AE%AD.pptx",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "slides",
+  "desc": "14 slides for a two-hour class with little math. Covers why a sentry needs SLAM, the ROS 2 map/odom/base_link frames, lidar, camera and IMU trade-offs, time sync, ICP, filter versus graph methods, and causes of map drift.",
+  "team": "AIM (University of Nottingham Ningbo China)",
+  "season": 2027,
+  "lang": "zh",
+  "orig": "SLAM入门培训.pptx",
+  "files": [
+   {
+    "name": "PowerPoint download",
+    "url": "https://raw.githubusercontent.com/unnc-aim/aim-2627-rookie-courses/main/Computing/Navigation/06-SLAM/SLAM%E5%85%A5%E9%97%A8%E5%9F%B9%E8%AE%AD.pptx"
+   }
+  ]
+ },
+ {
+  "id": "9ecc792b",
+  "title": "KISS-Matcher: fast global point cloud registration with ROS 2 SLAM examples",
+  "url": "https://github.com/MIT-SPARK/KISS-Matcher",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "C++ and Python library that aligns two point clouds using Faster-PFH features and graph pruning, with ROS 2 Humble examples. The gazebo_sentry project ported it to Jazzy; useful for sentry relocalization. General robotics code from MIT.",
+  "lang": "en",
+  "license": "MIT",
+  "files": [
+   {
+    "name": "Paper (arXiv)",
+    "url": "https://arxiv.org/abs/2409.15615"
+   }
+  ]
+ },
+ {
+  "id": "c532f371",
+  "title": "LED beacon pose estimation in ROS 2 on a PC and Raspberry Pi 5 (Carolus)",
+  "url": "https://github.com/Arracheur2Bonnet/robotmaster/blob/nawfel-legacy/raspberry5-carolus-ros2/technical-ros2.pdf",
+  "cat": "autonomy/localization-mapping",
+  "kind": "pdf",
+  "desc": "31-page manual for a ROS 2 Humble/Jazzy node that finds a 4-LED beacon and solves the camera's 6-DOF pose. Runs on a USB webcam, no robot needed. The README reports 52.8 Hz on a Pi 5, but unstable poses at 60 cm range.",
+  "lang": "en",
+  "license": "Apache-2.0",
+  "orig": "technical-ros2.pdf",
+  "files": [
+   {
+    "name": "Direct download",
+    "url": "https://raw.githubusercontent.com/Arracheur2Bonnet/robotmaster/nawfel-legacy/raspberry5-carolus-ros2/technical-ros2.pdf"
+   },
+   {
+    "name": "ROS 2 source and README",
+    "url": "https://github.com/Arracheur2Bonnet/robotmaster/tree/nawfel-legacy/raspberry5-carolus-ros2"
+   }
+  ]
+ },
+ {
+  "id": "b9b88f9f",
+  "title": "LiDAR and camera localization lectures from Critical HIT (HIT Shenzhen)",
+  "url": "https://www.bilibili.com/video/BV1Nv411C7Qw",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "course",
+  "desc": "Three lectures, about 3 h 50 min in total, for the team's navigation group on indoor localization with a 2D LiDAR: 3D kinematics and LiDAR principles, camera measurement models with nonlinear optimization, and a code walkthrough. No slides.",
+  "team": "Critical HIT (Harbin Institute of Technology, Shenzhen)",
+  "lang": "zh",
+  "orig": "哈工大深圳Critical HIT定位与导航培训"
+ },
+ {
+  "id": "fa052384",
+  "title": "Mid-360 and FAST_LIO mapping setup using the Polar Bear team's open-source stack",
+  "url": "https://blog.csdn.net/weixin_30896511/article/details/94878403",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "article",
+  "desc": "ROS2 walkthrough for reusing only the mapping part of the Polar Bear project: environment setup, Mid-360 parameters, running and saving a map, tf tree checks, and fixes for PCL version and Livox driver conflicts.",
+  "lang": "zh",
+  "orig": "保姆级教程：用RoboMaster北极熊战队开源项目快速搭建mid360+FAST_LIO建图环境"
+ },
+ {
+  "id": "6503f6d5",
+  "title": "Odin1 sensor guard and MID-360 point cloud fusion for sentry",
+  "url": "https://bbs.robomaster.com/article/1939247",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "mechanical/sentry"
+  ],
+  "kind": "code",
+  "desc": "STEP file for a printed Odin1 cover with a quick-swap 2 mm acrylic window, plus how to test acrylic at 940 nm. Code covers targetless Odin1 to Livox MID-360 calibration and per-point deskew from Odin1 odometry. Needs PTP time sync.",
+  "team": "RobotPilots (Shenzhen University)",
+  "season": 2026,
+  "lang": "zh",
+  "license": "CC BY-SA 4.0",
+  "orig": "【RM2026-Odin1空间记忆模组机械保护与数据融合方案】深圳大学-RobotPilots战队",
+  "files": [
+   {
+    "name": "Odin1 protective cover (STEP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/fd5e8cd3ab4442ef94cd0990e8a519ba1786849944879/odin保护.STEP"
+   },
+   {
+    "name": "GitHub: targetless calibration",
+    "url": "https://github.com/Cyan-chy/odin1_mid360_calibration"
+   },
+   {
+    "name": "GitHub: calibration data collector",
+    "url": "https://github.com/Cyan-chy/odin1_mid360_calibration_data_collector"
+   },
+   {
+    "name": "GitHub: deskew and cloud fusion",
+    "url": "https://github.com/Cyan-chy/odin1_mid360_cloud_deskew"
+   }
+  ]
+ },
+ {
+  "id": "39b03c67",
+  "title": "pcd2pgm: convert PCD point clouds to 2D grid maps for navigation",
+  "url": "https://github.com/LihanChen2004/pcd2pgm",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "tool",
+  "desc": "ROS 2 Humble node that reads a PCD file, applies pass-through and radius outlier filters, and publishes an occupancy grid that can be used as a PGM navigation map. The result can be previewed in RViz. C++ with PCL.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "lang": "zh",
+  "license": "Apache-2.0",
+  "orig": "pcd2pgm"
+ },
+ {
+  "id": "9b804c4e",
+  "title": "Point-LIO odometry with wheel speed fusion for a sentry",
+  "url": "https://bbs.robomaster.com/wiki/8562105/566833",
+  "cat": "autonomy/localization-mapping",
+  "kind": "article",
+  "desc": "Point-LIO on a Livox MID360 with wheel speed fused into the ESIKF and uniform, curvature and random downsampling. Reports stable odometry at 12 rad/s even without wheel data, at about 40% of one CPU thread, and no clear drift in repeated 30-minute tests.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "2.2 里程计系统设计"
+ },
+ {
+  "id": "f48f9b91",
+  "title": "PolarBear ROS 2 version of Point-LIO with prior map input",
+  "url": "https://github.com/SMBU-PolarBear-Robotics-Team/point_lio",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "LiDAR-inertial odometry used in the team's sentry stack. The default branch, RM2025_SMBU_auto_sentry, accepts a prior PCD map. README has setup steps for Livox Mid-360, Velodyne and Ouster, and requires synchronized LiDAR and IMU.",
+  "team": "Polar bear (Shenzhen MSU-BIT University)",
+  "season": 2025,
+  "lang": "en"
+ },
+ {
+  "id": "76582111",
+  "title": "ROG-Map: robot-centered occupancy grid map for LiDAR motion planning",
+  "url": "https://github.com/hku-mars/ROG-Map",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "C++ occupancy grid library for ROS1 Noetic from the HKU MaRS Lab (IROS 2024), with sliding ESDF maps and A* and RRT* planning examples. The USTC RoboMaster sentry perception module builds on it. The ROS2 version is in the lab's SUPER repo.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Paper (arXiv PDF)",
+    "url": "https://arxiv.org/pdf/2302.14819.pdf"
+   },
+   {
+    "name": "SUPER (has the ROS2 version)",
+    "url": "https://github.com/hku-mars/SUPER"
+   },
+   {
+    "name": "Video (YouTube)",
+    "url": "https://youtu.be/eDkwGXCea7w?si=IKCW5O0otU0bObbC"
+   },
+   {
+    "name": "Video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV1wv4y1h7sa/"
+   }
+  ]
+ },
+ {
+  "id": "b1ec016d",
+  "title": "ROS 2 port of ICP lidar localization in a known map",
+  "url": "https://github.com/baiyeweiguang/icp_localization_ros2",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "C++ package for ROS 2 Humble that registers lidar scans against a .pcd map from a given initial pose. Odometry or IMU can fill in the pose between ICP steps. No motion compensation yet. From an ETH Zurich package; usage notes still show ROS 1 commands.",
+  "lang": "en",
+  "license": "BSD-3-Clause",
+  "orig": "icp_localization_ros2"
+ },
+ {
+  "id": "c49df476",
+  "title": "Sentry global localization with Small GICP or a prebuilt ikd-tree map",
+  "url": "https://bbs.robomaster.com/wiki/8562105/566832",
+  "cat": "autonomy/localization-mapping",
+  "kind": "article",
+  "desc": "Two ways to align a sentry to the field map: a GICP match at startup followed by odometry only, or loading the field point cloud into Point-LIO's ikd-tree. The first was used at RMUL and proved good enough; the second still needs testing.",
+  "team": "RoboWalker (University of Science and Technology of China)",
+  "season": 2025,
+  "lang": "zh",
+  "orig": "2.3 全局定位方案设计"
+ },
+ {
+  "id": "97795144",
+  "title": "Sentry LiDAR map tools: ERASOR2 moving-object removal and RViz2 map editor",
+  "url": "https://bbs.robomaster.com/article/1939399",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Two tools. An ERASOR2 fork (C++17/CMake, no ROS) removes moving people and robots from LiDAR maps and outputs static PCD; input must be SemanticKITTI format. Map Edit paints obstacles and polygon regions on PGM/YAML maps in RViz2, with undo.",
+  "team": "Origin (East China University of Science and Technology)",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "【RM2026——哨兵机器人动态物体滤除建图工具、地图编辑工具开源】华东理工大学——起源战队",
+  "files": [
+   {
+    "name": "ERASOR2 fork (GitHub)",
+    "url": "https://github.com/Tony-tpc/ERASOR2"
+   }
+  ]
+ },
+ {
+  "id": "4551fe60",
+  "title": "Sentry localization guide: frames, SLAM Toolbox mapping and AMCL tuning",
+  "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/Localization",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "wiki",
+  "desc": "Explains map, odom and base_link frames, 2D transform math, SLAM and particle filters. Gives the team's AMCL settings for a mecanum sentry with reasons, plus steps to map a field, save it and converge from an unknown start pose.",
+  "team": "Queen's Knights Robotics Team (Queen's University)",
+  "season": 2026,
+  "lang": "en",
+  "files": [
+   {
+    "name": "Localization package notes: EKF, SLAM, AMCL configs",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/sentry_localization"
+   },
+   {
+    "name": "TF, URDF and Gazebo primer",
+    "url": "https://github.com/qkrt-rm/qkrt-nav/wiki/TF,-URDF-and-Gazebo"
+   }
+  ]
+ },
+ {
+  "id": "df9c2a19",
+  "title": "SLAM learning notes: LiDAR odometry, Livox MID360 setup and Nav2",
+  "url": "https://github.com/Ovalene2333/slam_learning_journey",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "learning/robotics-courses"
+  ],
+  "kind": "wiki",
+  "desc": "Markdown notes for ROS 2 Humble: FAST-LIO, Point-LIO and Faster-LIO compared, MID360 IP recovery, tilted LiDAR alignment, DDS/QoS, Nav2 and rosbag2. The README is AI-generated, and the LIO deployment page is listed as a placeholder.",
+  "lang": "zh",
+  "orig": "slam_learning_journey"
+ },
+ {
+  "id": "16587eea",
+  "title": "small_dlio: Livox Mid-360 LiDAR-inertial SLAM with loop closure",
+  "url": "https://github.com/FG-static/small_dlio",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Cut-down DLIO for RoboMaster robots on ROS 2 Jazzy. small_gicp scan matching, optional loop closure (LiDAR-Iris, Cart Context) and g2o pose graph. Back end also takes FAST-LIO output. Experimental; scripts have hard-coded paths.",
+  "season": 2026,
+  "lang": "zh",
+  "orig": "small_dlio"
+ },
+ {
+  "id": "a06fdd3f",
+  "title": "small_gicp: fast point cloud registration library",
+  "url": "https://github.com/koide3/small_gicp",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "Header-only C++ library with Python bindings for ICP, point-to-plane ICP, GICP and VGICP, parallelized with OpenMP or TBB. Needs only Eigen, with optional PCL support. The PolarBear sentry navigation workspace depends on it.",
+  "lang": "en",
+  "license": "MIT"
+ },
+ {
+  "id": "2c4c0eee",
+  "title": "TARS_Alignment: find a robot's starting pose by point cloud matching",
+  "url": "https://github.com/TARS-Go-Nav/tars_alignment",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble package that matches a live Livox cloud to a saved PCD map. Searches heading in 20-degree steps, refines with NDT, ICP (optional) and GICP, then publishes the map-to-odom transform. README shows RMUL and RMUC maps.",
+  "team": "TARS Go (Jilin University)",
+  "lang": "zh",
+  "license": "MIT",
+  "orig": "tars_alignment: 点云配准功能包，用于获取机器人在已知环境中的初始位姿"
+ },
+ {
+  "id": "67e9f624",
+  "title": "Texas A&M 2D LiDAR Monte Carlo localization in NumPy",
+  "url": "https://github.com/TAMU-Robomasters/localization_python",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "Python and NumPy version of Monte Carlo localization (MCL) for a 2D LiDAR, based on the textbook Probabilistic Robotics. The README is a single sentence, with no usage steps or robot test results.",
+  "team": "Texas Aimbots (Texas A&M University)",
+  "lang": "en",
+  "orig": "localization_python"
+ },
+ {
+  "id": "c2419049",
+  "title": "Three-tag mapping with camera bearings, ToF range and odometry (EKF)",
+  "url": "https://github.com/faisalzahid14/RoboMaster/tree/main/Phase-5/Three-Tag-Mapping",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "Course project in Python: four-state extended Kalman filter, five recorded trials, calibration logs, tests and a report. Mean errors are 1.1 to 2.2 mm against tape. Trial data came from another student. Analysis runs without ROS.",
+  "lang": "en",
+  "files": [
+   {
+    "name": "Report PDF",
+    "url": "https://github.com/faisalzahid14/RoboMaster/blob/main/Phase-5/Three-Tag-Mapping/report.pdf"
+   },
+   {
+    "name": "EKF estimator code",
+    "url": "https://github.com/faisalzahid14/RoboMaster/blob/main/Phase-5/Three-Tag-Mapping/code/joint_ekf.py"
+   },
+   {
+    "name": "Five trial datasets",
+    "url": "https://github.com/faisalzahid14/RoboMaster/blob/main/Phase-5/Three-Tag-Mapping/source/data"
+   },
+   {
+    "name": "Related Bearing-Mapping version",
+    "url": "https://github.com/faisalzahid14/RoboMaster/tree/main/Phase-5/Bearing-Mapping"
+   }
+  ]
+ },
+ {
+  "id": "38bf2b83",
+  "title": "Tianbot: ROS mapping and navigation framework for robots built on RoboMaster motors",
+  "url": "https://github.com/tianbot/tianbot",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 1 packages from a robot vendor whose platforms use DJI RoboMaster boards and motors. Covers GMapping, Hector and Cartographer 2D SLAM, map-based navigation, GPS and multi-robot use on mecanum, differential or Ackermann bases.",
+  "lang": "both",
+  "license": "BSD-3-Clause",
+  "files": [
+   {
+    "name": "tianbot_core base driver",
+    "url": "https://github.com/tianbot/tianbot_core"
+   },
+   {
+    "name": "Chinese README",
+    "url": "https://github.com/tianbot/tianbot/blob/master/README_CN.md"
+   },
+   {
+    "name": "Chinese user manual",
+    "url": "http://doc.tianbot.com/tianbot"
+   },
+   {
+    "name": "ROS Wiki page",
+    "url": "https://wiki.ros.org/tianbot"
+   }
+  ]
+ },
+ {
+  "id": "385904e8",
+  "title": "TianRover ROS 2 stack: mapping, laser-inertial odometry and navigation",
+  "url": "https://github.com/tianbot/tianrover",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "ROS 2 Humble packages for Tianbot's rover on a Jetson NX: 2D mapping (SLAM Toolbox, Gmapping, Cartographer), 3D with FAST-LIO2 or KISS-ICP plus RTAB-Map, Nav2. Gazebo simulates motion only. Not a RoboMaster robot.",
+  "lang": "zh",
+  "license": "BSD-3-Clause",
+  "orig": "TianRover 火星车使用说明",
+  "files": [
+   {
+    "name": "3D mapping guide",
+    "url": "https://github.com/tianbot/tianrover/blob/main/docs/guides/THREED.md"
+   },
+   {
+    "name": "FAST-LIO2 guide",
+    "url": "https://github.com/tianbot/tianrover/blob/main/docs/guides/FASTLIO.md"
+   },
+   {
+    "name": "2D mapping guide",
+    "url": "https://github.com/tianbot/tianrover/blob/main/docs/guides/SLAM_2D.md"
+   },
+   {
+    "name": "Deployment guide",
+    "url": "https://github.com/tianbot/tianrover/blob/main/docs/development/DEPLOYMENT.md"
+   }
+  ]
+ },
+ {
+  "id": "f9977979",
+  "title": "UWB indoor positioning for multiple RoboMaster robots (ROS 2)",
+  "url": "https://github.com/MohismLab/uwb_navgation_sys",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "Tracks three RoboMaster robots with Nooploop LinkTrack UWB on ROS 2 Humble. Has a modified serial driver, a Kalman filter per robot with dropout detection, and an RViz control panel.",
+  "lang": "zh",
+  "orig": "UWB 多机器人定位与导航系统",
+  "files": [
+   {
+    "name": "Upstream Nooploop driver",
+    "url": "https://github.com/nooploop-dev/nlink_parser2"
+   }
+  ]
+ },
+ {
+  "id": "ddc58408",
+  "title": "Visual-inertial SLAM and Nav2 navigation with a RealSense D435i",
+  "url": "https://github.com/cvirxsc/VSLAM",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "code",
+  "desc": "Depth-camera mapping and navigation on Ubuntu 22.04 and ROS 2 Humble: VINS-Fusion odometry and relocalization, OctoMap, grid_map 2.5D maps and Nav2. Includes a Dockerfile and launch steps; based on the TUP 2023 sentry framework.",
+  "lang": "both",
+  "files": [
+   {
+    "name": "TUP 2023 sentry framework it builds on",
+    "url": "https://github.com/tup-robomaster/TUP2023-Sentry-Framework/tree/main"
+   }
+  ]
+ },
+ {
+  "id": "0dedc859",
+  "title": "2025 sentry SLAM and navigation plan (Actor&Thinker)",
+  "url": "https://bbs.robomaster.com/wiki/1011224/86640",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "article",
+  "desc": "Plans to test Fast-LIO2, LIO-SAM and LOAM for drift over long runs, real-time speed and moving obstacles. A linked page says the 2025 map calls for detecting slopes and steps, not only obstacles.",
+  "team": "Actor Thinker (Hebei University of Science and Technology)",
+  "season": 2025,
+  "lang": "zh",
+  "license": "CC BY-NC-ND 4.0",
+  "minor": true,
+  "orig": "3.3.2.1.3SLAM技术实践",
+  "files": [
+   {
+    "name": "Sentry needs under the 2025 rules",
+    "url": "https://bbs.robomaster.com/wiki/1011224/86636"
+   }
+  ]
+ },
+ {
+  "id": "812b7c72",
+  "title": "Camera localization code from 2016 (zip, no documentation)",
+  "url": "https://bbs.robomaster.com/article/2855",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "Zip labelled as a camera localization algorithm in a fusion test version, posted in December 2016. The post has no explanation, platform details or results, so expect to work it out from the files.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】摄像头定位算法（融合测试） 定位算法",
+  "files": [
+   {
+    "name": "Camera localization files (zip)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/201612/01/170826t2hx0r0zk07nhjye.zip/摄像头定位算法（融合测试） 定位算法.zip"
+   }
+  ]
+ },
+ {
+  "id": "59dfd8ee",
+  "title": "Cartographer localization simulation for the AI Challenge",
+  "url": "https://github.com/xuankuzcr/Cartographer_ICRA",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "code",
+  "desc": "ROS Kinetic setup that runs Google Cartographer on a simulated TurtleBot3, with step-by-step install commands and helper scripts. Includes a PDF walking through the Cartographer source code.",
+  "season": 2020,
+  "lang": "zh",
+  "minor": true,
+  "orig": "DJI RoboMaster AI Challenge (Cartographer Simulation)"
+ },
+ {
+  "id": "e666a187",
+  "title": "Dual LiDAR merging demo for a differential-drive robot in ROS",
+  "url": "https://github.com/Kitasola/RoboMaster_tutorial",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "code",
+  "desc": "Personal practice code for the AI Challenge. Merges front and rear 180-degree LiDAR scans into the robot frame and shows raw and merged data in rviz. A second launch file adds a slider for LiDAR height. README is in Japanese.",
+  "season": 2019,
+  "lang": "other",
+  "license": "MIT",
+  "minor": true
+ },
+ {
+  "id": "1dfb32be",
+  "title": "FAST-LIO for ROS 2 adapted for RoboMaster robots",
+  "url": "https://github.com/zhangkaiyuan007/fast_lio_ros2",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Modified FAST-LIO LiDAR-inertial odometry package. Publishes the odom to base_link transform with a fixed 0.175 m x offset, plus yaw on its own topic. Change the offset in laserMapping.cpp to match your robot.",
+  "lang": "zh",
+  "license": "GPL-2.0",
+  "minor": true
+ },
+ {
+  "id": "720e1977",
+  "title": "FAST-LIO2 with Livox Mid-360S and OctoMap on ROS 2 Foxy: setup notes",
+  "url": "https://blog.csdn.net/qq_41821678/article/details/163639646",
+  "cat": "autonomy/localization-mapping",
+  "kind": "article",
+  "desc": "Integration notes for FAST-LIO2, a Livox Mid-360 series lidar and octomap_mapping on ROS 2 Foxy, including header changes needed for the older release. A general robotics post, not written for RoboMaster.",
+  "lang": "zh",
+  "access": "site blocks some visitors",
+  "minor": true,
+  "orig": "ros2 foxy + fast_lio +mid360s学习过程笔记"
+ },
+ {
+  "id": "38e58e10",
+  "title": "FAST_LIO_LC: FAST-LIO with radius-search loop closure",
+  "url": "https://github.com/yanliang-wang/FAST_LIO_LC",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "General lidar SLAM package, not RoboMaster code. Adds GTSAM pose graph optimization to FAST-LIO and feeds the corrected pose and map back into its Kalman filter to limit drift. Targets Ubuntu 18.04 and ROS Melodic; last push 2023.",
+  "lang": "en",
+  "minor": true,
+  "orig": "FAST_LIO_LC"
+ },
+ {
+  "id": "d3b58dfd",
+  "title": "FAST_LIO_SAM: FAST-LIO2 front end with LIO-SAM back end",
+  "url": "https://github.com/kahowang/FAST_LIO_SAM",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "LiDAR-inertial SLAM that adds the GTSAM optimization back end of LIO-SAM to FAST-LIO2, which lacks global consistency by itself. Not a RoboMaster project, but the upstream of a RoboMaster 2025 adaptation.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "FAST_LIO_SAM",
+  "files": [
+   {
+    "name": "Demo video (Bilibili)",
+    "url": "https://www.bilibili.com/video/BV12Y4y1g7xN/?vd_source=ed6bf57ee5a8e930b7a857e261dac86d"
+   }
+  ]
+ },
+ {
+  "id": "f396ee57",
+  "title": "FAST_LIO_SLAM: FAST-LIO2 with Scan Context loop closure",
+  "url": "https://github.com/gisbi-kim/FAST_LIO_SLAM",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "General lidar SLAM package, not RoboMaster code. Runs FAST-LIO2 odometry and a separate SC-PGO node that detects loops with Scan Context and optimizes the map with GTSAM. ROS 1 catkin; the README says it also applies to Livox lidars.",
+  "lang": "en",
+  "minor": true,
+  "orig": "FAST_LIO_SLAM"
+ },
+ {
+  "id": "418d78fc",
+  "title": "FirosBot: ROS 2 mapping car with a RoboMaster Type A board and RDK X5",
+  "url": "https://github.com/chencheng-debug/RDK-X5-ROS2-SLAM-Car",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "Two-wheel hobby robot, not a competition robot. Includes STM32F427 FreeRTOS firmware, ROS 2 Humble workspace, Android Bluetooth app, parts list and wiring. Builds 2D maps with SLAM Toolbox from a YDLIDAR X2 and IMU-assisted odometry.",
+  "lang": "both",
+  "minor": true,
+  "orig": "RDK-X5-ROS2-SLAM-Car"
+ },
+ {
+  "id": "6fd5e571",
+  "title": "haru25: ROS 2 and Teensy control for a mobile robot with RoboMaster motors",
+  "url": "https://github.com/c0a2417883/haru25",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "code",
+  "desc": "Robot code from Japan's Kanto Spring Robocon 2025, not RoboMaster. ROS 2 runs EKF, LD19 LiDAR ICP and Pure Pursuit; a Teensy 4.x drives four RoboMaster wheel motors (C610/C620 ESCs) over CAN at 1 kHz. Has a Gazebo launch file.",
+  "lang": "other",
+  "minor": true,
+  "orig": "関東春ロボコン2025 手動/自動ハイブリッド 自律移動ロボット制御システム 「haru25」"
+ },
+ {
+  "id": "cfca4359",
+  "title": "iG-LIO SLAM and navigation for ROS 2 with Livox Mid-360",
+  "url": "https://github.com/INIF-FISH/IG_LIO_SLAM",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/sentry-navigation"
+  ],
+  "kind": "code",
+  "desc": "Ports iG-LIO LiDAR-inertial odometry to ROS 2 Galactic and links it to Nav2. Uses grid_map for 2.5D obstacle detection, with DWA/DWB and TEB local planners. Default parameters assume an upside-down Mid-360. Last push May 2024.",
+  "lang": "zh",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "ROS2版本iG-LIO"
+ },
+ {
+  "id": "f2a920d7",
+  "title": "Introduction to SLAM concepts and methods",
+  "url": "https://bbs.robomaster.com/article/2120",
+  "cat": "autonomy/localization-mapping",
+  "kind": "article",
+  "desc": "Primer on how SLAM works: EKF landmarks, occupancy grids, ICP and feature-based registration (SIFT, SURF, RANSAC), loop closure, bundle adjustment with g2o and TORO, and map types. Titled LSD-SLAM, but the text is a general overview.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】LSD-SLAM: Large-Scale Direct Monocular SLAM"
+ },
+ {
+  "id": "69e3834b",
+  "title": "Robo: LiDAR localization and go-to-goal in a known map",
+  "url": "https://github.com/Kahanalon/Robo",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "Small 2022 Python project that finds a RoboMaster robot's position from LiDAR readings in a known map, then drives to a goal. Plans paths with a probabilistic roadmap (PRM) built on discopygal. The user guide is not in the repo.",
+  "lang": "en",
+  "minor": true,
+  "orig": "Kahanalon/Robo"
+ },
+ {
+  "id": "2fc28b8e",
+  "title": "Robocon 2025 basket aiming with Mid-360 LiDAR, Faster-LIO and relocalization",
+  "url": "https://github.com/Jiang-zhi-he/location_and_find_basket",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "Robocon, not RoboMaster. ROS code plus a short write-up: YOLOv8 hoop detection was dropped for Mid-360 mapping with Faster-LIO, relocalization and a fitted launch curve. Covers odometry drift caused by launch shake.",
+  "season": 2025,
+  "lang": "zh",
+  "minor": true,
+  "orig": "2025年Robocon飞身上篮R2视觉方案设计与经验分享（自瞄，雷达定位，重定位，拟合曲线）",
+  "files": [
+   {
+    "name": "Design write-up (Markdown)",
+    "url": "https://github.com/Jiang-zhi-he/location_and_find_basket/blob/main/2025%E5%B9%B4Robocon%E9%A3%9E%E8%BA%AB%E4%B8%8A%E7%AF%AER2%E8%A7%86%E8%A7%89%E6%96%B9%E6%A1%88%E8%AE%BE%E8%AE%A1%E4%B8%8E%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB%EF%BC%88%E8%87%AA%E7%9E%84%EF%BC%8C%E9%9B%B7%E8%BE%BE%E5%AE%9A%E4%BD%8D%EF%BC%8C%E9%87%8D%E5%AE%9A%E4%BD%8D%EF%BC%8C%E6%8B%9F%E5%90%88%E6%9B%B2%E7%BA%BF%EF%BC%89.md"
+   }
+  ]
+ },
+ {
+  "id": "883ef4d1",
+  "title": "RoboRTS-Edu-SLAM: teaching version of the RoboRTS 2D SLAM",
+  "url": "https://github.com/KevinLADLee/RoboRTS-Edu-SLAM",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/ai-challenge"
+  ],
+  "kind": "code",
+  "desc": "2D laser SLAM package for ROS. The front end uses correlative and optimization-based scan matching; the back end wraps the SLAM-Karto graph optimizer. License file is AGPL-3.0 although the README says GPL-v3.",
+  "season": 2019,
+  "lang": "en",
+  "license": "AGPL-3.0",
+  "minor": true,
+  "files": [
+   {
+    "name": "RoboRTS-Edu code",
+    "url": "https://github.com/SUSTech-Robotics/RoboRTS-Edu"
+   }
+  ]
+ },
+ {
+  "id": "db445369",
+  "title": "ROS 2 node that publishes STM32 chassis odometry as a TF transform",
+  "url": "https://github.com/illini-robomaster/irmn_odom_publisher",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "embedded/drivers"
+  ],
+  "kind": "code",
+  "desc": "Small Python rclpy package. Reads x, y and heading from an STM32 over 115200 baud USB serial and broadcasts the odom to base_link transform. Includes a CRC8-checked Jetson-STM32 packet reader and writer. No README.",
+  "team": "Illini RoboMaster (University of Illinois Urbana-Champaign)",
+  "lang": "en",
+  "minor": true,
+  "files": [
+   {
+    "name": "TF broadcaster node",
+    "url": "https://github.com/illini-robomaster/irmn_odom_publisher/blob/main/odom_publisher/broadcast.py"
+   },
+   {
+    "name": "UART packet parser",
+    "url": "https://github.com/illini-robomaster/irmn_odom_publisher/blob/main/odom_publisher/communicator.py"
+   }
+  ]
+ },
+ {
+  "id": "c3ac469b",
+  "title": "RPLIDAR test for robot positioning on the RoboMaster island",
+  "url": "https://github.com/weijifen/lidar_rm",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "2019 ROS catkin workspace from an attempt to use a lidar for positioning on the RoboMaster island. Contains an rplidar_ros package and a test launch file. The README only covers building and launching, with no results.",
+  "season": 2019,
+  "lang": "zh",
+  "minor": true,
+  "orig": "weijifen/lidar_rm: 尝试过的将激光雷达应用于robomaster岛上定位"
+ },
+ {
+  "id": "ccefa396",
+  "title": "Taurus autonomous robot: 2D lidar, odometry and IMU mapping with Cartographer",
+  "url": "https://www.bilibili.com/video/BV1mD4y147bF",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "media/robot-showcases"
+  ],
+  "kind": "video",
+  "desc": "Mapping test in a cluttered space with a 2D setup: LakiBeam1 lidar, HWT906 IMU and mecanum wheel odometry, running Cartographer on Ubuntu 20.04 and ROS Noetic. Meant for the team's fully autonomous robots.",
+  "team": "Taurus (South China Agricultural University)",
+  "season": 2023,
+  "lang": "zh",
+  "minor": true,
+  "orig": "【Taurus-NAV】2D lidar+Odom+IMU Cartographer 复杂场景建图测试"
+ },
+ {
+  "id": "886a8137",
+  "title": "TideSense open-hardware stereo camera: visual-inertial odometry drift test",
+  "url": "https://www.bilibili.com/video/BV1om1xzNEz2",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "electrical/sensors"
+  ],
+  "kind": "video",
+  "desc": "Video test of a stereo camera running visual-inertial odometry without loop closure. Estimated drift is 0.5-0.9% in office runs. Also shows depth mapping and a revised PCB. The design files are not linked.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "TideSense 双目摄像头 VIO精度测试 | 深度建图"
+ },
+ {
+  "id": "d3e8cf61",
+  "title": "Two-wheel mobile robot (AMR) navigation with STM32, Jetson and MID360",
+  "url": "https://github.com/wdxzf/Car_AMR",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/planning-control"
+  ],
+  "kind": "code",
+  "desc": "General mobile robot, not a RoboMaster robot. STM32F103 chassis firmware, ROS navigation workspace and a web control app. Localizes on a 3D point cloud map and plans on a 2D map. README is mostly notes on LIO and SLAM choices.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "Car_AMR"
+ },
+ {
+  "id": "10f5e050",
+  "title": "UT Austin RAS rover: ROS 2 mapping with RealSense D435IF and RTAB-Map",
+  "url": "https://github.com/ut-ras/rosbot",
+  "cat": "autonomy/localization-mapping",
+  "kind": "code",
+  "desc": "Not a RoboMaster robot. ROS 2 Humble RTAB-Map launch files for RGB-D or infrared stereo, with IMU filtering. Includes a long guide to running the camera on Windows through WSL 2. LiDAR and wheel odometry are still on the roadmap.",
+  "team": "UT IEEE RAS (University of Texas at Austin)",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "minor": true,
+  "orig": "rosbot",
+  "files": [
+   {
+    "name": "D435IF on ROS 2 Humble and WSL 2 guide",
+    "url": "https://github.com/ut-ras/rosbot/blob/main/docs/d435if_wsl_ros2_setup.md"
+   },
+   {
+    "name": "ROS 2 packages",
+    "url": "https://github.com/ut-ras/rosbot/tree/main/src"
+   }
+  ]
+ },
+ {
+  "id": "932b4126",
+  "title": "VINS visual-inertial odometry front end, code walkthrough",
+  "url": "https://bbs.robomaster.com/article/6974",
+  "cat": "autonomy/localization-mapping",
+  "also": [
+   "autonomy/drone-autonomy"
+  ],
+  "kind": "article",
+  "desc": "Reads through the feature_tracker ROS node of VINS-Mono: KLT optical flow, corner detection, undistortion and RANSAC outlier removal. Lists topics and functions. Titled VINS-Fusion, but the text explains the VINS-Mono front end.",
+  "lang": "zh",
+  "minor": true,
+  "orig": "【分享帖】无人机VIO VIN-Fusion开源代码解读"
+ }
+]

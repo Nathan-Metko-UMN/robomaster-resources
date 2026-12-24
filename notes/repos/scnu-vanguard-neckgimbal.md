@@ -52,4 +52,4 @@ C++ control module by Vanguard (South China Normal University) that runs the yaw
 - The README has no build or flash commands, main controller name, mechanical files, or test results. It also gives no scripts for the identification step, only the equations.
 - License: Apache-2.0. Created 2026-11-29, last changed 2026-12-22. Dependencies are set to `same-or-dev`, not fixed versions.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

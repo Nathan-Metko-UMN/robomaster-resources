@@ -44,4 +44,4 @@ Static web page that reads DJI's live match JSON and plays the main regional bro
 - On GitHub Pages the page disables the Referer header because the DJI CDN blocks requests by source.
 - No license is stated. The README does not give the `hls.js` version or a list of tested browsers. Last change was 2026-05-20.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -42,4 +42,4 @@ Desktop drawing app from team Ultra, Chengdu University, for laying out static o
 - No license is stated. Ask the author before redistributing or modifying it.
 - Created February 2025, last changed July 2025. The README does not mention later referee system protocol changes, so check the exported calls against your current UI library.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

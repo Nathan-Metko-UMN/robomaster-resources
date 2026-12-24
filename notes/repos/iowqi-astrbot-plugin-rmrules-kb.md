@@ -57,4 +57,4 @@ AstrBot chat plugin that finds clauses, tables and figure captions in six RoboMa
 - MinerU text recognition errors are left in, such as merged numbers in University Championship rules table 5-17 and garbled text in the protocol CRC appendix. Check key values against the original PDF.
 - No license is stated. The repository was created and last changed on 2026-12-23 and has 0 stars, so there is no sign of outside use yet.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

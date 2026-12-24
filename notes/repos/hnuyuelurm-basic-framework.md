@@ -57,4 +57,4 @@ General embedded control framework in C from YueLu's 2022-2023 season, layered a
 - The README gives no control accuracy or timing measurements. Its documentation is in Chinese.
 - MIT license. The team has also released powerful_framework, a C++ rewrite on Gitee with CMake and Ninja, new messaging and protected data sharing between tasks.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

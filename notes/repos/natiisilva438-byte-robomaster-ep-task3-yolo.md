@@ -58,4 +58,4 @@ Course project for the DJI RoboMaster EP, not a competition robot. The EP finds 
 - The task order is 3 yogurts, 2 chips, then 1 block. The README does not explain how to train on other objects.
 - Source and documents are MIT. The weights are subject to separate terms tied to the training data and base model; read `MODEL_NOTICE.md` before reuse.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

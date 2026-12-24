@@ -47,4 +47,4 @@ ROS 2 package from GMaster's embedded group that exposes RoboMaster CAN motors a
 - The README says other CAN devices such as CAN2GPIO and CAN2PWM can also be controlled easily, but it documents no plugin for them.
 - The launch example loads `demo.urdf` from a separate package, `gary_description`, which is not in this repository. Supply your own URDF. License is GPL-3.0; last change March 2025.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

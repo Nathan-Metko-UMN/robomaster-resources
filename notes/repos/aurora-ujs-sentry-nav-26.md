@@ -6,7 +6,7 @@
 
 Autonomous navigation stack for a RoboMaster sentry by team Aurora of Jiangsu University. It covers lidar-inertial localization, online mapping, global planning, local trajectories and 50 Hz tracking. The full loop runs in Gazebo on the RMUC 2025 field; real-robot support is marked partial.
 
-[Repository](https://github.com/Aurora-UJS/sentry_nav_26) · C++ · AURORA (Jiangsu University) · 2026 · license: not stated · last change 2026-08-23
+[Repository](https://github.com/Aurora-UJS/sentry_nav_26) · C++ · AURORA (Jiangsu University) · 2026 · license: not stated · last change 2026-08-23 · **[Code tour](../code-tours/aurora-ujs-sentry-nav-26.md)**
 
 ## What you need
 
@@ -60,4 +60,4 @@ Autonomous navigation stack for a RoboMaster sentry by team Aurora of Jiangsu Un
 - Not implemented: multi-layer occupancy for low-clearance passages, time-decay voxels, frustum clearing and online traversability fusion. The README reports 46 unit test cases; full launch integration tests are missing.
 - The README says BSD-3-Clause, but GitHub detects no license and no LICENSE file is in the top-level list. Confirm with the team before reuse, and check submodule licenses separately.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

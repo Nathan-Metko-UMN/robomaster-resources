@@ -59,4 +59,4 @@ ROS 2 code for the 2024 University Championship (RMUC) radar station of team T-D
 - Listed as unfinished: ROS 2 interfaces for multiple cameras or LiDARs, better clustering, and live tuning through ROS parameters.
 - MIT license. The technical report is on the RoboMaster forum (https://bbs.robomaster.com/wiki/260375/27115) and the test rosbag is on Baidu Netdisk, linked in the README. Last change: November 2024.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -45,4 +45,4 @@ A browser panel for keeping records of RoboMaster team members: statistics, sear
 - The README mentions no English interface, so expect to translate the on-screen text.
 - No license is stated. The repository was created and last changed on 2026-12-21 and has 0 stars.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

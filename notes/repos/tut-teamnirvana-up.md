@@ -54,4 +54,4 @@ STM32F407 firmware by TUT Team Nirvana, modified from SMBU PolarBear's StandardR
 - The README has no wiring diagram, parts list or measured results. A separate Chinese document in `doc/` covers chassis stability tests; it was not read for this note.
 - MIT license. The repository was created and last changed on 2026-11-29. The original StandardRobot++, its PC debugging tool and its ROS2 driver are on Gitee under SMBU-POLARBEAR.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

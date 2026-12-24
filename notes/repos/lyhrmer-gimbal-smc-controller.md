@@ -57,4 +57,4 @@ A C99 library by GitHub user LYHrmer (team not stated) that computes joint torqu
 - Three-axis and folding double-pitch gimbals can reuse the single-axis module, but target allocation, the folding state machine and linked-axis validation do not exist yet.
 - New code is MIT. Archived third-party models keep BSD-3-Clause or Apache-2.0 terms. The method draws on Fudan University's open-source SMC project, `xinruilee04/smc_controller`, with an independent C implementation.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

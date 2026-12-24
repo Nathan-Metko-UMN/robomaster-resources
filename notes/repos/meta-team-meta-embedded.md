@@ -52,4 +52,9 @@ C and C++ firmware by the Meta team of the ZJU-UIUC Institute for infantry, hero
 - A `.gitmodules` file is present, so the project uses git submodules. The README does not explain how to fetch them.
 - The README reports no performance measurements or known bugs. The last repository change was on 2024-07-29.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Wiki link for the GCC-ARM-NONE-EABI toolchain on Windows leads to a deprecated page** The docs now add https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads. The old link was kept on purpose: the newer toolchain was untested with this firmware, so fall back to the old version if you hit incompatibilities. ([issue 20](https://github.com/Meta-Team/Meta-Embedded/issues/20))
+- **Possible chassis over-power risk in CapacitorSetThread (chassis_logic.cpp)** The code calls CapacitorIF::set_power(95.0) whenever power buffer minus 0.1 x chassis power is above 5.0, and only otherwise uses 0.8 x chassis_power_limit. The reporter flagged this as a risk; a reply asked for details and none followed. Not confirmed; check it before reuse. ([issue 30](https://github.com/Meta-Team/Meta-Embedded/issues/30))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

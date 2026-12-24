@@ -59,4 +59,4 @@ C and FreeRTOS firmware for the upper (gimbal) board of the Fuzhou University se
 - The README gives no test results, wiring diagram or PID tuning notes for this robot, and does not link the matching chassis-board or vision code.
 - MIT license, Copyright (c) 2024 LitzJ. Source headers also carry the Hunan University YueLu 2022 notice, so keep both when reusing files.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

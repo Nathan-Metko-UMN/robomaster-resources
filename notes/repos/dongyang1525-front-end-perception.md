@@ -35,4 +35,4 @@ C++ perception front end that fuses two Livox Mid360 LiDARs and outputs a merged
 - No license is stated, so ask the author about reuse terms. The README invites issues and requests and lists a contact email.
 - The author credits earlier work by Shanghai Jiao Tong University (Jiaolong), University of Science and Technology Liaoning (COD) and Sichuan University (Huoguo) as references.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

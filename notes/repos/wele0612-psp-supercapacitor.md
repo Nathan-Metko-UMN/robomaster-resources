@@ -57,4 +57,4 @@ STM32G474 firmware and a Chinese design report for a supercapacitor module that 
 - Avoid the older V0.1 and V0.2 designs on OSHWHUB. V0.1 has serious current-sensing problems, and V0.2 (SC8802 chip) tends to go unstable at high loop frequency.
 - Code is GPL-3.0 and documents are CC-BY-SA: credit the source and share changes under the same license. Demo video: https://www.bilibili.com/video/BV1VtHreHE9r
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -44,4 +44,4 @@ A C++ header from PLDX (Guilin University of Electronic Technology) that lets fi
 - The README gives no build steps, compiler version, supported board list, or terminal connection instructions.
 - No license is stated, so reuse terms are unclear. Ask the team before copying the code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

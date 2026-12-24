@@ -55,4 +55,4 @@ Rust and Bevy simulator that tests RoboMaster auto-aim against simulated infantr
 - The README does not say where to get `talos_ipc_bridge` or how to build it. It gives the packet types, header sizes and byte order, but not the full struct layouts.
 - License is AGPL-3.0. The README does not list what this copy changed from the original, so compare it with Blackjack200's version before choosing one.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

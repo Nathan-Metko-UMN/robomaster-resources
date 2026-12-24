@@ -48,4 +48,4 @@ A single-header C++ module by xrobot-org that reads a Flysky receiver over a ded
 - `I6X::ParseFrame` decodes a frame without hardware, which helps when testing the decoder. It defaults to SBUS and leaves the output unchanged on a parse failure.
 - No license is stated. The README gives no build or flash commands, LibXR version, tested boards or test results. The repository was created 2026-11-14 and last changed 2026-11-19.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ C++17 auto-aim for RoboMaster, forked from Tongji SuperPower's sp_vision_25 by t
 - The demo video came from upstream's hardware. With `camera_name: video`, use `configs/demo_video_calibration.yaml`; mixing in another robot's calibration gives false roll and wrong reprojection.
 - Project code is MIT and the copyright notice must be kept. Vendor SDKs, models and other third-party assets have their own terms. TinyMPC and the serial library come through upstream.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

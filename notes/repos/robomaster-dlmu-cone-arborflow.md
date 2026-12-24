@@ -52,4 +52,4 @@ Desktop app from team C.ONE for drawing behavior trees, importing and exporting 
 - The README advises a trusted local network, `wss://` or another secure tunnel for monitoring a real robot.
 - MIT license. The project is new: created 2026-07-26, last changed 2026-08-04, 1 star. The README reports no use on a competition robot.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

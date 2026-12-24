@@ -49,4 +49,4 @@ A Docker-based ROS 2 workspace template for VS Code by Cygnomatic (Beijing Unive
 - The name `Dockerfile.l4t35` suggests a variant for NVIDIA Jetson (L4T 35), but the README does not explain it or give deployment steps.
 - License is Apache-2.0. The repository was last changed on 2025-01-25; the upstream project is athackst/vscode_ros2_workspace.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

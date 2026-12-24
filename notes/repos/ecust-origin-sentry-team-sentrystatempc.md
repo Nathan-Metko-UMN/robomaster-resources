@@ -43,4 +43,4 @@ Python scripts from the East China University of Science and Technology sentry t
 - The README reports no win rates or other measured results. Duel mode outputs kills, deaths, round length, switch count, posture share, lockout time and average heat, so you must run it yourself.
 - No license is stated, so ask the team before reusing the code. Check the posture multipliers and limits against the current rules; the last change was 2026-02-26.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

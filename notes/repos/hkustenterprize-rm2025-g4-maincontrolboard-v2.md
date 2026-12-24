@@ -51,4 +51,4 @@ KiCad hardware design for a RoboMaster main controller by ENTERPRIZE (HKUST). A 
 - The power network section of the README is empty. It gives no input voltage range, current limits, test results, firmware or example code.
 - Licensed GPL-3.0. The repository was created and last changed on 2025-08-09. The 2024 predecessor is `hkustenterprize/RM2024-MainControlBoard`.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

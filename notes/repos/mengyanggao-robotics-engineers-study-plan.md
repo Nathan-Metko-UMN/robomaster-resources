@@ -35,4 +35,4 @@ A long Chinese article, copied into one README, that lays out what to learn and 
 - The author describes himself as having run DJI's RoboMaster competition and summer camp, and says the plan is mainly a summary of how he studied.
 - No license is stated. The repository was created and last changed on 2025-03-09 and credits the original article at zhuanlan.zhihu.com/p/22266788.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

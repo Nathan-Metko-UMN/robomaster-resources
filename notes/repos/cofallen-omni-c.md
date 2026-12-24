@@ -48,4 +48,4 @@ STM32 firmware in C for a mecanum wheel infantry robot from an unnamed universit
 - Vision tracking needs its own PID gains, tuned from zero and separate from remote control. The angle loop output is negated because the motors are mounted reversed; check this sign on another robot.
 - No license is stated. The README says the kinematics code was passed down within the lab and does not give its origin.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

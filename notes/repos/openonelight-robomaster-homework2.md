@@ -58,4 +58,4 @@ Three C++ programs answering a RoboMaster vision training assignment: basic imag
 - OpenCV binaries and build output are excluded from the repository, so a new Windows machine must download OpenCV separately.
 - No license is stated. The README is in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

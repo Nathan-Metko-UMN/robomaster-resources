@@ -60,4 +60,4 @@ C firmware for the embedded controller of TOE's 2023 hero. It runs chassis, gimb
 - The author's environment setup guide is on an external ONES wiki, and the README warns that the link may stop working.
 - The README gives no wiring diagram, CAN ID table, chassis type, mechanical data or measured performance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

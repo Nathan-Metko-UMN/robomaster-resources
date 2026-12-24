@@ -60,4 +60,4 @@ Software for the Qionghai Xindong (QHXD) vehicle robot. A FastAPI backend on an 
 - Boot sets the AMCL pose to `home`. If the robot starts elsewhere, set `QHXD_NAV_INITIAL_POSE_ENABLED=false` and set the pose in RViz. For another robot, also change paths, IP addresses, audio devices and waypoints.
 - No license is stated, so ask the author before reusing code. The README text supplied was cut near the end, and it gave no full dependency list or `colcon` build steps.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

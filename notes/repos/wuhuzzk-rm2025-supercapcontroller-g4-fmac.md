@@ -55,4 +55,4 @@ Four-switch buck-boost supercapacitor controller board by team IMCA of Wuyi Univ
 - Tuning data is imperfect: serial runs at 15 Mbit/s, but with the current loop active the packet rate falls to about half of the 96 kHz maximum and packets are misaligned. The author says the Bode plot is inaccurate and tuning is not optimal.
 - GPL-3.0: distributed derivatives must keep the copyright notice and the same license. The README does not cover build steps, a CAN message format, the capacitor bank or board cost. It links a GitHub releases page for downloads.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

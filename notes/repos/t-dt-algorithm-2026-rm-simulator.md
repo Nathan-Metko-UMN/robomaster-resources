@@ -57,4 +57,4 @@ A Pygame top-down tactics simulator for the RMUL 2026 3v3 match, by T-DT. Each s
 - Online play has one player per side, each controlling only their own robots, with state synced at 30 Hz. If one player leaves, the other wins.
 - MIT license. The README is in Chinese and mentions no English interface. The listed creation and last change dates are one day apart (2026-01-16 and 2026-01-17).
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

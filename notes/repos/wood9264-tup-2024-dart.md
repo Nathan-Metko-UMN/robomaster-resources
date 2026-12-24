@@ -58,4 +58,4 @@ Embedded control code for the 2024 dart launcher of team TUP (Shenyang Aerospace
 - The code is built on the team's older 2023 C++ framework. The authors say the low-level BSP and device code is not ideally structured and some folders are misnamed.
 - No license is stated, so ask the authors before reusing the code. For another launcher, expect to change motor IDs, calibration and the dart settings.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

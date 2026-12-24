@@ -57,4 +57,4 @@ A Qt6 desktop client that shows the operator a full-screen HUD over the UDP vide
 - The README gives no HUD feature list, screenshots, latency figures or match results. It also does not explain how to switch between the two connection profiles.
 - The README names two reference projects: `RM26_Client` (Fudan University, EGA) for the protocol and simulator, and `ACE_RM26_CustomClient` (Dongguan University of Technology, ACE) for the UI layout.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

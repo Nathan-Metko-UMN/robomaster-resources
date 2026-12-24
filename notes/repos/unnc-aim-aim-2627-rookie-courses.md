@@ -56,4 +56,4 @@ Course repository that team AIM uses to train new members. Computing recruits sh
 - Some of the linked example projects are for RoboCon, not RoboMaster. The prefix gives season and competition: `26RC` means RoboCon 2026.
 - The repository has a `.gitmodules` file, so some content may be in submodules. The README does not explain which folders use them or how to fetch them.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

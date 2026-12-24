@@ -59,4 +59,4 @@ Autonomous navigation workspace for the Navigator Vision Team's 2027 sentry. A M
 - Point cloud maps (PCD) are not in the repository, so the team's `room_202611013` map is incomplete without its site assets. Make your own map. The robot's `rm.service` can show active while Nav2 is still inactive.
 - No license is stated. The README describes the top-level Python and shell scripts as older helpers; their serial format and array messages do not fit the new interface.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

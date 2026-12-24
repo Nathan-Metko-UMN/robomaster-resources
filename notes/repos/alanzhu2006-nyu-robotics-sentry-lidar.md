@@ -60,4 +60,4 @@ ROS 2 Humble workspace that lets a sentry map a room, plan a path, avoid obstacl
 - The serial frame is 15 bytes: 0xA5 0x5A, then vx, vy and wz at 4 bytes each, then CRC8. Your firmware must decode it. Chassis code is in a separate repository, `NYUSH-Robotics-Club/robomaster-control`, branch `alan_sentry_radar`.
 - No license is stated for the repository, though the README has a license badge. It lists FAST-LIO as GPLv2 and Nav2 as Apache 2.0. `build/`, `install/` and `log/` are committed; delete them before building. `rotate_pcd.py` is not in the top-level list.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

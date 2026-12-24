@@ -51,4 +51,4 @@ CAD for a 150 mm omni wheel for RoboMaster chassis, built from 3 mm plates and 2
 - Not stated: wheel weight, load rating, measured friction, plate tolerances, screw torque and a full parts list.
 - MIT license. For a full robot example, the README points to the RM2022 omni wheel infantry from Nanjing University of Science and Technology (team Alliance) on the RoboMaster forum.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

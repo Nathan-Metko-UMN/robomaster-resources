@@ -42,4 +42,4 @@ C firmware and a long design report for a mecanum robot that grips, stores and p
 - The README links `RM-Final.zip`, `deepdark-cv.zip` and `breathless-server.zip`, but none is in the top-level file list. The firmware, vision and server downloads may therefore be missing.
 - No license is stated. Related repositories: `tony3641/RM_Rewrite` (alpha framework, author asks for debugging help) and `tony3641/RM_Block_Assistant` (phone app). Frame is 480 mm x 500 mm.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

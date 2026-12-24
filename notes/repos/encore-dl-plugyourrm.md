@@ -55,4 +55,4 @@ A desktop simulator that splits RoboMaster auto-aim into pose solving, tracking 
 - The README is in Chinese and gives no accuracy or performance measurements. It lists `A/D` for both moving and turning the chassis, and `W` for both driving and gimbal pitch, so check the key bindings when you run it.
 - MIT license. The repository was created and last changed on 2026-09-27 and has 1 star, so there is little sign of outside use.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

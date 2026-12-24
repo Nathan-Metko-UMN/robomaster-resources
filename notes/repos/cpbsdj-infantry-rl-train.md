@@ -53,4 +53,4 @@ A Python training environment that teaches a simulated RoboMaster wheel-legged i
 - The Viser viewer can switch between all `.pt` checkpoints in the same folder while running. Without a display, playback selects Viser automatically.
 - The project is new and little used: created 2026-07-29, last changed 2026-08-05, 1 star.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

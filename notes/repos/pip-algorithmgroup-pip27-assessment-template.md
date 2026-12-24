@@ -46,4 +46,4 @@ Starter code and problem statements for the 2027 season skills test of the PIP a
 - This note is based on the main README and the top-level file list. Data ranges, scoring details, resource limits and T1 to T4 build commands are in the task READMEs, which were not read.
 - The license is GPL-3.0. The repository was created 2026-09-29 and last changed 2026-10-09.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

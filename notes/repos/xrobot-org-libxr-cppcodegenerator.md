@@ -58,4 +58,4 @@ Python command-line tool `libxr` that reads a chip vendor's pin configuration pr
 - The tool only sets up peripherals and the build. The README sections read describe no motor control, chassis, gimbal or referee system code.
 - Apache-2.0 license; the bundled ST, TI and HPM pin data has separate license files. This note covers the README only up to its MSPM0 section, so any later HPM details were not checked.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

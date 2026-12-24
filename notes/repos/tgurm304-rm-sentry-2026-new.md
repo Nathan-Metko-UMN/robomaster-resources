@@ -56,4 +56,4 @@ Embedded control firmware for the 2026 sentry of Tiangong University (team RoboM
 - No license is stated, so ask the team about reuse terms before copying code.
 - The repository was created 2025-11-22 and last changed 2026-04-04. The README gives no test results or competition record.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

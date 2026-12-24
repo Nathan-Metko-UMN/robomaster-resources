@@ -57,4 +57,4 @@ STM32H723 firmware for a six-joint custom controller, the arm an operator moves 
 - A built `.hex` is committed, but it is made for this team's arm and board. The README gives no calibration steps, motor ID settings or measured results.
 - No license is stated for the project. The bundled ST, CMSIS and FreeRTOS code has its own license files.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

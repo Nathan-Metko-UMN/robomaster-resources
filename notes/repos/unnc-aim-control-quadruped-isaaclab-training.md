@@ -57,4 +57,4 @@ Trains Mastiff, a self-built 12-joint quadruped, to walk on flat and rough groun
 - A `std >= 0.0` error means NaN values from an unstable simulation: check joint stiffness and damping. Out of GPU memory: lower `num_envs`. Robot only hops: set `track_lin_vel_xy_exp` to 2.0 or more and the `feet_air_time` threshold below 0.5 s.
 - No license is stated, so ask the team before reusing the code or robot model. The README is dated March 2026, while the repository last changed on 2026-07-30, so details may differ from the code.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

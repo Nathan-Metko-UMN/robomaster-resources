@@ -6,7 +6,7 @@
 
 Embedded control firmware for the chassis board of a RoboMaster 2026 hero with mecanum wheels. It covers wheel control, power limiting, supercapacitor management, pneumatic step climbing and the CAN link to the gimbal board. Written by the team's embedded control lead (Tummmmmmy); the README says it was used in competition.
 
-[Repository](https://github.com/Tummmmmmy/26_Hero_Chassis) · C · 2026 · license: All rights reserved (display only) · last change 2026-11-17
+[Repository](https://github.com/Tummmmmmy/26_Hero_Chassis) · C · 2026 · license: All rights reserved (display only) · last change 2026-11-17 · **[Code tour](../code-tours/tummmmmmy-26-hero-chassis.md)**
 
 ## What you need
 
@@ -49,4 +49,4 @@ Embedded control firmware for the chassis board of a RoboMaster 2026 hero with m
 - For another robot, expect to check wheel geometry, motor ID mapping, PID gains, power model coefficients, CAN IDs and cylinder logic. The README does not list where these parameters are set.
 - The README has no build, flashing or calibration steps. It names the toolchain (Keil MDK, ARM Compiler 6) without a Keil version. For wiring it only links to docs/hardware-topology.png.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

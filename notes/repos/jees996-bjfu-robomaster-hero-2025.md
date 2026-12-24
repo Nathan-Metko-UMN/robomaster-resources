@@ -50,4 +50,4 @@ Competition firmware for the 2025 hero robot of the Forestry Wolves, Beijing For
 - No license file is present, and the README ends with an all rights reserved notice in the name of Jees996 (Leexian). Ask the author before reusing code.
 - The README gives no steps for adapting the code to another robot.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

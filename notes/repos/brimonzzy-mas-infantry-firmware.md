@@ -60,4 +60,4 @@ C firmware for a mecanum infantry robot on DJI's C board (STM32F407), by brimonz
 - The attitude solver is supplied as a compiled library, `AHRS.lib`, so its algorithm may not be readable or editable.
 - The README gives no flashing steps, PID tuning guide or test results. GitHub lists the license as MIT, and there is also a separate `license.txt`. The last change was in August 2023.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

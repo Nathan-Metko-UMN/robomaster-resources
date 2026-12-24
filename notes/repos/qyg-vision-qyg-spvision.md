@@ -60,4 +60,4 @@ Onboard-computer auto-aim and power rune code from the QYG-Vision group, built o
 - The board firmware is not described. The README says the project covers the vision group's part, so your embedded controller must implement the matching protocol.
 - MIT license. The autostart text mixes a `.desktop` file and a systemd service, and its example path is `/home/rm/rm_vision_2025/`, so adjust it to your setup.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

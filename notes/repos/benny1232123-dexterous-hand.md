@@ -57,4 +57,4 @@ Firmware that rotates a gripper or wrist between a horizontal and a vertical pos
 - `Core/Src/main.c` and `Bsp/can_bsp.c` contain GBK-encoded Chinese comments. Keep that encoding when saving. The project and hex file still carry the vendor example name CtrBoard-H7_ALL.
 - No open-source license. The README says the vendor examples, reference project and manual belong to their authors. It also says there are no schematic or wiring source files to check the wiring notes against.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

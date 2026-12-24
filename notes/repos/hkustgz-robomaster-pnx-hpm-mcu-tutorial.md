@@ -43,4 +43,4 @@ A written tutorial, mostly in the repository's Wiki, on using the HPMicro HPM536
 - The README is in Chinese. It points PnX members to an internal knowledge base for the team's own copy.
 - The repository was created on 2026-01-30 and last changed on 2026-01-31.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

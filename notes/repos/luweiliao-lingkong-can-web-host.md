@@ -54,4 +54,4 @@ A static web page that controls and tunes an LK (Lingkong) CAN joint motor from 
 - The README is in Chinese and quotes Chinese button names, so expect a Chinese interface. It does not list tested motor models, firmware versions or SLCAN adapters.
 - No license is stated, so reuse terms are unknown. The repository was created and last changed on 2026-11-20 and has 0 stars, so there is little sign of outside use.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

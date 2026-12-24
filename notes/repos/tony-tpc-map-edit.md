@@ -54,4 +54,4 @@ A ROS 2 plugin for RViz2 that edits PGM/YAML navigation maps by hand and draws p
 - No license is stated. Ask the author before reusing or redistributing the code.
 - The README and the panel button names it quotes are in Chinese.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

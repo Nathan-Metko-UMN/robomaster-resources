@@ -50,4 +50,8 @@ A code generator by GitHub user bismarckkk that adds an `addUI` command to a CMa
 - How to use the generated code is not explained here. The README links two guides on the RoboMaster forum: dynamic (https://bbs.robomaster.com/article/580951) and static (https://bbs.robomaster.com/article/558118).
 - No license is stated, and the README does not say which referee system protocol version or season the generated code supports. Check both before use.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **"Failed to parse object ... [json.exception.out_of_range.403] key 'number' not found" with a float object** The UI designer saves the key as "float" but the generator looked for "number". The owner fixed it in commit b6649fa; update to v1.1.3. ([issue 1](https://github.com/bismarckkk/RM_UI_Generator/issues/1))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

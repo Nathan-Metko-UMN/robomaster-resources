@@ -58,4 +58,4 @@ PyTorch network for auto-aim that finds armor plates in an image and gives four 
 - The README gives no accuracy or speed figures in its text. It points to JSON results in `docs/` and a `benchmark` command. It describes no camera input, ROS node, tracking or aiming code.
 - The repository is marked MIT, but the README says basic modules come from `ultralytics` and asks users to follow its AGPL-3.0 license, or replace those modules, when publishing.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

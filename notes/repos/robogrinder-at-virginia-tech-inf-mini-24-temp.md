@@ -57,4 +57,4 @@ STM32F407 firmware for a mini infantry with an omni wheel chassis, from RoboGrin
 - GitHub does not recognize the license as a standard one. Read `LICENSE` before reusing code.
 - Last change was 2024-06-18. The README has no test results, tuning values or auto-aim information.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

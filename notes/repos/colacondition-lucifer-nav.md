@@ -60,4 +60,4 @@ Autonomous navigation workspace for a RoboMaster sentry, with Gazebo simulation 
 - The README gives no localization accuracy, tracking error, top speed or match results, and does not describe the serial protocol or decision logic. It says RMUC and RMUL fields are supported, but all example commands use RMUL.
 - MIT license at the top level. The repository also contains the Livox driver, a trimmed GLIM and linefit ground segmentation, so check the license of each package.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

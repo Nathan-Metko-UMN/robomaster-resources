@@ -46,4 +46,4 @@ A C++ class from South China University of Technology's South China Tiger team t
 - A separate folder holds two Chinese derivation documents: one on the small three-axis arm kinematics, one on path planning.
 - No license file is listed. The README allows technical exchange only, forbids commercial use without the author's permission, and reserves modification rights to the team.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

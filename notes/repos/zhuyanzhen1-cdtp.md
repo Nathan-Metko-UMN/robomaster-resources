@@ -47,4 +47,4 @@ Three portable C protocols that wrap data into packets for byte-wise links such 
 - The license is AGPL-3.0, a copyleft license. Read its source-sharing terms before putting this code in a robot codebase you want to keep private.
 - The author calls it research code that may change often and disclaims fitness for any particular purpose. The last listed change is 2023-10-15.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

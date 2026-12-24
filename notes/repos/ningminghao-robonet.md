@@ -53,4 +53,4 @@ Python program that finds the map position and heading of the red and blue robot
 - The README says rospy can be used to communicate with the robots, but gives no node, topic or message details.
 - MIT license. The README points to the project wiki for the theory and perception algorithms; the wiki content was not read for this note.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -40,4 +40,4 @@ A free Windows program by the author Colyn (InetGeek) that prepares a PC to run 
 - License terms are unclear: the README calls it freeware under Creative Commons, names no specific variant, and also says all rights are reserved. The repository has no license file.
 - The README labels the version v1.0.18-RC, which suggests a release candidate. It gives no test results beyond thanking internal testers.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

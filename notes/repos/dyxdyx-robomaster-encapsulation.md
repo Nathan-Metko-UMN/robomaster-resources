@@ -56,4 +56,4 @@ Two C11 library layers for RoboMaster firmware: peripheral wrappers (BSP) and de
 - The device layer does not depend on an RTOS and can be used in bare-metal projects. CMSIS-DSP is not needed.
 - No license is stated, so ask the author about reuse terms. The repository was created 2026-11-29 and last changed 2026-11-30, so it has little public history. Team and season are not given.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -56,4 +56,4 @@ Server side of a web system for tracking shared materials: categories, stock-in,
 - Change the example database password `123456` before real use.
 - License is GPL-3.0. The last change was on 2025-06-18, and the README names no newer version.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

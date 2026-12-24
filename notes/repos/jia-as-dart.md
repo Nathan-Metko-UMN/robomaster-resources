@@ -59,4 +59,4 @@ Embedded controller firmware for a RoboMaster dart launcher, with four states: b
 - No license is stated, so reuse terms are unknown. Ask the author before copying code.
 - Created and last changed on 2026-08-04, with 0 stars, so there is no sign of later maintenance.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

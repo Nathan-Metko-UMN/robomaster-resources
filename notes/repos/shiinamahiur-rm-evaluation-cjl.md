@@ -59,4 +59,4 @@ A recruit's assessment project for team WDR, Hefei University of Technology: arm
 - The README contradicts itself: one table still marks the tracker and planner as not implemented, though later sections document both. Some commands use the author's own paths, such as `/media/chen/RJ`, and need editing.
 - No license file is listed; the README only calls the code an assessment work. Daedalus is AGPL v3 and is not included. A bag download link and a full Python dependency list are not given.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

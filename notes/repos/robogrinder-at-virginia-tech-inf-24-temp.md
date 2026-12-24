@@ -59,4 +59,4 @@ STM32F4 embedded control firmware for a mecanum-wheel infantry with one barrel, 
 - The README gives no PID gains, muzzle speed, power limit or barrel heat details, no test results, and no auto-aim interface description.
 - GitHub reports the license as NOASSERTION, meaning it did not match a standard license. The repository name ends in `temp`; the last change was 2025-03-13.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -35,4 +35,4 @@ A written analysis and an Xmind mind map of sp_vision_25, the 2025 season C++ au
 - This note is based on the README and file list only; the full analysis and mind map were not read. Both have Chinese titles, so expect to need translation.
 - No license is stated. The repository was created and last changed on 2026-08-27.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

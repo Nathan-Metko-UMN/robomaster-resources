@@ -44,4 +44,4 @@ Fan-made game mod that adds a playable RoboMaster engineer to Slay the Spire 2. 
 - Build steps, a download location and the supported game version are not given in the README.
 - MIT license. Not affiliated with RoboMaster or the Slay the Spire 2 developers. The repository was created 2026-07-11 and last changed 2026-07-21.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

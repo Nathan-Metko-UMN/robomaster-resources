@@ -53,4 +53,4 @@ Auto-aim software by team DT46's vision group for sentry and infantry robots. It
 - CNN training code is in another repository: https://github.com/DT46-Vision/KIELAS_Armor_CNN_Train.git
 - No hit rate, latency, frame rate or recommended computer is stated. For another robot, expect to change at least the serial IDs, camera launch file, gimbal-to-muzzle offsets and embedded packet code. License: MIT.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -55,4 +55,4 @@ A ROS 2 Humble package in which a RoboMaster EP picks up a water bottle at a cal
 - Paths under `/home/lemon/arm_ws` appear throughout the README, including the default log and rosbag folders. Expect to change them.
 - No license is stated. The repository was created and last changed on 2026-09-13.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

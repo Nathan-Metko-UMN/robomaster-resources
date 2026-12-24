@@ -50,4 +50,4 @@ C++ module from GUET's PLDX team that reads a DM-IMU-L1 six-axis IMU over classi
 - Still to be verified on hardware, per the README: CAN wiring, configuration, real quaternion packing and mounting direction. Confirm axis signs with known movements.
 - No license is stated. The repository was created and last changed on 2026-12-16. The README gives no firmware build or flash steps; those depend on your BSP.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -60,4 +60,4 @@ First version of a vision pipeline that finds red or blue armor plates with a Hi
 - The author reports all seven CTest groups passing on the RDK and about 30 FPS in a live red test. When upgrading, rebuild all messages and nodes, since `Armors` and `VisionResult` gained a `diagnostics_json` field.
 - MIT license. The `pc-direct-hikrobot` branch covers a camera plugged straight into the PC. The README is in Chinese; change the network interface name, addresses and paths in its commands to match your setup.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -55,4 +55,4 @@ A copy of Livox's own `livox_ros2_driver` (README version v0.0.1beta) whose titl
 - To use automatic extrinsic compensation with several LiDARs, first calibrate them in Livox Viewer and save the result to each LiDAR. A Hub does this compensation itself.
 - The file `livox_hub_msg_launch .py` has a space before `.py`, so the name given in the README will not match it. GitHub does not recognize the license; read `LICENSE.txt` before reuse. Last change: November 2023.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

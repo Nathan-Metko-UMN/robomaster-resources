@@ -26,4 +26,4 @@ A single README table that links to 26 RoboMaster repositories from Chinese univ
 - Entries have no quality rating, build status, hardware list or license information. Check each linked repository before using it.
 - 22 links go to GitHub, 3 to Gitee and 1 to GitLab. The list itself states no license.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

@@ -50,4 +50,4 @@ Small embedded library from Jilin University's TARS_Go team that draws custom gr
 - The README names no tested board, compiler or build system, and the file list shows no example project.
 - MIT license, provided without warranty. The main README is already in English.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

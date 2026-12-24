@@ -54,4 +54,4 @@ C++ source modules from T-DT for sentry navigation on 2D grid maps: A* and kinod
 - The README gives no timing for kinodynamic A* and no written results from a physical robot or match. It links one demo video, which was not reviewed for this note.
 - MIT license. Dependencies have their own: OSQP Apache-2.0, OsqpEigen BSD-3-Clause, Eigen MPL 2.0.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

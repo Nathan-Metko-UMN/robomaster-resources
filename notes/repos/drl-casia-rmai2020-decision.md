@@ -58,4 +58,8 @@ ROS C++ decision package for the autonomous infantry robots of the 2020 RoboMast
 - The software is from 2020 (last change 2020-08-27) and tied to ROS 1 and PyTorch 1.1.0. Plan porting work for a current Jetson or ROS 2.
 - MIT license: reuse and modification are allowed if the copyright and license notice are kept.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+## Known problems and fixes
+
+- **Building the decision module stops at about 85% with many missing packages** Install all RoboRTS ROS dependencies first (RoboRTS tutorial, setup_on_manifold2 page). On Ubuntu 18 with ROS Melodic, replace every kinetic with melodic in the install commands and run them line by line to spot missing packages. Suggested, not confirmed. ([issue 1](https://github.com/DRL-CASIA/RMAI2020-Decision/issues/1))
+
+*Written and checked by AI from the README, the file list and the issue threads, December 2026. The code was not run.*

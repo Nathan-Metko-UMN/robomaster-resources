@@ -56,4 +56,4 @@ Simulation training project for auto-aim fire control. A learned policy picks wh
 - The README reports no hit rate or damage results. It warns that a short training run does not show convergence or an advantage over conventional fire control, and that results do not transfer directly to a real robot.
 - No license is stated. A GRU policy, model export and real-robot inference are listed as later work.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

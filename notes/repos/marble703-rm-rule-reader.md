@@ -53,4 +53,4 @@ Python command-line tool that indexes RoboMaster rule manual PDFs (text, tables,
 - No license is stated, so reuse terms are unknown. Ask the author before redistributing or building on the code.
 - The repository was created and last changed on 2026-03-02 and has 0 stars. The README does not name a team or say which season's manuals were used.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

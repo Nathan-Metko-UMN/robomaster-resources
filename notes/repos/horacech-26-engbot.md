@@ -59,4 +59,4 @@ Development files for the SPR team's RoboMaster 2026 engineer robot: full-robot 
 - `python tools/check_license_policy.py --profile repository-public --enforce` checks licensing: exit code 1 means registered blockers remain, 2 means the component list is incomplete or inconsistent. Check it before reusing third-party parts.
 - The index entry says the team won a national third prize at RMUC 2026. The README does not mention this result.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*

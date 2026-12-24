@@ -60,4 +60,4 @@ Full embedded control project for a RoboMaster 2023 mecanum wheel robot, restruc
 - A top-level folder with a Chinese name holds the official 2023 game rules and robot building specifications. Their copyright stays with the RoboMaster organizers.
 - GitHub shows creation and last change on the same day, 2026-11-10, and 0 stars, so there is little public history or outside use to judge it by.
 
-*Written and checked by AI from the README and the file list, December 2026. The code was not run.*
+*Written and checked by AI from the README, the file list, December 2026. The code was not run.*
