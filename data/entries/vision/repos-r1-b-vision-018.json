@@ -1,0 +1,125 @@
+[
+ {
+  "title": "Radar station camera localization in C++ (early framework)",
+  "orig": "alliance_radar_vision_location",
+  "url": "https://github.com/HarryPotter1tech/alliance_radar_vision_location",
+  "cat": "vision/radar",
+  "kind": "code",
+  "desc": "C++ base for a radar station: YAML config, OpenCV camera or video input, OBJ field map loading and per-triangle bounding boxes. README lists the locating and recognition modules as skeletons only. Docker setup included.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Campus vision contest solution on ROS 2 with technical report",
+  "orig": "机甲大师视觉校内赛技术报告",
+  "url": "https://github.com/HornBlue/robomaster",
+  "cat": "vision/tutorials",
+  "kind": "code",
+  "desc": "Entry for a campus RoboMaster vision contest. Holds the modified C++ player node, launch commands for the simulated referee and camera packages, and a link to a written report on Yuque.",
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Technical report (Yuque)",
+    "url": "https://www.yuque.com/yuqueyonghujyjcmh/yda9y0/ohbl28cr9pwvssub?singleDoc#"
+   }
+  ]
+ },
+ {
+  "title": "Ballistic solver and armor plate selection in C for rm_vision",
+  "orig": "适配rm_vision的电控端弹道解算及选板程序",
+  "url": "https://github.com/HuaSanly/solve_trajectory_lh",
+  "cat": "vision/prediction-ballistics",
+  "also": [
+   "embedded/gimbal-shooter-control"
+  ],
+  "kind": "code",
+  "desc": "One C source and header for the control board. Finds gimbal pitch by iterating a gravity plus horizontal drag model, and picks which plate to hit. Trimmed from Vanguard's SolveTrajectory; README derives the equations.",
+  "team": "LionHeart (Chongqing Three Gorges University)",
+  "lang": "zh",
+  "season": 2025,
+  "files": [
+   {
+    "name": "Original SolveTrajectory repo",
+    "url": "https://github.com/CodeAlanqian/SolveTrajectory"
+   }
+  ]
+ },
+ {
+  "title": "RM2018 armor detection with KCF tracking",
+  "orig": "SJTU JiaoLong RM2018 Armor Detection",
+  "url": "https://github.com/JasonZhou33/LearningModules",
+  "cat": "vision/armor-detection",
+  "kind": "code",
+  "desc": "C++/OpenCV detector that pairs light bars by contour, then tracks with KCF at about 60 fps. A four-state machine splits fast and slow motion. Uses a MindVision global shutter camera, raw Bayer input and OpenMP.",
+  "team": "JiaoLong (Shanghai Jiao Tong University)",
+  "lang": "both",
+  "season": 2018
+ },
+ {
+  "title": "K230 line following with an STM32F407 chassis",
+  "orig": "xgx",
+  "url": "https://github.com/JeanNYuan/xgx",
+  "cat": "embedded/chassis-control",
+  "kind": "code",
+  "desc": "Separate folders for K230 vision code and STM32F407 chassis control in C, plus Chinese handover notes on the line-following and block-handling flow. The repo has no README.",
+  "lang": "zh"
+ },
+ {
+  "title": "Power rune auto-aim for a 2026 campus contest, with report",
+  "orig": "2026-SCUT-KO-Vision",
+  "url": "https://github.com/JiSear/2026-SCUT-KO-Vision",
+  "cat": "vision/energy-rune",
+  "kind": "code",
+  "desc": "Single-file C++/OpenCV program for Windows and a USB camera. Hough circle finds the hub, HSV finds the target, angular speed gives a 0.25 s lead, and serial sends angles to an STM32. Report lists tuning ranges and fixes.",
+  "team": "KO (South China University of Technology, campus contest team)",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Technical report",
+    "url": "https://github.com/JiSear/2026-SCUT-KO-Vision/blob/main/%E5%8D%8E%E5%B7%A5%E6%9C%BA%E7%94%B2%E6%9D%AF%E8%83%BD%E9%87%8F%E6%9C%BA%E5%85%B3%E8%87%AA%E5%8A%A8%E7%9E%84%E5%87%86%E8%A7%86%E8%A7%89%E7%B3%BB%E7%BB%9F%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.md"
+   }
+  ]
+ },
+ {
+  "title": "2019 finals vision code: armor detection and power rune",
+  "orig": "2019RM视觉相关算法",
+  "url": "https://github.com/Jiaoboy96/Robomaster",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "Visual Studio 2017 and OpenCV 3.4.2 project. Light bar matching with a learned sticker check, and pinhole ranging chosen over PnP. README explains the method and lists match test videos, armor samples and an SVM file.",
+  "lang": "zh",
+  "season": 2019
+ },
+ {
+  "title": "2019 auto-aim code with armor and power rune modules",
+  "orig": "Robomaster-Auto-Aim",
+  "url": "https://github.com/JiatongSun/Robomaster-Auto-Aim",
+  "cat": "vision/auto-aim",
+  "also": [
+   "vision/energy-rune"
+  ],
+  "kind": "code",
+  "desc": "CMake project with separate armor and energy folders and one main program. There is no README, so the camera, algorithms and team are not documented.",
+  "lang": "other"
+ },
+ {
+  "title": "YOLOv7 training setup for Windows with a CUDA fix",
+  "orig": "YOLOv7-RoboMaster",
+  "url": "https://github.com/JustinLinKK/YOLOv7-RoboMaster",
+  "cat": "vision/deployment",
+  "kind": "code",
+  "desc": "Copy of the official YOLOv7 repo changed so training finds the GPU, with step-by-step Anaconda setup on Windows. Tested by the author with Python 3.9 and PyTorch 1.11. The scores shown are for COCO, not armor plates.",
+  "lang": "en",
+  "license": "GPL-3.0",
+  "files": [
+   {
+    "name": "Official YOLOv7 repo",
+    "url": "https://github.com/WongKinYiu/yolov7"
+   }
+  ]
+ }
+]
