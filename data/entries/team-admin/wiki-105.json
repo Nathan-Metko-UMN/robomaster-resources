@@ -127,40 +127,6 @@
   "license": "CC BY-NC-ND 4.0"
  },
  {
-  "title": "RoboMaster forum column of open-source hardware projects",
-  "orig": "硬件开源专栏",
-  "url": "https://bbs.robomaster.com/wiki/4580",
-  "cat": "community/lists",
-  "also": [
-   "electrical/design-skills"
-  ],
-  "kind": "wiki",
-  "desc": "Forum admin's pick of 13 team hardware releases, 2021 to 2025: supercapacitor controllers, wireless charging, a FOC motor driver, UV chargers, practice armor plates, a power rune, a Jetson carrier board and a custom controller.",
-  "lang": "zh"
- },
- {
-  "title": "RM2024 supercapacitor controller, full hardware and firmware release",
-  "orig": "【RM2024超级电容控制器硬件+软件完全开源】 (史上最详细的开源！)香港科技大学ENTERPRIZE战队",
-  "url": "https://bbs.robomaster.com/article/54127",
-  "cat": "electrical/supercapacitors",
-  "kind": "hardware",
-  "desc": "Report PDF and project archive for the 2024 supercap controller. The team's 2025 post recommends starting with this version or the 2023 one, because the 2024 board basically works once assembled and flashed.",
-  "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
-  "season": 2024,
-  "lang": "zh",
-  "star": true,
-  "files": [
-   {
-    "name": "Open-source report V1.1 (PDF)",
-    "url": "https://bbs-web-static.robomaster.com/bbs-prod/f694ab72149a4f6fa2279accd2b49044/RM2024-SuperCap-%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A-V1.1.pdf"
-   },
-   {
-    "name": "Project files (ZIP)",
-    "url": "https://bbs-web-static.robomaster.com/bbs-prod/94832d0ce7d54c0b90f7761e1e316697/RM2024-SuperCapacitorController-%E9%A1%B9%E7%9B%AE%E6%96%87%E4%BB%B6.zip"
-   }
-  ]
- },
- {
   "title": "RM2025 supercapacitor and wireless charging system on one MCU",
   "orig": "【RM2025-超级电容与无线充电系统开源】香港科技大学ENTERPRIZE战队",
   "url": "https://bbs.robomaster.com/article/761385",
@@ -169,7 +135,7 @@
    "electrical/wireless-charging"
   ],
   "kind": "hardware",
-  "desc": "Merges the supercap controller with a wireless charging receiver and moves to a peak-current inner loop with about 20 us response. Static draw is 0.8 to 1.2 W. Used on all fielded robots, but the authors say it is harder to tune than 2024.",
+  "desc": "Merges a wireless charging receiver into the supercap controller; peak-current inner loop responds in as little as 20 us. Supercaps ran on all fielded robots, wireless only on infantry and hero. Harder to debug than the 2024 version.",
   "team": "ENTERPRIZE (Hong Kong University of Science and Technology)",
   "season": 2025,
   "lang": "zh",
@@ -198,16 +164,17 @@
   "url": "https://github.com/ZhuYanzhen1/miniFOC",
   "cat": "electrical/motor-drivers",
   "kind": "hardware",
-  "desc": "FOC driver written from scratch after the MIT Mini Cheetah driver proved unstable on the team's engineer arm. Has torque, speed and position loops. Example circuit costs about 20 RMB; aimed at friction wheel and joint motors.",
+  "desc": "GD32F130 and EG2133 driver board with firmware, 5 to 18 V input and 5 A maximum as drawn, so 24 V use needs circuit changes. Torque, speed and position control without a current loop. Parts cost about 20 RMB.",
   "team": "DynamicX (Guangdong University of Technology)",
   "season": 2021,
-  "lang": "zh",
+  "lang": "both",
   "files": [
    {
     "name": "Forum post",
     "url": "https://bbs.robomaster.com/article/8567"
    }
-  ]
+  ],
+  "license": "AGPL-3.0"
  },
  {
   "title": "Standardized robot hardware interfaces and modules",
@@ -219,7 +186,7 @@
    "electrical/main-boards"
   ],
   "kind": "hardware",
-  "desc": "Fixes connector functions, pin order and footprints so peripheral modules swap without redesigning the main board. In use since 2020 and tested over three seasons. Includes an online manual and the engineering files.",
+  "desc": "Defines standard connector functions, pin order and footprints so peripheral modules swap without redesigning the main board. Used since 2020 over three seasons. Includes an online manual and the engineering files.",
   "team": "Xiamen University robotics team",
   "season": 2022,
   "lang": "zh",
@@ -335,7 +302,7 @@
   "url": "https://bbs.robomaster.com/wiki/460455",
   "cat": "mechanical/engineer",
   "kind": "wiki",
-  "desc": "21-page report on a 34.9 kg engineer with a steering-wheel chassis and 7-DOF arm (DM8009, CRA_R170_90, DM4310, GM6020). Covers design, electronics, software, tests, version history and a frank review of match problems.",
+  "desc": "21-page report on a 34.9 kg engineer with a swerve-drive chassis and 7-DOF arm (DM8009, CRA_R170_90, DM4310, GM6020). Covers design, electronics, software, tests, version history and a frank review of match problems.",
   "team": "RPS (China University of Petroleum, East China)",
   "season": 2024,
   "lang": "zh",
@@ -365,7 +332,7 @@
   ]
  },
  {
-  "title": "RPS 2024 engineer: mechanical design of steering chassis and arm",
+  "title": "RPS 2024 engineer: mechanical design with swerve chassis",
   "orig": "1.5.1 机械设计",
   "url": "https://bbs.robomaster.com/article/43545",
   "cat": "mechanical/engineer",
@@ -373,7 +340,7 @@
    "mechanical/chassis"
   ],
   "kind": "report",
-  "desc": "Explains the independent slide-rail suspension tuned in MATLAB, with 4000 N/m oil dampers, and a frame of 20 mm square aluminum tube between 5 mm fiberglass plates. Works through landing load estimates for ramp jumps.",
+  "desc": "Explains why the team kept a swerve drive, its independent slide-rail suspension (MATLAB simulation, 4000 N/m oil-damped shocks), and a frame of 20 mm square aluminum tube between 5 mm fiberglass plates, with landing load estimates.",
   "team": "RPS (China University of Petroleum, East China)",
   "season": 2024,
   "lang": "zh",
@@ -397,7 +364,7 @@
   "url": "https://bbs.robomaster.com/article/43552",
   "cat": "embedded/engineer-control",
   "kind": "report",
-  "desc": "Outlines a three-layer STM32 program built in Keil and driven by interrupt priorities. Covers steering-wheel chassis motion, 7-axis arm ore pickup and exchange, the motion-sensing custom controller and ore storage.",
+  "desc": "Outlines a three-layer STM32 program built in Keil and driven by interrupt priorities. Covers swerve chassis motion, 7-axis arm ore pickup and exchange, the motion-sensing custom controller and ore storage.",
   "team": "RPS (China University of Petroleum, East China)",
   "season": 2024,
   "lang": "zh",
@@ -461,6 +428,100 @@
    {
     "name": "Performance versus plan",
     "url": "https://bbs.robomaster.com/article/43561"
+   }
+  ]
+ },
+ {
+  "title": "UV projectile charger board with PT4115 driver",
+  "orig": "【RM2023-荧光充能装置硬件开源】广州航海学院ICBK破冰船",
+  "url": "https://bbs.robomaster.com/article/9543",
+  "cat": "mechanical/shooter",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "hardware",
+  "desc": "Constant-current UV light board for charging fluorescent projectiles, under 6 RMB per set. Takes 5 to 30 V and can run from the shooter's power board. Leaves out the enable switch, dimming and reverse-polarity protection.",
+  "team": "ICBK (Guangzhou Maritime University)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "Non-commercial use only; credit required",
+  "files": [
+   {
+    "name": "GitHub repository",
+    "url": "https://github.com/darin86/RoboMaster_ICBK_UV_Light"
+   }
+  ]
+ },
+ {
+  "title": "UV projectile charger board with PT4205 driver and dimming",
+  "orig": "【RM2023-荧光充能装置硬件开源】桂林信息科技学院-GIRT战队",
+  "url": "https://bbs.robomaster.com/article/9410",
+  "cat": "mechanical/shooter",
+  "also": [
+   "electrical/power"
+  ],
+  "kind": "hardware",
+  "desc": "Small constant-current UV light board with soft start, enable switch, and analog and PWM dimming. Takes 5 to 28 V and costs under 10 RMB per set. Stays below 50 C with a passive heatsink; used for one full season.",
+  "team": "GIRT (Guilin Institute of Information Technology)",
+  "season": 2023,
+  "lang": "zh",
+  "license": "Non-commercial use only",
+  "files": [
+   {
+    "name": "Baidu Pan",
+    "url": "https://pan.baidu.com/s/1BaowaXIB0N4v2LkOd-VjCw?pwd=GIRT",
+    "code": "GIRT"
+   },
+   {
+    "name": "Project files (ZIP)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202308/28/135747nmiqiciqlql3qxmt.zip/RM2023-桂林信息科技学院-GIRT战队-荧光充能装置硬件开源.zip"
+   }
+  ]
+ },
+ {
+  "title": "Buck-boost supercapacitor board with chassis power limiting code",
+  "orig": "【RM2023-超级电容控制板开源】仲恺农业工程学院-奇点战队",
+  "url": "https://bbs.robomaster.com/article/9407",
+  "cat": "electrical/supercapacitors",
+  "also": [
+   "embedded/chassis-control"
+  ],
+  "kind": "hardware",
+  "desc": "Bidirectional buck-boost supercap control board with PCB files, firmware and chassis power limiting code. The post itself is short; the files are in the Gitee repository.",
+  "team": "Qidian (Zhongkai University of Agriculture and Engineering)",
+  "season": 2023,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "Gitee repository",
+    "url": "https://gitee.com/SenLinks/super-capacitor-control-board"
+   },
+   {
+    "name": "Demo video",
+    "url": "https://www.bilibili.com/video/av352676273"
+   }
+  ]
+ },
+ {
+  "title": "Handheld lit armor plate for checking auto-aim at events",
+  "orig": "【RM2023-手持装甲板开源】一代装甲板魔改--计划升级中...",
+  "url": "https://bbs.robomaster.com/article/9375",
+  "cat": "mechanical/field-props",
+  "also": [
+   "vision/armor-detection"
+  ],
+  "kind": "hardware",
+  "desc": "Turns a first-generation official armor plate into a battery-powered red/blue target for checking auto-aim at events, where firing is not allowed during setup. EasyEDA board, Altium export and 3D-printed case; no hit detection.",
+  "season": 2023,
+  "lang": "zh",
+  "files": [
+   {
+    "name": "OSHWHub project",
+    "url": "https://oshwhub.com/x200308/zhuang-jia-ban"
+   },
+   {
+    "name": "Project and print files (RAR)",
+    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202307/15/215540bs737jvcutuppqsb.rar/手持装甲板开源.rar"
    }
   ]
  }
