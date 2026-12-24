@@ -1,0 +1,156 @@
+[
+ {
+  "title": "2023 sentry robot firmware for STM32F407",
+  "orig": "齐奇2023赛季哨兵电控开源",
+  "url": "https://github.com/yuanluochen/LowComputer-Sentry",
+  "cat": "embedded/robot-code",
+  "kind": "code",
+  "desc": "Keil MDK and FreeRTOS project for a 2023 sentry: chassis, gimbal, friction wheels and feeder with jam detection, heat limits, vision link and referee parsing. BMI088 attitude estimation, PID and Kalman filter code included.",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2023
+ },
+ {
+  "title": "RM2026 infantry gimbal board firmware (STM32F407)",
+  "orig": "RM2026 CurrrentSmall / Mid_Infantry",
+  "url": "https://github.com/ActorThinker/Mid_Infantry",
+  "cat": "embedded/gimbal-shooter-control",
+  "also": [
+   "embedded/robot-code"
+  ],
+  "kind": "code",
+  "desc": "Gimbal-side half of a two-board infantry: quaternion EKF on BMI088, 1 ms yaw/pitch loop, two friction wheels, jam reversal and heat limiting. Talks to the mini PC over USB CDC and to the chassis board over CAN. Keil and FreeRTOS.",
+  "lang": "zh",
+  "season": 2026
+ },
+ {
+  "title": "Closed-loop auto-aim simulator for ROS 2 with FYT2024 and sp_vision_25",
+  "orig": "hk_sim Daedalus 自瞄闭环仿真",
+  "url": "https://github.com/Adam-algorithm/simulator",
+  "cat": "autonomy/simulation",
+  "also": [
+   "vision/auto-aim"
+  ],
+  "kind": "code",
+  "desc": "Links the Daedalus 3D simulator to two open auto-aim stacks: rendered camera, detection, tracking, 17 mm projectile physics and hit rate over the last 100 shots. Needs Ubuntu 24.04, ROS 2 Jazzy and Vulkan. No CAN delay or camera noise.",
+  "lang": "zh",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Integration notes (INTEGRATION.md)",
+    "url": "https://github.com/Adam-algorithm/simulator/blob/main/INTEGRATION.md"
+   }
+  ]
+ },
+ {
+  "title": "Five-bar leg link length optimizer for balancing infantry (MATLAB)",
+  "orig": "LinkageLengthSolver · 五连杆机构最优杆长求解",
+  "url": "https://github.com/Alliance-EC/LinkageLengthSolver",
+  "cat": "mechanical/balance-infantry",
+  "also": [
+   "tools/calculators"
+  ],
+  "kind": "code",
+  "desc": "MATLAB live scripts that search leg link lengths: filter by foot workspace, then rank by motor torque under several loads. The asymmetric design found has about 22% more workspace than the symmetric one. Uses Parallel Computing Toolbox.",
+  "team": "Alliance (Nanjing University of Science and Technology)",
+  "lang": "zh"
+ },
+ {
+  "title": "ZeroBug: first-place solution, 2024 RoboMaster Sim2Real Challenge (RMUS)",
+  "orig": "RoboMaster University Sim2real Challenge-ZeroBug Team",
+  "url": "https://github.com/Bob-Eric/rmus2024_solution_ZeroBug",
+  "cat": "autonomy/ai-challenge",
+  "also": [
+   "s1-ep/projects"
+  ],
+  "kind": "code",
+  "desc": "ROS code and Docker deployment guide for a modified RoboMaster EP that rearranges mineral blocks on its own, from the ICRA 2024 contest. Includes Cartographer and RTAB-Map SLAM folders, motion planning, recovery behaviors and paper notes.",
+  "team": "ZeroBug (Tianjin University and Institute of Automation, Chinese Academy of Sciences)",
+  "lang": "en",
+  "license": "GPL-2.0",
+  "season": 2024,
+  "files": [
+   {
+    "name": "Technical notes per module (techniques.md)",
+    "url": "https://github.com/Bob-Eric/rmus2024_solution_ZeroBug/blob/master/techniques.md"
+   },
+   {
+    "name": "Paper contributions (contributions.md)",
+    "url": "https://github.com/Bob-Eric/rmus2024_solution_ZeroBug/blob/master/paper/contributions.md"
+   }
+  ]
+ },
+ {
+  "title": "YueLu basic_framework port for the DM-MC02 board (STM32H723)",
+  "orig": "basic_framework for DM-MC02",
+  "url": "https://github.com/HNUYueLuRM/basic_framework_MC02",
+  "cat": "embedded/frameworks",
+  "kind": "code",
+  "desc": "Hunan University's layered C firmware framework moved to the Damiao MC02 board, with FDCAN set up for CAN 2.0 and the Cortex-M7 DSP library. Makefile build. Flash and USB modules are not ported yet. J-Link V9 or later advised.",
+  "team": "YueLu (Hunan University)",
+  "lang": "zh",
+  "license": "MIT",
+  "season": 2026,
+  "files": [
+   {
+    "name": "Original basic_framework (GitHub)",
+    "url": "https://github.com/HNUYueLuRM/basic_framework"
+   },
+   {
+    "name": "Original basic_framework (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/basic_framework"
+   },
+   {
+    "name": "powerful_framework, C++ successor (Gitee)",
+    "url": "https://gitee.com/hnuyuelurm/powerful_framework"
+   },
+   {
+    "name": "DM-MC02 board files (Gitee)",
+    "url": "https://gitee.com/kit-miao/dm-mc02"
+   }
+  ]
+ },
+ {
+  "title": "Shanghai Jiao Tong University notes for the 2019 ICRA AI Challenge and RoboRTS",
+  "orig": "SJTU 2019 ICRA",
+  "url": "https://github.com/JachinShen/reimagined-meme",
+  "cat": "autonomy/ai-challenge",
+  "kind": "article",
+  "desc": "Short planning notes from December 2018: a mind map of the official RoboRTS framework, what each module does and what to rebuild first, plus links to setup guides, simulators and other ICRA 2018 code. Historical reference only.",
+  "lang": "zh",
+  "season": 2019,
+  "files": [
+   {
+    "name": "Official RoboRTS framework",
+    "url": "https://github.com/RoboMaster/RoboRTS"
+   },
+   {
+    "name": "NJUST ICRA 2018 simulator",
+    "url": "https://github.com/jackychen227/ICRA2018_DJI_RM_AI_Challenge_NJUST"
+   }
+  ]
+ },
+ {
+  "title": "SparkMoveCar: rover chassis controller on STM32F427 with RT-Thread Nano",
+  "url": "https://github.com/JiaVerso/SparkMoveCar",
+  "cat": "embedded/chassis-control",
+  "kind": "code",
+  "desc": "Chassis firmware for a six-wheel rover-style vehicle, with 4 driven wheels by default: M3508 with C620, DM4310 over CAN, SBUS remote, Ackermann-style steering and PID wheel speed loops. CMake build for a Type-A style board.",
+  "lang": "en",
+  "license": "Apache-2.0"
+ },
+ {
+  "title": "VTLink: Python SDK for direct access to VT02/VT12 and VT03/VT13 video links",
+  "orig": "OmniX VTLink VT02/12 · VT03/13 图传SDK",
+  "url": "https://github.com/MiSAKASiRiN/vtlink",
+  "cat": "embedded/referee-ui",
+  "also": [
+   "tools/debugging"
+  ],
+  "kind": "code",
+  "desc": "Reads H.264 or H.265 video from the receiver and sends data both ways without the official client, for example when debugging on a Mac. Documents USB IDs, serial settings and frames. Includes offline samples and tests. Python 3.10+.",
+  "lang": "zh",
+  "access": "Debugging only: author says 2027 rules require custom clients to go through the official client",
+  "season": 2027
+ }
+]
