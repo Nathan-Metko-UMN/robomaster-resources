@@ -2,21 +2,21 @@
  {
   "title": "FYT 2024 auto-aim and energy rune framework, built on rm_vision",
   "orig": "中南大学FYT战队 2024赛季视觉组项目开源",
-  "url": "https://bbs.robomaster.com/article/19374",
+  "url": "https://github.com/CSU-FYT-Vision/FYT2024_vision",
   "cat": "vision/auto-aim",
   "also": [
    "vision/energy-rune"
   ],
   "kind": "code",
-  "desc": "ROS 2 Humble code that adds target plate selection, g2o yaw refinement, YOLOX rune detection on OpenVINO and Ceres curve fitting to rm_vision. ONNX models included. The post also links the team's sentry navigation and radar repos.",
+  "desc": "ROS 2 Humble code that adds target plate selection, g2o yaw refinement, YOLOX rune detection on OpenVINO and Ceres curve fitting to rm_vision. ONNX models included. Navigation modules are in the team's separate CSU-RM-Sentry repo.",
   "team": "FYT (Central South University)",
   "season": 2024,
   "lang": "zh",
-  "license": "Apache-2.0 (vision repo)",
+  "license": "Apache-2.0",
   "files": [
    {
-    "name": "Main vision repo (GitHub)",
-    "url": "https://github.com/CSU-FYT-Vision/FYT2024_vision"
+    "name": "Forum post linking the team's 2024 repos",
+    "url": "https://bbs.robomaster.com/article/19374"
    },
    {
     "name": "Sentry localization and navigation repo (GitHub)",
@@ -31,12 +31,31 @@
   "src": "bbs:19374"
  },
  {
+  "title": "FYT sentry navigation on ROS 2 and Nav2 with a Livox Mid-360",
+  "orig": "【RM2023-哨兵定位与导航算法开源】中南大学-FYT战队",
+  "url": "https://bbs.robomaster.com/article/9492",
+  "cat": "autonomy/sentry-navigation",
+  "kind": "code",
+  "desc": "ROS 2 Humble stack: Point-LIO or FAST-LIO2 odometry, ICP relocalization at startup, ground segmentation so the robot can climb ramps, Nav2 with the TEB planner. No loop closure, so long runs can drift. PolarBear's 2024 simulator uses it.",
+  "team": "FYT (Central South University)",
+  "season": 2024,
+  "lang": "zh",
+  "license": "No license file; post limits use to RoboMaster teams, non-commercial",
+  "files": [
+   {
+    "name": "Code (GitHub)",
+    "url": "https://github.com/baiyeweiguang/CSU-RM-Sentry"
+   }
+  ],
+  "src": "bbs:9492"
+ },
+ {
   "title": "FYT 2024 radar station: one camera, YOLOv10 and perspective transform",
   "orig": "FYT2024 国赛雷达",
   "url": "https://github.com/baiyeweiguang/FYT2024_radar",
   "cat": "vision/radar",
   "kind": "code",
-  "desc": "ROS 2 Humble radar code. Two YOLOv10-n models find robots, then armor plates; separate transforms for high and low ground give map positions. Has a drag-the-points calibration tool, weights and a referee serial link. Built in about 3 days.",
+  "desc": "ROS 2 Humble radar. Two YOLOv10-n models find robots, then armor plates; separate transforms for high and low ground give map positions. Has drag-to-fit calibration, weights and referee link. Built in about 3 days on another team's dataset.",
   "team": "FYT (Central South University)",
   "season": 2024,
   "lang": "zh",
@@ -53,53 +72,19 @@
   "src": "bbs:19374"
  },
  {
-  "title": "PolarBear 2024 sentry navigation and Gazebo simulator (pb_rm_simulation)",
-  "orig": "【RM2024-哨兵导航开源】深圳北理莫斯科大学-北极熊战队",
-  "url": "https://bbs.robomaster.com/article/9662",
-  "cat": "autonomy/sentry-navigation",
-  "also": [
-   "autonomy/simulation"
-  ],
-  "kind": "code",
-  "desc": "ROS 2 Humble and Nav2 in Gazebo with a simulated Livox Mid-360 on 2024 RMUC and RMUL maps; also runs on real robots. FAST-LIO or Point-LIO odometry, three localization options, Docker. Simulated lidar runs at 5-6 Hz. GitHub copy archived.",
-  "team": "PolarBear (Shenzhen MSU-BIT University)",
-  "season": 2024,
-  "lang": "zh",
-  "license": "MIT (code)",
-  "files": [
-   {
-    "name": "Code (GitHub)",
-    "url": "https://github.com/LihanChen2004/pb_rm_simulation"
-   },
-   {
-    "name": "Code with full commit history (Gitee)",
-    "url": "https://gitee.com/SMBU-POLARBEAR/pb_rm_simulation"
-   },
-   {
-    "name": "Early demo video (Bilibili)",
-    "url": "https://www.bilibili.com/video/BV1xb4y1A71B"
-   },
-   {
-    "name": "The team's 2025 navigation package (GitHub)",
-    "url": "https://github.com/SMBU-PolarBear-Robotics-Team/pb2025_sentry_nav"
-   }
-  ],
-  "src": "bbs:9662"
- },
- {
   "title": "IRobot 2024 sentry navigation on ROS 1 with Faster-LIO and FAR Planner",
   "orig": "【RM2024赛季-哨兵导航算法开源】西安电子科技大学-IRobot战队",
-  "url": "https://bbs.robomaster.com/article/374512",
+  "url": "https://github.com/IRobot-Algorithm/sentry_navigation",
   "cat": "autonomy/sentry-navigation",
   "kind": "code",
-  "desc": "ROS Noetic stack: Faster-LIO raised to about 200 Hz with IMU prediction, fast_gicp relocalization, terrain analysis, FAR Planner routes and the CMU local planner adapted to omni drive. Branches for dual- and single-head sentries; Docker.",
+  "desc": "ROS Noetic stack: Faster-LIO at about 200 Hz with IMU prediction, fast_gicp map matching, LIO restart when referee UWB disagrees, FAR Planner routes and the CMU local planner adapted for omni drive. Branches for one- and two-head sentries.",
   "team": "IRobot (Xidian University)",
   "season": 2024,
   "lang": "zh",
   "files": [
    {
-    "name": "Code (GitHub)",
-    "url": "https://github.com/IRobot-Algorithm/sentry_navigation"
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/374512"
    }
   ],
   "src": "bbs:374512"
@@ -110,7 +95,7 @@
   "url": "https://bbs.robomaster.com/article/54131",
   "cat": "autonomy/simulation",
   "kind": "code",
-  "desc": "Model files and a written guide for an RMUC 2024 field and a swerve infantry, with simulated sensors feeding ROS 2 navigation. Tested on Isaac Sim 4.1.0. The author warns that it needs strong hardware, has many bugs and is slow to learn.",
+  "desc": "Models, code and a written guide for an RMUC 2024 field and a swerve infantry, with simulated sensors feeding ROS 2 navigation. Tested on Isaac Sim 4.1.0. The author warns that Isaac Sim needs strong hardware, is buggy and is slow to learn.",
   "team": "WMJ (Northwestern Polytechnical University)",
   "season": 2024,
   "lang": "zh",
@@ -121,7 +106,7 @@
     "url": "https://h6yvr9p625.feishu.cn/wiki/WC7HwU9T9iMYhZkNCrDcQSkPnad"
    },
    {
-    "name": "Isaac-RM.zip, model files (GitHub release)",
+    "name": "Isaac-RM.zip, models and code, 265 MB (GitHub release)",
     "url": "https://github.com/Awaker1/ISAAC-RM/releases/download/v1.0.0/Isaac-RM.zip"
    },
    {
@@ -138,20 +123,20 @@
  {
   "title": "FreeRTOS 9 template for the RoboMaster Type C board, without CubeMX",
   "orig": "C型开发板FreeRTOS移植模板-----大连民族大学 电控组",
-  "url": "https://bbs.robomaster.com/article/44974",
+  "url": "https://github.com/LinmingZhou234/C-RTOS",
   "cat": "embedded/frameworks",
   "also": [
    "embedded/tutorials"
   ],
   "kind": "template",
-  "desc": "Keil MDK 5 project with HAL, FreeRTOS 9.0.0 and peripheral templates extracted from DJI's sample code. Calls FreeRTOS directly, not through CMSIS-OS. A second repo explains the port and tests tasks, queues and other kernel objects.",
+  "desc": "Keil MDK 5.36 project with HAL, FreeRTOS 9.0.0 and peripheral templates extracted from DJI's sample code. Calls FreeRTOS directly, not through CMSIS-OS. Code ships as a .rar. A second repo explains the port and tests kernel objects.",
   "team": "CONE (Dalian Minzu University)",
   "lang": "zh",
   "license": "MIT (template repo)",
   "files": [
    {
-    "name": "Template repo, C-RTOS (GitHub)",
-    "url": "https://github.com/LinmingZhou234/C-RTOS"
+    "name": "Forum post",
+    "url": "https://bbs.robomaster.com/article/44974"
    },
    {
     "name": "C-RTOS-V2.0.0.rar (forum attachment)",
@@ -174,7 +159,7 @@
   "url": "https://bbs.robomaster.com/article/1939597",
   "cat": "vision/prediction-ballistics",
   "kind": "code",
-  "desc": "Two ROS 2 Humble approaches: YOLOv11n with a drag-model Kalman filter that predicts the landing point, and visual servoing. Neither caught balls reliably; the notes blame D435 range error, small targets and delay. Weights not included.",
+  "desc": "Two ROS 2 Humble designs: YOLOv11n with a drag-model Kalman filter that predicts the landing point, and visual servoing. Neither caught balls reliably: D435 depth error hit 5.6% at 7 m, far balls were tiny and delays added up. No weights.",
   "team": "Fuzhou University ROBOCON team",
   "season": 2026,
   "lang": "zh",
@@ -196,12 +181,12 @@
   "src": "bbs:1939597"
  },
  {
-  "title": "ROBOCON 2026 block pickup and route planner for a two-arm robot, in C",
+  "title": "ROBOCON 2026 block pickup and route planner for a two-arm legged robot",
   "orig": "【RC2026 太原工业学院机器人队 算法】马术任务赛的任务与路径规划开源",
   "url": "https://bbs.robomaster.com/article/1943034",
   "cat": "autonomy/planning-control",
   "kind": "code",
-  "desc": "Takes the layout of eight blocks (four types, two each) and returns waypoints and arm actions for a robot that carries two blocks per arm. Tries pickup routes by brute force and uses the first that works. One .c and one .h file to copy in.",
+  "desc": "C code that takes the layout of eight blocks (four types, two each) and returns waypoints and arm actions for a robot carrying two blocks per arm. Brute-force search; first valid route wins. Grid and drop points are fixed to the 2026 field.",
   "team": "TITR (Taiyuan Institute of Technology)",
   "season": 2026,
   "lang": "zh",
