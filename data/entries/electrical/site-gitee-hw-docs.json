@@ -171,7 +171,7 @@
    "electrical/sensors"
   ],
   "kind": "hardware",
-  "desc": "Practice plate that fits old official shells. An STM32F103C8T6 reads four HX710B sensors, tells small from large projectile hits, and tracks HP, DPS and kill time over CAN. A HUD board shows the numbers. PCB projects and firmware for both.",
+  "desc": "Practice plate that fits old official shells. An STM32F103C8T6 reads four pressure sensors via HX710B ADCs, tells small from large projectile hits, and tracks HP, DPS and kill time over CAN. PCB files and firmware for plate and HUD board.",
   "team": "COD (University of Science and Technology Liaoning)",
   "lang": "zh",
   "season": 2026,
@@ -255,12 +255,12 @@
   ]
  },
  {
-  "title": "SMBU PolarBear 2025 power control board firmware and CAN protocol",
+  "title": "HKUST-based RM2025 supercap board firmware, SMBU PolarBear version",
   "orig": "RM2025-PowerControlBoard (SUPCAP)",
   "url": "https://gitee.com/SMBU-POLARBEAR/supcap",
   "cat": "electrical/supercapacitors",
   "kind": "code",
-  "desc": "STM32G4 firmware for a chassis power and supercap board. README defines the command and feedback frames (0x210 and 0x211), old and new status formats, energy scaling and the active charge limit. Firmware only, no PCB files.",
+  "desc": "STM32G474 firmware for a power control and supercap board, based on HKUST code. README defines CAN frames 0x210 and 0x211, old and new status formats, energy scaling and the active charge limit. Firmware only, no PCB files.",
   "team": "PolarBear (Shenzhen MSU-BIT University)",
   "lang": "zh",
   "season": 2025
@@ -442,7 +442,7 @@
  {
   "title": "3SE PowerRune 24: wireless large power rune with PCBs and PC app",
   "orig": "PowerRune 24 基于ESP-IDF的24赛季大能量机关",
-  "url": "https://gitee.com/chenyuwuai/powerrune24",
+  "url": "https://gitee.com/chenyuwuai/power2rune24",
   "cat": "mechanical/field-props",
   "also": [
    "vision/energy-rune"
@@ -483,7 +483,7 @@
    "tools/debugging"
   ],
   "kind": "code",
-  "desc": "Receives match radio signals with an AD9361/ZYNQ7020 two-channel SDR, decodes official frames 0x0A01-0x0A06, and forwards positions and keys to the referee UART. Qt interface, Orin NX setup scripts, tests and an editable band table.",
+  "desc": "Receives match radio signals with an AD9361/ZYNQ7020 two-channel SDR, decodes official frames 0x0A01-0x0A06 and forwards data to the referee UART. Qt interface and Orin NX setup. The October 2026 update uses provisional 2027 settings.",
   "team": "PolarBear (Shenzhen MSU-BIT University)",
   "lang": "zh",
   "license": "CC BY-SA 4.0",
@@ -573,6 +573,7 @@
   "team": "Qilu (Shandong University)",
   "lang": "zh",
   "license": "MIT",
+  "access": "README is hidden by Gitee; open the .md files directly",
   "season": 2023
  }
 ]

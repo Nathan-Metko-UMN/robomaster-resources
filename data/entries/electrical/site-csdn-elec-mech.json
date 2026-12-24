@@ -8,7 +8,7 @@
    "parts/batteries"
   ],
   "kind": "report",
-  "desc": "Bench tests of 7-series banks from ETN, CDA, JIERONG, VISHAY, YMIN and HCCCAP: usable energy, discharge, internal resistance. Rates YMIN best overall, ETN best value. Own banks fell from 2200 J to about 1700-1800 J in 15 months.",
+  "desc": "Bench tests of 7-series 3 V 60 F banks from ETN, CDA, JIERONG, VISHAY, YMIN and HCCCAP. Rates YMIN best overall, ETN best value. CDA cells varied between batches. The team's HCCCAP banks fell from 2200 J to 1700-1800 J in 15 months.",
   "team": "Qunxing (Guilin University of Technology)",
   "lang": "zh",
   "star": true,
@@ -29,19 +29,23 @@
   "url": "https://donotfreeze.github.io/robomaster/supercap-controller-plus-hardware/",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "STM32G431 half-bridge bidirectional buck-boost board. Remote voltage sensing keeps its power reading within 1 W of the referee system, against 5 W without. Adds low-side current sensing and hardware protection. About 90 RMB per set.",
+  "desc": "STM32G431 half-bridge bidirectional buck-boost board. Remote voltage sensing keeps its power reading within 1 W of the referee system, against 5 W without. Adds low-side current sensing and a 5 A fuse.",
   "team": "Qunxing (Guilin University of Technology)",
   "lang": "zh",
   "license": "CC BY 4.0",
   "season": 2025,
   "files": [
    {
-    "name": "KiCad project, BOM and Gerbers",
+    "name": "KiCad project, BOM, Gerbers and STEP",
     "url": "https://github.com/DonotFreeze/RM-PCB-SuperCapControlBoard_Plus"
    },
    {
-    "name": "CubeMX firmware project",
+    "name": "CubeMX initialization project",
     "url": "https://github.com/DonotFreeze/RM-CODE-SuperCapControlBoard_Plus"
+   },
+   {
+    "name": "Control library (needed with the CubeMX project)",
+    "url": "https://github.com/DonotFreeze/RM-SuperCapCtrlLib"
    },
    {
     "name": "User manual for control members",
@@ -59,7 +63,7 @@
   "url": "https://donotfreeze.github.io/robomaster/supercap-controller-lite-hardware/",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "Explains why each part was picked for a low-cost 100 kHz half-bridge board: STM32G431 over F334 and G474, EG2181 gate driver, IRFH7440 MOSFETs, 22 uH toroid, INA139 bus current sensing. KiCad files and Gerbers are linked.",
+  "desc": "Explains each part choice for a 100 kHz half-bridge board: STM32G431 over F334 and G474, EG2181 driver, IRFH7440 MOSFETs, 22 uH toroid. Warns that the INA181 capacitor current sensor can burn out; the later Plus board drops it.",
   "team": "Qunxing (Guilin University of Technology)",
   "lang": "zh",
   "license": "CC BY 4.0",
@@ -70,8 +74,12 @@
     "url": "https://github.com/DonotFreeze/RM-PCB-SuperCapControlBoard_Lite"
    },
    {
-    "name": "CubeMX firmware project",
+    "name": "CubeMX initialization project",
     "url": "https://github.com/DonotFreeze/RM-CODE-SuperCapControlBoard_Lite"
+   },
+   {
+    "name": "Control library (needed with the CubeMX project)",
+    "url": "https://github.com/DonotFreeze/RM-SuperCapCtrlLib"
    },
    {
     "name": "User manual",
@@ -117,7 +125,7 @@
    "electrical/debug-tools"
   ],
   "kind": "manual",
-  "desc": "Step-by-step checks before a board goes on a robot: solder order, reference resistances, which part a shorted 24 V, 10 V, 4 V or 3.3 V rail points to, first power-up at 24 V 0.5 A, then test firmware. For the Lite and Plus boards.",
+  "desc": "Step-by-step checks before a board goes on a robot: reference resistances, which part a shorted 24 V, 10 V or 4 V rail points to, first power-up at 24 V 0.5 A, test firmware, CAN test and ADC calibration. For the Lite and Plus boards.",
   "team": "Qunxing (Guilin University of Technology)",
   "lang": "zh",
   "season": 2025,
@@ -167,7 +175,7 @@
   "url": "https://github.com/YassineBakkali/Avalon_HW",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "Full KiCad project, BOM, STEP model and PDF schematics for an STM32G4 synchronous buck-boost board with a control loop at about 150 kHz. The English README covers wiring, connector pinout, CAN FD links and layout choices.",
+  "desc": "KiCad project, BOM, STEP model and PDF schematics for an STM32G474 four-switch buck-boost board with a loop at about 150 kHz. English README covers wiring, pinout, CAN FD links and layout choices. The repo holds no firmware.",
   "team": "Calibur Robotics (National University of Singapore)",
   "lang": "en",
   "license": "MIT",
@@ -175,25 +183,13 @@
   "season": 2025
  },
  {
-  "title": "Shanghai University SRM four-switch buck-boost supercapacitor controller",
-  "orig": "SRM_RoboMaster_Entropia",
-  "url": "https://github.com/piecesnsn/SRM_RoboMaster_Entropia",
-  "cat": "electrical/supercapacitors",
-  "kind": "hardware",
-  "desc": "Files for the 2023-24 supercapacitor control board: the JLCEDA .epro project, PDF schematics and PCB prints, Keil 5 control code, and a PDF write-up of the four-switch buck-boost design.",
-  "team": "SRM (Shanghai University)",
-  "lang": "zh",
-  "season": 2024
- },
- {
   "title": "SuperCap V3: supercapacitor power board, control board and bank files",
   "orig": "Kylineason-Liu/SuperCap",
   "url": "https://github.com/Kylineason-Liu/SuperCap",
   "cat": "electrical/supercapacitors",
   "kind": "hardware",
-  "desc": "JLCEDA project files for a power board (V3.30), a control board (v3.2) and a capacitor bank, plus Gerber, BOM and placement files for a regulator board, and C firmware. The README is empty, so expect to read the schematics.",
-  "lang": "zh",
-  "season": 2026
+  "desc": "JLCEDA files for a power board (V3.30), control board (v3.2) and capacitor bank, plus Gerber, BOM and placement files for a regulator board. Firmware is a CubeMX and Keil project. No README, so expect to read the schematics.",
+  "lang": "zh"
  },
  {
   "title": "FYT team supercapacitor development notes, 2019 to 2020",
@@ -233,21 +229,10 @@
    "embedded/chassis-control"
   ],
   "kind": "article",
-  "desc": "Puts the capacitor bank directly across the motor load and holds input power constant, so supply and charging balance by themselves. The power board is a synchronous buck with a hybrid control algorithm. Argues against a boost stage.",
+  "desc": "Wires the capacitor bank directly across the motor load and holds input power constant with a synchronous buck power board. The author argues this works better than designs that use a boost stage.",
   "lang": "zh",
   "access": "Login may be needed; summary based on the CSDN search result, page not opened",
   "season": 2019
- },
- {
-  "title": "Debugging notes for HKUST's 2025 open-source supercapacitor board",
-  "orig": "港科25年开源超电方案调试文档",
-  "url": "https://blog.csdn.net/lzq198299/article/details/161493620",
-  "cat": "electrical/supercapacitors",
-  "kind": "article",
-  "desc": "Notes on the HKUST board's hardware and control logic: four-switch buck-boost basics, inductor and capacitor background, and peak current control built from the STM32G4 DAC, comparator and HRTIM latch.",
-  "lang": "zh",
-  "access": "Login may be needed; summary based on the CSDN search result, page not opened",
-  "season": 2025
  },
  {
   "title": "STM32G4 bidirectional four-switch buck-boost supply design",
@@ -258,7 +243,7 @@
    "electrical/supercapacitors"
   ],
   "kind": "article",
-  "desc": "General power electronics post on a topology also used in RoboMaster supercapacitor boards. Covers the equivalent buck and boost control strategy and the maths for inductor value and peak and RMS currents on an STM32G4.",
+  "desc": "General power electronics post, not written for RoboMaster, on a topology many supercapacitor boards use. Covers an equivalent buck and boost control strategy on an STM32G4, and how to calculate inductance and peak and RMS currents.",
   "lang": "zh",
   "access": "Login may be needed; summary based on the CSDN search result, page not opened"
  },
@@ -271,7 +256,7 @@
    "electrical/power"
   ],
   "kind": "article",
-  "desc": "Notes from a RoboMaster project on running a small lithium battery supply. An ESP32-C3 controls the IP5306 power chip over I2C for remote on and off, with an NU1680 for wireless charging. Lists common IP5306 problems.",
+  "desc": "Notes from a RoboMaster project. An ESP32-C3 controls the IP5306 power chip over I2C, including remote on and off, with cautions on using the NU1680 for wireless charging.",
   "lang": "zh",
   "access": "Login may be needed; summary based on the CSDN search result, page not opened",
   "season": 2024
@@ -285,20 +270,7 @@
    "mechanical/infantry"
   ],
   "kind": "article",
-  "desc": "Process guide for a chassis suspension: set requirements and measurable targets, compare concepts, detail the design, split the work, check drawings, machine, assemble and tune. Aims to keep all four wheels on the ground at any angle.",
-  "lang": "zh",
-  "access": "Login may be needed; summary based on the CSDN search result, page not opened"
- },
- {
-  "title": "Infantry robot overview with trailing-arm independent suspension",
-  "orig": "RoboMaster步兵机器人简介",
-  "url": "https://blog.csdn.net/cairao/article/details/105531247",
-  "cat": "mechanical/infantry",
-  "also": [
-   "mechanical/chassis"
-  ],
-  "kind": "article",
-  "desc": "Introduces a mecanum infantry built at Hubei University of Technology. The chassis uses trailing-arm independent suspension to cross obstacles and carries a two-axis gimbal and shooter.",
+  "desc": "Walks through a chassis suspension project from setting requirements to final tuning. The design goals are keeping all four wheels on the ground and reducing the effect of acceleration and braking. Written in 2018.",
   "lang": "zh",
   "access": "Login may be needed; summary based on the CSDN search result, page not opened"
  },
@@ -308,30 +280,8 @@
   "url": "https://blog.csdn.net/hxb971002/article/details/86699850",
   "cat": "electrical/main-boards",
   "kind": "article",
-  "desc": "One builder's log of faults met with the older DJI board and how they were handled: 24 V supply failure, motor control trouble, faster IMU reads and gimbal control. Useful mainly for teams with legacy hardware.",
+  "desc": "One builder's log of faults met with the older DJI board, grouped into power, IMU, mechanical and program issues. Covers 24 V supply faults, faster IMU reads and gimbal control. Useful mainly for teams with legacy hardware.",
   "lang": "zh",
   "access": "Login may be needed; summary based on the CSDN search result, page not opened"
- },
- {
-  "title": "Performance summary of the official RoboMaster motors",
-  "orig": "RM官方电机性能汇总",
-  "url": "https://blog.csdn.net/superokoy/article/details/135054606",
-  "cat": "parts/motors",
-  "kind": "article",
-  "desc": "Puts the main figures for the Snail, GM6020, M3508 and M2006 motors in one place: no-load speed, torque, current and dimensions. Check values against the DJI manuals before sizing parts.",
-  "lang": "zh",
-  "access": "Login may be needed; summary based on the CSDN search result, page not opened"
- },
- {
-  "title": "Project management lessons from a RoboMaster team, 2018-2019 season",
-  "orig": "【RoboMaster项目管理经验总结一】",
-  "url": "https://blog.csdn.net/shikamarulyc/article/details/100105296",
-  "cat": "team-admin/project-management",
-  "kind": "article",
-  "desc": "Applies the five project phases (start, plan, execute, monitor, close) to a RoboMaster season. Covers scope, resource analysis, record keeping, change control, quality targets, risk response and product acceptance.",
-  "team": "Duxing (Xi'an Jiaotong University)",
-  "lang": "zh",
-  "access": "Login may be needed; summary based on the CSDN search result, page not opened",
-  "season": 2019
  }
 ]
