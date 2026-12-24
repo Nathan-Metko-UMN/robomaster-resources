@@ -1,182 +1,5 @@
 [
  {
-  "title": "HITCRT 2024 radar station: camera and LiDAR detection, positioning and tracking",
-  "orig": "2024 RoboMaster Radar Code by HITCRT",
-  "url": "https://github.com/zmsbruce/rm_radar",
-  "cat": "vision/radar",
-  "kind": "code",
-  "desc": "C++20 code with YOLOv8m on TensorRT and CUDA pre/post-processing. Full pass takes 11 ms on an RTX 3060 Ti. Reports 83.66% average marking accuracy. No serial link, sensor drivers or UI.",
-  "team": "HITCRT (Harbin Institute of Technology)",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2024
- },
- {
-  "title": "TCR RM2026 radar station: camera vision, single-board radio and anti-drone module",
-  "orig": "厦门大学嘉庚学院 TCR 战队 RoboMaster 2026 雷达站：地面视觉与单板无线电融合开源",
-  "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource",
-  "cat": "vision/radar",
-  "kind": "code",
-  "desc": "Fuses HKUST-based camera positioning with one AD9361 radio that steps from jamming keys to the info wave. Includes tests, deployment and training guides, and short match IQ samples. Ground vision weights are not included.",
-  "team": "TCR (Xiamen University Tan Kah Kee College)",
-  "lang": "zh",
-  "license": "Mixed; TCR's own work is Apache-2.0",
-  "star": true,
-  "season": 2026,
-  "files": [
-   {
-    "name": "Deployment guide",
-    "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource/blob/main/docs/DEPLOYMENT.md"
-   },
-   {
-    "name": "Model training guide",
-    "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource/blob/main/docs/MODEL_TRAINING.md"
-   },
-   {
-    "name": "System architecture",
-    "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource/blob/main/docs/ARCHITECTURE.md"
-   },
-   {
-    "name": "Public IQ sample guide",
-    "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource/blob/main/docs/PUBLIC_IQ_SAMPLES.md"
-   },
-   {
-    "name": "Anti-drone module README",
-    "url": "https://github.com/coach114514/TCR-RM2026-Radar-OpenSource/blob/main/counter_drone/README.md"
-   }
-  ]
- },
- {
-  "title": "Combat RM2026 radar radio link: one Pluto SDR for jamming and info waves",
-  "orig": "南京理工大学江阴校区Combat战队2026赛季雷达无线电部分",
-  "url": "https://github.com/qianchuan-wys/CombatRadarSdr2026",
-  "cat": "vision/radar",
-  "kind": "code",
-  "desc": "Python 2-GFSK receiver, protocol decoder, test transmitters and three GUI launchers. The team decoded two jamming keys reliably at its regional, but says info wave decoding was weak.",
-  "team": "Combat (Nanjing University of Science and Technology, Jiangyin Campus)",
-  "lang": "zh",
-  "season": 2026,
-  "files": [
-   {
-    "name": "RoboMaster forum post",
-    "url": "https://bbs.robomaster.com/article/1884180?source=1"
-   }
-  ]
- },
- {
-  "title": "RMUC 2027 field as a Unity project and 2D radar map pack",
-  "orig": "2027 RMUC 场地资源开源：Unity 三维模型与面向雷达的二维地图包",
-  "url": "https://github.com/diaofenyuan/RMUC_2027map_unity",
-  "cat": "rules/field",
-  "also": [
-   "vision/radar",
-   "autonomy/simulation"
-  ],
-  "kind": "cad",
-  "desc": "Unity 2022.3 project built from the official V1.0.0 STEP file (7.07 million triangles), a matching PLY point set, and a 2800 x 1500 map with height masks. The author warns that coordinates are for simulation only.",
-  "lang": "zh",
-  "access": "3D models need Git LFS (about 382 MB)",
-  "season": 2027,
-  "files": [
-   {
-    "name": "2D radar map README",
-    "url": "https://github.com/diaofenyuan/RMUC_2027map_unity/blob/main/map/README.md"
-   }
-  ]
- },
- {
-  "title": "TARS-GO sentry post vision for the AI Challenge: two overhead cameras and YOLOv5n",
-  "orig": "吉林大学 吉甲大师AI组人工智能挑战赛哨岗感知模块开源代码",
-  "url": "https://github.com/yycloudywind/TARS_GO-AI_Sentry",
-  "cat": "autonomy/ai-challenge",
-  "also": [
-   "vision/radar"
-  ],
-  "kind": "code",
-  "desc": "Fixed wide-angle cameras in opposite corners find robots with YOLOv5n on TensorRT, map them to field coordinates by perspective transform, merge both views by confidence and broadcast over UDP. Targets TensorRT 7.2.",
-  "team": "TARS-GO (Jilin University)",
-  "lang": "zh",
-  "license": "MulanPSL-2.0"
- },
- {
-  "title": "LiDAR-Camera Calibration Validator: live check of extrinsic calibration",
-  "orig": "激光雷达-相机联合标定结果快速可视化校验工具",
-  "url": "https://github.com/BreCaspian/LiDAR-Camera_Calibration_Validator",
-  "cat": "vision/camera-calibration",
-  "also": [
-   "vision/radar"
-  ],
-  "kind": "tool",
-  "desc": "ROS Noetic node that projects the point cloud onto the camera image and scores edge overlap and mutual information. Handles sparse Livox scans by accumulating frames. A separate ROS 2 Humble version exists.",
-  "team": "HORIZON (North China University of Science and Technology)",
-  "lang": "both",
-  "license": "GPL-3.0-or-later",
-  "files": [
-   {
-    "name": "ROS 2 version",
-    "url": "https://github.com/BreCaspian/LiDAR-Camera_Calibration_Validator-ROS2"
-   },
-   {
-    "name": "English README",
-    "url": "https://github.com/BreCaspian/LiDAR-Camera_Calibration_Validator/blob/main/README_EN.md"
-   },
-   {
-    "name": "RoboMaster forum post",
-    "url": "https://bbs.robomaster.com/article/1883364?source=8"
-   }
-  ]
- },
- {
-  "title": "direct_visual_lidar_calibration: target-less LiDAR-camera calibration for ROS 1 and ROS 2",
-  "url": "https://github.com/koide3/direct_visual_lidar_calibration",
-  "cat": "vision/camera-calibration",
-  "also": [
-   "vision/radar"
-  ],
-  "kind": "tool",
-  "desc": "Finds the LiDAR-to-camera transform from as little as one point cloud and image pair, with no target or initial guess. Works with spinning and non-repetitive LiDARs. Docker images and a worked example are provided.",
-  "lang": "en",
-  "license": "MIT",
-  "star": true,
-  "files": [
-   {
-    "name": "Documentation",
-    "url": "https://koide3.github.io/direct_visual_lidar_calibration/"
-   },
-   {
-    "name": "Calibration example",
-    "url": "https://koide3.github.io/direct_visual_lidar_calibration/example/"
-   },
-   {
-    "name": "ICRA 2023 paper (PDF)",
-    "url": "https://staff.aist.go.jp/k.koide/assets/pdf/icra2023.pdf"
-   }
-  ]
- },
- {
-  "title": "livox_camera_calib: edge-based Livox LiDAR and camera calibration",
-  "url": "https://github.com/hku-mars/livox_camera_calib",
-  "cat": "vision/camera-calibration",
-  "also": [
-   "vision/radar"
-  ],
-  "kind": "tool",
-  "desc": "Targetless extrinsic calibration for dense LiDARs such as Livox, using scene edges. Supports single and multi-scene runs and includes example data. Written for ROS Kinetic or Melodic, so newer systems need porting.",
-  "lang": "en",
-  "license": "GPL-2.0",
-  "files": [
-   {
-    "name": "Paper (arXiv)",
-    "url": "http://arxiv.org/abs/2103.01627"
-   },
-   {
-    "name": "Example data (Baidu Pan)",
-    "url": "https://pan.baidu.com/s/1oz3unqsmDnFvBExY5fiBJQ?pwd=i964",
-    "code": "i964"
-   }
-  ]
- },
- {
   "title": "Kalibr: multi-camera and camera-IMU calibration toolbox",
   "url": "https://github.com/ethz-asl/kalibr",
   "cat": "vision/camera-calibration",
@@ -192,58 +15,6 @@
    {
     "name": "Installation guide",
     "url": "https://github.com/ethz-asl/kalibr/wiki/installation"
-   }
-  ]
- },
- {
-  "title": "ROS 2 driver package for MindVision industrial cameras",
-  "orig": "ROS2 MindVision 相机包",
-  "url": "https://github.com/chenjunnn/ros2_mindvision_camera",
-  "cat": "vision/camera-calibration",
-  "also": [
-   "parts/cameras"
-  ],
-  "kind": "code",
-  "desc": "Camera node by the author of rm_vision, with the MindVision SDK bundled. Covers build steps, launch parameters, loading calibration files and live tuning in rqt. Tested only on Ubuntu 22.04 with ROS 2 Humble.",
-  "lang": "both",
-  "license": "MIT"
- },
- {
-  "title": "LabelMaster: labeling tool for armor plates, power rune and engineer targets",
-  "orig": "LabelMaster数据集标注工具",
-  "url": "https://github.com/Astropiper/LabelRoboMaster",
-  "cat": "vision/datasets",
-  "kind": "tool",
-  "desc": "Qt and OpenCV keypoint labeler with auto-labeling, interpolation and brightness boost. The README is also a labeling standard, with good and bad armor plate examples, class IDs and the label format. Fork of SJTU's tool.",
-  "lang": "zh",
-  "star": true,
-  "season": 2023,
-  "files": [
-   {
-    "name": "Original SJTU tool",
-    "url": "https://github.com/xinyang-go/LabelRoboMaster"
-   }
-  ]
- },
- {
-  "title": "RM-labeling-tool: browser simulator that makes labeled armor and power rune images",
-  "url": "https://github.com/Spphire/RM-labeling-tool",
-  "cat": "vision/datasets",
-  "also": [
-   "autonomy/simulation"
-  ],
-  "kind": "tool",
-  "desc": "Unity WebGL scene where each screenshot is saved with keypoint labels in txt and JSON, in yolo-face format. A Python controller swaps backgrounds for bulk generation. Matches the 2023 power rune look.",
-  "lang": "both",
-  "season": 2023,
-  "files": [
-   {
-    "name": "Run in browser",
-    "url": "https://spphire.github.io/RM-labeling-tool/"
-   },
-   {
-    "name": "Python controller wiki",
-    "url": "https://github.com/Spphire/RM-labeling-tool/wiki/PyController"
    }
   ]
  },
@@ -286,34 +57,6 @@
    {
     "name": "Installation guide",
     "url": "https://docs.cvat.ai/docs/administration/community/basics/installation/"
-   }
-  ]
- },
- {
-  "title": "TRTInferX: C++ TensorRT inference engine for YOLOv11",
-  "url": "https://github.com/BreCaspian/TRTInferX",
-  "cat": "vision/deployment",
-  "also": [
-   "vision/radar"
-  ],
-  "kind": "code",
-  "desc": "Built for HORIZON's 2026 radar station and anti-drone tracker. FP16 and INT8, fixed or dynamic batch, CUDA pre/post-processing, export scripts and a long list of known pitfalls. 301.9 FPS on video with a laptop RTX 3060.",
-  "team": "HORIZON (North China University of Science and Technology)",
-  "lang": "both",
-  "license": "AGPL-3.0",
-  "season": 2026,
-  "files": [
-   {
-    "name": "English README",
-    "url": "https://github.com/BreCaspian/TRTInferX/blob/main/README_EN.md"
-   },
-   {
-    "name": "Performance report",
-    "url": "https://github.com/BreCaspian/TRTInferX/blob/main/docs/PerformanceReport.md"
-   },
-   {
-    "name": "Hikrobot camera driver",
-    "url": "https://github.com/BreCaspian/Hikrobot-Industrial-Camera-Driver"
    }
   ]
  },
@@ -378,7 +121,7 @@
   "cat": "vision/deployment",
   "kind": "tool",
   "desc": "Rockchip's official SDK. Converts trained models to RKNN on a PC, then runs them on the board through C or Python APIs. Covers RK3588, RK3576, RK3566/3568 and others. Version 2.5.0 supports Python 3.6 to 3.12.",
-  "lang": "en",
+  "lang": "both",
   "files": [
    {
     "name": "Model zoo with examples",
@@ -392,18 +135,6 @@
   ]
  },
  {
-  "title": "2021 dart vision: green guide light detection on a Raspberry Pi Zero W",
-  "orig": "飞镖视觉",
-  "url": "https://github.com/gaowanlu/RMDartsVision",
-  "cat": "vision/dart-drone-vision",
-  "kind": "code",
-  "desc": "C++ and OpenCV 3 code that finds the light by thresholding and contours, then sends its corners over serial. Never used for control in matches. The author found the Pi Zero too slow and suggests OpenMV or a CM4.",
-  "team": "Guilin University of Electronic Technology",
-  "lang": "zh",
-  "license": "MIT",
-  "season": 2021
- },
- {
   "title": "RM2027 autonomous drone: vision-based flight control trained with reinforcement learning",
   "orig": "RM2027-Aerial-VisFly",
   "url": "https://github.com/JingYiZhe/RM2027-Aerial-VisFly",
@@ -413,7 +144,7 @@
    "autonomy/learning"
   ],
   "kind": "code",
-  "desc": "Policies trained in the VisFly simulator on the RMUC 2027 field map D430 depth images to thrust and body rates for PX4. Has ONNX models and RK3588 conversion scripts. Published results are simulation only, 10 runs per mode.",
+  "desc": "Two policies (cruise, and ramming the outpost or base) trained in VisFly on the RMUC 2027 map turn D430 depth images into thrust and body rates for PX4. ONNX models, RK3588 conversion script. Simulation results only, 10 runs per mode.",
   "lang": "zh",
   "season": 2027
  }
