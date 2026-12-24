@@ -1,11 +1,11 @@
 [
  {
-  "title": "NCU robot team winter break study plan and assessment (2020)",
+  "title": "Dart simulation guide: ANSYS impact, DATCOM aerodynamics, Simulink trajectory",
   "orig": "【分享帖】NCU机器人队技术组寒假考核任务",
   "url": "https://bbs.robomaster.com/article/6970",
   "cat": "team-admin/training",
   "kind": "article",
-  "desc": "Short task list for new mechanical, embedded and vision members: SolidWorks assembly exercises, C topics, then STM32 or OpenCV. Members hand in an 800-character progress report and sit a written test after the break.",
+  "desc": "ANSYS Explicit Dynamics steps for landing impact and run-over loads, then a Missile DATCOM and MATLAB Simulink workflow for dart trajectory, with a CFD check (lift within about 10%) and a center-of-gravity case. Word file attached.",
   "lang": "zh",
   "season": 2020
  },
@@ -67,101 +67,6 @@
   ]
  },
  {
-  "title": "Index of team experience posts, 2018 to 2020 seasons",
-  "orig": "【RM参赛队经验分享汇总】（2018赛季--2020赛季）",
-  "url": "https://bbs.robomaster.com/article/7014",
-  "cat": "community/lists",
-  "also": [
-   "team-admin/knowledge"
-  ],
-  "kind": "thread",
-  "desc": "Link list kept by the RoboMaster university competition account. Groups forum posts into tools, team management and lessons learned, including field drawings, an operator training simulator, sentry rails and an ANSYS topology guide.",
-  "lang": "zh",
-  "star": true,
-  "season": 2020,
-  "files": [
-   {
-    "name": "Newer version of this index",
-    "url": "https://bbs.robomaster.com/article/4794?extra=page%3D1"
-   },
-   {
-    "name": "Operator training simulator (Tongji University)",
-    "url": "https://bbs.robomaster.com/article/7195"
-   },
-   {
-    "name": "RM2020 field drawings V1.1",
-    "url": "https://bbs.robomaster.com/article/7065"
-   },
-   {
-    "name": "RM2020 field 3D model",
-    "url": "https://bbs.robomaster.com/article/6483"
-   },
-   {
-    "name": "7-step ANSYS topology optimization guide",
-    "url": "https://bbs.robomaster.com/article/7057"
-   },
-   {
-    "name": "Movable resource island (HIT Shenzhen)",
-    "url": "https://bbs.robomaster.com/article/6996"
-   },
-   {
-    "name": "Homemade sentry rail (HIT Shenzhen)",
-    "url": "https://bbs.robomaster.com/article/6899"
-   },
-   {
-    "name": "Northeastern University 2019 season preparation plan",
-    "url": "https://bbs.robomaster.com/article/5416"
-   }
-  ]
- },
- {
-  "title": "Index of team season plans and design reports, up to 2020",
-  "orig": "【RM历届赛季规划&设计报告开源汇总】截止更新至2020",
-  "url": "https://bbs.robomaster.com/article/7015",
-  "cat": "team-admin/season-plans",
-  "also": [
-   "community/lists"
-  ],
-  "kind": "thread",
-  "desc": "Link list from the RoboMaster university competition account to published season plans and design reports. RM2020 plans include Shanghai Jiao Tong, HUST, HKU, HIT Shenzhen, Tongji and Xiamen University.",
-  "lang": "zh",
-  "season": 2020,
-  "files": [
-   {
-    "name": "Newer version of this index",
-    "url": "https://bbs.robomaster.com/article/4794?extra=page%3D1"
-   },
-   {
-    "name": "Shanghai Jiao Tong University RM2020 plan",
-    "url": "https://bbs.robomaster.com/article/6686"
-   },
-   {
-    "name": "Huazhong University of Science and Technology RM2020 plan",
-    "url": "https://bbs.robomaster.com/article/6723"
-   },
-   {
-    "name": "University of Hong Kong RM2020 plan",
-    "url": "https://bbs.robomaster.com/article/6823"
-   },
-   {
-    "name": "HIT Shenzhen RM2020 plan",
-    "url": "https://bbs.robomaster.com/article/6666"
-   },
-   {
-    "name": "Harbin Engineering University RM2020 plan",
-    "url": "https://bbs.robomaster.com/article/6680"
-   },
-   {
-    "name": "Tongji University RM2020 plan",
-    "url": "https://bbs.robomaster.com/article/6695"
-   },
-   {
-    "name": "Xiamen University RM2020 plan",
-    "url": "https://bbs.robomaster.com/article/6689"
-   }
-  ]
- },
- {
   "title": "Missile DATCOM download for dart aerodynamic estimates",
   "orig": "【分享帖】飞镖翼型_气动估算软件_MISSILE DATCOM",
   "url": "https://bbs.robomaster.com/article/7052",
@@ -170,16 +75,9 @@
    "tools/calculators"
   ],
   "kind": "tool",
-  "desc": "Baidu Pan copy of Missile DATCOM. It takes basic dart geometry and airfoil data and returns force and moment coefficients for all six degrees of freedom. The post quotes official advice that results come close to CFD.",
+  "desc": "A 2019 captain compares PID tracking with Kalman prediction for auto-aim: 330 fps camera, 1 kHz gimbal loop on an STM32F405 with FreeRTOS. Unfinished: ends before the filter math, and code was not yet uploaded.",
   "lang": "zh",
-  "season": 2020,
-  "files": [
-   {
-    "name": "Baidu Pan: Missile DATCOM",
-    "url": "https://pan.baidu.com/s/1ANIow21Xp3rJQGEC6g9dTw",
-    "code": "139x"
-   }
-  ]
+  "season": 2020
  },
  {
   "title": "How chassis-follow-gimbal control works on a mecanum infantry",
@@ -187,41 +85,9 @@
   "url": "https://bbs.robomaster.com/article/7103",
   "cat": "embedded/chassis-control",
   "kind": "article",
-  "desc": "Explains rotating driver commands from gimbal frame to chassis frame, then a position and gyro-rate PID cascade that turns the chassis, with pseudocode. Check the Vy line: a standard rotation adds the cosine term, the post subtracts it.",
+  "desc": "Link list kept by RoboMaster event staff: more than 20 team season plans, mostly RM2020, plus design reports. A newer combined index is linked at the top.",
   "lang": "zh",
   "season": 2020
- },
- {
-  "title": "RM2020 dart simulation guide: ANSYS impact and flight path",
-  "orig": "【RM2020 飞行器仿真分析及理论分析开源文档】",
-  "url": "https://bbs.robomaster.com/article/7108",
-  "cat": "mechanical/dart",
-  "also": [
-   "embedded/dart-drone-control"
-  ],
-  "kind": "article",
-  "desc": "Step-by-step ANSYS Explicit Dynamics setup for landing impact and robots driving over a dart, then flight path theory: body axes, force and moment equations, and how to get aerodynamic coefficients. Word file attached.",
-  "lang": "zh",
-  "star": true,
-  "season": 2020,
-  "files": [
-   {
-    "name": "Simulation and theory guide (Word)",
-    "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/attachment/pre/v1/202002/28/001207wryicu0xbu23xxu2.attach/有关于飞行器的仿真分析与理论分析(1).docx"
-   },
-   {
-    "name": "Digital DATCOM page (PDAS)",
-    "url": "http://www.pdas.com/datcom.html"
-   },
-   {
-    "name": "MathWorks lightweight airplane design example",
-    "url": "https://www.mathworks.com/help/aeroblks/lightweight-airplane-design.html"
-   },
-   {
-    "name": "E387 airfoil polar data (Airfoil Tools)",
-    "url": "http://airfoiltools.com/polar/details?polar=xf-e387-il-200000-n5"
-   }
-  ]
  },
  {
   "title": "Remote teamwork with Tencent Meeting, Feishu and OneDrive",
@@ -274,7 +140,7 @@
    "embedded/gimbal-shooter-control"
   ],
   "kind": "article",
-  "desc": "Notes by the 2019 captain on the control side of auto-aim. Compares PID tracking with Kalman prediction, which smoothed 330 fps vision data up to a 1 kHz gimbal loop. The author had not uploaded the code when posting.",
+  "desc": "Short syllabus for three groups: SolidWorks assembly exercises for mechanical, C basics plus optional STM32 for electrical control, C basics plus optional OpenCV for vision. Ends with a written report and a paper exam.",
   "team": "Chuangmeng Zhiyi (Harbin Engineering University)",
   "lang": "zh",
   "season": 2019,
